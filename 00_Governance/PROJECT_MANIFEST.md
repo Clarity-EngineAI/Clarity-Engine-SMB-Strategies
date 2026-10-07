@@ -1,0 +1,109 @@
+# CLARITY ENGINE — MASTER BUILD MANIFEST
+
+**Document ID:** CE-GOV-001
+**Version:** 0.2 REVIEW
+**Updated:** 2026-10-08
+**Approval authority:** Brad Friis
+**Status:** REVIEW — CE-001 setup is complete and awaits Brad's approval
+**Authoritative location:** `/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/PROJECT_MANIFEST.md`
+**Working copy:** Clarity Engine ChatGPT Project source file
+
+## 1. Purpose and operating rules
+
+This is the single index of the Clarity Engine master-system build: what has happened, what is active, what is next, and what remains unresolved. Do not use chats as the only record of project decisions or progress.
+
+- One active main build task at a time; downstream tasks remain queued unless Brad authorises parallel work.
+- Each task must have an ID, destination, dependency, outcome, status, owner, evidence or artefact, and approval gate.
+- Status vocabulary: BACKLOG, READY, IN PROGRESS, BLOCKED, REVIEW, APPROVED, SUPERSEDED.
+- Draft content is not an approved standard. Completed drafting does not equal approval.
+- At each meaningful session close, update this manifest, create a short checkpoint, and supply the exact next-session prompt. Never claim to have updated a local file or a Project attachment without confirmation.
+- Local folder is authoritative; the Project is the development workspace. Detect and flag version divergence.
+- Client operational files and BOOST confidential material are not part of reusable master IP.
+
+## 2. Current position
+
+**Last event:** CE-001 established the authoritative local library structure, connected it to the existing GitHub repository without replacing its history, and added repository controls.
+
+**Current active task:** CE-001 — Brad reviews and approves the project-control rules, manifest and repository setup.
+
+**Next task after approval:** CE-002 — Reconcile original source inventory and execution-prompt provenance.
+
+**Current blocking issue:** CE-001 requires Brad's approval before CE-002 begins. GitHub backup is manual; no automatic sync is approved. D05 minimum assessment definition awaits Brad's approval.
+
+## 3. Decision register
+
+| ID | Decision | State | Evidence/notes |
+|---|---|---|---|
+| D01 | Local `admin/developer/____Clarity Engine Business Setup` is authoritative version-controlled master; this Project is development and review | CONFIRMED by Brad | No automatic sync established |
+| D02 | Brad Friis is the master-asset approval authority | CONFIRMED by Brad | |
+| D03 | Fixed core controls with flexible client-specific implementation | CONFIRMED direction | Detailed module/gate specification pending |
+| D04 | Standard three-part client package: Setup Workbook, AI Configuration Pack, Quick Guide | APPROVED by Brad | |
+| D05 | Mandatory discovery/security baseline and conditional higher-risk checks | PROPOSED — awaiting approval | Discussed in previous chat; not yet an approved policy |
+| D06 | Develop visual design and client-branding rules within the build | CONFIRMED direction | Design standards not approved |
+| D07 | Standardise an end-of-implementation acceptance test | CONFIRMED requirement | Actual procedure/thresholds to develop |
+| D08 | Standardise scheduled post-implementation assurance and retainer value evidence | CONFIRMED requirement | Actual cadence, test set, scope and pricing not approved |
+| D09 | Maintain manifest and give end-of-session restart prompts | REQUESTED by Brad | Instruction settings not yet confirmed updated |
+| D10 | Use the approved `00_Governance` to `11_Training_and_Adoption` library at the local master root | IMPLEMENTED — awaiting approval | Empty areas use `.gitkeep` so GitHub preserves the structure |
+| D11 | Preserve the existing GitHub commit and add local work as a later commit | IMPLEMENTED — awaiting approval | Repository `Clarity-EngineAI/Clarity-Engine-SMB-Strategies`, branch `main` |
+| D12 | Leave root source files, `Archive` and `LIve files` unchanged until CE-002 | IMPLEMENTED — awaiting approval | Avoids guessing destinations or deleting duplicate source material |
+
+## 4. Ordered build tasks
+
+| ID | Deliverable / task | Master library area | Dependency | Status | Approval gate |
+|---|---|---|---|---|---|
+| CE-001 | Governance operating rules, manifest, update/restart process | 00_Governance | None | REVIEW | Brad approves control mechanism and repository setup |
+| CE-002 | Original source inventory, duplicates, provenance and 12-/17-stage reconciliation record | 00_Governance | CE-001 | BACKLOG | Brad accepts provenance register and unresolved conflicts |
+| CE-003 | Fixed-core versus configurable/optional-module architecture | 00_Governance / 10_Deployment_and_Testing | CE-002 | BACKLOG | Brad approves stage adaptation rules |
+| CE-004 | Minimum discovery and security assessment (D05) | 02_Discovery / 03_Security | CE-003 | BACKLOG | Brad approves scope, risk triggers, stop gates |
+| CE-005 | Business profile, current-state mapping and evidence worksheets | 02_Discovery | CE-004 | BACKLOG | Usable with a non-BOOST example |
+| CE-006 | Source authority, knowledge/memory review and placement rules | 04_Memory_and_Knowledge | CE-005 | BACKLOG | Reliable source precedence and privacy checks |
+| CE-007 | Account/Project instruction generators and tests | 05_Instruction_Generators | CE-006 | BACKLOG | Outputs trace to approved evidence |
+| CE-008 | Project selection/boundary matrix and tests | 06_Project_Architecture | CE-007 | BACKLOG | Justified minimal Project design |
+| CE-009 | Facilitator programme and controlled master execution prompt | 00_Governance / 10_Deployment_and_Testing | CE-003 to CE-008 | BACKLOG | Stage gates, source preservation and explicit sign-off |
+| CE-010 | Integration intake, permissions and revocation procedures | 07_Integrations | CE-004 / CE-006 | BACKLOG | Least privilege, human actions, rollback tested |
+| CE-011 | Core prompting model and sample verified workflows | 08_Workflows_and_Prompts | CE-010 | BACKLOG | Functional sample tests |
+| CE-012 | Clarity Engine brand and client-branding rules | 01_Brand_System | CE-001 | BACKLOG | Brad approves visual/system specification |
+| CE-013 | Essential master document layouts/templates | 09_Document_Templates | CE-012 | BACKLOG | Source-safe, reusable, consistent |
+| CE-014 | Client setup workbook and configuration pack shells | 10_Deployment_and_Testing | CE-009 / CE-013 | BACKLOG | Reproducible client handover |
+| CE-015 | End-of-implementation acceptance testing (D07) | 10_Deployment_and_Testing | CE-014 | BACKLOG | Critical safety tests pass, results logged |
+| CE-016 | 30-/90-day and recurring assurance/regression tests (D08) | 10_Deployment_and_Testing / 00_Governance | CE-015 | BACKLOG | Repeatable evidence, measurable client value |
+| CE-017 | Training, quick guide and adoption evaluation | 11_Training_and_Adoption | CE-014 | BACKLOG | Client can use solution independently |
+| CE-018 | Cross-library QA and first controlled release | 00_Governance | CE-001 through CE-017 as applicable | BACKLOG | Brad final approval and local publication |
+
+**Sequence rule:** This is a dependency-aware sequence, not proof all tasks must be performed without overlap. Parallel work requires an explicit recorded decision.
+
+## 5. Sources and source constraints
+
+Current source families include: conversation handover, complete handover ZIP, OpenAI Setup Systems knowledge transfer report, Business AI Setup and BOOST Pilot knowledge transfer report, original BOOST readiness assessment, setup playbook, brand HTML/image references, facilitator guide and the 17-stage prompt preserved in the Business AI transfer appendix. The original prompt's independent verbatim fidelity and brand specification conflicts require review at CE-002 and CE-012. The prior audit identified overlap among these reports; source status must not be upgraded silently.
+
+## 6. Risks and open questions
+
+| ID | Risk / question | Owner | Next action |
+|---|---|---|---|
+| R01 | Local master and Project reference become out of sync | Brad / facilitator | Use the manifest version and commit ID when publishing changes |
+| R02 | GitHub backup is manual, so uncommitted local changes are not protected | Brad / facilitator | Check Git status and push approved work at each meaningful checkpoint |
+| R03 | Drafts inadvertently represented as approved | Facilitator | Check asset headers and decision log |
+| R04 | BOOST confidential information enters reusable master | Facilitator | Sanitise and review every derivative |
+| R05 | Unverified current OpenAI feature behavior | Facilitator | Verify at actual client deployment |
+| Q01 | Approve D05 proposed mandatory/conditional assessment? | Brad | Address under CE-004 |
+| Q02 | Exact ongoing retainer cadence and inclusions? | Brad | Address under CE-016 |
+| Q03 | How will Project working-copy changes be reflected in local authoritative folder? | Brad | Address CE-001 |
+
+## 7. Session close-out (living section)
+
+**Session:** 2026-10-08 — CE-001 local master and GitHub setup.
+**Completed:** Created the approved 12-area library; placed the living manifest at `00_Governance/PROJECT_MANIFEST.md`; added `.gitignore` and a repository README; preserved the existing remote commit; connected local `main` to `origin/main`; recorded the setup in a versioned commit.
+**File locations:** Authoritative manifest at `00_Governance/PROJECT_MANIFEST.md`; repository controls at `.gitignore` and `README.md`; legacy source material remains unchanged at the master root, `LIve files` and `Archive`.
+**Repository:** `https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies`; default branch `main`; remote began with commit `a75a311f8ce3430e4764aec46941f3fb35b76afc`.
+**Decisions:** Preserve original sources; defer duplicates and final destinations to CE-002; use manual, reviewed Git commits as the backup method; do not commit ZIP transfer archives or local system files.
+**Blockers:** None for setup. CE-001 remains at REVIEW until Brad approves it. GitHub command-line login reports an invalid token, although Git transport is available through the computer's stored credentials.
+**Approval needed:** Brad approves CE-001 controls, structure and backup method.
+**Next:** After approval, begin CE-002 to inventory source files, compare duplicate content and record provenance without altering originals.
+
+### Copy-ready next-session prompt
+
+> Continue the Clarity Engine master-system build using `/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/PROJECT_MANIFEST.md`, version 0.2 REVIEW. First confirm Brad has approved CE-001. If approved, start CE-002 only: inventory the unchanged root source files, both ZIP archives, `LIve files` and `Archive`; compare duplicates and provenance; identify the approved destination for each item; and record unresolved conflicts without moving or deleting originals. Follow decisions D01 to D12, keep BOOST client evidence separate from reusable master IP, and update the manifest. Expected output: a review-ready source and provenance register in `00_Governance`, with an explicit approval gate before any source migration.
+
+## 8. Required update protocol
+
+At the start of a session: read the latest manifest, check version, state active task and next approval gate. During work: update proposed changes without claiming approval. At close: update task status and decisions, note new artefacts with version/location, record blockers, set next single task, and provide a restart prompt. If the connected/local file is not writable, produce an updated downloadable manifest and explicitly say the user must replace the older working/source copy. Never pretend a generated chat file automatically overwrites Project attachments or local master files.

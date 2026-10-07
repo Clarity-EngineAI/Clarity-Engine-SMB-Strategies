@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+._*
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.*
+
+# Editor and operating-system files
+.idea/
+.vscode/
+*.swp
+*~
+
+# Temporary and generated files
+*.tmp
+*.temp
+*.log
+.cache/
+tmp/
+
+# Archives created for transfer or backup
+*.zip
+
+# Legacy source holding area pending CE-002 review
+/Archive/
+/LIve files/
+/Clarity_Engine_Conversation_Handover.md
+/Clarity_Engine_Knowledge_Transfer_Report_*.md
+
+# Local AI tool state
+.claude/
+.codex/
+.cursor/
