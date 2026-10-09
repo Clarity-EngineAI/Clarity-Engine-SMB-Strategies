@@ -1,52 +1,47 @@
-# Clarity Engine website, version 3.2
+# Clarity Engine website, version 3.3
 
-Asset: CE-WEB-001 | Version: 3.2 | Status: Review | Date: 10 October 2026, Pacific/Auckland
+CE-WEB-001 | Version: 3.3 | Status: Review | 10 October 2026, Pacific/Auckland
 
-Purpose: business AI setup, teaching and support for owners and teams of 1–30 people in Auckland and New Zealand. Owner and approval authority: Brad Friis. D67 authorises the website revisions and GitHub commits. Final copy, brand adoption and publication remain separate.
+Purpose: AI tailored to business knowledge, voice, standards and ways of working, with scoped business tool connections, team training and ongoing refinement. Audience: owners and teams of 1–30 people in Auckland and New Zealand. Owner and approval authority: Brad Friis.
 
-Open [the home page](index.html). This is a static website with local fonts and images, no framework and no installation. The local preview uses `http://127.0.0.1:8891/` while its server is running.
+Authority: Brad's current messaging, connections, original-logo correction and email-handling review requests, recorded as D68-D69. These authorise local revisions and the kit/download audit. Final content/brand adoption, live handling and publication remain separate.
 
-## Versions on GitHub
+Open [the home page](index.html). Local preview while running: http://127.0.0.1:8891/. Static HTML, local fonts and artwork; no framework or installation.
 
-Before editing, all 38 files of website v3.1 were committed and pushed to the private repository. Local and remote `main` matched `7f26dc966a68ccaa98dc0d36531e244266d7c30a`. That commit preserves the earlier website, five PDFs and provider artwork. This is website coverage, not a claim that the wider project is backed up.
+## Current changes
 
-## What changed
+- Kept “Make AI pull its weight.” New lead: “AI that knows your business. Sounds like you. Works your way.” Replaced weak support-led positioning with business knowledge, voice, working rules and concrete setup deliverables.
+- Original supplied logo beside Clarity Engine across all 21 page headers and footers, the home-page small mark and favicon. `assets/clarity-engine-logomark.png` is an exact copy of the supplied PNG; proportions preserved. The favicon embeds the original pixels on a light backing for contrast.
+- Home and services explain email, calendars, files and business applications. Microsoft 365 and Google Workspace logos are sourced from official websites. Outlook, Gmail, OneDrive, SharePoint, Google Drive, Teams, Xero and other tools are named. Connections are checked and quoted for the client's actual products, plans and permissions.
+- Service, pricing, about and all five provider pages explain the tailored setup and connection offer. The setup article and online-guide service offers reflect it too. Metadata follows the same message.
+- Quote-only prices and Brad's real [15-minute Cal.com link](https://cal.com/brad-friis/ai-for-business) retained. No price, contract term, response-time or measured-result claim added.
+- Five online guides now v0.3 Review. The downloadable two-page PDFs remain v0.1 and still carry the ce mismatch. Reading pages disclose the version difference.
 
-- Clearer home-page explanation of the audience, setup, teaching and continued support, plus three labelled fictional work examples.
-- Dedicated [Services](services.html), [Pricing](pricing.html), [Free guides](guides.html), [About](about.html) and [Contact](contact.html) pages. Shared navigation across all 21 HTML pages.
-- Quote-only pricing, as Brad requested. Initial setup, monthly support and other costs are explained separately. No proposed prices, contract term, response-time promise or checkout is offered.
-- Five provider pages now identify product scope and show a complete fictional example with an expected result and a check.
-- Online guides add clearer starting steps, defined `/brief`, `/check` and `/shorten` labels, and distinct advanced instructions. These are chat instructions, not built-in commands, permanent memory or access controls. The five two-page PDFs remain unchanged v0.1 references; online pages disclose the difference.
-- Each article adds a worked fictional example and one relevant next step. Sample labels remain visible.
-- Guide email preview carries the selected provider into one shared form. It requests email only and offers the proposed newsletter separately with an unchecked choice. Direct reading and PDF downloads remain available.
+## Identity audit and email review
 
-## Booking and form behaviour
+[Logo and marketing audit](../Review/CE-S062/LOGO_AND_MARKETING_AUDIT.md) records the marketing kit, six PDFs, artwork and generator corrections still needed. Website v0.1/v2, the source logo, technical guides, brand kit and all PDFs are preserved. Do not run the old brand-kit generator against this site: it can restore the ce design and older reading-page content.
 
-Every booking link uses [Brad’s Cal.com page](https://cal.com/brad-friis/ai-for-business). The destination returned HTTP 200 and displayed “Clarity Engine AI for Business chat”, Brad Friis and 15 minutes. No appointment was booked. Native HTML links work without JavaScript; `config.js` also supplies the same public URL. If it changes, update the configuration and static booking links together. All links open a new tab with `noopener noreferrer`; no calendar widget is embedded.
+[Email-handling brief](../Website_Strategy/CE-WEB-EMAIL-001.md) gives the recommended route, open decisions and activation checks. No supplier was selected or activated. The actual receiving address/mailbox provider, sender/domain, website host, access, retention and privacy contact remain unconfirmed. Requested guides and tips signup need separate handling.
 
-Enquiry and guide forms are explicitly labelled previews. They validate locally and report that nothing has been sent or saved. They do not collect subscribers, send messages, log entries or store personal information. Fields stay disabled if JavaScript is unavailable. On mobile, navigation remains available without JavaScript. Fonts and icons are served locally; no analytics, cookies or browser storage are added.
+## Behaviour and maintenance
 
-Before live forms are enabled, confirm the recipient, delivery service, privacy contact, access and retention. Requested guides and newsletter consent need separate handling. Real delivery needs server-side validation, spam controls, safe errors and success/failure tests. No secrets belong in public configuration. No service has been installed or activated.
+- Every booking link uses the supplied Cal.com URL, including without JavaScript. `config.js` supplies the same public URL; update it and static links together if it changes.
+- Enquiry and guide forms are labelled local previews. They validate but send, save and log nothing. Fields stay disabled without JavaScript. `enquiryMode`/`guideMode` are labels, not delivery switches.
+- `site.js` controls the mobile menu, priority examples, booking configuration and local form previews. Provider choices use an allowlist; entered text is not inserted as HTML.
+- `style.css` and `resources/resources.css` control shared layout and guide reading. Shared navigation is deliberately repeated in static HTML; update all pages together.
+- `assets/PROVENANCE.json` records original and provider artwork sources. Provider branding permissions remain a public-release check, including Microsoft logo licensing. No affiliation or endorsement is claimed.
+- No analytics, browser storage, cookies, external font loads, mailing list or external app connections were activated. Review indexing remains disabled. No live domain or canonical host is invented.
 
-## Files and maintenance
+## Checks and limits
 
-- `index.html`, the five root pages, `setups/`, `blog/`, `resources/` and `privacy.html`: static page content. Shared header markup is repeated deliberately; update all pages together when navigation changes.
-- `style.css`: shared typography, layout, responsive widths, keyboard focus and reduced motion. `resources/resources.css`: online-guide reading styles.
-- `site.js`: mobile navigation, home priorities, booking configuration and local form previews. Provider parameters use a fixed allowlist; entered text is never inserted as HTML.
-- `config.js`: public booking URL and preview-mode labels only. The labels do not activate delivery.
-- `assets/`: local fonts, licences, provider artwork and source provenance. Artwork is unchanged. Check final public use against provider guidance before publication.
-- `downloads/`: five unchanged two-page provider PDFs.
+Repeatable check: `../Review/CE-S062/check-website.cjs`; results: `BROWSER_CHECKS.json` in that folder. Covers all 21 pages at 320, 390, 768, 1024 and 1440 px; targets, fragments, images, clipping, shared navigation, booking links, mobile menu, keyboard skip link, form preview validation, provider choice, unchecked newsletter choice, no-JavaScript behaviour, reduced motion and no external runtime requests or personal-data storage. Additional checks cover source-logo identity and proportions, header/footer coverage, favicon source and connection sections. Existing PDF/provider-asset hashes remain unchanged except the intentionally replaced favicon/provenance.
 
-## Checks and remaining limits
+Desktop/mobile visual inspection includes home, connections, footer, services and online guide. Favicons inspected at 16 and 32 px against light/dark surroundings. All 18 pages of the six PDFs rendered for the identity audit. These are local browser and document checks, not participant, real-device, screen-reader, physical-print or full accessibility trials. No email delivery, actual account connection or booking transaction was tested.
 
-Repeatable check: `../Review/CE-S061/check-website.cjs`. Results and screenshots: `../Review/CE-S061/`.
+## Versions and backup scope
 
-Passed: all 21 HTML pages at 320, 390, 768, 1024 and 1440 px; images, text clipping and overflow; local targets and fragments; unique titles and H1s; structured-data parsing; exact booking links and safe attributes; mobile menu and Escape; keyboard skip link; home priority controls; form validation, honest preview status and safe handling of entered text; provider selection and unchecked newsletter choice; no-JavaScript booking, navigation and disabled form controls; reduced motion; no unexpected external runtime requests, browser errors or personal-data storage. Baseline hashes confirm all PDFs and artwork remain unchanged.
-
-Visual checks cover desktop and mobile home, guide selection/request, quote layout, service page and representative provider/online guide. These are local browser checks, not real-device, screen-reader, full accessibility or participant trials. No email delivery, newsletter activation, PDF rebuild, provider-account configuration or booking transaction was tested.
-
-Review indexing remains disabled through `robots.txt` and page-level `noindex,nofollow`. No domain, canonical host or search result is invented. Release needs a real domain, reviewed copy and privacy details, actual form handling, appropriate logo use, final checks and publication authority.
+Website v3.1 baseline: `7f26dc966a68ccaa98dc0d36531e244266d7c30a`. Website v3.2/site evidence: `766c2961466e2743522ea1ee82726b1ccc10da38`. Both were previously pushed and remote verified. The CE-S062 checkpoint records the v3.3 commit/push outcome separately. Do not infer full-workspace backup from website commits. Current originals are preserved locally under `../Review/CE-S062/originals/`.
 
 ## One next task
 
-Brad reviews website v3.2. Record requested corrections and decide the real enquiry/guide email handling before any delivery activation or publication. Commercial numbers remain separate Review proposals; they are not offered on this site.
+Brad reviews website v3.3 and confirms the enquiry mailbox/provider and guide/tips approach. Use the email brief to prepare the concrete service configuration proposal before activation. Correct the kit/download sources before releasing them. Wider brand approval, prices and publication remain separate.

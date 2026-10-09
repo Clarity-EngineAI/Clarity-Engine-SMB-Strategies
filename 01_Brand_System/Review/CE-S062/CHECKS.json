@@ -1,0 +1,75 @@
+{
+  "status": "Review",
+  "date": "2026-10-10",
+  "browser": {
+    "passed": true,
+    "pages": 21,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "checks": 1548,
+    "links": 492,
+    "bookings": 43,
+    "failures": [],
+    "errors": [],
+    "failed": [],
+    "external": [],
+    "storage": {
+      "local": 0,
+      "session": 0,
+      "cookies": ""
+    },
+    "preserved": true
+  },
+  "brandKitUnchanged": true,
+  "pdfPagesVisuallyInspected": 18,
+  "visualChecks": [
+    "desktop/mobile home and original mark",
+    "desktop/mobile connections and official logos",
+    "mobile services",
+    "online guide footer",
+    "favicon at 16/32 px on light/dark"
+  ],
+  "syntax": "site.js/config.js passed",
+  "whitespace": "website diff check passed",
+  "limitations": [
+    "no delivery or subscriber activation",
+    "no real provider account connections",
+    "no participant/real-device/screen-reader/full accessibility tests",
+    "wider brand adoption and publication not approved"
+  ],
+  "changedWebsiteFiles": [
+    "index.html",
+    "about.html",
+    "contact.html",
+    "pricing.html",
+    "README.md",
+    "guides.html",
+    "style.css",
+    "services.html",
+    "privacy.html",
+    "resources/chatgpt-cheat-sheet.html",
+    "resources/grok-cheat-sheet.html",
+    "resources/claude-cheat-sheet.html",
+    "resources/gemini-cheat-sheet.html",
+    "resources/copilot-cheat-sheet.html",
+    "blog/index.html",
+    "blog/ai-setup-auckland.html",
+    "blog/better-ai-business-results.html",
+    "blog/which-ai-for-small-business.html",
+    "setups/chatgpt.html",
+    "setups/claude.html",
+    "setups/copilot.html",
+    "setups/gemini.html",
+    "setups/grok.html",
+    "assets/google-workspace.svg",
+    "assets/PROVENANCE.json",
+    "assets/microsoft-365.png",
+    "assets/clarity-engine-logomark.png",
+    "assets/favicon.svg"
+  ]
+}
