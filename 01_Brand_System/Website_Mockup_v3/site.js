@@ -1,4 +1,5 @@
 'use strict';
+document.documentElement.classList.add('ce-js');
 const menuToggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#main-nav');
 function closeMenu() { navigation?.classList.remove('open'); menuToggle?.setAttribute('aria-expanded', 'false'); }
@@ -15,27 +16,19 @@ document.querySelectorAll('[data-priority]').forEach(button => button.addEventLi
  document.querySelectorAll('[data-priority]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
  ['work', 'context', 'setup', 'result'].forEach((key, index) => { document.getElementById('priority-' + key).textContent = values[index]; });
 }));
-const dialog = document.querySelector('#booking-dialog');
-let bookingTrigger;
-function bookingUrl() { try { const url = new URL(window.CE_CONFIG?.bookingUrl); return url.protocol === 'https:' && url.hostname === 'cal.com' ? url.href : null; } catch { return null; } }
+// HTML contains the booking destination too, so booking works without JavaScript.
+function bookingUrl() {
+ try {
+  const url = new URL(window.CE_CONFIG?.bookingUrl);
+  return url.protocol === 'https:' && url.hostname === 'cal.com' && !url.username && !url.password ? url.href : null;
+ } catch { return null; }
+}
 const configuredBooking = bookingUrl();
-document.querySelectorAll('[data-book]').forEach(link => {
- if (configuredBooking) { link.href = configuredBooking; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
- else link.addEventListener('click', event => { event.preventDefault(); bookingTrigger = link; closeMenu(); dialog.showModal(); document.body.classList.add('modal-open'); });
+if (configuredBooking) document.querySelectorAll('[data-book]').forEach(link => {
+ link.href = configuredBooking;
+ link.target = '_blank';
+ link.rel = 'noopener noreferrer';
 });
-function closeBooking() { dialog?.close(); }
-dialog?.querySelector('.close-dialog')?.addEventListener('click', closeBooking);
-dialog?.addEventListener('click', event => { if (event.target === dialog) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) closeBooking(); } });
-dialog?.addEventListener('close', () => { document.body.classList.remove('modal-open'); bookingTrigger?.focus(); });
-dialog?.querySelector('#booking-enquiry')?.addEventListener('click', closeBooking);
-dialog?.addEventListener('keydown', event => {
- if (event.key !== 'Tab') return;
- const controls = [...dialog.querySelectorAll('button, a[href]')];
- const first = controls[0], last = controls[controls.length - 1];
- if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
- else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
-});
-// Explicit Tab wrapping keeps focus within the modal. Native dialog handles Escape.
 const form = document.querySelector('#enquiry-form');
 form?.addEventListener('submit', event => {
  event.preventDefault();
@@ -51,3 +44,32 @@ form?.addEventListener('input', event => { if (event.target.setCustomValidity) e
 // Keep every enquiry field disabled until the local-only submit handler is installed.
 // This prevents a browser GET submission if JavaScript is disabled or fails to load.
 if (form) form.querySelector('fieldset').disabled = false;
+
+// Local guide-request preview. It never sends, stores or logs form entries.
+const guideForm = document.querySelector('#guide-form');
+if (guideForm) {
+ const guideNames = {chatgpt:'ChatGPT',claude:'Claude',gemini:'Gemini',grok:'Grok',copilot:'Copilot'};
+ const provider = guideForm.elements.namedItem('provider');
+ const requested = new URLSearchParams(window.location.search).get('provider');
+ if (Object.hasOwn(guideNames, requested)) provider.value = requested;
+ function updateGuide() {
+  const slug = Object.hasOwn(guideNames, provider.value) ? provider.value : 'chatgpt';
+  const link = document.querySelector('#selected-guide');
+  link.href = 'resources/' + slug + '-cheat-sheet.html';
+  link.textContent = 'Read the ' + guideNames[slug] + ' guide now';
+  const status = guideForm.querySelector('.form-status');
+  status.textContent = 'Try with a made-up email. Nothing is sent or saved.';
+  status.classList.remove('active');
+ }
+ provider.addEventListener('change', updateGuide);
+ updateGuide();
+ guideForm.addEventListener('submit', event => {
+  event.preventDefault();
+  if (!guideForm.reportValidity()) return;
+  const status = guideForm.querySelector('.form-status');
+  status.textContent = 'Preview only: your ' + guideNames[provider.value] + ' guide request has not been sent. Your email and newsletter choice have not been saved. Use the reading link below to try the guide.';
+  status.classList.add('active');
+  status.focus();
+ });
+ guideForm.querySelector('fieldset').disabled = false;
+}
