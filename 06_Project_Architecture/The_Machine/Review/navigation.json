@@ -1,0 +1,209 @@
+{
+  "pages": [
+    "The whole solution",
+    "Understand the business",
+    "Prepare the AI setup",
+    "Do useful work",
+    "Check, learn and keep current",
+    "The three-part handover",
+    "The reusable library",
+    "What is available today"
+  ],
+  "links": [
+    {
+      "from": 1,
+      "to": 2,
+      "label": "Understand"
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "label": "Prepare"
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "label": "Do useful work"
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "label": "Check"
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "label": "Keep useful"
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "label": "Where the reusable parts come from"
+    },
+    {
+      "from": 1,
+      "to": 6,
+      "label": "What the business takes away"
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "label": "Next page"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": "If AI helps"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": "Next: prepare the AI setup"
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": "Back to overview"
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": "Previous page"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": "Next page"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": "Task result"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": "Optional connection"
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "label": "Back to overview"
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "label": "Previous page"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": "Next page"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": "Person checks the result"
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "label": "Back to overview"
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "label": "Previous page"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": "Next page"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": "Practise and hand over"
+    },
+    {
+      "from": 5,
+      "to": 3,
+      "label": "Fix the affected part"
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "label": "Back to overview"
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "label": "Previous page"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": "Next page"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": "See where reusable material comes from"
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "label": "Back to overview"
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "label": "Previous page"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": "Next page"
+    },
+    {
+      "from": 7,
+      "to": 2,
+      "label": "Select and adapt"
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "label": "One business setup and handover"
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "label": "Back to overview"
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "label": "Previous page"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": "Next page"
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "label": "Return to the whole solution"
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "label": "Back to overview"
+    },
+    {
+      "from": 8,
+      "to": 7,
+      "label": "Previous page"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-10",
+  "basis": "Authoritative local workspace, manifest v1.85 before this task close-out. Sources are not all committed; hashes record exactly which copies informed the map.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "d990b29fb17a4ace5b9a3373bc36a12f6176b0bd047ba410296e1c20d3a6c7a7"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "ee2c8c2b690cd4acbc20f22175c28401111d740822d0e3c5edd1428504dbdc7a"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "e43688aeca0280eda07d7392fa8429e6f8089bb7b4da6d68afcca67399d1ee48"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "4c97c53bdb298976f93cd42499a7fa2d751d070ed9c37c90433f2e36ad0a818f"
+    },
+    {
+      "path": "00_Governance/CE-003_ARCHITECTURE_ASSESSMENT.md",
+      "sha256": "82a1c1ba385f4acde0992d1b5fa09747e261fbe0c3833fb45efcd49008c7778e"
+    },
+    {
+      "path": "02_Discovery/CE-004_DISCOVERY_BASELINE.md",
+      "sha256": "35bc8152ef3226b653a51008095d9d277f69e35f973a6e5dccfe45ae34a638a0"
+    },
+    {
+      "path": "03_Security/CE-004_SECURITY_BASELINE.md",
+      "sha256": "6d503d1014862f6565c3c4e20ec514ef1dc042c99723ee59153ad7d96f214b05"
+    },
+    {
+      "path": "00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md",
+      "sha256": "8c90b81c434600cce2085f91cb888dbbb28e0657cdd4aab3ef31eeb86a3e39fb"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_SOURCE_AND_PLACEMENT.md",
+      "sha256": "d142a0bd628f82e1f31f5f09d7c8692602cfa33c95ac9a1fc1a0cf1afc99f151"
+    },
+    {
+      "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/README.md",
+      "sha256": "b3362a1ea55ecc2876b6b170b9c49304232fc11b84c6b03e022dea0032a672b1"
+    },
+    {
+      "path": "01_Brand_System/CE-012_DOCUMENT_STYLE_GUIDE.md",
+      "sha256": "c86951a89ce5a70f89e44a0f372411c298ddbefa977add026d757de86f6d3fd2"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/clarity-engine-logomark.png",
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da"
+    }
+  ],
+  "read_limits": "Initial combined source reads were truncated; task-specific architecture, manifest task/approval entries, library/style and discovery/security sections were reread selectively. No blanket history or confidential client records loaded."
+}
