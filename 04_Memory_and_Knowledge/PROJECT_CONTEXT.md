@@ -1,9 +1,11 @@
 # Project context and source map
 
-Version: 1.35. Updated: 13 October 2026. Status: working navigation record.
+Version: 1.36. Updated: 13 October 2026. Status: working navigation record.
 
 
 Current local build route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/APPROVALS.md` and `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md`. D-BUILD-137-f8c1 authorises neutral local implementation, candidate Review; no client release. Workflow awareness is now active under CE-AWARENESS-136: check relevant open entries in `00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md` during active work. No skill build, installation or unattended monitoring authority.
+
+Current correction route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md`. CE-FORM-137 v1.1 REVIEW, D-REVIEW-138-d4b7. Open `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command`; current neutral record port 8770, separate empty record 8771. Prior runtime/originals preserved; no client/publication/master acceptance. Next: Brad inspects the open form.
 
 ## Startup routing
 

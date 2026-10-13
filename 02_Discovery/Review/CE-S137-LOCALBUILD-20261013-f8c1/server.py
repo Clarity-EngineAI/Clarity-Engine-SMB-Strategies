@@ -1,5 +1,5 @@
 """Clarity Engine isolated loopback application. Run with Python 3, no installs."""
-import argparse, copy, hashlib, hmac, http.cookies, json, os, secrets, sqlite3, threading, time, webbrowser
+import argparse, copy, hashlib, html, hmac, http.cookies, json, os, secrets, sqlite3, threading, time, webbrowser
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -114,6 +114,9 @@ class App:
         filtered['answers']={};filtered['improvements']=[];filtered['review']=dict(corrections='',limits='',next='')
         return filtered
 
+def opening_help(message):
+    return '<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open your form | Clarity Engine</title><link rel="stylesheet" href="/style.css"></head><body><header class="masthead"><a class="brand" href="/"><img src="/assets/clarity-engine-logo.png" width="1987" height="2048" alt=""><span>Clarity Engine</span></a></header><main class="welcome"><p class="eyebrow">Business discovery</p><h1>Let’s get your form open.</h1><p>' + html.escape(message) + '</p><p>If this is your managed form on this computer, reopen OPEN_FORM.command in the form folder. If you were given assigned questions, ask Brad for your latest access link.</p><p>Email <a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a>. Say what you clicked and what appeared. Leave out passwords, access links and private answers.</p><p class="small">Brad Friis · Clarity Engine</p></main></body></html>'
+
 class Handler(BaseHTTPRequestHandler):
     server_version='ClarityEngineLocal/1'
     def log_message(self,*args):pass # Never write answer or access-link data to logs.
@@ -127,7 +130,7 @@ class Handler(BaseHTTPRequestHandler):
         if not s or s['expires']<time.time():raise PermissionError('Open your current Clarity Engine access link to continue.')
         if s['id']:
             a=self.server.app.store.assignment(s['id'])
-            if not a or not a['active']:raise PermissionError('This access link has been withdrawn. Ask Clarity Engine for help.')
+            if not a or not a['active']:raise PermissionError('This access link has been withdrawn. Email brad@clarityengine.co.nz for help.')
         else:a=None
         return s,a
     def body(self):
@@ -145,8 +148,14 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{app.port}']:raise PermissionError('This request came from another website.')
         if path=='/access' and not write:
             sid=app.login(q.get('key',[''])[0])
-            if not sid:raise PermissionError('This access link is invalid or withdrawn.')
+            if not sid:return self.send(403,opening_help('This access link is invalid or has been withdrawn.'),'text/html; charset=utf-8')
             return self.send(303,b'','text/plain',{'Location':'/','Set-Cookie':f'ce_session_{app.port}={sid}; HttpOnly; SameSite=Strict; Path=/'})
+        if path=='/health' and not write:
+            return self.send(200,{'application':'clarity-discovery','version':'1.1','record_id':tokenhash(str(store.path.resolve()))})
+        if path=='/assets/clarity-engine-logo.png' and not write:
+            logo=ROOT/'web/assets/clarity-engine-logo.png'
+            if not logo.is_file():return self.send(404,{'error':'Logo unavailable. Email brad@clarityengine.co.nz.'})
+            return self.send(200,logo.read_bytes(),'image/png')
         if path in ['/','/app.js','/style.css'] and not write:
             name={'/':'index.html','/app.js':'app.js','/style.css':'style.css'}[path];mime={'/':'text/html; charset=utf-8','/app.js':'text/javascript; charset=utf-8','/style.css':'text/css; charset=utf-8'}[path]
             return self.send(200,(ROOT/'web'/name).read_bytes(),mime)
@@ -249,12 +258,16 @@ class Handler(BaseHTTPRequestHandler):
         except Conflict as e:self.send(409,{'error':str(e)})
         except (ValueError,TypeError,KeyError,OverflowError) as e:self.send(400,{'error':str(e) if isinstance(e,ValueError) else 'The submitted record is incomplete or invalid. The previous save remains available.'})
         except (ImportError,RuntimeError) as e:self.send(503,{'error':'This output is unavailable: '+str(e)+'. Previous saved answers are unchanged.'})
-        except Exception:self.send(500,{'error':'This action could not finish. Saved answers remain available. Ask Clarity Engine for help.'})
+        except Exception:self.send(500,{'error':'This action could not finish. Saved answers remain available. Email brad@clarityengine.co.nz for help.'})
     def do_GET(self):self.run_dispatch()
     def do_POST(self):self.run_dispatch(True)
 
 def make_server(path,port):
-    app=App(path,port);server=ThreadingHTTPServer(('127.0.0.1',port),Handler);app.port=server.server_port;server.app=app;return server
+    server=ThreadingHTTPServer(('127.0.0.1',port),Handler)
+    try:server.app=App(path,server.server_port)
+    except Exception:
+        server.server_close();raise
+    return server
 if __name__=='__main__':
     os.umask(0o077);parser=argparse.ArgumentParser(description='Clarity Engine local managed discovery');parser.add_argument('--port',type=int,default=8765);parser.add_argument('--data',type=Path,default=ROOT/'.local/record.sqlite3');parser.add_argument('--open',action='store_true');args=parser.parse_args();server=make_server(args.data,args.port)
     if args.open:webbrowser.open(f'http://127.0.0.1:{server.server_port}/access?key={server.app.admin_key}')

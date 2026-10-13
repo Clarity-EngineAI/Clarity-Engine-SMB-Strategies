@@ -66,6 +66,18 @@ Before recommending a build, name the trigger, expected result, evidence, existi
 
 **Next decision:** Try existing guidance on the next authorised discovery review before deciding whether another skill is needed.
 
+### CE-OPP-136-03: Opening and help checks before handover
+
+**State:** Review lead. First recorded: 13 October 2026. Build authority: NOT CONFIRMED.
+
+**Observed:** S137 recorded broad browser checks, but Brad’s next request reported a missing logo, inability to open the page and help without contact details. [S138 review](../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md) found omitted artwork, a launch/key ordering problem and navigation issues. The screenshot was unavailable; direct inspection supports these specific findings, not the precise cause of Brad’s earlier opening failure.
+
+**Proposal/existing alternative:** Add a short opening/handover check to the existing form review template: actual logo loaded, form opened through its intended route, repeated start safe, direct-file/no-JavaScript/invalid-link help usable, actual contact displayed, and a narrow viewport inspected. Use the current checklist before considering a new skill.
+
+**Benefit:** Catch failures that leave an otherwise tested form inaccessible. Unmeasured. **Maintenance cost:** Keep launch instructions, contact and browser checks aligned with the app; avoid duplicating security tests.
+
+**Trigger/result:** A local form is ready for human inspection; report exactly which opening routes and help states were tested. **Review check:** Test a neutral record with a missing asset and occupied port, preserve existing keys/answers, and name any native opening route not checked. **Next decision:** Review this checklist addition after Brad inspects S138; no skill build is authorised.
+
 ## Keeping this list useful
 
 For a new entry record: ID/date, state, observed problem or successful method, source, proposed improvement, existing alternative, benefit, maintenance cost, trigger/result, review check and next decision. Link any agreed build scope and later results. Use Draft, Review, Approved or Superseded for assets; rejected or deferred proposals keep their Review history with a clear outcome. Do not repeatedly raise a deferred idea without new evidence or a request.
