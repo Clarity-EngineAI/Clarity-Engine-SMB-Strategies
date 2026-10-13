@@ -1,6 +1,10 @@
 # Project context and source map
 
-Version: 1.42. Updated: 14 October 2026. Status: working navigation record.
+Version: 1.43. Updated: 14 October 2026. Status: working navigation record.
+
+Current S145 route overrides earlier next-task pointers: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/REVIEW.md` and BACKGROUND_REVIEW.md. CE-PERMISSIONFIX-145 v1.0 Review; D-FIX-145-b6e3 approves bounded local R04/R05 implementation and invented-information testing, now COMPLETE. Shared source and respondent checks corrected; 66 regression cases PASS, preserved-original failure comparison, complete invented database recovery and focused browser check. Only server.py/test_app.py changed in protected sets; existing runtime preserved and not restarted. Brad reviews the tested result alongside unresolved S143 handling before any separate real-client decision. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-14-145-b6e3_LOCAL_PERMISSION_FIXES.md`; prompt `00_Governance/Sessions/Prompts/2026-10-14-145-b6e3_CE-R145-PERMISSIONFIX.md`. Actual eligible saving coverage in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/SAVE_RECEIPT.md` after verification.
+
+Earlier route statements below are preserved history.
 
 Current S144 route overrides earlier next-task pointers: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/REVIEW.md` and BACKGROUND_REVIEW.md. CE-PERMISSIONS-144 v1.0 Review; D-ROUTES-144-9c2f continues review only, R04/R05 implementation NOT CONFIRMED. Cross-route source and respondent checks mapped; 34 neutral assertions include nine gap reproductions and direct assignment-term restriction bypass; 103 protected files unchanged. No app code changed. Brad reviews concrete neutral correction scope next. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-14-144-9c2f_PERMISSION_ROUTE_REVIEW.md`; prompt `00_Governance/Sessions/Prompts/2026-10-14-144-9c2f_CE-R144-PERMISSIONS.md`. Actual saving coverage in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/SAVE_RECEIPT.md` after verification.
 
