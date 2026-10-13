@@ -89,3 +89,10 @@ Eligible source/neutral evidence prepares on codex/getting-started-20261013-b9d4
 
 
 S140 content verified: `b0a47907f36089d217b1a744b7bbebea468f8482` at 2026-10-13T20:56:09.787780+13:00; 25 named files match a fresh GitHub clone. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S140-GETTINGSTARTED-20261013-b9d4/SAVE_RECEIPT.md`, draft PR 6. One final record commit ends this sequence; final evidence/identifier in chat and local FINAL_REMOTE_VERIFICATION.json. Content Review; Brad reviews next. Logo/images/runtime/keys/three histories/mixed backlog remain local; not complete backup.
+
+
+## 13 October 2026 | S141 hosted discovery scope
+
+Reviewed neutral assessment/current-record group prepares on codex/hosted-discovery-scope-20261013-6e8a under D-SAVE-130-3f82. Receipt `06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/SAVE_RECEIPT.md` records exact results. One content plus one final record commit; focused draft PR base is codex/getting-started-20261013-b9d4. Root/main and prior PR scopes stay unchanged.
+
+Dated local-only remainder: three historical navigation files (manifest/NEXT_SESSION/index), raw request/before snapshots/local preflight evidence, original client/pilot/source maps, runtime answers/keys/logs, logo/fonts/images and unrelated brand/website/trial/mixed backlog. Separate private recovery remains unresolved. Their exclusion does not prevent this eligible scope save. No failure at preparation. One next task: Brad reviews hosted scope.
