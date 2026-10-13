@@ -1,23 +1,18 @@
 # Clarity Engine business discovery
 
-Open `START_WALKTHROUGH.command` to inspect the completed neutral walkthrough. Open `START_LOCAL.command` for the separate blank managed record. These run only on this computer. If a record is already running, use its open browser tab; stop its terminal before starting a second copy on the same address.
+Double-click OPEN_FORM.command in Finder to open the form. It starts the form on this computer and opens the current access link. Double-click it again to return to saved answers. Once the form has opened, the launcher window can close. If it will not open, read START_HERE.html or email Brad at brad@clarityengine.co.nz. Say what you opened and what appeared; leave out passwords, access links and private answers.
 
-1. Start with information choices. Fill the actual terms before asking someone to choose. Recording and AI are shown only if proposed. They do not run in this application.
-2. Use the short route first. Open full follow-up only when useful. The original questionnaire is preserved; the updated location question and eight exact answer routes reuse the modern questions.
-3. Add people, software and materials once. Keep separate accounts under their software. Reopen the same workflow wherever it applies to another business area.
-4. Record tasks and one level of subtasks. Add connections explicitly. Display order does not create a connection. Keep checks, required approvals, Task finished and onward work separate.
-5. Save answers. Then show the report and diagrams from that saved version. Correct underlying answers and save again. Earlier previews are marked as needing updates.
-6. Clarity Engine can create assigned views. Staff receive only assigned questions and explicitly shared current context. An owner can receive a selected workflow copy, including its linked people, software/accounts and materials. Their corrections remain a separate returned statement. Review them before making a specific master correction.
-7. Diagram downloads are off for assigned views. Clarity Engine can enable selected workflows for a particular owner/client view. SVG and PNG downloads include every panel, an index and matching written information in a ZIP file. Selected PDF includes the text; all-workflow PDF downloads are packaged together.
+START_WALKTHROUGH.command opens the same separate populated record. START_LOCAL.command opens a separate empty form. These revised launchers preserve all earlier S137 walkthrough and blank records.
 
-Use a different browser or profile to test an assigned view. Opening its link changes that browser's sign-in. Access links work only on this computer. Treat links like keys; do not send them or put them in project files. Browser saving and screenshots cannot be prevented.
+1. Read the information-use details and make each choice separately. The empty managed form needs its actual terms set first with Save proposed terms. Permission to review is separate from permission to change tools or business records.
+2. Start with the business, experience, people and existing tools. Answer what you know; leave unknown answers for later.
+3. Use the section list, or the section selector on a narrow screen. Continue saves changed answers before moving. Use Save answers before closing the tab.
+4. Add shared people, tools and materials once. Reuse them in each relevant workflow. Record actual tasks, checks, approvals and handovers; display order does not create a connection.
+5. Prepare reports and diagrams from a saved version. After changing answers, regenerate outputs before relying on them. Earlier versions are kept.
+6. Assigned views contain only the specifically assigned questions/workflows/context. Reopen their latest assigned access link in a separate browser/profile. Returns remain separate until reviewed; downloads start off. The managed launcher is for the local Clarity Engine reviewer.
 
-Saving is explicit and local, using a managed SQLite record with earlier versions. Staff and assigned-owner returns have separate versions. Conflicting saves are kept for review. Recovery copies support only this candidate's `ce-managed-1` JSON format. Restoring creates a new version and resets current permission choices. Historical HTML forms are preserved; they are not automatically imported or converted.
+Nothing is sent automatically. This computer must be running; links cannot be opened from another device. Recovery copies and access links need a protected location. Runtime files/keys stay in .local/ and are excluded from GitHub. Local bearer links are not identity verification or a remote client service. Previously downloaded files/screenshots cannot be recalled.
 
-Runtime records and keys stay in `.local/`, excluded from Git saving. Agree a protected destination and retention before real use. This candidate provides no remote access, identity-verified client authentication, cloud sync, AI processing, recording, sending or system automation. No live client use is authorised.
+The existing Python runtime is used; no installation is automatic. PDF/PNG require the existing bundled rendering tools and licensed Liberation Sans font. The local logo retains its original bytes and proportions; its binary is excluded from Git saving while exact redistribution rights remain unresolved. A source-only restore needs that local artwork for the logo.
 
-Any free-text restriction holds output or shared-copy preparation until a precise permitted subset is reviewed. Use “None” in the terms only if it has been checked. Staff sharing choices remain separate from owner/business authority. Output permissions are checked before combining records.
-
-The application uses existing Python and browser tools. PDF and PNG need the already bundled ReportLab/Pillow and licensed Liberation Sans font. The launchers use the available Codex runtime, with a Python fallback. Missing converters or unsupported font characters produce a clear error; SVG/text remain available. Nothing is installed automatically.
-
-[Internal review and checks](REVIEW.md). [Scope and authority](Background/APPROVALS.md).
+[Internal review and checks](REVIEW.md). [Original implementation scope](Background/APPROVALS.md). [Current correction scope](revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md). Client use, adoption, remote hosting and publication remain separate decisions.

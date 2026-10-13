@@ -61,3 +61,13 @@ Baseline content `bd2953285975730138811f2ea4b51412456297fb`, record `3fafd285ca6
 Dated remainder: .local runtime databases/access keys and runtime recovery, legacy image-bearing forms/two PNG sources with unconfirmed exact redistribution evidence, three navigation histories, earlier source maps/client evidence and unrelated mixed backlog remain local. No complete backup or off-device runtime recovery established. Exclusion does not cancel authority for the separate eligible source/candidate group. No failed upload so far. Source baseline two-commit sequence complete; build gets one content plus one record commit only. One next task: Brad reviews the built candidate.
 
 S137 content save verified `a7ca3db4a3f1fab42b8d5e238ad54f114f2a3759` (71 named files), fresh remote clone PASS at 2026-10-13T18:31:08.215138+13:00. One final record commit follows; candidate remains Review and the dated exclusions above stay local.
+
+
+## 13 October 2026 | S138 form design/opening correction
+
+Source-only reviewed correction group prepares on codex/form-design-20261013-d4b7 under D-SAVE-130-3f82. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_RECEIPT.md` records actual results. Prior S137 final record 04cea64640304f50f56bac8bdd7854e36b9ffc01 remains preserved.
+
+Dated remainder: new unchanged-logo binary and image-bearing visual evidence/originals; all runtime records/keys including design-review/design-blank; three historical navigation files; earlier mixed client/brand/website/trial/backlog; excluded-file off-device recovery. All stay local. No complete backup or self-contained branded restore claim. No upload failure at preparation. Next single task: Brad inspects the open form.
+
+
+S138 content verified: `0dd3cba5ebe9c00b2b3abc093b3c66a85b6f34e1` at 2026-10-13T19:48:01.270362+13:00; all 25 named paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_RECEIPT.md`; PR #4. One final receipt-record commit is the end of this two-commit sequence; final identifier/evidence in chat and local FINAL_REMOTE_VERIFICATION.json. Candidate Review; Brad inspects the open form next. Logo/runtime/images/three histories and mixed backlog remain local.

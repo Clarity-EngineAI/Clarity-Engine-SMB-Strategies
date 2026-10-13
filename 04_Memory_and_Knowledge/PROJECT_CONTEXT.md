@@ -1,9 +1,11 @@
 # Project context and source map
 
-Version: 1.35. Updated: 13 October 2026. Status: working navigation record.
+Version: 1.36. Updated: 13 October 2026. Status: working navigation record.
 
 
 Current local build route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/APPROVALS.md` and `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md`. D-BUILD-137-f8c1 authorises neutral local implementation, candidate Review; no client release. Workflow awareness is now active under CE-AWARENESS-136: check relevant open entries in `00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md` during active work. No skill build, installation or unattended monitoring authority.
+
+Current correction route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md`. CE-FORM-137 v1.1 REVIEW, D-REVIEW-138-d4b7. Open `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command`; current neutral record port 8770, separate empty record 8771. Prior runtime/originals preserved; no client/publication/master acceptance. Next: Brad inspects the open form.
 
 ## Startup routing
 
@@ -322,3 +324,6 @@ Brad requested resolution of architecture gates and dependency tradeoffs before 
 ### CE-S009 approval-scope review
 
 Brad requested review of architecture approval scope before opening the baseline. D18 authorises that review only. CE-S009 recommends accepting unchanged architecture v0.2 A1-A5 within its limits: A1-A4 adopt architecture and dependencies; A5 separately authorises CE-004 drafting after acceptance is recorded. D05 detail and client actions/release remain later gates. Manifest v1.5 keeps CE-003 REVIEW and CE-004 BACKLOG. No amendments applied or baseline drafted. CE-R009 / CE-S009 are now the latest handover. Source fingerprints and Git state were not rechecked; prior backup and CE-002 limits remain. Earlier CE-S007/CE-S008 routing is historical.
+
+
+S138 content verified: `0dd3cba5ebe9c00b2b3abc093b3c66a85b6f34e1` at 2026-10-13T19:48:01.270362+13:00; all 25 named paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_RECEIPT.md`; PR #4. One final receipt-record commit is the end of this two-commit sequence; final identifier/evidence in chat and local FINAL_REMOTE_VERIFICATION.json. Candidate Review; Brad inspects the open form next. Logo/runtime/images/three histories and mixed backlog remain local.
