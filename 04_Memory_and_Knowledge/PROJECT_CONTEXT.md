@@ -1,6 +1,8 @@
 # Project context and source map
 
-Version: 1.41. Updated: 13 October 2026. Status: working navigation record.
+Version: 1.42. Updated: 14 October 2026. Status: working navigation record.
+
+Current S144 route overrides earlier next-task pointers: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/REVIEW.md` and BACKGROUND_REVIEW.md. CE-PERMISSIONS-144 v1.0 Review; D-ROUTES-144-9c2f continues review only, R04/R05 implementation NOT CONFIRMED. Cross-route source and respondent checks mapped; 34 neutral assertions include nine gap reproductions and direct assignment-term restriction bypass; 103 protected files unchanged. No app code changed. Brad reviews concrete neutral correction scope next. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-14-144-9c2f_PERMISSION_ROUTE_REVIEW.md`; prompt `00_Governance/Sessions/Prompts/2026-10-14-144-9c2f_CE-R144-PERMISSIONS.md`. Actual saving coverage in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/SAVE_RECEIPT.md` after verification.
 
 
 Current local build route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/APPROVALS.md` and `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md`. D-BUILD-137-f8c1 authorises neutral local implementation, candidate Review; no client release. Workflow awareness is now active under CE-AWARENESS-136: check relevant open entries in `00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md` during active work. No skill build, installation or unattended monitoring authority.

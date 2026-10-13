@@ -1,0 +1,36 @@
+{
+  "session": "CE-S144-PERMISSIONS-20261014-9c2f",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/permission-route-review-20261014-9c2f",
+  "base": "476b5e1b89103c8b2d0074d76f6a830f542f9655",
+  "status": "Review documentation only; implementation pending",
+  "paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-144-9c2f_PERMISSION_ROUTE_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-144-9c2f_CE-R144-PERMISSIONS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/INCLUSION.json"
+  ],
+  "eligibility": "Own-authored neutral review/check summary, checkpoint/prompt and reviewed additions to already cleared context/opportunity/saving records. No client answers, runtime credentials or binaries. Existing baseline bytes checked before copying.",
+  "exclusions": [
+    "Full PROJECT_MANIFEST.md, NEXT_SESSION.md and NEXT_SESSION_MANIFEST.md histories remain local by recorded instruction",
+    "Raw harness, before snapshots, preflight/remainder/diffs and final verification evidence",
+    "All actual client/pilot/runtime/key/binary/licensed/mixed unrelated backlog"
+  ],
+  "limitations": [
+    "No complete backup or actual private recovery",
+    "GitHub App installation inventory unavailable HTTP401",
+    "Fix success, browser and client controls untested"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/REMOTE_CONTENT_VERIFICATION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-144-9c2f_PERMISSION_ROUTE_REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md"
+  ]
+}
