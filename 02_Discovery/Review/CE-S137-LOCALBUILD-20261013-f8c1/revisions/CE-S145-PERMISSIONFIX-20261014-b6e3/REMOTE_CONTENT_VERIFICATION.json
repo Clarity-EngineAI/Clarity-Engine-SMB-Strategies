@@ -1,0 +1,84 @@
+{
+  "session": "CE-S145-PERMISSIONFIX-20261014-b6e3",
+  "mode": "content",
+  "commit": "e00e68b5c3d2f553d57a407f6c2d947e41a46482",
+  "branch": "codex/local-permission-fixes-20261014-b6e3",
+  "verified_at": "2026-10-14T08:41:48.055682+13:00",
+  "fresh_network_clone": "/Users/admin/Documents/Codex/2026-10-14/clarity-permission-fix-restore-content",
+  "remote_commit_and_file_match": "PASS",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+      "sha256": "ea8c1fb874587f8a353bf057fe696a6d9df14679673622db8d4f2fe831700c5d",
+      "github_blob": "2d1c0cfc47ae01b51cde26cd8626271c83cb175a",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py",
+      "sha256": "2c0c1e205981844e5089fed281a6590dcc5f42a4d2b8858226c4dd83f20d52c3",
+      "github_blob": "f23bfbfafa506b6ad38f1b82175183fb53250e31",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/DECISION.md",
+      "sha256": "923ff3051e810025ec3d2788e582f152c511868702359d70d2941f3cb1d2e3de",
+      "github_blob": "160b1b4dcc3948f2e2bb45bc51a28a49f9ed5cac",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/REVIEW.md",
+      "sha256": "de3dff4a9b48ab740c9872bbecca5b3d8a823f5bc2bc3c723cb85389b36da8f8",
+      "github_blob": "3df600a2f241a8cbb62d2f12629134607adc72a9",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/BACKGROUND_REVIEW.md",
+      "sha256": "cf22c34698a2ecc86429e56ec55977212dca39dbc1823462146bdfa1d3aebd80",
+      "github_blob": "6f8c3b0c3bbb39f9bb7cf7f8db32ec1fe6c89d80",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/CHECKS.json",
+      "sha256": "b39369a9c0e5a640e4b7cbca7a2e6a4d46ad261618813f7cdc5d244cff61fb3c",
+      "github_blob": "bbbd25bf815cbe7bdb5aa4679834ef76e444984d",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-145-b6e3_LOCAL_PERMISSION_FIXES.md",
+      "sha256": "e9dd8718e66112b9aa973c627232a4a24b726e941ad079690651ab895fc65dbf",
+      "github_blob": "00ddfa75b8058f703b9ae861729640b14ce9e0f1",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-145-b6e3_CE-R145-PERMISSIONFIX.md",
+      "sha256": "137f37d6815d8cb097f1e06ddec0738287f84039b7bdeb7dc452ddc0d084d2d5",
+      "github_blob": "7765c5cb7b887231fb1fd714dd766e3ddf1f9320",
+      "result": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "52aeba0ea39cf4663a1644c9f62bd54aab6199ad55911d25807dfb0c0781361b",
+      "github_blob": "4f89c4a5e6065a323cb5d4ec1052ebfc1986a97a",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "e48da077a3892331f72487a68583683944274c1277264b42d9d7478c51189006",
+      "github_blob": "d8017a277c53b69635b34fe0b138dcf48d6ce747",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "9d325faeebc78bd39d098b44e8e05d91a065f96569ef2126405e9ac9cba92049",
+      "github_blob": "162631d8a2219e766921246a8d4cab2eacceb521",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/INCLUSION.json",
+      "sha256": "fbe3f9c86739d66a6cb1ab164ed6a27b02604735f286eccb628d319f0a06a493",
+      "github_blob": "8958978b7b2768734d60c26a4197f7244f73230f",
+      "result": "PASS"
+    }
+  ],
+  "scope_limit": "Only named reusable code/document paths; no runtime/client/key/binary/whole-workspace backup claim"
+}

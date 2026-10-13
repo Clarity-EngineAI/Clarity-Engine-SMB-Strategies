@@ -129,3 +129,15 @@ Eligible neutral documentation and handovers prepare on codex/permission-route-r
 
 
 S144 content save verified: `5034fcef39114e312cdc721ad389c81bc035db78` at 2026-10-14T08:14:54.906378+13:00; all nine named documentation paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/SAVE_RECEIPT.md`; draft PR 10, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Eleven distinct named paths across both commits; three histories/raw/client/runtime/key/binary/mixed exclusions remain local. Next: Brad reviews the bounded cross-route R04/R05 scope.
+
+
+## 14 October 2026 | S145 local permission corrections
+
+Preparing reviewed reusable code/document save under D-SAVE-130-3f82 on `codex/local-permission-fixes-20261014-b6e3`, based on S144 record 6fd5dfae49420629e36c8f4ae8bf094ba9f6d93d. Exact paths and rights/privacy review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/INCLUSION.json`. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/SAVE_RECEIPT.md` records actual content/final results after verification. One content and one record commit only; draft PR, no merge. Local implementation/testing complete, result Review; real-client use separate.
+
+Dated remainder: three historical navigation files; raw logs, before copies, runtime databases/access keys/client material, binaries/fonts/images and unrelated mixed backlog stay local. Private off-device recovery remains unresolved. All reviewed source changes are reusable neutral code, not record uploads. No new binary or dependency included. GitHub App installation inventory inaccessible (401); private destination and absence of hooks/workflows/deployments checked. A scoped code/document restore is not a self-contained branded app or complete backup. No upload failure recorded at preparation.
+
+One next task: Brad reviews the tested local R04/R05 result and the unresolved S143 client-handling evidence before any separate real-client decision.
+
+
+S145 content save verified: `e00e68b5c3d2f553d57a407f6c2d947e41a46482` at 2026-10-14T08:41:48.055682+13:00; all twelve named reusable code/document paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/SAVE_RECEIPT.md`; draft PR 11, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fourteen distinct named paths across both commits. Three histories/raw/private-runtime/key/binary/mixed exclusions stay local; off-device private recovery unresolved. Next: Brad reviews the tested local result and S143 unresolved client handling.

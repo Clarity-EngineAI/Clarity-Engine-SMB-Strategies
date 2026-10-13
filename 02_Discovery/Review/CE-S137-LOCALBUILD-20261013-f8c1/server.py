@@ -70,6 +70,15 @@ class App:
         out['proposed']=proposed;return out
     def accepted(self,record,a=None):
         return model.choice(record,'terms')=='Yes' and model.choice(record,'terms_version')==policies.fingerprint(self.terms(a))
+    def check_sharing(self,record,a=None):
+        """Check the record owner's current agreement, choices and handling limits."""
+        terms=self.check_terms(self.terms(a))
+        if not self.accepted(record,a):
+            raise PermissionError('Sharing is on hold until the current privacy and security terms are agreed. Private saved answers are kept.')
+        if model.choice(record,'notes')!='Yes' or model.choice(record,'sharing')!='Yes':
+            raise PermissionError('Sharing is on hold because notes or sharing permission is missing or has changed. Private saved answers are kept.')
+        if record['answers'].get('consent.restrictions',{}).get('value') or terms['restrictions'].strip().lower() not in ['none','no additional restrictions','none recorded']:
+            raise PermissionError('Sharing is on hold while the recorded limits are reviewed. Private saved answers are kept.')
     def permitted(self,record):
         if not self.accepted(record):raise PermissionError('Accept the current privacy and security terms before preparing outputs.')
         self.check_terms(self.terms())
@@ -101,9 +110,13 @@ class App:
             for key in ['people','tools','materials','workflows']:own[key]=copy.deepcopy(a['workflow_record'][key])
         own['answers']={k:v for k,v in own['answers'].items() if k in allowed}
         master=self.store.record()
-        # Approved context is a minimal frozen snapshot, held immediately on sharing withdrawal.
-        own['context']=a['shared'] if model.choice(master,'sharing')=='Yes' and model.choice(master,'notes')=='Yes' and not master['answers'].get('consent.restrictions',{}).get('value') and self.terms().get('restrictions','').strip().lower() in ['none','no additional restrictions','none recorded'] else {}
-        sharing_current=model.choice(master,'sharing')=='Yes' and model.choice(master,'notes')=='Yes' and not master['answers'].get('consent.restrictions',{}).get('value') and self.terms().get('restrictions','').strip().lower() in ['none','no additional restrictions','none recorded']
+        # One source decision covers initial loads, refreshes and save responses.
+        try:
+            self.check_sharing(master)
+            sharing_current=True
+        except (PermissionError,ValueError):
+            sharing_current=False
+        own['context']=a['shared'] if sharing_current else {}
         if a.get('workflow_record') and not sharing_current:
             for key in ['people','tools','materials','workflows','improvements']:own[key]=[]
         own['source_revision']=a['source_revision'] if own['context'] or a.get('workflow_record') and sharing_current else None
@@ -241,7 +254,7 @@ class Handler(BaseHTTPRequestHandler):
             a=store.assignment(q.get('id',[''])[0])
             if not a:raise ValueError('Assignment not found.')
             own=store.own(a)
-            if model.choice(own,'notes')!='Yes' or model.choice(own,'sharing')!='Yes' or own['answers'].get('consent.restrictions',{}).get('value'):raise PermissionError('The respondent has not permitted sharing these answers. Their private record remains separate.')
+            app.check_sharing(own,a)
             return self.send(200,{'record':own,'message':'Respondent statement only. Review alongside owner answers; never replaces them.'})
         if path=='/api/revoke' and write:
             a=store.assignment(data.get('id'))

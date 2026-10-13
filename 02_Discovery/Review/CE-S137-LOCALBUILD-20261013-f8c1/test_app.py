@@ -184,6 +184,305 @@ class HTTPChecks(unittest.TestCase):
         key = data['url'].split('key=')[1]
         return data['id'], Client(self.base, key), key
 
+    def current_agreement(self, client):
+        session = client.request('/api/session')[1]
+        record = session['record']
+        record['answers'].update({'consent.notes': answer('Yes'), 'consent.sharing': answer('Yes'),
+                                  'consent.terms': answer('Yes'),
+                                  'consent.terms_version': answer(session['terms_version'])})
+        code, saved, _ = client.save(record)
+        self.assertEqual(code, 200, saved)
+        return saved['record']
+
+    def assert_return_held(self, aid, canary='PRIVATE-RESPONDENT-145'):
+        code, body, _ = self.admin.request('/api/returns?id=' + aid)
+        self.assertEqual(code, 403, body)
+        self.assertEqual(set(body), {'error'})
+        self.assertNotIn(canary, json.dumps(body))
+        self.assertIn('Private saved answers are kept', body['error'])
+
+    def assert_source_held(self, client, own_answer=None):
+        for path in ['/api/session', '/api/record']:
+            with self.subTest(path=path):
+                code, body, _ = client.request(path)
+                self.assertEqual(code, 200, body)
+                record = body['record'] if path == '/api/session' else body
+                self.assertEqual(record['context'], {})
+                self.assertIsNone(record['source_revision'])
+                for key in ['people', 'tools', 'materials', 'workflows', 'improvements']:
+                    self.assertEqual(record[key], [], key)
+                self.assertNotIn('Sample Service Workshop', json.dumps(body))
+                self.assertNotIn('General service request', json.dumps(body))
+                if path == '/api/session':
+                    self.assertEqual(body['context_labels'], {})
+                    self.assertFalse(body['editable_workflows'])
+                    self.assertIn('consent.terms', [f['id'] for f in body['fields']])
+                    self.assertTrue(body['terms'])
+                if own_answer:
+                    self.assertEqual(record['answers']['staff.work']['value'], own_answer)
+
+    def workflow_assignment(self):
+        code, created, _ = self.admin.request('/api/assign', dict(
+            name='Neutral workflow reviewer', role='owner', fields=[], shared_fields=['business.name'],
+            workflow_ids=['workflow-main'], sharing='Yes', terms=TERMS))
+        self.assertEqual(code, 200, created)
+        return created['id'], Client(self.base, created['url'].split('key=')[1])
+
+    def test_source_terms_hold_all_visibility_and_restore_selected_scope(self):
+        master = self.seed()
+        master['answers']['business.work'] = answer(CANARY)
+        self.assertEqual(self.admin.save(master)[0], 200)
+        _, staff, _ = self.assign(shared=['business.name'])
+        _, unsaved_owner = self.workflow_assignment()
+        owner_id, saved_owner = self.workflow_assignment()
+        self.current_agreement(staff)
+        own = staff.record()
+        own['answers']['staff.work'] = answer('PRIVATE-RESPONDENT-145')
+        self.assertEqual(staff.save(own)[0], 200)
+        self.current_agreement(saved_owner)
+        correction = saved_owner.record()
+        correction['workflows'][0]['tasks'][0]['outputs'] = 'Private workflow correction 145'
+        self.assertEqual(saved_owner.save(correction)[0], 200)
+        stored_before = copy.deepcopy(self.http.app.store.own(self.http.app.store.assignment(owner_id)))
+        changed = copy.deepcopy(TERMS)
+        changed['retention'] = 'Changed neutral retention 145'
+        self.assertEqual(self.admin.request('/api/terms', {'terms': changed})[0], 200)
+        self.assert_source_held(staff, 'PRIVATE-RESPONDENT-145')
+        for owner in [unsaved_owner, saved_owner]:
+            self.assert_source_held(owner)
+            self.assertEqual(owner.save(owner.record())[0], 403)
+        # A successful staff save must use the same source hold as both read routes.
+        code, body, _ = staff.save(staff.record())
+        self.assertEqual(code, 200, body)
+        self.assertEqual(body['record']['context'], {})
+        self.assertIsNone(body['record']['source_revision'])
+        self.assertNotIn('Sample Service Workshop', json.dumps(body))
+        self.assertEqual(self.http.app.store.own(self.http.app.store.assignment(owner_id)), stored_before)
+        master = self.admin.record()
+        master['answers']['business.name'] = answer('Changed source name stays outside frozen context')
+        master['workflows'].append({'id': 'workflow-new-145', 'name': 'New source work', 'tasks': [], 'connections': []})
+        master['answers']['consent.terms_version'] = answer(server.policies.fingerprint(changed))
+        self.assertEqual(self.admin.save(master)[0], 200)
+        for client in [staff, unsaved_owner, saved_owner]:
+            session = client.request('/api/session')[1]
+            self.assertEqual(set(session['record']['context']), {'business.name'})
+            self.assertEqual(session['record']['context']['business.name']['value'], 'Sample Service Workshop')
+            self.assertNotIn(CANARY, json.dumps(session))
+            self.assertNotIn('New source work', json.dumps(session))
+        self.assertEqual([w['id'] for w in saved_owner.record()['workflows']], ['workflow-main'])
+        self.assertEqual(saved_owner.record()['workflows'][0]['tasks'][0]['outputs'], 'Private workflow correction 145')
+        self.assertEqual([w['id'] for w in unsaved_owner.record()['workflows']], ['workflow-main'])
+        self.assertEqual(saved_owner.save(saved_owner.record())[0], 200)
+
+    def test_source_choices_and_both_restriction_sources_hold_reads_and_saves(self):
+        self.seed()
+        _, staff, _ = self.assign(shared=['business.name'])
+        _, owner = self.workflow_assignment()
+        self.current_agreement(staff)
+        self.current_agreement(owner)
+        for field, value in [('consent.terms', answer('No')), ('consent.notes', answer('No')),
+                             ('consent.sharing', answer('No')), ('consent.sharing', answer('', 'unanswered')),
+                             ('consent.restrictions', answer('Discuss before sharing'))]:
+            with self.subTest(field=field, value=value):
+                master = self.admin.record()
+                master['answers'][field] = value
+                self.assertEqual(self.admin.save(master)[0], 200)
+                self.assert_source_held(staff)
+                self.assert_source_held(owner)
+                response = staff.save(staff.record())
+                self.assertEqual(response[0], 200, response[1])
+                self.assertEqual(response[1]['record']['context'], {})
+                self.assertEqual(owner.save(owner.record())[0], 403)
+                master = self.admin.record()
+                master['answers'].pop('consent.restrictions', None)
+                master['answers'].update({k: answer('Yes') for k in ['consent.terms', 'consent.notes', 'consent.sharing']})
+                self.assertEqual(self.admin.save(master)[0], 200)
+                self.assertEqual(set(staff.record()['context']), {'business.name'})
+        restrictive = copy.deepcopy(TERMS)
+        restrictive['restrictions'] = 'Review the allowed subset before sharing'
+        self.assertEqual(self.admin.request('/api/terms', {'terms': restrictive})[0], 200)
+        self.current_agreement(self.admin)  # Current agreement does not clear a restriction.
+        self.assert_source_held(staff)
+        self.assert_source_held(owner)
+        self.assertEqual(self.admin.request('/api/terms', {'terms': TERMS})[0], 200)
+        self.assert_source_held(staff)  # Removing a restriction changes the terms too.
+        self.current_agreement(self.admin)
+        self.assertTrue(staff.record()['context'])
+
+    def respondent_with_statement(self):
+        self.seed()
+        aid, staff, _ = self.assign()
+        self.current_agreement(staff)
+        own = staff.record()
+        own['answers']['staff.work'] = answer('PRIVATE-RESPONDENT-145')
+        self.assertEqual(staff.save(own)[0], 200)
+        return aid, staff
+
+    def test_return_policy_change_requires_current_respondent_agreement(self):
+        aid, staff = self.respondent_with_statement()
+        master_before = self.admin.record()
+        original = server.policies.VERSION
+        try:
+            server.policies.VERSION = original + '-neutral-145'
+            self.assert_return_held(aid)
+            self.assertEqual(staff.record()['answers']['staff.work']['value'], 'PRIVATE-RESPONDENT-145')
+            self.current_agreement(staff)
+            code, returned, _ = self.admin.request('/api/returns?id=' + aid)
+            self.assertEqual(code, 200, returned)
+            self.assertEqual(returned['record']['answers']['staff.work']['value'], 'PRIVATE-RESPONDENT-145')
+            self.assertEqual(self.admin.record(), master_before)
+        finally:
+            server.policies.VERSION = original
+
+    def test_return_assignment_terms_and_restrictions_require_review_and_reagreement(self):
+        aid, staff = self.respondent_with_statement()
+        store = self.http.app.store
+        a = store.assignment(aid)
+        a['terms']['retention'] = 'Changed assignment retention 145'
+        store.update_assignment(a)
+        self.assert_return_held(aid)
+        self.current_agreement(staff)
+        self.assertEqual(self.admin.request('/api/returns?id=' + aid)[0], 200)
+        a = store.assignment(aid)
+        a['terms']['restrictions'] = 'No return until the permitted subset is reviewed'
+        store.update_assignment(a)
+        self.current_agreement(staff)
+        self.assert_return_held(aid)
+        private = copy.deepcopy(store.own(a))
+        a['terms']['restrictions'] = 'None'
+        store.update_assignment(a)
+        self.assert_return_held(aid)
+        self.assertEqual(store.own(a), private)
+        self.current_agreement(staff)
+        self.assertEqual(self.admin.request('/api/returns?id=' + aid)[0], 200)
+        # Invalid applicable terms must fail closed without an answer object.
+        a = store.assignment(aid)
+        a['terms']['readers'] = ''
+        store.update_assignment(a)
+        code, body, _ = self.admin.request('/api/returns?id=' + aid)
+        self.assertEqual(code, 400, body)
+        self.assertEqual(set(body), {'error'})
+        self.assertNotIn('PRIVATE-RESPONDENT-145', json.dumps(body))
+
+    def test_return_choices_restrictions_revoke_and_owner_separation(self):
+        aid, staff = self.respondent_with_statement()
+        master = self.admin.record()
+        for field, value in [('consent.terms', answer('No')), ('consent.notes', answer('No')),
+                             ('consent.sharing', answer('No')), ('consent.sharing', answer('', 'unanswered')),
+                             ('consent.notes', answer('', 'unanswered')),
+                             ('consent.restrictions', answer('PRIVATE-RESPONDENT-145: review first'))]:
+            with self.subTest(field=field, value=value):
+                own = staff.record()
+                own['answers'][field] = value
+                self.assertEqual(staff.save(own)[0], 200)
+                self.assert_return_held(aid)
+                self.assertEqual(staff.record()['answers']['staff.work']['value'], 'PRIVATE-RESPONDENT-145')
+                own = staff.record()
+                own['answers'].pop('consent.restrictions', None)
+                own['answers'].update({k: answer('Yes') for k in ['consent.terms', 'consent.notes', 'consent.sharing']})
+                self.assertEqual(staff.save(own)[0], 200)
+                self.assertEqual(self.admin.request('/api/returns?id=' + aid)[0], 200)
+        self.assertEqual(self.admin.record(), master)
+        self.assertEqual(self.admin.request('/api/revoke', {'id': aid})[0], 200)
+        self.assertEqual(staff.request('/api/session')[0], 403)
+        self.assertEqual(staff.request('/api/record')[0], 403)
+        self.assertEqual(staff.save(own)[0], 403)
+        # Link revocation preserves the existing managed archival-return rule.
+        self.assertEqual(self.admin.request('/api/returns?id=' + aid)[0], 200)
+        self.assertEqual(self.admin.record(), master)
+
+    def test_output_formats_hold_on_stale_source_and_assignment_diagrams_hold(self):
+        self.seed()
+        aid, owner, _ = self.assign('owner')
+        _, staff, _ = self.assign()
+        self.current_agreement(owner)
+        self.assertEqual(owner.request('/api/diagram?workflow=workflow-main&format=text')[0], 403)
+        self.assertEqual(self.admin.request('/api/download-control', {'id': aid, 'enabled': True,
+                         'workflows': ['workflow-main']})[0], 200)
+        paths = ['/api/report', '/api/findings']
+        paths += [route + '?format=' + fmt for route in ['/api/report', '/api/findings'] for fmt in ['html', 'json', 'pdf']]
+        paths += ['/api/diagram?workflow=workflow-main&format=' + fmt for fmt in ['text', 'svg', 'png', 'pdf', 'zip']]
+        for path in paths:
+            code, body, _ = self.admin.request(path)
+            if code == 400 and isinstance(body, dict) and 'unavailable' in body.get('error', ''):
+                self.assertTrue('pdf' in path or 'png' in path, (path, body))
+            else:
+                self.assertEqual(code, 200, (path, body))
+        changed = copy.deepcopy(TERMS)
+        changed['purpose'] = 'Changed source purpose 145'
+        self.assertEqual(self.admin.request('/api/terms', {'terms': changed})[0], 200)
+        for path in paths:
+            code, body, _ = self.admin.request(path)
+            self.assertEqual(code, 403, (path, body))
+            self.assertEqual(set(body), {'error'})
+        self.assertEqual(owner.request('/api/diagram?workflow=workflow-main&format=text')[0], 403)
+        self.current_agreement(self.admin)
+        self.assertEqual(owner.request('/api/diagram?workflow=workflow-main&format=text')[0], 200)
+        self.assertEqual(owner.request('/api/diagram?workflow=workflow-partial&format=text')[0], 403)
+        self.assertEqual(staff.request('/api/diagram?workflow=workflow-main&format=text')[0], 403)
+        a = self.http.app.store.assignment(aid)
+        a['terms']['purpose'] = 'Changed assignment purpose 145'
+        self.http.app.store.update_assignment(a)
+        self.assertEqual(owner.request('/api/diagram?workflow=workflow-main&format=text')[0], 403)
+        self.current_agreement(owner)
+        self.assertEqual(owner.request('/api/diagram?workflow=workflow-main&format=text')[0], 200)
+
+    def test_private_history_conflicts_import_restore_and_full_backup_survive_holds(self):
+        aid, staff = self.respondent_with_statement()
+        original = self.admin.record()
+        stale = copy.deepcopy(original)
+        current = self.admin.record()
+        current['answers']['business.name'] = answer('Private current answer 145')
+        self.assertEqual(self.admin.save(current)[0], 200)
+        stale['answers']['business.name'] = answer('Private conflict answer 145')
+        self.assertEqual(self.admin.save(stale)[0], 409)
+        staff_stale = staff.record()
+        self.assertEqual(staff.save(staff_stale)[0], 200)
+        self.assertEqual(staff.save(staff_stale)[0], 409)
+        changed = copy.deepcopy(TERMS)
+        changed['storage'] = 'Changed neutral storage 145'
+        self.assertEqual(self.admin.request('/api/terms', {'terms': changed})[0], 200)
+        self.assertEqual(self.admin.request('/api/report')[0], 403)
+        code, history, _ = self.admin.request('/api/history')
+        self.assertEqual(code, 200, history)
+        self.assertEqual(len(history['conflicts']), 2)
+        for conflict in history['conflicts']:
+            response = self.admin.request('/api/conflict?id=' + conflict['id'])
+            self.assertEqual(response[0], 403 if conflict['assignment'] else 200)
+        code, payload, _ = self.admin.request('/api/backup')
+        self.assertEqual(code, 200)
+        self.assertEqual(payload, self.admin.record())
+        self.assertNotIn('PRIVATE-RESPONDENT-145', json.dumps(payload))
+        # Complete SQLite recovery is distinct from the partial current-answer export.
+        import sqlite3
+        recovery_path = Path(self.temp.name) / 'private-recovery.sqlite3'
+        db = sqlite3.connect(recovery_path)
+        store = self.http.app.store
+        try:
+            with store.lock:
+                store.db.backup(db)
+                tables = ['revisions', 'acceptances', 'settings', 'assignments', 'returns', 'conflicts']
+                for table in tables:
+                    rows = store.db.execute('SELECT * FROM ' + table + ' ORDER BY rowid').fetchall()
+                    self.assertTrue(rows, table)
+                    self.assertEqual(db.execute('SELECT * FROM ' + table + ' ORDER BY rowid').fetchall(), rows, table)
+        finally:
+            db.close()
+        reopened = server.Store(recovery_path)
+        try:
+            self.assertEqual(reopened.record(), store.record())
+            self.assertEqual(reopened.own(reopened.assignment(aid)), store.own(store.assignment(aid)))
+            self.assertEqual(reopened.setting('terms'), changed)
+        finally:
+            reopened.db.close()
+        self.assertEqual(self.admin.request('/api/import', {'record': original, 'revision': self.admin.record()['revision']})[0], 200)
+        self.assertFalse(any(k.startswith('consent.') for k in self.admin.record()['answers']))
+        self.assertEqual(self.admin.request('/api/restore', {'target': original['revision'],
+                         'revision': self.admin.record()['revision']})[0], 200)
+        self.assertEqual(self.admin.record()['answers']['business.name'], original['answers']['business.name'])
+        self.assertFalse(any(k.startswith('consent.') for k in self.admin.record()['answers']))
+        self.assertEqual(staff.record()['answers']['staff.work']['value'], 'PRIVATE-RESPONDENT-145')
+
     def test_collection_terms_and_independent_consent(self):
         original = self.admin.record()
         record = model.new_record()
