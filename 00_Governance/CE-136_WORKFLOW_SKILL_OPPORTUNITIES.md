@@ -81,6 +81,8 @@ Before recommending a build, name the trigger, expected result, evidence, existi
 
 **Trigger/result:** A local form is ready for human inspection; report exactly which opening routes and help states were tested. **Review check:** Test a neutral record with a missing asset and occupied port, preserve existing keys/answers, and name any native opening route not checked. **Next decision:** Review this checklist addition after Brad inspects S138; no skill build is authorised.
 
+**S140 evidence update, 13 October:** Brad's two screenshots show an opening-help state with repeated title/contact, unusable detail controls and unclear assigned-view/troubleshooting instructions. [CE-S140-GETTINGSTARTED-20261013-b9d4](../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S140-GETTINGSTARTED-20261013-b9d4/REVIEW.md) replaces it with a guide and tests visible duplication, inactive controls and reconnection behaviour. Extend the existing opening checklist to include expired/invalid sessions and preserve unsaved work during service updates. Benefit: fewer confusing recovery screens; unmeasured. Maintenance: align active service, static fallback and support address. One owner report plus direct reproduction, not a general client trial. No new skill build requested.
+
 ## Keeping this list useful
 
 For a new entry record: ID/date, state, observed problem or successful method, source, proposed improvement, existing alternative, benefit, maintenance cost, trigger/result, review check and next decision. Link any agreed build scope and later results. Use Draft, Review, Approved or Superseded for assets; rejected or deferred proposals keep their Review history with a clear outcome. Do not repeatedly raise a deferred idea without new evidence or a request.

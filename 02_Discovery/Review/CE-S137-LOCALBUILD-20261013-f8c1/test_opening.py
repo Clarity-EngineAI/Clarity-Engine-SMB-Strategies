@@ -58,7 +58,10 @@ class OpeningTests(unittest.TestCase):
             self.assertEqual(error.code, 403)
             self.assertIn('text/html', error.headers['Content-Type'])
             text = error.read().decode()
-            self.assertIn('brad@clarityengine.co.nz', text)
+            self.assertIn('support@clarityengine.co.nz', text)
+            self.assertEqual(text.count('support@clarityengine.co.nz'),2)
+            self.assertIn('Getting started',text)
+            self.assertNotIn('Let’s get your form open',text)
             self.assertIn('OPEN_FORM.command', text)
             self.assertNotIn('Set-Cookie', error.headers)
             self.assertEqual(len(self.http.app.sessions), 0)
@@ -74,6 +77,18 @@ class OpeningTests(unittest.TestCase):
                 self.request(path)
             self.assertEqual(blocked.exception.code, 403)
             blocked.exception.close()
+
+    def test_reopen_script_does_not_grant_a_session(self):
+        with self.request('/reopen.js') as response:
+            self.assertIn('text/javascript', response.headers['Content-Type'])
+            text=response.read().decode()
+        self.assertIn("fetch('/api/session'",text)
+        self.assertNotIn(self.http.app.admin_key,text)
+        self.assertEqual(len(self.http.app.sessions),0)
+        with self.assertRaises(urllib.error.HTTPError) as blocked:
+            self.request('/api/session')
+        self.assertEqual(blocked.exception.code,403)
+        blocked.exception.close()
 
     def test_help_escapes_untrusted_text(self):
         html = server.opening_help('<script>bad</script>')

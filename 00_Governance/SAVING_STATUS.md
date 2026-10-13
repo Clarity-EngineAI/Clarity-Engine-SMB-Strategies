@@ -81,3 +81,8 @@ Dated remainder: logo and image-bearing screenshots/originals; all original/new 
 
 
 S139 content save verified: `5d54143cd246cb5b91ee11745beae1fe57bd7eb0` at 2026-10-13T20:35:16.174596+13:00; all 24 named files match a fresh GitHub clone. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S139-PRIVACY-20261013-a7c2/SAVE_RECEIPT.md`; draft PR 5. One final record commit ends this sequence; final identifier/evidence in chat and local FINAL_REMOTE_VERIFICATION.json. Candidate remains Review. One next task: Brad reviews. Logo/runtime/images/three histories and mixed backlog remain local; not a complete backup.
+
+
+## 13 October 2026 | S140 getting-started corrections
+
+Eligible source/neutral evidence prepares on codex/getting-started-20261013-b9d4 under D-SAVE-130-3f82. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S140-GETTINGSTARTED-20261013-b9d4/SAVE_RECEIPT.md` records exact results; one content and one final record commit. Dated local-only remainder: logo/images/source snapshots/runtime/keys/logs/three historical navigation files and mixed client/brand/website/trial backlog; private recovery unresolved. Main runtime remains running, preview stopped. No full backup/client/master/publication/merge or native-launcher permission. Next: Brad reviews.
