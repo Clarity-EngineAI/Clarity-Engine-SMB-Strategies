@@ -45,3 +45,8 @@ Manual consent attribution, storage/return/copy dates, third-party notices/agenc
 One sole writer/saver, exclusive session lock, fresh before-fingerprint comparison and clean isolated branch/index. Prior cleared context/opportunity/status/S142 background have exact parity with the saved S142 base before reviewed additions. No historical navigation, client data, credentials, local harness/before/preflight/diffs, licensed binaries or unrelated work cleared. Private recovery remains unresolved. Content plus one final receipt-record commit only; actual remote result in SAVE_RECEIPT.md and verification evidence. No merge or publication.
 
 Strongest material workflow update: CE-OPP-136-02 now includes a change-of-terms review across every information-return route, based on the two different observed failures. Prefer one existing checklist addition; no new skill build.
+
+
+## Verified content save
+
+S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-10-13T22:54:04.160685+13:00; all ten named documentation paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S143-PREREAL-20261013-7b2e/SAVE_RECEIPT.md`; draft PR 9, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Twelve distinct named paths across both commits; three navigation histories/client/runtime/key/binary/mixed exclusions stay local. Next: Brad reviews the bounded R04/R05 fixes and client handling evidence.

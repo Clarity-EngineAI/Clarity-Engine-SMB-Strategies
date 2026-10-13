@@ -1,0 +1,73 @@
+{
+  "session": "CE-S143-PREREAL-20261013-7b2e",
+  "branch": "codex/client-handling-review-20261013-7b2e",
+  "content_commit": "f4afd652b0a756d531c904bfb48dcb53fe97e093",
+  "remote_commit": "f4afd652b0a756d531c904bfb48dcb53fe97e093",
+  "verified_at": "2026-10-13T22:54:04.160685+13:00",
+  "restore": "Fresh network GitHub clone; all 10 named files restored, decoded/read and byte/SHA-256 matched",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S143-PREREAL-20261013-7b2e/READINESS_REVIEW.md",
+      "sha256": "76b38e48755c557d7fa65d5ada22c7a1990cff29251fcd18bb55f5022383301c",
+      "bytes": 3510,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S143-PREREAL-20261013-7b2e/BACKGROUND_REVIEW.md",
+      "sha256": "4d7d0d2d328d60ffbcf089ced1d5ae7c10f8ef73b8c9d22effb76925bfc80ab9",
+      "bytes": 14847,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S143-PREREAL-20261013-7b2e/CHECKS.json",
+      "sha256": "22cfaf0158d18e57ecab413486310a713619cf745594805b9a4072c4b5799e91",
+      "bytes": 5773,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-143-7b2e_CLIENT_HANDLING_REVIEW.md",
+      "sha256": "7e20396c1610ebfb2780e7144392947c9635e499172eadcf9f4bdf71f2566221",
+      "bytes": 6373,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-143-7b2e_CE-R143-HANDLING.md",
+      "sha256": "0b1011b8d01b69fa45c7fc21dbc74c3771bf75c6273dce2e3d8e59672adaba09",
+      "bytes": 4054,
+      "readable": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "f25f1e03a9dd074bb988deea8570d0f13f30c545bc239db193794eec74702dd6",
+      "bytes": 67871,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "c87380b2abc57d42e2f316ff2ee4f04efdfe6819dd8e94029acd96179cc1c147",
+      "bytes": 16851,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "0122c85fb0626a62778a1ee5d59df1d6ce25ab15f220f173c8178b3f0d893993",
+      "bytes": 18495,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/BACKGROUND_REVIEW.md",
+      "sha256": "45f4a5e799d485fed61c410a85d6aaa4577211bf7803095c706af48f40ff0681",
+      "bytes": 10001,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S143-PREREAL-20261013-7b2e/INCLUSION.json",
+      "sha256": "dc3a0b206195d79dae45688c0e3637e6d5c3f2ac0ada3970e08bd8fbb4ed1003",
+      "bytes": 2744,
+      "readable": true
+    }
+  ],
+  "pr_url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/9",
+  "scope_limit": "Documentation group only; excluded client/runtime/key/binary and historical navigation files remain local; not complete backup",
+  "failures": []
+}
