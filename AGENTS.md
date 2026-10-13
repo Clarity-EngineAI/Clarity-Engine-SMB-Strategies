@@ -150,6 +150,10 @@ Visible usage: warn once near 75% used; add no scope; prepare handover. At 10 to
 
 Hidden usage: never invent counts. Watch repetition, lost detail and length; close if quality falls. No old chat dumps or memory-transfer promises.
 
+## PRACTICAL USER GUIDE
+
+When a task changes how someone uses the solution, update the relevant practical guide in `11_Training_and_Adoption/User_Guide/` and its contents entry in `USER_GUIDE.md` before close-out. Keep technical evidence in the existing reference layer. New technical documents should not automatically create new user-guide pages. Keep Brad's operating instructions separate from client guides; include clickable subtopics and a Back to main menu link at the end of each topic.
+
 ## DESIGN AND QUALITY
 
 Prioritise clean code, typography, spacing, hierarchy, rhythm and restraint. Avoid generic layouts, card soup, generic gradients, glass effects and decorative icons. Unclear design needs references before finalising. Brand standards need approval.
