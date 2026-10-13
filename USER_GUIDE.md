@@ -17,6 +17,7 @@ The form currently runs on Brad's computer. Two-computer access and Cloudflare a
 - [Work from two computers](11_Training_and_Adoption/User_Guide/two-computers.md)
   - [What works today](11_Training_and_Adoption/User_Guide/two-computers.md#what-works-today)
   - [Choose an access route, including Cloudflare](11_Training_and_Adoption/User_Guide/two-computers.md#choose-an-access-route)
+  - [Plan your MacBook rehearsal](11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal)
 - [Prepare the client's AI setup and business knowledge](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md)
   - [Prepare accounts and setup choices](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-accounts-and-setup-choices)
   - [Choose information and Projects](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#choose-information-and-projects)

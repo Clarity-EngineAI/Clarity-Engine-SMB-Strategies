@@ -1,0 +1,38 @@
+{
+  "task": "CE-S150-ACCESS-20261014-9e4b",
+  "asset": "CE-ACCESS-150 v1.0 Approved for bounded design only; guide revisions Review",
+  "authority": [
+    "D-ACCESS-150-9e4b",
+    "D-ACCESS-DESIGN-150-9e4b",
+    "D-SAVE-130-3f82"
+  ],
+  "paths": [
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/two-computers.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/ACCESS_DECISION_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-150-9e4b_TWO_DEVICE_ACCESS.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-150-9e4b_CE-R150-ACCESS.md"
+  ],
+  "branch": "codex/two-device-access-20261014-9e4b",
+  "base": "8ac1e852025417e65a9c6531d99f20a278590de1",
+  "eligibility": "New original neutral design, checks and handovers; no credentials, real-client information, actual network addresses or third-party assets. Five eligible shared starting files matched the reviewed S149 final tree before additive changes. Full new text/additions reviewed. Design acceptance and implementation authority remain separate. A supporting credential scan does not establish privacy or rights.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "local-evidence/raw/before/scripts and final local verification",
+    "all private/client/runtime/keys/access links/actual operational addresses",
+    "binaries/uncertain rights and unrelated mixed backlog",
+    "nine S149 local technical references"
+  ],
+  "dependencies": "S149 branch inherits previous local source and guide evidence; linked prior technical references remain at original locations with earlier recorded gaps. No self-contained application or full-workspace restore claim.",
+  "sequence": "one content commit, fresh remote clone comparison, one final receipt-record commit, stop",
+  "sole_writer": "CE-S150-ACCESS-20261014-9e4b root; exclusive owned lock and isolated worktree/index"
+}

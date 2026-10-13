@@ -31,6 +31,21 @@ This helps Brad choose the next access step. You need to know whether both peopl
 
 [Back to main menu](../../USER_GUIDE.md)
 
+## Plan your MacBook rehearsal
+
+Brad has chosen two MacBooks on the home/office Wi-Fi, Chrome on both and made-up information. Brad will operate both. The current MacBook holds the practice record; the second uses the client view.
+
+1. Review the [agreed access plan](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/ACCESS_DECISION_REVIEW.md).
+2. Give separate permission for the exact setup work before it begins. The design is agreed; the connection is not running.
+3. During setup, have the helper check the exact address, temporary certificate trust and both roles. The rehearsal stops automatically after at most 60 minutes.
+4. At the end, withdraw client access, stop the practice service and remove its temporary certificate trust from both Macs. Check the existing form still works.
+
+**Check and expected result:** Two computers use one practice response over an encrypted connection. Brad's two-role check does not verify a real client's identity or permission. Physical-device and certificate checks must pass before relying on the connection.
+
+**If it does not work:** Stop and use the current single-computer route. Ask the helper to review the failed check before changing the agreed method.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ## Background and technical details
 
 - [Two-computer access, identity and bounded rehearsal proposal](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/ACCESS_REVIEW.md)
