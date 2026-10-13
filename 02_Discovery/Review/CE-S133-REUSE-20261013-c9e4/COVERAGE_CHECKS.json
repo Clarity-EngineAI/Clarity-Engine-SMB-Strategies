@@ -1,0 +1,40 @@
+{
+  "asset": "CE-REUSE-133",
+  "version": "1.0",
+  "status": "REVIEW",
+  "date": "2026-10-13",
+  "external_inventory_files": 289,
+  "exact_main_project_matches": 59,
+  "no_exact_main_project_match": 230,
+  "current_forms_exactly_preserved": 3,
+  "core_sources_exactly_preserved": [
+    "schema",
+    "runtime",
+    "style",
+    "builder",
+    "schema generator",
+    "previous-version compatibility",
+    "legacy question schema"
+  ],
+  "section_questions": 110,
+  "repeated_fields": 49,
+  "definitions_total": 159,
+  "blueprint_rows": 2447,
+  "blueprint_variants": 722,
+  "field_match_counts": {
+    "exact_definition": 115,
+    "same_label": 34,
+    "identifier_only": 10
+  },
+  "unmatched_identifiers": 0,
+  "identifier_only_limit": "Does not establish semantic equivalence; exact source schema is preserved locally.",
+  "external_test_themes": 9,
+  "later_main_regression_themes_cover_external": true,
+  "runtime_tests_rerun": false,
+  "historical_images_and_every_draft_semantically_reviewed": false,
+  "unique_client_word_proposal_exact_match": false,
+  "client_records_copied": false,
+  "new_neutral_support_file": "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/DISCOVERY_SESSION_ADDITIONS_REVIEW.md",
+  "shared_product_integrated": false,
+  "master_adoption": false
+}

@@ -1,0 +1,55 @@
+{
+  "session": "CE-S133-NAVREVIEW-20261013-c9e4",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "base": "3fae89fb166f5c122854332ba06d58166d977d8c",
+  "pull_request": 2,
+  "content_paths": [
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-132-7c42_NAVIGATION_ELIGIBILITY.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-132-7c42_CE-R132-NAVREVIEW.md",
+    "00_Governance/CE-133_NAVIGATION_SAVE_REVIEW.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVIGATION_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-133-c9e4_CE-R133-NAVREVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/INCLUSION.json",
+    "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/REUSABLE_WORK_COVERAGE_REVIEW.md",
+    "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/DISCOVERY_SESSION_ADDITIONS_REVIEW.md",
+    "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/COVERAGE_CHECKS.json"
+  ],
+  "receipt_paths": [
+    "00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/RESTORE.json",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVIGATION_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-133-c9e4_CE-R133-NAVREVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ],
+  "distinct_paths": 14,
+  "review": {
+    "context": "Complete starting lines 1-311 read in three untruncated bounded reads. Current added route read during output/staged review. Project-authored navigation; ordinary source/pilot identities, no linked person/software/work-type detail or client responses.",
+    "S132_checkpoint_prompt": "Complete texts read; unchanged originals and dated statuses retained.",
+    "current_outputs": "Project-authored Markdown/JSON; full readback and staged review required before push.",
+    "garden": "Fictional garden/library input provenance confirmed from CE-005_PACK_SETUP_CONTENT_REVIEW.md lines 7-22. No need to ask Brad about this candidate.",
+    "rights": "Only project-authored prose/JSON; references do not copy linked third-party documents or font assets.",
+    "steering": "Brad directed keep-local for the three histories; local reusable-work comparison and neutral additions completed. No unresolved classification question.",
+    "neutral_additions": "Three project-authored neutral assets; no client facts, operational defaults or client-linked excerpts. Full readback/staged review required."
+  },
+  "excluded_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "excluded_groups": [
+    "Exact linked metadata classification evidence and review: LOCAL_CLASSIFICATION_REVIEW.md and LOCAL_CLASSIFICATION_EVIDENCE.json",
+    "Full local baseline/remainder, original snapshots and supporting historical evidence",
+    "Client/pilot answers, actual prompts, working documents and external client sources",
+    "Unreviewed mixed website/discovery/document/trial/code backlog, licensed or uncertain binaries and ignored/external configuration",
+    "PR #1 diagram scope preserved separately",
+    "Detailed external client inventory, field mapping, source excerpts and direct steering; LOCAL_* evidence only"
+  ],
+  "dependencies": "Referenced historical records and business assets not uploaded/restored/retested; current root manifest and pointer/index remain authoritative local records. Remote inherited manifest is stale.",
+  "finite_sequence": "One twelve-path content commit, one six-path record commit; fourteen distinct files. Final identifier outside its own contents.",
+  "no_complete_backup_claim": true
+}
