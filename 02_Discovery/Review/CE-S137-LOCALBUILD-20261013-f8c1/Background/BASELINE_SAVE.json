@@ -1,0 +1,86 @@
+{
+  "content_commit": "bd2953285975730138811f2ea4b51412456297fb",
+  "branch": "codex/local-form-20261013-f8c1",
+  "paths": [
+    "02_Discovery/Internal/Full_Discovery/build.mjs",
+    "02_Discovery/Internal/Full_Discovery/owner-ui.mjs",
+    "02_Discovery/Internal/Full_Discovery/owner-handling.mjs",
+    "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+    "02_Discovery/Internal/Full_Discovery/staff-questions.json",
+    "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+    "02_Discovery/Internal/Full_Discovery/owner-map.json",
+    "02_Discovery/Internal/Full_Discovery/staff-map.json",
+    "02_Discovery/Internal/Full_Discovery/README.md",
+    "02_Discovery/Internal/Interview_Test/core.mjs",
+    "02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md",
+    "02_Discovery/CE-005_ASSESSMENT_BACKGROUND.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/BASELINE_ELIGIBILITY.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/APPROVALS.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/REQUEST.txt",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/COVERAGE_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/API_CONTRACT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/SAVE_PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-137-f8c1_LOCALBUILD_START.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-137-f8c1_CE-R137-LOCALBUILD_START.md"
+  ],
+  "restore": "Fresh network clone; every named byte sequence matched",
+  "excluded": [
+    {
+      "path": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "sha256": "db58187d8a816229a413637e3fd3ec5eb62a91e3cf20ef208ab6095490ac3cad",
+      "bytes": 1966979,
+      "eligible": false,
+      "reason": "Generated standalone HTML embeds PNG logo bytes. Confirmed redistribution-rights evidence for the embedded logo was not established in this bounded review. Preserve blank HTML locally; excluded from source-only remote save.",
+      "blank_record_check": {
+        "kind": "ce-owner-discovery",
+        "business_blank": true,
+        "all_answers_blank": true,
+        "repeats_empty": true
+      },
+      "review_limit": "Source-generated structure and blank embedded record checked. Embedded PNG licence/rights not cleared; excluded without further unrelated review."
+    },
+    {
+      "path": "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+      "sha256": "6cae8db6fac5fb38a3f7081a2a59601f5c52d31aff953c7869f61bc49ca7a8a2",
+      "bytes": 1668009,
+      "eligible": false,
+      "reason": "Generated standalone HTML embeds PNG logo bytes. Confirmed redistribution-rights evidence for the embedded logo was not established in this bounded review. Preserve blank HTML locally; excluded from source-only remote save.",
+      "blank_record_check": {
+        "kind": "ce-staff-discovery",
+        "business_blank": true,
+        "all_answers_blank": true,
+        "repeats_empty": true
+      },
+      "review_limit": "Source-generated structure and blank embedded record checked. Embedded PNG licence/rights not cleared; excluded without further unrelated review."
+    },
+    {
+      "path": "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "sha256": "4b6f8679123ddd7605a98b8406d9f229fe923f6becd917817c84f811dedcad5d",
+      "bytes": 1813766,
+      "eligible": false,
+      "reason": "Generated standalone HTML embeds PNG logo bytes. Confirmed redistribution-rights evidence for the embedded logo was not established in this bounded review. Preserve blank HTML locally; excluded from source-only remote save.",
+      "blank_record_check": {
+        "kind": "ce-full-discovery",
+        "business_blank": true,
+        "all_answers_blank": true,
+        "repeats_empty": true
+      },
+      "review_limit": "Source-generated structure and blank embedded record checked. Embedded PNG licence/rights not cleared; excluded without further unrelated review."
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/brand.png",
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da",
+      "bytes": 598811,
+      "eligible": false,
+      "reason": "Binary logo dependency of existing builder. Redistribution rights not established within this review; retain locally. Source-only save will not independently rebuild without these local excluded dependencies."
+    },
+    {
+      "path": "Clarity_Engine_Transfer/01_Brand_Sources/Logomark_Black_MASTER.png",
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da",
+      "bytes": 598811,
+      "eligible": false,
+      "reason": "Binary logo dependency of existing builder. Redistribution rights not established within this review; retain locally. Source-only save will not independently rebuild without these local excluded dependencies."
+    }
+  ],
+  "status": "verified"
+}

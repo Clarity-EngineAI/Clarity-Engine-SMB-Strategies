@@ -1,0 +1,63 @@
+# Clarity Engine saving status
+
+Updated: 13 October 2026, Pacific/Auckland. Owner: active Clarity Engine assistant; decisions: Brad Friis.
+
+Standing routine saving authority is active under D-SAVE-130-3f82. See `00_Governance/CE-130_ROUTINE_SAVING_POLICY.md`. Existing content approvals are unchanged.
+
+| Item | State | Next action |
+| --- | --- | --- |
+| First small governance save | Content `560d23a` verified on `codex/routine-saving-20261013-3f82`; fresh remote clone PASS | Use the receipt and final commit reported in chat; review the next eligible group. |
+| S131 governance group | Content `20b4959` verified; thirteen-file fresh restore PASS; one final receipt-record commit reported separately | See `00_Governance/CE-131_GOVERNANCE_SAVE_REVIEW.md` and `00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVSAVE_CHECKS/INCLUSION.json`. |
+| S132 resumed in S133 | Original checkpoint/prompt cleared for this save; detailed evidence remains local | S133 receipt records actual remote coverage. |
+| Remaining local backlog | Local-only changes remain; refreshed private inventory in S131 LOCAL_REMAINDER.json (starting 5,239-file snapshot) | Review the next small governance group, then save eligible paths under standing authority. Stop only for actual exceptions. |
+| Historical navigation | PROJECT_CONTEXT fully reviewed/cleared; other three histories LOCAL ONLY by direct instruction | Q-NAVREVIEW-133 upload disposition resolved: keep local. No repeat question, silent sanitisation or blanket confidentiality finding. |
+| Existing diagram PR #1 | Already saved separately; unchanged | Preserve its scope and pending merge decision. |
+| Excluded files and external trial/configuration | Private recovery destination and off-device restore unverified | Brad chooses destination, scope, access and retention before separate backup setup. |
+| Failed uploads | None; content upload and remote verification passed | Record any failure and its recovery action in the receipt. |
+| Selected-group restore | S130 twelve-file final record and S131 thirteen-file content group freshly restored this session; fingerprints and readable files PASS | Repeat representative recovery next month during an active session. |
+| Weekly active-session check | First check due 20 October 2026 during an active session | Check branches, remainder, exclusions and failed saves. No schedule. |
+| Monthly representative restore | First follow-up due 13 November 2026 during an active session | Restore a reviewed representative group and separately test excluded backup once authorised. No schedule. |
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_ROUTINE_SAVING.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-130-3f82_CE-R130-SAVING.md`. First content group: `00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/INCLUSION.json`. Result: `00_Governance/CE-130_GITHUB_SAVE_RECEIPT.md` with the verified content result. Detailed remainder filenames and preserved originals are local-only evidence, not part of this upload.
+
+One next task after S131 verification: Review the full historical manifest, next-session pointer/index and project context for upload eligibility; save only cleared files and record exact exceptions under the standing policy. Do not request that authority again. Uncertain files and separate backup setup remain gated.
+
+Latest receipt: `00_Governance/CE-131_GITHUB_SAVE_RECEIPT.md`. Current checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVERNANCE_SAVE.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-131-b61e_CE-R131-GOVSAVE.md`. Exact S131 scope: `00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVSAVE_CHECKS/INCLUSION.json`. New content and linked supporting evidence have different coverage; see the receipt before relying on recovery.
+
+S132 explicit stop, 13 October 2026: checkpoint and full prompt saved locally; no content/record commit, push, PR edit or restore attempted. D-SAVE-130-3f82 remains active. Current navigation: manifest 2.34 REVIEW, context 1.32. Next: Continue the four-file historical navigation eligibility review from the saved S132 exception evidence; read remaining text in bounded sections, resolve actual inclusion uncertainty and save only cleared paths under D-SAVE-130-3f82.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-132-7c42_NAVIGATION_ELIGIBILITY.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-132-7c42_CE-R132-NAVREVIEW.md`. Local review/preflight/remainder: `00_Governance/Sessions/Checkpoints/2026-10-13-132-7c42_NAVREVIEW_CHECKS/`. Exact passages/original copies are excluded; no complete-backup claim.
+
+
+## S133 current review | 13 October 2026
+
+Twelve content paths prepared: complete PROJECT_CONTEXT, S132 checkpoint/prompt, six current governance records and three neutral reusable-work review assets. Content `615bfb8207b05e5cb69487498e3713c35d55bb2d` verified on `codex/routine-saving-20261013-3f82` at 2026-10-13T15:39:55.693986+13:00; all twelve content files freshly restored from GitHub and matched. One final receipt-record commit saves six named paths; its identifier is reported in chat and local FINAL_VERIFICATION.json. Fourteen distinct files across two commits; no further receipt commit. Receipt `00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md`. Scope `00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/INCLUSION.json`. Three historical navigation files and all client-linked evidence remain local by direct instruction. Separate recovery remains unresolved. No upload failure at preparation.
+
+Current local parity audit preserves current forms/core code already in main and captures reusable support in Review. Shared product integration is not complete.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVIGATION_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-13-133-c9e4_CE-R133-NAVREVIEW.md`.
+
+One next task: Brad reviews the reusable-work coverage and neutral discovery-session additions, then records any corrections or the specific next implementation scope. Shared form/builder adoption remains separate.
+
+S133 content restore PASS, 2026-10-13T15:39:55.693986+13:00: twelve content files restored and compared by bytes/SHA-256/GitHub blob. One final six-path record commit only. Final identifier/evidence in chat and local FINAL_VERIFICATION.json. Receipt `00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md`. Fourteen distinct files across both commits. The three linked histories and detailed client records stay local; separate private recovery unresolved.
+
+
+## S134 current review | 13 October 2026
+
+Thirty named content paths prepared, then one six-path receipt commit; 32 distinct paths. Scope: 00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/INCLUSION.json. Pending exact remote/restore verification; receipt CE-134_GITHUB_SAVE_RECEIPT.md supersedes this state after success. Existing private branch/draft PR #2, no merge.
+
+The local master is distinct from GitHub main. Current owner/staff HTML and shared builder are absent from the three checked remote tips. Baseline reusable form/source eligibility/save remains due before implementation; detailed maps and other dependencies remain local as named in the inclusion. This reader/design package is a save point, not complete backup or build recovery. Three histories/client evidence and mixed website/brand/trial/licensed backlog stay local. Private excluded-file recovery remains unresolved. No upload failure at preparation.
+
+One next task: Brad reviews 02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md and records exact acceptance or corrections. Wider blueprint/build/client/release gates remain separate. Routine saving remains authorised.
+
+
+**S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
+
+
+## 13 October 2026 | S137 source baseline and local build
+
+Baseline content `bd2953285975730138811f2ea4b51412456297fb`, record `3fafd285ca6de3335f580c4a7b6571bde0a61397` verified; twenty named source/approval/start files restored from a fresh GitHub clone. Finished candidate group preparing on `codex/local-form-20261013-f8c1`, draft PR #3. Exact receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/BUILD_SAVE_RECEIPT.md` after verification. Reviewed CE-AWARENESS-136 activation included in this coordinated save.
+
+Dated remainder: .local runtime databases/access keys and runtime recovery, legacy image-bearing forms/two PNG sources with unconfirmed exact redistribution evidence, three navigation histories, earlier source maps/client evidence and unrelated mixed backlog remain local. No complete backup or off-device runtime recovery established. Exclusion does not cancel authority for the separate eligible source/candidate group. No failed upload so far. Source baseline two-commit sequence complete; build gets one content plus one record commit only. One next task: Brad reviews the built candidate.
+
+S137 content save verified `a7ca3db4a3f1fab42b8d5e238ad54f114f2a3759` (71 named files), fresh remote clone PASS at 2026-10-13T18:31:08.215138+13:00. One final record commit follows; candidate remains Review and the dated exclusions above stay local.

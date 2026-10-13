@@ -1,0 +1,71 @@
+{
+  "session": "CE-S130-SAVING-20261013-3f82",
+  "source": "fresh network clone from GitHub, single branch; no local reference or alternates",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "content_commit": "560d23ac758da2645aad2cdddffd87a95c8fa651",
+  "verified_at": "2026-10-13T14:41:42.221467+13:00",
+  "restored_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "d66d462932220be2679ee5ea22a0ff333da23d68a38d60439e80a9377b58a11b",
+      "restored_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "e95836a0caf8b6319d1daba98040afca4e6ff05a4601846dbe435de829a82c62",
+      "restored_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md",
+      "sha256": "087c98483bd80f4bf669c2907f82d47867ffc7ef56ac17cdb014da36d7b8149f",
+      "restored_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "331cf6768d29154a30231ef24593c6b6fb1887415bf8d00d93bf1b1169dbf696",
+      "restored_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-126_GITHUB_WORKFLOW_PLAN_REVIEW.md",
+      "sha256": "3aa89fb48cdb8314372806f140bee32052415a54cf09c523d7678440a055a1b7",
+      "restored_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-129_GITHUB_SAVING_STRATEGY_REVIEW.md",
+      "sha256": "4c61c14f0b28b0c076cacee751b1a34bba13ec0d0b65172c7de57eaba4896eea",
+      "restored_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_ROUTINE_SAVING.md",
+      "sha256": "58bb9bc7e94f092b4158c2d5fb1b77e8604150304dd4dbbe277b8713163ec3fc",
+      "restored_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-130-3f82_CE-R130-SAVING.md",
+      "sha256": "a778b348611e488c8f94d29addf6bab88979d2e3b2e034284da83280a64b2a90",
+      "restored_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/PREFLIGHT.json",
+      "sha256": "3822f4cb311a35559204eafbecea2976a2e0136d5599b143a96a35703021adac",
+      "restored_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/INCLUSION.json",
+      "sha256": "fe0043385bfa859b21104c771dd673cec69913906f29721be46990951ac1210e",
+      "restored_match": true,
+      "utf8_readback": true
+    }
+  ],
+  "result": "PASS",
+  "limitations": "Ten included plain text/JSON files checked only. No full workspace, excluded files, binaries, application rebuild or repository-metadata recovery tested."
+}
