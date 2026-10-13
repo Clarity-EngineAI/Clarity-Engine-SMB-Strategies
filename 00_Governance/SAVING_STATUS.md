@@ -86,3 +86,6 @@ S139 content save verified: `5d54143cd246cb5b91ee11745beae1fe57bd7eb0` at 2026-1
 ## 13 October 2026 | S140 getting-started corrections
 
 Eligible source/neutral evidence prepares on codex/getting-started-20261013-b9d4 under D-SAVE-130-3f82. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S140-GETTINGSTARTED-20261013-b9d4/SAVE_RECEIPT.md` records exact results; one content and one final record commit. Dated local-only remainder: logo/images/source snapshots/runtime/keys/logs/three historical navigation files and mixed client/brand/website/trial backlog; private recovery unresolved. Main runtime remains running, preview stopped. No full backup/client/master/publication/merge or native-launcher permission. Next: Brad reviews.
+
+
+S140 content verified: `b0a47907f36089d217b1a744b7bbebea468f8482` at 2026-10-13T20:56:09.787780+13:00; 25 named files match a fresh GitHub clone. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S140-GETTINGSTARTED-20261013-b9d4/SAVE_RECEIPT.md`, draft PR 6. One final record commit ends this sequence; final evidence/identifier in chat and local FINAL_REMOTE_VERIFICATION.json. Content Review; Brad reviews next. Logo/images/runtime/keys/three histories/mixed backlog remain local; not complete backup.
