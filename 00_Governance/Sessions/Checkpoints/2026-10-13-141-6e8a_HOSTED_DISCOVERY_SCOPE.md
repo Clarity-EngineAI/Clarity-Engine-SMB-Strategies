@@ -17,3 +17,6 @@ Reason: Resolve the delivery choice, privacy arrangements and operating budget t
 Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Changed files: four assessment documents, CHECKS.json, two session handovers, CE-136 opportunity update, PROJECT_CONTEXT, SAVING_STATUS; local manifest/NEXT_SESSION/index updates; save inclusion/receipt/verification records. Current form/source/records preserved. Local snapshots and original attached request are excluded.
+
+
+S141 content save verified: `dba8bda7d26d584ac67f159ac97346dde0461cda` at 2026-10-13T21:45:37.052579+13:00; all eleven named paths restored from a fresh GitHub clone and matched. Receipt `06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/SAVE_RECEIPT.md`; draft PR 7, no merge. One final record commit ends this sequence; final identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Thirteen distinct named paths across both commits; three histories/runtime/client/binary/mixed exclusions stay local. Next: Brad reviews the hosted scope.

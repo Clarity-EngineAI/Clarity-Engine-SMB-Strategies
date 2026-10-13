@@ -1,0 +1,23 @@
+{
+  "content_commit": "dba8bda7d26d584ac67f159ac97346dde0461cda",
+  "branch": "codex/hosted-discovery-scope-20261013-6e8a",
+  "verified_at": "2026-10-13T21:45:37.052579+13:00",
+  "method": "Fresh network clone, exact remote tip, per-file bytes and SHA-256, UTF-8 and JSON readback",
+  "included": {
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/RECOMMENDATION_REVIEW.md": "b9d72e41c550a4ada266a1586ef7f0ff702bdacaa096aa3c21fbd2498042b524",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/HOSTED_DISCOVERY_SCOPE_REVIEW.md": "f137e7c26b75c7a1b63940bee70023fff65c8b5047395b6307117a1c88079e86",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/SOURCES_REVIEW.md": "8825b38e05f4a63201e9ce6f7ae23e202133211551b70530279e96ca5a89e5a3",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/BACKGROUND_REVIEW.md": "cbb11af8344362175f00fc45154b80b35869201fd6db62099f956cb964755be1",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/CHECKS.json": "6f9d67be0a9e4f70ca751132808115e1f679fb509d46f705820e2f42ca592364",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/INCLUSION.json": "5e2702de4cac2df00255c2bf2728abb3d0d81c286f34e680a3cf93d46539e1f2",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-141-6e8a_HOSTED_DISCOVERY_SCOPE.md": "b6f0ad17272bc8991f1e5dbe50cdf2a3ea6f8c5e484bc0660738e0c5fe242462",
+    "00_Governance/Sessions/Prompts/2026-10-13-141-6e8a_CE-R141-HOSTED-SCOPE.md": "02cc4b60187628a74fddcf20147f319d573aa6c7b20e9d6f3d1c8cb3558e30d6",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": "22a676264f7f90cbec912719aa1c2bfb45e2fd0045dbb492fd5a043feaa22dfd",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "c1344d2c12c02db2187d096627d4f773bc3de04a14f4bd00caa20eeaf1385b50",
+    "00_Governance/SAVING_STATUS.md": "4f01d053f9b6898cfe7c623f1b8121a63639a712272bfcc40bd71daed66ab336"
+  },
+  "files": 11,
+  "result": "PASS",
+  "scope": "Named current neutral assessment and records only; not a full backup",
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/7"
+}
