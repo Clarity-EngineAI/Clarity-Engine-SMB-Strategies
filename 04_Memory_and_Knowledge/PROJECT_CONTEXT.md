@@ -15,6 +15,8 @@ Current S141 hosted-scope route: `06_Project_Architecture/Assessments/CE-S141-HO
 
 Current S142 route overrides earlier next-task pointers: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/GUIDE_REVIEW.md`, `BACKGROUND_REVIEW.md` and `DECISION.md`. D-GUIDED-142-4e71 approves delivery on Brad's computer only; guidance Review, no real-client or wording approval. One next task: Brad reviews guided process/essential gaps. Hosted scope remains reference, with no implementation authority. Fixed review launchers are not per-client creation; existing explicit --data supports distinct files. Checks: 18 invented-record PASS, 103 protected files unchanged. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-142-4e71_GUIDED_DISCOVERY.md`; prompt `00_Governance/Sessions/Prompts/2026-10-13-142-4e71_CE-R142-GUIDED.md`. No app code/install/access change.
 
+S142 content save verified: `84db31754ca38b731459ebd7cd698ca870cbd21e` at 2026-10-13T22:33:20.078340+13:00; all thirteen named documentation paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/SAVE_RECEIPT.md`; draft PR 8, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fifteen distinct named paths across both commits; three navigation histories/client/runtime/key/binary/mixed exclusions stay local. Next: Brad reviews guided process and essential gaps.
+
 ## Startup routing
 
 ### Always read

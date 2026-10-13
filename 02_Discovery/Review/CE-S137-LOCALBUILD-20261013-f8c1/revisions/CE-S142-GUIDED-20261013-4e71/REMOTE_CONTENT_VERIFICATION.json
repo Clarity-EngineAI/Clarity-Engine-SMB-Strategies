@@ -1,0 +1,26 @@
+{
+  "session": "CE-S142-GUIDED-20261013-4e71",
+  "content_commit": "84db31754ca38b731459ebd7cd698ca870cbd21e",
+  "branch": "codex/guided-discovery-20261013-4e71",
+  "verified_at": "2026-10-13T22:33:20.078340+13:00",
+  "result": "PASS",
+  "method": "Exact remote branch SHA, fresh network clone, readable UTF-8/JSON and all named files compared by bytes/SHA-256",
+  "files": 13,
+  "sha256": {
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/GUIDE_REVIEW.md": "b594dc58dc6b41351dde0edd86c4d1f2a6a83325d9797912482c4d6790314a0c",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/DECISION.md": "58427ec7d15997379b55403c21e833c9110c2c2b319f654620adc2c531d209f3",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/CLIENT_RECORD_OPERATIONS_REVIEW.md": "7d2921b77cfa0d6eb7eb11c0aaec2bb0b06351209560f60d409a2f108073c917",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/SESSION_RECORD_TEMPLATE_REVIEW.md": "08fbfc673e5739a8f67484d88ec5683cdc4c2bf26ef7dd3a12bd569dbe907641",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/BACKGROUND_REVIEW.md": "f0ce842b12eaea982de2b5c5c0488ad9d5c74e367118291057693d904191dab5",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/CHECKS.json": "9b32f6ac4831262c13987db88e2292b1579abb916d10bf8f8e349df97ea0937c",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-142-4e71_GUIDED_DISCOVERY.md": "13e244182f9d10158c55da09a09b624ad89660b9e3b5635ed6a3ca3a5e2d9951",
+    "00_Governance/Sessions/Prompts/2026-10-13-142-4e71_CE-R142-GUIDED.md": "6e2b835b479032e7138ee2e86d0a5ac6b1085f7cd1a0b6a4c5de7a6d02857ce4",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "65ede32b39043ffb308d2195ba6568c1afd3d55148c0739c7a17a91b846f5000",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": "2887ec1f20df794b0787d8ccbeb5b38ca252e59d3e2ec7724ef74bd3b52ed323",
+    "00_Governance/SAVING_STATUS.md": "a933f3ff3c05ce48ff2b2d436bab644a439d5560de2b33997f7c99de427611af",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md": "36e3352146b2f3a53bccfbef5e2621b2e0d6826fb2c3bc695a291ffd5381d9f7",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/INCLUSION.json": "e07382d52c980b2f075e9d3f6a9f1d23f2b1c105a1d54dde3570315f67b0d898"
+  },
+  "pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/8",
+  "limits": "Scoped documentation recovery only. No excluded-file or client-runtime recovery."
+}
