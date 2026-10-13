@@ -1,0 +1,33 @@
+{
+  "task": "CE-S150-ACCESS-20261014-9e4b",
+  "date": "2026-10-14 Pacific/Auckland",
+  "result": "PASS",
+  "checks": {
+    "local_links_and_anchors": 32,
+    "protected_application_and_runtime_files_unchanged": 108,
+    "shared_records_prior_text_preserved": 8,
+    "handovers_and_route_versions": "PASS",
+    "return_links": "PASS",
+    "new_json_utf8_and_paths": "PASS",
+    "supporting_credential_scan": "PASS"
+  },
+  "decisions": {
+    "same_network_synthetic_scope": "explicit user choice",
+    "two_macbooks_chrome_operator": "explicit user answers",
+    "bounded_design": "explicit Accept the design only",
+    "control_of_accounts_and_network": "explicit user confirmation",
+    "implementation": "NOT AUTHORISED",
+    "guide_revisions": "Review"
+  },
+  "review": "Beginner read-through and primary-source/code cross-check completed; transferable links, trust-setting limits, persistent client credentials, expired-session versus credential behaviour and two-role owner test limits retained. Narrow end-entity Chrome trust is an implementation test, not current capability.",
+  "not_run": [
+    "application regressions",
+    "physical two-device check",
+    "Chrome certificate trust",
+    "participant/client identity check",
+    "network exposure",
+    "full accessibility",
+    "private recovery"
+  ],
+  "preservation": "108 file fingerprints; prior shared text retained with two current version-header increments. No code/cert/settings/runtime/service mutation."
+}

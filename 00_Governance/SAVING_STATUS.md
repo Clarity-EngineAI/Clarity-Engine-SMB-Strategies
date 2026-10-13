@@ -181,3 +181,10 @@ Dated remainder: full PROJECT_MANIFEST/NEXT_SESSION/NEXT_SESSION_MANIFEST histor
 
 
 S149 content save verified: `4f378e6e9f9341c0b24c6c5a8ae9e31e3a940ebb` at `2026-10-14T11:35:43.787497+13:00`; all 19 named content paths restored from a fresh GitHub clone and matched. Private draft PR 15, based on S148; no merge. Receipt: 00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/SAVE_RECEIPT.md. One final five-path receipt-record commit ends this sequence; final identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Twenty-one distinct named paths across both commits. All practical navigation is saved; nine linked technical references remain local in this branch, along with three historical navigation records/private/runtime/keys/binaries/mixed backlog. Not complete backup. Next remains S148 development review.
+
+
+## 14 October 2026 | S150 two device access design
+
+Eligible neutral decision, guide and handover group preparing under D-SAVE-130-3f82 on codex/two-device-access-20261014-9e4b, based on S149 final record 8ac1e852025417e65a9c6531d99f20a278590de1. Exact inclusion and actual result: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/INCLUSION.json and SAVE_RECEIPT.md after verification. One content plus one final receipt-record commit only. No merge. Design accepted; implementation held.
+
+Dated exclusions: PROJECT_MANIFEST/NEXT_SESSION/NEXT_SESSION_MANIFEST histories; before/raw/local scripts and final local verification; all private/client/runtime databases, keys, links and operational details; binaries/uncertain rights and unrelated mixed backlog. Nine S149 local technical reference gaps remain. Source/document saving is not complete backup and does not recover private records. Existing remote App inventory inaccessible (403), Pages 404; no complete connection inventory claim. No failed upload at preparation. Next: separately authorise the accepted bounded implementation.
