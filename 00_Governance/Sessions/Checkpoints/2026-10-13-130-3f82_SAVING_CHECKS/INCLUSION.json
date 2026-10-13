@@ -27,7 +27,12 @@
   ],
   "receipt_paths": [
     "00_Governance/CE-130_GITHUB_SAVE_RECEIPT.md",
-    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/RESTORE.json"
+    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/RESTORE.json",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_ROUTINE_SAVING.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-130-3f82_CE-R130-SAVING.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/INCLUSION.json"
   ],
-  "no_complete_backup_claim": true
+  "no_complete_backup_claim": true,
+  "receipt_sequence": "Ten-file content commit followed by six explicitly reviewed record paths; twelve distinct changed files overall. The record commit updates four existing content files and adds the receipt and restore evidence."
 }
