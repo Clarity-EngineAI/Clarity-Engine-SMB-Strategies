@@ -1,6 +1,6 @@
 # Project context and source map
 
-Version: 1.39. Updated: 13 October 2026. Status: working navigation record.
+Version: 1.40. Updated: 13 October 2026. Status: working navigation record.
 
 
 Current local build route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/APPROVALS.md` and `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md`. D-BUILD-137-f8c1 authorises neutral local implementation, candidate Review; no client release. Workflow awareness is now active under CE-AWARENESS-136: check relevant open entries in `00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md` during active work. No skill build, installation or unattended monitoring authority.
@@ -12,6 +12,10 @@ Current S139 correction route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-
 Current S140 route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S140-GETTINGSTARTED-20261013-b9d4/REVIEW.md`. CE-FORM-137 v1.3 REVIEW, D-OPENING-140-b9d4. Main service/records preserved; save/reopen for changed static interface, server-only fallback awaits normal restart. Open form reconnects existing authority, cannot start stopped service. Support address user-confirmed support@clarityengine.co.nz. Next: Brad reviews guide/sidebar/privacy. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-140-b9d4_GETTING_STARTED_REVIEW.md`; prompt `00_Governance/Sessions/Prompts/2026-10-13-140-b9d4_CE-R140-GETTINGSTARTED.md`.
 
 Current S141 hosted-scope route: `06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/RECOMMENDATION_REVIEW.md` and `HOSTED_DISCOVERY_SCOPE_REVIEW.md`; CE-HOSTED-141 v1.0 Review, D-SCOPE-141-6e8a research only. Cloudflare-first recommendation follows Brad's lowest-cost/accepted-scale/Brad-support replies. No provider proof/build is authorised. One next task: Brad reviews scope and remaining account/domain/handling/recovery choices. Earlier local form review stays pending. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-141-6e8a_HOSTED_DISCOVERY_SCOPE.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-13-141-6e8a_CE-R141-HOSTED-SCOPE.md`. Evidence/checks in the assessment folder; actual saving result in SAVE_RECEIPT.md.
+
+Current S142 route overrides earlier next-task pointers: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/GUIDE_REVIEW.md`, `BACKGROUND_REVIEW.md` and `DECISION.md`. D-GUIDED-142-4e71 approves delivery on Brad's computer only; guidance Review, no real-client or wording approval. One next task: Brad reviews guided process/essential gaps. Hosted scope remains reference, with no implementation authority. Fixed review launchers are not per-client creation; existing explicit --data supports distinct files. Checks: 18 invented-record PASS, 103 protected files unchanged. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-142-4e71_GUIDED_DISCOVERY.md`; prompt `00_Governance/Sessions/Prompts/2026-10-13-142-4e71_CE-R142-GUIDED.md`. No app code/install/access change.
+
+S142 content save verified: `84db31754ca38b731459ebd7cd698ca870cbd21e` at 2026-10-13T22:33:20.078340+13:00; all thirteen named documentation paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/SAVE_RECEIPT.md`; draft PR 8, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fifteen distinct named paths across both commits; three navigation histories/client/runtime/key/binary/mixed exclusions stay local. Next: Brad reviews guided process and essential gaps.
 
 ## Startup routing
 

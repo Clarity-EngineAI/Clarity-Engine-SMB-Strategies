@@ -1,0 +1,37 @@
+{
+  "session": "CE-S142-GUIDED-20261013-4e71",
+  "date": "2026-10-13 Pacific/Auckland",
+  "authority": "D-SAVE-130-3f82",
+  "decision": "D-GUIDED-142-4e71 delivery choice only",
+  "content_status": "CE-GUIDED-142 v1.0 Review; existing form wording/client release gates unchanged",
+  "branch": "codex/guided-discovery-20261013-4e71",
+  "base": "codex/hosted-discovery-scope-20261013-6e8a",
+  "base_commit": "5dcf6e9dfd5b0c952a91e4091c94f3c65d37e03e",
+  "paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/GUIDE_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/DECISION.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/CLIENT_RECORD_OPERATIONS_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/SESSION_RECORD_TEMPLATE_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-142-4e71_GUIDED_DISCOVERY.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-142-4e71_CE-R142-GUIDED.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/INCLUSION.json"
+  ],
+  "eligibility": "New authored reusable guidance, invented check summary and session records; current context/register/status/README have pre-session byte parity with previously cleared S141 ancestry and only reviewed S142 additions. No confidential answers, credentials or licensed binaries. Source dependencies remain on ancestry, not duplicated. Full new content and bounded diffs reviewed.",
+  "exclusions": [
+    "Full PROJECT_MANIFEST.md, NEXT_SESSION.md, NEXT_SESSION_MANIFEST.md histories remain local by recorded user disposition",
+    "Raw local before snapshots/check harness/preflight/staged diff/final verification",
+    "All client/pilot/runtime databases, keys, logs and excluded-file private recovery",
+    "Logo/fonts/images/other binaries and unrelated mixed brand/website/trial/backlog"
+  ],
+  "limitations": [
+    "No complete backup or private runtime restore",
+    "GitHub App installation inventory inaccessible; no full connection inventory claim",
+    "Guidance Review; no application code, deployment, settings or client-use authority"
+  ]
+}

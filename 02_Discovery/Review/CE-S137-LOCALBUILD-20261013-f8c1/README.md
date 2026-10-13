@@ -1,3 +1,7 @@
+# Clarity Engine current guided delivery route
+
+13 October 2026: Brad selected guided sessions on his own computer, in person or by screen sharing. [Guided-session guide](revisions/CE-S142-GUIDED-20261013-4e71/GUIDE_REVIEW.md), [separate-client record operations](revisions/CE-S142-GUIDED-20261013-4e71/CLIENT_RECORD_OPERATIONS_REVIEW.md) and [decision/gates](revisions/CE-S142-GUIDED-20261013-4e71/DECISION.md). Documentation and existing form wording remain Review; real-client use is a separate gate. Current launchers reopen fixed review files, not a new record for each client. Do not copy launchers or populated runtime folders to create client records. Earlier fixed-record opening instructions below remain applicable to their review records only.
+
 # Current Clarity Engine form | v1.3 REVIEW
 
 13 October 2026: Getting started guide, support address and Open form reconnection correction. Current review `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S140-GETTINGSTARTED-20261013-b9d4/REVIEW.md`. Save any current edits before normal reopening. Main runtime/records unchanged; previous content below is historical where this correction applies.
