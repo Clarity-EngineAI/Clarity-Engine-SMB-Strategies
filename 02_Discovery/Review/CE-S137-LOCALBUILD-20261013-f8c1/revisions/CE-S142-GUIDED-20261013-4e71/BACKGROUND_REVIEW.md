@@ -44,3 +44,8 @@ Guide read-through checked business-first order, clear actions, unknown choices,
 One next task: Brad reviews the [guided-session process](GUIDE_REVIEW.md) and the essential gaps above. Record corrections or specific acceptance, including whether the manual separate-record method is workable. Review does not permit implementation, privacy-policy adoption or real-client use unless separately and explicitly stated.
 
 Workflow opportunity: extend the existing opening checklist with “Which saved client file is selected, how is it reopened, and what does the recovery copy actually contain?” A checklist and private register are the smallest first improvement. No skill build proposed in this scope; benefit unmeasured, maintenance limited to keeping launch/recovery behaviour current.
+
+
+## S143 review continuation | 13 October 2026
+
+The requested pre-use review is complete at [client handling review](../CE-S143-PREREAL-20261013-7b2e/READINESS_REVIEW.md) and [evidence and bounded correction](../CE-S143-PREREAL-20261013-7b2e/BACKGROUND_REVIEW.md). Two new stale-agreement route failures were reproduced; manual client/consent and actual handling gaps remain. A neutral complete SQLite backup/reopen now proves six-table capability only; actual private recovery is still unverified. All application features and original records preserved. Earlier delivery approval remains scoped; no code or real-client release decision follows. Current next task is Brad's review of the bounded R04/R05 correction and handling evidence. Earlier review/limits above remain historical evidence.
