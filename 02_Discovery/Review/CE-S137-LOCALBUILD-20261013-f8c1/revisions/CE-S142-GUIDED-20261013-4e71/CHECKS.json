@@ -1,0 +1,86 @@
+{
+  "session": "CE-S142-GUIDED-20261013-4e71",
+  "date": "2026-10-13 Pacific/Auckland",
+  "method": "Existing unmodified application modules; two invented records in temporary folders; ephemeral loopback services stopped; no original record opened through API",
+  "checks": [
+    {
+      "check": "Launchers select fixed walkthrough and blank files, not one new file per launch",
+      "result": "PASS"
+    },
+    {
+      "check": "Two separate file paths start as independent empty records",
+      "result": "PASS"
+    },
+    {
+      "check": "Local service health distinguishes the selected data paths",
+      "result": "PASS"
+    },
+    {
+      "check": "Invented proposed terms save",
+      "result": "PASS"
+    },
+    {
+      "check": "Discovery answer save waits for acceptance",
+      "result": "PASS"
+    },
+    {
+      "check": "Explicit invented choices and answers save as revision 1",
+      "result": "PASS"
+    },
+    {
+      "check": "Saving A leaves B empty",
+      "result": "PASS"
+    },
+    {
+      "check": "Acceptance receipt keeps time and exact terms but has no participant identity field",
+      "result": "PASS"
+    },
+    {
+      "check": "Existing staff assignment feature retained for A",
+      "result": "PASS"
+    },
+    {
+      "check": "Report matches saved revision",
+      "result": "PASS"
+    },
+    {
+      "check": "Existing SVG package includes diagrams, matching text and matching revision",
+      "result": "PASS"
+    },
+    {
+      "check": "Managed recovery copy holds current answers only, not full database tables",
+      "result": "PASS"
+    },
+    {
+      "check": "Second save retains version history",
+      "result": "PASS"
+    },
+    {
+      "check": "B has no A assignments",
+      "result": "PASS"
+    },
+    {
+      "check": "Reopening the same file keeps A answers, terms, history and assignment",
+      "result": "PASS"
+    },
+    {
+      "check": "Earlier answers restore as new version and reset permission",
+      "result": "PASS"
+    },
+    {
+      "check": "Import is restore into the currently open file with permission reset",
+      "result": "PASS"
+    },
+    {
+      "check": "Protected application, existing evidence and runtime files unchanged",
+      "result": "PASS"
+    }
+  ],
+  "protected_files": 103,
+  "limitations": [
+    "No native Finder launch, screen-share or participant trial",
+    "No new visual, full accessibility, confidential-client device/storage, independent privacy/legal or full database recovery test",
+    "SVG output response checked; diagrams not visually inspected",
+    "Record creation via server --data is supported; beginner client chooser/reopen launcher does not exist"
+  ]
+}

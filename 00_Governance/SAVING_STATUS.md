@@ -99,3 +99,10 @@ Dated local-only remainder: three historical navigation files (manifest/NEXT_SES
 
 
 S141 content save verified: `dba8bda7d26d584ac67f159ac97346dde0461cda` at 2026-10-13T21:45:37.052579+13:00; all eleven named paths restored from a fresh GitHub clone and matched. Receipt `06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/SAVE_RECEIPT.md`; draft PR 7, no merge. One final record commit ends this sequence; final identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Thirteen distinct named paths across both commits; three histories/runtime/client/binary/mixed exclusions stay local. Next: Brad reviews the hosted scope.
+
+
+## 13 October 2026 S142 guided discovery documentation
+
+Eligible documentation/checkpoint/prompt/cleared current navigation group prepares on codex/guided-discovery-20261013-4e71 under D-SAVE-130-3f82. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/SAVE_RECEIPT.md` records actual results after verification. One content and one final receipt-record commit only; no merge. Delivery choice approved only; new guide Review.
+
+Dated local-only remainder: full PROJECT_MANIFEST/NEXT_SESSION/NEXT_SESSION_MANIFEST histories by existing user disposition; before snapshots/check harness/preflight/diff/final local evidence; every original/new client/pilot/runtime database/key/log, logo/font/image binary and unrelated mixed brand/website/trial/backlog. No existing excluded-file/private recovery verified. This save is not complete backup. No upload failure at preparation. One next task: Brad reviews guided process and essential gaps.
