@@ -1,6 +1,6 @@
 # Clarity Engine collaboration implementation evidence
 
-CE-COLLAB-147 v1.0 Review. CE-S147-COLLAB-20261014-e5a1. 14 October 2026. Authority D-COLLAB-147-e5a1: current direct request for local implementation, preservation and synthetic validation. No new identity-provider, hosting, settings, production-data or release authority.
+CE-COLLAB-147 v1.1 Review. CE-S147-COLLAB-20261014-e5a1. 14 October 2026. Authority D-COLLAB-147-e5a1: current direct request for local implementation, preservation and synthetic validation. No new identity-provider, hosting, settings, production-data or release authority.
 
 ## Inspected baseline and choices
 
@@ -43,3 +43,7 @@ No automatic response-to-managed merge was added. Brad reviews the returned stat
 ## Next task
 
 Brad reviews the synthetic local meeting and records corrections or acceptance of CE-COLLAB-147. Keep real-client use, identity integration and network/hosting changes held. Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Review concurrency and permission evidence alongside the remaining identity and access prerequisites.
+
+## Final copy review | CE-S147-COPY-20261014-f2c7
+
+Final read-through found technical field paths and JSON answer wrappers in the new history/recovery panels. These made the controls harder for a beginner to understand. The correction uses existing question labels, named repeated entries, readable answer statuses and original answer values. Repeated-entry history shows counts rather than internal IDs. This changes presentation only: SQLite values, original wording, identities, versions, locks and permissions stay unchanged. The browser regression adds explicit checks for readable history, alongside the complete collaboration flow. This is a new bounded corrective source-save sequence after the first two-commit sequence completed; no third receipt or history rewrite is added to the first sequence. Details and actual new receipt are in copy-polish/.

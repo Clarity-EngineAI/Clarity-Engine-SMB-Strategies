@@ -1,6 +1,6 @@
 {
   "asset": "CE-COLLAB-147",
-  "version": "1.0",
+  "version": "1.1",
   "status": "Review",
   "date": "2026-10-14",
   "authority": "D-COLLAB-147-e5a1",
@@ -33,6 +33,7 @@
       "admin consent denied",
       "conditional hide/show retention",
       "stable repeated field",
+      "plain history labels and values",
       "history restore interface",
       "desktop/mobile render and visible save status"
     ],
@@ -62,5 +63,6 @@
     "real-client operating/privacy readiness remains pending",
     "local drafts require protected device and retention decisions",
     "scoped source save is not complete backup"
-  ]
+  ],
+  "copy_review": "History/recovery labels and original answer values are readable; JSON wrappers and internal question paths hidden. Full browser flow repeated after correction. Backend unchanged since the combined 82-case PASS."
 }

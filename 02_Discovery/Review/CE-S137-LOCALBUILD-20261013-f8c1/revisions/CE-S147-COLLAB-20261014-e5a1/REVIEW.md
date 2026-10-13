@@ -1,6 +1,8 @@
 # Clarity Engine assisted collaborative editing
 
-CE-COLLAB-147 v1.0, Review. 14 October 2026. Brad Friis is the approval authority. Local implementation and invented-record testing authorised by D-COLLAB-147-e5a1 in DECISION.md. This implementation does not approve real-client use.
+CE-COLLAB-147 v1.1, Review. 14 October 2026. Brad Friis is the approval authority. Local implementation and invented-record testing authorised by D-COLLAB-147-e5a1 in DECISION.md. This implementation does not approve real-client use.
+
+History and conflict recovery now show readable question/entry labels and answer values. The original client wording is preserved. This final copy correction follows the tested v1.0 implementation; save evidence is in copy-polish/SAVE_RECEIPT.md after verification.
 
 ## What changed
 
@@ -16,10 +18,11 @@ An existing assigned response can be explicitly enabled for shared editing from 
 
 ## Try it locally
 
-Use the separate synthetic meeting first. In a terminal, open the application folder and run:
+Use the separate synthetic meeting first. Paste these two lines into a terminal. This uses the already installed Python environment that passed the PDF and image export checks:
 
 ```sh
-python3 collaboration_demo.py --open
+cd "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1"
+"/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3" collaboration_demo.py --open
 ```
 
 The terminal prints Brad's access link, the exact shared-response address and the client's assigned link. Open Brad's link, then the shared-response address. Open the client link in a different browser profile or another browser on the same computer. Select **Your business**, then **Edit** on different answers. Wait for **Saved** and watch the other view update. Try the same answer, disconnect one browser, and inspect **Change history**. Stop the synthetic service with Ctrl+C. Its database is separate in the temporary folder printed by the launcher. Existing application databases and services are untouched.
