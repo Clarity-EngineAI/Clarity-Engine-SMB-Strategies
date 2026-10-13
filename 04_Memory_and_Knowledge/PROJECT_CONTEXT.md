@@ -1,6 +1,6 @@
 # Project context and source map
 
-Version: 1.33. Updated: 13 October 2026. Status: working navigation record.
+Version: 1.34. Updated: 13 October 2026. Status: working navigation record.
 
 ## Startup routing
 
@@ -12,6 +12,8 @@ Version: 1.33. Updated: 13 October 2026. Status: working navigation record.
 - This “Startup routing” section. The rest of this file is selective reference material.
 
 ### Read for the current task
+
+Current S134 route: CE-INTEGRATION-134 REVIEW; D-INT-134-a6d2. Integration gaps and concrete sign-off prepared in `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/INTEGRATION_GAPS_REVIEW.md` and `FORM_SIGN_OFF.md`. One next task: Brad records exact acceptance or corrections. Existing treatment approvals preserved. Saving protects Review work; wider blueprint/build/client/release decisions remain separate. Current local form sources are not remotely covered merely because they exist in the main workspace. Baseline eligibility/save remains due before implementation. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_REVIEW.md`; prompt `00_Governance/Sessions/Prompts/2026-10-13-134-a6d2_CE-R134-INTEGRATION.md`. Older current/next statements below are historical within this scope.
 
 **S133 scoped save verified:** Content `615bfb8207b05e5cb69487498e3713c35d55bb2d` verified on `codex/routine-saving-20261013-3f82` at 2026-10-13T15:39:55.693986+13:00; all twelve content files freshly restored from GitHub and matched. One final receipt-record commit saves six named paths; its identifier is reported in chat and local FINAL_VERIFICATION.json. Fourteen distinct files across two commits; no further receipt commit. See `00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md`.
 

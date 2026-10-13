@@ -40,3 +40,12 @@ Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVIGATION_RE
 One next task: Brad reviews the reusable-work coverage and neutral discovery-session additions, then records any corrections or the specific next implementation scope. Shared form/builder adoption remains separate.
 
 S133 content restore PASS, 2026-10-13T15:39:55.693986+13:00: twelve content files restored and compared by bytes/SHA-256/GitHub blob. One final six-path record commit only. Final identifier/evidence in chat and local FINAL_VERIFICATION.json. Receipt `00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md`. Fourteen distinct files across both commits. The three linked histories and detailed client records stay local; separate private recovery unresolved.
+
+
+## S134 current review | 13 October 2026
+
+Thirty named content paths prepared, then one six-path receipt commit; 32 distinct paths. Scope: 00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/INCLUSION.json. Pending exact remote/restore verification; receipt CE-134_GITHUB_SAVE_RECEIPT.md supersedes this state after success. Existing private branch/draft PR #2, no merge.
+
+The local master is distinct from GitHub main. Current owner/staff HTML and shared builder are absent from the three checked remote tips. Baseline reusable form/source eligibility/save remains due before implementation; detailed maps and other dependencies remain local as named in the inclusion. This reader/design package is a save point, not complete backup or build recovery. Three histories/client evidence and mixed website/brand/trial/licensed backlog stay local. Private excluded-file recovery remains unresolved. No upload failure at preparation.
+
+One next task: Brad reviews 02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md and records exact acceptance or corrections. Wider blueprint/build/client/release gates remain separate. Routine saving remains authorised.
