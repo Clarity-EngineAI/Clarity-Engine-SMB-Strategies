@@ -2,6 +2,8 @@
 
 Version: 1.46. Updated: 14 October 2026. Status: working navigation record.
 
+S147 v1.1 copy content save verified: `f946331aa32e6eb6ac2ee769432bfd83bd99265d` at `2026-10-14T10:00:02.638645+13:00`; all twelve named paths restored from a new fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/copy-polish/SAVE_RECEIPT.md`. One final five-path record commit ends this separate correction sequence; exact result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Same private draft PR 13, no merge. Fourteen distinct correction paths, 25 across both PR sequences. Three histories/private/runtime/key/raw/before/screenshots/binary/mixed exclusions remain local; not complete backup. Next: Brad reviews local synthetic v1.1.
+
 Updated 14 October 2026, Pacific/Auckland. Manifest v2.49 REVIEW; context v1.46.
 
 Completed CE-S147-COPY-20261014-f2c7 continuation: CE-COLLAB-147 v1.1 Review. The local collaborative response build is complete, including final readable history/conflict labels and values. Current review `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/REVIEW.md`; evidence BACKGROUND_REVIEW.md, CHECKS.json and copy-polish/REVIEW.md. D-COLLAB-147-e5a1 is the existing direct authority; no scope expansion. Original form/assets/runtime return point preserved; all 19 original runtime files remain unchanged.

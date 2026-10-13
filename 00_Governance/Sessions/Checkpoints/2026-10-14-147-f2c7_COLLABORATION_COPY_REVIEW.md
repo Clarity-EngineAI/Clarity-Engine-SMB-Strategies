@@ -15,3 +15,5 @@ Reasoning level: high.
 Reason: Review concurrency and permission evidence alongside the remaining identity and access prerequisites.
 
 Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+S147 v1.1 copy content save verified: `f946331aa32e6eb6ac2ee769432bfd83bd99265d` at `2026-10-14T10:00:02.638645+13:00`; all twelve named paths restored from a new fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/copy-polish/SAVE_RECEIPT.md`. One final five-path record commit ends this separate correction sequence; exact result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Same private draft PR 13, no merge. Fourteen distinct correction paths, 25 across both PR sequences. Three histories/private/runtime/key/raw/before/screenshots/binary/mixed exclusions remain local; not complete backup. Next: Brad reviews local synthetic v1.1.
