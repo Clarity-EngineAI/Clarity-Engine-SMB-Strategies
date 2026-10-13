@@ -66,6 +66,9 @@ Before recommending a build, name the trigger, expected result, evidence, existi
 
 **Next decision:** Try existing guidance on the next authorised discovery review before deciding whether another skill is needed.
 
+**13 October S139 evidence update:** Brad started the form and reported that the first page failed to explain privacy/security, purpose and expected outcome, and that a location question was ambiguous. This is owner walkthrough feedback on the opening and first business section, not a complete client trial. [CE-S139-PRIVACY-20261013-a7c2 review](../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S139-PRIVACY-20261013-a7c2/REVIEW.md) records the corrections. Smallest improvement: extend the existing beginner review checklist with “Can the reader explain what this is, why they are doing it, what they receive and how their information is handled before questions begin?” Check the actual rendered opening and enforce acceptance when saving as well as in navigation. Benefit: catch first-page trust/comprehension gaps earlier; unmeasured. Maintenance: align policy wording with observed storage/access behaviour and versioned acceptance. No new skill build is requested or authorised. Next review: Brad's current read-through.
+
+
 ### CE-OPP-136-03: Opening and help checks before handover
 
 **State:** Review lead. First recorded: 13 October 2026. Build authority: NOT CONFIRMED.

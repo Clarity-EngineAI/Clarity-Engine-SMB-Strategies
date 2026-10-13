@@ -115,3 +115,22 @@ footer a { font-size:12px; font-weight:400; }
 @media(max-width:370px) { .brand span { font-size:15px; } .brand img { width:28px; } .masthead { padding:14px; } }
 @media(prefers-reduced-motion:reduce) { * { scroll-behavior:auto!important; } }
 @media print { .sidebar-help,.mobile-section,.start-note,.brand { display:none; } .masthead { position:static; } }
+
+/* CE-S139: document hierarchy and privacy-first opening */
+.masthead { position:relative; min-height:132px; gap:35px; align-items:center; }
+.masthead .document-title { margin:0; max-width:520px; font-size:clamp(30px,3.2vw,46px); line-height:1.06; font-weight:550; letter-spacing:-1.4px; color:var(--ink); }
+.section-title { font-size:clamp(27px,2.7vw,36px); line-height:1.1; letter-spacing:-1px; margin-bottom:16px; }
+.discovery-intro,.policy-section,.optional-uses,.acceptance,.handling-details { max-width:700px; }
+.discovery-intro p { max-width:660px; line-height:1.65; margin-bottom:22px; }
+.discovery-intro h3 { margin:28px 0 10px; font-size:20px; font-weight:550; }
+.policy-section { border-top:1px solid var(--line); margin-top:32px; padding-top:28px; }
+.handling-details { margin:28px 0; padding:22px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.handling-details dl { display:grid; grid-template-columns:155px minmax(0,1fr); gap:12px 24px; margin:18px 0 0; font-size:14px; line-height:1.6; }
+.handling-details dt { font-weight:600; }.handling-details dd { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; }
+.acceptance { margin-top:35px; padding:25px; background:var(--lilac); }
+.acceptance .choice { line-height:1.6; margin-bottom:18px; }.acceptance button { margin:0 0 16px; }.acceptance p:last-child { margin:0; }
+button:disabled { cursor:not-allowed; }.policy-dialog { width:min(740px,calc(100% - 32px)); max-height:85vh; border:1px solid var(--line); padding:32px; background:var(--paper); color:var(--ink); border-radius:4px; line-height:1.65; }.policy-dialog::backdrop { background:rgba(0,0,0,.38); }.policy-dialog h3 { margin:26px 0 8px; }.policy-dialog p { font-size:15px; }
+@media(max-width:1000px) { .masthead { flex-wrap:wrap; gap:18px; }.masthead .document-title { order:3; flex-basis:100%; font-size:36px; }.save-area { margin-left:auto; } }
+@media(max-width:800px) { .masthead { padding:20px; }.masthead .document-title { font-size:34px; letter-spacing:-1px; }.section-title { font-size:29px; }.handling-details dl { grid-template-columns:1fr; gap:3px; }.handling-details dd { margin-bottom:13px; }.acceptance { padding:20px; }.policy-dialog { padding:24px; } }
+
+.optional-uses>summary { cursor:pointer; font-weight:600; padding:15px 0; }.optional-uses[open]>summary { margin-bottom:12px; }

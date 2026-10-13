@@ -31,6 +31,7 @@ def fixture():
     record = model.new_record()
     record['answers'] = {
         'consent.notes': answer('Yes'), 'consent.sharing': answer('Yes'),
+        'consent.terms': answer('Yes'), 'consent.terms_version': answer(server.policies.fingerprint(TERMS)),
         'business.name': answer('Sample Service Workshop'),
         'business.work': answer('Receive and repair general equipment'),
         'business.areas': answer(['Sales and customer relationships', 'Operations, jobs and service delivery']),
@@ -195,6 +196,8 @@ class HTTPChecks(unittest.TestCase):
             self.assertEqual(self.admin.save(record)[0], 403)
             self.assertEqual(self.admin.record(), original)
         record['answers']['consent.notes'] = answer('Yes')
+        record['answers']['consent.terms'] = answer('Yes')
+        record['answers']['consent.terms_version'] = answer(server.policies.fingerprint(TERMS))
         code, saved, _ = self.admin.save(record)
         self.assertEqual(code, 200, saved)
         for field in ['consent.recording', 'consent.ai', 'consent.sharing']:
@@ -249,6 +252,8 @@ class HTTPChecks(unittest.TestCase):
         own['answers'] = {'staff.work': answer('Independent staff statement'), 'consent.notes': answer('No')}
         self.assertEqual(staff.save(own)[0], 403)
         own['answers']['consent.notes'] = answer('Yes')
+        own['answers']['consent.terms'] = answer('Yes')
+        own['answers']['consent.terms_version'] = answer(server.policies.fingerprint(TERMS))
         self.assertEqual(staff.save(own)[0], 200)
         self.assertEqual(self.admin.request('/api/returns?id=' + aid)[0], 403)
         self.assertEqual(self.admin.record(), master)
@@ -285,7 +290,7 @@ class HTTPChecks(unittest.TestCase):
         owner=Client(self.base,created['url'].split('key=')[1]);session=owner.request('/api/session')[1]
         self.assertTrue(session['editable_workflows']);self.assertNotIn(CANARY,json.dumps(session));self.assertEqual([w['id'] for w in session['record']['workflows']],['workflow-main'])
         r=owner.record();r['answers']['consent.notes']=answer('No');self.assertEqual(owner.save(r)[0],200)
-        r=owner.record();r['answers']['consent.notes']=answer('Yes');r['answers']['consent.sharing']=answer('Yes');r['workflows'][0]['tasks'][0]['outputs']='Respondent correction'
+        r=owner.record();r['answers']['consent.notes']=answer('Yes');r['answers']['consent.terms']=answer('Yes');r['answers']['consent.terms_version']=answer(server.policies.fingerprint(TERMS));r['answers']['consent.sharing']=answer('Yes');r['workflows'][0]['tasks'][0]['outputs']='Respondent correction'
         code,saved,_=owner.save(r);self.assertEqual(code,200,saved);self.assertEqual(self.admin.record(),before)
         code,returned,_=self.admin.request('/api/returns?id='+created['id']);self.assertEqual(code,200,returned);self.assertEqual(returned['record']['workflows'][0]['tasks'][0]['outputs'],'Respondent correction')
         r=owner.record();r['workflows'].append(copy.deepcopy(before['workflows'][1]));self.assertEqual(owner.save(r)[0],403)
@@ -298,6 +303,7 @@ class HTTPChecks(unittest.TestCase):
         aid, owner, _ = self.assign('owner')
         self.assertEqual(owner.request('/api/diagram?workflow=workflow-main&format=text')[0], 403)
         self.assertEqual(self.admin.request('/api/download-control', {'id': aid, 'enabled': True, 'workflows': ['workflow-main']})[0], 200)
+        own=owner.record();own['answers']['consent.terms']=answer('Yes');own['answers']['consent.terms_version']=answer(server.policies.fingerprint(TERMS));own['answers']['consent.notes']=answer('Yes');self.assertEqual(owner.save(own)[0],200)
         code, result, _ = owner.request('/api/diagram?workflow=workflow-main&format=text')
         self.assertEqual(code, 200, result)
         self.assertNotIn(b'Sample Service Workshop', result)
@@ -390,6 +396,7 @@ class HTTPChecks(unittest.TestCase):
         aid, staff, key = self.assign()
         own = staff.record()
         own['answers'] = {'consent.notes': answer('Yes'), 'consent.sharing': answer('Yes'),
+        'consent.terms': answer('Yes'), 'consent.terms_version': answer(server.policies.fingerprint(TERMS)),
                           'staff.work': answer('Return retained over local server restart')}
         self.assertEqual(staff.save(own)[0], 200)
         self.http.shutdown()
@@ -436,7 +443,8 @@ class HTTPChecks(unittest.TestCase):
         master = self.seed()
         aid, staff, _ = self.assign()
         own = staff.record()
-        own['answers'] = {'consent.notes': answer('Yes'), 'consent.sharing': answer('Yes'), 'staff.work': answer('First')}
+        own['answers'] = {'consent.notes': answer('Yes'), 'consent.sharing': answer('Yes'),
+        'consent.terms': answer('Yes'), 'consent.terms_version': answer(server.policies.fingerprint(TERMS)), 'staff.work': answer('First')}
         self.assertEqual(staff.save(own)[0], 200)
         own['answers']['staff.work'] = answer('Conflict copy')
         self.assertEqual(staff.save(own)[0], 409)

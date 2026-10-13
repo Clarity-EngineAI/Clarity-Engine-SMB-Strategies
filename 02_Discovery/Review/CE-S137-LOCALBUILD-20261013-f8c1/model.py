@@ -13,19 +13,22 @@ def field(id, section, label, hint='', type='text', options=None, when=None, fol
 def yes(id,section,label,detail=None):
     field(id,section,label,type='select',options=['Yes','No',UNKNOWN])
     if detail: field(id+'.detail',section,detail,when={'id':id,'values':['Yes']})
+field('consent.terms','agreement','Accept the privacy and security terms',type='select',options=['Yes','No'])
+field('consent.terms_version','agreement','Accepted handling version')
 for name,label in [('notes','Notes and saved answers'),('recording','Recording'),('ai','AI processing'),('sharing','Sharing')]:
     field('consent.'+name,'agreement',label,type='select',options=['Yes','No','Discuss first'])
 field('consent.restrictions','agreement','Are there any limits on these uses?','You can change your choice. A blank answer or Discuss first means the affected use waits.')
 field('business.name','business','What is the business called?')
 field('business.work','business','What does the business do?','For example: we repair garden equipment.')
-field('business.areas','business','Which parts of the business should we understand?',type='multi',options=AREAS)
+field('business.areas','business','Which parts of the business should we understand?','Choose the whole business or select particular parts.',type='multi',options=['The whole business',*AREAS,UNKNOWN])
 field('business.other_area','business','Which other part?',when={'id':'business.areas','values':['Something else']})
 field('business.arrangements','business','How is work arranged?','Hybrid means a mix of work at business premises and elsewhere.',type='multi',options=['Office based','Remote','Hybrid','Varying',UNKNOWN])
 field('business.locations','business','Where does the work happen?','Choose types of places. Do not give home addresses.',type='multi',options=['Business premises','Home','Customer sites','Travelling','Somewhere else',UNKNOWN])
 field('business.location_other','business','Where else?','No private addresses.',when={'id':'business.locations','values':['Somewhere else']})
-yes('business.location_relevant','business','Do the business base or service areas matter for this work?')
-field('business.base','business','What is the business base?','Town or general area is enough.',when={'id':'business.location_relevant','values':['Yes']})
-field('business.service_areas','business','Which areas do you serve?',when={'id':'business.location_relevant','values':['Yes']})
+field('business.location_relevant','business','Earlier location choice',type='select',options=['Yes','No',UNKNOWN],followup=True)
+FIELDS[-1]['legacy_hidden']=True
+field('business.base','business','Where is the business based?','Town, city or region is enough. Leave out private addresses.')
+field('business.service_areas','business','Which towns, regions or countries do you serve?','For example: Wellington region, all of New Zealand, or online worldwide. You can choose I don’t know yet below.')
 field('ai.personal','ai','Have you used AI before?','AI means artificial intelligence: software that can help with writing or summarising. It can make mistakes.',type='select',options=['Yes','A little','No',UNKNOWN])
 field('ai.tried','ai','What have you tried?',when={'id':'ai.personal','values':['Yes','A little']})
 yes('ai.business','ai','Does anyone use AI for this business?','What do staff or outside helpers use it for?')
@@ -112,6 +115,7 @@ def validate(input,allowed_fields=None,assigned=False):
         if d['type']=='multi':
             value=strings(value)
             if any(v not in d['options'] for v in value): raise ValueError('Choose a listed answer.')
+            if k=='business.areas' and 'The whole business' in value and len(value)>1: raise ValueError('Choose the whole business on its own, or select particular parts.')
             if UNKNOWN in value and len(value)>1: raise ValueError('Choose unknown on its own, or choose the known answers.')
         else:
             value=text(value)
@@ -205,6 +209,7 @@ def has_content(record):
     return any(not k.startswith('consent.') and (a.get('value') or a.get('state')!='unanswered') for k,a in record['answers'].items()) or any(record[k] for k in ['people','tools','materials','workflows','improvements']) or any(record.get('review',{}).values())
 
 def permitted(record):
+    if choice(record,'terms')!='Yes': raise PermissionError('Accept the privacy and security terms before using discovery answers.')
     if choice(record,'notes')!='Yes': raise PermissionError('Notes and saved answers are waiting for permission. Choose Yes only after the terms are agreed.')
     if record.get('answers',{}).get('consent.restrictions',{}).get('value','').strip(): raise PermissionError('Recorded restrictions need a specific review before outputs can be prepared.')
     out=copy.deepcopy(record)
@@ -218,8 +223,11 @@ def permitted(record):
             out['answers'].setdefault(d['id'],dict(state='unanswered',value=[] if d['type']=='multi' else ''))
     # Inactive follow-ups remain in history, never used in derived outputs.
     for d in FIELDS:
+        if d.get('legacy_hidden'):
+            out['answers'].pop(d['id'],None);continue
         when=d.get('when')
         if when:
             a=out['answers'].get(when['id'],{});v=a.get('value');values=v if isinstance(v,list) else [v]
+            if when['id']=='business.areas' and 'The whole business' in values: values=AREAS
             if a.get('state')!='answered' or not set(values)&set(when['values']):out['answers'].pop(d['id'],None)
     return out
