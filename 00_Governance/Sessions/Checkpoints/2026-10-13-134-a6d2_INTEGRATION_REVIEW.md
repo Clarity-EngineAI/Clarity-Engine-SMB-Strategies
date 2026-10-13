@@ -1,5 +1,7 @@
 # Clarity Engine integration review checkpoint
 
+**S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
+
 Date 13 October 2026, Pacific/Auckland. Manifest 2.36 REVIEW; context 1.34.
 
 **Completed, CE-S134-INTEGRATION-20261013-a6d2:** Integration review and concrete sign-off route prepared. Local preservation is distinguished from remote coverage: current owner/staff HTML and shared builder absent from the three checked GitHub tips. Thirty named content paths prepared for a bounded review-package save; all assets REVIEW. Nineteen unchanged S126/S123 reusable files plus four current review/register files and seven governance/check records. Saving does not accept content.
