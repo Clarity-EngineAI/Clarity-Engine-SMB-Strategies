@@ -109,3 +109,12 @@ Dated local-only remainder: full PROJECT_MANIFEST/NEXT_SESSION/NEXT_SESSION_MANI
 
 
 S142 content save verified: `84db31754ca38b731459ebd7cd698ca870cbd21e` at 2026-10-13T22:33:20.078340+13:00; all thirteen named documentation paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/SAVE_RECEIPT.md`; draft PR 8, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fifteen distinct named paths across both commits; three navigation histories/client/runtime/key/binary/mixed exclusions stay local. Next: Brad reviews guided process and essential gaps.
+
+
+## S143 client handling review | 13 October 2026
+
+Review complete; eligible documentation save prepared under D-SAVE-130-3f82 on codex/client-handling-review-20261013-7b2e, based on saved S142. Exact scope `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S143-PREREAL-20261013-7b2e/INCLUSION.json`; result `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S143-PREREAL-20261013-7b2e/SAVE_RECEIPT.md` after verification. Two-commit limit: content plus one receipt-record commit. No whole-workspace backup, code fix, client-release or merge claim.
+
+Dated remainder: full PROJECT_MANIFEST/NEXT_SESSION/NEXT_SESSION_MANIFEST histories remain LOCAL ONLY by earlier direct disposition. Raw local before/harness/preflight/diff/final verification, all client/pilot/runtime databases/keys/logs, binary/font/image assets and unrelated mixed website/brand/trial/backlog excluded. Real confidential-client recovery destination/access/retention and off-device restore remain unresolved. Neutral six-table recovery proves app capability, not actual backup. No upload failure at preparation; actual outcome supersedes this line in receipt. GitHub App installation inventory HTTP401, unchanged limitation; no full connection-inventory claim.
+
+Next business task: Brad reviews the ten findings and bounded R04/R05 correction; no dependent implementation or release without explicit authority.
