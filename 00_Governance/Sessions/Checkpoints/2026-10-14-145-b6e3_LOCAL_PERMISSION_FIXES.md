@@ -17,3 +17,6 @@ Reason: Review permission evidence and unresolved private handling and recovery 
 Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Authority and scope: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/DECISION.md. Revised code, result and evidence remain Review. Originals and raw checks: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/local-evidence/ (local only).
+
+
+S145 content save verified: `e00e68b5c3d2f553d57a407f6c2d947e41a46482` at 2026-10-14T08:41:48.055682+13:00; all twelve named reusable code/document paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/SAVE_RECEIPT.md`; draft PR 11, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fourteen distinct named paths across both commits. Three histories/raw/private-runtime/key/binary/mixed exclusions stay local; off-device private recovery unresolved. Next: Brad reviews the tested local result and S143 unresolved client handling.
