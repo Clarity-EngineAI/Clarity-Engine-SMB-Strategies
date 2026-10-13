@@ -71,3 +71,13 @@ Dated remainder: new unchanged-logo binary and image-bearing visual evidence/ori
 
 
 S138 content verified: `0dd3cba5ebe9c00b2b3abc093b3c66a85b6f34e1` at 2026-10-13T19:48:01.270362+13:00; all 25 named paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_RECEIPT.md`; PR #4. One final receipt-record commit is the end of this two-commit sequence; final identifier/evidence in chat and local FINAL_REMOTE_VERIFICATION.json. Candidate Review; Brad inspects the open form next. Logo/runtime/images/three histories and mixed backlog remain local.
+
+
+## 13 October 2026 | S139 privacy opening corrections
+
+Reviewed eligible source/neutral evidence group prepares on codex/privacy-opening-20261013-a7c2 under D-SAVE-130-3f82. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S139-PRIVACY-20261013-a7c2/SAVE_RECEIPT.md` records actual verification. Existing private destination; no merge/publication. Content remains Review. One content and one final record commit only.
+
+Dated remainder: logo and image-bearing screenshots/originals; all original/new runtime databases, keys and logs; three historical navigation files; unrelated mixed client/brand/website/trial/backlog and unverified private recovery. These remain local; source-only saving is not a complete backup. No upload failure at preparation. Next task: Brad reviews the revised opening, policies and first business questions.
+
+
+S139 content save verified: `5d54143cd246cb5b91ee11745beae1fe57bd7eb0` at 2026-10-13T20:35:16.174596+13:00; all 24 named files match a fresh GitHub clone. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S139-PRIVACY-20261013-a7c2/SAVE_RECEIPT.md`; draft PR 5. One final record commit ends this sequence; final identifier/evidence in chat and local FINAL_REMOTE_VERIFICATION.json. Candidate remains Review. One next task: Brad reviews. Logo/runtime/images/three histories and mixed backlog remain local; not a complete backup.

@@ -3,7 +3,7 @@ import argparse, copy, hashlib, html, hmac, http.cookies, json, os, secrets, sql
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
-import model
+import model, policies
 ROOT=Path(__file__).resolve().parent
 model.add_full_questions(ROOT/'full-questions.json')
 TERMS_KEYS=['information','purpose','readers','storage','retention','restrictions','help','alternatives']
@@ -16,6 +16,7 @@ class Store:
         self.path=path;path.parent.mkdir(parents=True,exist_ok=True,mode=0o700);self.lock=threading.RLock()
         self.db=sqlite3.connect(path,check_same_thread=False)
         self.db.executescript('''CREATE TABLE IF NOT EXISTS revisions (rev INTEGER PRIMARY KEY,created REAL,data TEXT);
+        CREATE TABLE IF NOT EXISTS acceptances (assignment TEXT,rev INTEGER,accepted REAL,version TEXT,terms TEXT,PRIMARY KEY(assignment,rev));
         CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY,value TEXT);
         CREATE TABLE IF NOT EXISTS assignments (id TEXT PRIMARY KEY, token TEXT UNIQUE, data TEXT);
         CREATE TABLE IF NOT EXISTS returns (assignment TEXT,rev INTEGER,created REAL,data TEXT,PRIMARY KEY(assignment,rev));
@@ -67,7 +68,10 @@ class App:
         if not isinstance(proposed,list) or set(proposed)-{'notes','sharing','recording','ai'}:raise ValueError('The proposed uses are invalid.')
         if 'notes' not in proposed:raise ValueError('This saved-answer application needs notes as a proposed use.')
         out['proposed']=proposed;return out
+    def accepted(self,record,a=None):
+        return model.choice(record,'terms')=='Yes' and model.choice(record,'terms_version')==policies.fingerprint(self.terms(a))
     def permitted(self,record):
+        if not self.accepted(record):raise PermissionError('Accept the current privacy and security terms before preparing outputs.')
         self.check_terms(self.terms())
         if self.terms().get('restrictions','').strip().lower() not in ['none','no additional restrictions','none recorded']:
             raise PermissionError('The proposed terms contain restrictions. Review the specific permitted subset before preparing outputs or shared copies. This candidate holds that preparation.')
@@ -75,7 +79,7 @@ class App:
     def visible_fields(self,a=None):
         terms=self.terms(a);proposed=terms.get('proposed',['notes','sharing'])
         allowed=a['fields'] if a else [d['id'] for d in model.FIELDS if not d['id'].startswith('staff.')]
-        return [d for d in model.FIELDS if (d['id'] in allowed or d['id']=='consent.restrictions' or d['id'].startswith('consent.') and d['id'].split('.')[1] in proposed) and (not d['id'].startswith('consent.') or d['id']=='consent.restrictions' or d['id'].split('.')[1] in proposed)]
+        return [d for d in model.FIELDS if (d['id'] in allowed or d['id'] in ['consent.restrictions','consent.terms','consent.terms_version'] or d['id'].startswith('consent.') and d['id'].split('.')[1] in proposed) and (not d['id'].startswith('consent.') or d['id'] in ['consent.restrictions','consent.terms','consent.terms_version'] or d['id'].split('.')[1] in proposed)]
     def workflow_subset(self,master,ids):
         result=model.new_record();ids=set(ids)
         result['workflows']=copy.deepcopy([w for w in master['workflows'] if w['id'] in ids])
@@ -107,6 +111,7 @@ class App:
     def filtered_diagram(self,a,workflow):
         if a['role']!='owner' or not a['downloads'] or not set(workflow if isinstance(workflow,list) else [workflow])<=set(a['download_workflows']):raise PermissionError('Diagram downloads are not enabled for this assigned view.')
         master=self.store.record()
+        if not self.accepted(master) or not self.accepted(self.store.own(a),a):raise PermissionError('Current privacy and security terms must be accepted before downloads.')
         if model.choice(master,'sharing')!='Yes':raise PermissionError('Sharing permission is missing or has changed.')
         filtered=self.permitted(master);ids=set(workflow if isinstance(workflow,list) else [workflow]);filtered['workflows']=[w for w in filtered['workflows'] if w['id'] in ids]
         usedpeople={c['person'] for w in filtered['workflows'] for t in w['tasks'] for c in t['contributions']};usedtools={c['tool'] for w in filtered['workflows'] for t in w['tasks'] for c in t['contributions']};usedmats={m['material'] for w in filtered['workflows'] for t in w['tasks'] for m in t['material_links']}
@@ -162,7 +167,7 @@ class Handler(BaseHTTPRequestHandler):
         s,a=self.session()
         if write and not hmac.compare_digest(self.headers.get('X-CSRF-Token',''),s['csrf']):raise PermissionError('The form session changed. Reopen the page before saving.')
         if path=='/api/session' and not write:
-            return self.send(200,dict(role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
+            return self.send(200,dict(role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
         if path=='/api/record' and not write:return self.send(200,app.visible(a))
         data=self.body() if write else None
         if path=='/api/save' and write:
@@ -177,13 +182,16 @@ class Handler(BaseHTTPRequestHandler):
 
             if model.has_content(incoming):
                 app.check_terms(app.terms(a))
-                if model.choice(incoming,'notes')!='Yes':
+                if not app.accepted(incoming,a) or model.choice(incoming,'notes')!='Yes':
                     before=copy.deepcopy(current);after=copy.deepcopy(incoming)
                     for rec in [before,after]:
                         rec.pop('context',None);rec.pop('source_revision',None)
                         rec['answers']={k:v for k,v in rec['answers'].items() if not k.startswith('consent.')};rec['revision']=0
-                    if before!=after:raise PermissionError('This use waits until notes and saved answers are agreed. You can still change permission choices.')
+                    if before!=after:raise PermissionError('Accept the current privacy and security terms before adding or changing discovery answers. You can still update your choices.')
             saved=store.save(incoming,data.get('revision'),a)
+            if app.accepted(incoming,a) and not app.accepted(current,a):
+                store.db.execute('INSERT INTO acceptances VALUES (?,?,?,?,?)',(a['id'] if a else '',saved['revision'],time.time(),policies.fingerprint(app.terms(a)),dumps(dict(policies=policies.bundle(),terms=app.terms(a)))))
+                store.db.commit()
             return self.send(200,dict(record=app.visible(a),message='Saved. Earlier answer versions are kept. Refresh outputs after any change.'))
         if path=='/api/diagram' and not write:
             from outputs import diagram_bundle

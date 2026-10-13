@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import sqlite3
 import subprocess
 import sys
 import time
@@ -17,7 +18,7 @@ CONTACT = 'brad@clarityengine.co.nz'
 
 
 def record_path(mode):
-    return ROOT / '.local' / ('design-review.sqlite3' if mode == 'walkthrough' else 'design-blank.sqlite3')
+    return ROOT / '.local' / ('privacy-review.sqlite3' if mode == 'walkthrough' else 'privacy-blank.sqlite3')
 
 
 def health(port, data):
@@ -42,10 +43,10 @@ def seed(store):
     record['answers'].pop('ai.tried', None)
     record['answers']['summary.limits'] = {'state': 'unanswered', 'value': ''}
     record['review']['limits'] = ''
-    store.set('terms', dict(information='general business and workflow descriptions',
-        purpose='reviewing the discovery record, findings and diagrams', readers='Clarity Engine local reviewer',
-        storage='This computer in the separate walkthrough record',
-        retention='Until this local review is complete; agree retention before real use', restrictions='None',
+    store.set('terms', dict(information='General descriptions of your business, tools and everyday work',
+        purpose='Understand how your business works and prepare a record, findings and diagrams for you to check', readers='Clarity Engine local reviewer',
+        storage='Saved on this computer. This form does not send answers to an online service.',
+        retention='Kept for this review. Agree a deletion date with Brad before confidential information is supplied.', restrictions='None',
         help=f'Brad Friis · {CONTACT}', alternatives='Discuss a question with Brad before answering',
         proposed=['notes', 'sharing']))
     store.save(model.validate(record), 0)
@@ -53,7 +54,25 @@ def seed(store):
 
 def serve(mode, port):
     from server import make_server
-    server = make_server(record_path(mode), port)
+    destination=record_path(mode)
+    original=ROOT/'.local'/('design-review.sqlite3' if mode=='walkthrough' else 'design-blank.sqlite3')
+    if not destination.exists() and original.exists():
+        with sqlite3.connect('file:'+str(original)+'?mode=ro',uri=True) as source, sqlite3.connect(destination) as target:
+            source.backup(target)
+        os.chmod(destination,0o600)
+    server = make_server(destination, port)
+    if original.exists() and server.app.store.setting('privacy_opening_revision') is None:
+        terms=server.app.terms()
+        replacements={
+            'information':(['General business and workflow descriptions','general business and workflow descriptions'],'General descriptions of your business, tools and everyday work'),
+            'purpose':(['Reviewing the discovery record, findings and diagrams','reviewing the discovery record, findings and diagrams'],'Understand how your business works and prepare a record, findings and diagrams for you to check'),
+            'storage':(['This computer in the separate walkthrough record'],'Saved on this computer. This form does not send answers to an online service.'),
+            'retention':(['Until this local review is complete; agree retention before real use'],'Kept for this review. Agree a deletion date with Brad before confidential information is supplied.')}
+        changed=False
+        for key,(old,new) in replacements.items():
+            if terms.get(key) in old:terms[key]=new;changed=True
+        if changed:server.app.store.set('terms',terms)
+        server.app.store.set('privacy_opening_revision','CE-S139')
     if mode == 'walkthrough':
         seed(server.app.store)
     print(f'Clarity Engine is ready at http://127.0.0.1:{port}/', flush=True)
@@ -102,7 +121,7 @@ if __name__ == '__main__':
     parser.add_argument('--serve', action='store_true')
     parser.add_argument('--no-open', action='store_true')
     args = parser.parse_args()
-    port = args.port if args.port is not None else (8770 if args.mode == 'walkthrough' else 8771)
+    port = args.port if args.port is not None else (8772 if args.mode == 'walkthrough' else 8773)
     try:
         if args.serve:
             serve(args.mode, port)

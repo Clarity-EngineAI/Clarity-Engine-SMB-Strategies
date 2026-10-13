@@ -1,11 +1,13 @@
 # Project context and source map
 
-Version: 1.36. Updated: 13 October 2026. Status: working navigation record.
+Version: 1.37. Updated: 13 October 2026. Status: working navigation record.
 
 
 Current local build route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/APPROVALS.md` and `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md`. D-BUILD-137-f8c1 authorises neutral local implementation, candidate Review; no client release. Workflow awareness is now active under CE-AWARENESS-136: check relevant open entries in `00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md` during active work. No skill build, installation or unattended monitoring authority.
 
 Current correction route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md`. CE-FORM-137 v1.1 REVIEW, D-REVIEW-138-d4b7. Open `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command`; current neutral record port 8770, separate empty record 8771. Prior runtime/originals preserved; no client/publication/master acceptance. Next: Brad inspects the open form.
+
+Current S139 correction route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S139-PRIVACY-20261013-a7c2/REVIEW.md`. CE-FORM-137 v1.2 REVIEW, D-PRIVACY-139-a7c2. Port 8772 copied saved answers; 8773 empty. Original runtime untouched; local review acceptance recorded at revision 4, with no master/content approval inferred. Next: Brad reviews. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-139-a7c2_PRIVACY_OPENING_REVIEW.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-13-139-a7c2_CE-R139-PRIVACY.md`. Earlier S138 port/next statements are historical within this correction scope.
 
 ## Startup routing
 
@@ -327,3 +329,6 @@ Brad requested review of architecture approval scope before opening the baseline
 
 
 S138 content verified: `0dd3cba5ebe9c00b2b3abc093b3c66a85b6f34e1` at 2026-10-13T19:48:01.270362+13:00; all 25 named paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_RECEIPT.md`; PR #4. One final receipt-record commit is the end of this two-commit sequence; final identifier/evidence in chat and local FINAL_REMOTE_VERIFICATION.json. Candidate Review; Brad inspects the open form next. Logo/runtime/images/three histories and mixed backlog remain local.
+
+
+S139 content save verified: `5d54143cd246cb5b91ee11745beae1fe57bd7eb0` at 2026-10-13T20:35:16.174596+13:00; all 24 named files match a fresh GitHub clone. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S139-PRIVACY-20261013-a7c2/SAVE_RECEIPT.md`; draft PR 5. One final record commit ends this sequence; final identifier/evidence in chat and local FINAL_REMOTE_VERIFICATION.json. Candidate remains Review. One next task: Brad reviews. Logo/runtime/images/three histories and mixed backlog remain local; not a complete backup.
