@@ -19,3 +19,6 @@ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 ## Decision evidence and limits
 
 D-ACCESS-150-9e4b authorises design review from the current request. D-ACCESS-DESIGN-150-9e4b records the exact design-only acceptance after the saved brief was presented. Authority to change participating Mac accounts/network is confirmed, but no action authority was exercised. User answers were explicit, not inferred from a default or elapsed time. No implementation or master adoption follows. The detailed checks and save scope are beside the decision plan.
+
+
+S150 content save verified: `289c6d17f061444084a3659f22c1383b8cf81ffc` at `2026-10-14T11:53:30.626233+13:00`; all twelve named paths restored from a fresh GitHub clone and matched. Private draft PR 16, based on S149; no merge. Receipt: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/SAVE_RECEIPT.md. One final five-path record commit ends this sequence; final identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fourteen distinct named paths total. Three historical navigation files/private/runtime/keys/binaries/before/raw/mixed backlog and nine prior technical-reference gaps remain local; not complete backup. Next: separately authorise the accepted bounded implementation.
