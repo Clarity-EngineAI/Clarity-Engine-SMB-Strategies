@@ -1,0 +1,52 @@
+{
+  "account": {
+    "exit": 0,
+    "output": "Clarity-EngineAI",
+    "error": ""
+  },
+  "repository": {
+    "exit": 0,
+    "output": "{\"defaultBranchRef\":{\"name\":\"main\"},\"isArchived\":false,\"nameWithOwner\":\"Clarity-EngineAI/Clarity-Engine-SMB-Strategies\",\"visibility\":\"PRIVATE\"}",
+    "error": ""
+  },
+  "workflows": {
+    "exit": 0,
+    "output": "{\"total_count\":0,\"workflows\":[]}",
+    "error": ""
+  },
+  "deployments": {
+    "exit": 0,
+    "output": "[]",
+    "error": ""
+  },
+  "pages": {
+    "exit": 1,
+    "output": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}",
+    "error": "gh: Not Found (HTTP 404)"
+  },
+  "app_installations": {
+    "exit": 1,
+    "output": "{\"message\":\"You must authenticate with an access token authorized to a GitHub App in order to list installations\",\"documentation_url\":\"https://docs.github.com/rest/apps/installations#list-app-installations-accessible-to-the-user-access-token\",\"status\":\"403\"}",
+    "error": "gh: You must authenticate with an access token authorized to a GitHub App in order to list installations (HTTP 403)"
+  },
+  "live_tips": {
+    "exit": 0,
+    "output": "7e0a271066127eaae417f6913993f8efac3feec8\trefs/heads/codex/collaboration-labels-20261014-6c2d\na1b8bd4ff2538917c81be8ed92fa6048b312a909\trefs/heads/main",
+    "error": ""
+  },
+  "pull_requests": {
+    "exit": 0,
+    "output": "[{\"baseRefName\":\"codex/collaborative-editing-20261014-e5a1\",\"headRefName\":\"codex/collaboration-labels-20261014-6c2d\",\"isDraft\":true,\"number\":14},{\"baseRefName\":\"codex/real-client-readiness-20261014-c4a8\",\"headRefName\":\"codex/collaborative-editing-20261014-e5a1\",\"isDraft\":true,\"number\":13},{\"baseRefName\":\"codex/local-permission-fixes-20261014-b6e3\",\"headRefName\":\"codex/real-client-readiness-20261014-c4a8\",\"isDraft\":true,\"number\":12},{\"baseRefName\":\"codex/permission-route-review-20261014-9c2f\",\"headRefName\":\"codex/local-permission-fixes-20261014-b6e3\",\"isDraft\":true,\"number\":11},{\"baseRefName\":\"codex/client-handling-review-20261013-7b2e\",\"headRefName\":\"codex/permission-route-review-20261014-9c2f\",\"isDraft\":true,\"number\":10},{\"baseRefName\":\"codex/guided-discovery-20261013-4e71\",\"headRefName\":\"codex/client-handling-review-20261013-7b2e\",\"isDraft\":true,\"number\":9},{\"baseRefName\":\"codex/hosted-discovery-scope-20261013-6e8a\",\"headRefName\":\"codex/guided-discovery-20261013-4e71\",\"isDraft\":true,\"number\":8},{\"baseRefName\":\"codex/getting-started-20261013-b9d4\",\"headRefName\":\"codex/hosted-discovery-scope-20261013-6e8a\",\"isDraft\":true,\"number\":7},{\"baseRefName\":\"codex/privacy-opening-20261013-a7c2\",\"headRefName\":\"codex/getting-started-20261013-b9d4\",\"isDraft\":true,\"number\":6},{\"baseRefName\":\"codex/form-design-20261013-d4b7\",\"headRefName\":\"codex/privacy-opening-20261013-a7c2\",\"isDraft\":true,\"number\":5},{\"baseRefName\":\"codex/local-form-20261013-f8c1\",\"headRefName\":\"codex/form-design-20261013-d4b7\",\"isDraft\":true,\"number\":4},{\"baseRefName\":\"main\",\"headRefName\":\"codex/local-form-20261013-f8c1\",\"isDraft\":true,\"number\":3},{\"baseRefName\":\"main\",\"headRefName\":\"codex/routine-saving-20261013-3f82\",\"isDraft\":true,\"number\":2},{\"baseRefName\":\"main\",\"headRefName\":\"codex/the-machine-diagram-20261010\",\"isDraft\":true,\"number\":1}]",
+    "error": ""
+  },
+  "hooks_path": {
+    "exit": 1,
+    "output": "",
+    "error": ""
+  },
+  "active_hooks": [],
+  "time": "2026-10-13T22:29:27.487044+00:00",
+  "sole_writer": "CE-S149-USERGUIDE-20261014-a7d9 root",
+  "lock": "owned exclusive .git/clarity-engine-save.lock",
+  "base": "7e0a271066127eaae417f6913993f8efac3feec8"
+}

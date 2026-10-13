@@ -1,0 +1,44 @@
+# Clarity Engine | Train the client and provide ongoing support
+
+This helps Brad plan a lesson and a personalised set of instructions. You need the learner's experience and support needs, one checked task and permission for its use. A complete client learning pack and support service have not yet been demonstrated here. These steps describe preparation and the checks needed for later delivery.
+
+## Teach one task and prepare its instructions
+
+1. Reuse the business, people and tools answers. Ask what the learner has tried, what they want help with and how they prefer to learn. They can learn alone; a group or facilitator is not required.
+2. Choose one agreed task from [Choose priorities and deliver improvements](improvements.md). Use the learner's actual checked account and permitted reference copies.
+3. Show one action at a time: **Do this. Check this. Expected result.** Example: prepare a reply, compare its facts with the service sheet, then save the corrected draft for review.
+4. Ask the learner to repeat it without prompting. Include missing information and the route to help. Record what was taught, what they practised and what still needs support.
+5. Prepare one short guide for that task. Include its purpose, what is needed, numbered steps, checks, troubleshooting and help. Link it from a simple contents page using everyday task names and clickable subtopics. End each topic with **Back to main menu**.
+6. Link the client's current prompts, templates and reference copies. Keep Brad's development instructions, codes and approval history in separate background notes. Do not copy this whole operating guide into a client pack.
+
+**Check and expected result:** Each taught task has a findable guide matching the learner's actual setup. Planned lessons remain in the private learning plan until taught. A read-through is not an independent-use check.
+
+**If the learner struggles:** Reduce the lesson to one action, use a familiar example and ask them to show where they lost their place. Correct the instruction and check it again. Do not add more tools to solve a teaching gap.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Agree support and keep instructions current
+
+1. Agree the help contact, contact method, fees, availability, response expectations and included work before making commitments. The intended six-month relationship does not settle those terms.
+2. Keep the handover in three connected parts: a **Setup Workbook** explaining the agreed work, an **AI Configuration Pack** holding the selected instructions and assets, and a **Quick Guide** for everyday use. These are the planned package parts; complete client-ready packages are not yet available here.
+3. Review actual use with the client at the agreed times. Ask what works, what is difficult and what has changed. Do not invent a review schedule.
+4. When a task changes how someone works, update its practical guide and contents entry before finishing. Keep detailed evidence in the existing background records. A new technical document does not automatically need a new guide page.
+5. Give each client guide an update date, owner and help contact. Check its links and the actual steps after relevant product, source, account or permission changes.
+6. Add the next capability only after the current work is reliable and the new work is agreed. Treat recording, connections, sending and automation as separate decisions.
+
+**Check and expected result:** The client knows where to find current instructions and who to ask for help. Brad knows which work is completed, waiting or separately agreed. Instructions describe only functions available to that client.
+
+**If support arrangements are missing:** Agree them before promising a service level or extra work. For a suspected privacy issue, use the agreed incident contact; do not send client information in a general help request.
+
+**Help and checks:** Brad Friis: brad@clarityengine.co.nz. Form help: support@clarityengine.co.nz. The structure is supported by the service and guided-setup records. No client lesson, learning pack or ongoing support trial was performed for this guide.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Background and technical details
+
+- [Learning-pack requirement and service boundaries](../../00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md)
+- [Existing guided-step structure](../CE-017_GUIDED_SETUP_STRUCTURE.md)
+- [Solution and three-part handover overview](../../06_Project_Architecture/The_Machine/README.md)
+- [Internal guide ownership, evidence and checks](../../00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/REVIEW.md)
+
+[Back to main menu](../../USER_GUIDE.md)

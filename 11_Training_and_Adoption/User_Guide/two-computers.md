@@ -1,0 +1,39 @@
+# Clarity Engine | Work from two computers
+
+This helps Brad choose the next access step. You need to know whether both people will be in the same place, which computers they will use and who manages their network. The connection has not been set up, so these are preparation steps.
+
+## What works today
+
+1. For an in-person session, use the form on Brad's computer and take turns entering answers.
+2. For a call, share only the form window. The other person can discuss answers while Brad enters them. Check permission and keep other records and access links off screen.
+3. To practise separate editing roles, follow [Work on a response together](shared-response.md) on one computer.
+
+**Check and expected result:** The form stays on the computer running it. A second person can discuss it through screen sharing, but cannot edit through the current local link on their own computer. Sending that link to them will not make it work.
+
+**If it does not work:** Use the single-computer guided route. Ask the meeting host or IT helper about screen sharing. Recording, transcription and AI meeting notes require separate agreement.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Choose an access route
+
+1. Choose **same trusted network** or **different locations**. A shared office network may allow the first route; guest Wi-Fi may block it.
+2. Name the two computers, participants, person running the service and duration. Use made-up information for the first rehearsal.
+3. Ask the authorised IT helper to propose one secure address and how each person signs in. **HTTPS** means the browser connection is encrypted. Both browsers must trust that connection.
+4. For different locations, compare a private access service with hosting. **Cloudflare** is one possible service for controlling access. It has not been selected or configured here. Agree who runs it, information handling, cost and recovery before choosing it.
+5. Agree who may connect, how links are delivered and withdrawn, who may change network settings, and how to return to the current local setup. Give the helper permission for the exact work before setup begins.
+6. After authorised setup, have the helper check correct sign-ins and records, edits both ways, saved answers, loss of connection and removal of access. Ask for a short result before relying on it.
+
+**Check and expected result:** At this stage, you have a clear access choice and setup brief. Working two-computer access requires implementation and a successful physical-device check. Remote access and real-client use each still need their own clearance.
+
+**If it does not work:** Keep the local route. Do not turn off access checks, expose the form publicly or switch to an unencrypted address to make it connect. Ask the authorised helper to investigate.
+
+**Help and checks:** Start with the network owner or authorised IT helper; form help is support@clarityengine.co.nz. Only two browser sessions on one computer have been tested. Cloudflare, remote hosting and two physical devices have not been implemented or tested. A connection back to Brad's computer would still depend on it staying on and connected.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Background and technical details
+
+- [Two-computer access, identity and bounded rehearsal proposal](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/ACCESS_REVIEW.md)
+- [Real-client handling and recovery requirements](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/READINESS_REVIEW.md)
+
+[Back to main menu](../../USER_GUIDE.md)

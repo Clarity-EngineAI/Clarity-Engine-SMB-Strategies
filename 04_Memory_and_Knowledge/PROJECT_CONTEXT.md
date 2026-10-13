@@ -1,6 +1,26 @@
 # Project context and source map
 
-Version: 1.47. Updated: 14 October 2026. Status: working navigation record.
+Version: 1.48. Updated: 14 October 2026. Status: working navigation record.
+
+**[Practical user guide: clickable topics and subtopics](../USER_GUIDE.md)**. Start here for Brad's operating steps. Existing technical sources remain below and at the end of each guide.
+
+Updated 14 October 2026, Pacific/Auckland. Manifest v2.51 REVIEW; context v1.48.
+
+Completed CE-S149-USERGUIDE-20261014-a7d9 under D-GUIDE-149-a7d9, Brad's current direct request and clickable-subtopic/back-link steering. CE-USERGUIDE-149 v1.0 Review: root USER_GUIDE.md plus seven practical guides in 11_Training_and_Adoption/User_Guide/. Root README and source map now link the starting page prominently. AGENTS.md adds the requested maintenance rule. Technical evidence, all application/runtime files and earlier approvals are preserved. Authoring/checking COMPLETE; no master/client release or implementation approval inferred.
+
+Current development task and one next task remain S148: Brad reviews the local collaborative form correction and the bounded same-network rehearsal proposal in 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/REVIEW.md and ACCESS_REVIEW.md. No blocker to that review. Two-device/network implementation needs exact devices, trusted network, secure address/certificate method, access/identity choices, owner, duration, rollback and explicit settings/implementation authority. S146 real-client handling/recovery gates remain. No Cloudflare, network change, installation, original-service restart, real-client edit or subagent.
+
+Guide checks: local target/heading and return-link checks, source/UI-label cross-check and beginner read-through; detailed result in 00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/CHECKS.json. Existing application test results are cited as earlier evidence, not a new execution. No participant, native Finder/Terminal walkthrough, physical-device, client-account or full accessibility test. Setup/support sections describe preparation, not delivered capability.
+
+Checkpoint: 00_Governance/Sessions/Checkpoints/2026-10-14-149-a7d9_USER_GUIDE.md. Full prompt: 00_Governance/Sessions/Prompts/2026-10-14-149-a7d9_CE-R149-USER-GUIDE.md. Internal guide ownership/sources: 00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/REVIEW.md. Routine saving under D-SAVE-130-3f82 on codex/user-guide-20261014-a7d9; actual result in that review folder's SAVE_RECEIPT.md after verification. Three historical navigation files, local raw/before evidence, private/client/runtime/keys, binaries and unrelated mixed backlog remain local. Scoped save is not complete backup; private recovery remains unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the existing local correction and resolve secure two-device access and identity choices before implementation.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S148 route
 
 Updated 14 October 2026, Pacific/Auckland. Manifest v2.50 REVIEW; context v1.47.
 
@@ -412,3 +432,6 @@ S145 content save verified: `e00e68b5c3d2f553d57a407f6c2d947e41a46482` at 2026-1
 S146 content save verified: `0c8d14766e617c22c3460abc7983a69001804ddf` at 2026-10-14T08:59:31.061604+13:00; all eight named neutral documentation paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/SAVE_RECEIPT.md`; draft PR 12, no merge. One final five-path record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Ten distinct paths across both commits. Three historical navigation files, raw/before evidence, client/runtime/keys/binaries and unrelated mixed backlog remain local. Off-device private recovery unresolved. Next: Brad settles the manual handling plan and proposed rehearsal scope.
 
 S148 content save verified: `f3491753a9c52560a1024988a3c1e92b826b0de8` at `2026-10-14T10:53:39.155233+13:00`; all 17 named content paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/SAVE_RECEIPT.md`; private draft PR 14, based on PR 13's branch, no merge. One final five-path receipt-record commit ends this sequence; exact result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Nineteen distinct named paths across both commits. Three historical navigation files/private/runtime/key/raw/before/screenshots/binary/mixed exclusions remain local; not complete backup. Next: Brad reviews local correction and bounded same-network rehearsal proposal.
+
+
+S149 content save verified: `4f378e6e9f9341c0b24c6c5a8ae9e31e3a940ebb` at `2026-10-14T11:35:43.787497+13:00`; all 19 named content paths restored from a fresh GitHub clone and matched. Private draft PR 15, based on S148; no merge. Receipt: 00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/SAVE_RECEIPT.md. One final five-path receipt-record commit ends this sequence; final identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Twenty-one distinct named paths across both commits. All practical navigation is saved; nine linked technical references remain local in this branch, along with three historical navigation records/private/runtime/keys/binaries/mixed backlog. Not complete backup. Next remains S148 development review.

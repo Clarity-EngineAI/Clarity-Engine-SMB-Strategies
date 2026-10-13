@@ -1,5 +1,7 @@
 # Clarity Engine master library
 
+**[Open the practical user guide](USER_GUIDE.md)** for clickable topics, step-by-step instructions and links to supporting references. For Brad's use in this workspace; client instructions will be tailored separately.
+
 This repository holds selected saved versions of the Clarity Engine master library. Coverage depends on the branch and commit; much of the current local workspace is still outside GitHub.
 
 ## Source of truth

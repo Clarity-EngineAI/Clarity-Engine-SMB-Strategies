@@ -1,0 +1,30 @@
+# Clarity Engine user guide
+
+Practical instructions for Brad. Choose a topic or go straight to a subtopic. These are operating instructions for this workspace; a later client guide will contain only that client's checked setup and lessons.
+
+The form currently runs on Brad's computer. Two-computer access and Cloudflare are not set up. Real-client use still needs the handling and recovery checks completed. Setup and support sections explain preparation where a working procedure is not yet available.
+
+- [Understand the service and start a client](11_Training_and_Adoption/User_Guide/service-and-onboarding.md)
+  - [Delivery stages](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#delivery-stages)
+  - [Prepare the first meeting](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-the-first-meeting)
+- [Open and use the discovery form](11_Training_and_Adoption/User_Guide/discovery-form.md)
+  - [Open the right form](11_Training_and_Adoption/User_Guide/discovery-form.md#open-the-right-form)
+  - [Answer, save and return](11_Training_and_Adoption/User_Guide/discovery-form.md#answer-save-and-return)
+  - [Check reports and diagrams](11_Training_and_Adoption/User_Guide/discovery-form.md#check-reports-and-diagrams)
+- [Work on a response together](11_Training_and_Adoption/User_Guide/shared-response.md)
+  - [Open a practice meeting](11_Training_and_Adoption/User_Guide/shared-response.md#open-a-practice-meeting)
+  - [Edit and check the same response](11_Training_and_Adoption/User_Guide/shared-response.md#edit-and-check-the-same-response)
+- [Work from two computers](11_Training_and_Adoption/User_Guide/two-computers.md)
+  - [What works today](11_Training_and_Adoption/User_Guide/two-computers.md#what-works-today)
+  - [Choose an access route, including Cloudflare](11_Training_and_Adoption/User_Guide/two-computers.md#choose-an-access-route)
+- [Prepare the client's AI setup and business knowledge](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md)
+  - [Prepare accounts and setup choices](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-accounts-and-setup-choices)
+  - [Choose information and Projects](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#choose-information-and-projects)
+- [Choose priorities and deliver improvements](11_Training_and_Adoption/User_Guide/improvements.md)
+  - [Choose one useful task](11_Training_and_Adoption/User_Guide/improvements.md#choose-one-useful-task)
+  - [Check an improvement before relying on it](11_Training_and_Adoption/User_Guide/improvements.md#check-an-improvement-before-relying-on-it)
+- [Train the client and provide ongoing support](11_Training_and_Adoption/User_Guide/training-and-support.md)
+  - [Teach one task and prepare its instructions](11_Training_and_Adoption/User_Guide/training-and-support.md#teach-one-task-and-prepare-its-instructions)
+  - [Agree support and keep instructions current](11_Training_and_Adoption/User_Guide/training-and-support.md#agree-support-and-keep-instructions-current)
+
+For help with the form, contact support@clarityengine.co.nz. For privacy questions, contact brad@clarityengine.co.nz. Leave passwords, private answers and access links out of help messages.
