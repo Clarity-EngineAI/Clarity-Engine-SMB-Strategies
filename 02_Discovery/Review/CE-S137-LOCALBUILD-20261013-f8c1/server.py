@@ -120,7 +120,9 @@ class App:
         return filtered
 
 def opening_help(message):
-    return '<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open your form | Clarity Engine</title><link rel="stylesheet" href="/style.css"></head><body><header class="masthead"><a class="brand" href="/"><img src="/assets/clarity-engine-logo.png" width="1987" height="2048" alt=""><span>Clarity Engine</span></a></header><main class="welcome"><p class="eyebrow">Business discovery</p><h1>Let’s get your form open.</h1><p>' + html.escape(message) + '</p><p>If this is your managed form on this computer, reopen OPEN_FORM.command in the form folder. If you were given assigned questions, ask Brad for your latest access link.</p><p>Email <a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a>. Say what you clicked and what appeared. Leave out passwords, access links and private answers.</p><p class="small">Brad Friis · Clarity Engine</p></main></body></html>'
+    page=(ROOT/'START_HERE.html').read_text()
+    page=page.replace('href="web/style.css"','href="/style.css"').replace('src="web/assets/clarity-engine-logo.png"','src="/assets/clarity-engine-logo.png"').replace('href="START_HERE.html"','href="/"').replace('src="web/reopen.js"','src="/reopen.js"')
+    return page.replace('<!-- opening-status -->','<p class="opening-status" role="status">'+html.escape(message)+'</p>')
 
 class Handler(BaseHTTPRequestHandler):
     server_version='ClarityEngineLocal/1'
@@ -135,7 +137,7 @@ class Handler(BaseHTTPRequestHandler):
         if not s or s['expires']<time.time():raise PermissionError('Open your current Clarity Engine access link to continue.')
         if s['id']:
             a=self.server.app.store.assignment(s['id'])
-            if not a or not a['active']:raise PermissionError('This access link has been withdrawn. Email brad@clarityengine.co.nz for help.')
+            if not a or not a['active']:raise PermissionError('This access link has been withdrawn. Email support@clarityengine.co.nz for help.')
         else:a=None
         return s,a
     def body(self):
@@ -159,10 +161,10 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(200,{'application':'clarity-discovery','version':'1.1','record_id':tokenhash(str(store.path.resolve()))})
         if path=='/assets/clarity-engine-logo.png' and not write:
             logo=ROOT/'web/assets/clarity-engine-logo.png'
-            if not logo.is_file():return self.send(404,{'error':'Logo unavailable. Email brad@clarityengine.co.nz.'})
+            if not logo.is_file():return self.send(404,{'error':'Logo unavailable. Email support@clarityengine.co.nz.'})
             return self.send(200,logo.read_bytes(),'image/png')
-        if path in ['/','/app.js','/style.css'] and not write:
-            name={'/':'index.html','/app.js':'app.js','/style.css':'style.css'}[path];mime={'/':'text/html; charset=utf-8','/app.js':'text/javascript; charset=utf-8','/style.css':'text/css; charset=utf-8'}[path]
+        if path in ['/','/app.js','/style.css','/reopen.js'] and not write:
+            name={'/':'index.html','/app.js':'app.js','/style.css':'style.css','/reopen.js':'reopen.js'}[path];mime={'/':'text/html; charset=utf-8','/app.js':'text/javascript; charset=utf-8','/style.css':'text/css; charset=utf-8','/reopen.js':'text/javascript; charset=utf-8'}[path]
             return self.send(200,(ROOT/'web'/name).read_bytes(),mime)
         s,a=self.session()
         if write and not hmac.compare_digest(self.headers.get('X-CSRF-Token',''),s['csrf']):raise PermissionError('The form session changed. Reopen the page before saving.')
@@ -266,7 +268,7 @@ class Handler(BaseHTTPRequestHandler):
         except Conflict as e:self.send(409,{'error':str(e)})
         except (ValueError,TypeError,KeyError,OverflowError) as e:self.send(400,{'error':str(e) if isinstance(e,ValueError) else 'The submitted record is incomplete or invalid. The previous save remains available.'})
         except (ImportError,RuntimeError) as e:self.send(503,{'error':'This output is unavailable: '+str(e)+'. Previous saved answers are unchanged.'})
-        except Exception:self.send(500,{'error':'This action could not finish. Saved answers remain available. Email brad@clarityengine.co.nz for help.'})
+        except Exception:self.send(500,{'error':'This action could not finish. Saved answers remain available. Email support@clarityengine.co.nz for help.'})
     def do_GET(self):self.run_dispatch()
     def do_POST(self):self.run_dispatch(True)
 

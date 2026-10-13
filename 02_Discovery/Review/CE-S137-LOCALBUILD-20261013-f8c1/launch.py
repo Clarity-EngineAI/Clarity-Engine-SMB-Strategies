@@ -14,7 +14,7 @@ import urllib.request
 import webbrowser
 
 ROOT = Path(__file__).resolve().parent
-CONTACT = 'brad@clarityengine.co.nz'
+CONTACT = 'support@clarityengine.co.nz'
 
 
 def record_path(mode):
