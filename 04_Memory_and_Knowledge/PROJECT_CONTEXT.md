@@ -349,3 +349,6 @@ S139 content save verified: `5d54143cd246cb5b91ee11745beae1fe57bd7eb0` at 2026-1
 
 
 S140 content verified: `b0a47907f36089d217b1a744b7bbebea468f8482` at 2026-10-13T20:56:09.787780+13:00; 25 named files match a fresh GitHub clone. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S140-GETTINGSTARTED-20261013-b9d4/SAVE_RECEIPT.md`, draft PR 6. One final record commit ends this sequence; final evidence/identifier in chat and local FINAL_REMOTE_VERIFICATION.json. Content Review; Brad reviews next. Logo/images/runtime/keys/three histories/mixed backlog remain local; not complete backup.
+
+
+S144 content save verified: `5034fcef39114e312cdc721ad389c81bc035db78` at 2026-10-14T08:14:54.906378+13:00; all nine named documentation paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/SAVE_RECEIPT.md`; draft PR 10, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Eleven distinct named paths across both commits; three histories/raw/client/runtime/key/binary/mixed exclusions remain local. Next: Brad reviews the bounded cross-route R04/R05 scope.
