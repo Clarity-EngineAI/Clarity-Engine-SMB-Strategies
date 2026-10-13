@@ -24,7 +24,22 @@ def make_demo(port=0):
     rec['answers'].update({'consent.notes':answer('Yes'),'consent.sharing':answer('Yes'),'consent.terms':answer('Yes'),'consent.terms_version':answer(server.policies.fingerprint(TERMS)),'business.name':answer('Meeting workshop'),'business.work':answer('Repair equipment'),'ai.business':answer('Yes'),'ai.business.detail':answer('Original conditional detail')})
     assert client.save(rec)[0]==200
     assert admin.request('/api/collab/enable',{'response':created['id']})[0]==200
-    return http,thread,dict(base=base,admin=base+'/access?key='+http.app.admin_key,client=created['url'],response=created['id'],folder=str(folder))
+    return http,thread,dict(base=base,admin=base+'/access?key='+http.app.admin_key+'&response='+created['id'],client=created['url'],response=created['id'],folder=str(folder))
+
+
+def opening_instructions(config):
+    return (
+        'Clarity Engine local meeting. Keep these access links private.\n\n'
+        'Business: Meeting workshop\nResponse: Meeting client\n'
+        'Both people edit the same client response. Brad\'s managed business record stays separate.\n\n'
+        'Brad access link: helping with this response\n'+config['admin']+'\n'
+        'This signs Brad in and opens the selected shared response.\n\n'
+        'Client access link: your response\n'+config['client']+'\n\n'
+        'On this computer, use a normal window for Brad and a private window for the client, '
+        'or use separate browser profiles. Two tabs in the same profile share one sign-in.\n'
+        'These local links work only on the computer running the form. They will not open the form on another computer.\n\n'
+        'Saved meeting database: '+config['folder']+'\nStop with Ctrl+C.'
+    )
 
 
 if __name__=='__main__':
@@ -37,10 +52,7 @@ if __name__=='__main__':
             path=Path(config['folder'])/'browser-access.json';path.write_text(json.dumps(config));os.chmod(path,0o600)
             result=subprocess.run(['node',str(server.ROOT/'test_collaboration_browser.cjs')],cwd=server.ROOT,env=os.environ|{'CE_COLLAB_TEST_CONFIG':str(path)})
             raise SystemExit(result.returncode)
-        print('Clarity Engine local meeting. Invented records only. Keep these access links private.\n')
-        print('Brad: '+config['admin']+'\nThen open: '+config['base']+'/?response='+config['response'])
-        print('\nClient, in a separate browser profile: '+config['client'])
-        print('\nSaved synthetic database: '+config['folder']+'\nStop with Ctrl+C. The service accepts this computer only.')
+        print(opening_instructions(config),flush=True)
         if args.open:webbrowser.open(config['admin'])
         threading.Event().wait()
     except KeyboardInterrupt:pass

@@ -157,3 +157,9 @@ button:disabled { cursor:not-allowed; }.policy-dialog { width:min(740px,calc(100
 [data-shared-fields] input:disabled,[data-shared-fields] textarea:disabled,[data-shared-fields] select:disabled {opacity:1;color:#454640;background:#efeee8;cursor:default;}
 
 @media(max-width:800px) { .collaborating .save-area span {display:block; max-width:130px;} .collaborating .save-area {flex-direction:column; gap:4px; align-items:flex-end;} }
+
+/* Keep the access role and selected record clear in both shared and managed views. */
+.shared-response .signed-in-role {font-size:22px; line-height:1.3; font-weight:650; margin:0 0 .8rem; letter-spacing:0;}
+.shared-response .response-business {font-weight:600;}
+.shared-response .response-name {font-size:16px;}
+@media(max-width:800px) { .shared-response {margin:1rem 20px; padding:1rem;} .shared-response .signed-in-role {font-size:20px;} }
