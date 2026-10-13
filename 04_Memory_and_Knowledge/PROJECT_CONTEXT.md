@@ -1,6 +1,6 @@
 # Project context and source map
 
-Version: 1.38. Updated: 13 October 2026. Status: working navigation record.
+Version: 1.39. Updated: 13 October 2026. Status: working navigation record.
 
 
 Current local build route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/APPROVALS.md` and `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md`. D-BUILD-137-f8c1 authorises neutral local implementation, candidate Review; no client release. Workflow awareness is now active under CE-AWARENESS-136: check relevant open entries in `00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md` during active work. No skill build, installation or unattended monitoring authority.
@@ -10,6 +10,8 @@ Current correction route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/
 Current S139 correction route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S139-PRIVACY-20261013-a7c2/REVIEW.md`. CE-FORM-137 v1.2 REVIEW, D-PRIVACY-139-a7c2. Port 8772 copied saved answers; 8773 empty. Original runtime untouched; local review acceptance recorded at revision 4, with no master/content approval inferred. Next: Brad reviews. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-139-a7c2_PRIVACY_OPENING_REVIEW.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-13-139-a7c2_CE-R139-PRIVACY.md`. Earlier S138 port/next statements are historical within this correction scope.
 
 Current S140 route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S140-GETTINGSTARTED-20261013-b9d4/REVIEW.md`. CE-FORM-137 v1.3 REVIEW, D-OPENING-140-b9d4. Main service/records preserved; save/reopen for changed static interface, server-only fallback awaits normal restart. Open form reconnects existing authority, cannot start stopped service. Support address user-confirmed support@clarityengine.co.nz. Next: Brad reviews guide/sidebar/privacy. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-140-b9d4_GETTING_STARTED_REVIEW.md`; prompt `00_Governance/Sessions/Prompts/2026-10-13-140-b9d4_CE-R140-GETTINGSTARTED.md`.
+
+Current S141 hosted-scope route: `06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/RECOMMENDATION_REVIEW.md` and `HOSTED_DISCOVERY_SCOPE_REVIEW.md`; CE-HOSTED-141 v1.0 Review, D-SCOPE-141-6e8a research only. Cloudflare-first recommendation follows Brad's lowest-cost/accepted-scale/Brad-support replies. No provider proof/build is authorised. One next task: Brad reviews scope and remaining account/domain/handling/recovery choices. Earlier local form review stays pending. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-141-6e8a_HOSTED_DISCOVERY_SCOPE.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-13-141-6e8a_CE-R141-HOSTED-SCOPE.md`. Evidence/checks in the assessment folder; actual saving result in SAVE_RECEIPT.md.
 
 ## Startup routing
 
