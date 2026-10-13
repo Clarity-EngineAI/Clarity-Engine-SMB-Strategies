@@ -1,0 +1,195 @@
+{
+  "asset": "CE-S137-BASELINE-ELIGIBILITY",
+  "version": "1.0",
+  "status": "Review",
+  "review_date": "2026-10-13",
+  "task": "CE-S137-LOCALBUILD-20261013-f8c1",
+  "scope": "Pre-implementation source-only baseline eligibility; root remains sole Git saver and shared-record writer.",
+  "authority": "Brad authorised bounded local build and parallel work in the current request; routine saving is governed by CE-130 / D-SAVE-130-3f82. This record does not approve assets, external use or publication.",
+  "eligible_paths": [
+    "02_Discovery/Internal/Full_Discovery/build.mjs",
+    "02_Discovery/Internal/Full_Discovery/owner-ui.mjs",
+    "02_Discovery/Internal/Full_Discovery/owner-handling.mjs",
+    "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+    "02_Discovery/Internal/Full_Discovery/staff-questions.json",
+    "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+    "02_Discovery/Internal/Full_Discovery/owner-map.json",
+    "02_Discovery/Internal/Full_Discovery/staff-map.json",
+    "02_Discovery/Internal/Full_Discovery/README.md",
+    "02_Discovery/Internal/Interview_Test/core.mjs",
+    "02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md",
+    "02_Discovery/CE-005_ASSESSMENT_BACKGROUND.md"
+  ],
+  "eligible": [
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/build.mjs",
+      "sha256": "c1611f0ae8413479f59b231736305d71006dae367528ee088057a245ba6b954c",
+      "bytes": 31970,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/owner-ui.mjs",
+      "sha256": "fdea833d8da79f611b973bd680268ee0db8590516489a12c7dd623c37392334d",
+      "bytes": 38185,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/owner-handling.mjs",
+      "sha256": "1c3ec717a0996faeb21344db4fbc43bb8ea35e0edabf51bd69a9d7065340f790",
+      "bytes": 2296,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+      "sha256": "77efa392be29194600e2af84f13bb88d42bb2df9571d4d17f703d0a942b6768e",
+      "bytes": 162060,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/staff-questions.json",
+      "sha256": "78d46446e8366aadf6010cabe87578fb149268953cec628ae0d4544bb7d0c1f6",
+      "bytes": 6464,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+      "sha256": "bf252a8cfad1b2d47a3b96bbc5567d75ffcf3a36c9c4c0aae5c4d43919636b6b",
+      "bytes": 37326,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/owner-map.json",
+      "sha256": "f7b054379fb2a8ea65fe94d8091488ebc389973a95e633a3d80896d87309633c",
+      "bytes": 52194,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/staff-map.json",
+      "sha256": "0aa67fce2bc99debcd2d72e1df2ffcf557ab125a0ba56fe6bfdacd98d1f9b82c",
+      "bytes": 4823,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/README.md",
+      "sha256": "224efea161768f2445f80a9794d113724dad504e9117fe7c4e8f2f03bac5bbdb",
+      "bytes": 6890,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/core.mjs",
+      "sha256": "0267b93d9a84acbf573dc10017c59449c04539a2e6c551d7041b38229c61743e",
+      "bytes": 17447,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md",
+      "sha256": "106f0d939e848ad2294a29e5e2c671548fde997c3aa592b1d3c7cd60e83e16d0",
+      "bytes": 23167,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    },
+    {
+      "path": "02_Discovery/CE-005_ASSESSMENT_BACKGROUND.md",
+      "sha256": "53ee2e0c43747bf109d3879d836b2daae4e7288f0af432f6a5d3b17bf957c4fa",
+      "bytes": 24681,
+      "eligible": true,
+      "privacy": "Reusable code, blank questions, source mappings or internal reusable instructions; no completed real client record found. Brad Friis and the Clarity Engine business contact are project/business identifiers, not client answers.",
+      "rights": "Local Clarity Engine-authored project source as identified by file provenance and source routes; no copied third-party code, external font payload or image bytes in this file. Private reusable-source save only; no public licence or release approval inferred."
+    }
+  ],
+  "excluded": [
+    {
+      "path": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "sha256": "db58187d8a816229a413637e3fd3ec5eb62a91e3cf20ef208ab6095490ac3cad",
+      "bytes": 1966979,
+      "eligible": false,
+      "reason": "Generated standalone HTML embeds PNG logo bytes. Confirmed redistribution-rights evidence for the embedded logo was not established in this bounded review. Preserve blank HTML locally; excluded from source-only remote save.",
+      "blank_record_check": {
+        "kind": "ce-owner-discovery",
+        "business_blank": true,
+        "all_answers_blank": true,
+        "repeats_empty": true
+      },
+      "review_limit": "Source-generated structure and blank embedded record checked. Embedded PNG licence/rights not cleared; excluded without further unrelated review."
+    },
+    {
+      "path": "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+      "sha256": "6cae8db6fac5fb38a3f7081a2a59601f5c52d31aff953c7869f61bc49ca7a8a2",
+      "bytes": 1668009,
+      "eligible": false,
+      "reason": "Generated standalone HTML embeds PNG logo bytes. Confirmed redistribution-rights evidence for the embedded logo was not established in this bounded review. Preserve blank HTML locally; excluded from source-only remote save.",
+      "blank_record_check": {
+        "kind": "ce-staff-discovery",
+        "business_blank": true,
+        "all_answers_blank": true,
+        "repeats_empty": true
+      },
+      "review_limit": "Source-generated structure and blank embedded record checked. Embedded PNG licence/rights not cleared; excluded without further unrelated review."
+    },
+    {
+      "path": "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "sha256": "4b6f8679123ddd7605a98b8406d9f229fe923f6becd917817c84f811dedcad5d",
+      "bytes": 1813766,
+      "eligible": false,
+      "reason": "Generated standalone HTML embeds PNG logo bytes. Confirmed redistribution-rights evidence for the embedded logo was not established in this bounded review. Preserve blank HTML locally; excluded from source-only remote save.",
+      "blank_record_check": {
+        "kind": "ce-full-discovery",
+        "business_blank": true,
+        "all_answers_blank": true,
+        "repeats_empty": true
+      },
+      "review_limit": "Source-generated structure and blank embedded record checked. Embedded PNG licence/rights not cleared; excluded without further unrelated review."
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/brand.png",
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da",
+      "bytes": 598811,
+      "eligible": false,
+      "reason": "Binary logo dependency of existing builder. Redistribution rights not established within this review; retain locally. Source-only save will not independently rebuild without these local excluded dependencies."
+    },
+    {
+      "path": "Clarity_Engine_Transfer/01_Brand_Sources/Logomark_Black_MASTER.png",
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da",
+      "bytes": 598811,
+      "eligible": false,
+      "reason": "Binary logo dependency of existing builder. Redistribution rights not established within this review; retain locally. Source-only save will not independently rebuild without these local excluded dependencies."
+    }
+  ],
+  "checks": {
+    "full_text_sources_reviewed": true,
+    "method": "Read code and prose; parse every JSON node and inspect all distinct text leaves plus keys/value types. Question/map files contain schema and wording, not completed answers. The source record uses blank answer placeholders. Supporting credential-pattern review is not the sole privacy/rights basis.",
+    "no_real_client_answers_found": true,
+    "no_secrets_found": true,
+    "no_external_code_or_font_payload_found": true,
+    "source_import_dependencies": [
+      "02_Discovery/Internal/Full_Discovery/owner-ui.mjs",
+      "02_Discovery/Internal/Full_Discovery/owner-handling.mjs",
+      "02_Discovery/Internal/Interview_Test/core.mjs"
+    ],
+    "known_baseline_mismatch": "owner-map.json contains Recovery has been tested / We think so, but it has not been tested. owner-questions.json contains Recovery has been checked / We think so, but it has not been checked. Preserve this baseline difference; regenerating later may change the map.",
+    "truncated_reads": "Initial combined prose and broad rights-search output was truncated. Relevant source prose was recovered with bounded reads; all JSON content was reviewed via complete parse and distinct-leaf extraction. Broad archive search was not used to establish licence clearance.",
+    "rights_limit": "No global licence clearance claimed. Generated HTML and logo dependencies remain excluded. Other historical backlog remains unreviewed."
+  },
+  "save_recommendation": "Root may save exactly the 12 eligible source paths after fresh fingerprint comparison, staged-content inspection and CE-130 repository checks. Preserve excluded generated HTML and PNGs locally. A source-only save is not a complete build/recovery package or workspace backup."
+}

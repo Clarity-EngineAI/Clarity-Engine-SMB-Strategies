@@ -1,0 +1,196 @@
+{
+  "sourceVersion": "0.1",
+  "sections": [
+    {
+      "title": "Your work and AI",
+      "intro": "",
+      "questions": [
+        {
+          "id": "CE-STAFF-01",
+          "title": "What is your role?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q01-05"
+          ]
+        },
+        {
+          "id": "CE-STAFF-02",
+          "title": "What work do you do most often?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q05-08"
+          ]
+        },
+        {
+          "id": "CE-STAFF-03",
+          "title": "Do you use any AI tools?",
+          "hint": "AI means artificial intelligence. Yes / no / not sure.",
+          "after": "",
+          "sources": [
+            "CE-Q01-06"
+          ]
+        },
+        {
+          "id": "CE-AI-01",
+          "title": "Which AI tool is this?",
+          "hint": "For example: ChatGPT, Claude, Gemini or Copilot.",
+          "after": "",
+          "sources": [
+            "CE-Q01-07"
+          ]
+        },
+        {
+          "id": "CE-AI-02",
+          "title": "Is this a personal or business-managed account?",
+          "hint": "Personal / business-managed / not sure. Business-managed means the business controls the account.",
+          "after": "",
+          "sources": [
+            "CE-Q03-03"
+          ]
+        },
+        {
+          "id": "CE-AI-03",
+          "title": "Which plan do you have?",
+          "hint": "Free / paid, with the plan name if known / not sure.",
+          "after": "",
+          "sources": [
+            "CE-Q03-06"
+          ]
+        },
+        {
+          "id": "CE-AI-04",
+          "title": "What do you use it for?",
+          "hint": "Say whether this includes business work.",
+          "after": "",
+          "sources": [
+            "CE-Q01-08"
+          ]
+        },
+        {
+          "id": "CE-STAFF-04",
+          "title": "What works well with AI?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q01-09"
+          ]
+        },
+        {
+          "id": "CE-STAFF-05",
+          "title": "What has been difficult?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q01-10"
+          ]
+        }
+      ],
+      "index": 0
+    },
+    {
+      "title": "Your tools and information",
+      "intro": "",
+      "questions": [
+        {
+          "id": "CE-STAFF-06",
+          "title": "Which other tools do you use for work?",
+          "hint": "For example: email, files or job records.",
+          "after": "",
+          "sources": [
+            "CE-Q03-01"
+          ]
+        },
+        {
+          "id": "CE-STAFF-07",
+          "title": "What information must stay out of AI?",
+          "hint": "Name the type, not private details. If unsure, say so.",
+          "after": "",
+          "sources": [
+            "CE-Q04-04"
+          ]
+        },
+        {
+          "id": "CE-STAFF-08",
+          "title": "Who can you ask about AI use at work?",
+          "hint": "A role is enough. “No one yet” is fine.",
+          "after": "",
+          "sources": [
+            "CE-Q02-07"
+          ]
+        }
+      ],
+      "index": 1
+    },
+    {
+      "title": "Work and support",
+      "intro": "",
+      "questions": [
+        {
+          "id": "CE-STAFF-09",
+          "title": "What work feels slow or repetitive?",
+          "hint": "For example: answering the same questions or rewriting notes.",
+          "after": "",
+          "sources": [
+            "CE-Q10-01"
+          ]
+        },
+        {
+          "id": "CE-STAFF-10",
+          "title": "Which task would you most like help with?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q10-02"
+          ]
+        },
+        {
+          "id": "CE-STAFF-11",
+          "title": "How do you do it now?",
+          "hint": "List the steps.",
+          "after": "",
+          "sources": [
+            "CE-Q10-04"
+          ]
+        },
+        {
+          "id": "CE-STAFF-12",
+          "title": "How is this work checked?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q10-12"
+          ]
+        },
+        {
+          "id": "CE-STAFF-13",
+          "title": "What would you like help learning?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q13-02"
+          ]
+        },
+        {
+          "id": "CE-STAFF-14",
+          "title": "How do you prefer to learn?",
+          "hint": "Try it with help / written steps / a demonstration / other.",
+          "after": "",
+          "sources": [
+            "CE-Q13-03"
+          ]
+        }
+      ],
+      "index": 2
+    }
+  ],
+  "repeatGroups": [
+    {
+      "code": "CE-AI",
+      "title": "AI account",
+      "from": 1,
+      "to": 4
+    }
+  ]
+}

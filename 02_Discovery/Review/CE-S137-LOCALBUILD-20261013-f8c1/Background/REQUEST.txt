@@ -1,0 +1,206 @@
+Start the Clarity Engine local form build using the approvals below.
+
+I have reviewed these requirements one at a time. Record them together, then start building. Do not ask me to approve the same decisions again.
+
+## Authority and starting point
+
+I authorise an isolated local implementation using neutral sample information. Preserve the existing forms, client records and historical versions. Keep the resulting candidate in Review until I inspect the working result.
+
+Start from:
+
+`/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/NEXT_SESSION.md`
+
+Follow its current project instructions and relevant source routes. Use the S118 blueprint, S123 information agreement, S126 corrected workflow requirements and S133 discovery support as references. The approvals in this prompt control their stated scope. They do not approve every unseen historical question, source variant or master standard.
+
+Read the existing sign-off document:
+
+`/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`
+
+Also read the confidentiality requirement already saved locally:
+
+`/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/Background/BUILD_QUEUE.md`
+
+The preceding main-thread approval-recording attempt was interrupted. Check existing saving locks, evidence and staging before resuming. Preserve pending work and do not remove another active saver’s lock.
+
+## Approved workflow requirements
+
+1. **Software-only work**
+   Use:
+   “Who normally carries out the work?”
+   One person / More than one person / Software only / I don’t know yet.
+
+   Keep human checking and approval separate from performance. An unknown software name does not invalidate known automatic work.
+
+2. **Tasks and subtasks**
+   Allow one level of subtasks. When a matching completion rule is missing or no longer fits, ask:
+   “What must be finished before this task is complete?”
+   All subtasks / Any one / A particular combination / I don’t know yet.
+
+   For a combination, ask which subtasks or results are needed. Keep all recorded subtasks even when any one is sufficient.
+
+   Add **“Task finished”** as the client’s final confirmation. Keep this status separate from the completion rule, checking, approval and onward work.
+
+3. **Reuse existing workflows**
+   Record each workflow once. Let the client reopen existing answers and complete only missing relevant details.
+
+4. **Several contributors**
+   Allow several people or teams and automatic software contributions within one task. Record each contribution. Ask who continues to the next task rather than carrying everyone forward automatically.
+
+5. **Shared tools and materials**
+   Record software, templates and files once, then link them wherever used. Record local purpose, uses/creates/updates and relevant versions. Keep blank templates and completed documents separate.
+
+6. **Connections**
+   Support next tasks, parallel work, conditional paths, existing-task/workflow links, correction returns, workflow finished and unknown next work.
+
+   Where paths join, record which work must finish before continuing. Do not infer connections from display order or matching names.
+
+7. **Handovers**
+   When work changes hands, record who receives it, what each recipient receives and what they do next. Allow several recipients. Skip unnecessary handover questions when the same person continues.
+
+8. **Separate responsibilities**
+   Record who performs the work, who checks it, what is checked and when, and who must approve the next action. Record what must wait. A required approval is not evidence that approval was obtained.
+
+9. **Client review**
+   Show a clear workflow summary and ask:
+   “Does this show how the work happens? What is missing or wrong?”
+
+   Correct the underlying answers and update dependent outputs.
+
+## Approved questions
+
+- Separate work arrangements from physical work locations. Allow office based, remote, hybrid or varying arrangements, with a plain explanation of hybrid. Locations can include business premises, home, customer sites, travelling, somewhere else and unknown. Do not request home addresses. Ask business base and service areas separately only when relevant.
+- Ask: “Who checks your backups or can help confirm how files would be recovered?” A role or support company is enough. Keep sign-in help separate.
+- For each relevant account, distinguish personal/business/both use, account control, settings responsibility and users. Reuse answers, allow unknowns and never request credentials.
+- For a particular result, ask how it is checked, allowing several methods: reading it, comparing trusted records, another person checking, sometimes using it unchecked, something else, or unknown. **“Something else” opens a text field.** Ask missing checking details and what could happen if the result is wrong.
+- Software entries include name, business use, optional official website and optional maker’s help link. Do not request private account links.
+- Add a **Limitations** text field using this exact wording:
+  **“Is there anything this software can't do that would improve your workflow?”**
+  Record this as a client-reported unmet need. Check later whether the cause is product capability, plan, setup or a learning gap.
+- Where relevant, ask whether AI uses connected tools, anything runs automatically when using AI, or other apps send information to AI or request work automatically. Yes opens a description field. Allow unknowns.
+- Keep personal AI experience separate from business-wide AI use, including staff and outside helpers. A respondent’s personal No must not hide relevant business-use questions.
+- Use:
+  **“What was not checked or could not be seen?”**
+  **“Record what you could not check and how that limits the result.”**
+  Start the answer empty and provide no sample observation.
+
+## Information choices and confidentiality
+
+Use this reusable introduction:
+
+“Clarity Engine proposes to use [information] for [purpose].
+
+We will explain who may use or read it, how it will be used, where it will be kept and for how long.
+
+Choose Yes, No or Discuss first for each proposed use. A blank answer or Discuss first means that use waits. No means we will not use it that way.”
+
+Show restrictions, a help contact and available alternatives. Present separate, initially unselected choices for notes/saved answers, recording, AI processing and sharing. Show only uses actually proposed. Fill real terms before requesting actual client permission.
+
+**Owner answers stay private by default. Separate staff copies or views contain only explicitly approved sections.**
+
+- Enforce this in the underlying data and access model, not merely by hiding screen elements.
+- Do not place private owner answers in staff files, embedded data, scripts, history or exports.
+- Apply restrictions before preparing reports, diagrams, downloads and AI inputs.
+- Respect staff confidentiality choices as well as business authority.
+- A named workflow participant receives no automatic access.
+- Returning staff answers must not silently overwrite private owner information.
+
+## Clarity Engine manages the record
+
+Clarity Engine initially maintains the master form and working content, feeding the overarching project plan purchased as part of the service.
+
+Support both:
+
+- Clients completing only assigned sections through controlled access.
+- Clarity Engine entering answers during an interview.
+
+Both feed the same managed record. Provide a shorter staff version covering assigned questions about their role, work, tools/AI, frustrations, checks, handovers and support or training needs.
+
+**Client downloads are off by default.** Clarity Engine can enable downloads of selected workflow diagrams for a particular client.
+
+A complete editable form sent to a client cannot remain solely under Clarity Engine’s control. Do not claim that removing download buttons prevents browser saving or screenshots. Design the master-record boundary accordingly.
+
+## Business coverage and discovery sequence
+
+Offer a shorter route:
+
+Business → AI experience → people → tools → information protection and setup checks → ordinary work → useful exceptions → frustrating/repeated work → summary, gaps and next step.
+
+Allow individual completion or an interview. Keep the full questionnaire available for follow-up. Do not impose a fixed meeting length or start by asking for an AI job.
+
+Add a business-area checklist covering:
+
+- Sales and customer relationships.
+- Marketing and promotion.
+- People and HR.
+- Finance and administration.
+- Operations, jobs and service delivery.
+- Purchasing, suppliers and stock.
+- Customer support.
+- IT, information and security.
+- Management and planning.
+- Something else, with a text field.
+
+Open only relevant follow-ups and reuse shared workflows.
+
+**Check existing coverage before building.** Listing software categories does not establish adequate discovery coverage. Identify existing material, gaps and necessary additions, particularly sales, marketing and HR. Do not turn specialist pilot content into universal defaults. New wording remains Review until I inspect it.
+
+## Reports, project plan and risk scope
+
+Generate reports from permitted saved answers, including workflows, tasks, contributors, tools, materials, handovers, checks, required approvals, unfinished work, missing details and conflicts. Show shared tool/material usage. Keep proposed improvements separate from reported current practice.
+
+Use this sequence:
+
+**Discovery → findings → recommended project plan → proposed implementation scope and risk review.**
+
+The project plan must:
+
+- Identify immediate setup tasks and prerequisites first.
+- Progress from useful, simpler improvements to more complex work where value justifies it.
+- Show dependencies, effort, complexity, expected value, uncertainty and risk.
+- Include suitable process or existing-tool improvements, not assume AI is always the answer.
+- Distinguish estimates from measurements and avoid invented savings or commitments.
+
+For each proposed AI automation or sequence, assess information exposure, access, incorrect outputs, external actions, cost and failure. Record safeguards, human checks, fallback arrangements and required approvals.
+
+Define included work, exclusions, dependencies and matters awaiting agreement. Privacy checks precede collection; automation risks must be reviewed before enabling it. Recommendations do not authorise implementation.
+
+## Diagrams and exports
+
+Generate diagrams and matching written explanations from the same answer version as the report.
+
+Preserve tasks, subtasks, handovers, branches, parallel work, joins, correction returns and gaps. Split large workflows into readable sections without dropping information.
+
+Support internal Clarity Engine actions for one workflow, all permitted workflows and inclusion in the report. Provide PDF, PNG and SVG diagram outputs with matching written information and source versions. Include every required panel and key. Make failures and outdated outputs clear.
+
+Client-facing diagram downloads remain disabled unless Clarity Engine explicitly enables them for that client and permitted content.
+
+## Preservation and checks
+
+Keep No, unknown, unanswered, prefer not to answer and deferred distinct. Preserve conflicting statements for clarification. Do not fill gaps from examples or AI guesses.
+
+Preserve earlier answer versions, record changes and mark affected reports, diagrams and plans as needing updates. “Task finished” must not turn unknown information into confirmed facts.
+
+Use neutral test information to check:
+
+- Owner/staff separation, including underlying data and outputs.
+- Assigned-section access and download controls.
+- Workflow reuse, contributors, subtasks, branches, joins and returns.
+- Save/reopen, versions, invalid input and conflicting updates.
+- Form/report/plan/diagram consistency and export completeness.
+- Keyboard use, mobile layouts, readable text and clear errors.
+
+Inspect the working interface. State what remains untested or unavailable.
+
+## Delivery and optional agents
+
+Start with a short implementation sequence, then build a working candidate rather than producing another planning-only review.
+
+You may use limited parallel agents if they will improve speed or quality. Record that authority. Give them separate, bounded tasks. Keep one coordinator, one shared-record writer and one active Git saver. Avoid competing edits to the same files.
+
+Use the simplest maintainable approach and existing project patterns. Follow approval rules before installing dependencies, changing settings or introducing external services.
+
+Save eligible baseline sources before implementation, then save at meaningful milestones and close-out under the existing routine-saving policy. Consolidate these approvals once rather than repeating administration after every small change.
+
+No live client information, account connections, external actions, production deployment, publication or merge is authorised.
+
+If a material unresolved decision blocks part of the work, ask one focused question and continue independent approved work. Report what works, what was checked, what remains and what needs my review.
