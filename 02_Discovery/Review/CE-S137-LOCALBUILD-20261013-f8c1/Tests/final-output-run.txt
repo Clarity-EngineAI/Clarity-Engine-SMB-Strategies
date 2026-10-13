@@ -1,0 +1,14 @@
+test_all_bundle_and_empty_bundle (__main__.OutputTests.test_all_bundle_and_empty_bundle) ... ok
+test_escaping_and_permitted_input_only (__main__.OutputTests.test_escaping_and_permitted_input_only) ... ok
+test_new_revision_rebuilds_text_and_plan (__main__.OutputTests.test_new_revision_rebuilds_text_and_plan) ... ok
+test_panel_completeness_xml_and_no_inferred_arrows (__main__.OutputTests.test_panel_completeness_xml_and_no_inferred_arrows) ... ok
+test_png_conversion_and_pdf_all_panels_and_complete_text (__main__.OutputTests.test_png_conversion_and_pdf_all_panels_and_complete_text) ... ok
+test_proposed_improvements_are_separate (__main__.OutputTests.test_proposed_improvements_are_separate) ... ok
+test_same_revision_and_all_recorded_content (__main__.OutputTests.test_same_revision_and_all_recorded_content) ... ok
+test_selected_svg_zip_has_every_panel_text_and_index (__main__.OutputTests.test_selected_svg_zip_has_every_panel_text_and_index) ... ok
+test_unicode_pdf_macrons_and_unsupported_glyph_hold (__main__.OutputTests.test_unicode_pdf_macrons_and_unsupported_glyph_hold) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.878s
+
+OK

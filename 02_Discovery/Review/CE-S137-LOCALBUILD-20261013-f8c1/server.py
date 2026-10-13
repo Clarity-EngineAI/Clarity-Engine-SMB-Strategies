@@ -1,0 +1,263 @@
+"""Clarity Engine isolated loopback application. Run with Python 3, no installs."""
+import argparse, copy, hashlib, hmac, http.cookies, json, os, secrets, sqlite3, threading, time, webbrowser
+from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
+from pathlib import Path
+from urllib.parse import parse_qs, urlparse
+import model
+ROOT=Path(__file__).resolve().parent
+model.add_full_questions(ROOT/'full-questions.json')
+TERMS_KEYS=['information','purpose','readers','storage','retention','restrictions','help','alternatives']
+
+def dumps(v): return json.dumps(v,ensure_ascii=False,separators=(',',':'))
+def tokenhash(v): return hashlib.sha256(v.encode()).hexdigest()
+
+class Store:
+    def __init__(self,path):
+        self.path=path;path.parent.mkdir(parents=True,exist_ok=True,mode=0o700);self.lock=threading.RLock()
+        self.db=sqlite3.connect(path,check_same_thread=False)
+        self.db.executescript('''CREATE TABLE IF NOT EXISTS revisions (rev INTEGER PRIMARY KEY,created REAL,data TEXT);
+        CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY,value TEXT);
+        CREATE TABLE IF NOT EXISTS assignments (id TEXT PRIMARY KEY, token TEXT UNIQUE, data TEXT);
+        CREATE TABLE IF NOT EXISTS returns (assignment TEXT,rev INTEGER,created REAL,data TEXT,PRIMARY KEY(assignment,rev));
+        CREATE TABLE IF NOT EXISTS conflicts (id TEXT PRIMARY KEY,assignment TEXT,created REAL,base INTEGER,current INTEGER,data TEXT);''')
+        if not self.db.execute('SELECT 1 FROM revisions').fetchone():self.db.execute('INSERT INTO revisions VALUES (0,?,?)',(time.time(),dumps(model.new_record())))
+        self.db.commit();os.chmod(path,0o600)
+    def record(self):return json.loads(self.db.execute('SELECT data FROM revisions ORDER BY rev DESC LIMIT 1').fetchone()[0])
+    def setting(self,k,default=None):
+        row=self.db.execute('SELECT value FROM settings WHERE key=?',(k,)).fetchone();return json.loads(row[0]) if row else default
+    def set(self,k,v):self.db.execute('INSERT OR REPLACE INTO settings VALUES (?,?)',(k,dumps(v)));self.db.commit()
+    def assignment(self,id):
+        row=self.db.execute('SELECT data FROM assignments WHERE id=?',(id,)).fetchone();return json.loads(row[0]) if row else None
+    def update_assignment(self,a):self.db.execute('UPDATE assignments SET data=? WHERE id=?',(dumps(a),a['id']));self.db.commit()
+    def own(self,a):
+        row=self.db.execute('SELECT data FROM returns WHERE assignment=? ORDER BY rev DESC LIMIT 1',(a['id'],)).fetchone()
+        return json.loads(row[0]) if row else model.new_record()
+    def save(self,incoming,revision,a=None):
+        with self.lock:
+            current=self.own(a) if a else self.record()
+            if type(revision) is not int:raise ValueError('The save needs an answer version.')
+            if revision!=current['revision']:
+                cid=secrets.token_hex(12);self.db.execute('INSERT INTO conflicts VALUES (?,?,?,?,?,?)',(cid,a['id'] if a else '',time.time(),revision,current['revision'],dumps(incoming)));self.db.commit()
+                raise Conflict('Another copy has been saved. Your incoming answers were kept separately for review; reopen the current version before applying specific corrections.')
+            incoming['revision']=current['revision']+1
+            if a:self.db.execute('INSERT INTO returns VALUES (?,?,?,?)',(a['id'],incoming['revision'],time.time(),dumps(incoming)))
+            else:self.db.execute('INSERT INTO revisions VALUES (?,?,?)',(incoming['revision'],time.time(),dumps(incoming)))
+            self.db.commit();return incoming
+
+class Conflict(Exception):pass
+class App:
+    def __init__(self,path,port):
+        self.store=Store(path);self.port=port;self.sessions={};self.admin_key=secrets.token_urlsafe(32);self.admin_hash=tokenhash(self.admin_key)
+        path.with_suffix('.admin-key').write_text(self.admin_key);os.chmod(path.with_suffix('.admin-key'),0o600)
+    def login(self,key):
+        if hmac.compare_digest(tokenhash(key),self.admin_hash):role,id='admin',''
+        else:
+            row=self.store.db.execute('SELECT id,data FROM assignments WHERE token=?',(tokenhash(key),)).fetchone()
+            if not row:return None
+            a=json.loads(row[1])
+            if not a['active']:return None
+            role,id=a['role'],a['id']
+        sid=secrets.token_urlsafe(32);self.sessions[sid]=dict(role=role,id=id,csrf=secrets.token_urlsafe(24),expires=time.time()+8*3600);return sid
+    def terms(self,a=None):return a['terms'] if a else self.store.setting('terms',dict.fromkeys(TERMS_KEYS,''))
+    def check_terms(self,terms):
+        if not isinstance(terms,dict) or set(terms)-set(TERMS_KEYS)-{'proposed'}:raise ValueError('Information terms are invalid.')
+        out={k:model.text(terms.get(k,''),2000) for k in TERMS_KEYS}
+        if not all(out[k].strip() for k in TERMS_KEYS):raise ValueError('Fill the information, purpose, readers, storage, keeping period, restrictions, help contact and alternatives first. Use None only if checked.')
+        proposed=terms.get('proposed',['notes','sharing'])
+        if not isinstance(proposed,list) or set(proposed)-{'notes','sharing','recording','ai'}:raise ValueError('The proposed uses are invalid.')
+        if 'notes' not in proposed:raise ValueError('This saved-answer application needs notes as a proposed use.')
+        out['proposed']=proposed;return out
+    def permitted(self,record):
+        self.check_terms(self.terms())
+        if self.terms().get('restrictions','').strip().lower() not in ['none','no additional restrictions','none recorded']:
+            raise PermissionError('The proposed terms contain restrictions. Review the specific permitted subset before preparing outputs or shared copies. This candidate holds that preparation.')
+        return model.permitted(record)
+    def visible_fields(self,a=None):
+        terms=self.terms(a);proposed=terms.get('proposed',['notes','sharing'])
+        allowed=a['fields'] if a else [d['id'] for d in model.FIELDS if not d['id'].startswith('staff.')]
+        return [d for d in model.FIELDS if (d['id'] in allowed or d['id']=='consent.restrictions' or d['id'].startswith('consent.') and d['id'].split('.')[1] in proposed) and (not d['id'].startswith('consent.') or d['id']=='consent.restrictions' or d['id'].split('.')[1] in proposed)]
+    def workflow_subset(self,master,ids):
+        result=model.new_record();ids=set(ids)
+        result['workflows']=copy.deepcopy([w for w in master['workflows'] if w['id'] in ids])
+        people=set();tools=set();materials=set()
+        for w in result['workflows']:
+            for t in w['tasks']:
+                for c in t['contributions']:
+                    people.update([c['person'],c['continues']]);tools.add(c['tool'])
+                people.update(h['recipient'] for h in t['handovers']);materials.update(m['material'] for m in t['material_links'])
+            for c in w['connections']:
+                if c['workflow'] and c['workflow'] not in ids:
+                    c.update(workflow='',to='',kind='unknown',condition='Related work is outside this assigned scope. Ask Clarity Engine for the next detail.')
+        for key,used in [('people',people),('tools',tools),('materials',materials)]:result[key]=copy.deepcopy([x for x in master[key] if x['id'] in used])
+        return result
+    def visible(self,a=None):
+        if not a:return self.store.record()
+        own=self.store.own(a);allowed={d['id'] for d in self.visible_fields(a)}
+        if a.get('workflow_record') and own['revision']==0:
+            for key in ['people','tools','materials','workflows']:own[key]=copy.deepcopy(a['workflow_record'][key])
+        own['answers']={k:v for k,v in own['answers'].items() if k in allowed}
+        master=self.store.record()
+        # Approved context is a minimal frozen snapshot, held immediately on sharing withdrawal.
+        own['context']=a['shared'] if model.choice(master,'sharing')=='Yes' and model.choice(master,'notes')=='Yes' and not master['answers'].get('consent.restrictions',{}).get('value') and self.terms().get('restrictions','').strip().lower() in ['none','no additional restrictions','none recorded'] else {}
+        sharing_current=model.choice(master,'sharing')=='Yes' and model.choice(master,'notes')=='Yes' and not master['answers'].get('consent.restrictions',{}).get('value') and self.terms().get('restrictions','').strip().lower() in ['none','no additional restrictions','none recorded']
+        if a.get('workflow_record') and not sharing_current:
+            for key in ['people','tools','materials','workflows','improvements']:own[key]=[]
+        own['source_revision']=a['source_revision'] if own['context'] or a.get('workflow_record') and sharing_current else None
+        return own
+    def filtered_diagram(self,a,workflow):
+        if a['role']!='owner' or not a['downloads'] or not set(workflow if isinstance(workflow,list) else [workflow])<=set(a['download_workflows']):raise PermissionError('Diagram downloads are not enabled for this assigned view.')
+        master=self.store.record()
+        if model.choice(master,'sharing')!='Yes':raise PermissionError('Sharing permission is missing or has changed.')
+        filtered=self.permitted(master);ids=set(workflow if isinstance(workflow,list) else [workflow]);filtered['workflows']=[w for w in filtered['workflows'] if w['id'] in ids]
+        usedpeople={c['person'] for w in filtered['workflows'] for t in w['tasks'] for c in t['contributions']};usedtools={c['tool'] for w in filtered['workflows'] for t in w['tasks'] for c in t['contributions']};usedmats={m['material'] for w in filtered['workflows'] for t in w['tasks'] for m in t['material_links']}
+        filtered['people']=[p for p in filtered['people'] if p['id'] in usedpeople];filtered['tools']=[p for p in filtered['tools'] if p['id'] in usedtools];filtered['materials']=[p for p in filtered['materials'] if p['id'] in usedmats]
+        filtered['answers']={};filtered['improvements']=[];filtered['review']=dict(corrections='',limits='',next='')
+        return filtered
+
+class Handler(BaseHTTPRequestHandler):
+    server_version='ClarityEngineLocal/1'
+    def log_message(self,*args):pass # Never write answer or access-link data to logs.
+    def send(self,status,body,mime='application/json',headers=None):
+        if not isinstance(body,bytes):body=dumps(body).encode() if mime=='application/json' else body.encode()
+        self.send_response(status);self.send_header('Content-Type',mime);self.send_header('Content-Length',str(len(body)));self.send_header('Cache-Control','no-store');self.send_header('Referrer-Policy','no-referrer');self.send_header('X-Content-Type-Options','nosniff');self.send_header('X-Frame-Options','DENY');self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
+        for k,v in (headers or {}).items():self.send_header(k,v)
+        self.end_headers();self.wfile.write(body)
+    def session(self):
+        jar=http.cookies.SimpleCookie();jar.load(self.headers.get('Cookie',''));name='ce_session_'+str(self.server.app.port);sid=jar[name].value if name in jar else '';s=self.server.app.sessions.get(sid)
+        if not s or s['expires']<time.time():raise PermissionError('Open your current Clarity Engine access link to continue.')
+        if s['id']:
+            a=self.server.app.store.assignment(s['id'])
+            if not a or not a['active']:raise PermissionError('This access link has been withdrawn. Ask Clarity Engine for help.')
+        else:a=None
+        return s,a
+    def body(self):
+        if self.headers.get('Content-Type','').split(';')[0]!='application/json':raise ValueError('Send a JSON record.')
+        n=int(self.headers.get('Content-Length','0'))
+        if n<1 or n>8_000_000:raise ValueError('The saved record is empty or too large.')
+        try:
+            value=json.loads(self.rfile.read(n))
+            if not isinstance(value,dict):raise ValueError('The request must contain a record object.')
+            return value
+        except (ValueError,UnicodeError):raise ValueError('This record could not be read. The previous saved version is unchanged.')
+    def dispatch(self,write=False):
+        app=self.server.app;store=app.store;url=urlparse(self.path);path=url.path;q=parse_qs(url.query)
+        if self.headers.get('Host')!=f'127.0.0.1:{app.port}':raise PermissionError('Use the local Clarity Engine address.')
+        if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{app.port}']:raise PermissionError('This request came from another website.')
+        if path=='/access' and not write:
+            sid=app.login(q.get('key',[''])[0])
+            if not sid:raise PermissionError('This access link is invalid or withdrawn.')
+            return self.send(303,b'','text/plain',{'Location':'/','Set-Cookie':f'ce_session_{app.port}={sid}; HttpOnly; SameSite=Strict; Path=/'})
+        if path in ['/','/app.js','/style.css'] and not write:
+            name={'/':'index.html','/app.js':'app.js','/style.css':'style.css'}[path];mime={'/':'text/html; charset=utf-8','/app.js':'text/javascript; charset=utf-8','/style.css':'text/css; charset=utf-8'}[path]
+            return self.send(200,(ROOT/'web'/name).read_bytes(),mime)
+        s,a=self.session()
+        if write and not hmac.compare_digest(self.headers.get('X-CSRF-Token',''),s['csrf']):raise PermissionError('The form session changed. Reopen the page before saving.')
+        if path=='/api/session' and not write:
+            return self.send(200,dict(role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
+        if path=='/api/record' and not write:return self.send(200,app.visible(a))
+        data=self.body() if write else None
+        if path=='/api/save' and write:
+            allowed=[d['id'] for d in app.visible_fields(a)]
+            graph_allowed=bool(a and a['role']=='owner' and a.get('workflow_record'))
+            incoming=model.validate(data.get('record'),allowed,assigned=bool(a) and not graph_allowed);current=app.visible(a) if graph_allowed else store.own(a) if a else store.record()
+            if graph_allowed:
+                app.permitted(store.record())
+                if model.choice(store.record(),'sharing')!='Yes':raise PermissionError('Workflow sharing has changed. Ask Clarity Engine before continuing.')
+                if {w['id'] for w in incoming['workflows']}!=set(a['workflow_ids']):raise PermissionError('This view may edit only its explicitly assigned workflows.')
+                if incoming['improvements'] or any(incoming['review'].values()):raise PermissionError('This assigned view may return workflow corrections only.')
+
+            if model.has_content(incoming):
+                app.check_terms(app.terms(a))
+                if model.choice(incoming,'notes')!='Yes':
+                    before=copy.deepcopy(current);after=copy.deepcopy(incoming)
+                    for rec in [before,after]:
+                        rec.pop('context',None);rec.pop('source_revision',None)
+                        rec['answers']={k:v for k,v in rec['answers'].items() if not k.startswith('consent.')};rec['revision']=0
+                    if before!=after:raise PermissionError('This use waits until notes and saved answers are agreed. You can still change permission choices.')
+            saved=store.save(incoming,data.get('revision'),a)
+            return self.send(200,dict(record=app.visible(a),message='Saved. Earlier answer versions are kept. Refresh outputs after any change.'))
+        if path=='/api/diagram' and not write:
+            from outputs import diagram_bundle
+            workflow=q.get('workflow',['all'])[0];fmt=q.get('format',['svg'])[0]
+            permitted=app.filtered_diagram(a,a['download_workflows'] if workflow=='all' else workflow) if a else app.permitted(store.record())
+            payload,mime,name=diagram_bundle(permitted,workflow,fmt)
+            return self.send(200,payload,mime,{'Content-Disposition':f'attachment; filename="{name}"'})
+        if s['role']!='admin':raise PermissionError('This action is available only in the Clarity Engine managed record.')
+        if path=='/api/terms' and write:
+            store.set('terms',app.check_terms(data.get('terms')));return self.send(200,{'terms':app.terms(),'message':'Information terms saved. Permission choices remain separate.'})
+        if path=='/api/history' and not write:
+            return self.send(200,{'revisions':[dict(revision=x[0],saved=x[1]) for x in store.db.execute('SELECT rev,created FROM revisions ORDER BY rev DESC')], 'conflicts':[dict(id=x[0],assignment=x[1],base=x[2],current=x[3]) for x in store.db.execute('SELECT id,assignment,base,current FROM conflicts')]})
+        if path=='/api/conflict' and not write:
+            cid=q.get('id',[''])[0];row=store.db.execute('SELECT assignment,data FROM conflicts WHERE id=?',(cid,)).fetchone()
+            if not row:raise ValueError('This conflict was not found.')
+            if row[0]:raise PermissionError('Staff conflicts stay within the assigned respondent record. They cannot overwrite owner answers.')
+            return self.send(200,{'record':json.loads(row[1]),'message':'Compare these answers with the saved version. Apply specific corrections, then save; this does not auto-merge.'})
+        if path=='/api/restore' and write:
+            row=store.db.execute('SELECT data FROM revisions WHERE rev=?',(data.get('target'),)).fetchone()
+            if not row:raise ValueError('The earlier version was not found.')
+            incoming=json.loads(row[0]);incoming['answers']={k:v for k,v in incoming['answers'].items() if not k.startswith('consent.')};saved=store.save(incoming,data.get('revision'));return self.send(200,{'record':saved,'message':'Earlier answers restored as a new version. Current permission must be agreed again.'})
+        if path=='/api/import' and write:
+            incoming=model.validate(data.get('record'));incoming['answers']={k:v for k,v in incoming['answers'].items() if not k.startswith('consent.')};saved=store.save(incoming,data.get('revision'));return self.send(200,{'record':saved,'message':'Supported local record restored; permission choices reset. Legacy HTML is not supported.'})
+        if path=='/api/backup' and not write:
+            return self.send(200,dumps(store.record()).encode(),'application/json',{'Content-Disposition':'attachment; filename="Clarity-Engine-managed-record.json"'})
+        if path=='/api/assign' and write:
+            fields=model.strings(data.get('fields',[]));shared=model.strings(data.get('shared_fields',[]));workflow_ids=model.strings(data.get('workflow_ids',[]));available={d['id'] for d in model.FIELDS};master=store.record();role=data.get('role','staff')
+            if role not in ['staff','owner'] or not (fields or workflow_ids) or not set(fields)<=available or any(k.startswith('consent.') for k in shared):raise ValueError('Choose a role and valid assigned questions. Sharing choices cannot be copied.')
+            if role=='staff' and any(not k.startswith('staff.') and not k.startswith('consent.') for k in fields):raise ValueError('Use the shorter staff question set for a staff assignment.')
+            if workflow_ids and (role!='owner' or not set(workflow_ids)<={w['id'] for w in master['workflows']}):raise ValueError('Choose existing workflows for an assigned owner view.')
+            if shared or workflow_ids:
+                app.permitted(master)
+                if data.get('sharing')!='Yes' or model.choice(master,'sharing')!='Yes':raise PermissionError('Sharing needs a matching explicit Yes before preparing the assigned context.')
+                if not set(shared)<=available:raise ValueError('An approved shared section is unknown.')
+            terms=app.check_terms(data.get('terms'));id='a_'+secrets.token_hex(12);key=secrets.token_urlsafe(32)
+            a=dict(id=id,name=model.text(data.get('name',''),160),role=role,fields=fields,shared={k:copy.deepcopy(master['answers'][k]) for k in shared if k in master['answers']},source_revision=master['revision'],terms=terms,active=True,downloads=False,download_workflows=[],workflow_ids=workflow_ids,workflow_record=app.workflow_subset(app.permitted(master),workflow_ids) if workflow_ids else None)
+            if not a['name'].strip():raise ValueError('Give this assignment a recipient label. A role is enough.')
+            store.db.execute('INSERT INTO assignments VALUES (?,?,?)',(id,tokenhash(key),dumps(a)));store.db.commit();return self.send(200,{'url':f'http://127.0.0.1:{app.port}/access?key={key}','id':id,'message':'Local assigned view created. A named participant receives no automatic access. This link works only on this computer.'})
+        if path=='/api/assignments' and not write:
+            rows=[]
+            for raw, in store.db.execute('SELECT data FROM assignments'):
+                a=json.loads(raw);rows.append({k:a[k] for k in ['id','name','role','fields','active','downloads','download_workflows','workflow_ids']}|{'revision':store.own(a)['revision']})
+            return self.send(200,{'assignments':rows})
+        if path=='/api/returns' and not write:
+            a=store.assignment(q.get('id',[''])[0])
+            if not a:raise ValueError('Assignment not found.')
+            own=store.own(a)
+            if model.choice(own,'notes')!='Yes' or model.choice(own,'sharing')!='Yes' or own['answers'].get('consent.restrictions',{}).get('value'):raise PermissionError('The respondent has not permitted sharing these answers. Their private record remains separate.')
+            return self.send(200,{'record':own,'message':'Respondent statement only. Review alongside owner answers; never replaces them.'})
+        if path=='/api/revoke' and write:
+            a=store.assignment(data.get('id'))
+            if not a:raise ValueError('Assignment not found.')
+            a['active']=False;store.update_assignment(a);return self.send(200,{'message':'Assigned access withdrawn. Existing copies and screenshots are not erased.'})
+        if path=='/api/download-control' and write:
+            a=store.assignment(data.get('id'));master=store.record();ids=model.strings(data.get('workflows',[]));enabled=data.get('enabled')
+            if not a or a['role']!='owner' or type(enabled) is not bool:raise ValueError('Only a selected owner/client view can receive workflow diagrams.')
+            if not set(ids)<={w['id'] for w in master['workflows']}:raise ValueError('Choose existing workflows.')
+            if enabled and (not ids or model.choice(master,'sharing')!='Yes'):raise PermissionError('Choose explicitly permitted workflows and agree sharing first.')
+            if enabled:app.permitted(master)
+            a['downloads']=enabled;a['download_workflows']=ids if enabled else [];store.update_assignment(a);return self.send(200,{'message':'Selected workflow diagram access updated. Browser saving and screenshots cannot be prevented.'})
+        if path in ['/api/report','/api/findings'] and not write:
+            from outputs import build_report, report_export
+            record=app.permitted(store.record());fmt=q.get('format',[None])[0]
+            if fmt:
+                payload,mime,name=report_export(record,fmt);return self.send(200,payload,mime,{'Content-Disposition':f'attachment; filename="{name}"'})
+            return self.send(200,build_report(record))
+        return self.send(404,{'error':'This page or action was not found.'})
+    def run_dispatch(self,write=False):
+        try:
+            with self.server.app.store.lock:self.dispatch(write)
+        except PermissionError as e:self.send(403,{'error':str(e)})
+        except Conflict as e:self.send(409,{'error':str(e)})
+        except (ValueError,TypeError,KeyError,OverflowError) as e:self.send(400,{'error':str(e) if isinstance(e,ValueError) else 'The submitted record is incomplete or invalid. The previous save remains available.'})
+        except (ImportError,RuntimeError) as e:self.send(503,{'error':'This output is unavailable: '+str(e)+'. Previous saved answers are unchanged.'})
+        except Exception:self.send(500,{'error':'This action could not finish. Saved answers remain available. Ask Clarity Engine for help.'})
+    def do_GET(self):self.run_dispatch()
+    def do_POST(self):self.run_dispatch(True)
+
+def make_server(path,port):
+    app=App(path,port);server=ThreadingHTTPServer(('127.0.0.1',port),Handler);app.port=server.server_port;server.app=app;return server
+if __name__=='__main__':
+    os.umask(0o077);parser=argparse.ArgumentParser(description='Clarity Engine local managed discovery');parser.add_argument('--port',type=int,default=8765);parser.add_argument('--data',type=Path,default=ROOT/'.local/record.sqlite3');parser.add_argument('--open',action='store_true');args=parser.parse_args();server=make_server(args.data,args.port)
+    if args.open:webbrowser.open(f'http://127.0.0.1:{server.server_port}/access?key={server.app.admin_key}')
+    print(f'Clarity Engine local form ready on 127.0.0.1:{server.server_port}. Use --open to open the managed view. No remote access.',flush=True)
+    try:server.serve_forever()
+    except KeyboardInterrupt:server.server_close()

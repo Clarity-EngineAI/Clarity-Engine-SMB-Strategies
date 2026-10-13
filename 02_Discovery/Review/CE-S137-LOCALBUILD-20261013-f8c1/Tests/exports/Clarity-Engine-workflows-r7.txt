@@ -1,0 +1,442 @@
+Clarity Engine | Workflow export
+Source revision: 7
+
+Clarity Engine | Sample workflow
+Source revision: 7
+
+How the work happens
+Purpose: Neutral verification
+Starts when: Sample arrives
+Intended finish: Sample checked
+Business areas: Operations
+Who normally carries out the work: Software only
+
+Tasks and subtasks
+Tasks are listed for reference. Their connections below show the recorded sequence.
+References in square brackets match the diagram and background record.
+
+Task: Recorded sample task 1 [task-1]
+  Information or materials needed: Neutral input 1
+  What this produces: Neutral output 1
+  What must finish before this task is complete: Any one
+  Particular combination needed: Not recorded
+  Task finished: Confirmed by the saved answer
+  Who contributes:
+    Sample person A [person-1]; Sample software [tool-1]; mixed contribution [contribution-1]
+      Work they do: Prepare sample
+      Who continues: Sample person A [person-1]
+    No person recorded; Software name not recorded; software contribution [contribution-2]
+      Work they do: Known automatic step; software name unknown
+      Who continues: Not recorded
+  Templates and documents used, created or updated:
+    Sample blank template [material-1]; uses
+      Purpose here: Start sample work
+      Version used here: 1
+    Sample completed document [material-2]; creates
+      Purpose here: Completed sample
+      Version used here: 2
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+  Handover handover-1 recipient: Sample person B [person-2]
+    What they receive: Sample result
+    What they do next: Check sample
+  Handover handover-2 recipient: Review team
+    What they receive: Separate sample
+    What they do next: Discuss sample
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+
+Subtask: Recorded sample task 2 [task-2]
+  Subtask of: Recorded sample task 1 [task-1]
+  Information or materials needed: Neutral input 2
+  What this produces: Neutral output 2
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+
+Subtask: Recorded sample task 3 [task-3]
+  Subtask of: Recorded sample task 1 [task-1]
+  Information or materials needed: Neutral input 3
+  What this produces: Neutral output 3
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+
+Task: Recorded sample task 4 [task-4]
+  Information or materials needed: Neutral input 4
+  What this produces: Neutral output 4
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Recorded sample task 2 [task-2], Recorded sample task 3 [task-3]
+    Rule for continuing: A particular combination
+
+Task: Recorded sample task 5 [task-5]
+  Information or materials needed: Neutral input 5
+  What this produces: Neutral output 5
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+
+Task: Recorded sample task 6 [task-6]
+  Information or materials needed: Neutral input 6
+  What this produces: Neutral output 6
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+
+Task: Recorded sample task 7 [task-7]
+  Information or materials needed: Neutral input 7
+  What this produces: Neutral output 7
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+
+Task: Recorded sample task 8 [task-8]
+  Information or materials needed: Neutral input 8
+  What this produces: Neutral output 8
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+
+Task: Recorded sample task 9 [task-9]
+  Information or materials needed: Neutral input 9
+  What this produces: Neutral output 9
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+
+Task: Recorded sample task 10 [task-10]
+  Information or materials needed: Neutral input 10
+  What this produces: Neutral output 10
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+
+Task: Recorded sample task 11 [task-11]
+  Information or materials needed: Neutral input 11
+  What this produces: Neutral output 11
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+
+Task: Recorded sample task 12 [task-12]
+  Information or materials needed: Neutral input 12
+  What this produces: Neutral output 12
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Reviewer role
+    Methods: Reading it, Something else
+    Other checking method: Sample spot check
+    What is checked: Recorded result
+    When: Before use
+    What could happen if it is wrong: May need rework
+  Approval before the next action:
+    Who must approve: Owner role
+    Action needing approval: Approve proposed next action
+    What must wait: Do not send
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+
+Connections, branches and returns
+Key: rectangles are tasks; diamonds mark tasks with conditional paths; rounded boxes are recorded finishes; dashed boxes are gaps. Arrows show recorded connections only. Task-panel order does not mean sequence. Connection labels identify the matching text. Shortened labels are written in full there.
+C1 [connection-1]: Recorded sample task 1 [task-1] -> Recorded sample task 2 [task-2]; Next task
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C2 [connection-2]: Recorded sample task 1 [task-1] -> Recorded sample task 3 [task-3]; Parallel work
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C3 [connection-3]: Recorded sample task 2 [task-2] -> Recorded sample task 4 [task-4]; Conditional path
+  Applies when: If the sample needs checking
+  Work required before continuing: Recorded sample task 2 [task-2], Recorded sample task 3 [task-3]
+C4 [connection-4]: Recorded sample task 4 [task-4] -> Recorded sample task 1 [task-1]; Correction return
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C5 [connection-5]: Recorded sample task 4 [task-4] -> Linked sample task [other-task]; workflow: Separate linked workflow [workflow-2]; Existing task / workflow link
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C6 [connection-6]: Recorded sample task 5 [task-5] -> Next work unknown (recorded gap); Next work unknown
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C7 [connection-7]: Recorded sample task 12 [task-12] -> Workflow finished (recorded connection); Workflow finished
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+
+Shared people, tools and materials used here
+People
+  Id: person-1
+  Name: Sample person A
+  Role: Preparer
+  Id: person-2
+  Name: Sample person B
+  Role: Reviewer
+Tools
+  Id: tool-1
+  Name: Sample software
+  Business use: Sample work
+  Limitations: Client-reported unmet need
+Materials
+  Id: material-1
+  Name: Sample blank template
+  Kind: blank template
+  Version: 1
+  Location: Sample location
+  Id: material-2
+  Name: Sample completed document
+  Kind: completed document
+  Version: 2
+  Location: Separate sample location
+
+Workflow review
+One unknown next step remains
+Does this show how the work happens? What is missing or wrong?
+Task finished is the recorded confirmation only. It does not prove checks, approvals or missing facts.

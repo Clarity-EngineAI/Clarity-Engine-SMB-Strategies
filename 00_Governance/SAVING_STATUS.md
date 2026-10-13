@@ -52,3 +52,10 @@ One next task: Brad reviews 02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d
 
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
+
+
+## 13 October 2026 | S137 source baseline and local build
+
+Baseline content `bd2953285975730138811f2ea4b51412456297fb`, record `3fafd285ca6de3335f580c4a7b6571bde0a61397` verified; twenty named source/approval/start files restored from a fresh GitHub clone. Finished candidate group preparing on `codex/local-form-20261013-f8c1`, draft PR #3. Exact receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/BUILD_SAVE_RECEIPT.md` after verification. Reviewed CE-AWARENESS-136 activation included in this coordinated save.
+
+Dated remainder: .local runtime databases/access keys and runtime recovery, legacy image-bearing forms/two PNG sources with unconfirmed exact redistribution evidence, three navigation histories, earlier source maps/client evidence and unrelated mixed backlog remain local. No complete backup or off-device runtime recovery established. Exclusion does not cancel authority for the separate eligible source/candidate group. No failed upload so far. Source baseline two-commit sequence complete; build gets one content plus one record commit only. One next task: Brad reviews the built candidate.

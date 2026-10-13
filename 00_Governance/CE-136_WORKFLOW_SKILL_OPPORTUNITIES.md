@@ -1,0 +1,99 @@
+# Clarity Engine workflow and skill opportunities
+
+Use this list to turn useful working patterns into better instructions, templates or skills. A skill is a saved set of instructions for a recurring task. Start with the smallest change that helps.
+
+## During project work
+
+- At the start, check only open entries relevant to the current task.
+- Notice repeated steps, corrections, missing checks, work rebuilt from scratch and successful methods worth reusing.
+- Record a new opportunity only when it is likely to recur or one significant problem makes a reusable improvement worthwhile. Link the evidence. One observation is a lead, not proof of a pattern.
+- Update an existing entry instead of making a duplicate. Keep facts, estimates and suggestions distinct. Do not guess time saved.
+- At close-out, mention the strongest new or materially changed opportunity in one short bullet. Stay quiet when nothing useful has changed. Keep the agreed task first.
+
+Use evidence already available for the task. This is an active-session working habit. It does not watch the computer, read other chats, collect client records, run in the background or train the model. Here, improving or fine-tuning means refining the working method.
+
+## Choose the smallest useful improvement
+
+| Need | First choice |
+| --- | --- |
+| A rule we should follow every time | Improve the relevant project instruction. |
+| A repeated document shape | Improve or reuse a template. |
+| An existing skill almost fits | Propose a focused change or project reference for that skill. |
+| A repeatable task needs its own instructions and checks | Propose a narrowly scoped skill. |
+| A one-off task or a weak idea | Complete the task normally, or leave a short lead only if useful. |
+
+Before recommending a build, name the trigger, expected result, evidence, existing alternative, likely benefit, maintenance cost and a realistic check. Confirm current tool behaviour only when the proposal depends on it. A proposed skill must save more effort or prevent more rework than it adds.
+
+## Open opportunities
+
+### CE-OPP-136-01: Reliable project handovers
+
+**State:** Review. First recorded: 13 October 2026. Priority: first candidate for discussion. Build authority: NOT CONFIRMED.
+
+**Observed:** The [S128 record check](CE-128_SESSION_RECORD_RECONCILIATION_REVIEW.md) checked eighteen close-outs and repaired a missing checkpoint/prompt link pair. The [saving policy](CE-130_ROUTINE_SAVING_POLICY.md) adds a repeatable two-commit receipt and verification sequence. This session also encountered another session's editing/saving lock. These are separate evidence points; they do not prove a measured failure rate or time saving.
+
+**Proposal:** A project-specific handover skill that reads the current rules, prepares matching checkpoint/prompt routes, checks links and version consistency, and reports blocked steps honestly. Keep saving governed by the existing policy. A skill must never remove another session's lock on its own or widen upload scope.
+
+**Existing alternative:** AGENTS.md already specifies the close-out. Start by checking whether a concise template and link check would be enough. Do not copy the whole policy into a skill or create a second authority record.
+
+**Expected benefit:** Fewer missing links and less rebuilding of the same close-out procedure. Unmeasured.
+
+**Maintenance cost:** Update references and checks when governance paths or the saving policy change. Git writes and shared-file edits need careful handling; a read-only checker is the smaller first step.
+
+**Possible trigger/result:** A substantive Clarity Engine session is closing. Produce consistent handover files and a short report of checked paths, unresolved gates and actual save coverage.
+
+**Review check:** Use an isolated neutral example with a missing prompt link, mismatched manifest version and other-owner lock. The proposed helper should identify each problem, preserve earlier decisions and make no unauthorised write or push. A normal complete example should need no repair.
+
+**Next decision:** Decide whether to scope a template/checker or a skill. No implementation requested yet.
+
+### CE-OPP-136-02: Beginner discovery review
+
+**State:** Review. First recorded: 13 October 2026. Priority: second candidate. Build authority: NOT CONFIRMED.
+
+**Observed:** The [S126 correction review](../02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md) adds an answer for software doing the work and a conditional completion question for subtasks. The [S133 session additions](../02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/DISCOVERY_SESSION_ADDITIONS_REVIEW.md) apply business-first questions, answer reuse, solo completion and practical helper steps. The [S134 decisions](../02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md) separate wording acceptance from build permission. This is evidence of recurring design considerations, not evidence that participants have tested the wording.
+
+**Proposal:** A project reference or small companion skill for reviewing discovery material as an AI beginner. Check that each question has a clear purpose, can be answered without AI knowledge, allows an unknown answer where needed, reuses facts, and separates reviewing from permission to change. Report omissions and specific suggested corrections.
+
+**Existing alternative:** Use the available writing-clearly-and-concisely skill with the project's existing beginner rules. Add a companion only if that combination keeps missing project-specific needs. Do not change a global writing skill for one project.
+
+**Expected benefit:** Catch confusing or missing questions before another review round. Unmeasured.
+
+**Maintenance cost:** Keep examples and source references aligned with accepted question and permission decisions. Avoid turning pilot preferences into reusable standards.
+
+**Possible trigger/result:** New or revised discovery questions or helper notes need review. Produce a short evidence-based correction list, with approval states preserved.
+
+**Review check:** Use neutral examples containing an unexplained AI term, a repeated question, a missing unknown choice and wording that treats review as permission. Check a clear example too. A written read-through must not claim a participant trial.
+
+**Next decision:** Try existing guidance on the next authorised discovery review before deciding whether another skill is needed.
+
+## Keeping this list useful
+
+For a new entry record: ID/date, state, observed problem or successful method, source, proposed improvement, existing alternative, benefit, maintenance cost, trigger/result, review check and next decision. Link any agreed build scope and later results. Use Draft, Review, Approved or Superseded for assets; rejected or deferred proposals keep their Review history with a clear outcome. Do not repeatedly raise a deferred idea without new evidence or a request.
+
+Brad approves master standards. Observation and recommendations are authorised by the current request; this is not blanket permission to create, install or change future skills. Once a specific build is agreed, prepare and test it within that scope without requesting routine permission again. Keep reusable instructions free of client facts and confidential examples. Follow the project's shared-writer and saving controls.
+
+## Background record
+
+Asset CE-AWARENESS-136. Version 1.0. Status REVIEW. Date 13 October 2026, Pacific/Auckland. Approval authority Brad Friis. Task CE-AWARENESS-136; session CE-S136-AWARENESS-20261013-8f21.
+
+Authority: direct request to add awareness of working methods and look for skill-building opportunities. This authorises the project observation habit, evidence list and recommendations. The exact new wording remains Review. No new skill, framework, installation, schedule, settings change or model training is approved by this record.
+
+Location: `00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md`. Dependencies: AGENTS.md, existing governance and the linked reusable project evidence. Two internal candidate records; no client answers copied. Benefit estimates remain unmeasured.
+
+Implementation choice: keep the always-used trigger in AGENTS.md and details here. This follows [official guidance on project instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md), checked 13 October 2026. [Official skill guidance](https://learn.chatgpt.com/docs/build-skills), checked on the same date, supports focused reusable workflows and project-local skill folders. No skill folder or configuration is added in this task. Cross-tool adoption is unverified and requires each tool's own supported instructions.
+
+Activation and save state: see the [session checkpoint](Sessions/Checkpoints/2026-10-13-136-8f21_WORKFLOW_AWARENESS.md). The instruction insertion is prepared separately while another session owns the project lock. The list alone does not activate automatic session-start reading.
+
+
+## Coordinated activation | 13 October 2026
+
+CE-S137-LOCALBUILD-20261013-f8c1 coordinator preserved the interrupted S135 lock evidence, confirmed the owner idle and adopted continuation. The prepared awareness section is now inserted once in AGENTS.md before MODEL CHOICE; PROJECT_CONTEXT links this register. Brad explicitly authorised this coordinated handoff in Add workflow awareness. Earlier blocked/pending activation text is historical. Root remains sole shared writer and Git saver. Candidate skills remain Review without build authority. Actual remote coverage will be recorded in the S137 build receipt at close-out; activation is complete locally, saving not yet claimed. Future-session/cross-tool behaviour remains untested. One next business task stays the active local form build/review.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the working local form and confidentiality/export checks before use.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+S137 close-out: activation and shared registration complete locally. This named eligible file, AGENTS.md and PROJECT_CONTEXT are included in the coordinated candidate save; actual verified commit/restore coverage is recorded in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/BUILD_SAVE_RECEIPT.md`. Earlier local-only/pending activation statements remain historical. The three historical navigation files remain local. Next single task is S137 working-candidate review; candidate skill creation stays unapproved.

@@ -1,0 +1,21 @@
+{
+  "files": {
+    "Clarity-Engine-workflows-r7.pdf": {
+      "pages": 21,
+      "text_within_bounds": true,
+      "violations": []
+    },
+    "Clarity-Engine-discovery-r7.pdf": {
+      "pages": 29,
+      "text_within_bounds": true,
+      "violations": []
+    }
+  },
+  "current_contact_sheets": [
+    "Tests/exports/Clarity-Engine-workflows-r7-pages-001.png",
+    "Tests/exports/Clarity-Engine-workflows-r7-pages-017.png",
+    "Tests/exports/Clarity-Engine-discovery-r7-pages-001.png",
+    "Tests/exports/Clarity-Engine-discovery-r7-pages-017.png"
+  ],
+  "limits": "Every page rendered and text bounds checked; contact sheets require visual review. Not a physical-print or PDF accessibility certification."
+}
