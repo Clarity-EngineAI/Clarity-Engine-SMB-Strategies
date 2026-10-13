@@ -191,3 +191,8 @@ Dated exclusions: PROJECT_MANIFEST/NEXT_SESSION/NEXT_SESSION_MANIFEST histories;
 
 
 S150 content save verified: `289c6d17f061444084a3659f22c1383b8cf81ffc` at `2026-10-14T11:53:30.626233+13:00`; all twelve named paths restored from a fresh GitHub clone and matched. Private draft PR 16, based on S149; no merge. Receipt: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/SAVE_RECEIPT.md. One final five-path record commit ends this sequence; final identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fourteen distinct named paths total. Three historical navigation files/private/runtime/keys/binaries/before/raw/mixed backlog and nine prior technical-reference gaps remain local; not complete backup. Next: separately authorise the accepted bounded implementation.
+
+
+## S151 secure rehearsal | 14 October 2026
+
+Implementation prepared; required Chrome trust failed, rehearsal stopped and host trust removed. User paused for lunch. Scoped source/review/guide save preparing under D-SAVE-130-3f82 on codex/secure-rehearsal-20261014-2d7a; exact result in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S151-IMPLEMENT-20261014-2d7a/SAVE_RECEIPT.md` after verification. Two commits maximum; no merge. Three navigation histories, private operational/runtime/keys/links/certificates, before/raw/screenshots, public Desktop bundle subject to existing iCloud sync, binaries/rights gaps, nine prior guide technical-reference gaps and mixed backlog remain outside this Git save. No complete backup or private recovery claim. No upload failure at preparation. Next: Brad reviews the exact trust revision after lunch.

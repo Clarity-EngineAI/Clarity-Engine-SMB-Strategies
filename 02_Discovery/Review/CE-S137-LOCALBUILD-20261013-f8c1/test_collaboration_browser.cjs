@@ -2,7 +2,7 @@
 const {chromium}=require(process.env.CE_PLAYWRIGHT_MODULE||'/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const fs=require('fs');const assert=require('node:assert/strict');
 const config=JSON.parse(fs.readFileSync(process.env.CE_COLLAB_TEST_CONFIG||'/tmp/ce-collaboration-browser.json'));
-const output=process.env.CE_COLLAB_TEST_OUTPUT||'revisions/CE-S147-COLLAB-20261014-e5a1/local-evidence/browser';fs.mkdirSync(output,{recursive:true});
+const output=process.env.CE_COLLAB_TEST_OUTPUT||config.folder+'/browser-checks';fs.mkdirSync(output,{recursive:true});
 (async()=>{const browser=await chromium.launch({headless:true,executablePath:process.env.CE_CHROME_PATH||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});const ac=await browser.newContext({viewport:{width:1440,height:1000}}),cc=await browser.newContext({viewport:{width:1440,height:1000}});const a=await ac.newPage(),c=await cc.newPage();const errors=[];for(const page of [a,c])page.on('pageerror',e=>errors.push(e.message));
 try{
  await a.goto(config.admin);await c.goto(config.client);
@@ -17,7 +17,8 @@ try{
    assert.match(await page.locator('#shared-response').textContent(),new RegExp(config.response));
    assert.match(await page.locator('#shared-response').textContent(),/same client response/);
    assert.match(await page.locator('#shared-response').textContent(),/managed business record stays separate/);
-   assert.match(await page.locator('#shared-response').textContent(),/only on the computer running the form/);
+   assert.match(await page.locator('#shared-response').textContent(),config.secure_rehearsal?/only on the two agreed computers/:/only on the computer running the form/);
+   if(config.secure_rehearsal){assert.equal(await page.evaluate(()=>window.isSecureContext),true);assert.match(await page.evaluate(()=>crypto.randomUUID()),/^[a-f0-9-]{36}$/);}
  }
  await a.screenshot({path:output+'/opening-brad.png',fullPage:true});await c.screenshot({path:output+'/opening-client.png',fullPage:true});
  const field=(page,id)=>page.locator('[data-shared-fields]').filter({has:page.locator('#question-'+id.replaceAll('.','-'))});
@@ -67,4 +68,4 @@ try{
  const managed=await a.evaluate(async()=>(await (await fetch('/api/record')).json()).answers['business.name'].value);
  assert.equal(managed,'Sample Service Workshop');
  assert.equal(errors.length,0,errors.join('\n'));fs.writeFileSync(output+'/RESULTS.json',JSON.stringify({passed:true,checks:['one-link admin sign-in selects response','distinct role/business/response/local-only labels','managed return and separation','two independent sessions','parallel fields','saved update polling','presence and lock contention','active draft and caret preservation','offline retry','reload draft recovery','stale conflict review and recovery','lost confirmation idempotent retry','real stale-lock expiry','admin consent denied','conditional hide/show retention','stable repeated field','plain history labels and values','history restore interface','desktop/mobile render and visible save status'],pageErrors:errors},null,2));console.log('Browser collaboration checks PASS');
-}catch(error){fs.writeFileSync(output+'/FAILURE.json',JSON.stringify({error:error.message,notice:await c.locator('#notice').textContent(),state:await c.locator('#save-state').textContent(),errors},null,2));await c.screenshot({path:output+'/failure.png',fullPage:true});throw error;}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
+}catch(error){fs.writeFileSync(output+'/FAILURE.json',JSON.stringify({error:error.message,notice:await c.locator('#notice').textContent({timeout:1000}).catch(()=>null),state:await c.locator('#save-state').textContent({timeout:1000}).catch(()=>null),errors},null,2));await c.screenshot({path:output+'/failure.png',fullPage:true}).catch(()=>{});throw error;}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
