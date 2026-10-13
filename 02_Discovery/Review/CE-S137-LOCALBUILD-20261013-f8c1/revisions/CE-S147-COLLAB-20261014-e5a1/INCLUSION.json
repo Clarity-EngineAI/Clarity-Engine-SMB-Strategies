@@ -1,0 +1,45 @@
+{
+  "session": "CE-S147-COLLAB-20261014-e5a1",
+  "authority": "D-SAVE-130-3f82",
+  "paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/collaboration.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration_browser.cjs",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/collaboration_demo.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/DECISION.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-147-e5a1_COLLABORATIVE_EDITING.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-147-e5a1_CE-R147-COLLAB.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "eligibility": "Own-authored reusable code, synthetic fixtures and neutral governance; no client answers, credential values or newly redistributed binaries. Existing application dependencies remain as previously recorded. Full files reviewed.",
+  "excluded": [
+    "three historical navigation files",
+    "private runtime databases and access keys",
+    "confidential client material",
+    "raw and before evidence",
+    "screenshots and binary/licensed assets",
+    "unrelated mixed backlog"
+  ],
+  "remote_preflight": {
+    "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+    "private": true,
+    "permission": "ADMIN",
+    "hooks": 0,
+    "workflows": 0,
+    "deployments": 0,
+    "pages": "404",
+    "local_active_hooks": 0,
+    "app_installation_inventory": "unavailable; not assumed empty"
+  },
+  "return_point": "local-evidence/before; no real database opened or migrated",
+  "save_state": "prepared; exact verification follows"
+}

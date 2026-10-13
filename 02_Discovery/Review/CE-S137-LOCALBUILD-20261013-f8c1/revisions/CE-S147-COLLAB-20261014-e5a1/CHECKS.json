@@ -1,0 +1,68 @@
+{
+  "asset": "CE-COLLAB-147",
+  "version": "1.1",
+  "status": "Review",
+  "date": "2026-10-14",
+  "authority": "D-COLLAB-147-e5a1",
+  "existing_tests": {
+    "cases": 66,
+    "result": "PASS",
+    "runtime": "bundled Python 3.12"
+  },
+  "collaboration_tests": {
+    "cases": 16,
+    "result": "PASS"
+  },
+  "combined_tests": {
+    "cases": 82,
+    "result": "PASS"
+  },
+  "browser": {
+    "passed": true,
+    "checks": [
+      "two independent sessions",
+      "parallel fields",
+      "saved update polling",
+      "presence and lock contention",
+      "active draft and caret preservation",
+      "offline retry",
+      "reload draft recovery",
+      "stale conflict review and recovery",
+      "lost confirmation idempotent retry",
+      "real stale-lock expiry",
+      "admin consent denied",
+      "conditional hide/show retention",
+      "stable repeated field",
+      "plain history labels and values",
+      "history restore interface",
+      "desktop/mobile render and visible save status"
+    ],
+    "pageErrors": []
+  },
+  "visual_review": {
+    "desktop": "1440 px inspected",
+    "mobile": "390 px inspected; visible save status; no horizontal overflow",
+    "limits": [
+      "not participant trial",
+      "not full accessibility certification",
+      "not two physical devices",
+      "not Safari or Firefox"
+    ]
+  },
+  "return_point": "local-evidence/before",
+  "original_private_runtime_files": 19,
+  "original_private_runtime_unchanged": true,
+  "schema": "six additive tables; old six tables untouched by migration; business identity survives complete database copy",
+  "production_data_changed": false,
+  "original_services_restarted": false,
+  "installed_or_configured": false,
+  "published": false,
+  "authentication": "credential principal and per-browser authenticated editor; no verified human/email identity",
+  "hosting": "unchanged loopback-only; separate computer access pending",
+  "limits": [
+    "real-client operating/privacy readiness remains pending",
+    "local drafts require protected device and retention decisions",
+    "scoped source save is not complete backup"
+  ],
+  "copy_review": "History/recovery labels and original answer values are readable; JSON wrappers and internal question paths hidden. Full browser flow repeated after correction. Backend unchanged since the combined 82-case PASS."
+}

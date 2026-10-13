@@ -4,6 +4,7 @@ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 import model, policies
+from collaboration import Collaboration, Rejected
 ROOT=Path(__file__).resolve().parent
 model.add_full_questions(ROOT/'full-questions.json')
 TERMS_KEYS=['information','purpose','readers','storage','retention','restrictions','help','alternatives']
@@ -48,7 +49,7 @@ class Store:
 class Conflict(Exception):pass
 class App:
     def __init__(self,path,port):
-        self.store=Store(path);self.port=port;self.sessions={};self.admin_key=secrets.token_urlsafe(32);self.admin_hash=tokenhash(self.admin_key)
+        self.store=Store(path);self.port=port;self.sessions={};self.admin_key=secrets.token_urlsafe(32);self.admin_hash=tokenhash(self.admin_key);self.collaboration=Collaboration(self)
         path.with_suffix('.admin-key').write_text(self.admin_key);os.chmod(path.with_suffix('.admin-key'),0o600)
     def login(self,key):
         if hmac.compare_digest(tokenhash(key),self.admin_hash):role,id='admin',''
@@ -181,11 +182,18 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(200,(ROOT/'web'/name).read_bytes(),mime)
         s,a=self.session()
         if write and not hmac.compare_digest(self.headers.get('X-CSRF-Token',''),s['csrf']):raise PermissionError('The form session changed. Reopen the page before saving.')
+        if path.startswith('/api/collab/'):
+            return self.send(200,app.collaboration.handle(path,write,s,a,q,self.body() if write else None))
         if path=='/api/session' and not write:
-            return self.send(200,dict(role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
+            return self.send(200,dict(collaborative=bool(a and app.collaboration.enabled(a['id'])),role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
         if path=='/api/record' and not write:return self.send(200,app.visible(a))
         data=self.body() if write else None
         if path=='/api/save' and write:
+            if a and app.collaboration.enabled(a['id']):
+                allowed=[d['id'] for d in app.visible_fields(a)]
+                incoming=model.validate(data.get('record'),allowed,assigned=not bool(a.get('workflow_record') and a['role']=='owner'))
+                app.collaboration.retain_conflict(a['id'],dict(legacy_record=incoming),store.own(a)['revision'])
+                raise Rejected('This response uses shared field saves. Your incoming answers were kept separately for review. Preserve your screen draft, then reopen the shared response.',status=409)
             allowed=[d['id'] for d in app.visible_fields(a)]
             graph_allowed=bool(a and a['role']=='owner' and a.get('workflow_record'))
             incoming=model.validate(data.get('record'),allowed,assigned=bool(a) and not graph_allowed);current=app.visible(a) if graph_allowed else store.own(a) if a else store.record()
@@ -277,6 +285,7 @@ class Handler(BaseHTTPRequestHandler):
     def run_dispatch(self,write=False):
         try:
             with self.server.app.store.lock:self.dispatch(write)
+        except Rejected as e:self.send(e.status,e.payload)
         except PermissionError as e:self.send(403,{'error':str(e)})
         except Conflict as e:self.send(409,{'error':str(e)})
         except (ValueError,TypeError,KeyError,OverflowError) as e:self.send(400,{'error':str(e) if isinstance(e,ValueError) else 'The submitted record is incomplete or invalid. The previous save remains available.'})
