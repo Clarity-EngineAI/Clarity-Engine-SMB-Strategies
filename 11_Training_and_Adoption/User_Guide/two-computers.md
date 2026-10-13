@@ -1,6 +1,6 @@
 # Clarity Engine | Work from two computers
 
-This helps Brad choose the next access step. You need to know whether both people will be in the same place, which computers they will use and who manages their network. The connection has not been set up, so these are preparation steps.
+This helps Brad choose and check access from two computers. The connection check stopped because Chrome did not trust the certificate. Use the existing single-computer route until the connection method is reviewed.
 
 ## What works today
 
@@ -27,7 +27,7 @@ This helps Brad choose the next access step. You need to know whether both peopl
 
 **If it does not work:** Keep the local route. Do not turn off access checks, expose the form publicly or switch to an unencrypted address to make it connect. Ask the authorised helper to investigate.
 
-**Help and checks:** Start with the network owner or authorised IT helper; form help is support@clarityengine.co.nz. Only two browser sessions on one computer have been tested. Cloudflare, remote hosting and two physical devices have not been implemented or tested. A connection back to Brad's computer would still depend on it staying on and connected.
+**Help and checks:** Start with the network owner or authorised IT helper; form help is support@clarityengine.co.nz. Two browser sessions on one computer pass the local checks. The attempted secure connection failed Chrome’s certificate check and was stopped. Two physical devices, Cloudflare and remote hosting have not passed setup checks. A connection back to Brad's computer would still depend on it staying on and connected.
 
 [Back to main menu](../../USER_GUIDE.md)
 
@@ -36,7 +36,7 @@ This helps Brad choose the next access step. You need to know whether both peopl
 Brad has chosen two MacBooks on the home/office Wi-Fi, Chrome on both and made-up information. Brad will operate both. The current MacBook holds the practice record; the second uses the client view.
 
 1. Review the [agreed access plan](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/ACCESS_DECISION_REVIEW.md).
-2. Give separate permission for the exact setup work before it begins. The design is agreed; the connection is not running.
+2. The setup work was authorised. It is now stopped because Chrome rejected the certificate. Review the changed connection method before another run.
 3. During setup, have the helper check the exact address, temporary certificate trust and both roles. The rehearsal stops automatically after at most 60 minutes.
 4. At the end, withdraw client access, stop the practice service and remove its temporary certificate trust from both Macs. Check the existing form still works.
 
@@ -46,8 +46,25 @@ Brad has chosen two MacBooks on the home/office Wi-Fi, Chrome on both and made-u
 
 [Back to main menu](../../USER_GUIDE.md)
 
+## Check the stopped certificate setup
+
+The temporary service is stopped. This Mac's temporary certificate trust has been removed. Nothing needs installing while the second Mac updates.
+
+1. On this Mac's Desktop, find **Clarity Engine Second Mac Setup-20261014-2d7a**. The folder is open in Finder.
+2. Leave **Trust this certificate.command** alone. It is disabled because the connection check failed.
+3. If you already ran an earlier copy on the second Mac, open **Remove certificate trust.command** there. Tell the helper whether it reports that trust was removed. If you never ran it, there is nothing to remove on that Mac.
+4. After lunch, review the helper's proposed connection change before starting a fresh rehearsal.
+
+**Check and expected result:** No rehearsal service is running. No certificate warning has been bypassed. The helper has checked removal on the first Mac; the second Mac needs your report only if trust was applied there.
+
+**If you need help:** Leave the files in place and ask the helper to walk through the next step with you. Do not change broad certificate settings. The folder contains the public certificate and instructions only; the private key and sign-in links stay with the helper.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ## Background and technical details
 
+- [Current connection result and next review](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S151-IMPLEMENT-20261014-2d7a/BACKGROUND_REVIEW.md)
+- [Exact proposed certificate trust change](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S151-IMPLEMENT-20261014-2d7a/ACCESS_ADJUSTMENT_REVIEW.md)
 - [Two-computer access, identity and bounded rehearsal proposal](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/ACCESS_REVIEW.md)
 - [Real-client handling and recovery requirements](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/READINESS_REVIEW.md)
 

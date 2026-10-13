@@ -1,0 +1,129 @@
+{
+  "task": "CE-S151-IMPLEMENT-20261014-2d7a",
+  "commit": "a30948cbe8aaec39e08be2ea06d00f752c988ed0",
+  "branch": "codex/secure-rehearsal-20261014-2d7a",
+  "verified_at": "2026-10-14T12:24:48.217801+13:00",
+  "result": "PASS",
+  "method": "fresh network GitHub clone; exact branch commit, full named bytes/SHA256/Git blobs; UTF8 and JSON readback",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+      "bytes": 30839,
+      "sha256": "8eb938b8735d109ff8c9b6b2018ed6d641f4299bae03fed708cf33aa80371173",
+      "git_blob": "1075384e25cff06cb1f30b5b2867325aa0f635a0",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/rehearsal.py",
+      "bytes": 12306,
+      "sha256": "d7e80254bbb2744bdf1fc0c42db847a98bb2550e26075fb950bb741b649fa516",
+      "git_blob": "8a8003caa7494b1baab77dac37110031a45f6b76",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_rehearsal.py",
+      "bytes": 7164,
+      "sha256": "9d09c7f89ffa2f0007581b130739c8411b42e50196317c4523d5d0b83fa290b6",
+      "git_blob": "4fa32d58c1138f15890b7fc7fde1a33efc9ec3c2",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration_browser.cjs",
+      "bytes": 12015,
+      "sha256": "affa8eee9af11631744ddd531462ce03478f418fe99245793a502fba98279340",
+      "git_blob": "c9f27ff540c46d9842a6119ddca223a6f0962f3b",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+      "bytes": 75927,
+      "sha256": "a5868d67288739c996901dffdcba9ea60773ea98fc4987c62f908f84a9672f0b",
+      "git_blob": "baedec5bf4ced6b8ebd2569550ff40b6a6af0ee3",
+      "result": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 3511,
+      "sha256": "e059aeb97c97304ebf19c228e641e3f8697cbc9961e09ccf80afca4f6fdb16ce",
+      "git_blob": "138cacc274cdfe0d989e0a962a22a6ce8f64b292",
+      "result": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/two-computers.md",
+      "bytes": 6600,
+      "sha256": "ddec6755258d3e67e514bfe84fd270039a7e05d21bbd8000eb7de3382774b748",
+      "git_blob": "c23cd0a56667cd7c4faeec433f5f04cef5a9653b",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 23987,
+      "sha256": "54e0b2b6c74a7131591d5807361c036c82e4fa8d04abc68926ce567dc1bb0c4b",
+      "git_blob": "0c5fbf8c54d48328949ff28fa2e7b05b4bbb46c4",
+      "result": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 94266,
+      "sha256": "9f869fa888434259a0569e4b185862543f44c740a8f6b161c221ea17a8a45709",
+      "git_blob": "f46ab3996526915b74ff51752451f503ed6c5c16",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 34006,
+      "sha256": "238d257eb2769c3390087539f60fda09a6af26223a2bc18014dc61b959c8b354",
+      "git_blob": "a6a51c2ad7d838059b21beed734a5ad17dab1251",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S151-IMPLEMENT-20261014-2d7a/BACKGROUND_REVIEW.md",
+      "bytes": 7736,
+      "sha256": "e8d75c9fc30980905733336259b3bcaf2d43c75081a68df39ff499b512a1ecff",
+      "git_blob": "5353b305e3e7044999595064ed17eb9ba1e6ab19",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S151-IMPLEMENT-20261014-2d7a/ACCESS_ADJUSTMENT_REVIEW.md",
+      "bytes": 3626,
+      "sha256": "d453361c48978de89fa77d614dd46d133808ee89d09accd423e9dbb90503b152",
+      "git_blob": "ca737b6160405e72fd65b837d5101d04ca0346f1",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S151-IMPLEMENT-20261014-2d7a/CHECKS.json",
+      "bytes": 1548,
+      "sha256": "107736003fd18d59f27c7e05c2df6f2250dc3c9cc35db7ab8dfa56e58ee140b5",
+      "git_blob": "f599bc017c38e5288aa2f07d6a216bc1b4f4a799",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S151-IMPLEMENT-20261014-2d7a/PREFLIGHT.json",
+      "bytes": 811,
+      "sha256": "7600472b2ab85fa1a997e8565d99fe2c1b025984fd78921ab8aeac828e7d7868",
+      "git_blob": "4fdb7f3495e90d64c6d1453aa6ead792fc2af59d",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S151-IMPLEMENT-20261014-2d7a/INCLUSION.json",
+      "bytes": 2880,
+      "sha256": "6ab92db4b56c2cfc4ee1f74346bfbea11b352874ba2b51dba223fe0a9a235a27",
+      "git_blob": "10199db6fcbb8aa7f392d2d5f63b0afa09d9a5ba",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-151-2d7a_SECURE_REHEARSAL.md",
+      "bytes": 3380,
+      "sha256": "0df83117f43f44d2f7a1cad631a2fefbc126191697c76013f62e4d0fc0baf10b",
+      "git_blob": "b6ec4a4479fe6a6b9aee42c106b9d676594448e3",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-151-2d7a_CE-R151-SECURE-REHEARSAL.md",
+      "bytes": 4246,
+      "sha256": "e483a572bae4794d051483d397b5bbdea7b22866de97bfb89114c423f7b3d989",
+      "git_blob": "65e83ff83cc46718b8a0e036cab3ff57eb343219",
+      "result": "PASS"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 Practical instructions for Brad. Choose a topic or go straight to a subtopic. These are operating instructions for this workspace; a later client guide will contain only that client's checked setup and lessons.
 
-The form currently runs on Brad's computer. Two-computer access and Cloudflare are not set up. Real-client use still needs the handling and recovery checks completed. Setup and support sections explain preparation where a working procedure is not yet available.
+The form currently runs on Brad's computer. The two-computer connection check failed and is stopped. Cloudflare is not set up. Real-client use still needs the handling and recovery checks completed. Setup and support sections explain preparation where a working procedure is not yet available.
 
 - [Understand the service and start a client](11_Training_and_Adoption/User_Guide/service-and-onboarding.md)
   - [Delivery stages](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#delivery-stages)
@@ -18,6 +18,7 @@ The form currently runs on Brad's computer. Two-computer access and Cloudflare a
   - [What works today](11_Training_and_Adoption/User_Guide/two-computers.md#what-works-today)
   - [Choose an access route, including Cloudflare](11_Training_and_Adoption/User_Guide/two-computers.md#choose-an-access-route)
   - [Plan your MacBook rehearsal](11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal)
+  - [Check the stopped certificate setup](11_Training_and_Adoption/User_Guide/two-computers.md#check-the-stopped-certificate-setup)
 - [Prepare the client's AI setup and business knowledge](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md)
   - [Prepare accounts and setup choices](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-accounts-and-setup-choices)
   - [Choose information and Projects](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#choose-information-and-projects)

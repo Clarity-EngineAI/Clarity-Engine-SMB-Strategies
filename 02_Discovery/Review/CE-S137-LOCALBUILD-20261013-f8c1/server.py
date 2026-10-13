@@ -49,7 +49,7 @@ class Store:
 class Conflict(Exception):pass
 class App:
     def __init__(self,path,port):
-        self.store=Store(path);self.port=port;self.sessions={};self.admin_key=secrets.token_urlsafe(32);self.admin_hash=tokenhash(self.admin_key);self.collaboration=Collaboration(self)
+        self.store=Store(path);self.port=port;self.origin=f'http://127.0.0.1:{port}';self.secure=False;self.cookie_name='ce_session_'+str(port);self.sessions={};self.admin_key=secrets.token_urlsafe(32);self.admin_hash=tokenhash(self.admin_key);self.collaboration=Collaboration(self)
         path.with_suffix('.admin-key').write_text(self.admin_key);os.chmod(path.with_suffix('.admin-key'),0o600)
     def login(self,key):
         if hmac.compare_digest(tokenhash(key),self.admin_hash):role,id='admin',''
@@ -147,7 +147,7 @@ class Handler(BaseHTTPRequestHandler):
         for k,v in (headers or {}).items():self.send_header(k,v)
         self.end_headers();self.wfile.write(body)
     def session(self):
-        jar=http.cookies.SimpleCookie();jar.load(self.headers.get('Cookie',''));name='ce_session_'+str(self.server.app.port);sid=jar[name].value if name in jar else '';s=self.server.app.sessions.get(sid)
+        jar=http.cookies.SimpleCookie();jar.load(self.headers.get('Cookie',''));name=self.server.app.cookie_name;sid=jar[name].value if name in jar else '';s=self.server.app.sessions.get(sid)
         if not s or s['expires']<time.time():raise PermissionError('Open your current Clarity Engine access link to continue.')
         if s['id']:
             a=self.server.app.store.assignment(s['id'])
@@ -165,8 +165,12 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError,UnicodeError):raise ValueError('This record could not be read. The previous saved version is unchanged.')
     def dispatch(self,write=False):
         app=self.server.app;store=app.store;url=urlparse(self.path);path=url.path;q=parse_qs(url.query)
-        if self.headers.get('Host')!=f'127.0.0.1:{app.port}':raise PermissionError('Use the local Clarity Engine address.')
-        if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{app.port}']:raise PermissionError('This request came from another website.')
+        hosts=self.headers.get_all('Host',[]);origins=self.headers.get_all('Origin',[])
+        if hosts!=[urlparse(app.origin).netloc]:raise PermissionError('Use the Clarity Engine address supplied for this session.')
+        if len(origins)>1 or origins and origins[0]!=app.origin:raise PermissionError('This request came from another website.')
+        if any(self.headers.get_all(k) for k in ['Forwarded','X-Forwarded-For','X-Forwarded-Host','X-Forwarded-Proto']):raise PermissionError('Forwarded requests are unavailable.')
+        if self.headers.get_all('Transfer-Encoding') or len(self.headers.get_all('Content-Length',[]))>1:raise ValueError('The request length is invalid.')
+        if app.secure and (getattr(self.server,'stopped',False) or time.monotonic()>=self.server.deadline):raise PermissionError('This rehearsal has ended.')
         if path=='/access' and not write:
             sid=app.login(q.get('key',[''])[0])
             if not sid:return self.send(403,opening_help('This access link is invalid or has been withdrawn.'),'text/html; charset=utf-8')
@@ -177,7 +181,7 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send(403,opening_help('This shared response is unavailable for this access link. Ask Clarity Engine for the current link.'),'text/html; charset=utf-8')
                 # Selection is a local route only. The collaboration API still checks permission.
                 destination='/?'+urlencode({'response':response})
-            return self.send(303,b'','text/plain',{'Location':destination,'Set-Cookie':f'ce_session_{app.port}={sid}; HttpOnly; SameSite=Strict; Path=/'})
+            return self.send(303,b'','text/plain',{'Location':destination,'Set-Cookie':f'{app.cookie_name}={sid}; HttpOnly; SameSite=Strict; Path=/'+('; Secure' if app.secure else '')})
         if path=='/health' and not write:
             return self.send(200,{'application':'clarity-discovery','version':'1.1','record_id':tokenhash(str(store.path.resolve()))})
         if path=='/assets/clarity-engine-logo.png' and not write:
@@ -192,7 +196,7 @@ class Handler(BaseHTTPRequestHandler):
         if path.startswith('/api/collab/'):
             return self.send(200,app.collaboration.handle(path,write,s,a,q,self.body() if write else None))
         if path=='/api/session' and not write:
-            return self.send(200,dict(collaborative=bool(a and app.collaboration.enabled(a['id'])),role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
+            return self.send(200,dict(secure_rehearsal=app.secure,collaborative=bool(a and app.collaboration.enabled(a['id'])),role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
         if path=='/api/record' and not write:return self.send(200,app.visible(a))
         data=self.body() if write else None
         if path=='/api/save' and write:
@@ -259,7 +263,7 @@ class Handler(BaseHTTPRequestHandler):
             terms=app.check_terms(data.get('terms'));id='a_'+secrets.token_hex(12);key=secrets.token_urlsafe(32)
             a=dict(id=id,name=model.text(data.get('name',''),160),role=role,fields=fields,shared={k:copy.deepcopy(master['answers'][k]) for k in shared if k in master['answers']},source_revision=master['revision'],terms=terms,active=True,downloads=False,download_workflows=[],workflow_ids=workflow_ids,workflow_record=app.workflow_subset(app.permitted(master),workflow_ids) if workflow_ids else None)
             if not a['name'].strip():raise ValueError('Give this assignment a recipient label. A role is enough.')
-            store.db.execute('INSERT INTO assignments VALUES (?,?,?)',(id,tokenhash(key),dumps(a)));store.db.commit();return self.send(200,{'url':f'http://127.0.0.1:{app.port}/access?key={key}','id':id,'message':'Local assigned view created. A named participant receives no automatic access. This link works only on this computer.'})
+            store.db.execute('INSERT INTO assignments VALUES (?,?,?)',(id,tokenhash(key),dumps(a)));store.db.commit();return self.send(200,{'url':f'{app.origin}/access?key={key}','id':id,'message':('Assigned view created. Keep this link private; it works only during this rehearsal on the two agreed computers.' if app.secure else 'Local assigned view created. A named participant receives no automatic access. This link works only on this computer.')})
         if path=='/api/assignments' and not write:
             rows=[]
             for raw, in store.db.execute('SELECT data FROM assignments'):
