@@ -1,0 +1,159 @@
+{
+  "session": "CE-S131-GOVSAVE-20261013-b61e",
+  "checked_at": "2026-10-13T14:53:20.883926+13:00",
+  "live_github": {
+    "repo": {
+      "full_name": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+      "private": true,
+      "has_pages": false,
+      "default_branch": "main",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
+    "workflows": {
+      "total_count": 0
+    },
+    "runs": {
+      "total_count": 0
+    },
+    "hooks": [],
+    "deployments": [],
+    "prs": [
+      {
+        "number": 2,
+        "state": "open",
+        "draft": true,
+        "html_url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/2",
+        "title": "Record routine saving authority and verify a small governance save",
+        "head": "dbae570011b608cc65ed4e2e6db6fb088d3fd1f6",
+        "branch": "codex/routine-saving-20261013-3f82",
+        "base": "main"
+      },
+      {
+        "number": 1,
+        "state": "open",
+        "draft": true,
+        "html_url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/1",
+        "title": "Map Clarity Engine as a linked beginner-friendly diagram",
+        "head": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+        "branch": "codex/the-machine-diagram-20261010",
+        "base": "main"
+      }
+    ],
+    "refs": [
+      {
+        "ref": "refs/heads/codex/routine-saving-20261013-3f82",
+        "sha": "dbae570011b608cc65ed4e2e6db6fb088d3fd1f6"
+      },
+      {
+        "ref": "refs/heads/codex/the-machine-diagram-20261010",
+        "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1"
+      },
+      {
+        "ref": "refs/heads/main",
+        "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+      }
+    ],
+    "user": {
+      "login": "Clarity-EngineAI"
+    }
+  },
+  "branch_treatment": "Reuse clean isolated saving worktree and existing draft PR #2; no new branch/PR or diagram changes.",
+  "active_hooks": [],
+  "custom_hooks_path": false,
+  "apps_ui": {
+    "checked_at": "2026-10-13T14:53:20.884140+13:00",
+    "source": "Signed-in Edge repository settings/installations, read-only",
+    "installed": [
+      "ChatGPT Codex Connector",
+      "Claude"
+    ],
+    "SonarCloud": "Absent",
+    "permissions": "No change; detailed permission descriptions last checked in S130, not fully re-read this session."
+  },
+  "limitations": [
+    "External OAuth consumers, hosting dashboards and app event subscriptions remain incompletely mapped.",
+    "Only project-authored non-sensitive Markdown/JSON included; no code, workflow, website, client content or binary change.",
+    "In-app browser was signed out; signed-in Edge supplied app listing. No login or settings changes."
+  ],
+  "previous_save_restore": {
+    "commit": "dbae570011b608cc65ed4e2e6db6fb088d3fd1f6",
+    "files": 12,
+    "fresh_network_clone": "PASS: all hashes match prior final record; all UTF-8 and JSON readable."
+  },
+  "root_preservation": {
+    "head": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+    "index_sha256": "c84e152f779319190bb8c831abc043235b0b090974e8e4cd7b380d6a7595d59c"
+  },
+  "reviewed_historical_files": [
+    {
+      "path": "00_Governance/CE-128_SESSION_RECORD_RECONCILIATION_REVIEW.md",
+      "sha256": "1aef373c41700e8609715c336db132889952d14da72be8df925192225f29bbbd",
+      "bytes": 5978,
+      "privacy": "Full text read: governance, source routes and historical approvals only; no client responses, private contacts or credentials.",
+      "rights": "Project-authored session prose; no copied licensed binary or third-party long-form content.",
+      "status": "Preserved byte-for-byte; historical Review and former permission limits retained.",
+      "dependencies": "Referenced local evidence is not an executable/binary dependency; evidence outside the explicit group remains local, not independently restored or re-tested."
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-126_GITHUB_WORKFLOW_PLAN.md",
+      "sha256": "39e5c58fd452d49674000beee3953535f25f1354a4a32062fd1f53fb1b9e7ac0",
+      "bytes": 1579,
+      "privacy": "Full text read: governance, source routes and historical approvals only; no client responses, private contacts or credentials.",
+      "rights": "Project-authored session prose; no copied licensed binary or third-party long-form content.",
+      "status": "Preserved byte-for-byte; historical Review and former permission limits retained.",
+      "dependencies": "Referenced local evidence is not an executable/binary dependency; evidence outside the explicit group remains local, not independently restored or re-tested."
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-126_CE-R126-GITHUB.md",
+      "sha256": "87229f0a6376f2687ed0a8b9e110625fa6524ce1db98738d9daab2b9160aa1c9",
+      "bytes": 1566,
+      "privacy": "Full text read: governance, source routes and historical approvals only; no client responses, private contacts or credentials.",
+      "rights": "Project-authored session prose; no copied licensed binary or third-party long-form content.",
+      "status": "Preserved byte-for-byte; historical Review and former permission limits retained.",
+      "dependencies": "Referenced local evidence is not an executable/binary dependency; evidence outside the explicit group remains local, not independently restored or re-tested."
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-128-6e2a_SESSION_RECORD_RECONCILIATION.md",
+      "sha256": "e96b96ea8b46d748b10aacbf6281f460a39b3d12f236ced114efeb604b838d23",
+      "bytes": 2575,
+      "privacy": "Full text read: governance, source routes and historical approvals only; no client responses, private contacts or credentials.",
+      "rights": "Project-authored session prose; no copied licensed binary or third-party long-form content.",
+      "status": "Preserved byte-for-byte; historical Review and former permission limits retained.",
+      "dependencies": "Referenced local evidence is not an executable/binary dependency; evidence outside the explicit group remains local, not independently restored or re-tested."
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-128-6e2a_CE-R128-RECORDS.md",
+      "sha256": "c759908518dbfd56b5565a1344250fe279fc3e395be90216818a4bfd01d33de3",
+      "bytes": 3818,
+      "privacy": "Full text read: governance, source routes and historical approvals only; no client responses, private contacts or credentials.",
+      "rights": "Project-authored session prose; no copied licensed binary or third-party long-form content.",
+      "status": "Preserved byte-for-byte; historical Review and former permission limits retained.",
+      "dependencies": "Referenced local evidence is not an executable/binary dependency; evidence outside the explicit group remains local, not independently restored or re-tested."
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_REVIEW.md",
+      "sha256": "ef434f862628fb13fd113a1d259c1dee3f4e0a7797874300c99959762accbdfd",
+      "bytes": 4389,
+      "privacy": "Full text read: governance, source routes and historical approvals only; no client responses, private contacts or credentials.",
+      "rights": "Project-authored session prose; no copied licensed binary or third-party long-form content.",
+      "status": "Preserved byte-for-byte; historical Review and former permission limits retained.",
+      "dependencies": "Referenced local evidence is not an executable/binary dependency; evidence outside the explicit group remains local, not independently restored or re-tested."
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-129-9d71_CE-R129-GITHUB-STRATEGY.md",
+      "sha256": "623cbaaffb38698f90058914d80176e29cf309ef1dddbd87f515a399b60454ec",
+      "bytes": 4648,
+      "privacy": "Full text read: governance, source routes and historical approvals only; no client responses, private contacts or credentials.",
+      "rights": "Project-authored session prose; no copied licensed binary or third-party long-form content.",
+      "status": "Preserved byte-for-byte; historical Review and former permission limits retained.",
+      "dependencies": "Referenced local evidence is not an executable/binary dependency; evidence outside the explicit group remains local, not independently restored or re-tested."
+    }
+  ]
+}
