@@ -1,12 +1,25 @@
 /* Synthetic two-context browser checks using the existing bundled Playwright. */
 const {chromium}=require(process.env.CE_PLAYWRIGHT_MODULE||'/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const fs=require('fs');const assert=require('node:assert/strict');
-const config=JSON.parse(fs.readFileSync(process.env.CE_COLLAB_TEST_CONFIG||'/tmp/ce147-browser.json'));
+const config=JSON.parse(fs.readFileSync(process.env.CE_COLLAB_TEST_CONFIG||'/tmp/ce-collaboration-browser.json'));
 const output=process.env.CE_COLLAB_TEST_OUTPUT||'revisions/CE-S147-COLLAB-20261014-e5a1/local-evidence/browser';fs.mkdirSync(output,{recursive:true});
 (async()=>{const browser=await chromium.launch({headless:true,executablePath:process.env.CE_CHROME_PATH||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});const ac=await browser.newContext({viewport:{width:1440,height:1000}}),cc=await browser.newContext({viewport:{width:1440,height:1000}});const a=await ac.newPage(),c=await cc.newPage();const errors=[];for(const page of [a,c])page.on('pageerror',e=>errors.push(e.message));
 try{
- await a.goto(config.admin);await a.goto(config.base+'/?response='+config.response);await c.goto(config.client);
+ await a.goto(config.admin);await c.goto(config.client);
+ assert.equal(new URL(a.url()).searchParams.get('response'),config.response);
+ assert.equal(new URL(a.url()).searchParams.has('key'),false);
  await a.locator('#shared-response').waitFor();await c.locator('#shared-response').waitFor();
+ assert.equal(await a.locator('.signed-in-role').textContent(),'Brad: helping with this response');
+ assert.equal(await c.locator('.signed-in-role').textContent(),'Client: your response');
+ for(const page of [a,c]){
+   assert.equal(await page.locator('#shared-business').textContent(),'Business: Meeting workshop');
+   assert.match(await page.locator('#shared-response').textContent(),/Response: Meeting client/);
+   assert.match(await page.locator('#shared-response').textContent(),new RegExp(config.response));
+   assert.match(await page.locator('#shared-response').textContent(),/same client response/);
+   assert.match(await page.locator('#shared-response').textContent(),/managed business record stays separate/);
+   assert.match(await page.locator('#shared-response').textContent(),/only on the computer running the form/);
+ }
+ await a.screenshot({path:output+'/opening-brad.png',fullPage:true});await c.screenshot({path:output+'/opening-client.png',fullPage:true});
  const field=(page,id)=>page.locator('[data-shared-fields]').filter({has:page.locator('#question-'+id.replaceAll('.','-'))});
  const go=async(page,id)=>{const sel=page.locator('#section-select');if(await sel.isVisible())await sel.selectOption(id);else {const label=await sel.locator('option[value="'+id+'"]').textContent();await page.locator('#navigation').getByRole('button',{name:label.replace(' · ',' ')}).click();}};
  const edit=async(page,id)=>{const box=field(page,id);await box.getByRole('button',{name:'Edit',exact:true}).click();await box.locator('input,textarea,select').first().waitFor();await page.waitForFunction(id=>!document.getElementById('question-'+id.replaceAll('.','-'))?.disabled,id);return box;};
@@ -46,5 +59,12 @@ try{
  // Stable repeated task fields remain editable in the assigned workflow.
  await go(c,'work');const task=c.locator('[data-object-id="workflow-main"]');await task.locator('summary').first().click();const t=task.locator('[data-object-id="task-intake"]');await t.locator('summary').first().click();const repeated=t.locator('[data-shared-fields]').filter({has:c.getByLabel('Task name',{exact:true})});await repeated.getByRole('button',{name:'Edit',exact:true}).click();await c.getByLabel('Task name',{exact:true}).first().fill('Client repeated task');await saved(c);
  await go(a,'business');await a.getByRole('button',{name:'Change history',exact:true}).click();assert.equal(await a.locator('dialog h3').filter({hasText:'answers/'}).count(),0);assert.equal(await a.locator('dialog pre').filter({hasText:'"state"'}).count(),0);await a.screenshot({path:output+'/history-readable.png',fullPage:true});const historical=a.locator('dialog section').filter({hasText:'Brad meeting answer'}).first();await historical.getByRole('button',{name:'Restore this answer',exact:true}).click();await a.locator('dialog').waitFor({state:'detached'});assert.equal(await a.locator('#question-business-name').inputValue(),'Brad meeting answer');await a.screenshot({path:output+'/shared-desktop.png',fullPage:true});await c.setViewportSize({width:390,height:844});await go(c,'business');await c.waitForFunction(()=>document.querySelector('#question-business-name').value==='Brad meeting answer');assert.equal(await c.locator('#save-state').isVisible(),true);assert.equal(await c.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await c.screenshot({path:output+'/shared-mobile.png',fullPage:true});
- assert.equal(errors.length,0,errors.join('\n'));fs.writeFileSync(output+'/RESULTS.json',JSON.stringify({passed:true,checks:['two independent sessions','parallel fields','saved update polling','presence and lock contention','active draft and caret preservation','offline retry','reload draft recovery','stale conflict review and recovery','lost confirmation idempotent retry','real stale-lock expiry','admin consent denied','conditional hide/show retention','stable repeated field','plain history labels and values','history restore interface','desktop/mobile render and visible save status'],pageErrors:errors},null,2));console.log('Browser collaboration checks PASS');
+ // Returning opens the unchanged managed record, with a distinct role/record label.
+ await a.getByRole('button',{name:'Return to managed record',exact:true}).click();await a.locator('#record-context').waitFor();
+ assert.equal(await a.locator('.signed-in-role').textContent(),'Brad: managed business record');
+ assert.match(await a.locator('#record-context').textContent(),/Business: Sample Service Workshop/);
+ assert.equal(await a.locator('#shared-response').count(),0);
+ const managed=await a.evaluate(async()=>(await (await fetch('/api/record')).json()).answers['business.name'].value);
+ assert.equal(managed,'Sample Service Workshop');
+ assert.equal(errors.length,0,errors.join('\n'));fs.writeFileSync(output+'/RESULTS.json',JSON.stringify({passed:true,checks:['one-link admin sign-in selects response','distinct role/business/response/local-only labels','managed return and separation','two independent sessions','parallel fields','saved update polling','presence and lock contention','active draft and caret preservation','offline retry','reload draft recovery','stale conflict review and recovery','lost confirmation idempotent retry','real stale-lock expiry','admin consent denied','conditional hide/show retention','stable repeated field','plain history labels and values','history restore interface','desktop/mobile render and visible save status'],pageErrors:errors},null,2));console.log('Browser collaboration checks PASS');
 }catch(error){fs.writeFileSync(output+'/FAILURE.json',JSON.stringify({error:error.message,notice:await c.locator('#notice').textContent(),state:await c.locator('#save-state').textContent(),errors},null,2));await c.screenshot({path:output+'/failure.png',fullPage:true});throw error;}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

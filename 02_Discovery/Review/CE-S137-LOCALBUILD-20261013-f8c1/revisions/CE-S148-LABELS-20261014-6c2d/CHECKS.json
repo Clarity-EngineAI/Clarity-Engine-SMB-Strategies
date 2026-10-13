@@ -1,0 +1,63 @@
+{
+  "task": "CE-S148-LABELS-20261014-6c2d",
+  "status": "Review",
+  "python": {
+    "cases": 84,
+    "result": "PASS",
+    "resource_warnings": "Existing HTTP test client socket warnings; no failed assertions"
+  },
+  "browser": {
+    "passed": true,
+    "checks": [
+      "one-link admin sign-in selects response",
+      "distinct role/business/response/local-only labels",
+      "managed return and separation",
+      "two independent sessions",
+      "parallel fields",
+      "saved update polling",
+      "presence and lock contention",
+      "active draft and caret preservation",
+      "offline retry",
+      "reload draft recovery",
+      "stale conflict review and recovery",
+      "lost confirmation idempotent retry",
+      "real stale-lock expiry",
+      "admin consent denied",
+      "conditional hide/show retention",
+      "stable repeated field",
+      "plain history labels and values",
+      "history restore interface",
+      "desktop/mobile render and visible save status"
+    ],
+    "pageErrors": []
+  },
+  "visual": {
+    "inspected": [
+      "opening-brad.png",
+      "shared-mobile.png",
+      "opening-client.png"
+    ],
+    "limits": [
+      "not a full accessibility audit",
+      "no participant trial",
+      "no two physical devices"
+    ]
+  },
+  "runtime_files_unchanged": 19,
+  "preserved_originals_match": 36,
+  "changed_application_files": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration_browser.cjs",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/collaboration_demo.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js"
+  ],
+  "services": "temporary synthetic test services stopped; original services untouched",
+  "excluded_actions": [
+    "network changes",
+    "Cloudflare installation/configuration",
+    "public deployment",
+    "real-client record changes"
+  ]
+}

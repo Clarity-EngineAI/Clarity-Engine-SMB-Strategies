@@ -1,0 +1,41 @@
+{
+  "task": "CE-S148-LABELS-20261014-6c2d",
+  "status": "Review",
+  "authority": "D-SAVE-130-3f82",
+  "paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/collaboration_demo.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration_browser.cjs",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/ACCESS_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-148-6c2d_COLLABORATION_LABELS.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-148-6c2d_CE-R148-LABELS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "eligibility": "Existing reusable source already saved in S147; changes and new neutral review/session records authored for this task. Full changed content and new documents reviewed; synthetic fixture data only. Existing source notices preserved. No binary assets or third-party material copied. References summarised with current primary-source links.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all original/temporary runtime, keys, logs and private records",
+    "local-evidence including before, raw logs, screenshots and scripts",
+    "all brand binaries/uncertain redistribution rights",
+    "unrelated mixed backlog and client/pilot material"
+  ],
+  "dependencies": [
+    "S147 branch at 741aac62dd0ccd1508dca376fe6a16e79dad7c5a",
+    "brand logo excluded and remains local",
+    "S146 unresolved handling/recovery/real-client gates retained"
+  ],
+  "sequence": "one content commit; remote restore verification; one final receipt/record commit; stop",
+  "recovery_limit": "Scoped source/doc save, not complete backup or excluded-file recovery"
+}

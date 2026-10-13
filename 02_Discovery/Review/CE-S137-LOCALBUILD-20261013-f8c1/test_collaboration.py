@@ -1,5 +1,6 @@
 """Synthetic response checks; no real records or external services."""
-import secrets, threading, time, unittest
+import http.client, secrets, threading, time, unittest
+from urllib.parse import urlencode
 import server
 import test_app as existing
 from test_app import Client, TERMS, answer
@@ -26,6 +27,40 @@ class CollaborationChecks(unittest.TestCase):
         return c.request('/api/collab/patch',dict(response=self.response,editor=e,operation=operation or secrets.token_hex(12),changes=[dict(field=f,version=version,value=v,**extra)]))[:2]
     def state(self,c=None):
         code,data,_=(c or self.admin).request('/api/collab/state?response='+self.response);self.assertEqual(code,200,data);return data
+    def test_access_link_selects_response_without_changing_permissions(self):
+        def access(key, response=None):
+            query={'key':key}
+            if response is not None:query['response']=response
+            conn=http.client.HTTPConnection('127.0.0.1',self.http.server_port)
+            try:
+                conn.request('GET','/access?'+urlencode(query));reply=conn.getresponse()
+                result=reply.status,dict(reply.getheaders());reply.read();return result
+            finally:conn.close()
+        code,headers=access(self.http.app.admin_key,self.response)
+        self.assertEqual(code,303);self.assertEqual(headers['Location'],'/?response='+self.response)
+        self.assertNotIn(self.http.app.admin_key,headers['Location'])
+        self.assertIn('HttpOnly; SameSite=Strict',headers['Set-Cookie'])
+        self.assertEqual(access(self.http.app.admin_key)[1]['Location'],'/')
+        self.assertEqual(access('invalid',self.response)[0],403)
+        for response in ['https://example.org','//example.org','missing','x\r\nLocation: https://example.org']:
+            with self.subTest(response=response):self.assertEqual(access(self.http.app.admin_key,response)[0],403)
+        other_id,other,_=self.assign()
+        self.assertEqual(access(self.key,other_id)[0],403)
+        self.assertEqual(access(self.key,self.response)[1]['Location'],'/?response='+self.response)
+        self.assertEqual(self.client.request('/api/session')[1]['role'],'owner')
+        # A selected route must not bypass a later client withdrawal of sharing.
+        self.patch(self.client,self.c,'answers/consent.sharing',answer('No'))
+        self.assertEqual(access(self.http.app.admin_key,self.response)[0],303)
+        self.assertEqual(self.admin.request('/api/collab/join',{'response':self.response})[0],403)
+        self.admin.request('/api/revoke',{'id':self.response})
+        self.assertEqual(access(self.http.app.admin_key,self.response)[0],403)
+    def test_meeting_instructions_offer_two_links_and_separate_sign_ins(self):
+        from collaboration_demo import opening_instructions
+        text=opening_instructions(dict(admin='BRAD-ACCESS',client='CLIENT-ACCESS',folder='MEETING-FOLDER'))
+        for phrase in ['Brad access link: helping with this response','Client access link: your response','normal window','private window','separate browser profiles','same client response','managed business record stays separate','only on the computer running the form']:
+            self.assertIn(phrase,text)
+        self.assertEqual(text.count('BRAD-ACCESS'),1);self.assertEqual(text.count('CLIENT-ACCESS'),1)
+        self.assertNotIn('Then open',text)
     def test_different_fields_and_managed_separation(self):
         self.assertEqual(self.patch(self.admin,self.a,'answers/business.name',answer('Client wording'))[0],200)
         self.assertEqual(self.patch(self.client,self.c,'answers/business.work',answer('Client detail'))[0],200)

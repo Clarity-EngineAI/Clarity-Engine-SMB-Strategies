@@ -2,7 +2,7 @@
 import argparse, copy, hashlib, html, hmac, http.cookies, json, os, secrets, sqlite3, threading, time, webbrowser
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, urlparse, urlencode
 import model, policies
 from collaboration import Collaboration, Rejected
 ROOT=Path(__file__).resolve().parent
@@ -170,7 +170,14 @@ class Handler(BaseHTTPRequestHandler):
         if path=='/access' and not write:
             sid=app.login(q.get('key',[''])[0])
             if not sid:return self.send(403,opening_help('This access link is invalid or has been withdrawn.'),'text/html; charset=utf-8')
-            return self.send(303,b'','text/plain',{'Location':'/','Set-Cookie':f'ce_session_{app.port}={sid}; HttpOnly; SameSite=Strict; Path=/'})
+            response=q.get('response',[''])[0];destination='/'
+            if response:
+                selected=store.assignment(response);signed_in=app.sessions[sid]
+                if not selected or not selected['active'] or not app.collaboration.enabled(response) or (signed_in['id'] and signed_in['id']!=response):
+                    return self.send(403,opening_help('This shared response is unavailable for this access link. Ask Clarity Engine for the current link.'),'text/html; charset=utf-8')
+                # Selection is a local route only. The collaboration API still checks permission.
+                destination='/?'+urlencode({'response':response})
+            return self.send(303,b'','text/plain',{'Location':destination,'Set-Cookie':f'ce_session_{app.port}={sid}; HttpOnly; SameSite=Strict; Path=/'})
         if path=='/health' and not write:
             return self.send(200,{'application':'clarity-discovery','version':'1.1','record_id':tokenhash(str(store.path.resolve()))})
         if path=='/assets/clarity-engine-logo.png' and not write:
