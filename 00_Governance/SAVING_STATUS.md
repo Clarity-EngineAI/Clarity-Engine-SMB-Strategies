@@ -1,6 +1,6 @@
 # Clarity Engine saving status
 
-Updated: 13 October 2026, Pacific/Auckland. Owner: active Clarity Engine assistant; decisions: Brad Friis.
+Updated: 14 October 2026, Pacific/Auckland. Owner: active Clarity Engine assistant; decisions: Brad Friis.
 
 Standing routine saving authority is active under D-SAVE-130-3f82. See `00_Governance/CE-130_ROUTINE_SAVING_POLICY.md`. Existing content approvals are unchanged.
 
@@ -121,3 +121,11 @@ Next business task: Brad reviews the ten findings and bounded R04/R05 correction
 
 
 S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-10-13T22:54:04.160685+13:00; all ten named documentation paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S143-PREREAL-20261013-7b2e/SAVE_RECEIPT.md`; draft PR 9, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Twelve distinct named paths across both commits; three navigation histories/client/runtime/key/binary/mixed exclusions stay local. Next: Brad reviews the bounded R04/R05 fixes and client handling evidence.
+
+
+## 14 October 2026 | S144 permission route scope
+
+Eligible neutral documentation and handovers prepare on codex/permission-route-review-20261014-9c2f under D-SAVE-130-3f82, based on the verified S143 final record 476b5e1b89103c8b2d0074d76f6a830f542f9655. Exact paths/rights/exclusions in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/INCLUSION.json`; result in SAVE_RECEIPT.md after verification. The 5,467-entry starting local status inventory stays in local-evidence/LOCAL_REMAINDER.txt; it is not a clearance or backup claim. Three histories, client/runtime/keys/binary/mixed backlog remain local; private recovery unresolved. Weekly/monthly checks are not yet due. No complete GitHub App inventory: existing endpoint returned HTTP401; no visibility/hooks/workflows/deployment change observed in accessible preflight. Next: Brad reviews the bounded cross-route correction scope; implementation approval pending.
+
+
+S144 content save verified: `5034fcef39114e312cdc721ad389c81bc035db78` at 2026-10-14T08:14:54.906378+13:00; all nine named documentation paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/SAVE_RECEIPT.md`; draft PR 10, no merge. One final record commit ends this sequence; identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Eleven distinct named paths across both commits; three histories/raw/client/runtime/key/binary/mixed exclusions remain local. Next: Brad reviews the bounded cross-route R04/R05 scope.
