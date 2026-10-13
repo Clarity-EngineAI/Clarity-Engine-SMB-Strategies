@@ -31,10 +31,12 @@ Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-132-7c42_NAVIGATION_E
 
 ## S133 current review | 13 October 2026
 
-Twelve content paths prepared: complete PROJECT_CONTEXT, S132 checkpoint/prompt, six current governance records and three neutral reusable-work review assets. Content push/restore pending. Receipt `00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md`. Scope `00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/INCLUSION.json`. Three historical navigation files and all client-linked evidence remain local by direct instruction. Separate recovery remains unresolved. No upload failure at preparation.
+Twelve content paths prepared: complete PROJECT_CONTEXT, S132 checkpoint/prompt, six current governance records and three neutral reusable-work review assets. Content `615bfb8207b05e5cb69487498e3713c35d55bb2d` verified on `codex/routine-saving-20261013-3f82` at 2026-10-13T15:39:55.693986+13:00; all twelve content files freshly restored from GitHub and matched. One final receipt-record commit saves six named paths; its identifier is reported in chat and local FINAL_VERIFICATION.json. Fourteen distinct files across two commits; no further receipt commit. Receipt `00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md`. Scope `00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/INCLUSION.json`. Three historical navigation files and all client-linked evidence remain local by direct instruction. Separate recovery remains unresolved. No upload failure at preparation.
 
 Current local parity audit preserves current forms/core code already in main and captures reusable support in Review. Shared product integration is not complete.
 
 Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVIGATION_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-13-133-c9e4_CE-R133-NAVREVIEW.md`.
 
 One next task: Brad reviews the reusable-work coverage and neutral discovery-session additions, then records any corrections or the specific next implementation scope. Shared form/builder adoption remains separate.
+
+S133 content restore PASS, 2026-10-13T15:39:55.693986+13:00: twelve content files restored and compared by bytes/SHA-256/GitHub blob. One final six-path record commit only. Final identifier/evidence in chat and local FINAL_VERIFICATION.json. Receipt `00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md`. Fourteen distinct files across both commits. The three linked histories and detailed client records stay local; separate private recovery unresolved.

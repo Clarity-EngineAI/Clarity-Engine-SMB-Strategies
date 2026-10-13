@@ -13,6 +13,8 @@ Version: 1.33. Updated: 13 October 2026. Status: working navigation record.
 
 ### Read for the current task
 
+**S133 scoped save verified:** Content `615bfb8207b05e5cb69487498e3713c35d55bb2d` verified on `codex/routine-saving-20261013-3f82` at 2026-10-13T15:39:55.693986+13:00; all twelve content files freshly restored from GitHub and matched. One final receipt-record commit saves six named paths; its identifier is reported in chat and local FINAL_VERIFICATION.json. Fourteen distinct files across two commits; no further receipt commit. See `00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md`.
+
 Current S133 reusable-work coverage route: header/2.1/D-REUSE-133-c9e4/CE-REUSE-133/7.1. Current forms/core sources already preserved in main; all 159 definitions have blueprint candidates, with identifier-only limits recorded. Neutral discovery-session additions now captured in `02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/DISCOVERY_SESSION_ADDITIONS_REVIEW.md`. Review: `02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/REUSABLE_WORK_COVERAGE_REVIEW.md`. Three historical navigation files stay local by Brad's direct instruction; no classification question remains. Brad reviews the reusable-work coverage and neutral discovery-session additions, then records any corrections or the specific next implementation scope. Shared form/builder adoption remains separate.
 
 Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVIGATION_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-133-c9e4_CE-R133-NAVREVIEW.md`.
