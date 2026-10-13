@@ -324,3 +324,6 @@ Brad requested resolution of architecture gates and dependency tradeoffs before 
 ### CE-S009 approval-scope review
 
 Brad requested review of architecture approval scope before opening the baseline. D18 authorises that review only. CE-S009 recommends accepting unchanged architecture v0.2 A1-A5 within its limits: A1-A4 adopt architecture and dependencies; A5 separately authorises CE-004 drafting after acceptance is recorded. D05 detail and client actions/release remain later gates. Manifest v1.5 keeps CE-003 REVIEW and CE-004 BACKLOG. No amendments applied or baseline drafted. CE-R009 / CE-S009 are now the latest handover. Source fingerprints and Git state were not rechecked; prior backup and CE-002 limits remain. Earlier CE-S007/CE-S008 routing is historical.
+
+
+S138 content verified: `0dd3cba5ebe9c00b2b3abc093b3c66a85b6f34e1` at 2026-10-13T19:48:01.270362+13:00; all 25 named paths restored from a fresh GitHub clone and matched. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_RECEIPT.md`; PR #4. One final receipt-record commit is the end of this two-commit sequence; final identifier/evidence in chat and local FINAL_REMOTE_VERIFICATION.json. Candidate Review; Brad inspects the open form next. Logo/runtime/images/three histories and mixed backlog remain local.
