@@ -52,7 +52,7 @@ The existing keeping period remains 30 calendar days after both setup completion
 
 ## Protect work between recovery copies
 
-Your latest proposal is to copy only the client folder to a new 64 GB SanDisk card. The folder currently uses about 1 MB, so capacity is ample for its present contents. The connected SD card has now been inspected: about 63.8 GB free and ExFAT format. No ordinary files were found in the accessible listing; one protected housekeeping folder could not be read. It has not been set up or tested by writing to it. Time Machine remains unconfigured. The [storage assessment](../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md) explains the choices and gaps.
+Your proposed private backup covers only the client folder on the 64 GB card. The earlier storage assessment recorded about 1 MB of client-folder data and about 63.8 GB free on the ExFAT card. The approved made-up-text write/read trial has now passed on this Mac. Private backup setup and Windows opening remain untested. Time Machine was unconfigured at the last check. The [storage assessment](../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md) explains the remaining choices.
 
 ### Check encryption and unlocking
 
@@ -64,9 +64,11 @@ Your latest proposal is to copy only the client folder to a new 64 GB SanDisk ca
 
 ### Use the card on Mac and Windows
 
-- **Do this:** Read the [card check and next step](../../03_Security/Internal/CE-S167-CARD-20261015-e4b7/CARD_REVIEW.md). Agree the small Keka installation and made-up-text trial before private files are copied.
-- **Check this:** Keep the card format. The proposed password-protected 7z file needs Keka on Mac and 7-Zip on Windows. Test a wrong password, reopen from the card and compare the recovered text. Keep the password separately from the card and available without this Mac.
-- **Expected result:** A checked harmless card copy on the Mac. Windows opening needs its own actual test. Client-folder copying, app recovery and real-client use still need their checks and permission.
+- **Do this:** Read the [Mac/card trial result](../../00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md). Keka is installed, and the made-up-text copy passed on this Mac. Review how to open that same harmless archive on an actual Windows computer next.
+- **Check this:** Choose 7z and Encrypt filenames when preparing an agreed copy. Do not assume Keka opens with those choices selected. Missing and wrong passwords must hide contents and inner filenames; the correct password must recover matching text. The trial used Keka's installed command-line interface; the everyday drag-and-drop steps have not yet been tested.
+- **Expected result:** A checked harmless copy on each required computer. Only the Mac check is complete. Confirm Windows availability and existing 7-Zip before agreeing installation or a Windows test. Client-folder copying and app recovery remain separate.
+
+Keka has access only to the two approved trial folders. The trial password is separate from the card and must never be reused for private copies. macOS created a metadata sidecar beside the card archive; it contained none of the trial's inner filename, text or password. Preserve the trial files.
 
 Only files inside the password-protected archive would be protected. Its outer filename stays visible; use a neutral name. Extract private files only into protected storage. Installing and keeping compatible apps updated is an extra maintenance task. Do not erase the card to continue.
 

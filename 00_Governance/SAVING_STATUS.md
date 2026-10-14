@@ -1,5 +1,11 @@
 # Clarity Engine saving status
 
+## S169 saving scope | 15 October 2026
+
+D-SAVE-130-3f82. One saver/shared writer CE-S169-PROMPTTITLE-20261015-c7e1, exclusive owned lock, isolated worktree on codex/keka-card-trial-20261015-c7e1 based on live-verified S168 2639b304ad3c100fbae5a0ed214912107eb02d45. Explicit neutral group: `00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/INCLUSION.json`. Actual content/final results: `00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json after verification. One content and one final receipt commit only; no merge. Full historical manifest/pointer/index, exact trial/card paths/password/raw download tokens/before copies, installed vendor binary, private/client/practice/runtime/uncertain-rights/unrelated website/mixed backlog remain local. Existing backlog is not cleared; private backup remains unestablished. Scoped save is not complete backup.
+
+## Preserved S168 and earlier saving records
+
 ## S168 saving scope | 15 October 2026
 
 D-SAVE-130-3f82. Only named neutral encryption/recovery review and handover files in `03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/INCLUSION.json`. Branch codex/encryption-review-20261015-d6a2 based on live-verified S167 54a06a4fd4125018949ed9b49563c457e63f2f92. Single owned lock/writer; isolated worktree; content plus one final two-path receipt commit; no merge. Actual result in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification.

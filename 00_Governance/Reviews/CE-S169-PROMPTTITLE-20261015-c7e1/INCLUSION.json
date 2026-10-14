@@ -1,0 +1,37 @@
+{
+  "authority": "D-SAVE-130-3f82",
+  "owner": "CE-S169-PROMPTTITLE-20261015-c7e1",
+  "branch": "codex/keka-card-trial-20261015-c7e1",
+  "base": "2639b304ad3c100fbae5a0ed214912107eb02d45",
+  "included_paths": [
+    "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md",
+    "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/CHECKS.json",
+    "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/INCLUSION.json",
+    "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/PREFLIGHT.json",
+    "AGENTS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "11_Training_and_Adoption/User_Guide/resume-project-work.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-169-c7e1_KEKA_CARD_TRIAL.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-169-c7e1_CE-R169-CARD.md"
+  ],
+  "final_record_paths": [
+    "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy": "Project-authored neutral prose/JSON and synthetic fingerprints. Six existing shared bases match reviewed S168; only bounded deltas. No vendor code/binaries, private values, exact trial/password routes, download redirect tokens or raw device evidence. Review states preserved.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all local-evidence/before/raw/download identifiers/tokens",
+    "installed Keka and disk image, synthetic trial folders and disposable password",
+    "all client/private/practice/runtime/keys/ZIPs/unrelated website/uncertain-rights/mixed backlog"
+  ],
+  "sequence": "14 content files and two final receipt files; two commits only; no merge",
+  "restore_limit": "Named neutral outputs only; not private/card/app/full-workspace backup."
+}
