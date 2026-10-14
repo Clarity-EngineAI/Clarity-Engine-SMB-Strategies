@@ -1,6 +1,6 @@
 # Clarity Engine | Work from two computers
 
-This helps Brad choose and check access from two computers. The revised temporary connection passed Chrome on both Macs. The run then stopped because Brad’s form could not save an edit. The practice-record setup has been corrected locally, but still needs a fresh two-Mac editing check. Use the existing single-computer route meanwhile.
+This helps Brad choose and check access from two computers. The corrected run saved changes from both roles, and both changes appeared on the first Mac. Brad reported that Chrome on the second Mac trusted the connection. The run and temporary trust are closed on both Macs. Save feedback can scroll out of view while editing; scroll to the top to check it.
 
 ## What works today
 
@@ -27,7 +27,7 @@ This helps Brad choose and check access from two computers. The revised temporar
 
 **If it does not work:** Keep the local route. Do not turn off access checks, expose the form publicly or switch to an unencrypted address to make it connect. Ask the authorised helper to investigate.
 
-**Help and checks:** Start with the network owner or authorised IT helper; form help is support@clarityengine.co.nz. Two browser sessions on one computer pass the local checks. The earlier secure connection failed Chrome’s certificate check and was stopped. The revised method passed Chrome on both Macs. The live form-save check failed; the corrected setup still needs a fresh two-Mac editing check. Cloudflare and remote hosting have not passed setup checks. A connection back to Brad's computer would still depend on it staying on and connected.
+**Help and checks:** Start with the network owner or authorised IT helper; form help is support@clarityengine.co.nz. Two browser sessions on one computer pass the local checks. The earlier secure connection failed Chrome’s certificate check and was stopped. The revised method passed Chrome on both Macs. The corrected run saved both role edits. Temporary trust removal was checked on the first Mac and reported by Brad on the second. Cloudflare and remote hosting have not passed setup checks. A connection back to Brad's computer would still depend on it staying on and connected.
 
 [Back to main menu](../../USER_GUIDE.md)
 
@@ -36,11 +36,11 @@ This helps Brad choose and check access from two computers. The revised temporar
 Brad has chosen two MacBooks on the home/office Wi-Fi, Chrome on both and made-up information. Brad will operate both. The current MacBook holds the practice record; the second uses the client view.
 
 1. Review the [agreed access plan](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/ACCESS_DECISION_REVIEW.md).
-2. Brad authorised the revised temporary certificate setting and a fresh run. Both Macs passed Chrome, but the form-save check failed. The run is stopped. Review the corrected practice-record setup before another run.
-3. During setup, have the helper check the exact address, temporary certificate trust and both roles. The rehearsal stops automatically after at most 60 minutes.
+2. Brad authorised the revised temporary certificate setting and a fresh run. The corrected run saved changes from both roles. It is stopped. Trust cleanup is complete. Review the save-feedback correction before another run.
+3. During setup, have the helper check the exact address and temporary certificate trust. Save an actual edit on the first Mac before handing over the second-Mac setup folder. Then check both roles. The rehearsal stops automatically after at most 60 minutes.
 4. At the end, withdraw client access, stop the practice service and remove its temporary certificate trust from both Macs. Check the existing form still works.
 
-**Check and expected result:** Two computers use one practice response over an encrypted connection. Brad's two-role check does not verify a real client's identity or permission. Physical-device and certificate checks must pass before relying on the connection.
+**Check and expected result:** Two computers use one practice response over an encrypted connection. Compare the same question on both. If you change the business name, check the name field on the other Mac; a different answer should stay the same. Scroll to the top to find Saved beside Save answers if it is out of view. Brad's two-role check does not verify a real client's identity or permission. Physical-device and certificate checks must pass before relying on the connection.
 
 **If it does not work:** Stop and use the current single-computer route. Ask the helper to review the failed check before changing the agreed method.
 
