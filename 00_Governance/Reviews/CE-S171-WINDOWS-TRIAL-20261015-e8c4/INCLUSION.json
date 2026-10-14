@@ -20,7 +20,20 @@
   ],
   "final_record_paths": [
     "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/SAVE_RECEIPT.md",
-    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/REMOTE_VERIFICATION.json"
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/REMOTE_VERIFICATION.json",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/OPERATOR_PROGRESS.md",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/CHECKS.json",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/INCLUSION.json",
+    "00_Governance/Sessions/Prompts/2026-10-15-171-e8c4b_CE-R171B-WINDOWS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-171-e8c4b_WINDOWS_IDENTITY.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/RESULT.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-171-e8c4c_CE-R171C-PRIVATE-REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-171-e8c4c_WINDOWS_RESULT.md",
+    "USER_GUIDE.md"
   ],
   "rights_privacy": "Project-authored neutral guidance, scoped approval and handover. Five shared bases exactly matched reviewed S170. No password/private route/client content/vendor code; asset Review preserved. Full new files and bounded changes reviewed before staging.",
   "exclusions": [
@@ -29,5 +42,6 @@
     "00_Governance/NEXT_SESSION_MANIFEST.md",
     "all local-evidence/history/private/trial/password/runtime/vendor/uncertain-rights/unrelated website/mixed backlog"
   ],
-  "sequence": "one content plus one final receipt commit; no merge"
+  "sequence": "one content plus one final receipt commit; no merge",
+  "late_update": "After verified content save, Brad completed every Windows check by operator report. Explicit final group includes progress/results/checks/guide/current route, preserved 171B and current 171C handovers, receipt/proof. Exactly two commits; no third."
 }

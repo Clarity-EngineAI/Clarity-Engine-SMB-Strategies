@@ -9,3 +9,11 @@ Guidance distinguishes a cancelled blank-password attempt from an actually rejec
 Writing Clearly and Concisely applied. Memory registry search had no relevant hit; no memory facts used. Initial overly broad/truncated reads were narrowed to relevant routes; no full historical audit claimed. Missing assumed guide path corrected to root USER_GUIDE.md. No private-file/password access, device change, extraction, installation, uninstall, agent or schedule performed. Beginner instruction read-through completed; no Windows or participant trial result inferred.
 
 The five reusable shared bases exactly matched S170 final commit before edits. Shared fingerprints and before copies protected locally; routine saving uses a single owned lock and isolated index/worktree. Raw/history/private/trial/password/runtime/vendor/uncertain-rights/unrelated website/mixed files remain excluded. Save coverage does not prove complete backup.
+
+## Operator update after content verification
+
+Brad replied “Yes, trial-copy.7z is 369 bytes”. This confirms name and size by operator report only. The next instruction was issued: select the archive, File > CRC > SHA-256, compare the complete saved fingerprint without opening. The fingerprint reply is pending; password/integrity/extraction/removal results remain unreported. The initial checkpoint/prompt remain preserved; the unique 171B handover carries the current continuation. These changed records are explicitly included in the one final receipt commit; earlier content verification applies to its earlier bytes only.
+
+## Completed operator-guided Windows check
+
+The remaining replies record archive and recovered fingerprints, all password checks, Test, agreed empty-target extraction, expected text and closure/safe removal as PASS by operator report. Windows report: Windows 11 Pro 25H2. RESULT.md and CHECKS.json carry the final outcome. Windows edition/version route verified against current Microsoft instructions, linked in OPERATOR_PROGRESS.md. No direct Windows UI/device check or private-copy/password-loss/app recovery claim. The unique 171C review handover supersedes 171B continuation; all earlier records preserved.

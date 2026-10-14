@@ -52,7 +52,7 @@ The existing keeping period remains 30 calendar days after both setup completion
 
 ## Protect work between recovery copies
 
-Your proposed private backup covers only the client folder on the 64 GB card. The earlier storage assessment recorded about 1 MB of client-folder data and about 63.8 GB free on the ExFAT card. The approved made-up-text write/read trial has now passed on this Mac. Private backup setup and Windows opening remain untested. Time Machine was unconfigured at the last check. The [storage assessment](../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md) explains the remaining choices.
+Your proposed private backup covers only the client folder on the 64 GB card. The earlier storage assessment recorded about 1 MB of client-folder data and about 63.8 GB free on the ExFAT card. The approved made-up-text write/read trial has now passed on this Mac. Private backup setup remains untested; the harmless Windows archive check passed by your report. Time Machine was unconfigured at the last check. The [storage assessment](../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md) explains the remaining choices.
 
 ### Check encryption and unlocking
 
@@ -64,9 +64,9 @@ Your proposed private backup covers only the client folder on the 64 GB card. Th
 
 ### Use the card on Mac and Windows
 
-- **Do this:** Follow the [Windows card check](../../00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/WINDOWS_STEPS.md) one step at a time. You have approved this harmless check and confirmed you can see the disposable password. Use the reported installed 7-Zip 26.04; enter the password privately on Windows.
-- **Check this:** Locate **trial-copy.7z**, check 369 bytes and its saved fingerprint before opening. Keep the private recovery ZIP closed. Identify a new empty local folder before extraction. Keep passwords out of chat and off the card.
-- **Expected result:** Wrong-password attempts hide inner names and text, the correct password passes Test, and recovered text matches the original fingerprint. The [Mac check](../../00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md) is complete; Windows results are awaiting your report. Seeing the password on this Mac does not prove recovery without it. Private copying and app recovery are separate.
+- **Do this:** Read the [Windows result](../../00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/RESULT.md). You completed the same harmless card check using the reported installed 7-Zip 26.04. Keep the trial files; the card is safely ejected by your report.
+- **Check this:** Name, 369-byte size and full archive fingerprint matched. Blank and wrong passwords hid the inner filename/text; the correct password opened it and passed Test. A separate recovered file matched the original fingerprint and expected wording. These are your Windows reports; the helper did not inspect that screen directly.
+- **Expected result:** The harmless copy can be opened and recovered on this Windows computer. Private backup and app recovery remain untested. Next, review the exact private-copy scope and how to retrieve its unlocking information without the Mac or card. Keep passwords out of chat and off the card, and never reuse the disposable trial password.
 
 For future agreed Mac copies, choose 7z and Encrypt filenames. Do not assume these are already selected. The completed Mac trial used Keka's installed command-line interface; everyday drag-and-drop steps remain untested.
 
