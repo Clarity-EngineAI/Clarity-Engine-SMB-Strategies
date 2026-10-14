@@ -1,0 +1,46 @@
+{
+  "owner": "CE-S174-PRIVATE-CHECK-20261015-b9e6",
+  "contents_check": "PASS for two existing practice records only",
+  "local_inventory": {
+    "files": 44,
+    "directories": 8,
+    "logical_bytes": 774083,
+    "databases": 6,
+    "zip_files": 4
+  },
+  "database_integrity": {
+    "checked": 6,
+    "passed": 6,
+    "tables_each": 13,
+    "per_record_tables_equal_across_three_copies": true,
+    "whole_file_bytes_not_assumed_equal": true
+  },
+  "archives": {
+    "crc_pass": 4,
+    "corrected_match_retained": 3,
+    "encrypted_entries": 0
+  },
+  "assignment_keys": {
+    "checked": 2,
+    "matched": 2,
+    "values_recorded_in_neutral_files": false
+  },
+  "permissions": {
+    "private_parent": "0755; correction proposed only",
+    "inner_directories": "seven 0700",
+    "loose_zip": "0644; correction proposed only",
+    "source_bytes_and_modes_unchanged": true
+  },
+  "cloud": "Fresh UI: named item and destination folder Restricted, sole Brad owner; twelve visible entries; bytes not downloaded",
+  "card": "not currently detected; target/space/access cannot be checked",
+  "eight_file_payload": "exact protected proposed manifest only; not created",
+  "local_validation": {
+    "utf8_json_readback": true,
+    "new_local_links_checked": 15,
+    "startup_header_formal_metadata_2_1_routes_prompt_checkpoint_index": true,
+    "context_historical_tail_preserved": true,
+    "privacy_scan_against_private_routes_and_assignment_secrets": "PASS"
+  },
+  "limits": "No permission correction, private copy creation/extraction/transfer, app start/rebuild, participant or loss recovery check; no secret values in reusable records. No completed trial repeated.",
+  "saving": "actual result belongs in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json after verification"
+}
