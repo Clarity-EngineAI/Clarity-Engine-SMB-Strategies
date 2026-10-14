@@ -52,15 +52,21 @@ The existing keeping period remains 30 calendar days after both setup completion
 
 ## Protect work between recovery copies
 
-Use encrypted Time Machine backups as the first proposed layer, plus checked closed copies away from the laptop. No paid service is needed to start. Time Machine is not yet configured. Your existing external drive contains files, so check it before setup and stop if asked to erase it.
+Your latest proposal is to copy only the client folder to a new 64 GB SanDisk card. The folder currently uses about 1 MB, so capacity is ample for its present contents. The card is not yet inspected or set up. Time Machine remains unconfigured. The [storage assessment](../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md) explains the choices and gaps.
 
-- **Do this:** Review the [backup plan](../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md), including what to preserve on the drive and how much recent work you can realistically risk losing.
-- **Check this:** After authorised setup, confirm a completed backup time and recover a separate made-up record. An hourly setting alone is not proof of an hourly recovery point.
-- **Expected result:** Know which usable copy survives a laptop failure and what work is newer than that copy. A later separate-Mac check must establish that the tool also reopens.
+### Use the proposed 64 GB card
 
-The finished tool is to go into Documents, with working client records in the separate protected folder. Its current shortcuts save records beside the tool, so this needs correcting before delivery. Check actual iCloud access, local file availability and restored records before handover. Working directly on client databases in iCloud needs a separate technical check. Agree how long backup versions can remain; deleting a working file does not remove earlier copies.
+- **Do this:** Review which client files and access information belong in each recovery copy. Choose how the card copy will be encrypted and how you will unlock it without this Mac. Keep the original files.
+- **Check this:** Have an authorised helper identify the card, inspect its format and free space, and plan a separate restore before setup. Do not erase or reformat it to continue. After approved copying, check the copied files and open a separate recovered record.
+- **Expected result:** A checked additional copy of the agreed client files, stored separately from the Mac. This does not recover the whole workspace or install the app on a replacement Mac.
 
-If the drive or recovery checks are unclear, keep the originals and ask for help. Do not erase a drive or change sharing to continue.
+Keep working records in protected local storage. The parent currently contains a loose unencrypted ZIP readable by other local accounts, plus access files and older packages. Agree any protection correction before changes. Avoid automatic syncing of the whole client folder. Save work and have the helper stop the tool before the agreed copying process; closing a browser tab alone does not stop it.
+
+Use Restricted Google Drive for the selected off-device copies under the existing arrangement. The linked recovery item currently lists Brad only. Copies after each working session are a recommendation; agree acceptable lost work, recovery time and how long older copies remain. Do not assume deleting a working file deletes its backups.
+
+The finished tool is to go into Documents, with working client records in the separate protected folder. Its current shortcuts save records beside the tool, so this needs correcting before delivery. Check actual iCloud access, local availability and independent restored opening. The existing [Documents handover plan](../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md) still supplies those gates; today's card proposal changes the immediate backup scope only.
+
+If a file, card or recovery check is unclear, keep the originals and ask an authorised helper. Brad decides permission and client handling.
 
 [Back to main menu](../../USER_GUIDE.md)
 
