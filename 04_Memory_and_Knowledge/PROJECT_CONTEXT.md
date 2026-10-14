@@ -1,5 +1,30 @@
 # Project context and source map
 
+## Current S161 protection and recovery scope
+
+Updated 14 October 2026, Pacific/Auckland. Manifest v2.63 REVIEW; context v1.60. Task CE-S161-PROTECTION-20261014-c8e5. Protection/scope review COMPLETE under D-REVIEW-161-c8e5. Asset CE-PROTECTION-161 v1.0 Review. Recovery execution NOT AUTHORISED; real-client use held.
+
+Completed: reused the existing private record after Brad supplied its parent. Direct checks confirm owner-only child folders/private record and FileVault On. Google security page shows two-step verification On and configured recovery contacts. Brad reports recovery methods usable on another device, no sync app configured for the client folder, and reopened Drive sharing Restricted with only Brad listed. Assistant sharing readback failed with sharing unavailable; this latest access result is operator-reported. Time Machine has no configured destination; no complete client copy or restore exists. Linked-app Drive permission scopes, FileVault recovery, screen-lock/sharing and independent rebuild remain unverified.
+
+Current/one next task: Brad reviews 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S161-PROTECTION-20261014-c8e5/PRACTICE_SCOPE_REVIEW.md and either records corrections or explicitly authorises the named first-stage practice actions. Recommendation: two invented records, new Practice-c8e5 subfolders, loopback services, complete database/companion copy, browser upload/download and separate restore using the installed app, up to 60 minutes. This narrows S158's proposed self-contained package; acceptance of that change is separate from implementation. App rebuilding/lost-Mac/account recovery remain a later gate. No services, practice folders/databases, packages, uploads/downloads or settings changes were performed.
+
+Private retrieval: read 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S161-PROTECTION-20261014-c8e5/local-evidence/PRIVATE_RECORD_ROUTE.json on the authoritative Mac, then the referenced existing LOCATION_RECORD.md. The pointer is owner-only and excluded from GitHub. If absent, ask Brad for the private record location; do not guess or scan unrelated folders. Do not put its exact values in reusable files.
+
+Approval needed: explicit first-stage scope and execution, including named folder creation, service starts/stops, practice data/package creation, browser upload/download and separate restore. Preserve completed D-LOCALSETUP-160-7e26 and D-DRIVERESTRICT-160-7e26; no repeat setup/restriction approval. No installations, settings changes, new network access, warning bypass, deletions, actual client access or real-client release. Proposed 60 minutes is a stop limit, not an agreed recovery target. Wider recovery requires support-file rights/environment checks, acceptable lost work/time and S146 readiness gates.
+
+Changed: S161 review, proposed practice scope, background, checks/inclusion/preflight, protected private locator and source fingerprints; existing Brad guide/menu; CE-136 handover evidence; manifest/context/pointer/index/saving status; matching checkpoint/prompt. Existing source/app/private operating record unchanged. Source/scope/beginner and link checks only; no participant/app/restore trial. Some early reads truncated; relevant passages reread selectively. No full audit claimed.
+
+Checkpoint: 00_Governance/Sessions/Checkpoints/2026-10-14-161-c8e5_PROTECTION_REVIEW.md. Full prompt: 00_Governance/Sessions/Prompts/2026-10-14-161-c8e5_CE-R161-PROTECTION.md. Routine save D-SAVE-130-3f82 covers only named neutral files; exact result belongs in 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S161-PROTECTION-20261014-c8e5/SAVE_RECEIPT.md and local final verification. Historical navigation, protected locator/raw evidence/private values, client/runtime/original/binary and mixed backlog remain local. A scoped save is not complete backup. S160 final f8609987ddd2280801a3a2de673e325d258aff51 was verified as its live tip; that sequence is complete.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the bounded recovery actions and their limits before any private record transfer or service start.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S160 and earlier records
+
+
 ## Current S160 route
 
 Updated 14 October 2026, Pacific/Auckland. Manifest v2.62 REVIEW; context v1.59. Task CE-S160-LOCALSETUP-20261014-7e26. Local setup COMPLETE under D-LOCALSETUP-160-7e26; named Drive restriction COMPLETE under D-DRIVERESTRICT-160-7e26. Execution record CE-LOCALSETUP-160 v1.0 Review; approval applies to the named actions, not wider master standards.
