@@ -121,7 +121,8 @@ def seed(app):
         terms=TERMS,shared={},source_revision=1,workflow_ids=['workflow-main'],downloads=False,
         download_workflows=[],workflow_record=app.workflow_subset(app.permitted(store.record()),['workflow-main']),created=time.time())
     store.db.execute('INSERT INTO assignments VALUES (?,?,?)',(identity,server.tokenhash(key),server.dumps(a)));store.db.commit()
-    record=server.model.new_record()
+    # Preserve the permitted workflow graph before the response's first save.
+    record=app.collaboration.clean(a)
     record['answers'].update({'consent.notes':answer('Yes'),'consent.sharing':answer('Yes'),
         'consent.terms':answer('Yes'),'consent.terms_version':answer(server.policies.fingerprint(TERMS)),
         'business.name':answer('Meeting workshop'),'business.work':answer('Repair equipment'),

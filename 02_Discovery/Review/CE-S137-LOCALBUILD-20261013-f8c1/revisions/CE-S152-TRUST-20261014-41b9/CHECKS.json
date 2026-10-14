@@ -1,0 +1,67 @@
+{
+  "task": "CE-S152-TRUST-20261014-41b9",
+  "status": "REVIEW; Chrome trust passed on both Macs; live host save failed; bounded seed correction tested; stopped",
+  "host_chrome": {
+    "result": "PASS",
+    "evidence": "native Chrome health page, Connection is secure, Certificate is valid, exact SHA-256 matches",
+    "bundle_version": "155.0.8059.41",
+    "warning_bypass": false
+  },
+  "certificate_constraints": "PASS: critical CA:FALSE, sole exact IP, serverAuth, no signing usage, 86400-second validity, private key 0600 in 0700 folder",
+  "trust_scope_checks": "PASS: correct IP accepted, wrong IP and code-signing usage rejected",
+  "focused_tls_tests": {
+    "cases": 10,
+    "result": "PASS",
+    "run": "current S152"
+  },
+  "prior_94_cases": "historical S151 evidence; not rerun",
+  "public_only_package": "PASS: exactly four checked files; no private key, role link, database or answers; both helpers pass shell syntax",
+  "second_mac": {
+    "health_page": "operator-reported expected matching response",
+    "chrome_trust": "operator reports Connection is secure; Certificate is valid",
+    "transfer": "native AirDrop Sent observed",
+    "helper": "Brad reports per-file Open Anyway and MATCH entered",
+    "form_opened": false,
+    "edit_trial": "not performed",
+    "trust_removal": "Brad reports exact Terminal message: Temporary SSL trust removed and checked"
+  },
+  "limitations": [
+    "second-Mac Chrome and helper actions are Brad reports; no remote UI inspection",
+    "no physical two-Mac form edit/persistence/revocation trial completed",
+    "corrected seed verified in local TLS integration tests; no fresh physical retry",
+    "no participant/full-accessibility/full-duration/private recovery trial",
+    "one-file macOS helper-opening exceptions remain separate from certificate trust",
+    "existing iCloud sync observed; operational package excluded from Git",
+    "app installation inventory inaccessible (401); private repository/empty workflows/hooks/deployments checked, Pages 404"
+  ],
+  "live_edit_check": {
+    "host": "FAIL: Keep the explicitly assigned workflows",
+    "second_mac": "not performed"
+  },
+  "correction": {
+    "scope": "rehearsal seed only; retain permitted assigned workflow graph on first save",
+    "before": "new integration case reproduced HTTP 403",
+    "after": {
+      "focused_TLS_and_collaboration_cases": 29,
+      "result": "PASS",
+      "roles": "client and admin save over real local TLS; scoped workflow retained; managed record unchanged"
+    },
+    "physical_retry": "not performed"
+  },
+  "closure": {
+    "process_exited": true,
+    "listener_closed": true,
+    "assignments_withdrawn": true,
+    "host_trust_removed": true,
+    "second_mac_trust_removal": "operator confirmed",
+    "host_transfer_helper": "disabled after stop; original preserved privately",
+    "second_mac_old_copy": "not remotely changed; Brad instructed not to reuse; helper original has deadline guard"
+  },
+  "original_runtime": {
+    "files": 14,
+    "unchanged": true,
+    "original_services": 4,
+    "health_status": 200
+  },
+  "source_review": "Running Chrome 155.0.8059.41 and revision read from chrome://version; certificate-source review used current main, not matched branch source."
+}

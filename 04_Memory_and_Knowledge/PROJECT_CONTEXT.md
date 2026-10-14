@@ -1,8 +1,31 @@
 # Project context and source map
 
-Version: 1.50. Updated: 14 October 2026. Status: working navigation record.
+Version: 1.51. Updated: 14 October 2026. Status: working navigation record.
 
 **[Practical user guide: clickable topics and subtopics](../USER_GUIDE.md)**. Start here for Brad's operating steps. Existing technical sources remain below and at the end of each guide.
+
+
+Updated 14 October 2026, Pacific/Auckland. Manifest v2.54 REVIEW; context v1.51.
+
+CE-S152-TRUST-20261014-41b9: requested trust review, host Chrome verification before transfer and assisted second-Mac setup complete. D-TRUST-152-41b9 explicitly approves the revised SSL-only user trust without the unsupported address string and a fresh bounded rehearsal. Host Chrome directly passed secure connection, valid certificate and exact fingerprint. Brad reported the matching health page and both Chrome messages on the second Mac. Native AirDrop Sent observed after Brad confirmed its recipient. Per-file helper-opening steps were checked against Apple guidance and performed by Brad; unrelated Ask settings left unchanged.
+
+The live host-side form save FAILED: practice seed omitted its assigned workflow. No form opened or edited on the second Mac. Rehearsal stopped; failed database/draft preserved. Bounded launcher seed correction made under retained D-IMPLEMENT-151-2d7a; new TLS integration case reproduced the 403 before correction. All 29 relevant TLS/collaboration cases PASS afterwards, including both roles saving while retaining the assigned graph and separate managed record. CE-TRUST-152 v1.0 Review; precise trust scope Approved only. Corrected physical retry remains unverified.
+
+Closure: process exited; listener closed and assignments withdrawn; exact host trust removal independently checked. Brad reported the second-Mac removal helper’s exact success message. Original 14 runtime fingerprints unchanged; four original health routes 200. Host public-only helper disabled after stop; transferred copy not remotely altered, operator told not to reuse it. Helper-opening exceptions remain separate from certificate trust. No browser warning bypass, installation, firewall/router change, provider, original restart, real-client use or subagent. Existing iCloud sync observed; private recovery unresolved.
+
+One next task: Brad reviews `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/REVIEW.md` and the bounded correction, then decides whether to request the fresh two-Mac editing check. No review blocker. Do not reopen the stopped database or reuse links. Future authorised run needs fresh operational details and host Chrome before transfer. S146 real-client handling/recovery, S148 content and wider adoption/publication gates remain separate.
+
+Outputs: REVIEW.md, AUTHORITY.md, CHECKS.json, PREFLIGHT.json and INCLUSION.json in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9`; rehearsal.py and test_rehearsal.py; USER_GUIDE.md and two-computers.md; CE-136 opportunity update. Checks: before/after regression, 29 cases, certificate/trust/browser/transfer/closure/preservation checks, beginner read-through and local link/readback validation. No corrected physical two-Mac edit, participant/full-accessibility/full-duration/private recovery trial. Second-Mac actions are operator reports.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-14-152-41b9_TRUST_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-14-152-41b9_CE-R152-TRUST.md`. Routine save under D-SAVE-130-3f82 on codex/trust-revision-20261014-41b9 from S151 final c55ace86fb276378932e12c8d43a615a4b651956; actual result belongs in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/SAVE_RECEIPT.md` after verification. Three navigation histories, all operational/runtime/key/link/certificate material, transfer package with existing iCloud sync, raw/before/logs/screenshots, uncertain binaries/rights, nine previous technical-reference gaps and mixed backlog stay outside this scoped save. Not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the trust cleanup evidence and practice-record correction before a fresh physical two-Mac retry.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S151 route
 
 S151 content save verified: `a30948cbe8aaec39e08be2ea06d00f752c988ed0` at `2026-10-14T12:24:48.217801+13:00`. All 17 named paths restored from a fresh GitHub clone and matched by full bytes/SHA-256/blob. Private draft PR 17 targets the S150 branch; no merge. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S151-IMPLEMENT-20261014-2d7a/SAVE_RECEIPT.md`. One final five-path receipt-record commit ends this sequence; exact identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Nineteen distinct named paths across both commits. Three historical navigation files, private/runtime/keys/links/certificates/operational material, raw/before/screenshots, Desktop public-only bundle with existing iCloud sync, uncertain binaries, nine prior reference gaps and mixed backlog remain outside this scoped Git save. Not complete backup. User paused for lunch; next is review of the proposed trust revision, not implementation.
 

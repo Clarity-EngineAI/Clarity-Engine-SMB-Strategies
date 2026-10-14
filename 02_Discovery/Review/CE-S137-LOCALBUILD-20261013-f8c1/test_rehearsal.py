@@ -35,6 +35,34 @@ class RehearsalTests(unittest.TestCase):
         for headers in [{'Host':'wrong'},{'Origin':'https://wrong.example'},{'X-Forwarded-For':'127.0.0.1'},{'Forwarded':'for=127.0.0.1'},{'X-Forwarded-Host':'safe'},{'X-Forwarded-Proto':'https'}]:self.assertEqual(self.request(http,headers=headers)[0],403)
         _,h,_=self.request(http,links['admin'].split(links['base'])[1])
         self.assertEqual(self.request(http,'/api/record',{'Cookie':h['Set-Cookie'].split(';')[0],'Content-Type':'application/json'},'{}')[0],403)
+    def test_seeded_response_saves_from_both_roles_over_tls(self):
+        http,links=self.start()
+        sessions={}
+        for role in ['admin','client']:
+            status,headers,_=self.request(http,links[role].split(links['base'])[1])
+            self.assertEqual(status,303)
+            headers={'Cookie':headers['Set-Cookie'].split(';')[0]}
+            status,_,body=self.request(http,'/api/session',headers)
+            self.assertEqual(status,200)
+            headers.update({'Content-Type':'application/json','X-CSRF-Token':json.loads(body)['csrf'],'Origin':links['base']})
+            status,_,body=self.request(http,'/api/collab/join',headers,json.dumps({'response':links['response']}))
+            self.assertEqual(status,200)
+            sessions[role]=(headers,json.loads(body)['editor'])
+        for role,field,value in [('client','business.name','Second Mac workshop'),('admin','business.work','Repair garden equipment on site')]:
+            headers,editor=sessions[role]
+            data=dict(response=links['response'],editor=editor,field='answers/'+field)
+            status,_,body=self.request(http,'/api/collab/lock',headers,json.dumps(data))
+            self.assertEqual(status,200,body)
+            data=dict(response=links['response'],editor=editor,operation=role+'-seed-check',changes=[dict(field='answers/'+field,version=json.loads(body)['version'],value=rehearsal.answer(value))])
+            status,_,body=self.request(http,'/api/collab/patch',headers,json.dumps(data))
+            self.assertEqual(status,200,body)
+        status,_,body=self.request(http,'/api/collab/state?response='+links['response'],sessions['client'][0])
+        self.assertEqual(status,200)
+        record=json.loads(body)['record']
+        self.assertEqual(record['answers']['business.name']['value'],'Second Mac workshop')
+        self.assertEqual(record['answers']['business.work']['value'],'Repair garden equipment on site')
+        self.assertEqual([w['id'] for w in record['workflows']],['workflow-main'])
+        self.assertEqual(http.app.store.record()['answers']['business.name']['value'],'Sample Service Workshop')
     def test_duplicates_and_framing(self):
         http,_=self.start()
         for extra in ['Host: wrong','Origin: '+http.app.origin+'\r\nOrigin: '+http.app.origin,'Content-Length: 0\r\nContent-Length: 0','Transfer-Encoding: chunked']:

@@ -1,0 +1,36 @@
+{
+  "task": "CE-S152-TRUST-20261014-41b9",
+  "asset": "CE-TRUST-152 v1.0 Review; D-TRUST-152-41b9 exact setting/rehearsal approval only",
+  "authority": [
+    "D-TRUST-152-41b9",
+    "D-IMPLEMENT-151-2d7a",
+    "D-SAVE-130-3f82"
+  ],
+  "paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/rehearsal.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_rehearsal.py",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/two-computers.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-152-41b9_TRUST_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-152-41b9_CE-R152-TRUST.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/AUTHORITY.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/INCLUSION.json"
+  ],
+  "base": "c55ace86fb276378932e12c8d43a615a4b651956",
+  "branch": "codex/trust-revision-20261014-41b9",
+  "eligibility": "project-owned reusable launcher/test and neutral review/guide/handover additions; full new/changed content reviewed; inherited saved context/guide coverage remains byte-consistent outside current additions; no operational IP/port/fingerprint/role link/private key/client answers/uncertain binary",
+  "dependencies": "S151 saved branch includes app/source; nine previous technical guide-reference gaps remain excluded; no complete-branded-build/backup claim",
+  "exclusions": [
+    "three histories: PROJECT_MANIFEST.md, NEXT_SESSION.md, NEXT_SESSION_MANIFEST.md",
+    "all operational/runtime/database/key/link/certificate/private materials and transfer package",
+    "before/raw/screenshots/test logs/helpers and final local verification",
+    "uncertain binaries/rights, nine previous guide-reference gaps and mixed backlog"
+  ],
+  "sequence": "one content commit, fresh network clone/byte verification, one final receipt-record commit, stop"
+}
