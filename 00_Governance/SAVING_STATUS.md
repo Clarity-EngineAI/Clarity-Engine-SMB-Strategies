@@ -1,5 +1,11 @@
 # Clarity Engine saving status
 
+## S159 current saving scope | 14 October 2026
+
+S158 final 13385db85e67e833777b1dd272b68a06fd9d7272 matches its live remote branch tip; previous two-commit sequence complete. S159 is a separate document-only save on codex/location-setup-20261014-6a73. Reviewed eligible paths: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/INCLUSION.json`. Actual verification/receipt follows in the same folder. No client-area file, transfer or recovery created. Exact locations and account values stay outside this repository/GitHub. Historical manifest/pointer/index, before-copies/restore evidence, client/runtime/private/uncertain binaries and mixed backlog remain local. The private operating record is proposed but not yet created. Full repository App inventory unavailable (404); no expansion. This dated remainder remains unresolved and does not cancel saving authority for the named neutral records. Scoped project saving is not complete backup.
+
+## Preserved S158 saving record
+
 S158 content save verified: `a678f0d0e6c310455af44c810560238d290d955d` at `2026-10-14T17:13:42.018627+13:00`. Thirteen named documents/records match a fresh GitHub clone by full bytes/SHA-256/Git blobs/readback. [Private draft PR 24](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/24) targets S157; no merge. Brad confirmed browser access after content saving; BROWSER_ACCESS_RECORD.md and the final handover supersede the earlier unanswered wording. One final record commit ends this two-commit sequence; exact result belongs in chat and local final verification. Sixteen distinct paths total. Private/historical/mixed exclusions remain local. Next: privately choose exact destinations and review execution scope. Client recovery remains unverified. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/SAVE_RECEIPT.md`.
 
 ## S158 current saving scope | 14 October 2026

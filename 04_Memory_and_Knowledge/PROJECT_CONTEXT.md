@@ -1,5 +1,27 @@
 # Project context and source map
 
+## Current S159 route
+
+Updated 14 October 2026, Pacific/Auckland. Manifest v2.61 REVIEW; context v1.58. Task CE-S159-DESTINATIONS-20261014-6a73. Asset CE-LOCATIONS-159 v1.0 Review.
+
+Completed: Brad reported that destinations were chosen, then supplied a Mac folder and Drive link in this chat. The resolved Mac folder exists, belongs to the current user, is empty and has no symlink at its final component. Proposed child names are available. Basic folder mode permits other local users to read/traverse; no ACL entries were shown. This is not proof of sole access, disk protection or absence of automatic sync. Drive displayed the supplied destination title and the signed-in Brad account; its Sharing view returned “Sorry, sharing is unavailable at this time. Please try again later.” The Shared badge alone does not identify readers or general access. No transfer or account change occurred. S158 final record 13385db85e67e833777b1dd272b68a06fd9d7272 matched the live remote tip; its two-commit sequence is complete.
+
+Current/one next task: Brad reviews and authorises the exact local folder setup proposed in 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/LOCATION_SETUP_REVIEW.md. The proposal is Working, Copy Preparation and Restore beneath the supplied existing Mac folder, with owner-only permissions on new folders, plus an owner-only LOCATION_RECORD.md there. Full private values remain in the current conversation; no private operating file has yet been written. The assistant needs the exact locations for authorised operations. Keeping them outside reusable files/GitHub does not mean withholding them from the operator. If this chat is unavailable before that private record exists, ask Brad for the private record or locations rather than inventing them.
+
+Approval needed: creation of those three named local folders and LOCATION_RECORD.md only. Recovery services, databases, packages, Drive uploads/downloads, settings changes and real-client use remain separate. Drive access verification is unresolved. Do not treat the supplied locations or chosen-destinations reply as setup/recovery approval.
+
+Changed: S159 proposal/background/check/inclusion/preflight and handover records, existing Brad onboarding guide/menu, current manifest/context/pointer/index and saving status. Earlier versions retained in local-evidence/before and prior remote saves. Checks: local path/owner/mode/name availability, targeted browser view, source and beginner read-through, links/version/path checks and routine save review. No protection audit, participant trial, application test or recovery exercise. Early combined outputs were truncated; named relevant sources were reread in bounded sections. No material new workflow opportunity; existing answer-reuse and handover entries apply.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-14-159-6a73_DESTINATIONS.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-14-159-6a73_CE-R159-DESTINATIONS.md`. Routine saving under D-SAVE-130-3f82 uses a separate named branch, owned lock and isolated worktree. Actual result belongs in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/SAVE_RECEIPT.md` and local final verification. Historical manifest/pointer/index, all exact private locations/account values, client/runtime/original/binary material and mixed backlog stay local. Scoped saving is not client backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check private folder permissions and the unresolved Drive access before preparing recovery execution.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S158 record
+
 S158 content save verified: `a678f0d0e6c310455af44c810560238d290d955d` at `2026-10-14T17:13:42.018627+13:00`. Thirteen named documents/records match a fresh GitHub clone by full bytes/SHA-256/Git blobs/readback. [Private draft PR 24](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/24) targets S157; no merge. Brad confirmed browser access after content saving; BROWSER_ACCESS_RECORD.md and the final handover supersede the earlier unanswered wording. One final record commit ends this two-commit sequence; exact result belongs in chat and local final verification. Sixteen distinct paths total. Private/historical/mixed exclusions remain local. Next: privately choose exact destinations and review execution scope. Client recovery remains unverified. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/SAVE_RECEIPT.md`.
 
 ## Current S158 route
@@ -323,6 +345,8 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 - This “Startup routing” section. The rest of this file is selective reference material.
 
 ### Read for the current task
+
+Use the Current S159 route at the top and its S159 proposal/background/checkpoint/prompt. All older current-task text below is preserved history.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
