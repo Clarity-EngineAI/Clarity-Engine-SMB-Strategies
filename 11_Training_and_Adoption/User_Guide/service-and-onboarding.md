@@ -52,13 +52,15 @@ The existing keeping period remains 30 calendar days after both setup completion
 
 ## Protect work between recovery copies
 
-Your latest proposal is to copy only the client folder to a new 64 GB SanDisk card. The folder currently uses about 1 MB, so capacity is ample for its present contents. The card is not yet inspected or set up. Time Machine remains unconfigured. The [storage assessment](../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md) explains the choices and gaps.
+Your latest proposal is to copy only the client folder to a new 64 GB SanDisk card. The folder currently uses about 1 MB, so capacity is ample for its present contents. The connected SD card has now been inspected: about 63.8 GB free and ExFAT format. No ordinary files were found in the accessible listing; one protected housekeeping folder could not be read. It has not been set up or tested by writing to it. Time Machine remains unconfigured. The [storage assessment](../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md) explains the choices and gaps.
 
-### Use the proposed 64 GB card
+### Use the card on Mac and Windows
 
-- **Do this:** Review which client files and access information belong in each recovery copy. Choose how the card copy will be encrypted and how you will unlock it without this Mac. Keep the original files.
-- **Check this:** Have an authorised helper identify the card, inspect its format and free space, and plan a separate restore before setup. Do not erase or reformat it to continue. After approved copying, check the copied files and open a separate recovered record.
-- **Expected result:** A checked additional copy of the agreed client files, stored separately from the Mac. This does not recover the whole workspace or install the app on a replacement Mac.
+- **Do this:** Read the [card check and next step](../../03_Security/Internal/CE-S167-CARD-20261015-e4b7/CARD_REVIEW.md). Agree the small Keka installation and made-up-text trial before private files are copied.
+- **Check this:** Keep the card format. The proposed password-protected 7z file needs Keka on Mac and 7-Zip on Windows. Test a wrong password, reopen from the card and compare the recovered text. Keep the password separately from the card and available without this Mac.
+- **Expected result:** A checked harmless card copy on the Mac. Windows opening needs its own actual test. Client-folder copying, app recovery and real-client use still need their checks and permission.
+
+Only files inside the password-protected archive would be protected. Its outer filename stays visible; use a neutral name. Extract private files only into protected storage. Installing and keeping compatible apps updated is an extra maintenance task. Do not erase the card to continue.
 
 Keep working records in protected local storage. The parent currently contains a loose unencrypted ZIP readable by other local accounts, plus access files and older packages. Agree any protection correction before changes. Avoid automatic syncing of the whole client folder. Save work and have the helper stop the tool before the agreed copying process; closing a browser tab alone does not stop it.
 

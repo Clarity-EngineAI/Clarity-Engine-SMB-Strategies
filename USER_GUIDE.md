@@ -9,7 +9,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
   - [Prepare the first meeting](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-the-first-meeting)
   - [Prepare client storage and recovery, including the completed check and remaining recovery limits](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-client-storage-and-recovery)
   - [Protect work between recovery copies and prepare the Documents handover](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#protect-work-between-recovery-copies)
-  - [Review the proposed 64 GB card for client-folder copies](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-proposed-64-gb-card)
+  - [Review the card method for Mac and Windows](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-card-on-mac-and-windows)
 - [Open and use the discovery form](11_Training_and_Adoption/User_Guide/discovery-form.md)
   - [Open the right form](11_Training_and_Adoption/User_Guide/discovery-form.md#open-the-right-form)
   - [Answer, save and return](11_Training_and_Adoption/User_Guide/discovery-form.md#answer-save-and-return)
