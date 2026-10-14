@@ -1,0 +1,20 @@
+Bitwarden Free setup review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+# Clarity Engine | Review bounded password custody setup
+
+Handover ID: CE-R172-BITWARDEN-REVIEW. Manifest v2.74 REVIEW; context v1.71.
+Task ID/status: CE-S172-PRIVATE-REVIEW-20261015-f6b2 review COMPLETE; implementation AWAITING SCOPED DECISION. Asset CE-PRIVATECOPY-172 v1.0 Review.
+Objective: review the concrete five-step Bitwarden Free proposal, then record Brad's approval, correction or deferral before setup.
+Sources: AGENTS; NEXT_SESSION; canonical 00_Governance/PROJECT_MANIFEST.md header/formal metadata/current task; 04_Memory_and_Knowledge/PROJECT_CONTEXT.md startup routes; 03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/PRIVATE_COPY_REVIEW.md, BACKGROUND.md, CHECKS.json, INCLUSION.json, PREFLIGHT.json and save receipt/proof; existing practical guide/menu; CE-130 and relevant CE-136. Reuse S171 completed Windows result and S164 same-Mac result only as earlier evidence. Read exact private locators only if necessary and separately authorised.
+Approvals: D-PRIVATEPLAN-172-f6b2 agrees complete records plus separate app recovery plan, maximum one session lost work, replacement Mac within one day and latest two checked copies per active client. 24 hours including access to a suitable Mac is a stated planning interpretation, not a promise. Preserve existing 30-minute same-Mac and 30-day handling decisions, all completed harmless-trial/folder/recovery/title approvals and D-SAVE-130-3f82. Willingness to use a recommended free manager does not select Bitwarden or approve setup.
+Questions/blockers: Bitwarden selection/setup authority; trusted second device and second sign-in method; independent custody and access check; exact selected private records/necessary keys, protected destination/extraction route and transfer authority; loose-copy correction; separate app rebuild/replacement-Mac rehearsal and real-client release. No password manager was in place by Brad's report. Do not reopen settled planning choices without a reason.
+Constraints: one review/decision task. Never collect passwords, codes, client key values or exact custody locations. No account creation, installation, import, settings/access expansion, private copy, migration, formatting/deletion, repeated completed trial, app rebuild/recovery exercise or real-client release without separately recorded authority. Preserve originals and older copies pending disposal decision. No agents or schedule.
+Output/location: record the scoped decision in the existing S172 review folder or a uniquely named successor; update mandatory handover and practical guide if use changes. Keep private/raw evidence local-only. Save reviewed neutral records under CE-130 only.
+Checks: free features/recovery were checked against official sources on 15 October 2026; recheck current procedures before actual setup. Master password and second-factor recovery code solve different failures. Check for circular dependency on the locked vault, email, lost Mac/card/phone. Guided second-device sign-in with a harmless entry proves normal access only. No intentional lockout, password reset, recovery-code consumption or deletion just to test.
+Next action: Brad reviews the five-step Bitwarden Free setup proposal and approves, corrects or defers that bounded setup. Confirm a trusted second device and suitable second sign-in method before enabling anything.
+Approval gate: Brad decides the five-step proposal before dependent setup. First step, if authorised: confirm trusted device, independent email access, account/server choice and private paper-custody method; Brad types secrets privately. An additional authenticator installation requires exact scope. Actual private-copy implementation remains a separate decision.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review password custody and independent sign-in recovery before bounded setup.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
