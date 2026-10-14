@@ -1,5 +1,30 @@
 # Project context and source map
 
+S157 content save verified: `2c5025a0c5400eac00cdfe36e60be11e53c4c58c` at `2026-10-14T16:27:17.029462+13:00`. Eleven named neutral files restored from a fresh GitHub clone and matched by full bytes/SHA-256/Git blobs/readback. [Private draft PR 23](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/23) targets S156; no merge. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/SAVE_RECEIPT.md`. One final six-path receipt-record commit ends this separate sequence; final identifier/result belongs in chat and local final verification. Thirteen distinct paths total. Private/historical/mixed exclusions remain local; actual client recovery remains unverified. Next: confirm Drive setup and prepare the exact recovery proposal using Brad-only/personal-account choices.
+
+Version: 1.56. Updated: 14 October 2026. Status: working navigation record.
+
+Updated 14 October 2026, Pacific/Auckland. Manifest v2.59 REVIEW; context v1.56. Task CE-S157-ACCESS-20261014-3b82. CE-HANDLING-156 v1.1 Review.
+
+Completed: Brad answered “only me” for permitted readers and “personal to begin with” for the Google account. D-ACCESS-157-3b82 records Brad-only intended access to local records and Drive recovery copies, using a personal Google account initially. Existing Mac/Drive provider and retention choices remain. Actual permissions, exact account/folder and Drive setup on this Mac are NOT VERIFIED. The question whether Drive is already set up remains unanswered; no answer is inferred. A helper/substitute receives no actual-client access from these choices. No account, backup, client or app changes performed.
+
+Changed: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/HANDLING_PLAN_REVIEW.md` and BACKGROUND_REVIEW.md; existing onboarding guide and menu; current navigation/handover and named saving/check records. S156 v1.0 is preserved in prior remote save f75e016e6982be6fe9752e2a0d6c9c202ef1aea4 and a local before-copy. Prior S156 two-commit sequence is complete, not extended.
+
+Current/one next task: confirm whether Drive is already set up, identify intended locations privately and prepare/review the concrete scoped setup/restore proposal. Reuse Brad-only/personal-account answers. No new physical collaboration walkthrough. Gate: exact settings/upload/rehearsal authority and real-client release remain separate and unconfirmed. This records choices; it does not certify personal Drive suitability or working backup.
+
+Checks: revised decision wording/read-through, existing guide/menu links, handover paths, protected source preservation, staged scope and exact remote restore. Results in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/CHECKS.json`; exact saving result in SAVE_RECEIPT.md and local final verification after completion. No app tests or device/account/restore exercise. Relevant CE-136 opportunity already records answer reuse; no material new opportunity or skill change.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-14-157-3b82_ACCESS_CHOICES.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-14-157-3b82_CE-R157-ACCESS.md`. Routine save D-SAVE-130-3f82 through codex/record-access-20261014-3b82 based on S156 final. Separate content plus one final receipt-record commit. Historical manifest/pointer/index, local-evidence, private/client/runtime/account/access values, originals/screenshots, uncertain binaries/rights and mixed backlog remain local. Scoped project saving is not client backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Prepare the bounded recovery proposal while preserving sole access and separating intended protection from verified settings.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S156 route
+
+
 S156 content save verified: `28dd1f0ba78a83fe02c15f60986d5fd90cf4d78d` at `2026-10-14T15:27:28.591405+13:00`. Twelve named neutral review/guide/handover paths restored from a fresh GitHub clone and matched by full bytes/SHA-256/Git blobs. [Private draft PR 22](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/22) targets S155; no merge. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/SAVE_RECEIPT.md`. One final six-path receipt-record commit ends this sequence; exact final result belongs in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fourteen distinct paths total. Excluded historical/private/runtime material and mixed backlog remain local. Google Drive client recovery remains unverified. Next: settle readers/account details and review the complete-copy method before exact setup authority.
 
 Version: 1.55. Updated: 14 October 2026. Status: working navigation record.
