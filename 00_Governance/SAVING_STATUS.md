@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S165 saving scope | 15 October 2026
+
+D-SAVE-130-3f82 covers only the neutral review, guide and current source/save records named in `03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/INCLUSION.json`. Use codex/backup-review-20261015-b7c4 based on verified S164 c85235e910ed2362b06811aff8eee043b8925c07. One owned lock/writer and isolated worktree. Receipt `03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/SAVE_RECEIPT.md` reports actual verification. Two commits only; no merge.
+
+Dated remainder: full manifest/NEXT_SESSION/index histories, all local-evidence/private locations/accounts/records, original and practice databases/keys/registers/ZIPs, app/runtime/client/uncertain binaries and unrelated dirty website/mixed backlog remain local. No private material copied or uploaded. No Time Machine destination; no laptop-loss/account recovery or actual iCloud-access check. Drive exists by operator report but contains files; format/capacity/contents unverified. Review completed, setup pending. Scoped Git saving is not complete backup. No save result claimed until verification.
+
+## Preserved S164 and earlier saving records
+
 ## S164 verified content and final record | 14 October 2026
 
 S163 final 8f91a4657b4c1c3d05b3d4b5851455bc290167d1 live remote tip verified. S164 uses codex/recovery-retry-20261014-a9b3 and an isolated index/worktree with the owned exclusive lock. Named neutral result/authority/background/checks/next review, guide/menu/source route/opportunity/saving status and checkpoint/prompt only. Inclusion: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/INCLUSION.json`; actual result follows in SAVE_RECEIPT.md and protected FINAL_REMOTE_VERIFICATION.json. Content plus one final receipt commit; no merge.
