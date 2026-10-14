@@ -1,0 +1,88 @@
+{
+  "commit": "df6a34ae1fe715b8e2aa862facbde9581573a3f9",
+  "branch": "codex/windows-trial-20261015-e8c4",
+  "verified_utc": "2026-10-14T22:14:35.295182+00:00",
+  "remote_tip_exact": true,
+  "fresh_network_clone": true,
+  "files": {
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/WINDOWS_STEPS.md": {
+      "sha256": "f26f64b374291f47bd4958462caf83d0c39d6660dbefab632f64182065284ee4",
+      "bytes": 3999,
+      "readback": true,
+      "exact_match": true
+    },
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/AUTHORITY.md": {
+      "sha256": "d342e0649637cdb34531636bfe3ba558f2d6b0189cbb234bf087a5127dc341bb",
+      "bytes": 1266,
+      "readback": true,
+      "exact_match": true
+    },
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/BACKGROUND.md": {
+      "sha256": "1c29ca78932915675936f8c107576d704dba324b6f5b690e8c62b8726b6d083f",
+      "bytes": 2230,
+      "readback": true,
+      "exact_match": true
+    },
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/CHECKS.json": {
+      "sha256": "be30166983dffcb68bd69cb9d87c044d3eae6f0649ef88fd82f2a83ffe68055d",
+      "bytes": 1429,
+      "readback": true,
+      "exact_match": true
+    },
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/INCLUSION.json": {
+      "sha256": "c5c783d4abea8bfa177165e0650d6be1d4ec1ee7b70e49d90295166cca480620",
+      "bytes": 1898,
+      "readback": true,
+      "exact_match": true
+    },
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/PREFLIGHT.json": {
+      "sha256": "eecf95ae6d1cccd657b95dff960b31ed3a806632a862361c299b0642df3a0564",
+      "bytes": 867,
+      "readback": true,
+      "exact_match": true
+    },
+    "00_Governance/Sessions/Prompts/2026-10-15-171-e8c4_CE-R171-WINDOWS.md": {
+      "sha256": "aa0d812f76165cbc13f51e5590825510e2b5320d1080a66248235e9041048857",
+      "bytes": 3085,
+      "readback": true,
+      "exact_match": true
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-15-171-e8c4_WINDOWS_TRIAL.md": {
+      "sha256": "4e4ed0c0cb4d4f8dd70b241e76321474fae9f86c7f6f8c6d5566248da0b84149",
+      "bytes": 6365,
+      "readback": true,
+      "exact_match": true
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "sha256": "5b4cad779be63c828dd4d5173844698aab8703acbb66afa7dec65812db116102",
+      "bytes": 175875,
+      "readback": true,
+      "exact_match": true
+    },
+    "00_Governance/SAVING_STATUS.md": {
+      "sha256": "ae20d0641e98b0ab3fa27a7b76b709b52d104f6d7bad3d7aa65924d4a95f7a09",
+      "bytes": 62022,
+      "readback": true,
+      "exact_match": true
+    },
+    "USER_GUIDE.md": {
+      "sha256": "9233dfe2d9a6c69ae62ed70f4cbe861e83f9cdad66747ed1b49ba05268f7aeb2",
+      "bytes": 6188,
+      "readback": true,
+      "exact_match": true
+    },
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md": {
+      "sha256": "eb5f2ab93009ee0d2050ceac8d7f800ca7f84bd5e3eb93da4c783aae263d10c8",
+      "bytes": 11311,
+      "readback": true,
+      "exact_match": true
+    },
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": {
+      "sha256": "5bc6780d3f32b55d31715d2d18d6b294afe3c02a776a356e71d2f92d46896b29",
+      "bytes": 41299,
+      "readback": true,
+      "exact_match": true
+    }
+  },
+  "scope": "13 named neutral files only; no Windows result or complete backup proof"
+}
