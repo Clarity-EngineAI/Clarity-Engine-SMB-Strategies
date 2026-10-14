@@ -40,13 +40,27 @@ Your local Working, Copy Preparation and Restore folders are ready. Keep exact p
 3. **Check where it saved.** Use Show in Finder and confirm the full path before extraction. If it saved elsewhere, stop. A correction needs specific permission; do not move or replace files to continue.
 4. **Read the result.** The [completed recovery check](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/RESULT.md) recovered both complete records on this Mac. The downloaded ZIP and every included file matched. Both forms opened with the saved answers, agreements, history and assigned returns. All practice services are stopped.
 5. **Keep the copies.** Preserve source records, prepared copies, ZIPs and restored records. The download landed in the parent folder; Brad approved a protected copy into Restore before extraction. That permission applied to this correction only.
-6. **Review the remaining gap.** The check used the app already installed on this Mac. [Review wider recovery](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/NEXT_DECISION_REVIEW.md) before relying on recovery after losing the Mac or Google account. Real-client use still needs separate decisions.
+6. **Review the remaining gap.** The check used the app already installed on this Mac. Use the [backup and Documents handover plan](../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md) before relying on recovery after losing the Mac or account. Real-client use still needs separate decisions.
 
 **Do this -> Check this -> Expected result:** Save the named ZIP -> confirm the actual saved folder and compare its contents -> open a separate recovered record only after the checks pass.
 
 The existing keeping period remains 30 calendar days after both setup completion and client sign-off, with an inactivity review after 30 days for unfinished work. No automatic deletion is approved. Agree acceptable lost work and time to recover before real-client operation.
 
 **If a check fails:** Stop, keep the existing files and record the problem. Ask an authorised IT helper about device/account checks and Brad about permission. Technical help with made-up information does not grant access to actual client records.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Protect work between recovery copies
+
+Use encrypted Time Machine backups as the first proposed layer, plus checked closed copies away from the laptop. No paid service is needed to start. Time Machine is not yet configured. Your existing external drive contains files, so check it before setup and stop if asked to erase it.
+
+- **Do this:** Review the [backup plan](../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md), including what to preserve on the drive and how much recent work you can realistically risk losing.
+- **Check this:** After authorised setup, confirm a completed backup time and recover a separate made-up record. An hourly setting alone is not proof of an hourly recovery point.
+- **Expected result:** Know which usable copy survives a laptop failure and what work is newer than that copy. A later separate-Mac check must establish that the tool also reopens.
+
+The finished tool is to go into Documents, with working client records in the separate protected folder. Its current shortcuts save records beside the tool, so this needs correcting before delivery. Check actual iCloud access, local file availability and restored records before handover. Working directly on client databases in iCloud needs a separate technical check. Agree how long backup versions can remain; deleting a working file does not remove earlier copies.
+
+If the drive or recovery checks are unclear, keep the originals and ask for help. Do not erase a drive or change sharing to continue.
 
 [Back to main menu](../../USER_GUIDE.md)
 
