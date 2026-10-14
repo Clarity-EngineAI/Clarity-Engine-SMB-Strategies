@@ -57,7 +57,9 @@
   ],
   "final_record_paths": [
     "03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/SAVE_RECEIPT.md",
-    "03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/REMOTE_VERIFICATION.json"
+    "03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/REMOTE_VERIFICATION.json",
+    "03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/INCLUSION.json",
+    "00_Governance/SAVING_STATUS.md"
   ],
   "local_changed_paths": [
     "00_Governance/PROJECT_MANIFEST.md",
@@ -72,5 +74,12 @@
     "private client/practice databases, keys, passwords and archives",
     "runtime/vendor/uncertain-rights/unrelated website/mixed backlog"
   ],
-  "sequence": "one content plus one final receipt commit; no merge"
+  "sequence": "one content plus one final receipt commit; no merge",
+  "content_save_verified": {
+    "commit": "0646f2a23b6933f3403629edad778ed216784ebb",
+    "files": 30,
+    "verified_at_utc": "2026-10-14T23:24:31.630049+00:00",
+    "proof": "03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/REMOTE_VERIFICATION.json",
+    "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/40"
+  }
 }
