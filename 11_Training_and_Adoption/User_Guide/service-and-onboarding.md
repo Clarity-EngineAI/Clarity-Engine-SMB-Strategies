@@ -64,9 +64,9 @@ Your proposed private backup covers only the client folder on the 64 GB card. Th
 
 ### Use the card on Mac and Windows
 
-- **Do this:** Read the [Windows card check plan](../../00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md). You have reported Windows, 7-Zip and a card reader and will operate the computer. First open 7-Zip File Manager, choose Help > About 7-Zip and give the helper the version number. The app version is different from an archive filename.
+- **Do this:** Read the [Windows card check plan](../../00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md). You have confirmed Windows, a card reader and installed 7-Zip 26.04 and will operate it. Use 7-Zip File Manager. [Official 7-Zip](https://7-zip.org/) is free, including for business use. The paid trial was WinZip, which you intend to remove yourself. First confirm privately that you can retrieve the disposable trial password before moving the card.
 - **Check this:** The intended harmless archive is **trial-copy.7z**. Keep the private recovery ZIP closed. Agree the five-step check and a separate empty recovery folder before extraction. Use the disposable password privately; keep it out of chat and off the card.
-- **Expected result:** The same harmless copy hides its inner names without the correct password, passes the archive test and recovers exactly matching text on Windows. Only the [Mac check](../../00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md) is complete. Installed Windows app version and all Windows results remain unknown. Private copying and app recovery are separate.
+- **Expected result:** The same harmless copy hides its inner names without the correct password, passes the archive test and recovers exactly matching text on Windows. Only the [Mac check](../../00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md) is complete. 7-Zip 26.04 is confirmed by your report; all Windows archive test results remain unknown. Private copying and app recovery are separate.
 
 For future agreed Mac copies, choose 7z and Encrypt filenames. Do not assume these are already selected. The completed Mac trial used Keka's installed command-line interface; everyday drag-and-drop steps remain untested.
 

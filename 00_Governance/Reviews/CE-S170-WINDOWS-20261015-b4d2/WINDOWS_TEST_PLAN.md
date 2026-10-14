@@ -2,11 +2,11 @@
 
 Prepared for Brad Friis, 15 October 2026.
 
-You have reported a Windows computer, 7-Zip and a card reader. You will operate the computer. This check uses the same made-up text that passed on the Mac. The Windows result is not yet known.
+You have reported a Windows computer, card reader and installed **7-Zip 26.04**. You will operate the computer. You clarified that the paid trial was WinZip and intend to remove that app yourself. No WinZip removal is needed for this check, and none has been performed by the helper. This check uses the same made-up text that passed on the Mac. The Windows result is not yet known.
 
 ## First, identify the app and the copy
 
-Open **7-Zip File Manager** from the Windows Start menu. Choose **Help > About 7-Zip** and report the version number. A ZIP filename is not the app version.
+Use **7-Zip File Manager**. The [official 7-Zip](https://7-zip.org/) is free, including for business use, and supports this password-protected 7z copy. It has no paid trial. The reported installed version matches the official site's current version; its installation source and Windows interface have not been independently inspected.
 
 The intended file is **trial-copy.7z**. Leave the private recovery ZIP closed. Before moving the card, confirm privately that you can retrieve the disposable trial password from the Mac. Keep the password out of chat and off the card. If you cannot find it, stop and ask for help.
 

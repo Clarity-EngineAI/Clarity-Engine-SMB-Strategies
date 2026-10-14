@@ -19,7 +19,16 @@
   ],
   "final_record_paths": [
     "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/SAVE_RECEIPT.md",
-    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/REMOTE_VERIFICATION.json"
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/REMOTE_VERIFICATION.json",
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/BACKGROUND.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-170-b4d2_CE-R170-WINDOWS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-170-b4d2_WINDOWS_REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/CHECKS.json",
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/INCLUSION.json"
   ],
   "rights_privacy": "Project-authored neutral plan and records; no exact private filename, route, password, client material or vendor code. Five shared reusable bases must match reviewed S169 before applying bounded changes. Review states preserved.",
   "exclusions": [
@@ -29,5 +38,6 @@
     "all local-evidence/private/trial/password/runtime/vendor/uncertain-rights/unrelated website/mixed backlog"
   ],
   "sequence": "one content plus one final receipt commit; no merge",
-  "restore_limit": "Named neutral outputs only; no private backup or Windows recovery proof."
+  "restore_limit": "Named neutral outputs only; no private backup or Windows recovery proof.",
+  "late_update": "Paid-trial/version reply arrived after content verification; final receipt-record commit includes named corrected scope/evidence/guide/handover files. Exactly two commits total. Brad subsequently resolved 7-Zip/WinZip identity before final commit; corrected records included."
 }
