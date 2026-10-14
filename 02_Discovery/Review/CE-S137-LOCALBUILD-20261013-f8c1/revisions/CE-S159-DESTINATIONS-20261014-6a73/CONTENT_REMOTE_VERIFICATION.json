@@ -1,0 +1,76 @@
+{
+  "task": "CE-S159-DESTINATIONS-20261014-6a73",
+  "result": "PASS",
+  "content_commit": "28b34a41cf6beec5d20be59b77a124876e57be8b",
+  "branch": "codex/location-setup-20261014-6a73",
+  "verified_at": "2026-10-14T18:46:13.502793+13:00",
+  "method": "Exact remote tip; fresh network clone; every named file compared by full bytes, SHA-256, Git blob and UTF-8 readback",
+  "files": [
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "0df3c92c5fbb8f12b7f612549f7c00d8ec371ed381f7331f047db3eaa1c652ec",
+      "blob": "6da891ea87415638b4f0658eb145410803ef2c46",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-159-6a73_DESTINATIONS.md",
+      "sha256": "5bd568f6e00bc7c108fdb1e631181be35fd5ab360a74b5614434e5b9de6383ee",
+      "blob": "ec37f2cd39974666aa90e13f83f77a846a93b049",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-159-6a73_CE-R159-DESTINATIONS.md",
+      "sha256": "3ee8188a5b0904f085ff0d3ee2ad1a41c664fb416bd5ca8d274e00f4d40b153a",
+      "blob": "38455d435fc6e99f3f3539f9b64dea20f1c0f7fa",
+      "match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "c4f2b62a9bf0aa3ed889d3634c19981ebc02c4d09d4d2e8b9e71820029b5479c",
+      "blob": "8d4c6a1d0484dacbbfc28513b910cd2c7c0d1093",
+      "match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "95f88a8a432c39f6003b3ba10e44582baf1114a4fb2108722f035598bbb6f29f",
+      "blob": "112b0ff7f32228625b3eb6ef520cab2e33b6155b",
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "7b8565072f4c972c5ed14e6c352b164f62f14f625751717172aae0bfbfd6db25",
+      "blob": "8a58772badfb818bb0cc133325fb6bdd0cb5b91b",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/LOCATION_SETUP_REVIEW.md",
+      "sha256": "2a1c705839a0cde1495da0c17cb88a7c189c7a6ba1c55791e6bdf0e5e75c6188",
+      "blob": "cebcf908f61e8d84e0d1b4696f2a157a26d80995",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/BACKGROUND_REVIEW.md",
+      "sha256": "4102ab6c293d677767918eb7deb56f96c69c711c26a75431d4a6d32eb301f382",
+      "blob": "56694345e8ce32175c6430f13a9395c25a0097b0",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/CHECKS.json",
+      "sha256": "b8634a4c6c3ceab066c51c1be6b77da83bc3e9cf6c43b5a7c7f61b0278c30756",
+      "blob": "dfb203658d91e7232ebc979e3f14eaed6c9d6969",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/PREFLIGHT.json",
+      "sha256": "bb08514f135f41e25b5518e5b984bd25ec5c93f0a7c74b52a5daef923ecfde7a",
+      "blob": "8fa734ba8845475d3ce325405b6fec8d43ab6912",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/INCLUSION.json",
+      "sha256": "026f402f78de3940a46f3e1139b25cfe7f02016cc5cdd0862c35656afb4f7ddf",
+      "blob": "bfc7f4d97039ede53e05cdd2dac5fb0200bcf67b",
+      "match": true
+    }
+  ]
+}
