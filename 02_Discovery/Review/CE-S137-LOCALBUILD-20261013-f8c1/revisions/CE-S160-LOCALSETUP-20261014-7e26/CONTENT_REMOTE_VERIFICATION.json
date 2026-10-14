@@ -1,0 +1,77 @@
+{
+  "task": "CE-S160-LOCALSETUP-20261014-7e26",
+  "result": "PASS",
+  "content_commit": "3fdd2082f2ec4d6426efe273940b51b514d0ae3e",
+  "branch": "codex/local-record-folders-20261014-7e26",
+  "verified_at": "2026-10-14T19:03:06.387618+13:00",
+  "method": "Fresh GitHub network clone; eleven named files compared by full bytes, SHA-256, Git blobs and UTF-8 readback",
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/26",
+  "files": [
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "956ccedd3366b98c0ffe780e8789fab7061817f2aa54e6e237b3a2865534f288",
+      "git_blob": "351143bc51c0acf5c03aecb83fab60793a6c3d7b",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-160-7e26_LOCAL_FOLDERS.md",
+      "sha256": "9e9e385da6e7af49fe2a10c6af3ad1544a915642336a3fdca33e62992da5bf0c",
+      "git_blob": "5780f6392ad1b9f0de52070035394f9c498c89c7",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-160-7e26_CE-R160-LOCALSETUP.md",
+      "sha256": "ca08edb0407906d4866d182a95e51da6c29bc56cd4fca5ab4aad2c0b308c8d19",
+      "git_blob": "d2375eb7f489938db3cad10b6c7241c4718617b5",
+      "match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "b69a02754dbf8090501ee30a424f4f9abe1f901634a1645e72c6d9dfc9f4b84e",
+      "git_blob": "5be12230f91105ecca2de5e8a8c87e04467e2bea",
+      "match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "298238c11a82b2e5897ae0d5bec9a083d1960e386020af7b8e112966e0304d2c",
+      "git_blob": "fb454aefa69b754cd4b9a3c57c2ce4291d161b6b",
+      "match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "6239d3a7baae288d687981cfa1ead490f2c15768ae820affd69ae6b989f7abfb",
+      "git_blob": "907a11b1bb7f577278a42f1968c66072ed57e4ee",
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "9ca380805203b07d85135285768148e21efe8b1ee35a56c965078dc7ae4945d7",
+      "git_blob": "718f83fc2e09119a5acf8ffb08cfed214181e8f0",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/REVIEW.md",
+      "sha256": "bdadd6c83a808a0e33ee72cac873c73b92480e41d109a752150f68f097dde9de",
+      "git_blob": "17781a1a1daf2d95427ad51fe2e5efa58221c6c5",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/CHECKS.json",
+      "sha256": "a5b984927853f6539b0c2e05e0fcb46a605ac9844acfada60a5bba42a3f8566e",
+      "git_blob": "0e4c8b1710b7c6372315e0225c54e4dcbcbba78d",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/PREFLIGHT.json",
+      "sha256": "8c345df9c157b134d380719cc25a23077ec7fca83064362c372d283998030ebb",
+      "git_blob": "caf8d5a91ea8fc380e5c394ec2dc7e0f89c6089b",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/INCLUSION.json",
+      "sha256": "2984a60daabac424c2220b79eaa4709361b1548d5c7315e7b494fb58f06303e2",
+      "git_blob": "b9585476ceb9f51a5be3df8c78a1d136e6bd496d",
+      "match": true
+    }
+  ]
+}

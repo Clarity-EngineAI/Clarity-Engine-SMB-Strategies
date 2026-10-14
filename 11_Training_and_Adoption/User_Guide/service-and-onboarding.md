@@ -35,18 +35,20 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 You chose this Mac for working client records and a personal Google account for Drive recovery copies initially. Only you should open them. Actual access and a complete restore still need checking before real-client use.
 
-1. You have confirmed browser access and supplied the intended Mac and Drive folders. Review the [local folder setup](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/LOCATION_SETUP_REVIEW.md): Working, Copy Preparation, Restore and a private location record in your chosen Mac folder. Agree this creation step before it is carried out. Exact paths and the Drive link stay in that private record, outside this library and GitHub.
+1. You have confirmed browser access and supplied the intended Mac and Drive folders. The approved [local folder setup](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/LOCATION_SETUP_REVIEW.md) is complete: Working, Copy Preparation, Restore and a private location record in your chosen Mac folder. The new items were checked for access by your Mac user only. Existing parent permissions were preserved. Exact paths and the Drive link stay in that private record, outside this library and GitHub.
 2. Review the [record and recovery plan](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/HANDLING_PLAN_REVIEW.md). Keep working client records separate from the master library. A complete copy includes the answers, history, permissions and meeting notes.
 3. Review the proposed routine for making and checking each recovery copy yourself. A helper can explain the steps using made-up information; they have no permission to read client records. The existing keeping period remains 30 calendar days after both setup completion and client sign-off; unfinished work gets a review after 30 days without activity.
-4. Review the [ordered recovery check](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/RECOVERY_SCOPE_REVIEW.md). Start with Drive in your browser; the desktop app is not needed for this manual route. Use your existing browser-access answer and chosen locations. Check Drive sharing before any upload; its sharing view was unavailable during the latest check. Agree the specific recovery actions separately from the local folder setup. The first check uses made-up information and preserves the originals.
+4. Review the [ordered recovery check](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/RECOVERY_SCOPE_REVIEW.md). Start with Drive in your browser; the desktop app is not needed for this manual route. Use your existing browser-access answer and chosen locations. Check Drive sharing before any upload. With your approval, Drive was changed from Anyone with the link to Restricted. The saved view lists you as the sole owner. Reopen sharing before any upload to confirm this remains in place. Agree the specific recovery actions separately from the local folder setup. The first check uses made-up information and preserves the originals.
 
 **Check and expected result:** You can name the working location, recovery destination, permitted readers and responsible person. A checked restore from Drive must show what can actually be recovered. A synced folder or the form's answer download alone does not prove complete recovery.
 
-**If details are missing:** Keep real-client use on hold and ask your authorised IT helper about the computer and account. Ask Brad about permission and keeping periods. No account settings or backups have been changed by this review.
+**If details are missing:** Keep real-client use on hold and ask your authorised IT helper about the computer and account. Ask Brad about permission and keeping periods. The local folders and approved Drive restriction are ready. Reopen sharing before any transfer, and complete the remaining protection and recovery checks.
 
 [Back to main menu](../../USER_GUIDE.md)
 
 ## Background and technical details
+
+- [Local setup and Drive access check](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/REVIEW.md)
 
 - [Service direction and proposed delivery](../../00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md)
 - [Guided delivery decision](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/DECISION.md)

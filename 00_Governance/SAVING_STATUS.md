@@ -1,5 +1,11 @@
 # Clarity Engine saving status
 
+## S160 current saving scope | 14 October 2026
+
+S159 final 2f398be5f41bc97fe2d4e686ef9631fc2926f031 matches its live remote branch tip; prior sequence complete. S160 saves only named neutral records on codex/local-record-folders-20261014-7e26. Explicit group: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/INCLUSION.json`. Receipt and exact verification follow in that folder. The three new local folders and private location record are outside the repository and excluded. Exact destinations/accounts, historical manifest/pointer/index, before-copies, client/runtime/access material, originals, uncertain binaries/rights and mixed backlog remain local. Drive general access was explicitly approved and changed to Restricted; saved view confirmed, extra reopened check outstanding. No upload or recovery. Repository App inventory returned 404, with no expansion. This dated remainder persists. Scoped saving is not complete backup.
+
+## Preserved S159 and earlier saving records
+
 ## S159 current saving scope | 14 October 2026
 
 S158 final 13385db85e67e833777b1dd272b68a06fd9d7272 matches its live remote branch tip; previous two-commit sequence complete. S159 is a separate document-only save on codex/location-setup-20261014-6a73. Reviewed eligible paths: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S159-DESTINATIONS-20261014-6a73/INCLUSION.json`. Actual verification/receipt follows in the same folder. No client-area file, transfer or recovery created. Exact locations and account values stay outside this repository/GitHub. Historical manifest/pointer/index, before-copies/restore evidence, client/runtime/private/uncertain binaries and mixed backlog remain local. The private operating record is proposed but not yet created. Full repository App inventory unavailable (404); no expansion. This dated remainder remains unresolved and does not cancel saving authority for the named neutral records. Scoped project saving is not complete backup.
