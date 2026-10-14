@@ -1,0 +1,33 @@
+{
+  "authority": "D-SAVE-130-3f82",
+  "owner": "CE-S170-WINDOWS-20261015-b4d2",
+  "branch": "codex/windows-card-review-20261015-b4d2",
+  "base": "67b7c8cb39cfae50c439b4f449c98c9b728ca107",
+  "included_paths": [
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md",
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/CHECKS.json",
+    "00_Governance/Sessions/Prompts/2026-10-15-170-b4d2_CE-R170-WINDOWS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-170-b4d2_WINDOWS_REVIEW.md",
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/INCLUSION.json",
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/PREFLIGHT.json",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "final_record_paths": [
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy": "Project-authored neutral plan and records; no exact private filename, route, password, client material or vendor code. Five shared reusable bases must match reviewed S169 before applying bounded changes. Review states preserved.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all local-evidence/private/trial/password/runtime/vendor/uncertain-rights/unrelated website/mixed backlog"
+  ],
+  "sequence": "one content plus one final receipt commit; no merge",
+  "restore_limit": "Named neutral outputs only; no private backup or Windows recovery proof."
+}

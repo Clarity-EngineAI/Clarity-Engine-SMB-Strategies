@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S170 saving scope | 15 October 2026
+
+D-SAVE-130-3f82. One saver/shared writer CE-S170-WINDOWS-20261015-b4d2, exclusive owned lock; isolated worktree on codex/windows-card-review-20261015-b4d2 based on live-verified S169 67b7c8cb39cfae50c439b4f449c98c9b728ca107. Explicit group `00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/INCLUSION.json`. Actual save/restore result belongs in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. One content and one final receipt commit only, no merge. Plan prepared; Windows test not started.
+
+Dated remainder: full historical manifest/pointer/index, protected raw/before/private filenames/locations, all trial/password/client/practice/runtime/keys/ZIP/vendor/uncertain-rights/unrelated website/mixed backlog remain local. Private backup and wider recovery unresolved. Prior active-session periodic saving checks recorded today; no new historical recovery exercise due. Scoped saving is not complete backup.
+
+## Preserved S169 and earlier saving records
+
 ## S169 saving scope | 15 October 2026
 
 D-SAVE-130-3f82. One saver/shared writer CE-S169-PROMPTTITLE-20261015-c7e1, exclusive owned lock, isolated worktree on codex/keka-card-trial-20261015-c7e1 based on live-verified S168 2639b304ad3c100fbae5a0ed214912107eb02d45. Explicit neutral group: `00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/INCLUSION.json`. Actual content/final results: `00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json after verification. One content and one final receipt commit only; no merge. Full historical manifest/pointer/index, exact trial/card paths/password/raw download tokens/before copies, installed vendor binary, private/client/practice/runtime/uncertain-rights/unrelated website/mixed backlog remain local. Existing backlog is not cleared; private backup remains unestablished. Scoped save is not complete backup.

@@ -1,5 +1,26 @@
 # Project context and source map
 
+## Current S170 Windows card test review
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.72 REVIEW; context v1.69. Task CE-S170-WINDOWS-20261015-b4d2: Windows plan COMPLETE; guided read-only preflight IN PROGRESS; archive test NOT STARTED. Asset CE-WINDOWS-170 v1.0 Review. Brad reports Windows available, 7-Zip installed and a card reader available; he will operate it and follow the steps. These are operator reports, not independent device checks. Installed version remains unknown: the response supplied a recovery ZIP filename instead. The assistant clarified the intended made-up-text trial-copy.7z and asked for Help > About 7-Zip. No Windows file opened, transferred, extracted or changed by the assistant.
+
+Review: `00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md`. Evidence, authority and limits: BACKGROUND.md and CHECKS.json in the same folder. S169's Mac/card evidence is reused without repetition. Existing installation/two-folder/handling/recovery/saving approvals preserved. Software availability and willingness to operate do not approve Windows installation, wider access, private-copy handling or an unspecified extraction target. Exact private filenames, trial/password routes and raw values stay local-only. No private backup or Windows app-recovery proof.
+
+One next task: Brad reviews the five-step Windows plan and provides the installed 7-Zip version. Confirm the same harmless archive and a separate extraction folder before running the archive test. Do not open the private recovery ZIP or repeat the completed Mac trial.
+Approval gate: review the bounded archive test with Brad before running it; installation, access expansion and private-record work remain separate. Read-only version/reader clarification may continue.
+
+Changed paths/status/checks/eligibility: `00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/INCLUSION.json`. Existing practical storage guide/menu and CE-136 opening checklist updated for software/archive identity checks. Manifest/context/current routes, pointer/index, saving status and matching handover updated; prior records preserved. No participant or new recovery test. Initial oversized/path reads narrowed; official 7-Zip support and current menu source checked. No new skill, agents or schedule.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-15-170-b4d2_WINDOWS_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-15-170-b4d2_CE-R170-WINDOWS.md`. Routine save result: `00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/SAVE_RECEIPT.md` after verification. Historical navigation, protected local evidence, trial/password/private/runtime/vendor/uncertain-rights/unrelated website/mixed backlog excluded; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Confirm the intended harmless archive and Windows setup before testing password protection and recovery.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S169 and earlier routes
+
 ## Current S169 Keka/card trial and prompt titles
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.71 REVIEW; context v1.68. Task CE-S169-PROMPTTITLE-20261015-c7e1: installation, synthetic Mac/card trial and title-first prompt correction COMPLETE. Asset CE-KEKA-169 v1.0 Review. D-PROMPTTITLE-169-c7e1, D-KEKA-169-c7e1 and separate D-KEKAACCESS-169-c7e1 record Brad's direct instructions. Previous approvals/D-SAVE-130-3f82 preserved.
@@ -575,7 +596,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use the Current S169 section at the top and `00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md`, BACKGROUND.md, CHECKS.json and matching checkpoint/prompt. Mac installation/card trial complete; review Windows availability/scope next. Do not repeat completed trials. Earlier routes are history.
+Use Current S170 above and `00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md`, BACKGROUND.md, CHECKS.json and matching checkpoint/prompt. Version/harmless archive scope unresolved; private recovery ZIP stays closed. Earlier routes are history.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

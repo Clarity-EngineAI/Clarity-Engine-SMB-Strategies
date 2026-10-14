@@ -64,9 +64,11 @@ Your proposed private backup covers only the client folder on the 64 GB card. Th
 
 ### Use the card on Mac and Windows
 
-- **Do this:** Read the [Mac/card trial result](../../00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md). Keka is installed, and the made-up-text copy passed on this Mac. Review how to open that same harmless archive on an actual Windows computer next.
-- **Check this:** Choose 7z and Encrypt filenames when preparing an agreed copy. Do not assume Keka opens with those choices selected. Missing and wrong passwords must hide contents and inner filenames; the correct password must recover matching text. The trial used Keka's installed command-line interface; the everyday drag-and-drop steps have not yet been tested.
-- **Expected result:** A checked harmless copy on each required computer. Only the Mac check is complete. Confirm Windows availability and existing 7-Zip before agreeing installation or a Windows test. Client-folder copying and app recovery remain separate.
+- **Do this:** Read the [Windows card check plan](../../00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md). You have reported Windows, 7-Zip and a card reader and will operate the computer. First open 7-Zip File Manager, choose Help > About 7-Zip and give the helper the version number. The app version is different from an archive filename.
+- **Check this:** The intended harmless archive is **trial-copy.7z**. Keep the private recovery ZIP closed. Agree the five-step check and a separate empty recovery folder before extraction. Use the disposable password privately; keep it out of chat and off the card.
+- **Expected result:** The same harmless copy hides its inner names without the correct password, passes the archive test and recovers exactly matching text on Windows. Only the [Mac check](../../00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md) is complete. Installed Windows app version and all Windows results remain unknown. Private copying and app recovery are separate.
+
+For future agreed Mac copies, choose 7z and Encrypt filenames. Do not assume these are already selected. The completed Mac trial used Keka's installed command-line interface; everyday drag-and-drop steps remain untested.
 
 Keka has access only to the two approved trial folders. The trial password is separate from the card and must never be reused for private copies. macOS created a metadata sidecar beside the card archive; it contained none of the trial's inner filename, text or password. Preserve the trial files.
 
