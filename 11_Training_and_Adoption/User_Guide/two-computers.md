@@ -1,6 +1,6 @@
 # Clarity Engine | Work from two computers
 
-This helps Brad choose and check access from two computers. The corrected run saved changes from both roles, and both changes appeared on the first Mac. Brad reported that Chrome on the second Mac trusted the connection. The run and temporary trust are closed on both Macs. The updated form shows save feedback below the answer being changed. Existing open tabs may still show the older interface. Brad’s private-window screenshot was traced to a different practice meeting from the two-Mac test. Check the same response reference on both computers.
+The latest walkthrough used one matching response on both Macs and compared the same question. Changes appeared both ways. The save message appeared below the edited answer, checked directly on the first Mac and reported by Brad on the second. The run and temporary trust are closed on both Macs. Use fresh setup details for any later run.
 
 ## What works today
 

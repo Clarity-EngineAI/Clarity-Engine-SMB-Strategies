@@ -2,7 +2,7 @@
 
 Practical instructions for Brad. Choose a topic or go straight to a subtopic. These are operating instructions for this workspace; a later client guide will contain only that client's checked setup and lessons.
 
-The form currently runs on Brad's computer. The corrected two-Mac run saved changes from both roles and showed them together. The run and temporary trust are closed on both Macs. The updated form shows save feedback below the answer being changed. Existing open tabs may still show the older interface. The private window in Brad's screenshot belongs to a different practice meeting from the two-Mac test. Compare both response references before checking updates. Cloudflare is not set up. Real-client use still needs the handling and recovery checks completed. Setup and support sections explain preparation where a working procedure is not yet available.
+The form currently runs on Brad's computer. The latest two-Mac walkthrough checked the same response and question both ways. Saved changes appeared on both Macs, and the save message appeared below the edited answer. The run and temporary trust are closed on both Macs. Existing open tabs may still show the older interface. The private window in Brad's screenshot belongs to a different practice meeting from the two-Mac test. Compare both response references before checking updates. Cloudflare is not set up. Real-client use still needs the handling and recovery checks completed. Setup and support sections explain preparation where a working procedure is not yet available.
 
 - [Understand the service and start a client](11_Training_and_Adoption/User_Guide/service-and-onboarding.md)
   - [Delivery stages](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#delivery-stages)
@@ -14,7 +14,7 @@ The form currently runs on Brad's computer. The corrected two-Mac run saved chan
 - [Work on a response together](11_Training_and_Adoption/User_Guide/shared-response.md)
   - [Open a practice meeting](11_Training_and_Adoption/User_Guide/shared-response.md#open-a-practice-meeting)
   - [Edit and check the same response](11_Training_and_Adoption/User_Guide/shared-response.md#edit-and-check-the-same-response)
-- [Work from two computers](11_Training_and_Adoption/User_Guide/two-computers.md)
+- [Work from two computers and check saved changes](11_Training_and_Adoption/User_Guide/two-computers.md)
   - [What works today](11_Training_and_Adoption/User_Guide/two-computers.md#what-works-today)
   - [Choose an access route, including Cloudflare](11_Training_and_Adoption/User_Guide/two-computers.md#choose-an-access-route)
   - [Plan your MacBook rehearsal](11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal)
@@ -33,4 +33,4 @@ The form currently runs on Brad's computer. The corrected two-Mac run saved chan
 
 For help with the form, contact support@clarityengine.co.nz. For privacy questions, contact brad@clarityengine.co.nz. Leave passwords, private answers and access links out of help messages.
 
-Current [two-Mac rehearsal](11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal): both-role saves checked; run and trust closed. [Save feedback beside the answer](11_Training_and_Adoption/User_Guide/shared-response.md#edit-and-check-the-same-response) has passed local browser checks; the private-window screenshot was traced to a different practice meeting.
+Current [two-Mac rehearsal](11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal): both-role saves checked; run and trust closed. [Save feedback beside the answer](11_Training_and_Adoption/User_Guide/shared-response.md#edit-and-check-the-same-response) has now passed the two-Mac walkthrough. The private-window screenshot from the earlier check was traced to a different practice meeting.

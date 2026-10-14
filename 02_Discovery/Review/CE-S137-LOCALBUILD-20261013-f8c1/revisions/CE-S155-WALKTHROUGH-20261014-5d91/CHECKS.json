@@ -1,0 +1,33 @@
+{
+  "task": "CE-S155-WALKTHROUGH-20261014-5d91",
+  "state": "Complete; result Review",
+  "tls_collaboration_tests": {
+    "cases": 29,
+    "result": "PASS",
+    "seconds": 12.338,
+    "warnings": "Python ResourceWarning: unclosed SQLite connection and HTTPError cleanup warnings; no failed cases"
+  },
+  "host_chrome": {
+    "secure": true,
+    "certificate_valid": true,
+    "exact_fingerprint_matches": true
+  },
+  "host_answer": {
+    "question": "What does the business do?",
+    "value": "Repair garden equipment on site",
+    "inline_answers_saved_visible": true,
+    "read_only_saved_data_checked": true
+  },
+  "helper_syntax": "PASS both scripts",
+  "second_mac_security": "Brad reports both Chrome checks passed",
+  "same_question_both_directions": "PASS: operator confirmed first direction; native host observed incoming assigned-link edit and final correction without reload",
+  "cleanup": "PASS: host independent, second-Mac exact operator removal report; assignments withdrawn, process exited, listener closed",
+  "second_mac_inline_status": "Brad confirmed Answers saved below answer and Done",
+  "saved_version": 4,
+  "managed_record": "Unchanged, read-only comparison",
+  "original_runtime_fingerprints": "14 unchanged",
+  "limitations": [
+    "No independent second-Mac screen inspection",
+    "No participant/full accessibility/full-duration/private recovery trial"
+  ]
+}
