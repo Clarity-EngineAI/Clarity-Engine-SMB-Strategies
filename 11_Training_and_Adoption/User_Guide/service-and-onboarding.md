@@ -31,6 +31,21 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 [Back to main menu](../../USER_GUIDE.md)
 
+## Prepare client storage and recovery
+
+You chose this Mac for working client records and Google Drive for recovery copies. Access and a complete restore still need checking before real-client use.
+
+1. Name who may open the local records and Drive copies. Confirm which Google account and protected folder you intend to use. “I don't know yet” is a useful answer.
+2. Review the [record and recovery plan](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/HANDLING_PLAN_REVIEW.md). Keep working client records separate from the master library. A complete copy includes the answers, history, permissions and meeting notes.
+3. Agree who makes and checks each recovery copy. The existing keeping period remains 30 calendar days after both setup completion and client sign-off; unfinished work gets a review after 30 days without activity.
+4. Have a helper prepare the exact setup and restore steps for your chosen locations. Agree the actions before any account changes or upload. Use made-up information for the first complete recovery check.
+
+**Check and expected result:** You can name the working location, recovery destination, permitted readers and responsible person. A checked restore from Drive must show what can actually be recovered. A synced folder or the form's answer download alone does not prove complete recovery.
+
+**If details are missing:** Keep real-client use on hold and ask your authorised IT helper about the computer and account. Ask Brad about permission and keeping periods. No account settings or backups have been changed by this review.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ## Background and technical details
 
 - [Service direction and proposed delivery](../../00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md)
