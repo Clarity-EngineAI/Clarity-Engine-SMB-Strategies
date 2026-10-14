@@ -1,0 +1,28 @@
+{
+  "task": "CE-S159-DESTINATIONS-20261014-6a73",
+  "status": "Review",
+  "local_parent_exists": true,
+  "current_user_owner": true,
+  "empty_parent": true,
+  "final_component_symlink": false,
+  "existing_mode": "0755",
+  "displayed_acl_entries": 0,
+  "proposed_names_available": true,
+  "private_values_in_library": false,
+  "private_operating_record_created": false,
+  "drive_destination_title_observed": true,
+  "drive_sharing_result": "Unavailable; no reader/general/inherited access verified",
+  "client_area_mutations": false,
+  "transfer_or_recovery": false,
+  "participant_or_app_test": false,
+  "source_read_limits": "Early combined outputs truncated; named selective follow-ups, not full-history audit",
+  "document_checks": {
+    "json_parse": "PASS",
+    "relative_links": 44,
+    "known_private_value_exclusion": "PASS",
+    "matching_handover_paths": "PASS",
+    "beginner_readthrough": "PASS; no participant trial",
+    "full_changed_text_review": "PASS; prior remote-cleared text preserved"
+  },
+  "new_workflow_opportunity": false
+}
