@@ -7,6 +7,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
 - [Understand the service and start a client](11_Training_and_Adoption/User_Guide/service-and-onboarding.md)
   - [Delivery stages](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#delivery-stages)
   - [Prepare the first meeting](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-the-first-meeting)
+  - [Prepare client storage and recovery](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-client-storage-and-recovery)
 - [Open and use the discovery form](11_Training_and_Adoption/User_Guide/discovery-form.md)
   - [Open the right form](11_Training_and_Adoption/User_Guide/discovery-form.md#open-the-right-form)
   - [Answer, save and return](11_Training_and_Adoption/User_Guide/discovery-form.md#answer-save-and-return)

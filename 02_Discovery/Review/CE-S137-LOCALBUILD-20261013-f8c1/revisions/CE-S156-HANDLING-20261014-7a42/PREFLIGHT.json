@@ -1,0 +1,18 @@
+{
+  "task": "CE-S156-HANDLING-20261014-7a42",
+  "sole_writer": "root",
+  "lock": "exclusive session-owned .git/clarity-engine-save.lock",
+  "account": "Clarity-EngineAI",
+  "private_repository": true,
+  "base": "acfd834a60394d0056751af9e5b5ea3cf1c67a28",
+  "branch": "codex/handling-recovery-20261014-7a42",
+  "hooks": [],
+  "workflows": [],
+  "tracked_workflows": [],
+  "active_local_hooks": [],
+  "pages_api": "404; no Pages state asserted",
+  "app_installation_inventory": "403 unavailable; no access expansion",
+  "main_tip": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "prior_prs": "1-21 preserved; no merge",
+  "scope": "Review docs and handover only; no runtime/client/account operations"
+}
