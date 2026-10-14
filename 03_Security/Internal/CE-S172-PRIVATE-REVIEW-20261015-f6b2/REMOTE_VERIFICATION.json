@@ -1,0 +1,85 @@
+{
+  "task": "CE-S172-PRIVATE-REVIEW-20261015-f6b2",
+  "branch": "codex/private-copy-review-20261015-f6b2",
+  "content_commit": "4cf30349eed2f441f551c7c0e018db4bbbddd112",
+  "verified_utc": "2026-10-14T22:38:56.562598+00:00",
+  "remote_tip_match": true,
+  "fresh_github_clone": true,
+  "file_count": 12,
+  "files": {
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": {
+      "sha256": "22779260d4d82c2474dd7a9233270bd9ebd9cf0f9072e2dc72203bcf24b289d4",
+      "git_blob": "93e475f2ab65fe9a9f1952ec58a19d1041805f57",
+      "byte_match": true,
+      "readback": true
+    },
+    "00_Governance/SAVING_STATUS.md": {
+      "sha256": "c861c79e235986595bf4a6a67ecb3ef980acf02ebea074c7d410dc8bfc38279b",
+      "git_blob": "ee5021c5d772728146620c533a5a59ed7943b321",
+      "byte_match": true,
+      "readback": true
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-15-172-f6b2_PRIVATE_COPY_REVIEW.md": {
+      "sha256": "7d900f2efa8901e852bbfa1e9052f25e003c8b512ffba09dfcff76bb70370fbe",
+      "git_blob": "d2e24478d5850e1f06f3139a420f3f87094abb4d",
+      "byte_match": true,
+      "readback": true
+    },
+    "00_Governance/Sessions/Prompts/2026-10-15-172-f6b2_CE-R172-BITWARDEN-REVIEW.md": {
+      "sha256": "efc7edd6e4319922a33d85198bd53ba04ee3d1ee83faadf0c01a358c03c13ea8",
+      "git_blob": "4e7a2768f2570a1190dd3ed466fce5c05a326fbf",
+      "byte_match": true,
+      "readback": true
+    },
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/BACKGROUND.md": {
+      "sha256": "061b7ba67a17daa71ad802a85ff4ab4c991e30667ff392efa8fa76fc96505b36",
+      "git_blob": "21a2530e8aca69ce65b6738a7554575ca4ddbe46",
+      "byte_match": true,
+      "readback": true
+    },
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/CHECKS.json": {
+      "sha256": "e7bb863f7e3b4f08d1923f8ca85f86fbd24f298ade7545c1733d47939b0483b0",
+      "git_blob": "9616326f457b9a01c714945ef2d4aa37a1c87d80",
+      "byte_match": true,
+      "readback": true
+    },
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/INCLUSION.json": {
+      "sha256": "1fe78ae0bc602c33544b6f980d6f141990b286fdab541f2d6f3a97d062249fd4",
+      "git_blob": "c2efd56aa4b39fafcece7794b8df615a55d7fc7e",
+      "byte_match": true,
+      "readback": true
+    },
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/PREFLIGHT.json": {
+      "sha256": "bb1f5d9b767ec2974b35e9d1afd4616115b7ca8ceb2c7d9625ec444d12bec558",
+      "git_blob": "ba8d382ed71b3e6ea04cc93a6bc9afdd6038f9c5",
+      "byte_match": true,
+      "readback": true
+    },
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/PRIVATE_COPY_REVIEW.md": {
+      "sha256": "d10e904e001f0f176fa25fe73ed09dddb16d1cd41b83b14518a93af9b6f9367c",
+      "git_blob": "1be9c8becbba726bf78d392714c03730805a9447",
+      "byte_match": true,
+      "readback": true
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "sha256": "062b3b0198ed626d905de4b706b95c6d9185908b3fd3bb62f91deb38bf4d9e0c",
+      "git_blob": "5656947a091ad24c088aa31bde6291dba8a701dd",
+      "byte_match": true,
+      "readback": true
+    },
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md": {
+      "sha256": "7f55b4ba1bf896c7bf8afc80a965d64c9b614e321546f5c47ef0ffb768319b84",
+      "git_blob": "736e579d3b6897f901011a18fb7b3b2d0f8d7c13",
+      "byte_match": true,
+      "readback": true
+    },
+    "USER_GUIDE.md": {
+      "sha256": "bc238793625121897ba78770a8d3c528c22525c3c5bcdab681acf5992e207102",
+      "git_blob": "0c46e970c30e55f99ba9c8a8c41489d0b4ca41e1",
+      "byte_match": true,
+      "readback": true
+    }
+  },
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/38",
+  "limits": "Named neutral files only; no private backup/app rebuild/account recovery proven."
+}

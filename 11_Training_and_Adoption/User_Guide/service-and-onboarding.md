@@ -84,6 +84,20 @@ If a file, card or recovery check is unclear, keep the originals and ask an auth
 
 [Back to main menu](../../USER_GUIDE.md)
 
+## Choose private-copy contents and password recovery
+
+Your plan covers complete client records and a separate app recovery plan. You accept losing at most one working session, want replacement-Mac recovery within one day and chose the latest two checked copies per active client. These are agreed targets; recovery after losing the Mac is still untested.
+
+- **Do this:** Read the [private-copy and password recovery review](../../03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/PRIVATE_COPY_REVIEW.md). Review the five-step Bitwarden Free proposal before setup. It is recommended for your own passwords, with a sealed paper recovery sheet kept separately.
+- **Check this:** The archive password, client access keys and account recovery each have a different purpose. Confirm you can reach the vault and its recovery sheet without the Mac or card. Keep secret values and exact custody locations out of chat and this library. Never reuse the disposable trial password.
+- **Expected result:** A specific password-custody choice and bounded setup decision. No account or private backup has been created. The accepted two-copy plan changes no disposal authority or existing 30-day handling rule. Older files stay preserved until disposal is explicitly agreed.
+
+Bitwarden Free supports unlimited passwords/devices. Bitwarden cannot recover a forgotten master password; its two-step recovery code covers a lost second sign-in method. [Features](https://bitwarden.com/pricing/), [password recovery](https://bitwarden.com/help/forgot-master-password/), [recovery code](https://bitwarden.com/help/two-step-recovery-code/).
+
+A copy after every session is the starting method for the accepted loss limit. The exact file list, protected extraction area and private transfers need a separate decision. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ## Background and technical details
 
 - [Local setup and Drive access check](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/REVIEW.md)

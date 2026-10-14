@@ -1,5 +1,28 @@
 # Project context and source map
 
+## Current S172 private-copy and password recovery review
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.74 REVIEW; context v1.71. Task CE-S172-PRIVATE-REVIEW-20261015-f6b2: review COMPLETE; implementation AWAITING SCOPED DECISION. Asset CE-PRIVATECOPY-172 v1.0 Review. D-PRIVATEPLAN-172-f6b2 records Brad's planning choices; it does not approve implementation. D-SAVE-130-3f82 and earlier handling, trial, private-folder/recovery and title-first approvals preserved.
+
+Agreed: complete client records plus a separate app recovery plan; maximum one session's lost work; replacement Mac within one day; latest two checked copies per active client. One day is interpreted for planning as 24 elapsed hours including access to a suitable Mac, subject to correction. Existing 30-minute same-Mac target and 30-calendar-day completion-plus-sign-off handling/inactivity review remain. No deletion authority added. Brad has no password manager and requested a free recommendation. Bitwarden Free plus a separately protected paper recovery sheet is recommended, not selected or installed.
+
+Review: `03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/PRIVATE_COPY_REVIEW.md`. Background/decision/source limits: BACKGROUND.md. Exact private inclusion remains category-level pending protected file selection. Archive password, necessary client keys, vault master password/second-factor recovery and Google/Apple recovery are separate dependencies. Official Bitwarden free features, forgotten-master-password limitation and two-step recovery checked. No private locator, record, password or card contents accessed; no transfer/account creation/install/settings/permission change, repeat trial, app rebuild, agents or schedule.
+
+One next task: Brad reviews the five-step Bitwarden Free setup proposal and approves, corrects or defers that bounded setup. Confirm a trusted second device and suitable second sign-in method before enabling anything.
+Approval gate: review proposal before account/setup changes. Exact private-file/destination/protection and transfer scope, loose-copy correction, app rebuild/independent recovery and real-client release remain separate. Existing completed harmless tests need no repeated approval. Windows result remains PASS by operator report only; replacement-Mac/password-loss/private-copy recovery unproven.
+
+Changed files/status/eligibility: `03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/INCLUSION.json`; local checks: CHECKS.json. Practical guide/menu and existing CE-136 recovery-dependency entry updated. Local checks cover readback, JSON, new links/anchors, decision/gate/prompt consistency and beginner wording. No participant or Bitwarden UI test. Canonical startup routes aligned; earlier handovers preserved. Initial missing root-path assumptions and clipped reads corrected with canonical bounded sources.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-15-172-f6b2_PRIVATE_COPY_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-15-172-f6b2_CE-R172-BITWARDEN-REVIEW.md`. Routine saving result: `03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json after exact verification. Full historical manifest/pointer/index, all raw/before/private/password/trial/runtime/vendor/uncertain-rights/unrelated website/mixed exclusions remain local. One content and one final record commit only; no merge. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review password custody and independent sign-in recovery before bounded setup.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S171 and earlier records
+
 ## Current S171 completed guided Windows trial
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.73 REVIEW; context v1.70. Task CE-S171-WINDOWS-TRIAL-20261015-e8c4: approved harmless Windows archive check COMPLETE / PASS BY OPERATOR REPORT. Asset CE-WINDOWS-171 v1.0 Review. D-WINDOWSTEST-171-e8c4 records Brad’s explicit Windows-test approval and current disposable-password availability. No actual password/private absolute route requested, read or recorded. Earlier authorities preserved; no master/client/setup approval inferred.
@@ -617,7 +640,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S171 above and `00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/RESULT.md`, AUTHORITY.md, OPERATOR_PROGRESS.md, CHECKS.json and matching 171C checkpoint/prompt. Reuse completed operator-guided Windows evidence; next is private-copy/password recovery review only.
+Use Current S172 above and `03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/PRIVATE_COPY_REVIEW.md`, BACKGROUND.md, CHECKS.json and matching CE-R172 checkpoint/prompt. Next is Brad's bounded Bitwarden setup decision. Reuse S171 RESULT/AUTHORITY as completed harmless Windows evidence only; do not repeat that check or infer private-copy authority.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
