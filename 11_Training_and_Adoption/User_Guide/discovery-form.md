@@ -25,12 +25,12 @@ This helps Brad open the local form, save answers and check outputs. You need th
 1. In **Before we begin**, read the information-use details. For an authorised session, enter the actual handling arrangements and record the person's choices before collecting answers. Do not accept on someone else's behalf without their instruction.
 2. Start with the business, AI experience, people, tools and information to protect. Then describe how work happens. Ask one question at a time. Use **I don't know yet** or **Leave for later** where needed.
 3. Add people, tools and materials once and reuse them. Example: add “office administrator” once, then select that role in each relevant task.
-4. Select **Continue** to save before moving on. Select **Save answers** before closing. Check **Saved version** and note the version and next question in your private session notes.
+4. Select **Continue** to save before moving on. Select **Save answers** before closing. Look for **Answers saved** below the answer you changed. The top of the form still shows **Saved version**. Note the version and next question in your private session notes.
 5. Return through the same record's opening route. Check the business and saved version again before editing.
 
 **Check and expected result:** Saved answers reappear in the correct record. A saved version shows what was stored; it does not prove that every answer is correct or that a complete recovery copy exists.
 
-**If saving fails:** Keep the tab open. Do not refresh, close it or start another service. Keep any unsaved wording in the agreed protected location and ask support for help. Do not send private answers in the help request.
+**If saving fails:** The message below the answer shows that saving is not confirmed. Keep the tab open. Do not refresh, close it or start another service. Keep any unsaved wording in the agreed protected location and ask support for help. Do not send private answers in the help request.
 
 [Back to main menu](../../USER_GUIDE.md)
 

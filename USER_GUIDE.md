@@ -2,7 +2,7 @@
 
 Practical instructions for Brad. Choose a topic or go straight to a subtopic. These are operating instructions for this workspace; a later client guide will contain only that client's checked setup and lessons.
 
-The form currently runs on Brad's computer. The corrected two-Mac run saved changes from both roles and showed them together. The run and temporary trust are closed on both Macs. Save feedback can be out of view while editing; scroll to the top to check it. Cloudflare is not set up. Real-client use still needs the handling and recovery checks completed. Setup and support sections explain preparation where a working procedure is not yet available.
+The form currently runs on Brad's computer. The corrected two-Mac run saved changes from both roles and showed them together. The run and temporary trust are closed on both Macs. The updated form shows save feedback below the answer being changed. Existing open tabs may still show the older interface. The private window in Brad's screenshot belongs to a different practice meeting from the two-Mac test. Compare both response references before checking updates. Cloudflare is not set up. Real-client use still needs the handling and recovery checks completed. Setup and support sections explain preparation where a working procedure is not yet available.
 
 - [Understand the service and start a client](11_Training_and_Adoption/User_Guide/service-and-onboarding.md)
   - [Delivery stages](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#delivery-stages)
@@ -33,4 +33,4 @@ The form currently runs on Brad's computer. The corrected two-Mac run saved chan
 
 For help with the form, contact support@clarityengine.co.nz. For privacy questions, contact brad@clarityengine.co.nz. Leave passwords, private answers and access links out of help messages.
 
-Current [two-Mac rehearsal](11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal): both-role saves checked; run and trust closed. Save feedback beside the question still needs improvement.
+Current [two-Mac rehearsal](11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal): both-role saves checked; run and trust closed. [Save feedback beside the answer](11_Training_and_Adoption/User_Guide/shared-response.md#edit-and-check-the-same-response) has passed local browser checks; the private-window screenshot was traced to a different practice meeting.
