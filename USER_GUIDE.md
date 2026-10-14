@@ -11,7 +11,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
   - [Prepare client storage and recovery, including the completed check and remaining recovery limits](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-client-storage-and-recovery)
   - [Protect work between recovery copies and prepare the Documents handover](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#protect-work-between-recovery-copies)
   - [Check encryption and keep unlocking information available](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#check-encryption-and-unlocking)
-  - [Read the Mac/card trial result and prepare the Windows check](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-card-on-mac-and-windows)
+  - [Check the Windows app version and intended card copy](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-card-on-mac-and-windows)
 - [Open and use the discovery form](11_Training_and_Adoption/User_Guide/discovery-form.md)
   - [Open the right form](11_Training_and_Adoption/User_Guide/discovery-form.md#open-the-right-form)
   - [Answer, save and return](11_Training_and_Adoption/User_Guide/discovery-form.md#answer-save-and-return)
