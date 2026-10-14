@@ -1,5 +1,27 @@
 # Project context and source map
 
+## Current S175 exact protection review
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.80 REVIEW; context v1.77. Task CE-S175-PROTECTION-REVIEW-20261015-c4f2: review COMPLETE; two-item correction AWAITING BRAD'S DECISION. Asset CE-PROTECTION-175 v1.0 Review; implementation/master-standard approval NOT CONFIRMED. D-PROTECTIONREVIEW-175-c4f2 records the current review-only request. Earlier planning, custody, handling/trial/recovery/title and D-SAVE-130-3f82 authorities preserved.
+
+Fresh exact-target checks: existing parent 0755, loose corrected ZIP 0644; both owned by current Mac account, correct item types, no symlinks/ancestor symlinks or additional target ACL entries. ZIP remains a direct child and its bytes match S174. Recommend parent 0700 and ZIP 0600 only, retaining owner access. Other ordinary accounts lose folder entry/listing and ZIP reading. Additional ACL means extra access rule. No disclosure established. No private source permission/ownership/content, app, cloud or destination changed.
+
+Review `03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/PROTECTION_REVIEW.md`; authority/technical scope BACKGROUND.md; checks CHECKS.json. Exact targets, identity, ACLs and fingerprints stay protected in local-evidence/PRIVATE_PROTECTION_REVIEW.json and the existing S174 locator, excluded from GitHub. No repeated database/key/restore, card or Drive check in this review; S174 observations remain dated evidence.
+
+One next task: Brad reviews and decides the two-item correction. Approval gate: explicit correction authority is still required. If granted, recheck exact identity/owner/mode/ACL, baseline source fingerprints/modes, change ZIP to 0600 then parent to 0700 without recursion, and verify expected modes, owner access and unchanged source contents/ownership/ACLs. Stop for any mismatch or partial failure. No move, deletion or ownership/ACL change. Same-account apps and administrators are outside this ordinary-account protection; the ZIP remains unencrypted.
+
+Private-package creation/transfer remains separately held for accepted eight-file scope, fresh closed-record checks, independent archive-password custody, reidentified card/exact destinations and transfer authority. Independent app/account/device-loss recovery and real-client release remain held. Completed custody reports/harmless tests need no repetition.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-175-c4f2_PROTECTION_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-175-c4f2_CE-R175-PROTECTION.md`. Saving: reviewed neutral files only under D-SAVE-130-3f82, one content and one final receipt commit, no merge. Actual outcome in `03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json after verification. Full historical manifest/pointer/index; protected evidence/private routes/client or practice records/keys/passwords/archives/runtime/vendor/uncertain-rights/unrelated website/mixed backlog remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check the exact two-item security correction and its authority before changing access.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S174 and earlier records
+
 ## Current S174 private-copy contents and permission check
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.79 REVIEW; context v1.76. Task CE-S174-PRIVATE-CHECK-20261015-b9e6: bounded contents/access check COMPLETE; proposed correction and transfer scope REVIEW. Asset CE-PRIVATECHECK-174 v1.0 Review. D-PRIVATECHECK-174-b9e6 records the current read-only instruction; no permission change/transfer approval inferred. Earlier planning, custody reports, handling/trial/recovery/title and D-SAVE-130-3f82 preserved.
@@ -738,7 +760,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S174 above, `03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/PRIVATE_COPY_CHECK.md`, BACKGROUND.md, CHECKS.json and CE-R174 prompt/checkpoint. Current request authorises this bounded inspection only. Review the two-item local protection correction next; no transfer or settings correction approved. S173D custody remains complete by operator report. Exact private scope stays local-only.
+Use Current S175 above, `03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/PROTECTION_REVIEW.md`, BACKGROUND.md, CHECKS.json and CE-R175 prompt/checkpoint. Review complete; Brad decides the exact parent 0700/ZIP 0600 correction next. No permission change or transfer authorised. S173D custody and all earlier authorities preserved; exact targets remain protected local-only.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
