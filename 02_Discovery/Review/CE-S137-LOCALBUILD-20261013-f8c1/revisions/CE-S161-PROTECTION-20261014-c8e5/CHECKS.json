@@ -1,0 +1,34 @@
+{
+  "task": "CE-S161-PROTECTION-20261014-c8e5",
+  "date": "2026-10-14T19:20:27.389191+13:00",
+  "asset_status": "Review",
+  "review": "complete",
+  "execution_authority": "NOT CONFIRMED",
+  "direct": {
+    "local_permissions": "PASS 0700/0600; parent 0755; UID502; no displayed ACL; no resolved symlinks",
+    "FileVault": "On",
+    "Google_2_step": "On; recovery contacts configured",
+    "Time_Machine": "no destination configured",
+    "Drive_folder_account": "expected target/account and My Drive parent visible",
+    "Drive_sharing_reopen": "FAILED: sharing unavailable",
+    "sync": "outside standard provider roots; processes present; custom settings not audited"
+  },
+  "operator_reports": {
+    "recovery_methods_other_device": "Yes",
+    "custom_sync_for_client_folder": "No",
+    "Drive_reopened_sharing": "Restricted, only Brad listed"
+  },
+  "not_performed": [
+    "service start",
+    "practice folder/database creation",
+    "package creation",
+    "Drive transfer",
+    "restore",
+    "account recovery",
+    "setting change",
+    "app regression/participant/full security audit"
+  ],
+  "scope": "narrower first-stage same-Mac record recovery proposed; installed app used; no app/artwork/dependency upload",
+  "links_and_handover": "PASS: new local links, unique matching checkpoint/prompt/pointer/index, versions/model and included paths",
+  "app_source_unchanged": true
+}
