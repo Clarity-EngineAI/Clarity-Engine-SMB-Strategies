@@ -1,0 +1,97 @@
+{
+  "task": "CE-S152-TRUST-20261014-41b9",
+  "content_commit": "124bf5471b8786cb3a352ff6ae4f09965934123a",
+  "branch": "codex/trust-revision-20261014-41b9",
+  "verified_at": "2026-10-14T13:29:16.546720+13:00",
+  "method": "exact remote tip plus independent fresh GitHub clone; full bytes/SHA-256/Git blob for all 14 named content paths; text/JSON readback",
+  "result": "PASS",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/rehearsal.py",
+      "sha256": "c1e6a292001fd383772074db551b69999bb06f143848f2acb31f6096dc5262c0",
+      "git_blob": "4d339fd93d60c6efaea93d0d18db42d6ad2f6776",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_rehearsal.py",
+      "sha256": "ad94444645f8dcb1542ed421d1c7ac853ef0995cde6b4b07909eded3541d6332",
+      "git_blob": "7dc92c56ac56555aeaed741fd1ebd8df81608e07",
+      "result": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "b4ab4f55345fa5bae54401aac1d1e2acfcae3e3c19e15a0e6e7b97c1d739350e",
+      "git_blob": "82a6466df9e0857f813705d739b2dbc951888f74",
+      "result": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/two-computers.md",
+      "sha256": "7c4288aeb6329335d62671d5cfa1c0e1df79001a7024e59181713e56809b165e",
+      "git_blob": "099740f007e6e7c981b443bb3126fe8d2de05de4",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "4b1a7480360e8771c886bad1c0edc1b53477c0dd2e3dd37717d5be8e24502930",
+      "git_blob": "bc948bd25ff1856624e4e30f8c24c5c410b9fcc7",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "bb6860e0b0126ed900faecdca1b8ef658a1a356203b5381f48a2942675aeb83a",
+      "git_blob": "3ed3f9da661f88c9279bfc21399e1ec74eff6260",
+      "result": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "85367111b172d26fe734986d625334cba33fc6e42b7599142139dafb03a54782",
+      "git_blob": "ce83fafdeb1a7462319b10538e0e98394eafd0e7",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-152-41b9_TRUST_REVIEW.md",
+      "sha256": "9f0b5e632cd697694f87e23beea78233714a690c7c350435f90534ab77fef1d4",
+      "git_blob": "140125afaa27de843338290017f49ad5260e8a3f",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-152-41b9_CE-R152-TRUST.md",
+      "sha256": "073e3dbc3345465e2a1502cfbd4efb5ed694075d32f7d2b90c14ef0c8989c1f9",
+      "git_blob": "2a224acc661128dda012b7f817ae20990c38768d",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/AUTHORITY.md",
+      "sha256": "5b4451c785f5c8000747d2eec3c04d4be10d9727006edc22b91af1c8c1d0e267",
+      "git_blob": "13339c5cd8a1d27d1f40c18f1ade47d1e0a0d0c6",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/REVIEW.md",
+      "sha256": "7aa24579a016863116a151a505dbcae1e540115db09c77e90c2219b947037214",
+      "git_blob": "d4fc4a87922ef88238a1c9f1b8a9d239cc8128f3",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/CHECKS.json",
+      "sha256": "eb1443699fc53ce09ac45a3e1dfe08b8c37c724d2d04d56da43c1511d7d639ea",
+      "git_blob": "65c6cd54bb22ddaa1971c915caee8073c51618ad",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/PREFLIGHT.json",
+      "sha256": "9e8600cbcfef7572389f99b3e735d474a525e84b2b2befe8ec51365d71f75bd5",
+      "git_blob": "11bb8870bc94a7fa64be0cf15cb313f39976df3a",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/INCLUSION.json",
+      "sha256": "7f10c5130b5857c61226ca39c17a97c2611b635b667193601d3f6f57351b4bd1",
+      "git_blob": "c5896a1f4888dabf1ff91d4dea2f0fc98203ffba",
+      "result": "PASS"
+    }
+  ],
+  "private_repository": true,
+  "root_main_unchanged": true,
+  "limitations": "Scoped reusable content only. Three histories, runtime/keys/links/certificates/transfer/private evidence/binaries/rights gaps/nine guide-reference gaps/mixed backlog excluded; not complete backup."
+}

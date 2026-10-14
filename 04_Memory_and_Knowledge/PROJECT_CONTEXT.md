@@ -2,6 +2,8 @@
 
 Version: 1.51. Updated: 14 October 2026. Status: working navigation record.
 
+S152 content save verified: `124bf5471b8786cb3a352ff6ae4f09965934123a` at `2026-10-14T13:29:16.546720+13:00`. All 14 named paths restored from a fresh GitHub clone and matched by full bytes/SHA-256/blob. Private draft PR 18 targets S151; no merge. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S152-TRUST-20261014-41b9/SAVE_RECEIPT.md`. One final six-path receipt-record commit completes this sequence; exact identifier/result in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Sixteen distinct paths total. Three histories, all operational/runtime/key/link/certificate/transfer/private evidence, raw/before/logs/screenshots, uncertain binaries/rights, nine previous reference gaps and mixed backlog excluded. Not complete backup. Next remains review of the S152 result/correction before a fresh physical two-Mac edit check.
+
 **[Practical user guide: clickable topics and subtopics](../USER_GUIDE.md)**. Start here for Brad's operating steps. Existing technical sources remain below and at the end of each guide.
 
 
