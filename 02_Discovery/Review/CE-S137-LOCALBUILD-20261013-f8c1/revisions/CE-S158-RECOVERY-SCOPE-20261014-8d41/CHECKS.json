@@ -1,0 +1,19 @@
+{
+  "task": "CE-S158-RECOVERY-SCOPE-20261014-8d41",
+  "result": "PASS",
+  "checks": [
+    "S157 six inherited eligible files match before-copies and verified baseline",
+    "New document/source review and beginner read-through",
+    "New local links resolved",
+    "Checkpoint/prompt paths match current navigation",
+    "New copy has no em dashes; statuses and held gates retained"
+  ],
+  "new_links_checked": 8,
+  "limits": [
+    "Browser access unanswered",
+    "No device/account/interface/app/participant/restore test",
+    "No complete historical audit",
+    "Initial oversized outputs truncated; relevant named records read in follow-ups"
+  ],
+  "new_opportunity": "None; existing answer-reuse and handover entries apply"
+}

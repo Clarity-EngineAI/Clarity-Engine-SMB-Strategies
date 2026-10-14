@@ -1,5 +1,9 @@
 # Clarity Engine saving status
 
+## S158 current saving scope | 14 October 2026
+
+S157 final sequence completed at 91eda339ca160e93c7c8fe981a22ae0e38b95d8d, independently matched to its remote tip. S158 prepares a separate two-commit sequence on codex/recovery-scope-20261014-8d41. Exact named paths: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/INCLUSION.json`. Actual result: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/SAVE_RECEIPT.md` after verification. Historical manifest/pointer/index, local-evidence, private/client/runtime/access material, uncertain binaries/rights and mixed backlog remain local. No client upload or private recovery verified. Complete GitHub App inventory returned 403; Pages returned 404, with no Pages state inferred. No settings or access expansion.
+
 S155 content save verified: `88d4fe275b304f30ed717d490b19f763c9fc5336` at `2026-10-14T15:14:52.962066+13:00`. All thirteen named paths restored from fresh GitHub clone and matched full bytes/SHA-256/Git blobs. Private draft [PR 21](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/21) targets S154; no merge. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/SAVE_RECEIPT.md`. One final six-path receipt-record commit completes this sequence; exact result belongs in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fifteen distinct paths total. Existing exclusions and private-recovery limits remain. Next: review and settle S146 information-handling/recovery plan; no further physical walkthrough currently needed.
 
 
