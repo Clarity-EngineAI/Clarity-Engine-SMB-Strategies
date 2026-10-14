@@ -1,0 +1,32 @@
+{
+  "task": "CE-S153-RETRY-20261014-7c6e",
+  "date": "2026-10-14",
+  "tests": {
+    "command": "python3 -m unittest test_rehearsal test_collaboration -q",
+    "result": "PASS",
+    "cases": 29,
+    "seconds": 12.322,
+    "warnings": "ResourceWarning for unclosed database/HTTPError objects; no failures"
+  },
+  "physical_retry": "RUN COMPLETE; persisted saves/host update PASS; visible save-confirmation walkthrough incomplete",
+  "new_trust_listener_transfer": true,
+  "original_runtime_files": 14,
+  "limits": "Physical two-Mac operation reported by Brad, with direct host UI/storage checks; second-Mac screen and socket-peer origin not independently audited. No full-duration, participant, full-accessibility, real-client or private-recovery trial.",
+  "runtime_hashes_match": true,
+  "host_secure_Chrome": "PASS; exact fingerprint checked",
+  "host_form_save": "PASS; version 2",
+  "assigned_link_save": "PASS; version 3 observed in host/database/history; physical device origin not independently audited",
+  "workflow_retained": true,
+  "managed_after_client_unchanged": true,
+  "native_managed_return": "Original name and version 1",
+  "closure": "PASS host process/listener/withdrawal/trust; Brad reports exact second-Mac removal success",
+  "original_health_routes": {
+    "checked": 4,
+    "status": 200
+  },
+  "limitations": "No independent second-Mac screen/socket-peer audit; no full-duration/participant/full-accessibility/real-client/private-recovery trial.",
+  "operator_edit_report": "Steps followed; no status visible beside question. Watched activity field while client edit changed business name.",
+  "save_feedback": "Visibility gap confirmed by source and host screenshot; no client Saved observation claimed",
+  "next_task": "Review bounded save-confirmation proposal; application source unchanged",
+  "application_source_changes": false
+}
