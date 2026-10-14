@@ -1,0 +1,35 @@
+{
+  "owner": "CE-S173-CUSTODY-20261015-a7d4",
+  "account": "Clarity-EngineAI",
+  "private_destination_verified": true,
+  "has_pages": false,
+  "root_branch": "main",
+  "base": "90b9d0afcd06a823dcd31848b3567a22047bc107",
+  "base_branch": "codex/private-copy-review-20261015-f6b2",
+  "hooks": {
+    "available": true,
+    "count": 0
+  },
+  "workflows": {
+    "available": true,
+    "count": 0
+  },
+  "deployments": {
+    "available": true,
+    "count": 0
+  },
+  "open_prs": {
+    "available": true,
+    "count": 38
+  },
+  "installations": {
+    "available": false,
+    "reason": "Access/API failure",
+    "status": "HTTP 403"
+  },
+  "local_active_hooks": [],
+  "hooks_path": "unset",
+  "live_remote_base_verified": true,
+  "lock": "exclusive owned lock",
+  "limits": "No access expansion; unavailable installation inventory prevents complete integration audit. Root and backlog preserved."
+}

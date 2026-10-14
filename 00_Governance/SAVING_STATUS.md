@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S173 saving scope | 15 October 2026
+
+D-SAVE-130-3f82. Sole saver/shared writer CE-S173-CUSTODY-20261015-a7d4; exclusive owned lock; isolated codex/password-custody-check-20261015-a7d4 branch from live-verified S172 90b9d0afcd06a823dcd31848b3567a22047bc107. Explicit neutral review/guide/handover paths: `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/INCLUSION.json`. Five shared starting files match S172 final. Bitwarden setup reported; custody answers awaited. Actual verification belongs in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after save. One content plus one final receipt commit; no merge.
+
+Dated remainder: full historical manifest/pointer/index, protected before/raw/private/password/client/key/trial/runtime/vendor/uncertain-rights/unrelated website/mixed backlog stay local. No private backup established. Prior periodic checks recorded today; no extra historical recovery exercise due. Private visibility/Pages off and no hooks/workflows/deployments checked; installations inventory HTTP 403, no access expansion. Scoped saving is not complete backup.
+
+## Preserved S172 and earlier saving records
+
 ## S172 saving scope | 15 October 2026
 
 D-SAVE-130-3f82. One saver/shared writer CE-S172-PRIVATE-REVIEW-20261015-f6b2; exclusive owned lock; isolated worktree on codex/private-copy-review-20261015-f6b2 from live-verified S171 7ff1ff0a056e0462507fb713e1937c729a289522. Named neutral review/guide/handover group in `03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/INCLUSION.json`. Fresh shared starting bytes equal S171 final. Review complete, planning decisions recorded; Bitwarden/setup/transfer/rebuild remain held. Exact save/restore result in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json after verification. One content plus one final receipt commit; no merge.

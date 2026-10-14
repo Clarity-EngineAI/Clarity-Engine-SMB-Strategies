@@ -88,11 +88,13 @@ If a file, card or recovery check is unclear, keep the originals and ask an auth
 
 Your plan covers complete client records and a separate app recovery plan. You accept losing at most one working session, want replacement-Mac recovery within one day and chose the latest two checked copies per active client. These are agreed targets; recovery after losing the Mac is still untested.
 
-- **Do this:** Read the [private-copy and password recovery review](../../03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/PRIVATE_COPY_REVIEW.md). Review the five-step Bitwarden Free proposal before setup. It is recommended for your own passwords, with a sealed paper recovery sheet kept separately.
-- **Check this:** The archive password, client access keys and account recovery each have a different purpose. Confirm you can reach the vault and its recovery sheet without the Mac or card. Keep secret values and exact custody locations out of chat and this library. Never reuse the disposable trial password.
-- **Expected result:** A specific password-custody choice and bounded setup decision. No account or private backup has been created. The accepted two-copy plan changes no disposal authority or existing 30-day handling rule. Older files stay preserved until disposal is explicitly agreed.
+You report that Bitwarden is now set up on your machines. The remaining check is access after losing the Mac or card.
 
-Bitwarden Free supports unlimited passwords/devices. Bitwarden cannot recover a forgotten master password; its two-step recovery code covers a lost second sign-in method. [Features](https://bitwarden.com/pricing/), [password recovery](https://bitwarden.com/help/forgot-master-password/), [recovery code](https://bitwarden.com/help/two-step-recovery-code/).
+- **Do this:** Use the [password custody check](../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CHECK.md). Reply Done, Not done or Unsure for account access, second-device sign-in, a separate paper master-password sheet and second-step/recovery-code readiness.
+- **Check this:** You can retrieve the sheet and reach the sign-in email without the Mac, card or locked vault. Keep passwords, codes, account details and exact locations private. An already unlocked app does not prove a fresh sign-in.
+- **Expected result:** A clear record of what already works and the specific remaining step to agree. Independent recovery is not yet established. Private-copy setup and any missing settings changes still need their own scope. Preserve older files pending explicit disposal authority and the existing 30-day handling rule.
+
+Bitwarden cannot retrieve or reset your master password. Its two-step recovery code still needs that password; using the code changes sign-in settings. Without two-step sign-in, new-device access may require an email code. [Master-password help](https://bitwarden.com/help/forgot-master-password/), [recovery-code help](https://bitwarden.com/help/two-step-recovery-code/), [new-device access](https://bitwarden.com/help/new-device-verification/).
 
 A copy after every session is the starting method for the accepted loss limit. The exact file list, protected extraction area and private transfers need a separate decision. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
 
