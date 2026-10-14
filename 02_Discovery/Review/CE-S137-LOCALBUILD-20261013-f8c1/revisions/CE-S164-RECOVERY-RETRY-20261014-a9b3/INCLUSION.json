@@ -1,0 +1,35 @@
+{
+  "authority": "D-SAVE-130-3f82; existing recovery authority; D-RECOVERYTIME-164-a9b3; D-RECOVERYCOPY-164-a9b3",
+  "branch": "codex/recovery-retry-20261014-a9b3",
+  "base": "8f91a4657b4c1c3d05b3d4b5851455bc290167d1",
+  "included_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/AUTHORITY.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/RESULT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/BACKGROUND.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/NEXT_DECISION_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/INCLUSION.json",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-164-a9b3_RECOVERY_RETRY.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-164-a9b3_CE-R164-RECOVERY.md"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy": "Project-authored neutral Markdown/JSON. Five shared bases match the last reviewed remote. Full contents and diff review required. No private account/destination/key/answer/record bytes included. Review asset status preserved.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all local-evidence/private routes/records/values",
+    "all practice databases/keys/registers/ZIPs/downloads/extracted/originals/runtime/client/uncertain binaries and mixed backlog"
+  ],
+  "sequence": "One content commit and one final receipt-record commit; private draft PR; no merge",
+  "restore_limit": "Named neutral files only; separate from checked private Drive package"
+}
