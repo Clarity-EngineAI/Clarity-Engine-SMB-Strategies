@@ -90,9 +90,9 @@ Your plan covers complete client records and a separate app recovery plan. You a
 
 You confirm that your master password and recovery code are recorded and stored separately. Together with your earlier account/second-device access, enabled two-step login and independent email reports, this completes the basic Bitwarden custody check. Full recovery after device/account loss remains untested.
 
-- **Do this:** Read the [private-copy contents and access result](../../03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/PRIVATE_COPY_CHECK.md). Decide the proposed correction for your existing private parent folder and loose ZIP first.
-- **Check this:** The two checked records have matching saved contents. Drive folder and item access are Restricted to you. The loose local ZIP is still readable by other ordinary Mac accounts, and the card is not currently detected.
-- **Expected result:** Your decision on the two-item protection correction. The proposed eight-file encrypted package still needs your agreement, a checked card/destination and separate transfer authority. Keep the new archive password outside its package and card. The old managed-opening keys need not be copied; preserve original assignment keys privately.
+- **Do this:** Read the [exact folder and ZIP protection review](../../03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/PROTECTION_REVIEW.md). Decide whether the helper may restrict those two existing items to your Mac account.
+- **Check this:** Your account owns both items. Other ordinary Mac accounts currently have access. The proposed correction keeps your account's access and changes only the two permission settings. The ZIP would still be unencrypted.
+- **Expected result:** Your decision on that correction. The helper must wait for your agreement before changing access. Package creation and transfer still need their separate agreement and checks. Earlier contents, Drive and card observations are in the [contents and access result](../../03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/PRIVATE_COPY_CHECK.md); they were not repeated for this review.
 
 [How to identify and record the recovery items](../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md).
 

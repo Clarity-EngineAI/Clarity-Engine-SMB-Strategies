@@ -1,0 +1,36 @@
+{
+  "owner": "CE-S175-PROTECTION-REVIEW-20261015-c4f2",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/protection-review-20261015-c4f2",
+  "base": "9e6d72c6fb7ebe2ae21c09a5821036bafd1e701f",
+  "included_paths": [
+    "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/PROTECTION_REVIEW.md",
+    "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/BACKGROUND.md",
+    "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/CHECKS.json",
+    "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/INCLUSION.json",
+    "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-175-c4f2_PROTECTION_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-175-c4f2_CE-R175-PROTECTION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_changed_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Authored neutral prose/JSON and checked public-source paraphrases. Shared reusable baseline equals verified S174 remote bytes; only current reviewed changes included. No private routes, answers, secret values, keys, binary assets or uncertain-rights material. Approval states preserved.",
+  "exclusions": [
+    "full historical manifest/pointer/index",
+    "all protected local evidence/private targets and fingerprints/before copies",
+    "client/practice databases/keys/passwords/archives/runtime/vendor/uncertain-rights/unrelated website/mixed backlog"
+  ],
+  "sequence": "one content plus one final receipt commit; no merge"
+}

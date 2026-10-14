@@ -12,7 +12,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
   - [Protect work between recovery copies and prepare the Documents handover](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#protect-work-between-recovery-copies)
   - [Check encryption and keep unlocking information available](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#check-encryption-and-unlocking)
   - [Read the completed harmless Windows card check and remaining recovery limits](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-card-on-mac-and-windows)
-  - [Read the private-copy contents and access check](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#choose-private-copy-contents-and-password-recovery)
+  - [Review the exact private-folder protection correction](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#choose-private-copy-contents-and-password-recovery)
 - [Open and use the discovery form](11_Training_and_Adoption/User_Guide/discovery-form.md)
   - [Open the right form](11_Training_and_Adoption/User_Guide/discovery-form.md#open-the-right-form)
   - [Answer, save and return](11_Training_and_Adoption/User_Guide/discovery-form.md#answer-save-and-return)
