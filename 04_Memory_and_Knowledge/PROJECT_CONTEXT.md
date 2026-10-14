@@ -1,5 +1,27 @@
 # Project context and source map
 
+## Current S166 client storage and recovery assessment
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.68 REVIEW; context v1.65. Task CE-S166-STORAGE-20261015-c2d8: accessible storage assessment COMPLETE; card inspection/setup PENDING. Asset CE-STORAGE-166 v1.0 Review. D-STORAGEREVIEW-166-c2d8 covers assessment only. Brad clarified no external drive in use now and proposed a new 64 GB SanDisk Extreme PRO card for client-folder-only copies. The supplied Drive link is the existing corrected recovery ZIP; Google Drive assessed. This supersedes immediate populated-external-drive inspection, without changing earlier approvals. D-SAVE-130-3f82 remains active.
+
+Checked: named local parent 44 files/about 1 MB; four ZIP CRC checks pass, three corrected copies match S164 downloaded fingerprint, none has encrypted entries. Drive linked item currently Restricted, sole Brad owner, 12 entries. FileVault On; no Time Machine destination/running backup or external physical storage detected. Root loose corrected ZIP is readable by other local accounts; inner folders owner-only. Six databases/four managed-key sidecars present. Current cloud bytes, whole-Drive coverage, card type/format/free space/encryption/condition, account loss and replacement-Mac recovery not verified. Existing S164 same-Mac pass preserved; no repeat restore or private transfer.
+
+Recommendation: protected local working records, selected checked dated copies in Restricted Drive and an additional encrypted card copy. Capacity ample for today's folder; folder-only copies leave app/workspace/rebuild gaps. No automatic whole-parent syncing recommended. Copy scope/key handling, loose-copy protection, encryption/unlock recovery, retention and loss/time need review before setup. No permissions/settings/file migration/formatting/upload/deletion/app change performed.
+
+One next task: Brad reviews `03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md` and supplies the card for read-only identification before deciding the exact client-folder recovery setup. Review only until the relevant setup authority; existing future Documents, real-client and independent recovery gates remain. Product assumption: Google Drive from supplied ZIP link; if another software product was intended, obtain its name before assessing it.
+
+Evidence/status/changed paths: assessment, BACKGROUND_REVIEW.md, CHECKS.json and INCLUSION.json in `03_Security/Internal/CE-S166-STORAGE-20261015-c2d8`. Exact client routes, file inventory, credentials/access material and before snapshots stay protected local-only. Manifest current-task route/metadata corrected from stale S163. Practical guide/menu and existing CE-136 handover entry updated. Truncated startup reads narrowed; unavailable connector replaced with bounded browser read; no participant or new restore test.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-15-166-c2d8_STORAGE_ASSESSMENT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-15-166-c2d8_CE-R166-STORAGE.md`. Routine save: `03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json when verified; one content and one receipt commit, no merge. Full historical manifest/pointer/index, all private/raw/runtime/binary/uncertain-rights/mixed exclusions remain local. Scoped Git saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review private-file coverage, encryption and recovery dependencies before agreeing a small backup setup.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S165 and earlier records
+
 ## Current S165 backup and future delivery review
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.67 REVIEW; context v1.64. Task CE-S165-BACKUP-20261015-b7c4: review COMPLETE; backup setup PENDING scoped decision. Asset CE-BACKUP-165 v1.0 Review. D-DELIVERY-165-b7c4 records the instructed future Documents tool/separate protected client storage and pre-handover opening/iCloud-access/recovery gates. D-BACKUPREVIEW-165-b7c4 covers review only. No migration, configuration or erase authority inferred. D-SAVE-130-3f82 remains active.
@@ -491,7 +513,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use the Current S165 route at the top, its backup plan/background/checks and matching checkpoint/prompt. S164 completed the same-Mac restore. Review the existing drive and settle the backup setup scope next. Older current-task text below is preserved history, not an active Save as blocker.
+Use the Current S166 route at the top and `03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md`, its background/checks and matching checkpoint/prompt. Review the proposed client-folder/card scope before setup. S164 completed the same-Mac restore. Older current-task text is preserved history.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

@@ -1,0 +1,50 @@
+{
+  "date": "15 October 2026, Pacific/Auckland",
+  "task": "CE-S166-STORAGE-20261015-c2d8",
+  "status": "accessible storage assessment complete; card/setup pending",
+  "asset": "CE-STORAGE-166 v1.0 Review",
+  "local_folder": {
+    "files": 44,
+    "logical_bytes": 774083,
+    "allocated_bytes": 991232,
+    "inner_directories_owner_only": 7,
+    "databases": 6,
+    "managed_key_sidecars": 4,
+    "zip_files": 4,
+    "zip_crc_pass": 4,
+    "encrypted_zip_entries": 0,
+    "corrected_copies_match_prior_download": 3,
+    "root_loose_zip_other_local_users_readable": true
+  },
+  "drive_item": {
+    "visible_entries": 12,
+    "general_access": "Restricted",
+    "listed_owners": 1,
+    "fresh_remote_bytes_checked": false,
+    "whole_drive_audit": false
+  },
+  "device": {
+    "filevault": "On",
+    "time_machine_destinations": 0,
+    "backup_running": false,
+    "external_physical_disks_detected": 0,
+    "card_inspected": false
+  },
+  "authority": "assessment only; existing approvals retained; D-SAVE-130-3f82 for neutral saving",
+  "not_performed": [
+    "private transfer",
+    "new restore",
+    "permission or settings changes",
+    "card setup or formatting",
+    "app changes",
+    "independent device/account recovery"
+  ],
+  "handover": "matching v2.68/v1.65 and S166 IDs; formal stale S163 manifest route corrected",
+  "source_limits": [
+    "early combined reads truncated then narrowed",
+    "Drive connector unavailable; bounded browser check",
+    "one inaccessible Google security URL; accessible encryption reference used"
+  ],
+  "preservation": "pass: 44 file bytes/sizes/modes and full inventory unchanged before/after assessment",
+  "remote_save": "actual result in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json"
+}

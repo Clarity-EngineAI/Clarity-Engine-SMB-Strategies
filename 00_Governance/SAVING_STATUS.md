@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S166 saving scope | 15 October 2026
+
+D-SAVE-130-3f82 covers only the named neutral assessment, guide and handover/source records in `03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/INCLUSION.json`. Branch codex/storage-assessment-20261015-c2d8 based on live-verified S165 de9474b70881f9a0f5c1284d66f13e63e2d71ff1. Owned lock/shared writer and isolated worktree. Actual save/restore result belongs in SAVE_RECEIPT.md; no success inferred from this plan. Content plus one final receipt commit, no merge.
+
+Dated remainder: full historical manifest/NEXT_SESSION/index, protected local inventories/routes/accounts and before snapshots, all client/practice databases/keys/ZIPs/registers, originals, runtime/binaries/uncertain-rights/unrelated website/mixed backlog stay local. No private transfer or card backup performed. Linked item current sharing checked, cloud bytes not freshly downloaded. Card inspection/setup and independent device/account recovery remain outstanding. Scoped Git saving is not complete backup.
+
+## Preserved S165 and earlier saving records
+
 ## S165 saving scope | 15 October 2026
 
 D-SAVE-130-3f82 covers only the neutral review, guide and current source/save records named in `03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/INCLUSION.json`. Use codex/backup-review-20261015-b7c4 based on verified S164 c85235e910ed2362b06811aff8eee043b8925c07. One owned lock/writer and isolated worktree. Receipt `03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/SAVE_RECEIPT.md` reports actual verification. Two commits only; no merge.
