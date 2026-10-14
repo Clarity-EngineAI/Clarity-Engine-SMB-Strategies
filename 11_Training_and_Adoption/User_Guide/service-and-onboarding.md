@@ -54,6 +54,14 @@ The existing keeping period remains 30 calendar days after both setup completion
 
 Your latest proposal is to copy only the client folder to a new 64 GB SanDisk card. The folder currently uses about 1 MB, so capacity is ample for its present contents. The connected SD card has now been inspected: about 63.8 GB free and ExFAT format. No ordinary files were found in the accessible listing; one protected housekeeping folder could not be read. It has not been set up or tested by writing to it. Time Machine remains unconfigured. The [storage assessment](../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md) explains the choices and gaps.
 
+### Check encryption and unlocking
+
+- **Do this:** Read the [encryption and recovery check](../../03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/ENCRYPTION_RECOVERY_REVIEW.md). Check privately that the unlocking information is safely held somewhere you can reach without this Mac or card.
+- **Check this:** Record only Yes, No or I don't know yet for knowing the method, holding it separately and reaching it without the device. Keep passwords, recovery keys and exact storage locations out of chat and this library. The helper's key-presence check needed administrator access and stopped; this does not mean the key is missing.
+- **Expected result:** A known way to retrieve unlocking information. Actual successful recovery remains untested. Do not reset a password or sign out during this review. FileVault is on, but it does not protect a separate card or replace checks on who can read an opened file. Time Machine still has no destination.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ### Use the card on Mac and Windows
 
 - **Do this:** Read the [card check and next step](../../03_Security/Internal/CE-S167-CARD-20261015-e4b7/CARD_REVIEW.md). Agree the small Keka installation and made-up-text trial before private files are copied.
@@ -64,7 +72,7 @@ Only files inside the password-protected archive would be protected. Its outer f
 
 Keep working records in protected local storage. The parent currently contains a loose unencrypted ZIP readable by other local accounts, plus access files and older packages. Agree any protection correction before changes. Avoid automatic syncing of the whole client folder. Save work and have the helper stop the tool before the agreed copying process; closing a browser tab alone does not stop it.
 
-Use Restricted Google Drive for the selected off-device copies under the existing arrangement. The linked recovery item currently lists Brad only. Copies after each working session are a recommendation; agree acceptable lost work, recovery time and how long older copies remain. Do not assume deleting a working file deletes its backups.
+Use Restricted Google Drive for the selected off-device copies under the existing arrangement. The last checked linked recovery item listed Brad only; this session did not recheck Drive. Copies after each working session are a recommendation; agree acceptable lost work, recovery time and how long older copies remain. Do not assume deleting a working file deletes its backups.
 
 The finished tool is to go into Documents, with working client records in the separate protected folder. Its current shortcuts save records beside the tool, so this needs correcting before delivery. Check actual iCloud access, local availability and independent restored opening. The existing [Documents handover plan](../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md) still supplies those gates; today's card proposal changes the immediate backup scope only.
 

@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current S168 encryption and recovery check
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.70 REVIEW; context v1.67. Task CE-S168-ENCRYPTION-20261015-d6a2: read-only review COMPLETE; installation/card trial AWAITING BRAD'S DECISION. Asset CE-ENCRYPTION-168 v1.0 Review. D-ENCRYPTIONREVIEW-168-d6a2 records the current check-only instruction; prior approvals preserved. D-SAVE-130-3f82 remains active.
+
+Fresh checks: FileVault On; no Time Machine destination/running backup. SD card remains ExFAT, about 63.9 GB/about 63.8 GB free, no encryption established. Keka/common 7z tools not found in bounded locations. Recovery-key presence query required root; stopped without elevation. Key method/custody/use unverified. No private file opened, copied or changed; no card write, installation, settings/access change or repeat restore. S166 ZIP/access/Drive findings are historical, not rechecked. S164 complete same-Mac recovery remains valid evidence; wider lost-Mac/account/Windows/app rebuild untested.
+
+One next task: Brad reviews `03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/ENCRYPTION_RECOVERY_REVIEW.md` and approves, corrects or defers S167's five-step Keka installation and harmless Mac/card trial. Review only until explicit approval. Private payload/key handling/copy, loose-copy protection, Windows installation, backup-version retention/loss/time and independent recovery remain separate gates. Existing 30-day handling decision preserved.
+
+Outputs: review/background/checks/inclusion/preflight in `03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2`, practical guide/menu and existing CE-136 evidence addition. Current-task/startup routes and formal manifest metadata aligned. Exact raw device evidence/before copies protected local-only. Private/raw/historical/runtime/binary/mixed exclusions preserved. No participant or new recovery test.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-15-168-d6a2_ENCRYPTION_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-15-168-d6a2_CE-R168-ENCRYPTION.md`. Routine save receipt: `03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/SAVE_RECEIPT.md`; actual proof in REMOTE_VERIFICATION.json and protected final evidence. Content plus one final receipt commit, no merge. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the bounded encryption trial and password-recovery checks while preserving private-file boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S167 and earlier routes
+
 ## Current S167 card inspection and cross-platform review
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.69 REVIEW; context v1.66. Task CE-S167-CARD-20261015-e4b7: read-only identification COMPLETE; installation/trial/setup AWAITING BRAD'S DECISION. Asset CE-CARD-167 v1.0 Review. D-CARDREVIEW-167-e4b7 continues S166's read-only authority. Brad supplied the card and requires Mac and Windows opening. D-SAVE-130-3f82 remains active.
@@ -535,7 +555,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use the Current S167 route at the top and `03_Security/Internal/CE-S167-CARD-20261015-e4b7/CARD_REVIEW.md`, its background/checks and matching checkpoint/prompt. Review Keka installation and the harmless Mac/card trial before execution. S164 completed the same-Mac restore. Older routes are history.
+Use the Current S168 section at the top and `03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/ENCRYPTION_RECOVERY_REVIEW.md`, BACKGROUND_REVIEW.md, CHECKS.json and matching checkpoint/prompt. Review the existing bounded Keka and harmless Mac/card trial; execution waits for Brad. S164 restore complete; earlier routes are history.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

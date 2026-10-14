@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S168 saving scope | 15 October 2026
+
+D-SAVE-130-3f82. Only named neutral encryption/recovery review and handover files in `03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/INCLUSION.json`. Branch codex/encryption-review-20261015-d6a2 based on live-verified S167 54a06a4fd4125018949ed9b49563c457e63f2f92. Single owned lock/writer; isolated worktree; content plus one final two-path receipt commit; no merge. Actual result in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification.
+
+Dated remainder: full historical manifest/NEXT_SESSION/index, protected raw/device/before evidence and restore clones, all private/client/practice records/keys/registers/ZIPs, runtime/binaries/uncertain-rights/unrelated website/mixed backlog remain local. No private files opened or transferred. Card trial/setup, key custody and independent device/account/Windows recovery remain unverified. Scoped saving is not complete backup. Prior active-session periodic checks today; no additional historical exercise due.
+
+## Preserved S167 and earlier saving records
+
 ## S167 saving scope | 15 October 2026
 
 D-SAVE-130-3f82. Named neutral card review, guide and handover records in `03_Security/Internal/CE-S167-CARD-20261015-e4b7/INCLUSION.json` only. Branch codex/card-review-20261015-e4b7 based on live-verified S166 c8def360be2eb107a4c5561a898128c910f19372. One owned lock/writer, isolated worktree, content plus one final receipt commit, no merge. Actual result in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json; no success inferred.

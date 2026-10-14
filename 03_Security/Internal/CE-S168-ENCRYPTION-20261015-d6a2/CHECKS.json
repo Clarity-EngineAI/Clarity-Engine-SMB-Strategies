@@ -1,0 +1,52 @@
+{
+  "task": "CE-S168-ENCRYPTION-20261015-d6a2",
+  "date": "15 October 2026, Pacific/Auckland",
+  "asset": "CE-ENCRYPTION-168 v1.0 Review",
+  "status": "read-only review complete; installation/card trial awaiting decision",
+  "filevault": "On, fresh",
+  "recovery_key_presence": "unverified: query needs root, exit 11; no elevation",
+  "time_machine_destinations": 0,
+  "time_machine_running": false,
+  "card": {
+    "bus": "Secure Digital",
+    "removable": true,
+    "internal_label": true,
+    "filesystem": "ExFAT",
+    "device_gb_approx": 63.9,
+    "free_gb_approx": 63.8,
+    "encryption": "not established",
+    "metadata_only": true
+  },
+  "tools": "Keka in /Applications and 7zz/7z/7za on PATH not found",
+  "prior_evidence": {
+    "S166": "unencrypted ZIPs/loose local access issue and Restricted Drive; not rechecked",
+    "S164": "both complete practice records restored on same Mac; not repeated"
+  },
+  "not_verified": [
+    "key custody/use",
+    "current private payload/access",
+    "current Drive sharing/bytes",
+    "Windows opening/app compatibility",
+    "lost-Mac/account recovery",
+    "independent app rebuild",
+    "card health/capacity"
+  ],
+  "not_performed": [
+    "private-file read or transfer",
+    "installation",
+    "card write",
+    "new restore",
+    "elevation",
+    "settings/permissions change",
+    "format/erase/delete",
+    "app change"
+  ],
+  "startup_limits": [
+    "initial combined reads truncated; operative sources narrowed",
+    "no relevant memory hit"
+  ],
+  "model": {
+    "name": "gpt-6.1-sol",
+    "reasoning": "high"
+  }
+}
