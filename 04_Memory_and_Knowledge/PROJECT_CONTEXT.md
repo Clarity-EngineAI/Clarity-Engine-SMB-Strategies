@@ -1,5 +1,26 @@
 # Project context and source map
 
+## Current S171 approved Windows trial
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.73 REVIEW; context v1.70. Task CE-S171-WINDOWS-TRIAL-20261015-e8c4: bounded Windows test APPROVED / IN PROGRESS; first file-identity result AWAITING OPERATOR. Asset CE-WINDOWS-171 v1.0 Review. D-WINDOWSTEST-171-e8c4 records Brad’s direct approval to test the Windows machine and his report that he can see the disposable trial password. No password value or private route was requested, read or recorded. This supersedes S170’s pending test-approval/password-availability gate only. Earlier decisions remain valid.
+
+Approved scope: S170’s same harmless trial-copy.7z using already installed, operator-reported 7-Zip 26.04, with missing/wrong/correct-password checks, Test, and recovery into a separate new empty local folder once identified. Brad operates Windows; no direct Windows access is available here. First instruction issued: safely eject from Mac, insert into Windows and locate only trial-copy.7z without opening; report 369-byte size. No Windows result yet reported or observed. No extraction target chosen. Private recovery ZIP remains closed under the instructions; no claim about operator compliance is inferred.
+
+One next task: Continue the approved harmless Windows check from the first unreported step. Await Brad’s confirmation that trial-copy.7z is visible and 369 bytes, then compare its saved SHA-256 before opening. Agree the exact new empty local extraction folder before extraction.
+Approval gate: no repeated approval for the agreed harmless test. Installation/update/uninstall, access/settings expansion, formatting/repair/deletion, private-copy handling, full app recovery and client release remain separate scopes. Do not infer independent password recovery from seeing a password on the Mac. Preserve all trial files and prior successful Mac evidence.
+
+Current instructions/evidence: `00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/WINDOWS_STEPS.md`, AUTHORITY.md, CHECKS.json and BACKGROUND.md. Changed paths/status/eligibility: INCLUSION.json. Practical guide/menu updated; previous records preserved. Checks completed: current routes/approvals, saved S169 hashes, official 7-Zip menu source, baseline shared-file comparison and local path/readback. Windows file identity, password behaviour, integrity, extracted bytes and safe removal remain unverified. No agents, schedule, software or private-file changes.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-15-171-e8c4_WINDOWS_TRIAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-15-171-e8c4_CE-R171-WINDOWS.md`. Routine saving: named eligible neutral records only under D-SAVE-130-3f82; actual results in `00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/SAVE_RECEIPT.md`. Historical navigation/raw/private/trial/password/runtime/vendor/uncertain-rights/unrelated website/mixed exclusions remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Guide the Windows password and recovery checks while preserving private-record boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S170 and earlier records
+
 ## Current S170 Windows card test review
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.72 REVIEW; context v1.69. Task CE-S170-WINDOWS-20261015-b4d2: Windows plan COMPLETE; guided read-only preflight IN PROGRESS; archive test NOT STARTED. Asset CE-WINDOWS-170 v1.0 Review. Brad reports Windows available, 7-Zip installed and a card reader available; he will operate it and follow the steps. These are operator reports, not independent device checks. Brad clarified that 7-Zip 26.04 is installed and the paid trial referred to WinZip, which he intends to uninstall himself. This resolves the app-name/version question by operator report; source and Windows UI remain independently unverified. Official 7-Zip is free, including business use. No assistant installation or uninstall performed. Earlier, a recovery ZIP filename was supplied instead of an app version; trial-copy.7z was clarified as the only intended harmless archive. No Windows file opened, transferred, extracted or changed by the assistant.
@@ -596,7 +617,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S170 above and `00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md`, BACKGROUND.md, CHECKS.json and matching checkpoint/prompt. 7-Zip 26.04 operator-confirmed; harmless archive scope/password availability unresolved; private recovery ZIP stays closed. Earlier routes are history.
+Use Current S171 above and `00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/WINDOWS_STEPS.md`, AUTHORITY.md, CHECKS.json and matching checkpoint/prompt. Windows test approved and password available by operator report. Continue the first unreported step without repeating approval; exact extraction folder remains to be identified. Earlier routes are history.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

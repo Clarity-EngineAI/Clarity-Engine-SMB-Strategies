@@ -1,0 +1,33 @@
+{
+  "owner": "CE-S171-WINDOWS-TRIAL-20261015-e8c4",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/windows-trial-20261015-e8c4",
+  "base": "1e854b936561a20efe28b968c409cb4047401fa0",
+  "included_paths": [
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/WINDOWS_STEPS.md",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/AUTHORITY.md",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/CHECKS.json",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/INCLUSION.json",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/PREFLIGHT.json",
+    "00_Governance/Sessions/Prompts/2026-10-15-171-e8c4_CE-R171-WINDOWS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-171-e8c4_WINDOWS_TRIAL.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md"
+  ],
+  "final_record_paths": [
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy": "Project-authored neutral guidance, scoped approval and handover. Five shared bases exactly matched reviewed S170. No password/private route/client content/vendor code; asset Review preserved. Full new files and bounded changes reviewed before staging.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all local-evidence/history/private/trial/password/runtime/vendor/uncertain-rights/unrelated website/mixed backlog"
+  ],
+  "sequence": "one content plus one final receipt commit; no merge"
+}

@@ -64,9 +64,9 @@ Your proposed private backup covers only the client folder on the 64 GB card. Th
 
 ### Use the card on Mac and Windows
 
-- **Do this:** Read the [Windows card check plan](../../00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md). You have confirmed Windows, a card reader and installed 7-Zip 26.04 and will operate it. Use 7-Zip File Manager. [Official 7-Zip](https://7-zip.org/) is free, including for business use. The paid trial was WinZip, which you intend to remove yourself. First confirm privately that you can retrieve the disposable trial password before moving the card.
-- **Check this:** The intended harmless archive is **trial-copy.7z**. Keep the private recovery ZIP closed. Agree the five-step check and a separate empty recovery folder before extraction. Use the disposable password privately; keep it out of chat and off the card.
-- **Expected result:** The same harmless copy hides its inner names without the correct password, passes the archive test and recovers exactly matching text on Windows. Only the [Mac check](../../00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md) is complete. 7-Zip 26.04 is confirmed by your report; all Windows archive test results remain unknown. Private copying and app recovery are separate.
+- **Do this:** Follow the [Windows card check](../../00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/WINDOWS_STEPS.md) one step at a time. You have approved this harmless check and confirmed you can see the disposable password. Use the reported installed 7-Zip 26.04; enter the password privately on Windows.
+- **Check this:** Locate **trial-copy.7z**, check 369 bytes and its saved fingerprint before opening. Keep the private recovery ZIP closed. Identify a new empty local folder before extraction. Keep passwords out of chat and off the card.
+- **Expected result:** Wrong-password attempts hide inner names and text, the correct password passes Test, and recovered text matches the original fingerprint. The [Mac check](../../00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md) is complete; Windows results are awaiting your report. Seeing the password on this Mac does not prove recovery without it. Private copying and app recovery are separate.
 
 For future agreed Mac copies, choose 7z and Encrypt filenames. Do not assume these are already selected. The completed Mac trial used Keka's installed command-line interface; everyday drag-and-drop steps remain untested.
 

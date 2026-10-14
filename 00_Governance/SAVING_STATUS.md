@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S171 saving scope | 15 October 2026
+
+D-SAVE-130-3f82. One saver/shared writer CE-S171-WINDOWS-TRIAL-20261015-e8c4; exclusive owned lock; isolated worktree on codex/windows-trial-20261015-e8c4, base live-verified S170 1e854b936561a20efe28b968c409cb4047401fa0. Explicit neutral group in `00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/INCLUSION.json`. Actual result in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. One content plus one final receipt commit, no merge. Windows test approved; first file-identity report awaited. No Windows pass claimed.
+
+Dated remainder: full historical manifest/pointer/index, protected before/raw/private/route evidence, all trial/password/client/practice/runtime/key/ZIP/vendor/uncertain-rights/unrelated website/mixed backlog remain local. No private backup established. Prior periodic checks recorded today; no extra historical recovery run due. Scoped saving is not complete backup.
+
+## Preserved S170 and earlier saving records
+
 ## S170 saving scope | 15 October 2026
 
 D-SAVE-130-3f82. One saver/shared writer CE-S170-WINDOWS-20261015-b4d2, exclusive owned lock; isolated worktree on codex/windows-card-review-20261015-b4d2 based on live-verified S169 67b7c8cb39cfae50c439b4f449c98c9b728ca107. Explicit group `00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/INCLUSION.json`. Actual save/restore result belongs in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. One content and one final receipt commit only, no merge. Plan prepared; Windows test not started.
