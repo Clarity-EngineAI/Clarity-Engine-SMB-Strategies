@@ -1,5 +1,29 @@
 # Project context and source map
 
+## Current S163 recovery trial
+
+Updated 14 October 2026, Pacific/Auckland. Manifest v2.65 REVIEW; context v1.62. Task CE-S163-RECOVERY-TRIAL-20261014-d2a6 PARTIAL / CLOSED at direct browser Save as; separate restore NOT PERFORMED. Asset CE-RECOVERY-163 v1.0 Review. D-RECOVERY-163-d2a6 approves S162's eight steps/60-minute limit; D-RECOVERYFIX-163-d2a6 approves package correction and continuation. Existing approvals persist; do not request them again. D-SAVE-130-3f82 covers eligible routine saving. Wider recovery and real-client use remain held.
+
+Completed: two invented records saved/reopened/rendered, populated terms/receipts/assignments/returns/history/conflicts; complete SQLite copies passed integrity/all thirteen tables. Original twelve-file ZIP uploaded. Managed opening links were unnecessarily copied into the register; after explicit correction approval a new ZIP excluded their actual key values and preserved original sources. Folder upload initially exceeded single-ZIP scope; paused and showed Brad the exact file in Finder. Brad later reported “done - ZIP uploaded”; standalone corrected ZIP and actual Restricted/sole Brad Owner access independently verified. Existing correction authority applied under original clock, without automatic upload repair or a restarted limit. Earlier uploaded child no longer listed; disposition unverified; no assistant move/deletion.
+
+Blocker/result: Edge's existing Ask where to save setting is on. One corrected-ZIP download requested; Save as directly set to protected Restore/Practice-c8e5 and exact filename, but Save stayed disabled under native controls. Operator help requested; no result received by active cutoff 20:52:22. Pending recovery download cancelled; browser showed Cancelled. Restore remains empty; no extraction, restored opening, assignment recovery or full comparison. All practice services stopped. Local originals/copies/both ZIPs preserved and fingerprints match. No settings, access, installation, app change, replacement or deletion. Clock started 20:03:26; close by 21:03:26 including Git records.
+
+One next task: resolve the direct Save as blocker and complete remaining download/restore checks using the already-uploaded standalone corrected ZIP and existing action/correction authority. Read `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/CONTINUATION_REVIEW.md`. Agree a fresh maximum including closure for the later attempt; do not silently restart the first clock. Settings/access changes, if found necessary, require separate authority. No further upload or recreated setup/practice records. First check whether Brad has since completed the pending operator action and recheck exact local/remote targets before doing anything.
+
+Private retrieval: existing S161 local-evidence/PRIVATE_RECORD_ROUTE.json then LOCATION_RECORD.md. S163 `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/local-evidence/PRIVATE_TRANSFER_ROUTE.json` identifies the latest observed source folder/item and retained corrected inventory/fingerprint/restore target. Protected original/corrected copy evidence stays local. If inaccessible ask Brad; never guess or scan unrelated folders. No private destinations/accounts/keys in GitHub.
+
+Changed: S163 authority/result/background/checks/correction/continuation/inclusion/preflight plus receipt/proof; practical guide/menu, CE-136 observations, manifest/context route/metadata, saving status, matching checkpoint/prompt/pointer/index. Interim partial versions preserved locally and in the first content commit. Checks: exact local access/names/addresses, eleven unchanged app fingerprints, both saved/reopened app/API/browser records, copy integrity/all tables, inventories/key-value checks, actual item sharing, direct picker/default-path absence/cancelled state, stopped services, links/JSON/privacy checks. No participant, downloaded-byte, restore or independent rebuild test. Early truncated reads narrowed and operative sections reread.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-14-163-d2a6_RECOVERY_TRIAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-14-163-d2a6_CE-R163-RECOVERY.md`. [Private draft PR 29](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/29), no merge. Interim content commit 40ce1bba5368a81b370569edf7e29f8422b2c4ae: fifteen neutral files freshly restored/matched. One final record commit captures late evidence/current outcome and receipt/proof; actual final result in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/SAVE_RECEIPT.md` and local FINAL_REMOTE_VERIFICATION.json. Historical manifest/pointer/index, private evidence/values/records, all practice databases/keys/registers/ZIPs, client/runtime/binary and mixed backlog excluded from GitHub. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Diagnose the direct-save blocker and finish private restore checks while preserving existing approvals and the time boundary.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S162 and earlier records
+
 ## Current S162 route
 
 Updated 14 October 2026, Pacific/Auckland. Manifest v2.64 REVIEW; context v1.61. Task CE-S162-RECOVERY-REVIEW-20261014-b4a7: review COMPLETE; execution AWAITING BRAD'S DECISION. Asset CE-RECOVERY-162 v1.0 Review. D-REVIEW-162-b4a7 authorises this review only; D-SAVE-130-3f82 permits eligible routine saving. Prior D-LOCALSETUP-160-7e26 and D-DRIVERESTRICT-160-7e26 preserved.
@@ -421,7 +445,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use the Current S162 route at the top and its actions/background/checkpoint/prompt. All older current-task text below is preserved history.
+Use the Current S163 route at the top and its result/background/continuation/checkpoint/prompt. Earlier eight-step and correction approvals are recorded. The current blocker is direct Save as; existing action/correction authority persists, while a later run needs a fresh maximum. All older current-task text below is preserved history.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
