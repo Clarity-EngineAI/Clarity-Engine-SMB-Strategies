@@ -1,5 +1,11 @@
 # Clarity Engine saving status
 
+## S163 current saving scope | 14 October 2026
+
+S162 final b6ef3c8e1692c7e832bc218397daa547d8e298b4 live remote verified; sequence complete. S163 uses codex/recovery-trial-20261014-d2a6 and one isolated worktree/owned lock. Fifteen explicit neutral content paths: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/INCLUSION.json`. Eligible shared bases match S162 bytes. Actual receipt/final verification follows in the S163 folder. No merge. Practice copies and corrected ZIP passed local checks, but a wider folder upload stopped the trial before download/restore. Private Drive items are distinct from neutral Git records; folder, corrected ZIP and raw register access independently checked Restricted/sole Brad owner. Remote payload bytes unverified. Historical navigation, private locator/record/values/evidence, databases/sidecars/registers/ZIPs, client/runtime/binaries and mixed backlog remain excluded from GitHub. Separate private recovery remains incomplete. Two commits only: content then receipt/verification. This dated remainder persists; scoped save is not complete backup.
+
+## Preserved S162 and earlier saving records
+
 ## S160 current saving scope | 14 October 2026
 
 S159 final 2f398be5f41bc97fe2d4e686ef9631fc2926f031 matches its live remote branch tip; prior sequence complete. S160 saves only named neutral records on codex/local-record-folders-20261014-7e26. Explicit group: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/INCLUSION.json`. Receipt and exact verification follow in that folder. The three new local folders and private location record are outside the repository and excluded. Exact destinations/accounts, historical manifest/pointer/index, before-copies, client/runtime/access material, originals, uncertain binaries/rights and mixed backlog remain local. Drive general access was explicitly approved and changed to Restricted; saved view confirmed, extra reopened check outstanding. No upload or recovery. Repository App inventory returned 404, with no expansion. This dated remainder persists. Scoped saving is not complete backup.

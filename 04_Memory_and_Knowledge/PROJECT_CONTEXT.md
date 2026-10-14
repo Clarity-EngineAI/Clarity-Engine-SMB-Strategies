@@ -1,5 +1,29 @@
 # Project context and source map
 
+## Current S163 recovery trial
+
+Updated 14 October 2026, Pacific/Auckland. Manifest v2.65 REVIEW; context v1.62. Task CE-S163-RECOVERY-TRIAL-20261014-d2a6: PARTIAL / STOPPED; continuation AWAITING BRAD'S DECISION. Asset CE-RECOVERY-163 v1.0 Review. D-RECOVERY-163-d2a6 approves S162's eight steps and 60-minute limit; D-RECOVERYFIX-163-d2a6 approves the later bounded package correction. These approvals are recorded, not awaiting repetition. D-SAVE-130-3f82 covers eligible routine saving. Wider recovery and real-client use remain held.
+
+Completed: two invented managed records saved/reopened and rendered; exact terms, receipts, assignment, returns, answer history and preserved conflict in each. Both complete SQLite copies passed integrity and all-table comparison. Twelve-file package prepared. Original ZIP uploaded by Brad; actual item confirmed Restricted with Brad as sole listed owner. An unnecessary pair of managed opening links was found in the register. After explicit correction approval, a new ZIP passed full payload/key checks and the original stayed unchanged.
+
+Stop: the retry uploaded the whole Copy Preparation folder (19 of 19: 18 files plus practice folder), exceeding the single-corrected-ZIP transfer. Corrected ZIP is already online inside it alongside raw prepared files and the original register. Uploaded folder, corrected ZIP and raw register each show Restricted with Brad sole listed owner. All services stopped. No download, direct download-destination check, extraction or restore performed; no full recovery pass. Nothing deleted, replaced or moved. No app, browser, account, system setting or access change. Brad said he did not know where the ZIP was; exact local corrected ZIP was linked and left selected in Finder. Do not ask for another upload.
+
+One next task: Brad reviews `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/CONTINUATION_REVIEW.md`, accepts/corrects/defers the transfer deviation and explicitly authorises any bounded continuation with a fresh maximum including closure. Recommendation: use the already-uploaded corrected ZIP, preserve every existing file, check direct browser destination, compare fingerprints and separately reopen both records. Do not recreate completed setup/practice records, repeat package-correction approval or silently restart the earlier 60-minute clock. Original execution clock started 20:03:26 NZDT, deadline 21:03:26; session closure must remain inside it.
+
+Private retrieval: use the existing S161 protected PRIVATE_RECORD_ROUTE.json then LOCATION_RECORD.md. S163 `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/local-evidence/PRIVATE_TRANSFER_ROUTE.json` identifies the observed uploaded practice folder, corrected item name, retained source inventory/fingerprint and intended empty Restore/Practice-c8e5 target. All exact locations/accounts/keys remain private and excluded from GitHub. If these protected records are unavailable, ask Brad; do not guess or scan unrelated folders.
+
+Changed: S163 authority/result/background/checks/correction/continuation/inclusion/preflight; existing guide/menu; CE-136 observed file-selection and package-value checks; manifest/context current routes/metadata, saving status, pointer/index and matching checkpoint/prompt. App/private operating record unchanged. Checks: fresh local target/access/name/address/source checks; managed app/API/browser reads; copy integrity/all tables; both package inventories/fingerprints; actual Drive item access; no participant, independent rebuild or restore trial. Some early combined reads truncated; operative passages reread in bounded sections.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-14-163-d2a6_RECOVERY_TRIAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-14-163-d2a6_CE-R163-RECOVERY.md`. Eligible saving uses codex/recovery-trial-20261014-d2a6 in an isolated worktree, sole writer lock, content plus one receipt commit only. Exact result follows in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/SAVE_RECEIPT.md` and local FINAL_REMOTE_VERIFICATION.json. Historical manifest/pointer/index, private values/evidence/records, all practice databases/keys/registers/ZIPs, binary/client/mixed backlog stay local or in the explicitly reported private Drive upload. Scoped Git saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the transfer deviation and remaining restore checks while preserving private access and existing approvals.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S162 and earlier records
+
 ## Current S162 route
 
 Updated 14 October 2026, Pacific/Auckland. Manifest v2.64 REVIEW; context v1.61. Task CE-S162-RECOVERY-REVIEW-20261014-b4a7: review COMPLETE; execution AWAITING BRAD'S DECISION. Asset CE-RECOVERY-162 v1.0 Review. D-REVIEW-162-b4a7 authorises this review only; D-SAVE-130-3f82 permits eligible routine saving. Prior D-LOCALSETUP-160-7e26 and D-DRIVERESTRICT-160-7e26 preserved.
@@ -421,7 +445,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use the Current S162 route at the top and its actions/background/checkpoint/prompt. All older current-task text below is preserved history.
+Use the Current S163 route at the top and its result/background/continuation/checkpoint/prompt. Earlier eight-step and correction approvals are recorded. The next gate is bounded continuation after the transfer deviation. All older current-task text below is preserved history.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
