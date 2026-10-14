@@ -1,0 +1,76 @@
+{
+  "content_commit": "2c5025a0c5400eac00cdfe36e60be11e53c4c58c",
+  "branch": "codex/record-access-20261014-3b82",
+  "verified_at": "2026-10-14T16:27:17.029462+13:00",
+  "result": "PASS",
+  "method": "Fresh network clone; full bytes/SHA-256/Git blobs/readback",
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/23",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/HANDLING_PLAN_REVIEW.md",
+      "sha256": "67e514d8965f70c56851db224bf299c13b3a4be16a41ac3a23166d4202d4fe50",
+      "blob": "c7b72bf22e27bfb1e88e6fc73003ebd8c3cf3f59",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/BACKGROUND_REVIEW.md",
+      "sha256": "5a12dae007b9c330a16f573287b9c759544b5c6de1fc8b44523ac8f09289124f",
+      "blob": "8a7dcc0c943151ecf2336e67baeb2e0a47cebe8e",
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "b5114cd38ef9f1b0195ed4b27698bfd14609db9fc29c7ecd91a3001ac121b52e",
+      "blob": "5194f424639494d32694ba81cf9d40ee6ff85841",
+      "match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "aa54aa6f104d131ded9183fd374236f431516a66f0f6ee9ceadd72054393063f",
+      "blob": "70e62bddb0c361d1baac44c5660adbf780f156e5",
+      "match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "0b453220c64b1af11ab82386d4405081519d5ddf62dbb4b47996461fbcd90e4d",
+      "blob": "f50e9e4f943468d249cb428c50ffcbbc088ab57e",
+      "match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "eaf58d2446320960681f581b2f3135f4de5967823e66d2353d77392bc7d41e08",
+      "blob": "13e68ceea5aaf4f8f9c54b2abe0d0f9adc39a018",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-157-3b82_ACCESS_CHOICES.md",
+      "sha256": "7ddd7c073041f14978985e0746767b964ae28fb7a3c11fe44c16fe10af07cd0b",
+      "blob": "e3424c8a4237915fa957a81b252e0d5f09b639d0",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-157-3b82_CE-R157-ACCESS.md",
+      "sha256": "192e232f323757ac2ae1af40818071fc202cd83bc98719cd1e4d5a79500c9ce2",
+      "blob": "4a8c5dd565c85ce43c76a56212e11340bec0870d",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/CHECKS.json",
+      "sha256": "279cb10473797cedd5acd7eeadab8d1afba6c6e5d49dd1662f33a2f4eeeaa614",
+      "blob": "623821293409ffdb2c97cb7e6d95047c568485a9",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/PREFLIGHT.json",
+      "sha256": "7a6d5bc21f8a4ae7359192605ac2fc2e504cccb51f0a0961f9fc40b8aba0c49f",
+      "blob": "3161407eeec715c8139696d48c7110e3c9bf8026",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/INCLUSION.json",
+      "sha256": "9714fafa4ca2a6fb6f979812b49994da30e0061d3189e9a6b99273e478f672ed",
+      "blob": "ce0b81acbb50728a83bc62c31ccbfade18e6a727",
+      "match": true
+    }
+  ]
+}
