@@ -239,3 +239,8 @@ D-SAVE-130-3f82. Named neutral review, guide, source-map, checkpoint/prompt and 
 
 
 S156 content save verified: `28dd1f0ba78a83fe02c15f60986d5fd90cf4d78d` at `2026-10-14T15:27:28.591405+13:00`. Twelve named neutral review/guide/handover paths restored from a fresh GitHub clone and matched by full bytes/SHA-256/Git blobs. [Private draft PR 22](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/22) targets S155; no merge. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/SAVE_RECEIPT.md`. One final six-path receipt-record commit ends this sequence; exact final result belongs in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fourteen distinct paths total. Excluded historical/private/runtime material and mixed backlog remain local. Google Drive client recovery remains unverified. Next: settle readers/account details and review the complete-copy method before exact setup authority.
+
+
+## S157 access choice record | 14 October 2026
+
+Separate finite save sequence under D-SAVE-130-3f82, codex/record-access-20261014-3b82 based on verified S156 final. Exact named scope in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/INCLUSION.json`; receipt SAVE_RECEIPT.md records actual result after verification. Two commits maximum. Historical navigation, local-evidence, private/client/runtime/account/access material, uncertain binaries/rights and mixed backlog remain local. No actual client backup or permissions change. No new active-session weekly/monthly recovery check due since prior checks today.

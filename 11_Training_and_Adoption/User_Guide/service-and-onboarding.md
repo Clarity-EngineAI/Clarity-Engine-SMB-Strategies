@@ -33,11 +33,11 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Prepare client storage and recovery
 
-You chose this Mac for working client records and Google Drive for recovery copies. Access and a complete restore still need checking before real-client use.
+You chose this Mac for working client records and a personal Google account for Drive recovery copies initially. Only you should open them. Actual access and a complete restore still need checking before real-client use.
 
-1. Name who may open the local records and Drive copies. Confirm which Google account and protected folder you intend to use. “I don't know yet” is a useful answer.
+1. Confirm whether Drive is already set up on this Mac, then identify the intended personal account and protected folder privately. Check that actual access matches your choice of only you. “I don't know yet” is a useful answer.
 2. Review the [record and recovery plan](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/HANDLING_PLAN_REVIEW.md). Keep working client records separate from the master library. A complete copy includes the answers, history, permissions and meeting notes.
-3. Agree who makes and checks each recovery copy. The existing keeping period remains 30 calendar days after both setup completion and client sign-off; unfinished work gets a review after 30 days without activity.
+3. Review the proposed routine for making and checking each recovery copy yourself. A helper can explain the steps using made-up information; they have no permission to read client records. The existing keeping period remains 30 calendar days after both setup completion and client sign-off; unfinished work gets a review after 30 days without activity.
 4. Have a helper prepare the exact setup and restore steps for your chosen locations. Agree the actions before any account changes or upload. Use made-up information for the first complete recovery check.
 
 **Check and expected result:** You can name the working location, recovery destination, permitted readers and responsible person. A checked restore from Drive must show what can actually be recovered. A synced folder or the form's answer download alone does not prove complete recovery.

@@ -1,6 +1,6 @@
 # Clarity Engine handling continuation | Background
 
-Asset CE-HANDLING-156 v1.0, Review. Session CE-S156-HANDLING-20261014-7a42. Date 14 October 2026, Pacific/Auckland. Authority: Brad Friis. Purpose: continue S146 after the completed S155 matching-response walkthrough. Companion: [plan](HANDLING_PLAN_REVIEW.md).
+Asset CE-HANDLING-156 v1.1, Review. Previous v1.0 is preserved in the S156 Git save and S157 local before-copy. Session CE-S156-HANDLING-20261014-7a42. Date 14 October 2026, Pacific/Auckland. Authority: Brad Friis. Purpose: continue S146 after the completed S155 matching-response walkthrough. Companion: [plan](HANDLING_PLAN_REVIEW.md).
 
 ## Decisions and authority
 
@@ -30,9 +30,9 @@ Checked 14 October 2026. Vendor guidance describes the product; it does not prov
 
 ## Open questions and gate
 
-Ask who may open local/Drive records, account type and whether Drive is already set up. No answer is invented. Exact local/client paths, account identifiers, keys and private evidence stay outside this library and GitHub.
+Brad answered on 14 October: “only me” and “personal to begin with”. D-ACCESS-157-3b82 records Brad-only intended access and a personal Google account initially. Actual permissions, exact account/folder and whether Drive is already set up remain unverified. No helper/substitute record access is implied. Exact local/client paths, account identifiers, keys and private evidence stay outside this library and GitHub.
 
-Next single task: settle access/account details and review the manual recovery method; then prepare a concrete scoped setup/restore proposal. Proposed owner, copy frequency and restore sequence remain Review. Do not start a service, change settings, install a tool, upload records or perform the rehearsal before applicable exact authority. Real-client release remains held pending S146 and wording/content requirements.
+Next single task: establish whether Drive is already set up and privately identify/check the intended locations, then review a concrete scoped setup/restore proposal. Do not ask again for settled reader or account-type choices. Proposed owner, copy frequency and restore sequence remain Review. Do not start a service, change settings, install a tool, upload records or perform the rehearsal before applicable exact authority. Real-client release remains held pending S146 and wording/content requirements.
 
 ## Checks and limits
 
