@@ -20,7 +20,13 @@
   ],
   "final_record_paths": [
     "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/SAVE_RECEIPT.md",
-    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/REMOTE_VERIFICATION.json"
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/REMOTE_VERIFICATION.json",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-164-a9b3_RECOVERY_RETRY.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-164-a9b3_CE-R164-RECOVERY.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/INCLUSION.json"
   ],
   "rights_privacy": "Project-authored neutral Markdown/JSON. Five shared bases match the last reviewed remote. Full contents and diff review required. No private account/destination/key/answer/record bytes included. Review asset status preserved.",
   "exclusions": [
@@ -30,6 +36,6 @@
     "all local-evidence/private routes/records/values",
     "all practice databases/keys/registers/ZIPs/downloads/extracted/originals/runtime/client/uncertain binaries and mixed backlog"
   ],
-  "sequence": "One content commit and one final receipt-record commit; private draft PR; no merge",
+  "sequence": "Fourteen-file content commit verified; one final eight-file receipt-record commit with current save evidence and preserved single-ZIP instruction. Sixteen distinct paths total; no third commit or merge.",
   "restore_limit": "Named neutral files only; separate from checked private Drive package"
 }

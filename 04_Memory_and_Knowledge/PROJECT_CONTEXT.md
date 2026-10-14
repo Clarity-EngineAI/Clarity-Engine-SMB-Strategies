@@ -1,5 +1,7 @@
 # Project context and source map
 
+S164 content save verified: `08b192daf1057b9c5bc50e1e50ccf1be5d20e028` at `2026-10-14T09:01:44.399948+00:00`. Fourteen named neutral files restored from a fresh GitHub clone and matched by full bytes/SHA-256/Git blob/readback. [Private draft PR 30](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/30) is open against S163; no merge. One final receipt-record commit captures the actual content verification and current save records. Final identifier/result belongs in chat and `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/local-evidence/FINAL_REMOTE_VERIFICATION.json`. Historical/private/practice/mixed exclusions remain local; scoped saving is not complete backup.
+
 ## Current S164 completed restore
 
 Updated 14 October 2026, Pacific/Auckland. Manifest v2.66 REVIEW; context v1.63. Task CE-S164-RECOVERY-RETRY-20261014-a9b3 COMPLETE for the remaining same-Mac restore, with an explicitly approved location correction. Asset CE-RECOVERY-164 v1.0 Review. D-RECOVERYTIME-164-a9b3 agrees 30 minutes including closure; D-RECOVERYCOPY-164-a9b3 permits the protected copy. Existing action/correction and saving authority preserved. Wider recovery and real-client use held.

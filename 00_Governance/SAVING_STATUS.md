@@ -1,10 +1,10 @@
 # Clarity Engine saving status
 
-## S164 current saving scope | 14 October 2026
+## S164 verified content and final record | 14 October 2026
 
 S163 final 8f91a4657b4c1c3d05b3d4b5851455bc290167d1 live remote tip verified. S164 uses codex/recovery-retry-20261014-a9b3 and an isolated index/worktree with the owned exclusive lock. Named neutral result/authority/background/checks/next review, guide/menu/source route/opportunity/saving status and checkpoint/prompt only. Inclusion: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/INCLUSION.json`; actual result follows in SAVE_RECEIPT.md and protected FINAL_REMOTE_VERIFICATION.json. Content plus one final receipt commit; no merge.
 
-Dated remainder: historical manifest/pointer/index, all local-evidence/private routes and values, downloaded parent file, protected copy/extracted files, all databases/keys/registers/ZIPs, originals, runtime/client/uncertain binaries and mixed backlog excluded from GitHub. The private downloaded ZIP and both same-Mac restored records passed exact checks; wider lost-Mac/account/app rebuild recovery remains untested. This scoped project save is not complete backup. No new upload failure at preparation.
+Dated remainder: historical manifest/pointer/index, all local-evidence/private routes and values, downloaded parent file, protected copy/extracted files, all databases/keys/registers/ZIPs, originals, runtime/client/uncertain binaries and mixed backlog excluded from GitHub. The private downloaded ZIP and both same-Mac restored records passed exact checks; wider lost-Mac/account/app rebuild recovery remains untested. This scoped project save is not complete backup. No save failure. S164 content save verified: `08b192daf1057b9c5bc50e1e50ccf1be5d20e028` at `2026-10-14T09:01:44.399948+00:00`. Fourteen named neutral files restored from a fresh GitHub clone and matched by full bytes/SHA-256/Git blob/readback. [Private draft PR 30](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/30) is open against S163; no merge. One final receipt-record commit captures the actual content verification and current save records. Final identifier/result belongs in chat and `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/local-evidence/FINAL_REMOTE_VERIFICATION.json`. Historical/private/practice/mixed exclusions remain local; scoped saving is not complete backup.
 
 ## Preserved S163 and earlier saving records
 
