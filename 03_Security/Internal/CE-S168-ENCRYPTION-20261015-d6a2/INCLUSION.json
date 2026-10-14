@@ -1,0 +1,34 @@
+{
+  "authority": "D-SAVE-130-3f82",
+  "owner": "CE-S168-ENCRYPTION-20261015-d6a2",
+  "branch": "codex/encryption-review-20261015-d6a2",
+  "base": "54a06a4fd4125018949ed9b49563c457e63f2f92",
+  "included_paths": [
+    "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/ENCRYPTION_RECOVERY_REVIEW.md",
+    "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/BACKGROUND_REVIEW.md",
+    "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/CHECKS.json",
+    "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/INCLUSION.json",
+    "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/PREFLIGHT.json",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-168-d6a2_ENCRYPTION_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-168-d6a2_CE-R168-ENCRYPTION.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy": "Project-authored neutral prose/JSON; official sources paraphrased/linked. Five shared bases match prior reviewed S167. Full new deltas reviewed before staging. Exact IDs/private destinations/passwords/keys excluded. Review states preserved. No vendor binaries.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all protected local-evidence/raw/before/device IDs/private values",
+    "all private/client/practice records/keys/registers/ZIPs/runtime/binaries/uncertain-rights/unrelated website/mixed backlog"
+  ],
+  "sequence": "12 content files plus final two receipt files; two commits only; no merge",
+  "restore_limit": "named neutral files only; not private backup/card/app/full-workspace recovery"
+}
