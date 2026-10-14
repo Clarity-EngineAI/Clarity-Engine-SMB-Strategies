@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S167 saving scope | 15 October 2026
+
+D-SAVE-130-3f82. Named neutral card review, guide and handover records in `03_Security/Internal/CE-S167-CARD-20261015-e4b7/INCLUSION.json` only. Branch codex/card-review-20261015-e4b7 based on live-verified S166 c8def360be2eb107a4c5561a898128c910f19372. One owned lock/writer, isolated worktree, content plus one final receipt commit, no merge. Actual result in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json; no success inferred.
+
+Dated remainder: full historical manifest/NEXT_SESSION/index, all exact private/card IDs/raw/before data, client/practice records/keys/registers/ZIPs, runtime/binaries/uncertain-rights/unrelated website/mixed backlog remain local. Card inspection complete; no card copy or installation. Windows, independent Mac/account recovery and actual private-copy setup unverified. Scoped saving is not complete backup. Prior active-session periodic checks today; no extra historical exercise due.
+
+## Preserved S166 and earlier saving records
+
 ## S166 saving scope | 15 October 2026
 
 D-SAVE-130-3f82 covers only the named neutral assessment, guide and handover/source records in `03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/INCLUSION.json`. Branch codex/storage-assessment-20261015-c2d8 based on live-verified S165 de9474b70881f9a0f5c1284d66f13e63e2d71ff1. Owned lock/shared writer and isolated worktree. Actual save/restore result belongs in SAVE_RECEIPT.md; no success inferred from this plan. Content plus one final receipt commit, no merge.

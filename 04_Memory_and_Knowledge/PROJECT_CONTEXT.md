@@ -1,5 +1,27 @@
 # Project context and source map
 
+## Current S167 card inspection and cross-platform review
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.69 REVIEW; context v1.66. Task CE-S167-CARD-20261015-e4b7: read-only identification COMPLETE; installation/trial/setup AWAITING BRAD'S DECISION. Asset CE-CARD-167 v1.0 Review. D-CARDREVIEW-167-e4b7 continues S166's read-only authority. Brad supplied the card and requires Mac and Windows opening. D-SAVE-130-3f82 remains active.
+
+Checked: built-in SD reader, SDXC Class 10, about 63.9 GB device/63.8 GB free, ExFAT/MBR, reported writable. Only two housekeeping folders seen; protected Spotlight contents inaccessible. macOS labels the removable reader internal, explaining external-only detection gap. Partition label Windows_NTFS differs from actual ExFAT report. Health/authenticity/full capacity and Windows access unverified; no write/repair performed. No card-level encryption established. No client files read or transferred, software installed, settings/permissions/app changed, erase or new restore.
+
+Recommendation: preserve card format; password-protected 7z with hidden filenames, Keka on Mac and 7-Zip on Windows. Common tools not found in bounded Mac checks. Benefit: both tools support format; cost: install/update dependency, password custody and actual recovery checks. Opening archive on Windows does not prove app compatibility.
+
+One next task: Brad reviews `03_Security/Internal/CE-S167-CARD-20261015-e4b7/CARD_REVIEW.md` and approves, corrects or defers Keka installation and a harmless made-up-text Mac/card trial. No dependent execution until that authority. Windows installation/test and private payload/copy/protection/retention/loss/time/app rebuild remain later gates. Existing 30-day handling decision and S164 completed restore preserved.
+
+Evidence: CARD_REVIEW.md, BACKGROUND_REVIEW.md, CHECKS.json and INCLUSION.json in `03_Security/Internal/CE-S167-CARD-20261015-e4b7`. Exact device identifiers/raw checks/before snapshots local-only. Guide/menu and existing CE-136 opening checklist opportunity updated. Formal manifest route/metadata and context route aligned. Private/historical/runtime/binary/mixed backlog preserved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-15-167-e4b7_CARD_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-15-167-e4b7_CE-R167-CARD.md`. Routine save receipt: `03_Security/Internal/CE-S167-CARD-20261015-e4b7/SAVE_RECEIPT.md`; actual remote verification in REMOTE_VERIFICATION.json and protected final proof. Content plus one final receipt commit, no merge. Scoped save is not complete backup; no card backup yet.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review a bounded installation and encryption trial while preserving private-file and cross-platform recovery gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S166 and earlier routes
+
 ## Current S166 client storage and recovery assessment
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.68 REVIEW; context v1.65. Task CE-S166-STORAGE-20261015-c2d8: accessible storage assessment COMPLETE; card inspection/setup PENDING. Asset CE-STORAGE-166 v1.0 Review. D-STORAGEREVIEW-166-c2d8 covers assessment only. Brad clarified no external drive in use now and proposed a new 64 GB SanDisk Extreme PRO card for client-folder-only copies. The supplied Drive link is the existing corrected recovery ZIP; Google Drive assessed. This supersedes immediate populated-external-drive inspection, without changing earlier approvals. D-SAVE-130-3f82 remains active.
@@ -513,7 +535,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use the Current S166 route at the top and `03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md`, its background/checks and matching checkpoint/prompt. Review the proposed client-folder/card scope before setup. S164 completed the same-Mac restore. Older current-task text is preserved history.
+Use the Current S167 route at the top and `03_Security/Internal/CE-S167-CARD-20261015-e4b7/CARD_REVIEW.md`, its background/checks and matching checkpoint/prompt. Review Keka installation and the harmless Mac/card trial before execution. S164 completed the same-Mac restore. Older routes are history.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
