@@ -22,7 +22,10 @@
     "00_Governance/SAVING_STATUS.md",
     "00_Governance/Sessions/Checkpoints/2026-10-14-158-8d41_RECOVERY_SCOPE.md",
     "00_Governance/Sessions/Prompts/2026-10-14-158-8d41_CE-R158-RECOVERY.md",
-    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/BROWSER_ACCESS_RECORD.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/INCLUSION.json"
   ],
   "privacy_rights_review": "New project-authored neutral prose and JSON; six inherited eligible files exact before-copy parity with S157 baseline, only reviewed additions/edits. No client records, identifiers, credentials, copied provider text, screenshots or third-party binaries. Existing Review states preserved. Linked historical/private sources not newly included.",
   "exclusions": [
@@ -34,5 +37,6 @@
     "Screenshots/binaries/uncertain redistribution rights",
     "Unrelated mixed backlog"
   ],
-  "sequence": "One content commit plus one final record commit; no merge"
+  "sequence": "One content commit plus one final record commit; no merge",
+  "late_evidence": "Brad confirmed browser access after content commit; record evidence and update final handover without another content sequence."
 }
