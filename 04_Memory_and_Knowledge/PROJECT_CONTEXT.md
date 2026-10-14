@@ -1,5 +1,33 @@
 # Project context and source map
 
+S154 content save verified: `4e99755c345b599afb811aa5d01eefc9f1e47dc7` at `2026-10-14T14:36:26.417695+13:00`. All 17 named paths restored from a fresh GitHub clone and matched by full bytes/SHA-256/Git blob. Private draft [PR 20](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/20) targets S153; no merge. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/SAVE_RECEIPT.md`. One final six-path receipt-record commit completes this sequence; exact result belongs in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Nineteen distinct paths total. Three historical navigation records, all private/runtime/access/key/link/certificate material, raw/before/screenshots/older history, uncertain binaries/rights, earlier reference gaps and mixed backlog remain excluded. Not complete backup. Next: review inline feedback and the screenshot-matched different-session finding; no new physical listener/trust run.
+
+
+Version: 1.53. Updated: 14 October 2026. Status: working navigation record.
+
+Updated 14 October 2026, Pacific/Auckland. Manifest v2.56 REVIEW; context v1.53. Task CE-S154-SAVEFEEDBACK-20261014-8c24. Asset CE-SAVEFEEDBACK-154 v1.0 Review; local correction authorised by D-SAVEFEEDBACK-154-8c24.
+
+Completed: short save feedback below the last edited answer, from the same state as the header. Covers shared roles, repeated workflow answers and managed manual saving. Existing top controls remain. Eight focused browser groups, existing collaboration browser regression and JavaScript syntax PASS; desktop/390 px mobile images inspected. Synthetic local test servers closed. No original-service restart, tab reload, certificate/network/permission change or physical two-Mac retry.
+
+Brad clarified the original saved message was shown at the top but out of view. He also reported an answer from the other Mac did not appear here, naming “What does the business do?” and “Repair garden equipment on site”. His private-window screenshot identifies an older, different local practice response, version 8, with “Repair equipment”. Read-only database comparison confirms those values, while S153’s distinct response contains the expected wording at version 2. Current-window mismatch explained; earlier watched tab not independently proven. The assistant initially inspected a different Chrome managed-record window and withdrew that explanation for Brad’s screenshot. Original records remain unchanged; no silent answer transfer or same-response propagation-failure claim.
+
+One next task: Brad reviews the answer-level save feedback and different-session finding in 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/REVIEW.md, then decides whether a fresh physical two-Mac walkthrough is needed. Use exactly one new matching shared response per role and compare the same named question if a later run is authorised. No stopped links/database/certificate helper reuse. S146 handling/recovery, S148 content and wider master/client/release gates remain separate.
+
+Outputs: web/app.js, web/style.css and test_save_feedback.cjs under 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1; S154 authority/review/check/preflight/inclusion records; USER_GUIDE.md, discovery-form.md, shared-response.md and two-computers.md; existing CE-136 opportunity update. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-14-154-8c24_SAVE_FEEDBACK.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-14-154-8c24_CE-R154-SAVE-FEEDBACK.md`. Raw screenshot/private-window identifiers, runtime/access config, originals and older history remain local-evidence only.
+
+Checks/limits: no new participant, full accessibility/screen-reader, physical two-Mac or private recovery trial. Current open forms still contain their loaded older script. Native private-window selection was interrupted by user activity; screenshot-matched read-only data provided the comparison. Early browser runner wait/selector errors were corrected; failed evidence retained locally; final suites passed. Complete GitHub App connection inventory unavailable (existing 401 limit); no access expansion.
+
+Routine save: D-SAVE-130-3f82, codex/save-feedback-20261014-8c24 based on S153 final fdc79160d33af4ed96b84e1938aea3c0491e5865. Seventeen reviewed source/test/neutral record paths restored and verified; final receipt-record result belongs in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Actual result: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/SAVE_RECEIPT.md after verification. Three historical navigation files, all private/runtime/access/key/link/certificate material, raw/before/screenshots, uncertain binaries/rights, earlier reference gaps and mixed backlog excluded. Scoped saving is not complete backup; private recovery unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review a small checked interface correction and the different-session finding before deciding on another physical walkthrough.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S153 route
+
+
 S153 content save verified: `3befcdddb734e115b8370e1f694195a496c44672` at `2026-10-14T14:02:24.463671+13:00`. All twelve named paths restored from a fresh GitHub clone and matched by full bytes/SHA-256/blob. Private draft PR 19 targets S152; no merge. Receipt: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/SAVE_RECEIPT.md`. One final six-path receipt-record commit completes this sequence; its exact identifier/result belongs in chat and local-evidence/FINAL_REMOTE_VERIFICATION.json. Fourteen distinct paths total. Three histories, all operational/runtime/private/transfer/key/link/certificate material, raw/before/screenshots, uncertain binaries/rights, earlier technical-reference gaps and mixed backlog remain excluded. Not complete backup. Next: review the bounded near-question save-feedback proposal; no new listener/trust run.
 
 

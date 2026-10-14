@@ -163,3 +163,8 @@ button:disabled { cursor:not-allowed; }.policy-dialog { width:min(740px,calc(100
 .shared-response .response-business {font-weight:600;}
 .shared-response .response-name {font-size:16px;}
 @media(max-width:800px) { .shared-response {margin:1rem 20px; padding:1rem;} .shared-response .signed-in-role {font-size:20px;} }
+
+/* Save feedback stays with the answer, without covering controls or moving focus. */
+.answer-save-status {margin:.6rem 0 0; font-size:.85rem; line-height:1.5; color:var(--ink); font-weight:600; overflow-wrap:anywhere;}
+.answer-save-status.save-problem {color:#793a18;}
+@media print { .answer-save-status {display:none;} }

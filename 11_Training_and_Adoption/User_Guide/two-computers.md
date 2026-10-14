@@ -1,6 +1,6 @@
 # Clarity Engine | Work from two computers
 
-This helps Brad choose and check access from two computers. The corrected run saved changes from both roles, and both changes appeared on the first Mac. Brad reported that Chrome on the second Mac trusted the connection. The run and temporary trust are closed on both Macs. Save feedback can scroll out of view while editing; scroll to the top to check it.
+This helps Brad choose and check access from two computers. The corrected run saved changes from both roles, and both changes appeared on the first Mac. Brad reported that Chrome on the second Mac trusted the connection. The run and temporary trust are closed on both Macs. The updated form shows save feedback below the answer being changed. Existing open tabs may still show the older interface. Brad’s private-window screenshot was traced to a different practice meeting from the two-Mac test. Check the same response reference on both computers.
 
 ## What works today
 
@@ -36,11 +36,11 @@ This helps Brad choose and check access from two computers. The corrected run sa
 Brad has chosen two MacBooks on the home/office Wi-Fi, Chrome on both and made-up information. Brad will operate both. The current MacBook holds the practice record; the second uses the client view.
 
 1. Review the [agreed access plan](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/ACCESS_DECISION_REVIEW.md).
-2. Brad authorised the revised temporary certificate setting and a fresh run. The corrected run saved changes from both roles. It is stopped. Trust cleanup is complete. Review the save-feedback correction before another run.
+2. Brad authorised the revised temporary certificate setting and a fresh run. The corrected run saved changes from both roles. It is stopped. Trust cleanup is complete. The local save-feedback correction has been made and checked. Brad’s private-window screenshot showed a different practice session. Use one matching shared response per role in any later authorised run.
 3. During setup, have the helper check the exact address and temporary certificate trust. Save an actual edit on the first Mac before handing over the second-Mac setup folder. Then check both roles. The rehearsal stops automatically after at most 60 minutes.
 4. At the end, withdraw client access, stop the practice service and remove its temporary certificate trust from both Macs. Check the existing form still works.
 
-**Check and expected result:** Two computers use one practice response over an encrypted connection. Compare the same question on both. If you change the business name, check the name field on the other Mac; a different answer should stay the same. Scroll to the top to find Saved beside Save answers if it is out of view. Brad's two-role check does not verify a real client's identity or permission. Physical-device and certificate checks must pass before relying on the connection.
+**Check and expected result:** Two computers use one practice response over an encrypted connection. Compare the same question on both. If you change the business name, check the name field on the other Mac; a different answer should stay the same. In the updated form, look for **Answers saved** below the answer you changed. Check the same question in the same shared response on the other Mac. The separate managed record will not change automatically. If the expected answer does not appear, report that result; do not count it as passed. Brad's two-role check does not verify a real client's identity or permission. Physical-device and certificate checks must pass before relying on the connection.
 
 **If it does not work:** Stop and use the current single-computer route. Ask the helper to review the failed check before changing the agreed method.
 

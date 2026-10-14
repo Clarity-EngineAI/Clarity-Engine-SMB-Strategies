@@ -1,0 +1,33 @@
+{
+  "task": "CE-S154-SAVEFEEDBACK-20261014-8c24",
+  "content_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_save_feedback.cjs",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/AUTHORITY.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/INCLUSION.json",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-154-8c24_SAVE_FEEDBACK.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-154-8c24_CE-R154-SAVE-FEEDBACK.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/discovery-form.md",
+    "11_Training_and_Adoption/User_Guide/shared-response.md",
+    "11_Training_and_Adoption/User_Guide/two-computers.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md"
+  ],
+  "base": "fdc79160d33af4ed96b84e1938aea3c0491e5865",
+  "basis": "Nine pre-existing eligible paths byte-match reviewed S153 base before changes; bounded source/guide/context deltas plus neutral authored records and focused browser test reviewed; assets remain Review.",
+  "rights_privacy": "Project-owned code/test and neutral prose only; no screenshot, runtime values, private access configuration or older client/pilot history included",
+  "dependencies": "Existing source/dependencies/tests in reviewed S153 base retained; earlier technical-reference gaps remain excluded",
+  "exclusions": [
+    "PROJECT_MANIFEST.md, NEXT_SESSION.md and NEXT_SESSION_MANIFEST.md: three historical navigation records",
+    "All local-evidence, before copies, screenshots, raw history, operational/runtime/database/browser/key/link/certificate/transfer data",
+    "Existing original services and databases, uncertain binaries and redistribution rights, prior technical-reference gaps and mixed backlog"
+  ],
+  "not_complete_backup": true,
+  "record_paths_pending": "Receipt and content verification plus context, saving status, checkpoint and prompt in one final record commit only"
+}
