@@ -1,0 +1,77 @@
+{
+  "owner": "CE-S175-PROTECTION-REVIEW-20261015-c4f2",
+  "branch": "codex/protection-review-20261015-c4f2",
+  "content_commit": "3bf86218f47ea2da5011cf0c4d107222d2a46975",
+  "verified_at_utc": "2026-10-14T23:56:11.307567+00:00",
+  "scope": "11 named neutral protection-review records only",
+  "method": "Fresh network clone, exact remote tip, restored bytes/SHA-256/Git blob, UTF-8 and JSON readback",
+  "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/41",
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/PROTECTION_REVIEW.md",
+      "sha256": "a7b7efd7c668936ab0c6a06a81f79464f78e890baf0944c7b7e553eff11adfc5",
+      "git_blob": "67bcd9402873a7f14f8a5a5ceec2bcbe46a00576",
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/BACKGROUND.md",
+      "sha256": "aacda24de7338584df32da033ee749a949e3d17e4c51071cd2dd20046d6c5d6c",
+      "git_blob": "cd3de8f25af53e864c800207285fc1a178f6398f",
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/CHECKS.json",
+      "sha256": "190f6fa7854fa261846aacae3e48f4dc5faf80b6d9dd6aecb2daa51148fd8cdc",
+      "git_blob": "c08f49fb27f3d99275f50b8c6d37204c0bc098a2",
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/INCLUSION.json",
+      "sha256": "c2fb0679a11cf334be02d10454306020058a5011c72797fd431e6fdee9c525cd",
+      "git_blob": "b0c12f24978ba1084ae582b595e6b0b4975a2970",
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/PREFLIGHT.json",
+      "sha256": "1bce45805330d1a6f15bd05376e55b108a213fe413a900ab30cdc887f7670f33",
+      "git_blob": "3576c94e3db329ba46dcf335d14a67bf648e28fb",
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-175-c4f2_PROTECTION_REVIEW.md",
+      "sha256": "7cd6cb446888a2eecce80b9259be7ee79241cfbf4ad8daa35d62b7ef7bfadf45",
+      "git_blob": "e411bf72715b3b706bfa03d252ce5b5063e4340c",
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-175-c4f2_CE-R175-PROTECTION.md",
+      "sha256": "cd73a856f80595fd42f8550e6e1dcdf8fed2a9d34d59560237e72e5a171f52ed",
+      "git_blob": "b92eea607243b316deae6f858ed31bb70ae2938e",
+      "readback": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "c5d300b0c2a017cc6b616757f207cd375932087416a9c262ba2fd5f0e4c8589c",
+      "git_blob": "d1dbb74478b39a8df7b8de9f1c4175d43d05ef36",
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "01785d28feb765c4f346cdd4511be893e490604b15dafd531df3f5df9f1009b6",
+      "git_blob": "761ce0b6bf76535c0095af8e9343dbd0df5ac5bf",
+      "readback": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "02c844d302a953980a4b8c7f1c838214eb8e8b797343570a584193b4e3e5c3b6",
+      "git_blob": "948ce25fcab4f78e6c3d59a0c504b4f2be4d1b86",
+      "readback": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "198bdc62e4befaa97d4caf648fba2a7c0f13af986d22f912d857fc7b30b841aa",
+      "git_blob": "fc66d8f08fcaa83a806106e83c4af094f94df8c8",
+      "readback": "PASS"
+    }
+  ]
+}
