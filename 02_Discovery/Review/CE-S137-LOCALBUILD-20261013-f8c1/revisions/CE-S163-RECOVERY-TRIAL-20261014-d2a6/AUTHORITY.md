@@ -11,3 +11,7 @@ D-SAVE-130-3f82 remains the separate authority for reviewed eligible records. Wi
 ## Bounded correction authority
 
 D-RECOVERYFIX-163-d2a6. Brad Friis, direct response on 14 October 2026: “Approve correction and continue” to the saved PACKAGE_CORRECTION_REVIEW.md scope and the question identifying preservation, a new ZIP without original managed opening links, upload to the same restricted Drive folder and separate restore, within the original 21:03:26 NZDT deadline. This authorises the named correction and continuation only. All original limits and wider gates remain in force.
+
+## Late operator resolution and original-clock continuation
+
+Brad later wrote “done - ZIP uploaded” after the precise corrected-ZIP upload request and Finder file-location help. Native Edge independently showed the standalone corrected ZIP in the uploaded Copy Preparation folder, three uploads complete, and the actual item's Restricted/sole Brad Owner access. Existing D-RECOVERYFIX-163-d2a6 authorises the corrected package and remaining download/restore. The operator manually resolved the requested transfer after the pause; no new helper, settings or automatic upload repair was authorised or performed. The assistant continued only the originally approved remaining checks under the unchanged 21:03:26 NZDT deadline. The earlier continuation proposal is preserved as interim review history; it does not override the existing correction approval or this later evidence.

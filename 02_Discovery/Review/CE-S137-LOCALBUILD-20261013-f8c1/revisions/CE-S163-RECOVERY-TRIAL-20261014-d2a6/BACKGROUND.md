@@ -1,6 +1,6 @@
 # Clarity Engine | Recovery trial background
 
-Asset CE-RECOVERY-163 v1.0 Review. Task CE-S163-RECOVERY-TRIAL-20261014-d2a6. Date 14 October 2026, Pacific/Auckland. Trial PARTIAL / STOPPED after the corrected transfer exceeded its single-ZIP scope. Package correction itself approved and complete. [Authority](AUTHORITY.md) records D-RECOVERY-163-d2a6, Brad's explicit approval of S162's eight named actions and 60-minute limit. D-SAVE-130-3f82 separately permits reviewed eligible routine saving. Earlier local setup and Drive restriction approvals remain valid. S162's historical Review files are unchanged.
+Asset CE-RECOVERY-163 v1.0 Review. Task CE-S163-RECOVERY-TRIAL-20261014-d2a6. Date 14 October 2026, Pacific/Auckland. Trial PARTIAL / CLOSED at direct Save as after late operator upload resolution. Package correction approved and complete; no completed download or restore. [Authority](AUTHORITY.md) records D-RECOVERY-163-d2a6, Brad's explicit approval of S162's eight named actions and 60-minute limit. D-SAVE-130-3f82 separately permits reviewed eligible routine saving. Earlier local setup and Drive restriction approvals remain valid. S162's historical Review files are unchanged.
 
 ## Scope and execution
 
@@ -29,3 +29,15 @@ Brad later reported “I don't know where the zip file is.” The assistant supp
 Existing private repository, account, S162 live remote tip, hooks/workflows/deployments and pending branch/PR work checked. Root main/dirty work preserved. One session writer/saver owns the exclusive lock and a new isolated codex branch based on S162's verified final commit. Exact included paths and exclusions belong in INCLUSION.json; actual results in SAVE_RECEIPT.md and local FINAL_REMOTE_VERIFICATION.json. Content plus one final receipt commit only, no merge. Full App connection inventory remains unverified; no permissions expanded.
 
 Historical manifest/pointer/index, all private locator/record/values, local evidence, practice databases, sidecars, registers/packages, uncertain binaries and mixed backlog remain local. The restricted private Drive ZIP is separate from eligible GitHub session records. Neither proves full backup or completed client recovery.
+
+## Late operator update after the interim save
+
+After the first fifteen neutral records were saved as an accurate partial snapshot, Brad reported “done - ZIP uploaded”. Native Edge showed a standalone corrected ZIP in Copy Preparation and three uploads complete. The prior Practice-c8e5 child was no longer listed; its disposition is unverified. The assistant performed no move or deletion and does not claim remote preservation of that earlier child after this observation. Local source records and both ZIP fingerprints remain preserved.
+
+Existing correction/continuation authority was applied to the operator-resolved single-file transfer, with no clock restart. Actual new ZIP sharing again showed Restricted and Brad as the sole listed Owner. Read-only Edge Downloads settings showed Ask where to save each file already on. Download requested for that item only; its pending Save as action was selected, and the native picker was set directly to the authorised Restore/Practice-c8e5 folder and correct filename. Save remained disabled under native controls. Operator help was requested for that exact Save action, without settings/folder changes or replacement. No ZIP is yet present at the exact restore path; no extraction or app restore has occurred. A pending transfer or configured Save dialog is not a completed download.
+
+One final record commit will preserve this late evidence and the final outcome together with receipt/verification, within the two-commit sequence. The first snapshot remains history. Current status and next action below supersede earlier continuation-pending wording where they differ.
+
+## Final trial closure
+
+Active trial cutoff 20:52:22 NZDT. No operator Save result received by cutoff; exact Restore target absent. Native Save picker cancelled. An extra Return initially reopened Save as, so that picker was cancelled again without submission; only this pending recovery download was then cancelled, and the Downloads page explicitly showed Cancelled. No ZIP was saved in the authorised Restore folder or the exact default Downloads filename, no extraction occurred, and all four practice ports remained stopped. Earlier unrelated downloads were not changed. Final status PARTIAL / CLOSED at direct Save as, not awaiting repeated package approval. A later attempt must agree a fresh maximum including closure and preserve the existing eight-step/correction authority. No settings change is self-authorised.
