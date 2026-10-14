@@ -2,7 +2,7 @@
 
 Practical instructions for Brad. Choose a topic or go straight to a subtopic. These are operating instructions for this workspace; a later client guide will contain only that client's checked setup and lessons.
 
-The form currently runs on Brad's computer. The two-computer connection check failed and is stopped. Cloudflare is not set up. Real-client use still needs the handling and recovery checks completed. Setup and support sections explain preparation where a working procedure is not yet available.
+The form currently runs on Brad's computer. The revised connection passed Chrome on both Macs. The form-save check then failed and the run stopped. The corrected practice-record setup still needs a fresh two-Mac editing check. Cloudflare is not set up. Real-client use still needs the handling and recovery checks completed. Setup and support sections explain preparation where a working procedure is not yet available.
 
 - [Understand the service and start a client](11_Training_and_Adoption/User_Guide/service-and-onboarding.md)
   - [Delivery stages](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#delivery-stages)
@@ -18,6 +18,8 @@ The form currently runs on Brad's computer. The two-computer connection check fa
   - [What works today](11_Training_and_Adoption/User_Guide/two-computers.md#what-works-today)
   - [Choose an access route, including Cloudflare](11_Training_and_Adoption/User_Guide/two-computers.md#choose-an-access-route)
   - [Plan your MacBook rehearsal](11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal)
+  - [Check the temporary connection](11_Training_and_Adoption/User_Guide/two-computers.md#check-the-temporary-connection)
+  - [If macOS blocks a helper](11_Training_and_Adoption/User_Guide/two-computers.md#if-macos-blocks-a-helper)
   - [Check the stopped certificate setup](11_Training_and_Adoption/User_Guide/two-computers.md#check-the-stopped-certificate-setup)
 - [Prepare the client's AI setup and business knowledge](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md)
   - [Prepare accounts and setup choices](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-accounts-and-setup-choices)
