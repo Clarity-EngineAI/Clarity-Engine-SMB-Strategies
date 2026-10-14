@@ -1,6 +1,6 @@
 # Clarity Engine handling continuation | Background
 
-Asset CE-HANDLING-156 v1.1, Review. Previous v1.0 is preserved in the S156 Git save and S157 local before-copy. Session CE-S156-HANDLING-20261014-7a42. Date 14 October 2026, Pacific/Auckland. Authority: Brad Friis. Purpose: continue S146 after the completed S155 matching-response walkthrough. Companion: [plan](HANDLING_PLAN_REVIEW.md).
+Asset CE-HANDLING-156 v1.2, Review. Previous v1.1 is preserved in the S157 final save and S158 local before-copy. Previous v1.0 is preserved in the S156 Git save and S157 local before-copy. Session CE-S156-HANDLING-20261014-7a42. Date 14 October 2026, Pacific/Auckland. Authority: Brad Friis. Purpose: continue S146 after the completed S155 matching-response walkthrough. Companion: [plan](HANDLING_PLAN_REVIEW.md).
 
 ## Decisions and authority
 
@@ -39,3 +39,7 @@ Next single task: establish whether Drive is already set up and privately identi
 Source/read-through and local document/path checks only. Initial broad output was truncated, and two initial root-level navigation paths did not exist; correct canonical paths and relevant source sections were read in follow-ups. No complete historical audit. No participant, device settings, Drive account, complete live recovery, full accessibility, legal approval or new app test. Preserve application sources and original runtime records. New practical advice goes into Brad's existing onboarding guide, with a matching contents link; no client guide is created.
 
 Saving: only named neutral plan/background/check/preflight/inclusion, handover, already-cleared source-map/guide/opportunity/saving-register updates and receipt/verification records are eligible. Three historical navigation records, local-evidence, runtime/client/access values, original/screenshot/binary/licence-uncertain material and the mixed backlog stay local. Complete GitHub App installation inventory is unavailable (403); no permission expansion. No repository hooks, workflows or active local hooks observed; Pages API returned 404, so no Pages state is asserted. Save through a named branch without merge. Exact results belong in SAVE_RECEIPT.md and local final verification.
+
+## S158 scoped recovery preparation
+
+Brad asked whether the desktop version would be better; no installation authority or setup fact is inferred. The [S158 scope](../CE-S158-RECOVERY-SCOPE-20261014-8d41/RECOVERY_SCOPE_REVIEW.md) recommends a browser upload/download check, gives a proposed 60-minute sequence and explicit stop/preservation checks, and leaves exact private locations and execution authority open. See its linked background for current vendor sources. Brad-only/personal-account/retention decisions are unchanged.

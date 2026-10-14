@@ -34,6 +34,8 @@ This uses the existing app and manual records. The benefit is a clear recovery p
 
 ## Proposed recovery check
 
+Review the [ordered recovery scope](../CE-S158-RECOVERY-SCOPE-20261014-8d41/RECOVERY_SCOPE_REVIEW.md) first. Browser upload is recommended for the first check; downloading the desktop app is not needed for that route. Your browser sign-in and exact private locations remain unverified.
+
 Use made-up information only. After the destination and exact scope are agreed:
 
 1. Prepare two separate practice businesses. Open, save, close and reopen each without mixing answers.
