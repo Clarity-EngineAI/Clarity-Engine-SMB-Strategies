@@ -1,5 +1,84 @@
 # Project context and source map
 
+## Current S174 private-copy contents and permission check
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.79 REVIEW; context v1.76. Task CE-S174-PRIVATE-CHECK-20261015-b9e6: bounded contents/access check COMPLETE; proposed correction and transfer scope REVIEW. Asset CE-PRIVATECHECK-174 v1.0 Review. D-PRIVATECHECK-174-b9e6 records the current read-only instruction; no permission change/transfer approval inferred. Earlier planning, custody reports, handling/trial/recovery/title and D-SAVE-130-3f82 preserved.
+
+Checked 44 files/six database versions/four unencrypted ZIPs. All integrity/CRC checks pass. Both complete records match across all 13 tables in Working/prepared/restored copies; original assignment keys match. Three corrected ZIPs match retained fingerprint. Four old admin-key sidecars need not be copied; app creates fresh managed keys at startup. Parent 0755 and loose corrected ZIP 0644 leave an ordinary-local-account access gap. Inner seven folders 0700. Drive item and destination folder currently Restricted/sole Brad owner; 12-item cloud listing checked, cloud bytes not re-downloaded. Card not detected today. All original file bytes/modes preserved; no extraction/app start/transfer/settings change.
+
+Review `03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/PRIVATE_COPY_CHECK.md`; authority/evidence BACKGROUND.md. Exact routes/eight-file payload/source fingerprints and two-item correction are protected in local-evidence/PRIVATE_SCOPE_REVIEW.json, excluded from GitHub. Proposed payload reduces duplicate snapshots and obsolete managed links; not yet built.
+
+One next task: Brad reviews and decides restricting the existing private parent to 0700 and loose corrected ZIP to 0600, with no move, ownership/ACL/recursive change or deletion. Approval gate: that specific correction needs agreement; creation/transfer separately requires accepted payload, fresh closed-record checks, independent archive-password custody, reidentified card/exact destinations and transfer authority. Independent app/account/device-loss recovery and real-client release stay held. Completed harmless tests/custody reports need no repetition.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-174-b9e6_PRIVATE_COPY_CHECK.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-174-b9e6_CE-R174-PRIVATE-COPY.md`. Paths/eligibility/checks: `03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/INCLUSION.json` and CHECKS.json. S173 B/C/D catch-up and S174 neutral saving are a new bounded two-commit session sequence; actual result in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification. Full historical manifest/pointer/index; all protected local evidence, private routes, client/practice databases and keys, passwords, archives, runtime, vendor material, uncertain-rights files, unrelated website changes and mixed backlog remain local. This scoped save is not a complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the exact protection correction and private payload before any permission change or transfer.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S173D and earlier records
+
+## Current S173D password custody result
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.78 REVIEW; context v1.75. Task CE-S173-CUSTODY-20261015-a7d4: basic Bitwarden custody check COMPLETE BY OPERATOR REPORT. Asset CE-CUSTODY-173 v1.3 Review. Brad confirms master password and recovery code recorded and stored separately. Earlier account/second-device access, enabled two-step login, independent email and known master password reports preserved. The fingerprint phrase is not counted as recovery information. No secret values/location inspected or stored. Actual device/account-loss, sheet retrieval under loss, Google/Apple/private-copy/replacement-Mac recovery unproven.
+
+Result `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_RESULT.md`; authority/evidence RESULT_BACKGROUND.md. D-CUSTODYCHECK-173-a7d4 and all earlier planning/handling/trial/recovery/title/D-SAVE-130-3f82 authorities preserved. No setup/settings/private transfer/rebuild/code use/repeated trial/agent/schedule.
+
+One next task: Review the exact private-copy scope before setup: selected complete client records and necessary keys, protected source/extraction area, named card/Restricted Drive destinations and access, archive-password custody and transfer authority. Keep private values out of reusable records.
+Approval gate: review the bounded private-copy plan before implementation; actual private-file inspection/access/transfer, loose-copy protection, app rebuild/rehearsal and real-client release retain separate scope gates. Completed custody reports/trials need no repetition.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-173-a7d4d_CUSTODY_RESULT.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-173-a7d4d_CE-R173D-PRIVATE-SCOPE.md`. D paths/checks: `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/RESULT_INCLUSION.json` and RESULT_CHECKS.json. Readback/JSON/new links/menu/current-route/formal metadata/prompt consistency checked. B/C/D continuations SAVED LOCALLY ONLY, queued for next-session review under CE-130 finite two-commit limit. Initial S173 remote sequence complete: content 70cfd3588c70b86314744a9bceef9b1751541c20; final 6ea7feeb586b6b1796dbd28378b2b1aa5cbbefbf; PR 39 private draft/no merge. Earlier proof applies to saved versions. No third commit. Full historical/raw/private/password/client/key/trial/runtime/vendor/uncertain-rights/unrelated website/mixed exclusions remain local; scoped save is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review exact private-copy contents, necessary keys and destination permissions before any transfer.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S173C and earlier records
+
+## Current S173C password and recovery-code custody
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.77 REVIEW; context v1.74. Task CE-S173-CUSTODY-20261015-a7d4 IN PROGRESS; asset CE-CUSTODY-173 v1.2 Review. Brad confirms two-step login enabled, independent Bitwarden email access and knowing his master password, in addition to reported account/second-device access. Fingerprint phrase recorded on paper; that does not establish password/recovery-code custody. No forgotten-password finding. Paper master-password/current recovery-code completion and independent retrievability await report; no direct UI/device/loss-recovery check.
+
+Guide `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md`; evidence/authority CLARIFICATION_BACKGROUND.md. D-CUSTODYCHECK-173-a7d4 and all earlier planning/handling/trial/recovery/title/saving authorities preserved. Official fingerprint/master-password/recovery-code guidance checked 15 October 2026. No secrets/private file/UI access, setup/settings/transfer/recovery-code use, agents or schedule.
+
+One next task: Brad privately records his known master password and current two-step recovery code on the secure paper sheet, then confirms only that both are recorded and retrievable without the Mac or card.
+Approval gate: no further permission needed to explain or privately view the existing code under this check. Any missing settings correction, private-copy file/protection/destination/access/transfer, loose-copy correction, app rebuild and real-client release remain separately scoped. Do not use code merely to test or reset/delete/recreate an account.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-173-a7d4c_CUSTODY_CLARIFICATION.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-173-a7d4c_CE-R173C-CUSTODY.md`. C paths/checks: `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CLARIFICATION_INCLUSION.json` and CLARIFICATION_CHECKS.json. Readback/JSON/new links/route/formal metadata/prompt consistency checked. B and C updates SAVED LOCALLY ONLY for next-session review under CE-130 finite two-commit limit. Prior S173 save complete at 6ea7feeb586b6b1796dbd28378b2b1aa5cbbefbf, content 70cfd3588c70b86314744a9bceef9b1751541c20, private draft PR 39/no merge. Proof applies to prior saved versions; no third commit. Historical/raw/private/password/client/key/trial/runtime/vendor/uncertain-rights/unrelated website/mixed exclusions remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check separate custody of the known master password and current recovery code before private-copy setup.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S173B and earlier records
+
+## Current S173B password recovery progress
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.76 REVIEW; context v1.73. Task CE-S173-CUSTODY-20261015-a7d4 remains IN PROGRESS. Asset CE-CUSTODY-173 v1.1 Review. Brad confirms “1 and 2 so far”: account/vault access and independent second-device sign-in PASS BY OPERATOR REPORT. No direct UI check. Paper sheet and second-step/recovery-code combined check incomplete. Whether two-step is off or merely code-unsaved, existing phone authenticator and independent Bitwarden email access await clarification. Google/Apple/FileVault/loss recovery remain separate.
+
+Current guide `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_PROGRESS.md`; authority/evidence/save remainder LATE_OPERATOR_RECORD.md. D-CUSTODYCHECK-173-a7d4, D-PRIVATEPLAN-172-f6b2 and all earlier handling/trial/recovery/title/saving authorities preserved. No secret/private file/UI access, setup/settings/transfer or recovery-code use.
+
+One next task: Review the missing paper recovery sheet and clarify whether two-step sign-in is off or only its recovery code is unsaved, what authenticator already exists, and whether Bitwarden email is independently accessible. Agree only the remaining correction.
+Approval gate: review exact missing account/settings correction before making changes under AGENTS CORE CONTROLS. Paper-sheet completion unreported. Private-copy selection/protection/destination/access/transfer, loose-copy correction, app rebuild and real-client release remain separate.
+
+S173 remote sequence COMPLETE: content 70cfd3588c70b86314744a9bceef9b1751541c20; final record 6ea7feeb586b6b1796dbd28378b2b1aa5cbbefbf; 14 named files verified 2026-10-14T22:50:54.431566+00:00; private draft PR 39, no merge. This later reply and current B updates are SAVED LOCALLY ONLY, queued for the next session save under CE-130's two-commit limit. No third commit. Late paths/checks: `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/LATE_UPDATE_INCLUSION.json` and LATE_CHECKS.json. Earlier remote proof applies to its saved versions. Historical/raw/private/password/client/key/trial/runtime/vendor/uncertain-rights/unrelated website/mixed exclusions remain local; scoped saving is not complete backup.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-173-a7d4b_CUSTODY_PROGRESS.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-173-a7d4b_CE-R173B-CUSTODY.md`. Readback, JSON, links/current routes and matching title-first handover checked; no participant/device-loss test.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the remaining independent access gaps and review the exact second-step correction before settings changes.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S173 initial review and saving records
+
 ## Current S173 password custody and independent access check
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.75 REVIEW; context v1.72. Task CE-S173-CUSTODY-20261015-a7d4: source review COMPLETE; custody/operator check AWAITING NON-SECRET ANSWERS. Asset CE-CUSTODY-173 v1.0 Review. D-CUSTODYCHECK-173-a7d4 covers review; E-CUSTODY-173-a7d4 records Brad's report that Bitwarden is set up on his machines. This supersedes the earlier no-manager/install-decision assumption without certifying recovery or requesting retrospective approval. Existing D-PRIVATEPLAN-172-f6b2, handling/trial/recovery/title approvals and D-SAVE-130-3f82 preserved.
@@ -659,7 +738,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S173 above and `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CHECK.md`, BACKGROUND.md, CHECKS.json and matching CE-R173 checkpoint/prompt. Next is the non-secret custody check with Brad; Bitwarden setup is now reported, so skip installation and retrospective approval. Review any missing correction before settings work. Reuse S171/S164 completed trial evidence; no private transfer or recovery success inferred.
+Use Current S174 above, `03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/PRIVATE_COPY_CHECK.md`, BACKGROUND.md, CHECKS.json and CE-R174 prompt/checkpoint. Current request authorises this bounded inspection only. Review the two-item local protection correction next; no transfer or settings correction approved. S173D custody remains complete by operator report. Exact private scope stays local-only.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

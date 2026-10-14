@@ -1,5 +1,27 @@
 # Clarity Engine saving status
 
+## S174 inspection and S173 continuation catch-up | 15 October 2026
+
+D-SAVE-130-3f82. Sole saver/shared writer CE-S174-PRIVATE-CHECK-20261015-b9e6; owned exclusive lock; isolated codex/private-copy-check-20261015-b9e6 branch from S173 final 6ea7feeb586b6b1796dbd28378b2b1aa5cbbefbf. Exact group in `03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/INCLUSION.json`: newly reviewed neutral B/C/D records plus S174 review/guide/handover. Prior continuation statements remain historical. Actual save/restore outcome in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification, one content and one final record commit only, no merge.
+
+Dated remainder: Full historical manifest/pointer/index; all protected local evidence, private routes, client/practice databases and keys, passwords, archives, runtime, vendor material, uncertain-rights files, unrelated website changes and mixed backlog remain local. This scoped save is not a complete backup. All exact inventory/key/contents/UI/raw/private-copy evidence is excluded. Card absence and local protection decision block private transfer, not this separate eligible review save. Installation inventory remains unavailable (HTTP 403); no access expansion. Repository private/Pages off, hooks/workflows/deployments absent and live S173 base checked. Periodic checks already recorded today; no new broad recovery exercise due.
+
+## Preserved S173D and earlier saving records
+
+## S173D custody completion | 15 October 2026
+
+Basic custody complete by operator report. D completion, guide/routes and handover saved locally with B/C for next-session eligibility review under CE-130 two-commit limit. Exact D paths `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/RESULT_INCLUSION.json`; previous registers preserved. No third commit/new remote claim. Initial S173 final 6ea7feeb586b6b1796dbd28378b2b1aa5cbbefbf proof applies to saved versions only. Prior historical/private/raw/mixed exclusions and incomplete off-device recovery unchanged.
+
+## S173C recovery-information clarification | 15 October 2026
+
+Two-step enabled, email independently accessible and master password known by operator report. Paper fingerprint phrase does not satisfy recovery custody. Named C files in `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CLARIFICATION_INCLUSION.json`, plus queued B files, are saved locally for next-session eligibility review. Prior S173 two-commit remote sequence/receipt unchanged; no third commit. Earlier exclusions and incomplete private/loss recovery unchanged.
+
+## S173B late operator update | 15 October 2026
+
+S173 two-commit save finished at 6ea7feeb586b6b1796dbd28378b2b1aa5cbbefbf with 14-file remote verification. Brad then confirmed items 1/2. The later progress, guide/routes and B handover are saved locally only, queued for the next session save under CE-130, not a failed write. Exact late paths: `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/LATE_UPDATE_INCLUSION.json`. Do not add a third commit to the completed sequence. Prior historical/private/mixed exclusions remain local. No private backup or recovery proof.
+
+## Preserved S173 initial scope
+
 ## S173 saving scope | 15 October 2026
 
 D-SAVE-130-3f82. Sole saver/shared writer CE-S173-CUSTODY-20261015-a7d4; exclusive owned lock; isolated codex/password-custody-check-20261015-a7d4 branch from live-verified S172 90b9d0afcd06a823dcd31848b3567a22047bc107. Explicit neutral review/guide/handover paths: `03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/INCLUSION.json`. Five shared starting files match S172 final. Bitwarden setup reported; custody answers awaited. Actual verification belongs in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after save. One content plus one final receipt commit; no merge.
