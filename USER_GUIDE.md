@@ -4,13 +4,14 @@ Practical instructions for Brad. Choose a topic or go straight to a subtopic. Th
 
 The form currently runs on Brad's computer. The latest two-Mac walkthrough checked the same response and question both ways. Saved changes appeared on both Macs, and the save message appeared below the edited answer. The run and temporary trust are closed on both Macs. Existing open tabs may still show the older interface. The private window in Brad's screenshot belongs to a different practice meeting from the two-Mac test. Compare both response references before checking updates. Cloudflare is not set up. Your chosen record arrangement is this Mac with personal Google Drive recovery copies initially, readable by you only. The approved local folders and private record are created and access checked. Drive was changed to Restricted with Brad as sole listed owner after approval. Fresh browser checks confirm Restricted sole-owner access on the recovery folder and checked uploaded items. FileVault and Google two-step verification were checked earlier as on. The complete same-Mac recovery check has passed: downloaded contents matched, and both separate restored records opened with their saved answers, agreements, history and returns. All practice services are stopped. The download landed in the parent folder; Brad specifically approved a protected copy into Restore. Direct saving into the intended folder was not demonstrated. Recovery after losing the Mac or Google account remains untested. Setup and support sections explain preparation where a working procedure is not yet available.
 
+- [Resume project work](11_Training_and_Adoption/User_Guide/resume-project-work.md#start-the-next-chat)
 - [Understand the service and start a client](11_Training_and_Adoption/User_Guide/service-and-onboarding.md)
   - [Delivery stages](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#delivery-stages)
   - [Prepare the first meeting](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-the-first-meeting)
   - [Prepare client storage and recovery, including the completed check and remaining recovery limits](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-client-storage-and-recovery)
   - [Protect work between recovery copies and prepare the Documents handover](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#protect-work-between-recovery-copies)
   - [Check encryption and keep unlocking information available](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#check-encryption-and-unlocking)
-  - [Review the card method for Mac and Windows](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-card-on-mac-and-windows)
+  - [Read the Mac/card trial result and prepare the Windows check](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-card-on-mac-and-windows)
 - [Open and use the discovery form](11_Training_and_Adoption/User_Guide/discovery-form.md)
   - [Open the right form](11_Training_and_Adoption/User_Guide/discovery-form.md#open-the-right-form)
   - [Answer, save and return](11_Training_and_Adoption/User_Guide/discovery-form.md#answer-save-and-return)

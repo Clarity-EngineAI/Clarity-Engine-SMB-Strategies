@@ -131,6 +131,8 @@ Every substantive task, pause, blockage or approval gate:
 8. Verify paths match the manifest.
 9. Apply the routine saving policy to reviewed eligible outputs and handovers. Verify the remote commit, save one receipt/record commit, and report all local-only exclusions and failures. An unresolved backlog does not clear itself or cancel authority for separately eligible work.
 
+Start every next-session prompt with the specific work title, then the resume instruction on the same first line. Example: "Card storage test: resume Clarity Engine from 00_Governance/NEXT_SESSION.md." Put metadata and detail after that line. Use the same title-first wording wherever the next prompt is offered for copying. This is Brad's prompt-format instruction from 15 October 2026; do not guarantee the app's automatic chat title.
+
 Full prompt fields: manifest version, task ID/status, objective, sources, approvals, questions/blockers, constraints, output/location, checks, next action, approval gate, model recommendation.
 
 Pending approval: next action is review. Never self-authorise dependent work. Preserve prompts/checkpoints with unique IDs.
