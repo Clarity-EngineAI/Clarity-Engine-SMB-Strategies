@@ -1,5 +1,23 @@
 # Project context and source map
 
+## Current S187 neutral preparation stopped
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.93 REVIEW; context v1.90. CE-S187-NEUTRAL-STOP-20261015-d8a2 REVIEW; CE-NEUTRALSTOP-187 v1.0 Review. Original S186 preparation STOPPED: elapsed time unknown and Brad suspects over 30 minutes; original time-limit compliance unproved. D-STOP-187-d8a2 records this report and applies the existing stop condition; no new execution approval.
+
+Completed evidence: operator-supplied ZIP/helper fingerprints match; unchanged helper reports 36 neutral checks passed and finished. Saved runtime/package/closure guards are covered by that report, not direct target inspection. PDF macrons/no clipping operator-confirmed; PDF layout/readability FAIL, with screenshot evidence. PNG PENDING; fresh current-service check PENDING. Originals and partial results preserved; no target rerun or new action.
+
+One next task: Brad reviews `03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/CONTINUATION_SCOPE.md`: separate ten-minute read-only saved-check/current-service check, then new neutral PNG output extraction and one PNG inspection. Continuation execution NOT CONFIRMED. Review only until agreed. PDF correction and private recovery remain separate; no renewed installation, overwrite, deletion, broad permissions or timed pass. Blocker: original stop condition reached and continuation decision pending.
+
+Outputs/status/checks/changed files: `03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/RESULT_AND_BACKGROUND.md`, CHECKS.json and INCLUSION.json; guide/menu and CE-136-03 updated. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-187-d8a2_NEUTRAL_STOP.md`; prompt `00_Governance/Sessions/Prompts/2026-10-15-187-d8a2_CE-R187-CONTINUATION-REVIEW.md`. Routine saving: new S187 branch from S186 final; two commits only, private draft PR, no merge. Actual result SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Raw target reports/screenshot/exact accounts/paths/generated/private/runtime/historical/mixed exclusions local; scoped save is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the bounded continuation and unresolved output-quality evidence before any private recovery.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S186 and earlier records
+
 ## Current S186 approved neutral preparation
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.92 REVIEW; context v1.89. CE-S186-NEUTRAL-20261015-c4e8 IN PROGRESS, awaiting MacBook Air execution/results. D-NEUTRAL-186-c4e8 records Brad's direct approval of the exact S185 scope: fresh root, three isolated packages, 36 neutral checks, PDF/PNG inspection and closure within 30 minutes. CE-NEUTRAL-186 v1.0 Review. Private recovery/master/client gates unchanged.
@@ -1010,7 +1028,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S186 above and `03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/AUTHORITY_AND_STATUS.md`, TARGET_STEPS.md, CHECKS.json and CE-R186 checkpoint/prompt. D-NEUTRAL-186-c4e8 approves exact S185 neutral preparation, up to 30 minutes. Target execution/results pending; no direct target access or pass claimed. One next task: verify all 36 neutral checks, elapsed time, PDF/PNG/macrons and closure from Brad. Preserve settled facts and all private recovery/master/client gates; no silent retry.
+Use Current S187 above and `03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/RESULT_AND_BACKGROUND.md`, CONTINUATION_SCOPE.md, CHECKS.json and CE-R187 checkpoint/prompt. Original preparation STOPPED: elapsed unknown/suspected over 30 minutes; 36 automatic checks operator-reported passed; PDF layout FAIL; PNG/current closure pending. One next task: review the separate ten-minute continuation scope. No continuation execution, rerun, PDF repair or private recovery approval inferred.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

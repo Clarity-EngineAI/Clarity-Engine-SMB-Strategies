@@ -1,0 +1,32 @@
+{
+  "owner": "CE-S187-NEUTRAL-STOP-20261015-d8a2",
+  "authority": "D-SAVE-130-3f82",
+  "base": "162c869ec28fb5a7ebcc7104447f3173076e17cf",
+  "branch": "codex/neutral-preparation-stop-20261015-d8a2",
+  "content_paths": [
+    "03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/RESULT_AND_BACKGROUND.md",
+    "03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/CONTINUATION_SCOPE.md",
+    "03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/CHECKS.json",
+    "03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-187-d8a2_NEUTRAL_STOP.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-187-d8a2_CE-R187-CONTINUATION-REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Original neutral result summaries, scoped proposal/commands, checks and handovers; previously reviewed shared-file deltas. No new binary/app/package/client data. Supplied screenshot and raw target reports protected local-only. Existing exact approved home-relative task route only; no expanded account/path/key/private values. Asset Review; no continuation execution approval inferred.",
+  "exclusions": "Historical navigation; protected screenshot/raw target reports/expanded accounts-paths/before copies; private/client/practice/archives/keys/passwords/runtime/generated/wheels/prototypes/held artwork/uncertain-rights/unrelated website/mixed remainder.",
+  "sequence": "New S187 content plus one receipt; private draft PR; no merge or third S185/S186/S187 commit."
+}
