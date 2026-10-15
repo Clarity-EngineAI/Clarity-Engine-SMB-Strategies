@@ -1,0 +1,97 @@
+{
+  "phase": "content",
+  "commit": "cf381fbfe355012396aae8fc80d0aa5c99132cdd",
+  "exact_remote": "cf381fbfe355012396aae8fc80d0aa5c99132cdd",
+  "verified_utc": "2026-10-15T19:20:05.178972+00:00",
+  "restore": "fresh network clone; all explicit paths read back",
+  "paths": [
+    {
+      "path": "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/RESULTS.md",
+      "sha256": "09191fc0ec8d634e0f4e79d2de479fb71759897c2a509172f08629f9218e9822",
+      "git_blob": "d1c16fdac8e3c92cf47455562c0b2a4bc4cebeb9",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/CORRECTION_SCOPE_REVIEW.md",
+      "sha256": "6d371879390b6bb6b0fd45c7721fe2a7ab306a9ed3556f4d0a399441d6819edf",
+      "git_blob": "8ce87aeb6726290e9f87e0819730e99b1d2c5bcb",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/OUTPUT_MATRIX.json",
+      "sha256": "afe9122695aaac3f450f85f0b615312600039c806a274e94e1315f8ac47008c9",
+      "git_blob": "c9213b3fb4de60b625306194d20b87d5113d14d2",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/CHECKS.json",
+      "sha256": "21724ce50de8817504850c8035fed055eb03804ae81ed03458539f160227a9b4",
+      "git_blob": "9a6270615f3bbb685507fe3a98ab22aa3daed1a3",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/INCLUSION.json",
+      "sha256": "efdf39532bb5bbb3673e120a19ca63489daa2474734048a0409d21d6b6304caa",
+      "git_blob": "bf13daba67b93072d5a09431ebe8cb85e6e0273f",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-188-b7e4_SVG_FORMATTING_REVIEW.md",
+      "sha256": "a3e23862e607a44f64f23a01c638c6c4aede2dd1460f57b8eb299b2ce48cac88",
+      "git_blob": "3700424c2bb3ae5577435c4de08a31965a07321f",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-188-b7e4_CE-R188-FORMATTING-REVIEW.md",
+      "sha256": "90d721b791c2a8d1fad42c5d370771496aa0bc5e05843c6f3c05b8ea5393af9a",
+      "git_blob": "f62cb0b80ef26ae91c2b7c7332dfb217d8d93293",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "8d918c58fe654848a413dbedb164575c48e060768b8c8d9da689e7043475e79e",
+      "git_blob": "413b9011be6e5067612e9262110e80c06b5c0cd3",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "5db664bbac6d6c6d1b0d73ea62532b12608fc89bca1edd9f430363cd599ce962",
+      "git_blob": "8f20b13a4846c1cf15fe5739fcb499ead638816d",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "a1b621f68d276d1f0e33fa7841c32fc17c6a78b6460a57704fabf2e2d505f2f5",
+      "git_blob": "7021fd162f7b18cab6734a8980ea5968d4c1bf2b",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "2ed694b3d60f159708c5ce992d44d2405ff40470d50133a620956adc736f63bc",
+      "git_blob": "6fdb3b758bd4d84818f03f2c8be47adf6c7aeffb",
+      "bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "9b450cee9a9c9a1bf291f4c670c3b1b2a9210e3a17d4e655b2ee3a0d7b22d51a",
+      "git_blob": "f9586aafff0cab7c2a073f3b4574ec30b6c4fd53",
+      "bytes_equal": true,
+      "readback": true
+    }
+  ],
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/56",
+  "private_draft": true,
+  "merged": false,
+  "limits": "Historical navigation and all raw/operator/generated/extracted/rendered/original/before/scripts/fingerprints; private/client/practice/keys/password/archive/database/runtime/vendor/prototypes/held artwork/uncertain rights/unrelated website/mixed backlog. Not claimed Git-ignored or completely backed up."
+}
