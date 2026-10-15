@@ -110,13 +110,15 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-Your proposed recovery Mac is the MacBook Air M2 with 16 GB memory, 500 GB SSD and macOS Tahoe 26.6.2, as you reported. Its setup has not been inspected.
+You confirmed the MacBook Air M2, card reader, macOS Tahoe 26.6.2, over 200 GB free and access to the private repository and recovery notes without the original Mac. Python 3.14.0 is present and Keka is now installed, as you reported.
 
-- **Do this:** Read the [replacement-Mac review](../../03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/RECOVERY_REVIEW.md) and [proposed preparation](../../03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/REHEARSAL_PROPOSAL.md). Check that a suitable USB-C card reader or hub is available.
-- **Check this:** The helper must agree the exact app files, software, protected folders and record-opening route with you before making changes. The logo and PDF/image font setup still need a recovery route. Your archive-password and vault checks remain complete.
-- **Expected result:** A concrete preparation scope for your decision. No installation, transfer, extraction or recovery trial is approved by this review. One-day recovery remains unproven.
+- **Do this:** Finish the supplied Python 3.14.8 update and read back its version. Read back Keka's version and check it opens. Then review the [prepared recovery package](../../03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/DEPENDENCIES_REVIEW.md) and [preparation scope](../../03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/PREPARATION_SCOPE.md).
+- **Check this:** The helper must check the new folders on that Mac, outside sharing and automatic syncing, before any private copy. The separate package uses text branding and licensed fonts. Your existing app, records and password checks are preserved.
+- **Expected result:** Software and exact preparation scope ready for review. The recovery package has passed neutral checks on the current Mac; the MacBook Air still needs its own checks before the private timed rehearsal is approved.
 
-Your loss limit and keeping choice stay at one working session and the latest two checked dated versions. Two destinations containing one archive are not two dated versions. Preserve earlier copies until disposal is agreed.
+Use the official [Python 3.14.8 release page](https://www.python.org/downloads/release/python-3148/) for the maintenance update. After installing, check `/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 --version`. Keka's [official site](https://www.keka.io/en/) currently lists 1.6.8. No optional default-app helper or broad folder grant is needed for this preparation check.
+
+Your limits stay at one working session lost, one-day recovery and the latest two checked dated versions. Earlier planning counted 24 elapsed hours from discovering loss. Two destinations containing one archive are not two dated versions. Preserve earlier copies until disposal is agreed.
 
 [Back to main menu](../../USER_GUIDE.md)
 
