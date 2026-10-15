@@ -110,13 +110,13 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-The eight SVG panels have now been reviewed. You reported that seven appear as intended. Panel 7's diamond text is misplaced; the saved PNG and PDF show the same problem. HTML and PDF report formatting also needs work. Matching content does not mean the presentation is ready.
+Panel 7's diamond text and the HTML/PDF report layout need correction. The earlier matching-content checks still stand.
 
-- **Do this:** Review [the proposed local output correction](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/CORRECTION_SCOPE_REVIEW.md). It covers the diamond text, report headings, page breaks and links to background details.
-- **Check this:** The proposal keeps your existing files and uses neutral sample data in a separate new version. Target setup and private recovery remain separate decisions. You do not need to repeat the completed checks.
-- **Expected result:** Record whether you agree to this local correction scope or what should change. If agreed, inspect the corrected sample outputs before considering a target update or private recovery.
+- **Do this:** Read [the clarified local correction scope](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md). Decide whether you agree or name what should change.
+- **Check this:** Existing files and saved answers stay intact. Background details must follow the reader's access and selected workflow. PDF background stays inside the PDF so it travels with the report.
+- **Expected result:** Your recorded decision covers a separate local version using harmless sample data. If approved, inspect the corrected samples before considering a MacBook Air update or private recovery.
 
-The [review findings](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/RESULTS.md) distinguish your visual check from independent browser opening, which remains unverified here. The original elapsed duration is unknown; there is no timed recovery pass.
+Approval is still needed for the correction. Independent browser opening has not been checked. No timed private recovery pass is recorded. [Background and checks](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/BACKGROUND_REVIEW.md).
 
 [Back to main menu](../../USER_GUIDE.md)
 
