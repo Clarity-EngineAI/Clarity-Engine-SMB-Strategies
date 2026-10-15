@@ -1,0 +1,33 @@
+{
+  "owner": "CE-S180-LOCAL-PREPARATION-20261015-e7c2",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/local-preparation-20261015-e7c2",
+  "base": "38ca7873e43dd467855221d00a33f835d22ac1e0",
+  "included_paths": [
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT.md",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/BACKGROUND.md",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/CHECKS.json",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/PREFLIGHT.json",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-180-e7c2_LOCAL_PREPARATION.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-180-e7c2_CE-R180-ARCHIVE-VERIFICATION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_changed_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Authored neutral findings/instructions and handover. Five shared remote baselines match prior save; only current deltas reviewed. No private source/payload paths, access keys, source fingerprints or client values in neutral outputs. Review statuses preserved. Exact payload remains protected/local-only.",
+  "exclusions": "Full historical manifest/pointer/index; all protected/private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material; entire nine-file private payload and all protected exact evidence. Scoped saving is not complete backup.",
+  "sequence": "one content plus one final receipt commit, no merge"
+}
