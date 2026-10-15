@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S179 client-folder inventory | 15 October 2026
+
+Local bounded inventory/proposal complete. D-SAVE-130-3f82 applies to reviewed neutral authored findings, shared guide deltas and handovers in `03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/INCLUSION.json`. Sole saver/shared writer CE-S179-CLIENT-INVENTORY-20261015-d6f4; exclusive session lock; isolated codex/client-folder-inventory-20261015-d6f4 branch from live-verified S178 final 820a6ee414f3e04a73badff875de91dca709dbae. One content plus one final receipt commit, no merge. Actual result in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification.
+
+Dated remainder: Full historical manifest/pointer/index, protected/private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material remains local. Scoped saving is not complete backup. Exact forty-file inventory, source fingerprints, private scope/path mapping and all source contents excluded. No private recovery payload created; preparation and transfers remain held. No broader periodic recovery exercise newly due today. Current private repository/Pages off/no local or repository hooks/workflows/deployments and live base checked. Installation inventory not refreshed; prior HTTP 403 preserved, no access expansion. Five shared baselines match S178 before editing. Next: Brad reviews exact preparation and operator-confirmed completeness.
+
+## Preserved S178 saving records
+
 ## S178 client-folder scope | 15 October 2026
 
 Content `0196e90475c7416abb583ccf911cf00f6acc9ee1` verified 2026-10-15T01:05:49.843445+00:00; all twelve named neutral files restored/read back from a fresh GitHub clone and matched. [Private draft PR 44](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/44), no merge. Receipt `03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/SAVE_RECEIPT.md`; REMOTE_VERIFICATION.json. One final three-path receipt commit follows; final identifier/proof belongs in chat and protected evidence. No third commit.
