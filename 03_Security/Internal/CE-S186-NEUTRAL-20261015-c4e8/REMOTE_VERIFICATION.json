@@ -1,0 +1,81 @@
+{
+  "content_commit": "2a5d3094d06c29e0181271a86a65455a0d1b041d",
+  "branch": "codex/neutral-target-preparation-20261015-c4e8",
+  "verified_utc": "2026-10-15T05:26:01.704674+00:00",
+  "fresh_network_clone": true,
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/AUTHORITY_AND_STATUS.md",
+      "sha256": "4241e199e8b6d80f715f2253da0123f44f0f33a5c5aa914dc5eaf7aa82ca8fff",
+      "git_blob": "c9187bd88abe24ce4b980adbf53b007d18062af4",
+      "bytes_match": true,
+      "readable": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/TARGET_STEPS.md",
+      "sha256": "0cf644890c73a304c6a6a01e4b0bd3e9be6a4e7ac6e72ae39a9f598edaf52bb6",
+      "git_blob": "2432ec0e4a96b1b5f52fd5dbb8555eb1ba05f69d",
+      "bytes_match": true,
+      "readable": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/CHECKS.json",
+      "sha256": "bb57ffc299398f349782d805c830633959de25287d11473ff42d3534750d672b",
+      "git_blob": "c4bbf93f10ba676cc1a8390cbb81eedba1ba2cf2",
+      "bytes_match": true,
+      "readable": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/INCLUSION.json",
+      "sha256": "21236c8491d4cb84e61e03d01fbf5a3d7adf886e91a348bfaa8b1d9e8870d744",
+      "git_blob": "10ae626a6e047659fec0ed5a683b826d961af6cd",
+      "bytes_match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-186-c4e8_NEUTRAL_AUTHORITY.md",
+      "sha256": "a5036513b3f852d70a9560235cb6990f769a706c5e2c6d175b96766e0e80c827",
+      "git_blob": "75bc41412df75dd3627c8d00b70e79f9815d02f2",
+      "bytes_match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-186-c4e8_CE-R186-TARGET-RESULTS.md",
+      "sha256": "374eea262dca673cdf74bada37ee6a09a47f3dfe6f39cd6cc3aa680f99490d15",
+      "git_blob": "24dbb756b2d6f4009a711afa313d01be2b2d1a68",
+      "bytes_match": true,
+      "readable": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "b9dc994d668e6b3dc702d2baeae7b68ee8205f388f664abdae1fceb0dc1b3b81",
+      "git_blob": "cdfea4232b276415a9c39de4835105823824cd99",
+      "bytes_match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "5f03d63fd1c17afa90864fa8177e18530f5060df175798f0e5b60a9d536433ae",
+      "git_blob": "dec4136e51aaa3e6c499b875be929e36c582dcca",
+      "bytes_match": true,
+      "readable": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "2680d0e22a00b6f70046fbc5ee5f2f7ae2c44d18ef92d459afb6d0f1f710582a",
+      "git_blob": "9cc10a07ea3c80e293b5128124d99316e330cddf",
+      "bytes_match": true,
+      "readable": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "2710a3937ddbcaa5e561e7427776a43353a47d041b8c0bb58537491a750ed9bf",
+      "git_blob": "5b77f3a69eaea57da9fa41fb1c4b9523ba519c89",
+      "bytes_match": true,
+      "readable": true
+    }
+  ],
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/52",
+  "target_execution_results": "PENDING",
+  "scope": "10 named neutral files only; not complete backup"
+}
