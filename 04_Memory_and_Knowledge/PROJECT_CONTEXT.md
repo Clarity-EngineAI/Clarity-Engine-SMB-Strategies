@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current S185 Python 3.15 preparation
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.91 REVIEW; context v1.88. Task CE-S185-PY315-20261015-b3f6: package update and read-only dependency checks COMPLETE; neutral target preparation AWAITING BRAD; timed private rehearsal held. Asset CE-RECOVERY315-185 v1.0 Review. D-PY315-185-b3f6 authorises this local package/dependency work. D-TARGET315-185-b3f6 and D-CERTCOMPLETE-185-b3f6 record Brad's target and official certificate-completion results. No master/client adoption or private rehearsal approved.
+
+New separate standard Python 3.15 Apple silicon requirements/source ZIP and short-invocation preparation helper prepared. Twelve app source/three licensed font files unchanged from S184; earlier packages preserved. All three selected release wheel hashes/tags checked, no host installation. Forty-seven local metadata/package/safety checks include 32 shared neutral checks on bundled Python 3.12.14. Packaged target entry point requires exact runtime/packages/separate environment; its expected 36-check run is not yet executed. Self-contained fixture/checker removes the unlisted pypdf dependency. Final ZIP: twenty entries/nineteen payload hashes checked.
+
+Brad reports MacBook Air Python 3.15.0/arm64/standard build, Keka 1.6.8 normal opening, absent proposed home-root name outside sharing/syncing. Earlier device/macOS/reader/space/source-note access facts retained. Initial issuer-certificate failure resolved through the official Python installation step; certifi 2026.7.22/update complete reported and HTTPS retry returned 200. Exact expanded root/raw output stays protected local-only. No target folder/environment/private record action by helper.
+
+One next task: Brad reviews `03_Security/Internal/CE-S185-PY315-20261015-b3f6/PREPARATION_SCOPE.md` and agrees the concrete neutral setup: fresh App/Environment/Evidence/Outputs, exact ZIP/helper, three hash-pinned packages in the new environment, 36 neutral checks/visual output/closure, up to 30 minutes. Pending permission means review only. Private archive transfer/extraction/Working copies, timed rehearsal, master and real-client gates remain separate. Keep all existing loss/time/version/custody/handling decisions.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-185-b3f6_PY315_PREPARATION.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-185-b3f6_CE-R185-NEUTRAL-PREPARATION.md`. Changed evidence/files and exclusions: INCLUSION.json. Actual routine-save proof: SAVE_RECEIPT/REMOTE_VERIFICATION/protected final proof. New finite S185 two-commit codex/recovery-python315-20261015-b3f6 sequence from verified S184 final; no third S184 commit or merge. Historical navigation/protected/raw/earlier prototypes/wheels/neutral runtime/private/held artwork/unrelated/mixed exclusions local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Apply the exact neutral target-preparation decision while preserving private recovery and installation boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S184 and earlier records
+
 ## Current S184 recovery dependencies prepared
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.90 REVIEW; context v1.87. Task CE-S184-DEPENDENCIES-20261015-a7e9: local dependency preparation COMPLETE; target confirmation IN PROGRESS; preparation/rehearsal REVIEW, execution held. Asset CE-RECOVERYDEPS-184 v1.0 Review. D-DEPS-184-a7e9 authorises bounded local candidate preparation and neutral checks under Brad's current request; D-DEVICE-184-a7e9 records target confirmations; D-SOFTWAREHELP-184-a7e9 records Brad's software-check/install-guidance request. No master/client adoption or private timed rehearsal approved.
@@ -972,7 +992,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S184 above, `03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/DEPENDENCIES_REVIEW.md`, PREPARATION_SCOPE.md, BACKGROUND.md, PACKAGE.json and SOFTWARE_SOURCES.json, and CE-R184 checkpoint/prompt. Local dependency preparation COMPLETE; target software confirmation IN PROGRESS; preparation/rehearsal REVIEW and execution held. Brad confirms MacBook Air M2, reader, macOS Tahoe 26.6.2, over 200 GB free and independent source/location-note access. Python 3.14.0 and Keka installation reported; 3.14.8 maintenance update and exact Keka version/opening awaiting confirmation. Separate checked source ZIP, explicit protected-record opener, text branding and licensed portable fonts prepared. Thirty-nine preparation checks and separate 32 packaged-app neutral checks pass on current Python 3.12.14 Mac; final Python 3.14 wheel requirements checked, target compatibility untested. One next task: review target preparation readiness, finish already requested software version checks and settle exact new paths/environment/neutral-test authority before private rehearsal approval. Preserve settled targets, custody/archive/copy checks and all client/master holds.
+Use Current S185 above, `03_Security/Internal/CE-S185-PY315-20261015-b3f6/DEPENDENCIES_REVIEW.md`, PREPARATION_SCOPE.md, BACKGROUND.md, PACKAGE.json, SOFTWARE_SOURCES.json, CHECKS.json and LOCAL_NEUTRAL_CHECKS.json, and CE-R185 checkpoint/prompt. Python 3.15 package update and read-only MacBook Air dependency checks COMPLETE; neutral preparation AWAITING BRAD; private timed rehearsal held. Operator reports standard Python 3.15.0/arm64, Keka 1.6.8 opening, fresh home-root name outside sharing/syncing and verified PyPI HTTPS 200 after official certificate completion. One next task: review and decide the exact neutral new-folder/environment/package/36-check scope. Do not execute target setup or private operations from elapsed waiting. Preserve all settled targets/archive/password/copy facts. Current host tests do not establish target 3.15 app compatibility.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

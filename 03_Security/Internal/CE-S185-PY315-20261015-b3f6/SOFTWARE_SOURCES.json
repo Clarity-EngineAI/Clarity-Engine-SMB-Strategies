@@ -1,0 +1,152 @@
+{
+  "reportlab": {
+    "version": "4.4.9",
+    "source": "https://pypi.org/pypi/reportlab/4.4.9/json",
+    "requires_python": "<4,>=3.9",
+    "requires_dist": [
+      "pillow>=9.0.0",
+      "charset-normalizer",
+      "rl_accel<1.1,>=0.9.0; extra == \"accel\"",
+      "rl_renderPM<4.1,>=4.0.3; extra == \"renderpm\"",
+      "rlPyCairo<1,>=0.2.0; extra == \"pycairo\"",
+      "freetype-py<2.4,>=2.3.0; extra == \"pycairo\"",
+      "rlbidi; extra == \"bidi\"",
+      "uharfbuzz; extra == \"shaping\""
+    ],
+    "selected_file": {
+      "filename": "reportlab-4.4.9-py3-none-any.whl",
+      "sha256": "68e2d103ae8041a37714e8896ec9b79a1c1e911d68c3bd2ea17546568cf17bfd",
+      "url": "https://files.pythonhosted.org/packages/17/77/546e50edfaba6a0e58e8ec5fdc4446510227cec9e8f40172b60941d5a633/reportlab-4.4.9-py3-none-any.whl"
+    },
+    "classifiers": [
+      "Programming Language :: Python :: 3.10",
+      "Programming Language :: Python :: 3.11",
+      "Programming Language :: Python :: 3.12",
+      "Programming Language :: Python :: 3.13",
+      "Programming Language :: Python :: 3.14"
+    ],
+    "wheel_review": {
+      "downloaded_bytes": 1954401,
+      "hash_matched": true,
+      "requires_python": ">=3.9,<4",
+      "wheel_tags": [
+        "Tag: py3-none-any"
+      ],
+      "no_installer_executed": true
+    }
+  },
+  "pillow": {
+    "version": "12.3.0",
+    "source": "https://pypi.org/pypi/pillow/12.3.0/json",
+    "requires_python": ">=3.10",
+    "requires_dist": [
+      "furo; extra == \"docs\"",
+      "olefile; extra == \"docs\"",
+      "sphinx>=8.2; extra == \"docs\"",
+      "sphinx-autobuild; extra == \"docs\"",
+      "sphinx-copybutton; extra == \"docs\"",
+      "sphinx-inline-tabs; extra == \"docs\"",
+      "sphinxext-opengraph; extra == \"docs\"",
+      "olefile; extra == \"fpx\"",
+      "olefile; extra == \"mic\"",
+      "arro3-compute; extra == \"test-arrow\"",
+      "arro3-core; extra == \"test-arrow\"",
+      "nanoarrow; extra == \"test-arrow\"",
+      "pyarrow; extra == \"test-arrow\"",
+      "coverage>=7.4.2; extra == \"tests\"",
+      "defusedxml; extra == \"tests\"",
+      "markdown2; extra == \"tests\"",
+      "olefile; extra == \"tests\"",
+      "packaging; extra == \"tests\"",
+      "pytest; extra == \"tests\"",
+      "pytest-cov; extra == \"tests\"",
+      "pytest-timeout; extra == \"tests\"",
+      "pytest-xdist; extra == \"tests\"",
+      "setuptools; extra == \"tests\"",
+      "trove-classifiers>=2024.10.12; extra == \"tests\"",
+      "defusedxml; extra == \"xmp\""
+    ],
+    "selected_file": {
+      "filename": "pillow-12.3.0-cp315-cp315-macosx_11_0_arm64.whl",
+      "sha256": "71d6097b330eea8fd15097780c8e89cb1a8ce7838669f48c5bacd6f663dd4701",
+      "url": "https://files.pythonhosted.org/packages/dd/44/668fb1437e8ce420f62d6106eb66e44a5971602a4d794615bdf79315d82d/pillow-12.3.0-cp315-cp315-macosx_11_0_arm64.whl"
+    },
+    "classifiers": [
+      "Programming Language :: Python :: 3.10",
+      "Programming Language :: Python :: 3.11",
+      "Programming Language :: Python :: 3.12",
+      "Programming Language :: Python :: 3.13",
+      "Programming Language :: Python :: 3.14"
+    ],
+    "wheel_review": {
+      "downloaded_bytes": 4780147,
+      "hash_matched": true,
+      "requires_python": ">=3.10",
+      "wheel_tags": [
+        "Tag: cp315-cp315-macosx_11_0_arm64"
+      ],
+      "no_installer_executed": true
+    }
+  },
+  "fonts": {
+    "source": "https://api.github.com/repos/liberationfonts/liberation-fonts/releases/tags/2.1.5",
+    "version": "2.1.5",
+    "assets": [],
+    "license_source": "https://raw.githubusercontent.com/liberationfonts/liberation-fonts/2.1.5/LICENSE",
+    "license_review": "SIL OFL 1.1; exact two unchanged public release fonts staged with complete copyright/licence. No font installation.",
+    "archive_url": "https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz",
+    "download_sha256": "7191c669bf38899f73a2094ed00f7b800553364f90e2637010a69c0e268f25d0",
+    "files": {
+      "LiberationSans-Regular.ttf": {
+        "size": 410712,
+        "sha256": "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8"
+      },
+      "LiberationSans-Bold.ttf": {
+        "size": 414456,
+        "sha256": "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173"
+      },
+      "LICENSE": {
+        "size": 4414,
+        "sha256": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b"
+      }
+    },
+    "rights_review": "Exact unchanged upstream 2.1.5 files; copyright and complete SIL OFL 1.1 retained together. No font installation, modification or separate sale. Reviewed eligible for scoped private recovery source saving."
+  },
+  "python": {
+    "version": "3.15.0",
+    "release_url": "https://www.python.org/downloads/release/python-3150/",
+    "installation": "Brad reports standard Python 3.15.0 on arm64 MacBook Air; official certificate step completed and verified HTTPS PyPI response 200.",
+    "certifi_installation_completion": "2026.7.22 reported from official certificate helper; not an additional app requirements pin"
+  },
+  "charset-normalizer": {
+    "version": "3.5.2",
+    "source": "https://pypi.org/pypi/charset-normalizer/3.5.2/json",
+    "requires_python": ">=3.7",
+    "requires_dist": null,
+    "selected_file": {
+      "filename": "charset_normalizer-3.5.2-py3-none-any.whl",
+      "sha256": "b6b751274acb69d77b3323d6b7dbaa3c7fdfc1eb829b7eb61d262f32e1af9685",
+      "url": "https://files.pythonhosted.org/packages/fc/ad/d07d7862a62ffa6d79d68074d14823243dd235a77c45262acbf6adeb28bf/charset_normalizer-3.5.2-py3-none-any.whl"
+    },
+    "classifiers": [
+      "Programming Language :: Python :: 3.10",
+      "Programming Language :: Python :: 3.11",
+      "Programming Language :: Python :: 3.12",
+      "Programming Language :: Python :: 3.13",
+      "Programming Language :: Python :: 3.14",
+      "Programming Language :: Python :: 3.15",
+      "Programming Language :: Python :: 3.7",
+      "Programming Language :: Python :: 3.8",
+      "Programming Language :: Python :: 3.9"
+    ],
+    "wheel_review": {
+      "downloaded_bytes": 68872,
+      "hash_matched": true,
+      "requires_python": ">=3.7",
+      "wheel_tags": [
+        "Tag: py3-none-any"
+      ],
+      "no_installer_executed": true
+    }
+  }
+}

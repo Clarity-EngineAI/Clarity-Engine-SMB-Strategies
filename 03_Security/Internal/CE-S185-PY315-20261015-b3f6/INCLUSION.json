@@ -1,0 +1,45 @@
+{
+  "owner": "CE-S185-PY315-20261015-b3f6",
+  "authority": "D-SAVE-130-3f82",
+  "base": "cfc9c57b8a612476a5797abc73e1c9d05b0c552c",
+  "branch": "codex/recovery-python315-20261015-b3f6",
+  "content_paths": [
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/DEPENDENCIES_REVIEW.md",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/PREPARATION_SCOPE.md",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/BACKGROUND.md",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/requirements-macos-arm64-py315.txt",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/SOFTWARE_SOURCES.json",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/PACKAGE.json",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/CHECKS.json",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/LOCAL_NEUTRAL_CHECKS.json",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/check_target.py",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/neutral_check.py",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/neutral-record.json",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/build_package.py",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/ClarityEngine-prepare-neutral-185.py",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/ClarityEngine-recovery-source-185-py315-r4.zip",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/PREFLIGHT.json",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-185-b3f6_PY315_PREPARATION.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-185-b3f6_CE-R185-NEUTRAL-PREPARATION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S185-PY315-20261015-b3f6/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Original neutral authored helper/checker/review and prior reviewed neutral fixture. ZIP embeds unchanged prior eligible source/fonts/full OFL copyright/licence; all payload bytes/hash/rights reviewed. No exact target path/account/raw traceback, private/archive/keys/password/held artwork/runtime/installer. Review states preserved.",
+  "archive_inclusion_review": "Only exact final neutral r4 ZIP explicitly staged despite global *.zip ignore; .gitignore unchanged. No private/encrypted/other ignored archive cleared.",
+  "exclusions": "Historical navigation; protected exact target/raw/operating records; prior r1-r3/prototype helper/downloaded public wheels/generated neutral data/keys; private/client/practice/encrypted archives/runtime/vendor/held artwork/uncertain-rights/unrelated website/mixed remainder. No complete backup.",
+  "sequence": "New S185 content plus one receipt commit; private draft PR; no merge or third S184/S185 commit."
+}
