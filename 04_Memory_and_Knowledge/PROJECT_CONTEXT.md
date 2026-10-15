@@ -1,5 +1,23 @@
 # Project context and source map
 
+## Current workflow assessment and client presentation review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v2.98 REVIEW; context v1.95. Task CE-S189-WORKFLOW-OUTCOME-20261016-d4e8 review/planning COMPLETE. Asset CE-WORKFLOWPLAN-189 v1.0 Review. D-OUTCOMEREVIEW-189-d4e8 authorises review/planning only. Plan/method/sample adoption, correction implementation and client release NOT CONFIRMED.
+
+Recommend a workflow decision guide with permitted supporting background. Defined a per-step AI suitability method, scenario-based risk review without a validated score, separate current/proposed work and an intended-owner task trial. Fourteen-step/eight-link neutral main workflow proposed for the later representative package; written intake storyboard now saved. No rendered package, code change, export/test rerun, service start or participant trial. S188 technical results unchanged: Panel 7 placement and HTML/PDF readability Fail; independent browser rendering, timed/private recovery and client usability remain unverified. Earlier authorised checks/save closed; prior final 4f1baad7d620358b8e0126f69472c6c58c6bcd5d freshly matches remote. Preserve D-UNTIMED-188-f2c6 and all recovery/custody decisions.
+
+One next task: Brad reviews `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PLAN_REVIEW.md`, METHODS_REVIEW.md and REPRESENTATIVE_SAMPLE_REVIEW.md; records corrections or the exact bounded representative-package authoring decision. Agree the methods before an illustrated package, then separately agree participant/handling scope before an intended-reader trial. Exporter correction, target update, private recovery, real-client use, master standards, skill build and publication remain held. Earlier c9a5 correction proposal remains evidence, not the wider outcome or implementation authority.
+
+Evidence/limits/files: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/BACKGROUND_REVIEW.md`, CHECKS.json and INCLUSION.json. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-189-d4e8_WORKFLOW_OUTCOME.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-16-189-d4e8_CE-R189-METHOD-REVIEW.md`. Practical guide/menu and existing CE-136-02 aligned. Eligible private save follows D-SAVE-130-3f82: one new content plus one receipt commit, named branch and draft PR/no merge. Actual result belongs in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Full historical navigation, protected/raw/archive/generated/private/runtime/uncertain-rights/unrelated/mixed exclusions stay local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the assessment rules, evidence boundaries and representative-package scope before authorising further work.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S188 scope and technical evidence
+
 ## Current S188 correction scope decision
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v2.97 REVIEW; context v1.94. Task CE-S188-NEUTRAL-QUALITY-20261015-f2c6: correction scope review COMPLETE; output acceptance Fail retained. Asset CE-NEUTRALQUALITY-188 v1.3 Review. D-SCOPEREVIEW-188-c9a5 records review only. Repair authority NOT CONFIRMED. D-UNTIMED-188-f2c6 and D-SAVE-130-3f82 preserved.
@@ -1100,7 +1118,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S188 correction scope decision above and `03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md`, BACKGROUND_REVIEW.md and CHECKS.json. Scope review COMPLETE; Brad decides the clarified local correction. Repair authority NOT CONFIRMED; output acceptance Fail and private recovery held. Retain earlier results without repeating them.
+Use Current workflow assessment and client presentation review above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PLAN_REVIEW.md`, METHODS_REVIEW.md, REPRESENTATIVE_SAMPLE_REVIEW.md and BACKGROUND_REVIEW.md. Brad reviews methods and bounded package scope next. Review/planning COMPLETE; implementation, trial and release NOT CONFIRMED. Keep S188 technical results and correction proposal separate and unchanged.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
