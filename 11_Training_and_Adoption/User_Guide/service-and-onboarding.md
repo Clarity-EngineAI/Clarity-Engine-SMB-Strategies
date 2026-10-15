@@ -110,13 +110,11 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-Panel 7's diamond text and the HTML/PDF report layout need correction. The earlier matching-content checks still stand.
+Panel 7’s diamond text and the HTML/PDF report layout still need correction. Earlier matching-content results stand. The wider workflow outcome now needs review before deciding the correction’s place in the plan.
 
-- **Do this:** Read [the clarified local correction scope](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md). Decide whether you agree or name what should change.
-- **Check this:** Existing files and saved answers stay intact. Background details must follow the reader's access and selected workflow. PDF background stays inside the PDF so it travels with the report.
-- **Expected result:** Your recorded decision covers a separate local version using harmless sample data. If approved, inspect the corrected samples before considering a MacBook Air update or private recovery.
-
-Approval is still needed for the correction. Independent browser opening has not been checked. No timed private recovery pass is recorded. [Background and checks](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/BACKGROUND_REVIEW.md).
+- **Do this:** Use [Review workflow assessment and client presentation](#review-workflow-assessment-and-client-presentation) below.
+- **Check this:** The earlier [local correction proposal](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md) stays separate from the full client outcome.
+- **Expected result:** A clear method and package scope for a decision. No repair, target update or private recovery starts from this review. Your agreed recovery targets and custody decisions stay in place.
 
 [Back to main menu](../../USER_GUIDE.md)
 
@@ -154,5 +152,18 @@ A copy after every session is the starting method for the accepted loss limit. T
 - [Service direction and proposed delivery](../../00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md)
 - [Guided delivery decision](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/DECISION.md)
 - [Real-client handling and recovery requirements](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/READINESS_REVIEW.md)
+
+[Back to main menu](../../USER_GUIDE.md)
+
+
+## Review workflow assessment and client presentation
+
+This review is for Brad. The client needs a clear explanation of current work, possible improvements, risks and how an agreed change could be tried. A list of form answers is not enough.
+
+- **Do this:** Read the [short plan](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PLAN_REVIEW.md), [assessment and reader-check methods](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/METHODS_REVIEW.md) and [written sample](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/REPRESENTATIVE_SAMPLE_REVIEW.md).
+- **Check this:** Can each step be judged consistently? Can the proposed owner trial show whether someone understands the decisions and follows the setup without coaching? The written sample has not been rendered or tried with an owner. Risk descriptions are proposed; no validated score is claimed.
+- **Expected result:** Record corrections or the exact permission to author one separate representative package. Agree the methods first, then inspect the package, then separately agree an intended-reader trial. The current request does not authorise those later stages.
+
+If information or permission is missing, keep the affected work waiting and name who can resolve it. Do not repeat completed technical tests or change their results. Ask Brad about scope and an authorised IT helper about actual setup. Existing client handling, recovery and release decisions still apply. A custom skill can be considered after the method and package work; none is being built now.
 
 [Back to main menu](../../USER_GUIDE.md)
