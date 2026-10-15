@@ -158,12 +158,14 @@ A copy after every session is the starting method for the accepted loss limit. T
 
 ## Review workflow assessment and client presentation
 
-This review is for Brad. The client needs a clear explanation of current work, possible improvements, risks and how an agreed change could be tried. A list of form answers is not enough.
+This review is for Brad. It separates existing agreements from new recommendations.
 
-- **Do this:** Read the [short plan](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PLAN_REVIEW.md), [assessment and reader-check methods](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/METHODS_REVIEW.md) and [written sample](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/REPRESENTATIVE_SAMPLE_REVIEW.md).
-- **Check this:** Can each step be judged consistently? Can the proposed owner trial show whether someone understands the decisions and follows the setup without coaching? The written sample has not been rendered or tried with an owner. Risk descriptions are proposed; no validated score is claimed.
-- **Expected result:** Record corrections or the exact permission to author one separate representative package. Agree the methods first, then inspect the package, then separately agree an intended-reader trial. The current request does not authorise those later stages.
+- **Do this:** Read the [recommendations and Module 5 comparison](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/RECONCILIATION_REVIEW.md). Keep the [earlier plan](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PLAN_REVIEW.md), [methods](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/METHODS_REVIEW.md) and [written sample](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/REPRESENTATIVE_SAMPLE_REVIEW.md) as supporting detail.
+- **Check this:** The original local workflow and report requirements remain agreed. New assessment rules and the owner trial remain proposals. Module 5 is expected to cover much of this method and commercial work; its content has not been checked here.
+- **Expected result:** Decide whether overlapping method work and the full package should wait for a reviewable Module 5 handoff. The recommendation is to wait for those parts, while retaining the separate decision about known layout repairs. This does not pause the whole project or approve changes.
 
-If information or permission is missing, keep the affected work waiting and name who can resolve it. Do not repeat completed technical tests or change their results. Ask Brad about scope and an authorised IT helper about actual setup. Existing client handling, recovery and release decisions still apply. A custom skill can be considered after the method and package work; none is being built now.
+When ready, supply the relevant Module 5 files or link, version, approval state, evidence and gaps. Review the parts needed here before adopting them. A partial handoff may be enough. Do not repeat approved decisions, completed tests or the industry research in this project.
+
+Ask Brad about scope and an authorised IT helper about actual setup. Keep permissions, information handling, recovery and client release checks. The sample has not been rendered or tried with an owner; no AI performance or validated risk score is established. A custom skill remains a later decision.
 
 [Back to main menu](../../USER_GUIDE.md)

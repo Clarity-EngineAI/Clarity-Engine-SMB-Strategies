@@ -1,0 +1,33 @@
+{
+  "owner": "CE-S189-RECONCILE-20261016-e6b2",
+  "authority": "D-SAVE-130-3f82",
+  "base": "c1cb813f47633059c4013495f68ffc6a5ac27f21",
+  "branch": "codex/recommendation-reconciliation-20261016-e6b2",
+  "content_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/RECONCILIATION_REVIEW.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/CHECKS.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/INCLUSION.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-189-e6b2_RECONCILIATION.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-189-e6b2_CE-R189-RECONCILIATION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Original reusable comparison, short approval/source summaries, user-supplied generic Module 5 topic outline, guide and handover. Existing shared before bytes match prior cleared base; complete new files and shared deltas reviewed. No external module content, client facts, third-party body text/artwork or secrets included. Asset states remain Review.",
+  "exclusions": "Historical navigation; protected local-evidence/before/scripts/fingerprints; all private/client/practice/archive/database/key/password/generated/runtime/vendor/prototype/held artwork/uncertain-rights/unrelated website/mixed backlog. Module 5 source not supplied. Scoped saving is not complete backup.",
+  "sequence": "One content plus one receipt/verification commit; private draft PR; no merge."
+}

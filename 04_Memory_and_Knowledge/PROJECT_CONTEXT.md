@@ -1,5 +1,23 @@
 # Project context and source map
 
+## Current recommendation reconciliation and Module 5 dependency
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v2.99 REVIEW; current context v1.96. Task CE-S189-RECONCILE-20261016-e6b2: reconciliation COMPLETE. Asset CE-WORKFLOWRECONCILE-189 v1.0 Review. D-RECONCILE-189-e6b2 authorises reconciliation only. No recommendation, Module 5 adoption, pause or implementation decision inferred.
+
+Existing S137 workflow/report/plan/risk/export requirements remain approved for their original local scope; do not ask again. S189 method, consequence bands, five-task reader rule and package direction remain proposed. Brad reports Module 5 in another project will cover industry analysis, commercial value, technology alternatives, industry risks, consulting opportunities and playbooks. Content/version/evidence/approval/date unavailable here; no other project accessed. Recommend deferring overlapping method/commercial/industry authoring and the full representative package until a reviewable Module 5 handoff is compared. This is advice, not a recorded user pause. Known S188 defects/c9a5 correction remain separate and need no Module 5 dependency; correction authority still NOT CONFIRMED. Existing failures, recovery/custody/client/master gates unchanged. No code, output, service, trial or recovery changes.
+
+One next task: Brad reviews `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/RECONCILIATION_REVIEW.md` and the proposed Module 5 dependency. A reviewable handoff should provide version/status, methods, evidence/examples, gaps and reuse limits. No need to wait for all Module 5 content if the relevant method can be reviewed. Missing source is a dependency for later comparison, not a blocker to this completed reconciliation. Package, participant, skill, exporter/target and release decisions remain separate.
+
+Changed files/checks/exclusions: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/CHECKS.json` and INCLUSION.json. Background records the checked exact S137 requirements, S189 recommendations, S188 results and neutral fixture counts. Header/current route/section 2.1/context/guide now agree; stale 2.1 preserved as history. No rendered/participant/capability/recovery check claimed. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-189-e6b2_RECONCILIATION.md`; matching prompt `00_Governance/Sessions/Prompts/2026-10-16-189-e6b2_CE-R189-RECONCILIATION.md`. Routine saving D-SAVE-130-3f82: new named branch, one content plus one receipt commit, private draft PR/no merge. Actual proof belongs in this continuation's SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Historical navigation/protected/private/raw/archive/runtime/generated/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Compare the Module 5 dependency with existing approvals without duplicating methods or extending authority.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S189 outcome review
+
 ## Current workflow assessment and client presentation review
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v2.98 REVIEW; context v1.95. Task CE-S189-WORKFLOW-OUTCOME-20261016-d4e8 review/planning COMPLETE. Asset CE-WORKFLOWPLAN-189 v1.0 Review. D-OUTCOMEREVIEW-189-d4e8 authorises review/planning only. Plan/method/sample adoption, correction implementation and client release NOT CONFIRMED.
@@ -1118,7 +1136,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current workflow assessment and client presentation review above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PLAN_REVIEW.md`, METHODS_REVIEW.md, REPRESENTATIVE_SAMPLE_REVIEW.md and BACKGROUND_REVIEW.md. Brad reviews methods and bounded package scope next. Review/planning COMPLETE; implementation, trial and release NOT CONFIRMED. Keep S188 technical results and correction proposal separate and unchanged.
+Use Current recommendation reconciliation and Module 5 dependency above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/RECONCILIATION_REVIEW.md`, BACKGROUND_REVIEW.md and CHECKS.json. Reconciliation COMPLETE; Brad reviews the proposed Module 5 dependency next. Existing S137 approvals remain; S189 method/package and new dependency remain Review. Preserve S188 results and separate correction/recovery gates.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
