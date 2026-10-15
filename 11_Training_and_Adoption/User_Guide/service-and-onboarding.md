@@ -110,15 +110,15 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-You confirmed the MacBook Air M2, card reader, macOS Tahoe 26.6.2, over 200 GB free and access to the private repository and recovery notes without the original Mac. Python 3.14.0 is present and Keka is now installed, as you reported.
+Your MacBook Air checks now show standard Python 3.15.0 on Apple silicon, Keka 1.6.8 opening normally, and a fresh proposed folder outside sharing and automatic syncing. Completing Python's official certificate step fixed the secure-download check; the retry returned 200.
 
-- **Do this:** Finish the supplied Python 3.14.8 update and read back its version. Read back Keka's version and check it opens. Then review the [prepared recovery package](../../03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/DEPENDENCIES_REVIEW.md) and [preparation scope](../../03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/PREPARATION_SCOPE.md).
-- **Check this:** The helper must check the new folders on that Mac, outside sharing and automatic syncing, before any private copy. The separate package uses text branding and licensed fonts. Your existing app, records and password checks are preserved.
-- **Expected result:** Software and exact preparation scope ready for review. The recovery package has passed neutral checks on the current Mac; the MacBook Air still needs its own checks before the private timed rehearsal is approved.
+- **Do this:** Read the [Python 3.15 package result](../../03_Security/Internal/CE-S185-PY315-20261015-b3f6/DEPENDENCIES_REVIEW.md) and [exact neutral preparation scope](../../03_Security/Internal/CE-S185-PY315-20261015-b3f6/PREPARATION_SCOPE.md). Decide those new-folder and separate-environment operations before running the helper.
+- **Check this:** Use only the newly named Python 3.15 ZIP/helper and their exact fingerprints. The helper refuses an existing root and uses only new neutral records. Earlier app, records, password and archive checks are preserved.
+- **Expected result:** After the preparation scope is agreed, a separate environment with three exact packages and `36 neutral checks passed.` Inspect the generated PDF and PNG and verify closure. The package has local checks on the current Mac; this target run still needs to happen.
 
-Use the official [Python 3.14.8 release page](https://www.python.org/downloads/release/python-3148/) for the maintenance update. After installing, check `/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 --version`. Keka's [official site](https://www.keka.io/en/) currently lists 1.6.8. No optional default-app helper or broad folder grant is needed for this preparation check.
+The [official Mac instructions](https://docs.python.org/3.15/using/mac.html) explain the certificate-completion step. Do not repeat it now that the check passes. Read-only checks did not create the proposed recovery folder. The neutral preparation scope creates App, Environment, Evidence and Outputs only; Keka folder access and the private timed rehearsal stay separate.
 
-Your limits stay at one working session lost, one-day recovery and the latest two checked dated versions. Earlier planning counted 24 elapsed hours from discovering loss. Two destinations containing one archive are not two dated versions. Preserve earlier copies until disposal is agreed.
+Your one-session loss limit, one-day recovery target/earlier 24 elapsed-hour planning interpretation and latest two checked dated versions remain. Include this preparation time in the later end-to-end assessment. Two destinations containing one archive are not two dated versions. Keep earlier files until disposal is agreed.
 
 [Back to main menu](../../USER_GUIDE.md)
 

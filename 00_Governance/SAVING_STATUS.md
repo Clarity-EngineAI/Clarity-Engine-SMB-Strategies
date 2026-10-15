@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S185 Python 3.15 preparation | 15 October 2026
+
+Package update and read-only target checks COMPLETE; neutral preparation AWAITING BRAD; timed rehearsal held. D-SAVE-130-3f82 named neutral S185 code/ZIP/software metadata/review/guide/handover only. Sole saver/shared writer CE-S185-PY315-20261015-b3f6, exclusive lock; isolated codex/recovery-python315-20261015-b3f6 from verified S184 final cfc9c57b8a612476a5797abc73e1c9d05b0c552c. One new content plus one receipt commit; private draft PR, no merge or third S184 commit. Actual proof in `03_Security/Internal/CE-S185-PY315-20261015-b3f6/SAVE_RECEIPT.md`, REMOTE_VERIFICATION.json and protected final proof.
+
+Dated remainder: historical manifest/pointer/index; exact target path/raw output/private operating sheet; earlier r1-r3/prototype helper/downloaded wheels/generated neutral records and keys; all private/client/practice/encrypted archives/runtime/vendor/held artwork/uncertain-rights/unrelated website/mixed material local. S184 and all originals preserved. Named neutral source ZIP retains unchanged previously cleared font/OFL content; only that exact ignored ZIP is explicitly staged, with .gitignore unchanged. Scoped saving is not complete backup.
+
+## Preserved S184 and earlier saving records
+
 S184 content save verified: `e2b166cf59667ee1be6debde08c285967c6042b1` at 2026-10-15T03:25:20.556951+00:00. All 27 named neutral source/font/licence/package/review/shared/handover paths freshly restored and matched by full bytes/SHA-256/Git blobs/readback. Source ZIP CRC and all payload hashes matched. [Private draft PR 50](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/50) open; no merge. Receipt `03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/SAVE_RECEIPT.md`; REMOTE_VERIFICATION.json. One final three-path receipt-record commit completes this finite sequence; final proof in protected local evidence/chat, no third commit. Local preparation COMPLETE; target versions/preparation decisions pending; rehearsal held. Historical navigation/protected/private/runtime/earlier-proposal/held artwork/unrelated/mixed exclusions local. Scoped saving is not complete backup.
 
 ## S184 dependency preparation | 15 October 2026
