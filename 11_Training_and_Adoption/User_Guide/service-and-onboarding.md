@@ -90,9 +90,9 @@ Your plan covers complete client records and a separate app recovery plan. You a
 
 You confirm that your master password and recovery code are recorded and stored separately. Together with your earlier account/second-device access, enabled two-step login and independent email reports, this completes the basic Bitwarden custody check. Full recovery after device/account loss remains untested.
 
-- **Do this:** Keep using the existing protected records. Read the [completed protection result](../../03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/RESULT.md) if you need the checked limits.
-- **Check this:** Your account keeps access. The helper verified unchanged contents across 44 files and eight folders, with only the two agreed permission settings changed. Tell your helper if access fails.
-- **Expected result:** Other ordinary Mac accounts are blocked through these permissions. The ZIP is still unencrypted. Next, review private-package contents and transfer scope; creation and transfer require separate agreement and fresh checks. Earlier contents, Drive and card observations are in the [contents and access result](../../03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/PRIVATE_COPY_CHECK.md); they were not repeated during this correction.
+- **Do this:** Read the [eight-file package scope](../../03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/PACKAGE_SCOPE.md). Decide which files to include and whether to authorise the described local preparation.
+- **Check this:** Five files already exist; three supporting files must be written and checked. The archive password must be new, held privately and retrievable from the trusted second device. Keep passwords out of chat.
+- **Expected result:** An agreed boundary before any private copying. File-list acceptance alone does not authorise creation. Card/Drive transfers need exact destination checks and separate authority. The [two protection changes](../../03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/RESULT.md) remain complete; current destination/password checks and replacement-Mac recovery remain outstanding.
 
 [How to identify and record the recovery items](../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md).
 

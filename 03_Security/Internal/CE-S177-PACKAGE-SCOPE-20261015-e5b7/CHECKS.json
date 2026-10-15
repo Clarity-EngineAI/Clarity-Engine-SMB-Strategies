@@ -1,0 +1,59 @@
+{
+  "owner": "CE-S177-PACKAGE-SCOPE-20261015-e5b7",
+  "status": "review complete; decision pending",
+  "date_nz": "2026-10-15",
+  "authority": "D-PACKAGEREVIEW-177-e5b7",
+  "fresh_checks": {
+    "scope_file_read": true,
+    "existing_sources_regular_files": 5,
+    "source_hash_matches_s174": 5,
+    "shared_baselines_match_verified_s176": 5
+  },
+  "reused_dated_evidence": [
+    "S174 complete database/table and original-key checks",
+    "S176 exactly two permission changes",
+    "S173 basic custody by operator report",
+    "completed harmless trials and same-Mac recovery"
+  ],
+  "not_performed": [
+    "database integrity/key rematch or app opening",
+    "private payload creation or encryption",
+    "extraction or transfer",
+    "archive-password creation or retrieval",
+    "current card or Drive checks",
+    "settings/access changes",
+    "independent recovery or participant trial"
+  ],
+  "required_after_authority": [
+    "closed stable source/no unresolved journal",
+    "new account-only preparation/extraction folders and scoped Keka access",
+    "fresh password privately stored and second-device retrieval confirmed",
+    "all eight actual contents reviewed",
+    "encrypted filenames and wrong-password checks",
+    "archive test and exact protected extraction comparison",
+    "separate exact-destination transfer authority and byte/access verification"
+  ],
+  "approval_checks": {
+    "clarity": "eight named roles; five existing and three new",
+    "reuse": "two existing checked records only; no master adoption",
+    "maintainability": "minimal files, separate app plan",
+    "evidence": "fresh hashes distinguished from dated tests",
+    "privacy": "private values/evidence excluded",
+    "human_control": "three separate decisions; no inferred authority",
+    "minimum_access": "only exact selected files/folders",
+    "intended_use": "protected recovery package; no client release"
+  },
+  "limitations": [
+    "Review is not a participant trial",
+    "Current destinations/password custody not verified",
+    "Full lost-device/account/app recovery unproven"
+  ],
+  "local_output_checks": {
+    "json_utf8_readback": true,
+    "new_links_resolve": true,
+    "manifest_context_routes_versions_match": true,
+    "prompt_checkpoint_pointer_index_match": true,
+    "existing_private_source_bytes_unchanged": true,
+    "beginner_read_through": "completed; no participant trial"
+  }
+}
