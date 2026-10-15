@@ -110,15 +110,15 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-You have approved the neutral MacBook Air preparation, up to 30 minutes.
+The neutral preparation has stopped. The helper reported all 36 checks passed. The PDF displays macrons correctly, but its layout is hard to read. PNG inspection remains pending. Elapsed time was lost and may be over 30 minutes, so the agreed time limit has not been demonstrated.
 
-- **Do this:** Follow [Prepare the MacBook Air](../../03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/TARGET_STEPS.md) on that device. It includes the two checked downloads, fingerprints and one command.
-- **Check this:** Keep the exact filenames. The helper creates a fresh protected folder and installs the three packages inside its own environment. Stop on failure, an occupied name or 30 minutes. Keep partial files.
-- **Expected result:** Both completion messages, all 36 checks true, safe closure and readable PDF/PNG output including Te Kāinga. Tell the helper the elapsed minutes and results. These target checks have not yet been reported.
+- **Do this:** Leave the PNG ZIP closed and keep the files. Review the [separate ten-minute continuation](../../03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/CONTINUATION_SCOPE.md).
+- **Check this:** It covers saved results, the current test service and one PNG only. No installation, rerun, PDF repair or private recovery is included. Wait for agreement before continuing.
+- **Expected result:** A clear continuation decision and preserved partial results. Automatic success does not make the PDF usable or prove the time limit.
 
-Your earlier Python 3.15.0/Apple silicon, Keka 1.6.8, secure-download and fresh unsynced/unshared location reports remain recorded. Do not repeat the completed certificate step. Private recovery still needs its separate scope. Include preparation time in the later end-to-end assessment. Your one-session loss, one-day recovery and latest two checked dated versions remain. Keep earlier files.
+Earlier download fingerprints and software reports remain recorded. Keep the agreed loss/recovery/dated-version targets and original files. Include this preparation and any continuation time in later recovery assessment.
 
-[Background and authority](../../03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/AUTHORITY_AND_STATUS.md).
+[Results and background](../../03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/RESULT_AND_BACKGROUND.md).
 
 [Back to main menu](../../USER_GUIDE.md)
 
