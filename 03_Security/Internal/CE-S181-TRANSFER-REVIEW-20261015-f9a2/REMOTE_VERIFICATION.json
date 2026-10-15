@@ -1,0 +1,165 @@
+{
+  "owner": "CE-S181-TRANSFER-REVIEW-20261015-f9a2",
+  "content_commit": "0ec757c2221e292adfa7dd9f7a8c595b26f4daca",
+  "branch": "codex/transfer-review-20261015-f9a2",
+  "verified_at_utc": "2026-10-15T02:20:26.667072+00:00",
+  "exact_remote_commit_matches": true,
+  "fresh_clone_and_restore": true,
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/RESULT.md",
+      "sha256": "e96b9f6fd0ac12b64c456e84c970855343e84b8df35da09776ddc68a33b063e8",
+      "bytes": 1580,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/BACKGROUND.md",
+      "sha256": "e2a28226cc270b09a9f24de3f41695e707675ab69ceb570627e05a735b39727e",
+      "bytes": 5813,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/CHECKS.json",
+      "sha256": "ce32f1b7ece44d7aacbff86c7999ba48dedd4f2587cbe51150f1b2f154ef563c",
+      "bytes": 1204,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/INCLUSION.json",
+      "sha256": "3e765f77dbfdd71902bbd5ae3a5da106c67f4a40b77885a6285d2528e7c901e8",
+      "bytes": 2739,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/PREFLIGHT.json",
+      "sha256": "af4136231b77b4bc2db689af7b871338f13d23af457c9432333d4418fe29d78a",
+      "bytes": 629,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-181-f9a2_TRANSFER_REVIEW.md",
+      "sha256": "273cab6d5aaee2ad0d01f44375c9337b3c99715d8b755162f0a16d40034d89f0",
+      "bytes": 2279,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-181-f9a2_CE-R181-TRANSFER-DECISION.md",
+      "sha256": "785bb57091f72b453d7c9f1a2e935d881208c0ca1defdc6e2bda77d55e4bac4a",
+      "bytes": 4344,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT_B.md",
+      "sha256": "2d863c18141c4161242cdd8dcc8d65fd7fbc5737fef99b7334835a7fdebf43cb",
+      "bytes": 2608,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/BACKGROUND_B.md",
+      "sha256": "1e2affe292d66e515fea84cde0a8767837aca6ff78f391599fabf72130a25ae6",
+      "bytes": 6821,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/CHECKS_B.json",
+      "sha256": "7af125a607a3285773d7187452d273e204cf332a9a9dd0a67b22dd7f49fc97be",
+      "bytes": 2583,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/PASSWORD_PROGRESS_LOCAL.md",
+      "sha256": "fbb0318ca75417bea9d22c36b40f9316b5f6ca3c259a608ab2995bc0ac2a92fd",
+      "bytes": 1019,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/CONTINUATION_INCLUSION.json",
+      "sha256": "6165c964de30d8f3ed385a916696a51c20e96729e9e16b8a809b23f089414339",
+      "bytes": 2200,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-180b-e7c2_LOCAL_ARCHIVE_VERIFIED.md",
+      "sha256": "92e6165532fd576a29b569e38a7bd24de6ad9ade9e6e83ac287629b4bee80039",
+      "bytes": 5860,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-180b-e7c2_CE-R180B-TRANSFER-REVIEW.md",
+      "sha256": "038ffc32a6dce74a46aa92add3ebbebe054c90384767d8c69db102dfb7342a3a",
+      "bytes": 5717,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "f339941588b3f25e54150f26927b1f731170ca90268e5437d91aa99598f400b2",
+      "bytes": 223769,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "37eab0b48c192feb6b103383243d3334d302f24614aa841729706cd6c71f02aa",
+      "bytes": 82646,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "bc7d320fea578e164f412626bc2cf991484958392264e2150aca87cf0100a0d1",
+      "bytes": 49606,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "4e1e9f038aa1b17767a6dd78282e6378115077e749889bba1ed24f0eba992ec4",
+      "bytes": 17316,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "548d183c0e1dcbade7ca8ff76bd1998530fb31a27379a11de3e59854d9aa1a28",
+      "bytes": 6863,
+      "full_bytes_match": true,
+      "git_blob_match": true,
+      "readback": true
+    }
+  ],
+  "no_transfer": true,
+  "scope": "Nineteen named neutral documentation paths only; not complete backup or private archive transfer.",
+  "draft_pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/47"
+}

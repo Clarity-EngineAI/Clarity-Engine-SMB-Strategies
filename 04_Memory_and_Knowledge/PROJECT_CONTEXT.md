@@ -1,5 +1,51 @@
 # Project context and source map
 
+## Current S181 exact transfer destinations checked
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.87 REVIEW; context v1.84. Task CE-S181-TRANSFER-REVIEW-20261015-f9a2: bounded read-only review COMPLETE; card/Drive transfers AWAITING BRAD. Asset CE-TRANSFER-181 v1.0 Review. D-TRANSFERREVIEW-181-f9a2 covers this review only. Existing S180 local nine-file/archive/custody/access approvals remain settled.
+
+Source archive 9,375 bytes unchanged; both local archive copies match and all nine prepared files unchanged. Actual card matches earlier volume and reader identity, now renamed; ExFAT, about 63.8 GB free and writable reported. Unique proposed folder available. The external-only check misses built-in SD media; mounted-volume identification used. Drive destination and parent both Restricted, sole listed Brad owner; no other named/inherited readers displayed. Parent limited access checked; proposed filename absent. No transfer, download, settings/access change, new archive/extraction/password/database test or app start.
+
+Exact source/card/Drive/account/new protected verification folder and full byte-comparison checks are saved only in protected `03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/local-evidence/PRIVATE_TRANSFER_PROPOSAL.md` and JSON. UI screenshots and stable card identifiers also protected local-only. Neutral result/background/checks in `03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2`. No whole-Drive, card health or app/device/account-loss recovery certification.
+
+One next task: Brad reviews the exact local proposal and decides both transfers, one destination only, or hold. Pending approval means review only. If explicit authority arrives, record its exact scope first, recheck source/targets/access/names, copy only the archive without overwrite, compare full card bytes and a protected downloaded Drive copy, verify actual uploaded-item owner/access and preserve originals. No repeated settled scope/custody/local recovery tests. Stop for changed access, wrong save location or wider permissions. Wider recovery and client release remain held.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-181-f9a2_TRANSFER_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-181-f9a2_CE-R181-TRANSFER-DECISION.md`. D-SAVE-130-3f82 applies to reviewed neutral S181 records and S180B continuation through a new finite two-commit sequence on codex/transfer-review-20261015-f9a2; no merge. Actual save result belongs in `03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json, with protected final proof. Historical manifest/pointer/index, exact proposals/evidence, all payload/archive/client/practice/key/password/runtime/vendor/uncertain-rights/unrelated website/mixed material remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Apply Brad's exact transfer decision and compare private copies while preserving access boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S180B and earlier records
+
+## Current S180B local encrypted archive verified
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.86 REVIEW; context v1.83. Task CE-S180-LOCAL-PREPARATION-20261015-e7c2: nine-file local preparation, encryption and complete extraction verification COMPLETE. Asset CE-LOCALPREP-180 v1.0 Review; bounded preparation Approved by Brad under D-LOCALPREP-180-e7c2. Card and Drive transfers remain separately held; no master standard, client release or app/device/account recovery inferred.
+
+Nine payload files total 224,466 bytes. Encrypted archive 9,375 bytes. Keka showed creation and Verifying with integrity checking enabled. Blank and wrong passwords independently rejected the encrypted archive without revealing any of the nine inner filenames. Brad entered the correct password privately for extraction. Every recovered file, including the contents list itself, matches the prepared version by complete bytes and SHA-256. Both local archive copies match. All forty earlier files and nine prepared files remain unchanged. Protected extraction root/subfolder 0700, files/archives 0600. No client app started, new form output generated or card/Drive transfer performed.
+
+D-ARCHIVEPASSWORD-180-e7c2: Brad confirms a fresh archive password was created, saved in Bitwarden and the new entry retrieved on the trusted second device. Private Password/Repeat entries matched; correct extraction succeeded. The helper never read or recorded the password. Temporary Keka compression fields cleared and Keka closed. D-VAULTCONFIRM-180-e7c2 remains: Bitwarden on two Macs and one Windows computer, master password known; S173 earlier custody/access reports preserved. Do not ask for these completed checks again unless Brad reports a material change.
+
+D-KEKAFOLDERS-180-e7c2: after the app sandbox blocked the independent password tests, Brad explicitly replied “approved” to access only the new preparation folder and matching protected Restore folder. Native access list verified these two additions beside the prior two harmless trial folders. Home/all-external controls remain off. No bypass, home/whole-client/card/Drive access expansion or global extraction-setting change. Keka's automatically created extraction subfolder initially used 0755 inside the protected 0700 root; tightened to 0700 before final verification, with no exposure outside the protected parent. Exact routes, hashes and raw checks stay protected local-only.
+
+D-FUTUREOUTPUTS-180-e7c2 remains: future reports, diagrams and matching text, plans and other needed files must be saved in the correct client folder, including edits/versions, and added to its current recovery inventory. Current form has browser download functions; no complete client output run or automatic client-folder saving established. Earlier practice tests are separate evidence. Nine files is this pair's approved current selection, not a universal limit. No form completion or new output generation claimed.
+
+One next task: review exact card and Restricted Drive transfer destinations and checks, read-only, using the verified local archive. Reidentify the actual card and available space, exact destination folder and current named/inherited Drive access. Prepare the concrete transfer proposal before requesting explicit separate authority. Do not transfer, repeat completed local archive/custody/database tests merely for review, or reopen the nine-file approval. Archive stability, destination access and copied/downloaded byte comparisons will be required for a later authorised transfer. Wider app/account/device-loss recovery and real-client release remain held.
+
+Evidence: `03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT_B.md`, BACKGROUND_B.md, CHECKS_B.json, CONTINUATION_INCLUSION.json; protected PRIVATE_ARCHIVE_FINAL_VERIFICATION.json, PRIVATE_NEGATIVE_AUTHORISED_CHECKS.json, SCOPED_ACCESS_AUTHORITY.json and original S179 locator/proposal. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-180b-e7c2_LOCAL_ARCHIVE_VERIFIED.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-180b-e7c2_CE-R180B-TRANSFER-REVIEW.md`.
+
+Initial S180 two-commit documentation save COMPLETE: content 13a24257a5cdbc7cdf121f1010fab895ca6d81f4; final 491d7acc6a74ba465d3d126d22bd5ae003aaf1c9; exact remote verified 2026-10-15T01:45:33.109237+00:00, all fourteen named neutral files restored/read back and matched. Private draft PR 46 open, no merge. Late password/access/archive results, revised guide and this continuation handover are saved locally only, queued for the next eligible session save under CE-130's finite two-commit rule; no third commit or failure inferred. Actual nine-file payload, archives, extracted records, exact evidence and full historical navigation/private/client/practice/key/password/runtime/vendor/uncertain-rights/unrelated website/mixed material excluded. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review exact private transfer destinations and access while preserving the verified local archive and separate transfer authority.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved initial S180 preparation and earlier records
+
 ## Current S180 approved local recovery preparation
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.85 REVIEW; context v1.82. Task CE-S180-LOCAL-PREPARATION-20261015-e7c2: nine-file preparation COMPLETE; encryption/extraction verification PENDING archive-specific password. Asset CE-LOCALPREP-180 v1.0 Review. D-LOCALPREP-180-e7c2 records Brad's explicit approval of the exact S179 nine-file scope and bounded local preparation with its checks. Card and Drive transfers still need separate approval. No master standard, form completion, app rebuild or client release inferred.
@@ -862,7 +908,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S180 above and `03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT.md`, BACKGROUND.md, CHECKS.json and CE-R180 prompt/checkpoint. Exact nine-file scope and local preparation approved; nine files prepared and checked, all originals preserved. Finish archive-specific private password entry/retrieval and already approved archive/extraction checks. Bitwarden on two Macs/one Windows and known master password are recorded; do not ask again. Future form outputs belong in the correct client folder and updated recovery selection; no completed client output run or automatic folder saving established. Card/Drive transfers need separate approval after local success. Exact private values stay protected; preserve S173/S176/S178 authorities and prior tests.
+Use Current S181 above, `03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/RESULT.md`, BACKGROUND.md, CHECKS.json and CE-R181 prompt/checkpoint. Exact destinations/access review COMPLETE; transfers AWAITING BRAD. Show protected local-evidence/PRIVATE_TRANSFER_PROPOSAL.md before decision. Card identity matches; destination and parent Restricted/sole Brad owner, limited-access parent; no transfer. Pending approval means review only. Preserve settled nine-file/archive/custody/Keka decisions; later authorised copy/download byte comparisons and uploaded-item access checks required. Wider recovery/client release held. Review eligible S180B continuation with this new finite save sequence.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

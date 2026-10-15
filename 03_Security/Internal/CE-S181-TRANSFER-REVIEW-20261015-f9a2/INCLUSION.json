@@ -1,0 +1,40 @@
+{
+  "owner": "CE-S181-TRANSFER-REVIEW-20261015-f9a2",
+  "authority": "D-SAVE-130-3f82",
+  "base": "491d7acc6a74ba465d3d126d22bd5ae003aaf1c9",
+  "branch": "codex/transfer-review-20261015-f9a2",
+  "content_paths": [
+    "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/RESULT.md",
+    "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/BACKGROUND.md",
+    "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/CHECKS.json",
+    "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/INCLUSION.json",
+    "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-181-f9a2_TRANSFER_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-181-f9a2_CE-R181-TRANSFER-DECISION.md",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT_B.md",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/BACKGROUND_B.md",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/CHECKS_B.json",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/PASSWORD_PROGRESS_LOCAL.md",
+    "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/CONTINUATION_INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-180b-e7c2_LOCAL_ARCHIVE_VERIFIED.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-180b-e7c2_CE-R180B-TRANSFER-REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "rights_privacy": "Original neutral authored S181 review and S180B continuation, and changed shared neutral deltas against prior reviewed saved base. Existing statuses preserved. No exact private values or payload content. Read and review every new file/shared delta before staging.",
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "exclusions": "Full historical navigation; local-evidence/exact proposals/access/account/card identity/fingerprints/screenshots; entire private payload/archive/extraction/client/practice/key/password/runtime/vendor/uncertain-rights/unrelated website/mixed remainder.",
+  "sequence": "One content plus one receipt commit; no merge; actual final commit in protected evidence/chat, never insert its own ID into itself."
+}

@@ -70,7 +70,7 @@ Your proposed private backup covers only the client folder on the 64 GB card. Th
 
 For future agreed Mac copies, choose 7z and Encrypt filenames. Do not assume these are already selected. The completed Mac trial used Keka's installed command-line interface; everyday drag-and-drop steps remain untested.
 
-Keka has access only to the two approved trial folders. The trial password is separate from the card and must never be reused for private copies. macOS created a metadata sidecar beside the card archive; it contained none of the trial's inner filename, text or password. Preserve the trial files.
+Keka has access to the two earlier harmless trial folders and the two newly approved preparation/extraction folders. Home and all-external access remain off. The trial password is separate from the card and must never be reused for private copies. macOS created a metadata sidecar beside the card archive; it contained none of the trial's inner filename, text or password. Preserve the trial files.
 
 Only files inside the password-protected archive would be protected. Its outer filename stays visible; use a neutral name. Extract private files only into protected storage. Installing and keeping compatible apps updated is an extra maintenance task. Do not erase the card to continue.
 
@@ -90,9 +90,34 @@ Your plan covers complete client records and a separate app recovery plan. You a
 
 You confirm that your master password and recovery code are recorded and stored separately. Together with your earlier account/second-device access, enabled two-step login and independent email reports, this completes the basic Bitwarden custody check. Full recovery after device/account loss remains untested.
 
-- **Do this:** Read the [local recovery preparation result](../../03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT.md). You approved the exact nine-file scope and local preparation. All nine files are now prepared in the protected folder and checked; every earlier source remains unchanged.
-- **Check this:** Six existing copies match their sources. The three new supporting files cover minimal assignment access, all contents and opening instructions. Notes still cover both selected records, so keep the package private. Bitwarden is set up on two Macs and one Windows computer, and you know the master password. The helper must not ask you to repeat these setup checks.
-- **Expected result:** Finish the fresh password for this particular archive, enter it privately and confirm that entry can be retrieved on the trusted second device. The helper then verifies encrypted filenames, correct-password integrity and all nine extracted files. Encryption/extraction has not happened yet. Card and Drive transfers still need separate checks and approval. Never send a password in chat.
+- **Do this:** Read the [completed local archive check](../../03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT_B.md). Your approved nine-file local preparation, encryption and extraction checks are complete. Keep the verified local archive and every original.
+- **Check this:** Blank and wrong passwords hid the inner filenames. Your correct password recovered all nine files exactly, including the contents list. Both local archive copies match. The new folders/files allow only your Mac account; Keka has only the two specifically approved new folder grants in addition to its earlier trial access.
+- **Expected result:** A checked local archive is ready for an exact transfer review. Card and Drive transfers still need separate approval and later copied/downloaded byte comparisons. Wider app/device/account recovery remains unproven.
+
+Your fresh archive password is saved in Bitwarden and you retrieved that entry on the trusted second device. Bitwarden is set up on two Macs and one Windows computer, and you know the master password. These checks are recorded; the helper must not repeat them unless you report a change. The helper did not read the password and cleared Keka's temporary password boxes after checking.
+
+### Review the exact transfer destinations
+
+- **Do this:** Read the [transfer check](../../03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/RESULT.md), then have the helper show the exact protected transfer proposal on this Mac. Choose both copies, card only, Drive only, or hold.
+- **Check this:** The card's saved identity matches the earlier trial; its label has changed and it has about 63.8 GB free. Drive's destination and parent show Restricted and only you as owner. The parent has limited access on. The new file/folder names are available. These checks can change, so repeat them immediately before an approved transfer.
+- **Expected result:** A clear decision for one named encrypted archive and exact destination(s). Nothing transfers until you approve. Afterwards, compare the complete card copy and a protected Drive download with the original, and check the uploaded item's access. Keep every original and earlier copy. Losing the app, Mac or account still needs a separate recovery check.
+
+The exact paths, Drive account and verification folder stay in the protected local proposal. The password stays separately in Bitwarden. No new Keka access or repeat password test is needed just to compare copied files.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+### Enter the recovery archive password in Keka
+
+Keka is the separate app that locks the recovery files. For a later approved copy, the helper prepares its settings and brings its window forward. If you cannot see it, open Keka from Applications or click its Dock icon.
+
+1. Check the format at the top says **7Z**. Stop and ask the helper if it says something else.
+2. Find **Password**, about halfway down the Keka window. Copy the new recovery archive password from its Bitwarden entry and paste it in that box. Use the archive password, not the Bitwarden master password.
+3. Paste the same archive password in **Repeat**, directly below. Leave **Show password** alone.
+4. Tell the helper both boxes are filled. The helper will select the prepared files and verify the archive. Do not drag other files into Keka or change the other options.
+
+**Check and expected result:** Both password boxes are filled privately; no password is sent in chat. For this archive, creation and extraction checks passed. Later copies need their own checks before transfer.
+
+[Back to main menu](../../USER_GUIDE.md)
 
 ### Save the form's files in the client folder
 
@@ -104,7 +129,7 @@ You confirm that your master password and recovery code are recorded and stored 
 
 [How to identify and record the recovery items](../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md).
 
-A copy after every session is the starting method for the accepted loss limit. The client-folder requirement is agreed. The current nine-file selection and local preparation are approved and prepared. Archive/extraction checks remain pending the archive-specific password; transfers still need separate approval. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
+A copy after every session is the starting method for the accepted loss limit. The client-folder requirement is agreed. The current nine-file selection and local preparation are approved and prepared. Archive/extraction checks are complete for this copy; transfers still need separate approval. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
 
 [Back to main menu](../../USER_GUIDE.md)
 
