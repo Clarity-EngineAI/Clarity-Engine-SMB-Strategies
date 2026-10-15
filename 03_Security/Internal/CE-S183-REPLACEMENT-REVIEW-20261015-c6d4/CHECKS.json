@@ -1,0 +1,24 @@
+{
+  "task": "CE-S183-REPLACEMENT-REVIEW-20261015-c6d4",
+  "asset": "CE-RECOVERYREVIEW-183 v1.0 Review",
+  "review_result": "COMPLETE",
+  "target": "MacBook Air M2 / 16 GB / 500 GB SSD / macOS Tahoe 26.6.2, operator report only",
+  "target_inspected": false,
+  "source_files_inspected": 16,
+  "saved_source_matches": 15,
+  "remote_missing": "logo held for unresolved redistribution rights",
+  "source_method": "static reads, AST parsing, complete byte comparison against live-verified S182 final",
+  "host_metadata": {
+    "Python": "3.12.14",
+    "SQLite": "3.53.1",
+    "ReportLab": "4.4.9",
+    "Pillow": "12.3.0"
+  },
+  "independent_recovery": "NOT TESTED",
+  "settled_targets_and_completed_checks_preserved": true,
+  "new_app_start_import_source_edit_private_transfer_extraction_install_settings_deletion": false,
+  "guide_menu_updated": true,
+  "read_through": "completed; not participant trial",
+  "local_validation": "PASS: full readback, JSON, all new local links, current routes, formal version, matching checkpoint/prompt/index, source stability and no em dashes",
+  "remote_save": "pending finite two-commit save"
+}

@@ -1,0 +1,125 @@
+{
+  "task": "CE-S183-REPLACEMENT-REVIEW-20261015-c6d4",
+  "phase": "content",
+  "commit": "1480d936515a741fddc31f344d9e53fafedafb83",
+  "branch": "codex/replacement-mac-review-20261015-c6d4",
+  "verified_at_utc": "2026-10-15T02:58:19.909454+00:00",
+  "exact_remote_tip": true,
+  "fresh_network_clone": true,
+  "path_count": 14,
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/RECOVERY_REVIEW.md",
+      "sha256": "f9d9302fd4cc7d1f99d39cb9315c995059651b99dec35541b9456c158a86f116",
+      "git_blob": "49d5d53155206bc51dd98496f22bb8ea12503d0a",
+      "bytes": 4546,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/REHEARSAL_PROPOSAL.md",
+      "sha256": "770192f5f7ddf047cf8071a2e469bd56c823799eadbcc89367c57e032861f284",
+      "git_blob": "42db653da61bd1afa281e9da9f75487d8a7e74dd",
+      "bytes": 5739,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/BACKGROUND.md",
+      "sha256": "f70ce48e4b2d5ef03fac18c35d55f9e9b4544e79ad05f4e4171815c958869489",
+      "git_blob": "3414873590f51f0403c319ef182cc411819c4b13",
+      "bytes": 7278,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/SOURCE_INVENTORY.json",
+      "sha256": "94dd12180ec4c0da1ebb0f5f0fa103155f988a0837086d00298c1a9c3f3c3952",
+      "git_blob": "3c35bccba35cd882f699c3665e223dc164fa2522",
+      "bytes": 6221,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/CHECKS.json",
+      "sha256": "4d4feb8dc4d99672c879009b34704d5cd9c5e747b264f7ffbe520a281f094699",
+      "git_blob": "c43341ac49c4265cc1ab041f6283deff744e7ec7",
+      "bytes": 1127,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/PREFLIGHT.json",
+      "sha256": "468031871787ce320ee2d74a239f3c4491f3448efe86fafb4267ab1d5e07876e",
+      "git_blob": "019364ecc3d5d3a053968c8a54f8fd6395bdbd59",
+      "bytes": 554,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/INCLUSION.json",
+      "sha256": "df880712ece03e98bf304d6adc321e9340b1ed103ad2a99b4c2b118d62c17507",
+      "git_blob": "2c865fbedfb59011d9b4490a7da27e7070ef06be",
+      "bytes": 2249,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-183-c6d4_REPLACEMENT_REVIEW.md",
+      "sha256": "99c6d5981601c5d8f40a6939a4b0f272d95df9a13826cfaf6628c532d72e6c10",
+      "git_blob": "74cc5ac43d4181c0d6d52eb6473c2cfefcc09f8f",
+      "bytes": 2692,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-183-c6d4_CE-R183-RECOVERY-PREPARATION.md",
+      "sha256": "7f6dd68a84547fb618da6bc57363cdae1e15e3ec1d3e87e3f03b171c0d7eb5cd",
+      "git_blob": "ee7807e7a0af4c987fbdf4d69bdde76c715d9e67",
+      "bytes": 4304,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "3d34501471425d7619b9b18d4aa4eb3d1b38d371ec1b643fea258448ff8fca8d",
+      "git_blob": "96379d4b58912283073db1033f2b4534351e914d",
+      "bytes": 230791,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "6ee25e48bdf508a5cfa31a40f9a8ac11b59f2e84ca4ed78c4f2da62f830b7d66",
+      "git_blob": "c03fcc1eaea7ad696383c66e6011711f53d2067b",
+      "bytes": 87180,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "0bcff37e4ee3d067703241e4ef90603e7fdab94676c75598653bc16e9082b296",
+      "git_blob": "aa160acb8833da7cc69d6941bb8b6c0148a1fdc8",
+      "bytes": 51276,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "f69091ea599e873f191d03524c0610b2e1715f867df826b15375df8b9b7b403c",
+      "git_blob": "70d9401e6a827163a3ad18ef93539f7bc421f990",
+      "bytes": 7337,
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "7abf365ed2360e66c4da50e68823c666098147005d20f78a71a614d748fe4628",
+      "git_blob": "bef853416ae4076affb900557d3b1ff8fdd2a612",
+      "bytes": 19191,
+      "full_bytes_match": true,
+      "readback": true
+    }
+  ],
+  "limit": "Named neutral files only; no private archive or replacement-Mac recovery proof."
+}

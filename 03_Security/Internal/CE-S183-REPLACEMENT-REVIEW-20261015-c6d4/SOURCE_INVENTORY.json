@@ -1,0 +1,152 @@
+{
+  "task": "CE-S183-REPLACEMENT-REVIEW-20261015-c6d4",
+  "inspection": "static file bytes and AST only; no app import/start",
+  "base": "a4fd28c6ec26d1becc6bb80e5caae7c06d23a63d",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+      "size": 30839,
+      "sha256": "8eb938b8735d109ff8c9b6b2018ed6d641f4299bae03fed708cf33aa80371173",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py",
+      "size": 20772,
+      "sha256": "84ed202fd692f95021080218417819b851af21a9c20a3322cf13fc03d06682f6",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/policies.py",
+      "size": 3994,
+      "sha256": "ceae94fd4cc04786f368de1995519244623182ec88673685a7ae9bd395e61d99",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/collaboration.py",
+      "size": 20586,
+      "sha256": "05b7f102b5cca1d57c2d3b4ec6bb4b6c059420383648765f8adca5645cefdcb3",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py",
+      "size": 51346,
+      "sha256": "faf9723d8c29158d4bca0637a3acd6cf8245174014364d78b371474e0f2067e2",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/full-questions.json",
+      "size": 37325,
+      "sha256": "1e4d2fbde47fadb6a220ff9f13f65b6fee9eb1092161eb26d09d3763bb9c2221",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_HERE.html",
+      "size": 2176,
+      "sha256": "1d0f32f455866d5728b21b33a48ec7cc4d09c81d771de72c51036a341a71d398",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html",
+      "size": 2300,
+      "sha256": "68e19aa2b0a20da9f97b58147b9f82f58a4c66e2cd3ebdf651ee527684d8d846",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+      "size": 77770,
+      "sha256": "9bb70083b63a0705a976240000b4ed79966b5933a225b29e7375ab76639ec9fa",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
+      "size": 22454,
+      "sha256": "d961be5d6db4e2763acf77cf7841eceb6cb585f2c9a25d8c3eb47b2c075b245f",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/reopen.js",
+      "size": 966,
+      "sha256": "43c55dc63f3e8c4986e7281af5f76f0924ff718cdfa5d549ae01642b1fe37832",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "core or referenced asset",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/assets/clarity-engine-logo.png",
+      "size": 598811,
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da",
+      "remote_present": false,
+      "remote_bytes_match": false,
+      "role": "core or referenced asset",
+      "copy_clearance": "unresolved artwork redistribution"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/launch.py",
+      "size": 6654,
+      "sha256": "053d2567eaaa3291e4ad8f4ff13646a5fe1df528cdff99011f7830e33af54900",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "launcher",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_LOCAL.command",
+      "size": 427,
+      "sha256": "b37cb692d67c4d58684f0e975d77031abf7a959df54f3a7b5de4b58c39cc9d49",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "launcher",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command",
+      "size": 433,
+      "sha256": "67e609406752f06b060f128339609400dc314dc229388e3b6a7f702bedadd589",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "launcher",
+      "copy_clearance": "candidate only; no app package copied"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Tests/neutral-record.json",
+      "size": 19433,
+      "sha256": "1a32f916c1af9c0e6732750f97dd50d0b799c7f11bb2436adbe73b82688161b9",
+      "remote_present": true,
+      "remote_bytes_match": true,
+      "role": "optional walkthrough fixture",
+      "copy_clearance": "candidate only; no app package copied"
+    }
+  ],
+  "source_set_sha256": "68a354a536cb18aa38c9716f2c3fec690cdd1cd0bd2a26545ad3392624d974d3"
+}
