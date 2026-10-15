@@ -1,0 +1,98 @@
+{
+  "content_commit": "13a24257a5cdbc7cdf121f1010fab895ca6d81f4",
+  "branch": "codex/local-preparation-20261015-e7c2",
+  "verified_at_utc": "2026-10-15T01:42:17.945462+00:00",
+  "remote_exact_match": true,
+  "fresh_network_clone": true,
+  "all_named_files_restored_and_read_back": true,
+  "included_paths": [
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT.md",
+      "bytes": 3570,
+      "sha256": "b219141550d61dd125e8c4588a8a6e896a151dae5bd9004865c0dce0ebcf0f00",
+      "git_blob": "7c426dd3958a93c5ade4f3e0a9e4de6fe913d143",
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/BACKGROUND.md",
+      "bytes": 6477,
+      "sha256": "bf1807a3f6d0a94dcc08d0ac6344d07f28d1306912bcc7e4073ed2af706cf86c",
+      "git_blob": "aff3e1c8b48116b15eae047d1d8cbebb2d280edd",
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/CHECKS.json",
+      "bytes": 1937,
+      "sha256": "8cb95004a4392325a624be83c5a049efc2fb63b4adb598751efe3d6f56f37864",
+      "git_blob": "7344cd5159672aae2ed9d3d2be2498f6a1169bb3",
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/PREFLIGHT.json",
+      "bytes": 555,
+      "sha256": "629fc53cd48a7b44f0985a4e67b5b5396979fa08a38cbdeaacc8d10c93b3418b",
+      "git_blob": "e6a69cbf2bd235a24236c1a05d334d0a9dcf8fc4",
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/INCLUSION.json",
+      "bytes": 2126,
+      "sha256": "95793534e396b3895d3d9111d801542bbe85befb1309419c26a59b2d73b461f1",
+      "git_blob": "c40561e4a88386cbff39526ab723032bd28582aa",
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-180-e7c2_LOCAL_PREPARATION.md",
+      "bytes": 5486,
+      "sha256": "871c0eb85c96b19967f96c733efcadb9f97eac0b1f7b0708e915c39445913016",
+      "git_blob": "e9d0ee703bae67451943af4c4e88752b9bf447d6",
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-180-e7c2_CE-R180-ARCHIVE-VERIFICATION.md",
+      "bytes": 5164,
+      "sha256": "6c2847b4cf1001a729a58c6968fa327529976fe5ecb0466b087adee32d91fb4a",
+      "git_blob": "c18fdce2da65c9594dd3df623f599e55849e1414",
+      "readback": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 215485,
+      "sha256": "320df104e2f27eefecf1d4ac951df4ee120bd6607aa27b1730b68ec5d2b52703",
+      "git_blob": "dedc9c4759489918b47fcd2c0e61744086361ab8",
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 78900,
+      "sha256": "71533318b8d58e8be2fba215b59166329c895ce98def7614e60f1617d65d056c",
+      "git_blob": "8b4a1f0a37704c3b86c10cade7486f0db2043a9e",
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 47254,
+      "sha256": "c7f749ab74be629cb24157c63c2cc99628a5c6088f45722a813aba606082c826",
+      "git_blob": "03280ab6964646712d1624fd1eebf1f8f8b3b351",
+      "readback": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes": 14714,
+      "sha256": "4580b38dbccc97d526014d2069fa4f6a61c2670f71ad7dad4a68b983d80ad422",
+      "git_blob": "bbb2a0259295df568fccebd745c481188e277907",
+      "readback": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 6549,
+      "sha256": "93fe41919e2f76e2cabe7468d087fa3b596f0b5e47bcc09729445156067f06b7",
+      "git_blob": "b9c57fe4ab294524038021304b5b551eed5614c0",
+      "readback": "PASS"
+    }
+  ],
+  "pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/46",
+  "merged": false,
+  "private_payload_or_evidence_saved": false,
+  "scope": "Twelve neutral authored/documentation/guide/handover files only; not a complete backup."
+}
