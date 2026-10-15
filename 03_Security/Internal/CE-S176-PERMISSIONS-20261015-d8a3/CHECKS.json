@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "order": [
+    "loose ZIP to 0600",
+    "parent to 0700"
+  ],
+  "exactly_two_modes_changed": true,
+  "owner_access_retained": true,
+  "all_file_bytes_unchanged": true,
+  "all_ownership_acl_flags_identity_unchanged": true,
+  "inner_modes_unchanged_except_approved_zip": true,
+  "inventory_unchanged": true,
+  "files_checked": 44,
+  "directories_checked": 8,
+  "other_account_login_test": false,
+  "encryption_or_transfer": false,
+  "at_utc": "2026-10-15T00:03:54.470029+00:00"
+}

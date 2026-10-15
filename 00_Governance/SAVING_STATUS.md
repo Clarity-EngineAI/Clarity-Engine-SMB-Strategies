@@ -1,5 +1,15 @@
 # Clarity Engine saving status
 
+## S176 permission correction | 15 October 2026
+
+Content commit `174ee2bbe17ed7266d7646b5a209ff425fe9f724` verified 2026-10-15T00:06:59.201964+00:00; all eleven named neutral files restored/read back and match. [Private draft PR 42](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/42), no merge. Receipt `03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final three-path receipt-record commit follows; final identifier/proof in chat and protected evidence, no third commit.
+
+Both expressly approved permission changes complete and verified. D-SAVE-130-3f82 covers only the named neutral records in `03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/INCLUSION.json`. Sole saver/shared writer CE-S176-PERMISSIONS-20261015-d8a3; exclusive owned lock; isolated codex/permission-correction-20261015-d8a3 branch from live-verified S175 final 9ac531f7d09e5e0f66903d209ea99a5afdff0201. One content plus one final receipt commit, no merge. Actual result in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification. Prior S175 sequence complete; pending wording below is historical.
+
+Dated remainder: full historical manifest/pointer/index, protected evidence/exact private routes/client/practice records/keys/passwords/archives/runtime/vendor/uncertain-rights/unrelated website/mixed backlog remain local. Scoped saving is not complete backup or independent recovery. No new broad periodic exercise due today. Repository private, Pages off, hooks/workflows/deployments absent; installation inventory unavailable without access expansion. Next: private-package scope review only.
+
+## Preserved S175 and earlier saving records
+
 ## S175 exact protection review | 15 October 2026
 
 Content commit `3bf86218f47ea2da5011cf0c4d107222d2a46975` verified 2026-10-14T23:56:11.307567+00:00; all eleven named neutral files restored/read back and match. [Private draft PR 41](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/41), no merge. Receipt `03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final three-file receipt-record commit follows; final identifier/proof in chat and protected local evidence, no third commit. Review complete; exact correction still awaits Brad's decision. Installation inventory HTTP 403, no access expansion.
