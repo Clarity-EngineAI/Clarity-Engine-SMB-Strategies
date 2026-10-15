@@ -92,17 +92,19 @@ You confirm that your master password and recovery code are recorded and stored 
 
 - **Do this:** Read the [completed local archive check](../../03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT_B.md). Your approved nine-file local preparation, encryption and extraction checks are complete. Keep the verified local archive and every original.
 - **Check this:** Blank and wrong passwords hid the inner filenames. Your correct password recovered all nine files exactly, including the contents list. Both local archive copies match. The new folders/files allow only your Mac account; Keka has only the two specifically approved new folder grants in addition to its earlier trial access.
-- **Expected result:** A checked local archive is ready for an exact transfer review. Card and Drive transfers still need separate approval and later copied/downloaded byte comparisons. Wider app/device/account recovery remains unproven.
+- **Expected result:** The local archive and both approved transfers have passed their checks. The card copy and protected Drive download match the original. Wider app/device/account recovery remains unproven.
 
 Your fresh archive password is saved in Bitwarden and you retrieved that entry on the trusted second device. Bitwarden is set up on two Macs and one Windows computer, and you know the master password. These checks are recorded; the helper must not repeat them unless you report a change. The helper did not read the password and cleared Keka's temporary password boxes after checking.
 
 ### Review the exact transfer destinations
 
-- **Do this:** Read the [transfer check](../../03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/RESULT.md), then have the helper show the exact protected transfer proposal on this Mac. Choose both copies, card only, Drive only, or hold.
-- **Check this:** The card's saved identity matches the earlier trial; its label has changed and it has about 63.8 GB free. Drive's destination and parent show Restricted and only you as owner. The parent has limited access on. The new file/folder names are available. These checks can change, so repeat them immediately before an approved transfer.
-- **Expected result:** A clear decision for one named encrypted archive and exact destination(s). Nothing transfers until you approve. Afterwards, compare the complete card copy and a protected Drive download with the original, and check the uploaded item's access. Keep every original and earlier copy. Losing the app, Mac or account still needs a separate recovery check.
+- **Do this:** Read the [completed transfer checks](../../03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/RESULT.md). Both copies you approved are complete. Keep the originals and earlier copies; keep the archive password separately in Bitwarden.
+- **Check this:** The card copy and file downloaded from Drive match every original byte. The card is safely ejected. Drive's actual uploaded item, folder and limited-access parent show Restricted, with only you listed as owner. The checked download is in the agreed protected folder and allows only your Mac account.
+- **Expected result:** Two checked copies of this archive. This proves the copies match; losing the app, Mac or Google account still needs a separate recovery check.
 
-The exact paths, Drive account and verification folder stay in the protected local proposal. The password stays separately in Bitwarden. No new Keka access or repeat password test is needed just to compare copied files.
+For a later separately approved copy, choose **File upload**, select only the named archive and wait for completion. Check the actual uploaded file's access. To check its download, use that item's own page if the folder download fails. Choose **Save as**, select the exact agreed protected folder and check the filename before **Save**. If either is wrong, stop before saving. Ask the helper to check the actual saved path and complete file contents before relying on it. No wider browser or Keka access is needed for this completed comparison.
+
+The exact paths, Drive account, new item link and verification folder stay in protected local evidence. A duplicate unsaved browser download choice was left after the retry; do not save it elsewhere. Your agreed targets remain at most one working session lost, replacement-Mac recovery within one day and the latest two checked copies. Do not remove old copies without the required authority.
 
 [Back to main menu](../../USER_GUIDE.md)
 

@@ -1,5 +1,27 @@
 # Project context and source map
 
+## Current S182 approved transfers verified
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.88 REVIEW; context v1.85. Task CE-S182-TRANSFER-20261015-b4e7 COMPLETE for both approved transfers and copy/download verification. Asset CE-TRANSFER-182 v1.0 Review. D-TRANSFER-182-b4e7 records Brad's direct approval of both exact S181 transfers and their checks; action scope Approved, no master/client release inferred.
+
+The 9,375-byte encrypted archive copied to the exact new card folder without overwrite. Full bytes, size and SHA-256 match the unchanged source. Same card volume/reader identity checked; copy flushed, card safely ejected and unmounted. Drive upload completed in the exact existing folder; uploaded item, destination and limited-access parent show Restricted and only Brad as owner. Direct download into the named protected new folder matches every source byte and fingerprint; folder 0700, file 0600. All originals and earlier copies preserved. No password viewed, new extraction, app start, sharing/settings change, formatting or deletion.
+
+Drive's folder download twice returned “Can't download file”. The actual uploaded item's own download page succeeded. Its encrypted-archive scan notice was expected for this approved local archive. Native Save as was checked before saving to the exact authorised path. A duplicate unsaved browser download prompt remains; no duplicate local save is claimed. No browser extension permission expanded.
+
+One next task: Review the replacement-Mac recovery plan, using the settled loss/time/retention choices, before proposing a bounded independent recovery rehearsal. Review only until separately agreed execution scope. Full app/device/account-loss recovery and real-client release remain held. Settled targets: maximum one working session lost, one-day replacement-Mac recovery, latest two checked copies; preserve the earlier planning interpretation and separate 30-minute same-Mac target. These transfers prove archive copy integrity, not the wider recovery target.
+
+Evidence and changed-file scope: `03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/RESULT.md`, BACKGROUND.md, CHECKS.json and INCLUSION.json. Actual private item link, exact paths/access/screenshots/card identity/fingerprints and raw checks remain in protected `03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/local-evidence/`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-182-b4e7_TRANSFER_VERIFIED.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-182-b4e7_CE-R182-REPLACEMENT-MAC-REVIEW.md`.
+
+D-SAVE-130-3f82 applies to eligible neutral outputs/guide/handover deltas on codex/approved-transfers-20261015-b4e7, isolated from main; one content plus one receipt commit, no merge. Actual save result belongs in `03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json, with protected final proof. Historical manifest/pointer/index, all private/archive/client/practice/key/password/runtime/vendor/uncertain-rights/unrelated website/mixed exclusions stay local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review app rebuild and replacement-Mac recovery dependencies without repeating completed copy or password checks.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S181 and earlier records
+
 ## Current S181 exact transfer destinations checked
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.87 REVIEW; context v1.84. Task CE-S181-TRANSFER-REVIEW-20261015-f9a2: bounded read-only review COMPLETE; card/Drive transfers AWAITING BRAD. Asset CE-TRANSFER-181 v1.0 Review. D-TRANSFERREVIEW-181-f9a2 covers this review only. Existing S180 local nine-file/archive/custody/access approvals remain settled.
@@ -908,7 +930,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S181 above, `03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/RESULT.md`, BACKGROUND.md, CHECKS.json and CE-R181 prompt/checkpoint. Exact destinations/access review COMPLETE; transfers AWAITING BRAD. Show protected local-evidence/PRIVATE_TRANSFER_PROPOSAL.md before decision. Card identity matches; destination and parent Restricted/sole Brad owner, limited-access parent; no transfer. Pending approval means review only. Preserve settled nine-file/archive/custody/Keka decisions; later authorised copy/download byte comparisons and uploaded-item access checks required. Wider recovery/client release held. Review eligible S180B continuation with this new finite save sequence.
+Use Current S182 above, `03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/RESULT.md`, BACKGROUND.md, CHECKS.json and CE-R182 prompt/checkpoint. Both approved archive transfers and copy/download checks COMPLETE under D-TRANSFER-182-b4e7. Card byte comparison and safe eject passed; uploaded item and destination/limited-access parent Restricted with sole displayed Brad owner; direct protected download matches complete source bytes. Exact private routes/item link/screenshots remain in protected S182 local-evidence and S181 proposal. One next task: Review the replacement-Mac recovery plan, using the settled loss/time/retention choices, before proposing a bounded independent recovery rehearsal. Review only; no app start, extraction, new permissions, deletion, settings change or client release. Preserve settled nine-file/archive/password/Keka/custody decisions and maximum one working session lost, one-day replacement-Mac target, latest two checked copies and existing 30-minute same-Mac target. The earlier 24 elapsed-hour interpretation is a planning assumption, not a guarantee.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

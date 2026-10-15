@@ -1,5 +1,13 @@
 # Clarity Engine saving status
 
+## S182 approved transfers | 15 October 2026
+
+Both exact transfers/checks COMPLETE under D-TRANSFER-182-b4e7. D-SAVE-130-3f82 covers only reviewed neutral S182 results, guide/shared deltas and handover files in INCLUSION.json. Sole saver/shared writer CE-S182-TRANSFER-20261015-b4e7; exclusive lock; isolated codex/approved-transfers-20261015-b4e7 from freshly verified S181 final 84ca781d9480d0c41bce8269cebcb19a34b70d78. Private repository, Pages off, no active local or repository hooks/workflows/deployments checked. Installation inventory not refreshed; previous unavailable result preserved; no access expansion. One content plus one receipt commit, no merge. Actual result `03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json, protected final proof.
+
+Dated remainder: full historical manifest/pointer/index; exact routes/item links/access/account/card identifiers/fingerprints/screenshots/raw evidence; all private payload/archives/extracted/client/practice/key/password/runtime/vendor/uncertain-rights/unrelated website/mixed exclusions. The named encrypted archive now has verified card and Restricted Drive copies, but excluded project material is not covered. Scoped saving is not complete backup. No new broad periodic recovery exercise due today. One next task: Review the replacement-Mac recovery plan, using the settled loss/time/retention choices, before proposing a bounded independent recovery rehearsal. Review only.
+
+## Preserved S181 and earlier saving records
+
 S181 content save verified: `0ec757c2221e292adfa7dd9f7a8c595b26f4daca` at 2026-10-15T02:20:26.667072+00:00; all nineteen named neutral files restored/read back and matched by complete bytes, SHA-256 and Git blobs. [Private draft PR 47](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/47) open, no merge. Receipt `03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/SAVE_RECEIPT.md`. Eligible S180B queue included in this new finite sequence. One final three-path record commit ends the save; exact final identifier/proof belongs in chat/protected evidence, no third commit. Historical navigation/private/archive/client/mixed exclusions remain local. Scoped saving is not complete backup. One next task: Brad reviews exact protected proposal and decides; no card/Drive transfer.
 
 ## S181 transfer review and S180B continuation | 15 October 2026
