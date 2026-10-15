@@ -1,5 +1,15 @@
 # Clarity Engine saving status
 
+## S178 client-folder scope | 15 October 2026
+
+Content `0196e90475c7416abb583ccf911cf00f6acc9ee1` verified 2026-10-15T01:05:49.843445+00:00; all twelve named neutral files restored/read back from a fresh GitHub clone and matched. [Private draft PR 44](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/44), no merge. Receipt `03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/SAVE_RECEIPT.md`; REMOTE_VERIFICATION.json. One final three-path receipt commit follows; final identifier/proof belongs in chat and protected evidence. No third commit.
+
+Local scope documentation complete; original eight-file selection accepted and Brad's variable per-client requirement recorded. Eligible neutral documentation/guide/handover paths in `03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/INCLUSION.json`; actual results in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification. D-SAVE-130-3f82; sole saver/shared writer CE-S178-OUTPUT-COVERAGE-20261015-ae61; exclusive lock; isolated codex/client-folder-scope-20261015-ae61 branch from live-verified S177 final be1aaad33b110286c71050950a278422559b5f84. One content plus one receipt commit, no merge.
+
+Dated remainder: full historical manifest/pointer/index; protected/private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material remains local. No private inventory or recovery copy created. Scoped saving is not complete backup. No periodic broader recovery exercise newly due today. Fresh account/private repo/Pages off/no local or repository hooks/workflows/deployments and base tip checked. Installation inventory remains unavailable without expanded access per S177; not rechecked, no access expansion. Five shared starting baselines matched S177. Next: bounded read-only inventory and final local preparation proposal; actual private preparation/transfer held.
+
+## Preserved S177 saving records
+
 ## S177 private-package scope review | 15 October 2026
 
 Content commit `1be794cda72d763c5dfa9ad901880854e2aa0f6b` verified 2026-10-15T00:33:00.270928+00:00; all eleven named neutral files restored/read back and match. [Private draft PR 43](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/43), no merge. Receipt `03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/SAVE_RECEIPT.md`; verification REMOTE_VERIFICATION.json. One final three-path receipt-record commit follows; final identifier/proof in chat and protected evidence. No third commit.

@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current S178 client-folder recovery scope
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.83 REVIEW; context v1.80. Task CE-S178-OUTPUT-COVERAGE-20261015-ae61 COMPLETE for scope documentation. Asset CE-COVERAGE-178 v1.0 Review. D-PACKAGESCOPE-178-ae61 accepts S177's eight-file starting selection. D-CLIENTFOLDERSCOPE-178-ae61 records Brad's current requirement: whatever is needed in each client's folder. This supersedes a fixed eight-file limit and an outputs-only addition. It does not approve a master standard, private package preparation, transfer or implementation of every named solution.
+
+Coverage includes needed saved form records, notes, diagrams and matching text, reports, plans, proposals, signed agreements, custom instructions, brand voice, /commands, handover/support and other client-specific files when present. Current form source produces reports/diagrams; no custom-instruction/voice/command generator was found. Complete records do not preserve external edited files. Actual expanded private inventory remains unchecked; no private output/package/folder created, app started, permissions changed or transfer performed.
+
+One next task: check the revised client-folder recovery scope through a bounded read-only inventory of the protected folders associated with the two already selected records. Identify actual necessary files, gaps and exclusions before a local preparation decision. Read-only follow-up is limited to the previously selected protected records and their associated folders; stop for mixed-client material or unclear paths. Copying and preparation still require applicable authority. Do not ask again whether needed diagrams, outputs, plans, proposals and agreements belong in scope. Source closure, protected preparation/extraction, fresh archive-password custody and exact transfer checks/authority remain separate. Full app/account/device-loss recovery and real-client release remain held.
+
+Read `03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/COVERAGE.md`; authority and source checks in BACKGROUND.md and CHECKS.json. Original S177 scope remains preserved. Private source routes remain in the existing protected S174/S177 records, outside neutral outputs. No repeated database/password/card/Drive/restore checks merely for scope review.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-178-ae61_CLIENT_FOLDER_SCOPE.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-178-ae61_CE-R178-CLIENT-FOLDER.md`. Named changed/save-eligible paths and exclusions: `03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/INCLUSION.json`. Routine saving uses D-SAVE-130-3f82, one content plus one receipt commit, no merge. Actual result belongs in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification. Full historical manifest/pointer/index, protected/private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material remains local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check the variable client-folder scope and inventory/preparation authority while preserving private-data and recovery boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S177 and earlier records
+
 ## Current S177 private-package scope review
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.82 REVIEW; context v1.79. Task CE-S177-PACKAGE-SCOPE-20261015-e5b7: review COMPLETE; package decision AWAITING BRAD. Asset CE-PACKAGESCOPE-177 v1.0 Review. D-PACKAGEREVIEW-177-e5b7 records Brad's current review-only instruction. No creation, encryption, extraction, transfer, settings/access change or master-standard approval inferred. S176's two approved permission changes and S173 custody reports remain complete.
@@ -800,7 +820,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S177 above, `03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/PACKAGE_SCOPE.md`, BACKGROUND.md, CHECKS.json and CE-R177 prompt/checkpoint. Review is complete; Brad decides the eight-file scope and bounded local preparation proposal. Creation/transfer not authorised. Reuse S176 protection and S173 custody results; new archive password, fresh source/extraction checks and exact transfer destinations remain gates. Private routes stay local-only.
+Use Current S178 above, `03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/COVERAGE.md`, BACKGROUND.md, CHECKS.json and CE-R178 prompt/checkpoint. Eight-file starting selection accepted; Brad requires whatever is needed in each client folder, including outputs, diagrams, plans, proposals and signed agreements when present. This is a scope-documentation change, not private preparation/transfer authority. Next: bounded read-only actual-file inventory and final local preparation proposal. Do not request the category requirement again. Reuse S176 protection and S173 custody results; fresh source/password/access and exact transfer gates remain. Private routes stay local-only.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

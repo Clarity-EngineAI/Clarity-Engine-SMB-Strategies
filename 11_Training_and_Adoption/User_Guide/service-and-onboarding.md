@@ -90,13 +90,13 @@ Your plan covers complete client records and a separate app recovery plan. You a
 
 You confirm that your master password and recovery code are recorded and stored separately. Together with your earlier account/second-device access, enabled two-step login and independent email reports, this completes the basic Bitwarden custody check. Full recovery after device/account loss remains untested.
 
-- **Do this:** Read the [eight-file package scope](../../03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/PACKAGE_SCOPE.md). Decide which files to include and whether to authorise the described local preparation.
-- **Check this:** Five files already exist; three supporting files must be written and checked. The archive password must be new, held privately and retrievable from the trusted second device. Keep passwords out of chat.
-- **Expected result:** An agreed boundary before any private copying. File-list acceptance alone does not authorise creation. Card/Drive transfers need exact destination checks and separate authority. The [two protection changes](../../03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/RESULT.md) remain complete; current destination/password checks and replacement-Mac recovery remain outstanding.
+- **Do this:** Read the [client-folder recovery scope](../../03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/COVERAGE.md). Keep whatever is needed for that client's agreed work: saved answers, diagrams and matching text, plans, proposals, signed agreements, instructions and other solution files. Clients can need different files.
+- **Check this:** The eight-file starting selection is accepted, but it is not a permanent limit. The helper must identify actual files, missing items and exclusions before preparing a copy. Saved answers do not preserve separate finished files or later edits. The current form makes reports and diagrams; custom instructions, brand voice and `/commands` are not current generator outputs.
+- **Expected result:** A complete, checked list for that client's recovery copy. The proposed next step is a read-only inventory of the existing protected folders for the two selected records. Package creation and card/Drive transfers still need their separate decisions and checks. Keep a new archive password private and separately retrievable; the completed protection/custody checks remain recorded.
 
 [How to identify and record the recovery items](../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md).
 
-A copy after every session is the starting method for the accepted loss limit. The exact file list, protected extraction area and private transfers need a separate decision. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
+A copy after every session is the starting method for the accepted loss limit. The client-folder requirement is agreed. Actual file selection, protected extraction and private preparation/transfers still need their applicable checks and decisions. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
 
 [Back to main menu](../../USER_GUIDE.md)
 
