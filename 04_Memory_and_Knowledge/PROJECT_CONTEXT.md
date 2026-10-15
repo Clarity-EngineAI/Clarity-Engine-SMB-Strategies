@@ -1,5 +1,23 @@
 # Project context and source map
 
+## Current S188 continuation: remaining output quality
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.95 REVIEW; context v1.92. Task CE-S188-NEUTRAL-QUALITY-20261015-f2c6 IN PROGRESS: direct SVG visual evidence pending. Asset CE-NEUTRALQUALITY-188 v1.1 Review. D-UNTIMED-188-f2c6 covers these neutral checks without a duration cap; original elapsed unknown, no timed pass.
+
+Completed evidence reconciled: saved 36 True/no failures/closure True/Python 3.15.0; prior exact-source service zero processes/no PIDs; all eight outputs present; Brad's 34-page discovery inspection; exact HTML/JSON text/background/eight-SVG parity. These target checks were not repeated. Six supplied remaining files now inspected; all five indexes/listed members/read-me/matching text checked. All narrative text and diagram labels match within declared scope; all eight PNG and PDF diagram panels layout Pass. Workflow PDF all 25 pages reviewed; HTML and both PDF narratives readability Fail. PDFs omit the separate HTML/JSON background by design and put diagrams first; standalone background reference unresolved. Raw files/screenshots remain protected local-only.
+
+One next task: review all eight direct SVG visual results and the recorded output failures. SVG XML/content Pass; direct browser opening/rendering Not checked due existing local-file policy. Operator question pending; no answer assumed. Do not repeat completed results. Correction/private recovery remain separate scopes requiring explicit authority; no helper rerun, service start, repair, installation, settings/access change, overwrite or deletion performed.
+
+Outputs: `03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-15-a9d7/RESULTS.md`, OUTPUT_MATRIX.json, CHECKS.json and INCLUSION.json in the same unique stage. Evidence/limits and changed paths there. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-188-a9d7_OUTPUT_QUALITY.md`; prompt `00_Governance/Sessions/Prompts/2026-10-15-188-a9d7_CE-R188-SVG-REVIEW.md`. Guide/menu and CE-136-03 aligned. Routine saving: new finite continuation branch from verified S188 final; one content plus one receipt commit. Actual result belongs in the stage's SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Historical navigation/raw/generated/private/runtime/unrelated/mixed remainder local; scoped save is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the remaining SVG evidence and review output failures while preserving the private recovery gate.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S188 initial handover
+
 ## Current S188 neutral checks without a time cap
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.94 REVIEW; context v1.91. Task CE-S188-NEUTRAL-QUALITY-20261015-f2c6 IN PROGRESS, awaiting target readback. CE-NEUTRALQUALITY-188 v1.0 Review. D-UNTIMED-188-f2c6 records Brad's direct removal of the duration cap and instruction to check everything in the remaining neutral preparation. This supersedes S187's proposed ten-minute gate; no repeated continuation approval. Original duration remains unknown; no timed pass.
@@ -1046,7 +1064,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S188 above and `03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/REVIEW_AND_AUTHORITY.md`, CHECK_SEQUENCE.md and CHECKS.json, plus CE-R188 checkpoint/prompt. D-UNTIMED-188-f2c6 authorises remaining neutral checks without a time cap. One next task: read saved CHECKS, establish current task-service closure and inspect every generated neutral format/panel. PDF readability FAIL; target readback pending. No repeated continuation approval; no PDF repair or private recovery authority inferred.
+Use Current S188 continuation above and `03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-15-a9d7/RESULTS.md`, OUTPUT_MATRIX.json and CHECKS.json in that stage, plus CE-R188-a9d7 checkpoint/prompt. Saved results/process/inventory/discovery-page and content checks are complete; do not repeat them. One next task: review the eight SVG visual results and output failures. Direct SVG rendering Not checked; HTML/PDF readability Fail. D-UNTIMED-188-f2c6 remains active; repair/private recovery separate.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

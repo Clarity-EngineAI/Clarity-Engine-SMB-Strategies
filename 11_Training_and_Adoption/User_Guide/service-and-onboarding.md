@@ -110,15 +110,13 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-Continue the remaining neutral checks without a time limit. The helper reported 36 checks passed, but the saved results still need reading back. PDF formatting is hard to read. All output formats and the current test service need checking.
+The saved results show 36 checks passed. The recorded service check found no task service running. All expected files are present. Report text agrees across the supplied formats, and the PNG/PDF diagram layouts are readable. HTML and PDF narrative formatting still fails.
 
-- **Do this:** Follow [the check sequence](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/CHECK_SEQUENCE.md), starting with the saved results. We will go one step at a time.
-- **Check this:** Read the results, confirm the test service has closed, then inspect every existing neutral report and diagram. Keep the original files. Review any failed check or unexpected prompt before a correction.
-- **Expected result:** A clear Pass, Fail or Not checked for each output. File opening and automatic success do not establish readability.
+- **Do this:** Review the eight SVG panels and report any unreadable labels, missing arrows, overlap, cut-off text or wrong Te Kāinga macrons. Use existing extracted files if available; otherwise follow [the safe check sequence](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/CHECK_SEQUENCE.md). Keep the ZIP originals.
+- **Check this:** Check every panel. A readable PNG or PDF does not prove the SVG opens and looks right. Do not repeat the completed saved-results, service, file-list or discovery-page checks.
+- **Expected result:** A separate Pass, Fail or Not checked for SVG opening and appearance. Then review the [output findings](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-15-a9d7/RESULTS.md) before agreeing a correction or private recovery step.
 
-Brad has authorised this continuation without a time cap. No further continuation approval is needed. PDF repair and private recovery remain separate steps. The original elapsed duration remains unknown; there is no timed recovery pass.
-
-[Results and background](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/REVIEW_AND_AUTHORITY.md).
+This neutral continuation has no time cap. Repair and private recovery need their own agreed scope. The original elapsed duration is unknown; there is no timed recovery pass.
 
 [Back to main menu](../../USER_GUIDE.md)
 

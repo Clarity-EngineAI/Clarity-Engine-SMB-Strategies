@@ -16,7 +16,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
   - [Read the completed harmless Windows card check and remaining recovery limits](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-card-on-mac-and-windows)
   - [Read the checked local recovery archive result](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#choose-private-copy-contents-and-password-recovery)
   - [Read the completed card and Drive copy checks](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-the-exact-transfer-destinations)
-  - [Check all neutral outputs](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-replacement-mac-recovery)
+  - [Review remaining SVG panels and output findings](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-replacement-mac-recovery)
   - [Enter the recovery archive password in Keka](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#enter-the-recovery-archive-password-in-keka)
   - [Save the form’s files in the correct client folder](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#save-the-forms-files-in-the-client-folder)
 - [Open and use the discovery form](11_Training_and_Adoption/User_Guide/discovery-form.md)

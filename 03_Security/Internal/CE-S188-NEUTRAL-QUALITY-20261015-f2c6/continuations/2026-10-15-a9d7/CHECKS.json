@@ -1,0 +1,54 @@
+{
+  "task": "CE-S188-NEUTRAL-QUALITY-20261015-f2c6",
+  "continuation": "2026-10-15-a9d7",
+  "asset_status": "Review",
+  "previous_completed_checks_retained": {
+    "saved_results": "Pass: Brad supplied 36 actual True, no failed checks, safe_shutdown/service_closed True, Python 3.15.0",
+    "current_exact_source_service": "Pass: operator supplied zero processes/no PIDs at prior recorded check; not rechecked now or a continuous claim",
+    "eight_expected_outputs": "Pass: operator-confirmed; all six remaining files now supplied",
+    "discovery_pdf_all_page_review": "Pass for operator coverage of 34 pages; visual quality Fail",
+    "html_json_exact_comparison": "Pass for all eight prior checks; not repeated"
+  },
+  "new_checks": {
+    "six_input_copies_exact": true,
+    "five_zip_crc_and_index_coverage": true,
+    "all_five_matching_texts_exact": true,
+    "all_readmes_exact": true,
+    "all_sixteen_svg_panels_exact_json_and_xml": true,
+    "all_eight_png_panels_decoded": true,
+    "both_pdf_narratives_exact_whitespace_normalised": true,
+    "all_sixteen_pdf_diagram_page_texts_exact_svg": true,
+    "eight_pdf_diagram_page_renders_identical": true,
+    "both_pdfs_full_font_notice_metadata": true,
+    "alias_panels_byte_identical": true
+  },
+  "acceptance": {
+    "png_diagram_layout": "Pass: eight of eight inspected",
+    "pdf_diagram_layout": "Pass: eight diagram pages; discovery identical",
+    "workflow_pdf_narrative": "Fail: all 17 pages inspected; flat styling and split headings",
+    "discovery_pdf_narrative": "Fail: prior 26 narrative pages operator review retained",
+    "html_narrative": "Fail: prior screenshot/operator evidence retained",
+    "svg_direct_rendering": "Not checked: eight panels, plus identical alias",
+    "client_facing_internal_ids": "Fail: visible task/connection/field IDs remain",
+    "full_background_coverage_in_pdfs": "Fail for full HTML/JSON coverage; expected export scope difference, not corruption"
+  },
+  "limits": [
+    "Direct rendered SVG/native browser opening for all eight panels and byte-identical zip alias",
+    "Independent whole HTML rendering; browser local-file policy respected",
+    "Target Archive Utility extraction/native Preview opening; local parser/Poppler methods do not prove target app behaviour",
+    "Original database/source-answer correctness, participant trial, timed recovery, whole-device security, private recovery"
+  ],
+  "authority": "D-UNTIMED-188-f2c6; D-SAVE-130-3f82 neutral summaries only",
+  "corrective_action": "None; no helper rerun/service start/repair/private recovery",
+  "matrix_rows": 125,
+  "local_record_verification": {
+    "json_readback": "Pass",
+    "new_and_changed_document_links": "Pass",
+    "title_first_prompt_routes": "Pass",
+    "manifest_context_current_versions": "Pass",
+    "six_originals_unchanged": "Pass",
+    "credential_pattern_scan": "Pass; supporting scan, not privacy clearance",
+    "protected_raw_excluded_by_explicit_paths": "Pass",
+    "visual_trial_limit": "Operator discovery review retained; independent workflow pages/PNG complete; SVG pending"
+  }
+}
