@@ -110,15 +110,15 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-Your MacBook Air checks now show standard Python 3.15.0 on Apple silicon, Keka 1.6.8 opening normally, and a fresh proposed folder outside sharing and automatic syncing. Completing Python's official certificate step fixed the secure-download check; the retry returned 200.
+You have approved the neutral MacBook Air preparation, up to 30 minutes.
 
-- **Do this:** Read the [Python 3.15 package result](../../03_Security/Internal/CE-S185-PY315-20261015-b3f6/DEPENDENCIES_REVIEW.md) and [exact neutral preparation scope](../../03_Security/Internal/CE-S185-PY315-20261015-b3f6/PREPARATION_SCOPE.md). Decide those new-folder and separate-environment operations before running the helper.
-- **Check this:** Use only the newly named Python 3.15 ZIP/helper and their exact fingerprints. The helper refuses an existing root and uses only new neutral records. Earlier app, records, password and archive checks are preserved.
-- **Expected result:** After the preparation scope is agreed, a separate environment with three exact packages and `36 neutral checks passed.` Inspect the generated PDF and PNG and verify closure. The package has local checks on the current Mac; this target run still needs to happen.
+- **Do this:** Follow [Prepare the MacBook Air](../../03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/TARGET_STEPS.md) on that device. It includes the two checked downloads, fingerprints and one command.
+- **Check this:** Keep the exact filenames. The helper creates a fresh protected folder and installs the three packages inside its own environment. Stop on failure, an occupied name or 30 minutes. Keep partial files.
+- **Expected result:** Both completion messages, all 36 checks true, safe closure and readable PDF/PNG output including Te Kāinga. Tell the helper the elapsed minutes and results. These target checks have not yet been reported.
 
-The [official Mac instructions](https://docs.python.org/3.15/using/mac.html) explain the certificate-completion step. Do not repeat it now that the check passes. Read-only checks did not create the proposed recovery folder. The neutral preparation scope creates App, Environment, Evidence and Outputs only; Keka folder access and the private timed rehearsal stay separate.
+Your earlier Python 3.15.0/Apple silicon, Keka 1.6.8, secure-download and fresh unsynced/unshared location reports remain recorded. Do not repeat the completed certificate step. Private recovery still needs its separate scope. Include preparation time in the later end-to-end assessment. Your one-session loss, one-day recovery and latest two checked dated versions remain. Keep earlier files.
 
-Your one-session loss limit, one-day recovery target/earlier 24 elapsed-hour planning interpretation and latest two checked dated versions remain. Include this preparation time in the later end-to-end assessment. Two destinations containing one archive are not two dated versions. Keep earlier files until disposal is agreed.
+[Background and authority](../../03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/AUTHORITY_AND_STATUS.md).
 
 [Back to main menu](../../USER_GUIDE.md)
 

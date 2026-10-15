@@ -1,5 +1,23 @@
 # Project context and source map
 
+## Current S186 approved neutral preparation
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.92 REVIEW; context v1.89. CE-S186-NEUTRAL-20261015-c4e8 IN PROGRESS, awaiting MacBook Air execution/results. D-NEUTRAL-186-c4e8 records Brad's direct approval of the exact S185 scope: fresh root, three isolated packages, 36 neutral checks, PDF/PNG inspection and closure within 30 minutes. CE-NEUTRAL-186 v1.0 Review. Private recovery/master/client gates unchanged.
+
+Completed: approval recorded; immutable download links, helper/ZIP and all 19 payload fingerprints checked; operator steps saved. No direct target access, target installation/test/visual/time/closure result claimed. All earlier settled checks and original files preserved. Blocker: target results must come from Brad on the separate MacBook Air.
+
+One next task: verify the authorised neutral target results using `03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/TARGET_STEPS.md` and AUTHORITY_AND_STATUS.md. Collect completion messages, all 36 true checks including safe_shutdown/service_closed, elapsed minutes and PDF/PNG Te Kāinga/layout inspection. On failure/30-minute limit stop, preserve partial files, verify closure; no silent retry. Approval already covers this neutral scope. Private archive/Working-copy/timed rehearsal remains review-only until separately agreed.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-186-c4e8_NEUTRAL_AUTHORITY.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-186-c4e8_CE-R186-TARGET-RESULTS.md`. Changed paths/rights/privacy/checks: `03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/INCLUSION.json` and CHECKS.json. Routine save: new named S186 branch from S185 final, content plus receipt only; actual result in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Historical manifest/pointer/index, protected/raw/private/runtime/held artwork/unrelated/mixed remainder excluded; no complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check target installation, output and closure evidence before scoping private recovery.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S185 and earlier records
+
 ## Current S185 Python 3.15 preparation
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.91 REVIEW; context v1.88. Task CE-S185-PY315-20261015-b3f6: package update and read-only dependency checks COMPLETE; neutral target preparation AWAITING BRAD; timed private rehearsal held. Asset CE-RECOVERY315-185 v1.0 Review. D-PY315-185-b3f6 authorises this local package/dependency work. D-TARGET315-185-b3f6 and D-CERTCOMPLETE-185-b3f6 record Brad's target and official certificate-completion results. No master/client adoption or private rehearsal approved.
@@ -992,7 +1010,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S185 above, `03_Security/Internal/CE-S185-PY315-20261015-b3f6/DEPENDENCIES_REVIEW.md`, PREPARATION_SCOPE.md, BACKGROUND.md, PACKAGE.json, SOFTWARE_SOURCES.json, CHECKS.json and LOCAL_NEUTRAL_CHECKS.json, and CE-R185 checkpoint/prompt. Python 3.15 package update and read-only MacBook Air dependency checks COMPLETE; neutral preparation AWAITING BRAD; private timed rehearsal held. Operator reports standard Python 3.15.0/arm64, Keka 1.6.8 opening, fresh home-root name outside sharing/syncing and verified PyPI HTTPS 200 after official certificate completion. One next task: review and decide the exact neutral new-folder/environment/package/36-check scope. Do not execute target setup or private operations from elapsed waiting. Preserve all settled targets/archive/password/copy facts. Current host tests do not establish target 3.15 app compatibility.
+Use Current S186 above and `03_Security/Internal/CE-S186-NEUTRAL-20261015-c4e8/AUTHORITY_AND_STATUS.md`, TARGET_STEPS.md, CHECKS.json and CE-R186 checkpoint/prompt. D-NEUTRAL-186-c4e8 approves exact S185 neutral preparation, up to 30 minutes. Target execution/results pending; no direct target access or pass claimed. One next task: verify all 36 neutral checks, elapsed time, PDF/PNG/macrons and closure from Brad. Preserve settled facts and all private recovery/master/client gates; no silent retry.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
