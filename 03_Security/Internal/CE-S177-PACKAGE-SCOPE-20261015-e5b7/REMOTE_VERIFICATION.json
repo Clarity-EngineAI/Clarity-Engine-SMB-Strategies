@@ -1,0 +1,80 @@
+{
+  "owner": "CE-S177-PACKAGE-SCOPE-20261015-e5b7",
+  "content_commit": "1be794cda72d763c5dfa9ad901880854e2aa0f6b",
+  "branch": "codex/private-package-scope-20261015-e5b7",
+  "verified_at_utc": "2026-10-15T00:33:00.270928+00:00",
+  "remote_tip_exact": true,
+  "fresh_network_clone": true,
+  "restored_file_count": 11,
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/PACKAGE_SCOPE.md",
+      "sha256": "8ed279b23ab8706e45916564fc04d804dc3436cb9a78a1ac5713a3330d0a7dd9",
+      "git_blob": "601998b15093810840bc3511ff06a2d1874ca6a6",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/BACKGROUND.md",
+      "sha256": "8f2a257c5d867460714374de3346b9909613371794f7f8581701888f9085d567",
+      "git_blob": "e578473430c9ce27278698ccc782b97692d2532f",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/CHECKS.json",
+      "sha256": "0b7f9dfdb625df0341ab33bc89fa399828421230e5f6611249aeb6a798ba4356",
+      "git_blob": "ea77f04c8e9931b916c43c0b40b6875cd1445091",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/INCLUSION.json",
+      "sha256": "afd6418b006229d3882aa8062569bd7a8ba99fe8f92a1dd01c21c7978a6e1142",
+      "git_blob": "43a5f4b9527c45fa453048aa6e0a46ac91ff0d50",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/PREFLIGHT.json",
+      "sha256": "7f2bf7b283b0aac862dbfaa6417941d32b87d2098cad100a9dd0db93ac2d1884",
+      "git_blob": "67d38acae030d91d938a363518aaad20f19d2435",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-177-e5b7_PACKAGE_SCOPE.md",
+      "sha256": "a271f7ef75ab0bbc2c5ea90705e6bff2e843a65e8bcdceecdf806d9faa183aa2",
+      "git_blob": "d746b4189776eefb76996b0168060a87282ef2af",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-177-e5b7_CE-R177-PACKAGE-DECISION.md",
+      "sha256": "7668ddedd8b46bc4846aeed9cd13596f6d83d589b0e010faa6f2e55d7ba16a6c",
+      "git_blob": "8b0a9c7fcdfeb4baa8006095cb757314f64cfcf7",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "541c661fb33ef5ff85b7c5a1dc7a3ea3a81e290953b6af5c2be084f81e8966a5",
+      "git_blob": "58ee881ef94c8f5a979eb3948ea29d4c8c7b8808",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "9fb89f8618137b34293c84d97992bccc34bd47f68005e56c3a386afdea0a2c80",
+      "git_blob": "f609b3cb781db77f1827b28e9dc8e9cb56bd9655",
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "de431e970de6d34f302c67cefa3595b34427a80399b4925525bc4bb2c553adf5",
+      "git_blob": "af7dded412df2382a875f9a2181bee49c7c0ec06",
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "eef7763685dbd64ff3af34b13ca9c15cfb621bf04ca992afc8efe8202e516298",
+      "git_blob": "d6be0f1d81c5775f50756829ffac4e5fbb6ccf09",
+      "readback": true
+    }
+  ],
+  "private_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/43",
+  "merged": false,
+  "scope": "neutral review and handover only; no private-package creation or transfer"
+}
