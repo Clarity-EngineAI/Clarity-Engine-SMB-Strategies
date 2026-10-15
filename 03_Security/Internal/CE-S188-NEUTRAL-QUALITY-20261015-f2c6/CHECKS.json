@@ -1,0 +1,32 @@
+{
+  "task": "CE-S188-NEUTRAL-QUALITY-20261015-f2c6",
+  "record_checks": {
+    "direct_uncapped_authority_recorded": true,
+    "prior_limit_not_reimposed": true,
+    "original_unknown_time_preserved": true,
+    "saved_screenshot_visually_reviewed": true,
+    "frozen_pdf_and_png_source_reviewed": true,
+    "every_expected_format_in_sequence": true,
+    "commands_compile_not_executed": true,
+    "originals_preserved": true,
+    "no_target_or_private_operation": true,
+    "guide_menu_routes_aligned": true
+  },
+  "target_states": {
+    "automatic_run": "PASS operator-reported 36",
+    "saved_CHECKS_readback": "PENDING",
+    "current_service_closure": "PENDING",
+    "PDF_narrative_readability": "FAIL prior operator report and screenshot",
+    "all_output_pages_panels": "PENDING",
+    "continuation_execution_authority": "APPROVED without duration cap",
+    "original_elapsed": "UNKNOWN; no timed pass",
+    "PDF_repair": "NOT AUTHORISED",
+    "private_recovery": "NOT AUTHORISED"
+  },
+  "limits": [
+    "No direct target access or newly supplied target results",
+    "Screenshot crop only; no whole PDF or participant test",
+    "Initial broad reads truncated; operative sources reread selectively",
+    "Complete external connection inventory unavailable: installation endpoint 401; do not claim exhaustive audit"
+  ]
+}
