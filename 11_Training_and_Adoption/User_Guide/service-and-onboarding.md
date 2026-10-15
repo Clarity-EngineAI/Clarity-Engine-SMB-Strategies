@@ -74,7 +74,7 @@ Keka has access only to the two approved trial folders. The trial password is se
 
 Only files inside the password-protected archive would be protected. Its outer filename stays visible; use a neutral name. Extract private files only into protected storage. Installing and keeping compatible apps updated is an extra maintenance task. Do not erase the card to continue.
 
-Keep working records in protected local storage. The parent currently contains a loose unencrypted ZIP readable by other local accounts, plus access files and older packages. Agree any protection correction before changes. Avoid automatic syncing of the whole client folder. Save work and have the helper stop the tool before the agreed copying process; closing a browser tab alone does not stop it.
+Keep working records in protected local storage. The private parent and loose recovery ZIP now allow only your Mac account through their ordinary account permissions. The ZIP is still unencrypted. Apps acting as your account and administrators remain outside this protection. Avoid automatic syncing of the whole client folder. Save work and have the helper stop the tool before the agreed copying process; closing a browser tab alone does not stop it.
 
 Use Restricted Google Drive for the selected off-device copies under the existing arrangement. The last checked linked recovery item listed Brad only; this session did not recheck Drive. Copies after each working session are a recommendation; agree acceptable lost work, recovery time and how long older copies remain. Do not assume deleting a working file deletes its backups.
 
@@ -90,9 +90,9 @@ Your plan covers complete client records and a separate app recovery plan. You a
 
 You confirm that your master password and recovery code are recorded and stored separately. Together with your earlier account/second-device access, enabled two-step login and independent email reports, this completes the basic Bitwarden custody check. Full recovery after device/account loss remains untested.
 
-- **Do this:** Read the [exact folder and ZIP protection review](../../03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/PROTECTION_REVIEW.md). Decide whether the helper may restrict those two existing items to your Mac account.
-- **Check this:** Your account owns both items. Other ordinary Mac accounts currently have access. The proposed correction keeps your account's access and changes only the two permission settings. The ZIP would still be unencrypted.
-- **Expected result:** Your decision on that correction. The helper must wait for your agreement before changing access. Package creation and transfer still need their separate agreement and checks. Earlier contents, Drive and card observations are in the [contents and access result](../../03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/PRIVATE_COPY_CHECK.md); they were not repeated for this review.
+- **Do this:** Keep using the existing protected records. Read the [completed protection result](../../03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/RESULT.md) if you need the checked limits.
+- **Check this:** Your account keeps access. The helper verified unchanged contents across 44 files and eight folders, with only the two agreed permission settings changed. Tell your helper if access fails.
+- **Expected result:** Other ordinary Mac accounts are blocked through these permissions. The ZIP is still unencrypted. Next, review private-package contents and transfer scope; creation and transfer require separate agreement and fresh checks. Earlier contents, Drive and card observations are in the [contents and access result](../../03_Security/Internal/CE-S174-PRIVATE-CHECK-20261015-b9e6/PRIVATE_COPY_CHECK.md); they were not repeated during this correction.
 
 [How to identify and record the recovery items](../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md).
 

@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current S176 two permission changes complete
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.81 REVIEW; context v1.78. Task CE-S176-PERMISSIONS-20261015-d8a3 COMPLETE. Asset CE-PERMISSIONS-176 v1.0 Review. Brad's current instruction, “I approve applying only these two permission changes”, is recorded as D-PERMISSIONS-176-d8a3: existing loose corrected ZIP 0644 to 0600, then existing private parent 0755 to 0700 only. This implementation authority does not approve a master standard or package/transfer.
+
+Applied and verified both changes. Fresh exact identity/owner/group/type/mode/ACL/flags/no-symlink checks matched S175; ZIP bytes matched. Before/after comparison covers 44 files and eight directories: exactly two modes changed, all bytes/ownership/ACLs/flags/identities and other modes unchanged; inventory unchanged and owner read/write/folder-entry access retained. No other-account login test. No encryption, copy, move, deletion, app start, cloud/card/settings/ownership/ACL change. Same-account apps and administrators remain outside this ordinary-account boundary; the ZIP is unencrypted.
+
+Result `03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/RESULT.md`; authority/evidence BACKGROUND.md; CHECKS.json. Exact private routes and before/after fingerprints stay in protected local-evidence, excluded from GitHub. Earlier custody, planning, handling/trial/recovery/title and D-SAVE-130-3f82 authorities preserved. S174 database/Drive/card and S173 custody observations remain dated evidence, not repeated tests.
+
+One next task: Brad reviews the private-package contents and transfer plan. Approval gate: accepted eight-file scope, fresh closed-record/source and protected extraction checks, independent archive-password custody, reidentified card/exact Restricted Drive destinations/access and explicit creation/transfer authority. Review only until that agreement; independent app/account/device-loss recovery and real-client release remain held. Completed custody reports/harmless tests/recovery and this correction need no repetition.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-176-d8a3_PERMISSION_CORRECTION.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-176-d8a3_CE-R176-PRIVATE-PACKAGE.md`. Reviewed neutral save paths and exclusions: `03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/INCLUSION.json`; actual verification in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. One content and one final receipt commit, no merge. Full historical manifest/pointer/index and all protected/private/raw/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review private-package scope, password custody and destination gates before any creation or transfer.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S175 and earlier records
+
 ## Current S175 exact protection review
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.80 REVIEW; context v1.77. Task CE-S175-PROTECTION-REVIEW-20261015-c4f2: review COMPLETE; two-item correction AWAITING BRAD'S DECISION. Asset CE-PROTECTION-175 v1.0 Review; implementation/master-standard approval NOT CONFIRMED. D-PROTECTIONREVIEW-175-c4f2 records the current review-only request. Earlier planning, custody, handling/trial/recovery/title and D-SAVE-130-3f82 authorities preserved.
@@ -760,7 +780,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S175 above, `03_Security/Internal/CE-S175-PROTECTION-REVIEW-20261015-c4f2/PROTECTION_REVIEW.md`, BACKGROUND.md, CHECKS.json and CE-R175 prompt/checkpoint. Review complete; Brad decides the exact parent 0700/ZIP 0600 correction next. No permission change or transfer authorised. S173D custody and all earlier authorities preserved; exact targets remain protected local-only.
+Use Current S176 above, `03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/RESULT.md`, BACKGROUND.md, CHECKS.json and CE-R176 prompt/checkpoint. The two expressly approved permission changes are complete. Next: review private-package contents and transfer gates only; creation/transfer not authorised. Earlier authorities preserved; private routes remain local-only.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
