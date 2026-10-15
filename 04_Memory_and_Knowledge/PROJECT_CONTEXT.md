@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current S179 client-folder completeness check
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.84 REVIEW; context v1.81. Task CE-S179-CLIENT-INVENTORY-20261015-d6f4 COMPLETE for the bounded inventory and proposal; local preparation AWAITING BRAD. Asset CE-CLIENTINVENTORY-179 v1.0 Review. D-INVENTORY-179-d6f4 records the current read-only check; original eight-file acceptance and variable per-client scope remain preserved.
+
+Three selected associated folders inspected: forty files, all unchanged from S174. Five accepted existing sources are present. No separate finished diagrams/text, reports/plans, proposals, signed commercial agreements, custom instructions, brand voice or slash-command files found within this scope. Brad confirms these folders hold the relevant files; wider locations were not searched. Known notes cover both selected records and stay private; they are unsuitable for either client's delivery without separation. No new/unrelated client material identified.
+
+Recommend nine files for this inspected pair: the accepted eight-file starting set plus one existing dated app/software description. Six existing files total 215,820 bytes; three new access/contents/opening files do not exist. Exact paths/classifications/proposed dated preparation and extraction paths stay in protected S179 local-evidence. The ninth addition is proposed, not approved. No private payload/folder/archive created, app started, permission changed or transfer performed.
+
+One next task: Brad reviews `03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/RESULT.md`, uses his confirmed contents boundary and decides the exact bounded local preparation scope. Pending approval means review only. Preparation requires explicit authority, saved/closed/stable sources, protected access/extraction and fresh separately retrievable archive-password custody. Transfer needs exact reidentified card/Restricted Drive checks and explicit authority after local verification. Full app/account/device-loss recovery and real-client release remain held. Do not repeat completed database/key/custody/card/Drive/restore tests merely for review or ask again whether needed categories belong in scope.
+
+Evidence: RESULT.md, BACKGROUND.md and CHECKS.json; forty-file exact inventory and nine-file mapping protected in local-evidence. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-179-d6f4_CLIENT_INVENTORY.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-179-d6f4_CE-R179-LOCAL-PREPARATION.md`. Neutral changed/eligible paths: `03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/INCLUSION.json`. D-SAVE-130-3f82 applies; one content plus one receipt commit, no merge. Actual result belongs in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification. Full historical manifest/pointer/index, protected/private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material remains local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review exact private-package contents and preparation authority while keeping transfer and wider recovery separate.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S178 and earlier records
+
 ## Current S178 client-folder recovery scope
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.83 REVIEW; context v1.80. Task CE-S178-OUTPUT-COVERAGE-20261015-ae61 COMPLETE for scope documentation. Asset CE-COVERAGE-178 v1.0 Review. D-PACKAGESCOPE-178-ae61 accepts S177's eight-file starting selection. D-CLIENTFOLDERSCOPE-178-ae61 records Brad's current requirement: whatever is needed in each client's folder. This supersedes a fixed eight-file limit and an outputs-only addition. It does not approve a master standard, private package preparation, transfer or implementation of every named solution.
@@ -820,7 +840,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S178 above, `03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/COVERAGE.md`, BACKGROUND.md, CHECKS.json and CE-R178 prompt/checkpoint. Eight-file starting selection accepted; Brad requires whatever is needed in each client folder, including outputs, diagrams, plans, proposals and signed agreements when present. This is a scope-documentation change, not private preparation/transfer authority. Next: bounded read-only actual-file inventory and final local preparation proposal. Do not request the category requirement again. Reuse S176 protection and S173 custody results; fresh source/password/access and exact transfer gates remain. Private routes stay local-only.
+Use Current S179 above and `03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/RESULT.md`, BACKGROUND.md, CHECKS.json and CE-R179 prompt/checkpoint. Bounded forty-file inventory complete; recommend nine payload files including the dated app/software description. Brad confirms these folders hold the relevant files; wider locations were not searched. Next: Brad reviews exact contents and local preparation authority; private creation/transfer remain held. Keep exact private paths in protected evidence. Preserve S176 protection, S173 custody and S178 category/starting-selection decisions; no repeated completed tests merely for review.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

@@ -1,0 +1,33 @@
+{
+  "owner": "CE-S179-CLIENT-INVENTORY-20261015-d6f4",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/client-folder-inventory-20261015-d6f4",
+  "base": "820a6ee414f3e04a73badff875de91dca709dbae",
+  "included_paths": [
+    "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/RESULT.md",
+    "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/BACKGROUND.md",
+    "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/CHECKS.json",
+    "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/PREFLIGHT.json",
+    "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-179-d6f4_CLIENT_INVENTORY.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-179-d6f4_CE-R179-LOCAL-PREPARATION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_changed_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Authored neutral audit summary/proposal and handover; five shared baselines match verified S178, only current deltas reviewed. No private filenames/routes/keys/source fingerprints/client values/binaries copied to neutral files. Six-source private mapping stays protected. Asset remains Review.",
+  "exclusions": "Full historical manifest/pointer/index, protected/private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material remains local. Scoped saving is not complete backup.",
+  "sequence": "one content plus one final receipt commit; no merge"
+}
