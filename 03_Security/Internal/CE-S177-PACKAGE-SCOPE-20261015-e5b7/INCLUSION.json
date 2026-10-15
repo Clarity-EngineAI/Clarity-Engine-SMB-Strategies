@@ -1,0 +1,32 @@
+{
+  "owner": "CE-S177-PACKAGE-SCOPE-20261015-e5b7",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/private-package-scope-20261015-e5b7",
+  "base": "08c4f41ffe8fde12436141ab06da9e26fb93c3f0",
+  "included_paths": [
+    "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/PACKAGE_SCOPE.md",
+    "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/BACKGROUND.md",
+    "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/CHECKS.json",
+    "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/INCLUSION.json",
+    "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-177-e5b7_PACKAGE_SCOPE.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-177-e5b7_CE-R177-PACKAGE-DECISION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_changed_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Authored neutral review and current reviewed shared deltas; shared baselines matched verified S176. No private values, files or uncertain-rights assets. Content remains Review; no creation/transfer authority.",
+  "exclusions": "Full historical manifest/pointer/index, protected local evidence/private routes and fingerprints, all client/practice records, keys, passwords, archives, runtime, vendor material, uncertain-rights files, unrelated website changes and mixed backlog remain local. Scoped saving is not complete backup.",
+  "sequence": "one content plus one final receipt commit; no merge"
+}

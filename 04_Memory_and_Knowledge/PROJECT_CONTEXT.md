@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current S177 private-package scope review
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.82 REVIEW; context v1.79. Task CE-S177-PACKAGE-SCOPE-20261015-e5b7: review COMPLETE; package decision AWAITING BRAD. Asset CE-PACKAGESCOPE-177 v1.0 Review. D-PACKAGEREVIEW-177-e5b7 records Brad's current review-only instruction. No creation, encryption, extraction, transfer, settings/access change or master-standard approval inferred. S176's two approved permission changes and S173 custody reports remain complete.
+
+Recommend the existing eight-file proposal: two complete selected Working databases, three unchanged existing notes, and three new supporting files (minimal assignment access list, contents list and opening instructions). Five existing source fingerprints freshly match S174; no new database integrity/key/app/restore test. The three supporting files and package do not yet exist. Original assignment keys are retained only inside the encrypted package; obsolete managed links/sidecars, duplicate snapshots, app/workspace and unlocking/recovery secrets stay out.
+
+One next task: Brad reviews PACKAGE_SCOPE.md and decides the eight-file scope and bounded local preparation proposal. Creation needs explicit authority plus fresh closed-source/protected-folder and new archive-password custody checks. Transfers remain separately held for exact reidentified card and Restricted Drive destinations/access, successful local verification and explicit transfer authority. No current card/Drive/password check or private payload creation performed. Independent app/account/device-loss recovery and real-client release remain held. Completed checks need no repetition merely for review.
+
+Review `03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/PACKAGE_SCOPE.md`; authority/evidence `03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/BACKGROUND.md`; CHECKS.json. Exact file selection remains in protected S174 local-evidence/PRIVATE_SCOPE_REVIEW.json; current source fingerprints are protected in S177 local-evidence/PRIVATE_SOURCE_CHECK.json. No private paths or values copied into neutral records.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-177-e5b7_PACKAGE_SCOPE.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-177-e5b7_CE-R177-PACKAGE-DECISION.md`. Changed/eligible files in INCLUSION.json. Routine saving: one content and one final receipt commit under D-SAVE-130-3f82; actual result in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification. Full historical manifest/pointer/index, protected local evidence/private routes and fingerprints, all client/practice records, keys, passwords, archives, runtime, vendor material, uncertain-rights files, unrelated website changes and mixed backlog remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Assess the package decision, secret handling and fresh preparation gates before any private-file creation.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S176 and earlier records
+
 ## Current S176 two permission changes complete
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.81 REVIEW; context v1.78. Task CE-S176-PERMISSIONS-20261015-d8a3 COMPLETE. Asset CE-PERMISSIONS-176 v1.0 Review. Brad's current instruction, “I approve applying only these two permission changes”, is recorded as D-PERMISSIONS-176-d8a3: existing loose corrected ZIP 0644 to 0600, then existing private parent 0755 to 0700 only. This implementation authority does not approve a master standard or package/transfer.
@@ -780,7 +800,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S176 above, `03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/RESULT.md`, BACKGROUND.md, CHECKS.json and CE-R176 prompt/checkpoint. The two expressly approved permission changes are complete. Next: review private-package contents and transfer gates only; creation/transfer not authorised. Earlier authorities preserved; private routes remain local-only.
+Use Current S177 above, `03_Security/Internal/CE-S177-PACKAGE-SCOPE-20261015-e5b7/PACKAGE_SCOPE.md`, BACKGROUND.md, CHECKS.json and CE-R177 prompt/checkpoint. Review is complete; Brad decides the eight-file scope and bounded local preparation proposal. Creation/transfer not authorised. Reuse S176 protection and S173 custody results; new archive password, fresh source/extraction checks and exact transfer destinations remain gates. Private routes stay local-only.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
