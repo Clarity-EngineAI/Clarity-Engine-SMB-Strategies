@@ -44,7 +44,7 @@ Your local Working, Copy Preparation and Restore folders are ready. Keep exact p
 
 **Do this -> Check this -> Expected result:** Save the named ZIP -> confirm the actual saved folder and compare its contents -> open a separate recovered record only after the checks pass.
 
-The existing keeping period remains 30 calendar days after both setup completion and client sign-off, with an inactivity review after 30 days for unfinished work. No automatic deletion is approved. Agree acceptable lost work and time to recover before real-client operation.
+The existing keeping period remains 30 calendar days after both setup completion and client sign-off, with an inactivity review after 30 days for unfinished work. No automatic deletion is approved. Your agreed targets are at most one working session lost and replacement-Mac recovery within one day; that recovery still needs a separate trial.
 
 **If a check fails:** Stop, keep the existing files and record the problem. Ask an authorised IT helper about device/account checks and Brad about permission. Technical help with made-up information does not grant access to actual client records.
 
@@ -76,7 +76,7 @@ Only files inside the password-protected archive would be protected. Its outer f
 
 Keep working records in protected local storage. The private parent and loose recovery ZIP now allow only your Mac account through their ordinary account permissions. The ZIP is still unencrypted. Apps acting as your account and administrators remain outside this protection. Avoid automatic syncing of the whole client folder. Save work and have the helper stop the tool before the agreed copying process; closing a browser tab alone does not stop it.
 
-Use Restricted Google Drive for the selected off-device copies under the existing arrangement. The last checked linked recovery item listed Brad only; this session did not recheck Drive. Copies after each working session are a recommendation; agree acceptable lost work, recovery time and how long older copies remain. Do not assume deleting a working file deletes its backups.
+Use Restricted Google Drive for the selected off-device copies under the existing arrangement. The last checked linked recovery item listed Brad only; this session did not recheck Drive. Your agreed plan starts with a checked copy after each working session and the latest two checked dated versions per active client. The repeated copying process and one-day recovery remain unproven. Do not assume deleting a working file deletes its backups.
 
 The finished tool is to go into Documents, with working client records in the separate protected folder. Its current shortcuts save records beside the tool, so this needs correcting before delivery. Check actual iCloud access, local availability and independent restored opening. The existing [Documents handover plan](../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md) still supplies those gates; today's card proposal changes the immediate backup scope only.
 
@@ -108,6 +108,18 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 [Back to main menu](../../USER_GUIDE.md)
 
+## Review replacement-Mac recovery
+
+Your proposed recovery Mac is the MacBook Air M2 with 16 GB memory, 500 GB SSD and macOS Tahoe 26.6.2, as you reported. Its setup has not been inspected.
+
+- **Do this:** Read the [replacement-Mac review](../../03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/RECOVERY_REVIEW.md) and [proposed preparation](../../03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/REHEARSAL_PROPOSAL.md). Check that a suitable USB-C card reader or hub is available.
+- **Check this:** The helper must agree the exact app files, software, protected folders and record-opening route with you before making changes. The logo and PDF/image font setup still need a recovery route. Your archive-password and vault checks remain complete.
+- **Expected result:** A concrete preparation scope for your decision. No installation, transfer, extraction or recovery trial is approved by this review. One-day recovery remains unproven.
+
+Your loss limit and keeping choice stay at one working session and the latest two checked dated versions. Two destinations containing one archive are not two dated versions. Preserve earlier copies until disposal is agreed.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ### Enter the recovery archive password in Keka
 
 Keka is the separate app that locks the recovery files. For a later approved copy, the helper prepares its settings and brings its window forward. If you cannot see it, open Keka from Applications or click its Dock icon.
@@ -131,7 +143,7 @@ Keka is the separate app that locks the recovery files. For a later approved cop
 
 [How to identify and record the recovery items](../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md).
 
-A copy after every session is the starting method for the accepted loss limit. The client-folder requirement is agreed. The current nine-file selection and local preparation are approved and prepared. Archive/extraction checks are complete for this copy; transfers still need separate approval. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
+A copy after every session is the starting method for the accepted loss limit. The client-folder requirement is agreed. The current nine-file selection and local preparation are approved and prepared. Archive/extraction and both approved transfers are complete for this copy. Future copies and recovery actions must stay within their agreed scope. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
 
 [Back to main menu](../../USER_GUIDE.md)
 

@@ -1,5 +1,28 @@
 # Project context and source map
 
+
+## Current S183 replacement-Mac dependency review
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.89 REVIEW; context v1.86. Task CE-S183-REPLACEMENT-REVIEW-20261015-c6d4: dependency review COMPLETE; preparation/rehearsal AWAITING BRAD. Asset CE-RECOVERYREVIEW-183 v1.0 Review. D-RECOVERYREVIEW-183-c6d4 records Brad's current review instruction only; no execution or master/client adoption.
+
+Target reported by Brad: MacBook Air M2, 16 GB memory, 500 GB SSD, macOS Tahoe 26.6.2. Environment not inspected. Fifteen of sixteen identified source/support/launch files match live-verified S182 final; logo absent with S138 copy rights unresolved. Current launcher selects app-local records; server supports explicit separate data path. PDF/PNG depend on ReportLab/Pillow plus current vendor-bundle font paths. Exact runtime/installers, logo route, protected folders, source/locator access, USB-C reader and execution operations remain unsettled. Host metadata read only; no app start/import, source change, private payload read/transfer/extraction/install/settings/access change/deletion.
+
+Settled targets preserved: at most one working session lost, one-day replacement-Mac goal, latest two checked dated versions; earlier 24 elapsed-hour planning interpretation, separate 30-minute same-Mac and existing keeping/disposal rules retained. S180 archive/password/custody and S182 card/Drive copy proofs remain complete. One archive on two destinations is not two dated versions. Copy integrity is not full recovery.
+
+One next task: Brad reviews `03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/REHEARSAL_PROPOSAL.md` and decides the concrete preparation scope for the reported MacBook Air M2. Pending approval means review only. No dependent trial, source repair, installation or asset transfer self-authorised; exact target paths, software/rights, operations and timing must be concrete before execution approval. Real-client and full device/account-loss readiness held.
+
+Evidence/changed-file scope: `03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/RECOVERY_REVIEW.md`, REHEARSAL_PROPOSAL.md, BACKGROUND.md, SOURCE_INVENTORY.json, CHECKS.json, PREFLIGHT.json and INCLUSION.json; current guide/menu, CE-136 and governance routes. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-183-c6d4_REPLACEMENT_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-183-c6d4_CE-R183-RECOVERY-PREPARATION.md`. Static source comparisons/metadata, saved readback/JSON/links/current routes and privacy/save review checked; no rendered app, participant or replacement-device trial.
+
+D-SAVE-130-3f82 eligible neutral saving on codex/replacement-mac-review-20261015-c6d4 from verified S182 final. One content plus one receipt commit, draft PR, no merge. Actual result `03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/SAVE_RECEIPT.md`, REMOTE_VERIFICATION.json and protected final proof. Full historical manifest/pointer/index and all private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed remainder remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve app-source, protected record routing and export dependencies before approving a recovery rehearsal on the reported MacBook Air M2.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S182 and earlier records
+
 ## Current S182 approved transfers verified
 
 Updated 15 October 2026, Pacific/Auckland. Manifest v2.88 REVIEW; context v1.85. Task CE-S182-TRANSFER-20261015-b4e7 COMPLETE for both approved transfers and copy/download verification. Asset CE-TRANSFER-182 v1.0 Review. D-TRANSFER-182-b4e7 records Brad's direct approval of both exact S181 transfers and their checks; action scope Approved, no master/client release inferred.
@@ -930,7 +953,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current S182 above, `03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/RESULT.md`, BACKGROUND.md, CHECKS.json and CE-R182 prompt/checkpoint. Both approved archive transfers and copy/download checks COMPLETE under D-TRANSFER-182-b4e7. Card byte comparison and safe eject passed; uploaded item and destination/limited-access parent Restricted with sole displayed Brad owner; direct protected download matches complete source bytes. Exact private routes/item link/screenshots remain in protected S182 local-evidence and S181 proposal. One next task: Review the replacement-Mac recovery plan, using the settled loss/time/retention choices, before proposing a bounded independent recovery rehearsal. Review only; no app start, extraction, new permissions, deletion, settings change or client release. Preserve settled nine-file/archive/password/Keka/custody decisions and maximum one working session lost, one-day replacement-Mac target, latest two checked copies and existing 30-minute same-Mac target. The earlier 24 elapsed-hour interpretation is a planning assumption, not a guarantee.
+Use Current S183 above, `03_Security/Internal/CE-S183-REPLACEMENT-REVIEW-20261015-c6d4/RECOVERY_REVIEW.md`, REHEARSAL_PROPOSAL.md, BACKGROUND.md and SOURCE_INVENTORY.json, and CE-R183 prompt/checkpoint. Dependency review COMPLETE; preparation/rehearsal AWAITING BRAD. Reported target: MacBook Air M2, 16 GB memory, 500 GB SSD, macOS Tahoe 26.6.2; not inspected. Fifteen identified app/support/launch files match S182 saved commit; logo absent with copying rights unresolved. Launcher data selection, portable runtime, PDF/PNG font layout, independent source/locator access, protected destinations and USB-C reader remain to settle. One next task: Brad reviews the concrete recovery preparation/rehearsal scope for that Mac. Review only; exact operations must be agreed before execution. Preserve all settled targets, custody/archive/copy checks and real-client hold.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
