@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-15T23:06:44.065017+00:00",
+  "task": "CE-S189-RECONCILE-20261016-e6b2",
+  "status": "Reconciliation COMPLETE; assets Review; recommendations/adoption pending",
+  "authority": "D-RECONCILE-189-e6b2 review only",
+  "checked": {
+    "exact_requirements_and_proposed_methods": "Compared named S137/S189/S188 sources; no blanket approval audit",
+    "original_review_records_match_prior_remote": 7,
+    "frozen_recovery_source_hashes_unchanged": 20,
+    "fixture_revision": 0,
+    "main_tasks": 14,
+    "subtasks": 7,
+    "relationships": 8,
+    "intake_approval_evidence": "empty; requirement is not obtained approval",
+    "local_markdown_links_and_anchors": 131,
+    "header_current_route_section_2_1_context_prompt_checkpoint": "Aligned to continuation; prior records preserved",
+    "shared_compare_before_write": "Eight before copies and authored fingerprints; no detected conflict",
+    "full_new_file_and_shared_delta_review": "Completed; all remain Review",
+    "beginner_readthrough": "Purpose/action/decision boundary checked; no participant trial",
+    "module_5": "User-stated six topics mapped; source/version/evidence not supplied; no external project accessed",
+    "model_recommendation": "gpt-6.1-sol / high listed in live app tool catalogue; no model change"
+  },
+  "not_performed": [
+    "Module 5 content/approval/rights audit",
+    "rendered package/interface/visual inspection",
+    "participant usability or acceptance trial",
+    "AI task capability or commercial value measurement",
+    "exporter/helper/service/test rerun",
+    "private archive access, transfer or recovery exercise"
+  ],
+  "limits": [
+    "Initial oversized reads truncated; operative sources reread selectively",
+    "Archived DOCX/calculator conclusions attributed to S189 inspection, not repeated or validated here",
+    "Dependency recommendation is advice, not Brad pause/adoption authority",
+    "Prior S188 failures and private recovery gates unchanged",
+    "Scoped saving is not complete backup"
+  ]
+}
