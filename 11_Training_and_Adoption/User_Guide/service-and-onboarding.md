@@ -90,13 +90,21 @@ Your plan covers complete client records and a separate app recovery plan. You a
 
 You confirm that your master password and recovery code are recorded and stored separately. Together with your earlier account/second-device access, enabled two-step login and independent email reports, this completes the basic Bitwarden custody check. Full recovery after device/account loss remains untested.
 
-- **Do this:** Read the [client-folder completeness check and local proposal](../../03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/RESULT.md). Keep whatever is needed for each client's work. The helper found the two selected records and notes, but no separate finished diagrams, reports, plans, proposals or signed commercial agreements in the inspected folders. You confirm these folders hold the relevant files for the two selected records. Tell the helper if that changes.
-- **Check this:** Nine files are proposed for the current pair: the accepted eight-file starting set plus an existing dated app/software description. Three new supporting files still need preparation. Existing notes cover both selected records, so keep this package private. Saved answers do not preserve finished files or later edits. A dated app description does not restore the app.
-- **Expected result:** An exact contents decision before copying. Brad reviews and explicitly decides local preparation. The helper then checks closed sources, protected new folders, a fresh privately held archive password and every extracted file. Card/Drive transfers need their separate checks and authority. Keep passwords out of chat and separately retrievable.
+- **Do this:** Read the [local recovery preparation result](../../03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT.md). You approved the exact nine-file scope and local preparation. All nine files are now prepared in the protected folder and checked; every earlier source remains unchanged.
+- **Check this:** Six existing copies match their sources. The three new supporting files cover minimal assignment access, all contents and opening instructions. Notes still cover both selected records, so keep the package private. Bitwarden is set up on two Macs and one Windows computer, and you know the master password. The helper must not ask you to repeat these setup checks.
+- **Expected result:** Finish the fresh password for this particular archive, enter it privately and confirm that entry can be retrieved on the trusted second device. The helper then verifies encrypted filenames, correct-password integrity and all nine extracted files. Encryption/extraction has not happened yet. Card and Drive transfers still need separate checks and approval. Never send a password in chat.
+
+### Save the form's files in the client folder
+
+- **Do this:** When client work produces reports, diagrams with their matching text, plans, proposals, agreements or other needed files, save them in that client's protected folder. Keep needed human edits and versions.
+- **Check this:** Open each saved file and confirm the client, contents and version. Update the recovery selection and contents list before the next copy. A saved form record does not preserve a separate finished or edited file.
+- **Expected result:** The client's work and recovery copy contain the files actually needed. Nine is today's selected pair's scope, not a fixed limit. No separate finished outputs were found in the selected folders. The form has download functions, but a complete client output run and automatic saving into the client folder have not been demonstrated. Earlier practice runs are separate evidence.
+
+[Back to main menu](../../USER_GUIDE.md)
 
 [How to identify and record the recovery items](../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md).
 
-A copy after every session is the starting method for the accepted loss limit. The client-folder requirement is agreed. Actual file selection, protected extraction and private preparation/transfers still need their applicable checks and decisions. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
+A copy after every session is the starting method for the accepted loss limit. The client-folder requirement is agreed. The current nine-file selection and local preparation are approved and prepared. Archive/extraction checks remain pending the archive-specific password; transfers still need separate approval. A separate replacement-Mac rehearsal must establish the one-day target; Windows archive opening does not establish app recovery.
 
 [Back to main menu](../../USER_GUIDE.md)
 
