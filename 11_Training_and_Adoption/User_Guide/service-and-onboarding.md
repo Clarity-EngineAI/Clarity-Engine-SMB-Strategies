@@ -110,13 +110,13 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-The saved results show 36 checks passed. The recorded service check found no task service running. All expected files are present. Report text agrees across the supplied formats, and the PNG/PDF diagram layouts are readable. HTML and PDF narrative formatting still fails.
+The eight SVG panels have now been reviewed. You reported that seven appear as intended. Panel 7's diamond text is misplaced; the saved PNG and PDF show the same problem. HTML and PDF report formatting also needs work. Matching content does not mean the presentation is ready.
 
-- **Do this:** Review the eight SVG panels and report any unreadable labels, missing arrows, overlap, cut-off text or wrong Te Kāinga macrons. Use existing extracted files if available; otherwise follow [the safe check sequence](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/CHECK_SEQUENCE.md). Keep the ZIP originals.
-- **Check this:** Check every panel. A readable PNG or PDF does not prove the SVG opens and looks right. Do not repeat the completed saved-results, service, file-list or discovery-page checks.
-- **Expected result:** A separate Pass, Fail or Not checked for SVG opening and appearance. Then review the [output findings](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-15-a9d7/RESULTS.md) before agreeing a correction or private recovery step.
+- **Do this:** Review [the proposed local output correction](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/CORRECTION_SCOPE_REVIEW.md). It covers the diamond text, report headings, page breaks and links to background details.
+- **Check this:** The proposal keeps your existing files and uses neutral sample data in a separate new version. Target setup and private recovery remain separate decisions. You do not need to repeat the completed checks.
+- **Expected result:** Record whether you agree to this local correction scope or what should change. If agreed, inspect the corrected sample outputs before considering a target update or private recovery.
 
-This neutral continuation has no time cap. Repair and private recovery need their own agreed scope. The original elapsed duration is unknown; there is no timed recovery pass.
+The [review findings](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/RESULTS.md) distinguish your visual check from independent browser opening, which remains unverified here. The original elapsed duration is unknown; there is no timed recovery pass.
 
 [Back to main menu](../../USER_GUIDE.md)
 
