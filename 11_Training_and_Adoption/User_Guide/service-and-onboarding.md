@@ -110,15 +110,15 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-The neutral preparation has stopped. The helper reported all 36 checks passed. The PDF displays macrons correctly, but its layout is hard to read. PNG inspection remains pending. Elapsed time was lost and may be over 30 minutes, so the agreed time limit has not been demonstrated.
+Continue the remaining neutral checks without a time limit. The helper reported 36 checks passed, but the saved results still need reading back. PDF formatting is hard to read. All output formats and the current test service need checking.
 
-- **Do this:** Leave the PNG ZIP closed and keep the files. Review the [separate ten-minute continuation](../../03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/CONTINUATION_SCOPE.md).
-- **Check this:** It covers saved results, the current test service and one PNG only. No installation, rerun, PDF repair or private recovery is included. Wait for agreement before continuing.
-- **Expected result:** A clear continuation decision and preserved partial results. Automatic success does not make the PDF usable or prove the time limit.
+- **Do this:** Follow [the check sequence](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/CHECK_SEQUENCE.md), starting with the saved results. We will go one step at a time.
+- **Check this:** Read the results, confirm the test service has closed, then inspect every existing neutral report and diagram. Keep the original files. Review any failed check or unexpected prompt before a correction.
+- **Expected result:** A clear Pass, Fail or Not checked for each output. File opening and automatic success do not establish readability.
 
-Earlier download fingerprints and software reports remain recorded. Keep the agreed loss/recovery/dated-version targets and original files. Include this preparation and any continuation time in later recovery assessment.
+Brad has authorised this continuation without a time cap. No further continuation approval is needed. PDF repair and private recovery remain separate steps. The original elapsed duration remains unknown; there is no timed recovery pass.
 
-[Results and background](../../03_Security/Internal/CE-S187-NEUTRAL-STOP-20261015-d8a2/RESULT_AND_BACKGROUND.md).
+[Results and background](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/REVIEW_AND_AUTHORITY.md).
 
 [Back to main menu](../../USER_GUIDE.md)
 

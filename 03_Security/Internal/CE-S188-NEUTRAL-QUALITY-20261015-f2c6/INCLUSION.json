@@ -1,0 +1,32 @@
+{
+  "owner": "CE-S188-NEUTRAL-QUALITY-20261015-f2c6",
+  "authority": "D-SAVE-130-3f82",
+  "base": "a089decd6f4f1cfac200b601ed4f3aa23db042ac",
+  "branch": "codex/neutral-quality-checks-20261015-f2c6",
+  "content_paths": [
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/REVIEW_AND_AUTHORITY.md",
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/CHECK_SEQUENCE.md",
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/CHECKS.json",
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-188-f2c6_NEUTRAL_QUALITY.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-188-f2c6_CE-R188-NEUTRAL-CHECKS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Original neutral authored review/authority/check instructions and session records; prior reviewed shared-file deltas only. No new binaries, packages, target output/raw/private data. Screenshot is referenced only in neutral summary and remains protected local-only. Review asset state retained. Exact already approved home-relative neutral route only; no expanded account values.",
+  "exclusions": "Historical navigation; protected raw/screenshot/operator/account/path/before data; private/client/practice/archives/passwords/keys/runtime/generated/wheels/prototypes/held artwork/uncertain rights/unrelated website/mixed material.",
+  "sequence": "New S188 content plus receipt only; no merge/third prior-stage commit."
+}
