@@ -62,3 +62,12 @@ Task CE-S200-DELIVERYRESET-20261017-f2a6; manifest v3.18 REVIEW; planning COMPLE
 Snippet: Clarity Engine document set decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Brad reviews the three-core-document proposal, conditional staff guide and linked existing records. No templates/full documents until scope agreement. Page count follows content. Done/Next/Decision needed rule active in AGENTS.md. Next-session model gpt-6.1-sol, high: turn the agreed set into one complete specimen while preserving permission boundaries.
+
+
+## CE-R201-c8a1 | 17 October 2026 | Stage One plan review
+
+Task CE-S201-STAGEONE-20261017-c8a1; manifest v3.19 REVIEW; context v2.16; planning COMPLETE; asset Review; plan/set/bounded-first-component decision PENDING. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-17-201-c8a1_STAGE_ONE_PLAN.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-17-201-c8a1_STAGE_ONE_PLAN_REVIEW.md`.
+
+Snippet: Clarity Engine Stage One plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Brad reviews `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/STAGE_ONE_PLAN_REVIEW.md` for order, complete connected outputs and realistic responsibilities. Approval permits teaching requirements and one customer-reply specimen only; standard acceptance and later production/implementation gates remain separate. Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Reconcile the plan decision and define one teaching specimen while preserving separate approval gates.
