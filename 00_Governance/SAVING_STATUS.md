@@ -1,3 +1,7 @@
+S196 content save VERIFIED: 893a92f1d07adb3f38d8ceb90912b3c1c3c28a41 at 2026-10-16T05:29:11.941998+00:00. Forty-five explicit source/test/neutral sample/record paths restored from a fresh network clone and matched full bytes/SHA-256/Git blobs/readback. Private draft PR 66 open/no merge. Receipt `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/SAVE_RECEIPT.md`; per-file proof REMOTE_VERIFICATION.json. Receipt/proof and this register form the second and final record commit; 47 distinct changed paths total. Final identifier/proof belongs in chat/protected local evidence. Local build/checks complete; output acceptance pending; target/private recovery/client/release gates retained. Historical navigation/raw/baseline dependencies/private/client/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.
+
+## Preserved S196 content-stage record
+
 # Clarity Engine | Local output correction save | 16 October 2026
 
 CE-S196-OUTPUTFIX-20261016-d2f7: local implementation/checks COMPLETE; exact output acceptance pending. D-OUTPUTFIX-196-d2f7 and D-SAVE-130-3f82. Content/receipt save PENDING on codex/local-output-correction-20261016-d2f7 from freshly remote-verified 4c21445e184d9c47f0636057967091569a0c2f30. Sole saver/shared writer, exclusive lock, isolated worktree/index, explicit reviewed source/tests/neutral samples and records. One content plus one receipt commit; private draft PR/no merge. Actual results: `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
