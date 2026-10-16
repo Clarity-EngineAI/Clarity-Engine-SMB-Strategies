@@ -110,11 +110,11 @@ The exact paths, Drive account, new item link and verification folder stay in pr
 
 ## Review replacement-Mac recovery
 
-Panel 7’s diamond text and the HTML/PDF report layout still need correction. Earlier matching-content results stand. The wider workflow outcome now needs review before deciding the correction’s place in the plan.
+The local correction is complete. Brad now checks the reports and diagrams before any recovery preparation.
 
-- **Do this:** Use [Review workflow assessment and client presentation](#review-workflow-assessment-and-client-presentation) below.
-- **Check this:** The earlier [local correction proposal](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md) stays separate from the full client outcome.
-- **Expected result:** A clear method and package scope for a decision. No repair, target update or private recovery starts from this review. Your agreed recovery targets and custody decisions stay in place.
+- **Do this:** Open [the corrected outputs](../../03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/README.md). Start with Panel 7, then check the report headings and page breaks.
+- **Check this:** Full details stay in the background section or PDF appendix. Keep a ZIP's panels, text and background together. Missing information and required human checks must remain clear.
+- **Expected result:** Brad records acceptance or the page/panel and correction needed. The existing app and recovery copies remain in place. Target updates and private recovery still need their own agreed scope.
 
 [Back to main menu](../../USER_GUIDE.md)
 
@@ -164,7 +164,7 @@ The Module 6 correction addendum and map are accepted for planning and review. T
 - **Check this:** Keep the existing approval and information choices. The seven delivery stages organise work within the existing method. Permission and handling checks come before substantive discovery. Held methods and actions stay held.
 - **Expected result:** One consistent planning reference, with existing answers reused and relevant gaps identified. This acceptance does not permit a build, pilot or client use. Existing local approvals need no repeat decision.
 
-Next, Brad reviews the existing [local output-correction proposal](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md). Its changes must wait for that separate decision. Module 7 and Module 8 are available but their contents remain unassessed. Existing output failures and private recovery gates remain. Ask Brad about scope and a competent authorised helper about actual setup.
+The separate local output correction is now built. Use [Review replacement-Mac recovery](#review-replacement-mac-recovery) above to check it. Module 7 and Module 8 contents remain unassessed. Ask Brad about scope and a competent authorised helper about actual setup. Private recovery and client use remain held.
 
 [Accepted scope and background](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/ADOPTION_DECISION.md).
 
