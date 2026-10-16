@@ -1,3 +1,11 @@
+# Clarity Engine revised Stage One planning saving | 17 October 2026
+
+CE-S202-REVISION-20261017-d9e3: planning COMPLETE; plan approval PENDING; Review. D-SAVE-130-3f82 covers reviewed original planning/presentation/evidence/handovers and current neutral shared deltas only. Root is sole saver/shared writer with exclusive owned lock and isolated worktree/index. One content then one receipt commit; private draft PR/no merge. Exact scope/result: `00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated remainder: full historical shared navigation/registers; protected before/raw request/screenshots/restore evidence; unchanged discovery/form/report/brand/website/font/logo/third-party files; private/client/runtime/recovery/uncertain-rights/unrelated/mixed work. No new weekly/monthly exercise due after prior 16 October checks; fresh recovery/readback applies to the included group. Complete external-connection inventory unverified, no expansion. Separate private recovery unresolved. Scoped saving is not complete backup.
+
+## Preserved earlier saving records
+
 # Clarity Engine Stage One planning saving | 17 October 2026
 
 CE-S201-STAGEONE-20261017-c8a1: planning COMPLETE; plan approval PENDING; Review. Sole saver/shared writer, owned exclusive lock, isolated index/worktree and named codex branch. D-SAVE-130-3f82 covers original planning/evidence/handovers, current neutral shared deltas and directly instructed AGENTS.md changes only. Content then one receipt commit; private draft PR, no merge. Actual result: `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.

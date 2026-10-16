@@ -1,0 +1,135 @@
+{
+  "session": "CE-S202-REVISION-20261017-d9e3",
+  "content_commit": "4998577ac95776ac595c3633d42c74556ee1c5b8",
+  "verified_utc": "2026-10-16T19:52:00.133965+00:00",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "branch": "codex/stage-one-revision-20261017-d9e3",
+  "verification": "GitHub ref API, network ls-remote and fresh network clone match exact commit; complete byte/SHA-256/Git blob/readback of all included paths",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 17665,
+      "sha256": "98fc47cb37b1020adc3d4cb1a41aae8105f0886cad0d52b8bc92655d91176711",
+      "git_blob": "57a18c1f9d8fc4b759049f0b3278cb627ca33899",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 58110,
+      "sha256": "2d0d4cb9f3a8f1d55e92e11747208bc8cbf3ebbf0e33457e10c870d3d64e6541",
+      "git_blob": "4bf8b3607092a701c9377ea184db1fd27c5ee270",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 339126,
+      "sha256": "c44a02cfa14c41e57f38f5aa2962cabb2aab1dd8a02cb4eb0f57c24df5d05b4d",
+      "git_blob": "062b7c36b4e6eb06f177e2e9e68287569b0db01e",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 44535,
+      "sha256": "c2f1fdb57c1b6a18ea036c368cc6b6d57b38e90c567d35e3177b8444095238e9",
+      "git_blob": "2cd227fb811d0da8c0c8243390b5abf44bec02ba",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 7909,
+      "sha256": "c9d2f81ad726759d3d419ea0398006e60db1e0f40c92d1dcf9e42ead82c86e0b",
+      "git_blob": "470cfe321dd306ce5cdd2f085d9cde4d09a78556",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 76435,
+      "sha256": "4d99ae70267c00f75d90545a76db85d66b24577de4cf0e884c4c344eaec6948c",
+      "git_blob": "aca73c7cdc3b50fa44cdeaa12c23e9a2b3475cb3",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 146997,
+      "sha256": "5c6b00ce1da75cb994ca134c72cb5e8c88ef4454a1c83a5dacce5351d482d780",
+      "git_blob": "fb70309cd70d1445c57314716185355e46966799",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-17-202-d9e3_STAGE_ONE_REVISION.md",
+      "bytes": 5310,
+      "sha256": "64008e2e9b9f80c987b7725505896cee7ed948834a4ffe9fd15dad19243c1b3a",
+      "git_blob": "05c99ae7ca991521177d2f4c11b248e7b5b7d47a",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-17-202-d9e3_STAGE_ONE_REVISION_REVIEW.md",
+      "bytes": 4065,
+      "sha256": "61fdf7451024d837b35feb358767f188c3cdd3e2d32a2a05c578bc6072c180ec",
+      "git_blob": "872222baf782ec8b57763f8256c4b42d2e26b80c",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/STAGE_ONE_PLAN_REVIEW.md",
+      "bytes": 10713,
+      "sha256": "cce4fa4b4852d97a248558ef7f6c7727aa42e7fc2f134c3648ad891358b8e284",
+      "git_blob": "734f5c6d75fdf37ba3fbf1a348a35e407fee562e",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/STAGE_ONE_PLAN_REVIEW.html",
+      "bytes": 14864,
+      "sha256": "d63cde10d1794f9fb2ee7f279af09febb86b1e40662444544129734dfafbaed1",
+      "git_blob": "841ec8526e73855e8f4e155ff9236dd1c11aeb4c",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/BACKGROUND_REVIEW.md",
+      "bytes": 16402,
+      "sha256": "bf57de8bd3f47b6364f33157c60dd06d60f67f274bfd2932a8507b1ff692ed69",
+      "git_blob": "7004fc0bd175f6aa9ae6321088c0a8cf5f9c67fe",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/CHECKS.json",
+      "bytes": 3157,
+      "sha256": "58d517e602bef5d80fc7de999b8bfc2ad973dd7411e5280165a32172b7ddbf2f",
+      "git_blob": "109c7794d4bcd9507cb5824dd1d11ce42b7fd542",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/PREFLIGHT.json",
+      "bytes": 1236,
+      "sha256": "2b4ae768d4f79050f7107a7462c3b4071617199f88198922532785b8523d6991",
+      "git_blob": "3f9733091a26891f579b53fcc300a43e723d2882",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    },
+    {
+      "path": "00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/INCLUSION.json",
+      "bytes": 2252,
+      "sha256": "f0d18bfe3e9b51b15431711752c400c1c206ff227b1a0ff29f0fca07f1e6ddcb",
+      "git_blob": "e76e6d3a78af91816886efe96f8e8e5b09d80e61",
+      "readback": "complete UTF-8",
+      "matches": "saved worktree; new files and AGENTS match authoritative root; shared records are neutral deltas"
+    }
+  ],
+  "restore": "PASS for this explicit group only; no authoritative-root replacement",
+  "pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/80",
+  "merge": false,
+  "limitations": "full historical shared records and protected/client/private/runtime/uncertain-rights/unrelated exclusions are not covered; scoped save is not complete backup"
+}
