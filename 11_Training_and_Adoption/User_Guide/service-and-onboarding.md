@@ -158,14 +158,14 @@ A copy after every session is the starting method for the accepted loss limit. T
 
 ## Review workflow assessment and client presentation
 
-This helps Brad decide which Module 6 ideas become reusable Clarity Engine requirements.
+The Module 6 correction addendum and map are accepted for planning and review. They help you reuse answers and check what is missing.
 
-- **Do this:** Read the [exact adoption recommendation](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/ADOPTION_RECOMMENDATION_REVIEW.md), then check the linked addendum and map of missing fields.
-- **Check this:** The recommendation accepts corrected planning principles and reuse checks only. The seven delivery stages organise work within the existing architecture. Permission and handling checks come before substantive discovery. Held methods and actions remain held.
-- **Expected result:** Brad accepts the exact scope, changes it or holds it. Until then, both v1.0 files stay in Review. Content approval does not permit a build, pilot or client use. Existing local approvals need no repeat decision.
+- **Do this:** Use the [addendum](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md) and [map](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md) when preparing later assessment or delivery material within an agreed task.
+- **Check this:** Keep the existing approval and information choices. The seven delivery stages organise work within the existing method. Permission and handling checks come before substantive discovery. Held methods and actions stay held.
+- **Expected result:** One consistent planning reference, with existing answers reused and relevant gaps identified. This acceptance does not permit a build, pilot or client use. Existing local approvals need no repeat decision.
 
-Module 7 and Module 8 are available but their contents remain unassessed. Existing output failures and private recovery gates remain. Ask Brad about adoption and a competent authorised helper about actual setup. A written review does not show that participants understand the material or that a system works.
+Next, Brad reviews the existing [local output-correction proposal](../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md). Its changes must wait for that separate decision. Module 7 and Module 8 are available but their contents remain unassessed. Existing output failures and private recovery gates remain. Ask Brad about scope and a competent authorised helper about actual setup.
 
-[Background and checked approvals](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/BACKGROUND_REVIEW.md).
+[Accepted scope and background](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/ADOPTION_DECISION.md).
 
 [Back to main menu](../../USER_GUIDE.md)
