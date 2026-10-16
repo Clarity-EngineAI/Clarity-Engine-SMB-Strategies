@@ -16,5 +16,11 @@
     "recovery tests"
   ],
   "guide": "No operating change; user guide unchanged",
-  "opportunity": "Existing CE-136-02/03 source-suitability/worked-output entry sufficient; no duplicate."
+  "opportunity": "Existing CE-136-02/03 source-suitability/worked-output entry sufficient; no duplicate.",
+  "saving": {
+    "content_commit": "25a367a41d162c2847896aebe36151fac7002a52",
+    "13_named_paths_fresh_restore": "PASS",
+    "private_draft_pr": 75,
+    "final_record_commit": "One final commit; exact result in protected final proof and chat"
+  }
 }
