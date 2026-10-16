@@ -1,0 +1,556 @@
+{
+  "task": "CE-S193-M6AUTHOR-20261016-c7e2",
+  "authoring": "COMPLETE",
+  "assets": {
+    "CE-M6ADDENDUM-193": "v1.0 Review",
+    "CE-M6FIELDS-193": "v1.0 Review"
+  },
+  "adoption": "NOT CONFIRMED",
+  "implementation": "NOT CONFIRMED",
+  "source_fingerprints_unchanged": {
+    "Clarity_Engine_Module_05_Industry_Applications_and_Commercial_Opportunities_v1.0_Draft.docx": true,
+    "Clarity_Engine_Module_05_NZ_SMB_Industries_v2.0_Revised.docx": true,
+    "Clarity_Engine_Module_06_Consulting_and_Implementation_Methodology_Research_v1.0_Draft.docx": true,
+    "Clarity_Engine_Module_07_Governance_and_Operational_Reliability_Research_Report_v1.0.docx": true,
+    "Clarity_Engine_Module_08_Emerging_Capabilities_and_Future_Outlook_Research_Report_v1.0_Draft.docx": true,
+    "Module_06_Operating_Manual.docx": true
+  },
+  "source_M6_matches_S191": true,
+  "M7_M8": "Presence/opening identity checked; substantive content/evidence/adoption unassessed",
+  "correction_groups": {
+    "1": [
+      1,
+      2,
+      3,
+      4,
+      23
+    ],
+    "2": [
+      5
+    ],
+    "3": [
+      6,
+      8
+    ],
+    "4": [
+      7,
+      20
+    ],
+    "5": [
+      9
+    ],
+    "6": [
+      10,
+      11,
+      12,
+      21,
+      22
+    ],
+    "7": [
+      13
+    ],
+    "8": [
+      14,
+      15
+    ],
+    "9": [
+      16,
+      17,
+      18
+    ],
+    "10": [
+      19,
+      24
+    ]
+  },
+  "treatment_ids": [
+    "M6-01",
+    "M6-02",
+    "M6-03",
+    "M6-04",
+    "M6-05",
+    "M6-06",
+    "M6-07",
+    "M6-08",
+    "M6-09",
+    "M6-10",
+    "M6-11",
+    "M6-12",
+    "M6-13",
+    "M6-14",
+    "M6-15",
+    "M6-16",
+    "M6-17",
+    "M6-18",
+    "M6-19",
+    "M6-20",
+    "M6-21",
+    "M6-22",
+    "M6-23",
+    "M6-24"
+  ],
+  "workflow_requirement_count": 9,
+  "record_definition_checks": [
+    "summary.review",
+    "summary.limits",
+    "summary.next",
+    "consent.notes",
+    "consent.recording",
+    "consent.ai",
+    "consent.sharing",
+    "consent.restrictions",
+    "consent.terms_version",
+    "protection.backup_help",
+    "protection.setup"
+  ],
+  "form_purposes": "A-L all linked; no rewrite",
+  "permission_and_decision_order": "Written checks: pre-collection choices, changed-term/withdrawal holds, owner/staff and client separation, downloads default off, pre-start pilot separate from results/investment/deployment",
+  "source_checks": "S192 exact ten-row scope, full S191 24-row register, exact S137 request/approvals, targeted model definitions; original DOCX fingerprints/opening and form headings",
+  "beginner_readthrough": "Written only; financial/rollback wording clarified, actual summary.limits field name corrected before save; no participant trial",
+  "retained_failures": [
+    "S188 Panel 7",
+    "S188 HTML/PDF readability"
+  ],
+  "not_checked": [
+    "New Word/visual render",
+    "Participant understanding",
+    "Full accessibility",
+    "Whole-reference/legal audit",
+    "Supplier/AI capability",
+    "Financial realisation",
+    "Independent/private recovery"
+  ],
+  "external_checks": [
+    "OPC indirect collection",
+    "DIA business messaging"
+  ],
+  "links": [
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md",
+      "target": "FIELD_GAP_MAP_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md",
+      "target": "authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md",
+      "target": "FIELD_GAP_MAP_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md",
+      "target": "CORRECTION_ADDENDUM_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md",
+      "target": "authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "target": "../../../../../CE-S137-LOCALBUILD-20261013-f8c1/Background/REQUEST.txt",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "target": "../../../../../CE-S137-LOCALBUILD-20261013-f8c1/Background/APPROVALS.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "target": "../../CORRECTION_ADDENDUM_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "target": "../../FIELD_GAP_MAP_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "target": "../../CORRECTION_ADOPTION_SCOPE_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "target": "../../../../CONFLICT_REGISTER.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "target": "../../../../MODULE6_COMPARISON_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "target": "../../../../MODULE7_HANDOFF.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "discovery-form.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/GUIDE_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/RESULT.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/ENCRYPTION_RECOVERY_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/RESULT.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT_B.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/RESULT.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "#review-workflow-assessment-and-client-presentation",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/DECISION.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/READINESS_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-the-exact-transfer-destinations",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/resume-project-work.md#start-the-next-chat",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#delivery-stages",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-the-first-meeting",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#prepare-client-storage-and-recovery",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#protect-work-between-recovery-copies",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#check-encryption-and-unlocking",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-card-on-mac-and-windows",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#choose-private-copy-contents-and-password-recovery",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-the-exact-transfer-destinations",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-replacement-mac-recovery",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-workflow-assessment-and-client-presentation",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#enter-the-recovery-archive-password-in-keka",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#save-the-forms-files-in-the-client-folder",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/discovery-form.md",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/discovery-form.md#open-the-right-form",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/discovery-form.md#answer-save-and-return",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/discovery-form.md#check-reports-and-diagrams",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/shared-response.md",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/shared-response.md#open-a-practice-meeting",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/shared-response.md#edit-and-check-the-same-response",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/two-computers.md",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/two-computers.md#what-works-today",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/two-computers.md#choose-an-access-route",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/two-computers.md#check-the-temporary-connection",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/two-computers.md#if-macos-blocks-a-helper",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/two-computers.md#check-the-stopped-certificate-setup",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-accounts-and-setup-choices",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#choose-information-and-projects",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/improvements.md",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/improvements.md#choose-one-useful-task",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/improvements.md#check-an-improvement-before-relying-on-it",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/training-and-support.md",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/training-and-support.md#teach-one-task-and-prepare-its-instructions",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/training-and-support.md#agree-support-and-keep-instructions-current",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/two-computers.md#plan-your-macbook-rehearsal",
+      "exists": true
+    },
+    {
+      "from": "USER_GUIDE.md",
+      "target": "11_Training_and_Adoption/User_Guide/shared-response.md#edit-and-check-the-same-response",
+      "exists": true
+    }
+  ],
+  "closeout": "v3.03/v2.00 current headers/routes and matching unique checkpoint/prompt; next action exact output review",
+  "checked_utc": "2026-10-16T02:05:51.358471+00:00"
+}

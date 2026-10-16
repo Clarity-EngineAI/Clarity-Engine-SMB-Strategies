@@ -158,16 +158,14 @@ A copy after every session is the starting method for the accepted loss limit. T
 
 ## Review workflow assessment and client presentation
 
-This helps Brad choose the next Module 6 writing step.
+This helps Brad review the two Module 6 correction outputs.
 
-- **Do this:** Read the [exact correction and adoption scope](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADOPTION_SCOPE_REVIEW.md). It names the source sections, corrections and items to keep on hold.
-- **Check this:** The recommendation is one correction addendum and one map showing missing details in existing records. Both stay for review. The agreed discovery, complete workflows, private owner answers and staff permissions continue. The original documents stay intact.
-- **Expected result:** Brad agrees that small writing scope, changes it or holds it. Adopting reusable standards and changing systems are separate decisions. Permission and an agreed budget come before any pilot.
+- **Do this:** Read the [correction addendum](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md), then the [map of missing fields](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md).
+- **Check this:** The addendum explains the corrected rules. The map shows which existing answers to reuse and which details are still needed. Both remain in Review. Original documents and existing approvals are preserved.
+- **Expected result:** Brad records corrections or the exact ideas and versions to adopt. The agreed writing scope is complete. Changing forms, software or client systems needs its own authority. Permission and an agreed budget come before any pilot.
 
-The manual offers optional ordered ratings, such as low, medium and high; it does not require a combined numerical score. That method still needs a decision. Non-financial work needs an agreed objective and affordable budget, with consistent stop and closure wording.
+Module 7 and Module 8 are now in the research pack. Their contents and adoption have not been assessed here; availability clears no current gap. [Background](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md) records their exact files. Existing output failures and private recovery gates remain.
 
-Module 7 is planned separately. Its [future assessment checks](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE7_HANDOFF.md) clear no present gap. The [earlier comparison](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE6_COMPARISON_REVIEW.md), [Module 5 treatments](../../02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/CONFLICT_REGISTER.md), output repair and private recovery keep their existing boundaries.
-
-Ask Brad about scope and a competent, authorised helper about actual setup. This review does not start a client trial or establish tested AI performance. A custom skill remains a later decision.
+Ask Brad about adoption scope and a competent, authorised helper about actual setup. A written read-through does not establish participant understanding or tested AI performance. A custom skill remains a later decision.
 
 [Back to main menu](../../USER_GUIDE.md)
