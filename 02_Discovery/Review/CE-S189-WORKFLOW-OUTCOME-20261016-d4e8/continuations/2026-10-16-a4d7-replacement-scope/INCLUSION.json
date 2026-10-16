@@ -1,0 +1,49 @@
+{
+  "task": "CE-S199-REPLACEMENTSCOPE-20261016-a4d7",
+  "authority": "D-SAVE-130-3f82",
+  "new_full_bytes_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_AND_SCOPE_REVIEW.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/BACKGROUND.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_CHECKS.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/CHECKS.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/INCLUSION.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-199-a4d7_REPLACEMENT_SCOPE.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-199-a4d7_REPLACEMENT_SOURCE_DECISION.md"
+  ],
+  "neutral_delta_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "content_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_AND_SCOPE_REVIEW.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/BACKGROUND.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_CHECKS.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/CHECKS.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/INCLUSION.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-199-a4d7_REPLACEMENT_SCOPE.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-199-a4d7_REPLACEMENT_SOURCE_DECISION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "receipt_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/REMOTE_VERIFICATION.json"
+  ],
+  "eligibility": "New original Clarity Engine neutral authored source/scope review and session text. No real client records, secrets, copied third-party material or font binaries. Shared files: only named neutral current deltas, full local histories excluded.",
+  "exclusions": [
+    "full historical shared-record backlog",
+    "protected local-evidence before/scripts/restores",
+    "unchanged originals/source/report/reference/font files",
+    "private/client/runtime/recovery/uncertain-rights/unrelated website/README/mixed backlog"
+  ],
+  "finite_commits": 2,
+  "backup": "scoped save only; private recovery unresolved"
+}
