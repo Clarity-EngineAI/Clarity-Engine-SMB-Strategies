@@ -8,3 +8,5 @@ Introductory side-offer content save VERIFIED: 9921380030874d3bae97a1a3deac5583b
 Prompt: `00_Governance/Sessions/Prompts/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER.md`. Proposal development COMPLETE; new assets Review; implementation/publication/client commitments held.
 
 Snippet: Introduction to AI for Business offer review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+| CE-RINTRO-a72e | 2026-10-16 | Small rehearsal prepared; ordinary ChatGPT/no-dot baseline confirmed; learner result pending | `00_Governance/Sessions/Prompts/2026-10-16-intro-a72e_SMALL_REHEARSAL.md` | `00_Governance/Sessions/Checkpoints/2026-10-16-intro-a72e_SMALL_REHEARSAL.md` | Introduction to AI for Business rehearsal: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |

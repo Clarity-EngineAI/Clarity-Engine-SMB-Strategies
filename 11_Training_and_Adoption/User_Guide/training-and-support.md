@@ -34,6 +34,21 @@ This helps Brad plan a lesson and a personalised set of instructions. You need t
 
 [Back to main menu](../../USER_GUIDE.md)
 
+## Run the introductory offer rehearsal
+
+Start with [the first email exercise](../../06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/FIRST_EXERCISE_REVIEW.md). Brad has chosen ordinary ChatGPT, without dot/background assistant features, using his existing Pro account. Select Chat for this text exercise, following [official basic Chat guidance](https://learn.chatgpt.com/docs/use-chatgpt). The target customer plan remains undecided. Future offers must match actual customer plans and checked capabilities; do not treat this Pro run as proof of lower-plan availability or limits.
+
+1. Open the [practice guide](../../06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/PRACTICE_GUIDE_REVIEW.md). Reuse business, people, AI experience and privacy answers. Reuse the confirmed Pro/no-dot baseline; ask for provider details when connection scope starts. “I don't know yet” means ask the account owner or IT helper.
+2. Read the [operator notes](../../06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/FACILITATOR_REVIEW.md). Brad has authorised this small rehearsal. Use the supplied neutral sources and an ordinary text chat without connected tools. Check current official platform instructions before giving product-specific steps. Stop if account changes or a connection are needed.
+3. Demonstrate one selected job. Then check a missing source and an incorrect answer. Have the learner repeat selected jobs with the second source set, using the guide alone. Record any help.
+4. Write actual outputs, checks and minutes in the [rehearsal record](../../06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/REHEARSAL_RECORD.md). Keep practice, preparation, administration, email help and corrections separate. Rehearse the handover and support boundaries; no client support period starts.
+
+**Check and expected result:** There is evidence of what the learner can do alone and where they need help. Prepared instructions and expected answers do not count as a learner pass. Supplied email/calendar text does not validate a real connection or the whole offer. Brad reports ChatGPT Pro. The rehearsal uses ordinary Chat with no dot/background assistant; target customer plan is still undecided. Participant execution is pending.
+
+**If something is missing:** Use the operator notes to record the gap and next help step. Live connections/account changes need their separate authority. Prices, response promises and correction remedies remain open. Keep the larger service unchanged.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ## Background and technical details
 
 - [Learning-pack requirement and service boundaries](../../00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md)
