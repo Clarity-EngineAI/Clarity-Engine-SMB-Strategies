@@ -1,3 +1,27 @@
+Discovery report content save VERIFIED: 0ad3b7165de1330ad35887e7c65e149daf602288 at 2026-10-16T08:31:07.067595+00:00. All 28 explicit eligible files restored/read back and matched full bytes/SHA-256/Git blobs; restored PDF 54 pages. Private draft PR 73, no merge. Authoring COMPLETE; asset Review; Brad visual review pending. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. Receipt/proof form the second and final record commit; exact final result is verified separately. Historical/protected/reference/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.
+
+# Project context and source map
+
+## Current discovery report visual review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.13 REVIEW; context v2.10. CE-S199-AUTHCHECK-20261016-c6f2: scope verification and approved authoring COMPLETE. CE-REPORT-199 v1.0 Review. D-AUTHOR-199-c6f2 records Brad’s explicit “Yes, approve that exact scope and begin authoring.” Earlier production hold is released only for the exact S199 visual scope; all wider gates retained.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/report-v1.0-Review/Clarity-Engine-discovery-Review.pdf`, matching static HTML, editable HTML/CSS/SVG/build sources and complete indexed in-file background. Three reader pages (portrait/landscape/landscape), 54 PDF pages total. 728 exact source/finding targets checked in both formats, including all 132 findings. Original sources unchanged. Essential PDF text at least 11 pt; every page rendered and inspected; diagram/links/pagination/narrow-screen/keyboard and print-background-off checks complete. Effective 200% reflow checked, native zoom control/physical print/screen reader/other-device/participant/capability tests unrun. Full results and compactness limits in INSPECTION.md; assets remain Review.
+
+One next task: Brad visually reviews pages 1-3, then the index/background as needed, and records acceptance or precise corrections. Review is the next action. No repeat authoring approval inside the accepted scope; no full-package production or client/publication authority inferred. S196 technical completion, S197 presentation Fail, bounded M6 adoption and D13/D20/D05/D23/G0-G6/access/recovery gates preserved. Independent introductory rehearsal authority and pending learner action remain unchanged below.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-c6f2_DISCOVERY_REPORT_PROOF.md`. Matching title-first full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-c6f2_REPORT_VISUAL_REVIEW.md`. Authority, source checks, inspection, eligibility and actual saving receipt/proof in `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check`. No operating change/user-guide page. CE-136-03 gains one existing-checker refinement; no agents/skill build/configuration/schedule.
+
+Routine saving D-SAVE-130-3f82: exclusive owner lock, fresh comparisons, isolated index/worktree, exact eligible files and neutral shared deltas; one content plus one receipt commit, private draft PR/no merge. Historical navigation/protected/raw/renders/reference screenshots/fonts/private/client/runtime/uncertain-rights/unrelated/mixed exclusions remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the finished pages and named corrections against the approved scope and existing checks.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
 Discovery visual-scope content save VERIFIED: 40c35bc91a04855f72f8e60fa8da0a383d37b670 at 2026-10-16T07:38:37.235942+00:00. All 16 explicit eligible files restored from fresh network clone, read back and matched full bytes/SHA-256/Git blobs. Private draft PR 72 open/no merge. Written review COMPLETE; asset Review; authoring not approved; no pages/diagrams produced. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final record commit ends the sequence. Historical/protected/reference-image/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
 
 # Project context and source map
@@ -1410,7 +1434,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current discovery report visual plan and scope decision above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/AUTHORING_SCOPE_REVIEW.md`, VISUAL_PLAN_REVIEW.md, REFERENCE_REVIEW.md and CHECKS.json. Written review complete; authoring approval not received. One next task: Brad approves or corrects exact scope/visual approach. Preserve the independent introductory rehearsal authority and next action. All existing holds remain.
+Use Current discovery report visual review above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/AUTHORITY.md`, INSPECTION.md, CHECKS.json and report-v1.0-Review/README.md. Exact authoring approved by D-AUTHOR-199-c6f2 and completed; report asset Review. One next task: Brad reviews finished pages and names acceptance/corrections. Preserve independent rehearsal and wider gates. The previous pending-authoring briefing is superseded for this exact scope only.
 
 #### Preserved independent introductory rehearsal briefing
 

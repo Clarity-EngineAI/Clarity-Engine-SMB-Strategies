@@ -1,0 +1,30 @@
+{
+  "pdf_pages": 54,
+  "expected_pages": 54,
+  "reader_orientations": [
+    [
+      594.96,
+      841.92
+    ],
+    [
+      841.92,
+      594.96
+    ],
+    [
+      841.92,
+      594.96
+    ]
+  ],
+  "source_targets": 728,
+  "pdf_value_failures": [],
+  "out_of_page_characters": [],
+  "font_names": [
+    "ArialMT",
+    "HelveticaNeue",
+    "HelveticaNeue-Bold",
+    "HelveticaNeue-Medium"
+  ],
+  "minimum_font_pt": 11.017499240937468,
+  "macron_present": true,
+  "pdf_sha256": "6579e0ab4de9481c96678eb722be4f23fe76a1a8cf8797c054291549314b8730"
+}

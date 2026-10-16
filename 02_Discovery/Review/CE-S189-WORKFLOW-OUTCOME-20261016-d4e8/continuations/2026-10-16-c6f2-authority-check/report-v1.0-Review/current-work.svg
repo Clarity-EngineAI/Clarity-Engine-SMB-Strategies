@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 286" role="img" aria-labelledby="work-title work-desc">
+<title id="work-title">Recorded work and missing routes</title>
+<desc id="work-desc">Receive request leads to Prepare work, which has parallel links to Choose suitable route and Combine checks. The selected route must be checked before Review combined work. Required details missing returns to Receive request. Review also requires Prepare work and Choose suitable route ready, without a direct Prepare work to review edge. Combine checks has no onward route. Clarify completion has an unknown next step. Close work is disconnected and marked finished. Related work is outside this view.</desc>
+<defs><marker id="work-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#1c1b1f"/></marker></defs>
+<g fill="none" stroke="#1c1b1f" stroke-width="1.6">
+<path data-source="connection-next" d="M190 90H250" marker-end="url(#work-arrow)"/>
+<path data-source="connection-parallel-a" d="M450 90H500" marker-end="url(#work-arrow)"/>
+<path data-source="connection-parallel-b" d="M450 120H466Q474 120 474 128V202Q474 210 482 210H500" marker-end="url(#work-arrow)"/>
+<path data-source="connection-condition" d="M720 90H770" marker-end="url(#work-arrow)"/>
+<path data-source="connection-return" d="M972 148V246Q972 254 964 254H220Q212 254 212 246V122H190" stroke-dasharray="5 4" marker-end="url(#work-arrow)"/>
+<path data-source="connection-related" d="M94 32V52" stroke-dasharray="3 3"/>
+</g>
+<g fill="white"><rect x="641" y="10" width="216" height="26"/><rect x="365" y="260" width="216" height="26"/></g>
+<g class="svg-label"><text x="749" y="28" text-anchor="middle">Selected route is checked</text><text x="473" y="278" text-anchor="middle">Required details missing</text></g>
+<g class="node"><rect x="0" y="0" width="220" height="32" stroke-dasharray="4 3"/><rect data-source="task-intake" x="0" y="52" width="190" height="82"/><rect data-source="task-all" x="250" y="52" width="200" height="100"/><rect data-source="task-any" x="500" y="52" width="220" height="100"/><rect data-source="task-join" x="770" y="52" width="210" height="96"/><rect data-source="task-combination" x="500" y="160" width="220" height="80"/><rect data-source="task-unknown" x="0" y="160" width="190" height="80"/><rect data-source="task-close" x="250" y="160" width="200" height="80"/></g>
+<g class="svg-label">
+<text x="110" y="22" text-anchor="middle">Related work outside this view</text>
+<text class="name" x="12" y="76">Receive request</text><text x="12" y="100">In: General request</text><text x="12" y="122">Out: Recorded work</text>
+<text class="name" x="262" y="76">Prepare work</text><text x="262" y="100">Prepare checklist</text><text x="262" y="121">Prepare materials</text><text x="262" y="142">Both subtasks required</text>
+<text class="name" x="512" y="76">Choose suitable route</text><text x="512" y="100">Route A / Route B</text><text x="512" y="121">Any one required</text><text x="512" y="142">Other outcome not recorded</text>
+<text class="name" x="782" y="76">Review combined work</text><text x="782" y="100">Both Prepare work and</text><text x="782" y="121">Choose suitable route ready</text><text x="782" y="142">Required before this review</text>
+<text class="name" x="512" y="184">Combine checks</text><text x="512" y="206">Check one and check two</text><text x="512" y="228">No onward route recorded</text>
+<text class="name" x="12" y="184">Clarify completion</text><text x="12" y="206">Known subtask</text><text x="12" y="228">Rule / next step unknown</text>
+<text class="name" x="262" y="184">Close work</text><text x="262" y="206">Marked finished</text><text x="262" y="228">Disconnected from the rest</text>
+<text x="782" y="172">Readiness is required,</text><text x="782" y="193">not an extra connection.</text><text x="782" y="220">No direct Prepare work</text><text x="782" y="241">to review link is recorded.</text>
+</g></svg>
