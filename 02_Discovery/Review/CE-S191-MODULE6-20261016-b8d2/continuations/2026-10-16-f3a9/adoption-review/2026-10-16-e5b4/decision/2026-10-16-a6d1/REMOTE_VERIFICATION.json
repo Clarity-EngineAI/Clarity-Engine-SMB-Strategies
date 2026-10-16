@@ -1,0 +1,95 @@
+{
+  "stage": "CONTENT",
+  "owner": "CE-S195-M6ADOPT-20261016-a6d1",
+  "commit": "d54715c5e1055459f1c25b7a6a7ad09c2ff9618c",
+  "remote_exact_match": true,
+  "github_api_exact_match": true,
+  "fresh_network_clone_readback": true,
+  "checked_at_utc": "2026-10-16T02:49:42.759472+00:00",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/ADOPTION_DECISION.md",
+      "sha256": "0efe0089284c3fe0b6617d492f6b8287dfa7acf84cd8b4faf806c89e91e7f74a",
+      "git_blob": "3abd09c259937982232568e8c3ed2a6a4f00ec0e",
+      "bytes": 5056,
+      "readback": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/BACKGROUND.md",
+      "sha256": "f6020e5c4cd1bd015888c607fa6e9e595afa339f073493b81eb21c95aa86bb5f",
+      "git_blob": "7f364264267c345f864c77bff19fffccd8a85281",
+      "bytes": 3448,
+      "readback": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/CHECKS.json",
+      "sha256": "967f39518532680044d1421f78cdd90c87683a5ee2d3109d25726ed0565341b0",
+      "git_blob": "c56e7efb077e17421f8917c98e8da2e6551e9d09",
+      "bytes": 2065,
+      "readback": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/INCLUSION.json",
+      "sha256": "04e8076fb234f6b5c1c371da4618f5e5245f9c783f3bec87ebb840649733867d",
+      "git_blob": "65de2074c48f4ebaa6a400304cacce02dbc24d79",
+      "bytes": 2884,
+      "readback": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/PREFLIGHT.json",
+      "sha256": "6c1d4f6bc0b61c8c6f57593f7819cc954e8ed2d1428edcdcfa49793ab846796f",
+      "git_blob": "1604d27f14ed5c0832f006e89224915779dcc673",
+      "bytes": 1085,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-195-a6d1_MODULE6_ADOPTION.md",
+      "sha256": "0aaf7c81528490d8bfa9017c1bb6318144f002343a05806bacee425cbada06a4",
+      "git_blob": "32a3c674523990e1279316cdc7c43f1130a71b68",
+      "bytes": 4259,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-195-a6d1_CE-R195-OUTPUT-CORRECTION-DECISION.md",
+      "sha256": "c821680e02a137eb2713771b273e87dae2bf3680675917d65c73717e900adc88",
+      "git_blob": "ce5d93ce32f676c51338d50da40b8ffb2a3428a0",
+      "bytes": 3405,
+      "readback": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "1d2906cff70fc6109b8a0e10f5f122f8cff62d36b910a947aa0a6c4709e2f3f0",
+      "git_blob": "2a8c7c9adf8f3088fc380b4276d969c336788b1e",
+      "bytes": 279384,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "518a296b2c693135cd6b08f47f870a7647ddc37c4d3588291bfe94bf8a07f837",
+      "git_blob": "65f8793b5b405cf5e2c1de47ad68e46bc8808f29",
+      "bytes": 118855,
+      "readback": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "0c7b5b9dbf68b696368031237b4a2020ff90c4ac86eaba682f091dc97b3e13c7",
+      "git_blob": "06b6796530b1b563c3d724d4ec012022769574e7",
+      "bytes": 20524,
+      "readback": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "c8fa3e1ff0e886e8388a400c40cf04e09b88e34c3d17cadf426eb7558daf98a8",
+      "git_blob": "475cdad4ec1b2fb7a483696988512efb967550a5",
+      "bytes": 7522,
+      "readback": "PASS"
+    }
+  ],
+  "unchanged_adopted_files_match": {
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md": "9533f4f75e5494555859abbdfef48208eff4db26e2dc16e3e4a73256f755e2b7",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md": "038c9aed9863a66b2f34226c280f7111a282c84ab4042ba9ff66c8d55451173b"
+  },
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/65",
+  "exclusions": "Full historical navigation; protected before/raw/scripts/source; private/client/runtime/uncertain-rights/unrelated website/README/mixed backlog. Scoped save is not complete backup.",
+  "limits": "Scoped save only; no full backup or implementation/test authority."
+}
