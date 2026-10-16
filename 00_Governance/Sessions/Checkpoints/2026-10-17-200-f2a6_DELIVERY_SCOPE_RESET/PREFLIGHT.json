@@ -1,0 +1,24 @@
+{
+  "session": "CE-S200-DELIVERYRESET-20261017-f2a6",
+  "date": "2026-10-17 Pacific/Auckland",
+  "account": "Clarity-EngineAI",
+  "repo": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "default_branch": "main",
+  "pages": false,
+  "repository_hooks": 0,
+  "repository_workflows": 0,
+  "active_local_hooks": [],
+  "core_hooks_path": "unset",
+  "base_branch": "codex/report-structure-plan-20261016-e6c4",
+  "base_commit": "1689a002d9b0ec5138868129596ca5c117a7acaa",
+  "verified_by": [
+    "gh ref API",
+    "git ls-remote"
+  ],
+  "external_connection_inventory": "not fully verified; no access expansion",
+  "existing_root_work": "dirty main and unrelated website/README preserved",
+  "writer": "root only",
+  "lock": "exclusive session-owned",
+  "subagents": "none"
+}

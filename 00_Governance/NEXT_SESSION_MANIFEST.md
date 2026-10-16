@@ -53,3 +53,12 @@ Manifest v3.16 REVIEW; context v2.13. Authoring/checks complete; Review, quality
 Planning COMPLETE; asset Review; structure decision PENDING. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-e6c4_REPORT_STRUCTURE_PLAN.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-e6c4_REPORT_PLAN_REVIEW.md`.
 
 Snippet: Clarity Engine report page plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## CE-R200-f2a6 | 17 October 2026 | Delivery document set decision
+
+Task CE-S200-DELIVERYRESET-20261017-f2a6; manifest v3.18 REVIEW; planning COMPLETE, scope decision PENDING; proposal Review. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-17-200-f2a6_DOCUMENT_SET_DECISION.md`.
+
+Snippet: Clarity Engine document set decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Brad reviews the three-core-document proposal, conditional staff guide and linked existing records. No templates/full documents until scope agreement. Page count follows content. Done/Next/Decision needed rule active in AGENTS.md. Next-session model gpt-6.1-sol, high: turn the agreed set into one complete specimen while preserving permission boundaries.
