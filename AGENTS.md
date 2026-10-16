@@ -27,6 +27,21 @@ For all new/revised forms, facilitator notes, examples, guides, training, prompt
 - Put codes, source references and tracking in a linked, plainly written background section. Reuse answers.
 - Read each section as an AI beginner: obvious purpose, clear action, answerable without AI knowledge, equally clear facilitator steps. Record limits; a read-through is not a participant trial.
 
+## COMMUNICATION WITH BRAD AND DELIVERY PLANNING
+
+Brad's standing instruction, 17 October 2026: treat Brad as a non-technical client. Use plain NZ English, short bullets and familiar examples. Briefly explain necessary technical terms. Keep technical evidence, tracking codes, detailed checks and governance records in linked background files; maintain them without requiring Brad to decipher them.
+
+Every substantive update and close-out must make these points immediately clear:
+- **Done:** what has been completed.
+- **Next:** the single next action and who does it.
+- **Decision needed:** the exact choice, or “None”.
+
+When a decision is needed, give a recommendation, its main reason and relevant trade-off. Ask a direct, answerable question. Do not make a list of technical issues stand in for a decision. Brad must not need to type `/side` to understand the work or what happens next.
+
+For the current delivery reset: agree the complete document set first; then define distinct content elements and review one representative template specimen using the existing form's branding; only then produce the agreed documents, one bounded task at a time. Page count follows necessary content. The previous three/four-reader-page constraint is removed from the current recommendation. Do not rebuild reports or produce templates/full documents while the document-set decision is pending. Preserve settled source and authoring approvals without treating them as permission to bypass the new sequence. Template review does not approve business recommendations or implementation.
+
+Authority and continuation: `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md` and `00_Governance/NEXT_SESSION.md`. This records Brad's current instruction; the proposed document set still awaits his decision.
+
 ## SOURCES AND APPROVALS
 
 Follow this order, subject to platform rules:

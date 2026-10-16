@@ -1,5 +1,31 @@
 # Next session
 
+## Current delivery scope decision
+
+Updated 17 October 2026, Pacific/Auckland. Manifest v3.18 REVIEW; context v2.15. CE-S200-DELIVERYRESET-20261017-f2a6: scope planning COMPLETE; document-set decision PENDING. CE-DELIVERYSET-200-f2a6 v1.0 Review.
+
+Done: report rebuilding and document production paused; three/four-page constraint removed from the current recommendation. Existing source/authoring approvals preserved; previous page-plan next action superseded. Standing communication rule recorded in AGENTS.md under D-COMMUNICATION-200-f2a6. D-DELIVERYRESET-200-f2a6 records this reset, not approval of the proposed set.
+
+Proposal: three core client documents: Business discovery report; Implementation proposal and agreement; Setup and handover guide. Reuse the existing discovery form and internal delivery records; a separate staff task guide only when needed. Findings, recommendations, authorised work and completed results remain distinct. Page count follows necessary content.
+
+One next task: Brad accepts or corrects the document set in `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md`. Decision question: Do you agree to these three core documents, with a separate staff guide only where staff need different instructions? Wait before templates/full documents. After agreement: distinct content elements and one short-content specimen using the existing form's branding; state coverage/gaps; template approval remains separate from business and implementation approval.
+
+Checks: selective decision/source reconciliation, document connections, audience/permission/duplication review, beginner read-through, readback and matching paths. Initial broad startup outputs were truncated; operative sections reread selectively. No rendered/participant/product/implementation acceptance claimed. No operating change or practical user-guide update needed. Originals, independent work and wider gates preserved. CE-136-03 refinement records scope-before-specimen and decision-first communication; no skill build or agents.
+
+Changed: AGENTS.md; current headers in manifest/context/pointer; next-session index; CE-136; saving status; matching checkpoint/prompt and support checks/save records. Full historical shared files remain local. Routine saving D-SAVE-130-3f82: exact inclusion, verification, local-only exclusions and failures in `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Scoped saving is not complete backup.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-200-f2a6_DOCUMENT_SET_DECISION.md`. Copy: Clarity Engine document set decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Turn the agreed document set into one complete template specimen while keeping design review separate from implementation permission.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved previously saved records
+
+# Next session
+
 ## Current report structure and design review
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v3.17 REVIEW; context v2.14. CE-S199-REPORTPLAN-20261016-e6c4: planning COMPLETE; CE-REPORTPLAN-199-e6c4 v1.0 Review. Brad rejects the existing report as usable: PDF/HTML differ, recognisable branding missing, no formal cover/introduction/scope. CE-PUMP-REPORT-199-b7f3 v1.0 stays Review; finished quality acceptance not received. D-REPORTPLAN-199-e6c4 records this request and feedback. D-PUMPAUTHOR-199-b7f3 preserves accepted pump source and report authoring authority; no repeat approval requested.
