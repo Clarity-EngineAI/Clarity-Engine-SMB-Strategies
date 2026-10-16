@@ -158,14 +158,14 @@ A copy after every session is the starting method for the accepted loss limit. T
 
 ## Review workflow assessment and client presentation
 
-This review is for Brad. It separates existing agreements from new recommendations.
+This review helps Brad decide which research to reuse.
 
-- **Do this:** Read the [recommendations and Module 5 comparison](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/RECONCILIATION_REVIEW.md). Keep the [earlier plan](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PLAN_REVIEW.md), [methods](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/METHODS_REVIEW.md) and [written sample](../../02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/REPRESENTATIVE_SAMPLE_REVIEW.md) as supporting detail.
-- **Check this:** The original local workflow and report requirements remain agreed. New assessment rules and the owner trial remain proposals. Module 5 is expected to cover much of this method and commercial work; its content has not been checked here.
-- **Expected result:** Decide whether overlapping method work and the full package should wait for a reviewable Module 5 handoff. The recommendation is to wait for those parts, while retaining the separate decision about known layout repairs. This does not pause the whole project or approve changes.
+- **Do this:** Read the [Module 5 comparison](../../02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/MODULE5_COMPARISON_REVIEW.md). Use its linked conflict register for the detailed changes.
+- **Check this:** The original workflow and report requirements stay agreed. The revised NZ examples are the preferred starting point for review, with useful earlier detail retained. Permission comes before collecting records. Saved time is separate from money, and worthwhile quality or recovery improvements need an agreed reason and budget.
+- **Expected result:** Record the exact content and corrections accepted for reuse. The comparison is complete; adoption and implementation remain separate decisions.
 
-When ready, supply the relevant Module 5 files or link, version, approval state, evidence and gaps. Review the parts needed here before adopting them. A partial handoff may be enough. Do not repeat approved decisions, completed tests or the industry research in this project.
+Brad will supply Module 6 next session. Compare it with this review and the existing agreements before using it. If Module 5 has not been adopted, keep its new methods as proposals. The known report-layout repair and private recovery decisions remain separate.
 
-Ask Brad about scope and an authorised IT helper about actual setup. Keep permissions, information handling, recovery and client release checks. The sample has not been rendered or tried with an owner; no AI performance or validated risk score is established. A custom skill remains a later decision.
+Ask Brad about scope and an authorised helper about actual setup. No client trial, tested AI performance or approved numeric risk score follows from these documents. A custom skill remains a later decision.
 
 [Back to main menu](../../USER_GUIDE.md)
