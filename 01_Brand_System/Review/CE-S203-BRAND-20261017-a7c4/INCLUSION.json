@@ -1,0 +1,54 @@
+{
+  "session": "CE-S203-BRAND-20261017-a7c4",
+  "authority": "D-SAVE-130-3f82",
+  "explicit_content_paths": [
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BRAND_SESSION_REVIEW_v1.0.md",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/CHECKS.json",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/PREFLIGHT.json",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-17-203-a7c4_BRAND_CHOICES.md",
+    "00_Governance/Sessions/Prompts/2026-10-17-203-a7c4_BRAND_DIRECTION_CHOICE.md",
+    "AGENTS.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "new_original_files": [
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BRAND_SESSION_REVIEW_v1.0.md",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/CHECKS.json",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/PREFLIGHT.json",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-17-203-a7c4_BRAND_CHOICES.md",
+    "00_Governance/Sessions/Prompts/2026-10-17-203-a7c4_BRAND_DIRECTION_CHOICE.md"
+  ],
+  "shared_neutral_deltas_on_verified_base": [
+    "AGENTS.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "eligibility_review": "new original reusable planning/evidence/handovers; direct non-sensitive Brad approval; no client facts, secrets or third-party copies; shared edits reviewed as neutral introduced changes only",
+  "dependency_limit": "prior preserved local assets referenced, not newly cleared or uploaded",
+  "excluded": [
+    "complete root historical navigation/registers",
+    "local-evidence including raw request/before/scripts/restore",
+    "all unchanged S202/form/report/brand/website/logo/font/reference sources",
+    "private/client/runtime/recovery/uncertain-rights/unrelated/mixed work"
+  ],
+  "final_record_paths": [
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/SAVE_RECEIPT.md",
+    "01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/REMOTE_VERIFICATION.json"
+  ],
+  "scope": "15 content paths then 2 receipt/verification paths; finite two-commit sequence",
+  "recovery_limit": "scoped saving is not complete backup; private recovery unresolved"
+}

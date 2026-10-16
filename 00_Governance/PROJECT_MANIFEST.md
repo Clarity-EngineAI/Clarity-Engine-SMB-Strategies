@@ -1,5 +1,31 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current Clarity Engine brand choices
+
+Updated 17 October 2026, Pacific/Auckland. Manifest v3.21 REVIEW; context v2.18. Task CE-S203-BRAND-20261017-a7c4: brand-choice preparation COMPLETE; Brad's answers, direction choice and element-list agreement PENDING. Asset CE-BRAND-203-a7c4 v1.0 Review.
+
+Done: Brad approved the S202 revised sequence and document set and authorised this bounded brand session. D-BRANDSTART-203-a7c4 records exact scope/evidence in `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md`. S202 originals preserved; earlier scoped approvals retained. Safe setup, everyday learning and useful assistance remain the service direction. S201 rejected palette/recommendations remain historical.
+
+Review `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BRAND_SESSION_REVIEW_v1.0.md`: proposed purpose/audience, focused preferences, three described visual directions and a complete proposed specimen element list. Recommendation A, calm and clear: warm white, navy and muted blue; B warm and grounded: ivory/charcoal/clay; C crisp and assured: white/near-black/teal. These are proposals, not chosen palettes. Confirm earlier Auckland 1–30 staff audience, wider reach and reading needs. Existing Satoshi/Instrument Sans website choice preserved; document extension proposed only. Logo retain/review unanswered; no asset copied.
+
+One next task: Brad answers the brand questions and selects/corrects one direction and the element list. Decision needed: purpose/audience/preferences, direction and inventory agreement. Wait for Brad's choice before producing specimens. Agreement permits only one bounded connected document sample and corresponding separate website example. Exact versioned brand guide acceptance, website application, full production, skills, client changes, connections, scheduling, sending and publication retain separate gates.
+
+Checks: source/approval reconciliation, primary user-needs/accessibility guidance, full textual readback, inventory/request coverage, links/routes/versions and original preservation. No specimens or new rendered design; no visual QA, participant trial, account check or accessibility conformance claimed. No operating-guide change. No agents, skill or schedule created.
+
+Changed: new brand choices/approval/background/checks/save records and matching handovers; current AGENTS direction, manifest/context/pointer/index, CE-136-05 and saving status. Routine save D-SAVE-130-3f82: exact reviewed scope/result in `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Full historical records and protected evidence/private/client/third-party/logo/font/runtime/uncertain-rights/unrelated work remain local. Scoped saving is not complete backup; separate private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-203-a7c4_BRAND_CHOICES.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-203-a7c4_BRAND_DIRECTION_CHOICE.md`. Copy: Clarity Engine brand direction choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile your brand choices and preserve existing decisions before defining the sample scope.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved prior records, superseded where the current brand approval applies
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current revised Stage One plan review
 
 Updated 17 October 2026, Pacific/Auckland. Manifest v3.20 REVIEW; context v2.17. Task CE-S202-REVISION-20261017-d9e3: planning COMPLETE; revised plan/document-set/first bounded brand-step decision PENDING. Asset CE-STAGEONE-202-d9e3 v1.0 Review. D-REVISION-202-d9e3 records Brad's firm rejection/corrections and planning authority, not recommendation acceptance. D-COMMUNICATION-200-f2a6 and earlier bounded approvals remain active.
@@ -162,7 +188,7 @@ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 ## Read for current task
 
-Use Current revised Stage One plan review above and `00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/STAGE_ONE_PLAN_REVIEW.html`, STAGE_ONE_PLAN_REVIEW.md, BACKGROUND_REVIEW.md and CHECKS.json. CE-S202-REVISION-20261017-d9e3 planning COMPLETE; asset Review. Brad reviews the revised plan/set and bounded first brand step. D-REVISION-202-d9e3 records firm corrections and planning authority only. S201 recommendation rejected/preserved; prior bounded approvals retained. No dependent development until the relevant decision.
+Use Current Clarity Engine brand choices above and `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BRAND_SESSION_REVIEW_v1.0.md`, APPROVAL_RECORD.md, BACKGROUND_REVIEW.md and CHECKS.json. CE-S203-BRAND-20261017-a7c4 preparation COMPLETE; asset Review; choice/inventory agreement PENDING. D-BRANDSTART-203-a7c4 accepts the S202 sequence/document set and authorises discovery/directions only. One next task: Brad answers and chooses. Wait before specimens; exact guide approval and website application remain separate. Preserve prior bounded approvals.
 
 #### Preserved previous task route
 
@@ -291,7 +317,7 @@ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 ## Preserved previously saved record
 
 **Document ID:** CE-GOV-001
-**Version:** 3.20 REVIEW
+**Version:** 3.21 REVIEW
 **Updated:** 2026-10-17
 **Approval authority:** Brad Friis
 **Status:** REVIEW — CE-001 setup is complete and awaits Brad's approval
