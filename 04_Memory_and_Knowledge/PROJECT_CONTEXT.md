@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current Module 6 exact adoption recommendation
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.04 REVIEW; context v2.01. Task CE-S194-M6ADOPTREVIEW-20261016-e5b4 review and recommendation COMPLETE. Asset CE-M6ADOPT-194 v1.0 Review. D-ADOPTREVIEW-194-e5b4 authorises review/recommendation only. CE-M6ADDENDUM-193 v1.0 and CE-M6FIELDS-193 v1.0 remain unchanged Review; adoption and implementation STATUS: NOT CONFIRMED.
+
+Completed: `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/ADOPTION_RECOMMENDATION_REVIEW.md` and `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/BACKGROUND_REVIEW.md`. Recommend adopting the ten corrected meanings and field map as a bounded reusable assessment/delivery-planning supplement, with all Holds/exclusions retained. Ten sections, 24 M6 treatments, nine S137 workflow checks and A-L purposes reviewed. Earlier D13/D20/D05/D23 boundaries made explicit: seven delivery stages organise work only, preserving the selected 17-stage candidate, approved outcomes/dependencies and G0-G6. Minimum administrative scoping is distinct from substantive discovery; applicable handling authority/checks precede collection. No complete method replacement, new schema or operational acceptance.
+
+One next task: Brad reviews this exact recommendation and accepts, amends or holds the bounded adoption scope. Review is the next action. Authoring is already complete; settled local requirements need no repeat approval. Existing S137 approvals, M5/S189/D proposal states, S188 Panel 7/HTML/PDF failures, c9a5 correction proposal and independent-rendering/private-recovery/client gates remain. M7/M8 available but content unassessed; no new pause. No source rewrite, full forms, code/export change, package, participant trial, service/system action or release.
+
+Checks: full two-file read-through, complete S191 treatments, S192/S193 scope/evidence, earlier architecture/baseline approvals, exact S137 request and model definitions, unchanged source/output fingerprints, coverage, privacy/contact guidance, links/routes/metadata and beginner wording. No new visual/participant/accessibility/capability/financial-realisation/independent-recovery test. Current broad-read truncations narrowed; no blanket historical audit. CE-136-02 gains the earlier-approval check, using existing instructions; no skill build.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-194-e5b4_MODULE6_ADOPTION_REVIEW.md`; matching title-first full prompt `00_Governance/Sessions/Prompts/2026-10-16-194-e5b4_CE-R194-MODULE6-ADOPTION-DECISION.md`. Changed eligible paths/checks in `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/INCLUSION.json` and CHECKS.json. Routine saving D-SAVE-130-3f82: named codex/module6-adoption-review-20261016-e5b4 branch from remote-verified S193 final 94214725661ce95b2c0d9f0fedc0ce93fa64a139; isolated worktree/index, one content plus one receipt commit, private draft PR/no merge. Actual results belong in `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Historical navigation/source/raw/private/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Record the exact Module 6 adoption decision while preserving earlier architecture, assessment and implementation boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S193 authoring record
+
 ## Current Module 6 correction addendum and field map
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v3.03 REVIEW; context v2.00. Task CE-S193-M6AUTHOR-20261016-c7e2 authoring COMPLETE. Assets CE-M6ADDENDUM-193 v1.0 Review and CE-M6FIELDS-193 v1.0 Review. D-AUTHOR-193-c7e2 approves only the two-output authoring scope. Reusable adoption and implementation STATUS: NOT CONFIRMED.
@@ -1220,7 +1240,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current Module 6 correction addendum and field map above; `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md`, `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md` and `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md` / CHECKS.json. Authoring COMPLETE under D-AUTHOR-193-c7e2; both v1.0 assets Review. One next task: Brad reviews exact outputs before any reusable adoption. Modules 7/8 present, content unassessed. Preserve existing approvals, originals, failures and separate implementation/client/recovery gates.
+Use Current Module 6 exact adoption recommendation above; `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/ADOPTION_RECOMMENDATION_REVIEW.md`, `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/BACKGROUND_REVIEW.md` and CHECKS.json. Review/recommendation COMPLETE under D-ADOPTREVIEW-194-e5b4; asset CE-M6ADOPT-194 v1.0 Review. Two S193 v1.0 outputs unchanged Review. One next task: Brad accepts, amends or holds this exact bounded adoption scope. Preserve D13/D20/D05/D23, existing scoped approvals, originals, failures and separate implementation/client/recovery gates. M7/M8 contents unassessed.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

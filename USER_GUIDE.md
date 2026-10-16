@@ -17,7 +17,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
   - [Read the checked local recovery archive result](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#choose-private-copy-contents-and-password-recovery)
   - [Read the completed card and Drive copy checks](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-the-exact-transfer-destinations)
   - [Review the remaining output correction and recovery gate](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-replacement-mac-recovery)
-  - [Review the Module 6 addendum and missing fields](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-workflow-assessment-and-client-presentation)
+  - [Decide the Module 6 adoption scope](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-workflow-assessment-and-client-presentation)
   - [Enter the recovery archive password in Keka](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#enter-the-recovery-archive-password-in-keka)
   - [Save the form’s files in the correct client folder](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#save-the-forms-files-in-the-client-folder)
 - [Open and use the discovery form](11_Training_and_Adoption/User_Guide/discovery-form.md)
