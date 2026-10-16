@@ -82,3 +82,14 @@ Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-202-d9e3_STAGE_ONE_RE
 Snippet: Clarity Engine revised Stage One plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Next: Brad reviews the revised order, connected documents and responsibilities. If accepted, only brand discovery, element inventory and visual directions are the next bounded work. No dependent production/skill/client implementation inferred. Model gpt-6.1-sol; reasoning high.
+
+
+## CE-R203-a7c4 | 17 October 2026 | Clarity Engine brand direction choice
+
+Task CE-S203-BRAND-20261017-a7c4: preparation COMPLETE; direction/inventory agreement PENDING. Asset CE-BRAND-203-a7c4 v1.0 Review. D-BRANDSTART-203-a7c4 accepts S202 revised sequence/document set and authorises bounded brand discovery/directions; no specimens before choice.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-203-a7c4_BRAND_CHOICES.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-203-a7c4_BRAND_DIRECTION_CHOICE.md`.
+
+Snippet: Clarity Engine brand direction choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Next: Brad answers purpose/audience/preferences and selects/corrects one direction and the element list. Exact guide acceptance and website application separate. Model gpt-6.1-sol; reasoning high. Reason: Reconcile Brad's brand choices and preserve existing decisions before defining the sample scope.
