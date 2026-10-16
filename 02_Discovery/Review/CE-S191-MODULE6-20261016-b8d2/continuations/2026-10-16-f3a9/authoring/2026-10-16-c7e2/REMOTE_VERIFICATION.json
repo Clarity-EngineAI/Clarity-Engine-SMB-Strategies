@@ -1,0 +1,97 @@
+{
+  "task": "CE-S193-M6AUTHOR-20261016-c7e2",
+  "content_commit": "a4ce3634806684599de610dc6851fc0f524ca1f9",
+  "branch": "codex/module6-authoring-20261016-c7e2",
+  "pr_url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/63",
+  "verified_utc": "2026-10-16T02:08:00.165432+00:00",
+  "fresh_network_clone": true,
+  "exact_remote_commit": true,
+  "restored_files": [
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md",
+      "sha256": "9533f4f75e5494555859abbdfef48208eff4db26e2dc16e3e4a73256f755e2b7",
+      "git_blob": "9abb76b592df1d7d8e5f350428b077bf50a8d8c5",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md",
+      "sha256": "038c9aed9863a66b2f34226c280f7111a282c84ab4042ba9ff66c8d55451173b",
+      "git_blob": "49c784be4176bb946362d472a31b69552c52b2e9",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+      "sha256": "a04094a16ecb253e9e6a864680c17f134ef61c1a0846f45c126dd8fc1f26a628",
+      "git_blob": "c407a092308655167c54664726ca2f539f14004c",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/CHECKS.json",
+      "sha256": "2947b8860a6504b9af764267dfef48a9c975662da9368ded82e8c092e6418793",
+      "git_blob": "bc6bcd897f39d72cf76d99dfd4322a3243135c46",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/INCLUSION.json",
+      "sha256": "dbaf1ee88c0c27bfe59826e43c9aa369935c9acfa19a958914e00e7b52fa4a80",
+      "git_blob": "7a15dba0e0b7134d02147c711800ff03d85cfb98",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/PREFLIGHT.json",
+      "sha256": "6a6bbe4ba87cbb0230f6ebf9feeb0c7b48199e3005d05dcc6807f9960ddf16ac",
+      "git_blob": "ba0262b21b5e09563b71b143f2d163bbb0051849",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-193-c7e2_MODULE6_AUTHORING.md",
+      "sha256": "1e91f7e43f47114fbd8974c11fd52960478366073ae025abbb485eb2d23416d6",
+      "git_blob": "cab87f55346d437cb86d73d653f0c4fc0e5f00de",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-193-c7e2_CE-R193-MODULE6-REVIEW.md",
+      "sha256": "16cb056ff972e81e71bd8742b4ebe1f25ffa9a1d1667840e8dfdfabd9dcdf009",
+      "git_blob": "efbc181ee8a1677188b53a5d5c39eb42a597ac6f",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "6db75bab96528fc3ac609fe123c2829a6113c75de4a1120384028234c7572c91",
+      "git_blob": "1a12ecc57c010eafa5b90c985a70608add829ec5",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "f6fdba487320d759abc7eb4e3c5344c81bd86ee8c6a0b81038b0d2cd44a6ef72",
+      "git_blob": "cf6906bc377ec20920693a13f07e1680ffe399fa",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "a50276c98227d744d3b499c7bb418205cb16a6577721b86805b4070fd41960d7",
+      "git_blob": "37a149419d20c6283c1d1e801755f789fad3c4db",
+      "bytes_match": true,
+      "read_back": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "db692831d636f8328e4389d1bb1d22f700d7124374ab1993ded53742bf08485a",
+      "git_blob": "bb28f235619de163fb7287efdf34fff41f8dfe52",
+      "bytes_match": true,
+      "read_back": true
+    }
+  ],
+  "scope": "Twelve explicit eligible paths only; original/private/mixed exclusions remain local. Not complete backup.",
+  "sequence": "Content verified; one final receipt commit follows."
+}
