@@ -1,0 +1,22 @@
+{
+  "owner": "CE-S196-OUTPUTFIX-20261016-d2f7",
+  "utc": "2026-10-16T05:24:47.329322+00:00",
+  "private": true,
+  "has_pages": false,
+  "account": "Clarity-EngineAI",
+  "base": "4c21445e184d9c47f0636057967091569a0c2f30",
+  "base_exact_remote": true,
+  "workflow_count": 0,
+  "webhook_count": 0,
+  "deployment_count": 0,
+  "active_hooks": 0,
+  "root_branch": "main",
+  "shared_before_match": true,
+  "shared_baselines_match_reviewed_remote": true,
+  "isolated_worktree": "clarity-output-correction-save-196-d2f7",
+  "exclusive_lock": true,
+  "connection_inventory": "Prior app/installation inventory unavailable; no access expansion",
+  "staged_content_review": "PASS explicit paths, full readback/format/privacy/licence checks; staged names and whitespace checked before content commit",
+  "included_content_count": 45,
+  "five_shared_baselines_match_verified_ancestry": true
+}

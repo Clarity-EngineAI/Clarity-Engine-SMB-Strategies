@@ -16,7 +16,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
   - [Read the completed harmless Windows card check and remaining recovery limits](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#use-the-card-on-mac-and-windows)
   - [Read the checked local recovery archive result](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#choose-private-copy-contents-and-password-recovery)
   - [Read the completed card and Drive copy checks](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-the-exact-transfer-destinations)
-  - [Review the remaining output correction and recovery gate](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-replacement-mac-recovery)
+  - [Check corrected reports and diagrams before recovery](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-replacement-mac-recovery)
   - [Use the accepted Module 6 planning references](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-workflow-assessment-and-client-presentation)
   - [Enter the recovery archive password in Keka](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#enter-the-recovery-archive-password-in-keka)
   - [Save the form’s files in the correct client folder](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#save-the-forms-files-in-the-client-folder)

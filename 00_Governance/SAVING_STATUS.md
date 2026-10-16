@@ -1,3 +1,15 @@
+S196 content save VERIFIED: 893a92f1d07adb3f38d8ceb90912b3c1c3c28a41 at 2026-10-16T05:29:11.941998+00:00. Forty-five explicit source/test/neutral sample/record paths restored from a fresh network clone and matched full bytes/SHA-256/Git blobs/readback. Private draft PR 66 open/no merge. Receipt `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/SAVE_RECEIPT.md`; per-file proof REMOTE_VERIFICATION.json. Receipt/proof and this register form the second and final record commit; 47 distinct changed paths total. Final identifier/proof belongs in chat/protected local evidence. Local build/checks complete; output acceptance pending; target/private recovery/client/release gates retained. Historical navigation/raw/baseline dependencies/private/client/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.
+
+## Preserved S196 content-stage record
+
+# Clarity Engine | Local output correction save | 16 October 2026
+
+CE-S196-OUTPUTFIX-20261016-d2f7: local implementation/checks COMPLETE; exact output acceptance pending. D-OUTPUTFIX-196-d2f7 and D-SAVE-130-3f82. Content/receipt save PENDING on codex/local-output-correction-20261016-d2f7 from freshly remote-verified 4c21445e184d9c47f0636057967091569a0c2f30. Sole saver/shared writer, exclusive lock, isolated worktree/index, explicit reviewed source/tests/neutral samples and records. One content plus one receipt commit; private draft PR/no merge. Actual results: `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated remainder: full historical PROJECT_MANIFEST/NEXT_SESSION/NEXT_SESSION_MANIFEST; protected before/raw/renders/scripts/iterations; unchanged copied baseline/helper/web/fonts/dependencies; private/client/runtime/uncertain-rights/unrelated website/README/mixed backlog. These remain local. Complete app/installation connection inventory remains unverified; no access expansion. No new broad recovery exercise; earlier active-session weekly/monthly evidence retained. Scoped saving is not complete backup; separate private recovery unresolved.
+
+## Preserved S195 saving record
+
 S195 content save VERIFIED: d54715c5e1055459f1c25b7a6a7ad09c2ff9618c at 2026-10-16T02:49:42.759472+00:00. Eleven explicit eligible paths restored from a fresh network clone and matched full bytes/SHA-256/Git blobs/readback. Both unchanged adopted files also match their accepted fingerprints in the clone. Private draft PR 65 open/no merge. Receipt `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. Receipt/proof and this register form the second and final record commit; thirteen distinct changed paths total. Final identifier/proof belongs in chat/protected evidence. D-ADOPT-195-a6d1 approves bounded content only; all prior approvals/Holds retained. Historical/source/raw/private/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.
 
 ## Preserved S195 content-stage record

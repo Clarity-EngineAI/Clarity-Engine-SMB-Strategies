@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current local output correction
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.06 REVIEW; context v2.03. Task CE-S196-OUTPUTFIX-20261016-d2f7: bounded local implementation and checks COMPLETE; asset CE-OUTPUTFIX-196 v1.0 Review. D-OUTPUTFIX-196-d2f7 records Brad's explicit approval of the clarified c9a5 proposal. Earlier correction-pending statements are historical, superseded only for this local scope. Target/private recovery/client/release gates remain.
+
+Completed: separate candidate exporter at `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S196-OUTPUTFIX-20261016-d2f7/ClarityEngineRecovery/outputs.py`; corrected neutral samples and results at `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/RESULTS.md`. Centred measured diamond text, shared structured narrative, report-before-diagram order, short same-revision references, scoped background appendices/ZIP companions. Saved values and factual JSON fields preserved; original app/frozen package/targets/old outputs unchanged by this work. Only outputs.py differs within the copied baseline. Copied package inventory/helper remains unchanged reference material, not a newly checked recovery package.
+
+Checks: 15 tests passed; unchanged findings/plan/usage/revision/JSON keys, preserved input/extensions, assigned/blocked/revoked/restricted permissions and cross-workflow sentinel exclusion. All eight panels inspected across SVG, PNG, embedded styling and two PDF contexts. All 61 report/45 workflow/66 stress pages rendered and reviewed in overview, selected pages full size; no text-bound/orphan-heading failures. Local installed Chrome headless file rendering, desktop/narrow/keyboard and printed closed-background checks. Embedded screenshot capture limits/method and early corrected iterations recorded in BACKGROUND.md; no attended target/Preview, physical print, screen reader, participant or private recovery check. Python 3.12.14 local inspection is not target Python 3.15 execution.
+
+One next task: Brad reviews `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/README.md` and records exact visual acceptance or corrections, especially Panel 7 and report page breaks. This required visual gate does not permit target preparation, private archive/records/recovery, services, transfers, installations/settings/access expansion, client use, master standards or publication. Existing approvals, bounded M6 adoption, M5/S189/Standard D proposals and M7/M8 unassessed state preserved.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-196-d2f7_LOCAL_OUTPUT_CORRECTION.md`. Matching full prompt `00_Governance/Sessions/Prompts/2026-10-16-196-d2f7_CE-R196-OUTPUT-VISUAL-REVIEW.md`. Authority, comparisons, checks, changed paths and save scope: AUTHORITY.md, SOURCE_COMPARISON.json, CHECKS.json and INCLUSION.json in `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/`. D-SAVE-130-3f82: one content plus one receipt commit on codex/local-output-correction-20261016-d2f7, isolated worktree/index, private draft PR/no merge. Actual results belong in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json there. Historical navigation, raw/before/render/scripts/iterations, baseline dependencies/fonts, private/client/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup. CE-136-03 updated; no skill build or agents.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the exact corrected outputs and preserve content, access and recovery gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S195 record
+
 ## Current Module 6 adoption decision
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v3.05 REVIEW; context v2.02. Task CE-S195-M6ADOPT-20261016-a6d1 COMPLETE. D-ADOPT-195-a6d1: Brad Friis approves CE-M6ADDENDUM-193 v1.0 and CE-M6FIELDS-193 v1.0 for the exact bounded reusable assessment and delivery-planning scope in CE-M6ADOPT-194 v1.0. Both exact files are APPROVED within that scope and unchanged. S194 review evidence remains preserved; its pending-adoption statements are historical, superseded only by this decision.
@@ -1262,7 +1282,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current Module 6 adoption decision above and `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/ADOPTION_DECISION.md`, BACKGROUND.md and CHECKS.json. D-ADOPT-195-a6d1: both exact S193 v1.0 files APPROVED for the bounded S194 reusable-content scope; unchanged bytes. Adoption recording COMPLETE. One next task: Brad reviews `03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md` and records acceptance, changes or a hold. Repair/implementation authority NOT CONFIRMED. Preserve D13/D20/D05/D23, S137, all existing approvals, Holds, failures and recovery/client/release gates. M7/M8 contents unassessed.
+Use Current local output correction above and `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/RESULTS.md`, AUTHORITY.md, BACKGROUND.md and CHECKS.json. D-OUTPUTFIX-196-d2f7 approves the clarified c9a5 local neutral scope; implementation/checks COMPLETE, corrected asset Review. One next task: Brad visually reviews `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/README.md` and accepts exact outputs or names corrections. Preserve originals, earlier approvals, M6 adoption and all target/private recovery/client/release gates. No dependent preparation self-authorised.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
