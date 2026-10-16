@@ -73,5 +73,8 @@
   "source_findings_check": "count and immutable fingerprint only; full future production reconciliation not complete",
   "practical_guide": "no operating change; no guide update required",
   "readback": "all new prose files read and nonempty; JSON parsed; paths/versions checked",
-  "saved_outputs_pending_remote_verification": true
+  "saved_outputs_pending_remote_verification": false,
+  "content_remote_verified": "40c35bc91a04855f72f8e60fa8da0a383d37b670",
+  "verified_content_files": 16,
+  "final_receipt_record": "second and final commit; final exact verification recorded locally after push"
 }

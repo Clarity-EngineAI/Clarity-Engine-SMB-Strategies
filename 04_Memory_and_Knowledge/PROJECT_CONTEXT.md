@@ -1,3 +1,5 @@
+Discovery visual-scope content save VERIFIED: 40c35bc91a04855f72f8e60fa8da0a383d37b670 at 2026-10-16T07:38:37.235942+00:00. All 16 explicit eligible files restored from fresh network clone, read back and matched full bytes/SHA-256/Git blobs. Private draft PR 72 open/no merge. Written review COMPLETE; asset Review; authoring not approved; no pages/diagrams produced. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final record commit ends the sequence. Historical/protected/reference-image/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
+
 # Project context and source map
 
 ## Current discovery report visual plan and scope decision
