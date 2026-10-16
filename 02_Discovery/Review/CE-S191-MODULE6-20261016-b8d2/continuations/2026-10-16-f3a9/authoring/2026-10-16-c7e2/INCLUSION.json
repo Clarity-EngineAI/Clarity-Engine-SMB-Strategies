@@ -1,0 +1,33 @@
+{
+  "owner": "CE-S193-M6AUTHOR-20261016-c7e2",
+  "authority": "D-SAVE-130-3f82",
+  "base": "5d90a90ce1cc9bdd325bf438745f1e4e8af6d051",
+  "branch": "codex/module6-authoring-20261016-c7e2",
+  "content_paths": [
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/CHECKS.json",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/INCLUSION.json",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-193-c7e2_MODULE6_AUTHORING.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-193-c7e2_CE-R193-MODULE6-REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/authoring/2026-10-16-c7e2/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Original reusable correction and field summaries with brief attributed source references; no third-party source body or binary, secrets or client facts. Five shared baselines matched S192; reviewed neutral deltas only. Both assets Review.",
+  "exclusions": "Full historical navigation; source pack/Word including M7/M8, raw/inventories/before/scripts; unchanged CE-136 register; prior private/client/runtime/uncertain-rights/unrelated website/README/mixed material. Scoped save is not complete backup.",
+  "sequence": "One content plus one receipt commit; private draft PR/no merge."
+}
