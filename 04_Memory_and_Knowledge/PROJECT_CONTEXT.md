@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current Module 5 comparison and Module 6 handoff
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.00 REVIEW; current context v1.97. Task CE-S190-MODULE5-20261016-a4f7: comparison and conflict treatments COMPLETE. Asset CE-MODULE5-190 v1.0 Review; adoption STATUS: NOT CONFIRMED. D-COMPARE-190-a4f7 authorises this comparison and resolution record only. D-NEXT-190-a4f7 records Brad's later instruction: Module 6 is being generated in another session and will be linked next session for assessment.
+
+Completed: both supplied Module 5 bodies/tables/header/footer compared with approved S137 requirements and S189 method; nineteen conflicts/gaps given explicit treatments; stage-label and ten-tool mappings recorded. Recommend v2 NZ examples with v1 detail and project controls retained. No wholesale replacement or numeric risk score; privacy before collection, justified non-financial value and separate pilot authority preserved. The earlier missing-Module-5 dependency is cleared for comparison. Original files remain unchanged. No implementation, standard adoption, client permission, trial, service, exporter correction or recovery action inferred.
+
+One next task: assess the supplied Module 6 against existing approvals and this comparison. Module 6 source/version/evidence pending Brad's link; no other chat accessed. Pending Module 5 adoption remains a review question, not permission for dependent changes. Existing S137 scope remains approved; S189 methods/bands/five-task rule/package remain Review; S188 Panel 7 and HTML/PDF failures and independent-rendering/private recovery limits remain.
+
+Outputs: `02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/MODULE5_COMPARISON_REVIEW.md`, CONFLICT_REGISTER.md, BACKGROUND_REVIEW.md, CHECKS.json and INCLUSION.json. Checked all source text/tables; rendered both to twelve pages; overview of all 24 and five full-size key pages; supplied financial arithmetic agrees. Complete source-link/legal/sector/Word accessibility/participant/vendor/AI/recovery checks remain incomplete. Source hashes and protected before/raw/render evidence local only. Updated existing guide/menu and CE-136-02; no new skill.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-190-a4f7_MODULE5_COMPARISON.md`; matching title-first full prompt `00_Governance/Sessions/Prompts/2026-10-16-190-a4f7_CE-R190-MODULE6-ASSESSMENT.md`. Routine saving D-SAVE-130-3f82: named branch codex/module5-comparison-20261016-a4f7 from freshly verified prior final 26dde890a9f3f58486cfdd0d4f2de31eb45672b6, isolated worktree, one content plus one receipt commit, private draft PR/no merge. Actual outcome belongs in `02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Source pack, raw extracts/renders/before/scripts, historical navigation, private/client/runtime/uncertain-rights/unrelated/mixed remainder local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Compare Module 6 with the resolved requirements and distinguish proposed methods from approved delivery scope.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S189 comparison dependency record
+
 ## Current recommendation reconciliation and Module 5 dependency
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v2.99 REVIEW; current context v1.96. Task CE-S189-RECONCILE-20261016-e6b2: reconciliation COMPLETE. Asset CE-WORKFLOWRECONCILE-189 v1.0 Review. D-RECONCILE-189-e6b2 authorises reconciliation only. No recommendation, Module 5 adoption, pause or implementation decision inferred.
@@ -1136,7 +1156,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current recommendation reconciliation and Module 5 dependency above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/RECONCILIATION_REVIEW.md`, BACKGROUND_REVIEW.md and CHECKS.json. Reconciliation COMPLETE; Brad reviews the proposed Module 5 dependency next. Existing S137 approvals remain; S189 method/package and new dependency remain Review. Preserve S188 results and separate correction/recovery gates.
+Use Current Module 5 comparison and Module 6 handoff above and `02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/MODULE5_COMPARISON_REVIEW.md`, CONFLICT_REGISTER.md, BACKGROUND_REVIEW.md and CHECKS.json. Comparison COMPLETE; new asset Review; source adoption NOT CONFIRMED. One next task: assess Module 6 when Brad supplies its link next session. Confirm actual Module 5 adoption evidence first; without it, compare against approved S137 requirements and mark proposed dependencies. Preserve S188 failures and separate correction/recovery/client gates.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
