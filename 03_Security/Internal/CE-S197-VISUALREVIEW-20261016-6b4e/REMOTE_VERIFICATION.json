@@ -1,0 +1,96 @@
+{
+  "content_commit": "4eb3ba7f9c4f8b0a1a9c9884e95e165122971cfa",
+  "branch": "codex/visual-output-review-20261016-6b4e",
+  "verified_utc": "2026-10-16T05:52:20.433054+00:00",
+  "remote_exact": true,
+  "github_commit_api_exact": true,
+  "fresh_network_clone_exact": true,
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/VISUAL_REVIEW.md",
+      "sha256": "63904c993eef54ec30a466ea36b1bcda45d627daf093da0cd0815c49c627c8ff",
+      "git_blob": "3a03512d4b8bdd5d1a312005d69290ee6dfcf667",
+      "bytes": 9366,
+      "restored_readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/BACKGROUND.md",
+      "sha256": "40c773c51d95eddae5e484dc92d005f2bb902dbe59c41cd03c0a9d2ebe5ca7d7",
+      "git_blob": "85e30667523db6922b910e719913cf537c39b52a",
+      "bytes": 5335,
+      "restored_readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/SOURCE_CHECKS.json",
+      "sha256": "8bb79aeace89462ae36e14ed8e7b60e3b87a8b06fd72e9d2d12a16e9ca7c631d",
+      "git_blob": "9334590e44f3ad1cd070a9f229ffff6ff0ee5f9e",
+      "bytes": 1466,
+      "restored_readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/CHECKS.json",
+      "sha256": "7f906026c095cad9036d57d8a00810f8368b30887f69086d59ece22633e170df",
+      "git_blob": "d92e9b88d3dea593b3ffe6beedcd3a1057f1b9b3",
+      "bytes": 1184,
+      "restored_readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/INCLUSION.json",
+      "sha256": "b403a5a8e580df2c8a77cff1515d69cc504088a7908024f5d50530e46687847d",
+      "git_blob": "8265b3f7e5e2a5eded63ecaf601acbc4ab687fe0",
+      "bytes": 2033,
+      "restored_readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/PREFLIGHT.json",
+      "sha256": "6c4bb7026ba97dfe69d248eadbb2552abfd69d4e4b1a4899c829e5a74bc7e046",
+      "git_blob": "a3bd4ad81f8c106bd9366d63ae2fcb7f7cf9aecd",
+      "bytes": 476,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-197-6b4e_EXACT_OUTPUT_VISUAL_REVIEW.md",
+      "sha256": "e359efcd69a2e42018c997851a34638128ed6eaa900f057fc72ce7704a4a74d1",
+      "git_blob": "010b0d0a596075bdd023e9ef340e7fbd26ca78eb",
+      "bytes": 3650,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-197-6b4e_CE-R197-REPRESENTATIVE-PACKAGE-REVIEW.md",
+      "sha256": "f7687fa3ee6dfbcdef31b39b5bfb8d7eb54766d368871e9e89d77a1a2f6b7e04",
+      "git_blob": "aab550b6c782847dc4a644b3b2f068a767253c20",
+      "bytes": 4087,
+      "restored_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "320e60f62c2804fedb9f47d1ac96f9de125e7773eec3cfbde4a99657cb41c242",
+      "git_blob": "c3b6a11d4f7efc2be93e6d2bc3b20b9a848434da",
+      "bytes": 286353,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "7caffd3a8c4eeefd5d64ba65e6123650bded5ff06115bb328bfe627ae38e16ef",
+      "git_blob": "34ea09e5c7960038143e5cc1beb8774b46316d1b",
+      "bytes": 64451,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "a714d6d6bac2babbc42341d866bdf6c6653fdbbdd35609265e3bf381f0308adc",
+      "git_blob": "fcc5a6912bd3758ef4ceca148b93909e68045f49",
+      "bytes": 123113,
+      "restored_readback": true
+    }
+  ],
+  "pull_request": {
+    "baseRefName": "codex/local-output-correction-20261016-d2f7",
+    "headRefName": "codex/visual-output-review-20261016-6b4e",
+    "isDraft": true,
+    "number": 67,
+    "state": "OPEN",
+    "url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/67"
+  },
+  "scope": "Eleven explicit eligible review/session records only; no sample/source change; not complete backup."
+}
