@@ -1,3 +1,11 @@
+# Clarity Engine | S198 pause save | 16 October 2026
+
+CE-S198-CLIENT-SCOPE-20261016-c7a4: PAUSED by Brad; scope recommendation incomplete. D-SAVE-130-3f82 finite routine save pending on codex/client-report-scope-pause-20261016-c7a4 from S197 final 550b5683da33dd908b1735268acf33dee137143d. Sole saver/shared writer, exclusive lock, isolated index/worktree, explicit reviewed original records; one content and one receipt commit, private draft PR/no merge. Actual result in `02_Discovery/Review/CE-S198-CLIENT-SCOPE-20261016-c7a4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated remainder: historical manifest/pointer/index, protected before/raw/scripts/restore, unchanged sources/samples, all prior private/client/runtime/uncertain-rights/unrelated website/README/mixed material remain local. Full installation/connection inventory unverified. No new recovery test; separate private recovery unresolved. Scoped saving is not complete backup.
+
+## Preserved S197 saving record
+
 S197 content save VERIFIED: 4eb3ba7f9c4f8b0a1a9c9884e95e165122971cfa at 2026-10-16T05:52:20.433054+00:00. Eleven explicit eligible review/session files restored from a fresh network clone and matched full bytes/SHA-256/Git blobs/readback. Private draft PR 67 open/no merge. Receipt `03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/SAVE_RECEIPT.md`; per-file proof REMOTE_VERIFICATION.json. Receipt/proof and this register form the second and final record commit; 13 distinct changed paths total. Final identifier/proof belongs in chat/protected local evidence. Review COMPLETE; asset Review; client-presentation FAIL on assistant review. Samples/exporter unchanged; S196 technical completion and all held gates preserved. Historical navigation/raw/private/client/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.
 
 ## Preserved S197 content-stage record
