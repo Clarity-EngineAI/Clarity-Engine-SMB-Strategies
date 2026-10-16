@@ -1,0 +1,36 @@
+{
+  "task": "CE-INTRO-20261016-4f2a",
+  "authority": "D-SAVE-130-3f82",
+  "base": "3fb16d7ee3c70c3590501c3113f8128f4d1a7d2d",
+  "branch": "codex/introductory-ai-offer-20261016-4f2a",
+  "new_exact_paths": [
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/BACKGROUND.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/CHECKS.json",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/CURRENT_RECORD.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/DECISION.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/DEVELOPMENT_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/OFFER_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/SAVE_STATUS_DELTA.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/SOURCE_CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/INCLUSION.json",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/PREFLIGHT.json"
+  ],
+  "shared_neutral_delta_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "shared_copy_rule": "Only this session’s neutral current summary/route/index/save deltas applied to existing cleared remote versions. Full historical root files stay local and are not byte-equivalent to remote shared files. Original reviewed new proposal and checkpoint/prompt files must match exactly.",
+  "rights_privacy_review": "Original Clarity Engine planning and user-authorised decision record; no client facts, secrets, third-party source copies, binaries or uncertain-rights assets. Review is not content adoption.",
+  "exclusions": [
+    "local-evidence/** including scripts/before/restored/full histories",
+    "Full historical root navigation and saving register",
+    "Unchanged larger/smaller prior service sources; linked but earlier unsaved sources not newly uploaded",
+    "All private/client/runtime/licensed/uncertain-rights/unrelated website/README/mixed backlog"
+  ],
+  "finite_sequence": "One content commit then one receipt/verification record commit only; no merge, reset, deletion or force push"
+}
