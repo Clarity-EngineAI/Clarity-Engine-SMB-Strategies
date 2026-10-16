@@ -1,0 +1,158 @@
+{
+  "task": "CE-S199-VISUALPLAN-20261016-b3c9",
+  "phase": "content",
+  "content_commit": "40c35bc91a04855f72f8e60fa8da0a383d37b670",
+  "verified_utc": "2026-10-16T07:38:37.235942+00:00",
+  "remote_branch": "codex/report-visual-scope-review-20261016-b3c9",
+  "remote_tip_matches": true,
+  "github_commit_API_matches": true,
+  "fresh_network_clone_HEAD_matches": true,
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/VISUAL_PLAN_REVIEW.md",
+      "bytes": 18433,
+      "sha256": "a253168726c236827713525c35449e247b6d1577d75d998cc2fdcdc52aa520af",
+      "git_blob": "222e9299b1e5221eb3f99af3a03a010a36e532c4",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/AUTHORING_SCOPE_REVIEW.md",
+      "bytes": 8171,
+      "sha256": "41fb6f95e236bf896d5ec004d0027a300d723cd0b50ccca00f5a3b4cda7c4cdc",
+      "git_blob": "71eb6e2f722a3b52e1f54eb0e258abb124d024e0",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/REFERENCE_REVIEW.md",
+      "bytes": 7369,
+      "sha256": "4fcc2230cd722466263b6276e88e4cd3702ae01115703330a050646a814d323e",
+      "git_blob": "320df4c160c636539e2ad6fdd7ee478eb0efe0dd",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/BACKGROUND.md",
+      "bytes": 5707,
+      "sha256": "7a9b18e4e46978c244417bd9aad5371354d7667d7e6485800553c8fb910af8ec",
+      "git_blob": "503dbacf6552426f9887b5182ac84330ffd7d5dc",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/SOURCE_CHECKS.json",
+      "bytes": 11737,
+      "sha256": "1731e90b56a9e5301eb644ffed55bd56a982d1dd4e1de9bd5c2ee8fc51692bda",
+      "git_blob": "8a9d4ab6accf608992d2c226497b8909f8585284",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/CHECKS.json",
+      "bytes": 2945,
+      "sha256": "78bcc96226db65b8e89a3f4b747ec373faa3fbc9e879352480a4290ca0dde5d1",
+      "git_blob": "57050a3388661b15b085f6024dc5e091fc998909",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/INCLUSION.json",
+      "bytes": 4480,
+      "sha256": "43063e4a882da9a3f3dcbf03ddc75c7e1b3351bbec833890f22e45c258d608fd",
+      "git_blob": "74497ee8f4cb6cdaa0a3531ab2baae4c4113ce3b",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/PREFLIGHT.json",
+      "bytes": 1407,
+      "sha256": "e694e9517e34100d73391f1fafead21acd90e6e8eed002c1bd4b781242ac6c58",
+      "git_blob": "f8e8825014abc96255593ba3076cfc4e09e4a061",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-199-b3c9_DISCOVERY_VISUAL_PLAN.md",
+      "bytes": 4772,
+      "sha256": "81642993bd71305c3ad1babdfd1471780c3f46fd769a4a60df51f637562b4367",
+      "git_blob": "4a5141d12318ca1e9f2b5ef9030604a69065cc1d",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-199-b3c9_REPORT_AUTHORING_SCOPE_DECISION.md",
+      "bytes": 3732,
+      "sha256": "fe947839d7abb1bdb1c4a33f60cbf14d85ba65dbd8cb47d4c0941248fc07ad67",
+      "git_blob": "d3df02062f05288c92b6be165089dcc6039f9788",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": true,
+      "shared_neutral_delta": false
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 24071,
+      "sha256": "78adf58640d4da4223cb7c8d9dc5a61119489f957afe1d65c89f3cc124a1e8cd",
+      "git_blob": "67f2b3800c16a482dd238ee2377196111e7ab6da",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": false,
+      "shared_neutral_delta": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 306048,
+      "sha256": "d8481f4fb2b996b9a2da7a9633fd0529c2fd279a24e8362ffb87f11f6ec45f21",
+      "git_blob": "cd22c7571c4cb8b7aef1f52caec6d9aa8116805c",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": false,
+      "shared_neutral_delta": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 12211,
+      "sha256": "6abb123ad2dd6b791e61920d14512a3b0e346cd93f499f02c75b3220f9a385bb",
+      "git_blob": "75021612a39cfd6e27950a47794b123c24d8faf3",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": false,
+      "shared_neutral_delta": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 2313,
+      "sha256": "72710a24ebaf10c944d665546d7f86f549c1c88804ab5c61d969d9803590e597",
+      "git_blob": "76c9f4224ad6f1a6df121713ed20a5adce5a4688",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": false,
+      "shared_neutral_delta": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 66966,
+      "sha256": "c598b53e64adac31ab86b37f4c099369da2bf175247783f4067d233c84181ca5",
+      "git_blob": "79b40752e1d355d4f38b0f775c18aeddbc5e1bd6",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": false,
+      "shared_neutral_delta": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 133850,
+      "sha256": "b0bbcc80b74a001b764cca5bcc5cf6d42bcbfa12838d9f393a9bc3c276dbbed3",
+      "git_blob": "c100e5c9c4abefffda7f4d33ff459dcc8dc95e73",
+      "full_bytes_and_utf8_readback_match": true,
+      "root_match": false,
+      "shared_neutral_delta": true
+    }
+  ],
+  "private_draft_PR": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/72",
+  "scope_only_not_complete_backup": true
+}
