@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current introductory side-offer development
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.09 REVIEW; context v2.06. Task CE-INTRO-20261016-4f2a: proposal development COMPLETE; new wording and development assets v1.0 Review. D-INTRO-20261016-4f2a records Brad’s agreed starting proposal only for **Clarity Engine: Introduction to AI for Business**, separate from and alongside the larger service. It does not replace or reduce that offer. No implementation, publication or client commitments authorised.
+
+Completed: `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/DECISION.md`, OFFER_REVIEW.md, DEVELOPMENT_REVIEW.md, BACKGROUND.md and SOURCE_CHECKS.json. Exact agreed limits preserved: one owner/platform/supported mailbox/primary calendar; up to three everyday tasks; one business reference/writing guide/simple template; two sessions up to 90 minutes; preparation; independent practice/indexed guide; 30-minute follow-up within 14 days; up to 30 minutes email help in that period; included setup corrections; separate additional work/optional ongoing support. Pricing, support days, response times and delivery validation remain open. Four hours is the sum of stated session/help upper allowances, not total delivery time. Definitions, delivery outline, completion checks, exclusions and rehearsal proposal remain Review.
+
+One next task: Brad reviews DEVELOPMENT_REVIEW.md, particularly task counting, independent completion, correction treatment, proposed exclusions and bounded rehearsal scope. Review is the next action. The 30-minute email allowance is not silently imposed as a correction cap. Larger CE-005 proposed support model and original files remain unchanged. Separate S198 records are preserved: startup records say paused and saving status reports a later “continue”; its owning session must reconcile that state. This task neither resumes nor stops that work. All existing app/target/access/recovery/master/client/publication gates retain their scope.
+
+Checks: exact decision coverage, source preservation, beginner read-through, local links, matching handovers, shared-file fingerprints and finite save eligibility. No participant, timing, live capability, connection, visual or client trial. No operating change, so no practical guide update. CE-136-01/02 checked; no material new opportunity, skill build or agents.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER.md`. Matching full prompt `00_Governance/Sessions/Prompts/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER_REVIEW.md`. Changed paths and exclusions: `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/INCLUSION.json`; checks: CHECKS.json. Routine save under D-SAVE-130-3f82: one content plus one receipt commit, isolated worktree/index, named codex/introductory-ai-offer-20261016-4f2a branch, private draft PR/no merge. Full historical navigation and protected/raw/private/client/runtime/uncertain-rights/unrelated/mixed backlog remain local. Actual result: SAVE_RECEIPT.md and REMOTE_VERIFICATION.json in this offer folder. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the offer’s delivery boundaries and unresolved support choices before authorising a small rehearsal. Availability and supported level are listed in this session’s tool metadata; no model change is claimed.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved previously saved record
+
 ## Current client report scope review: paused
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v3.08 REVIEW; context v2.05. CE-S198-CLIENT-SCOPE-20261016-c7a4: PAUSED at Brad's explicit “pause”. Asset CE-CLIENTSCOPE-198 v0.1 Review, incomplete. D-CLIENTSCOPE-198-c7a4 authorises scope review only; D-PAUSE-198-c7a4 stops substantive work. Brad confirms the latest discovery PDF is the exact S197 document; prior identification uncertainty is resolved. S197 complete/client-presentation Fail; S196 technical completion retained; wider S189 package remains Review.
@@ -1318,7 +1338,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current local output correction above and `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/RESULTS.md`, AUTHORITY.md, BACKGROUND.md and CHECKS.json. D-OUTPUTFIX-196-d2f7 approves the clarified c9a5 local neutral scope; implementation/checks COMPLETE, corrected asset Review. One next task: Brad visually reviews `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/README.md` and accepts exact outputs or names corrections. Preserve originals, earlier approvals, M6 adoption and all target/private recovery/client/release gates. No dependent preparation self-authorised.
+Use Current introductory side-offer development above and `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/DECISION.md`, OFFER_REVIEW.md, DEVELOPMENT_REVIEW.md, BACKGROUND.md and CHECKS.json. One next task is Brad’s review of the proposal boundaries and bounded rehearsal scope. D-INTRO-20261016-4f2a approves the starting proposal only. Implementation, publication and client commitments remain held. Preserve the larger offer and unrelated session work.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 
