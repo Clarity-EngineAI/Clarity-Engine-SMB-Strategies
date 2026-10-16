@@ -1,0 +1,102 @@
+{
+  "task": "CE-S199-CONTENTREVIEW-20261016-e8a1",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/AUTHORITY.md",
+      "sha256": "0a113ef1fad18dc52a75e83f8d1a0352a910c54bf89f8fa18707486f8f1aa8f0",
+      "bytes": 2882,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/INSPECTION.md",
+      "sha256": "ef052845b0dcfec4f82ffb13a31d9007155cfc9a74c8c6d22e7c6eab5169dde9",
+      "bytes": 4035,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/CHECKS.json",
+      "sha256": "581e99ec2d9b29bc443c81bb2f1911f9893adcdb81f4869ebcb1757fd89b03d0",
+      "bytes": 1819,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/BACKGROUND.md",
+      "sha256": "6b222dfbbff6e553a81d5fadef87c012bab0e68c37ef7b9d78aaaffb758229d3",
+      "bytes": 3266,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/report-v1.0-Review/README.md",
+      "sha256": "a618b26439e1e9cd6eff70a05f26a17afdf8f15fdf27f5ec14ca877557b8b167",
+      "bytes": 1383,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/report-v1.0-Review/content.json",
+      "sha256": "4031a6565b2aaa1311a235d7cc17695f551105c3819257b97993a8232ce39982",
+      "bytes": 41243,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/report-v1.0-Review/Clarity-Engine-discovery-Review.pdf",
+      "sha256": "6579e0ab4de9481c96678eb722be4f23fe76a1a8cf8797c054291549314b8730",
+      "bytes": 1012677,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/report-v1.0-Review/Clarity-Engine-discovery-Review.html",
+      "sha256": "37b9e19e9d7de83df9fe948c8bd4ff94b488983805a924db87e28bafc1358f41",
+      "bytes": 130790,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/report-v1.0-Review/TRACEABILITY.json",
+      "sha256": "199ec4db94b4cde86e6f4c000168f807c00669ecff66fb6d949a9f898ceca6c9",
+      "bytes": 240048,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/BACKGROUND.md",
+      "sha256": "fc3320e3c7d928ec9081017420f49afff37acb135a7e645ca5e5efe13e1a3780",
+      "bytes": 7112,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/permitted-neutral-input.json",
+      "sha256": "4effc50ee3a3248fad00f7af6e13d0a26f5d284d418358c7a602e5630927ad9e",
+      "bytes": 22790,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-discovery-r0.json",
+      "sha256": "c1b247ba3dd013e3441b4b28e705227ab1e7348b1383fe9992eb11e14973f7ee",
+      "bytes": 316460,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SCOPE_REVIEW.md",
+      "sha256": "9f192343170b07ba886c0d846e61861a8ee4ac1fce2e4edbd839c9391cca1d9b",
+      "bytes": 13926,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/AUTHORING_SCOPE_REVIEW.md",
+      "sha256": "41fb6f95e236bf896d5ec004d0027a300d723cd0b50ccca00f5a3b4cda7c4cdc",
+      "bytes": 8171,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md",
+      "sha256": "087c98483bd80f4bf669c2907f82d47867ffc7ef56ac17cdb014da36d7b8149f",
+      "bytes": 5315,
+      "access": "complete byte read; relevant content inspected"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "0d57d77411521b2ec2f29ffae23a1e9df41f2d697c6a51087dea9c9ac1a9d070",
+      "bytes": 12705,
+      "access": "complete byte read; relevant content inspected"
+    }
+  ],
+  "unchanged_original_fingerprints_checked_against": "c6f2 SOURCE_CHECKS.json, CHECKS.json and content.json"
+}
