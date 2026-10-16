@@ -1,3 +1,25 @@
+# Project context and source map
+
+## Current client report design scope review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.10 REVIEW; context v2.07. CE-S199-CLIENTDESIGN-20261016-f4d8: scope review COMPLETE. Asset CE-CLIENTDESIGN-199 v1.0 Review; authoring approval NOT RECEIVED. D-CLIENTDESIGN-199-f4d8 records Brad's original scope request and subsequent “continue”, ending the S198 pause for this work. D-PDFIDENTITY-199-f4d8 records Brad's confirmation of the exact S197 discovery PDF. Earlier identity uncertainty is resolved. S197 complete/client-presentation Fail; S196 technical completion retained; wider S189 package remains Review.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SCOPE_REVIEW.md`, COVERAGE.md, BACKGROUND.md and SOURCE_CHECKS.json. Recommend three finished reader pages: business/decision; connected recorded-work overview with visible gaps; one worked checklist improvement separating the S189 AI proposal from current facts. Matching static HTML, editable sources and a complete indexed in-file PDF appendix are included in the proposed production scope. Full all-step assessment, complete proposed-work map, setup rehearsal, app/exporter/schema work, participant/capability tests, client use and release are excluded. All eight S197 failures mapped; seven main tasks/seven subtasks/eight relationships covered; named S197 samples and approved M6 fingerprints match. No repeat visual review, new pages, code or recovery tests.
+
+One next task: Brad reviews the exact bounded authoring scope in SCOPE_REVIEW.md and records acceptance or corrections. Review is the next action; production waits. Earlier scoped approvals/M6 adoption and all original access/app/target/recovery/client/master/publication gates remain. Independent introductory side-offer work and its separate review route are preserved below, not adopted or cancelled here.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-f4d8_CLIENT_DESIGN_SCOPE.md`. Matching full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-f4d8_CE-R199-CLIENT-DESIGN-SCOPE.md`. Checks/inclusion/preflight and actual receipt/proof are in `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope`. Another-owner save lock was respected; after release, fresh shared v3.09/context v2.06 and final remote base 0bd7eb1d282ae192b06f00e74fee01a4cc3f8010 were checked before integration. No practical operating change; no user-guide page required. CE-136-03 gains the source-to-page coverage refinement only; no skill/agent/schedule build. Full historical navigation/raw/private/client/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the exact page-authoring boundary and source coverage before permitting production.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier shared records
+
+Introductory side-offer two-commit save COMPLETE: content 9921380030874d3bae97a1a3deac5583bdf89731; final 0bd7eb1d282ae192b06f00e74fee01a4cc3f8010; exact remote/network-fetched final verified 2026-10-16T06:34:30.618148+00:00. All 19 explicit eligible paths matched/read back. Private draft PR 69 open/no merge. Starting proposal recorded; developed assets Review; larger offer/support unchanged; implementation/publication/client commitments held. Receipt `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/SAVE_RECEIPT.md`; protected FINAL_REMOTE_VERIFICATION.json. Historical/source/private/client/runtime/uncertain-rights/unrelated/mixed exclusions remain local. Scoped saving is not complete backup.
+
 Introductory side-offer content save VERIFIED: 9921380030874d3bae97a1a3deac5583bdf89731, 2026-10-16T06:33:16.679825+00:00. Seventeen explicit eligible content paths match a fresh network clone by full bytes/SHA-256/Git blobs/readback. Private draft PR 69 open/no merge. Starting proposal recorded only; developed assets Review; larger offer/support unchanged. Receipt `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One receipt-record commit ends this finite sequence. Full historical navigation/protected/private/client/runtime/uncertain-rights/unrelated/mixed exclusions and older linked sources remain local. Scoped saving is not complete backup.
 
 # Project context and source map
@@ -20,7 +42,7 @@ Reason: Review the offer’s delivery boundaries and unresolved support choices 
 
 Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-## Preserved previously saved record
+## Preserved previous session record
 
 ## Current client report scope review: paused
 
@@ -1339,6 +1361,10 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 - This “Startup routing” section. The rest of this file is selective reference material.
 
 ### Read for the current task
+
+Use Current client report design scope review above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SCOPE_REVIEW.md`, COVERAGE.md, BACKGROUND.md and CHECKS.json. One next task: Brad reviews exact authoring scope; production waits. S197 identity resolved/Fail retained; S196 technical completion, M6 adoption and all existing gates retained.
+
+#### Preserved independent side-offer route
 
 Use Current introductory side-offer development above and `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/DECISION.md`, OFFER_REVIEW.md, DEVELOPMENT_REVIEW.md, BACKGROUND.md and CHECKS.json. One next task is Brad’s review of the proposal boundaries and bounded rehearsal scope. D-INTRO-20261016-4f2a approves the starting proposal only. Implementation, publication and client commitments remain held. Preserve the larger offer and unrelated session work.
 
