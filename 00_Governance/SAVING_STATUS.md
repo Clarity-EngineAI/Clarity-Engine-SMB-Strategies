@@ -1,3 +1,11 @@
+# Clarity Engine | Small rehearsal saving | 16 October 2026
+
+CE-INTRO-REHEARSAL-20261016-a72e: preparation COMPLETE; participant execution READY; learner result pending. D-INTRO-REHEARSAL-a72e authorises small rehearsal, not account changes/client release. D-SAVE-130-3f82 finite eligible save pending from live-verified S199 final 47c3f4c6f322aa8a642284955541df1a4195aeaa on codex/introductory-rehearsal-20261016-a72e. Sole shared writer/saver with exclusive lock; isolated worktree/index; explicit original assets, practical guide addition and neutral current navigation deltas. One content plus one receipt commit, private draft PR/no merge. Actual results: `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated remainder: full historical navigation; protected before/raw/scripts/restore; unchanged original sources and all private/client/runtime/uncertain-rights/unrelated website/README/mixed backlog remain local. Complete external connection inventory unverified. This save tests recovery of only its eligible text files. Separate private recovery remains unresolved; scoped saving is not complete backup.
+
+## Preserved earlier saving records
+
 S199 content save VERIFIED: 2d7c67c66ea47cf54d0876aa24e49f39adedb15c at 2026-10-16T06:39:08.071025+00:00. Twelve explicit eligible review/session files restored from fresh network clone, read back and matched full bytes/SHA-256/Git blobs. Private draft PR 70 open/no merge. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. Receipt/proof/register form second/final commit; 14 distinct changed paths total. Scope review COMPLETE, asset Review, authoring unapproved. Exact S197 PDF identity resolved; S197 Fail/S196 technical completion and all held gates retained. Other-owner lock respected and independent work preserved. Historical navigation/raw/private/client/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.
 
 ## Preserved S199 content-stage record

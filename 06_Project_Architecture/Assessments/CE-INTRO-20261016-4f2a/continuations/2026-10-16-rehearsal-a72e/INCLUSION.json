@@ -1,0 +1,48 @@
+{
+  "task": "CE-INTRO-REHEARSAL-20261016-a72e",
+  "authority": [
+    "D-INTRO-REHEARSAL-a72e",
+    "D-INTRO-PLANFIT-a72e",
+    "D-SAVE-130-3f82"
+  ],
+  "base": "47c3f4c6f322aa8a642284955541df1a4195aeaa",
+  "base_branch": "codex/client-design-scope-review-20261016-f4d8",
+  "branch": "codex/introductory-rehearsal-20261016-a72e",
+  "new_exact_paths": [
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/AUTHORITY.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/BACKGROUND.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/CURRENT_RECORD.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/FACILITATOR_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/FIRST_EXERCISE_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/PRACTICE_GUIDE_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/PRACTICE_INPUTS_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/REHEARSAL_RECORD.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/REPLY_TEMPLATE_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/SAVE_STATUS_DELTA.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/SOURCE_CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-intro-a72e_SMALL_REHEARSAL.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-intro-a72e_SMALL_REHEARSAL.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/CHECKS.json",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/INCLUSION.json",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/PREFLIGHT.json"
+  ],
+  "shared_neutral_delta_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/training-and-support.md",
+    "USER_GUIDE.md"
+  ],
+  "shared_copy_rule": "Apply only this session current neutral section/route/version/index/menu/guide/opportunity/save additions to cleared remote copies. Full root histories stay local; shared copies are not byte-equivalent to root.",
+  "rights_privacy_review": "Original Clarity Engine teaching text and user-authorised decisions; made-up non-sensitive examples. No client facts, secrets, source copies, licensed binaries or uncertain rights. Names Jo/Sam are authored samples.",
+  "exclusions": [
+    "local-evidence/** including before snapshots/scripts/raw/restore",
+    "Full historical root navigation and saving register",
+    "Unchanged larger/introductory prior sources and earlier linked but unsaved dependencies",
+    "All private/client/runtime/licensed/uncertain-rights/unrelated website/README/mixed backlog"
+  ],
+  "finite_sequence": "One content plus one receipt commit only; private draft PR/no merge"
+}

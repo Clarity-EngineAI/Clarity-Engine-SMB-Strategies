@@ -43,6 +43,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
 - [Train the client and provide ongoing support](11_Training_and_Adoption/User_Guide/training-and-support.md)
   - [Teach one task and prepare its instructions](11_Training_and_Adoption/User_Guide/training-and-support.md#teach-one-task-and-prepare-its-instructions)
   - [Agree support and keep instructions current](11_Training_and_Adoption/User_Guide/training-and-support.md#agree-support-and-keep-instructions-current)
+  - [Run the introductory offer rehearsal](11_Training_and_Adoption/User_Guide/training-and-support.md#run-the-introductory-offer-rehearsal)
 
 For help with the form, contact support@clarityengine.co.nz. For privacy questions, contact brad@clarityengine.co.nz. Leave passwords, private answers and access links out of help messages.
 
