@@ -50,5 +50,17 @@
     "private/client/runtime/recovery/uncertain-rights/unrelated website/README/mixed backlog"
   ],
   "finite_commits": 2,
-  "backup": "scoped save only; separate private recovery unresolved"
+  "backup": "scoped save only; separate private recovery unresolved",
+  "content_commit": "4d15e940239915ba5fb01c3c891d36a0ae184fa5",
+  "content_verification": "fresh network clone; complete bytes/hash/blob/UTF-8 readback",
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/REMOTE_VERIFICATION.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/INCLUSION.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/CHECKS.json",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/SAVING_STATUS.md"
+  ]
 }

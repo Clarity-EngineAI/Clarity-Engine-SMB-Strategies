@@ -128,5 +128,11 @@
   "new_scenario": "Proposed authored illustration only; no new finished report produced",
   "source_access_limits": "Initial broad reads truncated and wrong root paths corrected with actual current headers/routes and relevant complete source reads",
   "approval_gate": "Changed realistic source/task/background scope review; original authoring authority retained",
-  "routine_save": "pending"
+  "routine_save": {
+    "content_commit": "4d15e940239915ba5fb01c3c891d36a0ae184fa5",
+    "content_verified": true,
+    "restored_files": 15,
+    "finite_sequence": "Receipt/proof saved in second and final record commit; exact final identifier verified separately"
+  },
+  "save_recovery": "Initial isolated-manifest historical-brief check stopped before commit; current header retained. First draft-PR creation failed with transient GitHub connection refusal after content push/restore. Absence of duplicate PR checked; retry created private draft PR 74. No extra content commit."
 }
