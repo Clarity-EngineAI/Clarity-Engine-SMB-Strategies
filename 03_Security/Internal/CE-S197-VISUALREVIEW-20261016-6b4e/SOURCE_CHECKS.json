@@ -1,0 +1,67 @@
+{
+  "Clarity-Engine-discovery-r0.pdf": {
+    "sha256": "8208cd1baa662656c16984096e30c61ea6f3050884e88af41d635c5927606695",
+    "pages": 61,
+    "selected_full_size": [
+      1,
+      4,
+      6,
+      25,
+      28,
+      29,
+      30,
+      31,
+      37,
+      39
+    ],
+    "page_sizes_points": [
+      [
+        841.8898,
+        595.2756
+      ]
+    ],
+    "all_pages_rendered": true
+  },
+  "Clarity-Engine-workflows-r0.pdf": {
+    "sha256": "39c2ef356608a47090ef1c2791a887852c06344fbe366c4fd877e1663f13dd1c",
+    "pages": 45,
+    "selected_full_size": [
+      1,
+      19,
+      20,
+      26,
+      28
+    ],
+    "page_sizes_points": [
+      [
+        841.8898,
+        595.2756
+      ]
+    ],
+    "all_pages_rendered": true
+  },
+  "Clarity-Engine-discovery-r0.html": {
+    "sha256": "8423dd5d61e3c30c1b03958e06aa0296bc5ccfab3913ad24c73ff0164a6292ea",
+    "bytes": 105692
+  },
+  "Clarity-Engine-discovery-r0.json": {
+    "sha256": "c1b247ba3dd013e3441b4b28e705227ab1e7348b1383fe9992eb11e14973f7ee",
+    "bytes": 316460
+  },
+  "Clarity-Engine-workflows-r0.txt": {
+    "sha256": "488a041c172d982f9919ff24c8dc88dfbc3314af977a76fa4666a66bac6ec5e8",
+    "bytes": 36719
+  },
+  "permitted-neutral-input.json": {
+    "sha256": "4effc50ee3a3248fad00f7af6e13d0a26f5d284d418358c7a602e5630927ad9e",
+    "bytes": 22790
+  },
+  "record_counts": {
+    "answers": 30,
+    "workflows": 1,
+    "tasks": 14,
+    "connections": 8,
+    "findings": 132,
+    "recommendations": 1
+  }
+}
