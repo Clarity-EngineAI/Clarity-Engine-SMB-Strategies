@@ -44,5 +44,16 @@
     "Unchanged larger/introductory prior sources and earlier linked but unsaved dependencies",
     "All private/client/runtime/licensed/uncertain-rights/unrelated website/README/mixed backlog"
   ],
-  "finite_sequence": "One content plus one receipt commit only; private draft PR/no merge"
+  "finite_sequence": "One content plus one receipt commit only; private draft PR/no merge",
+  "final_record_paths": [
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/SAVE_RECEIPT.md",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/REMOTE_VERIFICATION.json",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/INCLUSION.json",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ],
+  "content_verified_paths": 24,
+  "distinct_paths_after_final_record": 26
 }

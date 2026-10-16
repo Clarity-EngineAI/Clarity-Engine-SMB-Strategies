@@ -1,3 +1,5 @@
+Introductory rehearsal content save VERIFIED: 51c0b75b90a168c265af5c30f61a2440242dcd21 at 2026-10-16T07:07:36.694701+00:00. All 24 explicit eligible files restored from a fresh network clone, read back and matched full bytes/SHA-256/Git blobs. Private draft PR 71 open/no merge. Preparation complete, assets Review, learner execution pending. Actual Pro/ordinary no-dot baseline and plan-fit requirement recorded; lower-plan capability unverified. Receipt `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final record commit ends the sequence. Historical/private/raw/runtime/client/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
+
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
 ## Current introductory offer rehearsal
