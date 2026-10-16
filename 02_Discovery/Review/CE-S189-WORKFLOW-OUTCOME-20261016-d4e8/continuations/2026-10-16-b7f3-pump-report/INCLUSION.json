@@ -82,5 +82,17 @@
     "intermediate unpaginated HTML"
   ],
   "finite_commits": 2,
-  "backup": "scoped save only; separate private recovery unresolved"
+  "backup": "scoped save only; separate private recovery unresolved",
+  "content_commit": "3e44f02a00e1402f34de937683840fb22b215ea4",
+  "content_verification": "PASS fresh network clone; complete bytes/SHA-256/Git blobs/readback for all explicit paths",
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/REMOTE_VERIFICATION.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/INCLUSION.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/CHECKS.json",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/SAVING_STATUS.md"
+  ]
 }
