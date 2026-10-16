@@ -69,5 +69,10 @@
     }
   ],
   "shared_before_compare": "passed before mutation",
-  "routine_save": "pending content and receipt sequence"
+  "routine_save": {
+    "content_commit": "0ad3b7165de1330ad35887e7c65e149daf602288",
+    "content_verified": true,
+    "restored_files": 28,
+    "final_record_sequence": "one final receipt commit; verify its identifier separately"
+  }
 }
