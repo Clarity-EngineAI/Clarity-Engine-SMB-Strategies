@@ -1,3 +1,29 @@
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current pump-repair report quality review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.16 REVIEW; context v2.13. Task CE-S199-PUMPREPORT-20261016-b7f3: authoring and checks COMPLETE. Asset CE-PUMP-REPORT-199-b7f3 v1.0 Review. D-PUMPAUTHOR-199-b7f3 accepts the named pump-repair source and explicitly authorises this replacement report. Earlier source/authoring holds are historical; finished quality acceptance remains PENDING Brad’s review.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/Clarity-Engine-pump-repair-Review.pdf`, matching self-contained static HTML, editable Python/HTML/CSS/SVG/check sources and complete indexed in-file background. Exactly three reader pages (A4 portrait/landscape/landscape), sixteen PDF pages total. Exact request, reported fault, both missing details, quote request, seven stages, named roles, handovers, booking/receipt and human stop points retained. No real-client finding, completed repair, observed AI result or measured benefit claimed. Originals and unrelated work preserved.
+
+Checks: 47 source targets/157 text segments reconciled to both outputs; all sixteen PDF pages and diagram rendered and visually inspected; essential PDF text at least 11.047 pt; Arial permitted fallback embedded, no font binaries installed or copied. Forty-two HTML links/keyboard stops and thirty-seven PDF links resolve. Offline/no-JavaScript, print backgrounds off, greyscale, contrast and 320/390/700/768 px reflow pass. Native zoom UI, physical print, screen reader, other browsers/devices, owner comprehension, participant trials and AI capability remain unrun. See INSPECTION.md and machine check files. The supplied ebook was a broad quality reference only; no text/artwork/brand copied or redistributed.
+
+One next task: Brad’s clarity and quality review of the finished report. Review is the next action. All implementation, app/exporter/schema, connection/settings, real-client, sending, publication and master-adoption limits remain. Preserve independent introductory rehearsal, bounded M6 and all D13/D20/D05/D23/G0-G6/access/recovery/client/master/publication gates. No operating change or practical user-guide update required.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-b7f3_PUMP_REPORT_COMPLETE.md`. Matching full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-b7f3_PUMP_REPORT_QUALITY_REVIEW.md`. Copy: Pump-repair report quality review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving: D-SAVE-130-3f82; reviewed neutral new report, sources, checks, handovers and current shared deltas only. One exclusive owner lock/isolated worktree, one content plus one receipt commit, private draft PR/no merge. Actual result in `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json after verification. Historical navigation, original/reference/font binaries, protected local evidence/renders/restores, private/client/runtime/recovery/uncertain-rights/unrelated/mixed backlog remain local. This scoped save is not complete backup.
+
+CE-136-03 gains one evidence-backed table-reading-order check refinement. No skill build, agents, monitoring or schedule.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the finished report’s clarity, source accuracy and visual quality while preserving human approval boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
 Replacement scope content save VERIFIED: 25a367a41d162c2847896aebe36151fac7002a52 at 2026-10-16T09:07:35.721907+00:00. All 13 explicit eligible text/shared-delta files restored/read back and matched full bytes/SHA-256/Git blobs. Private draft PR 75, no merge. Review preparation COMPLETE; source/scope decision PENDING; replacement authoring authority NOT CONFIRMED. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final receipt-record commit ends this sequence. Historical/protected/original source/report/reference/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup.
 
 # CLARITY ENGINE - MASTER BUILD MANIFEST
@@ -25,6 +51,10 @@ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 ## Preserved independent and earlier records
 
 ## Read for current task
+
+Use Current pump-repair report quality review above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/README.md`, `report-v1.0-Review/Clarity-Engine-pump-repair-Review.pdf`, matching HTML, AUTHORITY.md and INSPECTION.md. CE-S199-PUMPREPORT-20261016-b7f3 authoring/checks COMPLETE; CE-PUMP-REPORT-199-b7f3 v1.0 Review. D-PUMPAUTHOR-199-b7f3 records Brad’s accepted pump example and explicit authoring authority, superseding earlier pending-source/authoring holds. One next task: Brad reviews the finished report’s clarity and quality and records acceptance or precise corrections. No repeat source/authoring approval; no dependent implementation. Preserve independent rehearsal and all wider gates.
+
+#### Preserved previous task route
 
 Use Current replacement source and workflow review above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_AND_SCOPE_REVIEW.md`, BACKGROUND.md and CHECKS.json. Review preparation complete; source/scope decision pending. One next task: Brad accepts or corrects the new case and workflow boundary. No replacement production authority inferred. D-AUTHOR-199-c6f2 remains within its original unchanged-source scope. Preserve independent rehearsal and all wider gates.
 
@@ -151,7 +181,7 @@ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 ## Preserved previously saved record
 
 **Document ID:** CE-GOV-001
-**Version:** 3.15 REVIEW
+**Version:** 3.16 REVIEW
 **Updated:** 2026-10-16
 **Approval authority:** Brad Friis
 **Status:** REVIEW — CE-001 setup is complete and awaits Brad's approval
@@ -257,3 +287,9 @@ Current source families include: conversation handover, complete handover ZIP, O
 ## 8. Required update protocol
 
 At the start of a session: read the latest manifest, check version, state active task and next approval gate. During work: update proposed changes without claiming approval. At close: update task status and decisions, note new artefacts with version/location, record blockers, set next single task, and provide a restart prompt. If the connected/local file is not writable, produce an updated downloadable manifest and explicitly say the user must replace the older working/source copy. Never pretend a generated chat file automatically overwrites Project attachments or local master files.
+
+
+### 7.1 Latest checkpoint | CE-S199-PUMPREPORT-20261016-b7f3
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-b7f3_PUMP_REPORT_COMPLETE.md`; matching title-first prompt `00_Governance/Sessions/Prompts/2026-10-16-199-b7f3_PUMP_REPORT_QUALITY_REVIEW.md`. Authoring/checks complete; Review; Brad quality acceptance pending. One next task is finished-report review.
+

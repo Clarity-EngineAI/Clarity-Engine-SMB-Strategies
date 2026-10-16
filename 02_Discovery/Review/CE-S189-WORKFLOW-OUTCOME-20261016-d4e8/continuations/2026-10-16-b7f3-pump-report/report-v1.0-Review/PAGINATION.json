@@ -1,0 +1,242 @@
+{
+  "pages": 16,
+  "map": {
+    "reader-1": 1,
+    "reader-2": 2,
+    "repair-title": 2,
+    "repair-desc": 2,
+    "repair-arrow": 2,
+    "reader-3": 3,
+    "background-index": 4,
+    "authority": 5,
+    "unknowns": 6,
+    "source-0": 7,
+    "source-0-item-1": 7,
+    "source-0-item-2": 7,
+    "source-1": 8,
+    "source-1-item-1": 8,
+    "source-1-item-2": 8,
+    "source-1-item-3": 8,
+    "source-2": 9,
+    "source-2-item-1": 9,
+    "source-2-item-2": 9,
+    "source-2-item-2-row-1": 9,
+    "source-2-item-2-row-2": 9,
+    "source-2-item-2-row-3": 9,
+    "source-2-item-2-row-4": 9,
+    "source-2-item-2-row-5": 9,
+    "source-2-item-2-row-6": 9,
+    "source-2-item-2-row-7": 9,
+    "source-2-item-2-row-8": 9,
+    "source-2-item-2-row-9": 9,
+    "source-3": 10,
+    "source-3-item-1": 10,
+    "source-3-item-2": 10,
+    "source-3-item-2-row-1": 10,
+    "source-3-item-2-row-2": 10,
+    "source-3-item-2-row-3": 10,
+    "source-3-item-2-row-4": 10,
+    "source-3-item-2-row-5": 10,
+    "source-3-item-2-row-6": 11,
+    "source-3-item-2-row-7": 11,
+    "source-3-item-3": 11,
+    "source-4": 12,
+    "source-4-item-1": 12,
+    "source-4-item-1-row-1": 12,
+    "source-4-item-1-row-2": 12,
+    "source-4-item-1-row-3": 12,
+    "source-4-item-1-row-4": 12,
+    "source-4-item-2": 12,
+    "source-4-item-3": 12,
+    "source-4-item-4": 12,
+    "source-4-item-5": 12,
+    "source-4-item-6": 12,
+    "source-5": 13,
+    "source-5-item-1": 13,
+    "source-5-item-2": 13,
+    "source-5-item-2-row-1": 13,
+    "source-5-item-2-row-2": 13,
+    "source-5-item-2-row-3": 13,
+    "source-5-item-3": 13,
+    "source-5-item-4": 13,
+    "source-6": 14,
+    "source-6-item-1": 14,
+    "source-6-item-2": 14,
+    "source-6-item-3": 14,
+    "source-6-item-4": 14,
+    "coverage": 15,
+    "inspection": 16
+  },
+  "overflow": [],
+  "links": [
+    {
+      "href": "#reader-1",
+      "valid": true
+    },
+    {
+      "href": "#reader-1",
+      "valid": true
+    },
+    {
+      "href": "#reader-2",
+      "valid": true
+    },
+    {
+      "href": "#reader-3",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#source-2",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#source-3",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#source-4",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#authority",
+      "valid": true
+    },
+    {
+      "href": "#unknowns",
+      "valid": true
+    },
+    {
+      "href": "#source-0",
+      "valid": true
+    },
+    {
+      "href": "#source-1",
+      "valid": true
+    },
+    {
+      "href": "#source-2",
+      "valid": true
+    },
+    {
+      "href": "#source-3",
+      "valid": true
+    },
+    {
+      "href": "#source-4",
+      "valid": true
+    },
+    {
+      "href": "#source-5",
+      "valid": true
+    },
+    {
+      "href": "#source-6",
+      "valid": true
+    },
+    {
+      "href": "#coverage",
+      "valid": true
+    },
+    {
+      "href": "#inspection",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#authority",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#authority",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#authority",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#authority",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#authority",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#authority",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#authority",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    },
+    {
+      "href": "#background-index",
+      "valid": true
+    }
+  ],
+  "font": "Arial, \"Helvetica Neue\", sans-serif"
+}

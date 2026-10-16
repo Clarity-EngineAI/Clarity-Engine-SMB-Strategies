@@ -1,0 +1,45 @@
+{
+  "task": "CE-S199-PUMPREPORT-20261016-b7f3",
+  "asset": "CE-PUMP-REPORT-199-b7f3 v1.0 Review",
+  "authoring": "COMPLETE",
+  "quality_acceptance": "PENDING BRAD",
+  "source_targets": 47,
+  "source_segments": 157,
+  "pdf_pages": 16,
+  "reader_pages": 3,
+  "orientation": [
+    "A4 portrait",
+    "A4 landscape",
+    "A4 landscape"
+  ],
+  "min_pdf_text_pt": 11.047499164687451,
+  "html_links_keyboard": 42,
+  "pdf_links": 37,
+  "mobile_widths_px": [
+    320,
+    390,
+    700,
+    768
+  ],
+  "every_final_pdf_page_and_diagram_visual": "PASS",
+  "source_both_outputs": "PASS",
+  "static_offline_no_js": "PASS",
+  "print_background_off": "PASS",
+  "greyscale": "PASS",
+  "contrast": "PASS",
+  "fonts_bounds_links_reflow_keyboard": "PASS",
+  "diagram_self_check": "PASS",
+  "unrun": [
+    "native zoom UI",
+    "physical print",
+    "screen reader",
+    "other browsers/devices",
+    "owner/participant comprehension",
+    "AI capability or observed outputs",
+    "real-client assessment",
+    "repair or measured benefit"
+  ],
+  "originals_preserved": true,
+  "wider_gates": "unchanged",
+  "routine_save": "PENDING CONTENT AND RECEIPT VERIFICATION"
+}
