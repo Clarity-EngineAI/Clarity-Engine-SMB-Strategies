@@ -1,0 +1,132 @@
+{
+  "task": "CE-S199-CONTENTREVIEW-20261016-e8a1",
+  "review_complete": true,
+  "asset_status": "Review",
+  "report_business_content_acceptance": "Fail",
+  "layout_feedback": "Significant improvement; still not excellent; no complete acceptance",
+  "source_matches_input_and_findings": true,
+  "unchanged_prior_source_hash_matches": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SCOPE_REVIEW.md",
+    "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/permitted-neutral-input.json",
+    "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-discovery-r0.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/AUTHORING_SCOPE_REVIEW.md",
+    "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md"
+  ],
+  "pdf_matches_prior_sha256": true,
+  "pdf_page_count": 54,
+  "reader_pages_text_checked": 3,
+  "existing_reader_rasters_inspected": [
+    1,
+    2,
+    3
+  ],
+  "pdf_html_specific_phrases": [
+    {
+      "phrase": "Route A",
+      "pdf_and_html": true
+    },
+    {
+      "phrase": "Check one",
+      "pdf_and_html": true
+    },
+    {
+      "phrase": "Known subtask",
+      "pdf_and_html": true
+    },
+    {
+      "phrase": "Workflow confirmation is recorded",
+      "pdf_and_html": true
+    }
+  ],
+  "original_traceability_targets_count_only": 728,
+  "original_findings": 132,
+  "prerequisite_not_completed_confirmation": true,
+  "handover_links_versions_readback": true,
+  "local_markdown_links": [
+    "REPLACEMENT_BRIEF_REVIEW.md",
+    "BACKGROUND.md",
+    "CHECKS.json"
+  ],
+  "readback": [
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/REVIEW.md",
+      "bytes": 6309,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/REPLACEMENT_BRIEF_REVIEW.md",
+      "bytes": 6460,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/BACKGROUND.md",
+      "bytes": 5690,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/INCLUSION.json",
+      "bytes": 3872,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/PREFLIGHT.json",
+      "bytes": 944,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-199-e8a1_REPORT_CONTENT_REVIEW.md",
+      "bytes": 4010,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-199-e8a1_REALISTIC_REPORT_SCOPE.md",
+      "bytes": 3764,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 844536,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 313746,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 192178,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 168786,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 137634,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 68862,
+      "readback": true
+    }
+  ],
+  "checks_not_rerun": [
+    "complete 728-target reconciliation",
+    "all-54-page rendering inspection",
+    "browser/mobile/keyboard/print",
+    "physical print",
+    "screen reader",
+    "other devices",
+    "participant/client trial",
+    "AI capability",
+    "recovery"
+  ],
+  "new_scenario": "Proposed authored illustration only; no new finished report produced",
+  "source_access_limits": "Initial broad reads truncated and wrong root paths corrected with actual current headers/routes and relevant complete source reads",
+  "approval_gate": "Changed realistic source/task/background scope review; original authoring authority retained",
+  "routine_save": "pending"
+}

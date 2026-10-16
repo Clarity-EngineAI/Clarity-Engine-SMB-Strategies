@@ -1,3 +1,27 @@
+# Next session
+
+## Current report content review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.14 REVIEW; context v2.11. CE-S199-CONTENTREVIEW-20261016-e8a1: review COMPLETE; CE-REPORTREVIEW-199-e8a1 v1.0 Review. Brad reviewed all three pages: layout significantly improved but not excellent; content rejected as unclear and not a recognisable workflow or useful report. D-FEEDBACK-199-e8a1 records this feedback/review only. CE-REPORT-199 v1.0 stays Review; business-content acceptance Fail. S196 technical completion and original evidence remain separate.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/REVIEW.md`, REPLACEMENT_BRIEF_REVIEW.md, BACKGROUND.md and source/check records. The approved unchanged neutral software test input carries generic route/check labels and missing job detail; the finished pages largely follow that specification but fail its business-reading purpose. An internal proposed pump-repair case demonstrates a request, checklist, missing-item result and reply for human review. No replacement report produced; no original changed.
+
+One next task: Brad reviews REPLACEMENT_BRIEF_REVIEW.md and records acceptance or corrections to the new source/workflow/background scope. Replacement production waits. Existing D-AUTHOR-199-c6f2 remains valid within its original boundary; no repeat authoring approval there. Preserve independent introductory rehearsal, bounded M6 and D13/D20/D05/D23/G0-G6/access/implementation/recovery/client/master/publication gates.
+
+Checks: first-three final PDF text/rasters, source provenance and input/PDF hashes, approved scope/authority, HTML opening and handover routes. Earlier assistant reading assessment superseded for business clarity. No all-page/browser/client/capability/recovery retest. No practical operating change/user-guide update. CE-136-02/03 gains a source-suitability/worked-output refinement; no skill/agents/schedule.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-e8a1_REPORT_CONTENT_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-e8a1_REALISTIC_REPORT_SCOPE.md`. Copy: Realistic business report scope: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving D-SAVE-130-3f82: reviewed new original text/neutral shared deltas only, exclusive owned lock/fresh comparisons/isolated index, private draft PR/no merge, one content and one receipt commit. Actual result `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Historical/protected/source/report/reference/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the changed source contract and verify that the replacement example explains useful business work before further authoring.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
 Discovery report content save VERIFIED: 0ad3b7165de1330ad35887e7c65e149daf602288 at 2026-10-16T08:31:07.067595+00:00. All 28 explicit eligible files restored/read back and matched full bytes/SHA-256/Git blobs; restored PDF 54 pages. Private draft PR 73, no merge. Authoring COMPLETE; asset Review; Brad visual review pending. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. Receipt/proof form the second and final record commit; exact final result is verified separately. Historical/protected/reference/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.
 
 # Next session
