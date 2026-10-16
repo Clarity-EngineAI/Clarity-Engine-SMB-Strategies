@@ -1,0 +1,33 @@
+{
+  "owner": "CE-S199-CLIENTDESIGN-20261016-f4d8",
+  "authority": "D-SAVE-130-3f82",
+  "base": "0bd7eb1d282ae192b06f00e74fee01a4cc3f8010",
+  "branch": "codex/client-design-scope-review-20261016-f4d8",
+  "content_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SCOPE_REVIEW.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/COVERAGE.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/BACKGROUND.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SOURCE_CHECKS.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/CHECKS.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/INCLUSION.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-199-f4d8_CLIENT_DESIGN_SCOPE.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-199-f4d8_CE-R199-CLIENT-DESIGN-SCOPE.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Original Clarity Engine review/session text and permitted neutral metadata only. No secrets/private-client facts/media/fonts/third-party redistribution. Shared deltas compared with final independent-session base: neutral save metadata and historical heading only; preserved and reviewed before these additions.",
+  "exclusions": "Historical navigation, protected raw/before/scripts/restore, unchanged sources/sample binaries, all earlier private/client/runtime/uncertain-rights/unrelated website/README/mixed backlog. Scoped saving is not complete backup.",
+  "sequence": "One content plus one receipt commit; private draft PR/no merge"
+}
