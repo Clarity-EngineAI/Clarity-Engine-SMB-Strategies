@@ -1,5 +1,21 @@
 # Project context and source map
 
+## Current client report scope review: paused
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.08 REVIEW; context v2.05. CE-S198-CLIENT-SCOPE-20261016-c7a4: PAUSED at Brad's explicit “pause”. Asset CE-CLIENTSCOPE-198 v0.1 Review, incomplete. D-CLIENTSCOPE-198-c7a4 authorises scope review only; D-PAUSE-198-c7a4 stops substantive work. Brad confirms the latest discovery PDF is the exact S197 document; prior identification uncertainty is resolved. S197 complete/client-presentation Fail; S196 technical completion retained; wider S189 package remains Review.
+
+Completed: current authority/source orientation and S189/S197 source reads. No completed scope recommendation, representative pages, repeat PDF review or implementation. One next task, only after Brad resumes: complete the bounded three-page S189 scope recommendation and return it for Brad's review. Authoring and all existing access/app/target/recovery/client/master/publication gates remain held. Preserve originals, factual gaps, permissions and complete permitted supporting detail.
+
+Pause record: `02_Discovery/Review/CE-S198-CLIENT-SCOPE-20261016-c7a4/PAUSE_RECORD.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-16-198-c7a4_CLIENT_SCOPE_PAUSED.md`. Matching full prompt: `00_Governance/Sessions/Prompts/2026-10-16-198-c7a4_CE-R198-CLIENT-SCOPE.md`. Source/check/save details: CHECKS.json and INCLUSION.json in `02_Discovery/Review/CE-S198-CLIENT-SCOPE-20261016-c7a4`; actual saving result: SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. No practical operating change or new skill opportunity; no guide/skill/agent work. Full historical navigation and protected/private/raw/runtime/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the three-page visual scope with current evidence and approvals without inventing workflow facts or clearing held gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S197 record
+
 ## Current exact output visual review
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v3.07 REVIEW; context v2.04. Task CE-S197-VISUALREVIEW-20261016-6b4e: review COMPLETE. Asset CE-VISUALREVIEW-197 v1.0 Review. D-VISUALREVIEW-197-6b4e records Brad's exact-output review request and negative quality feedback. Assistant client-presentation assessment: FAIL. Positive visual acceptance not received; exact file Brad viewed unconfirmed. S196 bounded implementation/checks remain COMPLETE and its asset Review; its source and samples are unchanged.
