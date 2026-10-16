@@ -46,3 +46,10 @@ Task CE-S199-REPLACEMENTSCOPE-20261016-a4d7 review preparation COMPLETE; decisio
 ## CE-S199-PUMPREPORT-20261016-b7f3 | 16 October 2026 | Pump-repair report quality review
 
 Manifest v3.16 REVIEW; context v2.13. Authoring/checks complete; Review, quality acceptance pending. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-b7f3_PUMP_REPORT_COMPLETE.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-b7f3_PUMP_REPORT_QUALITY_REVIEW.md`. Snippet: Pump-repair report quality review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## CE-S199-REPORTPLAN-20261016-e6c4 | 16 October 2026 | Report structure and design plan
+
+Planning COMPLETE; asset Review; structure decision PENDING. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-e6c4_REPORT_STRUCTURE_PLAN.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-e6c4_REPORT_PLAN_REVIEW.md`.
+
+Snippet: Clarity Engine report page plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

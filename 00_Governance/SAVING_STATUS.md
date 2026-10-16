@@ -1,3 +1,11 @@
+# Clarity Engine report plan saving | 16 October 2026
+
+CE-S199-REPORTPLAN-20261016-e6c4: planning COMPLETE; structure decision PENDING; Review. D-SAVE-130-3f82 covers reviewed original text/check/session records and neutral current shared deltas. Single owned lock; isolated worktree/index from verified pump-report final 74f5907f6259ab0e93caa249d4ed2017986c4d6c; named codex branch; private draft PR/no merge; one content plus one receipt commit. Actual result `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated remainder: full historical shared records; original report/form/source/logo and all image-bearing/reference/font files; protected before/browser/raster/download/restore evidence; private/client/runtime/recovery/uncertain-rights/unrelated website/README/mixed backlog remain local. Logo retained in the design, excluded from remote redistribution. No additional periodic exercise due after today's prior active checks. Complete external connection inventory unverified; no settings/access change. Separate private recovery unresolved. Scoped saving is not complete backup.
+
+## Preserved saving records
+
 Pump-repair report content save VERIFIED: 3e44f02a00e1402f34de937683840fb22b215ea4 at 2026-10-16T09:39:46.162792+00:00. All 31 explicit eligible paths restored/read back and matched full bytes/SHA-256/Git blobs; restored PDF sixteen pages. Private draft PR 76, no merge. Authoring/checks COMPLETE; asset Review; Brad quality review pending. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final receipt-record commit ends this sequence. Historical/protected/original/reference/font/private/client/runtime/recovery/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
 
 # Clarity Engine | Pump-repair report saving | 16 October 2026
