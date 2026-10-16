@@ -1,0 +1,36 @@
+{
+  "task": "CE-S199-REPORTPLAN-20261016-e6c4",
+  "asset": "CE-REPORTPLAN-199-e6c4 v1.0 Review",
+  "approval": "Planning complete; structure decision pending; no rebuild/quality acceptance",
+  "authority": "D-SAVE-130-3f82",
+  "content_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/README.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/PAGE_PLAN_REVIEW.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/BACKGROUND.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/SOURCE_CHECKS.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/CHECKS.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-199-e6c4_REPORT_STRUCTURE_PLAN.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-199-e6c4_REPORT_PLAN_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/REMOTE_VERIFICATION.json"
+  ],
+  "review": "Full new original prose and machine records reviewed; no secrets/client values or third-party artwork/text copied; source hashes and neutral route names only. New handovers contain neutral current scope. Shared histories retained remotely only from previously cleared base; new neutral deltas reviewed. Scanning supplements this manual review.",
+  "exclusions": [
+    "Full root historical shared records and protected before/scripts/browser/raster/download/restore evidence",
+    "Unchanged form and previous reports/sources; original logo and all image-bearing files with unresolved redistribution rights",
+    "Third-party online references and Blue Prism ebook; fonts/licensed/uncertain-rights files",
+    "Private/client/runtime/recovery material; unrelated website/README/mixed backlog"
+  ],
+  "sequence": "one content commit plus one receipt/proof commit; exact remote/fresh restore verification; private draft PR; no merge/publication",
+  "recovery_limit": "Text-only scoped save; logo and private excluded recovery not established; not complete backup"
+}

@@ -1,3 +1,31 @@
+# Next session
+
+## Current report structure and design review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.17 REVIEW; context v2.14. CE-S199-REPORTPLAN-20261016-e6c4: planning COMPLETE; CE-REPORTPLAN-199-e6c4 v1.0 Review. Brad rejects the existing report as usable: PDF/HTML differ, recognisable branding missing, no formal cover/introduction/scope. CE-PUMP-REPORT-199-b7f3 v1.0 stays Review; finished quality acceptance not received. D-REPORTPLAN-199-e6c4 records this request and feedback. D-PUMPAUTHOR-199-b7f3 preserves accepted pump source and report authoring authority; no repeat approval requested.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/PAGE_PLAN_REVIEW.md`, BACKGROUND.md and source/check records. Recommend FOUR reader pages including the cover: portrait cover; portrait introduction/scope/context/enquiry; landscape seven-stage workflow; landscape completed check/note/reply. Complete indexed support follows. This is a one-page increase proposed for review, not an approved exception to the old three-page limit. Actual support pagination waits for rebuild. All source content, 11 pt minimum, honest unknowns and human checks retained in the plan.
+
+Form foundation verified from current index/styles/app/logo and desktop/390 px rendered opening with an empty synthetic browser session only. Original logo/proportions, warm paper/charcoal/lime/lilac, heading hierarchy and thin rules reused; existing permitted Arial fallback proposed consistently across formats. Current report reader pages/HTML opening inspected; print colour changes and mobile diagram hiding identified. Three online reference openings and supplied ebook opening checked as benchmarks only. Logo/image-bearing material and third-party references remain local under existing unresolved redistribution limits. No report or app/exporter/schema/source/connection/settings/trial/client/publication/master changes.
+
+One next task: Brad reviews the revised page count and design approach in PAGE_PLAN_REVIEW.md. Rebuilding waits for this structure decision. Finished quality acceptance stays separate. Preserve independent introductory rehearsal, bounded M6 and all wider gates. No practical-use change/user-guide update required.
+
+Checks: plan covers exact enquiry, fault, two missing details, quote request, all seven stages, handovers, booking/receipt, agreements, testing/collection conditions, complete note/reply and fallback. Source fingerprints, saved readback, local links and handover consistency checked in CHECKS.json. This is no replacement render/fit proof or full previous-report retest; reader usefulness, physical print, full accessibility, participant/AI results remain unverified. Initial broad reads were truncated; operative sources reread selectively.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-e6c4_REPORT_STRUCTURE_PLAN.md`. Matching full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-e6c4_REPORT_PLAN_REVIEW.md`. Copy: Clarity Engine report page plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving D-SAVE-130-3f82: reviewed new original text/checks/handovers and neutral current shared deltas only; owned lock, isolated worktree/index, named codex branch, private draft PR/no merge, content plus one receipt commit. Actual result in `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Historical/protected/logo/image/reference/font/private/client/runtime/recovery/uncertain-rights/unrelated/mixed exclusions stay local; scoped save is not complete backup.
+
+CE-OPP-136-03 gains a form-design reuse and corresponding-output check refinement; no skill build, agents or schedule.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the page-count decision and preserve the existing design and exact source before any rebuild.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
 Pump-repair report content save VERIFIED: 3e44f02a00e1402f34de937683840fb22b215ea4 at 2026-10-16T09:39:46.162792+00:00. All 31 explicit eligible paths restored/read back and matched full bytes/SHA-256/Git blobs; restored PDF sixteen pages. Private draft PR 76, no merge. Authoring/checks COMPLETE; asset Review; Brad quality review pending. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final receipt-record commit ends this sequence. Historical/protected/original/reference/font/private/client/runtime/recovery/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
 
 # Next session
