@@ -1,3 +1,11 @@
+# Clarity Engine exact output review save | 16 October 2026
+
+Task CE-S197-VISUALREVIEW-20261016-6b4e: review COMPLETE; asset Review; client-presentation FAIL on assistant review. D-SAVE-130-3f82 finite save pending on codex/visual-output-review-20261016-6b4e from verified S196 final 7072c0322022f2e0c48f577d6493844aa3b7ca6e. Sole writer/saver holds the exclusive lock. Isolated worktree/index, explicit reviewed paths, one content plus one receipt commit, private draft PR/no merge. Actual result: `03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No source/sample/exporter change or client/recovery acceptance.
+
+Dated remainder: full historical manifest/pointer/index, raw/renders/scripts, source/baseline dependencies and all earlier private/client/runtime/uncertain-rights/unrelated website/README/mixed exclusions remain local. Full installation/connection inventory is unverified; no access expansion. Previous active-session recovery evidence retained; no new recovery exercise. Scoped saving is not complete backup; separate private recovery remains unresolved.
+
+## Preserved S196 saving record
+
 S196 content save VERIFIED: 893a92f1d07adb3f38d8ceb90912b3c1c3c28a41 at 2026-10-16T05:29:11.941998+00:00. Forty-five explicit source/test/neutral sample/record paths restored from a fresh network clone and matched full bytes/SHA-256/Git blobs/readback. Private draft PR 66 open/no merge. Receipt `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/SAVE_RECEIPT.md`; per-file proof REMOTE_VERIFICATION.json. Receipt/proof and this register form the second and final record commit; 47 distinct changed paths total. Final identifier/proof belongs in chat/protected local evidence. Local build/checks complete; output acceptance pending; target/private recovery/client/release gates retained. Historical navigation/raw/baseline dependencies/private/client/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.
 
 ## Preserved S196 content-stage record
