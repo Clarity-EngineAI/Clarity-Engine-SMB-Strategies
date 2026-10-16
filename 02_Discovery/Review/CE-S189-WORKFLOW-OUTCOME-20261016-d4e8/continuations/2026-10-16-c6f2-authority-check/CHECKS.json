@@ -1,0 +1,73 @@
+{
+  "task": "CE-S199-AUTHCHECK-20261016-c6f2",
+  "authority": "D-AUTHOR-199-c6f2",
+  "source_fingerprints_unchanged": true,
+  "pdf": {
+    "pdf_pages": 54,
+    "expected_pages": 54,
+    "reader_orientations": [
+      [
+        594.96,
+        841.92
+      ],
+      [
+        841.92,
+        594.96
+      ],
+      [
+        841.92,
+        594.96
+      ]
+    ],
+    "source_targets": 728,
+    "pdf_value_failures": [],
+    "out_of_page_characters": [],
+    "font_names": [
+      "ArialMT",
+      "HelveticaNeue",
+      "HelveticaNeue-Bold",
+      "HelveticaNeue-Medium"
+    ],
+    "minimum_font_pt": 11.017499240937468,
+    "macron_present": true,
+    "pdf_sha256": "6579e0ab4de9481c96678eb722be4f23fe76a1a8cf8797c054291549314b8730"
+  },
+  "html_targets": 728,
+  "links": 23,
+  "browser_no_full_page_overflow": true,
+  "reflow_equivalent_200_percent": true,
+  "native_browser_zoom": "unrun",
+  "physical_print": "unrun",
+  "participant_capability": "unrun",
+  "all_54_rasters_inspected": true,
+  "graphic_notes": "INSPECTION.md",
+  "contrast": [
+    {
+      "foreground": "#1c1b1f",
+      "background": "#ffffff",
+      "ratio": 17.13
+    },
+    {
+      "foreground": "#555057",
+      "background": "#ffffff",
+      "ratio": 7.86
+    },
+    {
+      "foreground": "#1c1b1f",
+      "background": "#ffd64e",
+      "ratio": 12.22
+    },
+    {
+      "foreground": "#1c1b1f",
+      "background": "#bbcbf4",
+      "ratio": 10.57
+    },
+    {
+      "foreground": "#1c1b1f",
+      "background": "#f9f6f0",
+      "ratio": 15.88
+    }
+  ],
+  "shared_before_compare": "passed before mutation",
+  "routine_save": "pending content and receipt sequence"
+}
