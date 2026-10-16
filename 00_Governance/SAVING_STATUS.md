@@ -1,3 +1,11 @@
+# Clarity Engine Module 6 scope review save 16 October 2026
+
+S192 review COMPLETE; CE-MODULE6-191 v1.1 Review; authoring/adoption NOT CONFIRMED. D-SAVE-130-3f82 finite save pending on codex/module6-scope-review-20261016-f3a9 from freshly verified S191 final 28d35a52d26a5dc5858a24d23fcfc3bb0fe7d712. Sole writer/saver CE-S192-M6SCOPE-20261016-f3a9 holds its exclusive lock. Explicit eligible paths in `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/INCLUSION.json`; one content plus one receipt commit, private draft PR/no merge. Exact outcome belongs in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json.
+
+Dated remainder: full historical manifest/pointer/index, original source pack/Word files, raw/render/before/scripts, all private/client/runtime/archive/uncertain-rights/unrelated/mixed backlog remain local. App connection inventory unavailable (403); no expanded access. Existing weekly/monthly evidence retained, no new broad exercise claimed. Scoped saving is not complete backup; separate private recovery unresolved.
+
+## Preserved S191 saving record
+
 S191 content save VERIFIED: `a5bcfe1ab5e6a1a7629ad8968d39975941ccb253` at 2026-10-16T01:30:48.417676+00:00. Fourteen explicit eligible paths restored from a fresh GitHub clone and matched full bytes/SHA-256/Git blobs/readback. Private draft PR 61 open/no merge. Receipt `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/SAVE_RECEIPT.md`; file proof REMOTE_VERIFICATION.json. Receipt/proof and this register form the second and final record commit, sixteen distinct paths total. Final identifier/proof belongs in chat/protected evidence. Comparison COMPLETE; asset Review; adoption NOT CONFIRMED; Module 7 planned only. Source/raw/render/history/private/runtime/uncertain-rights/mixed exclusions remain local; scoped saving is not complete backup.
 
 ## Preserved content-stage saving record

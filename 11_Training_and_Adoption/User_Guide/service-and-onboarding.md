@@ -158,14 +158,16 @@ A copy after every session is the starting method for the accepted loss limit. T
 
 ## Review workflow assessment and client presentation
 
-This helps Brad choose which research to reuse.
+This helps Brad choose the next Module 6 writing step.
 
-- **Do this:** Read the [Module 6 comparison](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE6_COMPARISON_REVIEW.md). Its linked register explains the corrections and how the records fit together.
-- **Check this:** Keep the agreed discovery, complete workflows, private owner answers, staff permissions and report order. The manual is a candidate delivery outline; the research report supplies its commercial background. Neither is adopted as a whole. Permission and an agreed budget come before a pilot.
-- **Expected result:** Brad records the exact sections and corrections accepted for reuse, and what stays held. Reviewing research is separate from permission to change systems or use client information.
+- **Do this:** Read the [exact correction and adoption scope](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADOPTION_SCOPE_REVIEW.md). It names the source sections, corrections and items to keep on hold.
+- **Check this:** The recommendation is one correction addendum and one map showing missing details in existing records. Both stay for review. The agreed discovery, complete workflows, private owner answers and staff permissions continue. The original documents stay intact.
+- **Expected result:** Brad agrees that small writing scope, changes it or holds it. Adopting reusable standards and changing systems are separate decisions. Permission and an agreed budget come before any pilot.
 
-Module 7 is planned separately. Its [future assessment checks](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE7_HANDOFF.md) cover reliability, governance and support. Planned work does not fix current gaps. The [Module 5 treatments](../../02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/CONFLICT_REGISTER.md), report-layout repair and private recovery decisions keep their existing status.
+The manual offers optional ordered ratings, such as low, medium and high; it does not require a combined numerical score. That method still needs a decision. Non-financial work needs an agreed objective and affordable budget, with consistent stop and closure wording.
 
-Ask Brad about scope and a competent, authorised helper about actual setup. No client trial, tested AI performance or approved numeric risk score follows from these documents. A custom skill remains a later decision.
+Module 7 is planned separately. Its [future assessment checks](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE7_HANDOFF.md) clear no present gap. The [earlier comparison](../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE6_COMPARISON_REVIEW.md), [Module 5 treatments](../../02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/CONFLICT_REGISTER.md), output repair and private recovery keep their existing boundaries.
+
+Ask Brad about scope and a competent, authorised helper about actual setup. This review does not start a client trial or establish tested AI performance. A custom skill remains a later decision.
 
 [Back to main menu](../../USER_GUIDE.md)
