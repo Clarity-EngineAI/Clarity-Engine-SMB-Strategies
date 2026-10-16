@@ -1,3 +1,15 @@
+S191 content save VERIFIED: `a5bcfe1ab5e6a1a7629ad8968d39975941ccb253` at 2026-10-16T01:30:48.417676+00:00. Fourteen explicit eligible paths restored from a fresh GitHub clone and matched full bytes/SHA-256/Git blobs/readback. Private draft PR 61 open/no merge. Receipt `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/SAVE_RECEIPT.md`; file proof REMOTE_VERIFICATION.json. Receipt/proof and this register form the second and final record commit, sixteen distinct paths total. Final identifier/proof belongs in chat/protected evidence. Comparison COMPLETE; asset Review; adoption NOT CONFIRMED; Module 7 planned only. Source/raw/render/history/private/runtime/uncertain-rights/mixed exclusions remain local; scoped saving is not complete backup.
+
+## Preserved content-stage saving record
+
+# Clarity Engine Module 6 comparison save 16 October 2026
+
+S191 comparison COMPLETE; asset Review; adoption NOT CONFIRMED. D-SAVE-130-3f82 finite save pending on codex/module6-comparison-20261016-b8d2 from verified 8784039abfddac9b7a5610e0756a1dd1c831e4ae. Sole writer/saver CE-S191-MODULE6-20261016-b8d2 holds its exclusive lock. Explicit paths in `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/INCLUSION.json`. One content plus one receipt/verification commit, private draft PR/no merge. Actual result belongs in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Module 7 planned only; current failures remain.
+
+Dated remainder: original DOCX/source pack (redistribution not cleared), complete extracts/source inventory/renders/overview/before/scripts; full historical manifest/pointer/index; all prior private/client/archive/runtime/uncertain-rights/unrelated/mixed backlog local. Complete App connection inventory unavailable (HTTP 403); no expansion. Prior active-session weekly/monthly evidence retained, no new broad exercise claimed. Scoped saving is not complete backup; separate private recovery unresolved.
+
+## Preserved S190 saving record
+
 S190 content save VERIFIED: `93fa39b9e4341b5514c73e58505e383cb5403215` at 2026-10-16T00:53:30.396169+00:00. Thirteen explicit eligible paths restored from a fresh GitHub clone, fully matched by bytes/SHA-256/Git blobs and read back. [Private draft PR 60](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/60) open/no merge. Receipt `02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/SAVE_RECEIPT.md`; evidence REMOTE_VERIFICATION.json. Receipt/proof and this register are the second and final record commit, fifteen distinct paths total. Final exact proof belongs in chat/protected evidence. Comparison COMPLETE; asset Review; adoption pending; Module 6 link pending next session. Local-only source pack/raw/render/history/private/runtime/uncertain-rights/mixed remainder persists. Scoped saving is not complete backup.
 
 ## Preserved content-stage saving record

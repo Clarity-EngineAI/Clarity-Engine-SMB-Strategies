@@ -1,5 +1,27 @@
 # Project context and source map
 
+## Current Module 6 comparison and Module 7 awareness
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.01 REVIEW; current context v1.98. Task CE-S191-MODULE6-20261016-b8d2 comparison COMPLETE. Asset CE-MODULE6-191 v1.0 Review; adoption STATUS: NOT CONFIRMED. D-COMPARE-191-b8d2 authorises comparison of both supplied Module 6 documents; D-M7AWARE-191-b8d2 records planned Module 7 coverage only. No other chat accessed, no agents used.
+
+Completed: research report and operating manual compared against scoped S137 approvals and all nineteen Module 5 treatments; 24 explicit retain/adapt/conflict/gap/defer treatments, seven-stage meaning map and ten-to-twelve tool mapping. Recommend keeping both and reviewing the manual as a candidate delivery outline with research background. Reconcile older M5 lineage, approved discovery/workflow/report/permissions, ordinal ratings, non-financial stops, pilot pre-start authority/budget, indirect collection, forms and actual support/recovery. Originals unchanged. No whole-document adoption, source rewrite, implementation, service, client trial, outreach, installation, configuration or publication inferred.
+
+Module 7 is being produced separately, according to Brad. Eight planned governance/reliability areas and Module 6 overlap recorded in MODULE7_HANDOFF.md. No file/version, completion, checked evidence or approval established. Planned coverage clears no present gap/failure and does not pause Module 6. Assess exact supplied M7 later against approved baseline plus M5/M6 findings and any actual adoption decisions; avoid duplicate detailed M7 authoring now.
+
+One next task: Brad reviews `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE6_COMPARISON_REVIEW.md` and CONFLICT_REGISTER.md, deciding exact corrections/adoption scope. Review is the next action; source revisions, package, participant handling and implementation require their separate agreed scope. Existing S137 requirements remain approved for original local scope. M5/S189 new methods remain Review; S188 Panel 7/HTML/PDF failures and independent-rendering/private recovery/client gates unchanged.
+
+Checks: both complete bodies/tables/header/footer, original hashes, references and twelve manual forms; 13/16 rendered pages in overview and five full-size key pages; illustration arithmetic agrees; targeted official privacy/marketing/source checks. Full source/legal/accessibility/participant/vendor/capability/independent recovery checks incomplete. Protected raw/source/render/before/scripts local-only. Existing practical guide/menu and CE-136-02 updated; no skill built.
+
+Outputs: `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/` MODULE6_COMPARISON_REVIEW.md, CONFLICT_REGISTER.md, MODULE7_HANDOFF.md, BACKGROUND_REVIEW.md, CHECKS.json and INCLUSION.json. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-191-b8d2_MODULE6_COMPARISON.md`; matching title-first full prompt `00_Governance/Sessions/Prompts/2026-10-16-191-b8d2_CE-R191-MODULE6-ADOPTION.md`. D-SAVE-130-3f82 eligible save: named codex/module6-comparison-20261016-b8d2 branch from freshly verified S190 final 8784039abfddac9b7a5610e0756a1dd1c831e4ae, isolated worktree, one content plus one receipt commit, private draft PR/no merge. Actual outcome belongs in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Historical navigation/source/raw/render/private/runtime/uncertain-rights/mixed exclusions local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the exact Module 6 correction and adoption scope while preserving approved controls and planned Module 7 boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S190 handover
+
 ## Current Module 5 comparison and Module 6 handoff
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v3.00 REVIEW; current context v1.97. Task CE-S190-MODULE5-20261016-a4f7: comparison and conflict treatments COMPLETE. Asset CE-MODULE5-190 v1.0 Review; adoption STATUS: NOT CONFIRMED. D-COMPARE-190-a4f7 authorises this comparison and resolution record only. D-NEXT-190-a4f7 records Brad's later instruction: Module 6 is being generated in another session and will be linked next session for assessment.
@@ -1156,7 +1178,7 @@ S143 content save verified: `f4afd652b0a756d531c904bfb48dcb53fe97e093` at 2026-1
 
 ### Read for the current task
 
-Use Current Module 5 comparison and Module 6 handoff above and `02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/MODULE5_COMPARISON_REVIEW.md`, CONFLICT_REGISTER.md, BACKGROUND_REVIEW.md and CHECKS.json. Comparison COMPLETE; new asset Review; source adoption NOT CONFIRMED. One next task: assess Module 6 when Brad supplies its link next session. Confirm actual Module 5 adoption evidence first; without it, compare against approved S137 requirements and mark proposed dependencies. Preserve S188 failures and separate correction/recovery/client gates.
+Use Current Module 6 comparison and Module 7 awareness above and `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE6_COMPARISON_REVIEW.md`, CONFLICT_REGISTER.md, MODULE7_HANDOFF.md, BACKGROUND_REVIEW.md and CHECKS.json. Comparison COMPLETE; new asset Review; adoption NOT CONFIRMED. One next task: Brad reviews exact Module 6 corrections/adoption scope. Module 7 planned only; assess when supplied and requested, without clearing current gaps. Preserve S137 approvals, M5/S189 proposal states and S188 failures/correction/recovery/client gates.
 
 **S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
 

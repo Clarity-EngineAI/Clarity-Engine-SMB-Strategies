@@ -1,0 +1,130 @@
+{
+  "stage": "content",
+  "task": "CE-S191-MODULE6-20261016-b8d2",
+  "commit": "a5bcfe1ab5e6a1a7629ad8968d39975941ccb253",
+  "branch": "codex/module6-comparison-20261016-b8d2",
+  "verified_at": "2026-10-16T01:30:48.417676+00:00",
+  "remote_exact_match": true,
+  "fresh_network_clone": true,
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE6_COMPARISON_REVIEW.md",
+      "sha256": "18163d8e0a59b6d6eb2355854e0484838168ffe55902a6f5a4ac29c2041b2ff2",
+      "git_blob": "d75e09234414063ded035c8c99eb83fae0d655bc",
+      "bytes": 11094,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/CONFLICT_REGISTER.md",
+      "sha256": "89d9352b62d4bbe59fe70bf7f82c5befbae1d7503331b3c9e5894f9cc2e58437",
+      "git_blob": "66787bb3e2be440c390cdd8e8f48f49f28146abb",
+      "bytes": 13746,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE7_HANDOFF.md",
+      "sha256": "8f80273c7d8a012ddf54306e8af8df9f79496c0078f6d142ae9b12504e952b6d",
+      "git_blob": "2c81d71b0b9e711605ae5ae93d0bcd66e91ef23b",
+      "bytes": 4589,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/BACKGROUND_REVIEW.md",
+      "sha256": "27bc337bb556b8b9129b3982ef34daa362f52b1ab373f327425ef765e1ee216d",
+      "git_blob": "a72a90a76b52b106642496d812699e9cffaf1a9e",
+      "bytes": 10570,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/CHECKS.json",
+      "sha256": "257597e82b751b223caeaf97ba974c40b33a938efe2c7e7bcc6b55963fecaec3",
+      "git_blob": "bd9ac8d6247b4fd4fb07df15cbeb05fc2b3d011a",
+      "bytes": 1910,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/INCLUSION.json",
+      "sha256": "4e1d724ead9b9f589c8e4bf3bacd8353415acc76a0cb3cb855e04a1641aa349f",
+      "git_blob": "dbef2cca6b6ee719fd93a774084837a1bd4a8e9d",
+      "bytes": 2300,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/PREFLIGHT.json",
+      "sha256": "9b52f95c80ab914e66de914bf3b9ab8b02ae5246f8780b409c0dca91ea794e76",
+      "git_blob": "703090834832a32c5055faac706a54c026db41fa",
+      "bytes": 821,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-191-b8d2_MODULE6_COMPARISON.md",
+      "sha256": "a870ade62c79e4026918b2f6f0e46f9eb405dbc17689050c4958a285cd3553f9",
+      "git_blob": "be4437772d3e7e52b5d5213b93ae78066ee3429b",
+      "bytes": 4025,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-191-b8d2_CE-R191-MODULE6-ADOPTION.md",
+      "sha256": "4534920c0752828ee51af6537ca9c32884bfb746c71a6e78a8b96674abfa91d6",
+      "git_blob": "4e92da050336cc134084b63b05236d2bf5c20021",
+      "bytes": 3717,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "a3f9c76047652d569ea8bc2a08eff1cd2db52575c6abd5cbfcc1c3853dcee078",
+      "git_blob": "7fd322346d4b8cd43259d16f88c28caccee22ef6",
+      "bytes": 265122,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "065e6444db8e6762eaa7da9acb506fa156e8150e9a08758c341fc3ca9187df38",
+      "git_blob": "8bc7db63497f47dce95937f9b38ee43aac57e41d",
+      "bytes": 61330,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "ee131c4eada6cce905c808a5be506a3af0eced33e7043ced78c7843cb86a9b1b",
+      "git_blob": "3694164abe2de53b847889e05c2cfc84bf526362",
+      "bytes": 110739,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "a6dbafdca8304c2bd884c8615f8cb514186b74bda468efec7dc8fa987dbde229",
+      "git_blob": "a1b76af4da9285e21a9f0587f2962f72e97786a4",
+      "bytes": 20321,
+      "match": true,
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "fb7f647b2ab582fda18835b6761863fec348bdb425645207402620ed622a10c9",
+      "git_blob": "f7c2a3861e4dc3cef9beefc80ed727ac8bd1563a",
+      "bytes": 7535,
+      "match": true,
+      "readback": true
+    }
+  ],
+  "count": 14,
+  "pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/61",
+  "private": true,
+  "draft": true,
+  "merged": false,
+  "limits": "Full historical navigation, protected local-evidence/raw extraction/source inventory/renders/before/scripts, all archive/source pack, private/client/practice/database/key/password/runtime/generated/vendor/prototype/held artwork/uncertain-rights/unrelated/mixed remainder. Not complete backup.",
+  "final_record_commit": "One follows; its identifier belongs in final chat/protected evidence, not itself"
+}
