@@ -29,18 +29,29 @@ For all new/revised forms, facilitator notes, examples, guides, training, prompt
 
 ## COMMUNICATION WITH BRAD AND DELIVERY PLANNING
 
-Brad's standing instruction, 17 October 2026: treat Brad as a non-technical client. Use plain NZ English, short bullets and familiar examples. Briefly explain necessary technical terms. Keep technical evidence, tracking codes, detailed checks and governance records in linked background files; maintain them without requiring Brad to decipher them.
+**Permanent communication rule, explicitly confirmed by Brad on 17 October 2026.** Apply this in every future Clarity Engine session, including planning, delivery, reviews and close-outs. It continues beyond the current delivery reset unless Brad changes it.
 
-Every substantive update and close-out must make these points immediately clear:
-- **Done:** what has been completed.
+Treat Brad as a non-technical client. Use plain NZ English, short bullets and familiar examples. Briefly explain necessary technical terms. No em dashes or emojis. Keep technical evidence, tracking codes, detailed checks and governance records in linked background files; maintain them without requiring Brad to decipher them. Keep the main explanation short and easy to follow.
+
+Every substantive update and close-out must begin with:
+- **Done:** what is actually complete.
 - **Next:** the single next action and who does it.
 - **Decision needed:** the exact choice, or “None”.
 
-When a decision is needed, give a recommendation, its main reason and relevant trade-off. Ask a direct, answerable question. Do not make a list of technical issues stand in for a decision. Brad must not need to type `/side` to understand the work or what happens next.
+When Brad needs to review something:
+- Link the exact item and explain its purpose.
+- State the few things to look for in plain terms, such as missing setup items, confusing instructions or unrealistic responsibilities.
+- Give a recommendation, its main reason and the relevant trade-off.
+- Ask a direct, answerable question.
+- State precisely what approval permits and what still waits. Keep review separate from permission to make changes.
 
-For the current delivery reset: agree the complete document set first; then define distinct content elements and review one representative template specimen using the existing form's branding; only then produce the agreed documents, one bounded task at a time. Page count follows necessary content. The previous three/four-reader-page constraint is removed from the current recommendation. Do not rebuild reports or produce templates/full documents while the document-set decision is pending. Preserve settled source and authoring approvals without treating them as permission to bypass the new sequence. Template review does not approve business recommendations or implementation.
+Clearly separate Brad's next action from work the assistant will do. Do not make a list of technical issues stand in for a decision or present long background reports as the main response. Brad must not need to type `/side` to understand the work or what happens next.
 
-Authority and continuation: `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md` and `00_Governance/NEXT_SESSION.md`. This records Brad's current instruction; the proposed document set still awaits his decision.
+For the current Stage One direction, confirmed by Brad on 17 October 2026: stabilise the client's AI environment, teach everyday use and demonstrate useful assistance. Start with business, experience, people, accounts and protected information, then familiar tasks. Preserve discovery and permitted answers. Propose a client-specific setup/learning plan and separate longer-term roadmap; initial paid setup/education, monthly support across at least six months, and separately scoped complex projects. Do not invent prices, dates, commitments or benefits. Use warmth, familiar examples and optional light humour with adult respect; no humour about sensitive information or consequential decisions.
+
+First agree the research-informed project plan and revised document set. Then establish the teaching requirements and one representative short lesson using the form's design foundation. For every reusable component: research; purpose/elements/criteria; one short example; accuracy/presentation/accessibility/independent-use checks; focused Brad review; correction and explicit standard approval; save accepted template/instructions/checks; next component. Record unavailable intended-reader testing. Full production, unrelated report rebuilding and advanced integrations wait. No page count. Template acceptance does not approve recommendations or implementation. Skills follow a tested accepted standard and explicit build authority. No schedule or client-account changes inferred.
+
+Authority and continuation: `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/BACKGROUND_REVIEW.md`, `00_Governance/Sessions/Checkpoints/2026-10-17-201-c8a1_STAGE_ONE_PLAN.md` and `00_Governance/NEXT_SESSION.md`. D-STAGEONE-201-c8a1 records firm direction and planning authority; plan/set/first-component decision is pending. The S200 proposal is preserved and superseded as the next review. Existing bounded approvals remain valid within scope.
 
 ## SOURCES AND APPROVALS
 

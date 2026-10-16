@@ -1,5 +1,31 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current Stage One plan review
+
+Updated 17 October 2026, Pacific/Auckland. Manifest v3.19 REVIEW; context v2.16. Task CE-S201-STAGEONE-20261017-c8a1: planning COMPLETE; plan/document-set/first-component decision PENDING. Asset CE-STAGEONE-201-c8a1 v1.0 Review. D-STAGEONE-201-c8a1 records Brad's firm purpose, priorities and planning authority, not acceptance of recommendations. D-COMMUNICATION-200-f2a6 and earlier bounded approvals remain active.
+
+Done: new research-informed Stage One plan, existing-form mapping, training coverage/quality sequence, reuse assessment, revised connected document set and skill opportunity recorded. Stage One means safe setup, everyday learning and useful assistance; initial paid setup, monthly support over at least six months and separately agreed complex projects. No invented price/date/benefit. S200's three-document decision is superseded as the next action; its proposal preserved historically. Unrelated reports, advanced integration and full production paused.
+
+Reading plan: `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/STAGE_ONE_PLAN_REVIEW.md`. Research, exact form mapping, reference-search limits, prerequisites, completion checks, reuse/storage and authority: `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/BACKGROUND_REVIEW.md`. Proposed set: Stage One setup/learning plan with concise findings and explicit permission; longer-term roadmap; actual setup/handover record; beginner guide/resources and conditional staff guide; monthly support note. Separate complex assessment/agreement only where needed. Preserve discovery; ask only missing permitted facts.
+
+One next task: Brad reviews the plan's order, complete document set and realistic responsibilities. Decision: approve or correct the plan and set, with first development limited to teaching requirements and one short customer-reply lesson. If approved, prepare that bounded specimen using the form foundation; check and review it before standard approval. No full suite, skill build, account changes, connections, scheduling, sending, client implementation or publication authorised by plan preparation or template review.
+
+Checks: primary CDC/IES/W3C guidance and official OpenAI project/personalisation/memory sources opened; current form fields/managed structures and design sources inspected; request coverage, saved readback, links and matching handovers checked. Original supplied Claude cheatsheet identity NOT CONFIRMED; local Clarity Engine versions found. No participant, rendered learning material, full accessibility, account-feature or implementation acceptance claimed. Initial broad reads truncated; operative sections reread. No operating-guide change; no new guide page. CE-136-02 training candidate refined with 03 support; no skill/agents/schedule built.
+
+Changed: new plan/background/checks/inclusion/save records and unique checkpoint/prompt; current manifest/context/pointer/index, AGENTS.md Stage One direction, CE-136 and saving status. Original form, source, reports, client records and independent work preserved. Routine save scope/result: `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Full historical shared records and protected/private/client/third-party/logo/font/runtime/uncertain-rights/unrelated material remain local. Scoped saving is not complete backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-201-c8a1_STAGE_ONE_PLAN.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-201-c8a1_STAGE_ONE_PLAN_REVIEW.md`. Copy: Clarity Engine Stage One plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the plan decision and define one teaching specimen while preserving separate approval gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records superseded where the Stage One direction says so
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current delivery scope decision
 
 Updated 17 October 2026, Pacific/Auckland. Manifest v3.18 REVIEW; context v2.15. CE-S200-DELIVERYRESET-20261017-f2a6: scope planning COMPLETE; document-set decision PENDING. CE-DELIVERYSET-200-f2a6 v1.0 Review.
@@ -108,7 +134,7 @@ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 ## Read for current task
 
-Use Current report structure and design review above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/PAGE_PLAN_REVIEW.md`, BACKGROUND.md and CHECKS.json. CE-S199-REPORTPLAN-20261016-e6c4: planning COMPLETE; CE-REPORTPLAN-199-e6c4 v1.0 Review; revised structure decision PENDING. D-REPORTPLAN-199-e6c4 records the new request and rejection; D-PUMPAUTHOR-199-b7f3 remains valid. One next task: Brad reviews four reader pages including the cover and the form-based design. Rebuild waits for that decision, without repeating pump-source/authoring approval. Preserve independent rehearsal and all wider gates.
+Use Current Stage One plan review above and `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/STAGE_ONE_PLAN_REVIEW.md`, `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/BACKGROUND_REVIEW.md` and CHECKS.json. CE-S201-STAGEONE-20261017-c8a1 planning COMPLETE; asset Review; Brad reviews the plan, revised set and bounded first teaching component. D-STAGEONE-201-c8a1 authorises planning and priority/continuation updates only. S200 document-set next action superseded; previous decisions preserved. No dependent production or client implementation before its gate.
 
 #### Preserved previous task route
 
@@ -237,8 +263,8 @@ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 ## Preserved previously saved record
 
 **Document ID:** CE-GOV-001
-**Version:** 3.17 REVIEW
-**Updated:** 2026-10-16
+**Version:** 3.19 REVIEW
+**Updated:** 2026-10-17
 **Approval authority:** Brad Friis
 **Status:** REVIEW — CE-001 setup is complete and awaits Brad's approval
 **Authoritative location:** `/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/PROJECT_MANIFEST.md`
