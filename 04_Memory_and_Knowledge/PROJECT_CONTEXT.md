@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Current Module 6 correction and adoption scope review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.02 REVIEW; current context v1.99. Task CE-S192-M6SCOPE-20261016-f3a9 review COMPLETE. Asset CE-MODULE6-191 v1.1 Review. D-SCOPEREVIEW-192-f3a9 authorises this exact scope review only; correction authoring and adoption STATUS: NOT CONFIRMED.
+
+Completed: six candidate reusable meanings, ten exact correction groups and a bounded next authoring proposal in `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADOPTION_SCOPE_REVIEW.md`. Recommend one local correction addendum and one linked field-gap map, using existing records and kept in Review. Original Word files unchanged; hashes match S191. Clarify optional ordinal ratings are not necessarily numbers, and non-financial corrections cover O 13.2 plus 22 and R section 6 S2. All 24 M6 treatments and nine S137 workflow requirements retained. No third methodology or full form-pack rewrite proposed.
+
+One next task: Brad reviews this exact scope and decides whether to author the two bounded outputs. Review is the next action. Final reusable adoption waits for exact corrected versions and an explicit decision. Existing S137 local approvals remain; M5/S189/D proposals, S188 Panel 7/report-readability failures and independent-rendering/private-recovery/client gates keep their status. Module 7 planned only; no source/checked evidence/approval supplied, no new pause or detailed M7 authoring.
+
+Checks: current authority/routes, source hashes and targeted Word headings/passages/tables, complete prior comparison/register, coverage and link/version readback, narrow refreshed OPC/DIA guidance. No new Word render, participant, accessibility, capability, supplier or recovery test. Existing guide/menu updated for the decision route; CE-136-02 checked, no material new opportunity or skill build.
+
+Outputs: `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/` CORRECTION_ADOPTION_SCOPE_REVIEW.md, BACKGROUND_REVIEW.md, CHECKS.json, INCLUSION.json and PREFLIGHT.json. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-192-f3a9_MODULE6_SCOPE.md`; matching title-first full prompt `00_Governance/Sessions/Prompts/2026-10-16-192-f3a9_CE-R192-MODULE6-DECISION.md`. D-SAVE-130-3f82: one content plus one receipt commit on codex/module6-scope-review-20261016-f3a9, isolated worktree, private draft PR/no merge. Actual saving proof belongs in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Historical navigation/source/raw/render/private/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check the exact Module 6 authoring decision and preserve existing approvals before preparing the bounded correction layer.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S191 comparison handover
+
 ## Current Module 6 comparison and Module 7 awareness
 
 Updated 16 October 2026, Pacific/Auckland. Manifest v3.01 REVIEW; current context v1.98. Task CE-S191-MODULE6-20261016-b8d2 comparison COMPLETE. Asset CE-MODULE6-191 v1.0 Review; adoption STATUS: NOT CONFIRMED. D-COMPARE-191-b8d2 authorises comparison of both supplied Module 6 documents; D-M7AWARE-191-b8d2 records planned Module 7 coverage only. No other chat accessed, no agents used.
