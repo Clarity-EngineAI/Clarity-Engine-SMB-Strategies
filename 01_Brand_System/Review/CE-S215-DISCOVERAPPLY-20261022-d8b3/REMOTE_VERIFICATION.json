@@ -1,0 +1,96 @@
+{
+  "task": "CE-S215-DISCOVERAPPLY-20261022-d8b3",
+  "verified_at_utc": "2026-10-21T19:54:47.176190+00:00",
+  "content_commit": "4b4ee39825c7ac6aaf864a9cc777607098574ec5",
+  "branch": "codex/homepage-discover-apply-20261022-d8b3",
+  "remote_ref_api_network_tip_and_fresh_clone": "pass",
+  "full_bytes_sha256_git_blob_utf8_readback": "pass",
+  "files": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "5d1a8e5f444f182884b83fc5d63d32dbd18f408399f041e3143d01a6a152bd61",
+      "git_blob": "9613509a7063ca45ee9698e8f94e114ad239b6fc",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "4a14fcbe88132577282d44690e34ce6a0c521b21c19c87f851260926c43d0332",
+      "git_blob": "18f815fd3001f802137c9af22aef421e533bed48",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "3718dd3b8e5c45670c5ec5d6201eec9ceb77dd50b37d837745d0798397a3b918",
+      "git_blob": "1e5c55cabca66aa177e66c18641f5c6fb7e096da",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "022918c7f9257246a1cb649d0b621082fe9c839e75a6646e590376d28d83707d",
+      "git_blob": "661748b6267137426ab4f5664ede0f6a02d07b7c",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "1bf354e0cce14f23f64c5a0c0cf8236d463150cbf1a6fed6a6ba44dfceff2ebd",
+      "git_blob": "8a6cdd339e91692c15d93291a785f79589d50cc1",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-22-215-d8b3_DISCOVER_APPLIED.md",
+      "sha256": "026d6999111faa98ba9a055b55070e8d0c505641104eddfa805e09d8fc44cb6e",
+      "git_blob": "604ba201983d832ffa89b4fa2f09cd93dad1442f",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-22-215-d8b3_COPY_AND_HEADER_CONTINUATION.md",
+      "sha256": "843db2ec335867fb9f316abfb25fc5bb51380870c07002e289da1f087ae8473a",
+      "git_blob": "2c8ebcf13bd933cc3a6300524b95d240e7af5cde",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/RESULT.md",
+      "sha256": "093e7ce7eadcea7c30b123c0618233652ec6a8f06671c1b9c1327dd1df781235",
+      "git_blob": "a80a6d955fbf48aef4b0a9ad4ccb65b28edc318c",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/BACKGROUND_REVIEW.md",
+      "sha256": "887dcc51dcbfba1876767258f5709d3e91c718b50fe16ab94b6d036b2b71b648",
+      "git_blob": "3206649829f78a0b6e183ad160344f42ecf5a16b",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/checks/BASELINE.json",
+      "sha256": "4ea15aafd688f55f7097abf964df031dd42a0d84dbdeef43a147ae2871cf12c6",
+      "git_blob": "5e92c4530af02c9cdbe512a1f527453cca10d926",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/checks/BROWSER_CHECKS.json",
+      "sha256": "a1715652a11d8bf8892a664eb3aa1c30893ccd510bd1092d0655e416da28118f",
+      "git_blob": "9f45877085f1bd5e3ad717ffa54387e1eb9495b3",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/checks/FINAL_CHECKS.json",
+      "sha256": "58428ef2cc258f1db15b6f2666a6e59780dac56786f1f551961af5b33cba3064",
+      "git_blob": "3f60d497a23b77bac679d103948a28658c1a325e",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/INCLUSION.json",
+      "sha256": "aa5bb125b4d8a59a15d7261050e1f3e11a5db5c690ecc85ecf6687d6300c7a2b",
+      "git_blob": "ce3152c172e903d4db8eeab4ef8bd24ac1a90a82",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/PREFLIGHT.json",
+      "sha256": "8f38dd6304b87b259cbc38b8fb29e60c3641ddecf7b600ddfe17fe8d2610b173",
+      "git_blob": "0be5563e6f8fa840d45c8371840b356dbb33a074",
+      "exact_restored_readback": true
+    }
+  ],
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/93",
+  "limit": "Only explicit neutral group, not complete backup."
+}
