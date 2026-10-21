@@ -1,3 +1,11 @@
+# Clarity Engine opening paragraph saving | 21 October 2026
+
+CE-S212-INTRO-20261021-f6a8: preview COMPLETE, decision PENDING. D-SAVE-130-3f82 covers neutral recommendation/checks/handover/current additions only. Exact scope/result `01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/INCLUSION.json`, SAVE_RECEIPT.md, REMOTE_VERIFICATION.json. Sole saver/shared writer, owned exclusive lock, isolated index/worktree, codex/homepage-intro-preview-20261021-f6a8 from S211 final d09036fcdcc89a7a312c0094a3f30e7774f26794. Two commits, private draft PR, no merge/publication.
+
+Dated local-only remainder: website-derived HTML previews, screenshots, all website/fonts/artwork/assets, helpers/before/restore evidence, full historical shared records and private/client/uncertain-rights/unrelated backlog. No complete backup claimed; private recovery unresolved. Fresh named-group restore applies; no additional periodic exercise due following same-day exercises. Full external-connection inventory unverified; no expansion.
+
+## Preserved earlier saving records
+
 # Clarity Engine headline implementation saving | 21 October 2026
 
 CE-S211-HEADLINEAPPLY-20261021-e3c7: approved implementation COMPLETE. D-SAVE-130-3f82 covers neutral result/checks/handover/current additions only. Exact scope/result `01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Sole saver/shared writer, owned exclusive lock, isolated index/worktree, codex/homepage-headline-apply-20261021-e3c7 from S210 final 8efce987107a063d0224e065d66aa0db2ed90ad7. Two commits, private draft PR, no merge/publication.
