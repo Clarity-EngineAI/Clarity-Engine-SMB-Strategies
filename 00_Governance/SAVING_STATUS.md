@@ -1,3 +1,11 @@
+# Clarity Engine v8.1 TypeUI preparation saving | 21 October 2026
+
+CE-S204-TYPEUI-20261021-b6f2: local preparation/checks COMPLETE; asset Review; Brad continuation review pending. D-SAVE-130-3f82 covers new neutral Markdown package/ZIP, guide, current task evidence/checks/handovers and neutral current shared deltas only. Sole root saver/shared writer, owned exclusive lock, isolated worktree/index, `codex/website-v8-1-typeui-20261021-b6f2` from live-verified S203 final cb9276712c50fa3aa66f514e378feee443dfed27. One content then one receipt commit; private draft PR/no merge. Exact result in `01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated remainder: complete website source/copy and all font/logo/image/SVG/PDF binaries; screenshots and raw/before/runtime evidence; full historical shared files; unrelated/private/client/uncertain-rights backlog. TypeUI ZIP contains Markdown only. No TypeUI upload/publication. Separate private recovery unresolved; scoped saving is not a full backup. Fresh included-group recovery applies; weekly check read current status, last wider recovery exercise recorded 16 October and no additional monthly exercise due in this task. Complete external-connection inventory remains unverified; no expansion.
+
+## Preserved earlier saving records
+
 # Clarity Engine brand-session saving | 17 October 2026
 
 CE-S203-BRAND-20261017-a7c4: preparation COMPLETE; brand asset Review; choice/inventory PENDING. S202 sequence/document set accepted within planning scope by D-BRANDSTART-203-a7c4. D-SAVE-130-3f82: reviewed new original text/checks/handovers and neutral current shared deltas only. Sole root saver/shared writer, exclusive owned lock, isolated worktree/index, codex/brand-discovery-20261017-a7c4 from live-verified S202 final 19aa2fbbf34d0a661c8c1df0b2bc0b85dbfb7df1. Content then one receipt commit; private draft PR/no merge. Actual result `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
