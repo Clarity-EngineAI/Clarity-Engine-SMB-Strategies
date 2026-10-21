@@ -156,3 +156,8 @@ Task CE-S211-HEADLINEAPPLY-20261021-e3c7; COMPLETE. Manifest v3.29; context v2.2
 ## 212-f6a8 | 21 October 2026 | Opening paragraph preview
 
 Task CE-S212-INTRO-20261021-f6a8; preview COMPLETE / decision PENDING. Manifest v3.30; context v2.27. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-212-f6a8_OPENING_PARAGRAPH_PREVIEW.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-212-f6a8_OPENING_PARAGRAPH_DECISION.md`. Copy: Clarity Engine opening paragraph decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 213-a9f2 | 21 October 2026 | Paragraph applied and site continuation
+
+Task CE-S213-INTROAPPLY-20261021-a9f2; implementation and prompt COMPLETE. Manifest v3.31; context v2.28. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-213-a9f2_PARAGRAPH_APPLIED_SITE_CONTINUATION.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-213-a9f2_SITE_COPY_REFINEMENT.md`. Copy: Clarity Engine site copy refinement: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

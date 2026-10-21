@@ -1,0 +1,29 @@
+{
+  "task": "CE-S213-INTROAPPLY-20261021-a9f2",
+  "date_nz": "2026-10-21",
+  "authority": "D-SAVE-130-3f82",
+  "base": "30e12304965bf4e2aaa3c6a29d67adc5a4bc1447",
+  "paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-21-213-a9f2_PARAGRAPH_APPLIED_SITE_CONTINUATION.md",
+    "00_Governance/Sessions/Prompts/2026-10-21-213-a9f2_SITE_COPY_REFINEMENT.md",
+    "01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/RESULT.md",
+    "01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/COPYABLE_CONTINUATION.txt",
+    "01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/checks/BASELINE.json",
+    "01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/checks/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/checks/FINAL_CHECKS.json",
+    "01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/INCLUSION.json",
+    "01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/PREFLIGHT.json"
+  ],
+  "review": "Original neutral result/checks/source hashes and continuation instructions; no client data, secrets, artwork/fonts or full website code. Shared current additions only over prior saved base.",
+  "exclusions": [
+    "Edited homepage and all website/fonts/artwork/assets",
+    "Screenshots/helpers/before/restore and full local history",
+    "Private/client/uncertain-rights/unrelated remainder"
+  ]
+}
