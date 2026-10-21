@@ -1,3 +1,11 @@
+# Clarity Engine border correction saving | 21 October 2026
+
+CE-S209-BORDERAPPLY-20261021-b8d4: approved correction COMPLETE. D-SAVE-130-3f82 covers neutral result/checks/handover/current additions only. Exact inclusion/result `01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Sole saver/shared writer, owned exclusive lock, isolated index/worktree, codex/homepage-border-apply-20261021-b8d4 from S208 final 52df04006a4be0bae3999a8c0a74993197898c02. Two commits, private draft PR, no merge/publication.
+
+Dated local-only remainder: edited copied index.html and complete website/assets/fonts/artwork, screenshots, before/helper/restore evidence, full historical shared records and private/client/uncertain-rights/unrelated backlog. No complete backup claimed; private recovery unresolved. Fresh named-group restore applies; no additional periodic recovery exercise due following same-day exercises. Full external-connection inventory remains unverified; no expansion.
+
+## Preserved earlier saving records
+
 # Clarity Engine border-preview saving | 21 October 2026
 
 CE-S208-BORDER-20261021-c6a2: preview COMPLETE, application PENDING. Eligible neutral records/current deltas only; exact inclusion/result in `01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Single saver, owned exclusive lock, isolated worktree/index, codex/homepage-border-preview-20261021-c6a2 from S207 record 82d0a0ceb3b739e72f0019272e6ac973346163ee. Two-commit sequence, private draft PR, no merge/publication.
