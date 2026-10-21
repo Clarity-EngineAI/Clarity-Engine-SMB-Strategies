@@ -136,3 +136,8 @@ Reason: Reconcile the preview choice and, only if approved, apply one button cha
 ## 208-c6a2 | 21 October 2026 | Button border preview
 
 Task CE-S208-BORDER-20261021-c6a2; COMPLETE preview / PENDING decision. Manifest v3.26; context v2.23. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-208-c6a2_BUTTON_BORDER_PREVIEW.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-208-c6a2_BUTTON_BORDER_DECISION.md`. Copy: Clarity Engine button border decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 209-b8d4 | 21 October 2026 | Homepage border applied
+
+Task CE-S209-BORDERAPPLY-20261021-b8d4; COMPLETE. Manifest v3.27; context v2.24. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-209-b8d4_BUTTON_BORDER_APPLIED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-209-b8d4_NEXT_HOMEPAGE_REVIEW.md`. Copy: Clarity Engine homepage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
