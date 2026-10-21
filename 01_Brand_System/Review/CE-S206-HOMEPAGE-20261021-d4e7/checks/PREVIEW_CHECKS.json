@@ -1,0 +1,181 @@
+{
+  "date_nz": "2026-10-21",
+  "scope": "DOM-only preview. Existing site and original unchanged. Single .outline class removed from hero booking anchor; no persisted website changes.",
+  "checks": [
+    {
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "originalClass": "button outline",
+      "afterClass": "button",
+      "onlyClassChange": true,
+      "bodyTextUnchanged": true,
+      "geometryUnchanged": true,
+      "beforeBox": {
+        "x": 51.828125,
+        "y": 554.03125,
+        "width": 219.3125,
+        "height": 56.875
+      },
+      "afterBox": {
+        "x": 51.828125,
+        "y": 554.03125,
+        "width": 219.3125,
+        "height": 56.875
+      },
+      "styles": {
+        "color": "rgb(28, 27, 31)",
+        "background": "rgb(255, 214, 78)",
+        "border": "rgb(175, 175, 175)",
+        "font": "\"CE Instrument\", Arial, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "16px",
+        "radius": "99px",
+        "outline": "rgb(28, 27, 31)",
+        "href": "https://cal.com/brad-friis/ai-for-business",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "text": "Book a 15-minute intro"
+      },
+      "hover": {
+        "color": "rgb(28, 27, 31)",
+        "background": "rgb(234, 193, 60)"
+      },
+      "focus": {
+        "focused": true,
+        "visible": true,
+        "style": "solid",
+        "width": "3px",
+        "offset": "5px",
+        "color": "rgb(255, 214, 78)"
+      },
+      "normalTextContrast": 12.219773203059551,
+      "hoverTextContrast": 9.94483961873169,
+      "focusVsHeroContrast": 12.219773203059551,
+      "pageOverflow": false,
+      "errors": [],
+      "changedPixels": 11467,
+      "diffBox": [
+        52,
+        554,
+        270,
+        610
+      ],
+      "allPixelChangesInsideButton": true
+    },
+    {
+      "size": "mobile",
+      "width": 390,
+      "height": 1000,
+      "originalClass": "button outline",
+      "afterClass": "button",
+      "onlyClassChange": true,
+      "bodyTextUnchanged": true,
+      "geometryUnchanged": true,
+      "beforeBox": {
+        "x": 28,
+        "y": 642.375,
+        "width": 217.5,
+        "height": 54
+      },
+      "afterBox": {
+        "x": 28,
+        "y": 642.375,
+        "width": 217.5,
+        "height": 54
+      },
+      "styles": {
+        "color": "rgb(28, 27, 31)",
+        "background": "rgb(255, 214, 78)",
+        "border": "rgb(175, 175, 175)",
+        "font": "\"CE Instrument\", Arial, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "16px",
+        "radius": "99px",
+        "outline": "rgb(28, 27, 31)",
+        "href": "https://cal.com/brad-friis/ai-for-business",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "text": "Book a 15-minute intro"
+      },
+      "hover": {
+        "color": "rgb(28, 27, 31)",
+        "background": "rgb(234, 193, 60)"
+      },
+      "focus": {
+        "focused": true,
+        "visible": true,
+        "style": "solid",
+        "width": "3px",
+        "offset": "5px",
+        "color": "rgb(255, 214, 78)"
+      },
+      "normalTextContrast": 12.219773203059551,
+      "hoverTextContrast": 9.94483961873169,
+      "focusVsHeroContrast": 12.219773203059551,
+      "pageOverflow": false,
+      "errors": [],
+      "changedPixels": 10804,
+      "diffBox": [
+        28,
+        642,
+        245,
+        695
+      ],
+      "allPixelChangesInsideButton": true
+    },
+    {
+      "size": "narrow",
+      "width": 320,
+      "height": 900,
+      "originalClass": "button outline",
+      "afterClass": "button",
+      "onlyClassChange": true,
+      "bodyTextUnchanged": true,
+      "geometryUnchanged": true,
+      "beforeBox": {
+        "x": 24,
+        "y": 634.28125,
+        "width": 217.5,
+        "height": 54
+      },
+      "afterBox": {
+        "x": 24,
+        "y": 634.28125,
+        "width": 217.5,
+        "height": 54
+      },
+      "styles": {
+        "color": "rgb(28, 27, 31)",
+        "background": "rgb(255, 214, 78)",
+        "border": "rgb(175, 175, 175)",
+        "font": "\"CE Instrument\", Arial, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "16px",
+        "radius": "99px",
+        "outline": "rgb(28, 27, 31)",
+        "href": "https://cal.com/brad-friis/ai-for-business",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "text": "Book a 15-minute intro"
+      },
+      "hover": {
+        "color": "rgb(28, 27, 31)",
+        "background": "rgb(234, 193, 60)"
+      },
+      "focus": {
+        "focused": true,
+        "visible": true,
+        "style": "solid",
+        "width": "3px",
+        "offset": "5px",
+        "color": "rgb(255, 214, 78)"
+      },
+      "normalTextContrast": 12.219773203059551,
+      "hoverTextContrast": 9.94483961873169,
+      "focusVsHeroContrast": 12.219773203059551,
+      "pageOverflow": false,
+      "errors": []
+    }
+  ]
+}
