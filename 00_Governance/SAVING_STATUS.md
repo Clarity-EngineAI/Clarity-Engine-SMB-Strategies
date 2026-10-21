@@ -1,3 +1,11 @@
+# Clarity Engine border-preview saving | 21 October 2026
+
+CE-S208-BORDER-20261021-c6a2: preview COMPLETE, application PENDING. Eligible neutral records/current deltas only; exact inclusion/result in `01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Single saver, owned exclusive lock, isolated worktree/index, codex/homepage-border-preview-20261021-c6a2 from S207 record 82d0a0ceb3b739e72f0019272e6ac973346163ee. Two-commit sequence, private draft PR, no merge/publication.
+
+Dated local remainder: website-derived preview HTML, screenshot binaries, all website/assets/fonts/artwork, helpers/before/restore evidence, full local historical shared records and unrelated/private/uncertain-rights backlog. No complete backup claimed; separate private recovery unresolved. No additional periodic exercise due following same-day included-group restores; this group gets fresh restore. Full external-connection inventory remains unverified; no expansion.
+
+## Preserved earlier saving records
+
 # Clarity Engine yellow homepage button saving | 21 October 2026
 
 CE-S207-HOMEPAGE-20261021-f2b9: approved local change COMPLETE, asset v1.0 Review. D-HOME-APPLY-207-f2b9 covers only the approved copied-homepage hero variant/checks/local guidance. D-SAVE-130-3f82 covers separately reviewed neutral text/checks, three guidance updates, practical guide and matching handover/current shared deltas. Sole saver/shared writer, owned exclusive lock, isolated index/worktree, codex/homepage-yellow-button-20261021-f2b9 from live S206 record 501249782cea68aea047c7f5a5d7fca314748ef0. One content then one receipt commit, private draft PR/no merge. Exact result `01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
