@@ -1,0 +1,114 @@
+{
+  "task": "CE-S216-CREATECOPY-20261022-b7f4",
+  "verified_at_utc": "2026-10-21T19:58:45.961741+00:00",
+  "content_commit": "74e8fc0121e8a28e6d8f5fc186bef2e5fa46b3b1",
+  "branch": "codex/homepage-create-preview-20261022-b7f4",
+  "remote_ref_api_network_tip_and_fresh_clone": "pass",
+  "full_bytes_sha256_git_blob_utf8_readback": "pass",
+  "files": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "2137d2dd695cf75a254ba900c4c884495c8549c6467dffd3fcb4929a51abd0a7",
+      "git_blob": "54ad2f953ea7101b5b6e606f426e9c4a91bae63e",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "2f299d67a87ad341208d615a8dfe0f336d99f92317526b5c0613fd0e7ad8c149",
+      "git_blob": "00523c0e323d856574c0badd3d391414ed398836",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "9f28a3b12040cd1d55dd1d7e03b48bb6064dbffd20fc2c74b9eef1f342c86d9a",
+      "git_blob": "be80757c8c3d6a75dd3be5724d578ee24bab738a",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "b30cd3c42ae2f2bb9926cd8fee37dd21032954454a4598d9aabb9162b22d2900",
+      "git_blob": "176bb532823d20f1e76d5cae90811ec1596ec6f8",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "e4a92336af538c7be8df9115e415de099b313d36bd074595998efb12ab92c329",
+      "git_blob": "417edc37e8a430d9ef03203f78e0b190b45f552a",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "6fa08bbbd284416bf66f29c1ff3e90da8c2fbf76b9469d769f96f0fabd2f55f3",
+      "git_blob": "222407f15d7be556a6e8dcf85f4b94fdfa7e558b",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-22-216-b7f4_CREATE_PREVIEW_HEADER_HANDOVER.md",
+      "sha256": "88483c8150fe63ea8d1fdddce1876962683e747f11c67aa338c66dc78df86ff9",
+      "git_blob": "00d9de0a6a4853941a34a37eff1ac41d45673145",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-22-216-b7f4_LAPTOP_HEADER_REVIEW.md",
+      "sha256": "d6d45ec5b24b7fbd04825a9e4598f1262a17c0b6921fd2c547be0e0e2a7f8e51",
+      "git_blob": "4a339fd984366c3ff2b731ec69e825259fd7ea2b",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/RECOMMENDATION.md",
+      "sha256": "2b1e6db598c28e51364807a904391e80a4b2f18b0aabbc575759cdad03e39d9c",
+      "git_blob": "3a00e18f6d25eaad95ef416d86b3dea074f9bdb1",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/BACKGROUND_REVIEW.md",
+      "sha256": "b57fa2220ba46c9657af690bc5c6fbb54fdcdb0b8fa80bfa40aab6385ac9dd34",
+      "git_blob": "f0f85934cf6eb794696c396eeabb043226a1b088",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/REVIEW_PROGRESS.md",
+      "sha256": "b85fc687ea3748045171c725cecd826b18b3cf043b609c7d78428fe4b00b791f",
+      "git_blob": "86dcc19aecab6e16cfdbc8953c4646a39f129f72",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/COPYABLE_NEXT_SESSION.txt",
+      "sha256": "0b10c9c7e54dc29d6cb29cade891fa2278c05cbc7d4075d7a9a0453ec0b5c634",
+      "git_blob": "a032244d9fc9ccaebede087f0aaff0d51a68dcfa",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/checks/BASELINE.json",
+      "sha256": "84b473bf3142601bec4d55896063a4da902d2abff99b40e2045b79a5fb14d8fb",
+      "git_blob": "191c7ceb9286c178eb5c00b59e8f944438bf3255",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/checks/BROWSER_CHECKS.json",
+      "sha256": "b00f814d57e71ed9cefe3b2f60eaf37b861dbb05e9fd5708141e02b64b16dc1f",
+      "git_blob": "2ae2573d862e6fc61ccfba5daa088f3a0f892e2b",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/checks/FINAL_CHECKS.json",
+      "sha256": "60eafd86c617f03f129508096296889560a197b3aa53f321a94b0631b2b9244b",
+      "git_blob": "fd56ab0da403e7025664acdf8bfc387a9c546f26",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/INCLUSION.json",
+      "sha256": "28797f14222f32ac130b5fa2cad27841d8d65d71d0e7ab2a24d4cae852015813",
+      "git_blob": "361a62ed04bff6ffd00866bf259b90d8a0264a83",
+      "exact_restored_readback": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/PREFLIGHT.json",
+      "sha256": "55e781a8442be158b0e19743d3fa2a2e88c576a41faba2740885c3fc45cd6723",
+      "git_blob": "32a8557ab390a203d3a6bfabbd5387b860f902fa",
+      "exact_restored_readback": true
+    }
+  ],
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/94",
+  "limit": "Only explicit neutral group, not complete backup."
+}
