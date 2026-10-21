@@ -1,0 +1,33 @@
+{
+  "task": "CE-S207-HOMEPAGE-20261021-f2b9",
+  "date_nz": "2026-10-21",
+  "authority": "D-SAVE-130-3f82",
+  "base": "501249782cea68aea047c7f5a5d7fca314748ef0",
+  "paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "11_Training_and_Adoption/User_Guide/website-typeui.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-21-207-f2b9_HOMEPAGE_YELLOW_BUTTON.md",
+    "00_Governance/Sessions/Prompts/2026-10-21-207-f2b9_NEXT_WEBSITE_REVIEW.md",
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/SKILL.md",
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/components/button.md",
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/components/layout.md",
+    "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/RESULT.md",
+    "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/checks/BASELINE.json",
+    "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/checks/FINAL_CHECKS.json",
+    "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/checks/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/INCLUSION.json",
+    "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/PREFLIGHT.json"
+  ],
+  "shared_scope": "Only current neutral additions over saved S206 base; keep full local histories in root",
+  "review": "Original neutral records and previously cleared local original guidance updates. No confidential client content, credentials, screenshot binaries or third-party artwork. Runtime index excluded.",
+  "exclusions": [
+    "Edited copied index.html and all other website runtime/font/logo/image/PDF/SVG files",
+    "All screenshots, before/helper/raw/restore evidence",
+    "Full local historical shared records and unrelated/private/client/uncertain-rights backlog"
+  ]
+}

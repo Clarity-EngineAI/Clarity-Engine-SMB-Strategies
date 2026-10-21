@@ -129,3 +129,5 @@ Next: Brad chooses the proposed yellow hero booking button or current outline. A
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Reconcile the preview choice and, only if approved, apply one button change while preserving the v8.1 baseline.
+
+| CE-R207-f2b9 | 2026-10-21 | Yellow copied-homepage button applied and checked; next Brad reviews finished homepage | `00_Governance/Sessions/Prompts/2026-10-21-207-f2b9_NEXT_WEBSITE_REVIEW.md` | `00_Governance/Sessions/Checkpoints/2026-10-21-207-f2b9_HOMEPAGE_YELLOW_BUTTON.md` | Clarity Engine next website review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |

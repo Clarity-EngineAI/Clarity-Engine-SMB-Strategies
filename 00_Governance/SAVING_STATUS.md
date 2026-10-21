@@ -1,3 +1,11 @@
+# Clarity Engine yellow homepage button saving | 21 October 2026
+
+CE-S207-HOMEPAGE-20261021-f2b9: approved local change COMPLETE, asset v1.0 Review. D-HOME-APPLY-207-f2b9 covers only the approved copied-homepage hero variant/checks/local guidance. D-SAVE-130-3f82 covers separately reviewed neutral text/checks, three guidance updates, practical guide and matching handover/current shared deltas. Sole saver/shared writer, owned exclusive lock, isolated index/worktree, codex/homepage-yellow-button-20261021-f2b9 from live S206 record 501249782cea68aea047c7f5a5d7fca314748ef0. One content then one receipt commit, private draft PR/no merge. Exact result `01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated local-only remainder: edited copied index.html and complete website sources/assets, screenshots and before/helper/restore evidence; full historical shared records and unrelated/private/client/uncertain-rights backlog. Neutral records describe the change but do not restore the website. No complete backup claimed; private recovery unresolved. No additional periodic exercise due after same-day included-group recovery; this save gets a fresh named-group restore. Repository private, unarchived, no Pages/webhooks/workflows or active hooks/override observed; full external connection inventory remains unverified, no expansion.
+
+## Preserved earlier saving records
+
 # Clarity Engine homepage button preview saving | 21 October 2026
 
 CE-S206-HOMEPAGE-20261021-d4e7: recommendation/separate preview COMPLETE; v1.0 Review; Brad decision PENDING; implementation HELD. D-SAVE-130-3f82 covers reviewed original text/HTML, neutral checks, short guide addition and current shared deltas only. All 71 original and 95 copied files unchanged. Preview images/artwork/fonts/source/raw evidence remain local. Sole root saver/shared writer, exclusive owned lock, isolated index/worktree, codex/homepage-button-proposal-20261021-d4e7 from live-verified S205 record d6a6905fd5e6135f0a17d5e437407c8a7343e383. One content then one receipt commit; private draft PR/no merge. Exact result `01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
