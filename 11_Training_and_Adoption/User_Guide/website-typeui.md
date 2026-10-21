@@ -13,6 +13,8 @@ TypeUI is set up for the copied v8.1 website. Your original website and Minimal 
 2. Tell the assistant one thing you want to change, and which page it is on. You can describe it in everyday words.
 3. The assistant works on the copy and shows you the result. Check it on a wide and a narrow screen before choosing the next change.
 
+If you are unsure what to change, ask for one recommendation and a separate preview first. Check the preview, then say clearly whether to apply that exact change. A request for advice or a preview does not give permission to edit the website.
+
 You do not need to edit TypeUI's instruction files yourself. For normal website work, use the copied website in your coding tool. The TypeUI dashboard holds the design guidance.
 
 If opening a separate project, choose `Website_v8_1_TypeUI_Working_Copy` and start a new turn so its local guidance can be discovered. Its [local instructions](../../01_Brand_System/Website_v8_1_TypeUI_Working_Copy/AGENTS.md) and [setup note](../../01_Brand_System/Website_v8_1_TypeUI_Working_Copy/TYPEUI_SETUP.md) explain the scope. The assistant also read the guidance directly during setup.

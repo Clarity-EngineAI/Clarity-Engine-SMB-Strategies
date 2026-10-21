@@ -117,3 +117,15 @@ Next: Brad names one page and one small change. Original/Minimal/publication exc
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Make one requested website change while preserving the checked v8.1 design and local TypeUI corrections.
+
+
+## CE-S206-HOMEPAGE-20261021-d4e7 | 21 October 2026 | Homepage button preview
+
+Status: recommendation/preview COMPLETE; v1.0 Review; Brad choice PENDING; implementation HELD. Manifest v3.24; context v2.21.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-206-d4e7_HOMEPAGE_BUTTON_PROPOSAL.md`.
+Prompt: `00_Governance/Sessions/Prompts/2026-10-21-206-d4e7_HOMEPAGE_BUTTON_DECISION.md`.
+Snippet: Clarity Engine homepage button decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad chooses the proposed yellow hero booking button or current outline. Approval limited to that one copied-homepage variant and checks; no publication.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the preview choice and, only if approved, apply one button change while preserving the v8.1 baseline.

@@ -1,3 +1,11 @@
+# Clarity Engine homepage button preview saving | 21 October 2026
+
+CE-S206-HOMEPAGE-20261021-d4e7: recommendation/separate preview COMPLETE; v1.0 Review; Brad decision PENDING; implementation HELD. D-SAVE-130-3f82 covers reviewed original text/HTML, neutral checks, short guide addition and current shared deltas only. All 71 original and 95 copied files unchanged. Preview images/artwork/fonts/source/raw evidence remain local. Sole root saver/shared writer, exclusive owned lock, isolated index/worktree, codex/homepage-button-proposal-20261021-d4e7 from live-verified S205 record d6a6905fd5e6135f0a17d5e437407c8a7343e383. One content then one receipt commit; private draft PR/no merge. Exact result `01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated remainder: screenshot comparison/context/focus/review renders, all source/font/logo/image/SVG/PDF/runtime website files, raw/before/helper/restore evidence, full historical shared files and unrelated/private/client/uncertain-rights backlog. Saved preview HTML references local images/fonts; it is not a standalone visual recovery package. Private recovery unresolved; scoped saving not full backup. No new periodic exercise due after same-day included-group recovery; new included-group restore applies. No TypeUI online changes or publication. Complete external-connection inventory remains unverified; no expansion.
+
+## Preserved earlier saving records
+
 # Clarity Engine copied-website TypeUI setup saving | 21 October 2026
 
 CE-S205-TYPEUISETUP-20261021-c8d1: local guidance setup and design-preservation checks COMPLETE; v1.0 Review. D-SAVE-130-3f82 covers reviewed new neutral guidance/checks/handovers and current shared deltas only. Project TypeUI guidance paths are explicit, including original custom design Markdown, local corrections and official MIT fundamentals with notice. Source/runtime/assets and raw before/delivery/screenshots remain excluded. Sole saver/shared writer, owned exclusive lock, isolated index/worktree, `codex/typeui-v8-1-setup-20261021-c8d1` from live-verified S204 record 73d4ac8e1cc2b9ded157207b04c29957633c30dc. One content then one receipt commit; private draft PR/no merge. Exact result `01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
