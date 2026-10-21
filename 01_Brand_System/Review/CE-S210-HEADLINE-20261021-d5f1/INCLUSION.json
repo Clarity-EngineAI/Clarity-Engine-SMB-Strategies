@@ -1,0 +1,29 @@
+{
+  "task": "CE-S210-HEADLINE-20261021-d5f1",
+  "date_nz": "2026-10-21",
+  "authority": "D-SAVE-130-3f82",
+  "base": "1e75a116dccb9b546ad64c8053158865a77fe0d2",
+  "paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-21-210-d5f1_HEADLINE_PREVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-21-210-d5f1_HEADLINE_DECISION.md",
+    "01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/RECOMMENDATION.md",
+    "01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/checks/BASELINE.json",
+    "01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/checks/PROPOSAL.json",
+    "01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/checks/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/checks/FINAL_CHECKS.json",
+    "01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/INCLUSION.json",
+    "01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/PREFLIGHT.json"
+  ],
+  "review": "Original neutral recommendation/checks/source hashes, short original proposed copy and necessary original before headline excerpt; no client material, secrets or artwork. Shared current additions only over prior saved base.",
+  "exclusions": [
+    "Website-derived HTML previews and screenshots",
+    "Complete website/fonts/artwork/assets",
+    "Helpers/before/restore, full local history and private/client/uncertain-rights/unrelated remainder"
+  ]
+}

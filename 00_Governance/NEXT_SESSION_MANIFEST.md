@@ -141,3 +141,8 @@ Task CE-S208-BORDER-20261021-c6a2; COMPLETE preview / PENDING decision. Manifest
 ## 209-b8d4 | 21 October 2026 | Homepage border applied
 
 Task CE-S209-BORDERAPPLY-20261021-b8d4; COMPLETE. Manifest v3.27; context v2.24. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-209-b8d4_BUTTON_BORDER_APPLIED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-209-b8d4_NEXT_HOMEPAGE_REVIEW.md`. Copy: Clarity Engine homepage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 210-d5f1 | 21 October 2026 | Shorter headline preview
+
+Task CE-S210-HEADLINE-20261021-d5f1; preview COMPLETE / decision PENDING. Manifest v3.28; context v2.25. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-210-d5f1_HEADLINE_PREVIEW.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-210-d5f1_HEADLINE_DECISION.md`. Copy: Clarity Engine headline decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
