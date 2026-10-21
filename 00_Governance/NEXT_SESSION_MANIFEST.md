@@ -131,3 +131,8 @@ Reasoning level: high.
 Reason: Reconcile the preview choice and, only if approved, apply one button change while preserving the v8.1 baseline.
 
 | CE-R207-f2b9 | 2026-10-21 | Yellow copied-homepage button applied and checked; next Brad reviews finished homepage | `00_Governance/Sessions/Prompts/2026-10-21-207-f2b9_NEXT_WEBSITE_REVIEW.md` | `00_Governance/Sessions/Checkpoints/2026-10-21-207-f2b9_HOMEPAGE_YELLOW_BUTTON.md` | Clarity Engine next website review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+
+## 208-c6a2 | 21 October 2026 | Button border preview
+
+Task CE-S208-BORDER-20261021-c6a2; COMPLETE preview / PENDING decision. Manifest v3.26; context v2.23. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-208-c6a2_BUTTON_BORDER_PREVIEW.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-208-c6a2_BUTTON_BORDER_DECISION.md`. Copy: Clarity Engine button border decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

@@ -1,0 +1,28 @@
+{
+  "task": "CE-S208-BORDER-20261021-c6a2",
+  "date_nz": "2026-10-21",
+  "unchanged_file_counts": {
+    "01_Brand_System/Website_Mockup_v8": 71,
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy": 95
+  },
+  "separate_preview_only_base_reference_and_scoped_border_rule": true,
+  "visual_review": [
+    "desktop opening",
+    "phone opening",
+    "normal hover focus comparison at 820 and 390 widths"
+  ],
+  "browser_widths": [
+    1440,
+    390,
+    320
+  ],
+  "all_elements_geometry_and_core_computed_styles_unchanged": true,
+  "tab_reach_and_leave": true,
+  "keyboard_outline": "3px yellow, 5px offset, unchanged",
+  "limits": [
+    "Chrome only; no physical phone, screen reader, forced colours or participant trial",
+    "No booking activation or submission",
+    "Independent full-page raster equality not established on phone/narrow; exact layout and core styles match",
+    "No full accessibility, conversion or publication claim"
+  ]
+}
