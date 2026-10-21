@@ -35,7 +35,9 @@ The imported entry file contained generic colours, font and spacing descriptions
 
 ## What was checked
 
-The assistant compared the imported rules with the original ZIP, checked the local setup paths and confirmed that the existing website files still match v8.1. Browser results and limits are recorded in the [setup and design check](../../01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md).
+At setup, the assistant compared the imported rules with the original ZIP, checked the local setup paths and confirmed that the existing website files matched v8.1. Browser results and limits are recorded in the [setup and design check](../../01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md).
+
+The copied homepage now has the yellow booking button you approved. Its wording, size, position and booking link stayed the same. Desktop and phone comparisons found no visible changes outside the button. The original website is unchanged. See the [button change and checks](../../01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/RESULT.md).
 
 This setup is not a redesign, a master brand approval or a full accessibility audit. TypeUI's general suggestions do not give permission to change the site automatically.
 

@@ -10,7 +10,7 @@ Do not flatten the cascade or apply homepage styling across the other pages. Pre
 
 ## Desktop composition
 
-Homepage: dark full-width hero inside the cream fixed frame; three headline lines, introduction, outlined action, wide thermal scene, four process anchors. Then Discover introduction and task tabs above one example; yellow Create section and business-brief diagram; dark Check section with image beside checking example; cream Use section and layered cover selector; yellow closing section; light inline footer. The content introduces each example before the example appears.
+Homepage: dark full-width hero inside the cream fixed frame; three headline lines, introduction, yellow primary action, wide thermal scene, four process anchors. Then Discover introduction and task tabs above one example; yellow Create section and business-brief diagram; dark Check section with image beside checking example; cream Use section and layered cover selector; yellow closing section; light inline footer. The content introduces each example before the example appears.
 
 Homepage `--u` is 0.9 vw, capped at 14.4 px from 1600 px; below 992 px it becomes 16 px. This variable affects the retained header, hero and type rules. Standard chapters have width `calc(100% - 104px)`, maximum 1340 px, vertical padding 88 px. Yellow/dark chapters have width `calc(100% - 32px)`, maximum 1500 px, padding 64 px 50 px and 8 px corners. Preserve the wider coloured bands.
 
