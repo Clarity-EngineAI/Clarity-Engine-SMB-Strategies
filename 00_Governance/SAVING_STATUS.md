@@ -1,3 +1,11 @@
+# Clarity Engine header-preview saving | 22 October 2026
+
+CE-S217-HEADER-20261022-f6c2. D-SAVE-130-3f82 neutral review/checks/handover/current shared additions only. Exact scope/proof `01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Sole saver and shared writer, owned exclusive lock, isolated codex/homepage-header-preview-20261022-f6c2 from S216 final bb46d19f6de9ca488f8b2adcd3a910038e5da435. One content and one receipt commit; private draft PR, no merge/publication. Exact remote outcome belongs in receipt/proof.
+
+Dated local-only remainder: preview HTML/screenshots, complete website/runtime/fonts/artwork/assets, helpers/before/restore/full historical shared records/private/client/uncertain-rights/unrelated backlog. Scoped saving is not complete backup; private recovery unresolved. Same-day prior restores checked; this included group receives a fresh restore. Full external connections unverified, no expansion.
+
+## Preserved earlier records
+
 # Clarity Engine Create proposal and header-prompt saving | 22 October 2026
 
 CE-S216-CREATECOPY-20261022-b7f4. Neutral proposal/checks/prompt/current shared additions and CE-136 observation under D-SAVE-130-3f82. Exact group/proof `01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Sole writer/owned exclusive lock, isolated codex/homepage-create-preview-20261022-b7f4 from S215 final ea59a1a6dbb8ec1fa903626df42803ee0fb55584. One content plus one receipt commit; private draft PR, no merge/publication. S215 applied Discover result already independently saved/verified before proposal.
