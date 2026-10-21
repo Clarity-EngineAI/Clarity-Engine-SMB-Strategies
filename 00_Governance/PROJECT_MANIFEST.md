@@ -1,5 +1,31 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current copied-website TypeUI setup
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.23 REVIEW; context v2.20. Task CE-S205-TYPEUISETUP-20261021-c8d1: local TypeUI setup and v8.1 preservation checks COMPLETE. Asset CE-WEB-TYPEUISETUP-205-c8d1 v1.0 Review. D-TYPEUISETUP-205-c8d1 records Brad's explicit local setup authority for the copied website only; original, Minimal and publication excluded. Earlier S203 master-brand questions and scoped approvals remain unchanged. Brad reported importing the ZIP as Clarity Engine Imported; this does not authorise assistant uploads or master adoption.
+
+Done: 24 instruction/metadata additions inside `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/`: one local TypeUI design skill, one official fundamentals skill with MIT notice, scoped AGENTS.md and TYPEUI_SETUP.md. No original/copy website runtime file changed. No global/.claude installation, new framework, account/settings change, Minimal change or publication. TypeUI had injected generic colour/font/grid/radius metadata into its entry file; local guidance now matches v8.1 and records preservation scope. The online package and original ZIP remain unchanged; refresh must compare these local corrections.
+
+Checks: all 71 existing website files still exactly match the original; 12 delivered supporting Markdown files match the ZIP before the local status-note correction; TypeUI entry-file differences reviewed; all modules/paths checked. All 21 routes at desktop/mobile have no observed overflow, broken images or page errors. Eight original/copy screenshot pairs across homepage/services/pricing/resource at both sizes match exactly; 15 selected interaction/fallback assertions pass. No fresh-chat automatic skill activation, generation, complete accessibility, participant/cross-browser/physical-device/PDF or release audit claimed. Detailed sources, conflict handling and checks: `01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md`, AUTHORITY_AND_SOURCES.md and checks/.
+
+One next task: Brad names one small website change and the page. Assistant makes only that requested change in the copied website and checks the affected page. Recommendation: start small so the result is easy to compare; larger redesigns need separate scope. No further setup decision needed. Uploads, local package refresh, global installation, settings changes, publication, wider redesign and master-standard adoption retain their gates.
+
+Practical guide: `11_Training_and_Adoption/User_Guide/website-typeui.md`; open the working homepage and describe one change. Guidance is available on a new turn when the copied folder is opened as the project; it was read directly here. TypeUI stores design rules, while local files supply the actual website. Avoid generation/variation/cleanup workflows for setup-only tasks. All source classes, fonts, artwork, supporting pages, downloads and interactions remain.
+
+Changed: 24 copied-project guidance files; new setup authority/background/check records; guide and contents entry; current manifest/context/pointer/index/register/saving status; matching checkpoint/prompt. D-SAVE-130-3f82 applies only to reviewed guidance and neutral records, including MIT text with notice, not the full website/assets/raw history. Exact scope/result: `01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Private recovery for local-only materials remains unresolved; scoped saving is not full backup.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-205-c8d1_TYPEUI_SETUP.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-205-c8d1_FIRST_WEBSITE_CHANGE.md`. Copy: Clarity Engine first website change: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Make one requested website change while preserving the checked v8.1 design and local TypeUI corrections.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only within the copied-website setup scope
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current v8.1 website continuation review
 
 Updated 21 October 2026, Pacific/Auckland. Manifest v3.22 REVIEW; context v2.19. Task CE-S204-TYPEUI-20261021-b6f2: local copy, documentation and package preparation COMPLETE; asset CE-WEB-TYPEUI-204-b6f2 v1.0 Review; Brad's continuation review PENDING. D-CONTINUE-204-b6f2 records Brad's current direct task: preserve v8.1 in a separate copy and prepare/check TypeUI instructions. This changes the active task only; pending S203 brand choices and earlier scoped approvals remain unresolved within their original gates.

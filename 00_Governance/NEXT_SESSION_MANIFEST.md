@@ -105,3 +105,15 @@ Next: Brad reviews preserved appearance/completeness and clear import steps. Upl
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review design fidelity and the TypeUI import/publication boundary before any external use.
+
+
+## CE-S205-TYPEUISETUP-20261021-c8d1 | 21 October 2026 | TypeUI copied-website setup
+
+Status: setup and preservation checks COMPLETE; v1.0 Review. Manifest v3.23; context v2.20.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-205-c8d1_TYPEUI_SETUP.md`.
+Prompt: `00_Governance/Sessions/Prompts/2026-10-21-205-c8d1_FIRST_WEBSITE_CHANGE.md`.
+Snippet: Clarity Engine first website change: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad names one page and one small change. Original/Minimal/publication excluded; locally corrected TypeUI metadata must survive any later refresh review.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Make one requested website change while preserving the checked v8.1 design and local TypeUI corrections.

@@ -1,3 +1,11 @@
+# Clarity Engine copied-website TypeUI setup saving | 21 October 2026
+
+CE-S205-TYPEUISETUP-20261021-c8d1: local guidance setup and design-preservation checks COMPLETE; v1.0 Review. D-SAVE-130-3f82 covers reviewed new neutral guidance/checks/handovers and current shared deltas only. Project TypeUI guidance paths are explicit, including original custom design Markdown, local corrections and official MIT fundamentals with notice. Source/runtime/assets and raw before/delivery/screenshots remain excluded. Sole saver/shared writer, owned exclusive lock, isolated index/worktree, `codex/typeui-v8-1-setup-20261021-c8d1` from live-verified S204 record 73d4ac8e1cc2b9ded157207b04c29957633c30dc. One content then one receipt commit; private draft PR/no merge. Exact result `01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated remainder: complete website/runtime/font/logo/image/SVG/PDF sources and copies; screenshots/raw delivery/before/helper/restore evidence; full historical shared records and unrelated/private/client/uncertain-rights backlog. No remote TypeUI edit/publication. Separate private recovery unresolved; scoped saving is not full backup. Fresh included-group recovery applies; no additional weekly/monthly exercise due after same-day S204 check. Complete external-connection inventory unverified; no expansion.
+
+## Preserved earlier saving records
+
 # Clarity Engine v8.1 TypeUI preparation saving | 21 October 2026
 
 CE-S204-TYPEUI-20261021-b6f2: local preparation/checks COMPLETE; asset Review; Brad continuation review pending. D-SAVE-130-3f82 covers new neutral Markdown package/ZIP, guide, current task evidence/checks/handovers and neutral current shared deltas only. Sole root saver/shared writer, owned exclusive lock, isolated worktree/index, `codex/website-v8-1-typeui-20261021-b6f2` from live-verified S203 final cb9276712c50fa3aa66f514e378feee443dfed27. One content then one receipt commit; private draft PR/no merge. Exact result in `01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.

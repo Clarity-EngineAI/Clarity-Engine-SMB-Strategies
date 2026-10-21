@@ -1,50 +1,46 @@
 # Clarity Engine website and TypeUI
 
-Keep the existing website's look while continuing work in a separate copy.
+TypeUI is set up for the copied v8.1 website. Your original website and Minimal are unchanged.
 
-- [Open the website](#open-the-website)
-- [Import the instructions when authorised](#import-the-instructions-when-authorised)
-- [Continue work on the copy](#continue-work-on-the-copy)
-- [Background and checks](#background-and-checks)
+- [What to do now](#what-to-do-now)
+- [How the parts work together](#how-the-parts-work-together)
+- [What was checked](#what-was-checked)
+- [Before importing again](#before-importing-again)
 
-## Open the website
+## What to do now
 
 1. Open the [working homepage](../../01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html).
-2. Try [Services](../../01_Brand_System/Website_v8_1_TypeUI_Working_Copy/services.html) and a free guide. Resize the browser to a narrow phone shape.
-3. Check the familiar colours, type, thermal artwork and examples are there.
+2. Tell the assistant one thing you want to change, and which page it is on. You can describe it in everyday words.
+3. The assistant works on the copy and shows you the result. Check it on a wide and a narrow screen before choosing the next change.
 
-This folder contains the whole website, including pictures, fonts and downloads. The original v8 folder is preserved. Work only in `Website_v8_1_TypeUI_Working_Copy`.
+You do not need to edit TypeUI's instruction files yourself. For normal website work, use the copied website in your coding tool. The TypeUI dashboard holds the design guidance.
 
-## Import the instructions when authorised
+If opening a separate project, choose `Website_v8_1_TypeUI_Working_Copy` and start a new turn so its local guidance can be discovered. Its [local instructions](../../01_Brand_System/Website_v8_1_TypeUI_Working_Copy/AGENTS.md) and [setup note](../../01_Brand_System/Website_v8_1_TypeUI_Working_Copy/TYPEUI_SETUP.md) explain the scope. The assistant also read the guidance directly during setup.
 
-The [TypeUI ZIP](../../01_Brand_System/Clarity_Engine_v8_1_TypeUI_Import_Review.zip) contains written design instructions. It does not contain the website, fonts or pictures.
+For example, you can say:
 
-Uploading and publishing are separate decisions. Nothing has been uploaded. TypeUI's current official pages disagree on whether creating/importing immediately publishes the first workspace version. Before any upload, check the live screen and get agreement covering its actual effect. Stop if it automatically publishes and that has not been authorised.
+> Work on the copied Clarity Engine v8.1 website. Read its local instructions and TypeUI guidance. Make only this change on this page: [describe the change and page]. Keep the existing design and all other pages. Show me the result. Do not publish anything.
 
-When that step is authorised:
+## How the parts work together
 
-1. Open [TypeUI design systems](https://www.typeui.sh/dashboard/design-systems). Use **Import markdown files** for a new, separately named item. Use `Clarity Engine v8.1 website continuation`. Keep the existing Minimal item as it is.
-2. Select `Clarity_Engine_v8_1_TypeUI_Import_Review.zip`. Upload the ZIP as a whole. There is no need to upload the website folder or install anything for this step.
-3. Open the Markdown source view. Confirm `SKILL.md`, `brand.md`, `colors.md`, the component files, `pages.md`, `assets.md` and `checks.md` appear. The ZIP has 13 Markdown files.
-4. Check that the instructions say to preserve v8.1, use the local copy and keep the artwork. If files are missing, the importer reports a limit or a theme replaces the rules, stop and keep the ZIP. Do not select a replacement theme to get past the problem.
-5. Leave publication alone unless separately authorised. Review the imported instructions before allowing a coding tool to use or install them.
+- **The copied website** contains the real pages, pictures, fonts, scripts and downloads.
+- **Clarity Engine Imported in TypeUI** holds the written design rules you uploaded.
+- **The local guidance files** let the coding tool use those rules while working on this copy.
 
-The [official design-system guide](https://www.typeui.sh/docs/creative/design-systems) explains the source-file view. Its labels may change. The package has passed local ZIP checks; a live TypeUI import has not been tested.
+Setup added guidance files only. All 71 existing website files stayed unchanged. No build step, framework, global installation or new account setting was added. Nothing was published by the assistant.
 
-## Continue work on the copy
+The imported entry file contained generic colours, font and spacing descriptions that conflicted with v8.1. These were corrected locally to preserve your website. The online package remains as imported. Refreshing it could bring those defaults back, so the assistant must compare it before adopting an update.
 
-Open the complete working website folder in your coding tool. TypeUI supplies the instructions; the local folder supplies the real pages, fonts, artwork and working examples. Markdown alone will not recreate them accurately.
+## What was checked
 
-After any separately authorised TypeUI use or installation, give the coding tool one small, specific change. For example:
+The assistant compared the imported rules with the original ZIP, checked the local setup paths and confirmed that the existing website files still match v8.1. Browser results and limits are recorded in the [setup and design check](../../01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md).
 
-> Continue the existing Clarity Engine v8.1 website in `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/`. Read its actual files and the prepared v8.1 design instructions first. Preserve the existing appearance, thermal artwork, page structure, local fonts, supporting pages and interactions. Make only this change: [describe the change]. Check the affected page at desktop and phone sizes. Keep the original v8 website and Minimal unchanged. Ask before any installation, settings change, upload or publication.
+This setup is not a redesign, a master brand approval or a full accessibility audit. TypeUI's general suggestions do not give permission to change the site automatically.
 
-Check the result: headings and pictures still look familiar, the page fits on a phone, menus and examples work, and forms still explain what is unavailable. Accept each small change before starting the next. A new request must name the change; this package does not approve a redesign or a master brand standard.
+## Before importing again
 
-## Background and checks
+Keep the [original TypeUI ZIP](../../01_Brand_System/Clarity_Engine_v8_1_TypeUI_Import_Review.zip) as the earlier source package. Its 13 Markdown files describe the design; they do not contain the website or artwork. The installed local guidance has the corrections described above.
 
-- [What was checked and what still needs review](../../01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md)
-- [Asset rights and exclusions](../../01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/AUTHORITY_AND_RIGHTS.md)
-- [Official documentation findings](../../01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/TYPEUI_DOCUMENTATION.md)
+The [official design-system guide](https://www.typeui.sh/docs/creative/design-systems) explains the online source view. Uploading, refreshing local guidance, changing settings and publishing need their own agreed scope. Do not replace Minimal or choose another theme for this website.
 
 [Back to main menu](../../USER_GUIDE.md)
