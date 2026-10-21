@@ -176,3 +176,8 @@ CE-S215-DISCOVERAPPLY-20261022-d8b3: COMPLETE. Manifest v3.33/context v2.30. Che
 ## 216-b7f4 | 22 October 2026 | Create proposal and laptop-header continuation
 
 CE-S216-CREATECOPY-20261022-b7f4: preview/prompt complete; Create wording pending; application held. Manifest v3.34/context v2.31. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-216-b7f4_CREATE_PREVIEW_HEADER_HANDOVER.md`. Prompt `00_Governance/Sessions/Prompts/2026-10-22-216-b7f4_LAPTOP_HEADER_REVIEW.md`. Copy: Clarity Engine laptop homepage header review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## S217 | 22 October 2026 | Centred header preview
+
+Task CE-S217-HEADER-20261022-f6c2. Preview complete; decision pending. Prompt `00_Governance/Sessions/Prompts/2026-10-22-217-f6c2_HEADER_DECISION.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-217-f6c2_HEADER_PREVIEW.md`. Copy: Clarity Engine centred header decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

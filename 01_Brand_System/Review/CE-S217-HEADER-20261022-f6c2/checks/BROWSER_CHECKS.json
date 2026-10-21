@@ -1,0 +1,1814 @@
+{
+  "date_nz": "2026-10-22",
+  "method": "Exact full-page source copies, same assets, one preview-only style block; local HTTP, existing Chrome, reduced motion, external requests blocked. No booking/submission.",
+  "results": [
+    {
+      "name": "laptop-1366",
+      "width": 1366,
+      "height": 768,
+      "elementCount": 244,
+      "textLinksStylesUnchanged": true,
+      "overflow": false,
+      "fonts": [
+        true,
+        true
+      ],
+      "brokenImages": [],
+      "errors": [],
+      "failed": [],
+      "keyboard": "Actual Tab booking reach/visible focus/leave; task ArrowDown/Home; mobile menu Enter/Escape passed",
+      "before": {
+        ".nav-row": {
+          "x": 187.828125,
+          "y": 12.28125,
+          "width": 990.34375,
+          "height": 81.9375
+        },
+        "#hero-heading": {
+          "x": 49.171875,
+          "y": 172.109375,
+          "width": 1267.65625,
+          "height": 165.28125
+        },
+        ".headline-line": {
+          "x": 49.171875,
+          "y": 172.109375,
+          "width": 271.65625,
+          "height": 82.640625
+        },
+        ".headline-line:last-child": {
+          "x": 49.171875,
+          "y": 254.75,
+          "width": 543.03125,
+          "height": 82.640625
+        },
+        ".v6-hero-copy": {
+          "x": 49.171875,
+          "y": 369.390625,
+          "width": 670,
+          "height": 108.875
+        },
+        ".v6-hero-copy p": {
+          "x": 49.171875,
+          "y": 369.390625,
+          "width": 670,
+          "height": 30
+        },
+        ".v6-hero-copy a": {
+          "x": 49.171875,
+          "y": 423.390625,
+          "width": 216.65625,
+          "height": 54.875
+        },
+        ".human-scene": {
+          "x": 49.171875,
+          "y": 518.265625,
+          "width": 1267.65625,
+          "height": 528.1875
+        },
+        ".human-scene img": {
+          "x": 49.171875,
+          "y": 518.265625,
+          "width": 1267.65625,
+          "height": 528.1875
+        },
+        ".story-index": {
+          "x": 49.171875,
+          "y": 1074.453125,
+          "width": 1267.65625,
+          "height": 89
+        },
+        "#discover": {
+          "x": 52,
+          "y": 1163.453125,
+          "width": 1262,
+          "height": 1053.765625
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1366,
+          "height": 1163.453125
+        }
+      },
+      "after": {
+        ".nav-row": {
+          "x": 187.828125,
+          "y": 12.28125,
+          "width": 990.34375,
+          "height": 81.9375
+        },
+        "#hero-heading": {
+          "x": 49.171875,
+          "y": 135.21875,
+          "width": 1267.65625,
+          "height": 165.28125
+        },
+        ".headline-line": {
+          "x": 547.171875,
+          "y": 135.21875,
+          "width": 271.65625,
+          "height": 82.640625
+        },
+        ".headline-line:last-child": {
+          "x": 411.484375,
+          "y": 217.859375,
+          "width": 543.03125,
+          "height": 82.640625
+        },
+        ".v6-hero-copy": {
+          "x": 348,
+          "y": 332.5,
+          "width": 670,
+          "height": 108.875
+        },
+        ".v6-hero-copy p": {
+          "x": 348,
+          "y": 332.5,
+          "width": 670,
+          "height": 30
+        },
+        ".v6-hero-copy a": {
+          "x": 574.671875,
+          "y": 386.5,
+          "width": 216.65625,
+          "height": 54.875
+        },
+        ".human-scene": {
+          "x": 49.171875,
+          "y": 481.375,
+          "width": 1267.65625,
+          "height": 528.1875
+        },
+        ".human-scene img": {
+          "x": 49.171875,
+          "y": 481.375,
+          "width": 1267.65625,
+          "height": 528.1875
+        },
+        ".story-index": {
+          "x": 49.171875,
+          "y": 1037.5625,
+          "width": 1267.65625,
+          "height": 89
+        },
+        "#discover": {
+          "x": 52,
+          "y": 1126.5625,
+          "width": 1262,
+          "height": 1053.765625
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1366,
+          "height": 1126.5625
+        }
+      },
+      "movement": {
+        ".nav-row": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#hero-heading": {
+          "dx": 0,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        ".headline-line": {
+          "dx": 498,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        ".headline-line:last-child": {
+          "dx": 362.3125,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        ".v6-hero-copy": {
+          "dx": 298.828125,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        ".v6-hero-copy p": {
+          "dx": 298.828125,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        ".v6-hero-copy a": {
+          "dx": 525.5,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        ".human-scene": {
+          "dx": 0,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        ".human-scene img": {
+          "dx": 0,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        ".story-index": {
+          "dx": 0,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        "#discover": {
+          "dx": 0,
+          "dy": -36.890625,
+          "dh": 0
+        },
+        ".v6-hero": {
+          "dx": 0,
+          "dy": 0,
+          "dh": -36.890625
+        }
+      }
+    },
+    {
+      "name": "laptop-1440",
+      "width": 1440,
+      "height": 900,
+      "elementCount": 244,
+      "textLinksStylesUnchanged": true,
+      "overflow": false,
+      "fonts": [
+        true,
+        true
+      ],
+      "brokenImages": [],
+      "errors": [],
+      "failed": [],
+      "keyboard": "Actual Tab booking reach/visible focus/leave; task ArrowDown/Home; mobile menu Enter/Escape passed",
+      "before": {
+        ".nav-row": {
+          "x": 198,
+          "y": 12.953125,
+          "width": 1044,
+          "height": 85.78125
+        },
+        "#hero-heading": {
+          "x": 51.828125,
+          "y": 181.4375,
+          "width": 1336.34375,
+          "height": 171.0625
+        },
+        ".headline-line": {
+          "x": 51.828125,
+          "y": 181.4375,
+          "width": 281.203125,
+          "height": 85.53125
+        },
+        ".headline-line:last-child": {
+          "x": 51.828125,
+          "y": 266.96875,
+          "width": 562.125,
+          "height": 85.53125
+        },
+        ".v6-hero-copy": {
+          "x": 51.828125,
+          "y": 384.5,
+          "width": 670,
+          "height": 110.875
+        },
+        ".v6-hero-copy p": {
+          "x": 51.828125,
+          "y": 384.5,
+          "width": 670,
+          "height": 30
+        },
+        ".v6-hero-copy a": {
+          "x": 51.828125,
+          "y": 438.5,
+          "width": 219.3125,
+          "height": 56.875
+        },
+        ".human-scene": {
+          "x": 51.828125,
+          "y": 535.375,
+          "width": 1336.34375,
+          "height": 556.796875
+        },
+        ".human-scene img": {
+          "x": 51.828125,
+          "y": 535.375,
+          "width": 1336.34375,
+          "height": 556.796875
+        },
+        ".story-index": {
+          "x": 51.828125,
+          "y": 1120.171875,
+          "width": 1336.34375,
+          "height": 89
+        },
+        "#discover": {
+          "x": 52,
+          "y": 1209.171875,
+          "width": 1336,
+          "height": 1060.390625
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1209.171875
+        }
+      },
+      "after": {
+        ".nav-row": {
+          "x": 198,
+          "y": 12.953125,
+          "width": 1044,
+          "height": 85.78125
+        },
+        "#hero-heading": {
+          "x": 51.828125,
+          "y": 142.546875,
+          "width": 1336.34375,
+          "height": 171.0625
+        },
+        ".headline-line": {
+          "x": 579.390625,
+          "y": 142.546875,
+          "width": 281.203125,
+          "height": 85.53125
+        },
+        ".headline-line:last-child": {
+          "x": 438.9375,
+          "y": 228.078125,
+          "width": 562.125,
+          "height": 85.53125
+        },
+        ".v6-hero-copy": {
+          "x": 385,
+          "y": 345.609375,
+          "width": 670,
+          "height": 110.875
+        },
+        ".v6-hero-copy p": {
+          "x": 385,
+          "y": 345.609375,
+          "width": 670,
+          "height": 30
+        },
+        ".v6-hero-copy a": {
+          "x": 610.34375,
+          "y": 399.609375,
+          "width": 219.3125,
+          "height": 56.875
+        },
+        ".human-scene": {
+          "x": 51.828125,
+          "y": 496.484375,
+          "width": 1336.34375,
+          "height": 556.796875
+        },
+        ".human-scene img": {
+          "x": 51.828125,
+          "y": 496.484375,
+          "width": 1336.34375,
+          "height": 556.796875
+        },
+        ".story-index": {
+          "x": 51.828125,
+          "y": 1081.28125,
+          "width": 1336.34375,
+          "height": 89
+        },
+        "#discover": {
+          "x": 52,
+          "y": 1170.28125,
+          "width": 1336,
+          "height": 1060.390625
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1170.28125
+        }
+      },
+      "movement": {
+        ".nav-row": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#hero-heading": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".headline-line": {
+          "dx": 527.5625,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".headline-line:last-child": {
+          "dx": 387.109375,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".v6-hero-copy": {
+          "dx": 333.171875,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".v6-hero-copy p": {
+          "dx": 333.171875,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".v6-hero-copy a": {
+          "dx": 558.515625,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".human-scene": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".human-scene img": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".story-index": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        "#discover": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".v6-hero": {
+          "dx": 0,
+          "dy": 0,
+          "dh": -38.890625
+        }
+      }
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "elementCount": 244,
+      "textLinksStylesUnchanged": true,
+      "overflow": false,
+      "fonts": [
+        true,
+        true
+      ],
+      "brokenImages": [],
+      "errors": [],
+      "failed": [],
+      "keyboard": "Actual Tab booking reach/visible focus/leave; task ArrowDown/Home; mobile menu Enter/Escape passed",
+      "before": {
+        ".nav-row": {
+          "x": 198,
+          "y": 12.953125,
+          "width": 1044,
+          "height": 85.78125
+        },
+        "#hero-heading": {
+          "x": 51.828125,
+          "y": 181.4375,
+          "width": 1336.34375,
+          "height": 171.0625
+        },
+        ".headline-line": {
+          "x": 51.828125,
+          "y": 181.4375,
+          "width": 281.203125,
+          "height": 85.53125
+        },
+        ".headline-line:last-child": {
+          "x": 51.828125,
+          "y": 266.96875,
+          "width": 562.125,
+          "height": 85.53125
+        },
+        ".v6-hero-copy": {
+          "x": 51.828125,
+          "y": 384.5,
+          "width": 670,
+          "height": 110.875
+        },
+        ".v6-hero-copy p": {
+          "x": 51.828125,
+          "y": 384.5,
+          "width": 670,
+          "height": 30
+        },
+        ".v6-hero-copy a": {
+          "x": 51.828125,
+          "y": 438.5,
+          "width": 219.3125,
+          "height": 56.875
+        },
+        ".human-scene": {
+          "x": 51.828125,
+          "y": 535.375,
+          "width": 1336.34375,
+          "height": 556.796875
+        },
+        ".human-scene img": {
+          "x": 51.828125,
+          "y": 535.375,
+          "width": 1336.34375,
+          "height": 556.796875
+        },
+        ".story-index": {
+          "x": 51.828125,
+          "y": 1120.171875,
+          "width": 1336.34375,
+          "height": 89
+        },
+        "#discover": {
+          "x": 52,
+          "y": 1209.171875,
+          "width": 1336,
+          "height": 1060.390625
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1209.171875
+        }
+      },
+      "after": {
+        ".nav-row": {
+          "x": 198,
+          "y": 12.953125,
+          "width": 1044,
+          "height": 85.78125
+        },
+        "#hero-heading": {
+          "x": 51.828125,
+          "y": 142.546875,
+          "width": 1336.34375,
+          "height": 171.0625
+        },
+        ".headline-line": {
+          "x": 579.390625,
+          "y": 142.546875,
+          "width": 281.203125,
+          "height": 85.53125
+        },
+        ".headline-line:last-child": {
+          "x": 438.9375,
+          "y": 228.078125,
+          "width": 562.125,
+          "height": 85.53125
+        },
+        ".v6-hero-copy": {
+          "x": 385,
+          "y": 345.609375,
+          "width": 670,
+          "height": 110.875
+        },
+        ".v6-hero-copy p": {
+          "x": 385,
+          "y": 345.609375,
+          "width": 670,
+          "height": 30
+        },
+        ".v6-hero-copy a": {
+          "x": 610.34375,
+          "y": 399.609375,
+          "width": 219.3125,
+          "height": 56.875
+        },
+        ".human-scene": {
+          "x": 51.828125,
+          "y": 496.484375,
+          "width": 1336.34375,
+          "height": 556.796875
+        },
+        ".human-scene img": {
+          "x": 51.828125,
+          "y": 496.484375,
+          "width": 1336.34375,
+          "height": 556.796875
+        },
+        ".story-index": {
+          "x": 51.828125,
+          "y": 1081.28125,
+          "width": 1336.34375,
+          "height": 89
+        },
+        "#discover": {
+          "x": 52,
+          "y": 1170.28125,
+          "width": 1336,
+          "height": 1060.390625
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1170.28125
+        }
+      },
+      "movement": {
+        ".nav-row": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#hero-heading": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".headline-line": {
+          "dx": 527.5625,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".headline-line:last-child": {
+          "dx": 387.109375,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".v6-hero-copy": {
+          "dx": 333.171875,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".v6-hero-copy p": {
+          "dx": 333.171875,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".v6-hero-copy a": {
+          "dx": 558.515625,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".human-scene": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".human-scene img": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".story-index": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        "#discover": {
+          "dx": 0,
+          "dy": -38.890625,
+          "dh": 0
+        },
+        ".v6-hero": {
+          "dx": 0,
+          "dy": 0,
+          "dh": -38.890625
+        }
+      }
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "elementCount": 244,
+      "textLinksStylesUnchanged": true,
+      "overflow": false,
+      "fonts": [
+        true,
+        true
+      ],
+      "brokenImages": [],
+      "errors": [],
+      "failed": [],
+      "keyboard": "Actual Tab booking reach/visible focus/leave; task ArrowDown/Home; mobile menu Enter/Escape passed",
+      "before": {
+        ".nav-row": {
+          "x": 66.90625,
+          "y": 8,
+          "width": 256.1875,
+          "height": 64
+        },
+        "#hero-heading": {
+          "x": 28,
+          "y": 152,
+          "width": 334,
+          "height": 96
+        },
+        ".headline-line": {
+          "x": 28,
+          "y": 152,
+          "width": 334,
+          "height": 48
+        },
+        ".headline-line:last-child": {
+          "x": 28,
+          "y": 200,
+          "width": 334,
+          "height": 48
+        },
+        ".v6-hero-copy": {
+          "x": 28,
+          "y": 276,
+          "width": 334,
+          "height": 129.1875
+        },
+        ".v6-hero-copy p": {
+          "x": 28,
+          "y": 276,
+          "width": 334,
+          "height": 51.1875
+        },
+        ".v6-hero-copy a": {
+          "x": 28,
+          "y": 351.1875,
+          "width": 217.5,
+          "height": 54
+        },
+        ".human-scene": {
+          "x": 16,
+          "y": 433.1875,
+          "width": 358,
+          "height": 308.609375
+        },
+        ".human-scene img": {
+          "x": 16,
+          "y": 433.1875,
+          "width": 358,
+          "height": 308.609375
+        },
+        ".story-index": {
+          "x": 28,
+          "y": 761.796875,
+          "width": 334,
+          "height": 125
+        },
+        "#discover": {
+          "x": 24,
+          "y": 886.796875,
+          "width": 342,
+          "height": 1057.109375
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 886.796875
+        }
+      },
+      "after": {
+        ".nav-row": {
+          "x": 66.90625,
+          "y": 8,
+          "width": 256.1875,
+          "height": 64
+        },
+        "#hero-heading": {
+          "x": 28,
+          "y": 152,
+          "width": 334,
+          "height": 96
+        },
+        ".headline-line": {
+          "x": 28,
+          "y": 152,
+          "width": 334,
+          "height": 48
+        },
+        ".headline-line:last-child": {
+          "x": 28,
+          "y": 200,
+          "width": 334,
+          "height": 48
+        },
+        ".v6-hero-copy": {
+          "x": 28,
+          "y": 276,
+          "width": 334,
+          "height": 129.1875
+        },
+        ".v6-hero-copy p": {
+          "x": 28,
+          "y": 276,
+          "width": 334,
+          "height": 51.1875
+        },
+        ".v6-hero-copy a": {
+          "x": 86.25,
+          "y": 351.1875,
+          "width": 217.5,
+          "height": 54
+        },
+        ".human-scene": {
+          "x": 16,
+          "y": 433.1875,
+          "width": 358,
+          "height": 308.609375
+        },
+        ".human-scene img": {
+          "x": 16,
+          "y": 433.1875,
+          "width": 358,
+          "height": 308.609375
+        },
+        ".story-index": {
+          "x": 28,
+          "y": 761.796875,
+          "width": 334,
+          "height": 125
+        },
+        "#discover": {
+          "x": 24,
+          "y": 886.796875,
+          "width": 342,
+          "height": 1057.109375
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 886.796875
+        }
+      },
+      "movement": {
+        ".nav-row": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#hero-heading": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".headline-line": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".headline-line:last-child": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy p": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy a": {
+          "dx": 58.25,
+          "dy": 0,
+          "dh": 0
+        },
+        ".human-scene": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".human-scene img": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".story-index": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#discover": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        }
+      }
+    },
+    {
+      "name": "narrow",
+      "width": 320,
+      "height": 900,
+      "elementCount": 244,
+      "textLinksStylesUnchanged": true,
+      "overflow": false,
+      "fonts": [
+        true,
+        true
+      ],
+      "brokenImages": [],
+      "errors": [],
+      "failed": [],
+      "keyboard": "Actual Tab booking reach/visible focus/leave; task ArrowDown/Home; mobile menu Enter/Escape passed",
+      "before": {
+        ".nav-row": {
+          "x": 48.09375,
+          "y": 8,
+          "width": 223.8125,
+          "height": 64
+        },
+        "#hero-heading": {
+          "x": 24,
+          "y": 152,
+          "width": 272,
+          "height": 129.5625
+        },
+        ".headline-line": {
+          "x": 24,
+          "y": 152,
+          "width": 272,
+          "height": 43.1875
+        },
+        ".headline-line:last-child": {
+          "x": 24,
+          "y": 195.1875,
+          "width": 272,
+          "height": 86.375
+        },
+        ".v6-hero-copy": {
+          "x": 24,
+          "y": 309.5625,
+          "width": 272,
+          "height": 129.1875
+        },
+        ".v6-hero-copy p": {
+          "x": 24,
+          "y": 309.5625,
+          "width": 272,
+          "height": 51.1875
+        },
+        ".v6-hero-copy a": {
+          "x": 24,
+          "y": 384.75,
+          "width": 217.5,
+          "height": 54
+        },
+        ".human-scene": {
+          "x": 12,
+          "y": 466.75,
+          "width": 296,
+          "height": 255.171875
+        },
+        ".human-scene img": {
+          "x": 12,
+          "y": 466.75,
+          "width": 296,
+          "height": 255.171875
+        },
+        ".story-index": {
+          "x": 24,
+          "y": 741.921875,
+          "width": 272,
+          "height": 125
+        },
+        "#discover": {
+          "x": 20,
+          "y": 866.921875,
+          "width": 280,
+          "height": 1101.734375
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 866.921875
+        }
+      },
+      "after": {
+        ".nav-row": {
+          "x": 48.09375,
+          "y": 8,
+          "width": 223.8125,
+          "height": 64
+        },
+        "#hero-heading": {
+          "x": 24,
+          "y": 152,
+          "width": 272,
+          "height": 129.5625
+        },
+        ".headline-line": {
+          "x": 24,
+          "y": 152,
+          "width": 272,
+          "height": 43.1875
+        },
+        ".headline-line:last-child": {
+          "x": 24,
+          "y": 195.1875,
+          "width": 272,
+          "height": 86.375
+        },
+        ".v6-hero-copy": {
+          "x": 24,
+          "y": 309.5625,
+          "width": 272,
+          "height": 129.1875
+        },
+        ".v6-hero-copy p": {
+          "x": 24,
+          "y": 309.5625,
+          "width": 272,
+          "height": 51.1875
+        },
+        ".v6-hero-copy a": {
+          "x": 51.25,
+          "y": 384.75,
+          "width": 217.5,
+          "height": 54
+        },
+        ".human-scene": {
+          "x": 12,
+          "y": 466.75,
+          "width": 296,
+          "height": 255.171875
+        },
+        ".human-scene img": {
+          "x": 12,
+          "y": 466.75,
+          "width": 296,
+          "height": 255.171875
+        },
+        ".story-index": {
+          "x": 24,
+          "y": 741.921875,
+          "width": 272,
+          "height": 125
+        },
+        "#discover": {
+          "x": 20,
+          "y": 866.921875,
+          "width": 280,
+          "height": 1101.734375
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 866.921875
+        }
+      },
+      "movement": {
+        ".nav-row": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#hero-heading": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".headline-line": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".headline-line:last-child": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy p": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy a": {
+          "dx": 27.25,
+          "dy": 0,
+          "dh": 0
+        },
+        ".human-scene": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".human-scene img": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".story-index": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#discover": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        }
+      }
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "elementCount": 244,
+      "textLinksStylesUnchanged": true,
+      "overflow": false,
+      "fonts": [
+        true,
+        true
+      ],
+      "brokenImages": [],
+      "errors": [],
+      "failed": [],
+      "keyboard": "Actual Tab booking reach/visible focus/leave; task ArrowDown/Home; mobile menu Enter/Escape passed",
+      "before": {
+        ".nav-row": {
+          "x": 107.515625,
+          "y": 8,
+          "width": 552.953125,
+          "height": 64
+        },
+        "#hero-heading": {
+          "x": 24,
+          "y": 224,
+          "width": 720,
+          "height": 118.53125
+        },
+        ".headline-line": {
+          "x": 24,
+          "y": 222,
+          "width": 194.8125,
+          "height": 62
+        },
+        ".headline-line:last-child": {
+          "x": 24,
+          "y": 283.265625,
+          "width": 720,
+          "height": 59.265625
+        },
+        ".v6-hero-copy": {
+          "x": 24,
+          "y": 370.53125,
+          "width": 670,
+          "height": 105
+        },
+        ".v6-hero-copy p": {
+          "x": 24,
+          "y": 370.53125,
+          "width": 670,
+          "height": 27
+        },
+        ".v6-hero-copy a": {
+          "x": 24,
+          "y": 421.53125,
+          "width": 217.5,
+          "height": 54
+        },
+        ".human-scene": {
+          "x": 24,
+          "y": 507.53125,
+          "width": 720,
+          "height": 400
+        },
+        ".human-scene img": {
+          "x": 24,
+          "y": 507.53125,
+          "width": 720,
+          "height": 400
+        },
+        ".story-index": {
+          "x": 24,
+          "y": 935.53125,
+          "width": 720,
+          "height": 89
+        },
+        "#discover": {
+          "x": 32,
+          "y": 1024.53125,
+          "width": 704,
+          "height": 1019.6875
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024.53125
+        }
+      },
+      "after": {
+        ".nav-row": {
+          "x": 107.515625,
+          "y": 8,
+          "width": 552.953125,
+          "height": 64
+        },
+        "#hero-heading": {
+          "x": 24,
+          "y": 224,
+          "width": 720,
+          "height": 118.53125
+        },
+        ".headline-line": {
+          "x": 286.59375,
+          "y": 222,
+          "width": 194.8125,
+          "height": 62
+        },
+        ".headline-line:last-child": {
+          "x": 24,
+          "y": 283.265625,
+          "width": 720,
+          "height": 59.265625
+        },
+        ".v6-hero-copy": {
+          "x": 49,
+          "y": 370.53125,
+          "width": 670,
+          "height": 105
+        },
+        ".v6-hero-copy p": {
+          "x": 49,
+          "y": 370.53125,
+          "width": 670,
+          "height": 27
+        },
+        ".v6-hero-copy a": {
+          "x": 275.25,
+          "y": 421.53125,
+          "width": 217.5,
+          "height": 54
+        },
+        ".human-scene": {
+          "x": 24,
+          "y": 507.53125,
+          "width": 720,
+          "height": 400
+        },
+        ".human-scene img": {
+          "x": 24,
+          "y": 507.53125,
+          "width": 720,
+          "height": 400
+        },
+        ".story-index": {
+          "x": 24,
+          "y": 935.53125,
+          "width": 720,
+          "height": 89
+        },
+        "#discover": {
+          "x": 32,
+          "y": 1024.53125,
+          "width": 704,
+          "height": 1019.6875
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024.53125
+        }
+      },
+      "movement": {
+        ".nav-row": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#hero-heading": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".headline-line": {
+          "dx": 262.59375,
+          "dy": 0,
+          "dh": 0
+        },
+        ".headline-line:last-child": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy": {
+          "dx": 25,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy p": {
+          "dx": 25,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy a": {
+          "dx": 251.25,
+          "dy": 0,
+          "dh": 0
+        },
+        ".human-scene": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".human-scene img": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".story-index": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#discover": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        }
+      }
+    },
+    {
+      "name": "breakpoint-991",
+      "width": 991,
+      "height": 900,
+      "elementCount": 244,
+      "textLinksStylesUnchanged": true,
+      "overflow": false,
+      "fonts": [
+        true,
+        true
+      ],
+      "brokenImages": [],
+      "errors": [],
+      "failed": [],
+      "keyboard": "Actual Tab booking reach/visible focus/leave; task ArrowDown/Home; mobile menu Enter/Escape passed",
+      "before": {
+        ".nav-row": {
+          "x": 138.734375,
+          "y": 8,
+          "width": 713.515625,
+          "height": 64
+        },
+        "#hero-heading": {
+          "x": 24,
+          "y": 224,
+          "width": 943,
+          "height": 135.96875
+        },
+        ".headline-line": {
+          "x": 24,
+          "y": 222,
+          "width": 223.484375,
+          "height": 71
+        },
+        ".headline-line:last-child": {
+          "x": 24,
+          "y": 291.984375,
+          "width": 943,
+          "height": 67.984375
+        },
+        ".v6-hero-copy": {
+          "x": 24,
+          "y": 387.96875,
+          "width": 670,
+          "height": 105
+        },
+        ".v6-hero-copy p": {
+          "x": 24,
+          "y": 387.96875,
+          "width": 670,
+          "height": 27
+        },
+        ".v6-hero-copy a": {
+          "x": 24,
+          "y": 438.96875,
+          "width": 217.5,
+          "height": 54
+        },
+        ".human-scene": {
+          "x": 24,
+          "y": 524.96875,
+          "width": 943,
+          "height": 523.875
+        },
+        ".human-scene img": {
+          "x": 24,
+          "y": 524.96875,
+          "width": 943,
+          "height": 523.875
+        },
+        ".story-index": {
+          "x": 24,
+          "y": 1076.84375,
+          "width": 943,
+          "height": 89
+        },
+        "#discover": {
+          "x": 32,
+          "y": 1165.84375,
+          "width": 927,
+          "height": 990.890625
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 991,
+          "height": 1165.84375
+        }
+      },
+      "after": {
+        ".nav-row": {
+          "x": 138.734375,
+          "y": 8,
+          "width": 713.515625,
+          "height": 64
+        },
+        "#hero-heading": {
+          "x": 24,
+          "y": 224,
+          "width": 943,
+          "height": 135.96875
+        },
+        ".headline-line": {
+          "x": 383.75,
+          "y": 222,
+          "width": 223.484375,
+          "height": 71
+        },
+        ".headline-line:last-child": {
+          "x": 24,
+          "y": 291.984375,
+          "width": 943,
+          "height": 67.984375
+        },
+        ".v6-hero-copy": {
+          "x": 160.5,
+          "y": 387.96875,
+          "width": 670,
+          "height": 105
+        },
+        ".v6-hero-copy p": {
+          "x": 160.5,
+          "y": 387.96875,
+          "width": 670,
+          "height": 27
+        },
+        ".v6-hero-copy a": {
+          "x": 386.75,
+          "y": 438.96875,
+          "width": 217.5,
+          "height": 54
+        },
+        ".human-scene": {
+          "x": 24,
+          "y": 524.96875,
+          "width": 943,
+          "height": 523.875
+        },
+        ".human-scene img": {
+          "x": 24,
+          "y": 524.96875,
+          "width": 943,
+          "height": 523.875
+        },
+        ".story-index": {
+          "x": 24,
+          "y": 1076.84375,
+          "width": 943,
+          "height": 89
+        },
+        "#discover": {
+          "x": 32,
+          "y": 1165.84375,
+          "width": 927,
+          "height": 990.890625
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 991,
+          "height": 1165.84375
+        }
+      },
+      "movement": {
+        ".nav-row": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#hero-heading": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".headline-line": {
+          "dx": 359.75,
+          "dy": 0,
+          "dh": 0
+        },
+        ".headline-line:last-child": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy": {
+          "dx": 136.5,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy p": {
+          "dx": 136.5,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero-copy a": {
+          "dx": 362.75,
+          "dy": 0,
+          "dh": 0
+        },
+        ".human-scene": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".human-scene img": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".story-index": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#discover": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        ".v6-hero": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        }
+      }
+    },
+    {
+      "name": "breakpoint-992",
+      "width": 992,
+      "height": 900,
+      "elementCount": 244,
+      "textLinksStylesUnchanged": true,
+      "overflow": false,
+      "fonts": [
+        true,
+        true
+      ],
+      "brokenImages": [],
+      "errors": [],
+      "failed": [],
+      "keyboard": "Actual Tab booking reach/visible focus/leave; task ArrowDown/Home; mobile menu Enter/Escape passed",
+      "before": {
+        ".nav-row": {
+          "x": 49.59375,
+          "y": 8.921875,
+          "width": 892.796875,
+          "height": 73.1875
+        },
+        "#hero-heading": {
+          "x": 35.703125,
+          "y": 124.984375,
+          "width": 920.59375,
+          "height": 136.03125
+        },
+        ".headline-line": {
+          "x": 35.703125,
+          "y": 124.984375,
+          "width": 223.609375,
+          "height": 68.015625
+        },
+        ".headline-line:last-child": {
+          "x": 35.703125,
+          "y": 193,
+          "width": 446.984375,
+          "height": 68.015625
+        },
+        ".v6-hero-copy": {
+          "x": 35.703125,
+          "y": 293.015625,
+          "width": 670,
+          "height": 98.78125
+        },
+        ".v6-hero-copy p": {
+          "x": 35.703125,
+          "y": 293.015625,
+          "width": 670,
+          "height": 30
+        },
+        ".v6-hero-copy a": {
+          "x": 35.703125,
+          "y": 347.015625,
+          "width": 203.1875,
+          "height": 44.78125
+        },
+        ".human-scene": {
+          "x": 35.703125,
+          "y": 431.796875,
+          "width": 920.59375,
+          "height": 383.578125
+        },
+        ".human-scene img": {
+          "x": 35.703125,
+          "y": 431.796875,
+          "width": 920.59375,
+          "height": 383.578125
+        },
+        ".story-index": {
+          "x": 35.703125,
+          "y": 843.375,
+          "width": 920.59375,
+          "height": 89
+        },
+        "#discover": {
+          "x": 52,
+          "y": 932.375,
+          "width": 888,
+          "height": 1020.984375
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 992,
+          "height": 932.375
+        }
+      },
+      "after": {
+        ".nav-row": {
+          "x": 49.59375,
+          "y": 8.921875,
+          "width": 892.796875,
+          "height": 73.1875
+        },
+        "#hero-heading": {
+          "x": 35.703125,
+          "y": 98.203125,
+          "width": 920.59375,
+          "height": 136.03125
+        },
+        ".headline-line": {
+          "x": 384.1875,
+          "y": 98.203125,
+          "width": 223.609375,
+          "height": 68.015625
+        },
+        ".headline-line:last-child": {
+          "x": 272.5,
+          "y": 166.21875,
+          "width": 446.984375,
+          "height": 68.015625
+        },
+        ".v6-hero-copy": {
+          "x": 161,
+          "y": 266.234375,
+          "width": 670,
+          "height": 98.78125
+        },
+        ".v6-hero-copy p": {
+          "x": 161,
+          "y": 266.234375,
+          "width": 670,
+          "height": 30
+        },
+        ".v6-hero-copy a": {
+          "x": 394.40625,
+          "y": 320.234375,
+          "width": 203.1875,
+          "height": 44.78125
+        },
+        ".human-scene": {
+          "x": 35.703125,
+          "y": 405.015625,
+          "width": 920.59375,
+          "height": 383.578125
+        },
+        ".human-scene img": {
+          "x": 35.703125,
+          "y": 405.015625,
+          "width": 920.59375,
+          "height": 383.578125
+        },
+        ".story-index": {
+          "x": 35.703125,
+          "y": 816.59375,
+          "width": 920.59375,
+          "height": 89
+        },
+        "#discover": {
+          "x": 52,
+          "y": 905.59375,
+          "width": 888,
+          "height": 1020.984375
+        },
+        ".v6-hero": {
+          "x": 0,
+          "y": 0,
+          "width": 992,
+          "height": 905.59375
+        }
+      },
+      "movement": {
+        ".nav-row": {
+          "dx": 0,
+          "dy": 0,
+          "dh": 0
+        },
+        "#hero-heading": {
+          "dx": 0,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        ".headline-line": {
+          "dx": 348.484375,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        ".headline-line:last-child": {
+          "dx": 236.796875,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        ".v6-hero-copy": {
+          "dx": 125.296875,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        ".v6-hero-copy p": {
+          "dx": 125.296875,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        ".v6-hero-copy a": {
+          "dx": 358.703125,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        ".human-scene": {
+          "dx": 0,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        ".human-scene img": {
+          "dx": 0,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        ".story-index": {
+          "dx": 0,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        "#discover": {
+          "dx": 0,
+          "dy": -26.78125,
+          "dh": 0
+        },
+        ".v6-hero": {
+          "dx": 0,
+          "dy": 0,
+          "dh": -26.78125
+        }
+      }
+    }
+  ]
+}
