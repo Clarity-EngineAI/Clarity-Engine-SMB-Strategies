@@ -1,3 +1,11 @@
+# Clarity Engine Discover application saving | 22 October 2026
+
+CE-S215-DISCOVERAPPLY-20261022-d8b3. Neutral result/checks/handover/current additions only under D-SAVE-130-3f82. Exact scope/proof `01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Owned exclusive lock/sole writer, isolated codex/homepage-discover-apply-20261022-d8b3 from S214 final 4d6fd70a0fcf7ec5901fbc926a507e63f1813400. One content plus one receipt commit; private draft PR, no merge.
+
+Dated local-only remainder: edited site and all runtime/fonts/artwork/assets, screenshots/helpers/before/restore, full historical shared records and private/client/uncertain-rights/unrelated backlog. No complete backup; private recovery unresolved. Same-day named-group restore applies; full external-connection inventory unverified, no expansion.
+
+## Preserved earlier records
+
 # Clarity Engine Discover preview saving | 21 October 2026
 
 CE-S214-DISCOVER-20261021-c4e8: preview/checks complete; decision pending; application held. Exact group/result `01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/INCLUSION.json`, SAVE_RECEIPT.md, REMOTE_VERIFICATION.json. Standing D-SAVE-130-3f82; sole writer/owned exclusive lock; isolated codex/homepage-discover-preview-20261021-c4e8 from S213 final c38de595ab437a45b524f2cc3625bb8b2b40a387. One content plus one receipt commit, private draft PR, no merge/publication.
