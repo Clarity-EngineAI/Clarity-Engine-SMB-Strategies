@@ -151,3 +151,8 @@ Task CE-S210-HEADLINE-20261021-d5f1; preview COMPLETE / decision PENDING. Manife
 ## 211-e3c7 | 21 October 2026 | Shorter headline applied
 
 Task CE-S211-HEADLINEAPPLY-20261021-e3c7; COMPLETE. Manifest v3.29; context v2.26. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-211-e3c7_HEADLINE_APPLIED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-211-e3c7_NEXT_HOMEPAGE_REVIEW.md`. Copy: Clarity Engine homepage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 212-f6a8 | 21 October 2026 | Opening paragraph preview
+
+Task CE-S212-INTRO-20261021-f6a8; preview COMPLETE / decision PENDING. Manifest v3.30; context v2.27. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-212-f6a8_OPENING_PARAGRAPH_PREVIEW.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-212-f6a8_OPENING_PARAGRAPH_DECISION.md`. Copy: Clarity Engine opening paragraph decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
