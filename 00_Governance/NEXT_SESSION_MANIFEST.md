@@ -161,3 +161,8 @@ Task CE-S212-INTRO-20261021-f6a8; preview COMPLETE / decision PENDING. Manifest 
 ## 213-a9f2 | 21 October 2026 | Paragraph applied and site continuation
 
 Task CE-S213-INTROAPPLY-20261021-a9f2; implementation and prompt COMPLETE. Manifest v3.31; context v2.28. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-213-a9f2_PARAGRAPH_APPLIED_SITE_CONTINUATION.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-213-a9f2_SITE_COPY_REFINEMENT.md`. Copy: Clarity Engine site copy refinement: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 214-c4e8 | 21 October 2026 | Discover copy decision
+
+CE-S214-DISCOVER-20261021-c4e8: preview/checks COMPLETE; wording PENDING; application HELD. Manifest v3.32; context v2.29. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-21-214-c4e8_DISCOVER_COPY_PREVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-21-214-c4e8_DISCOVER_COPY_DECISION.md`. Copy: Clarity Engine Discover copy decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

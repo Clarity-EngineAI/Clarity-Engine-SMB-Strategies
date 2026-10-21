@@ -1,0 +1,642 @@
+{
+  "date_nz": "2026-10-21",
+  "method": "Separate exact before/after preview files, same existing assets; existing Chrome, default security, local HTTP only. Actual Tab and task ArrowDown/Home. Original and working runtime unchanged. Every non-paragraph element compared for styles, own dimensions and recorded vertical flow.",
+  "checks": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "introHeightDelta": 0,
+      "unchangedOtherElementCount": 243,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "verticalChanges": [],
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "intro": {
+          "text": "We start with your people, tools and information to protect. Then agree one useful task, the scope and the quote.",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "17px",
+            "fontWeight": "400",
+            "lineHeight": "27.2px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "14px 0px 0px",
+            "color": "rgb(103, 99, 103)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(103, 99, 103)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 52,
+            "y": 1552.5625,
+            "width": 640,
+            "height": 54.375
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "19.44px 25.92px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 51.828125,
+            "y": 438.5,
+            "width": 219.3125,
+            "height": 56.875
+          }
+        },
+        "height": 5911,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "intro": {
+          "text": "We start with your people, tools and information to protect. Then we agree on one useful task, what’s included and a quote.",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "17px",
+            "fontWeight": "400",
+            "lineHeight": "27.2px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "14px 0px 0px",
+            "color": "rgb(103, 99, 103)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(103, 99, 103)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 52,
+            "y": 1552.5625,
+            "width": 640,
+            "height": 54.375
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "19.44px 25.92px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 51.828125,
+            "y": 438.5,
+            "width": 219.3125,
+            "height": 56.875
+          }
+        },
+        "height": 5911,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "introHeightDelta": 0,
+      "unchangedOtherElementCount": 243,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "verticalChanges": [],
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "intro": {
+          "text": "We start with your people, tools and information to protect. Then agree one useful task, the scope and the quote.",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "25.6px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "14px 0px 0px",
+            "color": "rgb(103, 99, 103)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(103, 99, 103)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 1171.390625,
+            "width": 342,
+            "height": 76.78125
+          },
+          "lineCount": 3
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 28,
+            "y": 351.1875,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5820,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "intro": {
+          "text": "We start with your people, tools and information to protect. Then we agree on one useful task, what’s included and a quote.",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "25.6px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "14px 0px 0px",
+            "color": "rgb(103, 99, 103)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(103, 99, 103)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 1171.390625,
+            "width": 342,
+            "height": 76.78125
+          },
+          "lineCount": 3
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 28,
+            "y": 351.1875,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5820,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "narrow",
+      "width": 320,
+      "height": 900,
+      "introHeightDelta": 0,
+      "unchangedOtherElementCount": 243,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "verticalChanges": [],
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "intro": {
+          "text": "We start with your people, tools and information to protect. Then agree one useful task, the scope and the quote.",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "25.6px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "14px 0px 0px",
+            "color": "rgb(103, 99, 103)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(103, 99, 103)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 20,
+            "y": 1142.546875,
+            "width": 280,
+            "height": 102.375
+          },
+          "lineCount": 4
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 384.75,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 6139,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "intro": {
+          "text": "We start with your people, tools and information to protect. Then we agree on one useful task, what’s included and a quote.",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "25.6px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "14px 0px 0px",
+            "color": "rgb(103, 99, 103)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(103, 99, 103)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 20,
+            "y": 1142.546875,
+            "width": 280,
+            "height": 102.375
+          },
+          "lineCount": 4
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 384.75,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 6139,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "introHeightDelta": 0,
+      "unchangedOtherElementCount": 243,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "verticalChanges": [],
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "intro": {
+          "text": "We start with your people, tools and information to protect. Then agree one useful task, the scope and the quote.",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "17px",
+            "fontWeight": "400",
+            "lineHeight": "27.2px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "14px 0px 0px",
+            "color": "rgb(103, 99, 103)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(103, 99, 103)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 32,
+            "y": 1322.421875,
+            "width": 640,
+            "height": 54.375
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 421.53125,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5470,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "intro": {
+          "text": "We start with your people, tools and information to protect. Then we agree on one useful task, what’s included and a quote.",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "17px",
+            "fontWeight": "400",
+            "lineHeight": "27.2px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "14px 0px 0px",
+            "color": "rgb(103, 99, 103)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(103, 99, 103)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 32,
+            "y": 1322.421875,
+            "width": 640,
+            "height": 54.375
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 421.53125,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5470,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    }
+  ]
+}
