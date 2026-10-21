@@ -93,3 +93,15 @@ Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-203-a7c4_BRAND_CHOICE
 Snippet: Clarity Engine brand direction choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Next: Brad answers purpose/audience/preferences and selects/corrects one direction and the element list. Exact guide acceptance and website application separate. Model gpt-6.1-sol; reasoning high. Reason: Reconcile Brad's brand choices and preserve existing decisions before defining the sample scope.
+
+
+## CE-S204-TYPEUI-20261021-b6f2 | 21 October 2026 | v8.1 website continuation
+
+Status: local copy, package and checks COMPLETE; Review; Brad review PENDING. Manifest v3.22; context v2.19.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-204-b6f2_WEBSITE_TYPEUI.md`.
+Prompt: `00_Governance/Sessions/Prompts/2026-10-21-204-b6f2_WEBSITE_CONTINUATION_REVIEW.md`.
+Snippet: Clarity Engine v8.1 continuation review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad reviews preserved appearance/completeness and clear import steps. Upload, installation, publication and master-standard adoption remain separate gates.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review design fidelity and the TypeUI import/publication boundary before any external use.
