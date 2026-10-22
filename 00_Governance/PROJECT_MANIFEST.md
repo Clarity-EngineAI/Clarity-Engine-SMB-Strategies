@@ -1,5 +1,29 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current client custom instructions continuation
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.47 REVIEW; context v2.44. CE-S229-INSTRUCTION-QA-20261023-c6d2: initial walkthrough and Q&A recorded; conversation INCOMPLETE; continuation handover prepared at Brad's request. Client starting point covers ChatGPT, Claude, Gemini, Grok and Copilot, initially ChatGPT/Claude. Brad's own preferences stay separate. Interim lists v0.2 Review, not accepted exact instructions or complete coverage.
+
+Confirmed: wrap-up worth-keeping list and confirmation before saving; business facts/decisions/working preferences/reusable methods; sensitive information only with explicit permission; client-owned current record/location at setup; 100-word ordinary replies with request/accuracy/document exceptions; neutral /pros-cons, recommendation only when asked; automatic snapshot after completed outputs/substantial review stages, not routine questions; TLDR on demand; simplest reusable aid first, new skill only with clear value, ask before creating it.
+
+One next action: assistant asks the unanswered context-fallback question and waits: when reliable usage is unavailable, suggest a fresh chat at a sensible stopping point once conversation becomes long/mixed, with a short continuation prompt? Do not redo the initial walkthrough or settled questions. Snapshot fields/TLDR shape/budget, warning threshold and final coverage remain open or proposed. The 200,000-token example was not accepted. No hidden usage counts invented.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_QA.md`. Current state/answers/evidence: `00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/REVIEW_STATUS.md`, ANSWER_RECORD.md, CROSS_PLATFORM_CAPABILITIES.md and CHECKS.json. Interim two lists: `05_Instruction_Generators/Review/CE-S229-ATTRIBUTES-20261023-c6d2/INSTRUCTION_ATTRIBUTES_v0.2_Review.txt`. Copy: Clarity Engine client custom instructions continuation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Corrected earlier quick endorsement: no compulsory index-first structure or unsupported 300/800-word limits. Current recommendation is a small business brief/current sources, selective retrieval and optional index; manual saving/supplying current material is the portable fallback. Native memory/source reuse/Pages/licensing vary. Documentation review only; no account, retrieval/save, token-savings or participant trial. Originals and all prior gates retained; S221/S226 acceptance, S220 correction, S219 and brand/teaching/task/voice/recovery/client-release gates remain. Website paused; competency test parked; training catalogue unchanged. No account/settings changes, client information, connections, automation, skill build, agents or live practice.
+
+D-SAVE-130-3f82: sole root saver/shared writer, owned lock, isolated codex/client-instruction-qa-20261023-c6d2 from verified S228 final 997d466f18ea2f6965e1618dfe3f0245849bef79. Reviewed neutral notes/proposals/handovers and bounded shared route/guide additions only; actual results in session SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. One content plus record commit/private draft PR, no merge. Full mixed histories, before/helpers/restore, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped save is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Finish remaining instruction choices, reconcile confirmed requirements with product limits and prepare two accurate proposed lists for review.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current custom instructions gap-filling conversation
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.46 REVIEW; context v2.43. CE-S228-INSTRUCTION-QA-20261023-a7f3: prompt/handoff preparation COMPLETE; next-session Q&A READY. Brad says current overall/project lists have useful content but gaps. He requests an existing-content walkthrough followed by Q&A next session. No missing preference named or exact content accepted.

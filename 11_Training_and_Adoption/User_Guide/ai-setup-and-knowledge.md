@@ -36,6 +36,8 @@ This helps Brad prepare a setup with the business owner. You need the discovery 
 
 ## Prepare general instructions and focused project context
 
+For the current requirements conversation, use the [continuation prompt](../../00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md) and [recorded choices](../../00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/REVIEW_STATUS.md). The [interim overall/project lists](../../05_Instruction_Generators/Review/CE-S229-ATTRIBUTES-20261023-c6d2/INSTRUCTION_ATTRIBUTES_v0.2_Review.txt) keep client choices separate from Brad's. Continue one question at a time; no account application or live practice follows from these notes.
+
 1. Reuse the business, experience, people, accounts and protected-information answers. Ask which topic the project needs and who may read its context. “I don't know yet” means clarify before copying.
 2. Review the [general instruction baseline](../../05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt). Keep useful shared rules; tailor language, units, tone and responsibilities. Keep private case details and temporary tasks out of account-wide instructions.
 3. Review the [topic-context prompt](../../04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt). It prepares a short brief from only the named permitted sources. It must say what it could actually read; recalled fragments are not a complete memory export.

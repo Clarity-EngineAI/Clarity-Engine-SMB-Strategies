@@ -4,19 +4,17 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-Website work remains paused. The next session will review what is already in the overall and project instruction lists, then fill the gaps through questions and answers with Brad.
+Continue the client custom instruction conversation. Your answers so far are recorded; your own preferences stay separate from the client starting point. Website work remains paused.
 
-- **Do this:** Start a new chat with the [prepared prompt](../../00_Governance/Sessions/Prompts/2026-10-23-228-a7f3_CUSTOM_INSTRUCTIONS_QA.md) or [short starter](../../00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/START_NEXT_SESSION.txt).
-- **Check this:** The assistant first explains the current lists briefly, reuses your known preferences, then asks one focused question and waits. Unclear choices stay open.
-- **Expected result:** Updated proposed overall/project attribute lists and any remaining questions for your review. This does not apply instructions to an account or approve a master standard.
+- **Do this:** Start a new chat with the [continuation prompt](../../00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md) or [short starter](../../00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/START_NEXT_SESSION.txt).
+- **Check this:** The assistant starts with the unanswered long-chat/context question, asks one focused question and waits. It reuses settled answers without repeating the initial walkthrough.
+- **Expected result:** Finish the [two proposed instruction lists](../../05_Instruction_Generators/Review/CE-S229-ATTRIBUTES-20261023-c6d2/INSTRUCTION_ATTRIBUTES_v0.2_Review.txt) and remaining questions for your review. No account changes, automation, skill creation or live practice.
 
-The [training list](../../11_Training_and_Adoption/TRAINING_ELEMENTS.md) and [current attribute lists](../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt) remain unchanged. The [equipment-care workbook/text example](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md) still needs its separate acceptance decision. Existing Word-copy/reader limits remain.
+The [short current-state record](../../00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/REVIEW_STATUS.md) separates confirmed answers from proposals. The five-tool capability notes are documentation-based; native saving/retrieval has not been tried. Ordinary client replies have a 100-word default, /pros-cons stays neutral and snapshots follow completed outputs or substantial review stages. Exact final wording and complete coverage still need review.
 
-The [form-to-delivery assessment](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/ASSESSMENT.md) explains working features and missing service pieces. Its [download-permission correction scope](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md) still needs separate approval before repair.
+The [training list](../../11_Training_and_Adoption/TRAINING_ELEMENTS.md), [original attribute lists](../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt) and [equipment-care example](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md) are preserved. The example needs its own acceptance decision. S221 templates, S220 correction, S219 plan/roadmap and brand/teaching/task/voice/recovery/client-release checks remain separate.
 
-The earlier [manual setup/learning plan](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/SETUP_AND_LEARNING_PLAN.html) and [roadmap](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/ROADMAP.html) remain available for their separate content decision. They do not show that the form generates those documents. Keep real-client handling, recovery and learning checks in place.
-
-Use [the current handover](../../00_Governance/NEXT_SESSION.md) to start the next chat. Its full prompt and task register preserve the wider service work and approval limits.
+Use [the current handover](../../00_Governance/NEXT_SESSION.md) to continue. Reviewing a template does not permit applying it to an account.
 
 [Back to main menu](../../USER_GUIDE.md)
 

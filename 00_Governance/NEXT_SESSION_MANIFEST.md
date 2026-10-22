@@ -285,3 +285,5 @@ Handoff COMPLETE; next-session Q&A READY. Manifest v3.46/context v2.43. Prompt `
 Next: assistant reviews existing attributes then asks Brad one question at a time. No current interview, answers or acceptance inferred. Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Compare existing instructions, uncover missing choices through a focused conversation and preserve separate approval boundaries.
+
+| CE-R229-c6d2 | 2026-10-23 | CE-S229 client instruction Q&A incomplete; resume unanswered context fallback | `00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_QA.md` | Clarity Engine client custom instructions continuation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
