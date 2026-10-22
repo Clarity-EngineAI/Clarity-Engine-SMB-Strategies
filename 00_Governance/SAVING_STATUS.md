@@ -1,3 +1,11 @@
+# Clarity Engine instruction-mapping exploration saving | 22 October 2026
+
+CE-S224-INSTRUCTIONMAP-20261022-f2d7. D-SAVE-130-3f82 covers original neutral recommendation/map/example/checks and matching handovers/current shared additions only. Sole root writer, exclusive owned lock, isolated codex/instruction-map-review-20261022-f2d7 branch/index from verified S223 tip. Actual result in `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json when verified. One content plus one receipt commit; no merge.
+
+Dated local-only remainder: full mixed local shared histories, protected before/restore/helpers, private/client/memory data, runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog. Scoped save is not complete backup; independent recovery unresolved. No automation/model/account run or new skill. Same-session fresh network restore tests only this eligible group.
+
+## Preserved earlier saving records
+
 # Clarity Engine instruction-flow handover saving | 22 October 2026
 
 CE-S223-INSTRUCTIONFLOW-20261022-a6e9. Handover complete; next exploration only, no instruction acceptance/build or client account action. D-SAVE-130-3f82: explicit neutral scope/prompt/checkpoint/checks and current shared additions, plus bounded guide/menu priority updates. One root saver with owned lock and isolated codex/instruction-flow-handover-20261022-a6e9 worktree/index from verified S222 record af2498654890a7dbe37d9f85a2577a27e954a77f. One content plus final receipt commit; no merge. Actual scope/results in session INCLUSION.json, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json.

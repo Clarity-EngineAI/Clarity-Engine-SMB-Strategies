@@ -4,11 +4,11 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-Website work remains paused. The next task is to explore how topic-by-topic memory extracts and shared rules could fill selected client AI instructions, then include the actual instruction text in the client onboarding guide.
+Website work remains paused. Instruction mapping and the neutral guide example are ready for Brad's review.
 
-- **Do this:** The assistant checks existing templates and the client-guide route, maps which information belongs in each instruction area, and recommends a simple method with a neutral example.
-- **Check this:** Can each proposed instruction be traced to permitted information? Are missing answers visible? Is the guide clear about what to check and where each instruction belongs?
-- **Expected result:** Brad reviews the proposed method and guide section before a practice run or build. The [two existing templates](../../00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/REVIEW.md) remain available for wording review. Client memory, uploads, account changes and master-standard acceptance remain separate decisions.
+- **Do this:** Read the [recommendation](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md) and [instruction-page example](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/NEUTRAL_GUIDE_SECTION_Review.md).
+- **Check this:** Are general preferences separate from topic rules and changing business facts? Are the owner questions clear? Is checking and updating the text realistic?
+- **Expected result:** Brad agrees or changes the proposed scope: one local manually assembled editable Word guide specimen with matching text blocks, using the existing workbook organisation and neutral equipment-care case. No automation, live model/memory/account practice or client information. Approval of this specimen scope would not accept the [two existing templates](../../00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/REVIEW.md) as master standards or permit account changes.
 
 The [form-to-delivery assessment](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/ASSESSMENT.md) explains working features and missing service pieces. Its [download-permission correction scope](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md) still needs separate approval before repair.
 
