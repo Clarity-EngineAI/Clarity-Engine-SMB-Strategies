@@ -293,3 +293,9 @@ Reason: Compare existing instructions, uncover missing choices through a focused
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review instruction coverage and resolve material gaps while keeping confirmed requirements separate from exact wording and account setup.
+
+| CE-R231-f6b2 | 2026-10-23 | CE-S231 coverage accepted; two-template wording preparation awaits go-ahead | `00_Governance/Sessions/Prompts/2026-10-23-231-f6b2_CLIENT_INSTRUCTION_WORDING_STEP.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-231-f6b2_COVERAGE_DECISION.md` | Clarity Engine client instruction wording step: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Confirm the bounded wording scope, then preserve approved requirements and product limits if template preparation is authorised.

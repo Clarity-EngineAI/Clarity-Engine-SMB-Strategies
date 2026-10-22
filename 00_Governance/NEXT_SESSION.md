@@ -1,5 +1,27 @@
 # Next session
 
+## Current client instruction wording decision
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.49 REVIEW; context v2.46. CE-S231-COVERAGE-DECISION-20261023-f6b2: Brad's v0.3 client starting-point coverage agreement recorded as D-COVERAGE-231-f6b2; decision recording COMPLETE. Exact wording/master standards unaccepted; two-template creation authority NOT CONFIRMED. Original v0.3 assets unchanged in Review; coverage acceptance recorded separately. Do not repeat coverage or the settled interview.
+
+One next action: Brad answers whether the assistant should prepare two local instruction templates for wording review, overall behaviour plus a project template with client-specific spaces. Recommendation: prepare these before any live setup. Benefit: inspect concrete wording; trade-off: common wording still needs chosen-account and client-specific checks. The request for the next step is not creation authority. Answer 13's ask-before-creating-aid rule remains; existing authority covers this decision record and handover.
+
+Review item `00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/WORDING_STEP_v0.1_Review.md`; exact evidence/scope `00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/APPROVAL_RECORD.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-23-231-f6b2_CLIENT_INSTRUCTION_WORDING_STEP.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-231-f6b2_COVERAGE_DECISION.md`. Copy: Clarity Engine client instruction wording step: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+If explicitly authorised, prepare the two templates as Review candidates against approved coverage and necessary current documentation checks. Preserve client/Brad separation, all 19+12 categories, knowledge confirmation/privacy, neutral /pros-cons, shared 100-word reply/snapshot budget and exceptions, snapshot/TLDR formats and conditional 75%/fallback/continuation rules. Do not assume knowledge structure, field fit, memory persistence, cross-tool sync or actual context readings. No templates created in this decision-record turn. No account/settings, client data, connections, automation, skills, agents, live practice, sending/spending/scheduling/publication. Prior gates unchanged; website paused; competency test parked; training catalogue unchanged.
+
+Checks: direct approval evidence, exact v0.3 fingerprints, limited scope, readable next-step question, matched prompt/checkpoint routes, guide priority/menu and saved-file links. No product or participant trial. Existing CE-136 opportunity sufficient; no duplicate/new skill. D-SAVE-130-3f82: sole root saver/shared writer, exclusive owned lock, isolated codex/client-instruction-coverage-decision-20261023-f6b2 from verified S230 final 155a7458038dfc4d8c1a8be704074886a3080e66; explicit neutral decision/handover files and bounded shared updates only. Actual results in session SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. One content plus one record commit/private draft PR, no merge. Full mixed histories, before/helpers/restore and private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped saving is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Confirm the bounded wording scope, then preserve approved requirements and product limits if template preparation is authorised.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current client instruction coverage review
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.48 REVIEW; context v2.45. CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4: continuation answers 14-19 recorded; two updated coverage lists v0.3 prepared and checked; Brad's exact coverage review PENDING. Assets remain Review, not accepted combined wording or master standards. The specific outstanding S229 summary/context choices are settled; do not restart that interview.
