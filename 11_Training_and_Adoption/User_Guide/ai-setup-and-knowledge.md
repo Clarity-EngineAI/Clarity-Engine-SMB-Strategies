@@ -49,7 +49,7 @@ This helps Brad prepare a setup with the business owner. You need the discovery 
 
 [Review and checking notes](../../00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/REVIEW.md).
 
-The [instruction-to-guide recommendation](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md) proposes exact text blocks inside the existing onboarding workbook, with matching editable text copies. Brad has approved one local neutral Word guide example with matching text copies. The assistant now prepares it under the [recorded scope](../../00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/APPROVAL_RECORD.md), then returns the exact output for review. Keep owner questions outside text to copy. A guide export does not show that instructions were saved in an AI account.
+The [instruction-to-guide recommendation](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md) proposes exact text blocks inside the existing onboarding workbook, with matching editable text copies. Brad has approved one local neutral Word guide example with matching text copies. The [completed Word workbook and matching text](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md) are ready for their separate acceptance decision. The original [preparation scope](../../00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/APPROVAL_RECORD.md) does not permit account changes. Keep owner questions outside text to copy. A guide export does not show that instructions were saved in an AI account.
 
 [Back to main menu](../../USER_GUIDE.md)
 
@@ -59,5 +59,16 @@ The [instruction-to-guide recommendation](../../00_Governance/Reviews/CE-S223-IN
 - [Setup scope and dependencies](../../02_Discovery/Internal/CE-005_PACK_SETUP_SCOPE_AND_DEPENDENCIES.md)
 - [Service and knowledge-capture requirements](../../00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md)
 - [Security checks and stop rules](../../03_Security/CE-004_SECURITY_BASELINE.md)
+
+[Back to main menu](../../USER_GUIDE.md)
+
+
+## Choose training elements
+
+- **Do this:** Reuse discovery answers and choose useful items from the [growing training list](../../11_Training_and_Adoption/TRAINING_ELEMENTS.md). Review [overall and project instruction attributes](../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt) alongside them.
+- **Check this:** Each selected element fits the business, learner, product and account. It has a clear action and expected result. “I don't know yet” leaves a follow-up, not a guessed setting.
+- **Expected result:** A small selection for later lesson planning. The list does not show that a lesson has been prepared, tried or accepted, or permit any live change.
+
+Overall instructions hold stable preferences such as response length. Project instructions add the purpose, sources, output and checks for that work. Keep changing facts in maintained references and today's job in the current message. Check actual product controls before applying any text.
 
 [Back to main menu](../../USER_GUIDE.md)

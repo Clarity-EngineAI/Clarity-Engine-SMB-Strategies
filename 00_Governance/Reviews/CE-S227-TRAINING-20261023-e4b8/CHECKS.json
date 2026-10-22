@@ -1,0 +1,48 @@
+{
+  "task": "CE-S227-TRAINING-20261023-e4b8",
+  "date": "2026-10-23",
+  "status": "collection and outlines complete; assets Review",
+  "training_rows": 22,
+  "overall_attributes": 12,
+  "project_attributes": 12,
+  "links_and_anchors_checked": 12,
+  "manifest_version": "3.45",
+  "context_version": "2.42",
+  "beginner_readthrough": "PASS assistant review: business-first, clear purposes/actions/results, no assumed facilitator, missing-answer/help route; not learner evidence",
+  "current_sources": "Official HTML Projects/Personalize/Prompting read; raw supplied paste read in full. Markdown source endpoints unavailable; HTML complete for scoped passages. Surface variants kept separate; no unverified universal menu/shortcut.",
+  "unchanged_inputs": {
+    "11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md": "f6dabf627036f73e9c0de7ab3e6e23116150d272c4fddd8a9664f9832c21b855",
+    "02_Discovery/Internal/CE-005_AI_COMPETENCY_BACKLOG.md": "37da9b67581928d9583006ff6cb09baad5ff1ff27b8251d2934395724ae6cd3f",
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": "a11559d007109775349e7b0338d582cfebe619c35fa384c4e0cac48570633bef",
+    "04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt": "1527e0772bcc1a51b0a8decca019464b504f8b4d7d4bce233ce8d26c996f090a"
+  },
+  "unchanged_equipment_guide_files": {
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/EQUIPMENT_ENQUIRY_INSTRUCTIONS_v0.1_Review.txt": "869de0bc8c607bee3b98b445e3857cf192016c7627d938104f3a364c61edca2e",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/CLARITY_ENGINE_EQUIPMENT_CARE_ONBOARDING_v0.1_Review.docx": "2704d2fb77ba13e7d7cf302abd6914c00cc46352d57d8ec9aae96a5f507605fd",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/ONBOARDING_GUIDE_v0.1_Review.txt": "ab8b29b114745d98705d836d1dc3ef7f38a597bae5ed9304d323a3d5c7f8af4d",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/GENERAL_INSTRUCTIONS_v0.1_Review.txt": "902b5d1a043887ca06bb5727b89df7477d908b5533a798bd7fd9e3333b6d7853"
+  },
+  "attachment": {
+    "title": "Projects and chats",
+    "sha256": "dea63329187edc2fe3b144fcf106065acafff022d39dc4103cf77aa44bf28692",
+    "repository_copy": false
+  },
+  "authority": "Current direct request for growing file and attribute lists; no acceptance or account action",
+  "next": "Brad reviews attribute coverage",
+  "unperformed": [
+    "live account/project/chat actions",
+    "participant or independent learner trial",
+    "provider instruction behaviour/precedence tests",
+    "memory/access/isolation trial",
+    "Word render because existing outputs unchanged"
+  ],
+  "privacy_rights": "Original paraphrased training topics and proposed attribute prose only; no full third-party article, private/client samples or secrets copied",
+  "new_files": {
+    "11_Training_and_Adoption/TRAINING_ELEMENTS.md": "33ea814904242bb6439c9e827b85de7d5104887e025f2d278ab20865f19cb94e",
+    "05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt": "d1053ddbff3554ed584336d56f8d32806e19e30021d32962644f5d337c7d0801",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/BACKGROUND_REVIEW.md": "b98e99b06e9de4401d79c99c22f06b764bfb85fdefc65e1ded592217a4f2093e",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/ATTRIBUTE_LISTS.json": "c6ba7c49eea4242b0288e7007e56f2d4a3f775dcf231544bb49d5197307fbe16",
+    "00_Governance/Sessions/Prompts/2026-10-23-227-e4b8_TRAINING_AND_ATTRIBUTES_REVIEW.md": "1288a083f3e5d42cbdc711643fd22671af8ccd744ce973d1508a08dd3e005efe",
+    "00_Governance/Sessions/Checkpoints/2026-10-23-227-e4b8_TRAINING_ELEMENTS.md": "e3d834b3d7f339fdfe378b584998428e7260cc3ae86757285a3042d3cf32aee7"
+  }
+}

@@ -4,13 +4,13 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-Website work remains paused. The local equipment-care Word workbook and matching text files are ready for Brad's review.
+Website work remains paused. Brad has asked for a growing training list and proposed overall/project instruction attributes.
 
-- **Do this:** Open the [exact workbook and text copies](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md). Read the opening questions, then the general text on page 3 and topic text on page 4.
-- **Check this:** Is the text in sensible places? Are the questions clear? Could the owner check the facts and keep the copies current?
-- **Expected result:** Brad requests corrections or accepts this exact neutral example. That decision covers the example only. Reusable standards, live practice, automation, client account changes and sharing still need their own permission.
+- **Do this:** Review the [training elements](../../11_Training_and_Adoption/TRAINING_ELEMENTS.md) and [two instruction attribute lists](../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt).
+- **Check this:** Are useful everyday skills included? Do overall preferences and project-specific requirements cover what you want, including response length?
+- **Expected result:** Brad identifies additions or corrections to the coverage. This does not approve finished lessons, exact instruction wording or account changes.
 
-The assistant checked all four rendered pages and matching text. A separate saved-file edit check passed. Word's on-screen selection/copying and an independent reader trial remain unverified. Keep unanswered account, source, collection and owner questions open. [Internal checks and limits](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/BACKGROUND_REVIEW.md).
+The [equipment-care Word workbook and matching text](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md) remain ready for their separate acceptance decision. All four files are unchanged. Word copying and intended-reader checks remain unverified.
 
 The [form-to-delivery assessment](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/ASSESSMENT.md) explains working features and missing service pieces. Its [download-permission correction scope](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md) still needs separate approval before repair.
 
