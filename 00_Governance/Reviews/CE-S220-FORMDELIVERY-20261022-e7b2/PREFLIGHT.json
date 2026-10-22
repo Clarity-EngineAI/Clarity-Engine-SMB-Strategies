@@ -1,0 +1,22 @@
+{
+  "task": "CE-S220-FORMDELIVERY-20261022-e7b2",
+  "checked_utc": "2026-10-22T04:08:20.152250+00:00",
+  "account": "Clarity-EngineAI",
+  "private": true,
+  "archived": false,
+  "pages": false,
+  "workflows": 0,
+  "runs": 0,
+  "webhooks": 0,
+  "deployments": 0,
+  "external_connections": "full inventory unverified; no expansion or unexpected behaviour observed",
+  "active_local_hooks": [],
+  "hooks_override": "none",
+  "base": "cd5fe6da7675b5fcbf352248b01907da7918fc83",
+  "save_branch": "codex/form-to-delivery-review-20261022-e7b2",
+  "root_branch": "main preserved",
+  "one_writer_and_saver": "root only",
+  "exclusive_lock": "CE-S220-FORMDELIVERY-20261022-e7b2",
+  "isolated_worktree": "/Users/admin/Developer/clarity-form-delivery-save-220-e7b2",
+  "sequence": "one content commit plus one final receipt-record commit; private draft PR, no merge"
+}

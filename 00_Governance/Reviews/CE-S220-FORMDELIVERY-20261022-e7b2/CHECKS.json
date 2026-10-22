@@ -1,0 +1,72 @@
+{
+  "task": "CE-S220-FORMDELIVERY-20261022-e7b2",
+  "checked_utc": "2026-10-22T04:05:15.260444+00:00",
+  "scope": "source inspection and neutral local functional examination; Review, no operational repair",
+  "regression": {
+    "executions": 84,
+    "distinct_test_identities": 64,
+    "passed": 84,
+    "duplicate_executions": 20,
+    "seconds": 44.737
+  },
+  "focused_probe": {
+    "checks": 13,
+    "passed": 10,
+    "failed": [
+      "P09",
+      "P10",
+      "P12"
+    ]
+  },
+  "browser_collaboration": {
+    "passed": true,
+    "listed_checks": 19
+  },
+  "walkthrough": {
+    "checks": 8,
+    "passed": 7,
+    "failed": [
+      "B04"
+    ]
+  },
+  "runtime_fingerprints_unchanged": {
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/policies.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/collaboration.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/launch.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/full-questions.json": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_privacy.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_opening.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_outputs.py": true
+  },
+  "all_test_services_closed": true,
+  "closure_evidence": "probe.py session exit 0 after owned STOP; P01-P13 finally closes both case services; both browser scripts close browser in finally; regression teardown closes own servers",
+  "visual_checks": [
+    "fresh shared-client opening",
+    "fresh managed business phone view"
+  ],
+  "not_checked": [
+    "participant learning or comprehension",
+    "physical devices or print",
+    "full accessibility",
+    "independent replacement-Mac/app/account recovery",
+    "real client use or accounts",
+    "full fresh PDF visual layout",
+    "separate S196 exporter rerun"
+  ],
+  "practical_guide": "Unchanged: no operating procedure/feature changed; assessment and proposed correction are evidence/review material only",
+  "memory": "No relevant MEMORY.md hit; no memory facts used",
+  "document_checks": {
+    "markdown_files_read_back": 9,
+    "links_and_handovers_issues": [],
+    "prompt_title_first": true
+  }
+}

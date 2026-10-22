@@ -1,3 +1,11 @@
+# Clarity Engine form-to-delivery review saving | 22 October 2026
+
+CE-S220-FORMDELIVERY-20261022-e7b2. Neutral review complete; correction scope awaits Brad, no repair/release authority. D-SAVE-130-3f82 eligible review/case/test summaries/handover/current additions only. Sole root saver/shared writer, exclusive owner lock; isolated codex/form-to-delivery-review-20261022-e7b2 from verified S219 final cd5fe6da7675b5fcbf352248b01907da7918fc83. One content plus one receipt-record commit, private draft PR/no merge. Exact inclusion/outcome: `00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/INCLUSION.json`, SAVE_RECEIPT.md, REMOTE_VERIFICATION.json.
+
+Dated remainder: all raw databases/keys/access config, screenshots/font-bearing outputs/partial runs/before/restore evidence, full mixed historical shared bodies, runtime/website/assets/private/client/uncertain-rights/unrelated files remain local. Scoped save is not full backup. Independent private recovery unresolved. Named neutral group gets a fresh network restore/readback; same-day historical recovery exercise is not repeated. Full external connections unverified; no expansion. Do not convert an attempted save into success without the receipt.
+
+## Preserved earlier records
+
 # Clarity Engine client journey review saving | 22 October 2026
 
 CE-S219-JOURNEY-20261022-d4b8: journey review and authorised manual prototype complete; website paused, exact example acceptance pending. D-SAVE-130-3f82 covers new original neutral review/checks/handovers, guide changes and current shared additions only. Isolated codex/client-journey-review-20261022-d4b8 from verified S218 final d1f27f814d299c27598389bee65536c3adad4eef; sole saver/shared writer, owned exclusive lock, one content plus one receipt commit, private draft PR/no merge. Exact group/result in `00_Governance/Reviews/CE-S219-JOURNEY-20261022-d4b8/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json.

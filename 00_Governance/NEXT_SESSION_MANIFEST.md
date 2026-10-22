@@ -191,3 +191,15 @@ Task CE-S218-LOGOS-20261022-c9e4. S217 rejected, S218 exact placement pending. P
 ## S219 | 22 October 2026 | Functional plan example review
 
 Task CE-S219-JOURNEY-20261022-d4b8. Journey review and approved manual prototype complete. Website paused; exact example acceptance pending. Prompt `00_Governance/Sessions/Prompts/2026-10-22-219-d4b8_PLAN_EXAMPLE_DECISION.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-219-d4b8_CLIENT_JOURNEY_REVIEW.md`. Copy: Clarity Engine functional plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## S220 | 22 October 2026 | Form-to-delivery functional review
+
+Task CE-S220-FORMDELIVERY-20261022-e7b2. Review complete; correction decision pending, no repair. Manifest v3.38; context v2.35.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-220-e7b2_FORM_DELIVERY_REVIEW.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-22-220-e7b2_DOWNLOAD_PERMISSION_DECISION.md`.
+Snippet: Clarity Engine download-permission correction review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad reviews exact recipient-download correction scope; implementation only after authority. S219 example decision preserved, website paused.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the reproduced recipient-permission failure and bounded correction without weakening source scope, separate consent purposes or private recovery.
