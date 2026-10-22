@@ -287,3 +287,9 @@ Reasoning level: high.
 Reason: Compare existing instructions, uncover missing choices through a focused conversation and preserve separate approval boundaries.
 
 | CE-R229-c6d2 | 2026-10-23 | CE-S229 client instruction Q&A incomplete; resume unanswered context fallback | `00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_QA.md` | Clarity Engine client custom instructions continuation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+| CE-R230-d8e4 | 2026-10-23 | CE-S230 client instruction coverage review pending; continuation choices recorded | `00_Governance/Sessions/Prompts/2026-10-23-230-d8e4_CLIENT_INSTRUCTION_COVERAGE.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-230-d8e4_INSTRUCTION_COVERAGE.md` | Clarity Engine client instruction coverage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review instruction coverage and resolve material gaps while keeping confirmed requirements separate from exact wording and account setup.

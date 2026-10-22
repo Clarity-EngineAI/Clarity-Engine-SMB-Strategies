@@ -4,19 +4,20 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-Continue the client custom instruction conversation. Your answers so far are recorded; your own preferences stay separate from the client starting point. Website work remains paused.
+Review the client instruction coverage. Your remaining snapshot, short-summary and long-chat choices are recorded. Your own preferences stay separate from each client's choices. Website work remains paused.
 
-- **Do this:** Start a new chat with the [continuation prompt](../../00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md) or [short starter](../../00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/START_NEXT_SESSION.txt).
-- **Check this:** The assistant starts with the unanswered long-chat/context question, asks one focused question and waits. It reuses settled answers without repeating the initial walkthrough.
-- **Expected result:** Finish the [two proposed instruction lists](../../05_Instruction_Generators/Review/CE-S229-ATTRIBUTES-20261023-c6d2/INSTRUCTION_ATTRIBUTES_v0.2_Review.txt) and remaining questions for your review. No account changes, automation, skill creation or live practice.
+- **Do this:** Read the [two coverage lists](../../05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md) and tell the assistant what is missing or wrong, or confirm the coverage.
+- **Check this:** Look for missing setup items, confusing wording or responsibilities a business owner could not realistically carry out. The lists keep your personal preferences separate from client choices.
+- **Expected result:** An agreed set of topics and requirements for later wording review. Agreement does not accept exact instructions or permit account changes, skill creation or client application.
 
-The [short current-state record](../../00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/REVIEW_STATUS.md) separates confirmed answers from proposals. The five-tool capability notes are documentation-based; native saving/retrieval has not been tried. Ordinary client replies have a 100-word default, /pros-cons stays neutral and snapshots follow completed outputs or substantial review stages. Exact final wording and complete coverage still need review.
+Recommendation: agree corrected coverage and keep account, language, tone, permission and storage details specific to each client's setup. This shortens the generic interview, but those setup checks still need doing. The [background record](../../00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/BACKGROUND_REVIEW.md) holds detailed evidence and open choices.
 
-The [training list](../../11_Training_and_Adoption/TRAINING_ELEMENTS.md), [original attribute lists](../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt) and [equipment-care example](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md) are preserved. The example needs its own acceptance decision. S221 templates, S220 correction, S219 plan/roadmap and brand/teaching/task/voice/recovery/client-release checks remain separate.
+For a fresh chat, use the [full review prompt](../../00_Governance/Sessions/Prompts/2026-10-23-230-d8e4_CLIENT_INSTRUCTION_COVERAGE.md) or [short starter](../../00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/START_NEXT_SESSION.txt). The assistant should start with this coverage review, not repeat the settled questions. No product or participant trial has been completed.
 
-Use [the current handover](../../00_Governance/NEXT_SESSION.md) to continue. Reviewing a template does not permit applying it to an account.
+The [training list](../../11_Training_and_Adoption/TRAINING_ELEMENTS.md), [original attribute lists](../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt) and [equipment-care example](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md) are preserved. Their separate acceptance and the existing brand, teaching, task, voice, recovery and client-release checks remain.
 
 [Back to main menu](../../USER_GUIDE.md)
+
 
 ## Delivery stages
 
