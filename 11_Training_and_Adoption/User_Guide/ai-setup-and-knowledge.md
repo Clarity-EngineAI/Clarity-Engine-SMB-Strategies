@@ -49,7 +49,7 @@ This helps Brad prepare a setup with the business owner. You need the discovery 
 
 [Review and checking notes](../../00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/REVIEW.md).
 
-The [instruction-to-guide recommendation](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md) proposes exact text blocks inside the existing onboarding workbook, with matching editable text copies. Brad reviews the proposed local guide-specimen scope first. Keep owner questions outside text to copy. A guide export does not show that instructions were saved in an AI account.
+The [instruction-to-guide recommendation](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md) proposes exact text blocks inside the existing onboarding workbook, with matching editable text copies. Brad has approved one local neutral Word guide example with matching text copies. The assistant now prepares it under the [recorded scope](../../00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/APPROVAL_RECORD.md), then returns the exact output for review. Keep owner questions outside text to copy. A guide export does not show that instructions were saved in an AI account.
 
 [Back to main menu](../../USER_GUIDE.md)
 

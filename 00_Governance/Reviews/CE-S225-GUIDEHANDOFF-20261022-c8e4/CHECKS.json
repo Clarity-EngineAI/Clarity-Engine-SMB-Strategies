@@ -1,0 +1,65 @@
+{
+  "task": "CE-S225-GUIDEHANDOFF-20261022-c8e4",
+  "date": "2026-10-22",
+  "checks_type": "handoff/readback/source and route consistency",
+  "readback_files": {
+    "00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/APPROVAL_RECORD.md": {
+      "bytes": 2368,
+      "sha256": "42647245de7372c3cef6e701b1ce78c1936fccf69a52cf7da50eb8f821d557e9",
+      "utf8_readback": true
+    },
+    "00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/HANDOFF.md": {
+      "bytes": 10311,
+      "sha256": "e8971ca76cfaa2ec99de7a4412737c40fbf8e6df05a37705db8ccb27405cc832",
+      "utf8_readback": true
+    },
+    "00_Governance/Sessions/Prompts/2026-10-22-225-c8e4_EQUIPMENT_GUIDE_BUILD.md": {
+      "bytes": 9650,
+      "sha256": "ff35558701fe0e230b6dccbc89861e3bd1afc21eeaec5789d1c93fec01b2c48b",
+      "utf8_readback": true
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-22-225-c8e4_GUIDE_BUILD_HANDOFF.md": {
+      "bytes": 3318,
+      "sha256": "dd91a36e6792e02762977e008d5e96ca17ab590d0deb52a246e4c4e4c0c17dd9",
+      "utf8_readback": true
+    }
+  },
+  "local_links_checked": 1,
+  "broken_links": [],
+  "original_templates_pack_unchanged": {
+    "04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt": true,
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": true,
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/pack.mjs": true,
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/TEMPLATE_CONTRACT.json": true
+  },
+  "authority": "Exact direct user approval captured; next guide work authorised; finished acceptance separate",
+  "handoff_checks": [
+    "one next task: assistant builds local Word/TXT example next session",
+    "mapping/Word format not awaiting repeat approval",
+    "specific output names/location and neutral S1-S6 sources supplied",
+    "general/topic/reference/task separation and unresolved questions preserved",
+    "render/text/edit checks included with honest limitations",
+    "title-first prompt and matching pointer/checkpoint/manifest routes",
+    "other pending decisions and website pause preserved"
+  ],
+  "not_performed": [
+    "DOCX/TXT generation",
+    "rendering/edit/copy/participant practice",
+    "automation or live model/account/memory trial"
+  ],
+  "ce136": "Relevant entries reviewed; existing authority update only, no new opportunity/skill/agents",
+  "source_routes_verified": [
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/FIELD_MAP.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/NEUTRAL_GUIDE_SECTION_Review.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/PROPOSED_CHECKS.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/SOURCES_AND_LIMITS.md",
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/NEUTRAL_CASE.md",
+    "02_Discovery/Internal/CE-005_PACK_SETUP_CONTENT_REVIEW.md",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/pack.mjs",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/TEMPLATE_CONTRACT.json",
+    "00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/STAGE_ONE_PLAN_REVIEW.md",
+    "00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/STATE_AND_TASKS.md",
+    "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md"
+  ]
+}
