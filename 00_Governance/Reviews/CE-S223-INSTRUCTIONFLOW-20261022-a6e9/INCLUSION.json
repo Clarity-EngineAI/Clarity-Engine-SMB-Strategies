@@ -1,0 +1,30 @@
+{
+  "task": "CE-S223-INSTRUCTIONFLOW-20261022-a6e9",
+  "authority": "D-SAVE-130-3f82; direct user next-session exploration request",
+  "explicit_paths": [
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/BEFORE_HASHES.json",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/CHECKS.json",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/CURRENT_SESSION_RECORD.json",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/DECISION_AND_SCOPE.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/PREFLIGHT.json",
+    "00_Governance/Sessions/Prompts/2026-10-22-223-a6e9_INSTRUCTION_AUTOMATION_EXPLORATION.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-22-223-a6e9_INSTRUCTION_FLOW_HANDOVER.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/INCLUSION.json"
+  ],
+  "content_review": "New original neutral handover/scope and checks; seven bounded current-route/menu updates; no client material, third-party assets or implementation",
+  "shared_method": "S223 prepends/appends and exact two priority/menu replacements applied to verified S222 remote bodies; full mixed local historical bodies excluded",
+  "excluded_local_only_2026_10_22": [
+    "before snapshots and network restore/helpers",
+    "full mixed local historical shared bodies",
+    "all private/client memory/data, runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog"
+  ],
+  "finite_sequence": "One content commit then exact network restore, one final receipt-record commit; no merge",
+  "not_complete_backup": true
+}

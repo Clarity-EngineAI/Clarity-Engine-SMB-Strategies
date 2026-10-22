@@ -1,3 +1,11 @@
+# Clarity Engine instruction-flow handover saving | 22 October 2026
+
+CE-S223-INSTRUCTIONFLOW-20261022-a6e9. Handover complete; next exploration only, no instruction acceptance/build or client account action. D-SAVE-130-3f82: explicit neutral scope/prompt/checkpoint/checks and current shared additions, plus bounded guide/menu priority updates. One root saver with owned lock and isolated codex/instruction-flow-handover-20261022-a6e9 worktree/index from verified S222 record af2498654890a7dbe37d9f85a2577a27e954a77f. One content plus final receipt commit; no merge. Actual scope/results in session INCLUSION.json, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json.
+
+Dated local-only remainder: before/restore/helpers/full mixed local historical bodies; all private/client/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog. No whole-workspace backup claimed; independent recovery unresolved. Fresh named-group restore only. Full external connections unverified; no access expansion. Preserve eligible work on save failure and report the failure rather than inferring success.
+
+## Preserved earlier records
+
 # Clarity Engine continuation saving | 22 October 2026
 
 CE-S222-CONTINUATION-20261022-c5d8. Current task/decision register, full continuation and matching navigation completed; no asset acceptance or new operational work. D-SAVE-130-3f82 neutral handover/register/checks, bounded guide/menu edits and current shared additions only. Sole root saver/shared writer, owned lock; isolated codex/continuation-handover-20261022-c5d8 from verified S221 final c8d64d4eefa227942e5cdc92f7067919fc6f663b. One content plus final receipt commit/private draft PR, no merge. Scope/proof `00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json.
