@@ -4,15 +4,15 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-You have agreed what the client instructions should cover. Next, decide whether the assistant should write the two templates for your review. Your existing rule is to ask before creating reusable aids.
+Review the two client instruction templates. They use your agreed coverage and named spaces for details from the master form.
 
-- **Do this:** Read the [next wording step](../../00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/WORDING_STEP_v0.1_Review.md) and answer whether to prepare both templates.
-- **Check this:** The first covers general behaviour. The second has spaces for each client's business, people, tasks, sources, permissions and checks. Your personal preferences are not automatically copied to clients.
-- **Expected result:** A clear go-ahead or correction to this preparation scope. Exact wording, master acceptance and account application still need their own agreement.
+- **Do this:** Open the [overall instructions](../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt) and [project instructions](../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt). Tell the assistant what to change or whether you accept their exact wording.
+- **Check this:** Do they say what you meant? Are the instructions easy to follow and the checking duties realistic? Your preferences must not automatically become every client's.
+- **Expected result:** Agreed wording after any corrections. Form changes, automatic filling and client account use still need separate agreement and checks.
 
-I recommend writing these before live setup so you can inspect the actual wording. One common starting point reduces duplicate upkeep, but account limits and client choices still need checking. [Your recorded coverage agreement](../../00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/APPROVAL_RECORD.md) keeps the scope clear.
+The short [review guide](../../00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md) explains the placeholders. For example, {{business.name}} means insert the business name from the form. Existing name/description fields match; other details need selected/confirmed answers or specific form fields. A neutral replacement check passed, but the live form has not been connected to these files.
 
-To continue in another chat, use the [full next-step prompt](../../00_Governance/Sessions/Prompts/2026-10-23-231-f6b2_CLIENT_INSTRUCTION_WORDING_STEP.md). Do not repeat the coverage interview. Website work remains paused; the separate equipment example, brand, training and recovery decisions retain their own gates.
+Recommendation: settle wording before changing the form to generate it. This avoids reworking the form around unsettled instructions; automatic filling remains to build and test. Use the [full review prompt](../../00_Governance/Sessions/Prompts/2026-10-23-232-c9e5_CLIENT_INSTRUCTION_TEMPLATE_REVIEW.md) in a fresh chat. Do not repeat the coverage interview or preparation-permission question. Website work, training, voice and recovery retain their separate gates.
 
 [Back to main menu](../../USER_GUIDE.md)
 

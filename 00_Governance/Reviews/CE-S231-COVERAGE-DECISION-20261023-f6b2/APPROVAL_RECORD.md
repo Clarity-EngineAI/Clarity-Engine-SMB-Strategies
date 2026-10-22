@@ -1,3 +1,9 @@
+# Current preparation authority
+
+23 October 2026: Brad now explicitly authorises both template candidates with master-form placeholders. [Exact scope and evidence](../CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/AUTHORITY.md), D-WORDING-232-c9e5. Do not repeat the preparation-permission question below. D-COVERAGE-231-f6b2 remains coverage-only approval; new wording, mapping and account/form implementation remain separate. Original decision record preserved below.
+
+## Preserved S231 record
+
 # Clarity Engine client instruction coverage decision
 
 23 October 2026, Pacific/Auckland. CE-S231-COVERAGE-DECISION-20261023-f6b2. Decision D-COVERAGE-231-f6b2. Approver: Brad Friis, direct reply in this conversation.

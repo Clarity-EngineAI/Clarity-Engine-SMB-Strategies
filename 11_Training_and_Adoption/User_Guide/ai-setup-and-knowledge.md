@@ -36,7 +36,7 @@ This helps Brad prepare a setup with the business owner. You need the discovery 
 
 ## Prepare general instructions and focused project context
 
-You have [agreed the client starting-point coverage](../../00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/APPROVAL_RECORD.md). Next, decide whether to [prepare the two instruction templates](../../00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/WORDING_STEP_v0.1_Review.md) for review. The overall template covers agreed behaviour; the project template leaves spaces for each client's choices. No templates or account changes follow until the relevant go-ahead. Reuse the settled answers rather than restart the interview.
+The [overall and project instruction templates](../../00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md) are ready for your wording review. Named spaces such as {{business.name}} are intended for permitted master-form answers. Some details need confirmed selections or specific setup fields; the live form does not yet fill these files. Review the wording first. Exact template agreement does not approve form changes or client account application. Reuse the settled coverage and answers.
 
 1. Reuse the business, experience, people, accounts and protected-information answers. Ask which topic the project needs and who may read its context. “I don't know yet” means clarify before copying.
 2. Review the [general instruction baseline](../../05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt). Keep useful shared rules; tailor language, units, tone and responsibilities. Keep private case details and temporary tasks out of account-wide instructions.

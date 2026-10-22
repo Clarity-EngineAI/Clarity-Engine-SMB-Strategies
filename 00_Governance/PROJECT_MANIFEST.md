@@ -1,5 +1,29 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current client instruction template review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.50 REVIEW; context v2.47. CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5: D-WORDING-232-c9e5 authorises two local wording candidates and form-fill placeholders; preparation/checks COMPLETE subject to actual CHECKS.json. Overall/project v0.1 and field map v0.1 Review. D-COVERAGE-231-f6b2 remains accepted topic/requirement coverage; exact wording and form integration unaccepted.
+
+One next action: Brad reviews `00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md` and both linked exact TXT templates, then requests corrections or accepts their exact wording. Look for agreement with intended behaviour, confusing directions and realistic responsibilities. Recommend settling wording before a separately scoped form-generation step; this avoids changing the form around unsettled outputs, but auto-fill remains to implement and test. Wording acceptance does not approve new form fields, binding-map adoption, generation code, client application or account changes. Do not repeat preparation-permission or coverage questions.
+
+Templates `05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt` and PROJECT_INSTRUCTIONS_v0.1_Review.txt use established {{business.name}}-style slots and explicit preferences/project placeholders. Map in `00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/FORM_FIELD_MAP_v0.1_Review.json` distinguishes direct fields, related reviewed answers and missing setup fields. Two direct fields match; remaining slots need selection, confirmation or a field decision. Syntax alone does not auto-fill. Current app has no checked instruction-template output route. No runtime/form/export/account/client changes. Neutral substitution example is not live integration or permission-engine proof.
+
+All 19+12 categories and agreed knowledge/privacy/human/summary/context rules retained, client preferences separate from Brad's. Conditional 75% warning, no fixed token count or invented usage; no automatic memory-transfer/saving/sync/native-command promises. Official OpenAI documentation checked for general preference/project/source distinctions; account field fit and product/participant tests unverified. Original source/template/form fingerprints preserved. Prior S221/S226/S219/S220/brand/teaching/task/voice/recovery/client-release gates retained. Website paused; competency parked; training catalogue unchanged. No automation, agents, skills, installation, connections, real client data, live practice, sending/spending/scheduling/publication.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-232-c9e5_CLIENT_INSTRUCTION_TEMPLATE_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-232-c9e5_INSTRUCTION_TEMPLATES.md`. Authority/background/checks/coverage/map/inclusion and actual SAVE_RECEIPT.md/REMOTE_VERIFICATION.json: `00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/`. Copy: Clarity Engine client instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+D-SAVE-130-3f82: sole root owned-lock saver/shared writer, isolated codex/client-instruction-templates-20261023-c9e5 from verified S231 final 26a2caf1cc71e233ae3e68f5daef324365e8a6cf; explicit neutral reviewed outputs and bounded current shared updates only. One content plus receipt-record commit/private draft PR, no merge. Full mixed histories, before/helpers/restore, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped saving is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review exact instruction wording and form-field gaps without confusing template acceptance with live form generation or account application.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current client instruction wording decision
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.49 REVIEW; context v2.46. CE-S231-COVERAGE-DECISION-20261023-f6b2: Brad's v0.3 client starting-point coverage agreement recorded as D-COVERAGE-231-f6b2; decision recording COMPLETE. Exact wording/master standards unaccepted; two-template creation authority NOT CONFIRMED. Original v0.3 assets unchanged in Review; coverage acceptance recorded separately. Do not repeat coverage or the settled interview.

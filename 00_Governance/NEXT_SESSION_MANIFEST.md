@@ -299,3 +299,9 @@ Reason: Review instruction coverage and resolve material gaps while keeping conf
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Confirm the bounded wording scope, then preserve approved requirements and product limits if template preparation is authorised.
+
+| CE-R232-c9e5 | 2026-10-23 | CE-S232 overall/project template wording review; form placeholders prepared, integration unbuilt | `00_Governance/Sessions/Prompts/2026-10-23-232-c9e5_CLIENT_INSTRUCTION_TEMPLATE_REVIEW.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-232-c9e5_INSTRUCTION_TEMPLATES.md` | Clarity Engine client instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review exact instruction wording and form-field gaps without confusing template acceptance with live form generation or account application.
