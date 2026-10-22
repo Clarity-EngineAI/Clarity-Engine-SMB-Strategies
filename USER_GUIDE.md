@@ -39,6 +39,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
 - [Prepare the client's AI setup and business knowledge](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md)
   - [Prepare accounts and setup choices](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-accounts-and-setup-choices)
   - [Choose information and Projects](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#choose-information-and-projects)
+  - [Prepare general instructions and focused project context](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-general-instructions-and-focused-project-context)
 - [Choose priorities and deliver improvements](11_Training_and_Adoption/User_Guide/improvements.md)
   - [Choose one useful task](11_Training_and_Adoption/User_Guide/improvements.md#choose-one-useful-task)
   - [Check an improvement before relying on it](11_Training_and_Adoption/User_Guide/improvements.md#check-an-improvement-before-relying-on-it)

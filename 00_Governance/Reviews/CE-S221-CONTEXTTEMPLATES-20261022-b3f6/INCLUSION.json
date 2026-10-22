@@ -1,0 +1,39 @@
+{
+  "task": "CE-S221-CONTEXTTEMPLATES-20261022-b3f6",
+  "authority": "D-SAVE-130-3f82",
+  "asset_status": "v0.1 Review; wording/practice scope pending, no standard or account authority",
+  "explicit_paths": [
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/BEFORE_HASHES.json",
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/CHECKS.json",
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/CURRENT_SESSION_RECORD.json",
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/NEUTRAL_CASE.md",
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/REVIEW.md",
+    "04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt",
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt",
+    "00_Governance/Sessions/Checkpoints/2026-10-22-221-b3f6_CONTEXT_TEMPLATES.md",
+    "00_Governance/Sessions/Prompts/2026-10-22-221-b3f6_CONTEXT_TEMPLATE_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/INCLUSION.json"
+  ],
+  "contents_review": "Original neutral templates, six-source desk case, source/product/authority explanations, checks/handovers; no client memory or private information, third-party media/fonts or copied web pages",
+  "shared_method": "Only S221 prepends/appends/exact guide replacements against verified remote S220 bodies; preserve mixed local history separately",
+  "exclusions_dated_2026_10_22": [
+    "local-evidence before/restore/save helpers and one-off closeout.py",
+    "full mixed historical local shared bodies",
+    "all private/client memory/data, runtime/website/assets/artwork/fonts/recovery/uncertain-rights/unrelated backlog"
+  ],
+  "not_complete_backup": true,
+  "finite_receipt_sequence": [
+    "one content commit, exact remote and fresh clone file restore verification",
+    "one final receipt-record commit; stop"
+  ]
+}

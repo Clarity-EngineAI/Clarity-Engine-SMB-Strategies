@@ -203,3 +203,15 @@ Next: Brad reviews exact recipient-download correction scope; implementation onl
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review the reproduced recipient-permission failure and bounded correction without weakening source scope, separate consent purposes or private recovery.
+
+
+## S221 | 22 October 2026 | Context and general instruction templates
+
+CE-S221-CONTEXTTEMPLATES-20261022-b3f6. Preparation complete; wording/practice scope review pending. Manifest v3.39; context v2.36.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-221-b3f6_CONTEXT_TEMPLATES.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-22-221-b3f6_CONTEXT_TEMPLATE_REVIEW.md`.
+Snippet: Clarity Engine context and instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad reviews exact v0.1 topic-context extraction and general instruction baseline before a bounded chosen-tool practice. S220 correction/S219 acceptance stay pending; website paused.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review reusable source-selection and instruction boundaries while separating account behaviour, client permission and pending implementation.
