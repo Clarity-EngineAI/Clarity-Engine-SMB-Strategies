@@ -227,3 +227,16 @@ Snippet: Clarity Engine context and instruction template review: resume Clarity 
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Preserve the connected service requirements and separate review, practice and implementation permissions while reviewing the two templates.
+
+
+## S223 | 22 October 2026 | Instruction automation and onboarding guide exploration
+
+CE-S223-INSTRUCTIONFLOW-20261022-a6e9: handover COMPLETE; next exploration READY. Manifest v3.41; context v2.38. Direct next-session scope supersedes S221 immediate wording-review action only; original templates and pending decisions preserved.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-223-a6e9_INSTRUCTION_FLOW_HANDOVER.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-22-223-a6e9_INSTRUCTION_AUTOMATION_EXPLORATION.md`.
+Scope: `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/DECISION_AND_SCOPE.md`.
+Snippet: Clarity Engine instruction automation and onboarding guide: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: assistant explores selected instruction population from topic extracts/shared rules and export/presentation inside the client onboarding guide; Brad reviews recommendation before practice/build.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Trace source information into client instructions and an onboarding document while keeping facts, preferences and permission separate.

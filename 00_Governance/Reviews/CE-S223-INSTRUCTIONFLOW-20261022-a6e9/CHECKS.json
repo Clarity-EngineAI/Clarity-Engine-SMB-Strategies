@@ -1,0 +1,34 @@
+{
+  "task": "CE-S223-INSTRUCTIONFLOW-20261022-a6e9",
+  "text_readback_files": [
+    "00_Governance/Sessions/Prompts/2026-10-22-223-a6e9_INSTRUCTION_AUTOMATION_EXPLORATION.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-22-223-a6e9_INSTRUCTION_FLOW_HANDOVER.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/DECISION_AND_SCOPE.md"
+  ],
+  "shared_files_exact_bounded_change": [
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "title_first_and_routes_match": true,
+  "manifest": "v3.41 Review",
+  "context": "v2.38",
+  "original_template_hashes_unchanged": {
+    "04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt": "1527e0772bcc1a51b0a8decca019464b504f8b4d7d4bce233ce8d26c996f090a",
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": "a11559d007109775349e7b0338d582cfebe619c35fa384c4e0cac48570633bef"
+  },
+  "local_links_checked": 83,
+  "checks": "Saved new text reviewed for exact user intent, scope, source/permission limits, no inferred acceptance, hidden-provider instruction distinction and client-guide destination; no production work",
+  "unverified": [
+    "target product/account/guide format not selected or re-verified in this handover",
+    "no live memory/provider/model trial",
+    "no independent reader trial",
+    "no automation/export implementation",
+    "no full workspace or private recovery"
+  ],
+  "initial_broad_startup_output": "Truncated historical reads were narrowed to current top sections and named handover sources; no historical body treated as current authority"
+}

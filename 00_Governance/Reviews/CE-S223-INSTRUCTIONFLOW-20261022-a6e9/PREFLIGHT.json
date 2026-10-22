@@ -1,0 +1,22 @@
+{
+  "task": "CE-S223-INSTRUCTIONFLOW-20261022-a6e9",
+  "checked_utc": "2026-10-22T04:38:47.595852+00:00",
+  "account": "Clarity-EngineAI",
+  "private": true,
+  "archived": false,
+  "pages": false,
+  "workflows": 0,
+  "runs": 0,
+  "hooks": 0,
+  "deployments": 0,
+  "active_local_hooks": [],
+  "hook_override": false,
+  "base": "af2498654890a7dbe37d9f85a2577a27e954a77f",
+  "base_branch": "codex/continuation-handover-20261022-c5d8",
+  "branch": "codex/instruction-flow-handover-20261022-a6e9",
+  "worktree": "/Users/admin/Developer/clarity-instruction-flow-save-223-a6e9",
+  "root_head": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "root_branch": "main",
+  "external_connections": "full inventory unverified; no expansion",
+  "writer_and_saver": "root only; exclusive owned lock"
+}

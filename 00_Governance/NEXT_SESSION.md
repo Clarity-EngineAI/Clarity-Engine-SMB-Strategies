@@ -1,5 +1,27 @@
 # Next session
 
+## Current next task: instruction automation and client onboarding export
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.41 REVIEW; context v2.38. CE-S223-INSTRUCTIONFLOW-20261022-a6e9: handover COMPLETE; next exploration READY under Brad's direct request. The next action changes from S221 wording review to exploring selected instruction population and onboarding export. S221 v0.1 originals remain unchanged and unaccepted; no edits or practice scope agreed.
+
+One next action: assistant explores how reviewed per-topic memory extracts and shared user-controlled rules could populate selected client custom instructions, then export and present the actual instruction text inside the client onboarding guide document. Locate/reuse the existing client guide, separate global/project/reference/task information, map sources and unknowns, and recommend the simplest maintainable method with one neutral desk example and proposed checks. Confirm the meaning of overarching system instructions and product/guide details only where existing records do not settle a material choice. No access to hidden provider instructions assumed.
+
+Full title-first prompt: `00_Governance/Sessions/Prompts/2026-10-22-223-a6e9_INSTRUCTION_AUTOMATION_EXPLORATION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-223-a6e9_INSTRUCTION_FLOW_HANDOVER.md`. Exact request and limits: `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/DECISION_AND_SCOPE.md`. Copy: Clarity Engine instruction automation and onboarding guide: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Authority: explore and recommend; no automation/software/skill build, live memory/account/model trial, real client information, settings change or final client guide production. Brad reviews the mapping, destination and bounded practice/build scope before implementation. Preserve S220 correction and S219 acceptance as pending, brand/teaching/task/voice and recovery/client-release gates, and paused website. S222 STATE_AND_TASKS.md remains the source for connected work, except its immediate action is superseded by this request.
+
+Checks and changed paths: session CHECKS.json and INCLUSION.json. Routine saving D-SAVE-130-3f82 uses one owned lock/writer, isolated codex/ branch/index, explicit neutral handover/current-priority changes and exact remote restoration plus one receipt commit. Results in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json; no success inferred before verification. Full mixed local histories, private/client/runtime/website/assets/raw evidence and uncertain-rights/unrelated backlog remain local. Scoped save is not full backup; independent recovery unresolved. No new skill/agents/monitoring or operating feature.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Trace source information into client instructions and an onboarding document while keeping facts, preferences and permission separate.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current verified continuation: template review within the service build
 
 Updated 22 October 2026, Pacific/Auckland. Manifest v3.40 REVIEW; context v2.37. CE-S222-CONTINUATION-20261022-c5d8 handover preparation COMPLETE. Active next task remains CE-S221-CONTEXTTEMPLATES-20261022-b3f6: Brad reviews the two exact v0.1 candidates, not yet accepted standards. No new build, trial, account action or approval inferred from this continuation request.
