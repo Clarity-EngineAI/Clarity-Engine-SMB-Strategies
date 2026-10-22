@@ -4,15 +4,13 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-Review the two client instruction templates. They use your agreed coverage and named spaces for details from the master form.
+You have accepted the wording of the [overall instructions](../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt) and [project instructions](../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt). Their text is unchanged; the filename still identifies the version you reviewed.
 
-- **Do this:** Open the [overall instructions](../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt) and [project instructions](../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt). Tell the assistant what to change or whether you accept their exact wording.
-- **Check this:** Do they say what you meant? Are the instructions easy to follow and the checking duties realistic? Your preferences must not automatically become every client's.
-- **Expected result:** Agreed wording after any corrections. Form changes, automatic filling and client account use still need separate agreement and checks.
+- **Do this:** Read the short [form-filling approach](../../00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/FORM_FILLING_APPROACH.md). Agree it or say what should change.
+- **Check this:** Reuse permitted answers. Ask only for missing details or necessary confirmation. Keep gaps visible and checking duties realistic. Your preferences must not become every client's defaults.
+- **Expected result:** An agreed approach for later detailed scoping. Form changes and automatic filling still need separate authority and tests; account application waits for its own checks.
 
-The short [review guide](../../00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md) explains the placeholders. For example, {{business.name}} means insert the business name from the form. Existing name/description fields match; other details need selected/confirmed answers or specific form fields. A neutral replacement check passed, but the live form has not been connected to these files.
-
-Recommendation: settle wording before changing the form to generate it. This avoids reworking the form around unsettled instructions; automatic filling remains to build and test. Use the [full review prompt](../../00_Governance/Sessions/Prompts/2026-10-23-232-c9e5_CLIENT_INSTRUCTION_TEMPLATE_REVIEW.md) in a fresh chat. Do not repeat the coverage interview or preparation-permission question. Website work, training, voice and recovery retain their separate gates.
+Recommendation: settle this approach before implementation. It reduces duplicate questions and guessed details; automatic filling is still to build. [Wording acceptance](../../00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/APPROVAL_RECORD.md) records the exact files and limits. The existing download-permission correction remains held for its own decision. Do not repeat coverage or wording acceptance. Use the [full next-session prompt](../../00_Governance/Sessions/Prompts/2026-10-23-233-e4a8_FORM_FILLING_APPROACH.md) in a fresh chat.
 
 [Back to main menu](../../USER_GUIDE.md)
 

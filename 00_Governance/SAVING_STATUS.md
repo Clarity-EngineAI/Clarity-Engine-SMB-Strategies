@@ -1,3 +1,11 @@
+# Clarity Engine wording acceptance saving | 23 October 2026
+
+CE-S233-WORDING-ACCEPTANCE-20261023-e4a8. D-SAVE-130-3f82. Sole root owned-lock saver/shared writer; isolated codex/instruction-wording-accepted-20261023-e4a8 from verified 756e05f7981a0521fb0d0cd5e448c9c6f38aca54. Explicit neutral acceptance/proposal/checks/handovers plus bounded current shared/guide additions only; actual results in `00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. One content plus receipt-record commit/private draft PR, no merge. Wording accepted only; no map/form/runtime/account changes.
+
+Dated remainder 23 October: full mixed root shared histories; before/helper/staged/restore/final evidence; all private/client/memory/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog local. Exact accepted templates and earlier records inherited from verified base, not rewritten. No save success assumed before actual verification. Weekly active-session check: current dated register reviewed. Narrow text restore does not clear monthly independent-recovery gaps or establish full backup.
+
+## Preserved earlier saving records
+
 # Clarity Engine instruction template saving | 23 October 2026
 
 CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5. D-SAVE-130-3f82. Sole root owned-lock saver/shared writer; isolated codex/client-instruction-templates-20261023-c9e5 from verified 26a2caf1cc71e233ae3e68f5daef324365e8a6cf. Explicit neutral templates, field/coverage maps, authority/source/check/representative/handover records and bounded current shared/guide updates only. Actual results `00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. One content plus record commit/private draft PR, no merge. Exact wording/map unaccepted; no live form generation or account changes.
