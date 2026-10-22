@@ -215,3 +215,15 @@ Next: Brad reviews exact v0.1 topic-context extraction and general instruction b
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review reusable source-selection and instruction boundaries while separating account behaviour, client permission and pending implementation.
+
+
+## S222 | 22 October 2026 | Verified context-template and service continuation
+
+CE-S222-CONTINUATION-20261022-c5d8 handover COMPLETE. Manifest v3.40; context v2.37. Active next task S221 exact v0.1 template review; S220 repair/S219 example decisions stay pending; website paused.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-222-c5d8_CONTINUATION.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-22-222-c5d8_CONTEXT_AND_SERVICE_CONTINUATION.md`.
+Task/decision register: `00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/STATE_AND_TASKS.md`.
+Snippet: Clarity Engine context and instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Preserve the connected service requirements and separate review, practice and implementation permissions while reviewing the two templates.

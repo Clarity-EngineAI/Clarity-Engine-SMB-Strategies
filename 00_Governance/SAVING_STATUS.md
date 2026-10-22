@@ -1,3 +1,11 @@
+# Clarity Engine continuation saving | 22 October 2026
+
+CE-S222-CONTINUATION-20261022-c5d8. Current task/decision register, full continuation and matching navigation completed; no asset acceptance or new operational work. D-SAVE-130-3f82 neutral handover/register/checks, bounded guide/menu edits and current shared additions only. Sole root saver/shared writer, owned lock; isolated codex/continuation-handover-20261022-c5d8 from verified S221 final c8d64d4eefa227942e5cdc92f7067919fc6f663b. One content plus final receipt commit/private draft PR, no merge. Scope/proof `00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json.
+
+Dated local-only remainder: before/restore/helpers/full mixed historical bodies, runtime/website/assets/fonts/private/client/recovery/uncertain-rights/unrelated backlog. Scoped neutral saving is not full backup; independent private recovery unresolved. Fresh named-group network restore only; no repeated wider recovery exercise. Full external connections unverified; no expansion. Receipt records actual success or failure.
+
+## Preserved earlier records
+
 # Clarity Engine context-template saving | 22 October 2026
 
 CE-S221-CONTEXTTEMPLATES-20261022-b3f6. Two v0.1 Review candidates prepared; no standard acceptance, real memory or settings action. Routine authority D-SAVE-130-3f82: neutral templates/review/desk checks/handovers, bounded guide/menu edits and current shared additions only. Sole root saver/shared writer, owned lock, isolated codex/context-templates-20261022-b3f6 from verified S220 final 1ab0abe99056546728b856ccbbde8b20133751ca. One content plus one receipt-record commit/private draft PR; no merge. Exact outcome `00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/INCLUSION.json`, SAVE_RECEIPT.md, REMOTE_VERIFICATION.json.
