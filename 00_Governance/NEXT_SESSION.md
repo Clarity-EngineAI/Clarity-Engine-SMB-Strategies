@@ -1,5 +1,29 @@
 # Next session
 
+## Current instruction wording accepted; form approach review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.51 REVIEW; context v2.48. CE-S233-WORDING-ACCEPTANCE-20261023-e4a8: D-WORDINGACCEPT-233-e4a8 records Brad's explicit acceptance of both exact S232 v0.1 templates as the client starting-point wording. Decision recording COMPLETE; accepted TXT bytes and historical filenames preserved. Field map and form-generation approach remain Review; implementation authority NOT CONFIRMED. No repeat coverage, preparation or wording-acceptance question.
+
+One next action: Brad reviews `00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/FORM_FILLING_APPROACH.md` and agrees the approach or names changes. Recommend reuse of current permitted form answers, focused confirmation and missing setup choices, with unresolved/restricted values visible and client use held. Benefit: fewer duplicate questions and invented values; trade-off: automatic filling remains to build/test. Agreement settles the approach for later detailed scoping only, not form fields, map adoption, code, accounts or client changes.
+
+Accepted exact files remain `05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt` and PROJECT_INSTRUCTIONS_v0.1_Review.txt; current status/fingerprints in `00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/APPROVAL_RECORD.md`. No duplication or rename. S232 map has 21 slots: two direct matching fields, four missing specific fields (language, units, presentation, project name), 15 requiring selection/review/confirmation. Four added questions alone would not complete setup. S220 recipient-restriction correction remains unapproved and must not be bypassed through a new output route.
+
+Checks: exact accepted hashes against S232 verified remote commit, unchanged template/map/runtime/training sources, scope and beginner read-through, local links and matched title-first prompt/checkpoint/index. Initial oversized combined reads truncated; narrowed current sections and exact sources used. No account-field fit, product behaviour, participant, mobile/screen-reader or live form-generation trial. Prior S221/S226/S219/S220/brand/teaching/task/voice/recovery/client-release gates retained. Website paused; competency parked; training catalogue unchanged. No agents, skills, installations, connections, real client data, settings, live practice, sending/spending/scheduling/publication.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-233-e4a8_FORM_FILLING_APPROACH.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-233-e4a8_WORDING_ACCEPTED.md`. Approval/proposal/checks/inclusion and actual saving proof: `00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/`. Copy: Clarity Engine form-filling approach: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+D-SAVE-130-3f82: sole root saver/shared writer, exclusive owned lock; isolated codex/instruction-wording-accepted-20261023-e4a8 from verified S232 final 756e05f7981a0521fb0d0cd5e448c9c6f38aca54. Explicit neutral approval/proposal/checks/handovers and bounded current shared/guide updates only. Finite content plus receipt-record save/private draft PR, no merge. Full mixed root shared histories, before/helper/restore/final evidence, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped saving is not full backup. Actual outcomes in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review a bounded form-filling proposal using existing answers and explicit permission limits.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current client instruction template review
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.50 REVIEW; context v2.47. CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5: D-WORDING-232-c9e5 authorises two local wording candidates and form-fill placeholders; preparation/checks COMPLETE subject to actual CHECKS.json. Overall/project v0.1 and field map v0.1 Review. D-COVERAGE-231-f6b2 remains accepted topic/requirement coverage; exact wording and form integration unaccepted.
