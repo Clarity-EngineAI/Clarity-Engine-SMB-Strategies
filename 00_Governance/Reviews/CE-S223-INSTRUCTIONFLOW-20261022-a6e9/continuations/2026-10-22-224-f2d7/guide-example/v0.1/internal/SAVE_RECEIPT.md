@@ -1,0 +1,13 @@
+# Clarity Engine | Equipment-care workbook routine-save receipt
+
+23 October 2026, Pacific/Auckland. CE-S226-GUIDE-20261023-d9a2. D-SAVE-130-3f82. Sole root saver/shared writer; session-owned exclusive lock; isolated codex/equipment-guide-example-20261023-d9a2 from verified S225 final f5d3c639fb5b86d39ce86be6250155c58ee3a845. Authoritative root remained on main with unrelated work preserved. No merge or settings changes.
+
+Content commit `8171651b0bc4a4422597acdd0706a88d53d04a12` verified at `2026-10-22T19:49:06.018902+00:00`. All 21 explicit eligible paths retrieved fresh from GitHub at that exact commit, restored separately and compared by full bytes, SHA-256 and Git blob. Text decoded; restored DOCX reopened/read as a Word document. See REMOTE_VERIFICATION.json and INCLUSION.json. Eight shared records carry bounded new changes against previously reviewed S225 remote bodies; full mixed local bodies were not uploaded.
+
+Scope: neutral project-authored Word workbook and three TXT copies; instruction source blocks; background/source/authority/check/review records; matching checkpoint/prompt and current navigation/practical-guide updates. No embedded media, fonts, macros or external relationships in DOCX. Exact final four-page render and instruction/body matching passed locally. Basic accessibility audit zero findings. Separate programmatic edit/save/reopen passed; Word UI returned noWindowsAvailable, so clipboard/on-screen and intended-reader checks remain unverified. No AI/model/account work. Exact v0.1 example acceptance remains pending.
+
+Private draft PR is the review container for this save; it is unmerged. The finite save has one content commit and one final receipt-record commit containing this receipt and REMOTE_VERIFICATION.json. The final commit identifier is reported in chat and local-only final verification, not inserted into itself. Stop after two commits.
+
+Dated local-only exclusions: full mixed local shared histories; internal/render PDF and PNGs and unconfirmed renderer-font redistribution; before snapshots, edit check, authoring/transformation/verification helpers, staged diff and restored proof; all private/client/memory data, runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog. Prior backlog is not cleared. Scoped private saving is not full backup; independent recovery remains unresolved. No eligible content save failure.
+
+Next: Brad reviews exact v0.1 workbook/text, requests corrections or accepts the neutral example only. Master adoption, client release/application/sharing, live practice and automation retain separate gates. Recommended next-session model gpt-6.1-sol; high reasoning, to review beginner clarity and exact acceptance without widening scope.
