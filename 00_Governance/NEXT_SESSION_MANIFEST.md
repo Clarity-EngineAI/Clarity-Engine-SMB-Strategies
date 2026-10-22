@@ -249,3 +249,12 @@ Next: Brad reviews mapping and proposed local DOCX/TXT specimen scope; no build/
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review source-to-instruction boundaries and a bounded editable-document scope without promoting pending standards or account permissions.
+
+
+## 22 October 2026 | S225 approved Word guide continuation
+
+CE-S225-GUIDEHANDOFF-20261022-c8e4. Handoff COMPLETE; local document preparation READY. D-GUIDELOCAL-225-c8e4 approves S224 mapping plus one neutral local Word guide/matching text set. Manifest v3.43/context v2.40. Prompt `00_Governance/Sessions/Prompts/2026-10-22-225-c8e4_EQUIPMENT_GUIDE_BUILD.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-225-c8e4_GUIDE_BUILD_HANDOFF.md`. Full handoff `00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/HANDOFF.md`. Snippet: Clarity Engine equipment-care Word guide example: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: assistant prepares/verifies the approved example; no repeated scope question. Exact output review remains later; no automation/live practice/accounts.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Assemble and check a beginner-friendly editable guide while preserving exact instruction text, source limits and separate approval boundaries.

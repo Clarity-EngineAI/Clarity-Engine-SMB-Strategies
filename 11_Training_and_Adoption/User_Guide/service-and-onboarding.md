@@ -4,11 +4,11 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-Website work remains paused. Instruction mapping and the neutral guide example are ready for Brad's review.
+Website work remains paused. Brad has agreed the instruction mapping and one local editable Word guide example with matching text copies, using only the neutral equipment-care case.
 
-- **Do this:** Read the [recommendation](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md) and [instruction-page example](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/NEUTRAL_GUIDE_SECTION_Review.md).
-- **Check this:** Are general preferences separate from topic rules and changing business facts? Are the owner questions clear? Is checking and updating the text realistic?
-- **Expected result:** Brad agrees or changes the proposed scope: one local manually assembled editable Word guide specimen with matching text blocks, using the existing workbook organisation and neutral equipment-care case. No automation, live model/memory/account practice or client information. Approval of this specimen scope would not accept the [two existing templates](../../00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/REVIEW.md) as master standards or permit account changes.
+- **Do this:** The assistant follows the [approved handoff](../../00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/HANDOFF.md), prepares the guide and matching text, and checks the rendered pages and text agreement.
+- **Check this:** The actual general/topic instructions are inside the guide. Owner questions stay separate. Missing facts remain visible. The guide and separate text copies match.
+- **Expected result:** Brad receives one checked local example for review. No automation, live practice or client account changes. The [approval record](../../00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/APPROVAL_RECORD.md) supplies preparation authority; do not ask for the same scope again. Exact finished-guide and master-template acceptance remain separate.
 
 The [form-to-delivery assessment](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/ASSESSMENT.md) explains working features and missing service pieces. Its [download-permission correction scope](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md) still needs separate approval before repair.
 
