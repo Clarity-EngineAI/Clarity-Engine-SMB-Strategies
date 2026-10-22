@@ -4,17 +4,15 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-Review the client instruction coverage. Your remaining snapshot, short-summary and long-chat choices are recorded. Your own preferences stay separate from each client's choices. Website work remains paused.
+You have agreed what the client instructions should cover. Next, decide whether the assistant should write the two templates for your review. Your existing rule is to ask before creating reusable aids.
 
-- **Do this:** Read the [two coverage lists](../../05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md) and tell the assistant what is missing or wrong, or confirm the coverage.
-- **Check this:** Look for missing setup items, confusing wording or responsibilities a business owner could not realistically carry out. The lists keep your personal preferences separate from client choices.
-- **Expected result:** An agreed set of topics and requirements for later wording review. Agreement does not accept exact instructions or permit account changes, skill creation or client application.
+- **Do this:** Read the [next wording step](../../00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/WORDING_STEP_v0.1_Review.md) and answer whether to prepare both templates.
+- **Check this:** The first covers general behaviour. The second has spaces for each client's business, people, tasks, sources, permissions and checks. Your personal preferences are not automatically copied to clients.
+- **Expected result:** A clear go-ahead or correction to this preparation scope. Exact wording, master acceptance and account application still need their own agreement.
 
-Recommendation: agree corrected coverage and keep account, language, tone, permission and storage details specific to each client's setup. This shortens the generic interview, but those setup checks still need doing. The [background record](../../00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/BACKGROUND_REVIEW.md) holds detailed evidence and open choices.
+I recommend writing these before live setup so you can inspect the actual wording. One common starting point reduces duplicate upkeep, but account limits and client choices still need checking. [Your recorded coverage agreement](../../00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/APPROVAL_RECORD.md) keeps the scope clear.
 
-For a fresh chat, use the [full review prompt](../../00_Governance/Sessions/Prompts/2026-10-23-230-d8e4_CLIENT_INSTRUCTION_COVERAGE.md) or [short starter](../../00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/START_NEXT_SESSION.txt). The assistant should start with this coverage review, not repeat the settled questions. No product or participant trial has been completed.
-
-The [training list](../../11_Training_and_Adoption/TRAINING_ELEMENTS.md), [original attribute lists](../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt) and [equipment-care example](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md) are preserved. Their separate acceptance and the existing brand, teaching, task, voice, recovery and client-release checks remain.
+To continue in another chat, use the [full next-step prompt](../../00_Governance/Sessions/Prompts/2026-10-23-231-f6b2_CLIENT_INSTRUCTION_WORDING_STEP.md). Do not repeat the coverage interview. Website work remains paused; the separate equipment example, brand, training and recovery decisions retain their own gates.
 
 [Back to main menu](../../USER_GUIDE.md)
 

@@ -1,3 +1,11 @@
+# Clarity Engine coverage decision saving | 23 October 2026
+
+CE-S231-COVERAGE-DECISION-20261023-f6b2. D-SAVE-130-3f82; sole owned-lock root saver/shared writer; isolated codex/client-instruction-coverage-decision-20261023-f6b2 from verified 155a7458038dfc4d8c1a8be704074886a3080e66. Explicit neutral approval/next-step/check/handover records and bounded shared/guide updates only; original coverage assets unchanged. Actual results `00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. One content plus record commit/private draft PR, no merge. Coverage approved only; exact wording/master standards and creation of two instruction templates pending.
+
+Dated remainder 23 October: full mixed local shared histories, before/helper/staged/restore evidence and all private/client/memory/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog remain local. Scoped saving is not full backup; independent recovery unresolved. No clearance of older excluded files. No save success or failure inferred before actual attempt.
+
+## Preserved earlier saving records
+
 # Clarity Engine instruction coverage saving | 23 October 2026
 
 CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4. D-SAVE-130-3f82. Sole root saver/shared writer, exclusive owned lock, isolated codex/client-instruction-coverage-20261023-d8e4 from verified S229 final 182dc140395da33dcf77cef7d2665c2a1db44ad0. Explicit neutral answers/status, v0.3 two-list coverage, source/coverage/check records, prompt/checkpoint and bounded current shared/guide updates only. Actual verification/results: `00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. One content plus one record commit, private draft PR, no merge; root remains main.

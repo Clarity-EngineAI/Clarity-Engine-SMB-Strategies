@@ -1,3 +1,9 @@
+# Current coverage decision
+
+23 October 2026: Brad explicitly confirms v0.3 client starting-point coverage. D-COVERAGE-231-f6b2, [exact evidence and scope](../CE-S231-COVERAGE-DECISION-20261023-f6b2/APPROVAL_RECORD.md). Do not repeat the coverage question below. Coverage acceptance does not accept exact wording/master standards or authorise creation of a reusable aid. Next: Brad considers the proposed two-template wording step. [Current review item](../CE-S231-COVERAGE-DECISION-20261023-f6b2/WORDING_STEP_v0.1_Review.md). Original v0.3 files unchanged; earlier status preserved below.
+
+## Preserved S230 status
+
 # Clarity Engine client instruction coverage status
 
 23 October 2026, Pacific/Auckland. CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4. Manifest v3.48 REVIEW; context v2.45. Two-list preparation COMPLETE; coverage acceptance PENDING. CE-ATTR-230 v0.3 Review. No exact instruction wording, completeness, master standard or account application accepted.
