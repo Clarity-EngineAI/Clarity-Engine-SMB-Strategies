@@ -1,3 +1,11 @@
+# Clarity Engine client journey review saving | 22 October 2026
+
+CE-S219-JOURNEY-20261022-d4b8: journey review and authorised manual prototype complete; website paused, exact example acceptance pending. D-SAVE-130-3f82 covers new original neutral review/checks/handovers, guide changes and current shared additions only. Isolated codex/client-journey-review-20261022-d4b8 from verified S218 final d1f27f814d299c27598389bee65536c3adad4eef; sole saver/shared writer, owned exclusive lock, one content plus one receipt commit, private draft PR/no merge. Exact group/result in `00_Governance/Reviews/CE-S219-JOURNEY-20261022-d4b8/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json.
+
+Dated remainder: all historical shared-file bodies/before snapshots, website/runtime/assets/fonts/artwork, private/client/recovery/uncertain-rights/unrelated work remain local. This scoped save is not full backup. Independent private recovery unresolved. Same-day named-group restore due for this save; no extra periodic recovery exercise after today's prior group restores. Full external connection inventory remains unverified; no expansion.
+
+## Preserved earlier records
+
 # Clarity Engine logo-preview saving | 22 October 2026
 
 CE-S218-LOGOS-20261022-c9e4. D-SAVE-130-3f82 neutral review/checks/handover/current shared additions only. Exact scope/proof `01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Sole saver/shared writer, owned exclusive lock, isolated codex/homepage-logos-preview-20261022-c9e4 from S217 final b9b47f98b1fd542d9c8493cfb01fbf02d214eead. One content and one receipt commit; private draft PR, no merge/publication.

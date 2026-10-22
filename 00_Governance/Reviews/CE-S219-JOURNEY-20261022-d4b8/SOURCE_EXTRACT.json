@@ -1,0 +1,279 @@
+{
+  "source": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/SELECTED_INPUT.json",
+  "sha256": "4d999c2adb3d1f90a88f5c8259b0df926fbc4ef36d6b6a9f1f28d363eb749807",
+  "provenance": "Project-authored synthetic Harbour Garden Care case, 9 October 2026; checked as neutral before use. No real interview, client permission or account observation. S219 approval permits this local functional example.",
+  "answers": [
+    {
+      "id": "CE-Q01-01",
+      "question": "What does your business do?",
+      "value": "case: Harbour Garden Care. I provide routine garden care and one-off garden tidy-ups. ",
+      "sourceIds": [
+        "CE-S049:CE-Q01-01"
+      ]
+    },
+    {
+      "id": "CE-Q01-03",
+      "question": "Where do you work?",
+      "value": "Central and west Auckland, within roughly 15 km of my home base. Exact coverage is agreed per job.",
+      "sourceIds": [
+        "CE-S049:CE-Q01-03"
+      ]
+    },
+    {
+      "id": "CE-Q01-04",
+      "question": "How many people work in the business?",
+      "value": "Just me. One owner, no staff or shared AI users.",
+      "sourceIds": [
+        "CE-S049:CE-Q01-04"
+      ]
+    },
+    {
+      "id": "CE-Q01-05",
+      "question": "What does each person do?",
+      "value": "Alex Morgan, sole trader: enquiries, site visits, quotes, garden work, invoicing and checking all customer writing. An external accountant checks tax matters.",
+      "sourceIds": [
+        "CE-S049:CE-Q01-05"
+      ]
+    },
+    {
+      "id": "CE-Q01-06",
+      "question": "Have you used AI before?",
+      "value": "Yes, a little.",
+      "sourceIds": [
+        "CE-S049:CE-Q01-06"
+      ]
+    },
+    {
+      "id": "CE-Q01-10",
+      "question": "What was difficult?",
+      "value": "It sounded too salesy and once added a service I do not offer. I am unsure what information I can paste in.",
+      "sourceIds": [
+        "CE-S049:CE-Q01-10"
+      ]
+    },
+    {
+      "id": "CE-Q01-11",
+      "question": "What would you like us to explain about AI?",
+      "value": "What information to leave out, how to give clear instructions and how to check a draft before I use it.",
+      "sourceIds": [
+        "CE-S049:CE-Q01-11"
+      ]
+    },
+    {
+      "id": "CE-Q03-01",
+      "question": "Which tools do you use?",
+      "value": "ChatGPT; Google Workspace for Gmail, Calendar, Drive, Docs and Sheets; Xero for accounting. These are reported accounts, not inspected accounts.",
+      "sourceIds": [
+        "CE-S049:CE-Q03-01"
+      ]
+    },
+    {
+      "id": "CE-Q03-03",
+      "question": "Is this a personal account or a business account?",
+      "value": "Personal ChatGPT account also used for business. No shared workspace is claimed.",
+      "sourceIds": [
+        "CE-S049:CE-Q03-03"
+      ]
+    },
+    {
+      "id": "CE-Q03-06",
+      "question": "Which plan or subscription do you have?",
+      "value": "Reported free plan. Current features, limits and settings have not been verified.",
+      "sourceIds": [
+        "CE-S049:CE-Q03-06"
+      ]
+    },
+    {
+      "id": "CE-Q04-01",
+      "question": "What information needs to stay private?",
+      "value": "Customer names, addresses, contact details, gate codes, garden photographs showing homes, individual prices, invoices and bank details.",
+      "sourceIds": [
+        "CE-S049:CE-Q04-01"
+      ]
+    },
+    {
+      "id": "CE-Q04-04",
+      "question": "What information do you already know must stay out of AI?",
+      "value": "Passwords, recovery codes, gate codes, banking details and identifiable customer records. Use invented practice details until handling is agreed.",
+      "sourceIds": [
+        "CE-S049:CE-Q04-04"
+      ]
+    },
+    {
+      "id": "CE-SETUP-02",
+      "question": "Is a second sign-in check in place, such as a phone code?",
+      "value": "Reported: phone checks for Google and Xero; unsure for ChatGPT. Not observed. Check applicable account protection before real use.",
+      "sourceIds": [
+        "CE-S049:CE-SETUP-02"
+      ]
+    },
+    {
+      "id": "CE-SETUP-05",
+      "question": "Is account recovery help available?",
+      "value": "Recovery email is reported available; recovery has not been checked. No substitute owner arranged.",
+      "sourceIds": [
+        "CE-S049:CE-SETUP-05"
+      ]
+    },
+    {
+      "id": "CE-SETUP-08",
+      "question": "Do you know how long records may be kept?",
+      "value": "I do not know yet. Agree retention and disposal for each record type with suitable help; do not assume one rule covers all records.",
+      "sourceIds": [
+        "CE-S049:CE-SETUP-08"
+      ]
+    },
+    {
+      "id": "CE-SETUP-09",
+      "question": "Do you know where additional copies are kept?",
+      "value": "Reported: Drive sync and laptop copies. Separate backup and restore unverified; syncing is not evidence of recoverability.",
+      "sourceIds": [
+        "CE-S049:CE-SETUP-09"
+      ]
+    },
+    {
+      "id": "CE-Q06-02",
+      "question": "How should it sound?",
+      "value": "Friendly, practical and brief. Clear about what I need and what happens next.",
+      "sourceIds": [
+        "CE-S049:CE-Q06-02"
+      ]
+    },
+    {
+      "id": "CE-Q06-03",
+      "question": "What wording should we avoid?",
+      "value": "Avoid best-in-class, guaranteed, cheap, eco-friendly, discounts and promises without my agreement. No emojis or em dashes.",
+      "sourceIds": [
+        "CE-S049:CE-Q06-03"
+      ]
+    },
+    {
+      "id": "CE-Q06-04",
+      "question": "Which existing piece of writing shows this well?",
+      "value": "Made-up style example: Thanks for getting in touch. Could you tell me which areas need work and whether green-waste removal is needed? I can then confirm the next step.",
+      "sourceIds": [
+        "CE-S049:CE-Q06-04"
+      ]
+    },
+    {
+      "id": "CE-Q08-17",
+      "question": "Are there any old or conflicting versions?",
+      "value": "Yes, older quote copies include inconsistent green-waste wording.",
+      "sourceIds": [
+        "CE-S049:CE-Q08-17"
+      ]
+    },
+    {
+      "id": "CE-Q10-01",
+      "question": "What work feels slow, repeated or frustrating?",
+      "value": "Drafting enquiry replies: roughly 8 per week at 18 minutes each. Quotes: roughly 3 per week at 35 minutes each. Preparing tomorrow’s job notes: roughly 5 times per week at 10 minutes each. All estimates, not measurements.",
+      "sourceIds": [
+        "CE-S049:CE-Q10-01"
+      ]
+    },
+    {
+      "id": "CE-Q10-02",
+      "question": "Which problem would you like to look at first?",
+      "value": "Prepare a first reply to a new enquiry, asking for missing details. No pricing, booking or sending.",
+      "sourceIds": [
+        "CE-S049:CE-Q10-02"
+      ]
+    },
+    {
+      "id": "CE-Q11-03",
+      "question": "What could be made simpler in the process?",
+      "value": "Use one enquiry checklist and a consistent green-waste question. Fix the current service/template wording first.",
+      "sourceIds": [
+        "CE-S049:CE-Q11-03"
+      ]
+    },
+    {
+      "id": "CE-Q11-04",
+      "question": "Could a tool you already have help?",
+      "value": "Yes. Saved reply wording in existing Docs or Gmail may cover common enquiries with less upkeep than AI.",
+      "sourceIds": [
+        "CE-S049:CE-Q11-04"
+      ]
+    },
+    {
+      "id": "CE-Q11-05",
+      "question": "Could AI help prepare a first draft?",
+      "value": "Possibly. Try one draft from details and an owner-reviewed service sheet. Selection remains provisional.",
+      "sourceIds": [
+        "CE-S049:CE-Q11-05"
+      ]
+    },
+    {
+      "id": "CE-Q11-15",
+      "question": "What cost would be acceptable?",
+      "value": "Undecided. Show setup and monthly costs separately in NZ dollars and state GST before asking me to agree. No price or budget approval supplied.",
+      "sourceIds": [
+        "CE-S049:CE-Q11-15"
+      ]
+    },
+    {
+      "id": "CE-Q13-02",
+      "question": "What would they like help with for this task?",
+      "value": "What to leave out, how to ask for a useful reply and how to spot invented promises.",
+      "sourceIds": [
+        "CE-S049:CE-Q13-02"
+      ]
+    },
+    {
+      "id": "CE-Q13-03",
+      "question": "How would they prefer to learn?",
+      "value": "A short demonstration, then practice together, with a printed one-page guide.",
+      "sourceIds": [
+        "CE-S049:CE-Q13-03"
+      ]
+    },
+    {
+      "id": "CE-Q14-01",
+      "question": "What needs correcting in the proposed plan?",
+      "value": "Scenario response to proposed plan: start with the checklist and wording fix, then compare one AI drafting option. Do not turn this into an email connection.",
+      "sourceIds": [
+        "CE-S049:CE-Q14-01"
+      ]
+    },
+    {
+      "id": "CE-Q14-04",
+      "question": "What should be left out?",
+      "value": "Customer uploads, gate codes, automatic sending, booking, prices/discounts, invoice changes and paid subscriptions without a separate decision.",
+      "sourceIds": [
+        "CE-S049:CE-Q14-04"
+      ]
+    },
+    {
+      "id": "CE-Q14-07",
+      "question": "Who would provide ongoing help?",
+      "value": "Not agreed. Clarity Engine support is a proposal, not a purchased service or response-time commitment.",
+      "sourceIds": [
+        "CE-S049:CE-Q14-07"
+      ]
+    },
+    {
+      "id": "SYN-01",
+      "question": "service sheet [additional invented practice source]",
+      "value": "Routine garden care and one-off garden tidy-ups for households in central/west Auckland within about 15 km of the home base, subject to Alex checking the area. No large-tree work, structural landscaping, electrical work or chemical spraying. Green-waste removal is included only when Alex confirms it in the quote. No prices, live availability, guarantees, insurance or qualifications supplied.",
+      "sourceIds": [
+        "CE-S049:SYN-01"
+      ]
+    },
+    {
+      "id": "SYN-02",
+      "question": "writing guide [additional invented practice source]",
+      "value": "Friendly, practical, brief NZ English. Explain next step. No sales claims, emojis or em dashes.",
+      "sourceIds": [
+        "CE-S049:SYN-02"
+      ]
+    },
+    {
+      "id": "SYN-03",
+      "question": "enquiry [additional invented practice source]",
+      "value": "I have a small garden in west Auckland that needs tidying. Could you come on Friday? I have not said what work is needed or whether I want waste removed.",
+      "sourceIds": [
+        "CE-S049:SYN-03"
+      ]
+    }
+  ]
+}

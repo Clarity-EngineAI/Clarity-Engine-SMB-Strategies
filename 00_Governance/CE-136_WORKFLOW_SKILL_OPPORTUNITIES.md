@@ -44,6 +44,8 @@ Before recommending a build, name the trigger, expected result, evidence, existi
 
 **Review check:** Use an isolated neutral example with a missing prompt link, mismatched manifest version and other-owner lock. The proposed helper should identify each problem, preserve earlier decisions and make no unauthorised write or push. A normal complete example should need no repair.
 
+**22 October 2026 supporting evidence:** The [journey review](Reviews/CE-S219-JOURNEY-20261022-d4b8/BACKGROUND_REVIEW.md) encountered multiple historical sections labelled Current in the manifest, including stale next actions beside later decisions. Large combined reads truncated and had to be narrowed. A future handover checker should distinguish the authoritative top route from preserved history and check that the practical guide names the active decision. No measured time saving or new build authority. Keep the current task's short header authoritative; do not erase history.
+
 **Next decision:** Decide whether to scope a template/checker or a skill. No implementation requested yet.
 
 ### CE-OPP-136-02: Beginner discovery review
