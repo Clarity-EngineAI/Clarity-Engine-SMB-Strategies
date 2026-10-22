@@ -1,0 +1,133 @@
+{
+  "task": "CE-S223-INSTRUCTIONFLOW-20261022-a6e9",
+  "verified_utc": "2026-10-22T04:43:32.910448+00:00",
+  "content_commit": "71de0cfbbb827a36138826c477b8c20e223f26ea",
+  "remote_tip": "71de0cfbbb827a36138826c477b8c20e223f26ea",
+  "fresh_network_clone_commit": "71de0cfbbb827a36138826c477b8c20e223f26ea",
+  "files": [
+    {
+      "path": "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/BEFORE_HASHES.json",
+      "bytes": 767,
+      "sha256": "dd79312650045c335109ab7e689dadad674ac6aeefb1eb9136142834308f66b4",
+      "git_blob": "79c45f5ea37a2121d9733be7ade288b30ace1469",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/CHECKS.json",
+      "bytes": 1906,
+      "sha256": "84dd46cd36a508c2925d2ac41549fc621914de3f4779285546ed794b0f1b8e61",
+      "git_blob": "23f6046604b6b81a14d2debc8a331cd2dfc7f6e4",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/CURRENT_SESSION_RECORD.json",
+      "bytes": 15442,
+      "sha256": "ceed8c04055bf98ffa5f1d1e4a2347529136e95462a28dd8430bbe460907e4cb",
+      "git_blob": "9f2be1c3a8ae9290669d4deed3576b008c57dffd",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/DECISION_AND_SCOPE.md",
+      "bytes": 3084,
+      "sha256": "bbeef4779c4b4b4f7394463a3fa911b5fea3eb1a3f844936ce054663b60b2a33",
+      "git_blob": "4cba07708ef7673fb1268efa9206334c2045ecc6",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/PREFLIGHT.json",
+      "bytes": 783,
+      "sha256": "f40dca7323562d7016185ea11b20bb70a5e9592338e97b2490ea4cd63d2f2ce2",
+      "git_blob": "a405720bce989f826e89f5d5145f21d89ce55aee",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-22-223-a6e9_INSTRUCTION_AUTOMATION_EXPLORATION.md",
+      "bytes": 9393,
+      "sha256": "3211528f0f58115b81cfe9b02309381bcbde11c3e91c61063e6f76d966eb9c51",
+      "git_blob": "a9e749e6384b6f24d873b2694a200999e5ee81de",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-22-223-a6e9_INSTRUCTION_FLOW_HANDOVER.md",
+      "bytes": 1947,
+      "sha256": "a95d39a44d61404ec9f206b2e7855dfdb9a10a3c49c0207aeaf849039f3c0ca1",
+      "git_blob": "8c19b67598a76cd60c164a8763754aa4c8f03b50",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 122422,
+      "sha256": "a252a6059ff7408f4484353111752f38fb13477a1dfd1a9303a3057b69d15e36",
+      "git_blob": "e83ed035a8d47d2475b8ac6c24c81493667e0b29",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 136568,
+      "sha256": "574f6d2276fc36b3fb2ec446c839e8b2b8783883efd52415eb727cc617a1431a",
+      "git_blob": "8918e4778eae4f663b38004fa97292cb629a9789",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 417416,
+      "sha256": "f16624ef129f38848c38f6d4afaa5c92175095be34a557bd96182bb19c11c2b7",
+      "git_blob": "397ed2007189c7468a252a9f91185a6b7ab082a8",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 20942,
+      "sha256": "e81cc154cb56e29cf0234d3567052b2dccb6062680cfcc0dcc97a13ae6b13216",
+      "git_blob": "3c05798aa542535e14c07faf4c9a001822c689b3",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 171078,
+      "sha256": "30d5667efbf2cf44f05a32022c6ba627565edc00cb569dbd69377b3544cd46e3",
+      "git_blob": "71fd5dffa208f07bcb126c883726ec2a3205b1dd",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes": 22262,
+      "sha256": "d0ec429211f345e430be77f9d08b6f0c69e1dff48c286658fe37d2ce0d13a7e4",
+      "git_blob": "bdd4d37d435c29b3631298d5cd0c5086c26e8bb9",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 8083,
+      "sha256": "ec189b39e08f1fcdba8cbd0f152ede869378f3e87fb5b5c16304664ebc61bc9c",
+      "git_blob": "f0dc44b4455422d050c1ba2b3904f592aac0fcb9",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/INCLUSION.json",
+      "bytes": 1900,
+      "sha256": "1af6ad40aeb71a94b8663f529ab6ea577cd09e117c54242a4a9741df9c920ad8",
+      "git_blob": "333310b3990de36154d8132df663bc7663f76e9c",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    }
+  ],
+  "all_15_named_files_match": true,
+  "shared_history_limit": "Only S223 additions/exact replacements against verified S222 remote history; full local histories excluded",
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/101",
+  "not_complete_backup": true
+}
