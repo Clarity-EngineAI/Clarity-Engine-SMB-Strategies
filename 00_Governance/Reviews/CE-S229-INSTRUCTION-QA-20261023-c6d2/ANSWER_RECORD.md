@@ -1,6 +1,6 @@
 # Clarity Engine custom instructions conversation
 
-23 October 2026, Pacific/Auckland. CE-S229-INSTRUCTION-QA-20261023-c6d2. Conversation incomplete; Brad requested a new-session prompt. Internal answer record; interim v0.2 lists prepared, exact coverage acceptance remains pending. Current summary and source routes: REVIEW_STATUS.md.
+23 October 2026, Pacific/Auckland. CE-S229-INSTRUCTION-QA-20261023-c6d2. Initial conversation and continuation answers 1-19 recorded. Updated 23 October 2026 in CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4; coverage review pending. Original handover and earlier answers preserved. Current summary: ../CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/REVIEW_STATUS.md.
 
 ## Authority and starting point
 
@@ -149,13 +149,64 @@ Source: Brad's direct reply in this conversation, 23 October 2026: "Yes, suggest
 - Client preference requires asking before creation even where an aid is reversible. Existing explicit authority for this interview's local records and proposed lists continues; no reusable skill or client aid has been built under this answer.
 - Do not repeat the smallest-option or creation-permission questions.
 
+## Answer 14: context fallback confirmed
+
+Source: Brad's direct reply in the continuation conversation, 23 October 2026: "Yes, use that fallback. Suggest a fresh chat at a sensible stopping point and provide a short continuation prompt. What's the next question?"
+
+- Confirmed for the client starting point: when reliable context usage is unavailable, suggest a fresh chat at a sensible stopping point once the discussion becomes long or mixes several topics; provide a short continuation prompt.
+- No numeric threshold accepted. Never invent hidden usage readings. This is in-conversation behaviour, not background monitoring, scheduling or authority to create a chat.
+- Keep Brad's own project handover rules separate. Exact combined wording and final coverage remain Review; no account changes or client application authorised.
+- Do not repeat the fallback question. Snapshot fields, TLDR shape, shared reply budget and visible-usage warning basis remain proposed or unresolved.
+
+## Answer 15: snapshot fields confirmed
+
+Source: Brad's direct reply in the continuation conversation, 23 October 2026: "Yes, use those four items for the snapshot and leave out anything empty or irrelevant. What's the next question?"
+
+- Confirmed for the client starting point: snapshot covers the current goal, key decisions, open questions and next action. Omit empty or irrelevant items.
+- Preserve the agreed trigger: after a completed output or substantial stage needing review, not routine questions. Do not infer a fixed bullet count, separate word allowance or automatic knowledge-saving permission.
+- Do not repeat the snapshot-content question. Exact combined wording and final coverage remain Review; Brad's personal preferences remain separate.
+
+## Answer 16: TLDR format confirmed
+
+Source: Brad's direct reply in the continuation conversation, 23 October 2026: "Yes, use up to three short bullets for /tldr, keeping the main point and any essential action or decision. What's the next question?"
+
+- Confirmed for the client starting point: /tldr summarises the previous answer in up to three short bullets, keeping the main point and any essential action or decision. Use fewer bullets where enough.
+- Retain the on-demand trigger, distinct from the automatic snapshot. The shorthand is an instruction convention, not evidence of a registered native command across all five tools; equivalent plain-language requests remain the fallback.
+- Do not repeat the TLDR-format question. Exact combined wording and final coverage remain Review; no client account changes or application authorised.
+
+## Answer 17: shared reply and snapshot word limit confirmed
+
+Source: Brad's direct reply in the continuation conversation, 23 October 2026: "Yes, keep the reply and snapshot within 100 words total, with the agreed exceptions. What's the next question?"
+
+- Confirmed for the client starting point: an ordinary reply and its appended snapshot together stay within 100 words total. Preserve exceptions for requested detail, accuracy, documents and guides.
+- This settles the earlier proposed budget interpretation. A snapshot does not create an extra word allowance. Do not apply the ordinary-chat limit to complete requested documents or guides.
+- Do not repeat the word-budget question. Exact combined wording and final coverage remain Review; no client account changes or application authorised.
+
+## Answer 18: reliable usage warning confirmed; token equivalence clarified
+
+Source: Brad's direct reply in the continuation conversation, 23 October 2026: "Yes, warn at about 75% used when reliable figures are available, then prepare a short continuation prompt at the next sensible stopping point. What's the next question? 75% os approximately 100K tokens"
+
+- Confirmed for the client starting point: warn at about 75% of conversation context used where a reliable reading is available; prepare a short continuation prompt at the next sensible stopping point.
+- Brad also suggests 75% is approximately 100,000 tokens. This is mathematically conditional, not a verified capacity reading. 100,000 / 0.75 is approximately 133,333 total tokens; with the previously illustrative 200,000-token total, 75% is 150,000. No universal total or fixed 100,000-token trigger established.
+- Retain the percentage-based rule; only calculate a token equivalent from a known, reliable total. Do not confuse conversation-context capacity with account/message quotas or invent hidden readings. Where a reliable reading is unavailable, use Answer 14's approved fallback.
+- Do not repeat the warning-threshold question. Exact combined wording and final coverage remain Review; no provider behaviour test, account changes or client application authorised.
+
+## Answer 19: continuation essentials and percentage rule confirmed
+
+Source: Brad's direct reply in the continuation conversation, 23 October 2026: "Yes, include those essentials in the continuation prompt and leave out anything empty or irrelevant. Keep the 75% rule rather than a fixed token count. What's the next question?"
+
+- Confirmed for the client starting point: a short continuation prompt includes the goal, confirmed decisions, completed work, open questions, next action and relevant file links. Omit empty or irrelevant items.
+- Confirmed again: keep the 75% rule where reliable context-usage figures are available, rather than a fixed token count. The unavailable-reading fallback remains as agreed in Answer 14.
+- Do not repeat settled context, snapshot, TLDR, reply-budget or continuation-content questions. These answers confirm requirements, not exact combined wording, complete coverage, client application or an accepted master standard.
+- This completes the specific outstanding summary/context choices from the S229 handover. Move to two-list coverage review; do not extend the interview with routine implementation questions.
+
 ## Current next question
 
-When reliable context/token usage is unavailable, should the assistant suggest a new chat at a sensible task boundary once the conversation becomes long or mixes several topics, and provide a short continuation prompt? Recommend this fallback while using trustworthy usage readings where exposed and never inventing counts. User already requested warnings/handover; this asks about the unavailable-reading trigger, not whether to provide handovers at all. Numeric threshold is still unaccepted; earlier 200,000 was an example. Await one answer.
+Brad reviews the updated overall/project coverage lists v0.3 and identifies missing items or corrections, or confirms this is the coverage he wants. Exact wording, client-specific preferences and setup choices, capability testing, master acceptance and account application remain separate. Current route: 00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/REVIEW_STATUS.md.
 
 ## Continuation request
 
-Brad requested: "write a prompt to continue this in a new session". This authorises the current handover. It does not answer the long-chat fallback question, accept proposed structure/wording or permit account/automation/skill work. Resume from the current question above. Full prompt: `00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md`.
+Brad requested: "write a prompt to continue this in a new session". This authorises the current handover. It does not answer the long-chat fallback question, accept proposed structure/wording or permit account/automation/skill work. That previously unanswered fallback is now confirmed in Answer 14; continue from the updated current question above. Preserved full prompt: `00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md`.
 
 ## Checks and limits
 

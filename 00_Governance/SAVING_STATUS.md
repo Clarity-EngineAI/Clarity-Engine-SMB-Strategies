@@ -1,3 +1,11 @@
+# Clarity Engine instruction coverage saving | 23 October 2026
+
+CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4. D-SAVE-130-3f82. Sole root saver/shared writer, exclusive owned lock, isolated codex/client-instruction-coverage-20261023-d8e4 from verified S229 final 182dc140395da33dcf77cef7d2665c2a1db44ad0. Explicit neutral answers/status, v0.3 two-list coverage, source/coverage/check records, prompt/checkpoint and bounded current shared/guide updates only. Actual verification/results: `00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. One content plus one record commit, private draft PR, no merge; root remains main.
+
+Dated remainder 23 October: full mixed root historical records; before/helper/staged/restore evidence; all private/client/memory/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog remain local. No historical clearance or client authority inferred. Coverage review pending; exact standards/application unaccepted. Scoped saving is not full backup; independent recovery remains unresolved. No eligible-save failure declared before actual attempt. Weekly saving check read the current dated register; monthly representative recovery status not extended or inferred from this narrow text-file restore.
+
+## Preserved earlier saving records
+
 # Clarity Engine client instruction conversation saving | 23 October 2026
 
 CE-S229-INSTRUCTION-QA-20261023-c6d2. D-SAVE-130-3f82; sole owned lock/shared writer; isolated codex/client-instruction-qa-20261023-c6d2 from verified S228 final 997d466f18ea2f6965e1618dfe3f0245849bef79. Eligible scope: original neutral answer/requirements/proposal/product-source records, interim two lists, full continuation prompt/checkpoint and bounded shared priority updates. Actual results in `00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. One content plus final receipt record, private draft PR, no merge.

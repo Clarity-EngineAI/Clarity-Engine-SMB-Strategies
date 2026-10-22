@@ -1,3 +1,9 @@
+# Current continuation route
+
+23 October 2026: Answers 14-19 are now recorded in ANSWER_RECORD.md. Hidden-usage fallback, snapshot fields, TLDR format, shared 100-word budget, conditional 75% warning and continuation contents are confirmed requirements. Do not repeat the earlier unanswered question below. Current coverage review: [S230 status](../CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/REVIEW_STATUS.md). The original S229 status is preserved below as historical evidence. Exact combined wording and coverage acceptance remain pending.
+
+## Preserved S229 status
+
 # Clarity Engine instruction conversation status
 
 23 October 2026, Pacific/Auckland. CE-S229-INSTRUCTION-QA-20261023-c6d2. Manifest v3.47 REVIEW; context v2.44. Conversation incomplete; continuation handover complete subject to actual save receipt. Exact instruction wording, completeness and master acceptance remain Review. This is an internal record for Brad, not a deployed client guide.

@@ -1,5 +1,29 @@
 # Next session
 
+## Current client instruction coverage review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.48 REVIEW; context v2.45. CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4: continuation answers 14-19 recorded; two updated coverage lists v0.3 prepared and checked; Brad's exact coverage review PENDING. Assets remain Review, not accepted combined wording or master standards. The specific outstanding S229 summary/context choices are settled; do not restart that interview.
+
+Confirmed additions: fresh-chat fallback when reliable usage is unavailable; four snapshot fields with empty/irrelevant items omitted; on-demand /tldr up to three short bullets; ordinary reply plus snapshot within 100 words total with prior exceptions; warn at about 75% context used where reliable figures exist, then prepare a continuation prompt at the next sensible stopping point; continuation goal/confirmed decisions/completed work/open questions/next action/relevant file links, omitting empty/irrelevant items. Keep the percentage rule, not a fixed token count. Earlier capture/privacy/neutral /pros-cons/simple-aid choices retained; client preferences stay separate from Brad's.
+
+One next action: Brad reviews `05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md` and identifies missing or incorrect coverage, or confirms this is the client starting point he wants. Recommendation: agree corrected coverage, leaving language/tone/account/source/storage/authority choices to each client's setup. Coverage agreement carries requirements into later wording review only; exact instruction wording, master acceptance, account application, skills, lessons and client release remain separate gates. Do not infer approval from the request for the next question.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-230-d8e4_CLIENT_INSTRUCTION_COVERAGE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-230-d8e4_INSTRUCTION_COVERAGE.md`. Status/background/checks/inclusion: `00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/`. Actual answers: `00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/ANSWER_RECORD.md`, Answers 1-19. Detailed two lists: `05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/INSTRUCTION_ATTRIBUTES_v0.3_Review.txt`. Copy: Clarity Engine client instruction coverage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Checks: all original 12 overall and 12 project categories retained within 19 overall and 12 project categories; six continuation answers traced; original files preserved; links/readback, beginner clarity and approval/capability boundaries checked. Documentation evidence reused from S229; no new account/product, command, memory/save, usage-reading, participant, accessibility-device or retrieval trial. No account/settings changes, client information, connections, automation, skill build, agents, live practice, sending, spending, scheduling or publication. Website paused; competency test parked; training catalogue and prior S221/S226/S220/S219/brand/teaching/task/voice/recovery/client-release gates retained.
+
+D-SAVE-130-3f82: sole root saver/shared writer, exclusive owned lock; isolated codex/client-instruction-coverage-20261023-d8e4 from verified S229 final 182dc140395da33dcf77cef7d2665c2a1db44ad0. Eligible neutral records/proposals/handovers and bounded shared updates only. Actual results in this session's SAVE_RECEIPT.md and REMOTE_VERIFICATION.json; one content and one receipt-record commit/private draft PR, no merge. Full mixed histories, before/helpers/restore, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped saving is not full backup; independent recovery unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review instruction coverage and resolve material gaps while keeping confirmed requirements separate from exact wording and account setup.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current client custom instructions continuation
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.47 REVIEW; context v2.44. CE-S229-INSTRUCTION-QA-20261023-c6d2: initial walkthrough and Q&A recorded; conversation INCOMPLETE; continuation handover prepared at Brad's request. Client starting point covers ChatGPT, Claude, Gemini, Grok and Copilot, initially ChatGPT/Claude. Brad's own preferences stay separate. Interim lists v0.2 Review, not accepted exact instructions or complete coverage.

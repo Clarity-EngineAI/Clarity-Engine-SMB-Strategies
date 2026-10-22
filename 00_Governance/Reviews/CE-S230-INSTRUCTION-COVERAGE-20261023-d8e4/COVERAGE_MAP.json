@@ -1,0 +1,188 @@
+{
+  "task": "CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4",
+  "status": "Review; coverage not accepted",
+  "original_counts": {
+    "overall": 12,
+    "project": 12
+  },
+  "current_counts": {
+    "overall": 19,
+    "project": 12
+  },
+  "original_category_map": {
+    "overall": [
+      {
+        "original": "Response length",
+        "current": "Response length",
+        "retained": true
+      },
+      {
+        "original": "Language and units",
+        "current": "Language and units",
+        "retained": true
+      },
+      {
+        "original": "Tone",
+        "current": "Tone",
+        "retained": true
+      },
+      {
+        "original": "Format",
+        "current": "Format",
+        "retained": true
+      },
+      {
+        "original": "Explanation level",
+        "current": "Explanation level",
+        "retained": true
+      },
+      {
+        "original": "Recommendations",
+        "current": "Recommendations",
+        "retained": true
+      },
+      {
+        "original": "Questions and assumptions",
+        "current": "Questions and assumptions",
+        "retained": true
+      },
+      {
+        "original": "Accuracy and sources",
+        "current": "Accuracy and sources",
+        "retained": true
+      },
+      {
+        "original": "Privacy and relevance",
+        "current": "Privacy and relevance",
+        "retained": true
+      },
+      {
+        "original": "Human control",
+        "current": "Human control",
+        "retained": true
+      },
+      {
+        "original": "Presentation preferences",
+        "current": "Presentation preferences",
+        "retained": true
+      },
+      {
+        "original": "Completion",
+        "current": "Completion",
+        "retained": true
+      }
+    ],
+    "project": [
+      {
+        "original": "Purpose and scope",
+        "current": "Purpose and scope",
+        "retained": true
+      },
+      {
+        "original": "Business and readers",
+        "current": "Business and readers",
+        "retained": true
+      },
+      {
+        "original": "Tasks and response length",
+        "current": "Tasks and response length",
+        "retained": true
+      },
+      {
+        "original": "Output format",
+        "current": "Output format",
+        "retained": true
+      },
+      {
+        "original": "Voice and wording",
+        "current": "Voice and wording",
+        "retained": true
+      },
+      {
+        "original": "Permitted sources",
+        "current": "Permitted sources",
+        "retained": true
+      },
+      {
+        "original": "Current facts and gaps",
+        "current": "Current facts and gaps",
+        "retained": true
+      },
+      {
+        "original": "Information boundaries",
+        "current": "Information boundaries",
+        "retained": true
+      },
+      {
+        "original": "Responsibilities and permission",
+        "current": "Responsibilities and permission",
+        "retained": true
+      },
+      {
+        "original": "Quality checks",
+        "current": "Quality checks",
+        "retained": true
+      },
+      {
+        "original": "Progress and handover",
+        "current": "Progress and handover",
+        "retained": true
+      },
+      {
+        "original": "Upkeep",
+        "current": "Upkeep",
+        "retained": true
+      }
+    ]
+  },
+  "additional_overall": [
+    "Knowledge capture",
+    "Selective skill use",
+    "Repeated work",
+    "Snapshot",
+    "TLDR",
+    "Pros and cons",
+    "Context and continuation"
+  ],
+  "continuation_answer_trace": {
+    "14": {
+      "categories": [
+        "Context and continuation"
+      ],
+      "requirement": "fresh-chat suggestion at sensible boundary if usage hidden and discussion long/mixed"
+    },
+    "15": {
+      "categories": [
+        "Snapshot"
+      ],
+      "requirement": "goal/key decisions/open questions/next action; omit empty/irrelevant"
+    },
+    "16": {
+      "categories": [
+        "TLDR"
+      ],
+      "requirement": "up to three short bullets, main point and essential action/decision"
+    },
+    "17": {
+      "categories": [
+        "Response length",
+        "Snapshot"
+      ],
+      "requirement": "ordinary reply and snapshot total 100 words, prior exceptions"
+    },
+    "18": {
+      "categories": [
+        "Context and continuation"
+      ],
+      "requirement": "reliable reading: about 75% warning, then next-boundary continuation"
+    },
+    "19": {
+      "categories": [
+        "Context and continuation",
+        "Progress and handover"
+      ],
+      "requirement": "six continuation essentials; omit empty/irrelevant; percentage not fixed token count"
+    }
+  },
+  "source": "../CE-S229-INSTRUCTION-QA-20261023-c6d2/ANSWER_RECORD.md, Answers 14-19"
+}
