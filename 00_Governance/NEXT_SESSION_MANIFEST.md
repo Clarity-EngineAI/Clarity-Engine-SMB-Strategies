@@ -276,3 +276,12 @@ Collection/lists COMPLETE; assets v0.1 Review. Manifest v3.45/context v2.42. Pro
 Next: Brad reviews attribute coverage; S226 example acceptance remains separate. Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review instruction coverage and beginner training choices without mixing product controls or widening account permissions.
+
+
+## CE-S228-INSTRUCTION-QA-20261023-a7f3 | 23 October 2026 | Custom instructions gap-filling conversation
+
+Handoff COMPLETE; next-session Q&A READY. Manifest v3.46/context v2.43. Prompt `00_Governance/Sessions/Prompts/2026-10-23-228-a7f3_CUSTOM_INSTRUCTIONS_QA.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-228-a7f3_INSTRUCTION_QA_HANDOFF.md`. Snippet: Clarity Engine custom instructions gap-filling conversation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Next: assistant reviews existing attributes then asks Brad one question at a time. No current interview, answers or acceptance inferred. Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Compare existing instructions, uncover missing choices through a focused conversation and preserve separate approval boundaries.

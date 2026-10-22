@@ -4,13 +4,13 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-Website work remains paused. Brad has asked for a growing training list and proposed overall/project instruction attributes.
+Website work remains paused. The next session will review what is already in the overall and project instruction lists, then fill the gaps through questions and answers with Brad.
 
-- **Do this:** Review the [training elements](../../11_Training_and_Adoption/TRAINING_ELEMENTS.md) and [two instruction attribute lists](../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt).
-- **Check this:** Are useful everyday skills included? Do overall preferences and project-specific requirements cover what you want, including response length?
-- **Expected result:** Brad identifies additions or corrections to the coverage. This does not approve finished lessons, exact instruction wording or account changes.
+- **Do this:** Start a new chat with the [prepared prompt](../../00_Governance/Sessions/Prompts/2026-10-23-228-a7f3_CUSTOM_INSTRUCTIONS_QA.md) or [short starter](../../00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/START_NEXT_SESSION.txt).
+- **Check this:** The assistant first explains the current lists briefly, reuses your known preferences, then asks one focused question and waits. Unclear choices stay open.
+- **Expected result:** Updated proposed overall/project attribute lists and any remaining questions for your review. This does not apply instructions to an account or approve a master standard.
 
-The [equipment-care Word workbook and matching text](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md) remain ready for their separate acceptance decision. All four files are unchanged. Word copying and intended-reader checks remain unverified.
+The [training list](../../11_Training_and_Adoption/TRAINING_ELEMENTS.md) and [current attribute lists](../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt) remain unchanged. The [equipment-care workbook/text example](../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md) still needs its separate acceptance decision. Existing Word-copy/reader limits remain.
 
 The [form-to-delivery assessment](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/ASSESSMENT.md) explains working features and missing service pieces. Its [download-permission correction scope](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md) still needs separate approval before repair.
 
