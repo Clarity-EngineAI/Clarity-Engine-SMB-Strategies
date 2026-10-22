@@ -1,3 +1,11 @@
+# Clarity Engine client instruction conversation saving | 23 October 2026
+
+CE-S229-INSTRUCTION-QA-20261023-c6d2. D-SAVE-130-3f82; sole owned lock/shared writer; isolated codex/client-instruction-qa-20261023-c6d2 from verified S228 final 997d466f18ea2f6965e1618dfe3f0245849bef79. Eligible scope: original neutral answer/requirements/proposal/product-source records, interim two lists, full continuation prompt/checkpoint and bounded shared priority updates. Actual results in `00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. One content plus final receipt record, private draft PR, no merge.
+
+Dated remainder: full mixed local shared histories; before/helpers/staged-diff/restore evidence; private/client/memory/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog. Conversation incomplete, final standard acceptance pending, no account/settings/automation/skill/live-practice change. Scoped saving is not full backup; independent recovery unresolved.
+
+## Preserved earlier saving records
+
 # Clarity Engine custom instructions Q&A handoff saving | 23 October 2026
 
 CE-S228-INSTRUCTION-QA-20261023-a7f3. Original neutral full prompt/starter/scope/checks and matching handovers; bounded shared navigation changes only. D-SAVE-130-3f82; owned lock/shared writer; isolated codex/instruction-qa-handoff-20261023-a7f3 from S227 final 10371647fee3ce0749c389cdb7ddbca06171958a. One content plus record commit/private draft PR, no merge. Results `00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
