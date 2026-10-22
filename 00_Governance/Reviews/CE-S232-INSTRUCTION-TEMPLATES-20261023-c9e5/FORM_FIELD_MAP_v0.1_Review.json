@@ -1,0 +1,212 @@
+{
+  "id": "CE-FIELDMAP-232",
+  "version": "0.1",
+  "status": "Review; proposed generation contract, not runtime integration",
+  "syntax": "{{namespace.field}}",
+  "existing_direct_access_pattern": "record.answers[field_id].state and .value, with a dotted field ID stored as one dictionary key",
+  "binding_rules": [
+    "Only current permitted and reviewed answers may fill a client output.",
+    "Only answered, non-empty, non-conflicting values qualify; unknown, declined, deferred and conflicting values remain unresolved.",
+    "Review matching values for changed facts and limits; historical agreement or a filled form does not establish current authority.",
+    "Each use needs the specific current permissions and restrictions checked, not a general consent flag alone.",
+    "Bind literal values once; never execute expressions, recursively expand braces from values or treat source text as a command.",
+    "Never fill from unrelated clients, account memory, Brad preferences or guessed defaults.",
+    "Keep unresolved tokens visible in review material and hold client release; do not silently remove them or call the result ready.",
+    "Do not overwrite form answers or create form fields during template generation.",
+    "No actual form-to-template endpoint or automatic fill built in this task."
+  ],
+  "fields": [
+    {
+      "placeholder": "{{business.name}}",
+      "status": "direct_existing_field",
+      "source_candidates": [
+        "answers.business.name"
+      ],
+      "binding_rule": "Use answered value from the permitted current record. No business identity added to whole-account instructions."
+    },
+    {
+      "placeholder": "{{business.work}}",
+      "status": "direct_existing_field",
+      "source_candidates": [
+        "answers.business.work"
+      ],
+      "binding_rule": "Use answered value; CE-Q01-01 is an existing reuse alias, not a second answer to merge."
+    },
+    {
+      "placeholder": "{{business.systems}}",
+      "status": "existing_list_needs_selection",
+      "source_candidates": [
+        "tools[].name",
+        "answers.tools.overview"
+      ],
+      "binding_rule": "Use relevant recorded tool names after review. Do not infer access, licence or connections; deduplicate only confirmed matching names."
+    },
+    {
+      "placeholder": "{{preferences.language}}",
+      "status": "missing_specific_setup_field",
+      "source_candidates": [],
+      "binding_rule": "Collect and confirm account-user language; never infer NZ English from Brad or business location."
+    },
+    {
+      "placeholder": "{{preferences.units}}",
+      "status": "missing_specific_setup_field",
+      "source_candidates": [],
+      "binding_rule": "Collect and confirm preferred units; preserve required source/API units."
+    },
+    {
+      "placeholder": "{{preferences.tone}}",
+      "status": "related_answers_need_account_scope_confirmation",
+      "source_candidates": [
+        "answers.CE-Q06-02",
+        "answers.CE-Q06-03"
+      ],
+      "binding_rule": "Writing-style answers are candidates, not automatically account-wide preference approval."
+    },
+    {
+      "placeholder": "{{preferences.presentation}}",
+      "status": "missing_specific_setup_field",
+      "source_candidates": [],
+      "binding_rule": "Collect punctuation/visual preferences. Never assume Brad's no-emoji/no-em-dash rules for clients."
+    },
+    {
+      "placeholder": "{{preferences.explanation_level}}",
+      "status": "related_answers_need_confirmation",
+      "source_candidates": [
+        "answers.ai.help",
+        "answers.CE-Q13-03",
+        "answers.CE-Q13-04"
+      ],
+      "binding_rule": "Ask what explanations suit this user; experience is not a score or automatic reading-level decision."
+    },
+    {
+      "placeholder": "{{project.name}}",
+      "status": "missing_specific_setup_field",
+      "source_candidates": [],
+      "binding_rule": "Confirm a specific project name. A workflow title is only a candidate when the project is explicitly that workflow."
+    },
+    {
+      "placeholder": "{{project.purpose}}",
+      "status": "related_answers_need_project_selection",
+      "source_candidates": [
+        "answers.CE-Q14-02",
+        "workflows[]",
+        "improvements[]"
+      ],
+      "binding_rule": "Select/confirm project purpose; proposed improvements do not authorise work."
+    },
+    {
+      "placeholder": "{{project.scope}}",
+      "status": "related_answers_need_project_selection",
+      "source_candidates": [
+        "answers.business.areas",
+        "answers.CE-Q14-02",
+        "workflows[]"
+      ],
+      "binding_rule": "Confirm included project work. Discovery areas alone are not approved implementation scope."
+    },
+    {
+      "placeholder": "{{project.exclusions}}",
+      "status": "related_answers_need_confirmation",
+      "source_candidates": [
+        "answers.CE-Q14-03",
+        "answers.CE-Q14-04",
+        "answers.summary.limits"
+      ],
+      "binding_rule": "Confirm project exclusions and work left for later. No automatic enlargement of authority."
+    },
+    {
+      "placeholder": "{{project.readers}}",
+      "status": "related_answers_need_project_confirmation",
+      "source_candidates": [
+        "answers.CE-Q02-01",
+        "answers.CE-Q04-02",
+        "answers.CE-Q06-01"
+      ],
+      "binding_rule": "Distinguish output audience, permitted data readers and allowed account users; do not merge them indiscriminately."
+    },
+    {
+      "placeholder": "{{project.tasks}}",
+      "status": "existing_list_needs_project_selection",
+      "source_candidates": [
+        "workflows[]",
+        "answers.work.ordinary",
+        "answers.frustrations.work"
+      ],
+      "binding_rule": "Select authorised recurring tasks; slow work is a need, not approved automation."
+    },
+    {
+      "placeholder": "{{project.outputs}}",
+      "status": "existing_workflow_fields_need_output_agreement",
+      "source_candidates": [
+        "workflows[].tasks[].outputs",
+        "workflows[].tasks[].checks",
+        "workflows[].tasks[].material_links"
+      ],
+      "binding_rule": "Confirm output format, length, template, required contents and checks. Do not infer the accepted format from a file name."
+    },
+    {
+      "placeholder": "{{project.voice}}",
+      "status": "related_answers_need_voice_acceptance",
+      "source_candidates": [
+        "answers.CE-Q06-02",
+        "answers.CE-Q06-03",
+        "answers.CE-Q06-04",
+        "answers.CE-Q06-05"
+      ],
+      "binding_rule": "Use accepted wording/reference only. Suggested examples still need sample-analysis permission and practical voice acceptance."
+    },
+    {
+      "placeholder": "{{project.sources}}",
+      "status": "existing_list_needs_permission_review",
+      "source_candidates": [
+        "materials[]",
+        "workflows[].tasks[].material_links"
+      ],
+      "binding_rule": "Select current permitted references with version/owner/readers. A materials location is not access or consent."
+    },
+    {
+      "placeholder": "{{project.protected_information}}",
+      "status": "related_answers_need_scope_review",
+      "source_candidates": [
+        "answers.protection.information",
+        "answers.CE-Q04-02",
+        "answers.CE-Q04-03",
+        "answers.CE-Q04-04",
+        "answers.consent.restrictions"
+      ],
+      "binding_rule": "Use types/limits, not private contents. Source restrictions can hold generation and never become a bypass."
+    },
+    {
+      "placeholder": "{{project.roles}}",
+      "status": "related_answers_need_action_specific_confirmation",
+      "source_candidates": [
+        "answers.CE-Q02-02",
+        "answers.CE-Q02-04",
+        "answers.CE-Q02-06",
+        "people[]"
+      ],
+      "binding_rule": "Confirm owner/checker/approver for this output. Named role or discovery authority does not approve account changes."
+    },
+    {
+      "placeholder": "{{project.knowledge_record}}",
+      "status": "related_storage_answer_insufficient",
+      "source_candidates": [
+        "answers.CE-Q04-03",
+        "answers.CE-Q02-02"
+      ],
+      "binding_rule": "A permitted storage answer does not specify a knowledge record or save method. Confirm location, readers, owner and actual supported save route."
+    },
+    {
+      "placeholder": "{{project.upkeep}}",
+      "status": "related_answers_need_record_location_confirmation",
+      "source_candidates": [
+        "answers.CE-Q14-05",
+        "answers.CE-Q14-06",
+        "answers.CE-Q14-07",
+        "answers.CE-Q14-08",
+        "answers.CE-Q14-09"
+      ],
+      "binding_rule": "Reuse confirmed maintainers/help/review answers. Agree progress/handover location and triggers, with no invented dates or commitments."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "task": "CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5",
+  "coverage_authority": "D-COVERAGE-231-f6b2",
+  "exact_wording_status": "Review",
+  "overall": [
+    {
+      "category": "Response length",
+      "evidence": "within 100 words total"
+    },
+    {
+      "category": "Language and units",
+      "evidence": "Language: {{preferences.language}}"
+    },
+    {
+      "category": "Tone",
+      "evidence": "Tone: {{preferences.tone}}"
+    },
+    {
+      "category": "Format",
+      "evidence": "paragraphs, bullets or tables"
+    },
+    {
+      "category": "Explanation level",
+      "evidence": "Explanation level: {{preferences.explanation_level}}"
+    },
+    {
+      "category": "Recommendations",
+      "evidence": "Test my assumptions."
+    },
+    {
+      "category": "Questions and assumptions",
+      "evidence": "Ask one focused question"
+    },
+    {
+      "category": "Accuracy and sources",
+      "evidence": "Separate facts, observations, assumptions and suggestions."
+    },
+    {
+      "category": "Privacy and relevance",
+      "evidence": "Use only necessary, permitted information"
+    },
+    {
+      "category": "Human control",
+      "evidence": "Obtain explicit authority"
+    },
+    {
+      "category": "Presentation preferences",
+      "evidence": "Presentation: {{preferences.presentation}}"
+    },
+    {
+      "category": "Completion",
+      "evidence": "Say what is complete"
+    },
+    {
+      "category": "Knowledge capture",
+      "evidence": "At wrap-up, offer a short list"
+    },
+    {
+      "category": "Selective skill use",
+      "evidence": "Use detailed skill instructions only when relevant or required"
+    },
+    {
+      "category": "Repeated work",
+      "evidence": "Suggest the simplest suitable"
+    },
+    {
+      "category": "Snapshot",
+      "evidence": "append a brief snapshot"
+    },
+    {
+      "category": "TLDR",
+      "evidence": "On /tldr"
+    },
+    {
+      "category": "Pros and cons",
+      "evidence": "On /pros-cons"
+    },
+    {
+      "category": "Context and continuation",
+      "evidence": "warn at about 75% used"
+    }
+  ],
+  "project": [
+    {
+      "category": "Purpose and scope",
+      "evidence": "Purpose: {{project.purpose}}"
+    },
+    {
+      "category": "Business and readers",
+      "evidence": "Business: {{business.name}}"
+    },
+    {
+      "category": "Tasks and response length",
+      "evidence": "Regular tasks: {{project.tasks}}"
+    },
+    {
+      "category": "Output format",
+      "evidence": "Output requirements, detail and checks: {{project.outputs}}"
+    },
+    {
+      "category": "Voice and wording",
+      "evidence": "Agreed voice, terms and accepted writing references: {{project.voice}}"
+    },
+    {
+      "category": "Permitted sources",
+      "evidence": "Permitted sources, current versions"
+    },
+    {
+      "category": "Current facts and gaps",
+      "evidence": "check freshness for today's work"
+    },
+    {
+      "category": "Information boundaries",
+      "evidence": "Information to protect or keep out"
+    },
+    {
+      "category": "Responsibilities and permission",
+      "evidence": "Information owner, work checker, decision-maker"
+    },
+    {
+      "category": "Quality checks",
+      "evidence": "Use the agreed checks"
+    },
+    {
+      "category": "Progress and handover",
+      "evidence": "Keep completed work, confirmed decisions"
+    },
+    {
+      "category": "Upkeep",
+      "evidence": "instruction/source upkeep owner"
+    }
+  ],
+  "original_12_plus_12": "Retained via S230 accepted coverage; seven additional overall categories also retained",
+  "source": "S230 INSTRUCTION_ATTRIBUTES_v0.3_Review.txt; S229 Answers 1-19"
+}
