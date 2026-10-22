@@ -1,3 +1,11 @@
+# Clarity Engine training collection saving | 23 October 2026
+
+CE-S227-TRAINING-20261023-e4b8. Original neutral training catalogue, two instruction attribute outlines, background/checks and matching handovers; bounded shared navigation updates only. D-SAVE-130-3f82; one owned lock/shared writer; isolated codex/training-elements-20261023-e4b8 from verified S226 final 6f931768f49b17a9b523390a1d69bcbe58bfd4a7. Two-commit finite save/private draft PR, no merge. Results `00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated local-only remainder: raw supplied third-party paste, protected before/restore/helpers, full mixed local histories, private/client/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog. No account/lesson/automation/skill changes. Scoped saving is not full backup; independent recovery unresolved.
+
+## Preserved earlier saving records
+
 # Clarity Engine equipment-care workbook saving | 23 October 2026
 
 CE-S226-GUIDE-20261023-d9a2. Reviewed neutral DOCX/TXT, internal source/check/review and matching handovers; bounded current shared updates only. D-SAVE-130-3f82; sole owned lock/writer; isolated codex/equipment-guide-example-20261023-d9a2 from verified S225 tip f5d3c639fb5b86d39ce86be6250155c58ee3a845. One content plus receipt commit/private draft PR, no merge. Actual results `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.

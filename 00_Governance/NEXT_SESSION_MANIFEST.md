@@ -267,3 +267,12 @@ Preparation/checks COMPLETE; exact v0.1 acceptance REVIEW. Manifest v3.44/contex
 Next: Brad reviews the exact four files via `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md`. No master acceptance, automation, live practice or client account work. Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review beginner clarity and exact example acceptance while preserving unanswered questions and separate implementation gates.
+
+
+## CE-S227-TRAINING-20261023-e4b8 | 23 October 2026 | Training elements and instruction attributes
+
+Collection/lists COMPLETE; assets v0.1 Review. Manifest v3.45/context v2.42. Prompt `00_Governance/Sessions/Prompts/2026-10-23-227-e4b8_TRAINING_AND_ATTRIBUTES_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-227-e4b8_TRAINING_ELEMENTS.md`. Snippet: Clarity Engine training elements and instruction attributes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Next: Brad reviews attribute coverage; S226 example acceptance remains separate. Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review instruction coverage and beginner training choices without mixing product controls or widening account permissions.
