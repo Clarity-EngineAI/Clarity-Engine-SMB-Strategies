@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": [
+    "one-link admin sign-in selects response",
+    "distinct role/business/response/local-only labels",
+    "managed return and separation",
+    "two independent sessions",
+    "parallel fields",
+    "saved update polling",
+    "presence and lock contention",
+    "active draft and caret preservation",
+    "offline retry",
+    "reload draft recovery",
+    "stale conflict review and recovery",
+    "lost confirmation idempotent retry",
+    "real stale-lock expiry",
+    "admin consent denied",
+    "conditional hide/show retention",
+    "stable repeated field",
+    "plain history labels and values",
+    "history restore interface",
+    "desktop/mobile render and visible save status"
+  ],
+  "pageErrors": []
+}

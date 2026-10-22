@@ -1,0 +1,63 @@
+[
+  {
+    "id": "B01",
+    "expected": "Saved edit survives reload",
+    "actual": "S220 browser saved business",
+    "passed": true
+  },
+  {
+    "id": "B02",
+    "expected": "Sidebar retains draft in memory; reload warns before losing unsaved managed edit",
+    "actual": {
+      "beforeReload": "S220 unsaved sidebar edit",
+      "afterReload": "S220 browser saved business",
+      "dialogs": [
+        "beforeunload"
+      ]
+    },
+    "passed": true,
+    "note": "The harness accepts the leave-page warning. Managed drafts have no persistent recovery; explicit Save/Continue is required."
+  },
+  {
+    "id": "B03",
+    "expected": "Conditional hide/show preserves prior detail",
+    "actual": "Detail preserved",
+    "passed": true
+  },
+  {
+    "id": "B04",
+    "expected": "Learning question available; teaching after-guidance present",
+    "actual": {
+      "learningQuestion": true,
+      "afterGuidance": false
+    },
+    "passed": false
+  },
+  {
+    "id": "B05",
+    "expected": "Repeated software/account can be added and saved",
+    "actual": "Saved",
+    "passed": true
+  },
+  {
+    "id": "B06",
+    "expected": "No page overflow at 390/320 px",
+    "actual": {
+      "mobileOverflow": false,
+      "narrowOverflow": false
+    },
+    "passed": true
+  },
+  {
+    "id": "B07",
+    "expected": "Keyboard focus reaches a control",
+    "actual": "INPUT",
+    "passed": true
+  },
+  {
+    "id": "B08",
+    "expected": "No browser script errors",
+    "actual": [],
+    "passed": true
+  }
+]
