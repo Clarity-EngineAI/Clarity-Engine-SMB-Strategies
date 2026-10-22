@@ -240,3 +240,12 @@ Next: assistant explores selected instruction population from topic extracts/sha
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Trace source information into client instructions and an onboarding document while keeping facts, preferences and permission separate.
+
+
+## 22 October 2026 | S224 instruction mapping
+
+CE-S224-INSTRUCTIONMAP-20261022-f2d7. Exploration complete; proposed scope Review. Manifest v3.42/context v2.39. Prompt `00_Governance/Sessions/Prompts/2026-10-22-224-f2d7_INSTRUCTION_GUIDE_SCOPE_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-224-f2d7_INSTRUCTION_MAPPING.md`. Snippet: Clarity Engine instruction guide scope review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad reviews mapping and proposed local DOCX/TXT specimen scope; no build/trial/account authority inferred.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review source-to-instruction boundaries and a bounded editable-document scope without promoting pending standards or account permissions.
