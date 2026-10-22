@@ -4,13 +4,17 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-Website work is paused. The [client journey review](../../00_Governance/Reviews/CE-S219-JOURNEY-20261022-d4b8/JOURNEY_REVIEW.md) shows what has checked evidence and what still needs finishing. Brad approved preparing the functional example before unfinished brand work.
+Website work remains paused. The immediate next action is to review the [two setup templates](../../00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/REVIEW.md): a topic-context extraction prompt and a general AI instruction baseline.
 
-- **Do this:** Brad opens the [setup and learning plan](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/SETUP_AND_LEARNING_PLAN.html) and its [separate roadmap](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/ROADMAP.html). Use the linked [Brad instructions](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/BRAD_INSTRUCTIONS.html) when checking how a meeting would work.
-- **Check this:** Is the next step clear? Are accounts, protected information, useful work, responsibilities and permission covered? Is the work realistic for Brad to deliver?
-- **Expected result:** Brad accepts the exact example or identifies changes. The assistant records the answer and makes agreed corrections. This review does not approve client setup, an automatic generator or polished lessons.
+- **Do this:** Brad reads the two linked templates and identifies what should change before a practice run.
+- **Check this:** Does the topic prompt capture the intended method? Are the general defaults useful? Are the source, privacy and maintenance checks practical?
+- **Expected result:** The assistant records Brad's answer and makes only agreed corrections. Actual client memory, uploads, account settings and template-standard acceptance remain separate decisions.
 
-The example uses existing practice information. HTML is a reading copy and does not save answers. Editable text sources are beside it. Completed client notes belong in separately agreed protected storage. The complete service still needs testing through independent use and support; real-client handling and recovery gates remain.
+The [form-to-delivery assessment](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/ASSESSMENT.md) explains working features and missing service pieces. Its [download-permission correction scope](../../00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md) still needs separate approval before repair.
+
+The earlier [manual setup/learning plan](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/SETUP_AND_LEARNING_PLAN.html) and [roadmap](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/ROADMAP.html) remain available for their separate content decision. They do not show that the form generates those documents. Keep real-client handling, recovery and learning checks in place.
+
+Use [the current handover](../../00_Governance/NEXT_SESSION.md) to start the next chat. Its full prompt and task register preserve the wider service work and approval limits.
 
 [Back to main menu](../../USER_GUIDE.md)
 
