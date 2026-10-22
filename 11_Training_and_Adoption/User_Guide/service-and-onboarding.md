@@ -2,6 +2,18 @@
 
 This helps Brad explain the service and prepare a first meeting. You need the business name, a contact and someone who can agree to the work. Unknown details can stay as “I don't know yet”.
 
+## Current business build priority
+
+Website work is paused. The [client journey review](../../00_Governance/Reviews/CE-S219-JOURNEY-20261022-d4b8/JOURNEY_REVIEW.md) shows what has checked evidence and what still needs finishing. Brad approved preparing the functional example before unfinished brand work.
+
+- **Do this:** Brad opens the [setup and learning plan](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/SETUP_AND_LEARNING_PLAN.html) and its [separate roadmap](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/ROADMAP.html). Use the linked [Brad instructions](../../02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/BRAD_INSTRUCTIONS.html) when checking how a meeting would work.
+- **Check this:** Is the next step clear? Are accounts, protected information, useful work, responsibilities and permission covered? Is the work realistic for Brad to deliver?
+- **Expected result:** Brad accepts the exact example or identifies changes. The assistant records the answer and makes agreed corrections. This review does not approve client setup, an automatic generator or polished lessons.
+
+The example uses existing practice information. HTML is a reading copy and does not save answers. Editable text sources are beside it. Completed client notes belong in separately agreed protected storage. The complete service still needs testing through independent use and support; real-client handling and recovery gates remain.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ## Delivery stages
 
 1. **Understand the business.** Learn what it does, who is involved, their AI experience, existing tools and information to protect. Then explore slow, repeated or frustrating work.

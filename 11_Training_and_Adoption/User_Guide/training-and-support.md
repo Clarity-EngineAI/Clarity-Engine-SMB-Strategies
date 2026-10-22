@@ -20,7 +20,7 @@ This helps Brad plan a lesson and a personalised set of instructions. You need t
 ## Agree support and keep instructions current
 
 1. Agree the help contact, contact method, fees, availability, response expectations and included work before making commitments. The intended six-month relationship does not settle those terms.
-2. Keep the handover in three connected parts: a **Setup Workbook** explaining the agreed work, an **AI Configuration Pack** holding the selected instructions and assets, and a **Quick Guide** for everyday use. These are the planned package parts; complete client-ready packages are not yet available here.
+2. Follow the [current approved document set](../../00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/STAGE_ONE_PLAN_REVIEW.md#documents-that-connect): setup and learning plan, separate roadmap, voice guide, everyday learning resources, actual setup/handover record and monthly support note. Reuse the discovery answers. Earlier workbook/configuration-pack/quick-guide descriptions remain background architecture; they do not replace this current set. Finished client-ready materials still need their checks and acceptance.
 3. Review actual use with the client at the agreed times. Ask what works, what is difficult and what has changed. Do not invent a review schedule.
 4. When a task changes how someone works, update its practical guide and contents entry before finishing. Keep detailed evidence in the existing background records. A new technical document does not automatically need a new guide page.
 5. Give each client guide an update date, owner and help contact. Check its links and the actual steps after relevant product, source, account or permission changes.
