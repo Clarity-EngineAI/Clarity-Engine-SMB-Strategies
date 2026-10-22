@@ -6,7 +6,7 @@ Practical instructions for Brad. Choose a topic or go straight to a subtopic. Th
 
 The form currently runs on Brad's computer. The latest two-Mac walkthrough checked the same response and question both ways. Saved changes appeared on both Macs, and the save message appeared below the edited answer. The run and temporary trust are closed on both Macs. Existing open tabs may still show the older interface. The private window in Brad's screenshot belongs to a different practice meeting from the two-Mac test. Compare both response references before checking updates. Cloudflare is not set up. Your chosen record arrangement is this Mac with personal Google Drive recovery copies initially, readable by you only. The approved local folders and private record are created and access checked. Drive was changed to Restricted with Brad as sole listed owner after approval. Fresh browser checks confirm Restricted sole-owner access on the recovery folder and checked uploaded items. FileVault and Google two-step verification were checked earlier as on. The complete same-Mac recovery check has passed: downloaded contents matched, and both separate restored records opened with their saved answers, agreements, history and returns. All practice services are stopped. The download landed in the parent folder; Brad specifically approved a protected copy into Restore. Direct saving into the intended folder was not demonstrated. Recovery after losing the Mac or Google account remains untested. Setup and support sections explain preparation where a working procedure is not yet available.
 
-- [Review training elements and instruction attributes](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#current-business-build-priority)
+- [Start the custom instructions gap-filling conversation](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#current-business-build-priority)
 - [Website guidance, work paused](11_Training_and_Adoption/User_Guide/website-typeui.md)
 - [Resume project work](11_Training_and_Adoption/User_Guide/resume-project-work.md#start-the-next-chat)
 - [Understand the service and start a client](11_Training_and_Adoption/User_Guide/service-and-onboarding.md)
@@ -39,6 +39,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
 - [Prepare the client's AI setup and business knowledge](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md)
   - [Prepare accounts and setup choices](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-accounts-and-setup-choices)
   - [Choose information and Projects](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#choose-information-and-projects)
+  - [Fill gaps in instruction preferences](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#fill-gaps-in-instruction-preferences)
   - [Choose training elements](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#choose-training-elements)
   - [Prepare general instructions and focused project context](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-general-instructions-and-focused-project-context)
 - [Choose priorities and deliver improvements](11_Training_and_Adoption/User_Guide/improvements.md)

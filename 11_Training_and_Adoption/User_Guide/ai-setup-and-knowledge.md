@@ -72,3 +72,12 @@ The [instruction-to-guide recommendation](../../00_Governance/Reviews/CE-S223-IN
 Overall instructions hold stable preferences such as response length. Project instructions add the purpose, sources, output and checks for that work. Keep changing facts in maintained references and today's job in the current message. Check actual product controls before applying any text.
 
 [Back to main menu](../../USER_GUIDE.md)
+
+
+## Fill gaps in instruction preferences
+
+- **Do this:** Use the [next-session prompt](../../00_Governance/Sessions/Prompts/2026-10-23-228-a7f3_CUSTOM_INSTRUCTIONS_QA.md). Review what is already covered, then answer one question at a time. You can say “I don't know yet” or correct the assistant's summary.
+- **Check this:** Known answers are reused. Your own preferences and proposed client defaults stay separate. Suggestions do not become confirmed choices without your answer.
+- **Expected result:** Two clearer proposed lists, with unresolved points visible. Exact wording, account application and master approval remain separate.
+
+[Back to main menu](../../USER_GUIDE.md)

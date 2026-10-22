@@ -1,3 +1,11 @@
+# Clarity Engine custom instructions Q&A handoff saving | 23 October 2026
+
+CE-S228-INSTRUCTION-QA-20261023-a7f3. Original neutral full prompt/starter/scope/checks and matching handovers; bounded shared navigation changes only. D-SAVE-130-3f82; owned lock/shared writer; isolated codex/instruction-qa-handoff-20261023-a7f3 from S227 final 10371647fee3ce0749c389cdb7ddbca06171958a. One content plus record commit/private draft PR, no merge. Results `00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated local-only remainder: full mixed shared histories, before/restore/helpers and raw/private/client/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog. No Q&A held or instruction/account/lesson change. Scoped saving is not full backup; independent recovery unresolved.
+
+## Preserved earlier saving records
+
 # Clarity Engine training collection saving | 23 October 2026
 
 CE-S227-TRAINING-20261023-e4b8. Original neutral training catalogue, two instruction attribute outlines, background/checks and matching handovers; bounded shared navigation updates only. D-SAVE-130-3f82; one owned lock/shared writer; isolated codex/training-elements-20261023-e4b8 from verified S226 final 6f931768f49b17a9b523390a1d69bcbe58bfd4a7. Two-commit finite save/private draft PR, no merge. Results `00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
