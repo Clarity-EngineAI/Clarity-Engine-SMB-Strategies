@@ -1,0 +1,30 @@
+{
+  "task": "CE-S218-LOGOS-20261022-c9e4",
+  "date_nz": "2026-10-22",
+  "authority": "D-SAVE-130-3f82",
+  "base": "b9b47f98b1fd542d9c8493cfb01fbf02d214eead",
+  "paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-22-218-c9e4_LOGO_PREVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-22-218-c9e4_LOGO_DECISION.md",
+    "01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/RECOMMENDATION.md",
+    "01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/REVIEW_PROGRESS.md",
+    "01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/COPYABLE_NEXT_SESSION.txt",
+    "01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/checks/BASELINE.json",
+    "01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/checks/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/checks/FINAL_CHECKS.json",
+    "01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/INCLUSION.json",
+    "01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/PREFLIGHT.json"
+  ],
+  "review": "Neutral original prose/source hashes/browser measurements/current shared additions only. No secrets/client data/third-party binaries.",
+  "exclusions": [
+    "All vendor logos/website HTML/screenshots/runtime/assets/fonts/artwork",
+    "Helpers/before/restore/full historical shared records",
+    "Private/client/uncertain-rights/unrelated backlog"
+  ]
+}

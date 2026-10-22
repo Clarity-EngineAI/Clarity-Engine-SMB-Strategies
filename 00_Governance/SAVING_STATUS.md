@@ -1,3 +1,11 @@
+# Clarity Engine logo-preview saving | 22 October 2026
+
+CE-S218-LOGOS-20261022-c9e4. D-SAVE-130-3f82 neutral review/checks/handover/current shared additions only. Exact scope/proof `01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Sole saver/shared writer, owned exclusive lock, isolated codex/homepage-logos-preview-20261022-c9e4 from S217 final b9b47f98b1fd542d9c8493cfb01fbf02d214eead. One content and one receipt commit; private draft PR, no merge/publication.
+
+Dated local-only remainder: all logo/assets/website/runtime/fonts/artwork, previews/screenshots, helpers/before/restore/full historical/private/client/uncertain-rights/unrelated backlog. Scoped saving is not complete backup; private recovery unresolved. Fresh included-group restore, no excluded recovery claim. Same-day earlier restore verified. Full external connections unverified, no expansion.
+
+## Preserved earlier records
+
 # Clarity Engine header-preview saving | 22 October 2026
 
 CE-S217-HEADER-20261022-f6c2. D-SAVE-130-3f82 neutral review/checks/handover/current shared additions only. Exact scope/proof `01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Sole saver and shared writer, owned exclusive lock, isolated codex/homepage-header-preview-20261022-f6c2 from S216 final bb46d19f6de9ca488f8b2adcd3a910038e5da435. One content and one receipt commit; private draft PR, no merge/publication. Exact remote outcome belongs in receipt/proof.
