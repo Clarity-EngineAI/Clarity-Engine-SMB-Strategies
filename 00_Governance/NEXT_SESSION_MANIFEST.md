@@ -181,3 +181,8 @@ CE-S216-CREATECOPY-20261022-b7f4: preview/prompt complete; Create wording pendin
 ## S217 | 22 October 2026 | Centred header preview
 
 Task CE-S217-HEADER-20261022-f6c2. Preview complete; decision pending. Prompt `00_Governance/Sessions/Prompts/2026-10-22-217-f6c2_HEADER_DECISION.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-217-f6c2_HEADER_PREVIEW.md`. Copy: Clarity Engine centred header decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## S218 | 22 October 2026 | Five-logo opening preview
+
+Task CE-S218-LOGOS-20261022-c9e4. S217 rejected, S218 exact placement pending. Prompt `00_Governance/Sessions/Prompts/2026-10-22-218-c9e4_LOGO_DECISION.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-218-c9e4_LOGO_PREVIEW.md`. Copy: Clarity Engine homepage logo placement decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
