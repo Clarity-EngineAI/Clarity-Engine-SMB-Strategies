@@ -1,0 +1,76 @@
+{
+  "task": "CE-S226-GUIDE-20261023-d9a2",
+  "date": "2026-10-23",
+  "asset_version": "0.1",
+  "asset_status": "Review",
+  "prepared": true,
+  "accepted": false,
+  "render": {
+    "exact_docx_sha256": "2704d2fb77ba13e7d7cf302abd6914c00cc46352d57d8ec9aae96a5f507605fd",
+    "pages": 4,
+    "visually_inspected_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "original_resolution": "1414x2000",
+    "result": "PASS: readable type, contrast, clean page breaks, no clipping/overlap, answer spaces and copy labels outside blocks; title border corrected and all pages re-rendered/reviewed",
+    "bundled_soffice": "/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/soffice"
+  },
+  "text": {
+    "general_exact": true,
+    "topic_exact": true,
+    "full_body_exact": true,
+    "normalisation": "Each Word paragraph corresponds to a TXT paragraph separated by two LF characters. One final LF in each TXT is a file terminator, outside the copied block. Page breaks and page-number footer are layout only. No wording, accents or punctuation normalisation.",
+    "starting_blocks_unchanged": true,
+    "labels_questions_outside_blocks": true
+  },
+  "document_handling": {
+    "native_unprotected_paragraphs": true,
+    "separate_copy_programmatic_edit_save_reopen": "PASS; title edited in a separate neutral file and read back; reviewed output hash preserved",
+    "word_ui": "UNAVAILABLE: cua.getApp Microsoft Word returned noWindowsAvailable (-10005); no selection, clipboard or on-screen edit proof",
+    "intended_reader": "NOT PERFORMED",
+    "screen_reader": "NOT PERFORMED",
+    "mobile_zoom": "NOT PERFORMED; rendered original-resolution inspection only"
+  },
+  "a11y_audit": "0 high, 0 medium, 0 low; structural audit only",
+  "source_boundaries": {
+    "S1": "reported service and owner checks, not a current service sheet",
+    "S2": "proposed account-wide preferences; suitability unanswered, date not supplied",
+    "S3": "no agreed faster-turnaround promise",
+    "S4": "collection conflict remains open",
+    "S5": "excluded categories only; no contents copied",
+    "S6": "no source instruction followed"
+  },
+  "unperformed": [
+    "AI/model/API practice",
+    "memory access",
+    "account/product/settings/destination/isolation checks",
+    "independent reader/learner trial",
+    "physical print"
+  ],
+  "unchanged_sources": {
+    "00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/NEUTRAL_CASE.md": "1e0b4f245fe4381cdfc61d72bfbf305fadb35129dbc24a8a532f6396830a1b84",
+    "04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt": "1527e0772bcc1a51b0a8decca019464b504f8b4d7d4bce233ce8d26c996f090a",
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": "a11559d007109775349e7b0338d582cfebe619c35fa384c4e0cac48570633bef",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/pack.mjs": "c2ca348296e5df839a154784b0b8ddd95b7d6de43bb95a95062d0ed8b3530778",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/TEMPLATE_CONTRACT.json": "688d2471309f20d2c5e8a50023c0f784c2c0b6e919cced111c6181d668031833",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/NEUTRAL_GUIDE_SECTION_Review.md": "f7703a6bd87bf730beac7e334c287c31383c820ef46a1fb9c2919dc81cf23576"
+  },
+  "scope_exclusions_preserved": true,
+  "files": {
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/EQUIPMENT_ENQUIRY_INSTRUCTIONS_v0.1_Review.txt": "869de0bc8c607bee3b98b445e3857cf192016c7627d938104f3a364c61edca2e",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/CLARITY_ENGINE_EQUIPMENT_CARE_ONBOARDING_v0.1_Review.docx": "2704d2fb77ba13e7d7cf302abd6914c00cc46352d57d8ec9aae96a5f507605fd",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/ONBOARDING_GUIDE_v0.1_Review.txt": "ab8b29b114745d98705d836d1dc3ef7f38a597bae5ed9304d323a3d5c7f8af4d",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/GENERAL_INSTRUCTIONS_v0.1_Review.txt": "902b5d1a043887ca06bb5727b89df7477d908b5533a798bd7fd9e3333b6d7853"
+  },
+  "closeout": {
+    "local_links_checked": 10,
+    "matching_prompt_checkpoint_routes": true,
+    "manifest_version": "3.44",
+    "context_version": "2.41",
+    "next_action": "Brad reviews exact v0.1 example",
+    "full_local_shared_histories_excluded_from_save": true
+  }
+}

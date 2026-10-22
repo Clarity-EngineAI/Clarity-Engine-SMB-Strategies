@@ -1,3 +1,11 @@
+# Clarity Engine equipment-care workbook saving | 23 October 2026
+
+CE-S226-GUIDE-20261023-d9a2. Reviewed neutral DOCX/TXT, internal source/check/review and matching handovers; bounded current shared updates only. D-SAVE-130-3f82; sole owned lock/writer; isolated codex/equipment-guide-example-20261023-d9a2 from verified S225 tip f5d3c639fb5b86d39ce86be6250155c58ee3a845. One content plus receipt commit/private draft PR, no merge. Actual results `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated local-only remainder: full mixed local histories; rendered PDF/PNGs/font rights not separately cleared; before/helper/edit/restore evidence; private/client/runtime/website/recovery/uncertain-rights/unrelated backlog. DOCX has native text/styles without embedded media/fonts/macros. Scoped save is not complete backup; independent recovery unresolved. No automation/model/account work.
+
+## Preserved earlier saving records
+
 # Clarity Engine approved guide handoff saving | 22 October 2026
 
 CE-S225-GUIDEHANDOFF-20261022-c8e4. Neutral approval record, comprehensive handoff/prompt/checkpoint/checks and bounded shared route/guide updates only. D-SAVE-130-3f82; sole owned lock/writer; isolated codex/equipment-guide-handoff-20261022-c8e4 from verified S224 final `faa778f3e9f6f1ebf0863db7caed9010b1ee27ae`. One content plus final receipt commit/private draft PR, no merge. Actual results `00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json when verified.
