@@ -1,0 +1,130 @@
+{
+  "task": "CE-S238-WALKTHROUGH-20261023-a6d3",
+  "commit": "0afc5fb73d5b45c4d7e91bc95ec82e44acd0f599",
+  "verified_at": "2026-10-23T07:20:39.904398+00:00",
+  "branch": "codex/instruction-walkthrough-handoff-20261023-a6d3",
+  "method": "Fresh network fetch into separate bare repository; restore exact-commit files into separate directory; complete bytes, SHA-256, Git blob and UTF-8 readback",
+  "files": [
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md",
+      "sha256": "3b3c49f89368e5a4b4da81dcf6e318aa4e4cf07a4e32c71b94711099c01e9c46",
+      "git_blob": "cad8c25daa4e2114eee3c86463ce7f70c11388a2",
+      "bytes": 5592,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md",
+      "sha256": "1a5d2c8fabb36b57f061910d267120f4a0abd43a7349009edbe766f6f1073744",
+      "git_blob": "799a3fac670063fc11ab97a8dd9c06f2129d069f",
+      "bytes": 3904,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/BACKGROUND.md",
+      "sha256": "f128508310f1944728dbadb529433dcadae04c4bb430a517fc5a68e8d33ae2fa",
+      "git_blob": "979df61f4766219416bc97a98ab9427dfedc7290",
+      "bytes": 2848,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/START_NEXT_SESSION.txt",
+      "sha256": "054f1048c8f60392cd33104f9ef05ea11608293dfe4d6bdba2b921f5b0a1cefb",
+      "git_blob": "cf61512ba39301ce92c6a77af8a5dcf88d878028",
+      "bytes": 394,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "d2c6fece07516139cac3e0841f394357c1de22dc73176e5bcfea79746583624d",
+      "git_blob": "5e769cfb6cc916edc7002a3a4f10042c91b47154",
+      "bytes": 177233,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "c3bdab4020b67658927365a9fb05c6defbb1a188c7ff44386a7cc69001030448",
+      "git_blob": "2932a60caa9cffe6389d5fb17b385b62c3f4733c",
+      "bytes": 191769,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "10dfb19127f91faee9b92c641346a9701460224210db31c3edf2be9e78922ef4",
+      "git_blob": "7468c95d2a8aac56c135ef407b866b2408282d25",
+      "bytes": 472497,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "610d40f1f5082ef0cd12b9a726509a3cd164ed98691cae42459976e52d462f5a",
+      "git_blob": "748eba1c56fdc8f00b72ff1892ede977e2d7988f",
+      "bytes": 187702,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "6f015d6964270119931a5ad9416540fb56e491cc0ce05c84c5173da2d4457202",
+      "git_blob": "fcaf72c311bb63b3c9a35f12d1ac4bf6413e4218",
+      "bytes": 31314,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "c1e48ea572e9de7b4aa95d870ac12255aaac8d563fcb015408349163767b56a1",
+      "git_blob": "70f2d8271ef52c9c9f267fb7d952357ead8e41e6",
+      "bytes": 92362,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "sha256": "2bc8dea97a7700b8bf1913226dac7f7ab680855d97db6004bf033eb4b425fc30",
+      "git_blob": "3e5a6261e4ffd705e87c97b93f6b33115ef56e0b",
+      "bytes": 15672,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "8685f88a79920f538389e295da8935190aec15de2277eb018f930c6e5cb01fbc",
+      "git_blob": "87d509dd07a0e98a65a89b3f3705a6188f5c6751",
+      "bytes": 8629,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/CHECKS.json",
+      "sha256": "d458d73cebef0e991a496bedffe512030fa038b8debdebbdf71b859c54c2032f",
+      "git_blob": "266ee678f9b362aee366925c5c4a295e7b356385",
+      "bytes": 856,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/PREFLIGHT.json",
+      "sha256": "4046e580633680f216ad1fc8e337ee71345801f3265dd69449823fb52c25ea0f",
+      "git_blob": "711dbc3243bbf87d2ca745d62f271a014cebc542",
+      "bytes": 512,
+      "utf8_readback": true,
+      "match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/INCLUSION.json",
+      "sha256": "e8320de855ef6646604ff852962b06c20645987a5227ca1b8788392e2583c5a5",
+      "git_blob": "bb95c1302e80b3d26fdbdba7214c72a88730e0de",
+      "bytes": 1920,
+      "utf8_readback": true,
+      "match": true
+    }
+  ],
+  "scope_limit": "Explicit reviewed text group only; full mixed history and private/active-record recovery excluded"
+}
