@@ -1,5 +1,33 @@
 # Project context and source map
 
+## Current answer retention correction ready for retry
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.57 REVIEW; context v2.54. CE-S239-ANSWERRETENTION-20261023-b8e2: local focused correction and preservation COMPLETE; Brad's corrected-field retry, full neutral walkthrough and result acceptance INCOMPLETE. CE-ANSWERRETENTION-239 v0.1 Review. Existing S235 build authority, S236/S237 results and accepted wording retain their scope; no repeated build approval.
+
+Brad explicitly chose to keep all six saved target fields. Later, he reported losing typed service-area text while Answer provided remained. The status handler restored a captured earlier value. It now reads the latest answer and keeps displayed status aligned with typing/clearing. Eight focused handler checks and 36 affected Python executions pass; source syntax passes. No new native browser typing/status check is claimed.
+
+The assistant captured remaining entries and a neutral database snapshot locally before saving. The same neutral record is now Saved version 5. All visible entries matched before save and after reopen, all earlier saved versions are unchanged and instruction setup is unchanged. Missing service-area text is absent from all saved versions; it remains blank, with its pre-existing Answer provided state still visible until Brad corrects it. Do not infer content from that state, invent a value or reset other answers. Original/private recovery untouched.
+
+One next task: Brad re-enters only the missing answer at Your business -> Which towns, regions or countries do you serve? Explain that Answer provided should appear automatically while typing. Check his result, then guide save, reopen if needed and return to Instruction setup/source reuse one small step at a time. Target choice is settled. Do not mark acceptance, checking or preview completion on his behalf.
+
+Exact route remains the protected S236 manual-review locator named in S238. The requested service remains running and the same browser tab is open at Your business. Do not reload or navigate away from unsaved work. Local-file test opening was blocked by browser URL policy; no bypass, separate unused service stopped. No client/account/installed-copy changes, installation, wider access, publication, merge, agents, skills or monitoring.
+
+Results/checks/background: 00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/. Source-only patch, baseline/result fingerprints and new handler checks: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S239-ANSWERRETENTION-20261023-b8e2/. These need the exact local baseline and are not full/private recovery. Full prompt `00_Governance/Sessions/Prompts/2026-10-23-239-b8e2_ANSWER_RETENTION_RETRY.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-239-b8e2_ANSWER_RETENTION.md`. Guide `11_Training_and_Adoption/User_Guide/service-and-onboarding.md#check-and-save-an-answer`.
+
+Routine saving D-SAVE-130-3f82: sole owned-lock writer/saver; named isolated codex/answer-retention-20261023-b8e2 from verified S238 final f0a589ec77822d18ffbf0b94237c87422222f27c. Reviewed source-only change/test package and neutral handovers plus bounded guide/shared updates only. Content plus final receipt-record sequence, private draft PR/no merge. Actual proof in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Raw entries/keys/database/snapshots/screenshots, complete baseline/runtime, full mixed histories, private/client/website/licensed/uncertain-rights/unrelated material stay local. Scoped saving is not a complete backup.
+
+Copy: Clarity Engine answer retention retry: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Verify the corrected answer flow and preserve saved choices while finishing the neutral walkthrough.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Current neutral instruction walkthrough paused
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.56 REVIEW; context v2.53. CE-S238-WALKTHROUGH-20261023-a6d3: continuation prompt and guide clarification COMPLETE; Brad's neutral walkthrough and result acceptance INCOMPLETE. S236 build and S237 button correction remain Review with their recorded checks and existing authority. No application code or accepted wording changed here.

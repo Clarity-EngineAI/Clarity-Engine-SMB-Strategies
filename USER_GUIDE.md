@@ -37,6 +37,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
   - [If macOS blocks a helper](11_Training_and_Adoption/User_Guide/two-computers.md#if-macos-blocks-a-helper)
   - [Check the stopped certificate setup](11_Training_and_Adoption/User_Guide/two-computers.md#check-the-stopped-certificate-setup)
 - [Prepare the client's AI setup and business knowledge](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md)
+  - [Check and save an answer](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#check-and-save-an-answer)
   - [Prepare instruction copies locally](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-instruction-copies-locally)
   - [Change saved account or project details](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#change-saved-account-or-project-details)
   - [Prepare accounts and setup choices](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-accounts-and-setup-choices)
