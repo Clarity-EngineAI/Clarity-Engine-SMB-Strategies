@@ -355,3 +355,5 @@ Prompt: `00_Governance/Sessions/Prompts/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.
 Snippet: Clarity Engine neutral instruction walkthrough: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 | CE-R239-b8e2 | 2026-10-23 | CE-S239-ANSWERRETENTION-20261023-b8e2; correction/preservation complete, participant retry and walkthrough incomplete | `00_Governance/Sessions/Prompts/2026-10-23-239-b8e2_ANSWER_RETENTION_RETRY.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-239-b8e2_ANSWER_RETENTION.md` | Clarity Engine answer retention retry: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+| CE-R240-c9a1 | 2026-10-23 | CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1; full prompt complete, assistant-led whole-form review not started | `00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-240-c9a1_FORM_AUDIT_HANDOVER.md` | Clarity Engine whole-form forensic review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |

@@ -4,13 +4,13 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-The download-permission correction and local instruction previews are built and checked with neutral records. The [instruction-button feedback correction](../../00_Governance/Reviews/CE-S237-BUTTONFEEDBACK-20261023-f4a8/RESULT.md) now places save guidance and results beside the buttons. Brad’s separate neutral form remains open for his review.
+The next task is a whole-form review by the assistant, using separate neutral records. It will check lost answers, confusing steps, layout, saved-answer reuse and which questions should appear only when relevant. Brad does not need to click through the test plan. [Review scope and saved prompt](../../00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/BRIEF.md).
 
-- **Do this:** First retry the [corrected answer step](#check-and-save-an-answer) in the open neutral form. Then continue the walkthrough. Read the [local build result](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md) and [short operating steps](ai-setup-and-knowledge.md#prepare-instruction-copies-locally).
-- **Check this:** Are the account choice, answer reuse, gaps and permission messages clear? Can you see what still needs a person to check it?
-- **Expected result:** Feedback on the local review flow, or acceptance of this bounded implementation result. That review does not permit client use, an installed-copy update or account changes.
+- **Do this:** Start the next chat with the [whole-form review prompt](../../00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md). The assistant carries out the investigation and keeps a list of what passed, failed or could not be tested.
+- **Check this:** Read the assistant's short findings and recommended first improvement group when ready. Look for missing concerns, unclear steps or unnecessary repeated questions.
+- **Expected result:** A prioritised review and a concrete first fix proposal. Review does not permit client use, installed-copy or account changes, publication, or a broad rebuild.
 
-Recommendation: review this local flow before planning a specific account check. It reuses settled answers; the trade-off is that native account behaviour and beginner use remain untested. [Background checks](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/BACKGROUND.md) contain the technical detail.
+The earlier neutral walkthrough and corrected-answer retry remain unfinished. Keep the saved answers and six chosen account/project fields. [Answer-retention result](../../00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/RESULT.md). The assistant has not completed a full client trial.
 
 [Back to main menu](../../USER_GUIDE.md)
 
