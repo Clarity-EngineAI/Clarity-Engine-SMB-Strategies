@@ -4,13 +4,13 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-You have agreed to the instruction wording and the form-filling approach: reuse checked answers, ask only for missing details and keep gaps visible.
+You have approved the local build: fix the download-permission problem first, then add instruction previews and run the checks.
 
-- **Do this:** Read the [local build scope](../../00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md). Approve that build, including the download-permission correction first, or say what should change.
-- **Check this:** Is one account/project setup per business record enough for the first version? Are the saved answers, visible gaps and checking duties clear?
-- **Expected result:** A recorded local build decision. If approved, the assistant corrects and tests the permission problem first, then adds and checks the instruction previews. No client or account changes are included.
+- **Do this:** Start a new chat with the [ready-to-copy prompt](../../00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/START_NEXT_SESSION.txt) or [full build prompt](../../00_Governance/Sessions/Prompts/2026-10-23-235-c7e4_LOCAL_INSTRUCTION_BUILD.md). The assistant has authority to do this work; no repeat approval is needed.
+- **Check this:** The assistant corrects and tests download permissions before adding previews. It reuses checked answers, keeps gaps visible and preserves your existing records.
+- **Expected result:** A checked local version with one account/project setup per business record, instruction previews and actual results for your review. Client use and account changes remain separate.
 
-Recommendation: use the existing form in this small sequence. It avoids rebuilding the tool and addresses the known permission problem before adding outputs. The first version handles one setup per record; account suitability and client use still need later checks. [Approach acceptance](../../00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/APPROVAL_RECORD.md) preserves the exact agreement. Do not repeat wording or approach approval. Use the [full next-session prompt](../../00_Governance/Sessions/Prompts/2026-10-23-234-b6d2_LOCAL_INSTRUCTION_BUILD_SCOPE.md) in a fresh chat.
+The [approval record](../../00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/APPROVAL_RECORD.md) identifies the exact scope and limits. This session prepared the handover; it did not change the form code. If the first permission checks fail, the assistant records the problem and holds the preview step. Use the existing form and accepted wording; keep neutral examples separate from real client information.
 
 [Back to main menu](../../USER_GUIDE.md)
 
