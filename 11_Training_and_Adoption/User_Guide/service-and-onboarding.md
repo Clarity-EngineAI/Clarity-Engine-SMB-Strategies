@@ -4,11 +4,11 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-The next four local form corrections are ready for your decision. [Read the short review](../../00_Governance/Reviews/CE-S243-NEXTGROUP-20261024-c6e8/CORRECTION_GROUP_REVIEW.md). They cover missing names in downloads, blank answer status, unclear connections and long-answer errors. Neutral testing also found an unneeded account entry in assigned downloads; excluding it is part of the proposed group.
+The four agreed local corrections are complete. [Read the short result](../../00_Governance/Reviews/CE-S244-FOURFIX-20261024-d7a9/RESULT.md).
 
-- **Do this:** Review the four changes and decide whether the assistant may make this group locally.
-- **Check this:** Older answers remain intact, unrelated work can still be saved, and recipients receive only the selected information. The assistant carries out the tests.
-- **Expected result:** One clear scope decision. Preparation is complete; these four corrections have not been made. The first three agreed corrections remain complete and tested. Your existing open form remains untouched.
+- **Do this:** Check that the four outcomes match what you approved, then tell the assistant whether you accept this local result.
+- **Check this:** Names stay in downloads, old blank answers remain available to correct, and failed saves point to the answer or task connection while keeping your words.
+- **Expected result:** Your result decision is recorded. The assistant can then prepare the next small group for review. Updating your open or installed form, client use and later implementation still wait for their own scope.
 
 The earlier neutral walkthrough and corrected-answer retry remain unfinished. Keep the saved answers and six chosen account/project fields. [Answer-retention result](../../00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/RESULT.md). The assistant has not completed a full client trial.
 

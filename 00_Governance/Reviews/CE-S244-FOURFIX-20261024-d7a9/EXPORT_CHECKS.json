@@ -1,0 +1,50 @@
+[
+  {
+    "format": "text",
+    "sha256": "008962ca75b0c2097aa535f4265876bcd77255cdc4991c680deb0f9f8dde52c9",
+    "names_present": true,
+    "excluded_absent": true,
+    "representative_files": []
+  },
+  {
+    "format": "svg",
+    "sha256": "e09674f8a08394e03a88f9ce5575f573af770b19e7a49096b0c139065bf804c9",
+    "names_present": true,
+    "excluded_absent": true,
+    "representative_files": [
+      "rendered-svg-0.svg",
+      "rendered-svg-1.svg",
+      "rendered-svg-2.svg",
+      "rendered-svg-3.svg",
+      "rendered-svg-4.svg",
+      "rendered-svg-5.svg",
+      "rendered-svg-6.svg",
+      "rendered-svg-7.svg"
+    ]
+  },
+  {
+    "format": "pdf",
+    "sha256": "e3b9087cb04e7a151f5049aefdb5fa66d1119302d654ebf5cb730e0b9568defd",
+    "names_present": true,
+    "excluded_absent": true,
+    "representative_files": [
+      "rendered-pdf-0.pdf"
+    ]
+  },
+  {
+    "format": "png",
+    "sha256": "b3b2a6c2ffc594bb37524b72876e8d750991055fbf1b65622ebff05fde56272b",
+    "names_present": true,
+    "excluded_absent": true,
+    "representative_files": [
+      "rendered-png-0.png",
+      "rendered-png-1.png",
+      "rendered-png-2.png",
+      "rendered-png-3.png",
+      "rendered-png-4.png",
+      "rendered-png-5.png",
+      "rendered-png-6.png",
+      "rendered-png-7.png"
+    ]
+  }
+]

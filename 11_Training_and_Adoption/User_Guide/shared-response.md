@@ -38,6 +38,16 @@ This helps Brad and a client work on the same individual response. Today you can
 
 [Back to main menu](../../USER_GUIDE.md)
 
+## Correct an answer in a shared response
+
+- **Do this:** Select the linked answer under **Answers to check**, then **Edit** if it is not already open for you. Correct the blank, long answer or task connection and select **Done** or **Save answers**.
+- **Check this:** All your words remain available after a rejected save. The form shows the answer that needs attention; it does not move your cursor while you type. Earlier mismatches can stay unchanged while you save another answer.
+- **Expected result:** The corrected answer is saved and visible to both people. A saved change stays separate from Brad's managed business record. [Detailed correction steps](discovery-form.md#correct-an-answer-that-blocks-saving).
+
+These changes are in local source. An older running copy still needs a separately agreed update.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ## Background and technical details
 
 - [Current opening, labels and test evidence](../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/REVIEW.md)
