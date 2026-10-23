@@ -323,3 +323,16 @@ Reason: Review or implement the bounded form changes with permission checks, sav
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Implement the approved permission correction and instruction previews while preserving saved records and testing access boundaries.
+
+
+## 23 October 2026 | CE-S236-LOCALBUILD-20261023-d8f1 | Local instruction result review
+
+Manifest v3.54; context v2.51. Bounded local build/checks complete; local implementation result Review. Next: Brad reviews clarity and accepts the bounded result or names changes. Client/account/installed-copy release excluded.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-23-236-d8f1_LOCAL_PREVIEW_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-23-236-d8f1_LOCAL_INSTRUCTION_BUILD.md`. Result: `00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md`.
+
+Copy: Clarity Engine local instruction preview review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the local result and its permission boundaries before defining any account-specific work.

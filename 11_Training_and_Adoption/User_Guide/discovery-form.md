@@ -46,6 +46,8 @@ This helps Brad open the local form, save answers and check outputs. You need th
 
 **If an output is unavailable:** Keep the saved answers. Ask support to check the output tools rather than installing anything yourself. Do not rely on an older output after changing its source answers.
 
+**If a download is held by a limit:** A recipient’s recorded limit or current handling terms can stop all diagram formats before preparation. Ask the person with authority to clarify the permitted use. Do not remove a limit just to get the file. Permission to receive source diagrams is separate from permission to share the recipient’s own returned answers. Private managed recovery and history remain available. [Current local result](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md).
+
 **Help and checks:** support@clarityengine.co.nz. Local save, reopening and export behaviour has existing automated test evidence. This guide's exact Finder sequence, a client session and full accessibility have not been newly tested. An already-running form may still need a planned update before it uses current fixes.
 
 [Back to main menu](../../USER_GUIDE.md)

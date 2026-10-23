@@ -1,0 +1,20 @@
+{
+  "task": "CE-S236-LOCALBUILD-20261023-d8f1",
+  "checked_utc": "2026-10-23T01:37:53.054084+00:00",
+  "account": "Clarity-EngineAI",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "has_pages": false,
+  "hooks": [],
+  "workflows": [],
+  "custom_local_hooks": [],
+  "base": "46f1a379f80815a9efe497adfc5f611537cb3514",
+  "base_remote_tip_verified": true,
+  "branch": "codex/local-instruction-previews-20261023-d8f1",
+  "writer": "root",
+  "owned_exclusive_lock": true,
+  "isolated_worktree_index": true,
+  "source_patch_clean_apply_and_eight_result_matches": true,
+  "private_and_original_root_preserved": true,
+  "managed_worktree": "instruction-preview-save-236-d8f1"
+}

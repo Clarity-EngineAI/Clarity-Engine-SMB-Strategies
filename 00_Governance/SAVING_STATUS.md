@@ -1,3 +1,11 @@
+# Clarity Engine local instruction build saving | 23 October 2026
+
+CE-S236-LOCALBUILD-20261023-d8f1. D-SAVE-130-3f82. Sole root owned-lock writer/saver; isolated codex/local-instruction-previews-20261023-d8f1 from verified 46f1a379f80815a9efe497adfc5f611537cb3514. Reviewed source-only patch and eight-file baseline/result identity, clean-apply proof, neutral results/checks and matched handovers, plus bounded guide/navigation changes. Actual content and receipt-record proof: `00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No merge, installed-copy or operational/client/account change.
+
+Dated remainder 23 October: original baseline/runtime folders; full mixed root histories; before/helper/browser/raw/restore/final evidence; transient neutral credentials/databases/downloads; private/client/memory/website/assets/fonts/recovery/uncertain-rights/unrelated material remain local. A patch restore preserves the reviewed changes only; exact baseline and separate private/full-app recovery still matter. Weekly active-session register checked. No eligible save failure currently known; do not infer upload success until the receipt. Finite two-commit sequence only.
+
+## Preserved earlier saving records
+
 # Clarity Engine authorised build handover saving | 23 October 2026
 
 CE-S235-BUILDHANDOFF-20261023-c7e4. D-SAVE-130-3f82. Sole root owned-lock writer/saver; isolated codex/instruction-build-handoff-20261023-c7e4 from verified 2f0dcd7be2128bd9d9dc09aa4d28edd2e72b2ac6. Explicit neutral approval/full prompt/starter/checks/handovers and bounded current shared/guide updates only. Actual results `00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Finite content/receipt-record sequence/private draft PR, no merge. Local build authorised under D-LOCALBUILD-235-c7e4 for new-session execution; not started here.
