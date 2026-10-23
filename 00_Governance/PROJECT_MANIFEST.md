@@ -1,5 +1,29 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current form approach accepted; local build scope review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.52 REVIEW; context v2.49. CE-S234-FORM-SCOPE-20261023-b6d2: D-FORMAPPROACH-234-b6d2 records Brad's explicit agreement to reuse checked answers, ask only for missing details and keep gaps visible. Approach acceptance and detailed scoping COMPLETE. Exact S232 wording remains accepted under D-WORDINGACCEPT-233-e4a8; original TXT and S233 approach bytes preserved. Implementation scope CE-INSTRUCTIONBUILD-234 v0.1 Review; build authority NOT CONFIRMED.
+
+One next action: Brad reviews `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md` and approves the bounded local build, explicitly including the previously held S220 permission correction first, or names scope changes. Recommendation: one existing-form build in two ordered steps, correction/checks before one managed-view account/project preview. Benefit: useful automatic filling without bypassing recorded limits; trade-off: one setup per business record initially, later account/client checks still needed. No repeat wording/approach questions.
+
+Scope details `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/IMPLEMENTATION_BACKGROUND.md`: existing Python/JavaScript form, optional validated setup data with source references/current review fingerprint, no new framework/service/table; current-account identity reused or clarified; 21 slots (two direct, four missing specific, 15 selection/review/confirmation), literal substitution, visible gaps, independent current preparation permissions, safe text outputs and saved-answer/import/recovery compatibility. The S232 map is a proposed source-candidate contract, not blanket final bindings. Source inspection only; no runtime, form, settings, account or operational/client record edits. Phase A remains unapproved unless explicitly included in Brad's new build decision; Phase B waits for its checks.
+
+Checks: source structures inspected; exact accepted template/approach fingerprints; named code/test scope and all six states/permission/compatibility/literal/UI cases; beginner read-through and links; matching prompt/checkpoint/index/guide routes. Historical S220 failures not rerun. Initial oversized reads truncated; narrower relevant source sections checked. No executed implementation, product/account field-fit, browser/mobile/screen-reader or participant trial. Prior S221/S226/S219/brand/teaching/task/voice/recovery/client-release gates retained. Website paused; competency parked; training catalogue unchanged. No agent/skill build, installation, connections, real data, live practice, sending/spending/scheduling/publication.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-234-b6d2_LOCAL_INSTRUCTION_BUILD_SCOPE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-234-b6d2_APPROACH_ACCEPTED.md`. Approval/scope/background/checks/inclusion and actual saving proof `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/`. Copy: Clarity Engine local instruction build scope: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+D-SAVE-130-3f82: sole root owned-lock writer/saver; isolated codex/form-filling-scope-20261023-b6d2 from verified S233 final 8fdf72d13b13e35f3240acc16bf56ffb899218f6; explicit neutral decision/scope/check/handovers and bounded shared/guide updates only. Finite content/receipt-record save and private draft PR, no merge. Full mixed root histories, before/helper/restore/final evidence, inspected runtime, private/client/memory/website/assets/fonts/recovery/uncertain-rights/unrelated backlog remain local. Scoped saving is not full backup. Actual outcome in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review or implement the bounded form changes with permission checks, saved-answer compatibility and focused tests.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current instruction wording accepted; form approach review
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.51 REVIEW; context v2.48. CE-S233-WORDING-ACCEPTANCE-20261023-e4a8: D-WORDINGACCEPT-233-e4a8 records Brad's explicit acceptance of both exact S232 v0.1 templates as the client starting-point wording. Decision recording COMPLETE; accepted TXT bytes and historical filenames preserved. Field map and form-generation approach remain Review; implementation authority NOT CONFIRMED. No repeat coverage, preparation or wording-acceptance question.
