@@ -4,11 +4,11 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-The assistant has completed the available whole-form review using separate neutral records. It found 14 issues and recommends three corrections first: keep newer typing during a save, hold unresolved information limits, and keep inactive answers out of assigned views. [Read the short review](../../00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/REVIEW.md).
+The first three agreed local corrections are complete and tested: keep newer typing during a save, hold unresolved information limits, and keep inactive answers out of new assigned views. [Read the result](../../00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/RESULT.md). Your existing open form was not refreshed; preserve open work before deliberately reopening a checked serving copy.
 
-- **Do this:** Read the [three proposed first corrections](../../00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/FIRST_IMPROVEMENT_GROUP.md). Brad decides whether the assistant should make just those local corrections.
-- **Check this:** The scope addresses the right concerns and leaves wider rebuilding for later. The assistant has recorded testing and unverified checks; Brad does not need to repeat the test plan.
-- **Expected result:** One clear decision about the first correction group. Reviewing findings alone does not permit implementation, client use, installed-copy or account changes, wider access or publication.
+- **Do this:** Start the next session with the [full remaining-issues prompt](../../00_Governance/Sessions/Prompts/2026-10-24-242-b4d7_RESOLVE_REMAINING_FORM_ISSUES.md). It covers all fourteen findings, their current state and the safe order for the remaining work.
+- **Check this:** The assistant prepares the next exact correction group and does its own neutral tests. Brad reviews scope and results, not a click-through test plan.
+- **Expected result:** Each remaining issue reaches a clear checked outcome. Only the first three corrections have current implementation authority; broader changes stay behind their exact scope decisions.
 
 The earlier neutral walkthrough and corrected-answer retry remain unfinished. Keep the saved answers and six chosen account/project fields. [Answer-retention result](../../00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/RESULT.md). The assistant has not completed a full client trial.
 
@@ -19,6 +19,8 @@ The earlier neutral walkthrough and corrected-answer retry remain unfinished. Ke
 - **Do this:** Type your answer. **Answer provided** should appear automatically. Use **I don't know yet**, **Prefer not to answer**, **Leave for later** or **Conflicting answers** when that is what you mean.
 - **Check this:** Your words stay visible. **Answer provided** describes the answer, not whether it has been saved. Select **Save answers** and wait for **Saved version** followed by a number.
 - **Expected result:** Leave the section and return after saving. The same words and status should still be there.
+
+**If you keep typing during a save:** The earlier words can finish saving while your newer words stay marked **Unsaved changes**. Select **Save answers** again after the first save finishes, then check the saved version and reopen result. This describes the corrected local source; an older open copy may still need a careful saved reopening.
 
 **If words disappear:** Stop and tell the assistant. Do not refresh or keep changing statuses. The assistant should preserve the remaining work first. A status label alone is not proof that the answer exists. In the current walkthrough, re-enter only the known missing answer when the assistant confirms the correction is loaded.
 

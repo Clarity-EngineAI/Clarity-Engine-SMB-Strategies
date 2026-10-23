@@ -1,3 +1,11 @@
+# Clarity Engine first corrections saving | 24 October 2026
+
+CE-S242-FIRSTFIX-20261024-b4d7. D-SAVE-130-3f82. Sole owned-lock saver/shared writer; isolated codex/first-form-corrections-20261024-b4d7 from verified S241 final 405c1a3f7e00551663e3acfbeb2f5bc211ebde4f. Explicit source-only patch/identity/new tests, neutral result/authority/checks/full prompt and matched handover, bounded current shared/guide changes only. Actual outcome in `00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Content plus one receipt-record commit; private draft PR/no merge.
+
+Dated remainder: complete baseline/runtime, raw neutral database/access/delay/logs/screenshots/exports and before/restore/final evidence, original/private recovery, full mixed historical shared records, private/client/website/licensed/uncertain-rights/unrelated material remain local. Local source corrected under exact authority; original user records/services untouched. Weekly active-session register checked; scoped saving is not complete backup. No remote success presumed until verified.
+
+## Preserved earlier saving records
+
 # Clarity Engine whole-form review saving | 23 October 2026
 
 CE-S241-FORMAUDIT-20261023-e6b2. D-SAVE-130-3f82. Sole owned-lock writer/saver; isolated codex/whole-form-review-20261023-e6b2 from verified S240 final d55d4f7c2bf5c760fdb26eb4868650e23327d672. Reviewed neutral reports/coverage/reuse/checks/new diagnostics and matched handover; bounded shared/guide updates only. Exact outcome is recorded in `00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Content plus one receipt-record commit; private draft PR/no merge.

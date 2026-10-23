@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-24",
+  "source_findings": "CE-FORMAUDIT-241 v0.1, preserved",
+  "items": {
+    "F01": {
+      "state": "Locally corrected and tested; Review, acceptance separate",
+      "evidence": "CHECKS.json"
+    },
+    "F02": {
+      "state": "Locally corrected and tested; Review, acceptance separate",
+      "evidence": "CHECKS.json"
+    },
+    "F03": {
+      "state": "Locally corrected and tested; Review, acceptance separate",
+      "evidence": "CHECKS.json"
+    },
+    "F04": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F05": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F06": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F07": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F08": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F09": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F10": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F11": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F12": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F13": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    },
+    "F14": {
+      "state": "Open; no implementation authority inferred",
+      "evidence": "S241 FINDINGS.md / COVERAGE.md"
+    }
+  },
+  "next_group_proposal": [
+    "F04",
+    "F05",
+    "F10",
+    "F11"
+  ]
+}

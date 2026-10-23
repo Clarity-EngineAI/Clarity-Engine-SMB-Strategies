@@ -2,7 +2,7 @@
 
 Both approved encrypted-archive transfers are complete. The card copy and protected Drive download match the original; the card is safely ejected. See [completed copy checks](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-the-exact-transfer-destinations). Wider replacement-Mac/app/account recovery remains untested.
 
-The whole-form investigation is complete within its recorded checks. Brad now reviews the [three proposed first corrections](00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/FIRST_IMPROVEMENT_GROUP.md). [Short findings](00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/REVIEW.md).
+The first three agreed local form corrections are complete and tested. [Result](00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/RESULT.md). Continue with the [full prompt for the remaining issues](00_Governance/Sessions/Prompts/2026-10-24-242-b4d7_RESOLVE_REMAINING_FORM_ISSUES.md); wider changes remain for their exact scope decisions. The [save guidance](11_Training_and_Adoption/User_Guide/discovery-form.md#answer-save-and-return) and [output-limit guidance](11_Training_and_Adoption/User_Guide/discovery-form.md#check-reports-and-diagrams) cover the corrected local behaviour.
 
 Practical instructions for Brad. Choose a topic or go straight to a subtopic. These are operating instructions for this workspace; a later client guide will contain only that client's checked setup and lessons.
 
