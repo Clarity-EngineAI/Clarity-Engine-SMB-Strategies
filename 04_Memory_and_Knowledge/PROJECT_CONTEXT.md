@@ -1,5 +1,35 @@
 # Project context and source map
 
+## Current next correction group ready for Brad's decision
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.61 REVIEW; context v2.58. CE-S243-NEXTGROUP-20261024-c6e8 (continuation task CE-FORM-REMAINING-243): preparation and focused neutral diagnosis COMPLETE; CE-NEXTGROUP-243 v0.1 Review. F04/F05/F10/F11 implementation NOT STARTED; authority STATUS: NOT CONFIRMED. Current direct request is preparation for review, assistant-led neutral testing and preservation. Existing D-FORMFIX-242-b4d7 remains confirmed for the three completed S242 fixes only.
+
+One next task: Brad reviews `00_Governance/Reviews/CE-S243-NEXTGROUP-20261024-c6e8/CORRECTION_GROUP_REVIEW.md` and answers whether to authorise just F04/F05/F10/F11 locally, including exclusion of unreferenced account entries from new assigned source/downloads. Recommendation: correctness/recovery before layout. Trade-off: navigation/accessibility improvements remain later. Review acceptance alone is not build authority. The assistant carries out the tests after authority; do not ask Brad to operate a test plan.
+
+Fresh evidence: all 25 source fingerprints match the exact S242 result; its two new test sources match the revision copies. Fifty-four neutral diagnostics reconfirm missing handover/continuation names, blank answered values, unlocated invalid references and unlocated long-answer rejection. All four export written companions also contain a synthetic unreferenced nested-account marker, now explicitly included in proposed F04 scope. Unused people/tools/materials and unassigned workflow markers remain absent. Four current permission/source regressions, 14 save-concurrency checks and eight retention checks PASS. No production code changed, correction accepted or new full audit claimed.
+
+Proposed safeguards: one bounded dependency collector; unchanged older mismatches/oversized values may survive unrelated saves only against the server's own same-record baseline; no historic rewrite or guessed service area; stable located errors and deliberate link correction; keep full text, drafts and six states. Snapshot storage/source versions and respondent-owned answers stay separate; no new source values added to old snapshots. Older delivered/seeded account copies cannot be recalled.
+
+Evidence: `00_Governance/Reviews/CE-S243-NEXTGROUP-20261024-c6e8/BACKGROUND.md`, APPROVAL_RECORD.md, PROBE_RESULTS.json, CHECKS.json, SOURCE_IDENTITY.json and ISSUE_MATRIX.md. Original S241/S242 evidence remains preserved. Raw neutral export bundles/logs/local snapshots/helpers/restores stay protected local-only. Existing Brad records, open services/tabs, accepted wording, earlier answer versions and private recovery were not opened or changed. Neutral services stopped. S239 human retry/wider walkthrough remains deferred and incomplete. No new browser rendering, participant, screen-reader, physical-phone, native clipboard, live-account, installed-copy or private-recovery trial.
+
+All eleven remaining findings stay open; current ISSUE_MATRIX.md records the proposed next four and later groups. No client use/data, account/installed-copy update, settings/access expansion, installation, agents/delegation, skill build, schedules, monitoring, merge or publication. Never reload/restart original open work blindly. General build and earlier scoped approvals need no repeat decision.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-243-c6e8_NEXT_CORRECTIONS_REVIEW.md`; full matching prompt `00_Governance/Sessions/Prompts/2026-10-24-243-c6e8_NEXT_CORRECTIONS_DECISION.md`. Practical current-priority/menu updated for this decision; form operation is unchanged. Existing CE-136-03 gains nested-account and old-invalid-value acceptance cases; no new skill.
+
+Routine D-SAVE-130-3f82: sole owned-lock saver/shared writer, isolated codex/next-form-corrections-review-20261024-c6e8 from verified S242 final 93162aa674173a5b0c0c1711714c4cf5829e2d1e. Explicit neutral preparation/test/result/handovers and bounded shared/guide additions only. Actual save/restore outcome belongs in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json; no remote success presumed here. Full source/runtime/private recovery, raw data/access/exports/logs and full mixed/private/client/website/licensed/uncertain/unrelated material remain local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine next corrections decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Correct linked-data and validation paths without rewriting older answers or weakening permission and save controls.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Current first three local corrections complete; all-issue prompt ready
 
 Updated 24 October 2026, Pacific/Auckland. Manifest v3.60 REVIEW; context v2.57. CE-S242-FIRSTFIX-20261024-b4d7: F01/F02/F03 local source corrections and neutral verification COMPLETE, CE-FIRSTFIX-242 v0.1 Review. Full prompt for resolving all findings in later bounded stages COMPLETE. D-FORMFIX-242-b4d7 records Brad's explicit “make just those three” authority; no repeated build approval. Result acceptance not inferred.
