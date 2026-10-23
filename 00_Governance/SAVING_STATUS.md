@@ -1,3 +1,11 @@
+# Clarity Engine instruction-button feedback saving | 23 October 2026
+
+CE-S237-BUTTONFEEDBACK-20261023-f4a8. D-SAVE-130-3f82. Sole owned-lock writer/saver; isolated codex/instruction-button-feedback-20261023-f4a8 from verified 778b367ab727da0fe71b4ae299bbdb11ef45d30e. Exact two-file source patch/identity, neutral results/checks and matched handovers, with bounded shared/guide changes only. Actual results `00_Governance/Reviews/CE-S237-BUTTONFEEDBACK-20261023-f4a8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Content plus one receipt-record save; no merge.
+
+Dated remainder 23 October: active neutral review entries/database/keys/screenshots; local before/helper/browser/restore/final evidence; complete baseline and mixed root histories; private/client/memory/website/assets/fonts/recovery/uncertain-rights/unrelated files remain local. Active neutral form stays open by request. Scoped patch saving is not complete app/private recovery. Weekly register checked; inherited recovery limits retained. No eligible failure currently known; success requires actual remote verification.
+
+## Preserved earlier saving records
+
 # Clarity Engine local instruction build saving | 23 October 2026
 
 CE-S236-LOCALBUILD-20261023-d8f1. D-SAVE-130-3f82. Sole root owned-lock writer/saver; isolated codex/local-instruction-previews-20261023-d8f1 from verified 46f1a379f80815a9efe497adfc5f611537cb3514. Reviewed source-only patch and eight-file baseline/result identity, clean-apply proof, neutral results/checks and matched handovers, plus bounded guide/navigation changes. Actual content and receipt-record proof: `00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No merge, installed-copy or operational/client/account change.

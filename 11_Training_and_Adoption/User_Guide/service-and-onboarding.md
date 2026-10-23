@@ -4,7 +4,7 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-The download-permission correction and local instruction previews are built and checked with neutral records.
+The download-permission correction and local instruction previews are built and checked with neutral records. The [instruction-button feedback correction](../../00_Governance/Reviews/CE-S237-BUTTONFEEDBACK-20261023-f4a8/RESULT.md) now places save guidance and results beside the buttons. Brad’s separate neutral form remains open for his review.
 
 - **Do this:** Review the [local build result](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md) and [short operating steps](ai-setup-and-knowledge.md#prepare-instruction-copies-locally).
 - **Check this:** Are the account choice, answer reuse, gaps and permission messages clear? Can you see what still needs a person to check it?

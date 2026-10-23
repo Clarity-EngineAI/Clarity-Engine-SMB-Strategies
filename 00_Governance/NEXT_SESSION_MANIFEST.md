@@ -336,3 +336,14 @@ Copy: Clarity Engine local instruction preview review: resume Clarity Engine fro
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review the local result and its permission boundaries before defining any account-specific work.
+
+
+## 23 October 2026 | CE-S237-BUTTONFEEDBACK-20261023-f4a8 | Instruction-button retry
+
+Manifest v3.55; context v2.52. Local correction/checks complete; neutral review open for Brad. Prompt `00_Governance/Sessions/Prompts/2026-10-23-237-f4a8_INSTRUCTION_RETRY.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-237-f4a8_BUTTON_FEEDBACK.md`. Result `00_Governance/Reviews/CE-S237-BUTTONFEEDBACK-20261023-f4a8/RESULT.md`.
+
+Copy: Clarity Engine instruction button retry: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the live neutral flow and preserve entered answers and permission boundaries if another correction is needed.
