@@ -30,6 +30,8 @@ This helps Brad open the local form, save answers and check outputs. You need th
 
 **Check and expected result:** Saved answers reappear in the correct record. A saved version shows what was stored; it does not prove that every answer is correct or that a complete recovery copy exists.
 
+**If you type while a save is running:** The corrected local form keeps those newer words and marks them **Unsaved changes**. Select **Save answers** again once the earlier save finishes. Check that the same words return after reopening. Do not refresh an older open copy with unsaved work.
+
 **If saving fails:** The message below the answer shows that saving is not confirmed. Keep the tab open. Do not refresh, close it or start another service. Keep any unsaved wording in the agreed protected location and ask support for help. Do not send private answers in the help request.
 
 [Back to main menu](../../USER_GUIDE.md)
@@ -46,7 +48,9 @@ This helps Brad open the local form, save answers and check outputs. You need th
 
 **If an output is unavailable:** Keep the saved answers. Ask support to check the output tools rather than installing anything yourself. Do not rely on an older output after changing its source answers.
 
-**If a download is held by a limit:** A recipient’s recorded limit or current handling terms can stop all diagram formats before preparation. Ask the person with authority to clarify the permitted use. Do not remove a limit just to get the file. Permission to receive source diagrams is separate from permission to share the recipient’s own returned answers. Private managed recovery and history remain available. [Current local result](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md).
+**If preparation is held by a limit:** An unresolved information limit can stop reports, diagrams, instruction preparation or sharing before preparation begins. Ask the person with authority to clarify the permitted use. Do not clear a limit just to obtain an output. Permission to receive source diagrams is separate from permission to share a recipient's own answers. Private saved answers, managed recovery and history remain available. [Current local result](../../00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/RESULT.md).
+
+**If a selected background answer is inactive:** Review the fields selected for that assigned view. The form will not create the view with an inactive or unavailable answer. Earlier wording stays saved privately. Selecting a field does not make an old answer current.
 
 **Help and checks:** support@clarityengine.co.nz. Local save, reopening and export behaviour has existing automated test evidence. This guide's exact Finder sequence, a client session and full accessibility have not been newly tested. An already-running form may still need a planned update before it uses current fixes.
 

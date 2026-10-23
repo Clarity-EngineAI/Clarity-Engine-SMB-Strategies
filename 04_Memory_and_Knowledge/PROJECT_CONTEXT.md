@@ -1,5 +1,35 @@
 # Project context and source map
 
+## Current first three local corrections complete; all-issue prompt ready
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.60 REVIEW; context v2.57. CE-S242-FIRSTFIX-20261024-b4d7: F01/F02/F03 local source corrections and neutral verification COMPLETE, CE-FIRSTFIX-242 v0.1 Review. Full prompt for resolving all findings in later bounded stages COMPLETE. D-FORMFIX-242-b4d7 records Brad's explicit “make just those three” authority; no repeated build approval. Result acceptance not inferred.
+
+F01 retains edits made after save starts, marking them unsaved at the confirmed version; second save persists them. F02 applies one unresolved-limit check through current report/sharing/download/instruction gates while preserving private recovery/history and existing no-extra-limits use. F03 uses permitted active sources for new assigned context, rejects unavailable selections, and read-filters stored snapshots without rewriting them or silently adding newer values.
+
+One next task: use `00_Governance/Sessions/Prompts/2026-10-24-242-b4d7_RESOLVE_REMAINING_FORM_ISSUES.md` to prepare the exact next correctness group F04/F05/F10/F11 for Brad's decision, then continue through all remaining issues as authorised. The prompt covers all fourteen findings and every remaining group/test/preservation boundary. The other eleven findings remain open; the current instruction does not authorise their implementation or a wholesale rebuild. Do not repeat settled approvals.
+
+Checks: 110 Python executions PASS including four new permission/source tests; 14 production save-handler checks PASS and fail as expected against preserved S241 save handler; eight existing question-retention checks PASS. All eleven question predicates/77 active and special-state combinations plus whole-business tested. Real neutral browser delayed save preserved later typing, then saved/reopened exact; owner/staff save/reopen PASS; unknown-limit report held with zero panels; inactive context creation rejected with no new assignment. Patch clean-applies to the exact baseline. All unrelated source and accepted templates unchanged.
+
+Evidence: `00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/RESULT.md`, APPROVAL_RECORD.md, CHECKS.json, PRESERVATION.json, BACKGROUND.md and REMAINING_ISSUES.md. Source-only revision package `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S242-FIRSTFIX-20261024-b4d7/`. Raw neutral routes/database/delay/logs/screenshots/history stay protected local-only. Audit-owned service stopped and three tabs closed. Original Brad record/tab/services, saved answers/earlier versions/private recovery untouched. Do not reload/restart existing work blindly; its loaded code was not checked/updated. S239 human retry/wider walkthrough remains deferred/incomplete, not accepted.
+
+No new full audit, participant/screen-reader/physical-phone/live-account/private recovery certification. Known F07 hidden phone status persists and is explicitly deferred. No installation, account/installed-copy update, client use, access/settings expansion, agents/skills/monitoring, merge or publication.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-242-b4d7_FIRST_CORRECTIONS.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-24-242-b4d7_RESOLVE_REMAINING_FORM_ISSUES.md`. Practical save/output guidance and current-priority/menu updated. Existing CE-136 opportunity 03 gains the verified real-delay/source-gate acceptance pattern; no new skill.
+
+Routine D-SAVE-130-3f82: sole owned-lock writer/saver; isolated codex/first-form-corrections-20261024-b4d7 from verified S241 final 405c1a3f7e00551663e3acfbeb2f5bc211ebde4f. Reviewed source-only patch/new tests/identity and neutral results/full prompt, bounded shared/guide additions only. Exact outcome in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Full baseline/runtime, raw entries/access/test binaries/screenshots/logs, private recovery, full mixed historical records and unrelated/private/client/website/licensed/uncertain-rights material remain local. Scoped saving is not full backup.
+
+Copy: Clarity Engine remaining form issues: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve linked-data and validation issues while preserving answers, current permissions and the tested save behaviour.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Current whole-form review complete; first corrections await review
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.59 REVIEW; context v2.56. CE-S241-FORMAUDIT-20261023-e6b2: assistant-led investigation COMPLETE within documented available checks. CE-FORMAUDIT-241 v0.1 Review. Fourteen prioritised findings; three P1 correctness/permission faults reproduced. Application code and accepted wording unchanged; implementation approval for the new group NOT CONFIRMED.
