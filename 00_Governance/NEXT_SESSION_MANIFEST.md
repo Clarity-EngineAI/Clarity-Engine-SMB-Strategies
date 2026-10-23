@@ -347,3 +347,9 @@ Copy: Clarity Engine instruction button retry: resume Clarity Engine from 00_Gov
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review the live neutral flow and preserve entered answers and permission boundaries if another correction is needed.
+
+## CE-S238-a6d3 | 23 October 2026 | Neutral instruction walkthrough
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md`. Handover complete; neutral walkthrough/result acceptance incomplete; no new build authority or acceptance inferred.
+
+Snippet: Clarity Engine neutral instruction walkthrough: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

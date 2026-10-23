@@ -1,0 +1,32 @@
+{
+  "task": "CE-S238-WALKTHROUGH-20261023-a6d3",
+  "content_paths": [
+    "00_Governance/Sessions/Prompts/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md",
+    "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/START_NEXT_SESSION.txt",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/CHECKS.json",
+    "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/INCLUSION.json"
+  ],
+  "receipt_paths": [
+    "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy_review": "Complete review of project-authored neutral continuation and guide text; no raw entries, keys, screenshots, private records or third-party licensed assets. Earlier baseline inherited without new clearance.",
+  "shared_boundary": "Current task prefixes/appends and exact guide replacements replayed on verified S237 safe base; full root histories not copied.",
+  "exclusions": [
+    "active record, database and access material",
+    "raw chat, screenshots, helpers, before/restore/final evidence",
+    "full root histories, source/runtime, private/client/website/licensed/uncertain-rights/unrelated files"
+  ],
+  "status": "Review; guidance does not accept implementation or permit client/account use"
+}

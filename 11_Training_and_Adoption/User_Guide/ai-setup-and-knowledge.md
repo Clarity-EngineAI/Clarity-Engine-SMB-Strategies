@@ -89,7 +89,7 @@ Overall instructions hold stable preferences such as response length. Project in
 Use this in the current checked local form, in **Brad: managed business record**. Older installed copies have not been updated. Ask the assistant to open a neutral local review if the new section is missing. Do not move private records or change a launcher to make it appear.
 
 1. **Check the starting information.** Reuse the business, people, tools, accounts and information limits already recorded. Open **Instruction setup**. Select **Start instruction setup** if needed.
-2. **Check the account and project.** Choose the existing tool, account and person or role where available. Add only missing labels and the project name. Leave unknown target details blank. Select **Save setup changes** in step 1. The target is then locked; use **Replace account or project** for a deliberate change. Earlier saved versions remain available.
+2. **Check the account and project.** Choose the existing tool, account and person or role where available. Add only missing labels and the project name. Leave unknown target details blank. Select **Save setup changes** in step 1. The six account and project fields are then locked. To change them, follow [Change saved account or project details](#change-saved-account-or-project-details). Earlier saved versions remain available.
 3. **Check permission for this use.** Read the current handling details. Record who has authority and how they confirmed these details cover preparing instructions locally. Select **Confirm local preparation permission**. Discovery agreement alone does not cover a new use. This operation sends no answers to an AI service.
 4. **Reuse the answers.** Select **Load current permitted answers**. Open a detail, choose its relevant source and select **Use current source answer**. For the project name, use **Use selected project name**. Type only a missing detail or a short confirmed summary. Do not enter passwords or private examples.
 5. **Keep gaps visible.** Choose **I don't know yet**, **Prefer not to answer**, **Leave for later** or **Conflicting answers** where appropriate. Save the changes. Load the current answers again, tick only the details you checked for this target, then select **Confirm checked details**. Review does not permit account changes.
@@ -105,3 +105,15 @@ Use this in the current checked local form, in **Brad: managed business record**
 **What has been checked:** Neutral record saving, reopening, recovery, conflicting saves, source restrictions, exact wording and browser previews/downloads. The browser layouts checked were 818 px and 742 px wide. No beginner participant, phone-width, screen-reader or live AI-account trial was completed. [Local build results and limits](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md).
 
 [Back to main menu](../../USER_GUIDE.md)
+
+
+## Change saved account or project details
+
+Use this when fields in step 1 of **Instruction setup** will not let you edit them.
+
+- **Do this:** Select **Replace account or project**, just below **Project name**. This unlocks **Existing tool**, **Existing account**, **Recorded person or role**, **Account label**, **Account user** and **Project name**. Choose the first three from their lists; type changes into the last three. Then select **Save setup changes**.
+- **If a choice is missing:** Add a person under **People and responsibilities**, or a tool and its account under **Tools and materials**. Save there, then return to **Instruction setup** and load the current choices. Keep existing entries that are still needed.
+- **Check this:** The tool, account, user and project are the ones you intend. Saving a changed setup clears its local preparation permission and detail checks. Confirm permission for the changed setup, then load and check its details again. Earlier versions stay in history.
+- **Expected result:** The changed setup is saved and locked again. Its instruction copies use only current permitted and checked details. If you are keeping the same setup, continue with **Load current permitted answers** without replacing it.
+
+[Back to preparing instruction copies](#prepare-instruction-copies-locally). [Back to main menu](../../USER_GUIDE.md).
