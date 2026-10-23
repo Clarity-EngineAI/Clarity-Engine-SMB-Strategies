@@ -1,0 +1,22 @@
+[
+  {
+    "case": "test_new_blank_values_and_all_six_states",
+    "unchanged_baseline_fails": true,
+    "returncode": 1
+  },
+  {
+    "case": "test_connections_and_improvement_have_stable_locations",
+    "unchanged_baseline_fails": true,
+    "returncode": 1
+  },
+  {
+    "case": "test_codepoint_boundaries_and_multiple_locations",
+    "unchanged_baseline_fails": true,
+    "returncode": 1
+  },
+  {
+    "case": "test_dependency_names_accounts_and_all_formats",
+    "unchanged_baseline_fails": true,
+    "returncode": 1
+  }
+]

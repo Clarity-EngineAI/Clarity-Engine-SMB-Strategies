@@ -36,6 +36,22 @@ This helps Brad open the local form, save answers and check outputs. You need th
 
 [Back to main menu](../../USER_GUIDE.md)
 
+## Correct an answer that blocks saving
+
+This describes the corrected local source. An older open copy may still need a carefully planned update. Keep unsaved work before changing or reopening it.
+
+1. Select the linked question under **Answers to check**. The form opens its section and any folded details.
+2. For a blank answer, add the missing words or choose another status. **Answer provided** appears when you type an answer. An older blank keeps its original status until you act; unrelated work can still be saved.
+3. For a task connection, check the workflow and destination task. The earlier choice stays visible. Select the intended task or deliberately clear the destination. The form does not guess the right link.
+4. For a long answer, keep a protected copy of the full wording, then shorten it to **12,000 characters or fewer**. The form shows the count and keeps all typed words. Earlier long answers can remain unchanged while you save other work.
+5. Select **Save answers** and check the saved version. Reopen the answer to check the same wording.
+
+**Check and expected result:** The corrected answer saves. Other drafts and earlier saved versions remain available. An inactive question may open under **Check an earlier answer**; reviewing it does not make it a permitted output source.
+
+**If the error remains:** Keep the page open and ask support for help. Do not clear privacy limits or choose an answer just to make saving work. [Current checks and limits](../../00_Governance/Reviews/CE-S244-FOURFIX-20261024-d7a9/BACKGROUND.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ## Check reports and diagrams
 
 1. Read the answers back and correct their original fields. Save again.
@@ -49,6 +65,8 @@ This helps Brad open the local form, save answers and check outputs. You need th
 **If an output is unavailable:** Keep the saved answers. Ask support to check the output tools rather than installing anything yourself. Do not rely on an older output after changing its source answers.
 
 **If preparation is held by a limit:** An unresolved information limit can stop reports, diagrams, instruction preparation or sharing before preparation begins. Ask the person with authority to clarify the permitted use. Do not clear a limit just to obtain an output. Permission to receive source diagrams is separate from permission to share a recipient's own answers. Private saved answers, managed recovery and history remain available. [Current local result](../../00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/RESULT.md).
+
+**Names and accounts in assigned downloads:** People linked only through a handover or as the next person keep their names. Unneeded source account entries stay out of new assigned context and downloads. Earlier saved or copied information cannot be recalled. Always check the recipient and contents.
 
 **If a selected background answer is inactive:** Review the fields selected for that assigned view. The form will not create the view with an inactive or unavailable answer. Earlier wording stays saved privately. Selecting a field does not make an old answer current.
 
