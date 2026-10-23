@@ -4,11 +4,11 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-The next task is a whole-form review by the assistant, using separate neutral records. It will check lost answers, confusing steps, layout, saved-answer reuse and which questions should appear only when relevant. Brad does not need to click through the test plan. [Review scope and saved prompt](../../00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/BRIEF.md).
+The assistant has completed the available whole-form review using separate neutral records. It found 14 issues and recommends three corrections first: keep newer typing during a save, hold unresolved information limits, and keep inactive answers out of assigned views. [Read the short review](../../00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/REVIEW.md).
 
-- **Do this:** Start the next chat with the [whole-form review prompt](../../00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md). The assistant carries out the investigation and keeps a list of what passed, failed or could not be tested.
-- **Check this:** Read the assistant's short findings and recommended first improvement group when ready. Look for missing concerns, unclear steps or unnecessary repeated questions.
-- **Expected result:** A prioritised review and a concrete first fix proposal. Review does not permit client use, installed-copy or account changes, publication, or a broad rebuild.
+- **Do this:** Read the [three proposed first corrections](../../00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/FIRST_IMPROVEMENT_GROUP.md). Brad decides whether the assistant should make just those local corrections.
+- **Check this:** The scope addresses the right concerns and leaves wider rebuilding for later. The assistant has recorded testing and unverified checks; Brad does not need to repeat the test plan.
+- **Expected result:** One clear decision about the first correction group. Reviewing findings alone does not permit implementation, client use, installed-copy or account changes, wider access or publication.
 
 The earlier neutral walkthrough and corrected-answer retry remain unfinished. Keep the saved answers and six chosen account/project fields. [Answer-retention result](../../00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/RESULT.md). The assistant has not completed a full client trial.
 
