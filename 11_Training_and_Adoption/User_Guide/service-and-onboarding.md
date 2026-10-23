@@ -6,11 +6,21 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 The download-permission correction and local instruction previews are built and checked with neutral records. The [instruction-button feedback correction](../../00_Governance/Reviews/CE-S237-BUTTONFEEDBACK-20261023-f4a8/RESULT.md) now places save guidance and results beside the buttons. Brad’s separate neutral form remains open for his review.
 
-- **Do this:** Review the [local build result](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md) and [short operating steps](ai-setup-and-knowledge.md#prepare-instruction-copies-locally).
+- **Do this:** First retry the [corrected answer step](#check-and-save-an-answer) in the open neutral form. Then continue the walkthrough. Read the [local build result](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md) and [short operating steps](ai-setup-and-knowledge.md#prepare-instruction-copies-locally).
 - **Check this:** Are the account choice, answer reuse, gaps and permission messages clear? Can you see what still needs a person to check it?
 - **Expected result:** Feedback on the local review flow, or acceptance of this bounded implementation result. That review does not permit client use, an installed-copy update or account changes.
 
 Recommendation: review this local flow before planning a specific account check. It reuses settled answers; the trade-off is that native account behaviour and beginner use remain untested. [Background checks](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/BACKGROUND.md) contain the technical detail.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Check and save an answer
+
+- **Do this:** Type your answer. **Answer provided** should appear automatically. Use **I don't know yet**, **Prefer not to answer**, **Leave for later** or **Conflicting answers** when that is what you mean.
+- **Check this:** Your words stay visible. **Answer provided** describes the answer, not whether it has been saved. Select **Save answers** and wait for **Saved version** followed by a number.
+- **Expected result:** Leave the section and return after saving. The same words and status should still be there.
+
+**If words disappear:** Stop and tell the assistant. Do not refresh or keep changing statuses. The assistant should preserve the remaining work first. A status label alone is not proof that the answer exists. In the current walkthrough, re-enter only the known missing answer when the assistant confirms the correction is loaded.
 
 [Back to main menu](../../USER_GUIDE.md)
 
