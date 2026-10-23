@@ -4,11 +4,11 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-The first three agreed local corrections are complete and tested: keep newer typing during a save, hold unresolved information limits, and keep inactive answers out of new assigned views. [Read the result](../../00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/RESULT.md). Your existing open form was not refreshed; preserve open work before deliberately reopening a checked serving copy.
+The next four local form corrections are ready for your decision. [Read the short review](../../00_Governance/Reviews/CE-S243-NEXTGROUP-20261024-c6e8/CORRECTION_GROUP_REVIEW.md). They cover missing names in downloads, blank answer status, unclear connections and long-answer errors. Neutral testing also found an unneeded account entry in assigned downloads; excluding it is part of the proposed group.
 
-- **Do this:** Start the next session with the [full remaining-issues prompt](../../00_Governance/Sessions/Prompts/2026-10-24-242-b4d7_RESOLVE_REMAINING_FORM_ISSUES.md). It covers all fourteen findings, their current state and the safe order for the remaining work.
-- **Check this:** The assistant prepares the next exact correction group and does its own neutral tests. Brad reviews scope and results, not a click-through test plan.
-- **Expected result:** Each remaining issue reaches a clear checked outcome. Only the first three corrections have current implementation authority; broader changes stay behind their exact scope decisions.
+- **Do this:** Review the four changes and decide whether the assistant may make this group locally.
+- **Check this:** Older answers remain intact, unrelated work can still be saved, and recipients receive only the selected information. The assistant carries out the tests.
+- **Expected result:** One clear scope decision. Preparation is complete; these four corrections have not been made. The first three agreed corrections remain complete and tested. Your existing open form remains untouched.
 
 The earlier neutral walkthrough and corrected-answer retry remain unfinished. Keep the saved answers and six chosen account/project fields. [Answer-retention result](../../00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/RESULT.md). The assistant has not completed a full client trial.
 

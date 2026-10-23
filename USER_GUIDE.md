@@ -2,7 +2,7 @@
 
 Both approved encrypted-archive transfers are complete. The card copy and protected Drive download match the original; the card is safely ejected. See [completed copy checks](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-the-exact-transfer-destinations). Wider replacement-Mac/app/account recovery remains untested.
 
-The first three agreed local form corrections are complete and tested. [Result](00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/RESULT.md). Continue with the [full prompt for the remaining issues](00_Governance/Sessions/Prompts/2026-10-24-242-b4d7_RESOLVE_REMAINING_FORM_ISSUES.md); wider changes remain for their exact scope decisions. The [save guidance](11_Training_and_Adoption/User_Guide/discovery-form.md#answer-save-and-return) and [output-limit guidance](11_Training_and_Adoption/User_Guide/discovery-form.md#check-reports-and-diagrams) cover the corrected local behaviour.
+The next four local form corrections are [ready for your decision](00_Governance/Reviews/CE-S243-NEXTGROUP-20261024-c6e8/CORRECTION_GROUP_REVIEW.md). They cover missing names in downloads, blank answer status, unclear connections and long-answer errors, including keeping unneeded account entries out of new assigned source/downloads. The assistant completed neutral diagnostic checks; implementation awaits this exact decision. Your answers and open form are untouched. The [first three correction result](00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/RESULT.md) remains valid within its scope.
 
 Practical instructions for Brad. Choose a topic or go straight to a subtopic. These are operating instructions for this workspace; a later client guide will contain only that client's checked setup and lessons.
 

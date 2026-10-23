@@ -1,0 +1,453 @@
+{
+  "task": "CE-S243-NEXTGROUP-20261024-c6e8",
+  "kind": "diagnostic, not correction acceptance",
+  "checks": [
+    {
+      "finding": "F04",
+      "case": "dependency divergence",
+      "view_people": [
+        "person-coordinator",
+        "person-reviewer",
+        "only-handover",
+        "only-continues",
+        "only-contribution"
+      ],
+      "export_people": [
+        "person-coordinator",
+        "person-reviewer",
+        "only-contribution"
+      ]
+    },
+    {
+      "finding": "F04",
+      "case": "text",
+      "people_names": {
+        "only-handover": false,
+        "only-continues": false,
+        "only-contribution": true,
+        "unused-person": false
+      },
+      "markers_present": {
+        "UNUSED-TOOL-S243": false,
+        "UNUSED-MATERIAL-S243": false,
+        "UNASSIGNED-WORKFLOW-S243": false,
+        "UNRELATED-ACCOUNT-S243": true
+      },
+      "archive_files": [
+        "workflow-main-09a9ffd3/matching-text.txt",
+        "index.json",
+        "READ-ME.txt"
+      ],
+      "sha256": "27b5bd7fdb18c8c0bb4fe249a6a6947f88c82d1887f893268ca2f3c12ea2b354"
+    },
+    {
+      "finding": "F04",
+      "case": "svg",
+      "people_names": {
+        "only-handover": false,
+        "only-continues": false,
+        "only-contribution": true,
+        "unused-person": false
+      },
+      "markers_present": {
+        "UNUSED-TOOL-S243": false,
+        "UNUSED-MATERIAL-S243": false,
+        "UNASSIGNED-WORKFLOW-S243": false,
+        "UNRELATED-ACCOUNT-S243": true
+      },
+      "archive_files": [
+        "workflow-main-09a9ffd3/panel-01.svg",
+        "workflow-main-09a9ffd3/panel-02.svg",
+        "workflow-main-09a9ffd3/panel-03.svg",
+        "workflow-main-09a9ffd3/panel-04.svg",
+        "workflow-main-09a9ffd3/panel-05.svg",
+        "workflow-main-09a9ffd3/panel-06.svg",
+        "workflow-main-09a9ffd3/panel-07.svg",
+        "workflow-main-09a9ffd3/panel-08.svg",
+        "workflow-main-09a9ffd3/matching-text.txt",
+        "index.json",
+        "READ-ME.txt"
+      ],
+      "sha256": "a05f53447c9b7dd168401e977241e283a22bac4423507545e4100dd933a4d446"
+    },
+    {
+      "finding": "F04",
+      "case": "pdf",
+      "people_names": {
+        "only-handover": false,
+        "only-continues": false,
+        "only-contribution": true,
+        "unused-person": false
+      },
+      "markers_present": {
+        "UNUSED-TOOL-S243": false,
+        "UNUSED-MATERIAL-S243": false,
+        "UNASSIGNED-WORKFLOW-S243": false,
+        "UNRELATED-ACCOUNT-S243": true
+      },
+      "archive_files": [
+        "workflow-main-09a9ffd3/workflow.pdf",
+        "workflow-main-09a9ffd3/matching-text.txt",
+        "index.json",
+        "READ-ME.txt",
+        "font-licence.txt"
+      ],
+      "sha256": "02e3d0bd20bfabe027daf35817d916a9abff4b471fdadb539d96a0ac5e1567da"
+    },
+    {
+      "finding": "F04",
+      "case": "png",
+      "people_names": {
+        "only-handover": false,
+        "only-continues": false,
+        "only-contribution": true,
+        "unused-person": false
+      },
+      "markers_present": {
+        "UNUSED-TOOL-S243": false,
+        "UNUSED-MATERIAL-S243": false,
+        "UNASSIGNED-WORKFLOW-S243": false,
+        "UNRELATED-ACCOUNT-S243": true
+      },
+      "archive_files": [
+        "workflow-main-09a9ffd3/panel-01.png",
+        "workflow-main-09a9ffd3/panel-02.png",
+        "workflow-main-09a9ffd3/panel-03.png",
+        "workflow-main-09a9ffd3/panel-04.png",
+        "workflow-main-09a9ffd3/panel-05.png",
+        "workflow-main-09a9ffd3/panel-06.png",
+        "workflow-main-09a9ffd3/panel-07.png",
+        "workflow-main-09a9ffd3/panel-08.png",
+        "workflow-main-09a9ffd3/matching-text.txt",
+        "index.json",
+        "READ-ME.txt",
+        "font-licence.txt"
+      ],
+      "sha256": "091da2f2a3f8ad0ad38014efbd1b9cc997d4ef72f276d1bfda23bfe808274a22"
+    },
+    {
+      "finding": "F05",
+      "case": "managed answered blank",
+      "value": "",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "managed answered blank",
+      "value": "   \n\t",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "managed existing mismatch retained",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "managed state unanswered",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "managed state answered",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "managed state unknown",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "managed state declined",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "managed state deferred",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "managed state conflict",
+      "exact": true
+    },
+    {
+      "finding": "F11",
+      "case": "managed length 11999",
+      "http": 200,
+      "error": null,
+      "exact": true
+    },
+    {
+      "finding": "F11",
+      "case": "managed length 12000",
+      "http": 200,
+      "error": null,
+      "exact": true
+    },
+    {
+      "finding": "F11",
+      "case": "managed length 12001",
+      "http": 400,
+      "error": {
+        "error": "A text answer is missing or too long. Keep it under 12000 characters."
+      },
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "owner answered blank",
+      "value": "",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "owner answered blank",
+      "value": "   \n\t",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "owner existing mismatch retained",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "owner state unanswered",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "owner state answered",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "owner state unknown",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "owner state declined",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "owner state deferred",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "owner state conflict",
+      "exact": true
+    },
+    {
+      "finding": "F11",
+      "case": "owner length 11999",
+      "http": 200,
+      "error": null,
+      "exact": true
+    },
+    {
+      "finding": "F11",
+      "case": "owner length 12000",
+      "http": 200,
+      "error": null,
+      "exact": true
+    },
+    {
+      "finding": "F11",
+      "case": "owner length 12001",
+      "http": 400,
+      "error": {
+        "error": "A text answer is missing or too long. Keep it under 12000 characters."
+      },
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "staff answered blank",
+      "value": "",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "staff answered blank",
+      "value": "   \n\t",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "staff existing mismatch retained",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "staff state unanswered",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "staff state answered",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "staff state unknown",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "staff state declined",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "staff state deferred",
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "staff state conflict",
+      "exact": true
+    },
+    {
+      "finding": "F11",
+      "case": "staff length 11999",
+      "http": 200,
+      "error": null,
+      "exact": true
+    },
+    {
+      "finding": "F11",
+      "case": "staff length 12000",
+      "http": 200,
+      "error": null,
+      "exact": true
+    },
+    {
+      "finding": "F11",
+      "case": "staff length 12001",
+      "http": 400,
+      "error": {
+        "error": "A text answer is missing or too long. Keep it under 12000 characters."
+      },
+      "exact": true
+    },
+    {
+      "finding": "F05",
+      "case": "business.areas empty selection",
+      "accepted": true
+    },
+    {
+      "finding": "F05",
+      "case": "ai.personal empty selection",
+      "accepted": true
+    },
+    {
+      "finding": "F11",
+      "case": "repeated person role",
+      "http": 400,
+      "error": {
+        "error": "A text answer is missing or too long. Keep it under 12000 characters."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "F10",
+      "case": "next incompatible destination",
+      "http": 400,
+      "error": {
+        "error": "A linked item is missing. Keep its record or correct the link."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "F10",
+      "case": "parallel incompatible destination",
+      "http": 400,
+      "error": {
+        "error": "A linked item is missing. Keep its record or correct the link."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "F10",
+      "case": "conditional incompatible destination",
+      "http": 400,
+      "error": {
+        "error": "A linked item is missing. Keep its record or correct the link."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "F10",
+      "case": "related incompatible destination",
+      "http": 400,
+      "error": {
+        "error": "A linked item is missing. Keep its record or correct the link."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "F10",
+      "case": "return incompatible destination",
+      "http": 400,
+      "error": {
+        "error": "A linked item is missing. Keep its record or correct the link."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "F10",
+      "case": "improvement task mismatch",
+      "http": 400,
+      "error": {
+        "error": "A linked item is missing. Keep its record or correct the link."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "F10",
+      "case": "missing destination",
+      "http": 400,
+      "error": {
+        "error": "A linked item is missing. Keep its record or correct the link."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "F10",
+      "case": "missing parent workflow",
+      "http": 400,
+      "error": {
+        "error": "A linked item is missing. Keep its record or correct the link."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "F10",
+      "case": "end path with destination",
+      "http": 400,
+      "error": {
+        "error": "An end or unknown path cannot also point to a task."
+      },
+      "stored_unchanged": true
+    },
+    {
+      "finding": "preservation",
+      "case": "neutral current record recovery exact",
+      "exact": true
+    }
+  ],
+  "count": 54,
+  "app_source_changed": false,
+  "existing_records_opened": false,
+  "service_stopped": true,
+  "limits": [
+    "No new rendered interface, participant, native screen-reader, physical-phone, installed-copy or private-recovery check",
+    "Companion text checked in all four bundles; PDF/PNG pixels not visually reinspected",
+    "Shared-response error presentation requires acceptance testing after implementation"
+  ]
+}
