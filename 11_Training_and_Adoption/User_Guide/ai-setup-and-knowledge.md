@@ -36,7 +36,7 @@ This helps Brad prepare a setup with the business owner. You need the discovery 
 
 ## Prepare general instructions and focused project context
 
-The wording, form-filling approach and [bounded local build](../../00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/APPROVAL_RECORD.md) are now agreed within their recorded limits. Start a new session with the [build prompt](../../00_Governance/Sessions/Prompts/2026-10-23-235-c7e4_LOCAL_INSTRUCTION_BUILD.md). The assistant corrects and checks download permissions first, then builds the local instruction previews only after those checks pass. Reuse settled answers; do not ask for the same approvals again. The build has not started in this handover. Client use and account application still need their own checks and authority.
+The local instruction setup is built and checked with neutral records. The accepted overall and project wording is unchanged. Use [Prepare instruction copies locally](#prepare-instruction-copies-locally) below for the new form controls. Client use and changes to an AI account still need separate checks and permission. The existing account-specific preparation steps below remain useful.
 
 1. Reuse the business, experience, people, accounts and protected-information answers. Ask which topic the project needs and who may read its context. “I don't know yet” means clarify before copying.
 2. Review the [general instruction baseline](../../05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt). Keep useful shared rules; tailor language, units, tone and responsibilities. Keep private case details and temporary tasks out of account-wide instructions.
@@ -81,5 +81,25 @@ Overall instructions hold stable preferences such as response length. Project in
 - **Do this:** Use the [next-session prompt](../../00_Governance/Sessions/Prompts/2026-10-23-228-a7f3_CUSTOM_INSTRUCTIONS_QA.md). Review what is already covered, then answer one question at a time. You can say “I don't know yet” or correct the assistant's summary.
 - **Check this:** Known answers are reused. Your own preferences and proposed client defaults stay separate. Suggestions do not become confirmed choices without your answer.
 - **Expected result:** Two clearer proposed lists, with unresolved points visible. Exact wording, account application and master approval remain separate.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Prepare instruction copies locally
+
+Use this in the current checked local form, in **Brad: managed business record**. Older installed copies have not been updated. Ask the assistant to open a neutral local review if the new section is missing. Do not move private records or change a launcher to make it appear.
+
+1. **Check the starting information.** Reuse the business, people, tools, accounts and information limits already recorded. Open **Instruction setup**. Select **Start instruction setup** if needed.
+2. **Check the account and project.** Choose the existing tool, account and person or role where available. Add only missing labels and the project name. Leave unknown target details blank. Select **Save answers**. The target is then locked; use **Replace account or project** for a deliberate change. Earlier saved versions remain available.
+3. **Check permission for this use.** Read the current handling details. Record who has authority and how they confirmed these details cover preparing instructions locally. Select **Confirm local preparation permission**. Discovery agreement alone does not cover a new use. This operation sends no answers to an AI service.
+4. **Reuse the answers.** Select **Load current permitted answers**. Open a detail, choose its relevant source and select **Use current source answer**. For the project name, use **Use selected project name**. Type only a missing detail or a short confirmed summary. Do not enter passwords or private examples.
+5. **Keep gaps visible.** Choose **I don't know yet**, **Prefer not to answer**, **Leave for later** or **Conflicting answers** where appropriate. Save the changes. Load the current answers again, tick only the details you checked for this target, then select **Confirm checked details**. Review does not permit account changes.
+6. **Check both copies.** Select **Show instruction previews**. A marker such as `{{preferences.language}}` means that detail is still missing or needs checking. Ask the account user or information owner. Do not guess. A changed answer reopens its affected check; other unchanged checks stay recorded.
+7. **Keep an edited copy.** You can select or edit either text and download it for local review. Text edits are not saved in the business record. Download or copy them before leaving. Downloads recheck the saved version and current permission. Account changes, client use, native instruction-field fit and actual behaviour still wait.
+
+**Check and expected result:** The chosen account/project, saved answer version and missing details are visible. Unknown or conflicting answers remain as markers, rather than old values. Restrictions hold preparation before a text copy is made. Assigned owner and staff views do not gain instruction access.
+
+**If preparation is held:** Read the short message. Save unsaved answers, or ask the person with authority to clarify the purpose or limits. Reload only after preserving your work if another version was saved. Do not remove a restriction merely to obtain a download. Private managed recovery and history remain available; importing or restoring a record requires fresh permission and instruction checks.
+
+**What has been checked:** Neutral record saving, reopening, recovery, conflicting saves, source restrictions, exact wording and browser previews/downloads. The browser layouts checked were 818 px and 742 px wide. No beginner participant, phone-width, screen-reader or live AI-account trial was completed. [Local build results and limits](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md).
 
 [Back to main menu](../../USER_GUIDE.md)

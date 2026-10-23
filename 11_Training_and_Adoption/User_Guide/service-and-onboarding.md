@@ -4,16 +4,15 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-You have approved the local build: fix the download-permission problem first, then add instruction previews and run the checks.
+The download-permission correction and local instruction previews are built and checked with neutral records.
 
-- **Do this:** Start a new chat with the [ready-to-copy prompt](../../00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/START_NEXT_SESSION.txt) or [full build prompt](../../00_Governance/Sessions/Prompts/2026-10-23-235-c7e4_LOCAL_INSTRUCTION_BUILD.md). The assistant has authority to do this work; no repeat approval is needed.
-- **Check this:** The assistant corrects and tests download permissions before adding previews. It reuses checked answers, keeps gaps visible and preserves your existing records.
-- **Expected result:** A checked local version with one account/project setup per business record, instruction previews and actual results for your review. Client use and account changes remain separate.
+- **Do this:** Review the [local build result](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md) and [short operating steps](ai-setup-and-knowledge.md#prepare-instruction-copies-locally).
+- **Check this:** Are the account choice, answer reuse, gaps and permission messages clear? Can you see what still needs a person to check it?
+- **Expected result:** Feedback on the local review flow, or acceptance of this bounded implementation result. That review does not permit client use, an installed-copy update or account changes.
 
-The [approval record](../../00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/APPROVAL_RECORD.md) identifies the exact scope and limits. This session prepared the handover; it did not change the form code. If the first permission checks fail, the assistant records the problem and holds the preview step. Use the existing form and accepted wording; keep neutral examples separate from real client information.
+Recommendation: review this local flow before planning a specific account check. It reuses settled answers; the trade-off is that native account behaviour and beginner use remain untested. [Background checks](../../00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/BACKGROUND.md) contain the technical detail.
 
 [Back to main menu](../../USER_GUIDE.md)
-
 
 ## Delivery stages
 

@@ -1,0 +1,44 @@
+{
+  "task": "CE-S236-LOCALBUILD-20261023-d8f1",
+  "content_paths": [
+    "00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md",
+    "00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/CHECKS.json",
+    "00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/PHASE_A_RESULT.json",
+    "00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/START_NEXT_SESSION.txt",
+    "00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/INCLUSION.json",
+    "00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S236-INSTRUCTIONS-20261023-d8f1/SOURCE_CHANGES.patch",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S236-INSTRUCTIONS-20261023-d8f1/SOURCE_IDENTITY.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S236-INSTRUCTIONS-20261023-d8f1/APPLY_CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S236-INSTRUCTIONS-20261023-d8f1/README.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-23-236-d8f1_LOCAL_INSTRUCTION_BUILD.md",
+    "00_Governance/Sessions/Prompts/2026-10-23-236-d8f1_LOCAL_PREVIEW_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "11_Training_and_Adoption/User_Guide/discovery-form.md"
+  ],
+  "receipt_paths": [
+    "00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/REMOTE_VERIFICATION.json"
+  ],
+  "review": "All included UTF-8 content and patch reviewed. Project-authored source changes/neutral tests, decisions, checks and handovers only; approved templates inherited unchanged. No actual client data or binary assets.",
+  "source_rights_boundary": "Only reviewed project-authored change hunks and new code/tests; no full baseline or vendor/logo/font binaries. Existing uncertain-rights exclusions retained.",
+  "root_shared_history": "Current safe prefixes/append only, replayed on verified S235 remote base. Guide diffs applied to that base; full mixed root files not copied.",
+  "exclusions": [
+    "original complete baseline/runtime/dependencies",
+    "full mixed root shared histories",
+    "local-evidence and helper/restore/final material",
+    "all .local, private/client records/databases/keys/backups/recovery archives",
+    "neutral transient access config/databases/browser screenshots/downloads",
+    "website, assets, fonts, uncertain rights and unrelated backlog"
+  ],
+  "status": "Review; saving does not approve implementation result or client/account use"
+}

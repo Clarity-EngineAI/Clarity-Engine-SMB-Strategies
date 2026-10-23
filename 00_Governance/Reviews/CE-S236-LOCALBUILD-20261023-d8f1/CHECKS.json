@@ -1,0 +1,76 @@
+{
+  "task": "CE-S236-LOCALBUILD-20261023-d8f1",
+  "manifest_version": "3.54",
+  "context_version": "2.51",
+  "authority": "D-LOCALBUILD-235-c7e4; current direct user instruction",
+  "phase_a_prerequisite": {
+    "phase": "A",
+    "passed": true,
+    "regression_executions": 87,
+    "new_focused_tests": 3,
+    "browser_allowed": "PDF prepared",
+    "browser_held": "Recipient restriction hold displayed",
+    "payload_before_gate": "New mock assertions confirm builder never called for held routes",
+    "scope": "Neutral temporary records only; native account and participant use not tested"
+  },
+  "final_tests": {
+    "executions": 95,
+    "distinct_identities": 75,
+    "new_focused_tests": 11,
+    "seconds": 50.117,
+    "passed": true
+  },
+  "source_patch": {
+    "checked_files": 8,
+    "clean_apply_to_preserved_originals": true,
+    "all_result_bytes_match_tested_current_source": true,
+    "not_a_standalone_installer_or_full_app_recovery": true
+  },
+  "browser": {
+    "complete_gap_held_screens": true,
+    "new_setup_and_person_business_project_reuse": true,
+    "save_and_review_actions": true,
+    "unsaved_record_preparation_blocked": true,
+    "changed_permission_download_held": true,
+    "literal_braces_and_markup_inert": true,
+    "generated_overall_and_project_files_match_display": true,
+    "edited_copy_download": true,
+    "edited_copy_survives_navigation": true,
+    "keyboard_focus_to_download": true,
+    "target_locked_until_explicit_replacement": true,
+    "widths_px": [
+      818,
+      742
+    ],
+    "overflow_at_742": false,
+    "tabs_closed": true
+  },
+  "services_stopped": {
+    "neutral_servers_closed": {
+      "base": true,
+      "base2": true
+    }
+  },
+  "unchanged_accepted_templates": {
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/FORM_FIELD_MAP_v0.1_Review.json": "dde213d8b9362597d89e52a0785f591d2d4f5e7c7d22aeecf8988804a377cd69",
+    "05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt": "120f4f48b14a0f9227c563f56cbd2b9545f7658fa861efc93b3da3b5b44e3899",
+    "05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt": "b0dfe35cdc659d1312b491f46b289e8ac36103b0b204b368775f7b21dbd83287"
+  },
+  "unverified": [
+    "phone-width layout",
+    "screen reader and full accessibility audit",
+    "native clipboard",
+    "leave-page warning dialogue",
+    "intended beginner participant",
+    "native account field fit and AI behaviour",
+    "older installed-copy compatibility",
+    "independent/full private recovery"
+  ],
+  "client_account_installation_access_publication_changes": false,
+  "save_readback": {
+    "explicit_content_paths": 23,
+    "new_links_checked": true,
+    "utf8_content_readback": true,
+    "staged_whitespace": "Passed for ordinary text; standard one-space blank context lines in the unified patch excluded from this format-inapplicable check. Patch clean application and result bytes checked separately."
+  }
+}
