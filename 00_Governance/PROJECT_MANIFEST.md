@@ -1,5 +1,29 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current whole-form forensic review ready for new session
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.58 REVIEW; context v2.55. CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1: full prompt and handover COMPLETE; whole-form forensic investigation NOT STARTED. Brad requests assistant-led review of the entire form for faults, lost answers, formatting, usability, structure, safe saved-answer reuse/prefilling and conditional logic for clients and Brad.
+
+One next task: the assistant in a new session reads the full prompt `00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md` and carries out the systematic investigation in separate synthetic records, maintaining a complete coverage matrix. Deliver concise findings, evidence, reuse/conditional proposals and one prioritised bounded fix recommendation. Do the testing yourself; do not make Brad click through the test plan. Audit first; broader application changes need their exact separate scope.
+
+The S239 corrected-field retry and neutral reuse/previews walkthrough are DEFERRED, INCOMPLETE, not accepted. All six target fields remain kept by Brad's choice. Last observed saved record was version 5; recheck only as needed without losing drafts. Preserve entered answers, earlier versions, exact accepted wording, source records, original/private recovery and all existing scoped approvals. Do not invent missing service-area text or repeat settled build approval. Original service/tab left untouched in this prompt-writing session.
+
+Scope permits relevant code/record reading, existing/local focused tests, separate synthetic records and permitted browser inspection, plus findings/proposals. No wholesale rebuild or app behaviour change under this audit prompt, client use/data, actual AI-account/installed-copy changes, installation/dependencies, wider access, publication, merge, agents, skill build or monitoring. No security/tool-policy bypass. State unavailable checks and residual risks; never promise all bugs are found.
+
+Handover: `00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/BRIEF.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-240-c9a1_FORM_AUDIT_HANDOVER.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md`. No source changes or product tests in this handover. Practical guide current-priority route updated; no new client procedure or master standard. D-SAVE-130-3f82: sole owned-lock writer, isolated codex/form-audit-handoff-20261023-c9a1 from verified S239 final df8de920a66dd5ba0fa4637f466d47bb972b4f91. Reviewed neutral prompt/handover and narrow shared/guide additions only; actual proof in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Raw entries/database/keys/local snapshots, complete source/runtime, full mixed histories and private/client/website/licensed/uncertain-rights/unrelated material stay local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine whole-form forensic review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Trace form behaviour across saved data, permissions and user journeys while separating proven faults from proposed improvements.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current answer retention correction ready for retry
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.57 REVIEW; context v2.54. CE-S239-ANSWERRETENTION-20261023-b8e2: local focused correction and preservation COMPLETE; Brad's corrected-field retry, full neutral walkthrough and result acceptance INCOMPLETE. CE-ANSWERRETENTION-239 v0.1 Review. Existing S235 build authority, S236/S237 results and accepted wording retain their scope; no repeated build approval.
