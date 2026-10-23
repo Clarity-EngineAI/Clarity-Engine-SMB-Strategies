@@ -258,3 +258,12 @@ Next: assistant prepares/verifies the approved example; no repeated scope questi
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Assemble and check a beginner-friendly editable guide while preserving exact instruction text, source limits and separate approval boundaries.
+
+
+## CE-S226-GUIDE-20261023-d9a2 | 23 October 2026 | Equipment-care workbook review
+
+Preparation/checks COMPLETE; exact v0.1 acceptance REVIEW. Manifest v3.44/context v2.41. Prompt `00_Governance/Sessions/Prompts/2026-10-23-226-d9a2_EQUIPMENT_GUIDE_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-226-d9a2_EQUIPMENT_GUIDE.md`. Snippet: Clarity Engine equipment-care workbook review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Next: Brad reviews the exact four files via `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md`. No master acceptance, automation, live practice or client account work. Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review beginner clarity and exact example acceptance while preserving unanswered questions and separate implementation gates.
