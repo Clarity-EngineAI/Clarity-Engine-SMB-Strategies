@@ -1,5 +1,27 @@
 # Project context and source map
 
+## Current local instruction build authorised for new session
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.53 REVIEW; context v2.50. CE-S235-BUILDHANDOFF-20261023-c7e4: D-LOCALBUILD-235-c7e4 records Brad's explicit approval of the bounded local build, including the S220 permission correction first, instruction previews second and scoped checks. Approval recording/new-session prompt COMPLETE; implementation AUTHORISED, NOT STARTED. This handover does not execute code. S234 exact scope/background and S220 correction unchanged; new approval supersedes earlier pending-build statements within their named scope only. No repeated wording/approach/build permission.
+
+One next action: the assistant in a new session implements Phase A, preserves originals, reproduces/corrects recipient restrictions and runs focused/affected checks plus allowed/held browser inspection. Phase B starts only after that prerequisite passes: existing-form managed-view instruction setup/previews, one account/project per business record, current same-record reviewed answers, visible gaps, exact literal wording, independent preparation permissions and saved-answer/import/recovery compatibility. Exact approved targets/contract/cases remain `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/IMPLEMENTATION_BACKGROUND.md`; no broad rebuild.
+
+Authority `00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/APPROVAL_RECORD.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-23-235-c7e4_LOCAL_INSTRUCTION_BUILD.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-235-c7e4_BUILD_AUTHORISED.md`; copyable starter `00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/START_NEXT_SESSION.txt`. Copy: Clarity Engine local instruction preview build: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Recommended action: proceed within this already approved scope; one setup per record initially, later account/client checks remain. No decision needed to begin Phase A. Unavailable prerequisite checks hold Phase B rather than inventing a pass.
+
+Checks in this turn: original template/approach/runtime/training and approved scope hashes, direct authority/phase order, saved prompt/readback, links and matching prompt/checkpoint/index/guide routes. No implementation/browser/product/account/participant trial performed. Current source drift must be checked before edits. Preserve private/client records, S221/S226/S219/brand/teaching/task/voice/recovery/client-release gates. Website paused; competency parked; training catalogue unchanged. No live client/account changes, operational database migration, installation/new service/API spend, expanded access, agent/skill build, monitoring, sending/spending/scheduling/publication or merge.
+
+D-SAVE-130-3f82: sole root owned-lock writer/saver; isolated codex/instruction-build-handoff-20261023-c7e4 from verified S234 final 2f0dcd7be2128bd9d9dc09aa4d28edd2e72b2ac6. Explicit neutral approval/full prompt/starter/check/handovers plus bounded shared/guide updates; actual receipt/remote proof in this task folder. Finite content plus receipt-record save/private draft PR, no merge. Full mixed local histories, before/helper/restore/final evidence, inspected runtime and private/client/memory/website/assets/fonts/recovery/uncertain-rights/unrelated backlog remain local. Scoped saving is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Implement the approved permission correction and instruction previews while preserving saved records and testing access boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Current form approach accepted; local build scope review
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.52 REVIEW; context v2.49. CE-S234-FORM-SCOPE-20261023-b6d2: D-FORMAPPROACH-234-b6d2 records Brad's explicit agreement to reuse checked answers, ask only for missing details and keep gaps visible. Approach acceptance and detailed scoping COMPLETE. Exact S232 wording remains accepted under D-WORDINGACCEPT-233-e4a8; original TXT and S233 approach bytes preserved. Implementation scope CE-INSTRUCTIONBUILD-234 v0.1 Review; build authority NOT CONFIRMED.

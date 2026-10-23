@@ -1,3 +1,11 @@
+# Clarity Engine authorised build handover saving | 23 October 2026
+
+CE-S235-BUILDHANDOFF-20261023-c7e4. D-SAVE-130-3f82. Sole root owned-lock writer/saver; isolated codex/instruction-build-handoff-20261023-c7e4 from verified 2f0dcd7be2128bd9d9dc09aa4d28edd2e72b2ac6. Explicit neutral approval/full prompt/starter/checks/handovers and bounded current shared/guide updates only. Actual results `00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Finite content/receipt-record sequence/private draft PR, no merge. Local build authorised under D-LOCALBUILD-235-c7e4 for new-session execution; not started here.
+
+Dated remainder 23 October: full mixed root shared histories; local before/helper/diff/restore/final evidence; inspected runtime/source/tests not newly included; all private/client/memory/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog local. Accepted originals/approved scope inherited from verified base. No save outcome assumed before actual verification. Weekly active-session register reviewed; narrow text restore does not resolve full/independent recovery.
+
+## Preserved earlier saving records
+
 # Clarity Engine form approach acceptance and scope saving | 23 October 2026
 
 CE-S234-FORM-SCOPE-20261023-b6d2. D-SAVE-130-3f82. Sole root owned-lock saver/shared writer; isolated codex/form-filling-scope-20261023-b6d2 from verified 8fdf72d13b13e35f3240acc16bf56ffb899218f6. Explicit neutral approval, build scope/background, checks/inclusion/preflight and matched handovers; bounded current guide/shared changes only. Actual results `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Finite content/receipt-record sequence and private draft PR, no merge. Approach accepted; implementation and S220 correction authority not confirmed.

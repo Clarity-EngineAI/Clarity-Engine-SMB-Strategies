@@ -317,3 +317,9 @@ Reason: Review a bounded form-filling proposal using existing answers and explic
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review or implement the bounded form changes with permission checks, saved-answer compatibility and focused tests.
+
+| CE-R235-c7e4 | 2026-10-23 | CE-S235 combined local build approved; new-session execution prompt ready | `00_Governance/Sessions/Prompts/2026-10-23-235-c7e4_LOCAL_INSTRUCTION_BUILD.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-235-c7e4_BUILD_AUTHORISED.md` | Clarity Engine local instruction preview build: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Implement the approved permission correction and instruction previews while preserving saved records and testing access boundaries.
