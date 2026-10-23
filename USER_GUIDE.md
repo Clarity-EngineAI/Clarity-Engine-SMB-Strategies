@@ -38,6 +38,7 @@ The form currently runs on Brad's computer. The latest two-Mac walkthrough check
   - [Check the stopped certificate setup](11_Training_and_Adoption/User_Guide/two-computers.md#check-the-stopped-certificate-setup)
 - [Prepare the client's AI setup and business knowledge](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md)
   - [Prepare instruction copies locally](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-instruction-copies-locally)
+  - [Change saved account or project details](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#change-saved-account-or-project-details)
   - [Prepare accounts and setup choices](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-accounts-and-setup-choices)
   - [Choose information and Projects](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#choose-information-and-projects)
   - [Fill gaps in instruction preferences](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#fill-gaps-in-instruction-preferences)

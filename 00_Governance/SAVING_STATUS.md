@@ -1,3 +1,11 @@
+# Clarity Engine neutral walkthrough handover saving | 23 October 2026
+
+CE-S238-WALKTHROUGH-20261023-a6d3. D-SAVE-130-3f82. Sole owned-lock writer/saver; isolated codex/instruction-walkthrough-handoff-20261023-a6d3 from verified S237 final 9ba39b98740c2a480a6dde630c4c78774845e729. Reviewed neutral handover, matching prompt/checkpoint and narrow guide/shared updates only. Actual results in 00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Finite content plus receipt-record save; no merge.
+
+Dated remainder: active neutral database, entered details, access locator/keys, raw chat/screenshots, local snapshots/helpers/restores/final proof, complete runtime/baseline and mixed shared histories, private/client/website/licensed/uncertain-rights/unrelated files remain local. Service remains running by request; no record reset. Scoped saving does not resolve full or private recovery. Weekly register checked; no remote success inferred before exact verification.
+
+## Preserved earlier saving records
+
 # Clarity Engine instruction-button feedback saving | 23 October 2026
 
 CE-S237-BUTTONFEEDBACK-20261023-f4a8. D-SAVE-130-3f82. Sole owned-lock writer/saver; isolated codex/instruction-button-feedback-20261023-f4a8 from verified 778b367ab727da0fe71b4ae299bbdb11ef45d30e. Exact two-file source patch/identity, neutral results/checks and matched handovers, with bounded shared/guide changes only. Actual results `00_Governance/Reviews/CE-S237-BUTTONFEEDBACK-20261023-f4a8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Content plus one receipt-record save; no merge.
