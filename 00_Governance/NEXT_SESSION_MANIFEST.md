@@ -311,3 +311,9 @@ Reason: Review exact instruction wording and form-field gaps without confusing t
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: medium.
 Reason: Review a bounded form-filling proposal using existing answers and explicit permission limits.
+
+| CE-R234-b6d2 | 2026-10-23 | CE-S234 form approach accepted; bounded local correction/preview build scope review | `00_Governance/Sessions/Prompts/2026-10-23-234-b6d2_LOCAL_INSTRUCTION_BUILD_SCOPE.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-234-b6d2_APPROACH_ACCEPTED.md` | Clarity Engine local instruction build scope: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review or implement the bounded form changes with permission checks, saved-answer compatibility and focused tests.

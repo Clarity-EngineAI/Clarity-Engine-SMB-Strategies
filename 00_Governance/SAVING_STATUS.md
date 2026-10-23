@@ -1,3 +1,11 @@
+# Clarity Engine form approach acceptance and scope saving | 23 October 2026
+
+CE-S234-FORM-SCOPE-20261023-b6d2. D-SAVE-130-3f82. Sole root owned-lock saver/shared writer; isolated codex/form-filling-scope-20261023-b6d2 from verified 8fdf72d13b13e35f3240acc16bf56ffb899218f6. Explicit neutral approval, build scope/background, checks/inclusion/preflight and matched handovers; bounded current guide/shared changes only. Actual results `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Finite content/receipt-record sequence and private draft PR, no merge. Approach accepted; implementation and S220 correction authority not confirmed.
+
+Dated remainder 23 October: full mixed root shared histories; before/helper/diff/restore/final evidence; inspected runtime/source/tests not newly included; all private/client/memory/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog local. Accepted original assets inherited from verified base. No eligible save outcome assumed before actual verification. Weekly active-session register reviewed; narrow text recovery does not resolve monthly independent/private recovery or full-backup gaps.
+
+## Preserved earlier saving records
+
 # Clarity Engine wording acceptance saving | 23 October 2026
 
 CE-S233-WORDING-ACCEPTANCE-20261023-e4a8. D-SAVE-130-3f82. Sole root owned-lock saver/shared writer; isolated codex/instruction-wording-accepted-20261023-e4a8 from verified 756e05f7981a0521fb0d0cd5e448c9c6f38aca54. Explicit neutral acceptance/proposal/checks/handovers plus bounded current shared/guide additions only; actual results in `00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. One content plus receipt-record commit/private draft PR, no merge. Wording accepted only; no map/form/runtime/account changes.

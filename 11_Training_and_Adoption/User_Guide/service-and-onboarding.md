@@ -4,13 +4,13 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-You have accepted the wording of the [overall instructions](../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt) and [project instructions](../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt). Their text is unchanged; the filename still identifies the version you reviewed.
+You have agreed to the instruction wording and the form-filling approach: reuse checked answers, ask only for missing details and keep gaps visible.
 
-- **Do this:** Read the short [form-filling approach](../../00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/FORM_FILLING_APPROACH.md). Agree it or say what should change.
-- **Check this:** Reuse permitted answers. Ask only for missing details or necessary confirmation. Keep gaps visible and checking duties realistic. Your preferences must not become every client's defaults.
-- **Expected result:** An agreed approach for later detailed scoping. Form changes and automatic filling still need separate authority and tests; account application waits for its own checks.
+- **Do this:** Read the [local build scope](../../00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md). Approve that build, including the download-permission correction first, or say what should change.
+- **Check this:** Is one account/project setup per business record enough for the first version? Are the saved answers, visible gaps and checking duties clear?
+- **Expected result:** A recorded local build decision. If approved, the assistant corrects and tests the permission problem first, then adds and checks the instruction previews. No client or account changes are included.
 
-Recommendation: settle this approach before implementation. It reduces duplicate questions and guessed details; automatic filling is still to build. [Wording acceptance](../../00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/APPROVAL_RECORD.md) records the exact files and limits. The existing download-permission correction remains held for its own decision. Do not repeat coverage or wording acceptance. Use the [full next-session prompt](../../00_Governance/Sessions/Prompts/2026-10-23-233-e4a8_FORM_FILLING_APPROACH.md) in a fresh chat.
+Recommendation: use the existing form in this small sequence. It avoids rebuilding the tool and addresses the known permission problem before adding outputs. The first version handles one setup per record; account suitability and client use still need later checks. [Approach acceptance](../../00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/APPROVAL_RECORD.md) preserves the exact agreement. Do not repeat wording or approach approval. Use the [full next-session prompt](../../00_Governance/Sessions/Prompts/2026-10-23-234-b6d2_LOCAL_INSTRUCTION_BUILD_SCOPE.md) in a fresh chat.
 
 [Back to main menu](../../USER_GUIDE.md)
 
