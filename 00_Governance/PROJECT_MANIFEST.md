@@ -1,5 +1,31 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current whole-form review complete; first corrections await review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.59 REVIEW; context v2.56. CE-S241-FORMAUDIT-20261023-e6b2: assistant-led investigation COMPLETE within documented available checks. CE-FORMAUDIT-241 v0.1 Review. Fourteen prioritised findings; three P1 correctness/permission faults reproduced. Application code and accepted wording unchanged; implementation approval for the new group NOT CONFIRMED.
+
+One next task: Brad reviews `00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/FIRST_IMPROVEMENT_GROUP.md` and decides whether to authorise only F01/F02/F03 locally: preserve typing after save starts, hold unresolved information limits consistently, and exclude inactive answers from new assigned context. Do not repeat settled build approval. Review acceptance alone does not authorise changes. Other findings, reuse/redesign, client use, installed copies, actual accounts, dependencies, wider access, merge and publication remain outside the proposed group.
+
+Evidence: `00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/REVIEW.md`, FINDINGS.md, COVERAGE.md, REUSE_AND_CONDITIONS.md, CHECKS.json, SOURCE_IDENTITY.json and PRESERVATION.json. Existing suite 106 executions PASS with bundled runtime; 201-field inventory, 1,422 validation cases, 1,164 exact six-state API comparisons and 83 question-condition cases. Browser inspected all 13 managed, 12 owner and five staff sections; shared-owner edit/save/reopen; two instruction downloads exact. Desktop/390/320 px layouts inspected. New production-handler save-race probe confirms lost later typing; not a live delayed-browser test.
+
+No participant/screen-reader/physical-phone/live-account/private recovery certification. Not every export page or combinatorial branch visually tested. See coverage for all gaps and corrected harness errors. Original Brad neutral record/tab, all earlier answers/versions/private recovery and scoped approvals untouched. S239 human retry/reuse walkthrough remains DEFERRED, INCOMPLETE, not accepted. Separate synthetic test service/tabs closed at close-out; local evidence protected and excluded from Git.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-241-e6b2_WHOLE_FORM_REVIEW.md`. Full next prompt `00_Governance/Sessions/Prompts/2026-10-23-241-e6b2_FIRST_CORRECTIONS_REVIEW.md`. Practical guide's current-priority route now points to findings review; no new client procedure or master standard. CE-136 opportunity 03 updated with material evidence of a test-suite pass missing a save-completion race and conditional-context gap; no skill build or monitoring.
+
+D-SAVE-130-3f82: sole owned-lock writer/saver; isolated codex/whole-form-review-20261023-e6b2 from verified S240 final d55d4f7c2bf5c760fdb26eb4868650e23327d672. Explicit neutral reports/checks/new diagnostics and matched handovers, bounded current shared/guide additions only. Actual outcome is in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Raw records/database/access/screenshots/exports, full source/runtime/private recovery, complete mixed historical records and unrelated/private/client/website/licensed/uncertain-rights material stay local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine first corrections review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review three reproduced answer and permission faults, then make only the exact corrections Brad authorises.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current whole-form forensic review ready for new session
 
 Updated 23 October 2026, Pacific/Auckland. Manifest v3.58 REVIEW; context v2.55. CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1: full prompt and handover COMPLETE; whole-form forensic investigation NOT STARTED. Brad requests assistant-led review of the entire form for faults, lost answers, formatting, usability, structure, safe saved-answer reuse/prefilling and conditional logic for clients and Brad.
