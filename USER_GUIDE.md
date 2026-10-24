@@ -1,3 +1,5 @@
+Approved editorial design: [find the clean newsletter, guide and workbook references](11_Training_and_Adoption/User_Guide/resume-project-work.md#find-the-approved-design-copies). The visual direction is accepted; reusable masters are next.
+
 # Clarity Engine user guide
 
 Both approved encrypted-archive transfers are complete. The card copy and protected Drive download match the original; the card is safely ejected. See [completed copy checks](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-the-exact-transfer-destinations). Wider replacement-Mac/app/account recovery remains untested.
