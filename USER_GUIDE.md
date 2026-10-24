@@ -1,3 +1,5 @@
+The approved PDF and previews are now in private Google Drive. [Open the cloud copy and finish the recovery check](11_Training_and_Adoption/User_Guide/resume-project-work.md#find-the-completed-drive-copy-and-check-recovery). All eleven files are uploaded; a downloaded-byte comparison is still pending.
+
 Drive backup access is approved. [Complete the manual Edge setting](11_Training_and_Adoption/User_Guide/resume-project-work.md#finish-the-approved-browser-file-access-step), then the assistant can upload and check recovery. No files have reached Drive yet.
 
 Approved-library cloud copy: [see the Google Drive destination and pending upload step](11_Training_and_Adoption/User_Guide/resume-project-work.md#back-up-the-approved-library-to-google-drive). Folder privacy is checked; upload/recovery is not yet complete.
