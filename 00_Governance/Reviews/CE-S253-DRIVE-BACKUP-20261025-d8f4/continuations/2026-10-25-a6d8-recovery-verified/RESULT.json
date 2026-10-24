@@ -1,0 +1,45 @@
+{
+  "task": "CE-S256-DRIVE-RECOVERY-20261025-a6d8",
+  "date_nz": "2026-10-25",
+  "upload_state": "COMPLETE: S255 eleven-file cloud copy",
+  "recovery_verification": "PASS: all eleven downloaded, original and separately restored files exactly equal by bytes/size/SHA-256",
+  "authority": [
+    "D-DRIVE-253-d8f4",
+    "D-FILEACCESS-254-e9a1",
+    "Brad manual download filename/path reply"
+  ],
+  "cloud_library": "https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw",
+  "cloud_design": "https://drive.google.com/drive/u/1/folders/1yp1K6ww7IsKt7_Xg3xGExKvNiG7hWwRw",
+  "sharing": "S255 checked parent and design Restricted, sole Brad owner; no sharing changes in S256",
+  "archive": {
+    "path": "/Users/admin/Downloads/Approved_Library-20261024T234617Z-1-001.zip",
+    "bytes": 3406419,
+    "sha256": "c4c4c6886cf72eb4ffc74b425c8d1d5b9a47b162e6655ff1bc04f5bf764e6917",
+    "crc": "PASS",
+    "safe_paths": "PASS",
+    "duplicates_missing_unexpected_special_encrypted": "NONE",
+    "regular_files": 11
+  },
+  "restored_files": 11,
+  "uncompressed_bytes": 3839436,
+  "read_checks": {
+    "pdf_pages": 5,
+    "bookmarks": 5,
+    "internal_links": 3,
+    "pdf_pages_rendered_and_visually_inspected": 5,
+    "pngs_decoded": 5,
+    "utf8_notes_read": 5,
+    "json_files_parsed": 2
+  },
+  "source_inventory": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/UPLOAD_MANIFEST.json",
+  "recovery_detail": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/RECOVERY_CHECK.json",
+  "approved_library_unchanged": true,
+  "next_task": "Brad reviews exact S252 v0.1 rules/specification and conditional newsletter-only build/check scope",
+  "review": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md",
+  "limits": [
+    "Only exact eleven-file approved-library snapshot, not whole project",
+    "No account-loss recovery proof",
+    "Image-based accepted reference PDF, not production editable/searchable/tagged template",
+    "No live form/website/client release/publication/build/skill/agent/schedule authority inferred"
+  ]
+}

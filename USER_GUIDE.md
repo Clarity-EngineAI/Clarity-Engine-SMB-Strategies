@@ -1,8 +1,4 @@
-The approved PDF and previews are now in private Google Drive. [Open the cloud copy and finish the recovery check](11_Training_and_Adoption/User_Guide/resume-project-work.md#find-the-completed-drive-copy-and-check-recovery). All eleven files are uploaded; a downloaded-byte comparison is still pending.
-
-Drive backup access is approved. [Complete the manual Edge setting](11_Training_and_Adoption/User_Guide/resume-project-work.md#finish-the-approved-browser-file-access-step), then the assistant can upload and check recovery. No files have reached Drive yet.
-
-Approved-library cloud copy: [see the Google Drive destination and pending upload step](11_Training_and_Adoption/User_Guide/resume-project-work.md#back-up-the-approved-library-to-google-drive). Folder privacy is checked; upload/recovery is not yet complete.
+The approved design backup has passed recovery checks. [Find and use the verified private library](11_Training_and_Adoption/User_Guide/resume-project-work.md#use-the-verified-private-library-backup). All eleven cloud files match the originals. The reusable-rules and newsletter-scope review is next.
 
 Approved editorial design: [find the clean newsletter, guide and workbook references](11_Training_and_Adoption/User_Guide/resume-project-work.md#find-the-approved-design-copies). The visual direction is accepted; reusable masters are next.
 

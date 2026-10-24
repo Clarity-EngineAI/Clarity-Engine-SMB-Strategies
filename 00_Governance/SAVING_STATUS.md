@@ -1,3 +1,11 @@
+# Approved-library Drive recovery passed | 25 October 2026
+
+CE-S256-DRIVE-RECOVERY-20261025-a6d8. Exact eleven-file cloud snapshot restored from Brad's manually downloaded ZIP and compared with original/S253 inventory: full bytes/size/SHA-256 all PASS, 3,839,436 bytes. Five-page PDF rendered and inspected, five PNGs and five notes readable. [Private cloud library](https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw). Current detailed result `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/RECOVERY_CHECK.json`. S255 Restricted/sole-owner checks remain the privacy evidence. No more backup action pending for this snapshot. This does not clear whole-project or Google-account-loss recovery.
+
+D-SAVE-130-3f82 isolated `codex/approved-library-recovery-20261025-a6d8` from S255 `3b2928cb1706ed372363c062fdda5b32ea712893` includes original neutral recovery/confirmation/status/review/handovers and bounded shared/user-guide additions. Actual receipt/proof `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Download/restore/renders/screenshots/binaries/font/artwork/full mixed/private/client/runtime/uncertain/unrelated work remain outside GitHub. Accepted library unchanged and independently copied to specifically authorised Drive. Next S252 exact rules/build-scope review, preparation already done.
+
+## Preserved earlier saving records
+
 # Approved-library off-device copy complete; recovery test pending | 25 October 2026
 
 CE-S255-DRIVE-COPY-20261025-f2c7. Actual cloud Approved_Library `https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw` and design `https://drive.google.com/drive/u/1/folders/1yp1K6ww7IsKt7_Xg3xGExKvNiG7hWwRw`. Eleven uploads complete observed, all expected rows present, parent/design Restricted sole-owner, cloud PDF opens five pages. Local eleven hashes unchanged. D-DRIVE-253-d8f4/D-FILEACCESS-254-e9a1 and manual-setting Done confirmed. No further copy/access permission needed.

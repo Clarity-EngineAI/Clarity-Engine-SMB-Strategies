@@ -471,3 +471,12 @@ Manifest v3.74 Review; context v2.71. Eleven files uploaded/present, parent/desi
 Snippet: Approved library Drive recovery check: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Complete exact downloaded-byte comparison and retain specification gate.
+
+
+## CE-S256-DRIVE-RECOVERY-20261025-a6d8 | 25 October 2026 | Exact Drive recovery passed
+
+Manifest v3.75 Review; context v2.72. Eleven downloaded/restored files match source bytes/size/SHA-256; all PDF pages/previews/notes readable. Cloud copy/recovery COMPLETE. One next task Brad reviews exact S252 rules/specification/newsletter-only scope; no build inferred. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-256-a6d8_DRIVE_RECOVERY_VERIFIED.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-256-a6d8_EDITORIAL_SPEC_REVIEW.md`.
+
+Snippet: Clarity Engine editorial rules and first newsletter: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Assess exact specification and newsletter build conditions.

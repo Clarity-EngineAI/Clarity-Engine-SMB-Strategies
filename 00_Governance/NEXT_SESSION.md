@@ -1,5 +1,29 @@
 # Next session
 
+## Current approved-library backup and recovery complete; editorial rules review next
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.75 REVIEW; context v2.72. CE-S256-DRIVE-RECOVERY-20261025-a6d8: COMPLETE. D-DRIVE-253-d8f4/D-FILEACCESS-254-e9a1 persist; Brad supplied actual downloaded ZIP `/Users/admin/Downloads/Approved_Library-20261024T234617Z-1-001.zip`. Archive 3,406,419 bytes, SHA-256 `c4c4c6886cf72eb4ffc74b425c8d1d5b9a47b162e6655ff1bc04f5bf764e6917`. Safe-member/CRC checks passed; exactly eleven expected regular files, no duplicate/missing/unexpected/special/encrypted entries. Every downloaded and separately restored file equals its original and S253 manifest by full bytes, size and SHA-256, total 3,839,436 bytes. All five PDF pages opened/rendered/visually inspected, five bookmarks/three internal links read; five 1588 x 2246 PNGs decoded, five UTF-8 notes read/two JSON parsed. Exact recovery PASS, not just cloud presence. Original eleven-file library unchanged.
+
+Private cloud Approved_Library `https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw`; design `https://drive.google.com/drive/u/1/folders/1yp1K6ww7IsKt7_Xg3xGExKvNiG7hWwRw`. S255 observed eleven uploads complete, parent/design Restricted and sole Brad owner, cloud PDF private/five pages. S256 does not change sharing or re-upload. Exact actual download provenance in `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/USER_CONFIRMATION.md`; checks RECOVERY_CHECK.json; status RESULT.json and current parent BACKUP_RESULT.json. S253/S254 failures and S255 pending-recovery states remain historical, superseded. No more browser actions or access/upload/download questions. Download, restored files/renders/screenshots remain local evidence; the exact source snapshot remains off-device in Drive. Only this accepted PDF/five PNG/five reference-file collection is covered, not the whole workspace or account-loss recovery.
+
+One next task: Brad reviews `09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md` and exact DESIGN_GUIDE_v0.1_Review.md, TEMPLATE_SPEC_v0.1_Review.md and NEWSLETTER_BUILD_SCOPE_v0.1_Review.md. Preparation already COMPLETE; exact rules/specification and conditional local newsletter-only prototype/check scope remain Review. Ask the exact linked decision, not another visual-direction question. Recommendation: one shared style, three purpose-specific content structures, newsletter first; consistency benefit, preparation before production trade-off. D-EDITORIAL-251-b7e2 visual direction remains approved. Form supplies checked permitted content/personalisation only, never baseline page structure. Writing space belongs to workbook exercises. No fixed page count. Sample teaching text is not accepted client curriculum/voice/lesson.
+
+Newsletter build waits for exact approval and font/asset-use proof before embedding. Newsletter result acceptance, guide/workbook builds, production accessibility/pagination checks, live form/website/client/publication gates and S246 result acceptance remain separate. Existing PDFs are image-only visual references. No build, installation, settings, agents/skills/schedules, publication or merge in S256.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-256-a6d8_DRIVE_RECOVERY_VERIFIED.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-256-a6d8_EDITORIAL_SPEC_REVIEW.md`. Routine D-SAVE-130-3f82: owned lock/isolated `codex/approved-library-recovery-20261025-a6d8` from S255 exact `3b2928cb1706ed372363c062fdda5b32ea712893`; original neutral recovery/result/review/handovers/current parent status and bounded shared/guide additions only. Receipt `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual saving outcome. PDFs/PNGs/ZIP/restored binaries/raw UI/fonts/artwork/private/client/runtime/full mixed histories/uncertain/unrelated material stay outside GitHub. Drive authority does not expand GitHub binary clearance. Two commits maximum, no recursive receipt. Practical guide/menu now show completed recovery and next review. Existing CE-136-03 checklist refined, no skill build.
+
+Copy: Clarity Engine editorial rules and first newsletter: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Assess exact specification and newsletter-scope feedback, then resolve font/output conditions before a bounded build.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current approved library copied privately to Drive; recovery comparison pending
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.74 REVIEW; context v2.71. CE-S255-DRIVE-COPY-20261025-f2c7: eleven-file Drive COPY COMPLETE, cloud presence/privacy/PDF opening verified; independent download/byte comparison PENDING. D-DRIVE-253-d8f4 and D-FILEACCESS-254-e9a1 persist. Brad now confirms “Done, the setting is enabled”; regular-file uploads succeeded. Do not ask for upload, destination or file-access approval again. No automated internal-settings route was retried.
