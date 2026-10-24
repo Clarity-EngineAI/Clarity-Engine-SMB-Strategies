@@ -453,3 +453,12 @@ Manifest v3.72 Review; context v2.69. Exact eleven-file collection/Drive destina
 Snippet: Approved library Drive backup: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Complete approved copy/recovery after access choice while preserving S252 review.
+
+
+## CE-S254-DRIVE-RETRY-20261025-e9a1 | 25 October 2026 | File access approved, browser policy blocks settings automation
+
+Manifest v3.73 Review; context v2.70. D-FILEACCESS-254-e9a1 confirms exact user yes; do not ask again. Opening edge://extensions rejected by URL policy with explicit no-workaround rule. No setting change/upload/recovery. Next Brad performs manual setting and replies Done; then assistant copies/verifies eleven authorised files. S252 exact specification review preserved. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-254-e9a1_DRIVE_ACCESS_APPROVED.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-254-e9a1_DRIVE_MANUAL_SETTING.md`.
+
+Snippet: Approved library Drive backup: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Finish approved copy/recovery after manual setting without policy workaround or repeated approval.

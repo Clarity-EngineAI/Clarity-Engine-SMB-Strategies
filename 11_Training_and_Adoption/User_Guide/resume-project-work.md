@@ -49,3 +49,19 @@ If you choose to upload yourself:
 [Current backup record](../../00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/REVIEW.md)
 
 [Back to main menu](../../USER_GUIDE.md)
+
+
+## Finish the approved browser file-access step
+
+Updated 25 October 2026. Brad has approved the extra local-file access. The assistant cannot open Edge's extension-settings page because its browser security policy blocks that address. Upload and recovery checks remain unfinished.
+
+1. In Microsoft Edge, open Extensions, then Manage extensions.
+2. Find ChatGPT and open Details.
+3. Enable **Allow access to file URLs**.
+4. Reply **Done** in the backup chat.
+
+**Expected result:** The assistant can use the approved upload method for this collection, then download and compare all eleven files. It must still check the actual setting/tool result, private destination and restored contents before declaring success. If you prefer, upload Approved_Library using Drive's normal Folder upload and tell the assistant to verify it.
+
+This is a manual action needed because the tool cannot open the settings page. Your permission is already recorded and should not be requested again. Keep the Drive folder Restricted and preserve the local originals.
+
+[Back to main menu](../../USER_GUIDE.md)
