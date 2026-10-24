@@ -1,3 +1,11 @@
+# Drive access approved; manual browser setting pending | 25 October 2026
+
+CE-S254-DRIVE-RETRY-20261025-e9a1. User approved exact extension local-file access D-FILEACCESS-254-e9a1, superseding S253 unanswered gate. Browser URL policy rejected edge://extensions and forbids alternate automated route. No setting change, upload or recovery. Local eleven source hashes unchanged. Brad manual setting action/Done confirmation pending, not another permission choice. Exact Drive-copy scope/private destination already authorised.
+
+D-SAVE-130-3f82: owned lock/isolated codex/drive-file-access-approved-20261025-e9a1 from S253 e9ae975741a22a5babcb386eb4cf38cab64235fb; original authority/result/handovers and bounded shared/guide additions only. Actual proof `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-e9a1-access-approved/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. PDF/PNG/ZIP/UI/raw evidence, fonts/artwork, mixed/private/client/runtime/uncertain/unrelated files remain excluded from GitHub; Drive-specific visual upload remains unperformed. S252 review pending separately.
+
+## Preserved earlier saving records
+
 # Clarity Engine approved-library Drive copy pending | 25 October 2026
 
 CE-S253-DRIVE-BACKUP-20261025-d8f4. D-DRIVE-253-d8f4 authorises eleven-file accepted library backup to `https://drive.google.com/drive/folders/1NHlkPn4HvqxLJ5UwPcNRv4YJp8aTQaTc`. Destination Restricted confirmed; no files uploaded. Browser local-file-access permission answer pending, no setting changed. Local ZIP/manifest checked; not off-device recovery. Existing S252 specification preparation/save complete, review independently pending.
