@@ -1,0 +1,132 @@
+{
+  "task": "CE-S252-EDITORIAL-SPEC-20261025-c6d9",
+  "date_nz": "2026-10-25",
+  "specification_preparation": "COMPLETE",
+  "assets_status": "Review",
+  "exact_approval": "PENDING Brad Friis",
+  "current_checks": {
+    "utf8_readback_and_json_parse": "PASS",
+    "links": {
+      "checked": 17,
+      "all_resolve": true
+    },
+    "source_fingerprints": {
+      "checked": 22,
+      "all_unchanged": true
+    },
+    "accepted_collection": {
+      "checked": 10,
+      "all_unchanged": true
+    },
+    "shared_records": "fresh hashes checked before edit; exact bounded additions preserve original full histories",
+    "prompt_checkpoint_pointer_alignment": "PASS",
+    "prohibited_em_dash_and_credential_contact_scan": "PASS; supporting scan only",
+    "manual_readthrough": "purpose, authority, beginner clarity, optional content, rights/accessibility/native-use holds, privacy and scope reviewed by assistant",
+    "prior_preview_inspection": "accepted newsletter and exercise PNG only; no new visual authoring"
+  },
+  "production_cases": "NOT RUN: all cases in NEWSLETTER_BUILD_SCOPE_v0.1_Review.md planned only",
+  "not_performed": [
+    "new renderer/template/PDF build",
+    "live form integration or actual client permission-at-download",
+    "new visual proof/long-content pagination",
+    "native keyboard/screen reader/physical print",
+    "intended-reader trial",
+    "font-use/embedding clearance or installed PDF-option compatibility proof",
+    "visual off-device backup"
+  ],
+  "limitations": [
+    "Online Fontshare licence body inaccessible through web tool; no clearance claimed",
+    "Initial large startup reads truncated, narrowed to operative routes/sources",
+    "Source fingerprints and assistant read-through do not establish production readiness"
+  ],
+  "practical_guide": "No operating procedure changed; existing library/resume instructions remain accurate",
+  "no_dependent_build": true,
+  "source_details": "SOURCE_CHECK.json",
+  "links": [
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/TEMPLATE_SPEC_v0.1_Review.md",
+      "to": "DESIGN_GUIDE_v0.1_Review.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/TEMPLATE_SPEC_v0.1_Review.md",
+      "to": "NEWSLETTER_BUILD_SCOPE_v0.1_Review.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/TEMPLATE_SPEC_v0.1_Review.md",
+      "to": "REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/NEWSLETTER_BUILD_SCOPE_v0.1_Review.md",
+      "to": "REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md",
+      "to": "../../../Approved_Library/Editorial_Design_v1.0/README.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md",
+      "to": "TEMPLATE_SPEC_v0.1_Review.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md",
+      "to": "NEWSLETTER_BUILD_SCOPE_v0.1_Review.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md",
+      "to": "BACKGROUND.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md",
+      "to": "REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/BACKGROUND.md",
+      "to": "../../../00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/APPROVAL_RECORD.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/BACKGROUND.md",
+      "to": "../../../00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/REUSABILITY_PLAN.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/BACKGROUND.md",
+      "to": "../../../Approved_Library/Editorial_Design_v1.0/README.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md",
+      "to": "DESIGN_GUIDE_v0.1_Review.md#page-parts",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md",
+      "to": "TEMPLATE_SPEC_v0.1_Review.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md",
+      "to": "NEWSLETTER_BUILD_SCOPE_v0.1_Review.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md",
+      "to": "../../../Approved_Library/Editorial_Design_v1.0/README.md",
+      "exists": true
+    },
+    {
+      "from": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md",
+      "to": "BACKGROUND.md",
+      "exists": true
+    }
+  ]
+}
