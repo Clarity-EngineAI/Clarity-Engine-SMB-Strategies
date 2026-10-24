@@ -1,8 +1,1440 @@
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current website-to-document brand kit analysis
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.65 REVIEW; context v2.62. CE-S247-BRANDKIT-20261024-c41e: website analysis and brand-kit/template requirements COMPLETE; CE-BRANDKIT-247 v0.1 Review. Brad confirmed reusable placeholders must take information from the master form and clients receive PDFs. This settles the output requirement, not brand direction, sample production or live generator implementation. Manual Word-first filling withdrawn.
+
+One next task: Brad reviews `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/BRAND_KIT_RECOMMENDATION_v0.1_Review.md` and agrees/corrects purpose/readers, website-led direction and element list for one connected neutral PDF/document sample with placeholder rules, compared with the unchanged website. Recommendation: keep selected website type/identity with mostly white reading pages and extend the current form/PDF foundations after the bounded sample. Benefit: consistent client PDFs without manual duplicate entry. Trade-off: font embedding, dynamic content and page layout need checks. D-BRANDSTART-203-a7c4 still requires choice before specimens and exact guide approval before master adoption. Full templates, live form integration, existing document/website changes, client use and publication remain separately held.
+
+Source findings: v8.1 homepage/services use Satoshi Medium 500 and Instrument Sans; inspected resource guide uses DM Sans. Website palette charcoal/warm white/yellow differs from older brand/document proposals and operational PDF output. Existing form supports reviewed literal instruction filling and ReportLab PDF discovery export, not the proposed complete branded pack. Preserve current permission gates, six answer states, exact accepted instruction wording and selected client/account/project boundaries; unresolved required values hold affected output. New plans/recommendations cannot be inferred from placeholders.
+
+Checks: representative homepage at desktop 1440 × 1000 and phone 390 × 844; desktop document covers/services/resource opening inspected; computed families/styles and eight exact colour pairs checked. Named source fingerprints/readback/local links checked. Official W3C and font documentation consulted. No specimen/PDF generator built, font/artwork copied/installed, client record opened, operational code changed, publication, agents or skill build. No participant/physical-print/screen-reader/live-deployment certification. Analysis sources and limits in BACKGROUND.md, SOURCE_IDENTITY.json and CHECKS.json.
+
+The earlier S246 form-correction result and its pending acceptance remain preserved, not cancelled or accepted by this brand analysis. Initial other-writer lock cleared after S246's completed save; S247 then claimed its own exclusive lock and reread fresh shared records. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-247-c41e_BRAND_KIT_ANALYSIS.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-24-247-c41e_BRAND_KIT_DIRECTION.md`. CE-136 existing brand/source-first entries gain the visual/data-source comparison. No operating change or new practical guide page.
+
+Routine D-SAVE-130-3f82: isolated codex/brand-kit-analysis-20261024-c41e from exact verified S246 final efac0ae5af0941fdd0cd445856ca8e70955dded8. Explicit original analysis/requirements/checks/handovers and bounded current shared additions only; actual outcome in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Full mixed histories, raw before/restore evidence and private/client/website/font/artwork/licensed/runtime/uncertain/unrelated material remain local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine brand kit direction: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the brand direction and form-to-PDF requirements while preserving source permissions and existing approvals.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current draft and feedback corrections complete
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.64 REVIEW; context v2.61. CE-S246-DRAFTFIX-20261024-f9b3: authorised F06/F07/F08/F12 local implementation and scoped neutral verification COMPLETE; CE-DRAFTFIX-246 v0.1 Review. D-DRAFTFIX-246-f9b3 records Brad's direct authority. Result acceptance pending, no repeat build decision. Earlier scoped approvals remain valid.
+
+One next task: Brad reviews `00_Governance/Reviews/CE-S246-DRAFTFIX-20261024-f9b3/RESULT.md` and confirms whether the four outcomes match his authority. Recommendation: accept this local result for retained separate setup, visible phone saving, keyboard place and clearer field edges. Trade-off: in-tab-only setup and more compact-header space. Acceptance records local review; active/installed update, client use/publication and later groups remain separately held.
+
+Separate handling/new-assignment drafts retain inputs across harmless renders, explicit discard/unload warnings and independent messages. Saving answers never saves terms or creates access. Later typing survives confirmed replies. Stale source/terms versions hold for deliberate review. Creation retries use a protected server confirmation receipt to return one existing view after a lost reply, with newer recipient entries kept separate. Existing consent, output/source and shared locks remain. No new unfinished-draft store, schema, dependency or background autosave.
+
+Checks: final full 127 Python tests PASS, 14 save-concurrency and eight retention checks PASS; 26 primary browser groups, 11 edge groups, 69 checkbox keyboard cases and 150 save-state/role/width combinations PASS. Conditional hidden answer saves/reopens exact. Native Chrome reload/leave warnings exercised; representative phone/desktop/locked/focus screens inspected; zero browser script errors. Three changed existing sources; source-only patch clean applies to exact S245 baseline. Initial test-helper/resource/expectation failures are preserved and corrected in evidence, no weakened guards.
+
+Original answers/history/private recovery and open tabs/services/installed copy were not accessed or changed; private-record byte audit not claimed. Accepted questions/templates/map and other 22 source assets unchanged. Owned neutral services stopped and controlled contexts closed. No participant/native screen-reader/physical-phone/installed-copy/live-account/private-recovery certification. S239 human retry remains deferred/incomplete. F09/F13/F14 and source-inspected existing-response pending download-selection reset retain separate gates.
+
+Evidence: `00_Governance/Reviews/CE-S246-DRAFTFIX-20261024-f9b3/APPROVAL_RECORD.md`, RESULT.md, BACKGROUND.md, CHECKS.json, BROWSER_CHECKS.json, EDGE_CHECKS.json, CONDITIONAL_VISUAL_CHECKS.json, PRESERVATION.json and ISSUE_MATRIX.md. Source-only package `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S246-DRAFTFIX-20261024-f9b3/`. Raw synthetic records/access/receipts/database/config/logs/screenshots/helpers/before/restores stay protected local-only. No client records/use, settings/access/dependency expansion, agents/delegation/skill build/schedules/monitoring, merge or publication.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-246-f9b3_DRAFT_FEEDBACK_CORRECTIONS.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-24-246-f9b3_DRAFT_FEEDBACK_REVIEW.md`. Practical guide/menu updated for separate setup actions and local-result review; existing open form not updated. CE-136-03 gains the uncertain-request and separate-editor ownership checks, no new skill.
+
+D-SAVE-130-3f82: sole owned-lock saver/shared writer; isolated codex/form-draft-feedback-fixes-20261024-f9b3 from verified S245 final 36be78d7a9670da39c18de402ac9411d0973e866. Explicit source patch/new tests/neutral results/authority/handovers plus bounded shared/guide additions only. Actual remote outcome in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Full mixed histories/runtime/private recovery/raw/private/client/website/licensed/uncertain/unrelated material remain local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine draft and feedback result review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the bounded result and preserve answer, source-version and permission boundaries before any next scope.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current next four-correction group ready for review
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.63 REVIEW; context v2.60. CE-S245-DRAFTGROUP-20261024-e8c2: preparation and scoped neutral diagnosis COMPLETE; CE-DRAFTGROUP-245 v0.1 Review. F06/F07/F08/F12 implementation NOT STARTED; authority STATUS: NOT CONFIRMED. D-FOURACCEPT-245-e8c2 records Brad's direct acceptance of exact S244 F04/F05/F10/F11 local result; historical pending records remain preserved. Earlier scoped approvals retained, no repeated build decision.
+
+One next task: Brad reviews `00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/CORRECTION_GROUP_REVIEW.md` and decides whether to authorise exactly the four local corrections: separate retained handling/new-assignment drafts and deliberate discard/close warning; visible phone save feedback; stable ordinary checkbox focus; stronger necessary field boundaries within the existing style. Recommendation: protect work and improve form clarity. Trade-off: separate draft-state handling and some phone-header space. Review alone is not implementation authority. Active/installed update, client use and publication remain separately held.
+
+Fresh diagnosis: 22 observations, no browser script errors. Independently reproduced handling and new-recipient draft loss, false saved-header reassurance, absent administrative unload guard, ordinary phone hiding, keyboard focus to BODY and 2.385:1 resting input border. Five roles at 320/390/800/801/1440 px; shared overrides visible. Existing first/four-correction tests 15 PASS on bundled runtime, save-concurrency 14 PASS, retention eight PASS. First system-runtime export failure was missing ReportLab, resolved by unchanged bundled rerun; no install. Official W3C guidance checked; representative phone/desktop screenshots inspected. No correction or full accessibility certification claimed.
+
+All 25 source fingerprints match S244 before/after. Original Brad answers, earlier versions, open tabs/services and private recovery untouched and not opened; no private-record byte audit claimed. Accepted questionnaire/templates/map unchanged. Raw neutral access/records/database/config/logs/screenshots/helpers/before/restores stay protected local-only. Owned neutral service stopped, contexts closed. No participant/native screen-reader/physical-phone/installed-copy/live-account/private-recovery trial. S239 retry/wider walkthrough remains deferred/incomplete. Seven issues stay open; F09/F13/F14 retain separate gates.
+
+Sources/evidence: `00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/APPROVAL_RECORD.md`, BACKGROUND.md, PROBE_RESULTS.json, SOURCE_IDENTITY.json, CHECKS.json, PRESERVATION.json and current ISSUE_MATRIX.md. Neutral diagnostic source probe_drafts_feedback.cjs. No production code edits, new dependencies/settings/access, client records/use, agents/delegation/skill build/schedules/monitoring, merge or publication.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-245-e8c2_DRAFT_FEEDBACK_REVIEW.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-24-245-e8c2_DRAFT_FEEDBACK_DECISION.md`. Practical current-priority/menu updated; operation unchanged. CE-136-03 receives the separately tested editor/override observation, no new skill.
+
+Routine D-SAVE-130-3f82: sole owned-lock writer/saver, isolated codex/form-draft-feedback-review-20261024-e8c2 from verified S244 final 16d894956f8013011f2f0d910c850a2c8aa00a22. Explicit neutral preparation/results/acceptance/handovers and bounded shared/guide additions only. Actual save outcome in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Full mixed root histories/runtime/private recovery, raw neutral evidence and private/client/website/licensed/uncertain/unrelated material remain local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine draft and feedback corrections: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Implement separate setup drafts and accessible feedback, if authorised, while preserving answers, permission and save behaviour.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current four local corrections complete
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.62 REVIEW; context v2.59. CE-S244-FOURFIX-20261024-d7a9: F04/F05/F10/F11 implementation and neutral verification COMPLETE; CE-FOURFIX-244 v0.1 Review. D-FOURFIX-244-d7a9 records Brad's direct four-correction proposal approval. Result acceptance NOT CONFIRMED. No repeat build approval.
+
+One next task: Brad reviews `00_Governance/Reviews/CE-S244-FOURFIX-20261024-d7a9/RESULT.md` and answers whether the result matches the four outcomes he approved. Recommendation: accept the local result based on scoped passing checks; trade-off: original open/installed copy and seven later issues still wait. Acceptance permits next-group preparation, not later implementation or installation/client use/release.
+
+F04 uses one dependency collector for new snapshots/current assigned downloads and read filtering of unseeded old snapshots; names/source revision kept, unneeded source accounts excluded. F05 rejects new blank answered values; exact existing blank/long values survive unrelated saves only against the server's persisted same-record baseline. F10/F11 give stable located errors, named retained choices, deliberate link correction and code-point counts with all text kept. Stored snapshots, earlier answers, accepted questionnaire/templates/map and original/private recovery remain unchanged. Recipient-owned saved accounts remain separate; older copied/seeded material cannot be recalled.
+
+Checks: 120 full Python regressions plus one additional stable-row historic-long check PASS; 14 save-concurrency and eight retention checks PASS; 21 neutral browser checks across managed/owner/staff/shared, 320/390/1440 px errors, all four HTTP export formats and matching text. Four representative acceptance tests fail on preserved S243 source as expected. Representative rendered errors/diagram panel inspected. No participant/native clipboard/screen-reader/physical-phone/live-account/installed-copy/private-recovery certification or claim every page/combination was checked. F07 remains open. S239 human retry/walkthrough remains deferred/incomplete.
+
+Evidence: `00_Governance/Reviews/CE-S244-FOURFIX-20261024-d7a9/BACKGROUND.md`, CHECKS.json, BROWSER_CHECKS.json, EXPORT_CHECKS.json, BASELINE_CHECKS.json, PRESERVATION.json and ISSUE_MATRIX.md. Source-only revision `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S244-FOURFIX-20261024-d7a9/`. Raw neutral records/access/exports/logs/screenshots/helpers/restores stay protected local-only. Original Brad records/tabs/services not opened or changed; owned neutral services stop at close-out. No wider rebuild, dependencies/settings/access expansion, agents/skills/schedules/monitoring, merge or publication.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-244-d7a9_FOUR_CORRECTIONS.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-24-244-d7a9_FOUR_CORRECTIONS_REVIEW.md`. Practical error-recovery guidance/menu/current priority updated. Existing CE-136-03 gains the named-legacy-path and source-revision checks; no new skill.
+
+D-SAVE-130-3f82: sole owned-lock writer/saver, isolated codex/four-form-corrections-20261024-d7a9 from verified S243 final 7a983a0b1b9b0be2ec22b690fd21eb0bd41f4664. Explicit patch/tests/results/handovers and bounded shared/guide additions only. Actual proof in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Full mixed root histories, baseline/runtime/private recovery, raw neutral data and private/client/website/licensed/uncertain/unrelated material remain local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine four corrections review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the verified corrections and scope the next draft, save-feedback and accessibility group without changing answers or permissions.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current next correction group ready for Brad's decision
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.61 REVIEW; context v2.58. CE-S243-NEXTGROUP-20261024-c6e8 (continuation task CE-FORM-REMAINING-243): preparation and focused neutral diagnosis COMPLETE; CE-NEXTGROUP-243 v0.1 Review. F04/F05/F10/F11 implementation NOT STARTED; authority STATUS: NOT CONFIRMED. Current direct request is preparation for review, assistant-led neutral testing and preservation. Existing D-FORMFIX-242-b4d7 remains confirmed for the three completed S242 fixes only.
+
+One next task: Brad reviews `00_Governance/Reviews/CE-S243-NEXTGROUP-20261024-c6e8/CORRECTION_GROUP_REVIEW.md` and answers whether to authorise just F04/F05/F10/F11 locally, including exclusion of unreferenced account entries from new assigned source/downloads. Recommendation: correctness/recovery before layout. Trade-off: navigation/accessibility improvements remain later. Review acceptance alone is not build authority. The assistant carries out the tests after authority; do not ask Brad to operate a test plan.
+
+Fresh evidence: all 25 source fingerprints match the exact S242 result; its two new test sources match the revision copies. Fifty-four neutral diagnostics reconfirm missing handover/continuation names, blank answered values, unlocated invalid references and unlocated long-answer rejection. All four export written companions also contain a synthetic unreferenced nested-account marker, now explicitly included in proposed F04 scope. Unused people/tools/materials and unassigned workflow markers remain absent. Four current permission/source regressions, 14 save-concurrency checks and eight retention checks PASS. No production code changed, correction accepted or new full audit claimed.
+
+Proposed safeguards: one bounded dependency collector; unchanged older mismatches/oversized values may survive unrelated saves only against the server's own same-record baseline; no historic rewrite or guessed service area; stable located errors and deliberate link correction; keep full text, drafts and six states. Snapshot storage/source versions and respondent-owned answers stay separate; no new source values added to old snapshots. Older delivered/seeded account copies cannot be recalled.
+
+Evidence: `00_Governance/Reviews/CE-S243-NEXTGROUP-20261024-c6e8/BACKGROUND.md`, APPROVAL_RECORD.md, PROBE_RESULTS.json, CHECKS.json, SOURCE_IDENTITY.json and ISSUE_MATRIX.md. Original S241/S242 evidence remains preserved. Raw neutral export bundles/logs/local snapshots/helpers/restores stay protected local-only. Existing Brad records, open services/tabs, accepted wording, earlier answer versions and private recovery were not opened or changed. Neutral services stopped. S239 human retry/wider walkthrough remains deferred and incomplete. No new browser rendering, participant, screen-reader, physical-phone, native clipboard, live-account, installed-copy or private-recovery trial.
+
+All eleven remaining findings stay open; current ISSUE_MATRIX.md records the proposed next four and later groups. No client use/data, account/installed-copy update, settings/access expansion, installation, agents/delegation, skill build, schedules, monitoring, merge or publication. Never reload/restart original open work blindly. General build and earlier scoped approvals need no repeat decision.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-243-c6e8_NEXT_CORRECTIONS_REVIEW.md`; full matching prompt `00_Governance/Sessions/Prompts/2026-10-24-243-c6e8_NEXT_CORRECTIONS_DECISION.md`. Practical current-priority/menu updated for this decision; form operation is unchanged. Existing CE-136-03 gains nested-account and old-invalid-value acceptance cases; no new skill.
+
+Routine D-SAVE-130-3f82: sole owned-lock saver/shared writer, isolated codex/next-form-corrections-review-20261024-c6e8 from verified S242 final 93162aa674173a5b0c0c1711714c4cf5829e2d1e. Explicit neutral preparation/test/result/handovers and bounded shared/guide additions only. Actual save/restore outcome belongs in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json; no remote success presumed here. Full source/runtime/private recovery, raw data/access/exports/logs and full mixed/private/client/website/licensed/uncertain/unrelated material remain local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine next corrections decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Correct linked-data and validation paths without rewriting older answers or weakening permission and save controls.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current first three local corrections complete; all-issue prompt ready
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.60 REVIEW; context v2.57. CE-S242-FIRSTFIX-20261024-b4d7: F01/F02/F03 local source corrections and neutral verification COMPLETE, CE-FIRSTFIX-242 v0.1 Review. Full prompt for resolving all findings in later bounded stages COMPLETE. D-FORMFIX-242-b4d7 records Brad's explicit “make just those three” authority; no repeated build approval. Result acceptance not inferred.
+
+F01 retains edits made after save starts, marking them unsaved at the confirmed version; second save persists them. F02 applies one unresolved-limit check through current report/sharing/download/instruction gates while preserving private recovery/history and existing no-extra-limits use. F03 uses permitted active sources for new assigned context, rejects unavailable selections, and read-filters stored snapshots without rewriting them or silently adding newer values.
+
+One next task: use `00_Governance/Sessions/Prompts/2026-10-24-242-b4d7_RESOLVE_REMAINING_FORM_ISSUES.md` to prepare the exact next correctness group F04/F05/F10/F11 for Brad's decision, then continue through all remaining issues as authorised. The prompt covers all fourteen findings and every remaining group/test/preservation boundary. The other eleven findings remain open; the current instruction does not authorise their implementation or a wholesale rebuild. Do not repeat settled approvals.
+
+Checks: 110 Python executions PASS including four new permission/source tests; 14 production save-handler checks PASS and fail as expected against preserved S241 save handler; eight existing question-retention checks PASS. All eleven question predicates/77 active and special-state combinations plus whole-business tested. Real neutral browser delayed save preserved later typing, then saved/reopened exact; owner/staff save/reopen PASS; unknown-limit report held with zero panels; inactive context creation rejected with no new assignment. Patch clean-applies to the exact baseline. All unrelated source and accepted templates unchanged.
+
+Evidence: `00_Governance/Reviews/CE-S242-FIRSTFIX-20261024-b4d7/RESULT.md`, APPROVAL_RECORD.md, CHECKS.json, PRESERVATION.json, BACKGROUND.md and REMAINING_ISSUES.md. Source-only revision package `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S242-FIRSTFIX-20261024-b4d7/`. Raw neutral routes/database/delay/logs/screenshots/history stay protected local-only. Audit-owned service stopped and three tabs closed. Original Brad record/tab/services, saved answers/earlier versions/private recovery untouched. Do not reload/restart existing work blindly; its loaded code was not checked/updated. S239 human retry/wider walkthrough remains deferred/incomplete, not accepted.
+
+No new full audit, participant/screen-reader/physical-phone/live-account/private recovery certification. Known F07 hidden phone status persists and is explicitly deferred. No installation, account/installed-copy update, client use, access/settings expansion, agents/skills/monitoring, merge or publication.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-242-b4d7_FIRST_CORRECTIONS.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-24-242-b4d7_RESOLVE_REMAINING_FORM_ISSUES.md`. Practical save/output guidance and current-priority/menu updated. Existing CE-136 opportunity 03 gains the verified real-delay/source-gate acceptance pattern; no new skill.
+
+Routine D-SAVE-130-3f82: sole owned-lock writer/saver; isolated codex/first-form-corrections-20261024-b4d7 from verified S241 final 405c1a3f7e00551663e3acfbeb2f5bc211ebde4f. Reviewed source-only patch/new tests/identity and neutral results/full prompt, bounded shared/guide additions only. Exact outcome in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Full baseline/runtime, raw entries/access/test binaries/screenshots/logs, private recovery, full mixed historical records and unrelated/private/client/website/licensed/uncertain-rights material remain local. Scoped saving is not full backup.
+
+Copy: Clarity Engine remaining form issues: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve linked-data and validation issues while preserving answers, current permissions and the tested save behaviour.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current whole-form review complete; first corrections await review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.59 REVIEW; context v2.56. CE-S241-FORMAUDIT-20261023-e6b2: assistant-led investigation COMPLETE within documented available checks. CE-FORMAUDIT-241 v0.1 Review. Fourteen prioritised findings; three P1 correctness/permission faults reproduced. Application code and accepted wording unchanged; implementation approval for the new group NOT CONFIRMED.
+
+One next task: Brad reviews `00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/FIRST_IMPROVEMENT_GROUP.md` and decides whether to authorise only F01/F02/F03 locally: preserve typing after save starts, hold unresolved information limits consistently, and exclude inactive answers from new assigned context. Do not repeat settled build approval. Review acceptance alone does not authorise changes. Other findings, reuse/redesign, client use, installed copies, actual accounts, dependencies, wider access, merge and publication remain outside the proposed group.
+
+Evidence: `00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/REVIEW.md`, FINDINGS.md, COVERAGE.md, REUSE_AND_CONDITIONS.md, CHECKS.json, SOURCE_IDENTITY.json and PRESERVATION.json. Existing suite 106 executions PASS with bundled runtime; 201-field inventory, 1,422 validation cases, 1,164 exact six-state API comparisons and 83 question-condition cases. Browser inspected all 13 managed, 12 owner and five staff sections; shared-owner edit/save/reopen; two instruction downloads exact. Desktop/390/320 px layouts inspected. New production-handler save-race probe confirms lost later typing; not a live delayed-browser test.
+
+No participant/screen-reader/physical-phone/live-account/private recovery certification. Not every export page or combinatorial branch visually tested. See coverage for all gaps and corrected harness errors. Original Brad neutral record/tab, all earlier answers/versions/private recovery and scoped approvals untouched. S239 human retry/reuse walkthrough remains DEFERRED, INCOMPLETE, not accepted. Separate synthetic test service/tabs closed at close-out; local evidence protected and excluded from Git.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-241-e6b2_WHOLE_FORM_REVIEW.md`. Full next prompt `00_Governance/Sessions/Prompts/2026-10-23-241-e6b2_FIRST_CORRECTIONS_REVIEW.md`. Practical guide's current-priority route now points to findings review; no new client procedure or master standard. CE-136 opportunity 03 updated with material evidence of a test-suite pass missing a save-completion race and conditional-context gap; no skill build or monitoring.
+
+D-SAVE-130-3f82: sole owned-lock writer/saver; isolated codex/whole-form-review-20261023-e6b2 from verified S240 final d55d4f7c2bf5c760fdb26eb4868650e23327d672. Explicit neutral reports/checks/new diagnostics and matched handovers, bounded current shared/guide additions only. Actual outcome is in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Raw records/database/access/screenshots/exports, full source/runtime/private recovery, complete mixed historical records and unrelated/private/client/website/licensed/uncertain-rights material stay local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine first corrections review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review three reproduced answer and permission faults, then make only the exact corrections Brad authorises.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current whole-form forensic review ready for new session
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.58 REVIEW; context v2.55. CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1: full prompt and handover COMPLETE; whole-form forensic investigation NOT STARTED. Brad requests assistant-led review of the entire form for faults, lost answers, formatting, usability, structure, safe saved-answer reuse/prefilling and conditional logic for clients and Brad.
+
+One next task: the assistant in a new session reads the full prompt `00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md` and carries out the systematic investigation in separate synthetic records, maintaining a complete coverage matrix. Deliver concise findings, evidence, reuse/conditional proposals and one prioritised bounded fix recommendation. Do the testing yourself; do not make Brad click through the test plan. Audit first; broader application changes need their exact separate scope.
+
+The S239 corrected-field retry and neutral reuse/previews walkthrough are DEFERRED, INCOMPLETE, not accepted. All six target fields remain kept by Brad's choice. Last observed saved record was version 5; recheck only as needed without losing drafts. Preserve entered answers, earlier versions, exact accepted wording, source records, original/private recovery and all existing scoped approvals. Do not invent missing service-area text or repeat settled build approval. Original service/tab left untouched in this prompt-writing session.
+
+Scope permits relevant code/record reading, existing/local focused tests, separate synthetic records and permitted browser inspection, plus findings/proposals. No wholesale rebuild or app behaviour change under this audit prompt, client use/data, actual AI-account/installed-copy changes, installation/dependencies, wider access, publication, merge, agents, skill build or monitoring. No security/tool-policy bypass. State unavailable checks and residual risks; never promise all bugs are found.
+
+Handover: `00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/BRIEF.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-240-c9a1_FORM_AUDIT_HANDOVER.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md`. No source changes or product tests in this handover. Practical guide current-priority route updated; no new client procedure or master standard. D-SAVE-130-3f82: sole owned-lock writer, isolated codex/form-audit-handoff-20261023-c9a1 from verified S239 final df8de920a66dd5ba0fa4637f466d47bb972b4f91. Reviewed neutral prompt/handover and narrow shared/guide additions only; actual proof in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Raw entries/database/keys/local snapshots, complete source/runtime, full mixed histories and private/client/website/licensed/uncertain-rights/unrelated material stay local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine whole-form forensic review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Trace form behaviour across saved data, permissions and user journeys while separating proven faults from proposed improvements.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current answer retention correction ready for retry
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.57 REVIEW; context v2.54. CE-S239-ANSWERRETENTION-20261023-b8e2: local focused correction and preservation COMPLETE; Brad's corrected-field retry, full neutral walkthrough and result acceptance INCOMPLETE. CE-ANSWERRETENTION-239 v0.1 Review. Existing S235 build authority, S236/S237 results and accepted wording retain their scope; no repeated build approval.
+
+Brad explicitly chose to keep all six saved target fields. Later, he reported losing typed service-area text while Answer provided remained. The status handler restored a captured earlier value. It now reads the latest answer and keeps displayed status aligned with typing/clearing. Eight focused handler checks and 36 affected Python executions pass; source syntax passes. No new native browser typing/status check is claimed.
+
+The assistant captured remaining entries and a neutral database snapshot locally before saving. The same neutral record is now Saved version 5. All visible entries matched before save and after reopen, all earlier saved versions are unchanged and instruction setup is unchanged. Missing service-area text is absent from all saved versions; it remains blank, with its pre-existing Answer provided state still visible until Brad corrects it. Do not infer content from that state, invent a value or reset other answers. Original/private recovery untouched.
+
+One next task: Brad re-enters only the missing answer at Your business -> Which towns, regions or countries do you serve? Explain that Answer provided should appear automatically while typing. Check his result, then guide save, reopen if needed and return to Instruction setup/source reuse one small step at a time. Target choice is settled. Do not mark acceptance, checking or preview completion on his behalf.
+
+Exact route remains the protected S236 manual-review locator named in S238. The requested service remains running and the same browser tab is open at Your business. Do not reload or navigate away from unsaved work. Local-file test opening was blocked by browser URL policy; no bypass, separate unused service stopped. No client/account/installed-copy changes, installation, wider access, publication, merge, agents, skills or monitoring.
+
+Results/checks/background: 00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/. Source-only patch, baseline/result fingerprints and new handler checks: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S239-ANSWERRETENTION-20261023-b8e2/. These need the exact local baseline and are not full/private recovery. Full prompt `00_Governance/Sessions/Prompts/2026-10-23-239-b8e2_ANSWER_RETENTION_RETRY.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-239-b8e2_ANSWER_RETENTION.md`. Guide `11_Training_and_Adoption/User_Guide/service-and-onboarding.md#check-and-save-an-answer`.
+
+Routine saving D-SAVE-130-3f82: sole owned-lock writer/saver; named isolated codex/answer-retention-20261023-b8e2 from verified S238 final f0a589ec77822d18ffbf0b94237c87422222f27c. Reviewed source-only change/test package and neutral handovers plus bounded guide/shared updates only. Content plus final receipt-record sequence, private draft PR/no merge. Actual proof in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Raw entries/keys/database/snapshots/screenshots, complete baseline/runtime, full mixed histories, private/client/website/licensed/uncertain-rights/unrelated material stay local. Scoped saving is not a complete backup.
+
+Copy: Clarity Engine answer retention retry: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Verify the corrected answer flow and preserve saved choices while finishing the neutral walkthrough.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current neutral instruction walkthrough paused
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.56 REVIEW; context v2.53. CE-S238-WALKTHROUGH-20261023-a6d3: continuation prompt and guide clarification COMPLETE; Brad's neutral walkthrough and result acceptance INCOMPLETE. S236 build and S237 button correction remain Review with their recorded checks and existing authority. No application code or accepted wording changed here.
+
+Brad initially could not see the form, then explicitly confirmed seeing it and reported saving. Latest inspected tab shows Saved version 4, Save answers disabled, Instruction setup open, and no loaded source details or previews in that tab. This is a saved starting point, not proof of new answer changes or a completed walkthrough. Two same-record browser tabs were present; use the current one and avoid concurrent edits.
+
+Brad named all six locked fields: existing tool, existing account, recorded person or role, account label, account user and project name. UI/source inspection confirmed a shared saved-target lock. Replace account or project unlocks it; saving a changed target clears its preparation permission and detail checks while keeping earlier versions. The three lists reuse recorded entries; missing entries belong in People and responsibilities or Tools and materials. Explanation given; Brad has not supplied replacement values or confirmed completing this action. Do not unlock, replace or repeat checks needlessly if he keeps the current target.
+
+One next task: the assistant helps Brad finish the neutral-record walkthrough, one small action at a time. First show the current form and establish whether he wants to keep or change its target; ask only for missing replacement values. Then reuse saved answers, fill only gaps, save, check relevant details and inspect both previews. Keep unresolved markers visible. Do not mark acceptance or independent use complete without Brad's evidence.
+
+No repeat wording/approach/build approval. Local permission must still match the actual current target and handling details. Preserve entered answers, original/private recovery and all earlier gates. No client use, actual AI-account changes, installation, wider access, publication, merge, agents, skill build or monitoring. The requested local neutral service remains running; the access locator/database stay local-only in the S236 manual-review route. Recheck availability next session, preserve drafts and reopen the same neutral record rather than reseeding it.
+
+Handover/checks: `00_Governance/Reviews/CE-S238-WALKTHROUGH-20261023-a6d3/`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md`. Practical guide: `11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#change-saved-account-or-project-details`. Routine saving under D-SAVE-130-3f82: sole owned-lock writer, isolated codex/instruction-walkthrough-handoff-20261023-a6d3 from verified S237 final 9ba39b98740c2a480a6dde630c4c78774845e729. Reviewed neutral handover and bounded guide/shared changes only; content plus receipt-record sequence, no merge. Actual proof belongs in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Full mixed histories, raw conversation/screenshots, active record/database/access material, runtime/private/client/website/licensed/uncertain-rights/unrelated files remain local. Scoped saving is not full or private backup.
+
+Copy: Clarity Engine neutral instruction walkthrough: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Guide the neutral setup while preserving saved answers, permission checks and accepted instruction wording.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current instruction-button feedback corrected
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.55 REVIEW; context v2.52. CE-S237-BUTTONFEEDBACK-20261023-f4a8: local feedback correction and focused checks COMPLETE; CE-INSTRUCTIONBUILD-237 v0.2 Review. Brad reported three buttons not working. Live inspection found unsaved setup held the actions, while the message was at the distant page top. Local Save setup changes, progress/error/success messages and precise conflict guidance now appear beside the relevant action. Server/model permission gates and accepted template wording unchanged.
+
+Brad’s entered target, authority and permission note were preserved and saved in his separate neutral record. The final form is refreshed and open for him to continue. It loads 21 details and two preview copies; unresolved values remain visible. Keep this requested neutral review running while he uses it. Its exact access/record route remains local-only under S236 local-evidence/manual-review-20261023-b2c7/MANUAL_REVIEW_ROUTE.json. Do not upload that file or treat the neutral record as a client. The separate S237 disposable check server/tab are closed.
+
+Checks: JavaScript syntax and seven fresh instruction API tests passed; all three dirty actions show local save guidance without changing the saved revision; save retains preparation draft but grants no permission; confirmation/load/previews pass; conflicting save retains draft and holds stale previews with clear recovery guidance. Final entered-value comparisons passed; 943 px viewport had no page overflow. No new full-suite, phone-width, screen-reader or native-account trial. S236 95 executions are preserved earlier evidence.
+
+One next action: Brad continues the open neutral form and reports any unclear or unsuccessful step. No further approval needed for this completed correction or neutral review. No client use, account/installed-copy changes, installation, wider access, publication, merge, agents/skills/monitoring. Prior brand/teaching/task/voice/recovery and client-release gates remain.
+
+Result/checks/background: `00_Governance/Reviews/CE-S237-BUTTONFEEDBACK-20261023-f4a8/`. Two-file source patch and exact S236/result fingerprints: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S237-BUTTONFEEDBACK-20261023-f4a8/`. Source-only save requires that baseline; private/full recovery remains outside it. Routine D-SAVE-130-3f82 uses sole owned-lock writer/saver and isolated codex/instruction-button-feedback-20261023-f4a8 from verified S236 final 778b367ab727da0fe71b4ae299bbdb11ef45d30e. Explicit reviewed source patch and neutral handovers plus bounded guide/shared changes only; finite content/receipt-record saves and private draft PR, no merge. Actual proof in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Raw entries, active neutral data/keys/screenshots, full mixed histories/baseline, private/client/website/assets/fonts/recovery/uncertain-rights/unrelated material stay local.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-237-f4a8_BUTTON_FEEDBACK.md`. Full next prompt `00_Governance/Sessions/Prompts/2026-10-23-237-f4a8_INSTRUCTION_RETRY.md`. Copy: Clarity Engine instruction button retry: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the live neutral flow and preserve entered answers and permission boundaries if another correction is needed.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current local instruction previews built and checked
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.54 REVIEW; context v2.51. CE-S236-LOCALBUILD-20261023-d8f1: bounded local implementation and available checks COMPLETE under D-LOCALBUILD-235-c7e4. Local implementation CE-INSTRUCTIONBUILD-236 v0.1 Review; Brad's result/usability acceptance pending. Accepted exact wording and approach preserved. No repeat build approval.
+
+Phase A reproduced both recipient restriction failures in all five formats, corrected the shared gate and passed its focused/affected suite and allowed/held browser checks before Phase B. Phase B adds one managed-view account/project setup, same-record source reuse, separate current local-preparation confirmation, per-detail review fingerprints, literal accepted-template previews, visible gaps and checked text downloads. Private recovery/history and previous revisions retained; assignment/collaboration/unrelated outputs exclude setup. Imports/restores require fresh checks.
+
+Checks: final 95 executions/75 distinct identities, eleven new focused tests, all passed; complete/gap/held browser paths, new setup/save/review, source reuse, text byte matches, inert markup/braces, keyboard focus and 818/742 px layouts. Both neutral services/tabs closed. Phone-width, screen reader, native clipboard/leave dialogue, participant and live-account behaviour unverified. No private records/recovery archives opened or changed. No operational/installed-copy deployment, client/account changes, installation, wider access or publication.
+
+One next action: Brad reviews `00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md` and `11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#prepare-instruction-copies-locally`, then accepts the bounded local implementation result or names confusing/repeated/unclear steps. Recommendation: settle local usability before separately planning a specific account check. Trade-off: native account and beginner use remain untested. Review acceptance permits no client release, installed-copy update or account changes. Other S221/S226/S219, brand/teaching/task/voice/recovery gates retained; website paused; competency parked; training catalogue unchanged.
+
+Exact source changes/fingerprints/apply checks: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S236-INSTRUCTIONS-20261023-d8f1/`. Patch applied cleanly to separate preserved originals; all eight result files match tested current source. This source-only change package needs the exact local baseline; it is not full app/private recovery. Evidence, limits and scope: `00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/BACKGROUND.md` and CHECKS.json.
+
+D-SAVE-130-3f82: sole root owned-lock writer/saver, isolated codex/local-instruction-previews-20261023-d8f1 from verified S235 final 46f1a379f80815a9efe497adfc5f611537cb3514. Explicit reviewed source patch/identity/checks/results/handovers plus bounded shared/guide updates only; finite content plus receipt-record sequence/private draft PR, no merge. Actual remote proof in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Full mixed histories, original baseline, private/client/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated material and local raw evidence remain local. Scoped saving is not full backup.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-236-d8f1_LOCAL_INSTRUCTION_BUILD.md`. Full next prompt `00_Governance/Sessions/Prompts/2026-10-23-236-d8f1_LOCAL_PREVIEW_REVIEW.md`. Copy: Clarity Engine local instruction preview review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the local result and its permission boundaries before defining any account-specific work.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current local instruction build authorised for new session
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.53 REVIEW; context v2.50. CE-S235-BUILDHANDOFF-20261023-c7e4: D-LOCALBUILD-235-c7e4 records Brad's explicit approval of the bounded local build, including the S220 permission correction first, instruction previews second and scoped checks. Approval recording/new-session prompt COMPLETE; implementation AUTHORISED, NOT STARTED. This handover does not execute code. S234 exact scope/background and S220 correction unchanged; new approval supersedes earlier pending-build statements within their named scope only. No repeated wording/approach/build permission.
+
+One next action: the assistant in a new session implements Phase A, preserves originals, reproduces/corrects recipient restrictions and runs focused/affected checks plus allowed/held browser inspection. Phase B starts only after that prerequisite passes: existing-form managed-view instruction setup/previews, one account/project per business record, current same-record reviewed answers, visible gaps, exact literal wording, independent preparation permissions and saved-answer/import/recovery compatibility. Exact approved targets/contract/cases remain `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/IMPLEMENTATION_BACKGROUND.md`; no broad rebuild.
+
+Authority `00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/APPROVAL_RECORD.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-23-235-c7e4_LOCAL_INSTRUCTION_BUILD.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-235-c7e4_BUILD_AUTHORISED.md`; copyable starter `00_Governance/Reviews/CE-S235-BUILDHANDOFF-20261023-c7e4/START_NEXT_SESSION.txt`. Copy: Clarity Engine local instruction preview build: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Recommended action: proceed within this already approved scope; one setup per record initially, later account/client checks remain. No decision needed to begin Phase A. Unavailable prerequisite checks hold Phase B rather than inventing a pass.
+
+Checks in this turn: original template/approach/runtime/training and approved scope hashes, direct authority/phase order, saved prompt/readback, links and matching prompt/checkpoint/index/guide routes. No implementation/browser/product/account/participant trial performed. Current source drift must be checked before edits. Preserve private/client records, S221/S226/S219/brand/teaching/task/voice/recovery/client-release gates. Website paused; competency parked; training catalogue unchanged. No live client/account changes, operational database migration, installation/new service/API spend, expanded access, agent/skill build, monitoring, sending/spending/scheduling/publication or merge.
+
+D-SAVE-130-3f82: sole root owned-lock writer/saver; isolated codex/instruction-build-handoff-20261023-c7e4 from verified S234 final 2f0dcd7be2128bd9d9dc09aa4d28edd2e72b2ac6. Explicit neutral approval/full prompt/starter/check/handovers plus bounded shared/guide updates; actual receipt/remote proof in this task folder. Finite content plus receipt-record save/private draft PR, no merge. Full mixed local histories, before/helper/restore/final evidence, inspected runtime and private/client/memory/website/assets/fonts/recovery/uncertain-rights/unrelated backlog remain local. Scoped saving is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Implement the approved permission correction and instruction previews while preserving saved records and testing access boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current form approach accepted; local build scope review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.52 REVIEW; context v2.49. CE-S234-FORM-SCOPE-20261023-b6d2: D-FORMAPPROACH-234-b6d2 records Brad's explicit agreement to reuse checked answers, ask only for missing details and keep gaps visible. Approach acceptance and detailed scoping COMPLETE. Exact S232 wording remains accepted under D-WORDINGACCEPT-233-e4a8; original TXT and S233 approach bytes preserved. Implementation scope CE-INSTRUCTIONBUILD-234 v0.1 Review; build authority NOT CONFIRMED.
+
+One next action: Brad reviews `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md` and approves the bounded local build, explicitly including the previously held S220 permission correction first, or names scope changes. Recommendation: one existing-form build in two ordered steps, correction/checks before one managed-view account/project preview. Benefit: useful automatic filling without bypassing recorded limits; trade-off: one setup per business record initially, later account/client checks still needed. No repeat wording/approach questions.
+
+Scope details `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/IMPLEMENTATION_BACKGROUND.md`: existing Python/JavaScript form, optional validated setup data with source references/current review fingerprint, no new framework/service/table; current-account identity reused or clarified; 21 slots (two direct, four missing specific, 15 selection/review/confirmation), literal substitution, visible gaps, independent current preparation permissions, safe text outputs and saved-answer/import/recovery compatibility. The S232 map is a proposed source-candidate contract, not blanket final bindings. Source inspection only; no runtime, form, settings, account or operational/client record edits. Phase A remains unapproved unless explicitly included in Brad's new build decision; Phase B waits for its checks.
+
+Checks: source structures inspected; exact accepted template/approach fingerprints; named code/test scope and all six states/permission/compatibility/literal/UI cases; beginner read-through and links; matching prompt/checkpoint/index/guide routes. Historical S220 failures not rerun. Initial oversized reads truncated; narrower relevant source sections checked. No executed implementation, product/account field-fit, browser/mobile/screen-reader or participant trial. Prior S221/S226/S219/brand/teaching/task/voice/recovery/client-release gates retained. Website paused; competency parked; training catalogue unchanged. No agent/skill build, installation, connections, real data, live practice, sending/spending/scheduling/publication.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-234-b6d2_LOCAL_INSTRUCTION_BUILD_SCOPE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-234-b6d2_APPROACH_ACCEPTED.md`. Approval/scope/background/checks/inclusion and actual saving proof `00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/`. Copy: Clarity Engine local instruction build scope: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+D-SAVE-130-3f82: sole root owned-lock writer/saver; isolated codex/form-filling-scope-20261023-b6d2 from verified S233 final 8fdf72d13b13e35f3240acc16bf56ffb899218f6; explicit neutral decision/scope/check/handovers and bounded shared/guide updates only. Finite content/receipt-record save and private draft PR, no merge. Full mixed root histories, before/helper/restore/final evidence, inspected runtime, private/client/memory/website/assets/fonts/recovery/uncertain-rights/unrelated backlog remain local. Scoped saving is not full backup. Actual outcome in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review or implement the bounded form changes with permission checks, saved-answer compatibility and focused tests.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current instruction wording accepted; form approach review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.51 REVIEW; context v2.48. CE-S233-WORDING-ACCEPTANCE-20261023-e4a8: D-WORDINGACCEPT-233-e4a8 records Brad's explicit acceptance of both exact S232 v0.1 templates as the client starting-point wording. Decision recording COMPLETE; accepted TXT bytes and historical filenames preserved. Field map and form-generation approach remain Review; implementation authority NOT CONFIRMED. No repeat coverage, preparation or wording-acceptance question.
+
+One next action: Brad reviews `00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/FORM_FILLING_APPROACH.md` and agrees the approach or names changes. Recommend reuse of current permitted form answers, focused confirmation and missing setup choices, with unresolved/restricted values visible and client use held. Benefit: fewer duplicate questions and invented values; trade-off: automatic filling remains to build/test. Agreement settles the approach for later detailed scoping only, not form fields, map adoption, code, accounts or client changes.
+
+Accepted exact files remain `05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt` and PROJECT_INSTRUCTIONS_v0.1_Review.txt; current status/fingerprints in `00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/APPROVAL_RECORD.md`. No duplication or rename. S232 map has 21 slots: two direct matching fields, four missing specific fields (language, units, presentation, project name), 15 requiring selection/review/confirmation. Four added questions alone would not complete setup. S220 recipient-restriction correction remains unapproved and must not be bypassed through a new output route.
+
+Checks: exact accepted hashes against S232 verified remote commit, unchanged template/map/runtime/training sources, scope and beginner read-through, local links and matched title-first prompt/checkpoint/index. Initial oversized combined reads truncated; narrowed current sections and exact sources used. No account-field fit, product behaviour, participant, mobile/screen-reader or live form-generation trial. Prior S221/S226/S219/S220/brand/teaching/task/voice/recovery/client-release gates retained. Website paused; competency parked; training catalogue unchanged. No agents, skills, installations, connections, real client data, settings, live practice, sending/spending/scheduling/publication.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-233-e4a8_FORM_FILLING_APPROACH.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-233-e4a8_WORDING_ACCEPTED.md`. Approval/proposal/checks/inclusion and actual saving proof: `00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/`. Copy: Clarity Engine form-filling approach: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+D-SAVE-130-3f82: sole root saver/shared writer, exclusive owned lock; isolated codex/instruction-wording-accepted-20261023-e4a8 from verified S232 final 756e05f7981a0521fb0d0cd5e448c9c6f38aca54. Explicit neutral approval/proposal/checks/handovers and bounded current shared/guide updates only. Finite content plus receipt-record save/private draft PR, no merge. Full mixed root shared histories, before/helper/restore/final evidence, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped saving is not full backup. Actual outcomes in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review a bounded form-filling proposal using existing answers and explicit permission limits.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current client instruction template review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.50 REVIEW; context v2.47. CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5: D-WORDING-232-c9e5 authorises two local wording candidates and form-fill placeholders; preparation/checks COMPLETE subject to actual CHECKS.json. Overall/project v0.1 and field map v0.1 Review. D-COVERAGE-231-f6b2 remains accepted topic/requirement coverage; exact wording and form integration unaccepted.
+
+One next action: Brad reviews `00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md` and both linked exact TXT templates, then requests corrections or accepts their exact wording. Look for agreement with intended behaviour, confusing directions and realistic responsibilities. Recommend settling wording before a separately scoped form-generation step; this avoids changing the form around unsettled outputs, but auto-fill remains to implement and test. Wording acceptance does not approve new form fields, binding-map adoption, generation code, client application or account changes. Do not repeat preparation-permission or coverage questions.
+
+Templates `05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt` and PROJECT_INSTRUCTIONS_v0.1_Review.txt use established {{business.name}}-style slots and explicit preferences/project placeholders. Map in `00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/FORM_FIELD_MAP_v0.1_Review.json` distinguishes direct fields, related reviewed answers and missing setup fields. Two direct fields match; remaining slots need selection, confirmation or a field decision. Syntax alone does not auto-fill. Current app has no checked instruction-template output route. No runtime/form/export/account/client changes. Neutral substitution example is not live integration or permission-engine proof.
+
+All 19+12 categories and agreed knowledge/privacy/human/summary/context rules retained, client preferences separate from Brad's. Conditional 75% warning, no fixed token count or invented usage; no automatic memory-transfer/saving/sync/native-command promises. Official OpenAI documentation checked for general preference/project/source distinctions; account field fit and product/participant tests unverified. Original source/template/form fingerprints preserved. Prior S221/S226/S219/S220/brand/teaching/task/voice/recovery/client-release gates retained. Website paused; competency parked; training catalogue unchanged. No automation, agents, skills, installation, connections, real client data, live practice, sending/spending/scheduling/publication.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-232-c9e5_CLIENT_INSTRUCTION_TEMPLATE_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-232-c9e5_INSTRUCTION_TEMPLATES.md`. Authority/background/checks/coverage/map/inclusion and actual SAVE_RECEIPT.md/REMOTE_VERIFICATION.json: `00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/`. Copy: Clarity Engine client instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+D-SAVE-130-3f82: sole root owned-lock saver/shared writer, isolated codex/client-instruction-templates-20261023-c9e5 from verified S231 final 26a2caf1cc71e233ae3e68f5daef324365e8a6cf; explicit neutral reviewed outputs and bounded current shared updates only. One content plus receipt-record commit/private draft PR, no merge. Full mixed histories, before/helpers/restore, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped saving is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review exact instruction wording and form-field gaps without confusing template acceptance with live form generation or account application.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current client instruction wording decision
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.49 REVIEW; context v2.46. CE-S231-COVERAGE-DECISION-20261023-f6b2: Brad's v0.3 client starting-point coverage agreement recorded as D-COVERAGE-231-f6b2; decision recording COMPLETE. Exact wording/master standards unaccepted; two-template creation authority NOT CONFIRMED. Original v0.3 assets unchanged in Review; coverage acceptance recorded separately. Do not repeat coverage or the settled interview.
+
+One next action: Brad answers whether the assistant should prepare two local instruction templates for wording review, overall behaviour plus a project template with client-specific spaces. Recommendation: prepare these before any live setup. Benefit: inspect concrete wording; trade-off: common wording still needs chosen-account and client-specific checks. The request for the next step is not creation authority. Answer 13's ask-before-creating-aid rule remains; existing authority covers this decision record and handover.
+
+Review item `00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/WORDING_STEP_v0.1_Review.md`; exact evidence/scope `00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/APPROVAL_RECORD.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-23-231-f6b2_CLIENT_INSTRUCTION_WORDING_STEP.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-231-f6b2_COVERAGE_DECISION.md`. Copy: Clarity Engine client instruction wording step: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+If explicitly authorised, prepare the two templates as Review candidates against approved coverage and necessary current documentation checks. Preserve client/Brad separation, all 19+12 categories, knowledge confirmation/privacy, neutral /pros-cons, shared 100-word reply/snapshot budget and exceptions, snapshot/TLDR formats and conditional 75%/fallback/continuation rules. Do not assume knowledge structure, field fit, memory persistence, cross-tool sync or actual context readings. No templates created in this decision-record turn. No account/settings, client data, connections, automation, skills, agents, live practice, sending/spending/scheduling/publication. Prior gates unchanged; website paused; competency test parked; training catalogue unchanged.
+
+Checks: direct approval evidence, exact v0.3 fingerprints, limited scope, readable next-step question, matched prompt/checkpoint routes, guide priority/menu and saved-file links. No product or participant trial. Existing CE-136 opportunity sufficient; no duplicate/new skill. D-SAVE-130-3f82: sole root saver/shared writer, exclusive owned lock, isolated codex/client-instruction-coverage-decision-20261023-f6b2 from verified S230 final 155a7458038dfc4d8c1a8be704074886a3080e66; explicit neutral decision/handover files and bounded shared updates only. Actual results in session SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. One content plus one record commit/private draft PR, no merge. Full mixed histories, before/helpers/restore and private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped saving is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Confirm the bounded wording scope, then preserve approved requirements and product limits if template preparation is authorised.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current client instruction coverage review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.48 REVIEW; context v2.45. CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4: continuation answers 14-19 recorded; two updated coverage lists v0.3 prepared and checked; Brad's exact coverage review PENDING. Assets remain Review, not accepted combined wording or master standards. The specific outstanding S229 summary/context choices are settled; do not restart that interview.
+
+Confirmed additions: fresh-chat fallback when reliable usage is unavailable; four snapshot fields with empty/irrelevant items omitted; on-demand /tldr up to three short bullets; ordinary reply plus snapshot within 100 words total with prior exceptions; warn at about 75% context used where reliable figures exist, then prepare a continuation prompt at the next sensible stopping point; continuation goal/confirmed decisions/completed work/open questions/next action/relevant file links, omitting empty/irrelevant items. Keep the percentage rule, not a fixed token count. Earlier capture/privacy/neutral /pros-cons/simple-aid choices retained; client preferences stay separate from Brad's.
+
+One next action: Brad reviews `05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md` and identifies missing or incorrect coverage, or confirms this is the client starting point he wants. Recommendation: agree corrected coverage, leaving language/tone/account/source/storage/authority choices to each client's setup. Coverage agreement carries requirements into later wording review only; exact instruction wording, master acceptance, account application, skills, lessons and client release remain separate gates. Do not infer approval from the request for the next question.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-230-d8e4_CLIENT_INSTRUCTION_COVERAGE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-230-d8e4_INSTRUCTION_COVERAGE.md`. Status/background/checks/inclusion: `00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/`. Actual answers: `00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/ANSWER_RECORD.md`, Answers 1-19. Detailed two lists: `05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/INSTRUCTION_ATTRIBUTES_v0.3_Review.txt`. Copy: Clarity Engine client instruction coverage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Checks: all original 12 overall and 12 project categories retained within 19 overall and 12 project categories; six continuation answers traced; original files preserved; links/readback, beginner clarity and approval/capability boundaries checked. Documentation evidence reused from S229; no new account/product, command, memory/save, usage-reading, participant, accessibility-device or retrieval trial. No account/settings changes, client information, connections, automation, skill build, agents, live practice, sending, spending, scheduling or publication. Website paused; competency test parked; training catalogue and prior S221/S226/S220/S219/brand/teaching/task/voice/recovery/client-release gates retained.
+
+D-SAVE-130-3f82: sole root saver/shared writer, exclusive owned lock; isolated codex/client-instruction-coverage-20261023-d8e4 from verified S229 final 182dc140395da33dcf77cef7d2665c2a1db44ad0. Eligible neutral records/proposals/handovers and bounded shared updates only. Actual results in this session's SAVE_RECEIPT.md and REMOTE_VERIFICATION.json; one content and one receipt-record commit/private draft PR, no merge. Full mixed histories, before/helpers/restore, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped saving is not full backup; independent recovery unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review instruction coverage and resolve material gaps while keeping confirmed requirements separate from exact wording and account setup.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current client custom instructions continuation
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.47 REVIEW; context v2.44. CE-S229-INSTRUCTION-QA-20261023-c6d2: initial walkthrough and Q&A recorded; conversation INCOMPLETE; continuation handover prepared at Brad's request. Client starting point covers ChatGPT, Claude, Gemini, Grok and Copilot, initially ChatGPT/Claude. Brad's own preferences stay separate. Interim lists v0.2 Review, not accepted exact instructions or complete coverage.
+
+Confirmed: wrap-up worth-keeping list and confirmation before saving; business facts/decisions/working preferences/reusable methods; sensitive information only with explicit permission; client-owned current record/location at setup; 100-word ordinary replies with request/accuracy/document exceptions; neutral /pros-cons, recommendation only when asked; automatic snapshot after completed outputs/substantial review stages, not routine questions; TLDR on demand; simplest reusable aid first, new skill only with clear value, ask before creating it.
+
+One next action: assistant asks the unanswered context-fallback question and waits: when reliable usage is unavailable, suggest a fresh chat at a sensible stopping point once conversation becomes long/mixed, with a short continuation prompt? Do not redo the initial walkthrough or settled questions. Snapshot fields/TLDR shape/budget, warning threshold and final coverage remain open or proposed. The 200,000-token example was not accepted. No hidden usage counts invented.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_QA.md`. Current state/answers/evidence: `00_Governance/Reviews/CE-S229-INSTRUCTION-QA-20261023-c6d2/REVIEW_STATUS.md`, ANSWER_RECORD.md, CROSS_PLATFORM_CAPABILITIES.md and CHECKS.json. Interim two lists: `05_Instruction_Generators/Review/CE-S229-ATTRIBUTES-20261023-c6d2/INSTRUCTION_ATTRIBUTES_v0.2_Review.txt`. Copy: Clarity Engine client custom instructions continuation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Corrected earlier quick endorsement: no compulsory index-first structure or unsupported 300/800-word limits. Current recommendation is a small business brief/current sources, selective retrieval and optional index; manual saving/supplying current material is the portable fallback. Native memory/source reuse/Pages/licensing vary. Documentation review only; no account, retrieval/save, token-savings or participant trial. Originals and all prior gates retained; S221/S226 acceptance, S220 correction, S219 and brand/teaching/task/voice/recovery/client-release gates remain. Website paused; competency test parked; training catalogue unchanged. No account/settings changes, client information, connections, automation, skill build, agents or live practice.
+
+D-SAVE-130-3f82: sole root saver/shared writer, owned lock, isolated codex/client-instruction-qa-20261023-c6d2 from verified S228 final 997d466f18ea2f6965e1618dfe3f0245849bef79. Reviewed neutral notes/proposals/handovers and bounded shared route/guide additions only; actual results in session SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. One content plus record commit/private draft PR, no merge. Full mixed histories, before/helpers/restore, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated remainder local. Scoped save is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Finish remaining instruction choices, reconcile confirmed requirements with product limits and prepare two accurate proposed lists for review.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current custom instructions gap-filling conversation
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.46 REVIEW; context v2.43. CE-S228-INSTRUCTION-QA-20261023-a7f3: prompt/handoff preparation COMPLETE; next-session Q&A READY. Brad says current overall/project lists have useful content but gaps. He requests an existing-content walkthrough followed by Q&A next session. No missing preference named or exact content accepted.
+
+One next action: assistant reviews all 12 overall and 12 project attributes briefly with Brad, reuses confirmed answers, then asks one focused question at a time and waits. Possible gaps are questions, not assumptions. Clarify intended own-use/client-baseline scope if unresolved; distinguish confirmed, proposed, vague and unanswered choices. End with updated proposed lists/open questions for review, preserving originals and separate approval gates. Do not conduct the interview in this handoff turn.
+
+Full prompt `00_Governance/Sessions/Prompts/2026-10-23-228-a7f3_CUSTOM_INSTRUCTIONS_QA.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-228-a7f3_INSTRUCTION_QA_HANDOFF.md`. Short starter `00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/START_NEXT_SESSION.txt`; scope/evidence `00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/BACKGROUND_REVIEW.md` and CHECKS.json. Copy: Clarity Engine custom instructions gap-filling conversation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+S227 attribute lists/training catalogue and S226 Word/TXT unchanged. No actual Q&A answers, final instructions, completeness/standard acceptance, lesson build or product/account action. S221/S226 exact acceptance, S220 held correction, S219 acceptance, brand/teaching/task/voice/recovery/client-release gates retained; website paused and competency test parked. No agents, skills, monitoring or automation. Checked 24 exact embedded attributes, source fingerprints, beginner read-through, one-question/unknown/reuse/review gates, file links and title-first route consistency.
+
+Routine D-SAVE-130-3f82 save: sole owned lock/shared writer; isolated codex/instruction-qa-handoff-20261023-a7f3 from verified S227 final 10371647fee3ce0749c389cdb7ddbca06171958a; explicit neutral handoff/current shared changes only. Actual results `00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. One content plus record commit/private draft PR, no merge. Full mixed local histories, before/helpers/restore and raw/private/client/runtime/website/assets/recovery/uncertain-rights/unrelated backlog local. Scoped save is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Compare existing instructions, uncover missing choices through a focused conversation and preserve separate approval boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current training elements and instruction attributes review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.45 REVIEW; context v2.42. CE-S227-TRAINING-20261023-e4b8: requested collection and attribute preparation COMPLETE; assets v0.1 Review, exact coverage/standards/lessons unaccepted. Brad requested a growing training-element file from his supplied Projects and chats page, plus overall/project instruction attribute lists including response length. This supersedes the immediate review priority only; S226 equipment-care example acceptance remains pending and its four files unchanged.
+
+Done: `11_Training_and_Adoption/TRAINING_ELEMENTS.md` holds 22 distinct training candidates (17 core, five conditional), with expected checks and business-first selection. `05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt` holds 12 overall and 12 project attributes. These are content outlines, not installed instructions or product hierarchy guarantees. Official Projects/Personalize/Prompting passages checked 23 October; desktop/web/ChatGPT/Codex and local access boundaries kept separate. No account actions, lesson delivery, raw article redistribution or live practice.
+
+One next action: Brad reviews the two attribute lists and identifies additions/changes. Recommend stable preferences overall and task-specific purpose, sources, output, length and checks at project level; changing facts stay in reference material and today's job in the task message. Coverage agreement is separate from exact reusable wording acceptance, lesson production, live practice or application.
+
+Sources, authority, limits and file register: `00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/BACKGROUND_REVIEW.md`, CHECKS.json and INCLUSION.json. Scoped file/link/row-count/beginner/source checks; no participant, product account, clipboard or instruction-behaviour trial. Prior S226 Word/copy/reader limitations preserved. The competency assessment remains parked. S221 templates, S220 correction, S219 acceptance and brand/teaching/task/voice/recovery/client-release gates remain; website paused. CE-136 existing training/checklist opportunity sufficient, no new skill/agents/monitoring/schedule.
+
+Full next prompt `00_Governance/Sessions/Prompts/2026-10-23-227-e4b8_TRAINING_AND_ATTRIBUTES_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-227-e4b8_TRAINING_ELEMENTS.md`. Copy: Clarity Engine training elements and instruction attributes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+D-SAVE-130-3f82: one owned lock/shared writer, isolated codex/training-elements-20261023-e4b8 based on verified S226 final 6f931768f49b17a9b523390a1d69bcbe58bfd4a7; explicit original neutral files and bounded shared additions only. Actual results `00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json after verification. Two-commit finite save/private draft PR, no merge. Raw paste, full mixed local histories, before/helper/restore evidence and private/client/runtime/website/assets/recovery/uncertain-rights/unrelated backlog remain local. Scoped saving is not full backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review instruction coverage and beginner training choices without mixing product controls or widening account permissions.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current equipment-care workbook review
+
+Updated 23 October 2026, Pacific/Auckland. Manifest v3.44 REVIEW; context v2.41. CE-S226-GUIDE-20261023-d9a2: local preparation/checks COMPLETE; exact example acceptance REVIEW. CE-GUIDE-226-d9a2 v0.1 Review. D-GUIDELOCAL-225-c8e4 and Brad's current request cover this bounded work. No master acceptance or account authority inferred.
+
+One next action: Brad reviews `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md`, then requests corrections or accepts the exact v0.1 neutral equipment-care example. Look at placement, editable instruction text, owner questions and realistic checking/update duties. Recommendation: review this completed local example before extending the method. Acceptance covers the example only; no live practice, automation, reusable master adoption, client application or sharing.
+
+Four requested outputs in `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/`: CLARITY_ENGINE_EQUIPMENT_CARE_ONBOARDING_v0.1_Review.docx; GENERAL_INSTRUCTIONS_v0.1_Review.txt; EQUIPMENT_ENQUIRY_INSTRUCTIONS_v0.1_Review.txt; ONBOARDING_GUIDE_v0.1_Review.txt. Existing workbook headings reused. S224 copy blocks unchanged. Unanswered product/plan/account/readers, source/permission, collection, checker/update owner and whole-account suitability remain open. S1-S6 source boundaries retained; no model/memory run.
+
+Checks: exact final DOCX rendered with bundled tools; all four final page PNGs inspected at original resolution. General/topic and whole-body copies agree exactly under documented paragraph/file-terminator handling. Basic accessibility audit zero findings; native unprotected paragraphs. Separate neutral file edited/saved/reopened programmatically. Word UI attempt returned noWindowsAvailable, so actual selection/clipboard/on-screen editing and intended-reader/screen-reader/mobile checks remain unverified. Original S221 templates/S224 example/runtime/contract hashes unchanged. Detailed source map, checks and output fingerprints in internal/BACKGROUND_REVIEW.md and CHECKS.json. No broad software suite required.
+
+Preserve S221 exact template acceptance, S220 correction held, S219 acceptance pending, brand/teaching/task/voice and independent-recovery/client-release gates; website paused. No automation, live practice, client account/memory/data work, settings, new installation, agents/skills, connections, sending, spending or scheduling/publication.
+
+Next prompt `00_Governance/Sessions/Prompts/2026-10-23-226-d9a2_EQUIPMENT_GUIDE_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-226-d9a2_EQUIPMENT_GUIDE.md`. Copy: Clarity Engine equipment-care workbook review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving uses D-SAVE-130-3f82, one owned lock/shared writer, isolated codex/equipment-guide-example-20261023-d9a2 from verified S225 tip f5d3c639fb5b86d39ce86be6250155c58ee3a845, explicit neutral DOCX/TXT/background/handovers and bounded shared changes. Actual results in `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json after verification. One content plus final record commit, private draft PR, no merge. Full mixed local histories, before/helper/edit/restore and rendered PDF/PNG/font evidence, private/client/runtime/website/recovery/uncertain-rights/unrelated backlog remain local. Scoped save is not full backup; independent recovery unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review beginner clarity and exact example acceptance while preserving unanswered questions and separate implementation gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current approved local equipment-care guide preparation
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.43 REVIEW; context v2.40. CE-S225-GUIDEHANDOFF-20261022-c8e4: handoff COMPLETE; local Word/TXT example preparation READY. D-GUIDELOCAL-225-c8e4 records Brad's direct approval of S224 mapping and one local editable Word guide example with matching text copies, using only the neutral equipment-care case. Do not ask again for this same scope.
+
+One next action: assistant prepares and checks the authorised local Word guide and exact general/topic TXT copies in the new session, then returns the exact version to Brad for review. No document build was done in this handoff. Comprehensive state/sources/structure/unknowns/output/checks: `00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/HANDOFF.md`; exact authority APPROVAL_RECORD.md. New output home `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/`; preserve all originals.
+
+Full title-first prompt `00_Governance/Sessions/Prompts/2026-10-22-225-c8e4_EQUIPMENT_GUIDE_BUILD.md`. Matching checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-225-c8e4_GUIDE_BUILD_HANDOFF.md`. Copy: Clarity Engine equipment-care Word guide example: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Use existing Setup Workbook organisation. Put actual editable/copyable instruction text inside it; labels/questions remain outside the blocks. General/topic/reference/task mapping agreed for this example. Keep collection, timing, current source, product/account/readers and owner/update questions unresolved where unsupported. Use S221 neutral S1-S6 and S224 starting blocks only. Read/apply documents skill and render/inspect exact DOCX; compare matching TXT, check local editing/copying where available, record unperformed reader/account checks honestly.
+
+Exclusions: no automation, live practice/model/API trial, client information/memory, account/settings changes, uploads/sharing/sending, new installations/configuration, agents/skills, spending/scheduling/publication. Mapping/example build permission is not S221 exact template-master acceptance or finished guide acceptance. S220 correction/S219 acceptance, brand/teaching/task/voice and recovery/client-release gates remain; website paused. Necessary local authoring/rendering checks fit preparation, not a reusable automation build.
+
+Current handoff checks/changed paths: CHECKS.json, BEFORE_HASHES.json, INCLUSION.json in the handoff folder. Routine save result in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json after verification, one content plus one record commit. S224 final remote save `faa778f3e9f6f1ebf0863db7caed9010b1ee27ae` is preserved. Full mixed local histories, before/restore/helpers, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated backlog remain local. Scoped save is not full backup; independent recovery unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Assemble and check a beginner-friendly editable guide while preserving exact instruction text, source limits and separate approval boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current instruction mapping and guide-scope review
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.42 REVIEW; context v2.39. CE-S224-INSTRUCTIONMAP-20261022-f2d7: exploration COMPLETE; method/destination/next scope REVIEW. No implementation or practice agreed.
+
+Done: reviewed instruction placement, source/permission/unknown map and one neutral paper guide-section example. Recommendation: reviewed prompt plus editable template first; actual general/topic text inside the existing Setup Workbook organisation, with identical companion TXT blocks. DOCX is a proposed editable delivery format; existing pack currently outputs HTML/TXT. No completed approved client onboarding guide established in scoped sources; Brad's operating guide remains separate. Detailed recommendation `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md`; example `NEUTRAL_GUIDE_SECTION_Review.md`, field map, sources and proposed checks in the same folder.
+
+One next action: Brad reviews the recommendation/example and agrees or amends mapping, workbook destination and one local manually assembled DOCX/TXT specimen using only the existing neutral equipment-care case. This permits no live model/memory/account trial, automation build, client data, settings, uploads or sharing. Assistant records the actual answer and works only within the agreed scope. Do not treat silence or a review as build authority.
+
+Full title-first prompt `00_Governance/Sessions/Prompts/2026-10-22-224-f2d7_INSTRUCTION_GUIDE_SCOPE_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-224-f2d7_INSTRUCTION_MAPPING.md`. Copy: Clarity Engine instruction guide scope review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+S221 originals unchanged/unaccepted. Preserve S220 correction and S219 acceptance as pending; brand/teaching/task/voice, recovery/client-release gates and paused website. S222 connected-state record remains useful except its superseded immediate action. No new skill, subagents or monitoring.
+
+Checks/readback, original fingerprints and changed paths: session CHECKS.json, BEFORE_HASHES.json and INCLUSION.json. No DOCX/render/provider/participant test in this exploration. Save results: SAVE_RECEIPT.md and REMOTE_VERIFICATION.json after actual verification; one content plus one record commit. Full mixed local history, before/restore helpers, private/client/runtime/website/assets/recovery/uncertain-rights/unrelated backlog remain local. Scoped save is not complete backup; independent recovery unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review source-to-instruction boundaries and a bounded editable-document scope without promoting pending standards or account permissions.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current next task: instruction automation and client onboarding export
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.41 REVIEW; context v2.38. CE-S223-INSTRUCTIONFLOW-20261022-a6e9: handover COMPLETE; next exploration READY under Brad's direct request. The next action changes from S221 wording review to exploring selected instruction population and onboarding export. S221 v0.1 originals remain unchanged and unaccepted; no edits or practice scope agreed.
+
+One next action: assistant explores how reviewed per-topic memory extracts and shared user-controlled rules could populate selected client custom instructions, then export and present the actual instruction text inside the client onboarding guide document. Locate/reuse the existing client guide, separate global/project/reference/task information, map sources and unknowns, and recommend the simplest maintainable method with one neutral desk example and proposed checks. Confirm the meaning of overarching system instructions and product/guide details only where existing records do not settle a material choice. No access to hidden provider instructions assumed.
+
+Full title-first prompt: `00_Governance/Sessions/Prompts/2026-10-22-223-a6e9_INSTRUCTION_AUTOMATION_EXPLORATION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-223-a6e9_INSTRUCTION_FLOW_HANDOVER.md`. Exact request and limits: `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/DECISION_AND_SCOPE.md`. Copy: Clarity Engine instruction automation and onboarding guide: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Authority: explore and recommend; no automation/software/skill build, live memory/account/model trial, real client information, settings change or final client guide production. Brad reviews the mapping, destination and bounded practice/build scope before implementation. Preserve S220 correction and S219 acceptance as pending, brand/teaching/task/voice and recovery/client-release gates, and paused website. S222 STATE_AND_TASKS.md remains the source for connected work, except its immediate action is superseded by this request.
+
+Checks and changed paths: session CHECKS.json and INCLUSION.json. Routine saving D-SAVE-130-3f82 uses one owned lock/writer, isolated codex/ branch/index, explicit neutral handover/current-priority changes and exact remote restoration plus one receipt commit. Results in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json; no success inferred before verification. Full mixed local histories, private/client/runtime/website/assets/raw evidence and uncertain-rights/unrelated backlog remain local. Scoped save is not full backup; independent recovery unresolved. No new skill/agents/monitoring or operating feature.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Trace source information into client instructions and an onboarding document while keeping facts, preferences and permission separate.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current verified continuation: template review within the service build
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.40 REVIEW; context v2.37. CE-S222-CONTINUATION-20261022-c5d8 handover preparation COMPLETE. Active next task remains CE-S221-CONTEXTTEMPLATES-20261022-b3f6: Brad reviews the two exact v0.1 candidates, not yet accepted standards. No new build, trial, account action or approval inferred from this continuation request.
+
+Start with `00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/STATE_AND_TASKS.md` for the connected task/decision register and evidence limits. Full continuation `00_Governance/Sessions/Prompts/2026-10-22-222-c5d8_CONTEXT_AND_SERVICE_CONTINUATION.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-222-c5d8_CONTINUATION.md`. These supersede the prior pointer for resuming only; earlier prompts, decisions and evidence remain intact. Copy: Clarity Engine context and instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Immediate action: Brad opens `00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/REVIEW.md` and checks the topic-context prompt and general instruction baseline for his intended method, useful defaults and realistic owner review/maintenance. Assistant presents the two links and a focused question, records the actual answer and corrects only within authority. A later chosen-tool neutral practice needs a bounded scope; real memory, uploads and settings changes need separate permission. Templates are present with desk checks, not provider/learner/isolation acceptance. No universal project-memory-off behaviour verified.
+
+Preserved separately: S220 functional review complete and recipient-download correction scope pending/unimplemented; S219 manually prepared plan/roadmap exact acceptance pending; S202/S203 approved service direction/document set; brand/teaching/task/voice, real-client handling/recovery gates; website paused. The register names sources, actual evidence, dependencies and what must wait. No full service or automatic form-to-delivery pipeline is claimed. Guide current-priority/menu links now match the active template review; old example remains findable as a separate pending decision.
+
+Saving: prior S220 record `1ab0abe99056546728b856ccbbde8b20133751ca` and refreshed S221 tip `c8d64d4eefa227942e5cdc92f7067919fc6f663b`. This neutral continuation follows D-SAVE-130-3f82: explicit new handover/guide/current shared additions, owned exclusive lock, one root writer, isolated codex/ branch, content plus receipt-record commits, exact remote restore/readback. Scope/results `00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/INCLUSION.json`, SAVE_RECEIPT.md, REMOTE_VERIFICATION.json. Mixed historical local bodies/raw evidence/runtime/website/assets/private/client/uncertain-rights/unrelated backlog remain local; scoped save is not full backup. Independent private recovery unresolved. No repeated broad tests, new skill, agents or monitoring.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Preserve the connected service requirements and separate review, practice and implementation permissions while reviewing the two templates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current context and general instruction template review
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.39 REVIEW; context v2.36. CE-S221-CONTEXTTEMPLATES-20261022-b3f6: bounded local template preparation COMPLETE; exact wording/practice scope REVIEW. Assets CE-CONTEXT-221-b3f6 and CE-INSTRUCTIONS-221-b3f6 v0.1 Review. Brad's current method feedback/request supplies authority to prepare the two candidates; no real-memory access, account action, standard acceptance or generator/skill build inferred.
+
+Done: two editable pieces, linked from `00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/REVIEW.md`: `04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt` and `05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt`. Reuse existing source-placement guide and preserved S049 account example without promoting either to a master standard. Extractor requires a topic, purpose, permitted readable sources, exclusions and readers; declares partial/unavailable access; outputs a focused brief and separate owner/source review note. Keeps facts/preferences/proposals/decisions/gaps distinct. General baseline covers plain language, NZ English/metric defaults, no emojis/em dashes, uncertainty, minimum information and human control. Business/locale choices remain editable.
+
+Method: account-wide preferences, project-specific source brief/instructions, then separate task chats. This is context preparation, not model fine-tuning. Current official OpenAI pages checked; ChatGPT and local Codex memories/controls differ. No universal project-level memory-off/project-only option or complete memory visibility verified. Actual product/plan/readers/control scope must be checked before any authorised placement or setting change; prompts do not enforce privacy or technical isolation. Keep original memory/current business records; maintain a versioned minimal copy, not an automatic sync.
+
+One next action: Brad reads exact two templates and confirms whether they match his method or identifies wording changes before scoping an owner-operated neutral practice. Look for topic boundaries, useful defaults and realistic checking/maintenance. Recommend reviewing these small pieces before integration; main trade-off is review/update work and summary information loss. Exact standards, chosen-tool trial and client account application remain separate. No live practice performed here.
+
+Checks: representative six-source neutral desk application, eight extraction boundary and five baseline wording cases, source/authority separation, full new-text readback, links/guide anchors and current handover paths. CHECKS.json distinguishes desk/structural inspection from missing provider/participant evidence. No client memory/account, actual settings, model API, software runtime change, learner trial, cross-provider/field-limit or isolation pass. General baseline 1,340 characters including title at preparation; no universal fit claim.
+
+Practical guide adds focused-context/general-instruction preparation and main menu subtopic; does not present settings application as authorised. CE-136-02 gains this method evidence; templates/checklist sufficient, no skill, agents or monitoring. S220 assessment/correction pending and unimplemented, S219 exact example acceptance pending, website paused. S202/S203, brand/teaching/task/voice and recovery/client-release gates retained.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-221-b3f6_CONTEXT_TEMPLATES.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-22-221-b3f6_CONTEXT_TEMPLATE_REVIEW.md`. Copy: Clarity Engine context and instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving D-SAVE-130-3f82: original neutral templates/review/desk evidence/handovers, bounded guide/menu edits and today's shared additions only. Scope/proof `00_Governance/Reviews/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Full mixed local historical bodies, before/restore/helper evidence, all client memory/data, runtime/website/assets/private/uncertain-rights/unrelated backlog remain local. Scoped save is not full backup; independent recovery unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review reusable source-selection and instruction boundaries while separating account behaviour, client permission and pending implementation.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current form-to-delivery assessment and correction decision
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.38 REVIEW; context v2.35. CE-S220-FORMDELIVERY-20261022-e7b2: authorised functional review COMPLETE; proposed correction scope REVIEW, implementation HELD. Asset CE-FORMDELIVERY-220-e7b2 v1.0 Review. This request makes the broader examination active; S219 exact example acceptance remains pending and separate, website paused.
+
+Done: traced current local form/questions/save/schema/permissions/report routes; checked setup, all-workflow discovery, learning/handover/monthly-support requirements; ran neutral isolated tests. Main assessment `00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/ASSESSMENT.md`. Inventory, outcome-to-question coverage, delivery requirements, source-linked neutral case, tests and official product sources are linked there. Runtime source unchanged. Present discovery/save/shared editing is distinct from manually prepared or unbuilt later packages; Harbour Garden Care is not software-generation proof.
+
+Fresh evidence: existing suite 84 passing executions, 64 distinct tests; 19 listed collaboration-browser checks passed. Focused probes 10/13 passed: P09/P10 recipient answer/assignment-term restrictions still allow all five enabled diagram formats, while source restrictions block; P12 source teaching after-note omitted. Walkthrough 7/8 passed, same omission B04; saved reload, conditional retention, repeated account, narrow layouts/basic keyboard passed. Managed unsaved edits remain in memory until Save/Continue; accepted leave warning loses them. No current-service use, private data/account action, installation, paid API call or repair. All owned test services closed.
+
+One next action: Brad reviews `00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md` and approves/amends the bounded recipient-download correction/checks. Exact question: do you approve this local correction and its focused checks, or should the scope change? Recommend approval because recorded recipient limits are bypassed. Trade-off: restricted copies wait for human review and the wider setup/learning/support work remains unfinished. User's review authority explicitly excludes repairs, so separate correction authority is required. No build or acceptance inferred. If approved, correct only named current local source/minimum tests; keep source permissions, receiving versus return-sharing purposes, private recovery and earlier files intact. Real-client release and other targets stay gated.
+
+Remaining: reliable separate-business opening/import/export/recovery procedure and independent recovery; relevant question selection and repeated links; accepted current package contract; product/account procedure and actual change record; teaching/brand/task/voice and learner evidence; monthly support/change/exit terms. Full coverage and proposed priority/type list in GAPS_AND_STAGING.md. No prices/dates/benefits/commitments invented. S202/S203 and D-PROTOTYPE-219 approvals retained within scope; no S219 acceptance/rejection, website change or wider implementation.
+
+Limitations: no intended-reader trial, real account/settings/client record, replacement-Mac/app/account recovery, physical device/print, full accessibility/cross-browser or fresh full-PDF visual pass. Historical recovery and separate S196 exporter evidence remain identified as historical. Practical guide/menu unchanged because no operating feature/procedure changed. CE-136-02 gains this fresh recipient-output gate evidence; existing checklist improvement, no skill build/agents/monitoring.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-220-e7b2_FORM_DELIVERY_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-22-220-e7b2_DOWNLOAD_PERMISSION_DECISION.md`. Copy: Clarity Engine download-permission correction review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving D-SAVE-130-3f82: new original neutral review/case/test summaries/harnesses/handovers and current shared additions only. Scope/results `00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/INCLUSION.json`, SAVE_RECEIPT.md, REMOTE_VERIFICATION.json. Local-only: raw databases/keys/access configs, screenshots/font-bearing payloads/partial runs/before/restore evidence, full mixed historical shared bodies, runtime/website/assets/private/client/uncertain-rights/unrelated backlog. Scoped save is not full backup; independent private recovery unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the reproduced recipient-permission failure and bounded correction without weakening source scope, separate consent purposes or private recovery.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current functional plan example review and website pause
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.37 REVIEW; context v2.34. CE-S219-JOURNEY-20261022-d4b8: journey review and authorised functional prototype COMPLETE; exact content acceptance PENDING; website work PAUSED by Brad. Assets CE-JOURNEY-219-d4b8 and CE-PLAN-219-d4b8 v1.0 Review.
+
+D-JOURNEYREVIEW-219-d4b8 authorises journey review and website pause. During this task Brad then explicitly approved moving the functional prototype ahead of unfinished brand work. D-PROTOTYPE-219-d4b8 accepts that narrow sequence amendment and authorises the local manual example, roadmap, Brad instructions and checks. Exact authority: `00_Governance/Reviews/CE-S219-JOURNEY-20261022-d4b8/APPROVAL_RECORD.md`. Do not re-ask this build/sequence approval. No wider implementation or standard adoption inferred.
+
+Done: compared the approved S202 service sequence/document set against actual discovery, setup, output, recovery, learning and support records. The strongest working part is local discovery/save/sharing; complete client setup/learning/handover/support remains undemonstrated. Current findings and stage table: `00_Governance/Reviews/CE-S219-JOURNEY-20261022-d4b8/JOURNEY_REVIEW.md`. Separate corrected exporter has recorded local tests, not acceptance/application to all targets. Older owner-v0.4 pack tool has local import/layout preview, incomplete live generation and no verified current full-form/revised-set integration. Independent recovery and real-client release remain open.
+
+Built: `02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/SETUP_AND_LEARNING_PLAN.html`, `02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/ROADMAP.html` and `02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/BRAD_INSTRUCTIONS.html`, with matching editable Markdown. One existing project-authored neutral Harbour Garden Care case, manually source-linked, not real business facts or authority. Plan starts with business/experience/people/accounts/protection, then familiar work. Checklist/manual alternative precedes provisional AI comparison; account/source/permission/teaching/voice dependencies hold affected work. Optional Project/no-AI routes, separate permissions, owners, checks, answer space, unknowns, handover and support terms retained. No prices/dates/benefits or completed setup invented. Source map/desk checks: `00_Governance/Reviews/CE-S219-JOURNEY-20261022-d4b8/PROTOTYPE_BACKGROUND.md` and SOURCE_EXTRACT.json. Plain document layout; no brand specimen or polished lesson.
+
+One next action: Brad reviews the exact plan and roadmap for clear next steps, missing setup items, confusing instructions and realistic responsibilities. Decision question: does this example give Brad and the owner a clear, realistic next step, or what should change? Recommend content acceptance/correction before automation or polish. Trade-off: manual preparation, no account configuration or automatic generation. Acceptance covers exact example/template basis only; record explicit scope/version. No client/account change, real information, teaching-standard adoption, generator build, connection, scheduling, sending or publication. Correct/review before any next component.
+
+Brand guide/teaching/task/voice gates remain before polished lessons and final branded delivery. S218 logo/S216 wording decisions preserved pending but paused; S217 rejection unchanged. Prior bounded rehearsal/recovery approvals preserved. No private records, services, transfers, settings, accounts or website altered.
+
+Checks: source/approval reconciliation, source fingerprint preserved, written normal/unknown/refusal/conflict/no-AI/no-Project/invented-claim cases, nine Chrome viewport/initial keyboard-focus checks, desktop/phone rendered inspection, local links/readback and fresh shared-file checks. No client/independent beginner trial, physical print, cross-browser/screen-reader/full accessibility, new runtime/security/legal/account/recovery pass. Some large reads truncated; operative support reread narrowly. Missing guessed historical result paths were not used as evidence; no full historical audit.
+
+Practical guide/menu updated for website pause and exact example review. Existing CE-136-01 records stale historical Current-route evidence as a handover-check improvement; no new skill/build/agents/monitoring.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-219-d4b8_CLIENT_JOURNEY_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-22-219-d4b8_PLAN_EXAMPLE_DECISION.md`. Copy: Clarity Engine functional plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving D-SAVE-130-3f82: original neutral review/prototype/checks/handovers, guide changes and today's neutral shared additions only. Exact scope/results: `00_Governance/Reviews/CE-S219-JOURNEY-20261022-d4b8/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Full historical shared bodies/before evidence, website/assets/runtime/artwork/fonts/private/client/recovery/uncertain-rights/unrelated remainder stay local. Scoped save is not full backup; independent private recovery unresolved.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the source-linked plan, handle corrections and preserve permissions and teaching dependencies before accepting the exact example.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current left-aligned opening and logo decision
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.36 REVIEW; context v2.33. CE-S218-LOGOS-20261022-c9e4: exact left-aligned opening plus five-logo preview COMPLETE; placement decision PENDING; runtime application HELD. Asset CE-WEB-LOGOS-218-c9e4 v1.0 Review. D-HEADERREJECT-218-c9e4 records Brad's rejection of S217 centred layout and request to keep left alignment and add Claude, ChatGPT, Gemini, Grok and Copilot in the right whitespace. No centring/top-padding reduction applied. Existing original and working website unchanged.
+
+One separate proposal: existing five logo assets with their names, three above/two below in the right-hand space at widths 1200 px and above. Current heading, supporting sentence, booking button and artwork remain exactly in place at requested laptop/desktop sizes. Below 1200 px, one row below the button; phone artwork and following content move down 91.59375 px; 768 px down 116.1875 px; 1199 px down 124.1875 px. Left-aligned heading/copy/button geometry retained at all eight checked sizes. No new product claims, links or controls; text labels identify the marks. Assets reused locally without new downloads, alterations or external uploads.
+
+Exact preview `01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/COMPARISON.html`, BEFORE.html/AFTER.html, screenshots/. Displayed comparisons 1366x768, 1440x900, 1440x1000, 390x844, 320x900; additional checks 768x1024, 1199x900 and 1200x900. Original 71 and copied 95 files unchanged. All 244 existing body descendants retain checked core appearance properties; existing text/link attributes unchanged; desktop all measured existing boxes identical. Five marks load with no overlap. No observed overflow/image/font/HTTP/page failures. Booking hover/actual Tab visible focus/reach/leave, task ArrowDown/Home and mobile menu Enter/Escape passed. Laptop/desktop/phone/narrow rendered inspection and comparison checks complete. Chrome emulation only; physical devices, cross-browser, screen-reader, full accessibility/participant/conversion tests unavailable.
+
+One next action: Brad reviews exact S218 arrangement, especially logo size/position and phone row, then approves/rejects. Recommendation: use the compact right-hand group to retain the preferred left alignment. Trade-off: five more visual items and a taller phone opening. Exact placement approval permits only copied-homepage application/checks/save; publication and other changes wait. S216 Create wording still independently pending; approved hero/button/Discover retained. S217 preserved as rejected history.
+
+Details/checks: `01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/RECOMMENDATION.md`, BACKGROUND_REVIEW.md and checks/. Practical guide/menu unchanged; existing preview/approval method covers this. CE-136 checked, existing source/composition checklist sufficient; no new skill/agents/monitoring or duplicate opportunity.
+
+Saving: `01_Brand_System/Review/CE-S218-LOGOS-20261022-c9e4/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json under D-SAVE-130-3f82. Neutral original review/checks/handover/current shared additions only. Logo binaries, all website/runtime/assets/fonts/artwork, previews/screenshots, helpers/before/restore/full historical records and private/client/uncertain-rights/unrelated remainder stay local. Scoped save is not full backup; private recovery unresolved.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-218-c9e4_LOGO_PREVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-22-218-c9e4_LOGO_DECISION.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review one bounded logo arrangement and verify its application only if approved.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current centred header layout decision
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.35 REVIEW; context v2.32. CE-S217-HEADER-20261022-f6c2: bounded centred-header preview/checks COMPLETE; layout decision PENDING; application HELD. Asset CE-WEB-HEADER-217-f6c2 v1.0 Review. Current user request authorises review and separate exact comparisons only. No layout applied.
+
+One proposal: centre the approved two-line main heading, existing supporting paragraph and approved booking button as a group; reduce desktop/laptop hero top padding from 14 to 11 existing spacing units at widths 992 px and above. Exact words, heading semantics, typography, colours, navigation, artwork/crops, links and behaviour retained. Desktop/laptop heading, copy, button, artwork and later content rise 36.890625 px at 1366 or 38.890625 px at 1440. Phone/narrow/tablet vertical spacing and page heights unchanged; text/button centre horizontally. Recommendation: more balanced opening with less empty space above and to the right. Trade-off: loses some left-aligned character, more symmetrical.
+
+Exact separate preview `01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/COMPARISON.html`, BEFORE.html/AFTER.html and screenshots/. Five displayed comparisons: laptop 1366x768 and 1440x900, desktop 1440x1000, phone 390x844, narrow 320x900. Additional browser checks 768x1024 and 991/992 px. Original 71 and working 95 files unchanged. Eight sizes pass no observed overflow, broken images, font failures or page errors; all 244 body descendants retain checked core appearance styles, all page text and links identical. Keyboard booking reach/visible focus/leave, task ArrowDown/Home and mobile menu Enter/Escape pass. Laptop/desktop/phone/narrow and comparison renders inspected. Chrome emulation only; no physical-device/cross-browser/screen-reader/full accessibility/participant/conversion test.
+
+One next task: Brad reviews the exact centred arrangement and approves/rejects it. If explicitly approved, apply only the preview style changes to the copied homepage, remove preview-only base, verify exact result and save. Publication and wider design changes wait. S216 Create-heading wording remains separately unapproved and unapplied; S215 approved Discover and earlier hero words/button remain preserved. Neither pending proposal approves the other.
+
+Review/checks: `01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/RECOMMENDATION.md`, BACKGROUND_REVIEW.md and checks/. Existing user guide/menu already cover separate-preview approval and are unchanged. CE-136 reviewed; existing whole-opening/source-preservation checklist opportunity sufficient, no new material skill finding or build/agents/monitoring.
+
+Routine save scope/result: `01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json under D-SAVE-130-3f82. Neutral original review/checks/handover/current shared additions only. Website-derived preview HTML/screenshots, all runtime/fonts/artwork/assets, helpers/before/restore/full historical shared records and private/client/uncertain-rights/unrelated remainder remain local. Scoped saving is not full backup; private recovery unresolved.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-217-f6c2_HEADER_PREVIEW.md`. Full continuation `00_Governance/Sessions/Prompts/2026-10-22-217-f6c2_HEADER_DECISION.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review one exact opening layout and apply it only after explicit approval.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current Create proposal and requested laptop-header review
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.34 REVIEW; context v2.31. CE-S216-CREATECOPY-20261022-b7f4: next small Create-heading preview/checks and requested laptop-header continuation prompt COMPLETE; Create wording decision PENDING; application HELD. CE-WEB-CREATECOPY-216-b7f4 v1.0 Review. S215 approved Discover sentence remains applied and checked; its result save verified before this proposal began. No approval of Create wording or header implementation inferred.
+
+One proposal: replace only “Your business. In the brief.” with “Help AI understand your business.” in the copied homepage Create h2. Recommendation: make the purpose clear without requiring readers to know what brief means. Trade-off: heading no longer names the brief, which remains in the diagram; 320/768 px gain one line. No new product promise or capability. Other Create text, consent/connection limits and human-check language unchanged.
+
+Exact separate preview `01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/COMPARISON.html`, BEFORE.html/AFTER.html, screenshots/. Original 71 and working 95 files unchanged since S215. At 1440/390 px heading line counts remain 1/2 and nothing moves. At 320 px 2→3 lines, following content moves down 40.3125 px; at 768 px 1→2 lines, down 53.75 px. All 243 other elements retain core styles, own dimensions and x positions; only natural vertical flow and ancestor heights change. Outside-heading text identical. Booking/task hover and actual Tab-visible focus, task ArrowDown/Home pass. No observed overflow/broken images/font failures/page errors. Desktop/phone before/after and comparison visually inspected. Chrome emulation only; no physical-device/cross-browser/screen-reader/full accessibility/participant/conversion test.
+
+Current approval action: Brad reviews exact Create sentence and accepts/rejects it; application waits. If approved, apply only exact heading, check and save before another proposal. One next-session work task, specifically requested by Brad: inspect laptop opening whitespace and prepare a bounded centred main-heading/supporting-copy-underneath layout preview for separate approval. Do not apply either pending proposal through the other’s authority. Header layout unchanged this session. Supporting “H2 copy” is interpreted as existing hero supporting sentence, currently a paragraph; no semantic heading change authorised. Preserve approved hero words and booking button.
+
+Full next-session prompt `00_Governance/Sessions/Prompts/2026-10-22-216-b7f4_LAPTOP_HEADER_REVIEW.md`; copyable core `01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/COPYABLE_NEXT_SESSION.txt`. Start: Clarity Engine laptop homepage header review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt includes representative laptop widths 1366x768/1440x900 plus desktop/phone/narrow checks, existing navigation/artwork/fonts/colours/links/behaviour, no fabricated filler, exact preview and approval gate. Actual physical laptop dimensions remain unverified. The request is a specific layout-review exception, not site-wide redesign permission.
+
+Review sources/progress: RECOMMENDATION.md, BACKGROUND_REVIEW.md, REVIEW_PROGRESS.md, checks/ and S215 RESULT.md. Approved hero/Discover retained. Other homepage chapters and other pages still wait. Existing practical guide/menu unchanged. CE-136 existing source-preservation/checklist entry gains one observation: shortening text needs whole-opening visual judgement as well as geometry checks; no new skill/build/agents/monitoring.
+
+Save scope/result `01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json under D-SAVE-130-3f82: neutral proposal/checks/prompt/current shared additions and new CE-136 observation only. Website-derived HTML/screenshots and all website/runtime/fonts/artwork/assets, helpers/before/restore/full historical records, private/client/uncertain-rights/unrelated remainder stay local. Scoped saving is not full backup; private recovery unresolved.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-216-b7f4_CREATE_PREVIEW_HEADER_HANDOVER.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-22-216-b7f4_LAPTOP_HEADER_REVIEW.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Compare one bounded laptop header arrangement while preserving approved copy and the existing design.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current approved Discover result
+
+Updated 22 October 2026, Pacific/Auckland. Manifest v3.33 REVIEW; context v2.30. CE-S215-DISCOVERAPPLY-20261022-d8b3: exact approved Discover sentence APPLIED, checked and saved. CE-WEB-DISCOVERAPPLY-215-d8b3 v1.0 Review as evidence. D-DISCOVER-APPLY-215-d8b3 records Brad’s current explicit approval of the exact S214 wording. No approval of future changes inferred.
+
+Done: copied index.html now says “Then we agree on one useful task, what’s included and a quote.” Exact match to S214 AFTER.html without its preview-only base. Only this sentence changed; original 71 and other 94 working files unchanged. Approved hero, styles/fonts/artwork/links/behaviour and other text preserved. At 1440/390/320/768 px, paragraph stays 2/3/4/2 lines and nothing moves. All 243 other elements preserve styles/dimensions/positions. Booking hover/actual Tab reach/leave and task hover/actual Tab/ArrowDown/Home passed. No observed overflow, broken images, font failures or page errors. Desktop/phone persisted result visually inspected. Chrome emulation only; no physical device/cross-browser/screen-reader/full accessibility/participant test.
+
+One next task: after this result save completes, prepare one next small homepage copy improvement as an exact separate desktop/phone preview, then await Brad’s approval. Current request also asks for a next-session prompt to revisit laptop hero whitespace: preview the approved heading centred, with the existing supporting copy underneath. Write that prompt; do not change header layout now. Treat “H2 copy” as supporting copy for preview unless Brad identifies another block, without silently changing semantic heading levels. Next-session header proposal remains a separate approval gate.
+
+Result/background/checks: `01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/RESULT.md`, BACKGROUND_REVIEW.md and checks/. Existing practical guide/menu unchanged; established method sufficient. CE-136 reviewed; no new skill or agents needed.
+
+Saving scope/result: `01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/INCLUSION.json`, SAVE_RECEIPT.md, REMOTE_VERIFICATION.json under D-SAVE-130-3f82. Neutral result/checks/handover/current additions only; edited website/runtime/assets/fonts/artwork, screenshots/helpers/before/restore, full historical shared records and private/client/uncertain-rights/unrelated backlog remain local. Scoped save is not complete backup; private recovery unresolved.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-215-d8b3_DISCOVER_APPLIED.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-22-215-d8b3_COPY_AND_HEADER_CONTINUATION.md`. Copy: Clarity Engine homepage copy and laptop header review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Prepare a bounded homepage copy proposal and a separate laptop header review without changing approved content.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current Discover copy decision
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.32 REVIEW; context v2.29. CE-S214-DISCOVER-20261021-c4e8: separate exact preview/checks COMPLETE; wording decision PENDING; application HELD. CE-WEB-DISCOVER-214-c4e8 v1.0 Review. Current user instruction authorises review and separate previews only. Approved hero headline, paragraph and booking button retained.
+
+Proposal: replace only “Then agree one useful task, the scope and the quote.” with “Then we agree on one useful task, what’s included and a quote.” in the copied homepage Discover paragraph. Recommendation: complete the sentence and replace scope with familiar language. Trade-off: 10 words become 12; no new claim. First sentence about people/tools/protected information unchanged; agreement on task, included work and quote retained.
+
+Preview: `01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/COMPARISON.html`, exact BEFORE.html/AFTER.html and screenshots/. Original 71 and working-copy 95 files remain unchanged. Desktop 1440, phone 390, narrow 320 and tablet 768 px checked. Paragraph lines stay 2/3/4/2; zero vertical movement, all 243 other elements preserve text/styles/positions/dimensions. Booking hover/actual Tab reach/leave and task hover/actual Tab/ArrowDown/Home passed. No observed overflow, broken images, font failures or page errors. Desktop/phone before/after visually inspected. No physical-device, cross-browser, screen-reader, full accessibility, participant or conversion test.
+
+One next task: Brad reviews the separate comparison and approves or rejects this exact sentence. Approval would permit only its application to the copied index.html and focused verification/saving. All other changes, publication, install/refresh/settings/connections and master-standard adoption wait. No dependent edit self-authorised.
+
+Review progress: approved hero left alone; Discover introduction reviewed, one proposal pending. Existing task examples retained. Create/Check/Use/closing/footer read for orientation only, detailed review pending; other 20 HTML pages inventoried, not reviewed. Page map is guidance; actual approved source wins. No forced rewriting.
+
+Sources and detail: `01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/BACKGROUND_REVIEW.md`, RECOMMENDATION.md, REVIEW_PROGRESS.md and checks/. Existing practical guide/menu and CE-136 unchanged: this uses the established one-change preview method; no new skill recommendation or build. Required long combined reads initially truncated; relevant sources reread in focused sections. No required inaccessible source.
+
+Saving: D-SAVE-130-3f82 covers reviewed neutral recommendation/checks/handover/current additions only; INCLUSION.json, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json record scope/result. Website-derived HTML/screenshots, complete website/assets/fonts, helpers/before/restore, historical shared records and private/client/uncertain-rights/unrelated backlog remain local. Scoped saving is not complete backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-214-c4e8_DISCOVER_COPY_PREVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-214-c4e8_DISCOVER_COPY_DECISION.md`. Copy: Clarity Engine Discover copy decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review one sentence and apply only the exact wording if Brad approves it.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current paragraph result and site-copy continuation
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.31 REVIEW; context v2.28. CE-S213-INTROAPPLY-20261021-a9f2: approved opening paragraph, focused checks and requested site-continuation prompt COMPLETE. CE-WEB-INTROAPPLY-213-a9f2 v1.0 Review as evidence. D-INTRO-APPLY-213-a9f2 covers exact S212 paragraph application and natural reflow. Future site edits are not pre-approved; one preview/approval per change remains required.
+
+Done: copied homepage now says “We set up AI around your business and show your team how to use it.” Existing styles, other content, approved headline and yellow/transparent-border booking button unchanged. Exact match to S212 preview without preview base reference. Original 71 files unchanged; only copied index.html changed, other 94 unchanged. Result `01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/RESULT.md`, BACKGROUND_REVIEW.md and checks/.
+
+Checks: saved before versus persisted after at 1440/390/320/768 px; all 243 other elements retain styles/dimensions except expected natural upward y/ancestor-height changes. Outside-paragraph text identical, booking href/hover/actual Tab focus preserved; no observed overflow/broken images/font failures/page errors. Desktop/phone openings visually inspected. No physical-device/cross-browser/screen-reader/full accessibility/participant/booking/conversion claim.
+
+One next task: use saved continuation prompt to inspect remaining homepage and prepare one most useful small improvement as a separate exact before/after preview, then Brad reviews it. Work through other existing pages afterwards, one section/page and one change at a time. Keep accepted hero work, use local TypeUI and plain NZ English, preserve facts/privacy/consent/human checks and unavailable-feature messages, leave good copy alone. Application waits for exact approval. No further edit, redesign, install/settings/refresh, publication or master-standard adoption authorised. Other-site work not started.
+
+Changed: copied index.html; separate result/background/checks and copyable continuation; full prompt/checkpoint; current manifest/context/pointer/index/saving-status additions. Existing guide/menu/installed guidance and CE-136 unchanged. D-SAVE-130-3f82 covers reviewed neutral records/current additions only; exact scope/result `01_Brand_System/Review/CE-S213-INTROAPPLY-20261021-a9f2/INCLUSION.json`, SAVE_RECEIPT.md, REMOTE_VERIFICATION.json. Edited source/assets/screenshots/helper/before/restore evidence, full local history and private/uncertain-rights/unrelated remainder stay local. Scoped saving is not full backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-213-a9f2_PARAGRAPH_APPLIED_SITE_CONTINUATION.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-213-a9f2_SITE_COPY_REFINEMENT.md`. Copy: Clarity Engine site copy refinement: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review existing pages and prepare small copy refinements with focused visual and interaction checks.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only within approved paragraph and continuation scope
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current opening-paragraph preview decision
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.30 REVIEW; context v2.27. CE-S212-INTRO-20261021-f6a8: one TypeUI recommendation and separate opening-paragraph preview/checks COMPLETE; CE-WEB-INTRO-212-f6a8 v1.0 Review; exact wording decision PENDING; implementation HELD. D-INTRO-PREVIEW-212-f6a8 permits recommendation and separate preview only. Approved yellow/transparent-border button and shorter headline retained.
+
+Done: proposed “We set up AI around your business and show your team how to use it.” in existing hero paragraph style. Separate `01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/COMPARISON.html`, AFTER.html and screenshots/COMPARISON-1120.png. Twenty-six words become 15. Original 71 and copied 95 files unchanged. No CSS/guidance/font/artwork/other-page change, install/settings/refresh/redesign or publication. Recommendation/details: RECOMMENDATION.md, BACKGROUND_REVIEW.md and checks/.
+
+Checks: 1440/390/320/768 px; paragraph lines 2→1, 4→2, 5→2, 2→1. Other 243 body elements retain styles/dimensions, with only natural vertical flow from shorter paragraph. Outside-paragraph text identical, approved headline/button unchanged. Booking href/hover/actual Tab focus preserved; no observed overflow, broken images, font failures or page errors. Desktop/phone openings and comparison visually inspected; comparison rendered 1120/390 px. No physical-device/cross-browser/screen-reader/full accessibility/participant/booking/conversion claim.
+
+One next task: Brad reviews exact paragraph and approves/rejects it for copied homepage only. Recommendation: clearer first explanation of setup and teaching, following TypeUI’s focused opening/progressive-detail principles. Trade-off: knowledge/voice detail leaves opening but remains in Create section. This is judgement, not measured conversion evidence. Approval permits only this paragraph replacement, natural upward flow and focused checks/records. Nothing applied. All other edits/publication retain their gates.
+
+Changed: separate recommendation/preview/check records and matching handover; current manifest/context/pointer/index/saving-status additions. Guide/menu and CE-136 unchanged. D-SAVE-130-3f82 covers reviewed neutral records/current additions only; exact scope/result `01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/INCLUSION.json`, SAVE_RECEIPT.md, REMOTE_VERIFICATION.json. HTML previews/screenshots, website/assets/fonts/artwork, helpers/before/restore, full local history and private/uncertain-rights/unrelated remainder stay local. Scoped saving is not full backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-212-f6a8_OPENING_PARAGRAPH_PREVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-212-f6a8_OPENING_PARAGRAPH_DECISION.md`. Copy: Clarity Engine opening paragraph decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review one paragraph choice and, only if approved, apply and check that small content change.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only for current paragraph-preview task
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current applied homepage headline
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.29 REVIEW; context v2.26. CE-S211-HEADLINEAPPLY-20261021-e3c7: approved shorter headline and focused checks COMPLETE. CE-WEB-HEADLINEAPPLY-211-e3c7 v1.0 Review as evidence. D-HEADLINE-APPLY-211-e3c7 records Brad’s explicit approval to apply “AI set up for your business.” to the copied homepage, preserving styles/other content and allowing natural upward flow. No decision needed to retain the completed correction.
+
+Done: only hero h1 inner contents replaced, matching S210 approved preview exactly without its preview base reference. Current yellow/transparent-border button retained. Original 71 files unchanged; only copied index.html changed, other 94 files unchanged, no additions/deletions. No CSS/guidance/script/font/artwork/other-page change. Result `01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/RESULT.md`; detailed evidence BACKGROUND_REVIEW.md and checks/.
+
+Checks: saved before versus persisted after at 1440/390/320/768 px. Headline lines 3→2, 7→2, 7→3, 4→2. All 240 other elements retain core styles/dimensions; only natural upward flow and ancestor heights change. Outside-headline text identical; booking words/link/dimensions/fill/border/hover/actual Tab focus unchanged. No observed overflow, broken images, font failures or page errors. Desktop/phone openings visually inspected. No physical-device/cross-browser/screen-reader/full accessibility/participant/booking/conversion claim.
+
+One next task: Brad reviews the finished copied homepage and names one further small change if wanted. No implementation blocker or approval remains for this headline. No further edit authorised. Original/other pages, redesign, installation/settings/refresh, publication and master-standard gates remain separate.
+
+Changed: copied index.html; separate result/background/checks and matching handover; current manifest/context/pointer/index/saving-status additions. Existing guide/menu, installed guidance and CE-136 unchanged. D-SAVE-130-3f82 covers reviewed neutral records/current additions only; exact scope/result `01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Edited source, all website/assets/screenshots/helper/before/restore evidence, full local history and private/uncertain-rights/unrelated remainder stay local. Scoped saving is not full backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-211-e3c7_HEADLINE_APPLIED.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-211-e3c7_NEXT_HOMEPAGE_REVIEW.md`. Copy: Clarity Engine homepage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the finished homepage and scope one further small change if requested.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only within the approved headline scope
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current shorter-headline preview decision
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.28 REVIEW; context v2.25. CE-S210-HEADLINE-20261021-d5f1: separate shorter-headline preview and checks COMPLETE; CE-WEB-HEADLINE-210-d5f1 v1.0 Review; exact wording approval PENDING; implementation HELD. D-HEADLINE-PREVIEW-210-d5f1 permits separate preview/checks only. S207 yellow and S209 transparent border remain approved and unchanged.
+
+Done: proposed “AI set up for your business.” in the existing h1 style and white/yellow treatment. Separate `01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/COMPARISON.html`, AFTER.html and screenshots/COMPARISON-1120.png. 19 words become 6. Original 71 and working-copy 95 files unchanged. No CSS, font, artwork, other page, guidance, installation/settings/refresh/redesign or publication change. Recommendation and limits: RECOMMENDATION.md, BACKGROUND_REVIEW.md and checks/.
+
+Checks: desktop 1440, phone 390, narrow 320, tablet 768 px. Lines change 3→2, 7→2, 7→3, 4→2. Only headline height and natural following vertical flow change; all 240 other elements retain core styles, dimensions and expected positions. Outside-h1 text identical. Booking link/dimensions/fill/hover/actual Tab focus preserved; no observed overflow, broken images, font failures or page errors. Actual desktop/phone/narrow opening and combined comparison visually inspected; comparison rendered at 1120/390 px. No physical-device/cross-browser/screen-reader/full accessibility/participant/booking/conversion claim.
+
+One next task: Brad reviews the exact comparison and approves or rejects this wording for the copied homepage only. Recommendation: shorter version makes one clear offer, particularly on phones. Trade-off: teaching/team-use emphasis leaves the headline but practical teaching remains in the introduction. Approval would permit only this text replacement, natural reflow and focused checks/records. Nothing applied. Other edits/publication remain held. Local TypeUI 1.2 leading is retained over generic tighter-heading advice.
+
+Changed: separate proposal/preview/check/recommendation records and matching handover; current manifest/context/pointer/index/saving-status additions. Existing guide/menu and CE-136 unchanged. D-SAVE-130-3f82 covers reviewed neutral records/current additions only; exact scope/result `01_Brand_System/Review/CE-S210-HEADLINE-20261021-d5f1/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. HTML previews/screenshots, website/assets/fonts/artwork, helper/before/restore evidence, full local history and private/uncertain-rights/unrelated remainder stay local. Scoped saving is not full backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-210-d5f1_HEADLINE_PREVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-210-d5f1_HEADLINE_DECISION.md`. Copy: Clarity Engine headline decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review one headline choice and, only if approved, apply and check that small content change.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only for the current headline-preview task
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current applied homepage border
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.27 REVIEW; context v2.24. CE-S209-BORDERAPPLY-20261021-b8d4: approved border correction and focused checks COMPLETE. CE-WEB-BORDERAPPLY-209-b8d4 v1.0 Review as evidence. D-BORDER-APPLY-209-b8d4 records Brad’s explicit current approval to apply the S208 transparent border to this copied-homepage button only. No approval needed to retain the completed correction.
+
+Done: one scoped border-colour rule added to copied index.html. Existing 1 px border space retained; words, size, position, normal/hover fill, destination and visible keyboard focus unchanged. Original 71 files unchanged; only index.html changed among 95 copied files, other 94 unchanged, no additions/deletions. No shared CSS, guidance, script, artwork, font or other page edit. Exact result `01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/RESULT.md`; detail BACKGROUND_REVIEW.md and checks/.
+
+Checks: saved before versus persisted after at 1440/390/320 px in existing Chrome with default security. All element geometry/core styles match; actual Tab reaches/leaves button; 3 px yellow focus outline and 5 px offset preserved. Full-page pixel differences confined to button at all three widths. No observed overflow, broken images, font failures or page errors. Desktop/phone opening, hover and focus visually inspected. No physical-device/cross-browser/screen-reader/full accessibility/participant/booking transaction or conversion claim.
+
+One next task: Brad reviews the finished copied homepage and names one further small change if wanted. No open implementation blocker for this correction. Shorter phone headline remains a separate recommendation only; no permission to edit it. Original, other pages, redesign, refresh/install/settings, publication and master adoption keep their gates.
+
+Changed: copied index.html; separate result/background/checks and matching checkpoint/prompt; current manifest/context/pointer/index/saving-status additions. Existing guide/menu and CE-136 unchanged. D-SAVE-130-3f82 covers reviewed neutral records/current additions only; exact scope/result `01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Edited homepage/source/assets/screenshots/helper/before/restore evidence, full local history and private/uncertain-rights/unrelated remainder stay local. Scoped saving is not full backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-209-b8d4_BUTTON_BORDER_APPLIED.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-209-b8d4_NEXT_HOMEPAGE_REVIEW.md`. Copy: Clarity Engine homepage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the finished homepage and scope one further small change if requested.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only within the approved border scope
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current button border preview decision
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.26 REVIEW; context v2.23. CE-S208-BORDER-20261021-c6a2: separate transparent-border preview and checks COMPLETE; CE-WEB-BORDER-208-c6a2 v1.0 Review; application PENDING Brad’s approval. D-BORDER-PREVIEW-208-c6a2 permits preview and checks only. S207 yellow button remains approved and unchanged.
+
+Done: separate `01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/COMPARISON.html` and AFTER.html show only transparent border colour with the same 1 px border space. Recommendation and detailed limits: RECOMMENDATION.md, BACKGROUND_REVIEW.md and checks/. Existing grey edge comes from home.css line 120 overriding the shared transparent primary-button border. Original 71 and working-copy 95 files untouched. No TypeUI guidance edit, redraw, refresh, installation, settings or publication.
+
+Checks: 1440/390/320 px Chrome; unchanged text/link/geometry/fill/hover/font/padding/radius; unchanged all-element geometry/core computed styles; actual Tab reach/leave and visible 3 px yellow focus outline, 5 px offset. No observed overflow/broken images/font failures/page errors. Comparison rendered at 820/390 px; desktop/phone opening and comparison layouts visually inspected. Full-page screenshot equality is not established for phone/narrow rasterisation; raw differences retained. No physical-device/cross-browser/screen-reader/participant/full accessibility/booking transaction claim.
+
+One next task: Brad reviews the comparison and approves or rejects this border correction for the copied homepage only. Approval would permit only that correction, focused checks and relevant local guidance/records. All other edits/publication remain held. Separate next suggestion: preview a shorter phone headline to reduce seven lines and clarify hierarchy; no implementation permission inferred.
+
+Changed: separate preview/check/recommendation records and matching handover; current manifest/context/pointer/index/saving-status additions. Existing guide and CE-136 unchanged; routine existing method sufficient. Eligible neutral text/check/current deltas saved under D-SAVE-130-3f82; exact scope/result `01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. HTML previews, screenshots, website/assets, helpers, full local history and private/uncertain-rights/unrelated backlog remain local. Scoped saving is not full backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-208-c6a2_BUTTON_BORDER_PREVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-208-c6a2_BUTTON_BORDER_DECISION.md`. Copy: Clarity Engine button border decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review one border decision and, only if approved, apply and check that small correction.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only for the current border-preview task
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current copied-homepage yellow button
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.25 REVIEW; context v2.22. Task CE-S207-HOMEPAGE-20261021-f2b9: approved local button change and preservation checks COMPLETE. CE-WEB-HOME-207-f2b9 v1.0 Review. D-HOME-APPLY-207-f2b9 records Brad's explicit approval of the S206 yellow-button preview for the copied homepage only. No implementation blocker remains for this change; publication and wider changes remain held.
+
+Done: removed only the hero booking anchor's outline class in the copied index.html. Existing yellow primary style now applies. Same words, dimensions, position, booking href/target/rel; no CSS or other runtime file changed. Three local TypeUI guidance files now describe the approved variant. Original 71 files unchanged; 91 of 95 copied files unchanged, with one runtime and three guidance changes, no added/deleted website files. S206 proposal preserved.
+
+Checks: before versus persisted after runtime DOM differs only by the class; complete-page images at 1440/390/320 CSS pixels have zero changed pixels outside the button. Same body text/document height/button geometry/font/padding/radius/destination. No overflow, broken images or browser page errors observed. Normal/hover contrast 12.2198:1/9.9448:1; visible keyboard focus. Desktop and phone opening renders visually inspected. No physical-device/cross-browser, full accessibility, booking transaction or conversion/participant claim. Result and evidence: `01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/RESULT.md`, BACKGROUND_REVIEW.md and checks/.
+
+One next task: Brad reviews the finished copied homepage and names one further small change if wanted. No decision is needed to keep the authorised button change. Any new element/page change needs its own request; original, Minimal, TypeUI refresh/cloud edits, settings/installations, redesign, publication and master-brand adoption retain their gates.
+
+Changed: copied index.html; local TypeUI SKILL.md, components/button.md and components/layout.md; existing practical guide; separate result/background/check records and matching handover/current shared deltas. Existing USER_GUIDE contents entry retained. No new workflow/skill/agents/schedule. D-SAVE-130-3f82 covers reviewed neutral text/checks/guidance/current deltas only. Website source including changed index.html, all images/fonts/artwork, raw/before/helper/restore evidence, full historical shared records and unrelated/private/uncertain-rights work remain local. Exact save scope/result: `01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Scoped saving is not complete backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-207-f2b9_HOMEPAGE_YELLOW_BUTTON.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-207-f2b9_NEXT_WEBSITE_REVIEW.md`. Copy: Clarity Engine next website review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the completed button change and scope one further small website change if requested.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only within the approved homepage button scope
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current homepage button preview decision
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.24 REVIEW; context v2.21. Task CE-S206-HOMEPAGE-20261021-d4e7: one recommendation and separate preview COMPLETE; CE-WEB-HOME-206-d4e7 v1.0 Review; Brad's button choice PENDING; website implementation HELD. D-HOME-PROPOSAL-206-d4e7 records current recommendation/preview authority only. The user explicitly asked to see the suggestion before any website edit. Earlier S205 setup remains complete; earlier master-brand choices remain separate.
+
+Done: proposed existing yellow primary style for the hero's Book a 15-minute intro link, preserving its words, size, position, shape, destination and all other homepage elements. Separate `01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/HOMEPAGE_SUGGESTION.html`, RECOMMENDATION.md and screenshots/COMPARISON.png. Uses installed TypeUI button/typography/layout rules and primary-action principles, with the site's own CSS. No website or installed-guidance file changed; original 71 and working-copy 95 files exactly preserved. No TypeUI online calls/package refresh, Minimal/settings/install/framework change or publication.
+
+Checks: temporary DOM differs only by removing the hero anchor's outline class; bounds/text/link behaviour unchanged. Desktop and mobile final pixel differences confined to the button; 320 px also fits; normal/hover text contrast 12.2197:1/9.9448:1; visible existing keyboard focus; no page overflow/errors. Separate review HTML inspected at wide/narrow sizes. No attention/conversion trial, full accessibility, cross-browser/device or actual implementation claim. Evidence/limits in `01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/BACKGROUND_REVIEW.md` and checks/.
+
+One next task: Brad reviews the exact comparison and chooses yellow or current outline. Recommendation: yellow should make the next step easier to spot while reusing the existing palette; trade-off: a stronger accent than the quiet outline. Direct question: Would you like the yellow version applied to the copied homepage only? Approval would permit only that single button variant change, checks and relevant local guidance updates. No approval inferred from preview creation. Original, Minimal, other content/pages, TypeUI refresh/cloud edits, settings, redesign, publication and master-brand adoption retain their gates.
+
+Changed: separate proposal/preview/check records; a brief preview-before-edit instruction in `11_Training_and_Adoption/User_Guide/website-typeui.md` (existing contents entry retained); current manifest/context/pointer/index/saving status and matching handover. No new guide page, generic skill, agents or schedule. Existing source/copy/entry-metadata checks were reused; no new workflow opportunity requiring a build. D-SAVE-130-3f82 covers reviewed original neutral text/checks/shared current deltas; screenshots/fonts/artwork/source/runtime/full local history remain excluded. Exact scope/result `01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Scoped saving is not full backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-206-d4e7_HOMEPAGE_BUTTON_PROPOSAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-206-d4e7_HOMEPAGE_BUTTON_DECISION.md`. Copy: Clarity Engine homepage button decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the preview choice and, only if approved, apply one button change while preserving the v8.1 baseline.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only where the homepage preview-first request applies
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current copied-website TypeUI setup
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.23 REVIEW; context v2.20. Task CE-S205-TYPEUISETUP-20261021-c8d1: local TypeUI setup and v8.1 preservation checks COMPLETE. Asset CE-WEB-TYPEUISETUP-205-c8d1 v1.0 Review. D-TYPEUISETUP-205-c8d1 records Brad's explicit local setup authority for the copied website only; original, Minimal and publication excluded. Earlier S203 master-brand questions and scoped approvals remain unchanged. Brad reported importing the ZIP as Clarity Engine Imported; this does not authorise assistant uploads or master adoption.
+
+Done: 24 instruction/metadata additions inside `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/`: one local TypeUI design skill, one official fundamentals skill with MIT notice, scoped AGENTS.md and TYPEUI_SETUP.md. No original/copy website runtime file changed. No global/.claude installation, new framework, account/settings change, Minimal change or publication. TypeUI had injected generic colour/font/grid/radius metadata into its entry file; local guidance now matches v8.1 and records preservation scope. The online package and original ZIP remain unchanged; refresh must compare these local corrections.
+
+Checks: all 71 existing website files still exactly match the original; 12 delivered supporting Markdown files match the ZIP before the local status-note correction; TypeUI entry-file differences reviewed; all modules/paths checked. All 21 routes at desktop/mobile have no observed overflow, broken images or page errors. Eight original/copy screenshot pairs across homepage/services/pricing/resource at both sizes match exactly; 15 selected interaction/fallback assertions pass. No fresh-chat automatic skill activation, generation, complete accessibility, participant/cross-browser/physical-device/PDF or release audit claimed. Detailed sources, conflict handling and checks: `01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md`, AUTHORITY_AND_SOURCES.md and checks/.
+
+One next task: Brad names one small website change and the page. Assistant makes only that requested change in the copied website and checks the affected page. Recommendation: start small so the result is easy to compare; larger redesigns need separate scope. No further setup decision needed. Uploads, local package refresh, global installation, settings changes, publication, wider redesign and master-standard adoption retain their gates.
+
+Practical guide: `11_Training_and_Adoption/User_Guide/website-typeui.md`; open the working homepage and describe one change. Guidance is available on a new turn when the copied folder is opened as the project; it was read directly here. TypeUI stores design rules, while local files supply the actual website. Avoid generation/variation/cleanup workflows for setup-only tasks. All source classes, fonts, artwork, supporting pages, downloads and interactions remain.
+
+Changed: 24 copied-project guidance files; new setup authority/background/check records; guide and contents entry; current manifest/context/pointer/index/register/saving status; matching checkpoint/prompt. D-SAVE-130-3f82 applies only to reviewed guidance and neutral records, including MIT text with notice, not the full website/assets/raw history. Exact scope/result: `01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Private recovery for local-only materials remains unresolved; scoped saving is not full backup.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-205-c8d1_TYPEUI_SETUP.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-205-c8d1_FIRST_WEBSITE_CHANGE.md`. Copy: Clarity Engine first website change: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Make one requested website change while preserving the checked v8.1 design and local TypeUI corrections.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records, superseded only within the copied-website setup scope
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current v8.1 website continuation review
+
+Updated 21 October 2026, Pacific/Auckland. Manifest v3.22 REVIEW; context v2.19. Task CE-S204-TYPEUI-20261021-b6f2: local copy, documentation and package preparation COMPLETE; asset CE-WEB-TYPEUI-204-b6f2 v1.0 Review; Brad's continuation review PENDING. D-CONTINUE-204-b6f2 records Brad's current direct task: preserve v8.1 in a separate copy and prepare/check TypeUI instructions. This changes the active task only; pending S203 brand choices and earlier scoped approvals remain unresolved within their original gates.
+
+Done: complete unchanged 71-file copy at `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/`; separate 13-file Markdown package at `01_Brand_System/TypeUI_v8_1_Design_Package_Review/` and `01_Brand_System/Clarity_Engine_v8_1_TypeUI_Import_Review.zip`; beginner guide `11_Training_and_Adoption/User_Guide/website-typeui.md`. Original `Website_Mockup_v8` unchanged. No Minimal changes, website edits, tool installs, settings changes, framework additions, agents, TypeUI upload or publication.
+
+Checks: exact initial/final source-copy fingerprints; all 21 HTML routes at desktop/mobile; ten representative page comparisons at both sizes; focal 320 px and breakpoint checks; local references, fonts/images, selected interactions, no-JavaScript examples and ZIP/link readback. Eighteen screenshot pairs byte-identical; two have tiny raster differences recorded openly. No sideways page scrolling, broken images or page errors observed. Detailed checks, accessibility concerns, rights, official sources and limits in `01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md` and checks/. No TypeUI live import, comprehensive accessibility, participant, cross-browser or PDF visual audit claimed.
+
+One next task: Brad reviews the working homepage/services and short guide for missing assets/pages, unfamiliar appearance or unclear steps. Recommendation: retain this as the continuation starting point because its complete local implementation preserves the actual artwork and behaviour; trade-off: the Markdown ZIP needs that separate local website. Direct review question: Does the copy preserve the v8.1 website you want to continue, and are the import steps clear? Review does not authorise an upload, installation, publication, redesign or master brand standard. Official TypeUI pages conflict about automatic version-1 publication; check the live effect and obtain separate authority before any upload.
+
+Changed files: new working-copy tree, separate package/ZIP, local evidence/background/checks, practical guide and contents entry; current manifest/context/pointer/index/register/saving status; matching checkpoint/prompt. New text/Markdown ZIP and neutral current shared changes are eligible under D-SAVE-130-3f82. Complete website, binaries, screenshots, raw/before/runtime evidence, full historical shared records and unrelated backlog remain local. Exact scope/result: `01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/INCLUSION.json`, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Scoped saving is not complete backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-204-b6f2_WEBSITE_TYPEUI.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-21-204-b6f2_WEBSITE_CONTINUATION_REVIEW.md`. Copy: Clarity Engine v8.1 continuation review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review design fidelity and the TypeUI import/publication boundary before any external use.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved prior records, superseded only for the active continuation task
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current Clarity Engine brand choices
+
+Updated 17 October 2026, Pacific/Auckland. Manifest v3.21 REVIEW; context v2.18. Task CE-S203-BRAND-20261017-a7c4: brand-choice preparation COMPLETE; Brad's answers, direction choice and element-list agreement PENDING. Asset CE-BRAND-203-a7c4 v1.0 Review.
+
+Done: Brad approved the S202 revised sequence and document set and authorised this bounded brand session. D-BRANDSTART-203-a7c4 records exact scope/evidence in `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md`. S202 originals preserved; earlier scoped approvals retained. Safe setup, everyday learning and useful assistance remain the service direction. S201 rejected palette/recommendations remain historical.
+
+Review `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BRAND_SESSION_REVIEW_v1.0.md`: proposed purpose/audience, focused preferences, three described visual directions and a complete proposed specimen element list. Recommendation A, calm and clear: warm white, navy and muted blue; B warm and grounded: ivory/charcoal/clay; C crisp and assured: white/near-black/teal. These are proposals, not chosen palettes. Confirm earlier Auckland 1–30 staff audience, wider reach and reading needs. Existing Satoshi/Instrument Sans website choice preserved; document extension proposed only. Logo retain/review unanswered; no asset copied.
+
+One next task: Brad answers the brand questions and selects/corrects one direction and the element list. Decision needed: purpose/audience/preferences, direction and inventory agreement. Wait for Brad's choice before producing specimens. Agreement permits only one bounded connected document sample and corresponding separate website example. Exact versioned brand guide acceptance, website application, full production, skills, client changes, connections, scheduling, sending and publication retain separate gates.
+
+Checks: source/approval reconciliation, primary user-needs/accessibility guidance, full textual readback, inventory/request coverage, links/routes/versions and original preservation. No specimens or new rendered design; no visual QA, participant trial, account check or accessibility conformance claimed. No operating-guide change. No agents, skill or schedule created.
+
+Changed: new brand choices/approval/background/checks/save records and matching handovers; current AGENTS direction, manifest/context/pointer/index, CE-136-05 and saving status. Routine save D-SAVE-130-3f82: exact reviewed scope/result in `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Full historical records and protected evidence/private/client/third-party/logo/font/runtime/uncertain-rights/unrelated work remain local. Scoped saving is not complete backup; separate private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-203-a7c4_BRAND_CHOICES.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-203-a7c4_BRAND_DIRECTION_CHOICE.md`. Copy: Clarity Engine brand direction choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile your brand choices and preserve existing decisions before defining the sample scope.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved prior records, superseded where the current brand approval applies
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current revised Stage One plan review
+
+Updated 17 October 2026, Pacific/Auckland. Manifest v3.20 REVIEW; context v2.17. Task CE-S202-REVISION-20261017-d9e3: planning COMPLETE; revised plan/document-set/first bounded brand-step decision PENDING. Asset CE-STAGEONE-202-d9e3 v1.0 Review. D-REVISION-202-d9e3 records Brad's firm rejection/corrections and planning authority, not recommendation acceptance. D-COMMUNICATION-200-f2a6 and earlier bounded approvals remain active.
+
+Done: fresh research-informed plan, separate service-building and client sequences, writing-task/sample/voice prerequisites, morning-briefing discovery questions, dedicated brand session, revised connected document set and distinct future skill candidates. S201's plan/set/customer-reply-first recommendation/palette are rejected as the current proposal and preserved unchanged. Initial paid setup and education, monthly support across at least six months, separately scoped/priced deeper projects retained. No prices, fixed dates or guaranteed benefits invented.
+
+Goals and priorities: stabilise the client's AI environment, teach everyday use and demonstrate useful assistance. Preserve the existing discovery form and reuse permitted answers. Establish Clarity Engine brand guide and teaching requirements, then common writing tasks and accepted client voice before choosing a polished writing lesson. Define briefing usefulness before its format. Full production, unrelated reports, client implementation and advanced integrations wait.
+
+Review: `00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/STAGE_ONE_PLAN_REVIEW.html` (readable presentation) and matching STAGE_ONE_PLAN_REVIEW.md. Detailed research, source mapping, permissions, dependencies, storage and checks: BACKGROUND_REVIEW.md and CHECKS.json in that folder. Proposed set: existing discovery; client Stage One plan with distinct permission; separate roadmap; practical client voice guide; learning/resources with conditional staff variation and task-specific briefing requirements; actual setup/handover; monthly support note. Complex-project agreement conditional.
+
+One next task: Brad reviews the revised sequence, document connections and realistic responsibilities. Decision: approve or correct this plan/set and next bounded brand discovery, agreed element inventory and a few visual directions. Approval permits only that first development step. Agree selected direction/inventory before specimen production; exact brand guide acceptance is separate. No full production, skills, client account/settings/access changes, connections, scheduling, sending or publication inferred.
+
+Checks: primary sources opened; form model questions checked without client answers; source/request/dependency mapping, saved readback, local links, route/version consistency, plan rendering and preservation checked. No learner/client trial, accepted brand/voice/lesson, full accessibility audit or account feature test. Visual details/results in CHECKS.json. Initial broad reads truncated, operative rules/routes reread selectively. No operating-guide change. No agents, skills or schedules created.
+
+Changed: new plan/presentation/background/checks/inclusion/preflight/save records; current shared instructions/routes/manifest/context/pointer/index/register/saving status; unique matching checkpoint/prompt. Routine save authority D-SAVE-130-3f82; exact scope/results in `00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Full historical shared records and private/raw/client/third-party/logo/font/runtime/uncertain-rights/unrelated work remain local. Scoped saving is not complete backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-202-d9e3_STAGE_ONE_REVISION.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-202-d9e3_STAGE_ONE_REVISION_REVIEW.md`. Copy: Clarity Engine revised Stage One plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the plan decision and develop bounded brand directions while preserving rights and separate acceptance gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved S201 and earlier records, superseded by the current correction where they conflict
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current Stage One plan review
+
+Updated 17 October 2026, Pacific/Auckland. Manifest v3.19 REVIEW; context v2.16. Task CE-S201-STAGEONE-20261017-c8a1: planning COMPLETE; plan/document-set/first-component decision PENDING. Asset CE-STAGEONE-201-c8a1 v1.0 Review. D-STAGEONE-201-c8a1 records Brad's firm purpose, priorities and planning authority, not acceptance of recommendations. D-COMMUNICATION-200-f2a6 and earlier bounded approvals remain active.
+
+Done: new research-informed Stage One plan, existing-form mapping, training coverage/quality sequence, reuse assessment, revised connected document set and skill opportunity recorded. Stage One means safe setup, everyday learning and useful assistance; initial paid setup, monthly support over at least six months and separately agreed complex projects. No invented price/date/benefit. S200's three-document decision is superseded as the next action; its proposal preserved historically. Unrelated reports, advanced integration and full production paused.
+
+Reading plan: `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/STAGE_ONE_PLAN_REVIEW.md`. Research, exact form mapping, reference-search limits, prerequisites, completion checks, reuse/storage and authority: `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/BACKGROUND_REVIEW.md`. Proposed set: Stage One setup/learning plan with concise findings and explicit permission; longer-term roadmap; actual setup/handover record; beginner guide/resources and conditional staff guide; monthly support note. Separate complex assessment/agreement only where needed. Preserve discovery; ask only missing permitted facts.
+
+One next task: Brad reviews the plan's order, complete document set and realistic responsibilities. Decision: approve or correct the plan and set, with first development limited to teaching requirements and one short customer-reply lesson. If approved, prepare that bounded specimen using the form foundation; check and review it before standard approval. No full suite, skill build, account changes, connections, scheduling, sending, client implementation or publication authorised by plan preparation or template review.
+
+Checks: primary CDC/IES/W3C guidance and official OpenAI project/personalisation/memory sources opened; current form fields/managed structures and design sources inspected; request coverage, saved readback, links and matching handovers checked. Original supplied Claude cheatsheet identity NOT CONFIRMED; local Clarity Engine versions found. No participant, rendered learning material, full accessibility, account-feature or implementation acceptance claimed. Initial broad reads truncated; operative sections reread. No operating-guide change; no new guide page. CE-136-02 training candidate refined with 03 support; no skill/agents/schedule built.
+
+Changed: new plan/background/checks/inclusion/save records and unique checkpoint/prompt; current manifest/context/pointer/index, AGENTS.md Stage One direction, CE-136 and saving status. Original form, source, reports, client records and independent work preserved. Routine save scope/result: `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Full historical shared records and protected/private/client/third-party/logo/font/runtime/uncertain-rights/unrelated material remain local. Scoped saving is not complete backup; private recovery unresolved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-201-c8a1_STAGE_ONE_PLAN.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-201-c8a1_STAGE_ONE_PLAN_REVIEW.md`. Copy: Clarity Engine Stage One plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the plan decision and define one teaching specimen while preserving separate approval gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records superseded where the Stage One direction says so
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current delivery scope decision
+
+Updated 17 October 2026, Pacific/Auckland. Manifest v3.18 REVIEW; context v2.15. CE-S200-DELIVERYRESET-20261017-f2a6: scope planning COMPLETE; document-set decision PENDING. CE-DELIVERYSET-200-f2a6 v1.0 Review.
+
+Done: report rebuilding and document production paused; three/four-page constraint removed from the current recommendation. Existing source/authoring approvals preserved; previous page-plan next action superseded. Standing communication rule recorded in AGENTS.md under D-COMMUNICATION-200-f2a6. D-DELIVERYRESET-200-f2a6 records this reset, not approval of the proposed set.
+
+Proposal: three core client documents: Business discovery report; Implementation proposal and agreement; Setup and handover guide. Reuse the existing discovery form and internal delivery records; a separate staff task guide only when needed. Findings, recommendations, authorised work and completed results remain distinct. Page count follows necessary content.
+
+One next task: Brad accepts or corrects the document set in `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md`. Decision question: Do you agree to these three core documents, with a separate staff guide only where staff need different instructions? Wait before templates/full documents. After agreement: distinct content elements and one short-content specimen using the existing form's branding; state coverage/gaps; template approval remains separate from business and implementation approval.
+
+Checks: selective decision/source reconciliation, document connections, audience/permission/duplication review, beginner read-through, readback and matching paths. Initial broad startup outputs were truncated; operative sections reread selectively. No rendered/participant/product/implementation acceptance claimed. No operating change or practical user-guide update needed. Originals, independent work and wider gates preserved. CE-136-03 refinement records scope-before-specimen and decision-first communication; no skill build or agents.
+
+Changed: AGENTS.md; current headers in manifest/context/pointer; next-session index; CE-136; saving status; matching checkpoint/prompt and support checks/save records. Full historical shared files remain local. Routine saving D-SAVE-130-3f82: exact inclusion, verification, local-only exclusions and failures in `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Scoped saving is not complete backup.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-200-f2a6_DOCUMENT_SET_DECISION.md`. Copy: Clarity Engine document set decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Turn the agreed document set into one complete template specimen while keeping design review separate from implementation permission.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved previously saved records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current report structure and design review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.17 REVIEW; context v2.14. CE-S199-REPORTPLAN-20261016-e6c4: planning COMPLETE; CE-REPORTPLAN-199-e6c4 v1.0 Review. Brad rejects the existing report as usable: PDF/HTML differ, recognisable branding missing, no formal cover/introduction/scope. CE-PUMP-REPORT-199-b7f3 v1.0 stays Review; finished quality acceptance not received. D-REPORTPLAN-199-e6c4 records this request and feedback. D-PUMPAUTHOR-199-b7f3 preserves accepted pump source and report authoring authority; no repeat approval requested.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/PAGE_PLAN_REVIEW.md`, BACKGROUND.md and source/check records. Recommend FOUR reader pages including the cover: portrait cover; portrait introduction/scope/context/enquiry; landscape seven-stage workflow; landscape completed check/note/reply. Complete indexed support follows. This is a one-page increase proposed for review, not an approved exception to the old three-page limit. Actual support pagination waits for rebuild. All source content, 11 pt minimum, honest unknowns and human checks retained in the plan.
+
+Form foundation verified from current index/styles/app/logo and desktop/390 px rendered opening with an empty synthetic browser session only. Original logo/proportions, warm paper/charcoal/lime/lilac, heading hierarchy and thin rules reused; existing permitted Arial fallback proposed consistently across formats. Current report reader pages/HTML opening inspected; print colour changes and mobile diagram hiding identified. Three online reference openings and supplied ebook opening checked as benchmarks only. Logo/image-bearing material and third-party references remain local under existing unresolved redistribution limits. No report or app/exporter/schema/source/connection/settings/trial/client/publication/master changes.
+
+One next task: Brad reviews the revised page count and design approach in PAGE_PLAN_REVIEW.md. Rebuilding waits for this structure decision. Finished quality acceptance stays separate. Preserve independent introductory rehearsal, bounded M6 and all wider gates. No practical-use change/user-guide update required.
+
+Checks: plan covers exact enquiry, fault, two missing details, quote request, all seven stages, handovers, booking/receipt, agreements, testing/collection conditions, complete note/reply and fallback. Source fingerprints, saved readback, local links and handover consistency checked in CHECKS.json. This is no replacement render/fit proof or full previous-report retest; reader usefulness, physical print, full accessibility, participant/AI results remain unverified. Initial broad reads were truncated; operative sources reread selectively.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-e6c4_REPORT_STRUCTURE_PLAN.md`. Matching full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-e6c4_REPORT_PLAN_REVIEW.md`. Copy: Clarity Engine report page plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving D-SAVE-130-3f82: reviewed new original text/checks/handovers and neutral current shared deltas only; owned lock, isolated worktree/index, named codex branch, private draft PR/no merge, content plus one receipt commit. Actual result in `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Historical/protected/logo/image/reference/font/private/client/runtime/recovery/uncertain-rights/unrelated/mixed exclusions stay local; scoped save is not complete backup.
+
+CE-OPP-136-03 gains a form-design reuse and corresponding-output check refinement; no skill build, agents or schedule.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the page-count decision and preserve the existing design and exact source before any rebuild.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
+Pump-repair report content save VERIFIED: 3e44f02a00e1402f34de937683840fb22b215ea4 at 2026-10-16T09:39:46.162792+00:00. All 31 explicit eligible paths restored/read back and matched full bytes/SHA-256/Git blobs; restored PDF sixteen pages. Private draft PR 76, no merge. Authoring/checks COMPLETE; asset Review; Brad quality review pending. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final receipt-record commit ends this sequence. Historical/protected/original/reference/font/private/client/runtime/recovery/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current pump-repair report quality review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.16 REVIEW; context v2.13. Task CE-S199-PUMPREPORT-20261016-b7f3: authoring and checks COMPLETE. Asset CE-PUMP-REPORT-199-b7f3 v1.0 Review. D-PUMPAUTHOR-199-b7f3 accepts the named pump-repair source and explicitly authorises this replacement report. Earlier source/authoring holds are historical; finished quality acceptance remains PENDING Brad’s review.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/Clarity-Engine-pump-repair-Review.pdf`, matching self-contained static HTML, editable Python/HTML/CSS/SVG/check sources and complete indexed in-file background. Exactly three reader pages (A4 portrait/landscape/landscape), sixteen PDF pages total. Exact request, reported fault, both missing details, quote request, seven stages, named roles, handovers, booking/receipt and human stop points retained. No real-client finding, completed repair, observed AI result or measured benefit claimed. Originals and unrelated work preserved.
+
+Checks: 47 source targets/157 text segments reconciled to both outputs; all sixteen PDF pages and diagram rendered and visually inspected; essential PDF text at least 11.047 pt; Arial permitted fallback embedded, no font binaries installed or copied. Forty-two HTML links/keyboard stops and thirty-seven PDF links resolve. Offline/no-JavaScript, print backgrounds off, greyscale, contrast and 320/390/700/768 px reflow pass. Native zoom UI, physical print, screen reader, other browsers/devices, owner comprehension, participant trials and AI capability remain unrun. See INSPECTION.md and machine check files. The supplied ebook was a broad quality reference only; no text/artwork/brand copied or redistributed.
+
+One next task: Brad’s clarity and quality review of the finished report. Review is the next action. All implementation, app/exporter/schema, connection/settings, real-client, sending, publication and master-adoption limits remain. Preserve independent introductory rehearsal, bounded M6 and all D13/D20/D05/D23/G0-G6/access/recovery/client/master/publication gates. No operating change or practical user-guide update required.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-b7f3_PUMP_REPORT_COMPLETE.md`. Matching full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-b7f3_PUMP_REPORT_QUALITY_REVIEW.md`. Copy: Pump-repair report quality review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving: D-SAVE-130-3f82; reviewed neutral new report, sources, checks, handovers and current shared deltas only. One exclusive owner lock/isolated worktree, one content plus one receipt commit, private draft PR/no merge. Actual result in `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json after verification. Historical navigation, original/reference/font binaries, protected local evidence/renders/restores, private/client/runtime/recovery/uncertain-rights/unrelated/mixed backlog remain local. This scoped save is not complete backup.
+
+CE-136-03 gains one evidence-backed table-reading-order check refinement. No skill build, agents, monitoring or schedule.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the finished report’s clarity, source accuracy and visual quality while preserving human approval boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
+Replacement scope content save VERIFIED: 25a367a41d162c2847896aebe36151fac7002a52 at 2026-10-16T09:07:35.721907+00:00. All 13 explicit eligible text/shared-delta files restored/read back and matched full bytes/SHA-256/Git blobs. Private draft PR 75, no merge. Review preparation COMPLETE; source/scope decision PENDING; replacement authoring authority NOT CONFIRMED. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final receipt-record commit ends this sequence. Historical/protected/original source/report/reference/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup.
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current replacement source and workflow review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.15 REVIEW; context v2.12. CE-S199-REPLACEMENTSCOPE-20261016-a4d7: review preparation COMPLETE; source/scope decision PENDING. Asset CE-REPLACEMENT-SCOPE-199-a4d7 v1.0 Review. D-REPLACEMENTREVIEW-199-a4d7 records the current instruction to resolve source/scope before authoring; no case acceptance or replacement production authority inferred.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_AND_SCOPE_REVIEW.md` and BACKGROUND.md, with source/check records. One separately versioned pump-repair case, seven stages and clear handovers, two missing booking details, quote request, worked note/reply and limited possible AI role. Reported fault retained in the note; agreed booking/physical receipt before inspection made explicit as proposed assumptions. Old generic tasks and 132 findings stay with their original source. No replacement report authored; originals unchanged.
+
+One next task: Brad accepts or corrects SOURCE_AND_SCOPE_REVIEW.md. Source/scope acceptance and replacement authoring authority are NOT CONFIRMED. Pending decision means review. If a later reply explicitly authorises both, record both without asking again. Existing D-AUTHOR-199-c6f2 remains valid only for its original source boundary. Preserve the independent introductory rehearsal, bounded M6 and all D13/D20/D05/D23/G0-G6/access/implementation/recovery/client/master/publication gates.
+
+Checks: complete named brief/background/authority/scope, canonical current routes, source fingerprints, new case/checklist/handover consistency and local links/readback. Assistant read-through only; owner comprehension, rendering, participant, AI capability and recovery checks unrun. CE-136-02/03 already covers this pattern; no duplicate opportunity, skill, agents or schedule. No operating change or practical user-guide update.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-a4d7_REPLACEMENT_SCOPE.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-a4d7_REPLACEMENT_SOURCE_DECISION.md`. Copy: Replacement source decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving: D-SAVE-130-3f82, new original neutral review/session records and neutral shared deltas only; exclusive owner lock, fresh checks, isolated index/worktree, one content and one receipt commit, private draft PR/no merge. Actual result `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json when verified. Historical/protected/original source/report/reference/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the source and workflow decision without inventing business facts or widening authoring authority.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
+## Read for current task
+
+Use Current Clarity Engine brand choices above and `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BRAND_SESSION_REVIEW_v1.0.md`, APPROVAL_RECORD.md, BACKGROUND_REVIEW.md and CHECKS.json. CE-S203-BRAND-20261017-a7c4 preparation COMPLETE; asset Review; choice/inventory agreement PENDING. D-BRANDSTART-203-a7c4 accepts the S202 sequence/document set and authorises discovery/directions only. One next task: Brad answers and chooses. Wait before specimens; exact guide approval and website application remain separate. Preserve prior bounded approvals.
+
+#### Preserved previous task route
+
+Use Current replacement source and workflow review above and `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_AND_SCOPE_REVIEW.md`, BACKGROUND.md and CHECKS.json. Review preparation complete; source/scope decision pending. One next task: Brad accepts or corrects the new case and workflow boundary. No replacement production authority inferred. D-AUTHOR-199-c6f2 remains within its original unchanged-source scope. Preserve independent rehearsal and all wider gates.
+
+Report content review content save VERIFIED: 4d15e940239915ba5fb01c3c891d36a0ae184fa5 at 2026-10-16T08:52:19.200273+00:00. All 15 explicit eligible text files restored/read back and matched full bytes/SHA-256/Git blobs. Private draft PR 74, no merge. Review COMPLETE; original report Review/business-content acceptance Fail; layout improved but not excellent; replacement source/scope proposed only. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final receipt-record commit ends this sequence. Historical/protected/source/report/reference/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup.
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current report content review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.14 REVIEW; context v2.11. CE-S199-CONTENTREVIEW-20261016-e8a1: review COMPLETE; CE-REPORTREVIEW-199-e8a1 v1.0 Review. Brad reviewed all three pages: layout significantly improved but not excellent; content rejected as unclear and not a recognisable workflow or useful report. D-FEEDBACK-199-e8a1 records this feedback/review only. CE-REPORT-199 v1.0 stays Review; business-content acceptance Fail. S196 technical completion and original evidence remain separate.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/REVIEW.md`, REPLACEMENT_BRIEF_REVIEW.md, BACKGROUND.md and source/check records. The approved unchanged neutral software test input carries generic route/check labels and missing job detail; the finished pages largely follow that specification but fail its business-reading purpose. An internal proposed pump-repair case demonstrates a request, checklist, missing-item result and reply for human review. No replacement report produced; no original changed.
+
+One next task: Brad reviews REPLACEMENT_BRIEF_REVIEW.md and records acceptance or corrections to the new source/workflow/background scope. Replacement production waits. Existing D-AUTHOR-199-c6f2 remains valid within its original boundary; no repeat authoring approval there. Preserve independent introductory rehearsal, bounded M6 and D13/D20/D05/D23/G0-G6/access/implementation/recovery/client/master/publication gates.
+
+Checks: first-three final PDF text/rasters, source provenance and input/PDF hashes, approved scope/authority, HTML opening and handover routes. Earlier assistant reading assessment superseded for business clarity. No all-page/browser/client/capability/recovery retest. No practical operating change/user-guide update. CE-136-02/03 gains a source-suitability/worked-output refinement; no skill/agents/schedule.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-e8a1_REPORT_CONTENT_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-e8a1_REALISTIC_REPORT_SCOPE.md`. Copy: Realistic business report scope: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Routine saving D-SAVE-130-3f82: reviewed new original text/neutral shared deltas only, exclusive owned lock/fresh comparisons/isolated index, private draft PR/no merge, one content and one receipt commit. Actual result `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Historical/protected/source/report/reference/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions stay local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the changed source contract and verify that the replacement example explains useful business work before further authoring.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
+Discovery report content save VERIFIED: 0ad3b7165de1330ad35887e7c65e149daf602288 at 2026-10-16T08:31:07.067595+00:00. All 28 explicit eligible files restored/read back and matched full bytes/SHA-256/Git blobs; restored PDF 54 pages. Private draft PR 73, no merge. Authoring COMPLETE; asset Review; Brad visual review pending. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. Receipt/proof form the second and final record commit; exact final result is verified separately. Historical/protected/reference/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current discovery report visual review
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.13 REVIEW; context v2.10. CE-S199-AUTHCHECK-20261016-c6f2: scope verification and approved authoring COMPLETE. CE-REPORT-199 v1.0 Review. D-AUTHOR-199-c6f2 records Brad’s explicit “Yes, approve that exact scope and begin authoring.” Earlier production hold is released only for the exact S199 visual scope; all wider gates retained.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/report-v1.0-Review/Clarity-Engine-discovery-Review.pdf`, matching static HTML, editable HTML/CSS/SVG/build sources and complete indexed in-file background. Three reader pages (portrait/landscape/landscape), 54 PDF pages total. 728 exact source/finding targets checked in both formats, including all 132 findings. Original sources unchanged. Essential PDF text at least 11 pt; every page rendered and inspected; diagram/links/pagination/narrow-screen/keyboard and print-background-off checks complete. Effective 200% reflow checked, native zoom control/physical print/screen reader/other-device/participant/capability tests unrun. Full results and compactness limits in INSPECTION.md; assets remain Review.
+
+One next task: Brad visually reviews pages 1-3, then the index/background as needed, and records acceptance or precise corrections. Review is the next action. No repeat authoring approval inside the accepted scope; no full-package production or client/publication authority inferred. S196 technical completion, S197 presentation Fail, bounded M6 adoption and D13/D20/D05/D23/G0-G6/access/recovery gates preserved. Independent introductory rehearsal authority and pending learner action remain unchanged below.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-c6f2_DISCOVERY_REPORT_PROOF.md`. Matching title-first full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-c6f2_REPORT_VISUAL_REVIEW.md`. Authority, source checks, inspection, eligibility and actual saving receipt/proof in `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check`. No operating change/user-guide page. CE-136-03 gains one existing-checker refinement; no agents/skill build/configuration/schedule.
+
+Routine saving D-SAVE-130-3f82: exclusive owner lock, fresh comparisons, isolated index/worktree, exact eligible files and neutral shared deltas; one content plus one receipt commit, private draft PR/no merge. Historical navigation/protected/raw/renders/reference screenshots/fonts/private/client/runtime/uncertain-rights/unrelated/mixed exclusions remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the finished pages and named corrections against the approved scope and existing checks.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
+Discovery visual-scope content save VERIFIED: 40c35bc91a04855f72f8e60fa8da0a383d37b670 at 2026-10-16T07:38:37.235942+00:00. All 16 explicit eligible files restored from fresh network clone, read back and matched full bytes/SHA-256/Git blobs. Private draft PR 72 open/no merge. Written review COMPLETE; asset Review; authoring not approved; no pages/diagrams produced. Receipt `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final record commit ends the sequence. Historical/protected/reference-image/font/private/client/runtime/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current discovery report visual plan and scope decision
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.12 REVIEW; context v2.09. CE-S199-VISUALPLAN-20261016-b3c9: written review COMPLETE. CE-REPORT-VISUALPLAN-199 v1.0 Review; authoring approval NOT RECEIVED. D-VISUALPLAN-199-b3c9 authorises further scope review only; D-BRANDOVERRIDE-199-b3c9 directs Clarity Engine colours in place of diagram-skill defaults. No representative pages or finished diagrams produced.
+
+Completed: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/VISUAL_PLAN_REVIEW.md`, AUTHORING_SCOPE_REVIEW.md, REFERENCE_REVIEW.md, BACKGROUND.md and SOURCE_CHECKS.json. All ten screenshot references viewed individually; relevant editable skill/Clarity Engine sources inspected separately. Recommend portrait business/decision page, landscape current-work relationship overview plus intake responsibility table, landscape checklist/current/optional-AI comparison plus prerequisites. Clarity Engine palette applied locally in future sources, no installed-skill/configuration changes. Full swimlane/technical pipeline/dependency network/loop/timeline/quadrant rejected where missing roles, order, dates or scores would require invention. All 30 answers, 14 tasks, eight relationships, four contributions, three material actions, handover, checks/approval requirements, one improvement and 132 original findings retained by proposed full indexed in-file PDF background and source-to-page contract.
+
+One next task: Brad reviews AUTHORING_SCOPE_REVIEW.md with VISUAL_PLAN_REVIEW.md and approves or corrects the exact authoring scope and recommended approach. Production waits. Three reader pages, matching static HTML, editable sources and complete indexed PDF background remain the proposed boundary. All required task/subtask/route meanings stay visible. If legible fit fails, return the specific conflict; no fourth reader page or reduced essential text without Brad's decision. Separate factual, graphic and reading checks; later every-page PDF/screen/print/greyscale/mobile/keyboard inspection required. Assistant inspection establishes neither participant understanding nor software capability.
+
+Existing S199 originals, S197 Fail/S196 technical completion, bounded M6 adoption and all wider implementation/access/recovery/client-use/master/publication gates preserved. Independent introductory rehearsal remains authorised with learner execution pending; its records and separate next action are preserved below. No practical operating change or user-guide update. CE-136-03 gains a small visual-selection/fit-check refinement; no skill build, agents or schedule.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-b3c9_DISCOVERY_VISUAL_PLAN.md`. Matching title-first full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-b3c9_REPORT_AUTHORING_SCOPE_DECISION.md`. Checks/inclusion/preflight and actual saving receipt/proof in `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan`. Routine saving D-SAVE-130-3f82 uses exclusive lock, fresh shared checks, isolated index/worktree, explicit eligible text/deltas, one content and one receipt commit, private draft PR/no merge. Historical navigation/protected/raw/scripts/restores/screenshots/fonts/client/runtime/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve any scope corrections and verify explicit authority before authoring the evidence-linked report.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent and earlier records
+
+Introductory rehearsal content save VERIFIED: 51c0b75b90a168c265af5c30f61a2440242dcd21 at 2026-10-16T07:07:36.694701+00:00. All 24 explicit eligible files restored from a fresh network clone, read back and matched full bytes/SHA-256/Git blobs. Private draft PR 71 open/no merge. Preparation complete, assets Review, learner execution pending. Actual Pro/ordinary no-dot baseline and plan-fit requirement recorded; lower-plan capability unverified. Receipt `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One final record commit ends the sequence. Historical/private/raw/runtime/client/uncertain-rights/unrelated/mixed exclusions remain local; scoped saving is not complete backup.
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Current introductory offer rehearsal
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.11 REVIEW; context v2.08. Task CE-INTRO-REHEARSAL-20261016-a72e: preparation COMPLETE; participant rehearsal READY for the first pasted-text exercise; learner result pending. Asset CE-INTRO-REHEARSAL-a72e v1.0 Review. D-INTRO-REHEARSAL-a72e records Brad's review of delivery/support boundaries and express small-rehearsal authority. No repeat rehearsal approval is needed. This resumes the independent introductory offer, not S199 report production.
+
+Prepared in `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e`: PRACTICE_GUIDE_REVIEW.md, PRACTICE_INPUTS_REVIEW.md, REPLY_TEMPLATE_REVIEW.md, FACILITATOR_REVIEW.md, REHEARSAL_RECORD.md, AUTHORITY.md and BACKGROUND.md. Proposed three small jobs: summarise an email, prepare a reply, list supplied appointments. One reference/writing guide/template; A/B sources for demonstration and independent repetition; missing-source, deliberately wrong-answer and support/handover exercises. Expected answers are authored content checks, not observed AI or learner results. Timing sheet remains blank. No live connections, settings, real-client input, sending, calendar changes or commercial support clock.
+
+D-INTRO-PLANFIT-a72e records Brad's direction that future offerings match the customer's actual plan and enabled capabilities. Actual account Pro; ordinary no-dot/background-assistant baseline; future customer tier undecided. Pro results do not certify lower-plan limits.
+
+One next task: Brad runs FIRST_EXERCISE_REVIEW.md in ordinary ChatGPT Chat on his existing Pro account, with no dot/background assistant or connected tools, then returns the answer, source check and minutes/help needed. Future customer plan remains undecided. Basic official Chat instructions checked. Complete remaining opening questions as needed; provider details wait until any connection stage. Pasted text cannot validate live mailbox/calendar setup or full delivery time. Connection/account-change/client/publication gates remain separate. Price, support days, response times, correction remedies and incomplete-handover treatment remain open; email-help allowance is not a correction cap. Starting offer and larger service preserved. S199 exact scope review remains separately pending Brad's decision; no authoring authority inferred here.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-intro-a72e_SMALL_REHEARSAL.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-16-intro-a72e_SMALL_REHEARSAL.md`. Checks, source fingerprints, explicit save scope and actual routine-save result: CHECKS.json, SOURCE_CHECKS.json, INCLUSION.json, PREFLIGHT.json, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json in the rehearsal folder. Existing practical training/support guide and main-menu link updated for the bounded rehearsal. CE-136-02 gains evidence-type separation; no skill/agent/schedule build. Original files and full historical navigation/private/raw/runtime/client/uncertain-rights/unrelated/mixed exclusions remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Run the ordinary ChatGPT exercise and record learner checks without treating Pro as proof of lower-plan capability.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier and independent records
+
+Introductory side-offer content save VERIFIED: 9921380030874d3bae97a1a3deac5583bdf89731, 2026-10-16T06:33:16.679825+00:00. Seventeen explicit eligible content paths match a fresh network clone by full bytes/SHA-256/Git blobs/readback. Private draft PR 69 open/no merge. Starting proposal recorded only; developed assets Review; larger offer/support unchanged. Receipt `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One receipt-record commit ends this finite sequence. Full historical navigation/protected/private/client/runtime/uncertain-rights/unrelated/mixed exclusions and older linked sources remain local. Scoped saving is not complete backup.
+
 # CLARITY ENGINE — MASTER BUILD MANIFEST
 
+## Current introductory side-offer development
+
+Updated 16 October 2026, Pacific/Auckland. Manifest v3.09 REVIEW; context v2.06. Task CE-INTRO-20261016-4f2a: proposal development COMPLETE; new wording and development assets v1.0 Review. D-INTRO-20261016-4f2a records Brad’s agreed starting proposal only for **Clarity Engine: Introduction to AI for Business**, separate from and alongside the larger service. It does not replace or reduce that offer. No implementation, publication or client commitments authorised.
+
+Completed: `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/DECISION.md`, OFFER_REVIEW.md, DEVELOPMENT_REVIEW.md, BACKGROUND.md and SOURCE_CHECKS.json. Exact agreed limits preserved: one owner/platform/supported mailbox/primary calendar; up to three everyday tasks; one business reference/writing guide/simple template; two sessions up to 90 minutes; preparation; independent practice/indexed guide; 30-minute follow-up within 14 days; up to 30 minutes email help in that period; included setup corrections; separate additional work/optional ongoing support. Pricing, support days, response times and delivery validation remain open. Four hours is the sum of stated session/help upper allowances, not total delivery time. Definitions, delivery outline, completion checks, exclusions and rehearsal proposal remain Review.
+
+One next task: Brad reviews DEVELOPMENT_REVIEW.md, particularly task counting, independent completion, correction treatment, proposed exclusions and bounded rehearsal scope. Review is the next action. The 30-minute email allowance is not silently imposed as a correction cap. Larger CE-005 proposed support model and original files remain unchanged. Separate S198 records are preserved: startup records say paused and saving status reports a later “continue”; its owning session must reconcile that state. This task neither resumes nor stops that work. All existing app/target/access/recovery/master/client/publication gates retain their scope.
+
+Checks: exact decision coverage, source preservation, beginner read-through, local links, matching handovers, shared-file fingerprints and finite save eligibility. No participant, timing, live capability, connection, visual or client trial. No operating change, so no practical guide update. CE-136-01/02 checked; no material new opportunity, skill build or agents.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER.md`. Matching full prompt `00_Governance/Sessions/Prompts/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER_REVIEW.md`. Changed paths and exclusions: `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/INCLUSION.json`; checks: CHECKS.json. Routine save under D-SAVE-130-3f82: one content plus one receipt commit, isolated worktree/index, named codex/introductory-ai-offer-20261016-4f2a branch, private draft PR/no merge. Full historical navigation and protected/raw/private/client/runtime/uncertain-rights/unrelated/mixed backlog remain local. Actual result: SAVE_RECEIPT.md and REMOTE_VERIFICATION.json in this offer folder. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the offer’s delivery boundaries and unresolved support choices before authorising a small rehearsal. Availability and supported level are listed in this session’s tool metadata; no model change is claimed.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved previously saved record
+
 **Document ID:** CE-GOV-001
-**Version:** 0.2 REVIEW
-**Updated:** 2026-10-08
+**Version:** 3.21 REVIEW
+**Updated:** 2026-10-17
 **Approval authority:** Brad Friis
 **Status:** REVIEW — CE-001 setup is complete and awaits Brad's approval
 **Authoritative location:** `/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/PROJECT_MANIFEST.md`
@@ -107,3 +1539,9 @@ Current source families include: conversation handover, complete handover ZIP, O
 ## 8. Required update protocol
 
 At the start of a session: read the latest manifest, check version, state active task and next approval gate. During work: update proposed changes without claiming approval. At close: update task status and decisions, note new artefacts with version/location, record blockers, set next single task, and provide a restart prompt. If the connected/local file is not writable, produce an updated downloadable manifest and explicitly say the user must replace the older working/source copy. Never pretend a generated chat file automatically overwrites Project attachments or local master files.
+
+
+### 7.1 Latest checkpoint | CE-S199-PUMPREPORT-20261016-b7f3
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-b7f3_PUMP_REPORT_COMPLETE.md`; matching title-first prompt `00_Governance/Sessions/Prompts/2026-10-16-199-b7f3_PUMP_REPORT_QUALITY_REVIEW.md`. Authoring/checks complete; Review; Brad quality acceptance pending. One next task is finished-report review.
+

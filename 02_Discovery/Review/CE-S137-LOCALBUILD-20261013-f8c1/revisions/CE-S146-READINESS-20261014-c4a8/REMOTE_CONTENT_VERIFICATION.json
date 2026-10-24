@@ -1,0 +1,50 @@
+{
+  "session": "CE-S146-READINESS-20261014-c4a8",
+  "content_commit": "0c8d14766e617c22c3460abc7983a69001804ddf",
+  "branch": "codex/real-client-readiness-20261014-c4a8",
+  "verified_at": "2026-10-14T08:59:31.061604+13:00",
+  "method": "Exact remote ref plus independent fresh GitHub clone; all eight named paths restored, SHA256 and readable text/JSON checked",
+  "files": {
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/READINESS_REVIEW.md": {
+      "sha256": "7240bdb0d40d5f3bf1c0d8077cd3c2c6793978c1d51495966e11d3a2dfb6f47f",
+      "matches_source": true,
+      "readable": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/BACKGROUND_REVIEW.md": {
+      "sha256": "c795529af1dcdade6196981200bc5dc6c69d9352988f22bef2b303a0caa3360a",
+      "matches_source": true,
+      "readable": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/CHECKS.json": {
+      "sha256": "8831148742d6e8c006b4dad44dd6be96134c11d4818aab2d9ec10da271ebfa59",
+      "matches_source": true,
+      "readable": true
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-14-146-c4a8_REAL_CLIENT_READINESS.md": {
+      "sha256": "bfbcae1d120ffe5b3e449a439e3cd601d33f0d195b20ae1cf58740416ea31f2c",
+      "matches_source": true,
+      "readable": true
+    },
+    "00_Governance/Sessions/Prompts/2026-10-14-146-c4a8_CE-R146-READINESS.md": {
+      "sha256": "1cbd50ab69616c8a9a21cb0eb0a5fe549e782f16fff1627f48b35907e2b7e12d",
+      "matches_source": true,
+      "readable": true
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "sha256": "0e5b29937c5ff47ea75567952156b875f9a63769cf66b9e6568234b1a510b495",
+      "matches_source": true,
+      "readable": true
+    },
+    "00_Governance/SAVING_STATUS.md": {
+      "sha256": "561de35dd6818e04559d769d776f5eab230acc7b66efbab2995d457827e98411",
+      "matches_source": true,
+      "readable": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/INCLUSION.json": {
+      "sha256": "d4487227667fb75ffdfd13040bf85aee30e8da032901471cd37c5d87cab812ea",
+      "matches_source": true,
+      "readable": true
+    }
+  },
+  "limits": "Named documentation only; no private client backup, binaries or full historical navigation"
+}

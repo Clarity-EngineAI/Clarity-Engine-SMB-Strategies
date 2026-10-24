@@ -1,0 +1,56 @@
+{
+  "task": "CE-S149-USERGUIDE-20261014-a7d9",
+  "asset": "CE-USERGUIDE-149 v1.0 Review",
+  "authority": [
+    "D-GUIDE-149-a7d9",
+    "D-SAVE-130-3f82"
+  ],
+  "paths": [
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "11_Training_and_Adoption/User_Guide/discovery-form.md",
+    "11_Training_and_Adoption/User_Guide/improvements.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "11_Training_and_Adoption/User_Guide/shared-response.md",
+    "11_Training_and_Adoption/User_Guide/training-and-support.md",
+    "11_Training_and_Adoption/User_Guide/two-computers.md",
+    "README.md",
+    "AGENTS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/REVIEW.md",
+    "00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/CHECKS.json",
+    "00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-149-a7d9_USER_GUIDE.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-149-a7d9_CE-R149-USER-GUIDE.md"
+  ],
+  "eligibility": "New neutral original practical guides, metadata, checks and handovers authored for this request. No private answers, actual client paths, keys, third-party text/binaries or unconfirmed rights. Full new wording/additions reviewed; five shared eligible documents exactly matched the reviewed S148 baseline before additive edits. Existing approval states retained. Credential scan is supplementary.",
+  "base": "7e0a271066127eaae417f6913993f8efac3feec8",
+  "branch": "codex/user-guide-20261014-a7d9",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "local-evidence, raw/before snapshots, check script and final local verification",
+    "all private/client/pilot/runtime databases, access keys and logs",
+    "brand/font/image binaries and uncertain redistribution rights",
+    "unrelated mixed backlog and reference dependencies not already saved"
+  ],
+  "dependencies": "Existing local technical references stay at their established paths; inherited source/technical coverage depends on the S148 branch. This guide is intended for the authoritative local workspace; not a claim all linked references or runtime/brand assets can be restored from this group.",
+  "sequence": "one content commit, exact remote fresh-clone comparison, one final receipt/record commit, stop",
+  "sole_writer": "root CE-S149-USERGUIDE-20261014-a7d9, exclusive owned lock, isolated worktree/index",
+  "recovery_limit": "Scoped reusable source/document save; not complete backup or private client recovery",
+  "linked_technical_references_remaining_local": [
+    "00_Governance/CE-003_ARCHITECTURE_ASSESSMENT.md",
+    "00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md",
+    "02_Discovery/CE-004_DISCOVERY_BASELINE.md",
+    "02_Discovery/CE-005_FACILITATOR_GUIDE.md",
+    "02_Discovery/Internal/CE-005_PACK_SETUP_SCOPE_AND_DEPENDENCIES.md",
+    "03_Security/CE-004_SECURITY_BASELINE.md",
+    "04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_SOURCE_AND_PLACEMENT.md",
+    "06_Project_Architecture/The_Machine/README.md",
+    "11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md"
+  ]
+}

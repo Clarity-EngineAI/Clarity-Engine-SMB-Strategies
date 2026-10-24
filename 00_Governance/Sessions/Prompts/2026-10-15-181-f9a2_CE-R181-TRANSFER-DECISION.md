@@ -1,0 +1,21 @@
+Review exact recovery transfer decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+# Clarity Engine | Exact transfer decision
+
+Manifest version: v2.87 REVIEW; context v1.84.
+Task ID/status: CE-S181-TRANSFER-REVIEW-20261015-f9a2; read-only review COMPLETE; transfers AWAITING BRAD.
+Objective: obtain Brad's decision on the exact checked encrypted archive transfers. Pending approval means review only.
+Sources: AGENTS; NEXT_SESSION; manifest header/formal metadata/current-task/2.1; context startup; `03_Security/Internal/CE-S181-TRANSFER-REVIEW-20261015-f9a2/RESULT.md`, BACKGROUND.md, CHECKS.json, INCLUSION.json; protected local-evidence/PRIVATE_TRANSFER_PROPOSAL.md/JSON, PRIVATE_CARD_REVIEW.json, PRIVATE_ARCHIVE_STABILITY.json and Drive access screenshots/text; S180B complete local proof, settled approvals and continuation queue; CE-130, CE-136 and current guide/menu.
+Approvals: D-TRANSFERREVIEW-181-f9a2 permits this read-only review. D-LOCALPREP-180-e7c2 nine files/local preparation, D-ARCHIVEPASSWORD-180-e7c2 fresh password saving/retrieval/private successful entry, D-VAULTCONFIRM-180-e7c2 three-device vault/master knowledge and D-KEKAFOLDERS-180-e7c2 two exact folder grants remain settled. Do not ask again without changed evidence. D-FUTUREOUTPUTS-180-e7c2 remains. D-SAVE-130-3f82 applies only to eligible neutral files.
+Questions/blockers: Brad's separate exact transfer authority is missing. Card currently identified and exact Drive access checked. No other destination detail missing today; recheck current state before any later write.
+Constraints: one main task; no agents, transfer, download, permission/settings change, extraction/app start, deletion/formatting, password viewing, master adoption or client release while held. Preserve all sources/copies/trial and earlier approvals. Full app/device/account recovery remains unproven.
+Output/location: exact values in existing protected local proposal; neutral outcome/decision in current or uniquely identified successor records. Mandatory close-out and scoped saving remain required.
+Checks: 9,375-byte archive unchanged; both local archive copies match; nine prepared files unchanged. Same card volume/reader identity as S167, renamed label, ExFAT/about 63.8 GB free/reported writable; proposed target absent. Exact Drive folder/parent Restricted and sole Brad owner; no other displayed reader; parent limited access on; proposed filename absent. No current cloud byte comparison, new card write or health test. UI evidence stored privately and screenshot visually inspected.
+Next action: show Brad the exact protected proposal and ask whether to approve both transfers, card only, Drive only, or hold. Do not act on a proposed reply or silence. If explicit approval is supplied, record scope first and carry out only those named operations after fresh source/card/access/name checks. Copy archive without overwrite, compare complete card bytes, upload to the exact folder, record actual new item link/access/parent, download directly into the exact protected new check folder and compare complete bytes plus SHA-256. Stop on changed/wider access, collisions or wrong picker destination; no automatic correction. Safely eject only after completed card reads. No repeated local extraction/custody/database tests merely for transfer verification.
+Approval gate: separate explicit transfer authority; any materially broader app/security access still needs its own action-time authority. Review is not permission to change.
+Saving: new codex/transfer-review-20261015-f9a2 sequence based on live-verified S180 final 491d7acc6a74ba465d3d126d22bd5ae003aaf1c9; eligible neutral S180B queue included after review. Actual content/final commit and restore result in SAVE_RECEIPT/REMOTE_VERIFICATION/protected final proof. Historical navigation, exact proposal/screenshots/routes/accounts/fingerprints, all private payload/archives/extracted files/client/practice/key/password/runtime/vendor/uncertain-rights/unrelated website/mixed material excluded. Scoped saving is not complete backup. No merge or third receipt commit.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Apply Brad's exact transfer decision and compare private copies while preserving access boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

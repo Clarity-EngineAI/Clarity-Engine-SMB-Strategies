@@ -1,0 +1,39 @@
+{
+  "exact_baseline_match": true,
+  "changed_application_files": [
+    "web/app.js",
+    "model.py",
+    "server.py"
+  ],
+  "unrelated_fingerprinted_files_unchanged": [
+    "test_instruction_templates.py",
+    "verify_visual.py",
+    "walkthrough.py",
+    "rehearsal.py",
+    "test_opening.py",
+    "launch.py",
+    "test_collaboration.py",
+    "collaboration.py",
+    "test_rehearsal.py",
+    "collaboration_demo.py",
+    "test_privacy.py",
+    "test_outputs.py",
+    "policies.py",
+    "test_download_permissions.py",
+    "instruction_templates.py",
+    "test_app.py",
+    "outputs.py",
+    "web/reopen.js",
+    "web/index.html",
+    "web/style.css",
+    "web/assets/clarity-engine-logo.png",
+    "full-questions.json"
+  ],
+  "source_patch_clean_apply": true,
+  "accepted_instruction_templates": "Existing exact-wording/template hash tests pass; no template edited",
+  "active_Brad_record": "Not opened, read or written",
+  "private_recovery": "Not opened or changed",
+  "earlier_approvals": "Preserved",
+  "own_test_service": "Stopped",
+  "own_test_tabs_closed": 3
+}

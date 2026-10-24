@@ -1,0 +1,33 @@
+{
+  "owner": "CE-S178-OUTPUT-COVERAGE-20261015-ae61",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/client-folder-scope-20261015-ae61",
+  "base": "be1aaad33b110286c71050950a278422559b5f84",
+  "included_paths": [
+    "03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/COVERAGE.md",
+    "03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/BACKGROUND.md",
+    "03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/CHECKS.json",
+    "03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/PREFLIGHT.json",
+    "03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-178-ae61_CLIENT_FOLDER_SCOPE.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-178-ae61_CE-R178-CLIENT-FOLDER.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S178-OUTPUT-COVERAGE-20261015-ae61/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_changed_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Authored neutral scope and reviewed shared deltas; no client data/private paths/keys/secrets or binaries. Five shared baselines matched verified S177; asset remains Review. No private inventory, creation or transfer authority inferred.",
+  "exclusions": "Full historical manifest/pointer/index, protected/private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material remains local; scoped saving is not complete backup.",
+  "sequence": "one content plus one final receipt commit; no merge"
+}

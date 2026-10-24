@@ -1,0 +1,32 @@
+{
+  "session": "CE-S203-BRAND-20261017-a7c4",
+  "asset": "CE-BRAND-203-a7c4 v1.0 Review",
+  "date_nz": "2026-10-17",
+  "approval": "S202 revised sequence/document set accepted within planning scope; bounded brand discovery/directions authorised",
+  "pending": "answers, direction choice and inventory agreement; no silent defaults",
+  "passed": [
+    "exact approval reconciliation and source fingerprints",
+    "all S202 required inventory families represented",
+    "three descriptions with rationale/trade-off and recommendation",
+    "plain-language beginner independent-use read-through",
+    "reader status/provenance kept in linked background",
+    "local reader link exists",
+    "current versions, routes and matching title-first handover",
+    "original S202/heading sources unchanged",
+    "fresh shared-file comparison and neutral base operations",
+    "full new authored-text and narrow shared-delta review"
+  ],
+  "not_run": [
+    "specimen generation",
+    "visual/rendered design inspection",
+    "exact colour/contrast/font-fit checks",
+    "participant/reader trial",
+    "screen reader/physical print/full accessibility audit",
+    "account capability checks"
+  ],
+  "operating_guide": "no usage change; no guide update required",
+  "preservation": "S202 plan/HTML/background and D94 record unchanged; no form/logo/font/website/client modifications",
+  "startup_limit": "broad reads truncated; operative instructions/routes reread selectively",
+  "next_task": "Brad answers and selects/corrects direction and inventory; wait before specimens",
+  "agents_skills_schedules_created": false
+}

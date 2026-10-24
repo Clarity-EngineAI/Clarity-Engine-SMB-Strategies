@@ -1,0 +1,25 @@
+{
+  "sha256": "c6ddafc61c7d482395976288fd2f827441c28e074ff8b4602e288b9cefeea497",
+  "size": 507038,
+  "contents": {
+    "server.py": "8eb938b8735d109ff8c9b6b2018ed6d641f4299bae03fed708cf33aa80371173",
+    "model.py": "84ed202fd692f95021080218417819b851af21a9c20a3322cf13fc03d06682f6",
+    "policies.py": "ceae94fd4cc04786f368de1995519244623182ec88673685a7ae9bd395e61d99",
+    "collaboration.py": "05b7f102b5cca1d57c2d3b4ec6bb4b6c059420383648765f8adca5645cefdcb3",
+    "outputs.py": "dc1c2f3fde452c53854a93b7ae60c20851768b317af6e48a5e5489afb7a1eb3d",
+    "full-questions.json": "1e4d2fbde47fadb6a220ff9f13f65b6fee9eb1092161eb26d09d3763bb9c2221",
+    "START_HERE.html": "ceb691150c40085dbdf7a297855c40a2efdeb3ccfd6656343801ff0a7c2befa0",
+    "web/index.html": "5f3e084d69cc3cf1590ca3367c34ea1c96a37f3a5b1c18ed4d91480e984cd494",
+    "web/app.js": "9bb70083b63a0705a976240000b4ed79966b5933a225b29e7375ab76639ec9fa",
+    "web/style.css": "d961be5d6db4e2763acf77cf7841eceb6cb585f2c9a25d8c3eb47b2c075b245f",
+    "web/reopen.js": "43c55dc63f3e8c4986e7281af5f76f0924ff718cdfa5d549ae01642b1fe37832",
+    "recovery_open.py": "366fe0757077da093f08413bddc04ee860116dfdd136f0195689af0364a507df",
+    "resources/fonts/LiberationSans-Regular.ttf": "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
+    "resources/fonts/LiberationSans-Bold.ttf": "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
+    "resources/fonts/LICENSE": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b",
+    "requirements-macos-arm64-py314.txt": "85a03b43d4f3064a1288a9bebe65161c51bf89683b6e0fd76725a846c3b53687"
+  },
+  "contents_list_sha256": "e52147c90683d836f0bce9ebd5a7ac1e07a3b08cff60b6b87ae71066ea9c3664",
+  "filename": "ClarityEngine-recovery-source-184-py314.zip",
+  "target": "Apple silicon standard CPython 3.14; selected 3.14.8 maintenance update for installed 3.14.0"
+}

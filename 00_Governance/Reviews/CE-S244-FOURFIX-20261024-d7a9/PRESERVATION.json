@@ -1,0 +1,43 @@
+{
+  "task": "CE-S244-FOURFIX-20261024-d7a9",
+  "application_identity_files": 25,
+  "changed_application_files": [
+    "model.py",
+    "server.py",
+    "collaboration.py",
+    "web/app.js",
+    "web/style.css"
+  ],
+  "unchanged_application_files": [
+    "test_instruction_templates.py",
+    "verify_visual.py",
+    "walkthrough.py",
+    "rehearsal.py",
+    "test_opening.py",
+    "launch.py",
+    "test_collaboration.py",
+    "test_rehearsal.py",
+    "collaboration_demo.py",
+    "test_privacy.py",
+    "test_outputs.py",
+    "policies.py",
+    "test_download_permissions.py",
+    "instruction_templates.py",
+    "test_app.py",
+    "outputs.py",
+    "web/reopen.js",
+    "web/index.html",
+    "web/assets/clarity-engine-logo.png",
+    "full-questions.json"
+  ],
+  "accepted_questionnaire_and_templates_unchanged": true,
+  "original_user_records_opened": false,
+  "original_services_or_tabs_changed": false,
+  "historic_objects_rewritten": false,
+  "new_tests": "test_four_corrections.py",
+  "test_adjustments": [
+    "F02 new blank Answer provided now deliberately rejected under authorised F05; unanswered/absent no-extra-limits and trusted existing blank remain usable.",
+    "Save handler harness stubs the new issue-display function only; 14 existing concurrency assertions unchanged."
+  ],
+  "protected_local_evidence": true
+}

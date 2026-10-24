@@ -1,0 +1,129 @@
+{
+  "task": "CE-S154-SAVEFEEDBACK-20261014-8c24",
+  "content_commit": "4e99755c345b599afb811aa5d01eefc9f1e47dc7",
+  "branch": "codex/save-feedback-20261014-8c24",
+  "verified_at": "2026-10-14T14:36:26.417695+13:00",
+  "method": "Exact remote branch tip and fresh network clone; every included file full bytes/SHA-256/Git blob plus UTF-8/JSON readback",
+  "result": "PASS",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+      "sha256": "9bb70083b63a0705a976240000b4ed79966b5933a225b29e7375ab76639ec9fa",
+      "bytes": 77770,
+      "blob": "e4ddd22999f8300d21d7012f9d1a7f4973d6ba19",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
+      "sha256": "d961be5d6db4e2763acf77cf7841eceb6cb585f2c9a25d8c3eb47b2c075b245f",
+      "bytes": 22454,
+      "blob": "7d296716c4d0c3fcad83d353e37ffdcefa088a4d",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_save_feedback.cjs",
+      "sha256": "ad60475eaaba0f6e249350d61157b1d638bc62dcd3b395d3b77580ec51908a92",
+      "bytes": 9562,
+      "blob": "e2318ada0bce34a005e9d89ce6b2a7e4c3992868",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/AUTHORITY.md",
+      "sha256": "1e6644ba1a4f7ed6690d97f4679633ceb103ef505fa992b10995ff542c19f461",
+      "bytes": 1999,
+      "blob": "0d7872a0123b465cce8caf43f32301c196d88b7b",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/REVIEW.md",
+      "sha256": "07a2a3c63d4064d0bbae00332d542461d10b4ffc4c906f08de5576e8817880b1",
+      "bytes": 5933,
+      "blob": "e6c04078cfe0ea79e0fe842f6d10f98240cca46f",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/CHECKS.json",
+      "sha256": "1c951aa2d81ce7e44890796e1c6ab21c4ae1c73240f6b41a189675341b554f6c",
+      "bytes": 3236,
+      "blob": "277a6d6ddbc95c7a37bb3f71e8b2724a0fadb901",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/PREFLIGHT.json",
+      "sha256": "45dbd7724d0f84ba35bcc13f633445661f0fd1a1a834b6b8fe1e6abda0d1da1a",
+      "bytes": 1023,
+      "blob": "dad25c2fafe52ef0c214a7e5474d2b9c9f0e2d56",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S154-SAVEFEEDBACK-20261014-8c24/INCLUSION.json",
+      "sha256": "d5178aa7e119ab9aa9e7ab72ad22752d57af6ead8e8abd01bd0a59b1d8804eb3",
+      "bytes": 2577,
+      "blob": "a36fe2daf05b78e4cb50a9e437e964eae705e08c",
+      "match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "b44806696b2b010ec0595f671949cde70a1bd5e448069031fa2617d1eb0a706e",
+      "bytes": 109255,
+      "blob": "8d854f34784245d3c34888dcd2639d346861e3ca",
+      "match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "0365c83b1f5a303acdd31cde6f36e8919efadddf3cba8373a984f5564ebf6653",
+      "bytes": 39597,
+      "blob": "5b8de85db2ae17b5fa6103b06ef72972cd5e56b8",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-154-8c24_SAVE_FEEDBACK.md",
+      "sha256": "a2b98f09b207e92a23ea900cd90ffec53e9edd54611149cd7756400bbb069c30",
+      "bytes": 4875,
+      "blob": "af9f1c52f492b464f656c5d517df2087333150ea",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-154-8c24_CE-R154-SAVE-FEEDBACK.md",
+      "sha256": "e1acce58e4c55dacdc7dc1d8cd6445f6ae08d6962fb5550f79809a5b7dbe5a71",
+      "bytes": 3752,
+      "blob": "5ff7e006bf01a8083374cf5c61e3ebee50e6bde0",
+      "match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "2f007cfedde7f279b4b439cef062c0c4d97f7d649154ee568947c26f64e94acb",
+      "bytes": 4495,
+      "blob": "09256193532ef326a933917007248454c8152673",
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/discovery-form.md",
+      "sha256": "247ea7b03f2eda56ff520bd98660f95e0f1e6dfc938d365988fe672aa184d8c8",
+      "bytes": 5368,
+      "blob": "9b4e271573e6d182691008b6606ec4e47b34a5e1",
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/shared-response.md",
+      "sha256": "a8a208ab2b1afaa52fff1019062615a848f2aef66a82ced6800b6c74fb5045a2",
+      "bytes": 4824,
+      "blob": "86d4365223c5e75c89e9a3895022bb11fa70d4d3",
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/two-computers.md",
+      "sha256": "00b5cfe0c6b475efa1871fd69c0cd663b7e5aa066caf0644d7fb60de3f628c1f",
+      "bytes": 11987,
+      "blob": "8dba256f5a0a02d3858da4269b9813898b531add",
+      "match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "51410f932e2d391d5635aca39c704b21781b6dad961def07889ac0fc0591889f",
+      "bytes": 29034,
+      "blob": "5009d2b631b4fa3cc824259fb00211ac82911613",
+      "match": true
+    }
+  ]
+}

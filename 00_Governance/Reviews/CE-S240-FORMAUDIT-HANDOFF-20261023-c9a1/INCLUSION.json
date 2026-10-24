@@ -1,0 +1,30 @@
+{
+  "task": "CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1",
+  "content_paths": [
+    "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/BRIEF.md",
+    "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/START_NEXT_SESSION.txt",
+    "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/CHECKS.json",
+    "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/INCLUSION.json",
+    "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/PREFLIGHT.json",
+    "00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-23-240-c9a1_FORM_AUDIT_HANDOVER.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "receipt_paths": [
+    "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy_review": "Project-authored neutral prompt/handover, scope and checks; only narrow current shared additions and guide-priority replacement replayed on verified safe base. No actual entered answers or private access routes.",
+  "exclusions": [
+    "Active neutral record/database/keys/raw entries and original/private recovery",
+    "Full mixed historical records and complete source/runtime",
+    "Local before/helper/restore/final evidence and private/client/website/licensed/uncertain-rights/unrelated material"
+  ],
+  "status": "Review; audit not started; saving confers no implementation authority"
+}

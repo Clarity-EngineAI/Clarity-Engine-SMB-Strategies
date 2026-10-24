@@ -1,0 +1,41 @@
+{
+  "task": "CE-S139-PRIVACY-20261013-a7c2",
+  "status": "PASS",
+  "automated_tests": 38,
+  "browser": {
+    "desktop": [
+      1440,
+      1000
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "logo": true,
+    "no_horizontal_overflow": true,
+    "policies_open_close_escape_focus": true,
+    "questions_gated": true,
+    "whole_business_save_reload_neutral_record": true,
+    "console_warnings_errors": [],
+    "acceptance_left_unticked_by_agent": true
+  },
+  "preservation": {
+    "saved_record_revision": 3,
+    "original_answers_equal_new_copy": true,
+    "original_runtime_untouched": true
+  },
+  "limitations": [
+    "No client trial or independent security/legal clearance",
+    "No full accessibility, physical-device or other-browser check",
+    "Local database unencrypted; device/recovery and confidential deletion-date checks unresolved",
+    "Unsaved old-tab answers are not copied",
+    "Source-only remote save excludes logo, screenshots, runtime and historical navigation"
+  ],
+  "closeout_observation": {
+    "saved_revision": 4,
+    "local_form_acceptance_receipts": 1,
+    "page": "Your business",
+    "agent_did_not_click_acceptance": true,
+    "master_approval_inferred": false
+  }
+}

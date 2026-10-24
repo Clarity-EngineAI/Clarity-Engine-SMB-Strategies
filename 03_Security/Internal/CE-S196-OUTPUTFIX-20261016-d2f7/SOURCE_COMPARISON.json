@@ -1,0 +1,51 @@
+{
+  "task": "CE-S196-OUTPUTFIX-20261016-d2f7",
+  "baseline_outputs_sha256": "dc1c2f3fde452c53854a93b7ae60c20851768b317af6e48a5e5489afb7a1eb3d",
+  "candidate_outputs_sha256": "17037bd7d46f68e0ce5ba6c45c2e315730d0914b15e65c95614b8a593f61d9e1",
+  "unchanged_baseline_file_fingerprints": {
+    "server.py": "8eb938b8735d109ff8c9b6b2018ed6d641f4299bae03fed708cf33aa80371173",
+    "PACKAGE_CONTENTS.json": "b3d338676f0c4a23ba957d3a953d26c7822a866727b31105258d3017c210734c",
+    "full-questions.json": "1e4d2fbde47fadb6a220ff9f13f65b6fee9eb1092161eb26d09d3763bb9c2221",
+    "neutral-record.json": "1a32f916c1af9c0e6732750f97dd50d0b799c7f11bb2436adbe73b82688161b9",
+    "recovery_open.py": "366fe0757077da093f08413bddc04ee860116dfdd136f0195689af0364a507df",
+    "model.py": "84ed202fd692f95021080218417819b851af21a9c20a3322cf13fc03d06682f6",
+    "collaboration.py": "05b7f102b5cca1d57c2d3b4ec6bb4b6c059420383648765f8adca5645cefdcb3",
+    "START_HERE.html": "ceb691150c40085dbdf7a297855c40a2efdeb3ccfd6656343801ff0a7c2befa0",
+    "neutral_check.py": "8fbd6904a1a853107723dbec9fb6a79c4dd9fde5c671426d01d6f53634bb2806",
+    "check_target.py": "434562a39bc7c284b919f1d91c5a647389ccf6e0e79cd5485ef1a05bd3ce7853",
+    "requirements-macos-arm64-py315.txt": "bb5ff7d15ccb166ce5e1de972f543d9e1ee95250e76080c7f44e8d4c6251eb5f",
+    "policies.py": "ceae94fd4cc04786f368de1995519244623182ec88673685a7ae9bd395e61d99",
+    "web/reopen.js": "43c55dc63f3e8c4986e7281af5f76f0924ff718cdfa5d549ae01642b1fe37832",
+    "web/index.html": "5f3e084d69cc3cf1590ca3367c34ea1c96a37f3a5b1c18ed4d91480e984cd494",
+    "web/style.css": "d961be5d6db4e2763acf77cf7841eceb6cb585f2c9a25d8c3eb47b2c075b245f",
+    "web/app.js": "9bb70083b63a0705a976240000b4ed79966b5933a225b29e7375ab76639ec9fa",
+    "resources/fonts/LiberationSans-Bold.ttf": "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
+    "resources/fonts/LICENSE": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b",
+    "resources/fonts/LiberationSans-Regular.ttf": "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8"
+  },
+  "proposal_sha256": {
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md": "fd6e4ad6c8022fa5ed9a651d9580c284e826728e75c6927cfa70b59d46a31d18",
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-b7e4/CORRECTION_SCOPE_REVIEW.md": "6d371879390b6bb6b0fd45c7721fe2a7ab306a9ed3556f4d0a399441d6819edf"
+  },
+  "changed_candidate_files": [
+    "outputs.py"
+  ],
+  "report_json_changed_presentation_fields": [
+    "text",
+    "html",
+    "background",
+    "diagrams[*].text",
+    "diagrams[*].panels"
+  ],
+  "factual_report_fields_unchanged": [
+    "revision",
+    "findings",
+    "plan",
+    "usage"
+  ],
+  "zip_index_addition": "workflows[*].background; explicit companion pointer under approved scope",
+  "approved_m6_preserved": {
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md": "9533f4f75e5494555859abbdfef48208eff4db26e2dc16e3e4a73256f755e2b7",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md": "038c9aed9863a66b2f34226c280f7111a282c84ab4042ba9ff66c8d55451173b"
+  }
+}

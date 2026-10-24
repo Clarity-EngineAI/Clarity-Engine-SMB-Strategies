@@ -1,0 +1,106 @@
+{
+  "content_commit": "fa7520ba302f1a06e031ecf6e99276415b27aeec",
+  "verified_at_utc": "2026-10-15T01:17:07.161109+00:00",
+  "exact_remote_branch_match": true,
+  "fresh_clone_restore": true,
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/RESULT.md",
+      "bytes": 7418,
+      "sha256": "9937b171a9aefc008c05daa192e795cd11f6504ed0b99659f46f929c42e6fa47",
+      "git_blob": "fe602600335cdddbcb108732bb7b24d04e53afc8",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/BACKGROUND.md",
+      "bytes": 6701,
+      "sha256": "96ed3a6ad2fed28a267d6bf5149aaad3b041405af8ccca6020acc6752bccc9d0",
+      "git_blob": "d92923ca2f3d1ce078b30e249ce569f6b4a00b5b",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/CHECKS.json",
+      "bytes": 1533,
+      "sha256": "29dc10a9a83f450b2c40b81dd5e12571f58c099160073f613fd315f67d551dc2",
+      "git_blob": "3af3efe469bc794a966a0c2303a47bfd90306123",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/PREFLIGHT.json",
+      "bytes": 578,
+      "sha256": "e1d337a379d771a2ee43d1e296ddc564bbbb1a76c46082b81bedf2cebfe2223b",
+      "git_blob": "f8ed1f0586ca7a98a1d181024638a428fca5ca94",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S179-CLIENT-INVENTORY-20261015-d6f4/INCLUSION.json",
+      "bytes": 2053,
+      "sha256": "be3f358e6d247c94f543f54768887937a1ee1a88cec75238df7017ca96aaf344",
+      "git_blob": "da091453160462ca2bddc1fdade40443a3e3ecdf",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-179-d6f4_CLIENT_INVENTORY.md",
+      "bytes": 2625,
+      "sha256": "d79ba383d70b22dc7d1168da36ab6f6bbe124600796093ac0935b3fbd66f9f22",
+      "git_blob": "80dfbee2ae6d280b31268f59dd2406e5dc5204d5",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-179-d6f4_CE-R179-LOCAL-PREPARATION.md",
+      "bytes": 4120,
+      "sha256": "3469ef23dee593df2ceebbe1711ad9d80a8c191af944df9af8b300825ba29f23",
+      "git_blob": "562d49bf8013b7935e7d0a860e3a9f14d19de2cc",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 210720,
+      "sha256": "be703c26213620884dbf201baec7ac252005f05e2c718342cc2701ceeb80d2ae",
+      "git_blob": "ec6449408d14b9867bb18d8b6446c6bfee444953",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 76830,
+      "sha256": "0593d52c43aac31cfef9936a6db32666749e867ee6258aa1a278a2eb73215c74",
+      "git_blob": "3378f32f51dab27bce6537a17d17eca5acdad5c7",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 46394,
+      "sha256": "9311695b1dfe8c88b587aec2b4ad540b1cb1181331022521d6b4b9da6e8a6690",
+      "git_blob": "e58e3effbbfd26604969f20ec0a9e6d193ee4eba",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes": 13848,
+      "sha256": "71affa8bc4ff8565d10e8203052be1a0048545d10f504e1491e889d7e1b8eec7",
+      "git_blob": "258fc7fe9c18d208db18af61a9a51c87ded08082",
+      "full_bytes_equal": true,
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 6392,
+      "sha256": "23c04371b2246b84c26c8afd5a1798eab60d5b3d6f16f681daa18a4b8defbdba",
+      "git_blob": "e352cdf6098525b1b97ab81b12c4ec171b207d7e",
+      "full_bytes_equal": true,
+      "readback": true
+    }
+  ],
+  "scope": "twelve named neutral documents only; no private recovery payload",
+  "exclusions": "Full historical manifest/pointer/index, protected/private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material remains local. Scoped saving is not complete backup."
+}

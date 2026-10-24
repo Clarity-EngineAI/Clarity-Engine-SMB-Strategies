@@ -1,0 +1,235 @@
+{
+  "task": "CE-S192-M6SCOPE-20261016-f3a9",
+  "review": "COMPLETE",
+  "asset": "CE-MODULE6-191 v1.1 Review",
+  "adoption": "NOT CONFIRMED",
+  "correction_authoring": "NOT CONFIRMED",
+  "source_hashes": "Both originals match S191",
+  "prior_treatments": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "correction_groups": 10,
+  "candidate_meanings": 6,
+  "workflow_requirements": 9,
+  "source_location_checks": "Targeted Word headings, economics/rating/charter/stop passages and tables; S137 exact authority checked",
+  "external_checks": [
+    "OPC IPP3A",
+    "DIA business messaging"
+  ],
+  "beginner_readthrough": "Written scope read-through only; no participant trial",
+  "retained_failures": [
+    "S188 Panel 7",
+    "S188 HTML/PDF readability"
+  ],
+  "not_checked": [
+    "New Word render",
+    "Interface appearance",
+    "Full accessibility",
+    "Participant comprehension",
+    "Vendor/AI capability",
+    "Financial realisation",
+    "Independent private recovery",
+    "Whole reference/legal audit"
+  ],
+  "links": [
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADOPTION_SCOPE_REVIEW.md",
+      "target": "BACKGROUND_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADOPTION_SCOPE_REVIEW.md",
+      "target": "../../CONFLICT_REGISTER.md",
+      "exists": true
+    },
+    {
+      "from": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADOPTION_SCOPE_REVIEW.md",
+      "target": "../../CONFLICT_REGISTER.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "discovery-form.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/GUIDE_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S164-RECOVERY-RETRY-20261014-a9b3/RESULT.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/ENCRYPTION_RECOVERY_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../00_Governance/Reviews/CE-S171-WINDOWS-TRIAL-20261015-e8c4/RESULT.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT_B.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/RESULT.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-16-c9a5/CORRECTION_SCOPE_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../03_Security/Internal/CE-S173-CUSTODY-20261015-a7d4/CUSTODY_CLARIFICATION.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S142-GUIDED-20261013-4e71/DECISION.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/READINESS_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADOPTION_SCOPE_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE7_HANDOFF.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/MODULE6_COMPARISON_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/CONFLICT_REGISTER.md",
+      "exists": true
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "target": "../../USER_GUIDE.md",
+      "exists": true
+    }
+  ],
+  "closeout": "Unique checkpoint/prompt; v3.02/v1.99 routes; matching next task/model"
+}

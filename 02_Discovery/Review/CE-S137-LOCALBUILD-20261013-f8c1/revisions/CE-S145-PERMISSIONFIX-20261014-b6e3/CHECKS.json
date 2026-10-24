@@ -1,0 +1,123 @@
+{
+  "session": "CE-S145-PERMISSIONFIX-20261014-b6e3",
+  "date": "2026-10-14 Pacific/Auckland",
+  "status": "PASS; Review evidence, no real-client release",
+  "method": "Invented temporary records; preserved-original failure comparison; loopback HTTP; focused in-app browser; no existing runtime API",
+  "suites": {
+    "bundled_application_privacy_opening_outputs": {
+      "tests": 66,
+      "result": "PASS"
+    },
+    "system_application": {
+      "tests": 25,
+      "result": "PASS",
+      "export_limit": "System Python lacks optional PDF/PNG converters"
+    },
+    "bundled_application": {
+      "tests": 25,
+      "result": "PASS"
+    },
+    "preserved_original": {
+      "tests": 3,
+      "failed_assertions_including_subtests": 9,
+      "errors": 0,
+      "cases": [
+        "test_source_terms_hold_all_visibility_and_restore_selected_scope",
+        "test_return_policy_change_requires_current_respondent_agreement",
+        "test_return_assignment_terms_and_restrictions_require_review_and_reagreement"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "Source terms hold session/record/save context, labels, source revision and copied workflows",
+      "result": "PASS"
+    },
+    {
+      "name": "Saved owner workflow corrections preserved privately during holds",
+      "result": "PASS"
+    },
+    {
+      "name": "Source refusal/notes/sharing/unanswered and answer/term restrictions hold",
+      "result": "PASS"
+    },
+    {
+      "name": "Re-agreement restores frozen selected scope only",
+      "result": "PASS"
+    },
+    {
+      "name": "Respondent stale policy/assignment agreement holds return without answer object",
+      "result": "PASS"
+    },
+    {
+      "name": "Current respondent agreement cannot bypass assignment-term restrictions",
+      "result": "PASS"
+    },
+    {
+      "name": "Removing restrictions requires current resulting agreement",
+      "result": "PASS"
+    },
+    {
+      "name": "Respondent notes/sharing/refusal/unanswered and answer restrictions hold",
+      "result": "PASS"
+    },
+    {
+      "name": "Existing-session revocation and unchanged managed archival-return rule",
+      "result": "PASS"
+    },
+    {
+      "name": "Report/findings supported formats and diagram supported formats current/stale",
+      "result": "PASS"
+    },
+    {
+      "name": "Owner download enablement/selected workflows and staff denial",
+      "result": "PASS"
+    },
+    {
+      "name": "Managed private history/conflicts/backup/import/restore survive source holds",
+      "result": "PASS"
+    },
+    {
+      "name": "Six populated SQLite tables backup/compare/reopen",
+      "result": "PASS"
+    },
+    {
+      "name": "Owner/respondent private separation",
+      "result": "PASS"
+    },
+    {
+      "name": "Focused rendered staff question state and refresh; shared context absent",
+      "result": "PASS"
+    },
+    {
+      "name": "Only two authorised files changed in both protected sets",
+      "result": "PASS"
+    },
+    {
+      "name": "Temporary services stopped and temporary databases cleaned",
+      "result": "PASS"
+    }
+  ],
+  "protected_previous": {
+    "count": 103,
+    "changed": [
+      "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+      "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py"
+    ]
+  },
+  "protected_current": {
+    "count": 104,
+    "changed": [
+      "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+      "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py"
+    ]
+  },
+  "limits": [
+    "No real-client/participant/full accessibility/mobile/cross-browser trial",
+    "Existing services not restarted; loaded tabs/earlier copies not recalled",
+    "No actual private off-device recovery/device/retention/attribution/control test",
+    "Existing test-harness response/socket ResourceWarnings",
+    "GitHub App installation inventory inaccessible",
+    "Scoped code/document save is not complete backup"
+  ]
+}

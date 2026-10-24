@@ -1,0 +1,18 @@
+import {chromium} from '/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import {readFile,writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
+const adminCtx=await browser.newContext(),admin=await adminCtx.newPage();const key=(await readFile('.local/walkthrough.admin-key','utf8')).trim();await admin.goto('http://127.0.0.1:8767/access?key='+key);
+const s=await (await admin.request.get('http://127.0.0.1:8767/api/session')).json();const before=JSON.stringify(s.record);
+const assigned=await admin.request.post('http://127.0.0.1:8767/api/assign',{headers:{'X-CSRF-Token':s.csrf},data:{name:'Workflow review role',role:'owner',fields:[],shared_fields:[],workflow_ids:['workflow-main'],sharing:'Yes',terms:s.terms}});assert.equal(assigned.status(),200);const grant=await assigned.json();
+const ownerCtx=await browser.newContext({viewport:{width:1280,height:900}}),owner=await ownerCtx.newPage();const errors=[];owner.on('pageerror',e=>errors.push(e.message));await owner.goto(grant.url);
+assert.ok(!(await owner.locator('body').textContent()).includes('Harbour Workshop'));
+await owner.getByLabel('Notes and saved answers',{exact:true}).selectOption('Yes');await owner.getByLabel('Sharing',{exact:true}).selectOption('Yes');await owner.getByRole('button',{name:'Save answers',exact:true}).click();await owner.getByText('Saved version 1',{exact:true}).waitFor();
+await owner.getByRole('button',{name:/How the work happens/}).click();await owner.locator('summary').filter({hasText:/^General service request$/}).click();
+await owner.locator('summary').filter({hasText:/^Receive request$/}).click();await owner.locator('[data-object-id="task-intake"]').getByLabel('What does this task produce?',{exact:true}).fill('Separate owner workflow correction');await owner.getByRole('button',{name:'Save answers',exact:true}).click();await owner.getByText('Saved version 2',{exact:true}).waitFor();
+const after=await (await admin.request.get('http://127.0.0.1:8767/api/record')).json();assert.equal(JSON.stringify(after),before);
+const returned=await (await admin.request.get('http://127.0.0.1:8767/api/returns?id='+grant.id)).json();assert.equal(returned.record.workflows[0].tasks[0].outputs,'Separate owner workflow correction');assert.equal(returned.record.workflows.length,1);assert.deepEqual(errors,[]);
+await owner.screenshot({path:'Tests/browser-final/assigned-owner-workflow.png'});
+await writeFile('Tests/browser-final/OWNER_WORKFLOW_RESULT.json',JSON.stringify({status:'PASS',explicitWorkflowOnly:true,privateBusinessAnswersAbsent:true,ownConsentAndVersions:true,workflowEditedThroughUI:true,masterUnchanged:true,separateReturnedStatement:true,pageErrors:errors,limits:'Neutral local owner copy; no remote identity or participant trial.'},null,2));
+await admin.getByRole('button',{name:'10 Summary and next step',exact:true}).click();await admin.getByRole('button',{name:'Show permitted report and diagrams',exact:true}).click();await admin.locator('.output svg').first().waitFor();await admin.locator('.diagram-scroll').first().scrollIntoViewIfNeeded();await admin.screenshot({path:'Tests/browser-final/overview-desktop.png'});
+await browser.close();console.log('PASS: assigned owner workflow edited through UI, separate returned version, master unchanged.');

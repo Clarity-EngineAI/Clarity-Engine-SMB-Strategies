@@ -1,0 +1,21 @@
+Review replacement-Mac recovery: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+# Clarity Engine | Replacement-Mac recovery review
+
+Manifest version: v2.88 REVIEW; context v1.85.
+Task ID/status: CE-S182-TRANSFER-20261015-b4e7 COMPLETE for both transfers/checks. Next task is a bounded review only.
+Objective: Review the replacement-Mac recovery plan, using the settled loss/time/retention choices, before proposing a bounded independent recovery rehearsal.
+Sources: AGENTS; current pointer, manifest header/formal metadata/current-task/2.1; context startup; `03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/RESULT.md`, BACKGROUND.md, CHECKS.json and INCLUSION.json; protected S182 private verification and S181 exact proposal only when exact operating values are necessary; S180B completed archive proof; S172 PRIVATE_COPY_REVIEW.md/BACKGROUND.md and S173 RESULT_BACKGROUND.md settled targets; existing app dependency inventory route and S165 backup/delivery review as historical context; CE-130, CE-136 and current guide/menu.
+Approvals: D-TRANSFER-182-b4e7 approved and completed both S181 transfers and checks, including safe eject. Preserve D-LOCALPREP-180-e7c2, D-ARCHIVEPASSWORD-180-e7c2, D-KEKAFOLDERS-180-e7c2, D-VAULTCONFIRM-180-e7c2 and D-FUTUREOUTPUTS-180-e7c2. D-PRIVATEPLAN-172-f6b2: maximum one working session lost, one-day replacement-Mac target, latest two checked copies; earlier 24 elapsed-hour planning interpretation is not a guarantee. Existing 30-minute same-Mac target/handling rules preserved. D-SAVE-130-3f82 eligible neutral saving only.
+Questions/blockers: Wider app rebuild/device/account-loss recovery remains unproven. Review dependencies and identify exact missing rehearsal inputs; do not ask Brad to repeat settled targets, vault installation/master knowledge or fresh-password retrieval. Any exact recovery device/permissions/trial scope must be agreed before execution. Duplicate unsaved browser download prompt remains; no duplicate local save or deletion claimed.
+Constraints: one main task; no agents, new transfers/copies, extraction, app start, installs, settings/access changes, deletion/formatting, password viewing, real-client use or master adoption without separately scoped authority. Preserve originals, completed tests and copies. Do not turn copy integrity into complete backup or independent recovery proof.
+Output/location: neutral recovery review in a uniquely identified next-session folder under existing 03_Security/Internal; exact private operating values in protected local-evidence only. Update existing Brad guide only if the review changes his steps. Mandatory close-out and finite routine save.
+Checks: Reuse S182 complete card/source and downloaded-Drive byte/size/SHA-256 matches, source 9,375 bytes; actual item/folder/limited-access parent Restricted sole displayed Brad owner; protected download folder/file; safe eject and unmounted. Source app dependency completeness, accessible replacement machine, installation/source/rebuild inputs, safe recovery destination, account independence and agreed timing are review subjects, not proven capabilities.
+Next action: Review the app-rebuild/replacement-Mac dependencies against the settled targets and produce a small concrete rehearsal proposal with exact human gates. Pending execution approval means review only.
+Approval gate: Brad approves exact trial/device/access/operations before new recovery execution. Existing copy/password tests stay completed.
+Saving: S182 sequence uses codex/approved-transfers-20261015-b4e7 from live-verified S181 final, one content plus one receipt commit. Check S182 SAVE_RECEIPT.md/REMOTE_VERIFICATION.json/protected final proof for actual state. Historical manifest/pointer/index, private evidence/item links/routes/payload/archive/client/practice/key/password/runtime/vendor/uncertain-rights/unrelated website/mixed material excluded. No merge or third receipt commit; scoped saving is not complete backup.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review app rebuild and replacement-Mac recovery dependencies without repeating completed copy or password checks.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

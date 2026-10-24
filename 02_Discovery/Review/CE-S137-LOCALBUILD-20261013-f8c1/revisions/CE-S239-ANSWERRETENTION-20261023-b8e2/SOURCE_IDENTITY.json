@@ -1,0 +1,14 @@
+{
+  "asset": "CE-ANSWERRETENTION-239",
+  "version": "0.1",
+  "status": "Review",
+  "base_task": "CE-S237-BUTTONFEEDBACK-20261023-f4a8",
+  "web/app.js": {
+    "before_sha256": "2ad0a0610ec14ecda74a9eafd31281d39941bf80bf3ba19ea8b2481172cf8372",
+    "after_sha256": "c6b8716ee60f023419b1fce3c0fd82976b55a055a84f85e3a2eabee2f622e68c"
+  },
+  "test_question_retention.cjs": {
+    "sha256": "c60afa19d356ca51ab0c386a3a4bbe08b9fb7381cf3b6bf902b3d2d0898d148d"
+  },
+  "scope": "One browser answer handler correction and isolated handler regression checks. Needs exact local baseline; no complete runtime or private recovery."
+}

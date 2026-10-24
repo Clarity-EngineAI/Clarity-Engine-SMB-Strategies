@@ -1,0 +1,95 @@
+{
+  "task": "CE-S150-ACCESS-20261014-9e4b",
+  "commit": "289c6d17f061444084a3659f22c1383b8cf81ffc",
+  "branch": "codex/two-device-access-20261014-9e4b",
+  "verified_at": "2026-10-14T11:53:30.626233+13:00",
+  "result": "PASS",
+  "method": "fresh network GitHub clone, exact tip, all named bytes/SHA256/blob and UTF-8/JSON readback",
+  "files": [
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 3347,
+      "sha256": "9559c739bece28d3b53e9030878ffadd4f974022b6ed73a285e2c466d6a95563",
+      "git_blob": "8b9413c625d98766c525e73fe7805ee7748b884e",
+      "result": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/two-computers.md",
+      "bytes": 4914,
+      "sha256": "c2c68ae7a4c5b68d7140b21ab6f285c095bcd7e3acf4f25952f47433f5722408",
+      "git_blob": "0e83f56d2d6198ec6332811b20117409f732bcf2",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 22999,
+      "sha256": "378471b2f37aa5ef03ff2ba980bcf6d39c21798fe077fcd04bb1bb8366487538",
+      "git_blob": "82a5f6afcbea4337def22d59028cee5c9c11a4ae",
+      "result": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 90158,
+      "sha256": "03abf49375707b9df132449b6cc6177d01ef6601b76efb4215b0c1edfc86735b",
+      "git_blob": "88e11f3eeca1079661d63a184cdc4258f3548dc3",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 32397,
+      "sha256": "53b9da907a76700bd08014f1b522eed98b7fec8433ae7373b51c078880b9b947",
+      "git_blob": "9213a12027d8b3d1691a020d37e6a3baf417d8e5",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/ACCESS_DECISION_REVIEW.md",
+      "bytes": 3906,
+      "sha256": "f9d654c2ba8593b47f5b09145bf0291a45a62f8b328c8253bc233e739b0590a0",
+      "git_blob": "e1c9ae0076b322bb0be2291f48b3982f61c831e8",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/BACKGROUND_REVIEW.md",
+      "bytes": 14926,
+      "sha256": "1a7b9e9ceb0eeb605e1db68c78e4c943f7848888105ff95c10d12a3e78262496",
+      "git_blob": "38a6da6a47319e47213f9e38d9f3c798acd85171",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/CHECKS.json",
+      "bytes": 1478,
+      "sha256": "ead71a1f261953dda3b517fef2751504b7df5f570dfa3080f450d3bf22f890d1",
+      "git_blob": "9214a655af9b9b31877998fe1270dbf429d564a1",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/PREFLIGHT.json",
+      "bytes": 1849,
+      "sha256": "d73a6e3457cb93165e72ec2058a29147d50b409b42e19577165c8fcc12685fd6",
+      "git_blob": "aef335e5cc76320c19ca57066390706498497fe1",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S150-ACCESS-20261014-9e4b/INCLUSION.json",
+      "bytes": 2605,
+      "sha256": "14b01c59beb2ce98722d80585576b52c22326647aeadfdb5a15a1acf391dcba2",
+      "git_blob": "ddae3fb078c2040870e29661bf47c518033272d3",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-150-9e4b_TWO_DEVICE_ACCESS.md",
+      "bytes": 4031,
+      "sha256": "dbd07f11132051d2d015a4592e360d880b4d38656eec63979c1a191b48678a6b",
+      "git_blob": "67241e76b3ac6a727753b6cc13cdb631bc981073",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-150-9e4b_CE-R150-ACCESS.md",
+      "bytes": 5478,
+      "sha256": "9ebc80d07dd304dd5d043feada87147b1da6e60ba0f55758edaa1e533c840c52",
+      "git_blob": "760dbadeb539d02d3dc84c0b102a1d2ded443230",
+      "result": "PASS"
+    }
+  ],
+  "coverage": "Only twelve named source/document paths, not complete backup or private recovery"
+}

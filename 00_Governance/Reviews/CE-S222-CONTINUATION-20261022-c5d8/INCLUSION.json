@@ -1,0 +1,35 @@
+{
+  "task": "CE-S222-CONTINUATION-20261022-c5d8",
+  "authority": "D-SAVE-130-3f82",
+  "asset_status": "Handover complete; no asset/repair/account approval",
+  "explicit_paths": [
+    "00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/BEFORE_HASHES.json",
+    "00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/CHECKS.json",
+    "00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/CURRENT_SESSION_RECORD.json",
+    "00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/STATE_AND_TASKS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-22-222-c5d8_CONTINUATION.md",
+    "00_Governance/Sessions/Prompts/2026-10-22-222-c5d8_CONTEXT_AND_SERVICE_CONTINUATION.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/INCLUSION.json"
+  ],
+  "contents_review": "Original neutral task/decision register, full continuation, checks and bounded navigation additions only; no private information or third-party assets",
+  "shared_method": "Only S222 prepends/appends/exact guide replacements against verified remote S221 bodies; preserve mixed local history separately",
+  "exclusions_dated_2026_10_22": [
+    "local-evidence before/restore/save helpers",
+    "full mixed historical local shared bodies",
+    "all private/client memory/data, runtime/website/assets/artwork/fonts/recovery/uncertain-rights/unrelated backlog"
+  ],
+  "not_complete_backup": true,
+  "finite_receipt_sequence": [
+    "one content commit, exact remote and fresh clone file restore verification",
+    "one final receipt-record commit; stop"
+  ]
+}

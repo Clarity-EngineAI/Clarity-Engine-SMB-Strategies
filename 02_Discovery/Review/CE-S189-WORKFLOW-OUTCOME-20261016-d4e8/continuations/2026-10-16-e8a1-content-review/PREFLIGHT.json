@@ -1,0 +1,21 @@
+{
+  "task": "CE-S199-CONTENTREVIEW-20261016-e8a1",
+  "sole_saver": "CE-S199-CONTENTREVIEW-20261016-e8a1",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "account": "Clarity-EngineAI",
+  "private": true,
+  "archived": false,
+  "has_pages": false,
+  "base_branch": "codex/discovery-report-proof-20261016-c6f2",
+  "remote_base": "07aac9418e7f70827078cbd62d5b8a9e0e4db33c",
+  "branch": "codex/report-content-review-20261016-e8a1",
+  "isolated_worktree": "/Users/admin/Developer/clarity-report-content-save-e8a1",
+  "root_branch_preserved": "main",
+  "hooks": "No core.hooksPath; no non-sample hooks",
+  "workflows": [],
+  "external_connection_inventory": "unverified; no expansion",
+  "attachment_inventory": "none",
+  "pending_work": "Root website/README/manifest and unrelated worktrees preserved; source worktree clean; report-proof draft PR 73 open/unmerged. Exclusive writer lock held.",
+  "before_shared_compare": true,
+  "historical_route_difference": "Remote scoped manifest omits local historical 2.1 briefing; preserve approved remote history and use new current header. Initial validation stopped before commit; same owned isolated worktree reused after base/branch check."
+}

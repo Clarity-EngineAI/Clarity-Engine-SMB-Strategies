@@ -1,0 +1,149 @@
+{
+  "task": "CE-S234-FORM-SCOPE-20261023-b6d2",
+  "date": "2026-10-23",
+  "manifest_version": "3.52",
+  "context_version": "2.49",
+  "decision": "D-FORMAPPROACH-234-b6d2",
+  "accepted_files_unchanged": {
+    "05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt": {
+      "version": "0.1",
+      "status": "Approved for exact client-starting-point wording only",
+      "sha256": "120f4f48b14a0f9227c563f56cbd2b9545f7658fa861efc93b3da3b5b44e3899",
+      "bytes": 3949
+    },
+    "05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt": {
+      "version": "0.1",
+      "status": "Approved for exact client-starting-point wording only",
+      "sha256": "b0dfe35cdc659d1312b491f46b289e8ac36103b0b204b368775f7b21dbd83287",
+      "bytes": 3195
+    }
+  },
+  "source_hashes_unchanged": {
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py": "8eb938b8735d109ff8c9b6b2018ed6d641f4299bae03fed708cf33aa80371173",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py": "84ed202fd692f95021080218417819b851af21a9c20a3322cf13fc03d06682f6",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py": "faf9723d8c29158d4bca0637a3acd6cf8245174014364d78b371474e0f2067e2",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/policies.py": "ceae94fd4cc04786f368de1995519244623182ec88673685a7ae9bd395e61d99",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js": "9bb70083b63a0705a976240000b4ed79966b5933a225b29e7375ab76639ec9fa",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html": "68e19aa2b0a20da9f97b58147b9f82f58a4c66e2cd3ebdf651ee527684d8d846",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css": "d961be5d6db4e2763acf77cf7841eceb6cb585f2c9a25d8c3eb47b2c075b245f",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py": "2c0c1e205981844e5089fed281a6590dcc5f42a4d2b8858226c4dd83f20d52c3",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_privacy.py": "33ba4ddff9836971c37299e341fedc412114dc60b1c9c361889327ea0dc88ac2",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_outputs.py": "e68d75fa45c19977c9bb7f36a08f7319843dc27fdf693856ee0d0193fb61e324",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration.py": "cc34ced0277cdc97f87b484a6772306f2291535648b6b2e1fb8f9dbb56aaa3ae",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/FORM_FIELD_MAP_v0.1_Review.json": "dde213d8b9362597d89e52a0785f591d2d4f5e7c7d22aeecf8988804a377cd69",
+    "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md": "d699831b6a6645caea0dca480c8ad845a69aaa826d618d60cd7d56b30b3da455",
+    "00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/FORM_FILLING_APPROACH.md": "d5292af66342d93ef416374b978e25750ffa92ec4be76f9c368b451b633ce510",
+    "00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/APPROVAL_RECORD.md": "bbb04bd75f931620815407cfdd37f7ff5d06a07fb47368c952ff2c144a53c8b3",
+    "11_Training_and_Adoption/TRAINING_ELEMENTS.md": "33ea814904242bb6439c9e827b85de7d5104887e025f2d278ab20865f19cb94e"
+  },
+  "actual_checks": {
+    "previous_verified_remote_commit": "8fdf72d13b13e35f3240acc16bf56ffb899218f6",
+    "both_templates_match_previous_remote_bytes": true,
+    "approach_only_acceptance_and_build_held_other_gates_retained": true,
+    "field_map_slots": 21,
+    "direct_existing": 2,
+    "missing_specific": 4,
+    "selection_review_confirmation": 15,
+    "placeholder_map_not_adopted": true,
+    "beginner_readthrough": "Clear purpose and review action, familiar examples, unknown option, minimum repeated questions; not a participant trial",
+    "exact_prompt_checkpoint_pointer_index_routes": true,
+    "guide_existing_topic_and_menu_updated": true,
+    "ce136": "Relevant existing opportunities read; routine acceptance adds no material new pattern; no duplicate or skill build",
+    "local_links": [
+      {
+        "source": "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/APPROVAL_RECORD.md",
+        "target": "../CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/FORM_FILLING_APPROACH.md",
+        "state": "exists"
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/APPROVAL_RECORD.md",
+        "target": "LOCAL_BUILD_SCOPE.md",
+        "state": "exists"
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/APPROVAL_RECORD.md",
+        "target": "IMPLEMENTATION_BACKGROUND.md",
+        "state": "exists"
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md",
+        "target": "../CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md",
+        "state": "exists"
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md",
+        "target": "IMPLEMENTATION_BACKGROUND.md",
+        "state": "exists"
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md",
+        "target": "APPROVAL_RECORD.md",
+        "state": "exists"
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/IMPLEMENTATION_BACKGROUND.md",
+        "target": "../CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md",
+        "state": "exists"
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/IMPLEMENTATION_BACKGROUND.md",
+        "target": "../CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/FORM_FIELD_MAP_v0.1_Review.json",
+        "state": "exists"
+      },
+      {
+        "source": "00_Governance/Sessions/Checkpoints/2026-10-23-234-b6d2_APPROACH_ACCEPTED.md",
+        "target": "../../Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md",
+        "state": "exists"
+      },
+      {
+        "source": "00_Governance/Sessions/Checkpoints/2026-10-23-234-b6d2_APPROACH_ACCEPTED.md",
+        "target": "../Prompts/2026-10-23-234-b6d2_LOCAL_INSTRUCTION_BUILD_SCOPE.md",
+        "state": "exists"
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md",
+        "state": "exists"
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/APPROVAL_RECORD.md",
+        "state": "exists"
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../00_Governance/Sessions/Prompts/2026-10-23-234-b6d2_LOCAL_INSTRUCTION_BUILD_SCOPE.md",
+        "state": "exists"
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../USER_GUIDE.md",
+        "state": "exists"
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+        "target": "../../00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/APPROVAL_RECORD.md",
+        "state": "exists"
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+        "target": "../../00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md",
+        "state": "exists"
+      },
+      {
+        "source": "USER_GUIDE.md",
+        "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#current-business-build-priority",
+        "state": "exists"
+      }
+    ],
+    "readback": "Every new/changed output read back and fingerprinted",
+    "source_loading_limit": "Initial oversized combined outputs truncated; narrowed current sections, exact templates, field-map rows, saving policy and correction scope then checked"
+  },
+  "unverified": [
+    "actual selected-account field fit or behaviour",
+    "intended-reader or accessibility-device trial",
+    "live form generation and permission handling",
+    "independent/full recovery"
+  ],
+  "runtime_form_account_changes": false
+}

@@ -1,0 +1,258 @@
+{
+  "task": "CE-S241-FORMAUDIT-20261023-e6b2",
+  "commit": "35df8d508403ff5a2aac2082a07e165422362c8d",
+  "branch": "codex/whole-form-review-20261023-e6b2",
+  "verified_at": "2026-10-23T08:32:56.802855+00:00",
+  "method": "Fresh network fetch to a separate bare repository; exact per-file restore, byte/SHA-256/Git blob and UTF-8 readback",
+  "files": [
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/REVIEW.md",
+      "sha256": "6b106471795b1d5af963bcdd8d6b92ad9bb1851aa19b8111ee4f639c4f2b4548",
+      "bytes": 2577,
+      "git_blob": "9e8628123c387dc79f0661b73509a3f56c391573",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/FIRST_IMPROVEMENT_GROUP.md",
+      "sha256": "ad32f2d38e5c6d0d62b48ebde809dfba0964b21247aed850a5de572dd27d84f0",
+      "bytes": 3856,
+      "git_blob": "8185032b30f79ffdddc33ff69728f5a9925f6233",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/FINDINGS.md",
+      "sha256": "81492b4ce85e8d8d14ffa0c9a20fe532676a325cf2272111a8a0e7b18673841f",
+      "bytes": 24063,
+      "git_blob": "50a2e510b1367e827a4cef0c59e4fd9f18ac0b3f",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/COVERAGE.md",
+      "sha256": "4ee2be5e1e11a936edef87338ef2c52f29a0b458c464817b7c73e7e47bd0034a",
+      "bytes": 32872,
+      "git_blob": "f611163af4a4d5edf129c279455f860f72f91beb",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/REUSE_AND_CONDITIONS.md",
+      "sha256": "f5fbf9e61b9698d4d52b5f495ba003f0a386dff2a7de257397c7b0c4723346d4",
+      "bytes": 55890,
+      "git_blob": "e0b1806b3f952a79bafc6c99e73508ae33431e6a",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/BACKGROUND.md",
+      "sha256": "3e68856215302873b24baa0c2b2413d67428647c8bb73658d472d87b48663abd",
+      "bytes": 7860,
+      "git_blob": "ac28eb463107d756399115464ce0130708efa8d9",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/SOURCE_IDENTITY.json",
+      "sha256": "153169ccfb1daa1c5b7a6155241a88c62a354823f3f74191428177285409a8fb",
+      "bytes": 3246,
+      "git_blob": "a93c41439a0c043ddd7dd2091b53cf640b3e0c8f",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/PRESERVATION.json",
+      "sha256": "6b6126f5457a0aa891dd767d816dd3f33e6860182856e3f211938136189ff517",
+      "bytes": 986,
+      "git_blob": "0193c44514a80b89c7186808b75e86c4da9467b8",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/FIELD_INVENTORY.json",
+      "sha256": "5c7350d8752f0f2899639c86c45579fe62b397f2037649b4d1c8f107c03c69a3",
+      "bytes": 46687,
+      "git_blob": "16e9642f9e553fde78e89d6da7f4008947391784",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/CONTROL_INVENTORY.json",
+      "sha256": "96c614e52c6ea734a8b465853e5766d72ab9f4a25d6d959b5f3098cf088388c9",
+      "bytes": 12190,
+      "git_blob": "e7d007333f6c45f88243053f83d4aaa0347fedc6",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/FIELD_CHECKS.json",
+      "sha256": "1a673ad3ada25f750e4a934b6e683088786801b7aedcb18adecf9aa13e916c2b",
+      "bytes": 19061,
+      "git_blob": "eb787c668852905900d00ca0fa6246c1b92f4d65",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/CONDITIONAL_CHECKS.json",
+      "sha256": "5d4cfd6894e4d657e9dd02f8ec3fab05d50cac1d23df6e6d587bf9198e5f9ab0",
+      "bytes": 14530,
+      "git_blob": "5d95142a6cc54cfbeb8e6fef2aa86f53cf70451f",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/AUDIT_CHECKS.json",
+      "sha256": "e81298e25957fb12f43ddc3d493dfbef3eb12cc2180cfe0ff681dcd5c9fb1736",
+      "bytes": 5437,
+      "git_blob": "ed0d302a3f60d305275df6eec23e674cf4b84a52",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/SAVE_RACE.json",
+      "sha256": "ce62e575c955a7d2b3ef43656bb051a5256ecc745b4f993958a41568c4926158",
+      "bytes": 170,
+      "git_blob": "c2442236e0b850a93134057bbc95436f46d91d74",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/CHECKS.json",
+      "sha256": "3761bbc1f36fab9ea146ad8f088b36868dbf578dea1b9cbde11a708ca885b9a6",
+      "bytes": 2693,
+      "git_blob": "c6daf469f4edf44071d6cc5ccee97a58b4737c1b",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/START_NEXT_SESSION.txt",
+      "sha256": "e2a9a10fb8a5656a14d5432ee0d970f78a359ad167f3d326b029a28afc865adb",
+      "bytes": 343,
+      "git_blob": "c8f99cf347a7e489c281b2d3cfd3907bdf35673c",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/tests/audit_checks.py",
+      "sha256": "fc653608afade6162578e4bea1196d89e042fcd5dde52247bc42d232773833d0",
+      "bytes": 8375,
+      "git_blob": "b422bb095bae4a3200de2663e506d4578df6f93c",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/tests/save_race.cjs",
+      "sha256": "0e56c3a52e6c987897bc4df96adb770a72497d54463a8ee46dfee546e717f188",
+      "bytes": 1303,
+      "git_blob": "aac5946a136bc898a91a79b3014b6c6b8b9e24dd",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/tests/start_neutral.py",
+      "sha256": "3fb47119a3a8430f8dab476e7e5bbd8e98e1c9a00b568ebdbd83a4fb9f12f026",
+      "bytes": 1799,
+      "git_blob": "ffe7e1664c8a225bafa171acbdfccd8e06aa3e4c",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "14b21a6a11e726096dd93f90510e07dfd0f7d7f450ff55c2ffeda374b1b95654",
+      "bytes": 202772,
+      "git_blob": "e8d0ea90678a1afdbf358dcb755e7752fc87e5a0",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "6fb35d349dd282a623352800ae22f08feedf2888f008ec7f774a6c6c06ce28fb",
+      "bytes": 483476,
+      "git_blob": "3ca142548061474d2fc8982686024cd4b2dd27b0",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "f3735ab8b4575d0c0e5e5e31ea7b1aaa66ae07210ff6729ef3fa9ede1c394ac6",
+      "bytes": 188158,
+      "git_blob": "f6fbc1687fc5cb49b12ca42c2e8c81b54e11674b",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "296ddc7d97d6b3d7f1e5b95ecedb66160d212d4403dba1ac71eebf3cf1be00c1",
+      "bytes": 32561,
+      "git_blob": "d78df6b2e16aba5227e4c95a9af91a6adda8ba71",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "bc8bcfbe1bce19ec4a7b87a69fddb7a4adf38cab5bbfea4a19422793fa508812",
+      "bytes": 191119,
+      "git_blob": "e152f4c01865257e6d79e050802c6bfd674c2de4",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "7177763743218bc3b33ea9221f61655ca33c68d9fa2d4902c38da4ba382c9b70",
+      "bytes": 93825,
+      "git_blob": "8ae57b10c9c8a3d79ec27bb71dec63c15f10e301",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "8d644af754b6d03336e6c9471e89324585c3ed5dbf1836ea79d13a98d2f3082d",
+      "bytes": 22605,
+      "git_blob": "c254b611b26f25d79080df80c759b47ebb5f7aea",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "7840d3e88f73a49e0cf0ea16acbf65b25cd46cce216ec7fb063d3486d6f7ba26",
+      "bytes": 9013,
+      "git_blob": "ef1a0b27e053fee2ce02cdc5604823e490830d6f",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-23-241-e6b2_FIRST_CORRECTIONS_REVIEW.md",
+      "sha256": "04f9ea39dc09559de21bb4f403504e3c6063e3e854e455c4caa37152fdd52f48",
+      "bytes": 4888,
+      "git_blob": "71ec282417a8482e35c3503f41e0084bb6546a6a",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-23-241-e6b2_WHOLE_FORM_REVIEW.md",
+      "sha256": "27bc7261116129ff0bb271369d67b5f6cc5168ce5afad8fd249db2512fbd7383",
+      "bytes": 3289,
+      "git_blob": "9edee43a31cebb27606b458fff05af6eba04a555",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/INCLUSION.json",
+      "sha256": "7b54f2c58ce9b0a55e4c1f526ceda9efdca3fe1928e55fee4ab1907eb6f4c2b1",
+      "bytes": 3394,
+      "git_blob": "46f4524491d24b1033ed65a7df462c1d1656e91f",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S241-FORMAUDIT-20261023-e6b2/PREFLIGHT.json",
+      "sha256": "2ca9540acde862bee7b095885164889bf1959fd16f3fd42eb72d2d295f9fa523",
+      "bytes": 543,
+      "git_blob": "934b828abcfe32b5be48b562a34a4d15de1a6a0a",
+      "match": true,
+      "utf8_readback": true
+    }
+  ],
+  "scope": "31 explicit reviewed neutral paths; bounded safe-base shared/guide additions only, not complete root history or app/private recovery"
+}

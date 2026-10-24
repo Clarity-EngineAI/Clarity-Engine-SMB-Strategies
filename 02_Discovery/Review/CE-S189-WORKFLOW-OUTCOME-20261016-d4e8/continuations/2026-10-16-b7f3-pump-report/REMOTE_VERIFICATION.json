@@ -1,0 +1,263 @@
+{
+  "task": "CE-S199-PUMPREPORT-20261016-b7f3",
+  "content_commit": "3e44f02a00e1402f34de937683840fb22b215ea4",
+  "branch": "codex/pump-repair-report-20261016-b7f3",
+  "private": true,
+  "verified_utc": "2026-10-16T09:39:46.162792+00:00",
+  "fresh_network_clone": true,
+  "remote_tip_matches": true,
+  "files": [
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 69696,
+      "sha256": "8f3ad1baacc556d0584ce7961ac878521e14949ceb6f1a5c7c17c6354797184e",
+      "git_blob": "3d085b8ead8dfa9e2892d3c86630b6be24ed881d",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 28156,
+      "sha256": "491731e0dbf2d9f2bf58eaeff2be914d844435f62ae47f3fba46acfeac21e09d",
+      "git_blob": "85009f358863fd75d6697b4b0ac036071a48924b",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 4722,
+      "sha256": "a34005575cbbd46d15995174ba9c64a01a0685fbfc930003f5e119ec395959e5",
+      "git_blob": "6de452580d1659c58dc7b402f463ac7f923798a6",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 41855,
+      "sha256": "727dea861ff0d2fe441113debe9e04e8a630610644ca8371bff705c2125b71ba",
+      "git_blob": "f089cbc52c5f655a3892a4d3bc6699ec9916c908",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 141472,
+      "sha256": "1d537240de1580bfd87af595b52089b74acb04d25997319b6748e66fe93df263",
+      "git_blob": "69572af66d4f71e0a306772aee6c8dc0559fb0fa",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-199-b7f3_PUMP_REPORT_COMPLETE.md",
+      "bytes": 3975,
+      "sha256": "d5c8af7faacc98d85e9a6b1b65c19fe0af38f9e793532abe43c5fee29aee6d15",
+      "git_blob": "eb8bb5cb05b7a70a24791262ff47cc01345beacf",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-199-b7f3_PUMP_REPORT_QUALITY_REVIEW.md",
+      "bytes": 3108,
+      "sha256": "0a261c5715ac786e88996f9fbac0405a100a59eb7d98bdcc4ad272923f965068",
+      "git_blob": "fb37dfc3777cf296b25e7a2c6aa0048f49feecdb",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/AUTHORITY.md",
+      "bytes": 1350,
+      "sha256": "4bda5834aa7eb924df59e973e75dd1fc4e13a7967ae5854b3ee7bd04ea8194fc",
+      "git_blob": "67199bdaad0649f9a257557e052493f3eb1f5561",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/BACKGROUND.md",
+      "bytes": 2918,
+      "sha256": "756880a454b1e45c925fe60a159925d2a365f49b68b9837f29b35b2fb814deb6",
+      "git_blob": "7be3e18fa6a8cdfde27e8a38bde6c2fc7248638a",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/CHECKS.json",
+      "bytes": 1149,
+      "sha256": "7ddc611ca544fcb01b364cebb2a55f42d01a74dad558aed7d1393895e69fef71",
+      "git_blob": "a164d5f51201b711b6772fbfca93bac3ff9108de",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/INCLUSION.json",
+      "bytes": 8533,
+      "sha256": "591665f964a115557b28b399def405e3b4639c115646d76eafde501f7df65ba0",
+      "git_blob": "0e72102df3430d35ef586d424f9ed3cda18dca82",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/INSPECTION.md",
+      "bytes": 3621,
+      "sha256": "188caad9d7a1d184a255d39d730e9b3a2c8974b35a71e10491cde7273022559a",
+      "git_blob": "08e330147afaf2731bb90c8850a143362b3e2ed1",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/PREFLIGHT.json",
+      "bytes": 681,
+      "sha256": "d447e3629f689f93e05a233c94fe8a26256fab29524e2200915608bc529f8344",
+      "git_blob": "d0999b7ea4b5089fd708a0a3e51a9c226b4d6f93",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/README.md",
+      "bytes": 1766,
+      "sha256": "4a103954aba1ff255c858862b5642b3bb7943c4e0d36d03364d18e5c6586024b",
+      "git_blob": "a2f35d065846342c98f40ddbae8cf7fd9ae6b746",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/SOURCE_CHECKS.json",
+      "bytes": 2354,
+      "sha256": "547c04dcc6640bbe02e4db6ebb1b3db9eba512bb822934df8b969bf81e664fa9",
+      "git_blob": "85a3b70eb35d942234d70f24998da0a468a470c4",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/BROWSER_CHECKS.json",
+      "bytes": 16648,
+      "sha256": "d9527b343df1d2243a7858db5e864dd01b16838df153c8d8a3836270142318aa",
+      "git_blob": "be5a3a6da649dd27de3210c5d3502398fd6c0637",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/Clarity-Engine-pump-repair-Review.html",
+      "bytes": 46439,
+      "sha256": "ad6d845379bc3174bfd864c6bd34aa55a8e538b999121bfde53fb3e82d581579",
+      "git_blob": "c70f086e845df3d38dd5c59c3f7f5338e6e0c976",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/Clarity-Engine-pump-repair-Review.pdf",
+      "bytes": 412741,
+      "sha256": "592de6a82ef145292618c79751f6386580e6f72cecd450a7ce0a4c158afc74c4",
+      "git_blob": "5adfb56cb9855506092191eb8e17cff379ec3a51",
+      "full_bytes_match": true,
+      "readback": "PDF parsed, 16 pages"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/PAGINATION.json",
+      "bytes": 4546,
+      "sha256": "39151b2ebfe0f636029266523ac5466cf49209550b2db9503b2f6998309debb0",
+      "git_blob": "75ff28124a7935f8d8dbf92d4d485740ab72c29b",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/PDF_CELL_BOUNDS.json",
+      "bytes": 25834,
+      "sha256": "f087f963b5ae5d438badcbbc98e9802ba5bd4e4adeb7205d9825ee4dcc3d021c",
+      "git_blob": "3c421cf60883aaa117770da57c31099a6110f405",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/PDF_SOURCE_CHECKS.json",
+      "bytes": 12938,
+      "sha256": "2727a5150f50c81a83dbc216f5561d56f3546391bb8cf096422f1785a731597d",
+      "git_blob": "36f41b9702238c81f9a1d75c89fb45832d1dee00",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/TRACEABILITY.json",
+      "bytes": 24672,
+      "sha256": "7dea695e98cfbdf2d378cff773030fc8ab853a53e314f00b4602f5ab0e0da4bc",
+      "git_blob": "048de0e8973f064224348332cd6b244ac8861d74",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/accepted-source-v1.0.md",
+      "bytes": 10329,
+      "sha256": "b1a75bef391f64682ff56e4ba81ea3f18e242c3f510eaf4f40664ab95856b365",
+      "git_blob": "45136cf87bd452450cc3cfe2dc7556b9cdd9e55e",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/build.py",
+      "bytes": 18071,
+      "sha256": "9f64c7e47656cc2ebe184cf48a54a104b4ac55744977549d00bb99710b357654",
+      "git_blob": "1ecbea6448e60653a51b853385a0034a09e7c46c",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/check.mjs",
+      "bytes": 5901,
+      "sha256": "a37366326ab158de5fab47d8005976307b3f77f4ad7f747df99ea9376f755af5",
+      "git_blob": "d6095d6f4093afa6d5011dee6767b87e1b792d00",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/inspection-content.json",
+      "bytes": 2121,
+      "sha256": "88063cd42b1072cf7a08a924a59889b1da6ed03a06f7b63a36d6b35ba2a5234f",
+      "git_blob": "4fcf801f1ae566da75302a00af64ccc0171df393",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/render.mjs",
+      "bytes": 4782,
+      "sha256": "1d2bf50ce896ec3ed1e54c7b628def127768537b33aa847045923453ec35d0c3",
+      "git_blob": "f029aa53ad3d0e8b97bde485b18fb80c965a4579",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/repair-flow.svg",
+      "bytes": 2297,
+      "sha256": "99fd2db026241efbd012875c0fab8e4c10aa51b26c52b45b6e3ae30ebe7a7733",
+      "git_blob": "8dd69c65e987697ba7d98b3e0c6ba75e526a44b8",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/report.css",
+      "bytes": 6773,
+      "sha256": "110e477b8f27f03181ca7ce0ab808050deef232d17767b9388c83ec80a146abe",
+      "git_blob": "6dd6d0de9c97d308a2513d7ec2f5c6ef66c9f13c",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/verify.py",
+      "bytes": 4678,
+      "sha256": "2db11201ef1c4dc456e7268fd5c9ffcfca2fab8c28599648a0e3d6c719a4547e",
+      "git_blob": "ceee885584e12cd7cbbc0f5c1f8193d8e02eb509",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 322903,
+      "sha256": "641770857422b08cb0c38c97c958cd696b145e7428f779407b5075a1642d7951",
+      "git_blob": "15f4138a8b25fbc5080711c462ff7489ddc707b3",
+      "full_bytes_match": true,
+      "readback": "full UTF-8"
+    }
+  ],
+  "pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/76",
+  "merge": false,
+  "scope": "31 explicit paths; current neutral shared deltas differ from full local historical records",
+  "not_complete_backup": true
+}

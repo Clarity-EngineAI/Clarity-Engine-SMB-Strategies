@@ -1,0 +1,101 @@
+{
+  "mode": "file URL, installed Chrome, reduced motion",
+  "checks": [
+    {
+      "width": 320,
+      "page": "index.html",
+      "scrollWidth": 320,
+      "menuVisible": true,
+      "h1Size": "36px",
+      "brokenImages": []
+    },
+    {
+      "width": 320,
+      "page": "services.html",
+      "scrollWidth": 320,
+      "menuVisible": true,
+      "h1Size": "40px",
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "scrollWidth": 768,
+      "menuVisible": true,
+      "h1Size": "49.384px",
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "page": "services.html",
+      "scrollWidth": 768,
+      "menuVisible": true,
+      "h1Size": "48px",
+      "brokenImages": []
+    },
+    {
+      "width": 991,
+      "page": "index.html",
+      "scrollWidth": 991,
+      "menuVisible": true,
+      "h1Size": "56.6501px",
+      "brokenImages": []
+    },
+    {
+      "width": 991,
+      "page": "services.html",
+      "scrollWidth": 991,
+      "menuVisible": true,
+      "h1Size": "56.487px",
+      "brokenImages": []
+    },
+    {
+      "width": 992,
+      "page": "index.html",
+      "scrollWidth": 992,
+      "menuVisible": false,
+      "h1Size": "56.6827px",
+      "brokenImages": []
+    },
+    {
+      "width": 992,
+      "page": "services.html",
+      "scrollWidth": 992,
+      "menuVisible": true,
+      "h1Size": "56.544px",
+      "brokenImages": []
+    },
+    {
+      "width": 1050,
+      "page": "index.html",
+      "scrollWidth": 1050,
+      "menuVisible": false,
+      "h1Size": "58.5725px",
+      "brokenImages": []
+    },
+    {
+      "width": 1050,
+      "page": "services.html",
+      "scrollWidth": 1050,
+      "menuVisible": true,
+      "h1Size": "59.85px",
+      "brokenImages": []
+    },
+    {
+      "width": 1051,
+      "page": "index.html",
+      "scrollWidth": 1051,
+      "menuVisible": false,
+      "h1Size": "58.6051px",
+      "brokenImages": []
+    },
+    {
+      "width": 1051,
+      "page": "services.html",
+      "scrollWidth": 1051,
+      "menuVisible": false,
+      "h1Size": "59.907px",
+      "brokenImages": []
+    }
+  ]
+}

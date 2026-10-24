@@ -1,0 +1,295 @@
+{
+  "task": "CE-S220-FORMDELIVERY-20261022-e7b2",
+  "verified_utc": "2026-10-22T04:10:36.085125+00:00",
+  "content_commit": "0d26a31add1ff90bb29f6133b420566c77a1557d",
+  "live_remote_tip": "0d26a31add1ff90bb29f6133b420566c77a1557d",
+  "fresh_network_clone_commit": "0d26a31add1ff90bb29f6133b420566c77a1557d",
+  "files": [
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/ASSESSMENT.md",
+      "bytes": 4849,
+      "sha256": "100c19190e3d2302a9df99c9ac7d596d4d9c2df033c584cb9f79df077c42f5a0",
+      "git_blob": "12a51698b803df5a4be992fd7a20dd9ae62d3ea8",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CASE_INPUT.json",
+      "bytes": 20127,
+      "sha256": "d2622674550f4aa5fcb0d8c4e2f161092510dd210f655521655aae15e28262d9",
+      "git_blob": "ef8f9885504d4d9381d7b482eb2b511ebef204c9",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CASE_REPORT.json",
+      "bytes": 309969,
+      "sha256": "c1b5b9ffa2c947db09e55343a04699a21c45638052db44e120525ff0c674c26e",
+      "git_blob": "df4f0972370f342d3af7db7d194c9cafdddda19d",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CASE_TRACE.md",
+      "bytes": 6575,
+      "sha256": "013225a43a3f6c6cdd878b00e041682cb361c5e4236114a4f42b9351d5bc413b",
+      "git_blob": "6634b9256c15c6d1b26c753385e717dcf3e5b24c",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CHECKS.json",
+      "bytes": 2933,
+      "sha256": "6bcbaa125d9e5f0432ceea3f19c525a059bbd17c97b6449c40437a6b712229e0",
+      "git_blob": "2214f3e6651cb02c89ccd5435d7ba9c1a9b7e6e4",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/COLLAB_BROWSER_RESULTS.json",
+      "bytes": 746,
+      "sha256": "7da31c182db8c4e00654caada147c2e686920e60a85b774d1adb068479a2fcff",
+      "git_blob": "ab41c20e875086baa37871f365a9d675a768201c",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md",
+      "bytes": 3930,
+      "sha256": "d699831b6a6645caea0dca480c8ad845a69aaa826d618d60cd7d56b30b3da455",
+      "git_blob": "f2c678ad7ca0712f95e962a4cc1420f068e5f760",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/COVERAGE.md",
+      "bytes": 9808,
+      "sha256": "b2c5ee4da2b2425341b063ceae2e90b13f8eb171f6a550ca8711e095ebf0fb8b",
+      "git_blob": "70546196bdc6ae6415a9c1e8894f67c2ed7a9ca0",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CURRENT_SESSION_RECORD.json",
+      "bytes": 18771,
+      "sha256": "29b5afc8c45e8cead1a72bd9aa82f3265471db3ce7e33f5b049ffbfa9abc65b5",
+      "git_blob": "f3767d07c059d16256a43870d5354f84c5343444",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/DATABASE_STRUCTURE.json",
+      "bytes": 1344,
+      "sha256": "ee41c4de2067d7f830d7a428c5adf58418532c33d74eb75500c34eb36b3bd147",
+      "git_blob": "79fedf26e86462613ea7deef0a1057c54faa9044",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/DELIVERY_REQUIREMENTS.md",
+      "bytes": 12398,
+      "sha256": "cac0f6f124b301e90914ff1d422f044264513f5f83b20e4c233c3cfa93841b28",
+      "git_blob": "cf324565a7b693ac860f6349f290a2dd374a7023",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/ENVIRONMENT.json",
+      "bytes": 235,
+      "sha256": "6e63e16ebabac123d5219d1ccbfbe87af5b4f4738f586f2db4584648ddf125df",
+      "git_blob": "92d2743b46c027fbe8f95bfb33ecbfce8af999d1",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/GAPS_AND_STAGING.md",
+      "bytes": 5919,
+      "sha256": "c6f33ddca306c2697fef3c7788cf59be6d28b0a50f3cf17dded1b6c47768c0cf",
+      "git_blob": "8bfb0d49dc0e37e35121f520aa04933094f8870f",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/INVENTORY.md",
+      "bytes": 6802,
+      "sha256": "48a49aa06dbc5bc8fe3a8496395fab34341f17e0742305025a03a5706bdbedb9",
+      "git_blob": "0b72bb1466c0aad119834c7845a1879d09cd9df0",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/PREFLIGHT.json",
+      "bytes": 856,
+      "sha256": "bb5e2e9ebb9c2d5f8a30eaa35f6b0f3e2fbcf671dc4290bca42778585f70a68d",
+      "git_blob": "75f830165d15aacc2e775c79abfea654e11a3823",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/PROBE_RESULTS.json",
+      "bytes": 3913,
+      "sha256": "74aa087ece500155a35082cf5112c7b0fce95c15c84a64076fe4bfac32509dbc",
+      "git_blob": "b2b1f8b4661be15d651f1f35c5bf4b30e6ed92bc",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/PRODUCT_SOURCES.md",
+      "bytes": 3863,
+      "sha256": "a66127d8b06185e1a1be8bd91f15bec1d988f11405fd3325f462b5cf6cf1f2e7",
+      "git_blob": "addfe386aaf00404a834a83535ea6a63880a3a6b",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/QUESTION_INVENTORY.json",
+      "bytes": 46686,
+      "sha256": "f58058bba317bf11df3584081d02d265dbafa112a3dc4f6a469d840c71c0a593",
+      "git_blob": "9ef8e98c287fcc5caf81f67bc7325a0d64e08b86",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/RUNNING_OBSERVATION.json",
+      "bytes": 284,
+      "sha256": "22fea249b605fdee2eacaa14f5bb57c39714bed46362514b0e5305718ecb6195",
+      "git_blob": "ef56949ca93765374a48d54465934aa042f2a4ca",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/SOURCE_HASHES.json",
+      "bytes": 2990,
+      "sha256": "db052fcfaef04a7be110fcd1f1b31b05461e550b9da78b5ed697d7e2677fd4cf",
+      "git_blob": "52a1dc51e1ef3c358dec78505a1fe7c150b64003",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/TESTS_AND_IMPLEMENTATION.md",
+      "bytes": 11390,
+      "sha256": "18ce073d1c74f21cb104ce6c6557c2b06be4da1aa02d90dde0aaf00ea6e96736",
+      "git_blob": "3f1665a1b5d5888a41db68a5879e75262169e4b8",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/WALKTHROUGH_RESULTS.json",
+      "bytes": 1493,
+      "sha256": "d69d73a9f97a8d06dc886caa3b4555ff9082e2af2ed4b0c237d5ed64ddf7f492",
+      "git_blob": "c37e25c498392cdbaeefd0e96eaa167c441b38de",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/closeout.py",
+      "bytes": 13242,
+      "sha256": "dc070041efd7db04e0147ce9260c2461db8adc659bcc7f69ace9a5985aff7ba4",
+      "git_blob": "49f58d44218bde4a91552614ce0e1742d6a69207",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/probe.py",
+      "bytes": 8978,
+      "sha256": "b479cb0f59b02dd2246920c95fc8df0f0050763dd058764622ef4c78c119e5b6",
+      "git_blob": "4aa2da2050f5e45d543257f5d839edb85a259b18",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/save_review.py",
+      "bytes": 5757,
+      "sha256": "26d9c139e7e85d7a30028298ddae93fcb04ccdd97fda30d7c282492f49fbf181",
+      "git_blob": "2bef067ab230427287528232e2e401f9f8ee9c76",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/walkthrough.cjs",
+      "bytes": 5518,
+      "sha256": "be04e594b4b8bf58dec01496a1f2144fa0e72a4dfab58b5c0111b4ea17974647",
+      "git_blob": "2d186ec9faa39b8c765bb87edc53502639a08f50",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-22-220-e7b2_FORM_DELIVERY_REVIEW.md",
+      "bytes": 5611,
+      "sha256": "48d0625b353e17c05597efc3f1de82b4b6f20a1345d68c834d152466a1184776",
+      "git_blob": "286b1cde5daafa8c8d44501e7161a4656ddcfc5e",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-22-220-e7b2_DOWNLOAD_PERMISSION_DECISION.md",
+      "bytes": 3396,
+      "sha256": "9919060b0ceea2f0c2aeda3f8171c0a2c28f6d1c0cd3a098d22462b645b548cc",
+      "git_blob": "9858ce2e67b80d1bb17efb442ce871b485c046ce",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 125453,
+      "sha256": "eda549c487e20f6e2cd8df92f8431c822049b761385571a4ae6fd85de0f4d902",
+      "git_blob": "6ac51d5a2b9a78e899b1220746f7dedc52be225c",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 406325,
+      "sha256": "9a7668c5a5d11eb14af68504833d21e2ae2141da0e81e098575e87e6c5ebf0cd",
+      "git_blob": "6aa35f36b11e0dd71d3e34386dcae1abff18d698",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 111385,
+      "sha256": "1754f76022b7d1c1ef34b2edbd9162509069f8ad90c24ebac8ddd9d4a80ea5cb",
+      "git_blob": "be87d10989744fe585a030ed47841a6bdbec113d",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 167647,
+      "sha256": "f178e18b9a6d90d84f0222aa44ad7836c17a0a812e5f08933033ff824115a2b5",
+      "git_blob": "4328f65422e9339725bf9f5a9625643e54736c90",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 17942,
+      "sha256": "1cf9233040826a4228a544ad3228a75793021c9bbe0a4d14c8f54344efe07727",
+      "git_blob": "91d6a4b9b315314f462b9add51ddde914719ea88",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 82004,
+      "sha256": "b46ebc2bd269f805366b1278f273db78816fd692f66920ebc074a0915c3b4c77",
+      "git_blob": "cefecf785e38c8eb0228f1fa7ded25ce284ac50e",
+      "matches": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/INCLUSION.json",
+      "bytes": 4052,
+      "sha256": "24b78ba1a80748e449ffc03fde26d38a3ff52bbc16a9b2c15dae242ad27aed6c",
+      "git_blob": "33155ad334ee12c3d3af610bc1a787219a8c472b",
+      "matches": true,
+      "utf8_readback": true
+    }
+  ],
+  "all_named_files_match": true,
+  "file_count": 35,
+  "shared_full_bodies": "Restored against S219 remote history with S220 additions, deliberately not identical to full mixed local root history",
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/98",
+  "exclusions": "See INCLUSION.json and SAVE_RECEIPT.md; this is not complete backup",
+  "result": "Exact named neutral content group restored and read back; no excluded-file, account or replacement-Mac recovery claim"
+}

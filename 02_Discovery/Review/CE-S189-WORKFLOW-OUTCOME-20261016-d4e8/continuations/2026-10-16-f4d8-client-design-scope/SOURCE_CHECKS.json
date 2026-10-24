@@ -1,0 +1,135 @@
+{
+  "task": "CE-S199-CLIENTDESIGN-20261016-f4d8",
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/VISUAL_REVIEW.md",
+      "sha256": "63904c993eef54ec30a466ea36b1bcda45d627daf093da0cd0815c49c627c8ff",
+      "bytes": 9366,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/BACKGROUND.md",
+      "sha256": "40c773c51d95eddae5e484dc92d005f2bb902dbe59c41cd03c0a9d2ebe5ca7d7",
+      "bytes": 5335,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/SOURCE_CHECKS.json",
+      "sha256": "8bb79aeace89462ae36e14ed8e7b60e3b87a8b06fd72e9d2d12a16e9ca7c631d",
+      "bytes": 1466,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/CHECKS.json",
+      "sha256": "7f906026c095cad9036d57d8a00810f8368b30887f69086d59ece22633e170df",
+      "bytes": 1184,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PLAN_REVIEW.md",
+      "sha256": "477ab601ff8b63d29718f99e32d864e69079d427d6f9462f678dc41bbc33edc9",
+      "bytes": 8972,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/METHODS_REVIEW.md",
+      "sha256": "eb7fd93ebb56d5cf6212829d66e80668e0cb9f7cb4a50b2d33d7d28a5358a578",
+      "bytes": 15009,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/REPRESENTATIVE_SAMPLE_REVIEW.md",
+      "sha256": "a754d0f5673ce7646f188d558b198fbe7a0ea13b0b0c712ff2d92d3c59b9156c",
+      "bytes": 8690,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/BACKGROUND_REVIEW.md",
+      "sha256": "38300097511d23a5cbd38136dc3a42f765ee932076a93f4e1f8133137d1ad745",
+      "bytes": 13926,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6b2/RECONCILIATION_REVIEW.md",
+      "sha256": "601f1dce5ebca52b3a15d7a1fbe5cc3d3b7806b2ded3d4c143fa7cf57576c51b",
+      "bytes": 9428,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S190-MODULE5-20261016-a4f7/MODULE5_COMPARISON_REVIEW.md",
+      "sha256": "0457de19608b9eeb1894acab28c8f788cf636d4a03234630cd272f0565532cd3",
+      "bytes": 10768,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/ADOPTION_RECOMMENDATION_REVIEW.md",
+      "sha256": "401b88fe6df9f2d641d43c9a678acdba779a132d23a190ab4d1c2c943df79391",
+      "bytes": 12143,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/ADOPTION_DECISION.md",
+      "sha256": "0efe0089284c3fe0b6617d492f6b8287dfa7acf84cd8b4faf806c89e91e7f74a",
+      "bytes": 5056,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md",
+      "sha256": "9533f4f75e5494555859abbdfef48208eff4db26e2dc16e3e4a73256f755e2b7",
+      "bytes": 9570,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md",
+      "sha256": "038c9aed9863a66b2f34226c280f7111a282c84ab4042ba9ff66c8d55451173b",
+      "bytes": 15582,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "01_Brand_System/CE-012_DOCUMENT_STYLE_GUIDE.md",
+      "sha256": "c86951a89ce5a70f89e44a0f372411c298ddbefa977add026d757de86f6d3fd2",
+      "bytes": 21788,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/permitted-neutral-input.json",
+      "sha256": "4effc50ee3a3248fad00f7af6e13d0a26f5d284d418358c7a602e5630927ad9e",
+      "bytes": 22790,
+      "inspection": "Content read; field map relevant rows checked"
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-discovery-r0.pdf",
+      "sha256": "8208cd1baa662656c16984096e30c61ea6f3050884e88af41d635c5927606695",
+      "bytes": 125947,
+      "inspection": "Hash verification only"
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-discovery-r0.html",
+      "sha256": "8423dd5d61e3c30c1b03958e06aa0296bc5ccfab3913ad24c73ff0164a6292ea",
+      "bytes": 105692,
+      "inspection": "Hash verification only"
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-discovery-r0.json",
+      "sha256": "c1b247ba3dd013e3441b4b28e705227ab1e7348b1383fe9992eb11e14973f7ee",
+      "bytes": 316460,
+      "inspection": "Hash verification only"
+    }
+  ],
+  "S197_named_sample_hashes_match": true,
+  "M6_two_adopted_hashes_match_S195": true,
+  "counts": {
+    "answers": 30,
+    "workflows": 1,
+    "main_tasks": 7,
+    "subtasks": 7,
+    "relationships": 8,
+    "people": 2,
+    "tools": 1,
+    "materials": 1,
+    "improvements": 1,
+    "original_findings": 132
+  },
+  "original_findings_basis": "S197 checked count; full content accounting required during later production; no new regeneration",
+  "no_new_visual_review": true
+}

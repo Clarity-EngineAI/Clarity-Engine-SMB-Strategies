@@ -1,0 +1,43 @@
+{
+  "task": "CE-S140-GETTINGSTARTED-20261013-b9d4",
+  "status": "PASS",
+  "automated_opening_tests": 6,
+  "syntax": [
+    "app.js",
+    "reopen.js"
+  ],
+  "browser": {
+    "desktop": [
+      1440,
+      1000
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "visible_title_count": 1,
+    "visible_support_address_count": 1,
+    "main_support_underline": false,
+    "guide_no_overflow": true,
+    "sidebar_font_pixels": {
+      "heading": 16,
+      "label": 15,
+      "control": 13,
+      "hint": 12
+    },
+    "unauthorised_reopen_stays_in_guide": true,
+    "authorised_reopen_opens_form": true
+  },
+  "preserved": [
+    "Main service/sessions/browser edits",
+    "Runtime records and acceptance receipts",
+    "Privacy policy text and fingerprint"
+  ],
+  "limits": [
+    "No native command execution",
+    "Stopped service still needs launcher",
+    "Existing tabs must be reopened to load static changes",
+    "Server-only fallback waits for normal service restart",
+    "No client/full accessibility/physical-device/other-browser trial"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "task": "CE-S242-FIRSTFIX-20261024-b4d7",
+  "asset": "CE-FIRSTFIX-242",
+  "version": "0.1",
+  "status": "Review",
+  "date": "2026-10-24",
+  "authority": "D-FORMFIX-242-b4d7",
+  "fixed": [
+    "F01",
+    "F02",
+    "F03"
+  ],
+  "not_implemented": [
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14"
+  ],
+  "existing_plus_new_python_suite": {
+    "executions": 110,
+    "result": "PASS",
+    "new_tests": 4
+  },
+  "production_save_handler": {
+    "checks": 14,
+    "result": "PASS",
+    "baseline": "Same acceptance harness fails against preserved S241 save handler"
+  },
+  "existing_question_handler_checks": 8,
+  "result": "PASS",
+  "question_condition_combinations": 77,
+  "all_business_check": "PASS",
+  "browser": {
+    "managed_delayed_save": "Newer text retained as Unsaved changes; second save/reopen exact",
+    "owner_save_reopen": "PASS",
+    "staff_multiline_save_reopen": "PASS",
+    "unknown_limit_report_hold": "PASS; zero panels",
+    "inactive_source_assignment": "Rejected; no new assignment; original value/history preserved",
+    "phone_390px": "No overflow; known F07 hidden status unchanged"
+  },
+  "source_package": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S242-FIRSTFIX-20261024-b4d7",
+  "source_patch_clean_apply": true,
+  "scope_limits": [
+    "No actual user/client data, private recovery, installed copy or AI account changed",
+    "No full new whole-form audit, native screen-reader, participant, physical phone, true zoom or live-account trial",
+    "Existing wider findings remain open; no full backup claim"
+  ],
+  "test_harness_limits": [
+    "Initial focused test invocation used the wrong working directory and failed to import; corrected and all four passed",
+    "CUA browser binding needed reinitialising after tool reset",
+    "Browser wait expired before the four-second neutral delay completed; subsequent fresh DOM showed expected unsaved state. No product failure inferred"
+  ],
+  "temporary_audit_service": "Stopped",
+  "temporary_audit_tabs_closed": 3
+}

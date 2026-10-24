@@ -1,0 +1,390 @@
+Introductory side-offer content save VERIFIED: 9921380030874d3bae97a1a3deac5583bdf89731, 2026-10-16T06:33:16.679825+00:00. Seventeen explicit eligible content paths match a fresh network clone by full bytes/SHA-256/Git blobs/readback. Private draft PR 69 open/no merge. Starting proposal recorded only; developed assets Review; larger offer/support unchanged. Receipt `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/SAVE_RECEIPT.md`; proof REMOTE_VERIFICATION.json. One receipt-record commit ends this finite sequence. Full historical navigation/protected/private/client/runtime/uncertain-rights/unrelated/mixed exclusions and older linked sources remain local. Scoped saving is not complete backup.
+
+# Next-session prompt manifest
+
+
+## CE-INTRO-20261016-4f2a | 16 October 2026 | Introductory side-offer review
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-16-intro-4f2a_INTRODUCTORY_OFFER.md`. Proposal development COMPLETE; new assets Review; implementation/publication/client commitments held.
+
+Snippet: Introduction to AI for Business offer review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+| CE-RINTRO-a72e | 2026-10-16 | Small rehearsal prepared; ordinary ChatGPT/no-dot baseline confirmed; learner result pending | `00_Governance/Sessions/Prompts/2026-10-16-intro-a72e_SMALL_REHEARSAL.md` | `00_Governance/Sessions/Checkpoints/2026-10-16-intro-a72e_SMALL_REHEARSAL.md` | Introduction to AI for Business rehearsal: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+## CE-S199-VISUALPLAN-20261016-b3c9 | 16 October 2026 | Discovery report visual plan
+
+Written review COMPLETE; asset Review; authoring approval NOT RECEIVED. Prompt: `00_Governance/Sessions/Prompts/2026-10-16-199-b3c9_REPORT_AUTHORING_SCOPE_DECISION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-16-199-b3c9_DISCOVERY_VISUAL_PLAN.md`. Snippet: “Discovery report authoring scope decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.” Next: Brad reviews precise scope/visual approach.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve any scope corrections and verify explicit authority before authoring the evidence-linked report.
+
+
+## CE-R199-REPORT-VISUAL-REVIEW-c6f2 | 16 October 2026 | Finished report review
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-16-199-c6f2_REPORT_VISUAL_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-16-199-c6f2_DISCOVERY_REPORT_PROOF.md`. CE-S199-AUTHCHECK-20261016-c6f2 COMPLETE; asset Review; visual acceptance pending.
+
+Snippet: Discovery report visual review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## CE-S199-CONTENTREVIEW-20261016-e8a1 | 16 October 2026 | Finished report content review
+
+Review COMPLETE; asset Review; business-content acceptance Fail. Layout significantly improved but not excellent. Next: review changed realistic-source/workflow scope, not replacement production.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-16-199-e8a1_REALISTIC_REPORT_SCOPE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-16-199-e8a1_REPORT_CONTENT_REVIEW.md`. Snippet: Realistic business report scope: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the changed source contract and verify that the replacement example explains useful business work before further authoring.
+
+
+## CE-R199-a4d7 | 16 October 2026 | Replacement source and workflow decision
+
+Task CE-S199-REPLACEMENTSCOPE-20261016-a4d7 review preparation COMPLETE; decision PENDING. Asset Review. Prompt: `00_Governance/Sessions/Prompts/2026-10-16-199-a4d7_REPLACEMENT_SOURCE_DECISION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-16-199-a4d7_REPLACEMENT_SCOPE.md`. Source: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_AND_SCOPE_REVIEW.md`. Source/scope acceptance and production authority NOT CONFIRMED; next action review. Snippet: Replacement source decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## CE-S199-PUMPREPORT-20261016-b7f3 | 16 October 2026 | Pump-repair report quality review
+
+Manifest v3.16 REVIEW; context v2.13. Authoring/checks complete; Review, quality acceptance pending. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-b7f3_PUMP_REPORT_COMPLETE.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-b7f3_PUMP_REPORT_QUALITY_REVIEW.md`. Snippet: Pump-repair report quality review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## CE-S199-REPORTPLAN-20261016-e6c4 | 16 October 2026 | Report structure and design plan
+
+Planning COMPLETE; asset Review; structure decision PENDING. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-16-199-e6c4_REPORT_STRUCTURE_PLAN.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-16-199-e6c4_REPORT_PLAN_REVIEW.md`.
+
+Snippet: Clarity Engine report page plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## CE-R200-f2a6 | 17 October 2026 | Delivery document set decision
+
+Task CE-S200-DELIVERYRESET-20261017-f2a6; manifest v3.18 REVIEW; planning COMPLETE, scope decision PENDING; proposal Review. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-17-200-f2a6_DOCUMENT_SET_DECISION.md`.
+
+Snippet: Clarity Engine document set decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Brad reviews the three-core-document proposal, conditional staff guide and linked existing records. No templates/full documents until scope agreement. Page count follows content. Done/Next/Decision needed rule active in AGENTS.md. Next-session model gpt-6.1-sol, high: turn the agreed set into one complete specimen while preserving permission boundaries.
+
+
+## CE-R201-c8a1 | 17 October 2026 | Stage One plan review
+
+Task CE-S201-STAGEONE-20261017-c8a1; manifest v3.19 REVIEW; context v2.16; planning COMPLETE; asset Review; plan/set/bounded-first-component decision PENDING. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-17-201-c8a1_STAGE_ONE_PLAN.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-17-201-c8a1_STAGE_ONE_PLAN_REVIEW.md`.
+
+Snippet: Clarity Engine Stage One plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Brad reviews `00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/STAGE_ONE_PLAN_REVIEW.md` for order, complete connected outputs and realistic responsibilities. Approval permits teaching requirements and one customer-reply specimen only; standard acceptance and later production/implementation gates remain separate. Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Reconcile the plan decision and define one teaching specimen while preserving separate approval gates.
+
+
+## CE-R202-d9e3 | 17 October 2026 | Revised Stage One plan review
+
+Task CE-S202-REVISION-20261017-d9e3: planning COMPLETE; plan/set/first bounded brand-step decision PENDING. Asset CE-STAGEONE-202-d9e3 v1.0 Review. D-REVISION-202-d9e3 records firm corrections/rejection and planning authority, not plan approval.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-202-d9e3_STAGE_ONE_REVISION.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-202-d9e3_STAGE_ONE_REVISION_REVIEW.md`.
+
+Snippet: Clarity Engine revised Stage One plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Next: Brad reviews the revised order, connected documents and responsibilities. If accepted, only brand discovery, element inventory and visual directions are the next bounded work. No dependent production/skill/client implementation inferred. Model gpt-6.1-sol; reasoning high.
+
+
+## CE-R203-a7c4 | 17 October 2026 | Clarity Engine brand direction choice
+
+Task CE-S203-BRAND-20261017-a7c4: preparation COMPLETE; direction/inventory agreement PENDING. Asset CE-BRAND-203-a7c4 v1.0 Review. D-BRANDSTART-203-a7c4 accepts S202 revised sequence/document set and authorises bounded brand discovery/directions; no specimens before choice.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-17-203-a7c4_BRAND_CHOICES.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-17-203-a7c4_BRAND_DIRECTION_CHOICE.md`.
+
+Snippet: Clarity Engine brand direction choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Next: Brad answers purpose/audience/preferences and selects/corrects one direction and the element list. Exact guide acceptance and website application separate. Model gpt-6.1-sol; reasoning high. Reason: Reconcile Brad's brand choices and preserve existing decisions before defining the sample scope.
+
+
+## CE-S204-TYPEUI-20261021-b6f2 | 21 October 2026 | v8.1 website continuation
+
+Status: local copy, package and checks COMPLETE; Review; Brad review PENDING. Manifest v3.22; context v2.19.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-204-b6f2_WEBSITE_TYPEUI.md`.
+Prompt: `00_Governance/Sessions/Prompts/2026-10-21-204-b6f2_WEBSITE_CONTINUATION_REVIEW.md`.
+Snippet: Clarity Engine v8.1 continuation review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad reviews preserved appearance/completeness and clear import steps. Upload, installation, publication and master-standard adoption remain separate gates.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review design fidelity and the TypeUI import/publication boundary before any external use.
+
+
+## CE-S205-TYPEUISETUP-20261021-c8d1 | 21 October 2026 | TypeUI copied-website setup
+
+Status: setup and preservation checks COMPLETE; v1.0 Review. Manifest v3.23; context v2.20.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-205-c8d1_TYPEUI_SETUP.md`.
+Prompt: `00_Governance/Sessions/Prompts/2026-10-21-205-c8d1_FIRST_WEBSITE_CHANGE.md`.
+Snippet: Clarity Engine first website change: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad names one page and one small change. Original/Minimal/publication excluded; locally corrected TypeUI metadata must survive any later refresh review.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Make one requested website change while preserving the checked v8.1 design and local TypeUI corrections.
+
+
+## CE-S206-HOMEPAGE-20261021-d4e7 | 21 October 2026 | Homepage button preview
+
+Status: recommendation/preview COMPLETE; v1.0 Review; Brad choice PENDING; implementation HELD. Manifest v3.24; context v2.21.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-206-d4e7_HOMEPAGE_BUTTON_PROPOSAL.md`.
+Prompt: `00_Governance/Sessions/Prompts/2026-10-21-206-d4e7_HOMEPAGE_BUTTON_DECISION.md`.
+Snippet: Clarity Engine homepage button decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad chooses the proposed yellow hero booking button or current outline. Approval limited to that one copied-homepage variant and checks; no publication.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the preview choice and, only if approved, apply one button change while preserving the v8.1 baseline.
+
+| CE-R207-f2b9 | 2026-10-21 | Yellow copied-homepage button applied and checked; next Brad reviews finished homepage | `00_Governance/Sessions/Prompts/2026-10-21-207-f2b9_NEXT_WEBSITE_REVIEW.md` | `00_Governance/Sessions/Checkpoints/2026-10-21-207-f2b9_HOMEPAGE_YELLOW_BUTTON.md` | Clarity Engine next website review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+
+## 208-c6a2 | 21 October 2026 | Button border preview
+
+Task CE-S208-BORDER-20261021-c6a2; COMPLETE preview / PENDING decision. Manifest v3.26; context v2.23. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-208-c6a2_BUTTON_BORDER_PREVIEW.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-208-c6a2_BUTTON_BORDER_DECISION.md`. Copy: Clarity Engine button border decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 209-b8d4 | 21 October 2026 | Homepage border applied
+
+Task CE-S209-BORDERAPPLY-20261021-b8d4; COMPLETE. Manifest v3.27; context v2.24. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-209-b8d4_BUTTON_BORDER_APPLIED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-209-b8d4_NEXT_HOMEPAGE_REVIEW.md`. Copy: Clarity Engine homepage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 210-d5f1 | 21 October 2026 | Shorter headline preview
+
+Task CE-S210-HEADLINE-20261021-d5f1; preview COMPLETE / decision PENDING. Manifest v3.28; context v2.25. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-210-d5f1_HEADLINE_PREVIEW.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-210-d5f1_HEADLINE_DECISION.md`. Copy: Clarity Engine headline decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 211-e3c7 | 21 October 2026 | Shorter headline applied
+
+Task CE-S211-HEADLINEAPPLY-20261021-e3c7; COMPLETE. Manifest v3.29; context v2.26. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-211-e3c7_HEADLINE_APPLIED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-211-e3c7_NEXT_HOMEPAGE_REVIEW.md`. Copy: Clarity Engine homepage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 212-f6a8 | 21 October 2026 | Opening paragraph preview
+
+Task CE-S212-INTRO-20261021-f6a8; preview COMPLETE / decision PENDING. Manifest v3.30; context v2.27. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-212-f6a8_OPENING_PARAGRAPH_PREVIEW.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-212-f6a8_OPENING_PARAGRAPH_DECISION.md`. Copy: Clarity Engine opening paragraph decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 213-a9f2 | 21 October 2026 | Paragraph applied and site continuation
+
+Task CE-S213-INTROAPPLY-20261021-a9f2; implementation and prompt COMPLETE. Manifest v3.31; context v2.28. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-21-213-a9f2_PARAGRAPH_APPLIED_SITE_CONTINUATION.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-21-213-a9f2_SITE_COPY_REFINEMENT.md`. Copy: Clarity Engine site copy refinement: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 214-c4e8 | 21 October 2026 | Discover copy decision
+
+CE-S214-DISCOVER-20261021-c4e8: preview/checks COMPLETE; wording PENDING; application HELD. Manifest v3.32; context v2.29. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-21-214-c4e8_DISCOVER_COPY_PREVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-21-214-c4e8_DISCOVER_COPY_DECISION.md`. Copy: Clarity Engine Discover copy decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 215-d8b3 | 22 October 2026 | Discover sentence applied
+
+CE-S215-DISCOVERAPPLY-20261022-d8b3: COMPLETE. Manifest v3.33/context v2.30. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-215-d8b3_DISCOVER_APPLIED.md`. Prompt `00_Governance/Sessions/Prompts/2026-10-22-215-d8b3_COPY_AND_HEADER_CONTINUATION.md`. Copy: Clarity Engine homepage copy and laptop header review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 216-b7f4 | 22 October 2026 | Create proposal and laptop-header continuation
+
+CE-S216-CREATECOPY-20261022-b7f4: preview/prompt complete; Create wording pending; application held. Manifest v3.34/context v2.31. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-216-b7f4_CREATE_PREVIEW_HEADER_HANDOVER.md`. Prompt `00_Governance/Sessions/Prompts/2026-10-22-216-b7f4_LAPTOP_HEADER_REVIEW.md`. Copy: Clarity Engine laptop homepage header review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## S217 | 22 October 2026 | Centred header preview
+
+Task CE-S217-HEADER-20261022-f6c2. Preview complete; decision pending. Prompt `00_Governance/Sessions/Prompts/2026-10-22-217-f6c2_HEADER_DECISION.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-217-f6c2_HEADER_PREVIEW.md`. Copy: Clarity Engine centred header decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## S218 | 22 October 2026 | Five-logo opening preview
+
+Task CE-S218-LOGOS-20261022-c9e4. S217 rejected, S218 exact placement pending. Prompt `00_Governance/Sessions/Prompts/2026-10-22-218-c9e4_LOGO_DECISION.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-218-c9e4_LOGO_PREVIEW.md`. Copy: Clarity Engine homepage logo placement decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## S219 | 22 October 2026 | Functional plan example review
+
+Task CE-S219-JOURNEY-20261022-d4b8. Journey review and approved manual prototype complete. Website paused; exact example acceptance pending. Prompt `00_Governance/Sessions/Prompts/2026-10-22-219-d4b8_PLAN_EXAMPLE_DECISION.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-219-d4b8_CLIENT_JOURNEY_REVIEW.md`. Copy: Clarity Engine functional plan review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## S220 | 22 October 2026 | Form-to-delivery functional review
+
+Task CE-S220-FORMDELIVERY-20261022-e7b2. Review complete; correction decision pending, no repair. Manifest v3.38; context v2.35.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-220-e7b2_FORM_DELIVERY_REVIEW.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-22-220-e7b2_DOWNLOAD_PERMISSION_DECISION.md`.
+Snippet: Clarity Engine download-permission correction review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad reviews exact recipient-download correction scope; implementation only after authority. S219 example decision preserved, website paused.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the reproduced recipient-permission failure and bounded correction without weakening source scope, separate consent purposes or private recovery.
+
+
+## S221 | 22 October 2026 | Context and general instruction templates
+
+CE-S221-CONTEXTTEMPLATES-20261022-b3f6. Preparation complete; wording/practice scope review pending. Manifest v3.39; context v2.36.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-221-b3f6_CONTEXT_TEMPLATES.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-22-221-b3f6_CONTEXT_TEMPLATE_REVIEW.md`.
+Snippet: Clarity Engine context and instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad reviews exact v0.1 topic-context extraction and general instruction baseline before a bounded chosen-tool practice. S220 correction/S219 acceptance stay pending; website paused.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review reusable source-selection and instruction boundaries while separating account behaviour, client permission and pending implementation.
+
+
+## S222 | 22 October 2026 | Verified context-template and service continuation
+
+CE-S222-CONTINUATION-20261022-c5d8 handover COMPLETE. Manifest v3.40; context v2.37. Active next task S221 exact v0.1 template review; S220 repair/S219 example decisions stay pending; website paused.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-222-c5d8_CONTINUATION.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-22-222-c5d8_CONTEXT_AND_SERVICE_CONTINUATION.md`.
+Task/decision register: `00_Governance/Reviews/CE-S222-CONTINUATION-20261022-c5d8/STATE_AND_TASKS.md`.
+Snippet: Clarity Engine context and instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Preserve the connected service requirements and separate review, practice and implementation permissions while reviewing the two templates.
+
+
+## S223 | 22 October 2026 | Instruction automation and onboarding guide exploration
+
+CE-S223-INSTRUCTIONFLOW-20261022-a6e9: handover COMPLETE; next exploration READY. Manifest v3.41; context v2.38. Direct next-session scope supersedes S221 immediate wording-review action only; original templates and pending decisions preserved.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-22-223-a6e9_INSTRUCTION_FLOW_HANDOVER.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-22-223-a6e9_INSTRUCTION_AUTOMATION_EXPLORATION.md`.
+Scope: `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/DECISION_AND_SCOPE.md`.
+Snippet: Clarity Engine instruction automation and onboarding guide: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: assistant explores selected instruction population from topic extracts/shared rules and export/presentation inside the client onboarding guide; Brad reviews recommendation before practice/build.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Trace source information into client instructions and an onboarding document while keeping facts, preferences and permission separate.
+
+
+## 22 October 2026 | S224 instruction mapping
+
+CE-S224-INSTRUCTIONMAP-20261022-f2d7. Exploration complete; proposed scope Review. Manifest v3.42/context v2.39. Prompt `00_Governance/Sessions/Prompts/2026-10-22-224-f2d7_INSTRUCTION_GUIDE_SCOPE_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-224-f2d7_INSTRUCTION_MAPPING.md`. Snippet: Clarity Engine instruction guide scope review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: Brad reviews mapping and proposed local DOCX/TXT specimen scope; no build/trial/account authority inferred.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review source-to-instruction boundaries and a bounded editable-document scope without promoting pending standards or account permissions.
+
+
+## 22 October 2026 | S225 approved Word guide continuation
+
+CE-S225-GUIDEHANDOFF-20261022-c8e4. Handoff COMPLETE; local document preparation READY. D-GUIDELOCAL-225-c8e4 approves S224 mapping plus one neutral local Word guide/matching text set. Manifest v3.43/context v2.40. Prompt `00_Governance/Sessions/Prompts/2026-10-22-225-c8e4_EQUIPMENT_GUIDE_BUILD.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-22-225-c8e4_GUIDE_BUILD_HANDOFF.md`. Full handoff `00_Governance/Reviews/CE-S225-GUIDEHANDOFF-20261022-c8e4/HANDOFF.md`. Snippet: Clarity Engine equipment-care Word guide example: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Next: assistant prepares/verifies the approved example; no repeated scope question. Exact output review remains later; no automation/live practice/accounts.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Assemble and check a beginner-friendly editable guide while preserving exact instruction text, source limits and separate approval boundaries.
+
+
+## CE-S226-GUIDE-20261023-d9a2 | 23 October 2026 | Equipment-care workbook review
+
+Preparation/checks COMPLETE; exact v0.1 acceptance REVIEW. Manifest v3.44/context v2.41. Prompt `00_Governance/Sessions/Prompts/2026-10-23-226-d9a2_EQUIPMENT_GUIDE_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-226-d9a2_EQUIPMENT_GUIDE.md`. Snippet: Clarity Engine equipment-care workbook review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Next: Brad reviews the exact four files via `00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md`. No master acceptance, automation, live practice or client account work. Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review beginner clarity and exact example acceptance while preserving unanswered questions and separate implementation gates.
+
+
+## CE-S227-TRAINING-20261023-e4b8 | 23 October 2026 | Training elements and instruction attributes
+
+Collection/lists COMPLETE; assets v0.1 Review. Manifest v3.45/context v2.42. Prompt `00_Governance/Sessions/Prompts/2026-10-23-227-e4b8_TRAINING_AND_ATTRIBUTES_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-227-e4b8_TRAINING_ELEMENTS.md`. Snippet: Clarity Engine training elements and instruction attributes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Next: Brad reviews attribute coverage; S226 example acceptance remains separate. Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review instruction coverage and beginner training choices without mixing product controls or widening account permissions.
+
+
+## CE-S228-INSTRUCTION-QA-20261023-a7f3 | 23 October 2026 | Custom instructions gap-filling conversation
+
+Handoff COMPLETE; next-session Q&A READY. Manifest v3.46/context v2.43. Prompt `00_Governance/Sessions/Prompts/2026-10-23-228-a7f3_CUSTOM_INSTRUCTIONS_QA.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-228-a7f3_INSTRUCTION_QA_HANDOFF.md`. Snippet: Clarity Engine custom instructions gap-filling conversation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Next: assistant reviews existing attributes then asks Brad one question at a time. No current interview, answers or acceptance inferred. Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Compare existing instructions, uncover missing choices through a focused conversation and preserve separate approval boundaries.
+
+| CE-R229-c6d2 | 2026-10-23 | CE-S229 client instruction Q&A incomplete; resume unanswered context fallback | `00_Governance/Sessions/Prompts/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_CONTINUE.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-229-c6d2_CLIENT_INSTRUCTIONS_QA.md` | Clarity Engine client custom instructions continuation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+| CE-R230-d8e4 | 2026-10-23 | CE-S230 client instruction coverage review pending; continuation choices recorded | `00_Governance/Sessions/Prompts/2026-10-23-230-d8e4_CLIENT_INSTRUCTION_COVERAGE.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-230-d8e4_INSTRUCTION_COVERAGE.md` | Clarity Engine client instruction coverage review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review instruction coverage and resolve material gaps while keeping confirmed requirements separate from exact wording and account setup.
+
+| CE-R231-f6b2 | 2026-10-23 | CE-S231 coverage accepted; two-template wording preparation awaits go-ahead | `00_Governance/Sessions/Prompts/2026-10-23-231-f6b2_CLIENT_INSTRUCTION_WORDING_STEP.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-231-f6b2_COVERAGE_DECISION.md` | Clarity Engine client instruction wording step: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Confirm the bounded wording scope, then preserve approved requirements and product limits if template preparation is authorised.
+
+| CE-R232-c9e5 | 2026-10-23 | CE-S232 overall/project template wording review; form placeholders prepared, integration unbuilt | `00_Governance/Sessions/Prompts/2026-10-23-232-c9e5_CLIENT_INSTRUCTION_TEMPLATE_REVIEW.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-232-c9e5_INSTRUCTION_TEMPLATES.md` | Clarity Engine client instruction template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review exact instruction wording and form-field gaps without confusing template acceptance with live form generation or account application.
+
+| CE-R233-e4a8 | 2026-10-23 | CE-S233 exact instruction wording accepted; form-filling approach review next | `00_Governance/Sessions/Prompts/2026-10-23-233-e4a8_FORM_FILLING_APPROACH.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-233-e4a8_WORDING_ACCEPTED.md` | Clarity Engine form-filling approach: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review a bounded form-filling proposal using existing answers and explicit permission limits.
+
+| CE-R234-b6d2 | 2026-10-23 | CE-S234 form approach accepted; bounded local correction/preview build scope review | `00_Governance/Sessions/Prompts/2026-10-23-234-b6d2_LOCAL_INSTRUCTION_BUILD_SCOPE.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-234-b6d2_APPROACH_ACCEPTED.md` | Clarity Engine local instruction build scope: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review or implement the bounded form changes with permission checks, saved-answer compatibility and focused tests.
+
+| CE-R235-c7e4 | 2026-10-23 | CE-S235 combined local build approved; new-session execution prompt ready | `00_Governance/Sessions/Prompts/2026-10-23-235-c7e4_LOCAL_INSTRUCTION_BUILD.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-235-c7e4_BUILD_AUTHORISED.md` | Clarity Engine local instruction preview build: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Implement the approved permission correction and instruction previews while preserving saved records and testing access boundaries.
+
+
+## 23 October 2026 | CE-S236-LOCALBUILD-20261023-d8f1 | Local instruction result review
+
+Manifest v3.54; context v2.51. Bounded local build/checks complete; local implementation result Review. Next: Brad reviews clarity and accepts the bounded result or names changes. Client/account/installed-copy release excluded.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-23-236-d8f1_LOCAL_PREVIEW_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-23-236-d8f1_LOCAL_INSTRUCTION_BUILD.md`. Result: `00_Governance/Reviews/CE-S236-LOCALBUILD-20261023-d8f1/RESULT.md`.
+
+Copy: Clarity Engine local instruction preview review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the local result and its permission boundaries before defining any account-specific work.
+
+
+## 23 October 2026 | CE-S237-BUTTONFEEDBACK-20261023-f4a8 | Instruction-button retry
+
+Manifest v3.55; context v2.52. Local correction/checks complete; neutral review open for Brad. Prompt `00_Governance/Sessions/Prompts/2026-10-23-237-f4a8_INSTRUCTION_RETRY.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-23-237-f4a8_BUTTON_FEEDBACK.md`. Result `00_Governance/Reviews/CE-S237-BUTTONFEEDBACK-20261023-f4a8/RESULT.md`.
+
+Copy: Clarity Engine instruction button retry: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the live neutral flow and preserve entered answers and permission boundaries if another correction is needed.
+
+## CE-S238-a6d3 | 23 October 2026 | Neutral instruction walkthrough
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-23-238-a6d3_NEUTRAL_WALKTHROUGH.md`. Handover complete; neutral walkthrough/result acceptance incomplete; no new build authority or acceptance inferred.
+
+Snippet: Clarity Engine neutral instruction walkthrough: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+| CE-R239-b8e2 | 2026-10-23 | CE-S239-ANSWERRETENTION-20261023-b8e2; correction/preservation complete, participant retry and walkthrough incomplete | `00_Governance/Sessions/Prompts/2026-10-23-239-b8e2_ANSWER_RETENTION_RETRY.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-239-b8e2_ANSWER_RETENTION.md` | Clarity Engine answer retention retry: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+| CE-R240-c9a1 | 2026-10-23 | CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1; full prompt complete, assistant-led whole-form review not started | `00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-240-c9a1_FORM_AUDIT_HANDOVER.md` | Clarity Engine whole-form forensic review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+
+| CE-R241-e6b2 | 2026-10-23 | CE-S241-FORMAUDIT-20261023-e6b2; whole-form review complete within documented checks, first three local corrections await review | `00_Governance/Sessions/Prompts/2026-10-23-241-e6b2_FIRST_CORRECTIONS_REVIEW.md` | `00_Governance/Sessions/Checkpoints/2026-10-23-241-e6b2_WHOLE_FORM_REVIEW.md` | Clarity Engine first corrections review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+
+| CE-R242-b4d7 | 2026-10-24 | CE-S242-FIRSTFIX-20261024-b4d7; F01–F03 corrected/tested, full all-issue prompt ready, remaining group scope pending | `00_Governance/Sessions/Prompts/2026-10-24-242-b4d7_RESOLVE_REMAINING_FORM_ISSUES.md` | `00_Governance/Sessions/Checkpoints/2026-10-24-242-b4d7_FIRST_CORRECTIONS.md` | Clarity Engine remaining form issues: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+
+| CE-R243-c6e8 | 2026-10-24 | CE-S243-NEXTGROUP-20261024-c6e8; next exact F04/F05/F10/F11 group prepared/tested diagnostically; build authority pending | `00_Governance/Sessions/Prompts/2026-10-24-243-c6e8_NEXT_CORRECTIONS_DECISION.md` | `00_Governance/Sessions/Checkpoints/2026-10-24-243-c6e8_NEXT_CORRECTIONS_REVIEW.md` | Clarity Engine next corrections decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+## CE-R244-d7a9 | 24 October 2026 | Four corrections result review
+
+Task CE-S244-FOURFIX-20261024-d7a9: local F04/F05/F10/F11 and neutral verification COMPLETE; result Review, acceptance pending. Prompt `00_Governance/Sessions/Prompts/2026-10-24-244-d7a9_FOUR_CORRECTIONS_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-244-d7a9_FOUR_CORRECTIONS.md`. Snippet: “Clarity Engine four corrections review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.” One next task: Brad reviews RESULT.md; next group implementation held. Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Review the verified corrections and scope the next draft, save-feedback and accessibility group without changing answers or permissions.
+
+
+## CE-S245-DRAFTGROUP-20261024-e8c2 | 24 October 2026 | Next draft and feedback group
+
+Preparation COMPLETE; CE-DRAFTGROUP-245 v0.1 Review; implementation held. S244 exact four-result acceptance recorded. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-245-e8c2_DRAFT_FEEDBACK_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-24-245-e8c2_DRAFT_FEEDBACK_DECISION.md`. Snippet: Clarity Engine draft and feedback corrections: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. One next task: Brad reviews the exact four-local-correction proposal. Recommended model gpt-6.1-sol; reasoning high, for separate drafts and accessible feedback while preserving answer/permission/save controls.
+
+## 24 October 2026 | S246 f9b3 | Four draft and feedback corrections
+
+CE-S246-DRAFTFIX-20261024-f9b3; manifest v3.64 REVIEW, context v2.61. Local implementation/checks COMPLETE, result acceptance pending. Next: Brad reviews four outcomes. Prompt: `00_Governance/Sessions/Prompts/2026-10-24-246-f9b3_DRAFT_FEEDBACK_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-24-246-f9b3_DRAFT_FEEDBACK_CORRECTIONS.md`. Snippet: “Clarity Engine draft and feedback result review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.” Recommended next-session model gpt-6.1-sol, high; review bounded result while preserving answers/permissions.
+
+
+## CE-S247-BRANDKIT-20261024-c41e | 24 October 2026 | Website-to-document brand kit analysis
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-24-247-c41e_BRAND_KIT_DIRECTION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-24-247-c41e_BRAND_KIT_ANALYSIS.md`. Analysis COMPLETE; CE-BRANDKIT-247 v0.1 Review. Brad confirmed master-form placeholders and final client PDFs. Website-led direction/readers/element-list agreement is the one next brand action before a neutral sample. Exact master guide, live integration and wider production held. Existing S246 result-review decision preserved.
+
+Snippet: Clarity Engine brand kit direction: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: reconcile brand and form-to-PDF requirements while preserving source permissions and approvals.

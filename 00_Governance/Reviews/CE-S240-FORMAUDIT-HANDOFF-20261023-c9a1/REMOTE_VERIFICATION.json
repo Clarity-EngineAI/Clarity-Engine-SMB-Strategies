@@ -1,0 +1,122 @@
+{
+  "task": "CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1",
+  "commit": "4692476061c4d790b2a2a0a0887ce2d3c343a230",
+  "verified_at": "2026-10-23T08:00:24.369818+00:00",
+  "branch": "codex/form-audit-handoff-20261023-c9a1",
+  "method": "Fresh network fetch into a separate bare repository; exact-commit per-file restoration, full byte/SHA-256/Git blob and UTF-8 readback",
+  "files": [
+    {
+      "path": "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/BRIEF.md",
+      "sha256": "1dc0958ef9afc19f02188c1511fc236d55c5b64fee3034f1c849ef7b87570e2c",
+      "bytes": 2803,
+      "git_blob": "b4c0e28a4d355081674721e5ddded9da17d04d98",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/START_NEXT_SESSION.txt",
+      "sha256": "2bdd3a6e5c4843523b697a954034862e2e5c44de3a27792e03ccae79ccd98319",
+      "bytes": 1030,
+      "git_blob": "9da5ea6f863efa0c7c161ea2aaeb1f1d8a222878",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/CHECKS.json",
+      "sha256": "7921d95be2a0552cc02776708b25ed25cb3803e8c75f3a3e4798ea74cdabd815",
+      "bytes": 877,
+      "git_blob": "63095714b6c9b594f71658710819d61517dc5098",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/INCLUSION.json",
+      "sha256": "d471e0596cefd138628ca4dc491e8c6769cf01bc759c10f423976ebe6b5f53e1",
+      "bytes": 1800,
+      "git_blob": "dd797b21053851451311a31ca7eb32f3972a4da5",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1/PREFLIGHT.json",
+      "sha256": "c9b1ddb7d03fec6313aa5ab72ab92cf2b34b2826b8ab7b4e2935258873713ab9",
+      "bytes": 405,
+      "git_blob": "67a75ebcb0b8c65f33c5ec0431b0eb0789cff067",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-23-240-c9a1_WHOLE_FORM_FORENSIC_REVIEW.md",
+      "sha256": "e364d7f74677a676d52f7868577c8b718385d3ba047c984caef559dfd8f7a6cd",
+      "bytes": 14391,
+      "git_blob": "40f11713360656871ef3d58fb007f3cf642d63f3",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-23-240-c9a1_FORM_AUDIT_HANDOVER.md",
+      "sha256": "e7378bbc8abe0df1d17847f844320de90fa944c2a069336668f1c20ee963b8b8",
+      "bytes": 6184,
+      "git_blob": "66e3c36fada3700f7272e291b227e3c80ce99a9c",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "5dad5de86890220f6e718272311ace73724516d8a12f4ee78c2f1523d33109d7",
+      "bytes": 184531,
+      "git_blob": "81635d558fbefccaa3b831d7207ecb03c21b162f",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "0e560805659840999e8488689c6264953fe4a40a8114c8decaa65ceffbbb753b",
+      "bytes": 199119,
+      "git_blob": "90ae0f34031209d687fb2f1785ba0a6ee92224dd",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "1abb5bfb7d6ef9deb3f98185e714d80b8639a9a84907dec914edfd8a4dc1660c",
+      "bytes": 479831,
+      "git_blob": "6fa47ceed0aaf8bc85e0b399f0972f3851045309",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "1f0f8a32af8ec7aa4fce7856529f642e0b6ef448f57c25b1aa8dc9ce0fd76492",
+      "bytes": 32134,
+      "git_blob": "d4e50b08ab78c02d81a4bd5340fb4230a0556d48",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "96a4d0719159d0be4daa81ecb68b001cb5cce0d66c8a5a01eb444cd3230478bb",
+      "bytes": 189958,
+      "git_blob": "89e083c91bd8ae6f971ac5beb03d71edbacd1383",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "393b1c66ef7fe0b371003695a0edd3171d968e0170b3c5d9d121f620d5c22787",
+      "bytes": 22615,
+      "git_blob": "c77fd1edd0a5c64c5ffb48d7d09f8c4e03821fba",
+      "match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "609a9604ba0a39f0af60453ee127a9ff5dde044b3e6586eca1bbf905c56b5828",
+      "bytes": 8721,
+      "git_blob": "13eb6d9efab56f112b24970778e586379c1bb160",
+      "match": true,
+      "utf8_readback": true
+    }
+  ],
+  "scope": "Explicit neutral content group only; full mixed root/shared histories, runtime/private data excluded."
+}

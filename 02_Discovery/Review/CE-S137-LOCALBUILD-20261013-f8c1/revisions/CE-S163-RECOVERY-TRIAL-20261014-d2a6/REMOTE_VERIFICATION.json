@@ -1,0 +1,97 @@
+{
+  "commit": "40ce1bba5368a81b370569edf7e29f8422b2c4ae",
+  "verified_at": "2026-10-14T07:41:32.497639+00:00",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/AUTHORITY.md",
+      "sha256": "fd1e3f32304e7d5ede87fe5ce864a6c35f2a0afc676e5cf9c80f3e0c063e2de3",
+      "bytes": 2014,
+      "restored_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/RESULT.md",
+      "sha256": "dda1e54ffc641433e79828ff85fb1cc6a2dea8ea0ba52da39180df89fdf841de",
+      "bytes": 3238,
+      "restored_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/BACKGROUND.md",
+      "sha256": "fab6dbaa59689088a997fa6ae0df8567af1d43854d5e60042497b01203539764",
+      "bytes": 6788,
+      "restored_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/PACKAGE_CORRECTION_REVIEW.md",
+      "sha256": "2f90cb23a552617a3a5a2d6f11c3f646912db1afad93b30df7d7271205ed9a8e",
+      "bytes": 2659,
+      "restored_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/CONTINUATION_REVIEW.md",
+      "sha256": "276e3334d847e4e829126cb9b697daf9d65382e10be074a177432f89d3aeea1a",
+      "bytes": 2689,
+      "restored_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/CHECKS.json",
+      "sha256": "63dd441233f96ddd280de06301c6905675d7d7075cfb37f0c69046db7968fd30",
+      "bytes": 4409,
+      "restored_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/PREFLIGHT.json",
+      "sha256": "bcbcd8215c3a36fe9f41bc01420ea2c929a742c30335e03ec009f09cd863b879",
+      "bytes": 853,
+      "restored_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/INCLUSION.json",
+      "sha256": "f71aa78ef4776c48bfe2e0a43ae62f3771fa23d81ee59b96b60f4eb9a56a9418",
+      "bytes": 2363,
+      "restored_readable": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "b24e1cc355bf9fee08edda2b0af23036dbe0db2637be47c60d6e597bad21143f",
+      "bytes": 6988,
+      "restored_readable": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "3a0a9c20f8fd69c84c70469ffb6c7e05d59ec1e5b1896d2511fdf15a882dbff1",
+      "bytes": 5417,
+      "restored_readable": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "23aa074a6cf86554b7d0bd2ea7aa49e0100044d8ad749824917c6e82073a6afc",
+      "bytes": 34642,
+      "restored_readable": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "d353156680371dd01a596b9a13ef1b337fea9adc2cb6a46385baa9fcfcad40b5",
+      "bytes": 149023,
+      "restored_readable": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "32ec04fbaf37d55a11678b740903dcfc4f13c9146d502350a362b7d8f3a01f59",
+      "bytes": 52470,
+      "restored_readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-163-d2a6_RECOVERY_TRIAL.md",
+      "sha256": "637a766359dcce763c00019814af3dbfb43cbb46b4144b7c800cc159039a69ef",
+      "bytes": 4729,
+      "restored_readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-163-d2a6_CE-R163-RECOVERY.md",
+      "sha256": "889bd62ce07afe01e1b38a4f8a7b0d4c48931a21d08cc60cdd03d1725d468418",
+      "bytes": 4233,
+      "restored_readable": true
+    }
+  ],
+  "scope": "fifteen neutral interim session records, not private practice payloads; late operator upload/restore evidence will be captured in the single final record commit"
+}

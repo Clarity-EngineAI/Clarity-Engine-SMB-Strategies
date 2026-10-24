@@ -1,0 +1,1007 @@
+[
+  {
+    "id": "consent.terms",
+    "state_option_validation_cases": 12,
+    "result": "PASS"
+  },
+  {
+    "id": "consent.terms_version",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "consent.notes",
+    "state_option_validation_cases": 18,
+    "result": "PASS"
+  },
+  {
+    "id": "consent.recording",
+    "state_option_validation_cases": 18,
+    "result": "PASS"
+  },
+  {
+    "id": "consent.ai",
+    "state_option_validation_cases": 18,
+    "result": "PASS"
+  },
+  {
+    "id": "consent.sharing",
+    "state_option_validation_cases": 18,
+    "result": "PASS"
+  },
+  {
+    "id": "consent.restrictions",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "business.name",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "business.work",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "business.areas",
+    "state_option_validation_cases": 72,
+    "result": "PASS"
+  },
+  {
+    "id": "business.other_area",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "business.arrangements",
+    "state_option_validation_cases": 30,
+    "result": "PASS"
+  },
+  {
+    "id": "business.locations",
+    "state_option_validation_cases": 36,
+    "result": "PASS"
+  },
+  {
+    "id": "business.location_other",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "business.location_relevant",
+    "state_option_validation_cases": 18,
+    "result": "PASS"
+  },
+  {
+    "id": "business.base",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "business.service_areas",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "ai.personal",
+    "state_option_validation_cases": 24,
+    "result": "PASS"
+  },
+  {
+    "id": "ai.tried",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "ai.business",
+    "state_option_validation_cases": 18,
+    "result": "PASS"
+  },
+  {
+    "id": "ai.business.detail",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "ai.help",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "people.roles",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "people.outside",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "tools.overview",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "protection.information",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "protection.backup_help",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "protection.signin_help",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "protection.setup",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "work.ordinary",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "work.sales",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "work.sales_gaps",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "work.marketing",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "work.marketing_checks",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "work.marketing_results",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "work.people",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "work.people_privacy",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "exceptions.case",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "frustrations.work",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "frustrations.frequency",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "summary.review",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "summary.limits",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "summary.next",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "staff.role",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "staff.work",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "staff.tools",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "staff.frustrations",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "staff.checks",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "staff.handovers",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "staff.support",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-07",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-08",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-09",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-10",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q01-11",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-07",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-08",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-09",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q02-10",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q03-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q03-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q03-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q03-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q03-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q03-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q04-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q04-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q04-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q04-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q04-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q04-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-07",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-08",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-09",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-10",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-11",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-12",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-13",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-SETUP-14",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-07",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-08",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-09",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-10",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q05-11",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q06-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q06-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q06-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q06-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q06-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q07-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q07-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q07-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q07-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q07-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-07",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-08",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-09",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-10",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-11",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-12",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-13",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-14",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-15",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-16",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-17",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q08-18",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q09-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q09-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q09-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q09-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q09-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q09-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-07",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-08",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-09",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-10",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-11",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-12",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-13",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-14",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q10-15",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-07",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-08",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-09",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-10",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-11",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-12",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-13",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-14",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-15",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-16",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-17",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q11-18",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-07",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-08",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-09",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q12-10",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q13-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q13-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q13-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q13-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q14-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q14-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q14-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q14-04",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q14-05",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q14-06",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q14-07",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q14-08",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q14-09",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q15-01",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q15-02",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  },
+  {
+    "id": "CE-Q15-03",
+    "state_option_validation_cases": 6,
+    "result": "PASS"
+  }
+]

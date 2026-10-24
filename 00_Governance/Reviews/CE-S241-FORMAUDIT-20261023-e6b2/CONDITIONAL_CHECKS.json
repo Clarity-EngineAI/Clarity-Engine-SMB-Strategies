@@ -1,0 +1,666 @@
+[
+  {
+    "field": "business.other_area",
+    "parent": "business.areas",
+    "value": "Something else",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "business.other_area",
+    "parent": "business.areas",
+    "value": "Something else",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.other_area",
+    "parent": "business.areas",
+    "value": "Something else",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.other_area",
+    "parent": "business.areas",
+    "value": "Something else",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.other_area",
+    "parent": "business.areas",
+    "value": "Something else",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.other_area",
+    "parent": "business.areas",
+    "value": "Something else",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.other_area",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.location_other",
+    "parent": "business.locations",
+    "value": "Somewhere else",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "business.location_other",
+    "parent": "business.locations",
+    "value": "Somewhere else",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.location_other",
+    "parent": "business.locations",
+    "value": "Somewhere else",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.location_other",
+    "parent": "business.locations",
+    "value": "Somewhere else",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.location_other",
+    "parent": "business.locations",
+    "value": "Somewhere else",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.location_other",
+    "parent": "business.locations",
+    "value": "Somewhere else",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "business.location_other",
+    "parent": "business.locations",
+    "value": "Business premises",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "Yes",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "Yes",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "Yes",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "Yes",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "Yes",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "Yes",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "A little",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "A little",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "A little",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "A little",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "A little",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "A little",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.tried",
+    "parent": "ai.personal",
+    "value": "No",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.business.detail",
+    "parent": "ai.business",
+    "value": "Yes",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.business.detail",
+    "parent": "ai.business",
+    "value": "Yes",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.business.detail",
+    "parent": "ai.business",
+    "value": "Yes",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.business.detail",
+    "parent": "ai.business",
+    "value": "Yes",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.business.detail",
+    "parent": "ai.business",
+    "value": "Yes",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.business.detail",
+    "parent": "ai.business",
+    "value": "Yes",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "ai.business.detail",
+    "parent": "ai.business",
+    "value": "No",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales_gaps",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales_gaps",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales_gaps",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales_gaps",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales_gaps",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales_gaps",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.sales_gaps",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_checks",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_checks",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_checks",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_checks",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_checks",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_checks",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_checks",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_results",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_results",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_results",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_results",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_results",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_results",
+    "parent": "business.areas",
+    "value": "Marketing and promotion",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.marketing_results",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people_privacy",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "answered",
+    "active": true,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people_privacy",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "unknown",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people_privacy",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "declined",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people_privacy",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "deferred",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people_privacy",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "conflict",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people_privacy",
+    "parent": "business.areas",
+    "value": "People and HR",
+    "state": "unanswered",
+    "active": false,
+    "result": "PASS"
+  },
+  {
+    "field": "work.people_privacy",
+    "parent": "business.areas",
+    "value": "Sales and customer relationships",
+    "state": "answered",
+    "active": false,
+    "result": "PASS"
+  }
+]

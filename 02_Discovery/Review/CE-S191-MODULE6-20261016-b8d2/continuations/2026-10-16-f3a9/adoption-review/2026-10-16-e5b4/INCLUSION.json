@@ -1,0 +1,33 @@
+{
+  "owner": "CE-S194-M6ADOPTREVIEW-20261016-e5b4",
+  "authority": "D-SAVE-130-3f82",
+  "base": "94214725661ce95b2c0d9f0fedc0ce93fa64a139",
+  "branch": "codex/module6-adoption-review-20261016-e5b4",
+  "content_paths": [
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/ADOPTION_RECOMMENDATION_REVIEW.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/CHECKS.json",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/INCLUSION.json",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-194-e5b4_MODULE6_ADOPTION_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-194-e5b4_CE-R194-MODULE6-ADOPTION-DECISION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Original reusable review prose and short attributed source/approval references; no third-party body/binary, secrets or client facts. Five reusable shared baselines match S193; only reviewed neutral deltas included. Adoption remains NOT CONFIRMED.",
+  "exclusions": "Full historical navigation; source pack/Word; protected/raw/before/scripts; private/client/runtime/uncertain-rights/unrelated website/README/mixed backlog. Scoped save is not complete backup.",
+  "sequence": "One content plus one receipt commit; private draft PR/no merge."
+}

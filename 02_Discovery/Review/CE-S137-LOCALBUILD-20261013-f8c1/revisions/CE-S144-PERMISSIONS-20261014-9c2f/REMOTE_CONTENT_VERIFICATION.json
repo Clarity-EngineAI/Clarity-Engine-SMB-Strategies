@@ -1,0 +1,73 @@
+{
+  "session": "CE-S144-PERMISSIONS-20261014-9c2f",
+  "branch": "codex/permission-route-review-20261014-9c2f",
+  "content_commit": "5034fcef39114e312cdc721ad389c81bc035db78",
+  "verified_at": "2026-10-14T08:14:54.906378+13:00",
+  "method": "Exact remote ref and independent fresh network clone; explicitly named paths restored, compared byte-for-byte and UTF-8 read; JSON parsed",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/REVIEW.md",
+      "sha256": "d1126f853dc6ae6edc2b56f824b10b27d950d1551de494076bb35979f04bbc20",
+      "bytes": 2528,
+      "restored": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/BACKGROUND_REVIEW.md",
+      "sha256": "cea1a19c34cb7c3eae8f0e2e79f10681a612d646bbcd123b5876a68d4e8eba5b",
+      "bytes": 8155,
+      "restored": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/CHECKS.json",
+      "sha256": "2eab56d8ac3c65e0d9acb00a0d62c9971606326cff1d41d36a826920bebbfa22",
+      "bytes": 5329,
+      "restored": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-144-9c2f_PERMISSION_ROUTE_REVIEW.md",
+      "sha256": "c83f5e1bc46094191b3601ff80ae0fb83f8a4892b1ba1f551f1ccf76b24cb61c",
+      "bytes": 4057,
+      "restored": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-144-9c2f_CE-R144-PERMISSIONS.md",
+      "sha256": "b34b7f716e3b8ba9da4022909ae9b23ef75ca771d7f515f62d0b078a3fbd44e3",
+      "bytes": 3367,
+      "restored": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "aaf1e382638587d14a6c055d77d7db9c202daa54ed234173280dadc1196a023e",
+      "bytes": 69430,
+      "restored": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "2e298f598d060ea2097f42c995cdd5081e1f6458d20a578f8afeb009f1533bfc",
+      "bytes": 17696,
+      "restored": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "9eb467e32894062971554ef66534932d2e07dcccae6f25edb3a3577badcce0b8",
+      "bytes": 20125,
+      "restored": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S144-PERMISSIONS-20261014-9c2f/INCLUSION.json",
+      "sha256": "b7fa391814eac725d1784855ef8bfb1fd6e657b09b06aa9ab51ae4a4ef4b9cfd",
+      "bytes": 2317,
+      "restored": true
+    }
+  ],
+  "limitations": [
+    "No complete backup or actual private recovery",
+    "GitHub App installation inventory unavailable HTTP401",
+    "Fix success, browser and client controls untested"
+  ],
+  "exclusions": [
+    "Full PROJECT_MANIFEST.md, NEXT_SESSION.md and NEXT_SESSION_MANIFEST.md histories remain local by recorded instruction",
+    "Raw harness, before snapshots, preflight/remainder/diffs and final verification evidence",
+    "All actual client/pilot/runtime/key/binary/licensed/mixed unrelated backlog"
+  ]
+}

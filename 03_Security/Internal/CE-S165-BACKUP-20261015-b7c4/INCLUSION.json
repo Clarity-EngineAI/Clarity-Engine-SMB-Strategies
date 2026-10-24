@@ -1,0 +1,33 @@
+{
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/backup-review-20261015-b7c4",
+  "base": "c85235e910ed2362b06811aff8eee043b8925c07",
+  "included_paths": [
+    "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md",
+    "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKGROUND_REVIEW.md",
+    "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/CHECKS.json",
+    "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/INCLUSION.json",
+    "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/PREFLIGHT.json",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-165-b7c4_BACKUP_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-165-b7c4_CE-R165-BACKUP.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy": "Project-authored neutral prose/JSON. New future-requirement and operator-budget statements intentionally included without private destination/account/key/answer data. Five shared prior files byte-match verified S164 base. Status Review preserved. Vendor guidance paraphrased with links. Full content/staged review required.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all local-evidence, exact private destination/account/keys/answers/records",
+    "all originals, practice databases/keys/registers/ZIPs and runtime/client/binary/mixed backlog, including unrelated dirty website work"
+  ],
+  "sequence": "Twelve explicit content paths; one final two-path receipt/verification commit only. No merge or third receipt commit.",
+  "restore_limit": "Named neutral files only; no private-data or app/device recovery proof"
+}

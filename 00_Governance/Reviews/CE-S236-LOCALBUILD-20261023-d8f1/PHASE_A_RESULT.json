@@ -1,0 +1,10 @@
+{
+  "phase": "A",
+  "passed": true,
+  "regression_executions": 87,
+  "new_focused_tests": 3,
+  "browser_allowed": "PDF prepared",
+  "browser_held": "Recipient restriction hold displayed",
+  "payload_before_gate": "New mock assertions confirm builder never called for held routes",
+  "scope": "Neutral temporary records only; native account and participant use not tested"
+}

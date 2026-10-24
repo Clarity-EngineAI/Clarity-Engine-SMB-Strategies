@@ -1,0 +1,26 @@
+{
+  "BEFORE.json": {
+    "sha256": "9197716e43d1d0a2419513cc3652440ba2e5f0fa424339463f04504adc0cb961",
+    "bytes": 252
+  },
+  "test_first_corrections.py": {
+    "sha256": "5b6857c0060d8511455a79880cdda3131bd1d85aa2eea7094df87f7659f91783",
+    "bytes": 7257
+  },
+  "source.patch": {
+    "sha256": "73362cfa64a368ad499064cbb4584daa96100f0469270420ae9e110cd21f7758",
+    "bytes": 17569
+  },
+  "AFTER.json": {
+    "sha256": "93b45572a1a3f9476fb6f903e863921c6f05f38ea77f2b76e6dafe7183e8c7ac",
+    "bytes": 252
+  },
+  "README.md": {
+    "sha256": "fc0d7cb636782da8809488e698d3c6883815ad5e3152282c6d5a4697452bca27",
+    "bytes": 1503
+  },
+  "test_save_concurrency.cjs": {
+    "sha256": "ab3aa3d9174b0588276a2bb8b33e465baca4120b2d2b1d7f07e04f234a51da41",
+    "bytes": 4377
+  }
+}

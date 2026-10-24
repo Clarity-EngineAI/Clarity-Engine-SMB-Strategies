@@ -1,0 +1,102 @@
+{
+  "task": "CE-S214-DISCOVER-20261021-c4e8",
+  "verified_at_utc": "2026-10-21T08:57:08.215638+00:00",
+  "content_commit": "8eba7666b477ea7718a5b720168be902d0233ccb",
+  "branch": "codex/homepage-discover-preview-20261021-c4e8",
+  "github_ref_and_network_tip_match": true,
+  "fresh_clone_match": true,
+  "full_bytes_sha256_git_blob_utf8_readback": "pass",
+  "files": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "5fa5b727072c69c96cb15cc540c5876da2307067fdc8bbeb19534637338b79f6",
+      "git_blob": "e0f5f2250c4c04cf73e04b7588df9d8676a33bf8",
+      "exact_restore": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "47a79944aa8150f0ce9b1ddb3198b1d99fb8a19bcd8452d04bdc49fa938a20c6",
+      "git_blob": "4777e8ddb821c956da820d3a7054524d8ad96a94",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "43bba819e827d145a48baca9c0303e42e32a1f7a879706a37dd3b1c46e255a26",
+      "git_blob": "ed6308ad20b569770737c42ad81c987019fa982d",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "fc7376ebbea7f93f1eff539560b7bed9009efa99ce96500110d9de468c531112",
+      "git_blob": "fa55b0804cf67fb11be0eb8256aac6c95cd5c7f9",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "c2eabf5397c444006082638c3a35168a14ad42005d20d7c8235c68f2b1e4fdb2",
+      "git_blob": "2ea9656e239cd7c3f4d43a4503b9f1ca24f8634c",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-21-214-c4e8_DISCOVER_COPY_PREVIEW.md",
+      "sha256": "23c21480d1289af92b727ffc490a4e521da2140d9ac4fbe482eac912739e8a31",
+      "git_blob": "e9faf0396e4ee5ca271fa5d86ea8c96a649b9f38",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-21-214-c4e8_DISCOVER_COPY_DECISION.md",
+      "sha256": "fb95210746a8260b8f772164b245798d9d53d50375f0ad7e3f732449f1a0befa",
+      "git_blob": "ae20780027bc2b7f4ebcc6c7bb724b84b110cfa3",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/RECOMMENDATION.md",
+      "sha256": "891a6b1466a76833a1b8c09bf1f2081006726feb0e024dce1d9f9da4502ea1c8",
+      "git_blob": "ba7cea14d87b59155e9433df586365dec5993737",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/BACKGROUND_REVIEW.md",
+      "sha256": "36c9d6913a3f3a4fc4d32eb45a4e83780e7f9e864022c3fa9c4f1fc4ad149209",
+      "git_blob": "194eebfcea460ee1c10777dba7ab28db83247136",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/REVIEW_PROGRESS.md",
+      "sha256": "6f8fe5374d9cec93e4853f5a886215684adb8ec66bc6cf46e0e2849ded295cf3",
+      "git_blob": "0977082eecb09ddbeff47e074f80d4c5f2d73114",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/checks/BASELINE.json",
+      "sha256": "4ea15aafd688f55f7097abf964df031dd42a0d84dbdeef43a147ae2871cf12c6",
+      "git_blob": "5e92c4530af02c9cdbe512a1f527453cca10d926",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/checks/BROWSER_CHECKS.json",
+      "sha256": "30c8981da4e380db74abbf06438beb6b42a7ab44e600521420f45767fe6c8acf",
+      "git_blob": "f906f7338a0f647d186d07738bea70828a889644",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/checks/FINAL_CHECKS.json",
+      "sha256": "69828cbc5c4b6a9f850355964c192c9521896fd1475f757fa3df86f3dda96fc3",
+      "git_blob": "d14867fb38cdd97b634fafece41d3c7ed344d383",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/INCLUSION.json",
+      "sha256": "6be99722723a33e948f44710f7edf713068d7e95a20cda6e8e2ce8c49fd6660b",
+      "git_blob": "a4293b95ea639892c4a9e97a03624215d8830463",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S214-DISCOVER-20261021-c4e8/PREFLIGHT.json",
+      "sha256": "4607f7be365bf8a6bcadaa311a5bf0b7e2caa529e1caaa1aa3c07abdd1292c52",
+      "git_blob": "185df1d45d66d486dc92ac1411ca6cf85d85565e",
+      "exact_restore": true
+    }
+  ],
+  "limit": "Named neutral records only, not full backup."
+}

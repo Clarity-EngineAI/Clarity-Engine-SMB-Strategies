@@ -1,0 +1,121 @@
+{
+  "session": "CE-S200-DELIVERYRESET-20261017-f2a6",
+  "content_commit": "afd22aa86ee27924c1469d110ce9123354ff7ce6",
+  "verified_at": "2026-10-16T18:15:18.214134+00:00",
+  "repo_private": true,
+  "branch": "codex/delivery-scope-reset-20261017-f2a6",
+  "github_ref_api": "afd22aa86ee27924c1469d110ce9123354ff7ce6",
+  "network_remote_tip": "afd22aa86ee27924c1469d110ce9123354ff7ce6",
+  "fresh_clone_head": "afd22aa86ee27924c1469d110ce9123354ff7ce6",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 14526,
+      "sha256": "66b5493b575dd2256833de74485e4d4ca12e98995c28737bcae2107245875866",
+      "git_blob": "c85f121a4038891abfc8f9597c19629bdee5de8f",
+      "full_readback_match": true,
+      "root_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 49792,
+      "sha256": "9e52143ad87c7f62a191b14c031ad037110b5c9776581f5bd195e25002fbfc2c",
+      "git_blob": "815815a8df60abf296b99bfe8a115bc888616a84",
+      "full_readback_match": true,
+      "root_match": false
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 330824,
+      "sha256": "4c6db50103b583cacca0a4878f6d57e6429b32b5e76f1e20f1d5fccd2ad33002",
+      "git_blob": "1ae789bbb233f20e0d788b06c5a090d7dac9ad32",
+      "full_readback_match": true,
+      "root_match": false
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 36136,
+      "sha256": "0309d8fd2735a096d71d8a92061baf7f612d57f81c10d2dcdbd7c018550470b6",
+      "git_blob": "62f964cd588165858c97f80a2159d3f52a1da9f0",
+      "full_readback_match": true,
+      "root_match": false
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 6007,
+      "sha256": "1dc2e5970d7e0a7cb39d40ebca71264d74ac17f92afe909afed7d5668ede7e68",
+      "git_blob": "1d333317e2f30a598f568c8a03ab385164bfc3c3",
+      "full_readback_match": true,
+      "root_match": false
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 71935,
+      "sha256": "10e4ff82245afe3c5dffa9d1100d9cdd5ab2198877400f3bb9f8b6528cbc10a0",
+      "git_blob": "7803b290de90332ee4ce3bce797aeefdef7612a9",
+      "full_readback_match": true,
+      "root_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 144726,
+      "sha256": "89b860ca8ca7ca0d0b4af620403a82b61835f6da61af7390f5aea9ef93da1d8f",
+      "git_blob": "68533ef2d1107dbca85a283e2a6eaf3550f99323",
+      "full_readback_match": true,
+      "root_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md",
+      "bytes": 8921,
+      "sha256": "3233cf9b5a392c1f2d0e16e7fea08e376ef7bd1915747f9ebe7cb2f2599f1446",
+      "git_blob": "a72478c1aef9ba8b5f98e57859af0724ec31e712",
+      "full_readback_match": true,
+      "root_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-17-200-f2a6_DOCUMENT_SET_DECISION.md",
+      "bytes": 4095,
+      "sha256": "5d16c9e979d9a1a6accd90d48c32664d69f4cbcccd129736b3f4f6340cd7ea6f",
+      "git_blob": "f79e059d54b8525309705efa2b6fcd55cd9e8a4e",
+      "full_readback_match": true,
+      "root_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET/PREFLIGHT.json",
+      "bytes": 791,
+      "sha256": "63f5fccedad4ad98620f60920790fcf87ab3a892fd08a8ad78528994bc17fd56",
+      "git_blob": "7a0076fad7033f7ea87404c8705601e81710b0af",
+      "full_readback_match": true,
+      "root_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET/CHECKS.json",
+      "bytes": 1850,
+      "sha256": "2bb316fdd773153b088ed2f1babc2f0fdcc341827be87f03a85af171b09ebba8",
+      "git_blob": "a9375ca38b787e8fb2668e02f56340060cdedfa5",
+      "full_readback_match": true,
+      "root_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET/INCLUSION.json",
+      "bytes": 1886,
+      "sha256": "8d85f7748536851cf950a9c09b26c7c55daaa76d383e0da93940930733b11ab5",
+      "git_blob": "47bf7fff39f6b0530a664ca3e781dae672d793cf",
+      "full_readback_match": true,
+      "root_match": true
+    }
+  ],
+  "status": "VERIFIED",
+  "shared_file_limit": "current neutral deltas verified; full historical root files excluded",
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/78",
+  "draft": true,
+  "merged": false,
+  "scope": "planning records only; no template/report production or approval",
+  "excluded": [
+    "full historical root navigation",
+    "protected before/restore/raw evidence",
+    "unchanged source/form/report/logo/image/reference/font files",
+    "private/client/runtime/recovery/uncertain-rights files",
+    "unrelated website/README/mixed backlog"
+  ]
+}

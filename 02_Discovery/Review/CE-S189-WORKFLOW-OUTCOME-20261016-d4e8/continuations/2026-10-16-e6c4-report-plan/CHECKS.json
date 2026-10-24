@@ -1,0 +1,82 @@
+{
+  "task": "CE-S199-REPORTPLAN-20261016-e6c4",
+  "result": "Planning checks complete; not replacement quality acceptance",
+  "checks": {
+    "current_startup_routes": "3.16 / 2.13 verified before writes; new current routes 3.17 / 2.14 aligned",
+    "form": "current HTML/CSS/app/logo read; desktop and 390 px opening rendered/viewed; browser-only empty synthetic session; sole intercepted API GET; server stopped",
+    "report": "all three current PDF reader pages and HTML opening viewed; report CSS read; no full 16-page retest",
+    "references": "three online PDFs direct-download succeeded after web timeout; opening two pages viewed and first five text pages read; Blue Prism opening two viewed; no full-source audit",
+    "page_count": "four reader pages recommended with cover explicitly counted; support count baseline not a guarantee; no rebuild",
+    "source_coverage": "plan retains exact enquiry, reported fault, both missing details, quote request, four check results, complete note/reply, seven stages, people/handovers, booking/receipt, both agreements, passing checks, collection/closure, unknowns and manual fallback",
+    "design": "original mark/proportions; exact form colour roles/hierarchy/rules; permitted Arial fallback disclosed; mobile diagram retained; print brand rule adapted",
+    "approval": "existing source/authoring preserved; revised count decision pending; quality unaccepted; asset Review",
+    "writing": "beginner read-through; natural NZ wording; no em dashes; no reader-facing draft/example labels; no real diagnosis/result/benefit claim",
+    "paths": "all new relative Markdown links resolve; saved files read back; checkpoint/prompt/pointer/index paths match",
+    "guide": "no use change; no user-guide page required"
+  },
+  "source_fingerprints_unchanged": [
+    {
+      "path": "AGENTS.md",
+      "match": true
+    },
+    {
+      "path": "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/assets/clarity-engine-logo.png",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/INCLUSION.json",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_AND_SCOPE_REVIEW.md",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/AUTHORITY.md",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/Clarity-Engine-pump-repair-Review.pdf",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/Clarity-Engine-pump-repair-Review.html",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/report.css",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/repair-flow.svg",
+      "match": true
+    }
+  ],
+  "unrun": [
+    "new report render and fit proof",
+    "corresponding new PDF/HTML comparison",
+    "full existing-report audit",
+    "new contrast/greyscale/print/mobile/keyboard suite",
+    "physical print",
+    "screen reader",
+    "participant comprehension",
+    "AI capability or benefit trial",
+    "private excluded-file recovery"
+  ]
+}

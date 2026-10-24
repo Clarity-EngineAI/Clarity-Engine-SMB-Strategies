@@ -1,0 +1,677 @@
+{
+  "source_targets": 47,
+  "source_segments": 157,
+  "coverage": [
+    {
+      "target": "source-0-item-1",
+      "pdf_page": 7,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-0-item-2",
+      "pdf_page": 7,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-1-item-1",
+      "pdf_page": 8,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-1-item-2",
+      "pdf_page": 8,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-1-item-3",
+      "pdf_page": 8,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-1",
+      "pdf_page": 9,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2",
+      "pdf_page": 9,
+      "segments": 20,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2-row-1",
+      "pdf_page": 9,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2-row-2",
+      "pdf_page": 9,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2-row-3",
+      "pdf_page": 9,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2-row-4",
+      "pdf_page": 9,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2-row-5",
+      "pdf_page": 9,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2-row-6",
+      "pdf_page": 9,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2-row-7",
+      "pdf_page": 9,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2-row-8",
+      "pdf_page": 9,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-2-item-2-row-9",
+      "pdf_page": 9,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-1",
+      "pdf_page": 10,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-2",
+      "pdf_page": 10,
+      "segments": 32,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-2-row-1",
+      "pdf_page": 10,
+      "segments": 4,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-2-row-2",
+      "pdf_page": 10,
+      "segments": 4,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-2-row-3",
+      "pdf_page": 10,
+      "segments": 4,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-2-row-4",
+      "pdf_page": 10,
+      "segments": 4,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-2-row-5",
+      "pdf_page": 10,
+      "segments": 4,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-2-row-6",
+      "pdf_page": 11,
+      "segments": 4,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-2-row-7",
+      "pdf_page": 11,
+      "segments": 4,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-3-item-3",
+      "pdf_page": 11,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-1",
+      "pdf_page": 12,
+      "segments": 10,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-1-row-1",
+      "pdf_page": 12,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-1-row-2",
+      "pdf_page": 12,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-1-row-3",
+      "pdf_page": 12,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-1-row-4",
+      "pdf_page": 12,
+      "segments": 2,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-2",
+      "pdf_page": 12,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-3",
+      "pdf_page": 12,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-4",
+      "pdf_page": 12,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-5",
+      "pdf_page": 12,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-4-item-6",
+      "pdf_page": 12,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-5-item-1",
+      "pdf_page": 13,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-5-item-2",
+      "pdf_page": 13,
+      "segments": 12,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-5-item-2-row-1",
+      "pdf_page": 13,
+      "segments": 3,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-5-item-2-row-2",
+      "pdf_page": 13,
+      "segments": 3,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-5-item-2-row-3",
+      "pdf_page": 13,
+      "segments": 3,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-5-item-3",
+      "pdf_page": 13,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-5-item-4",
+      "pdf_page": 13,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-6-item-1",
+      "pdf_page": 14,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-6-item-2",
+      "pdf_page": 14,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-6-item-3",
+      "pdf_page": 14,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    },
+    {
+      "target": "source-6-item-4",
+      "pdf_page": 14,
+      "segments": 1,
+      "html": true,
+      "pdf": true
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 2,
+      "width_pt": 841.91998,
+      "height_pt": 594.95996,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 3,
+      "width_pt": 841.91998,
+      "height_pt": 594.95996,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 4,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 5,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 6,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 7,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 8,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 9,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 10,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 11,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 12,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 13,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 14,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 15,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    },
+    {
+      "page": 16,
+      "width_pt": 594.95996,
+      "height_pt": 841.91998,
+      "min_text_pt": 11.047499164687451,
+      "out_of_page_chars": 0,
+      "header": true,
+      "footer": true
+    }
+  ],
+  "links": [
+    {
+      "page": 1,
+      "target": "/source-2",
+      "valid": true
+    },
+    {
+      "page": 1,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 2,
+      "target": "/source-3",
+      "valid": true
+    },
+    {
+      "page": 2,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 3,
+      "target": "/source-4",
+      "valid": true
+    },
+    {
+      "page": 3,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/authority",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/unknowns",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/source-0",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/source-1",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/source-2",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/source-3",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/source-4",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/source-5",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/source-6",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/coverage",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/inspection",
+      "valid": true
+    },
+    {
+      "page": 4,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 5,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 6,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 7,
+      "target": "/authority",
+      "valid": true
+    },
+    {
+      "page": 7,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 8,
+      "target": "/authority",
+      "valid": true
+    },
+    {
+      "page": 8,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 9,
+      "target": "/authority",
+      "valid": true
+    },
+    {
+      "page": 9,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 10,
+      "target": "/authority",
+      "valid": true
+    },
+    {
+      "page": 10,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 11,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 12,
+      "target": "/authority",
+      "valid": true
+    },
+    {
+      "page": 12,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 13,
+      "target": "/authority",
+      "valid": true
+    },
+    {
+      "page": 13,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 14,
+      "target": "/authority",
+      "valid": true
+    },
+    {
+      "page": 14,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 15,
+      "target": "/background-index",
+      "valid": true
+    },
+    {
+      "page": 16,
+      "target": "/background-index",
+      "valid": true
+    }
+  ],
+  "contrast_against_white": {
+    "1c1b1f": 17.13,
+    "555057": 7.86,
+    "77717b": 4.74
+  },
+  "exact_source_snapshot": true,
+  "pdf_sha256": "592de6a82ef145292618c79751f6386580e6f72cecd450a7ce0a4c158afc74c4",
+  "html_sha256": "ad6d845379bc3174bfd864c6bd34aa55a8e538b999121bfde53fb3e82d581579",
+  "failures": []
+}

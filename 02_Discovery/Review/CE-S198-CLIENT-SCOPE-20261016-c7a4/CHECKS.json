@@ -1,0 +1,20 @@
+{
+  "task": "CE-S198-CLIENT-SCOPE-20261016-c7a4",
+  "status": "Paused by explicit user instruction",
+  "scope_recommendation": "Incomplete",
+  "exact_S197_PDF_identity": "Confirmed by Brad 16 October 2026",
+  "manifest_start": "3.07 REVIEW",
+  "manifest_close": "3.08 REVIEW",
+  "context_close": "2.05",
+  "sources_read": [
+    "S197 visual review/background/fingerprints/checks",
+    "S189 plan/methods/written sample/background/e6b2 reconciliation"
+  ],
+  "no_source_sample_app_target_changes": true,
+  "new_visual_participant_capability_recovery_tests": false,
+  "truncation": "Some broad output truncated; operative S197/S189 sources reread in bounded calls",
+  "stale_manifest_2_1": "S196 next action corrected to paused S198; earlier text preserved",
+  "guide": "No operating change",
+  "opportunity": "Existing CE-136 entries sufficient; no new entry",
+  "next": "Resume only on Brad instruction; finish recommendation then review before authoring"
+}

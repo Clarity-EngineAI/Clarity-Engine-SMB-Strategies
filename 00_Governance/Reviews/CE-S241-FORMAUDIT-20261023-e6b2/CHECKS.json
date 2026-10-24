@@ -1,0 +1,66 @@
+{
+  "task": "CE-S241-FORMAUDIT-20261023-e6b2",
+  "asset": "CE-FORMAUDIT-241",
+  "version": "0.1",
+  "status": "Review",
+  "date": "2026-10-23",
+  "timezone": "Pacific/Auckland",
+  "source": "SOURCE_IDENTITY.json",
+  "existing_suite": {
+    "executions": 106,
+    "result": "PASS using existing bundled Python",
+    "initial_default_runtime": "102 passed; three errors and one failure caused by unavailable ReportLab/Pillow/pypdf; corrected environment and reran full suite"
+  },
+  "handler_checks": 8,
+  "schema_questions": 201,
+  "schema_option_state_cases": 1422,
+  "http_roundtrips": {
+    "managed_nonconsent_fields": 187,
+    "staff_nonconsent_fields": 7,
+    "states_each": 6,
+    "exact_state_value_comparisons": 1164
+  },
+  "browser_sections": {
+    "managed": 13,
+    "assigned_owner": 12,
+    "assigned_staff": 5,
+    "shared_owner": "opening and edit/save/reopen; not all shared combinations"
+  },
+  "viewports": [
+    [
+      1280,
+      720
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      740
+    ]
+  ],
+  "application_source_changed": false,
+  "accepted_wording_changed": false,
+  "active_brad_record_used": false,
+  "scope": "Separate neutral databases only; no private recovery/account/installed-copy changes",
+  "limits": [
+    "No native screen-reader, intended-reader, physical-phone, true browser zoom or live AI-account testing",
+    "No crash/power-loss/disk-full/device/account-loss or private archive restore trial",
+    "No simulated browser network delay; save race is deterministic production-handler simulation",
+    "Not every combinatorial path or each PDF page visually inspected",
+    "Raw HTML export parsed/tested but not independently rendered; current SVG preview and PNG/PDF samples inspected",
+    "Managed leave/refresh warning code inspected; native close-warning behaviour not exercised",
+    "Shared offline/conflict/idempotent retry exercised by existing server suite, not new browser network emulation",
+    "Existing browser-only feedback script not run: it requires standalone browser automation/configuration; neutral UI uses permitted CUA only"
+  ],
+  "corrected_test_issues": [
+    "Initial probe assumed all-workflow text response was UTF-8; actual ZIP unpacked, corrected full focused probe rerun successfully",
+    "Two attempted existing feedback-script invocations lacked required environment configuration and exited before browser launch; no product failure inferred",
+    "Browser locator mismatches/hidden permission field corrected using fresh state; no permission edited in those attempts"
+  ],
+  "conditional_cases": 83,
+  "dependent_questions": 11,
+  "own_test_service_stopped": true,
+  "own_test_tabs_closed": 3
+}

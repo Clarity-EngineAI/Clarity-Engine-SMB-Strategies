@@ -1,0 +1,44 @@
+{
+  "task": "CE-S191-MODULE6-20261016-b8d2",
+  "date": "2026-10-16",
+  "status": "comparison COMPLETE; asset Review; adoption NOT CONFIRMED",
+  "source_preservation": [
+    {
+      "source": "R",
+      "sha256": "8069a6ea270b8fe604a5da09d71febd54958eb624da1cd2bc53a0fa0ac7ac147",
+      "unchanged": true,
+      "body_paragraphs": 153,
+      "tables": 19,
+      "render_pages": 13
+    },
+    {
+      "source": "O",
+      "sha256": "688e8b53ff1ccf172d32369d86e9e60cf9ccbf0911d70f1c483129e91c9972f2",
+      "unchanged": true,
+      "body_paragraphs": 248,
+      "tables": 35,
+      "render_pages": 16
+    }
+  ],
+  "checks": [
+    "all Module 6 body text/tables/header/footer/source/release sections compared",
+    "24 treatments; all 19 M5 treatments referenced",
+    "source bytes unchanged; no tracked-change/comment/note/media parts",
+    "13+16 render pages overview; R6/R9/O4/O6/O14 individually viewed",
+    "illustrative financial arithmetic recalculated and agrees",
+    "targeted current official privacy/marketing/source checks",
+    "beginner read-through: manual is internal specialist content; forms need adaptation; no participant trial",
+    "current header/routes/2.1 and title-first checkpoint/prompt agree",
+    "local links/anchors checked for new outputs and affected guide/menu; historical links not fully audited",
+    "existing S137 scope and pending M5/S189 methods preserved",
+    "Module 7 planned-only awareness and eight-topic contract recorded; no other chat or agents"
+  ],
+  "local_links_checked": 79,
+  "limitations": [
+    "not complete source/legal/sector/Word accessibility/link audit",
+    "not full-size all-page publication review",
+    "not participant, vendor, insurer, AI capability, production, recovery or economic validation",
+    "S188 failures/recovery gates unchanged",
+    "no source rewrite, adoption, configuration, service, trial, outreach or publication"
+  ]
+}

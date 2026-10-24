@@ -1,0 +1,267 @@
+{
+  "task": "CE-S204-TYPEUI-20261021-b6f2",
+  "verified_at_utc": "2026-10-21T00:14:50.305467+00:00",
+  "content_commit": "ab264a9cf497cf830b38eafe92b5a560eb9f36b9",
+  "branch": "codex/website-v8-1-typeui-20261021-b6f2",
+  "private_repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "github_ref_api_match": true,
+  "network_tip_match": true,
+  "fresh_network_clone_head_match": true,
+  "restored_files": 36,
+  "full_bytes_sha256_git_blob_and_utf8_or_zip_readback": "pass",
+  "items": [
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 78399,
+      "sha256": "982e5196b14033786ba6b9378f22032a0ad608ce04f098433eeda598b8de6042",
+      "git_blob": "60630b216ac2398ae720a646e6b12bdf2a988b04",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 51709,
+      "sha256": "10ce9d480161802c8ff94c12f4044f0ad728a7dcb93944962f68dc3d54913dd9",
+      "git_blob": "82f52685f4baebc739cf09f3c63e8a6fdef3e363",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 9662,
+      "sha256": "442cc3125ea212ac2584c2cc56c9b01c5b6243a4fe637d458d24b50e34ea2ba1",
+      "git_blob": "14f28aa82272c65fd4bccbd5b1ce4243c77e2913",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 65361,
+      "sha256": "3ee6e2d865f675c265d290662cb8a4576f0d193485f6eb8e8f6ab78214931d1d",
+      "git_blob": "0073009f0a7035ffc0849254d9ae59299bf806dd",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 149581,
+      "sha256": "ac49382757b3e6914001f903eaccb0f1a611de9649aa0d144ba711b236d46fea",
+      "git_blob": "67d597fb31e577bb50cbfbe90b4fde72568fe069",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-21-204-b6f2_WEBSITE_TYPEUI.md",
+      "bytes": 5538,
+      "sha256": "7561f248614c26524690f8698d3dbd68d005f1f0c72e9d327fcf5cdebcccf8e0",
+      "git_blob": "d7215165d7bd9eab5d6ddf09a589e2510c760ba2",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-21-204-b6f2_WEBSITE_CONTINUATION_REVIEW.md",
+      "bytes": 2887,
+      "sha256": "858cb11981a352f3e904fc480252c52c690dafe989a83d3a790b2778a7c1e8db",
+      "git_blob": "9b939cf71528383fd16feebbf22d006063e225d4",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Clarity_Engine_v8_1_TypeUI_Import_Review.zip",
+      "bytes": 16694,
+      "sha256": "0dbf45d7d4109b58281c09d7d72062a8a336f12dd391b762c7a59f0df41e1bb0",
+      "git_blob": "4bbebca0819e13ee73ac92910398dc8949a1cd00",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/AUTHORITY_AND_RIGHTS.md",
+      "bytes": 5484,
+      "sha256": "39d76ac2f4def397f9bca0e298bac369679970bc3ae32e45c31ba23069d6d86a",
+      "git_blob": "008ff858673c249f0659bd8e65c6194897deebbe",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md",
+      "bytes": 8736,
+      "sha256": "79f5b551ad9b7fd667a01c59387da50627a189eebc33aa209618ceacf181d95a",
+      "git_blob": "81ef547f603fe18c38e7dae9b6bd5d318ef01ddd",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/INCLUSION.json",
+      "bytes": 3526,
+      "sha256": "c288e1e8cc1c4a46ddfbfae1e8859df8142819eb1a9f03adf6110cd715e06163",
+      "git_blob": "64cbc34b63a0a632313381073c6998151255b9ff",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/PREFLIGHT.json",
+      "bytes": 876,
+      "sha256": "3f960fd201d8ecbe8094fcd1f3a91447f0bb66fef8cb4de154393f59e9af0099",
+      "git_blob": "d51156dab37986e037132089d7a75cb22b9da881",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/TYPEUI_DOCUMENTATION.md",
+      "bytes": 3009,
+      "sha256": "1d0c94ef675e48c5743c0f649ab5a6f13a36ffef2b8e5c55b4ddb7551ded9375",
+      "git_blob": "1e4b3dadbbd019474b3cc6de96333e8a18d8e8f6",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/checks/BREAKPOINT_CHECKS.json",
+      "bytes": 2102,
+      "sha256": "63b37108efba68020804ba01557d6e78b55273070ca28134684850e59427d291",
+      "git_blob": "fd8f756c7e51cc0c08e11b92a7250f8fd8b3dc45",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/checks/BROWSER_CHECKS.json",
+      "bytes": 120744,
+      "sha256": "4a11d2bc0dcb362264808389008a071064db017c3b5f8228f3489cb8eab45ecc",
+      "git_blob": "bddb821bd46978a0bbe551c0e14ae2edd68908f6",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/checks/INITIAL_COPY.json",
+      "bytes": 10566,
+      "sha256": "36af8dc3a511301ab034e73512d57084d0b134f43ae0af383002e02d191cdfe0",
+      "git_blob": "ed8db8409944b46c7bf0e24632c8f933d83c47de",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/checks/LINK_READBACK.json",
+      "bytes": 765,
+      "sha256": "dc4b469b6c6349c6794945806081d258420d8b425ecd04e676dcbf0abecd1024",
+      "git_blob": "1ae37c361b514cf15d1d133741ffa1d09e9d80c6",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/checks/PACKAGE_CHECKS.json",
+      "bytes": 704,
+      "sha256": "517bde861cfbdfade86c6b3402f9f512ee8d0199ce0c6c2673c05c9a6a4698dd",
+      "git_blob": "3b64404583f3d2406432aa4a9e17b3dc2a399932",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/checks/SHARED_GUARD.json",
+      "bytes": 899,
+      "sha256": "773deff98a7db0319d6dfbb48f9a836403c743348a073688b5fcfbb3912f41ef",
+      "git_blob": "d75a8fd75e16a62ad1b10b752b5daba6192cab45",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/checks/STATIC_CHECKS.json",
+      "bytes": 220,
+      "sha256": "337cfea6736f0860f70e385998eb35f51f5782f3779fd19209c1f21aa1f07aa1",
+      "git_blob": "cd578d3d3a5545713f7cc49e4e4080e3edefda38",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/SKILL.md",
+      "bytes": 3186,
+      "sha256": "bbeef1deacd2120a669c1c27200db3d5bd94d0aa501ef3a600fd81fab8f9908c",
+      "git_blob": "0df54640bfbf147df44c851fa26443dec4fb4532",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/assets.md",
+      "bytes": 4638,
+      "sha256": "68d39df31f29184d79a649f54638e1bb93d7105f970dcf9e9158ba7204ab10a6",
+      "git_blob": "2fc93b9fbccaec9e97b9c65dc7c4f5731e64ee49",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/brand.md",
+      "bytes": 1925,
+      "sha256": "f260701bb9ef5fc42b72d4ca1f26b3209c37525190a1de2a4a0de28e2614d474",
+      "git_blob": "b25b7735984f08dd9a28aa18dd98430f855d9c29",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/checks.md",
+      "bytes": 1579,
+      "sha256": "0db94fc2e7b9a02df3645f00e411eccdcac7dd2f38eca335bad0432b4834e4ea",
+      "git_blob": "2cd5ad95547c6ca6f00ecd8d9a2f0f21173bb7f8",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/colors.md",
+      "bytes": 1465,
+      "sha256": "053e3f12e018309f2776b221ea29855a8ee63bfae3e7b7a708613677bc841107",
+      "git_blob": "27df102a8aa487347e8f98359371872cfd9602b2",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/components/button.md",
+      "bytes": 1535,
+      "sha256": "f9dd773e7f84e3c85414022c68cf51d628a753a2be7ea8acd348475330b44908",
+      "git_blob": "3d7fe7eaf495725c52e55a4c59d422a6e4184396",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/components/content.md",
+      "bytes": 1585,
+      "sha256": "c349f6601d99888b7d0b14fb8b49d361099628b799d3f6274bc8c7550b9b41b1",
+      "git_blob": "6f76ad25da9e5fa4aad13300c53689f836848f43",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/components/examples.md",
+      "bytes": 1835,
+      "sha256": "e9fbb99ba6369491058a0679eace0f7cee4b160e26c2f7a58a791e1e6b637b7e",
+      "git_blob": "a2b5c5996db2aa87fc97f44cbe872ca824bed132",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/components/layout.md",
+      "bytes": 3641,
+      "sha256": "dac88cd32649b5f61702c65f3fe25ab1966c1b809364938d596c3ba8a3603d91",
+      "git_blob": "036097d87011cb3a7ed26b94b345e422dec6be02",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/components/navigation.md",
+      "bytes": 1512,
+      "sha256": "179af8d99ebedc275506908398da310ca6328330c0e533b0a27d4049596bb60c",
+      "git_blob": "199d154bf700347d08044af0812de067a07b4e3f",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/components/surfaces.md",
+      "bytes": 1056,
+      "sha256": "cb876304499eb9d9ca610d2f0143a17220eb71a0ff80e3d9ebf9186cd3a7b31f",
+      "git_blob": "99263be17e643bfc0a37f0c99a88915d024fb1d7",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/components/typography.md",
+      "bytes": 2207,
+      "sha256": "519a9ab66293142ad6a0b733d46fedfb60fd0ba13d656814aa0f9dfb4d803a6b",
+      "git_blob": "9585a2504bdc928b158e3d15dce576653f09fa8f",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/pages.md",
+      "bytes": 9089,
+      "sha256": "41e9d55cf58d4b09f353205134d13c140286277627575bf99530325359bfa680",
+      "git_blob": "933bc6419061f03a6a3dba3d4d4db7d040e474c8",
+      "exact_restore": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 346361,
+      "sha256": "8f1580f017fb30e4637d3ea1cfca1931a6bc977b9bb154c58bd7e8b18728116d",
+      "git_blob": "cf2dfe40e260a439603eb119ee73fe11350fc4c7",
+      "exact_restore": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/website-typeui.md",
+      "bytes": 4315,
+      "sha256": "6756d67efbf5e4fd1b8d7018c82f52953bd4c8266259f5a3fd484074a75ab155",
+      "git_blob": "6616144e7dc950f7a2d345b933df93adfe0d005f",
+      "exact_restore": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 7772,
+      "sha256": "c116fce00841b6ac2ed8a2108c38e780f55d99d90a33b4fede57fbd6d183c341",
+      "git_blob": "f7c3b9fbbacbad34e5ff62bb3474c1d64273b135",
+      "exact_restore": true
+    }
+  ],
+  "limits": "Only these 36 paths checked. Complete website, asset binaries, screenshots, raw evidence and full local histories excluded; not a full backup."
+}

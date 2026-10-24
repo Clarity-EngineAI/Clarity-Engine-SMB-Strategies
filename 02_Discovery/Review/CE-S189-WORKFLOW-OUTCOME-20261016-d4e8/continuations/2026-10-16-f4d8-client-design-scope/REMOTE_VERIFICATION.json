@@ -1,0 +1,108 @@
+{
+  "task": "CE-S199-CLIENTDESIGN-20261016-f4d8",
+  "content_commit": "2d7c67c66ea47cf54d0876aa24e49f39adedb15c",
+  "branch": "codex/client-design-scope-review-20261016-f4d8",
+  "base": "0bd7eb1d282ae192b06f00e74fee01a4cc3f8010",
+  "verified_utc": "2026-10-16T06:39:08.071025+00:00",
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/70",
+  "remote_api_clone_match": true,
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SCOPE_REVIEW.md",
+      "bytes": 13926,
+      "sha256": "9f192343170b07ba886c0d846e61861a8ee4ac1fce2e4edbd839c9391cca1d9b",
+      "git_blob": "0edae6f96ba57e13c8ebaff5d1a73ac760113516",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/COVERAGE.md",
+      "bytes": 5726,
+      "sha256": "b4365dacfa9610fb7e410e59a5d2ba7b3430da4861e0f4dcda9e65c8aeebcd9b",
+      "git_blob": "6a6a625f44f17e622fa7a79378dd79b741455b7c",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/BACKGROUND.md",
+      "bytes": 8120,
+      "sha256": "fa63c2e032ffd3fcaf773564126d6a58103fc3a6f6b5199a31f1c7bc9a4a444d",
+      "git_blob": "246bc9c0c4130f6e2e0d375a28bc0ed467cffb70",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/SOURCE_CHECKS.json",
+      "bytes": 6081,
+      "sha256": "05f06a1e830f8d7e4191a7cc5828601b7552aa841af32b48464721b8afce2db7",
+      "git_blob": "9fb5c4a915cba7e27489269f53de3393caba805e",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/CHECKS.json",
+      "bytes": 2032,
+      "sha256": "9a2c4305e6868d1f56a45ab3a835a23786be552508d922f4dcff5781f147adf6",
+      "git_blob": "e9abbeb84e62da8754b23dbe0889a16f2780469d",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/INCLUSION.json",
+      "bytes": 2621,
+      "sha256": "3dbee4392d1805664d71f8a1dbf3c9ef82da93dada3abe8462a7c828b8391e4c",
+      "git_blob": "de70ab6a5c0120bc0995a3a1da3128aaf85cdfed",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-f4d8-client-design-scope/PREFLIGHT.json",
+      "bytes": 1709,
+      "sha256": "7d34f42c90cebc84c9a6b03cecee022335c82df054c9eaa56c98f879dd99c790",
+      "git_blob": "b7d168598472d033a3fc9d30dc42a7a4c86b9fda",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-199-f4d8_CLIENT_DESIGN_SCOPE.md",
+      "bytes": 3784,
+      "sha256": "e7f74aae92e73bde18f076c3bbcd853286577a19963aa699e711da1261ca4bda",
+      "git_blob": "3b5c7e0359575f89a5ef15abf79207fb406d9cab",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-199-f4d8_CE-R199-CLIENT-DESIGN-SCOPE.md",
+      "bytes": 4086,
+      "sha256": "da14b1664f7d49a325dc90e1289f00db62d2fc4d1d97040b4fc1654b7584bc9e",
+      "git_blob": "ed61ddc1e83e6d6a2a0731c8764eab784f667c9c",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 296781,
+      "sha256": "8a1febb604fe9ad2c28189448056b7560b66d3e78530c99a9f45b15a6f51835c",
+      "git_blob": "8869e3e2e369610448a7c7f029da7b4393264f7b",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 65294,
+      "sha256": "de96b8134037d88545164d6bd3af36ae1d6cf4d34191b0916ce192a87a3d3454",
+      "git_blob": "fa11321aa3b6748fcf116043849fe08a76b142e5",
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 129679,
+      "sha256": "3abf56d1724758ee7ce1b0c8bd4e3bd65917a8b4aed1583a2954cd9c556f97dd",
+      "git_blob": "93dcc9a9f944e865e8298e3a82474719bbf098e2",
+      "matched": true,
+      "readback": true
+    }
+  ],
+  "scope": "Twelve explicit eligible review/session files only; not complete backup"
+}

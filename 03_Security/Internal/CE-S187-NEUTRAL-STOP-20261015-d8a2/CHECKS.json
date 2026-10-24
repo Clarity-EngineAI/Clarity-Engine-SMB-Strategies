@@ -1,0 +1,33 @@
+{
+  "task": "CE-S187-NEUTRAL-STOP-20261015-d8a2",
+  "record_checks": {
+    "operator_zip_and_helper_fingerprints_match_S185": true,
+    "both_completion_messages_supplied": true,
+    "36_check_run_is_operator_report_not_direct_inspection": true,
+    "PDF_macrons_and_clipping_operator_report_preserved": true,
+    "PDF_readability_failure_and_screenshot_recorded": true,
+    "elapsed_unknown_not_invented": true,
+    "original_scope_stop_applied": true,
+    "no_target_continuation_or_rerun": true,
+    "proposed_read_only_command_bodies_compile": true,
+    "guide_and_menu_aligned": true
+  },
+  "target_states": {
+    "automatic_run": "PASS operator-reported 36 checks",
+    "saved_CHECKS_readback": "PENDING",
+    "PDF_macrons_no_clipping": "PASS operator report",
+    "PDF_layout_readability": "FAIL",
+    "PNG_visual": "PENDING",
+    "current_service_closure": "PENDING",
+    "elapsed_minutes": "UNKNOWN suspected over 30",
+    "original_time_limit": "NOT ESTABLISHED",
+    "continuation_execution": "NOT APPROVED"
+  },
+  "limits": [
+    "No direct target access or whole-PDF inspection",
+    "Screenshot is one crop, not all pages",
+    "No private recovery or fresh-device/timed pass",
+    "Some combined startup output truncated; named operative sources selectively reread",
+    "Complete external connection inventory not refreshed; prior limitation retained"
+  ]
+}

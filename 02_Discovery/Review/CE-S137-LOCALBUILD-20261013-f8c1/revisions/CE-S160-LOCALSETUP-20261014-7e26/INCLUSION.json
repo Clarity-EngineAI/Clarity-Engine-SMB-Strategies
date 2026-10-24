@@ -1,0 +1,30 @@
+{
+  "task": "CE-S160-LOCALSETUP-20261014-7e26",
+  "content_paths": [
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-160-7e26_LOCAL_FOLDERS.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-160-7e26_CE-R160-LOCALSETUP.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/INCLUSION.json"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S160-LOCALSETUP-20261014-7e26/CONTENT_REMOTE_VERIFICATION.json"
+  ],
+  "review": "Original Clarity Engine neutral prose and JSON. No client material, exact private destinations, Drive IDs or account identifiers. Preserve asset Review states and action approval scope. Full content and staged review required.",
+  "excluded": [
+    "private operating folders and LOCATION_RECORD.md outside repository",
+    "all exact private paths, Drive IDs and account values",
+    "historical manifest, next-session pointer and index",
+    "local-evidence, before-copies and restored checkout",
+    "client/pilot/runtime/access/keys",
+    "originals, uncertain binaries/rights, unrelated mixed backlog"
+  ],
+  "finite_sequence": "One content commit plus one receipt/verification commit; stop at two."
+}
