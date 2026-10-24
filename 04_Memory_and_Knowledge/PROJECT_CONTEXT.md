@@ -1,5 +1,27 @@
 # Project context and source map
 
+## Current brand and form-to-PDF coordination
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.66 REVIEW; context v2.63. CE-S248-COORDINATION-20261024-d62b preparation COMPLETE; CE-BRANDPDF-248 v0.2 and CE-PDFCHECK-248 v0.1 Review. One coordinated reader brief and detailed design/answer/output checking plan now extend S247. No sample, PDF or live integration produced; reliability cases remain proposed, NOT RUN.
+
+One next task: Brad reviews `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/COORDINATED_REVIEW_v0.2_Review.md` and agrees/corrects readers, website-led direction, mostly white pages and element list for one connected neutral sample with answer-rule variations. Recommendation: agree this bounded sample so design and source behaviour can be assessed together. Trade-off: quieter print pages and font/layout/accessibility proof. D-BRANDSTART-203-a7c4 requires Brad's choice before specimens. Current request authorises coordination; it is not an explicit direction choice. Exact brand-guide adoption, live integration, full templates, existing document/website changes, client use and publication remain separately held. S246 result acceptance remains independently pending.
+
+Checks: 20 named source fingerprints still match S247. Source-only current PDF/instruction foundations and local font provenance checked; official ReportLab and W3C guidance consulted. Current Fontshare licence page body unavailable without JavaScript; exact embedding/format rights and support remain unresolved. No font/artwork copied, converted or installed; no records/runtime/website/form changed. No visual PDF, participant, print, native screen-reader or live integration check performed. Detailed sources, authority, limitations and proposed cases in `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/BACKGROUND.md`, PDF_ACCEPTANCE_CONTRACT_v0.1_Review.md, SOURCE_CHECK.json and CHECKS.json. No user-guide operating change or skill build.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-248-d62b_BRAND_PDF_COORDINATION.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-24-248-d62b_BRAND_PDF_SAMPLE_CHOICE.md`. Routine D-SAVE-130-3f82: owned lock, isolated codex/brand-pdf-coordination-20261024-d62b from verified S247 final 2277a0f90260f5f68474576cd6064a1143fcbd15; explicit original neutral text/checks/handovers and bounded shared additions only. Actual remote outcome in `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Raw evidence, mixed root histories, all original website/assets/fonts/artwork/form/runtime/private/client/uncertain/unrelated work stay local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine brand and PDF sample choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the exact sample choice and font/output constraints while preserving answer and permission boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Current website-to-document brand kit analysis
 
 Updated 24 October 2026, Pacific/Auckland. Manifest v3.65 REVIEW; context v2.62. CE-S247-BRANDKIT-20261024-c41e: website analysis and brand-kit/template requirements COMPLETE; CE-BRANDKIT-247 v0.1 Review. Brad confirmed reusable placeholders must take information from the master form and clients receive PDFs. This settles the output requirement, not brand direction, sample production or live generator implementation. Manual Word-first filling withdrawn.
