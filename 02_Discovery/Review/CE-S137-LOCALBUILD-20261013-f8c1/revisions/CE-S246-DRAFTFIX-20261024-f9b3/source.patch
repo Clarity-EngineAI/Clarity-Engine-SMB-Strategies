@@ -1,0 +1,219 @@
+--- a/server.py
++++ b/server.py
+@@ -296,7 +296,8 @@
+             result=instructions.inspect(view,setup,app.terms()) if mode=='sources' else instructions.assemble(view,setup,app.terms())
+             return self.send(200,dict(result,revision=current['revision'],target=setup['target'],preparation_by=setup['preparation']['by']))
+         if path=='/api/terms' and write:
+-            store.set('terms',app.check_terms(data.get('terms')));return self.send(200,{'terms':app.terms(),'message':'Information terms saved. Permission choices remain separate.'})
++            if 'terms_version' in data and data['terms_version']!=policies.fingerprint(app.terms()):raise Conflict('Handling details changed. Review the saved settings before retrying.')
++            store.set('terms',app.check_terms(data.get('terms')));return self.send(200,{'terms':app.terms(),'terms_version':policies.fingerprint(app.terms()),'message':'Information terms saved. Permission choices remain separate.'})
+         if path=='/api/history' and not write:
+             return self.send(200,{'revisions':[dict(revision=x[0],saved=x[1]) for x in store.db.execute('SELECT rev,created FROM revisions ORDER BY rev DESC')], 'conflicts':[dict(id=x[0],assignment=x[1],base=x[2],current=x[3]) for x in store.db.execute('SELECT id,assignment,base,current FROM conflicts')]})
+         if path=='/api/conflict' and not write:
+@@ -317,6 +318,16 @@
+         if path=='/api/backup' and not write:
+             return self.send(200,dumps(store.record()).encode(),'application/json',{'Content-Disposition':'attachment; filename="Clarity-Engine-managed-record.json"'})
+         if path=='/api/assign' and write:
++            operation=data.get('operation');receipt_key=None
++            if operation is not None:
++                if not isinstance(operation,str) or len(operation)!=36 or any(c not in '0123456789abcdef-' for c in operation):raise ValueError('The creation request needs a valid identifier.')
++                receipt_key='assignment-request:'+operation;receipt=store.setting(receipt_key)
++                signature=tokenhash(dumps(data))
++                if receipt:
++                    if receipt['signature']!=signature:raise Conflict('This creation request changed. Keep the entries and review the existing assigned view.')
++                    return self.send(200,receipt['result'])
++            if 'terms_version' in data and data['terms_version']!=policies.fingerprint(app.terms()):raise Conflict('Handling details changed. Review the saved settings before creating this view.')
++            if 'source_revision' in data and data['source_revision']!=store.record()['revision']:raise Conflict('Saved answers changed. Review the current version before creating this view.')
+             fields=model.strings(data.get('fields',[]));shared=model.strings(data.get('shared_fields',[]));workflow_ids=model.strings(data.get('workflow_ids',[]));available={d['id'] for d in model.FIELDS};master=store.record();role=data.get('role','staff')
+             if role not in ['staff','owner'] or not (fields or workflow_ids) or not set(fields)<=available or any(k.startswith('consent.') for k in shared):raise ValueError('Choose a role and valid assigned questions. Sharing choices cannot be copied.')
+             if role=='staff' and any(not k.startswith('staff.') and not k.startswith('consent.') for k in fields):raise ValueError('Use the shorter staff question set for a staff assignment.')
+@@ -333,7 +344,12 @@
+             terms=app.check_terms(data.get('terms'));id='a_'+secrets.token_hex(12);key=secrets.token_urlsafe(32)
+             a=dict(id=id,name=model.text(data.get('name',''),160),role=role,fields=fields,shared={k:copy.deepcopy(current_answers[k]) for k in shared if k in master['answers']},source_revision=master['revision'],terms=terms,active=True,downloads=False,download_workflows=[],workflow_ids=workflow_ids,workflow_record=app.workflow_subset(app.permitted(master),workflow_ids) if workflow_ids else None)
+             if not a['name'].strip():raise ValueError('Give this assignment a recipient label. A role is enough.')
+-            store.db.execute('INSERT INTO assignments VALUES (?,?,?)',(id,tokenhash(key),dumps(a)));store.db.commit();return self.send(200,{'url':f'{app.origin}/access?key={key}','id':id,'message':('Assigned view created. Keep this link private; it works only during this rehearsal on the two agreed computers.' if app.secure else 'Local assigned view created. A named participant receives no automatic access. This link works only on this computer.')})
++            result={'url':f'{app.origin}/access?key={key}','id':id,'message':('Assigned view created. Keep this link private; it works only during this rehearsal on the two agreed computers.' if app.secure else 'Local assigned view created. A named participant receives no automatic access. This link works only on this computer.')}
++            # A receipt makes retries safe after a lost reply. It stores no unfinished draft.
++            with store.db:
++                store.db.execute('INSERT INTO assignments VALUES (?,?,?)',(id,tokenhash(key),dumps(a)))
++                if receipt_key:store.db.execute('INSERT INTO settings VALUES (?,?)',(receipt_key,dumps({'signature':signature,'result':result})))
++            return self.send(200,result)
+         if path=='/api/assignments' and not write:
+             rows=[]
+             for raw, in store.db.execute('SELECT data FROM assignments'):
+--- a/web/style.css
++++ b/web/style.css
+@@ -58,14 +58,14 @@
+ .field { padding:25px 0; max-width:800px; }
+ .field>label,.field legend { font-size:16px; font-weight:550; line-height:1.45; }
+ .field .hint { font-size:13px; line-height:1.5; }
+-input,textarea,select { border-color:#aaa89e; border-radius:5px; padding:11px 13px; }
++input,textarea,select { border-color:#76746c; border-radius:5px; padding:11px 13px; }
+ textarea { min-height:98px; }
+ input:hover,textarea:hover,select:hover { border-color:#6c6a61; }
+ input:focus,textarea:focus,select:focus { border-color:#544074; }
+ .field>select { max-width:450px; }
+ .state-control { margin-top:10px; justify-content:flex-end; flex-wrap:wrap; }
+ .state-control label { font-size:11px; }
+-.state-control select { border-color:#e2e0d8; background:#fafaf7; font-size:11px; padding:5px 7px; min-width:145px; }
++.state-control select { border-color:#76746c; background:#fafaf7; font-size:11px; padding:5px 7px; min-width:145px; }
+ .section-actions { border-top:1px solid var(--line); padding-top:24px; margin-top:32px; }
+ .section-actions button { min-width:110px; }
+ .section-actions button:not(.secondary) { background:var(--ink); color:white; }
+@@ -91,7 +91,7 @@
+ @media(max-width:800px) {
+   .masthead { padding:15px 20px; min-height:78px; gap:15px; flex-wrap:nowrap; }
+   .brand { gap:10px; } .brand img { width:32px; } .brand span { font-size:18px; }
+-  .masthead-label { display:none; } .save-area span { display:none; }
++  .masthead-label { display:none; } .save-area span { display:block; }
+   .save-area button { font-size:12px; padding:9px 12px; white-space:nowrap; }
+   .layout { display:block; }
+   .sidebar { padding:18px 20px; background:#f1f0eb; }
+@@ -191,3 +191,10 @@
+ .answer-issues li+li{margin-top:.6rem}.answer-issues a{text-decoration:underline}
+ .field-validation{font-size:.9rem;line-height:1.5;margin:.5rem 0;overflow-wrap:anywhere}
+ .field:has([aria-invalid="true"]){border-left:3px solid currentColor;padding-left:.7rem}
++
++/* Keep answer saving and unfinished setup separate at every width. */
++.save-area{flex-wrap:wrap;max-width:100%;min-width:0}.save-area span{overflow-wrap:anywhere}
++#setup-save-state{flex-basis:100%;font-size:12px;color:#793a18}#setup-save-state[hidden]{display:none}
++.setup-status{font-weight:600;margin:1rem 0 .5rem;overflow-wrap:anywhere}.setup-review{border-left:3px solid var(--focus);padding-left:1rem;margin:1rem 0}
++input[aria-invalid="true"],textarea[aria-invalid="true"],select[aria-invalid="true"]{border-color:var(--error)}
++@media(max-width:800px){.save-area,.collaborating .save-area{flex-direction:column;align-items:flex-end;gap:4px}.save-area span,.collaborating .save-area span{display:block;max-width:150px;font-size:12px;line-height:1.4}.save-area #setup-save-state{max-width:180px}.masthead:has(#setup-save-state:not([hidden])) .save-area{flex-basis:100%;align-items:flex-start;margin-left:0}}
+--- a/web/app.js
++++ b/web/app.js
+@@ -24,6 +24,8 @@
+   let saveFeedbackTarget=null, managedSaveError=null, managedSaveMessage=null, managedSaveStatus=null;
+   let managedEditVersion=0;
+   let forcedReviewQuestion=null;
++  let handlingDraft=null, assignmentDraft=null;
++  const termsFields=[['information','Information proposed'],['purpose','Purpose'],['readers','Who may use or read it'],['storage','Where it will be kept'],['retention','For how long'],['restrictions','Restrictions and excluded uses'],['help','Help contact'],['alternatives','Available alternatives']];
+   let instructionSourceView=null, instructionPreview=null, instructionChecked=new Set(), replaceInstructionTarget=false, instructionSavedTarget=null, instructionPermissionDraft=null, instructionEditedCopies={};
+   const openObjects=new Set(), objectIds=new WeakMap();
+   const uiId=o=>{if(!objectIds.has(o))objectIds.set(o,crypto.randomUUID());return objectIds.get(o);};
+@@ -137,7 +139,7 @@
+   function condition(f){if(f.legacy_hidden)return false;if(!f.when)return true;const a=record.answers[f.when.id]||record.context?.[f.when.id];if(!a)return !admin();let v=Array.isArray(a.value)?a.value:[a.value];if(f.when.id==='business.areas'&&v.includes('The whole business'))v=areas;return a.state==='answered'&&f.when.values.some(x=>v.includes(x));}
+   function readyTerms(terms){return ['information','purpose','readers','storage','retention','restrictions','help','alternatives'].every(k=>typeof terms?.[k]==='string'&&terms[k].trim());}
+   function acceptedTerms(){return readyTerms(session.terms)&&answer('consent.terms').state==='answered'&&answer('consent.terms').value==='Yes'&&answer('consent.terms_version').value===session.terms_version&&answer('consent.notes').state==='answered'&&answer('consent.notes').value==='Yes';}
+-  async function api(path,body){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),8000);const options=body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)};let response;try{response=await fetch(path,{...options,signal:controller.signal});}catch(cause){const timedOut=cause.name==='AbortError';const error=new Error(timedOut?'The form took too long to respond. This save is not confirmed. Keep your draft and try Save answers again.':'The form is offline. Your unsaved answers stay here. Reconnect and select Save answers.');error.network=!timedOut;throw error;}finally{clearTimeout(timeout);}let data;try{data=await response.json();}catch{throw new Error('The response could not be read. Your answers remain on this screen.');}if(!response.ok){const message=data.error||data.message||'This action could not be completed.';const error=new Error(response.status===409?(path.startsWith('/api/instructions/')?'The saved version changed. Reopen and check it before continuing. '+message:'Another saved version exists. Your changes have been kept for review. Reload only after preserving the work shown here. '+message):message);error.status=response.status;error.details=data;throw error;}return data;}
++  async function api(path,body){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),8000);const options=body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)};let response;try{response=await fetch(path,{...options,signal:controller.signal});}catch(cause){const timedOut=cause.name==='AbortError';const error=new Error(timedOut?'The form took too long to respond. This save is not confirmed. Keep your draft and try Save answers again.':'The form is offline. Your unsaved answers stay here. Reconnect and select Save answers.');error.network=!timedOut;error.timedOut=timedOut;throw error;}finally{clearTimeout(timeout);}let data;try{data=await response.json();}catch{throw new Error('The response could not be read. Your answers remain on this screen.');}if(!response.ok){const message=data.error||data.message||'This action could not be completed.';const error=new Error(response.status===409?(path.startsWith('/api/instructions/')?'The saved version changed. Reopen and check it before continuing. '+message:'Another saved version exists. Your changes have been kept for review. Reload only after preserving the work shown here. '+message):message);error.status=response.status;error.details=data;throw error;}return data;}
+   function recordedChoice(value){let label='item unavailable';const scan=node=>{if(Array.isArray(node)){for(const child of node)scan(child);}else if(node&&typeof node==='object'){if(node.id===value)label=node.name||node.title||node.label||'recorded item';for(const [key,child] of Object.entries(node))if(key!=='answers'&&key!=='context'&&child&&typeof child==='object')scan(child);}};scan(record);return 'Earlier choice: '+label;}
+   function select(value,options,onChange){const e=E('select');for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const opt=E('option',t);opt.value=v;e.append(opt);}e.value=value??'';if(e.selectedIndex<0){const old=E('option',recordedChoice(value));old.value=value;e.prepend(old);e.value=value;}e.addEventListener('change',()=>onChange(e.value));return e;}
+   function multi(value,options,onChange){const wrap=E('div',undefined,'choices');const selected=Array.isArray(value)?value:[];const listed=options.map(o=>Array.isArray(o)?o[0]:o);options=[...options,...selected.filter(v=>!listed.includes(v)).map(v=>[v,recordedChoice(v)])];for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const l=E('label',undefined,'choice');const c=E('input');c.type='checkbox';c.checked=selected.includes(v);c.addEventListener('change',()=>{const next=[...wrap.querySelectorAll('input:checked')].map(x=>x.value);onChange(next);});c.value=v;l.append(c,E('span',t));wrap.append(l);}return wrap;}
+@@ -170,7 +172,7 @@
+   function question(f){if(admin()&&f.reuse_of&&forcedReviewQuestion!==f.id){const reused=session.fields.find(x=>x.id===f.reuse_of);if(reused)f={...reused,section:f.section};}const a=answer(f.id);const box=E('div',undefined,'field');const id='question-'+f.id.replace(/[^\w-]/g,'-');let control;
+     const update=value=>{const latest=answer(f.id);if(f.id==='business.areas'&&Array.isArray(value)&&value.includes('The whole business')&&value.length>1)value=Array.isArray(latest.value)&&latest.value.includes('The whole business')?value.filter(v=>v!=='The whole business'):['The whole business'];if(Array.isArray(value)&&value.includes("I don't know yet")&&value.length>1)value=latest.value?.includes("I don't know yet")?value.filter(v=>v!=="I don't know yet"):["I don't know yet"];record.answers[f.id]={state:(Array.isArray(value)?!value.length:!String(value).trim())?'unanswered':'answered',value};ss.value=record.answers[f.id].state;markDirty();if(f.type==='select'||f.type==='multi')render();};
+     if(f.type==='select')control=select(a.value,[['','Choose an answer'],...(f.options||[])],update);
+-    else if(f.type==='multi')control=multi(a.value,f.options||[],update);
++    else if(f.type==='multi'){control=multi(a.value,f.options||[],update);control.querySelectorAll('input').forEach(input=>input.dataset.focusKey='question:'+f.id+':option:'+input.value);}
+     else control=textInput(a.value,update,['business.name','business.base','business.other_area','business.location_other'].includes(f.id)&&!String(a.value||'').includes('\n')?'text':'textarea');
+     if(f.type==='multi'){const fs=E('fieldset');const lg=E('legend',f.label);fs.append(lg);if(f.hint)fs.append(E('p',f.hint,'hint'));fs.append(control);box.append(fs);}else{const lab=E('label',f.label);lab.htmlFor=id;control.id=id;box.append(lab);if(f.hint){const hint=E('p',f.hint,'hint');hint.id=id+'-hint';control.setAttribute('aria-describedby',hint.id);box.append(hint);}box.append(control);}
+     const st=E('div',undefined,'state-control'),sl=E('label','Answer status');const ss=select(a.state,states,value=>{const v=answer(f.id).value;if(value==='answered'&&!(Array.isArray(v)?v.length:String(v||'').trim())){ss.value=answer(f.id).state;announce('Add an answer before choosing Answer provided.',true);return;}record.answers[f.id]={state:value,value:f.id.startsWith('consent.')&&f.id!=='consent.restrictions'&&value!=='answered'?'':answer(f.id).value};markDirty();render();});ss.id=id+'-state';sl.htmlFor=ss.id;st.append(sl,ss);if(!f.id.startsWith('consent.'))box.append(st);if(shared)shared.decorate(box,'answers/'+f.id);else addSaveFeedback(box,'answers/'+f.id);return box;
+@@ -228,7 +230,7 @@
+       const begin=action('Accept and begin discovery',async()=>{if(!check.checked)return;await save();if(!dirty&&acceptedTerms()){permittedCollection=true;go(availableSections().find(x=>x[0]!=='agreement')[0]);}},false);begin.disabled=!check.checked;
+       acceptance.append(E('p','If anything is unclear, contact support before you begin.','small'),begin,E('p',shared?'Answers save while you edit. Check that Saved is shown before you leave. You can also select Save answers.':'Your answers save when you select Continue. Select Save answers if you want to stop before the next section.','small'));main.append(acceptance);
+     }else main.append(E('p','Clarity Engine needs to complete the handling details before you can accept and begin. Contact support.','inline-note'));
+-    if(admin()){const d=E('details',undefined,'terms');d.open=false;d.append(E('summary','Clarity Engine: edit handling details'));const copy={...(terms||{})};for(const [key,label] of [['information','Information proposed'],['purpose','Purpose'],['readers','Who may use or read it'],['storage','Where it will be kept'],['retention','For how long'],['restrictions','Restrictions and excluded uses'],['help','Help contact'],['alternatives','Available alternatives']])d.append(fieldBox(label,textInput(copy[key],v=>{copy[key]=v;},'textarea'),key==='restrictions'?'Use None only if checked. Additional restrictions hold output preparation until Clarity Engine reviews the permitted scope.':''));d.append(fieldBox('Proposed uses',multi(copy.proposed||['notes','sharing'],[['notes','Notes and saved answers'],['recording','Recording'],['ai','AI processing'],['sharing','Sharing']],v=>{copy.proposed=v;})));d.append(action('Save proposed terms',async()=>{if(dirty){announce('Save your current answers before changing the proposed terms.',true);return;}try{await api('/api/terms',{terms:copy});session=await api('/api/session');record=session.record;instructionSavedTarget=clone(record.instruction_setup?.target);reportFailed=true;permittedCollection=acceptedTerms();dirty=false;updateSaveState();render();announce('Handling details saved. Acceptance is required again if the terms changed.');}catch(e){announce(e.message,true);}},false));main.append(d);}
++    if(admin())renderHandlingEditor(main);
+   }
+   // The question message uses the same save state as the existing header.
+   function addSaveFeedback(box,key){
+@@ -249,6 +251,8 @@
+   }
+   function updateSaveState(){
+     $('save-state').textContent=shared?shared.state:saving?'Saving':managedSaveError||(dirty?'Unsaved changes':'Saved version '+record.revision);
++    $('save-state').setAttribute('aria-label','Discovery answers: '+$('save-state').textContent);
++    paintSetupStatus();
+     $('save').disabled=saving||!dirty;
+     $('record-info').textContent=shared?'Response '+shared.id+' · version '+record.revision:'Version '+record.revision+' · '+(admin()?'Clarity Engine managed record':'Assigned record');
+     paintSaveFeedback();
+@@ -392,18 +396,72 @@
+     }
+   }
+ 
++  // Administrative drafts stay in this tab and never change discovery answers by navigation.
++  const assignmentDefaults=()=>({name:'',role:'staff',fields:[],shared_fields:[],terms:{information:'',purpose:'',readers:'',storage:'',retention:'',restrictions:'',help:'',alternatives:'',proposed:['notes','sharing']},sharing:'',downloads:false,workflow_ids:[]});
++  function setupDraft(kind){
++    const existing=kind==='handling'?handlingDraft:assignmentDraft;if(existing)return existing;
++    const value=kind==='handling'?clone(session.terms):assignmentDefaults();
++    const d={kind,value,baseline:clone(value),termsVersion:session.terms_version,sourceRevision:record.revision,phase:'idle',message:'',busy:false,retry:null,result:null,open:false};
++    if(kind==='handling')handlingDraft=d;else assignmentDraft=d;return d;
++  }
++  const draftChanged=d=>!!d&&(JSON.stringify(d.value)!==JSON.stringify(d.baseline)||d.busy||!!d.retry);
++  const setupPending=()=>draftChanged(handlingDraft)||draftChanged(assignmentDraft);
++  function editSetup(d,change){change();d.message=d.busy?'Saving the submitted setup. Newer entries are still unsaved.':d.retry?'The earlier request is not confirmed. Retry it before creating another view.':'Unsaved setup. Use its own save or create button.';if(!d.busy&&!d.retry)d.phase='unsaved';paintSetupStatus();}
++  function paintSetupStatus(){
++    for(const d of [handlingDraft,assignmentDraft])if(d){const host=document.querySelector('[data-setup-status="'+d.kind+'"]');if(host)host.textContent=(d.kind==='handling'?'Handling details: ':'New assigned view: ')+(d.message||(draftChanged(d)?'Unsaved setup.':d.kind==='handling'?'No unsaved changes.':'Not created.'));}
++    let note=$('setup-save-state');if(!note){note=E('span');note.id='setup-save-state';note.setAttribute('role','status');$('save').before(note);}
++    note.hidden=!setupPending();note.textContent=setupPending()?'Setup has unsaved or unconfirmed work.':'';
++  }
++  function setupPanel(host,d){
++    const note=E('p','','setup-status');note.dataset.setupStatus=d.kind;note.setAttribute('role','status');note.setAttribute('aria-atomic','true');host.append(note);
++    host.append(E('p','Save answers saves discovery answers only. This setup stays in this tab until you save, create or discard it. Leaving after the warning loses unfinished setup.','small'));
++    const discard=action(d.kind==='handling'?'Discard handling changes':'Discard new view setup',()=>{
++      if(d.busy){d.message='Wait for the current request to finish.';paintSetupStatus();return;}
++      if(d.retry){d.message='This creation is not confirmed. Retry the same request to check it before discarding.';paintSetupStatus();return;}
++      if(!confirm(d.kind==='handling'?'Discard only the unfinished handling changes? Saved answers and the new view setup stay as they are.':'Discard only the unfinished new view setup? Saved answers and handling changes stay as they are.'))return;
++      if(d.kind==='handling')handlingDraft=null;else assignmentDraft=null;render();
++    });discard.disabled=d.busy;host.append(discard);
++    if(d.phase==='conflict')host.append(action('Review saved settings',async()=>{try{const latest=await api('/api/session');if(!host.isConnected)return;const review=E('section',undefined,'setup-review');review.append(E('h3','Current saved settings'),E('p','Saved answer version '+latest.record.revision+'. Your unfinished entries are kept. Compare the handling details below before retrying.','small'));appendHandling(review,latest.terms);review.append(action('Use this saved version for my setup',()=>{if(dirty||saving){d.message='Save your discovery answers before reviewing a newer version.';paintSetupStatus();return;}session=latest;reconcile(record,latest.record);session.record=record;permittedCollection=acceptedTerms();d.termsVersion=latest.terms_version;d.sourceRevision=record.revision;d.phase='unsaved';d.message='Current saved settings reviewed. Your unfinished entries are kept; check them and retry.';updateSaveState();render();}));host.append(review);}catch(e){d.message=e.message;paintSetupStatus();}}));
++  }
++  function setupFailure(d,e){d.phase=e.status===409?'conflict':e.network?'offline':'failed';d.message=(e.status===409?'Saved settings changed. Review them before retrying. ':e.network?'Offline. Setup is not confirmed saved. ':'Setup was not confirmed saved. ')+(e.network||e.timedOut?'Keep this tab open, reconnect and retry this setup action.':e.message);paintSetupStatus();announce(d.message,true);}
++  function renderHandlingEditor(main){
++    const draft=setupDraft('handling'),d=E('details',undefined,'terms');d.dataset.objectId='handling-editor';d.open=draft.open;d.addEventListener('toggle',()=>draft.open=d.open);d.append(E('summary','Clarity Engine: edit handling details'));const copy=draft.value;
++    for(const [key,label] of termsFields){const input=textInput(copy[key],v=>editSetup(draft,()=>copy[key]=v),'textarea');input.dataset.focusKey='handling-'+key;d.append(fieldBox(label,input,key==='restrictions'?'Use None only if checked. Additional restrictions hold output preparation until Clarity Engine reviews the permitted scope.':'','handling-'+key));}
++    const proposed=multi(copy.proposed||['notes','sharing'],[['notes','Notes and saved answers'],['recording','Recording'],['ai','AI processing'],['sharing','Sharing']],v=>editSetup(draft,()=>copy.proposed=v));d.append(fieldBox('Proposed uses',proposed,'','handling-proposed'));setupPanel(d,draft);
++    const saveButton=action('Save proposed terms',async()=>{
++      if(draft.busy)return;if(dirty||saving){draft.message='Save your discovery answers before changing the proposed terms.';paintSetupStatus();return;}
++      draft.busy=true;draft.phase='saving';draft.message='Saving handling details.';saveButton.disabled=true;paintSetupStatus();const sent=clone(draft.value);
++      try{const result=await api('/api/terms',{terms:sent,terms_version:draft.termsVersion});session.terms=result.terms;session.terms_version=result.terms_version;draft.termsVersion=result.terms_version;draft.baseline=clone(sent);draft.phase=draftChanged({...draft,busy:false})?'unsaved':'saved';draft.message=draft.phase==='unsaved'?'Submitted handling details saved. Newer entries are still unsaved.':'Handling details saved. Changed details need fresh acceptance.';reportFailed=true;permittedCollection=acceptedTerms();}
++      catch(e){setupFailure(draft,e);}finally{draft.busy=false;updateSaveState();render();}
++    },false);saveButton.disabled=draft.busy;d.append(saveButton);main.append(d);paintSetupStatus();
++  }
+   function renderAccess(main){
+-    const form=E('div');const draft={name:'',role:'staff',fields:[],shared_fields:[],terms:{information:'',purpose:'',readers:'',storage:'',retention:'',restrictions:'',help:'',alternatives:'',proposed:['notes','sharing']},sharing:'',downloads:false,workflow_ids:[]};
++    const form=E('div');form.id='new-assignment';const state=setupDraft('assignment'),draft=state.value;
+     const descriptors=session.assignment_fields||session.fields;
+-    form.append(fieldBox('Recipient label',textInput('',v=>draft.name=v),'Use a role or team name unless a person’s name is needed.'));
+-    const choicesHost=E('div');const paintAssigned=()=>{const allowed=descriptors.filter(f=>!f.id.startsWith('consent.')&&(draft.role==='staff'?f.id.startsWith('staff.'):!f.id.startsWith('staff.')));choicesHost.replaceChildren(fieldBox('Questions this person may answer',multi(draft.fields,allowed.map(f=>[f.id,f.label]),v=>draft.fields=v)));};
+-    form.append(fieldBox('Assigned view',select('staff',[['staff','Short staff version'],['owner','Assigned owner sections']],v=>{draft.role=v;draft.fields=[];paintAssigned();})),choicesHost);paintAssigned();
+-    form.append(fieldBox('Owner answer sections explicitly approved for this recipient',multi([],session.fields.filter(f=>!f.id.startsWith('consent.')).map(f=>[f.id,f.label]),v=>draft.shared_fields=v),'Initially none. Only these exact current answers are copied. History and the master workflow are excluded.'));
+-    form.append(fieldBox('Workflows explicitly approved for an owner to review and correct',multi([],workflows(),v=>draft.workflow_ids=v),'Owner views only. Includes the selected workflow and its linked people, software, accounts and material records. Other workflows and owner history are excluded. Returned corrections stay separate from the master.'));
+-    form.append(fieldBox('Is this exact sharing approved?',select('',[['','Choose an answer'],'Yes','No','Discuss first'],v=>draft.sharing=v)));
++    form.append(fieldBox('Recipient label',textInput(draft.name,v=>editSetup(state,()=>draft.name=v)),'Use a role or team name unless a person’s name is needed.','recipient-label'));
++    const choicesHost=E('div');const paintAssigned=()=>{const allowed=descriptors.filter(f=>!f.id.startsWith('consent.')&&(draft.role==='staff'?f.id.startsWith('staff.'):!f.id.startsWith('staff.')));choicesHost.replaceChildren(fieldBox('Questions this person may answer',multi(draft.fields,allowed.map(f=>[f.id,f.label]),v=>editSetup(state,()=>draft.fields=v)),'','recipient-questions'));};
++    form.append(fieldBox('Assigned view',select(draft.role,[['staff','Short staff version'],['owner','Assigned owner sections']],v=>{editSetup(state,()=>{draft.role=v;draft.fields=[];});paintAssigned();}),'','recipient-role'),choicesHost);paintAssigned();
++    form.append(fieldBox('Owner answer sections explicitly approved for this recipient',multi(draft.shared_fields,session.fields.filter(f=>!f.id.startsWith('consent.')).map(f=>[f.id,f.label]),v=>editSetup(state,()=>draft.shared_fields=v)),'Initially none. Only these exact current answers are copied. History and the master workflow are excluded.','recipient-shared'));
++    form.append(fieldBox('Workflows explicitly approved for an owner to review and correct',multi(draft.workflow_ids,workflows(),v=>editSetup(state,()=>draft.workflow_ids=v)),'Owner views only. Includes the selected workflow and its linked people, software, accounts and material records. Other workflows and owner history are excluded. Returned corrections stay separate from the master.','recipient-workflows'));
++    form.append(fieldBox('Is this exact sharing approved?',select(draft.sharing,[['','Choose an answer'],'Yes','No','Discuss first'],v=>editSetup(state,()=>draft.sharing=v)),'','recipient-sharing'));
+     form.append(E('h2','Terms for this recipient'));
+-    for(const [key,label] of [['information','Information proposed'],['purpose','Purpose'],['readers','Who may use or read it'],['storage','Where it will be kept'],['retention','Keeping period'],['restrictions','Restrictions'],['help','Help contact'],['alternatives','Available alternatives']])form.append(fieldBox(label,textInput(draft.terms[key],v=>{draft.terms[key]=v;},'textarea')));
+-    const result=E('div');form.append(action('Create assigned view',async()=>{if(dirty){announce('Save the master answers before creating an assigned view.',true);return;}try{const created=await api('/api/assign',draft);result.replaceChildren(E('p','Assigned view created. Its recipient makes their own information choices.'));const link=E('a','Open '+(draft.name||'assigned view'),'copy-link');link.href=created.url;link.target='_blank';link.rel='noopener';result.append(link,E('p','This link works only on the computer running the form. Use a normal window for Brad and a private window for the client, or separate browser profiles. Two tabs in the same profile share one sign-in.','small'));announce('Assigned view created. Use the link only for the agreed recipient.');loadAssignments(main);}catch(e){announce(e.message,true);}},false),result);main.append(form);loadAssignments(main);
++    for(const [key,label] of termsFields)form.append(fieldBox(key==='retention'?'Keeping period':key==='restrictions'?'Restrictions':label,textInput(draft.terms[key],v=>editSetup(state,()=>draft.terms[key]=v),'textarea'),'','recipient-'+key));
++    setupPanel(form,state);
++    const create=action(state.retry?'Retry unconfirmed creation':'Create assigned view',async()=>{
++      if(state.busy)return;if(dirty||saving){state.message='Save the master answers before creating an assigned view.';paintSetupStatus();return;}
++      state.busy=true;create.disabled=true;state.message=state.retry?'Checking the earlier creation request.':'Creating assigned view.';paintSetupStatus();
++      // Keep an uncertain request unchanged, including its identifier, until confirmed.
++      if(!state.retry)state.retry={...clone(state.value),operation:uid(),terms_version:state.termsVersion,source_revision:state.sourceRevision};
++      const sent=clone(state.retry);
++      try{const created=await api('/api/assign',sent);state.retry=null;state.result={...created,name:sent.name};const submitted={...sent};delete submitted.operation;delete submitted.terms_version;delete submitted.source_revision;
++        if(JSON.stringify(state.value)===JSON.stringify(submitted)){state.value=assignmentDefaults();state.baseline=clone(state.value);state.message='Assigned view created. No unfinished new setup.';state.phase='created';}
++        else{state.message='Submitted view created. Newer entries are kept as an unfinished setup for a separate view.';state.phase='unsaved';}
++        announce('Assigned view created. Its recipient makes their own information choices.');
++      }catch(e){if(e.status&&e.status!==409)state.retry=null;if(e.status===409)state.retry=null;setupFailure(state,e);}
++      finally{state.busy=false;render();}
++    },false);create.disabled=state.busy;form.append(create);
++    if(state.result){const result=E('div');result.append(E('p','Assigned view created for '+state.result.name+'. Its recipient makes their own information choices.'));const link=E('a','Open '+state.result.name,'copy-link');link.href=state.result.url;link.target='_blank';link.rel='noopener';result.append(link,E('p','Keep this link private. It works only on the computer running the form. Use separate browser profiles for different people.','small'));form.append(result);}
++    main.append(form);paintSetupStatus();loadAssignments(main);
+   }
+   async function loadAssignments(main){let host=main.querySelector('#assignment-list');if(!host){host=E('section',undefined,'collection');host.id='assignment-list';main.append(host);}try{const data=await api('/api/assignments');assignments=Array.isArray(data)?data:(data.assignments||[]);host.replaceChildren(E('h2','Existing assigned views'));if(!assignments.length)host.append(E('p','No assigned views yet.','empty'));for(const a of assignments){const row=E('div',undefined,'assignment');row.append(E('h3',a.name||'Assigned view'),E('p',(a.role==='owner'?'Owner':'Staff')+' · '+(a.active?'Active':'Access revoked')+' · version '+a.revision,'small'));if(a.active){row.append(action('Open shared response',async()=>{if(dirty){announce('Save the managed answers before opening a response.',true);return;}try{await api('/api/collab/enable',{response:a.id});location.href='/?response='+encodeURIComponent(a.id);}catch(e){announce(e.message,true);}}));row.append(action('Review permitted returned answers',async()=>{try{const returned=await api('/api/returns?id='+encodeURIComponent(a.id));const d=E('details',undefined,'terms');d.open=true;d.append(E('summary','Separate respondent answers'),E('p','Respondent version '+returned.record.revision+'. These do not replace owner answers.','small'));for(const [id,answer] of Object.entries(returned.record.answers||{})){if(id.startsWith('consent.'))continue;const label=(session.assignment_fields||session.fields).find(f=>f.id===id)?.label||id;d.append(E('h3',label),E('p',(Array.isArray(answer.value)?answer.value.join(', '):answer.value)||states.find(x=>x[0]===answer.state)?.[1]||'Unanswered','readonly'));}row.append(d);}catch(e){announce(e.message,true);}}));row.append(action('Revoke access',async()=>{try{await api('/api/revoke',{id:a.id});announce('Access revoked. Copies already saved or screenshots cannot be recalled.');loadAssignments(main);}catch(e){announce(e.message,true);}}));if(a.role==='owner'){const selected=[];row.append(fieldBox('Explicitly permitted diagram downloads',multi(selected,workflows(),v=>selected.splice(0,selected.length,...v))));row.append(action('Enable selected workflow downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:true,workflows:selected});announce('Downloads enabled only for the selected permitted workflows.');}catch(e){announce(e.message,true);}}),action('Disable downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:false,workflows:[]});announce('Downloads disabled.');}catch(e){announce(e.message,true);}}));}}host.append(row);}}catch(e){host.replaceChildren(E('p',e.message,'error-text'));}}
+   async function save(){
+@@ -441,6 +499,6 @@
+     $('content').replaceChildren(guide);$('navigation').replaceChildren();$('section-select').disabled=true;
+   }
+   async function start(){try{session=await api('/api/session');record=session.record;instructionSavedTarget=clone(record.instruction_setup?.target);const response=new URLSearchParams(location.search).get('response')||(session.collaborative?session.assignment.id:null);if(response){shared=new SharedResponse(response);await shared.open();}record.answers??={};if(!shared&&!acceptedTerms()){for(const key of ['sharing','recording','ai'])record.answers['consent.'+key]={state:'unanswered',value:''};}if(admin()){for(const k of ['people','tools','materials','workflows','improvements'])record[k]??=[];record.review??={};}session.fields??=[];permittedCollection=acceptedTerms();$('save').addEventListener('click',save);$('section-select').addEventListener('change',e=>go(e.target.value));$('route').addEventListener('change',e=>{route=e.target.value;render();});document.body.classList.remove('getting-started');$('section-select').disabled=false;updateSaveState();render();return true;}catch(e){showOpeningHelp(e);return false;}}
+-  window.addEventListener('beforeunload',e=>{if(dirty||instructionPermissionDraft||Object.values(instructionEditedCopies).some(x=>!x.saved)){e.preventDefault();e.returnValue='';}});
++  window.addEventListener('beforeunload',e=>{if(dirty||setupPending()||instructionPermissionDraft||Object.values(instructionEditedCopies).some(x=>!x.saved)){e.preventDefault();e.returnValue='';}});
+   if(location.protocol==='file:'){showOpeningHelp(new Error('This page needs its local service. Opening the HTML file on its own will not load saved answers.'));}else start();
+ })();

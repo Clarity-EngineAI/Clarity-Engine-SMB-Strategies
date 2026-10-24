@@ -4,13 +4,23 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-You accepted the previous four local corrections. [Review the next four proposed corrections](../../00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/CORRECTION_GROUP_REVIEW.md).
+The four agreed local corrections are complete. [Review the result](../../00_Governance/Reviews/CE-S246-DRAFTFIX-20261024-f9b3/RESULT.md).
 
-- **Do this:** Read the four outcomes and tell the assistant whether to authorise this local group.
-- **Check this:** Unfinished setup entries stay available, phone saving is clear, keyboard choices keep your place and field edges are easy to see.
-- **Expected result:** Your decision is recorded. If authorised, the assistant makes the local corrections and runs the neutral checks. Your saved answers stay protected. Updating the existing open or installed form, client use and publication still need their own scope.
+- **Do this:** Read the four outcomes and tell the assistant whether they match what you authorised. The assistant has completed the neutral checks.
+- **Check this:** Unfinished setup keeps its entries, phone saving stays visible, keyboard choices keep your place and fields are clearer.
+- **Expected result:** Your review is recorded. The existing open or installed form stays untouched until a separate saved reopening or update is agreed. Client use and publication still need their own scope.
 
 The earlier neutral walkthrough and corrected-answer retry remain unfinished. Keep the saved answers and six chosen account/project fields. [Answer-retention result](../../00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/RESULT.md). The assistant has not completed a full client trial.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Keep unfinished setup entries
+
+- **Do this:** Use **Save proposed terms** for handling details and **Create assigned view** for a new response. **Save answers** saves discovery answers only.
+- **Check this:** Each setup has its own message. Moving between sections keeps unfinished entries. Changed saved handling details need fresh acceptance. If creation is not confirmed, use **Retry unconfirmed creation** before starting another view.
+- **Expected result:** The submitted setup is confirmed, and anything typed later stays unfinished. **Discard handling changes** and **Discard new view setup** ask before clearing only that setup.
+
+Keep the tab open until you finish. If you choose to leave after the warning, unfinished setup is lost. These instructions describe the corrected local source; an older open form may still behave differently.
 
 [Back to main menu](../../USER_GUIDE.md)
 

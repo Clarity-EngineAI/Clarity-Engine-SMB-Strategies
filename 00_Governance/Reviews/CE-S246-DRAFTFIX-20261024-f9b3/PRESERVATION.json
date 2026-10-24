@@ -1,0 +1,42 @@
+{
+  "task": "CE-S246-DRAFTFIX-20261024-f9b3",
+  "before_25_match_S245": true,
+  "changed_source_files": [
+    "server.py",
+    "web/style.css",
+    "web/app.js"
+  ],
+  "unchanged_source_files": [
+    "test_instruction_templates.py",
+    "verify_visual.py",
+    "walkthrough.py",
+    "rehearsal.py",
+    "test_opening.py",
+    "model.py",
+    "launch.py",
+    "test_collaboration.py",
+    "collaboration.py",
+    "test_rehearsal.py",
+    "collaboration_demo.py",
+    "test_privacy.py",
+    "test_outputs.py",
+    "policies.py",
+    "test_download_permissions.py",
+    "instruction_templates.py",
+    "test_app.py",
+    "outputs.py",
+    "web/reopen.js",
+    "web/index.html",
+    "web/assets/clarity-engine-logo.png",
+    "full-questions.json"
+  ],
+  "new_test": "test_draft_feedback.py",
+  "accepted_questionnaire_templates_map_unchanged": true,
+  "accepted_template_hash_checks": "Existing instruction module verifies exact accepted source fingerprints; full suite passes.",
+  "original_records_answers_history_private_recovery_not_opened_or_changed": true,
+  "original_tabs_services_installed_copy_not_opened_reloaded_or_updated": true,
+  "original_record_bytes_audited": false,
+  "stored_snapshot_history_rewrite": false,
+  "neutral_only": true,
+  "raw_evidence": "protected local-evidence excluded from Git"
+}
