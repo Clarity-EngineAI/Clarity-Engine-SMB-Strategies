@@ -1,3 +1,11 @@
+# Clarity Engine draft and feedback review saving | 24 October 2026
+
+CE-S245-DRAFTGROUP-20261024-e8c2. D-SAVE-130-3f82. Sole owned-lock writer/saver; isolated codex/form-draft-feedback-review-20261024-e8c2 from verified S244 final 16d894956f8013011f2f0d910c850a2c8aa00a22. Explicit neutral preparation/probe/evidence/acceptance/handovers plus bounded shared/guide additions only. Actual outcome `00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Content plus one receipt-record commit/private draft PR, no merge. S244 four-result acceptance confirmed; next-group implementation held.
+
+Dated remainder: full runtime/private recovery, complete mixed root histories, raw neutral records/access/keys/database/config/logs/screenshots/helpers/before/restore/final proof, private/client/website/fonts/licensed/uncertain/unrelated material remain local. Weekly active-session register checked; existing separate recovery limits unchanged. Scoped saving is not complete backup. No remote success presumed before exact proof.
+
+## Preserved earlier saving records
+
 # Clarity Engine four-correction saving | 24 October 2026
 
 CE-S244-FOURFIX-20261024-d7a9. D-SAVE-130-3f82. Sole owned-lock writer/saver; isolated codex/four-form-corrections-20261024-d7a9 from verified S243 final 7a983a0b1b9b0be2ec22b690fd21eb0bd41f4664. Explicit source patch/identity/new neutral tests and results/approval/checks/handovers plus bounded shared/guide additions only. Actual outcome `00_Governance/Reviews/CE-S244-FOURFIX-20261024-d7a9/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Finite content plus receipt-record sequence/private draft PR, no merge. Result acceptance pending; implementation authority confirmed for the completed four only.

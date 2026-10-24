@@ -1,0 +1,345 @@
+{
+  "task": "CE-S245-DRAFTGROUP-20261024-e8c2",
+  "mode": "diagnosis of unchanged accepted S244 source",
+  "synthetic_only": true,
+  "observations": [
+    {
+      "name": "F06 handling draft has saved-answer header despite eight unsaved fields",
+      "evidence": {
+        "fields": 8,
+        "header": "Saved version 1"
+      }
+    },
+    {
+      "name": "handling draft survives opening and closing policy",
+      "evidence": {}
+    },
+    {
+      "name": "handling failed request keeps words until next render",
+      "evidence": {}
+    },
+    {
+      "name": "F06 administrative handling draft has no beforeunload guard",
+      "evidence": {
+        "prevented": false
+      }
+    },
+    {
+      "name": "F06 handling navigation loses eight fields and proposed-use change",
+      "evidence": {
+        "lostFields": 8,
+        "proposedUseLost": true
+      }
+    },
+    {
+      "name": "F06 handling route change also discards draft",
+      "evidence": {}
+    },
+    {
+      "name": "F06 assignment editor also has no dirty or unload indicator",
+      "evidence": {
+        "selectedField": "business.name",
+        "fields": 8,
+        "unloadPrevented": false
+      }
+    },
+    {
+      "name": "assignment failed request retains current draft",
+      "evidence": {}
+    },
+    {
+      "name": "F06 assignment navigation loses label, role, choices and eight terms",
+      "evidence": {
+        "noAssignedViewCreated": true
+      }
+    },
+    {
+      "name": "F08 keyboard Space updates choice but focus falls to body",
+      "evidence": {
+        "tag": "BODY",
+        "id": ""
+      }
+    },
+    {
+      "name": "F07 five roles at five widths identify ordinary-only phone hiding",
+      "evidence": {
+        "rows": [
+          {
+            "role": "status",
+            "width": 320,
+            "display": "none",
+            "text": "Saved version 2",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 390,
+            "display": "none",
+            "text": "Saved version 2",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 800,
+            "display": "none",
+            "text": "Saved version 2",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 801,
+            "display": "block",
+            "text": "Saved version 2",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 1440,
+            "display": "block",
+            "text": "Saved version 2",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 320,
+            "display": "none",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 390,
+            "display": "none",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 800,
+            "display": "none",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 801,
+            "display": "block",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 1440,
+            "display": "block",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 320,
+            "display": "none",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 390,
+            "display": "none",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 800,
+            "display": "none",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 801,
+            "display": "block",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 1440,
+            "display": "block",
+            "text": "Saved version 1",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 320,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 390,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 800,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 801,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 1440,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 320,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 390,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 800,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 801,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          },
+          {
+            "role": "status",
+            "width": 1440,
+            "display": "block",
+            "text": "Saved",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "F07 unsaved status hidden",
+      "evidence": {
+        "text": "Unsaved changes",
+        "display": "none",
+        "role": "status"
+      }
+    },
+    {
+      "name": "F07 saving status hidden",
+      "evidence": {
+        "text": "Saving",
+        "display": "none",
+        "role": "status"
+      }
+    },
+    {
+      "name": "F07 failed status hidden",
+      "evidence": {
+        "text": "Save failed",
+        "display": "none",
+        "role": "status"
+      }
+    },
+    {
+      "name": "F07 offline status hidden",
+      "evidence": {
+        "text": "Offline",
+        "display": "none",
+        "role": "status"
+      }
+    },
+    {
+      "name": "F07 conflict status hidden",
+      "evidence": {
+        "text": "Save failed",
+        "display": "none",
+        "role": "status"
+      }
+    },
+    {
+      "name": "F07 saved status hidden",
+      "evidence": {
+        "text": "Saved version 3",
+        "display": "none",
+        "role": "status"
+      }
+    },
+    {
+      "name": "F12 resting text input border contrast below 3 to 1",
+      "evidence": {
+        "border": "rgb(170, 168, 158)",
+        "background": "rgb(255, 255, 255)",
+        "adjacent": "rgb(255, 255, 255)",
+        "outline": "rgb(36, 36, 36)",
+        "outlineWidth": "3px",
+        "insideContrast": 2.3852830296555787,
+        "outsideContrast": 2.3852830296555787
+      }
+    },
+    {
+      "name": "F12 answer-state select has a separate pale border rule",
+      "evidence": {
+        "border": "rgb(226, 224, 216)",
+        "background": "rgb(250, 250, 247)",
+        "adjacent": "rgb(255, 255, 255)",
+        "outline": "rgb(36, 36, 36)",
+        "outlineWidth": "3px",
+        "insideContrast": 1.2640134335159534
+      }
+    },
+    {
+      "name": "focus state differs from resting field",
+      "evidence": {
+        "border": "rgb(84, 64, 116)",
+        "background": "rgb(255, 255, 255)",
+        "adjacent": "rgb(255, 255, 255)",
+        "outline": "rgb(84, 64, 116)",
+        "outlineWidth": "3px",
+        "insideContrast": 8.88884096873115
+      }
+    },
+    {
+      "name": "neutral failed handling requests did not change terms or acceptance",
+      "evidence": {
+        "acceptedTermsPreserved": true
+      }
+    },
+    {
+      "name": "no browser script errors",
+      "evidence": {}
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "No corrections implemented.",
+    "No participant, native screen reader, physical phone or installed-copy trial.",
+    "beforeunload synthetic dispatch checks handler registration, not a native close/recovery trial.",
+    "Shared-role save-state transitions and exhaustive checkbox coverage remain implementation acceptance work."
+  ]
+}
