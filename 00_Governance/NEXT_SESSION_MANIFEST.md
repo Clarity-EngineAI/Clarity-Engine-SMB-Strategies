@@ -379,3 +379,12 @@ Preparation COMPLETE; CE-DRAFTGROUP-245 v0.1 Review; implementation held. S244 e
 ## 24 October 2026 | S246 f9b3 | Four draft and feedback corrections
 
 CE-S246-DRAFTFIX-20261024-f9b3; manifest v3.64 REVIEW, context v2.61. Local implementation/checks COMPLETE, result acceptance pending. Next: Brad reviews four outcomes. Prompt: `00_Governance/Sessions/Prompts/2026-10-24-246-f9b3_DRAFT_FEEDBACK_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-24-246-f9b3_DRAFT_FEEDBACK_CORRECTIONS.md`. Snippet: “Clarity Engine draft and feedback result review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.” Recommended next-session model gpt-6.1-sol, high; review bounded result while preserving answers/permissions.
+
+
+## CE-S247-BRANDKIT-20261024-c41e | 24 October 2026 | Website-to-document brand kit analysis
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-24-247-c41e_BRAND_KIT_DIRECTION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-24-247-c41e_BRAND_KIT_ANALYSIS.md`. Analysis COMPLETE; CE-BRANDKIT-247 v0.1 Review. Brad confirmed master-form placeholders and final client PDFs. Website-led direction/readers/element-list agreement is the one next brand action before a neutral sample. Exact master guide, live integration and wider production held. Existing S246 result-review decision preserved.
+
+Snippet: Clarity Engine brand kit direction: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: reconcile brand and form-to-PDF requirements while preserving source permissions and approvals.

@@ -1,5 +1,31 @@
 # Next session
 
+## Current website-to-document brand kit analysis
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.65 REVIEW; context v2.62. CE-S247-BRANDKIT-20261024-c41e: website analysis and brand-kit/template requirements COMPLETE; CE-BRANDKIT-247 v0.1 Review. Brad confirmed reusable placeholders must take information from the master form and clients receive PDFs. This settles the output requirement, not brand direction, sample production or live generator implementation. Manual Word-first filling withdrawn.
+
+One next task: Brad reviews `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/BRAND_KIT_RECOMMENDATION_v0.1_Review.md` and agrees/corrects purpose/readers, website-led direction and element list for one connected neutral PDF/document sample with placeholder rules, compared with the unchanged website. Recommendation: keep selected website type/identity with mostly white reading pages and extend the current form/PDF foundations after the bounded sample. Benefit: consistent client PDFs without manual duplicate entry. Trade-off: font embedding, dynamic content and page layout need checks. D-BRANDSTART-203-a7c4 still requires choice before specimens and exact guide approval before master adoption. Full templates, live form integration, existing document/website changes, client use and publication remain separately held.
+
+Source findings: v8.1 homepage/services use Satoshi Medium 500 and Instrument Sans; inspected resource guide uses DM Sans. Website palette charcoal/warm white/yellow differs from older brand/document proposals and operational PDF output. Existing form supports reviewed literal instruction filling and ReportLab PDF discovery export, not the proposed complete branded pack. Preserve current permission gates, six answer states, exact accepted instruction wording and selected client/account/project boundaries; unresolved required values hold affected output. New plans/recommendations cannot be inferred from placeholders.
+
+Checks: representative homepage at desktop 1440 × 1000 and phone 390 × 844; desktop document covers/services/resource opening inspected; computed families/styles and eight exact colour pairs checked. Named source fingerprints/readback/local links checked. Official W3C and font documentation consulted. No specimen/PDF generator built, font/artwork copied/installed, client record opened, operational code changed, publication, agents or skill build. No participant/physical-print/screen-reader/live-deployment certification. Analysis sources and limits in BACKGROUND.md, SOURCE_IDENTITY.json and CHECKS.json.
+
+The earlier S246 form-correction result and its pending acceptance remain preserved, not cancelled or accepted by this brand analysis. Initial other-writer lock cleared after S246's completed save; S247 then claimed its own exclusive lock and reread fresh shared records. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-247-c41e_BRAND_KIT_ANALYSIS.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-24-247-c41e_BRAND_KIT_DIRECTION.md`. CE-136 existing brand/source-first entries gain the visual/data-source comparison. No operating change or new practical guide page.
+
+Routine D-SAVE-130-3f82: isolated codex/brand-kit-analysis-20261024-c41e from exact verified S246 final efac0ae5af0941fdd0cd445856ca8e70955dded8. Explicit original analysis/requirements/checks/handovers and bounded current shared additions only; actual outcome in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Full mixed histories, raw before/restore evidence and private/client/website/font/artwork/licensed/runtime/uncertain/unrelated material remain local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine brand kit direction: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the brand direction and form-to-PDF requirements while preserving source permissions and existing approvals.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current draft and feedback corrections complete
 
 Updated 24 October 2026, Pacific/Auckland. Manifest v3.64 REVIEW; context v2.61. CE-S246-DRAFTFIX-20261024-f9b3: authorised F06/F07/F08/F12 local implementation and scoped neutral verification COMPLETE; CE-DRAFTFIX-246 v0.1 Review. D-DRAFTFIX-246-f9b3 records Brad's direct authority. Result acceptance pending, no repeat build decision. Earlier scoped approvals remain valid.
