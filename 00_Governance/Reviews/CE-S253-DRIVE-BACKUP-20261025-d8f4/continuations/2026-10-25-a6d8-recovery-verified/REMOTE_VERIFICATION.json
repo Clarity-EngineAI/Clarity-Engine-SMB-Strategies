@@ -1,0 +1,137 @@
+{
+  "task": "CE-S256-DRIVE-RECOVERY-20261025-a6d8",
+  "utc": "2026-10-24T23:54:06.070735+00:00",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "branch": "codex/approved-library-recovery-20261025-a6d8",
+  "base": "3b2928cb1706ed372363c062fdda5b32ea712893",
+  "content_commit": "78f745f1eec968db6e7632d21505e28c1621326b",
+  "restore_source": "Fresh independent network clone, no-checkout then git-show into separate restored paths",
+  "content_path_count": 17,
+  "files": [
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/USER_CONFIRMATION.md",
+      "bytes": 654,
+      "sha256": "8e9dcbbfe3d59c8055b6b0dd28f15b28f1b1277d391fed940c81d28937751b17",
+      "git_blob": "b3206ff804de601b24afb358a69e897c22fc090c",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/RECOVERY_CHECK.json",
+      "bytes": 7842,
+      "sha256": "632bd11a85fb85e2f76ee0f99fed046ba8678a725dc462af5c4aad78ad45f8ed",
+      "git_blob": "1d31f6188112adb54659e2947c4f8b7b45b5ff61",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/RESULT.json",
+      "bytes": 2131,
+      "sha256": "aa6b76c589aabbd09f6a777610250c37cbc045381bfeaf2e92617a197dbcc1e8",
+      "git_blob": "18675e39735e0a3627902ed2397cc553181e5f3a",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/REVIEW.md",
+      "bytes": 1400,
+      "sha256": "d44c5fd25e82df3dda5d2b9c333c6587e649e41baeef66068dc1fa945a4e767c",
+      "git_blob": "2f3e7882b2774a72bf7f5b6f0271c764c543f825",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/PREFLIGHT.json",
+      "bytes": 520,
+      "sha256": "360dce07f9bf06b5a2424084ef67392ddcee6fc7cb64d53f62eed12289f116df",
+      "git_blob": "0f99d014d05594585742387b87b43a1d799b5dd2",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/INCLUSION.json",
+      "bytes": 2693,
+      "sha256": "c6d14605acaaed296dc17c22fa3179ccc6ead3cab957ada933b1b60d88d67b5c",
+      "git_blob": "58df84205cc70b41075519ba4a677db835e882c4",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/BACKUP_RESULT.json",
+      "bytes": 2746,
+      "sha256": "cf00f53a3eca9cc4311e3108625c70e919b2a55b6a3ee9640cba5d4c7b57a700",
+      "git_blob": "f1459cc732ea23ab65aa3412ec1279ab30cf1c93",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-256-a6d8_DRIVE_RECOVERY_VERIFIED.md",
+      "bytes": 4692,
+      "sha256": "53f50b621ebc11ba95d58d720108ab54b4572e0aded312476764100ee34e2f48",
+      "git_blob": "a352a1687cf5c8934aeacda3782a7c0181a3a9d6",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-256-a6d8_EDITORIAL_SPEC_REVIEW.md",
+      "bytes": 8219,
+      "sha256": "8a4cdce44de03150999a356ddfcac9c3ccb963cda46fea870988d6ddf89c55d6",
+      "git_blob": "ff58f1c42c59470e2293445adf84addffe0dd8d2",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 269166,
+      "sha256": "3023aa1209df8763b2682d64e409fe2e21f90b96ae954ff5e2f2b04245d6db8d",
+      "git_blob": "424aa5f224885cf4a9d7cf8dc6c8ba3086045b71",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 253136,
+      "sha256": "02b0277603b0df164cf53565de4e604a7bd6c1dca8e638cabfbb6c1ad4b16dcc",
+      "git_blob": "da1fe2e70debc99d41f24cdab8f1949c98dce4b4",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 549742,
+      "sha256": "4d3c12e6a1629b1b26e5ce3c380277ccffb8707f99ef7bb43a43eb71b46d10f4",
+      "git_blob": "618bb3878c7b8ee7785596185764094e5f992cdc",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 45172,
+      "sha256": "c110a784ca41b99f3e2ec8a70930e46805fe820259079c7057332d676611de21",
+      "git_blob": "a255aac347b93ad5e1dcf250ee33c9f709a11cfd",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 210758,
+      "sha256": "786278f65da23fdcb838722218f07ab43f596a6ad293be1269241e2208aa5afd",
+      "git_blob": "b92e51f32cc351923fe184ad6759ca54403594cb",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 105241,
+      "sha256": "5de955aa80f525247605a6b32e745d28c82ffd3d3c78826e9de330937fd4365b",
+      "git_blob": "51ca7d2b1f93f652ea60644f9da8889f8b322d58",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/resume-project-work.md",
+      "bytes": 7987,
+      "sha256": "4f01bffca0072a1e8c2376b92498f4fe4322e49ebf2707980c09ee9eb5409a9c",
+      "git_blob": "1d11b8070790bd894b2e2b7bc0212b8e15fb66c0",
+      "exact_bytes_and_readback": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 9855,
+      "sha256": "de9f6c07f4cce9e25ac6f1a23c643650fad03ffc48f954a1010d9801b8bfeda2",
+      "git_blob": "c2d860dd3958f67ca1478882d5895b7fa803a04f",
+      "exact_bytes_and_readback": "PASS"
+    }
+  ],
+  "restore_result": "PASS",
+  "approved_library_drive_recovery": "Separately PASS actual user cloud ZIP, eleven files; see RECOVERY_CHECK.json",
+  "exclusions": "All binaries/ZIP/extracted PNG/PDF/render/screenshots/fonts/artwork/private/client/runtime/full mixed histories/uncertain/unrelated work; no whole-project backup claim",
+  "record_commit": "These verification records receive exactly one final receipt-record commit; exact final tip checked separately after push",
+  "draft_pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/134"
+}
