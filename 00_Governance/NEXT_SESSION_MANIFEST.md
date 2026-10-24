@@ -424,3 +424,12 @@ Manifest v3.69 Review; context v2.66. CE-EDITORIAL-250 v0.3 Review, sample/check
 Snippet: Clarity Engine editorial template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Assess editorial layouts before exact guide adoption or live integration.
+
+
+## CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2 | 25 October 2026 | Accepted editorial direction and clean library
+
+Manifest v3.70 Review; context v2.67. D-EDITORIAL-251-b7e2: visual direction accepted for newsletters/guides/workbooks; clean local library `Approved_Library/Editorial_Design_v1.0/`, immutable reference copies checked; not complete production templates or independent backup. Next assistant prepares exact guide/template specification, no repeat design-choice approval. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-251-b7e2_APPROVED_EDITORIAL_LIBRARY.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-251-b7e2_REUSABLE_EDITORIAL_TEMPLATES.md`.
+
+Snippet: Clarity Engine reusable editorial templates: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Convert accepted visual direction into reusable rules/content structures with production-output constraints explicit.

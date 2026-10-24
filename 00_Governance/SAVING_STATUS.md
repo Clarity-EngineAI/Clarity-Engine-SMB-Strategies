@@ -1,3 +1,11 @@
+# Clarity Engine accepted editorial library saving | 25 October 2026
+
+CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2. D-SAVE-130-3f82 and direct accepted-copy/rollover request. D-EDITORIAL-251-b7e2 settles visual direction only. Owned saver/shared-writer lock; isolated codex/editorial-approved-library-20261025-b7e2 from exact S250 dfc951007f68fd7c1653433415efb66c55f04893. Eligible original acceptance/library indexes/plan/checks/guide/handovers and bounded current shared additions only. Actual two-commit outcome `00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No merge/publication.
+
+Dated local collection: `Approved_Library/Editorial_Design_v1.0/` one PDF/five PNGs copied exactly from accepted visual source; source references/checks preserved. Visual files remain same-Mac only and excluded from GitHub under existing asset-rights scope; no new private destination selected or backup/restore of held visuals claimed. Existing eligible S250 source/text is remotely saved. Complete visual dependencies/font/logo/artwork, original/withdrawn versions, raw evidence/full mixed histories/runtime/client/private/uncertain/unrelated material remain local. Do not assume an approved visual reference is an approved renderer/master, or same-disk copying is independent backup. Weekly active-session remainder checked.
+
+## Preserved earlier saving records
+
 # Clarity Engine editorial redesign saving | 24 October 2026
 
 CE-S250-REDESIGN-20261024-a94c. D-SAVE-130-3f82. Owned saver/shared-writer lock; isolated codex/editorial-template-redesign-20261024-a94c from verified S249 32c05ebf6241870ce98b4cd80b6a6ab9ed10e2b8. Explicit neutral editorial source/checks/handovers and bounded shared additions. Content plus one final receipt-record commit; no merge/publication. Actual outcome `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
