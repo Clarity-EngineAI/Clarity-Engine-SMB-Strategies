@@ -1,3 +1,11 @@
+# Clarity Engine neutral mock-up saving | 24 October 2026
+
+CE-S249-MOCKUP-20261024-e83f. D-SAVE-130-3f82. New sample authority D-SAMPLE-249-e83f follows S248's completed two-commit coordination save. Owned lock/shared writer; isolated codex/brand-document-mockup-20261024-e83f from exact verified S248 final b51ca6d50099e2eb1553b21e6bcd4b29ab501560. Explicit original neutral source/CSS/HTML/fixtures, text/checks/authority/handovers and bounded shared additions only. Exact outcome `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Content then one receipt record, draft private review, no merge/publication. No success presumed before verification.
+
+Dated local-only remainder: both visual PDFs, all PNG previews/greyscale and original assets/fonts/artwork/licensed binaries; raw initial/browser/before/helper/restore/final proof; full mixed root histories, complete form/runtime/saved answers/private recovery/client/private/uncertain/unrelated material. Website-linked sources require local originals to rebuild; no binary/font redistribution or complete backup inferred. Active-session weekly remainder checked; eligible text group restored separately during saving. Excluded-file recovery remains unresolved.
+
+## Preserved earlier saving records
+
 # Clarity Engine yellow feedback and final save record | 24 October 2026
 
 CE-S248-COORDINATION-20261024-d62b. First content commit 3512706a4790c0aa06cfed84f2114eb458e65cb5 verified by fresh network restore of 15 explicit paths. Brad then supplied partial colour feedback; final record commit includes original feedback, separately versioned brief/checking plan, colour calculation, new handovers and bounded current shared additions with the receipt/proof. No sample authority inferred. Private draft PR 126 targets the verified S247 saving branch to keep the diff scoped. Sequence ends after this second commit; final exact proof stays in local evidence/chat, no third receipt.

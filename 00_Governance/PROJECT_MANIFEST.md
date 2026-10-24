@@ -1,5 +1,29 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current neutral document mock-up ready for review
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.68 REVIEW; context v2.65. CE-S249-MOCKUP-20261024-e83f sample/checks COMPLETE; CE-DOCMOCKUP-249 v0.1 Review. D-SAMPLE-249-e83f records Brad's direct “yes show me a mock up” to the exact readers/direction/parts and restrained-yellow sample question. S248's pending specimen choice is resolved for this sample only. Result acceptance remains pending. Charcoal text/headings, mostly white pages and two labelled yellow backgrounds per three-page variation; no yellow type.
+
+One next task: Brad reviews `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/REVIEW.md` and the primary three-page Harbour PDF, focusing on yellow strength, readability and relationship to website. Recommendation: retain restrained attention panels; benefit clear emphasis, trade-off quieter pages than web. Ask whether to keep them, make them smaller or correct another part. Sample acceptance does not approve the exact master guide, complete family, live form connection, existing document/website changes, client release or publication. S246 acceptance independently pending.
+
+One template/style uses two synthetic neutral inputs; second has longer business description and macron name. Ten sample answer-rule checks PASS; six HTML and six actual PDF page renders plus two greyscale pages inspected, final bounds clear. Exact website fonts loaded and original logomark used unchanged; 20 named sources match S247. PDF images match source pixels, bookmarks/back link present, no embedded font software/attachments/JavaScript. Initial missing bundled-browser executable and page-3 overflow corrected before PDF creation; no install or text-size shrink. Evidence in `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/CHECKS.json`, SOURCE_CHECK.json, APPROVAL_RECORD.md and BACKGROUND.md.
+
+PDFs are image-only visual review, not selectable/tagged/accessible production; no real form connection or live permission enforcement. No full dynamic pagination/multi-page-table proof, participant/native screen-reader/physical print/installed-client trial. Chart/business measurements and actual product screenshot not demonstrated; no full-kit claim. No operational/private records or source edits, font conversion/install, dependencies/settings/access, agents/skills/schedules/publication. No operating change requiring a new user-guide page.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-249-e83f_DOCUMENT_MOCKUP.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-24-249-e83f_DOCUMENT_STYLE_REVIEW.md`. Routine D-SAVE-130-3f82: owned lock, isolated codex/brand-document-mockup-20261024-e83f from verified S248 final b51ca6d50099e2eb1553b21e6bcd4b29ab501560. Reviewed original neutral source/fixtures/text/checks/handovers plus bounded current shared additions only. Actual outcome `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. All PDF/PNG binaries and original assets/fonts, raw evidence, full mixed root histories, form/runtime/private/client/uncertain/unrelated work remain local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine document style review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Assess exact sample feedback and remaining brand/output requirements before master-guide adoption or live integration.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current document colour feedback and sample choice
 
 Updated 24 October 2026, Pacific/Auckland. Manifest v3.67 REVIEW; context v2.64. CE-S248-COORDINATION-20261024-d62b coordination COMPLETE. Brad's partial answer rules out yellow text and headings and asks about attention blocks. Confirmed constraint recorded; no complete direction/inventory or sample approval inferred. CE-BRANDPDF-248 v0.3 and CE-PDFCHECK-248 v0.2 Review preserve the earlier versions.
