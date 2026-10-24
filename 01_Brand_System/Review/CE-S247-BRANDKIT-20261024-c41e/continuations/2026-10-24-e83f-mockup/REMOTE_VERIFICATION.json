@@ -1,0 +1,185 @@
+{
+  "task": "CE-S249-MOCKUP-20261024-e83f",
+  "date_nz": "2026-10-24",
+  "verified_utc": "2026-10-24T01:28:14.842969+00:00",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "base": "b51ca6d50099e2eb1553b21e6bcd4b29ab501560",
+  "branch": "codex/brand-document-mockup-20261024-e83f",
+  "content_commit": "b2d3cd6796dbc15afe3b8b23d96eae8ff51166e7",
+  "verification": "Exact live tip, fresh independent network clone and explicit restore/readback; all bytes/SHA-256/Git blobs match isolated checkout",
+  "paths": [
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/APPROVAL_RECORD.md",
+      "sha256": "683b4815b4c8a73dca02bf09916511644a9b82cb5ebf1756a92c3ee0c1c83127",
+      "git_blob": "4d9f18141ddc04838b50f3c10913661f95704deb",
+      "bytes": 1532,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/BACKGROUND.md",
+      "sha256": "303b2955663f1b55106ab274893a60877422e9c487cb7f9e6018308be8b99f87",
+      "git_blob": "7a72690bd2bcc0b2b3e95e3c542a7732cf4a023e",
+      "bytes": 7490,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/REVIEW.md",
+      "sha256": "b82ff464a0b6937d11a264539d11436a9ffa26c6ee37975826320788fb05329d",
+      "git_blob": "d6ae6cd989c183265bc1232094b367c8393bf125",
+      "bytes": 1173,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/CHECKS.json",
+      "sha256": "b4947d16ed9a53a4a3e7d1db6eb50fc43a69c691ba2655d2701c28da6bdfb748",
+      "git_blob": "6a1bb8060d84b6163b49dc9dd301a61509147ba3",
+      "bytes": 13275,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/SOURCE_CHECK.json",
+      "sha256": "1fb085ec23aff7c244abd8158c6293954376748ffa9b779116cca4162bdd0840",
+      "git_blob": "458a7c851238cc3dff26b94ca9bba739a7c6e71b",
+      "bytes": 3088,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/PREFLIGHT.json",
+      "sha256": "76a0f9d51c1696a6421939fabe3cd8996c88569e958535d0ab46524fb56d1739",
+      "git_blob": "8b632786308681e783c2b0d5afa767ef3f0665bc",
+      "bytes": 544,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/INCLUSION.json",
+      "sha256": "c010a1b63f72b35c48b7e5fe23d01ed601763f56981ee013e30f257ab5ea6d6f",
+      "git_blob": "9887c1abf5f590a6a43031a82ac4d05efcfe6060",
+      "bytes": 3572,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/build_sample.mjs",
+      "sha256": "3b00d8935a196eabbb975a3797280466f9f949a1af737a8d2405a0a270a6250a",
+      "git_blob": "57f829f0bc8fce2730cf628f49c998b937e47673",
+      "bytes": 5994,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/sample.css",
+      "sha256": "a945c3ddd3ba684cd1e1fda188e1146026c4f8840cf777afe6c828fcf49383f0",
+      "git_blob": "5e05f66196d6f2fd67016b8671e8165270b7d09d",
+      "bytes": 5604,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/render_sample.mjs",
+      "sha256": "748e01caaee313c3030b180e4be97ab42ed85fd3e1b1bf837d4b030726e23cb5",
+      "git_blob": "f80c279f0f5c8275f8b80035461f12dc4bf28b3b",
+      "bytes": 2094,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/render_visual_pdf.py",
+      "sha256": "f8ccf4aabc4eb8f848cde7d39f40b9966418141979f50a6be7b3903a67ff2116",
+      "git_blob": "f1e55ba842ad278b4c9c2c5c5a2dccdbb76d9d5b",
+      "bytes": 2815,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/neutral-harbour.json",
+      "sha256": "35fca9cf19891f5294d7c8cc83979f113ffbda6c7745a6544ed53b6f19c68e53",
+      "git_blob": "213571c8fb42c4db3ffd819c36ba0f532b97c2d3",
+      "bytes": 750,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/neutral-kowhai.json",
+      "sha256": "89ab39a7633256609da6ea8295e1006b014600985d96e14db9da578d14ac846d",
+      "git_blob": "8d00d4dcadc563f3caa3c7b8dcd28e9b4fdc4205",
+      "bytes": 947,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/mockup-harbour.html",
+      "sha256": "c1e84293cd2a57de16c4f31fcf5d9c57f1bee798ad97c48c4e6661dd9a5c3bea",
+      "git_blob": "74508e175375101ee0426b7c9ffef639a756d331",
+      "bytes": 5893,
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/mockup-kowhai.html",
+      "sha256": "0308d6a54be707e0771a0b309ad51153aeafecfe7620263bf1c9b52c94ad840e",
+      "git_blob": "7d2c4237c4a1a1a9659470e9151e71cd317359f0",
+      "bytes": 6154,
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-24-249-e83f_DOCUMENT_MOCKUP.md",
+      "sha256": "538b8252f31742f38927bd282e4a356edca383be2bf81212d0b4238aab075b0e",
+      "git_blob": "9ca349781918c9b9892c880d17cd1428afcc2fbf",
+      "bytes": 2864,
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-24-249-e83f_DOCUMENT_STYLE_REVIEW.md",
+      "sha256": "6bc5f38163d103a873490f4c5e2e621b3fef993aa0568a0af33d5206539736e9",
+      "git_blob": "0a078011590c7733b5e8e9d458dc387f51bd730b",
+      "bytes": 4742,
+      "match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "25249ed703ac1fcb7191173e5d677da03816286d9ca5a33752e043f214331347",
+      "git_blob": "98e8adedb4f6d872c1437dcca524d5ccc6e3f04a",
+      "bytes": 239081,
+      "match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "b338e38f3d7022cbf3b5881ad97e24b0b595e72b81d2fcf539d0b7963d0d7764",
+      "git_blob": "fac4d4ea5f5d2468b91de7a67ed1952ee549a905",
+      "bytes": 224233,
+      "match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "33bb9307f5a24e2a1668928cd6007124d7dd655379a269775734f61b685dbcfa",
+      "git_blob": "bf4bf70f2d9d2cbf703979da23f10d0c3159c01d",
+      "bytes": 519713,
+      "match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "8b4f1916577fc91c69f2de563ef381d481a2d3fcdf6c52426ce1d5f93ccdce3a",
+      "git_blob": "e9c91a95db97a2cbb0a2096c38a0be276c2f28dc",
+      "bytes": 38936,
+      "match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "7b7b17d6ce8ced56b94c16bd527e38fb4b096da0007832d98ced153984a846fe",
+      "git_blob": "61fee94ef424a140e27a55af45d94da27837874c",
+      "bytes": 99941,
+      "match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "e228b6ea1dad6411dc69f35f0117accdc42071b341f6f08ecbf1773cebfbda3f",
+      "git_blob": "ac11f2601af5979fa4d9c9d176a069a90e810c0f",
+      "bytes": 201634,
+      "match": true
+    }
+  ],
+  "scope_limit": "23 eligible original neutral text/source paths with bounded shared additions only; all PDF/PNG outputs and original assets/fonts, raw/runtime/private/mixed histories excluded",
+  "sample_state": "CE-DOCMOCKUP-249 v0.1 Review; sample build authorised, exact result acceptance pending",
+  "pr_url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/127",
+  "pr_draft": true,
+  "pr_base": "codex/brand-pdf-coordination-20261024-d62b",
+  "mergeability_checked": "CLEAN/MERGEABLE; no merge attempted",
+  "final_record_paths": [
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/SAVE_RECEIPT.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/REMOTE_VERIFICATION.json"
+  ],
+  "final_record_verification": "Exact live tip and both receipt files verified after push; final proof retained locally/chat without recursive receipt"
+}

@@ -1,0 +1,505 @@
+{
+  "task": "CE-S249-MOCKUP-20261024-e83f",
+  "date_nz": "2026-10-24",
+  "sample_status": "CE-DOCMOCKUP-249 v0.1 Review",
+  "sample_authority": "D-SAMPLE-249-e83f confirmed, exact visual result not yet accepted",
+  "answer_rule_checks": {
+    "scope": "Synthetic sample input gate only; no real form integration or permission enforcement proof",
+    "checks": [
+      {
+        "case": "Neutral A contains A only",
+        "result": "PASS"
+      },
+      {
+        "case": "Neutral B contains B only",
+        "result": "PASS"
+      },
+      {
+        "case": "Required unanswered value holds preparation",
+        "result": "PASS"
+      },
+      {
+        "case": "Required unknown value holds preparation",
+        "result": "PASS"
+      },
+      {
+        "case": "Required declined value holds preparation",
+        "result": "PASS"
+      },
+      {
+        "case": "Required deferred value holds preparation",
+        "result": "PASS"
+      },
+      {
+        "case": "Required conflict value holds preparation",
+        "result": "PASS"
+      },
+      {
+        "case": "Blank answered value holds preparation",
+        "result": "PASS"
+      },
+      {
+        "case": "Neutral export permission holds preparation",
+        "result": "PASS"
+      },
+      {
+        "case": "Literal markup escaped, braces not recursively expanded",
+        "result": "PASS"
+      }
+    ],
+    "required_gap": {
+      "held": "Confirm business.name before preparing this output",
+      "pdf_created": false
+    }
+  },
+  "rendered_html": [
+    {
+      "kind": "harbour",
+      "fonts": [
+        {
+          "family": "CESatoshi",
+          "status": "loaded"
+        },
+        {
+          "family": "CEInstrument",
+          "status": "loaded"
+        }
+      ],
+      "pages": [
+        {
+          "height": 1123,
+          "footerTop": 1066.0625,
+          "children": [
+            {
+              "tag": "DIV",
+              "cls": "top",
+              "bottom": 88
+            },
+            {
+              "tag": "DIV",
+              "cls": "eyebrow",
+              "bottom": 147.390625
+            },
+            {
+              "tag": "H1",
+              "cls": "",
+              "bottom": 355.109375
+            },
+            {
+              "tag": "P",
+              "cls": "lede",
+              "bottom": 438.109375
+            },
+            {
+              "tag": "DIV",
+              "cls": "prepared",
+              "bottom": 512.359375
+            },
+            {
+              "tag": "DIV",
+              "cls": "summary",
+              "bottom": 584.640625
+            },
+            {
+              "tag": "DIV",
+              "cls": "facts",
+              "bottom": 754.203125
+            },
+            {
+              "tag": "ASIDE",
+              "cls": "attention",
+              "bottom": 905.484375
+            }
+          ],
+          "contentBottom": 905.484375,
+          "links": [],
+          "overflow": false
+        },
+        {
+          "height": 1123,
+          "footerTop": 1066.0625,
+          "children": [
+            {
+              "tag": "DIV",
+              "cls": "top",
+              "bottom": 88
+            },
+            {
+              "tag": "DIV",
+              "cls": "pagehead",
+              "bottom": 138.84375
+            },
+            {
+              "tag": "H2",
+              "cls": "",
+              "bottom": 215.421875
+            },
+            {
+              "tag": "P",
+              "cls": "intro",
+              "bottom": 284.609375
+            },
+            {
+              "tag": "DIV",
+              "cls": "section",
+              "bottom": 472.296875
+            },
+            {
+              "tag": "DIV",
+              "cls": "section",
+              "bottom": 737.46875
+            },
+            {
+              "tag": "DIV",
+              "cls": "section",
+              "bottom": 905.75
+            },
+            {
+              "tag": "ASIDE",
+              "cls": "smallnote",
+              "bottom": 996
+            },
+            {
+              "tag": "P",
+              "cls": "caption",
+              "bottom": 1023.84375
+            }
+          ],
+          "contentBottom": 1023.84375,
+          "links": [],
+          "overflow": false
+        },
+        {
+          "height": 1123,
+          "footerTop": 1066.0625,
+          "children": [
+            {
+              "tag": "DIV",
+              "cls": "top",
+              "bottom": 88
+            },
+            {
+              "tag": "DIV",
+              "cls": "pagehead",
+              "bottom": 138.84375
+            },
+            {
+              "tag": "H2",
+              "cls": "",
+              "bottom": 214.296875
+            },
+            {
+              "tag": "P",
+              "cls": "intro",
+              "bottom": 283.484375
+            },
+            {
+              "tag": "DIV",
+              "cls": "flow",
+              "bottom": 350.125
+            },
+            {
+              "tag": "P",
+              "cls": "caption",
+              "bottom": 377.96875
+            },
+            {
+              "tag": "DIV",
+              "cls": "prompt",
+              "bottom": 603.296875
+            },
+            {
+              "tag": "DIV",
+              "cls": "sectioncompact",
+              "bottom": 753.65625
+            },
+            {
+              "tag": "ASIDE",
+              "cls": "attention",
+              "bottom": 890.265625
+            },
+            {
+              "tag": "P",
+              "cls": "result",
+              "bottom": 947.453125
+            },
+            {
+              "tag": "A",
+              "cls": "link",
+              "bottom": 982.453125
+            }
+          ],
+          "contentBottom": 982.453125,
+          "links": [
+            {
+              "target": "#foundations",
+              "rect": [
+                60,
+                964.453125,
+                236.984375,
+                982.453125
+              ]
+            }
+          ],
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "kind": "kowhai",
+      "fonts": [
+        {
+          "family": "CESatoshi",
+          "status": "loaded"
+        },
+        {
+          "family": "CEInstrument",
+          "status": "loaded"
+        }
+      ],
+      "pages": [
+        {
+          "height": 1123,
+          "footerTop": 1066.0625,
+          "children": [
+            {
+              "tag": "DIV",
+              "cls": "top",
+              "bottom": 88
+            },
+            {
+              "tag": "DIV",
+              "cls": "eyebrow",
+              "bottom": 147.390625
+            },
+            {
+              "tag": "H1",
+              "cls": "",
+              "bottom": 355.109375
+            },
+            {
+              "tag": "P",
+              "cls": "lede",
+              "bottom": 438.109375
+            },
+            {
+              "tag": "DIV",
+              "cls": "prepared",
+              "bottom": 512.359375
+            },
+            {
+              "tag": "DIV",
+              "cls": "summary",
+              "bottom": 633.921875
+            },
+            {
+              "tag": "DIV",
+              "cls": "facts",
+              "bottom": 803.484375
+            },
+            {
+              "tag": "ASIDE",
+              "cls": "attention",
+              "bottom": 954.765625
+            }
+          ],
+          "contentBottom": 954.765625,
+          "links": [],
+          "overflow": false
+        },
+        {
+          "height": 1123,
+          "footerTop": 1066.0625,
+          "children": [
+            {
+              "tag": "DIV",
+              "cls": "top",
+              "bottom": 88
+            },
+            {
+              "tag": "DIV",
+              "cls": "pagehead",
+              "bottom": 138.84375
+            },
+            {
+              "tag": "H2",
+              "cls": "",
+              "bottom": 215.421875
+            },
+            {
+              "tag": "P",
+              "cls": "intro",
+              "bottom": 284.609375
+            },
+            {
+              "tag": "DIV",
+              "cls": "section",
+              "bottom": 472.296875
+            },
+            {
+              "tag": "DIV",
+              "cls": "section",
+              "bottom": 737.46875
+            },
+            {
+              "tag": "DIV",
+              "cls": "section",
+              "bottom": 905.75
+            },
+            {
+              "tag": "ASIDE",
+              "cls": "smallnote",
+              "bottom": 996
+            },
+            {
+              "tag": "P",
+              "cls": "caption",
+              "bottom": 1023.84375
+            }
+          ],
+          "contentBottom": 1023.84375,
+          "links": [],
+          "overflow": false
+        },
+        {
+          "height": 1123,
+          "footerTop": 1066.0625,
+          "children": [
+            {
+              "tag": "DIV",
+              "cls": "top",
+              "bottom": 88
+            },
+            {
+              "tag": "DIV",
+              "cls": "pagehead",
+              "bottom": 138.84375
+            },
+            {
+              "tag": "H2",
+              "cls": "",
+              "bottom": 214.296875
+            },
+            {
+              "tag": "P",
+              "cls": "intro",
+              "bottom": 283.484375
+            },
+            {
+              "tag": "DIV",
+              "cls": "flow",
+              "bottom": 350.125
+            },
+            {
+              "tag": "P",
+              "cls": "caption",
+              "bottom": 377.96875
+            },
+            {
+              "tag": "DIV",
+              "cls": "prompt",
+              "bottom": 603.296875
+            },
+            {
+              "tag": "DIV",
+              "cls": "sectioncompact",
+              "bottom": 753.65625
+            },
+            {
+              "tag": "ASIDE",
+              "cls": "attention",
+              "bottom": 890.265625
+            },
+            {
+              "tag": "P",
+              "cls": "result",
+              "bottom": 947.453125
+            },
+            {
+              "tag": "A",
+              "cls": "link",
+              "bottom": 982.453125
+            }
+          ],
+          "contentBottom": 982.453125,
+          "links": [
+            {
+              "target": "#foundations",
+              "rect": [
+                60,
+                964.453125,
+                236.984375,
+                982.453125
+              ]
+            }
+          ],
+          "overflow": false
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "pdfs": [
+    {
+      "variant": "harbour",
+      "pdf": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/output/pdf/Clarity_Engine_Harbour_Mockup_v0.1_Review.pdf",
+      "pages": 3,
+      "image_pixels_exact": [
+        true,
+        true,
+        true
+      ],
+      "no_embedded_font_software": true,
+      "image_only_not_selectable": true,
+      "back_link_annotation": true,
+      "bookmarks": 3,
+      "sha256": "e832b58b9076f3c0646c9b72b96477af007626dc31ab6d1e4207a5a06e0984ed",
+      "bytes": 640477
+    },
+    {
+      "variant": "kowhai",
+      "pdf": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/output/pdf/Clarity_Engine_Kowhai_Mockup_v0.1_Review.pdf",
+      "pages": 3,
+      "image_pixels_exact": [
+        true,
+        true,
+        true
+      ],
+      "no_embedded_font_software": true,
+      "image_only_not_selectable": true,
+      "back_link_annotation": true,
+      "bookmarks": 3,
+      "sha256": "e22de42ea0bf934300e4cb0e035f042b81b9592e627788886bcd6908256a2bda",
+      "bytes": 684364
+    }
+  ],
+  "visual_checks": {
+    "six_html_pages_viewed": true,
+    "six_final_pdf_page_PNGs_viewed": true,
+    "two_greyscale_pdf_page_PNGs_viewed": true,
+    "observed_final_layout_defects": [],
+    "fonts": "Existing exact Satoshi 500 and Instrument Sans loaded; no fallback",
+    "colour": "Charcoal headings/text; two labelled yellow backgrounds per three-page variation, no yellow type",
+    "logo": "Original unmodified source, proportions retained",
+    "comparison": "Matched exact S247 website identity/type/colour source; reused previous desktop/phone website analysis rather than claiming a new live audit"
+  },
+  "initial_issues_and_corrections": [
+    "Bundled Playwright headless-browser executable absent; used existing Google Chrome with an isolated temporary profile, no install",
+    "Initial page 3 overflow detected before PDF creation; removed duplicate notes and shortened heading without shrinking reading text; final six pages fit"
+  ],
+  "format_limitations": [
+    "Image-only PDF for visual review, not selectable/tagged/screen-reader-ready",
+    "HTML source has headings/table/link structure, not a tested accessible production PDF",
+    "No real master-form connection or actual client records",
+    "No full dynamic pagination or multi-page-table proof",
+    "No intended-reader trial, physical print, native screen-reader, live permission enforcement or release certification"
+  ],
+  "not_demonstrated": [
+    "Chart from business measurements",
+    "Actual product screenshot",
+    "Full wider template family"
+  ],
+  "original_sources_unchanged": true,
+  "no_dependency_or_settings_change": true
+}
