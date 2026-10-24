@@ -1,0 +1,138 @@
+{
+  "task": "CE-S252-EDITORIAL-SPEC-20261025-c6d9",
+  "date_nz": "2026-10-25",
+  "verified_at_utc": "2026-10-24T20:56:36.482812+00:00",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "branch": "codex/editorial-specification-20261025-c6d9",
+  "base": "1f82b1ec0ac64c6f3f34fdbb7c82d4991f028917",
+  "content_commit": "f28b55bebf1cb6756753adbbbba97b52e4efd718",
+  "remote_tip_match": true,
+  "fresh_network_clone": true,
+  "restored_paths": 17,
+  "files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md",
+      "sha256": "8d66216c91027a5794ba2ea0695e3a2205c7cc923ba7558cd408e288301c8c7a",
+      "git_blob": "56d6bbaaa647851aea250798fe2ba03654761708",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md",
+      "sha256": "905ce98d01d9a4b70f88d66ae49802799216a4e39b7157b0b9c73a41f8e5d0ea",
+      "git_blob": "2f1b75c6b9c85ef4d2cd52d75526a384d901f19e",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/TEMPLATE_SPEC_v0.1_Review.md",
+      "sha256": "b3b49bec7204c752b69be382682cc0c86ad01f758baedcbd8a4bd80c1a4f5a57",
+      "git_blob": "2a3eb530f65cdf2fe4a6b79deb132fd18698321b",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/NEWSLETTER_BUILD_SCOPE_v0.1_Review.md",
+      "sha256": "7094f4f33e8626c98e247d420bf8068cd9ae677d72ceb2214e7573dbee94c574",
+      "git_blob": "1653db5973fada6b08100199b9efffa99ab4ee80",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/BACKGROUND.md",
+      "sha256": "f90d87b91a999408957e4475dd56ddb9d56faa9477384bfb01f4a64199fdbe00",
+      "git_blob": "48a47147f90cf2cc602f6e4eb692820d1c793cbe",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/SOURCE_CHECK.json",
+      "sha256": "594ccaef129baa518b4a19db3e28095312d6edfac89b5f6d8862963680833bac",
+      "git_blob": "7a4e5f7474c36c2ba0c7028bda01a6343396464b",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/CHECKS.json",
+      "sha256": "9eb3682cb6859f50b8080f2468d3f9c2a1a685534f194f0e2ac3db2793f67ab3",
+      "git_blob": "bb37db534e26057450b4e81a404d8d7877b2c888",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/PREFLIGHT.json",
+      "sha256": "06b433361431b2c80c78a0834982ab1560230f3104387ddfbc51e929216c9207",
+      "git_blob": "f447a931e6de0b736c4cbede3d9a0b95ccc5a9f3",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/INCLUSION.json",
+      "sha256": "dc837e7e022640199ed1191fb23a10670104329a980e4b62c2255a67c1c72aaa",
+      "git_blob": "229590957731a83fa7d4a79acd526955bed8d0ea",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-252-c6d9_EDITORIAL_SPEC.md",
+      "sha256": "93fc1c3656c29f081119537813a9112d022237c2e1ef2506dfcfb4ec3e15265a",
+      "git_blob": "ccfdf4f2ac5c4143adabc5c4f94021ace8e15b3f",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-252-c6d9_EDITORIAL_SPEC_REVIEW.md",
+      "sha256": "c92561249456a37d5422392a8a8c922292aec3c05dd0713b060e12a52dc3d812",
+      "git_blob": "3b616c3bce0b35434f866d5f89b325b3f6d2e283",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "2588491c520eca69a8e36f52699bd08d386979552650ed04a37fff73f8347027",
+      "git_blob": "fbce99035c8800dd5f697dcf5c6783be16cb58be",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "7b8ee69cac21a3de65ee1e0845df3dd063c059a81368a990c03d2374b6973bbf",
+      "git_blob": "d1860bfe994fd84dc4d7d12f910968a7e34d4280",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "8a9fdf8f17c76a839d6cdf9c49667de8b0e27aa3c861bdc536ab008799c12a74",
+      "git_blob": "ae125b66ed9daf30f8ab99aeef30b376332d2a37",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "ab08c3f5cfd62594152671d7295a642893a9204961fc55a696c1ae4b4ca9fd05",
+      "git_blob": "d04aecba7f84ce908d273c67c0a7665a5706ddea",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "f14acbf8a3de34b7ae6b7ddc3107e805d386c305e6953b69ee37a9c1ac427a9f",
+      "git_blob": "384653a4b561fb5f17aa57b581a5f1783e39da3e",
+      "byte_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "f2d21eec351de9fc7c104a2eab74c8648b90d7522950460e2588116dd982c6aa",
+      "git_blob": "07d424fa23cd06350a051c5d214e9d2482cca253",
+      "byte_match": true,
+      "utf8_readback": true
+    }
+  ],
+  "shared_scope": "Bounded new additions on S251 verified remote baseline; mixed authoritative histories retained locally, not claimed remotely saved",
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/130",
+  "pr_state": "draft, unmerged",
+  "scope": "Original neutral editorial specifications, checks/research/handovers and bounded shared additions; no visual binary or excluded-file recovery",
+  "final_record_sequence": "One final receipt/proof commit follows; final commit reported separately, no third recursive receipt"
+}
