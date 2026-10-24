@@ -1,5 +1,27 @@
 # Next session
 
+## Current document colour feedback and sample choice
+
+Updated 24 October 2026, Pacific/Auckland. Manifest v3.67 REVIEW; context v2.64. CE-S248-COORDINATION-20261024-d62b coordination COMPLETE. Brad's partial answer rules out yellow text and headings and asks about attention blocks. Confirmed constraint recorded; no complete direction/inventory or sample approval inferred. CE-BRANDPDF-248 v0.3 and CE-PDFCHECK-248 v0.2 Review preserve the earlier versions.
+
+One next task: Brad reviews `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/COORDINATED_REVIEW_v0.3_Review.md` and confirms/corrects charcoal text/headings, mostly white pages and occasional labelled yellow panels for the one neutral sample, keeping the proposed readers/page parts. Recommendation: small purposeful yellow panels for an action, reminder or decision. Benefit: recognisable emphasis with readable dark text; trade-off: quieter pages and selective use. Direction/inventory choice still required before specimens under D-BRANDSTART-203-a7c4. Exact guide, live integration, full template production, existing website/documents and client release remain separately held. S246 acceptance independently pending.
+
+Fresh flat-colour screen calculation: charcoal #1c1b1f on yellow #ffd64e 12.22:1; yellow on white 1.40:1. This is not a PDF, print or accessibility certification. Proposed panels retain words/labels and greyscale checks. All 20 named sources remain unchanged; PDF/sample cases NOT RUN; font/asset-use gate still open. Current authority and feedback in `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/COLOUR_FEEDBACK_RECORD.md`; revised detailed checking plan PDF_ACCEPTANCE_CONTRACT_v0.2_Review.md. No new operating guide page.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-248-d62b_YELLOW_FEEDBACK.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-24-248-d62b_YELLOW_PANEL_CHOICE.md`. Original content commit 3512706a4790c0aa06cfed84f2114eb458e65cb5 restored all 15 explicit paths exactly from GitHub. Final feedback/receipt-record commit includes versioned revisions and fresh handovers, ending the two-commit sequence. Private draft PR 126 targets the S247 save branch; no merge/publication. Actual save proof: `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Raw evidence, full mixed root histories and all original website/font/artwork/form/runtime/private/client/uncertain/unrelated material stay local. Scoped saving is not complete backup.
+
+Copy: Clarity Engine yellow panel sample choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the restrained yellow treatment and exact sample authority before testing the brand and answer rules together.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current brand and form-to-PDF coordination
 
 Updated 24 October 2026, Pacific/Auckland. Manifest v3.66 REVIEW; context v2.63. CE-S248-COORDINATION-20261024-d62b preparation COMPLETE; CE-BRANDPDF-248 v0.2 and CE-PDFCHECK-248 v0.1 Review. One coordinated reader brief and detailed design/answer/output checking plan now extend S247. No sample, PDF or live integration produced; reliability cases remain proposed, NOT RUN.

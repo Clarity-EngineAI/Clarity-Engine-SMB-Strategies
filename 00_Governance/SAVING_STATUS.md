@@ -1,3 +1,11 @@
+# Clarity Engine yellow feedback and final save record | 24 October 2026
+
+CE-S248-COORDINATION-20261024-d62b. First content commit 3512706a4790c0aa06cfed84f2114eb458e65cb5 verified by fresh network restore of 15 explicit paths. Brad then supplied partial colour feedback; final record commit includes original feedback, separately versioned brief/checking plan, colour calculation, new handovers and bounded current shared additions with the receipt/proof. No sample authority inferred. Private draft PR 126 targets the verified S247 saving branch to keep the diff scoped. Sequence ends after this second commit; final exact proof stays in local evidence/chat, no third receipt.
+
+Receipt: `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/SAVE_RECEIPT.md`; verification REMOTE_VERIFICATION.json. Dated local-only remainder unchanged: raw evidence/helpers/restores/final proof; full mixed authoritative histories; all original website/font/artwork/licensed binaries/form/runtime/saved answers/private recovery/client/private/uncertain/unrelated work. Scoped saving is not full backup.
+
+## Preserved earlier saving records
+
 # Clarity Engine brand and PDF coordination saving | 24 October 2026
 
 CE-S248-COORDINATION-20261024-d62b. D-SAVE-130-3f82. Sole owned-lock saver/shared writer; isolated codex/brand-pdf-coordination-20261024-d62b from exact verified S247 final 2277a0f90260f5f68474576cd6064a1143fcbd15. Explicit original neutral review/checking plan/source/preflight/checks/handovers plus bounded shared additions. Actual proof `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Content and one receipt-record commit, private draft review, no merge. No success presumed before exact verification.
