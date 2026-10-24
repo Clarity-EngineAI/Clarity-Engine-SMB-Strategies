@@ -65,3 +65,23 @@ Updated 25 October 2026. Brad has approved the extra local-file access. The assi
 This is a manual action needed because the tool cannot open the settings page. Your permission is already recorded and should not be requested again. Keep the Drive folder Restricted and preserve the local originals.
 
 [Back to main menu](../../USER_GUIDE.md)
+
+
+## Find the completed Drive copy and check recovery
+
+Updated 25 October 2026. The eleven-file copy is uploaded. [Open Approved_Library in Drive](https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw) or [open the newsletter, guide and workbook design](https://drive.google.com/drive/u/1/folders/1yp1K6ww7IsKt7_Xg3xGExKvNiG7hWwRw). The original destination and new design folder are Restricted, with only Brad's Clarity Engine account listed. The cloud PDF opens with five pages. The local originals remain unchanged.
+
+The copy contains the accepted PDF, five page previews and five index/reference files. It does not include draft templates, client/private data, original fonts or the complete project.
+
+To finish the recovery check:
+
+1. Open the cloud Approved_Library folder.
+2. Choose the folder menu, then Download.
+3. Wait for Edge to finish saving the ZIP.
+4. Tell the assistant the ZIP filename and where it was saved.
+
+**Expected result:** The assistant reads the downloaded ZIP in a separate folder and compares all eleven paths, sizes and file fingerprints with the originals. It also opens the PDF/images and reads the notes. The automated download attempts did not return a local file, so that comparison has not passed yet. No more upload/file-access approval is needed. Keep the local originals and private sharing.
+
+[Current copy result](../../00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-f2c7-drive-copy/REVIEW.md)
+
+[Back to main menu](../../USER_GUIDE.md)

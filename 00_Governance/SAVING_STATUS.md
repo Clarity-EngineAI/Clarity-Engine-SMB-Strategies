@@ -1,3 +1,13 @@
+# Approved-library off-device copy complete; recovery test pending | 25 October 2026
+
+CE-S255-DRIVE-COPY-20261025-f2c7. Actual cloud Approved_Library `https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw` and design `https://drive.google.com/drive/u/1/folders/1yp1K6ww7IsKt7_Xg3xGExKvNiG7hWwRw`. Eleven uploads complete observed, all expected rows present, parent/design Restricted sole-owner, cloud PDF opens five pages. Local eleven hashes unchanged. D-DRIVE-253-d8f4/D-FILEACCESS-254-e9a1 and manual-setting Done confirmed. No further copy/access permission needed.
+
+Recovery comparison remains pending: supported ZIP/PDF downloads returned no local file, one fresh-context security check failed, no workaround used. No recovered-byte/SHA-256/whole-project backup claim. Next normal manual ZIP download/path then assistant exact comparison. S252 specification review stays separate. Local originals and checked archive retained.
+
+D-SAVE-130-3f82 isolated codex/approved-library-drive-copy-20261025-f2c7 from exact S254 9e9eb55a6f3cbf5191adb82bddbf952275363e01, original neutral confirmation/result/inventory/review/handovers/current parent status and bounded shared/guide additions only. Actual receipt/proof `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-f2c7-drive-copy/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. All binary/raw/UI/rights-held/private/client/runtime/full-mixed/unrelated material remains excluded from GitHub; exact approved visuals are now in the separately authorised Drive copy.
+
+## Preserved earlier saving records
+
 # Drive access approved; manual browser setting pending | 25 October 2026
 
 CE-S254-DRIVE-RETRY-20261025-e9a1. User approved exact extension local-file access D-FILEACCESS-254-e9a1, superseding S253 unanswered gate. Browser URL policy rejected edge://extensions and forbids alternate automated route. No setting change, upload or recovery. Local eleven source hashes unchanged. Brad manual setting action/Done confirmation pending, not another permission choice. Exact Drive-copy scope/private destination already authorised.

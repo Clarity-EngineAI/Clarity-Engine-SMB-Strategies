@@ -462,3 +462,12 @@ Manifest v3.73 Review; context v2.70. D-FILEACCESS-254-e9a1 confirms exact user 
 Snippet: Approved library Drive backup: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Finish approved copy/recovery after manual setting without policy workaround or repeated approval.
+
+
+## CE-S255-DRIVE-COPY-20261025-f2c7 | 25 October 2026 | Approved library privately copied to Drive
+
+Manifest v3.74 Review; context v2.71. Eleven files uploaded/present, parent/design Restricted/sole owner, cloud PDF opens five pages. Manual setting reported done, supported uploads succeeded; no repeat approval. Download/byte recovery comparison remains pending, supported automated downloads returned no file. Next Brad reports normal Drive ZIP download path; assistant compares. S252 exact review preserved afterward. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-255-f2c7_DRIVE_COPY_COMPLETE.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-255-f2c7_DRIVE_RECOVERY_CHECK.md`.
+
+Snippet: Approved library Drive recovery check: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Complete exact downloaded-byte comparison and retain specification gate.

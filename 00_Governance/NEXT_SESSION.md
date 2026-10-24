@@ -1,5 +1,31 @@
 # Next session
 
+## Current approved library copied privately to Drive; recovery comparison pending
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.74 REVIEW; context v2.71. CE-S255-DRIVE-COPY-20261025-f2c7: eleven-file Drive COPY COMPLETE, cloud presence/privacy/PDF opening verified; independent download/byte comparison PENDING. D-DRIVE-253-d8f4 and D-FILEACCESS-254-e9a1 persist. Brad now confirms “Done, the setting is enabled”; regular-file uploads succeeded. Do not ask for upload, destination or file-access approval again. No automated internal-settings route was retried.
+
+Cloud Approved_Library `https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw`, containing root README.md and Editorial_Design_v1.0 `https://drive.google.com/drive/u/1/folders/1yp1K6ww7IsKt7_Xg3xGExKvNiG7hWwRw`. Exactly one unchanged five-page PDF, five unchanged PNG previews, five index/reference files copied, eleven uploads complete observed. Whole-directory setFiles caused no transfer or cloud item; one new root and one version folder were created through normal Drive controls, then one root file and ten child files uploaded individually. No duplicate folder/copy or new recipients. Supplied parent and new design folder both Restricted/sole Brad account verified; PDF viewer says Private only to me and shows five pages. All eleven local hashes still match S253 upload manifest, 3,839,436 bytes. This proves a scoped off-device copy, not exact restored bytes or whole-workspace recovery.
+
+Recovery attempts did not return a downloaded file: folder ZIP link generated, event timeout; iframe locator no match; fresh about-blank observer rejected because browser security could not establish download source context. No bypass. After documented reconnection in an established Drive context, archive navigation aborted and individual PDF Download event timed out; targeted Downloads search found no matching file. No curl/hidden API/cookie extraction or alternate security workaround. Exact cloud SHA-256/byte comparison NOT RUN. One next action: Brad downloads Approved_Library through normal Drive Folder > Download and reports ZIP filename/location; assistant then restores separately and compares all eleven paths/bytes/SHA-256, opens PDF/images and reads notes. A manual-download question is pending; silence is not a skip or success.
+
+Current sources `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-f2c7-drive-copy/RESULT.json`, CLOUD_INVENTORY.json, USER_CONFIRMATION.md and REVIEW.md; parent UPLOAD_MANIFEST.json and updated BACKUP_RESULT.json. The source-status record the frozen library references now points to S255, prior before-copy retained. Accepted eleven-file library has no post-upload edits. Screenshots of 11 uploads/list, restricted design folder and opened five-page PDF are local-evidence. Cloud copy does not contain drafts, client/private data, runtime, original font software/raw assets or complete project sources. Original code/text remains in prior private GitHub saves.
+
+S252 exact specification preparation COMPLETE and review remains pending at `09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md`, with its v0.1 guide/content structures/newsletter-only conditional build scope. Return there after recovery is resolved or Brad explicitly defers it. Accepted newsletter/guide/workbook visual direction settled D-EDITORIAL-251-b7e2; form is checked content/personalisation only, never questionnaire baseline. Image PDFs are references, not production masters. Exact specification/build/font-use/live form/website/client/publication gates and S246 result acceptance remain separate.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-255-f2c7_DRIVE_COPY_COMPLETE.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-255-f2c7_DRIVE_RECOVERY_CHECK.md`. Routine saving D-SAVE-130-3f82: owned lock/isolated codex/approved-library-drive-copy-20261025-f2c7 from exact S254 9e9eb55a6f3cbf5191adb82bddbf952275363e01; original confirmation/result/inventory/review/handovers, updated neutral parent status and bounded shared/guide additions only. Actual proof `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-f2c7-drive-copy/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. All PDF/PNG/ZIP/UI/raw evidence/original font/artwork/client/private/runtime/mixed/uncertain/unrelated material remain outside GitHub. Drive-specific visual copy authority is not GitHub binary clearance. No merge, agents/skills/schedule/publication or operational change.
+
+Copy: Approved library Drive recovery check: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Compare the manually downloaded library with its exact source inventory, then preserve the separate specification review gate.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current Drive backup access approved; manual setting step needed
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.73 REVIEW; context v2.70. CE-S254-DRIVE-RETRY-20261025-e9a1: explicit file-access approval RECORDED; automated settings action REJECTED by browser policy; upload/recovery NOT DONE. Brad answered “Yes, enable it and finish the backup”, decision D-FILEACCESS-254-e9a1. This resolves S253's pending permission question. Do not ask for that approval again or claim permission is missing.
