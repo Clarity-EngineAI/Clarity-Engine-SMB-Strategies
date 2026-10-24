@@ -388,3 +388,21 @@ Prompt: `00_Governance/Sessions/Prompts/2026-10-24-247-c41e_BRAND_KIT_DIRECTION.
 Snippet: Clarity Engine brand kit direction: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: reconcile brand and form-to-PDF requirements while preserving source permissions and approvals.
+
+
+## CE-S248-COORDINATION-20261024-d62b | 24 October 2026 | Brand and form-to-PDF coordination
+
+Preparation COMPLETE; CE-BRANDPDF-248 v0.2 / CE-PDFCHECK-248 v0.1 Review. Manifest v3.66; context v2.63. Prompt `00_Governance/Sessions/Prompts/2026-10-24-248-d62b_BRAND_PDF_SAMPLE_CHOICE.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-248-d62b_BRAND_PDF_COORDINATION.md`. Next: Brad reviews the joined readers/direction/element list before specimens. Live integration and client release held; S246 acceptance separately pending.
+
+Snippet: Clarity Engine brand and PDF sample choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Resolve the exact sample choice and font/output constraints while preserving answer and permission boundaries.
+
+
+## CE-S248-COORDINATION-20261024-d62b | 24 October 2026 | Yellow feedback continuation
+
+Manifest v3.67 Review; context v2.64. CE-BRANDPDF-248 v0.3 / CE-PDFCHECK-248 v0.2 Review. Brad rules out yellow text/headings; attention panels are proposed, full sample choice pending. Prompt `00_Governance/Sessions/Prompts/2026-10-24-248-d62b_YELLOW_PANEL_CHOICE.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-248-d62b_YELLOW_FEEDBACK.md`. Original S248 handovers preserved.
+
+Snippet: Clarity Engine yellow panel sample choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Resolve the restrained yellow treatment and exact sample authority before testing the brand and answer rules together.
