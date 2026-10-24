@@ -444,3 +444,12 @@ Full prompt: [Editorial rules and first newsletter](Sessions/Prompts/2026-10-25-
 Snippet: Clarity Engine editorial rules and first newsletter: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Assess exact specification feedback and font/output conditions before any bounded newsletter build.
+
+
+## CE-S253-DRIVE-BACKUP-20261025-d8f4 | 25 October 2026 | Private Drive backup access choice
+
+Manifest v3.72 Review; context v2.69. Exact eleven-file collection/Drive destination authorised D-DRIVE-253-d8f4. Folder changed to Restricted/sole named owner, local inventory/ZIP ready; no upload or recovery yet. Next Brad answers added browser-file-access question; no permission inferred. S252 exact-specification review remains separately pending. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-253-d8f4_DRIVE_BACKUP_ACCESS.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-253-d8f4_DRIVE_BACKUP_CONTINUE.md`.
+
+Snippet: Approved library Drive backup: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Complete approved copy/recovery after access choice while preserving S252 review.

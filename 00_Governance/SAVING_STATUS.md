@@ -1,3 +1,11 @@
+# Clarity Engine approved-library Drive copy pending | 25 October 2026
+
+CE-S253-DRIVE-BACKUP-20261025-d8f4. D-DRIVE-253-d8f4 authorises eleven-file accepted library backup to `https://drive.google.com/drive/folders/1NHlkPn4HvqxLJ5UwPcNRv4YJp8aTQaTc`. Destination Restricted confirmed; no files uploaded. Browser local-file-access permission answer pending, no setting changed. Local ZIP/manifest checked; not off-device recovery. Existing S252 specification preparation/save complete, review independently pending.
+
+D-SAVE-130-3f82: owned lock/isolated codex/approved-library-drive-backup-20261025-d8f4 from S252 bf118974c3598b4c66d729d410f2db70ec92189a, neutral authority/status/library metadata/guide/handovers plus bounded shared additions only. Actual receipt/proof `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No GitHub binary-rights scope expansion; all PDF/PNG/ZIP/UI/raw/original font/artwork/client/private/runtime/mixed/uncertain/unrelated material excluded. Drive upload/copy authorisation is specific to this accepted collection, not a broad recovery migration or complete backup.
+
+## Preserved earlier saving records
+
 # Clarity Engine editorial specification saving | 25 October 2026
 
 CE-S252-EDITORIAL-SPEC-20261025-c6d9. Preparation COMPLETE; exact rules/scope Review. D-SAVE-130-3f82 covers reviewed neutral specification/research/checks/handovers and bounded shared additions on exact S251 final. Sole owned lock and isolated codex/editorial-specification-20261025-c6d9. Content plus one final receipt/proof commit, private draft PR, no merge. Actual verification: `09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json; no remote outcome presumed here.

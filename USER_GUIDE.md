@@ -1,3 +1,5 @@
+Approved-library cloud copy: [see the Google Drive destination and pending upload step](11_Training_and_Adoption/User_Guide/resume-project-work.md#back-up-the-approved-library-to-google-drive). Folder privacy is checked; upload/recovery is not yet complete.
+
 Approved editorial design: [find the clean newsletter, guide and workbook references](11_Training_and_Adoption/User_Guide/resume-project-work.md#find-the-approved-design-copies). The visual direction is accepted; reusable masters are next.
 
 # Clarity Engine user guide
