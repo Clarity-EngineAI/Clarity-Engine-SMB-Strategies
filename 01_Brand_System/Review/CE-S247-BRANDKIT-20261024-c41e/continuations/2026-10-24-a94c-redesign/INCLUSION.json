@@ -1,0 +1,52 @@
+{
+  "task": "CE-S250-REDESIGN-20261024-a94c",
+  "authority": "D-SAVE-130-3f82",
+  "base": "32c05ebf6241870ce98b4cd80b6a6ab9ed10e2b8",
+  "branch": "codex/editorial-template-redesign-20261024-a94c",
+  "paths": [
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/APPROVAL_RECORD.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/EDITORIAL_CORRECTION.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/SOURCE_CHECK.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/PREFLIGHT.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/INCLUSION.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/build_sample.mjs",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/sample.css",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/flowchart_fragment.html",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/check-flow.html",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/neutral-harbour.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/neutral-kowhai.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/mockup-harbour.html",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/mockup-kowhai.html",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/render_sample.mjs",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/render_visual_pdf.py",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/check_sample.mjs",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/REVIEW.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/BACKGROUND.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/ELEMENT_COVERAGE.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/CHECKS.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/EDITORIAL_CHECKS.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/RENDER_CHECK.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/PDF_CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-24-250-a94c_EDITORIAL_REDESIGN.md",
+    "00_Governance/Sessions/Prompts/2026-10-24-250-a94c_EDITORIAL_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "review": "Original neutral text/code/fixtures/checks/authority/handovers reviewed, synthetic names only; no copied guide instructions or actual client content. Existing original asset/font references only, binaries excluded. Shared edits replay only bounded current additions on remote baseline.",
+  "exclusions": [
+    "All PDFs/PNGs",
+    "Original website/logo/image/fonts/licensed binaries",
+    "Withdrawn S250 parent v0.2 candidate",
+    "Raw local-evidence and snapshots/restores",
+    "Full mixed local shared histories",
+    "Form/runtime/private recovery/client/confidential/uncertain/unrelated work"
+  ],
+  "final_record_paths": [
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/SAVE_RECEIPT.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/REMOTE_VERIFICATION.json"
+  ]
+}

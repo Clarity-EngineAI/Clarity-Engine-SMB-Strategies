@@ -1,0 +1,81 @@
+{
+  "scope": "Neutral editorial sample only, no live form integration",
+  "checks": [
+    {
+      "case": "A personalisation has no B name",
+      "result": "PASS"
+    },
+    {
+      "case": "B personalisation has no A name",
+      "result": "PASS"
+    },
+    {
+      "case": "Required name unanswered holds preparation",
+      "result": "PASS"
+    },
+    {
+      "case": "Required name unknown holds preparation",
+      "result": "PASS"
+    },
+    {
+      "case": "Required name declined holds preparation",
+      "result": "PASS"
+    },
+    {
+      "case": "Required name deferred holds preparation",
+      "result": "PASS"
+    },
+    {
+      "case": "Required name conflict holds preparation",
+      "result": "PASS"
+    },
+    {
+      "case": "Blank required name holds",
+      "result": "PASS"
+    },
+    {
+      "case": "Sample permission holds",
+      "result": "PASS"
+    },
+    {
+      "case": "Literal personalisation is escaped without recursive expansion",
+      "result": "PASS"
+    },
+    {
+      "case": "Business discovery details are not required to construct editorial layouts",
+      "result": "PASS"
+    },
+    {
+      "case": "Unneeded form fields do not enter the content",
+      "result": "PASS"
+    },
+    {
+      "case": "Newsletter, two guide pages and two workbook pages are present",
+      "result": "PASS"
+    },
+    {
+      "case": "Writing space belongs only to the workbook exercise",
+      "result": "PASS"
+    },
+    {
+      "case": "Internal references resolve and flow labels fit the diamond",
+      "result": "PASS"
+    }
+  ],
+  "detail": {
+    "types": {
+      "newsletter": 1,
+      "reference": 2,
+      "workbook": 2
+    },
+    "answerSpaceOutsideWorkbook": false,
+    "discoveryCopyPresent": false,
+    "linksResolve": true,
+    "diamondLines": [
+      0.6667355629705614,
+      0.7323460340499878
+    ],
+    "bodyFont": "20px",
+    "bodyLine": "31px"
+  }
+}

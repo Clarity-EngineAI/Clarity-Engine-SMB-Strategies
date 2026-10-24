@@ -415,3 +415,12 @@ Manifest v3.68 Review; context v2.65. CE-DOCMOCKUP-249 v0.1 Review, sample/check
 Snippet: Clarity Engine document style review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Assess exact sample feedback and remaining brand/output requirements before master-guide adoption or live integration.
+
+
+## CE-S250-REDESIGN-20261024-a94c | 24 October 2026 | Editorial template redesign
+
+Manifest v3.69 Review; context v2.66. CE-EDITORIAL-250 v0.3 Review, sample/checks complete, result acceptance pending. Purpose correction: newsletter/guide/workbook layouts, form as checked personalisation only. Parent v0.2 withdrawn/local. One next task Brad reviews corrected reading-purpose fit/readability/range; no production adoption. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-24-250-a94c_EDITORIAL_REDESIGN.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-24-250-a94c_EDITORIAL_REVIEW.md`.
+
+Snippet: Clarity Engine editorial template review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Assess editorial layouts before exact guide adoption or live integration.
