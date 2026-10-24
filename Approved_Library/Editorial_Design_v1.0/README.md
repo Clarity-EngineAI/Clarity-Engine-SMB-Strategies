@@ -16,6 +16,6 @@ The PDF is an image-based reference. It is not the editable template or the acce
 
 [Accepted design direction](DESIGN_DIRECTION.md). [What happens next](../../00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/REUSABILITY_PLAN.md). [Approval evidence](../../00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/APPROVAL_RECORD.md).
 
-The PDF and previews are exact local copies of the accepted pages. They are stored on the same Mac as the originals. Their separate off-device backup remains to be arranged. Source links and fingerprints are in SOURCE_REFERENCES.json and FILE_MANIFEST.json for the assistant to check.
+The PDF and previews are exact copies of the accepted pages. Brad provided a private Google Drive backup destination on 25 October 2026. Current copy and recovery verification belongs in the project backup receipt; this versioned design reference remains unchanged. Source links and fingerprints are in SOURCE_REFERENCES.json and FILE_MANIFEST.json for the assistant to check.
 
 [Back to approved library](../README.md)

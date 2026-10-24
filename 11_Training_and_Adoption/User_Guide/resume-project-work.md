@@ -28,3 +28,24 @@ For Brad's work in this project. Updated 15 October 2026.
 **Recovery limit:** The PDF and previews are local copies on this Mac. Source and handover files have a separate private GitHub save; the visual files still need an off-device copy and a restore check. This library is not a complete project backup.
 
 [Back to main menu](../../USER_GUIDE.md)
+
+
+## Back up the approved library to Google Drive
+
+The chosen destination is [Clarity_Engine_SMB_Setup](https://drive.google.com/drive/folders/1NHlkPn4HvqxLJ5UwPcNRv4YJp8aTQaTc). On 25 October 2026 it was changed to **Restricted**, with Brad's Clarity Engine account as the only named owner. Keep it private.
+
+**Current result:** The eleven-file folder is ready, but upload and recovery checks are not done. The assistant's upload helper needs explicit permission for the browser extension's local-file access. Your answer to that question is still needed.
+
+If you choose to upload yourself:
+
+1. Open the destination in Google Drive.
+2. Choose New > Folder upload.
+3. Select Approved_Library inside the Clarity Engine project folder.
+4. Wait until Drive says the upload is complete.
+5. Tell the assistant so it can check the actual contents, download them into a separate folder and compare all eleven files with the originals.
+
+**Expected result:** One Approved_Library folder in the private destination, containing the accepted PDF, five previews and five index/reference files. Upload success alone does not prove recovery. Do not delete the local originals or make the Drive link public.
+
+[Current backup record](../../00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/REVIEW.md)
+
+[Back to main menu](../../USER_GUIDE.md)

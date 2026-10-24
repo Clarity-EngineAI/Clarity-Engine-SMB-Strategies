@@ -1,0 +1,163 @@
+{
+  "task": "CE-S253-DRIVE-BACKUP-20261025-d8f4",
+  "verified_utc": "2026-10-24T21:42:21.970642+00:00",
+  "date_nz": "2026-10-25",
+  "content_commit": "0357f7d539df9bb477dc22f885dcb72b97194266",
+  "branch": "codex/approved-library-drive-backup-20261025-d8f4",
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/131",
+  "fresh_network_clone": true,
+  "restored_paths": [
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/APPROVAL_RECORD.md",
+      "sha256": "b389e4d40abc7663e1baae632eab3e8a5369d9ae0bca984534842a0446c2a980",
+      "git_blob": "b94aea875cc699a820bec2dc6e53b0cb3787596f",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/BACKUP_RESULT.json",
+      "sha256": "fe74eb5ee1ce4fcd4026dc169f30e3e125d19fe2b4d0110d20a3322ac100d226",
+      "git_blob": "604d66188d763b8a27e261f1bdbfed4460faaef4",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/UPLOAD_MANIFEST.json",
+      "sha256": "e975f2532ad9fade9167434f757fd47c77953a506800012ff65ff4097c52ddfb",
+      "git_blob": "d21c329a0b166ec664c1906c42d1afef256d73e5",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/LOCAL_ARCHIVE_CHECK.json",
+      "sha256": "8677e4eb986fb9291da6620c88c7b708cf8569d45c61ffbf28d579f490b517d3",
+      "git_blob": "0f01dc06f181a697581752a1a6d603cd4a81181c",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/REVIEW.md",
+      "sha256": "fc8bb0e5195282a0d6493d7177ede0a7d7054f9997aed88db4861c253ac05061",
+      "git_blob": "d3632da88362a7c73fe74712bf0d81173a6ee6ac",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/PREFLIGHT.json",
+      "sha256": "17d1b9a5ef3defaa3c5e189922b6fa0da82007cdfab405ae9fe38cdf60a64a30",
+      "git_blob": "de27a69954588f1a22fa15e98c82d8a09cc23a9f",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/INCLUSION.json",
+      "sha256": "322908946fb088d8f33368901c38809cd9aba0e9b6af0983f4382d67d4687436",
+      "git_blob": "cad5f9733a2790b1a6c92670b05172218dc4edf0",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "Approved_Library/README.md",
+      "sha256": "c771ae9b1125648fe8236910c6f40253038bcdef13af4a48d6e34d2e82f0f849",
+      "git_blob": "a442c70e96586bd6d480a92016ee4685c6ad36ba",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "Approved_Library/Editorial_Design_v1.0/README.md",
+      "sha256": "c56463dc3b4b7606420a52d1e633b549d383271a220cd28f98c3d933c0d185b2",
+      "git_blob": "d49e158917c8e296bb590acda9300189d254d687",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "Approved_Library/Editorial_Design_v1.0/SOURCE_REFERENCES.json",
+      "sha256": "d00d76c931675e254bd0550cb0a74a81563baebf281e16700858d818639b3b8f",
+      "git_blob": "e06ecbabfe76ba1619a40c1541b4474ff24a7614",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "Approved_Library/Editorial_Design_v1.0/FILE_MANIFEST.json",
+      "sha256": "3e4a749e893b5ac97d2f4cb939726ae7b63f9d402d8f1a916a3d70ea8dc7dad0",
+      "git_blob": "7f5ab49acc547b128838a9b210da85ef3cfb90dc",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-253-d8f4_DRIVE_BACKUP_ACCESS.md",
+      "sha256": "3f58d99384f1048131372aad0ec4fe0c0c99d12283ad2cc496d78b49816a3714",
+      "git_blob": "64f4c2d7a6d6141211e635a219389adf2c8e38d3",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-253-d8f4_DRIVE_BACKUP_CONTINUE.md",
+      "sha256": "da964fefdff0e845c713d56d4abba3b56ff6a28090cd7db05cb2c2b717d5c0c4",
+      "git_blob": "93fc3143cbed9f86da53f8d8d2d9916935f8fbea",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "6fd0779aa4111b31c5e7c0538cb28f9ead06d3f09dc41dde62e5e16e74b84f3e",
+      "git_blob": "76972927e7a3007184b61d153dc0484379445fdc",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "b6cc32e30338089d7fd365809eac16dd9ef5e2f1adbbdf6c23498067a3fbd932",
+      "git_blob": "8ccfe14d7f4d60a1f480b1157bba4c379154829f",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "c9c993051b50a3863f62cab5fb497afb23c694d8ee94f5d5b3542bdc80e70616",
+      "git_blob": "90e4a95908c59a130da2d074ec9aaf86b9e55889",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "2d3c96266dbbf81a0ca3550b399d231320ab0ca6dc5ff7de2d821ef8019d51da",
+      "git_blob": "6d417d7db6bd44776f7167a40f4f682adc57b445",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "af3df268e1af61a4d74a675b26d5ce0a9a685a39c8b1a02cba3bd87468c22326",
+      "git_blob": "01a5d641b23e5b986a88eddb2ed6a4012657c90d",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "f8b45500542d94748524180cbe48f53f24dcbfcf29cda4d825d709ae28d98182",
+      "git_blob": "9e9e0250ede3fe3ac835ff464819cd51cc2f561f",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/resume-project-work.md",
+      "sha256": "d5c90d17e48743fbfa6c5a82ba06a84774ef441abb023bf7a9ab22eefbbc0975",
+      "git_blob": "48f95f414b76b82f7152983daf9ebff0e7676f98",
+      "byte_match": true,
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "ab469922b02e1277feaa171f94ef33242102cf634aca2607090857a4d258a63d",
+      "git_blob": "c56b802c5a0d178bb555ffeeffee68a00d4d30a0",
+      "byte_match": true,
+      "readback": true
+    }
+  ],
+  "scope": "Twenty-one named original backup-status/manifests/library-metadata/guide/handovers only. Not a Google Drive upload/restore and no binary recovery.",
+  "drive_upload_state": "NOT_UPLOADED",
+  "drive_recovery_state": "NOT_RUN",
+  "next_gate": "Brad answers explicit browser local-file-access question; no permission change inferred",
+  "final_record_sequence": "One receipt/proof commit closes this two-commit sequence; exact final tip reported separately."
+}

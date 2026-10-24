@@ -1,0 +1,43 @@
+{
+  "task": "CE-S253-DRIVE-BACKUP-20261025-d8f4",
+  "authority": [
+    "D-SAVE-130-3f82",
+    "D-DRIVE-253-d8f4"
+  ],
+  "base": "bf118974c3598b4c66d729d410f2db70ec92189a",
+  "branch": "codex/approved-library-drive-backup-20261025-d8f4",
+  "paths": [
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/APPROVAL_RECORD.md",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/BACKUP_RESULT.json",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/UPLOAD_MANIFEST.json",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/LOCAL_ARCHIVE_CHECK.json",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/REVIEW.md",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/INCLUSION.json",
+    "Approved_Library/README.md",
+    "Approved_Library/Editorial_Design_v1.0/README.md",
+    "Approved_Library/Editorial_Design_v1.0/SOURCE_REFERENCES.json",
+    "Approved_Library/Editorial_Design_v1.0/FILE_MANIFEST.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-253-d8f4_DRIVE_BACKUP_ACCESS.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-253-d8f4_DRIVE_BACKUP_CONTINUE.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/resume-project-work.md",
+    "USER_GUIDE.md"
+  ],
+  "privacy_rights_review": "Original neutral backup authority/status/index/manifest/guide/handovers only. No actual client data. Accepted visual bytes unchanged and remain excluded from GitHub. User-designated Drive folder owner/business address is routine backup metadata. Full new/staged content review and secret scan support this bounded inclusion, not broad binary clearance.",
+  "exclusions": [
+    "All PDF/PNG/ZIP/raw UI evidence including restricted screenshot",
+    "Original font/image/artwork and uncertain-rights binaries",
+    "Raw before/restore/final evidence",
+    "Full mixed shared histories/private/client/runtime/unrelated work"
+  ],
+  "final_record_paths": [
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/REMOTE_VERIFICATION.json"
+  ]
+}
