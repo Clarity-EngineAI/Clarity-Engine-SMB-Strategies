@@ -1,0 +1,18 @@
+{
+  "task": "CE-S250-REDESIGN-20261024-a94c",
+  "asset": "CE-EDITORIAL-250 v0.3 Review",
+  "source_hashes_match": 20,
+  "answer_purpose_checks": 15,
+  "visual_inspection": {
+    "html_pages": 10,
+    "actual_pdf_pages": 10,
+    "greyscale_pages": 4,
+    "result": "PASS for bounded visual inspection"
+  },
+  "boundaries": "No production accessibility, participant, physical print or live integration proof",
+  "evidence": [
+    "EDITORIAL_CHECKS.json",
+    "RENDER_CHECK.json",
+    "PDF_CHECKS.json"
+  ]
+}

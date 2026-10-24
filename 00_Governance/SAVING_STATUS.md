@@ -1,3 +1,11 @@
+# Clarity Engine editorial redesign saving | 24 October 2026
+
+CE-S250-REDESIGN-20261024-a94c. D-SAVE-130-3f82. Owned saver/shared-writer lock; isolated codex/editorial-template-redesign-20261024-a94c from verified S249 32c05ebf6241870ce98b4cd80b6a6ab9ed10e2b8. Explicit neutral editorial source/checks/handovers and bounded shared additions. Content plus one final receipt-record commit; no merge/publication. Actual outcome `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json.
+
+Dated local-only remainder: two current image PDFs/all PNGs, original website assets/fonts/imagery, S250 withdrawn form-led v0.2, raw before/browser/restore/final evidence, full mixed root histories, form/runtime/private recovery/client/uncertain/unrelated material. No whole-workspace backup or excluded-file recovery proved. Active-session weekly remainder checked; eligible text group receives separate fresh restore verification.
+
+## Preserved earlier saving records
+
 # Clarity Engine neutral mock-up saving | 24 October 2026
 
 CE-S249-MOCKUP-20261024-e83f. D-SAVE-130-3f82. New sample authority D-SAMPLE-249-e83f follows S248's completed two-commit coordination save. Owned lock/shared writer; isolated codex/brand-document-mockup-20261024-e83f from exact verified S248 final b51ca6d50099e2eb1553b21e6bcd4b29ab501560. Explicit original neutral source/CSS/HTML/fixtures, text/checks/authority/handovers and bounded shared additions only. Exact outcome `01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Content then one receipt record, draft private review, no merge/publication. No success presumed before verification.
