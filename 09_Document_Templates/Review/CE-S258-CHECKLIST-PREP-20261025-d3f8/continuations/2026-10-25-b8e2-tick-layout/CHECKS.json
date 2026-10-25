@@ -1,0 +1,41 @@
+{
+  "task": "CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2",
+  "asset": "CE-GUIDE-261 v0.3 Review",
+  "implementation": "COMPLETE",
+  "review": "PENDING Brad",
+  "editions": 2,
+  "controls_per_edition": 10,
+  "ending_rows_per_edition": 10,
+  "heading_duplicates": 0,
+  "section_count_per_edition": 22,
+  "copy_blocks_unchanged_per_edition": 21,
+  "source_example_files_unchanged": 30,
+  "pack_images_and_mapping_preserved": true,
+  "image_placements_byte_exact": {
+    "Mac": 12,
+    "Windows": 5
+  },
+  "image_policy": "unchanged; same screenshot bytes embedded to match existing data-only policy",
+  "progress_logic": "32 assertions PASS in Node VM; not real browser evidence",
+  "keyboard_static_structure": "PASS: native inputs/associated labels/document order/focus CSS",
+  "narrow_and_print_static_rules": "PASS: wrapping/input/label/print row rules inspected",
+  "rendered_keyboard_pointer_clipboard_browser_storage_narrow_zoom_print": "NOT RUN: prior local-file browser restriction respected; no retry/alternate route",
+  "mac_open": "open_in_codex queued; rendered display unconfirmed",
+  "instruction_lengths": {
+    "account": 1335,
+    "Project": 563
+  },
+  "provider_limits": "NOT CONFIRMED; lower verified limit wins, unknown holds client delivery",
+  "live_form_changed": false,
+  "provider_actions": false,
+  "new_capture": false,
+  "subagents_skills_schedule": false,
+  "new_dependencies": false,
+  "next_task": "Brad confirms intended reference and whether to apply accepted direction to Claude guide",
+  "rights_and_release": "screenshots/logo/font/client release still held",
+  "source_evidence": "local-evidence/STATIC_CHECKS.json, PROGRESS_CHECKS.json, SOURCE_INVENTORY.json, BUILD.json",
+  "visual_comparison": "COMPLETE: mismatch predates tick move; accepted CSS hash and saved visuals checked",
+  "feedback": "report before changes; no guide edit after feedback",
+  "latest_prompt": "00_Governance/Sessions/Prompts/2026-10-25-268-b8e2_CLAUDE_VISUAL_REVIEW.md",
+  "latest_checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-25-268-b8e2_CLAUDE_VISUAL_COMPARISON.md"
+}

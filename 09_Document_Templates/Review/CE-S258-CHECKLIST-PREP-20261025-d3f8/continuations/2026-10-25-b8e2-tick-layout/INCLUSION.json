@@ -1,0 +1,39 @@
+{
+  "task": "CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2",
+  "paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/BACKGROUND.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/STARTER_PROMPT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/PROJECT_SCOPE_SUMMARY_v0.5_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-268-b8e2_CLAUDE_TICK_LAYOUT.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-268-b8e2_CLAUDE_V03_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/VISUAL_COMPARISON.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/CONTINUE_VISUAL_REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/VISUAL_REVIEW_STARTER.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/PROJECT_SCOPE_SUMMARY_v0.6_Snapshot.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-268-b8e2_CLAUDE_VISUAL_COMPARISON.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-268-b8e2_CLAUDE_VISUAL_REVIEW.md"
+  ],
+  "eligibility": "Original neutral prose/checks/handovers plus bounded shared additions applied to verified prior eligible remote versions. Rights/privacy reviewed; no client values or source-copy blocks/screens included.",
+  "asset_state": "Review; no acceptance inferred",
+  "exclusions": [
+    "HTML/pack/screens and screenshot originals",
+    "all local-evidence/helpers/private/exact paths",
+    "source derivatives/uncertain rights/assets/fonts/logos",
+    "runtime/form/website/client/raw/unrelated",
+    "full mixed authoritative histories"
+  ]
+}

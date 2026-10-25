@@ -1,3 +1,7 @@
+Claude guide visual report: [compare the current guide with the accepted design](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-claude-guide-visual-comparison). Report complete; correction waits for your response.
+
+Claude guide ready for review: [review the v0.3 Mac ending rows, wording and screenshots](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-claude-v03-ending-rows). Ten controls moved; live connection waits for resolved feedback/checks.
+
 Claude guide next session: [move the ticks below each section and review the Mac guide](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#continue-the-claude-tick-layout-and-review-work). Layout change pending; live connection follows resolved review.
 
 Claude guide revision: [review the form-supplied instructions and matching screen help](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-revised-claude-guide-with-screen-help). Live connection follows your review and resolved checks.

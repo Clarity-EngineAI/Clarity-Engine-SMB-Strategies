@@ -578,3 +578,11 @@ CE-S266-CLAUDE-SCREENS-20261025-c2e8; manifest v3.85 Review/context v2.82. Local
 ## S267 | 25 October 2026 | Claude review/tick-layout handover
 
 CE-S267-CLAUDE-REVIEW-HANDOVER-20261025-a6d4; manifest v3.86 Review/context v2.83. Handover complete, layout pending. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-267-a6d4_CLAUDE_TICK_LAYOUT_HANDOVER.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-267-a6d4_CLAUDE_GUIDE_LAYOUT_REVIEW.md`. Snippet: Clarity Engine Claude guide review and tick layout: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Assistant moves ten controls to ending rows in new v0.3, then Brad reviews Mac before existing live connection.
+
+## S268 | 25 October 2026 | Claude v0.3 layout and review
+
+CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2; manifest v3.87 Review/context v2.84. Implementation complete, guide Review. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-268-b8e2_CLAUDE_TICK_LAYOUT.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-268-b8e2_CLAUDE_V03_REVIEW.md`. Snippet: Clarity Engine Claude v0.3 guide review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Brad reviews Mac layout, wording and screenshots; assistant resolves feedback/checks before live connection.
+
+## S268 visual feedback | 25 October 2026 | report before correction
+
+CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2; manifest v3.88 Review/context v2.85. Visual comparison complete; no design correction. Latest checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-268-b8e2_CLAUDE_VISUAL_COMPARISON.md`; matching prompt `00_Governance/Sessions/Prompts/2026-10-25-268-b8e2_CLAUDE_VISUAL_REVIEW.md`. Snippet: Clarity Engine Claude guide visual review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Brad confirms intended reference/application scope; accepted S251 direction stays approved, guide/form changes held.

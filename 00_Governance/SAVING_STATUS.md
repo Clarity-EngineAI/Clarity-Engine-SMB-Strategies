@@ -1,3 +1,13 @@
+Current S268 feedback update: visual comparison report and matching continuation are additionally eligible neutral text. Latest task is report review/application scope, no visual correction. v0.3 guide fingerprints unchanged after feedback; all guide/assets/private exclusions remain.
+
+# Claude v0.3 layout review saving | 25 October 2026
+
+CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2. D-SAVE-130-3f82. Owned sole writer/saver lock; clean isolated prior S267 checkout reused on codex/claude-guide-tick-layout-20261025-b8e2 from exact verified 3ec26e889229bb614aba6d3a1311368291b33457. Named neutral review/background/checks/handovers/scope snapshot plus bounded shared/practical-guide/checklist additions only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own two-commit result. No merge/publication/deployment.
+
+Dated remainder: all guide versions/HTML/screens/pack/capture originals/source derivatives, local-evidence/private/helpers/exact routes, assets/fonts/logos/uncertain rights, client/raw/runtime/form/website/unrelated and full mixed root histories stay local. Local preservation/static/logic checks do not prove visual behaviour or off-device recovery. v0.3 review and live connection remain pending. Active-session remainder checked; wider excluded-file recovery unresolved. Scoped neutral text saving is not complete backup.
+
+## Preserved earlier saving records
+
 # Claude review/tick-layout handover saving | 25 October 2026
 
 CE-S267-CLAUDE-REVIEW-HANDOVER-20261025-a6d4. D-SAVE-130-3f82. Owned exclusive writer/saver lock and named isolated branch from verified S266 final ae2c21aebb5660c2b625e4a913dc1b09d3d00db1. Eligible neutral full/starter handover, layout requirement, scope snapshot, checks and matched checkpoint/prompt plus bounded shared/practical-guide updates only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own the two-commit result. Private draft PR, no merge/deployment/publication.
