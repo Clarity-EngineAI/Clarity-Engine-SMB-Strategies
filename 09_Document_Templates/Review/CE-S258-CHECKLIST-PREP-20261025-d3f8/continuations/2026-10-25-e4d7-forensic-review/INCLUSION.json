@@ -1,0 +1,33 @@
+{
+  "task": "CE-S275-CLAUDE-FORENSIC-20261025-e4d7",
+  "paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/REVIEW_FOR_BRAD.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/BACKGROUND_REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/AUTHORITY.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/STARTER_PROMPT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/PROJECT_SCOPE_SUMMARY_v0.13_Snapshot.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-275-e4d7_CLAUDE_FORENSIC_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-275-e4d7_CLAUDE_CORRECTION_SCOPE_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/PREFLIGHT.json"
+  ],
+  "eligibility": "Original neutral critique, proposed wording and checks, authority/priority/handover/scope. Shared files contain only bounded S275 additions to prior eligible remote histories. All assets remain Review; save is not acceptance.",
+  "exclusions": [
+    "all guides/HTML/pack/screens/logo/fonts/uncertain-rights assets",
+    "all user PDFs/attachments/exact locators/rendered pages/raw local evidence/helpers",
+    "confidential client material/runtime/form/website/unrelated/full mixed root histories"
+  ],
+  "source_bytes_not_uploaded": true,
+  "no_complete_backup_or_release": true
+}

@@ -1,3 +1,11 @@
+# Claude forensic review saving | 25 October 2026
+
+CE-S275-CLAUDE-FORENSIC-20261025-e4d7. D-SAVE-130-3f82. Review complete, implementation pending scope review. The concurrent S274 saver released its lock; S275 acquired its own exclusive lock and preserved all fresh shared content before adding this review. Brad explicitly prioritised print-guide corrections. Only original neutral reports/handovers/checks/scope and bounded shared additions are eligible. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual two-commit/readback coverage; no remote success claimed until they exist. No merge/publication.
+
+Dated local-only remainder: full mixed root histories, all source HTML/pack/screens/logo/fonts/uncertain rights, user PDFs/attachments/private exact locators/page renders/local evidence/helpers/client/runtime/form/website/unrelated changes. Input PDF/HTML unchanged. Excluded-file recovery remains unresolved. Scoped neutral saving is not complete backup. Prior scope/skill proposal and its local-only exclusions remain preserved.
+
+## Preserved saving records
+
 # Guide-making skill harvest saving | 25 October 2026
 
 CE-S274-GUIDE-SKILL-20261025-d8a6. D-SAVE-130-3f82. Owned sole shared-writer/saver lock. Original neutral proposal/harvest/checkpoint/prompt/checks/scope snapshot and bounded shared additions only eligible. Actual `11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own finite two-commit/readback coverage. Skill/method scope awaiting Brad; no skill build or guide edits.

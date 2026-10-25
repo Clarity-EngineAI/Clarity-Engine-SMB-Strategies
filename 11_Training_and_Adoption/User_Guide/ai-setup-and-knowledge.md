@@ -1,3 +1,19 @@
+## Review the Claude guide correction plan
+
+The full print-guide review found missing settings choices, instructions separated from their prepared text and pictures that need a better size or clean capture. The earlier broad layout pass has been withdrawn. The guide itself is unchanged.
+
+1. Read the [short correction plan](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/REVIEW_FOR_BRAD.md).
+2. Check whether the proposed changes cover the confusing instructions, missing business choices and picture/page-flow problems. The [background report](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/BACKGROUND_REVIEW.md) gives page-by-page evidence if needed.
+3. Approve the exact correction scope or name what to change. The assistant waits for that decision before editing or taking replacement pictures.
+
+**Check this:** reviewing print-guide corrections comes first, as you chose. The separate guide-making skill proposal remains saved for later. Approving document corrections does not choose or change account settings, grant folder access, create a Project, connect the live form or release the guide.
+
+**Expected result:** a clear correction scope and an honest list of unresolved business choices before the assistant revises the HTML master and checks a fresh normal PDF export. Do not use the older layout-acceptance instruction as the current next action. This review was not a beginner participant trial.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance, superseded where it conflicts with this review
+
 ## Review the checked Mac print layout
 
 1. Open your latest Mac PDF, the one exported from [Mac v0.6](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/pagination-v06/example/Claude_Setup_Mac_v0.6_Review.html). Its full path is already recorded privately.
