@@ -1,3 +1,9 @@
+# Clarity Engine user guide
+
+Claude content and main form: [review the bounded full-guide content proposal](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-form-content-connection). Sample accepted for now; source pack prepared; full flow waits for genuine guide/form/receipt readiness.
+
+## Preserved earlier records
+
 Claude v0.3 review and full mock test: [open both guides, then prepare the test](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#open-both-guides-and-prepare-the-mock-test). New-session launcher; full flow waits for complete forms and the reviewed guide.
 
 Claude checklist pair v0.3: [review the client and Brad guides](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-checklist-pair). Short numbered actions, consistent text and separate result fields. Earlier versions preserved.

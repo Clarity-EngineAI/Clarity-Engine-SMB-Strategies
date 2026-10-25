@@ -1,3 +1,13 @@
+# Clarity Engine | Form-content readiness scope v0.30
+
+CE-S292-MOCKPREP-20261026-b6e1, 26 October 2026. D-SAMPLECONTENT-292-b6e1: Brad accepts v0.3 samples for now, defers visual work and prioritises main-form content. Acceptance scope is sample-only; exact opening requests queued, no rendered check. S279 independent review/preparation executed, no operational code or guide changes. Current input set: 191 main candidate answers/seven staff answers, six emails, two people/Projects, original assets, independent voice/visual/merge/task candidates. Full flow NOT RUN: genuine whole-guide/receipt/bridge requirements not met. No real approval or working integration inferred.
+
+Next task: Brad reviews `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/CONTENT_CONNECTION_REVIEW.md` for a bounded new full-guide content pair and names corrections or approves that scope. Full rewrite is proposed, not started. Operational corrections separately scoped. Existing S279 isolated fixture/adapter authority and genuine guide gate remain, as do S278 exact-approved-guide reconciliation/retest and real client/account/publication gates. No skill/agent/installation/schedule. Preserve originals.
+
+Evidence: `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/AUTHORITY_AND_REVIEW.md`, METHOD_v0.2_Review.md, FINDINGS_v0.2.md, field/repeater/destination inventories and CHECKS.json. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-292-b6e1_MOCK_PREPARATION.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-26-292-b6e1_CLAUDE_FORM_CONTENT_REVIEW.md`. Raw/derived case files local-only; neutral records/bounded shared additions eligible under CE-130 only. Scoped saving not complete backup.
+
+## Preserved earlier records
+
 # Clarity Engine | Guide review and mock readiness scope v0.29
 
 CE-S291-REVIEWTESTPROMPT-20261026-a4d8. 26 October 2026. D-OPENMOCK-291-a4d8 records direct request for a new-session prompt to open both v0.3 guides, followed by work towards S276 once forms are full and complete. Prompt/readiness handover COMPLETE; opening/forensic execution/mock assets/flow NOT STARTED here. Existing v0.3 remains Review, prepared only; no acceptance or completed full-guide/form route inferred.

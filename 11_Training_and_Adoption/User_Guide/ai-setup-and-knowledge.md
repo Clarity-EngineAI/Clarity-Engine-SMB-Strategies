@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Review the form-content connection
+
+1. **Read** the [short content proposal](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/CONTENT_CONNECTION_REVIEW.md). Your v0.3 samples are acceptable for now; visual refinement can wait.
+2. **Check** whether the proposed full guides cover the information from the main form, clear responsibilities and missing-file help.
+3. **Reply** with approval for that content pair or the changes needed. The assistant will then do the authorised content work. Operational form/account changes remain separate.
+
+**Expected result:** one clear content scope before full guide writing. The [mock preparation result](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/RESULT_FOR_BRAD.md) shows what is ready. It does not claim the normal form-to-guide flow has run. Both previous opening requests queued; display was not confirmed.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier records
+
+# Clarity Engine user guide
+
 ## Open both guides and prepare the mock test
 
 1. **Start** a new chat using [the saved launcher](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/START_HERE.md).
