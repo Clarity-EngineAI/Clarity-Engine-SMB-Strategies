@@ -1,0 +1,28 @@
+{
+  "task": "CE-S265-CLAUDE-HANDOVER-20261025-d9c7",
+  "date": "25 October 2026 Pacific/Auckland",
+  "status": "PASS: local preservation/continuation checks; shared close-out completed, remote outcome in receipt",
+  "prior_session_files_read_back": 122,
+  "prior_guides_match_recorded_fingerprints": true,
+  "external_local_guides_and_pack_match": true,
+  "attachment_preserved_and_byte_exact": true,
+  "continuation_sources_and_paths_checked": true,
+  "mac_open_request": "Interrupted; no confirmed display. First next-session action retained.",
+  "screenshots_requirement": "Read-only matching provider UI and official instruction snips throughout relevant guide steps, after Mac layout/wording review",
+  "guides_or_form_or_provider_modified": false,
+  "new_provider_capture": false,
+  "fresh_browser_product_reader_tests": false,
+  "newer_independent_work": "S264 v3.83/context v2.80 preserved; style/menu direction settled; exact combined instructions Review",
+  "shared_writer_conflict": "S264 lock released; fresh exclusive own lock acquired; newer records preserved",
+  "limits": [
+    "Guide HTML/pack/QA/source derivatives/user image remain local under existing scope",
+    "This inventory is not an off-device backup",
+    "No guide acceptance/live form connection/product setting change inferred"
+  ],
+  "manifest": "v3.84 Review",
+  "context": "v2.81",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-25-265-d9c7_CLAUDE_GUIDE_SCREENSHOTS_HANDOVER.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-25-265-d9c7_CLAUDE_LAYOUT_AND_SCREENSHOTS.md",
+  "scope_snapshot": "PROJECT_SCOPE_SUMMARY_v0.2_Snapshot.md",
+  "fresh_shared_records_checked": true
+}

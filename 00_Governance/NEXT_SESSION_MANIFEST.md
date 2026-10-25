@@ -559,3 +559,14 @@ Copy: Clarity Engine combined instruction review: resume Clarity Engine from 00_
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: medium.
 Reason: Review the combined wording and agree focused product checks without reopening accepted menus.
+
+
+## CE-S265-CLAUDE-HANDOVER-20261025-d9c7 | 25 October 2026 | Claude guide layout and screenshots
+
+Manifest v3.84 Review/context v2.81. Handover complete; Mac rendered review first, matching provider UI/instruction snips required later; ten controls and form-fed preparation preserved. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-265-d9c7_CLAUDE_GUIDE_SCREENSHOTS_HANDOVER.md`; prompt `00_Governance/Sessions/Prompts/2026-10-25-265-d9c7_CLAUDE_LAYOUT_AND_SCREENSHOTS.md`.
+
+Copy: Clarity Engine Claude guide layout and screenshots: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile layout feedback, platform-specific provider screens and form-fed content without changing approved boundaries.

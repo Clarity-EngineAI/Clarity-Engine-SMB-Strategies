@@ -1,3 +1,11 @@
+# Claude guide screenshot handover | 25 October 2026
+
+CE-S265-CLAUDE-HANDOVER-20261025-d9c7. Prior S261 work verified in place: 122 files read back; original generated-guide fingerprints and both external local guide/pack copies match. Supplied screenshot preserved byte-exact outside temporary storage. This is local persistence evidence, not a new cloud/backup test. Derivative guides, pack, screenshot, QA and source material remain local under existing rights/privacy exclusions.
+
+D-SAVE-130-3f82: S264 other-owner writer lock respected, then fresh owned sole-writer/saver lock and isolated codex/claude-guide-handover-20261025-d9c7 from S264 final 641dfa380475302d4f72ca36f539ebfee89e9298. Eligible original prompt/requirements/checks/scope snapshot/preflight/inclusion/checkpoint and bounded shared/practical-guide additions only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own result. Content plus one receipt commit, private draft PR/no merge. All local-evidence/attachment/raw/screens/QA/source derivatives/pack/exact paths, client/private/assets/fonts/runtime/website/unrelated/full mixed histories excluded. Wider excluded-file recovery remains unresolved; scoped text saving is not complete backup.
+
+## Preserved earlier saving records
+
 # Combined instructions and recoverable scope | 25 October 2026
 
 CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2. D-SAVE-130-3f82; owned sole-writer/saver lock after earlier S257 lock release; isolated codex/instructions-scope-skills-20261025-f8b2 from verified S263 final c3e1a24e12ae32e646d153b325ba3918dbd265b8. Original neutral combined text, examples, skills exploration prompt, authority/background/checks/preflight/inclusion, stable scope/snapshot and matching handovers plus bounded AGENTS/shared/practical-guide additions. Actual `05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own outcome. One content plus one record commit/private draft PR, no merge/publication.
