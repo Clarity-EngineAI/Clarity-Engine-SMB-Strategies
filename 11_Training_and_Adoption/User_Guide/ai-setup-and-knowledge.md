@@ -1,3 +1,17 @@
+## Review the checked Mac print layout
+
+1. Open your latest Mac PDF, the one exported from [Mac v0.6](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/pagination-v06/example/Claude_Setup_Mac_v0.6_Review.html). Its full path is already recorded privately.
+2. Check that the pictures, contents list, page numbers and spacing look right to you. The folder list is together on page 8; the contact note is on the last glossary page.
+3. Tell the assistant **Accept the Mac print layout**, or name the page and correction you want. You may use this exact PDF for a paper review.
+
+**Check this:** all 21 exported A4 pages passed the digital layout check. A physical printer may handle margins and colours differently. The Windows PDF has not been checked.
+
+**Expected result:** your layout decision is recorded. This does not approve the finished reusable guide, client issue or live form connection. [Result and review question](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/RESULT.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guide notes
+
 ## Save the corrected Claude guide for checking
 
 The HTML is the guide's master. A PDF is a copy used to check the printed pages.

@@ -617,3 +617,12 @@ CE-S272-CLAUDE-PRINT-20261025-e9a1. Source complete for Review; new Mac PDF pend
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Inspect the fresh exported pages and resolve any remaining print faults while preserving the HTML source and existing approval boundaries.
+
+
+## CE-S273-f7c1 | 25 October 2026 | Claude Mac print layout checked
+
+CE-S273-CLAUDE-EXPORT-20261025-f7c1. Exact Mac v0.6 exported layout PASS; Brad acceptance pending. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-273-f7c1_CLAUDE_LAYOUT_ACCEPTANCE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-273-f7c1_CLAUDE_PRINT_EXPORT_CHECK.md`. Snippet: Clarity Engine Claude layout acceptance: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review Brad's feedback and record a bounded print-layout decision using the completed export checks.
