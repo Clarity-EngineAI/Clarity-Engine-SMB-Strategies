@@ -1,5 +1,11 @@
 # Clarity Engine user guide
 
+Full Claude content pair built: [review both full guides](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-full-claude-guide-content). Check missing information, clarity and responsibilities. Visual refinement later; old versions preserved.
+
+## Preserved earlier records
+
+# Clarity Engine user guide
+
 Full Claude guides approved: [start the content build in a new session](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-approved-full-guide-content-work). Use the main form map; visual refinement later; existing versions preserved.
 
 ## Preserved earlier records

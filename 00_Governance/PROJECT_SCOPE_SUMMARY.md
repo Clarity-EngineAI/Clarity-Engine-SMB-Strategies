@@ -1,3 +1,15 @@
+# Clarity Engine | Full content pair scope v0.32
+
+CE-S294-FULLPAIR-20261026-d8f3. 26 October 2026, Pacific/Auckland. D-FULLPAIR-293-c7d2 and Brad's direct current request executed. New full client reference and Brad setup guide, complete instruction and separate voice/visual companions, first task/file plan and shared actual-outcome record authored at `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1`. Authoring COMPLETE; pair v0.1 Review; exact content acceptance PENDING. Visual refinement later; all previous guides and S292 source material preserved.
+
+One next action: Brad reviews the exact pair via REVIEW.md. Build approval is not result acceptance. Missing form information, confusing steps and realistic responsibilities are the review criteria. Account/provider/Project actions, operational changes, issue and publication remain separate. Full S279 trial NOT RUN; genuine guide review plus actual form/response/receipt prerequisites remain. S278/S285 local skill authority/completion/reconciliation/retests preserved, no skill changed.
+
+Source-led authoring only, no actual form integration or automatic transfer. Complete canonical six paragraphs and full merged candidates remain exact; final provider capacity/permission/save checks held. Source/link/retention/preservation checks passed. Both normal opening calls queued, display NOT CONFIRMED. New screen/keyboard/zoom/narrow/participant/screen-reader/Windows/Max/normal-export/physical-print checks NOT RUN independently, no bypass. All old PDF/layout/image faults preserved.
+
+Source and detailed checks in BACKGROUND_NOTES.md, FORM_TO_GUIDE_CONTENT_MAP.md, RETENTION_MAP.md, CHECKS.json and protected local-evidence; actual case-bearing records local-only. Unique checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT.md` and full prompt `00_Governance/Sessions/Prompts/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT_REVIEW.md`. Neutral review/authority/retention/conformance/check-summary/scope/handovers and bounded shared additions only eligible under CE-130; actual guides/TXT/shared state/case/assets/private/helpers/runtime/website/full mixed histories excluded. Separate finite content-plus-receipt save, no merge; scoped saving is not complete backup.
+
+## Preserved scope records
+
 # Clarity Engine | Approved full guide content scope v0.31
 
 CE-S293-FULLGUIDEPROMPT-20261026-c7d2, 26 October 2026. D-FULLPAIR-293-c7d2: Brad approves new full client reference and Brad setup guide using main-form content map. Focus content, visual refinement later, preserve every earlier version. Authoring approval now settled; exact-result review remains. Current task is complete execution prompt/handover only, no guide authored.

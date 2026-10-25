@@ -1,0 +1,26 @@
+{
+  "task": "CE-S294-FULLPAIR-20261026-d8f3",
+  "result": "PASS",
+  "scope": "Source-led full content authoring only; not automatic form transfer, rendered, participant or account validation",
+  "assertions": 1144,
+  "local_html_links": 205,
+  "preserved_source_files": 158,
+  "source_assets": 27,
+  "coverage_counts": {
+    "definitions": 201,
+    "structures": 19,
+    "bindings": 21
+  },
+  "instruction_equality": "All complete account/separate Project copy blocks equal saved TXT; canonical common text unchanged",
+  "source_function_retention": "I01-I09, 22 sections, 20 prompt purposes, eight shortcuts, ten completion functions accounted for",
+  "opening": "Both exact normal file openings queued; display NOT CONFIRMED, no workaround",
+  "handover": {
+    "result": "PASS",
+    "new_markdown_links": 19,
+    "shared_files_fresh": 10,
+    "first_line_title": "Claude full guide content review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.",
+    "mandatory_paths": "All exist and current headers agree v4.14/v3.11/v0.32"
+  },
+  "unverified": "Rendered, participant, accessibility, Windows/Max, print, provider/account, real form/receipt/bridge; no full-flow claim",
+  "privacy": "Actual guides, case data, source/derived/evaluation, assets, detailed maps/checks/private/helper/runtime/full histories local-only"
+}

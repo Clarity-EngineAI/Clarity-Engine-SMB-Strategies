@@ -1,5 +1,25 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Full Claude guide content pair ready for review
+
+26 October 2026, Pacific/Auckland. Manifest v4.14 REVIEW; context v3.11; scope v0.32. CE-S294-FULLPAIR-20261026-d8f3. Executed S293 under D-FULLPAIR-293-c7d2 and Brad's direct current request. New full client/Brad HTML, complete account/separate Project TXT and HTML reference, separate voice/visual guidance, file plan, first task and shared actual-outcome record at `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1`. Authoring COMPLETE; exact pair 0.1 Review; acceptance PENDING. Visual refinement deferred; older versions preserved.
+
+One next action: Brad reviews the exact full pair through `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/REVIEW.md`, looking for missing form information, confusing steps and unrealistic responsibilities. Recommendation: settle this content before visual work. No result acceptance inferred. Source-led local assembly is not a working form-to-guide connection. Operational correction scope, real accounts/Projects/settings/access, issue/publication and actual full-flow execution remain separately gated. S276/S279 and S278/S285 conditions preserved; no skill/code/runtime change.
+
+Checked saved instruction equality/whole counts, all 201 field dispositions, 19 repeated structures, 21 bindings, I01-I09, 22 original section purposes, 20 prompt purposes, eight shortcut purposes, ten completion functions, local links and earlier fingerprints. Same-author read-through only. Both normal file openings queued; display NOT CONFIRMED. Rendered/keyboard/zoom/narrow/participant/screen-reader/Windows/Max/normal-export/physical-print and live provider checks NOT RUN; no workaround. Exact evidence/limits beside pair.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT.md`. Full next review prompt `00_Governance/Sessions/Prompts/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT_REVIEW.md`. Scope snapshot beside pair. Practical guide/menu updated. CE-136 existing entry refined with source-versus-prose semantic check; existing checklist suffices, no new skill built/installed. Actual output/case/private files local-only; CE-130 separate finite neutral review/check-summary/retention/authority/scope/handovers plus bounded shared additions only. Actual coverage in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json beside pair. Scoped save is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the exact content feedback across the two guides, source map and separate permission gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Approved full guide content pair: execution prompt ready
 
 26 October 2026, Pacific/Auckland. Manifest v4.13 REVIEW; context v3.10; scope v0.31. CE-S293-FULLGUIDEPROMPT-20261026-c7d2. D-FULLPAIR-293-c7d2 records Brad's explicit approval of the full client guide and Brad setup guide using the main form content map, content first, visual refinement later, existing versions preserved. Approval/prompt handover COMPLETE; full guide authoring NOT STARTED in this prompt-only unit. Older pending-authoring statements superseded within that exact scope.
