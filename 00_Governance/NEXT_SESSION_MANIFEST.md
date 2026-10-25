@@ -586,3 +586,7 @@ CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2; manifest v3.87 Review/context v2.84. I
 ## S268 visual feedback | 25 October 2026 | report before correction
 
 CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2; manifest v3.88 Review/context v2.85. Visual comparison complete; no design correction. Latest checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-268-b8e2_CLAUDE_VISUAL_COMPARISON.md`; matching prompt `00_Governance/Sessions/Prompts/2026-10-25-268-b8e2_CLAUDE_VISUAL_REVIEW.md`. Snippet: Clarity Engine Claude guide visual review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Brad confirms intended reference/application scope; accepted S251 direction stays approved, guide/form changes held.
+
+## S269 | 25 October 2026 | Claude design application handover
+
+CE-S269-CLAUDE-DESIGN-HANDOVER-20261025-d4c8; manifest v3.89 Review/context v2.86. D-GUIDEDESIGN-269-d4c8 confirms intended reference and authorises both-guide design application next session; v0.3 unchanged. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-269-d4c8_CLAUDE_DESIGN_HANDOVER.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-269-d4c8_CLAUDE_DESIGN_APPLICATION.md`. Snippet: Clarity Engine Claude guide design application: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Apply accepted design preserving wording/screens/ticks, then show revised Mac before live connection.

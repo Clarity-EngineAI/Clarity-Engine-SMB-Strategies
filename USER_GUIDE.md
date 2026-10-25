@@ -1,3 +1,5 @@
+Claude guide next session: [apply the confirmed design to both guides, then review Mac](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#continue-the-approved-claude-guide-design-work). Application authorised; implementation next session; live connection waits.
+
 Claude guide visual report: [compare the current guide with the accepted design](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-claude-guide-visual-comparison). Report complete; correction waits for your response.
 
 Claude guide ready for review: [review the v0.3 Mac ending rows, wording and screenshots](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-claude-v03-ending-rows). Ten controls moved; live connection waits for resolved feedback/checks.

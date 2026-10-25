@@ -1,0 +1,31 @@
+{
+  "task": "CE-S269-CLAUDE-DESIGN-HANDOVER-20261025-d4c8",
+  "paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/APPROVAL_RECORD.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/HANDOVER.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/STARTER_PROMPT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/PROJECT_SCOPE_SUMMARY_v0.7_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-269-d4c8_CLAUDE_DESIGN_HANDOVER.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-269-d4c8_CLAUDE_DESIGN_APPLICATION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "eligibility": "Original neutral authority/handover/checks; bounded additions onto prior eligible shared files, no source/image/client content",
+  "asset_state": "Review; application scope authorised, implementation pending",
+  "exclusions": [
+    "HTML/screens/pack/capture originals/source derivatives",
+    "local-evidence/helpers/private/exact routes",
+    "assets/fonts/logos/uncertain rights/client/raw",
+    "runtime/form/website/unrelated/full mixed root histories"
+  ]
+}
