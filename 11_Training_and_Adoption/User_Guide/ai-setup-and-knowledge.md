@@ -1,3 +1,13 @@
+## Start the revised Mac PDF page review
+
+1. **Do this:** start a new chat with the [copyable launcher](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/START_HERE.md), which points to the full saved prompt.
+2. **Check this:** the assistant starts with the 27-page PDF you already supplied. It checks every page and saves any correction in a new HTML edition. You do not need to export the same file again.
+3. **Expected result:** a short list of remaining faults, corrected HTML and honest check results. After HTML changes, a fresh normal export may be needed to verify the result. Pictures and finished-guide approval remain separate checks.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
 ## Export the revised Mac guide for checking
 
 1. **Do this:** open the [revised Mac guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/example/Claude_Setup_Mac_v0.7_Review.html) and choose **Print or save as PDF**. Set A4, 100%, background graphics on and browser headers/footers off. Save a new file and give the assistant its path.

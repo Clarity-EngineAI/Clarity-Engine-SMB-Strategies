@@ -1,0 +1,19 @@
+{
+  "task": "CE-S281-PDFNEXT-20261025-e9a6",
+  "status": "HANDOVER COMPLETE; VISUAL REVIEW NOT STARTED",
+  "pdf_exists": true,
+  "pdf_bytes": 1304637,
+  "pdf_sha256": "b0238ba3dab781501001fee99e5cd6e5a130e56fa127babfea4f7fb6bf5a75e6",
+  "pdf_pages": 27,
+  "title_matches": true,
+  "html_master_sha256": "3e962571aedf031b8c1f9180fcdfebbab315afb8d921bcd7a5fbe42f781c8845",
+  "html_unchanged": true,
+  "originals_unchanged": true,
+  "pdf_visually_inspected_pages": [],
+  "pdf_or_html_modified": false,
+  "provider_actions": false,
+  "full_prompt_and_continuation_identical": true,
+  "private_locator": "local-evidence/PDF_INPUT.json; excluded from remote",
+  "next": "Assistant reads full prompt and checks every page in a new session",
+  "saving": "Actual SAVE_RECEIPT.md and REMOTE_VERIFICATION.json own remote coverage"
+}

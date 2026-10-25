@@ -1,3 +1,7 @@
+Revised Mac PDF received: [start the new-session page review](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-revised-mac-pdf-page-review). The 27-page file is already located. Corrections stay in the HTML master.
+
+## Preserved earlier menu entries
+
 Revised Mac guide: [export Edition 0.7 for page-by-page checking](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#export-the-revised-mac-guide-for-checking). Source corrections are saved; clean pictures and fresh printed-page checks remain outstanding.
 
 ## Preserved earlier menu entries
