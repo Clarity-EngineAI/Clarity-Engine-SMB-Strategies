@@ -1,3 +1,13 @@
+# Clarity Engine | PDF received scope snapshot v0.19
+
+CE-S281-PDFNEXT-20261025-e9a6. 25 October 2026, Pacific/Auckland. Brad supplies the revised PDF and requests every-page review and corrections in HTML, explicitly in a new session. Named file verified: 27 pages, SHA-256 `b0238ba3dab781501001fee99e5cd6e5a130e56fa127babfea4f7fb6bf5a75e6`. Private exact locator remains local. No visual page assessment or guide change in this handover; all source/originals preserved.
+
+One next action: assistant runs `00_Governance/Sessions/Prompts/2026-10-25-281-e9a6_CLAUDE_MAC_ALL_PAGE_REVIEW.md` in a new session, starting with the supplied PDF. Prior export request is fulfilled; do not repeat it. Existing correction/capture authority reused; final normal re-export only after HTML changes where needed. S280 code halo/capture failure, page map, all source/content/setting/browser/rights/acceptance controls remain. S278 skill completion and S276/S279 downstream trial gates preserved. No new account/client/Windows/live-form/publication authority.
+
+Source: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/AUTHORITY.md`, CHECKS.json; protected PDF_INPUT.json; `00_Governance/Sessions/Checkpoints/2026-10-25-281-e9a6_CLAUDE_PDF_REVIEW_HANDOVER.md` and `00_Governance/Sessions/Prompts/2026-10-25-281-e9a6_CLAUDE_MAC_ALL_PAGE_REVIEW.md`. Earlier scope/approval records unchanged.
+
+## Preserved scope records
+
 # Clarity Engine | Scope v0.18 snapshot
 
 CE-S280-MACCORRECT-20261025-c8e7. 25 October 2026, Pacific/Auckland. D-MACCORRECT-277-b7f4 implemented for the independent Mac source changes in a new v0.7 Review edition. No expanded authority. Exact full instructions/originals preserved; undecided settings unchanged. All sixteen source dispositions in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/ISSUE_DISPOSITIONS.json`; remaining capture and PDF checks explicit.

@@ -1,5 +1,23 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Revised Mac PDF received; all-page review in a new session
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v4.01 REVIEW; context v2.98; scope v0.19. CE-S281-PDFNEXT-20261025-e9a6. Brad supplied the fresh revised Mac PDF and explicitly requested a new-session prompt for checking every page, flagging faults and keeping corrections in HTML. Named file verified: 27 pages, SHA-256 `b0238ba3dab781501001fee99e5cd6e5a130e56fa127babfea4f7fb6bf5a75e6`; exact private path in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/local-evidence/PDF_INPUT.json`. PDF receipt/handover COMPLETE; visual page review/corrections NOT STARTED. No guide/PDF/capture/account change. Current HTML v0.7 and originals unchanged.
+
+One next action: assistant executes full `00_Governance/Sessions/Prompts/2026-10-25-281-e9a6_CLAUDE_MAC_ALL_PAGE_REVIEW.md` in a new session. Start from the supplied PDF; do not ask Brad for this export/path again. Launcher `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/START_HERE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-281-e9a6_CLAUDE_PDF_REVIEW_HANDOVER.md`. Read complete S277/S275/S280 sources and new authority/checks. Inspect each of 27 pages individually; trace faults to new versioned HTML, check full content/screens/reading flow/page refs/annotations; final normal re-export after actual HTML changes where needed. No PDF repair or HTML-access bypass. Code halo/capture gap remains, not a pass. Existing D-MACCORRECT-277-b7f4 reused without repeated approval; no finished acceptance.
+
+S278 conditional skill completion and S276/S279 downstream mock trial retained. Undecided settings unchanged; no new setting/folder/Project/client/Windows/live-form/publication authority. Eligible neutral prompt/authority/handover/checks/scope and bounded navigation saving only; actual receipt/readback in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Guides/screens/pack/logo/fonts/uncertain rights, PDF/private locators/renders/helpers/client/runtime/form/website/full mixed histories remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review all 27 printed pages, trace remaining faults to the HTML and preserve content, privacy and approval boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Mac source corrections saved; fresh PDF export next
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v4.00 REVIEW; context v2.97; scope v0.18. CE-S280-MACCORRECT-20261025-c8e7. D-MACCORRECT-277-b7f4 reused without repeated approval. Mac v0.7 source correction unit SAVED; clean replacements BLOCKED by native noWindowsAvailable; fresh PDF/page inspection/page map PENDING. Guide remains Review, no broad layout/usability PASS. All 21 copy blocks, companions, 13 prompts, eight shortcuts, ten controls and originals preserved. 143 source and 15 VM progress assertions pass. All twelve retained images opened natively; code halo remains a named unresolved defect. Settings unchanged.

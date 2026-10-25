@@ -676,3 +676,12 @@ Reason: Challenge the method and trace complete synthetic evidence through form,
 - Full prompt: `00_Governance/Sessions/Prompts/2026-10-25-280-c8e7_CLAUDE_MAC_PDF_CHECK.md`.
 - Snippet: Claude Mac PDF check: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 - Next: Brad normal export; assistant every-page check. No renewed correction approval.
+
+
+## 25 October 2026 | CE-S281-PDFNEXT-20261025-e9a6 | New PDF page-review handover
+
+- Status: 27-page PDF received; visual review not started.
+- Prompt: `00_Governance/Sessions/Prompts/2026-10-25-281-e9a6_CLAUDE_MAC_ALL_PAGE_REVIEW.md`.
+- Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-25-281-e9a6_CLAUDE_PDF_REVIEW_HANDOVER.md`.
+- Snippet: Claude Mac PDF page review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+- Next: assistant checks every page in new session; corrections only in HTML.
