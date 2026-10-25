@@ -574,3 +574,7 @@ Reason: Reconcile layout feedback, platform-specific provider screens and form-f
 ## S266 | 25 October 2026 | Claude screens and instruction sources
 
 CE-S266-CLAUDE-SCREENS-20261025-c2e8; manifest v3.85 Review/context v2.82. Local revision complete, v0.2 Review. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-266-c2e8_CLAUDE_SCREENS_AND_INSTRUCTION_SOURCES.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-266-c2e8_CLAUDE_GUIDE_REVISION_REVIEW.md`. Snippet: Clarity Engine revised Claude guide review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Brad reviews revised Mac wording/screen help/form-source explanation; 8,000/5,000 ceilings required, actual product capacities unknown; live form held.
+
+## S267 | 25 October 2026 | Claude review/tick-layout handover
+
+CE-S267-CLAUDE-REVIEW-HANDOVER-20261025-a6d4; manifest v3.86 Review/context v2.83. Handover complete, layout pending. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-267-a6d4_CLAUDE_TICK_LAYOUT_HANDOVER.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-267-a6d4_CLAUDE_GUIDE_LAYOUT_REVIEW.md`. Snippet: Clarity Engine Claude guide review and tick layout: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Assistant moves ten controls to ending rows in new v0.3, then Brad reviews Mac before existing live connection.

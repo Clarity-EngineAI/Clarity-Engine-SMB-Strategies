@@ -1,0 +1,26 @@
+{
+  "task": "CE-S267-CLAUDE-REVIEW-HANDOVER-20261025-a6d4",
+  "paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/HANDOVER.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/TICK_LAYOUT_REQUIREMENT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/STARTER_PROMPT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/PROJECT_SCOPE_SUMMARY_v0.4_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-267-a6d4_CLAUDE_TICK_LAYOUT_HANDOVER.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-267-a6d4_CLAUDE_GUIDE_LAYOUT_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "eligibility": "Original neutral handover/layout requirements; bounded shared changes applied onto verified S266 eligible base",
+  "exclusions": "HTML/pack/screens/private/local-evidence/assets/uncertain/runtime/website/unrelated/full mixed root histories",
+  "asset_state": "Review; layout pending, no acceptance inferred"
+}
