@@ -1,3 +1,13 @@
+# Clarity Engine | Approved full guide content scope v0.31
+
+CE-S293-FULLGUIDEPROMPT-20261026-c7d2, 26 October 2026. D-FULLPAIR-293-c7d2: Brad approves new full client reference and Brad setup guide using main-form content map. Focus content, visual refinement later, preserve every earlier version. Authoring approval now settled; exact-result review remains. Current task is complete execution prompt/handover only, no guide authored.
+
+Next: execute `00_Governance/Sessions/Prompts/2026-10-26-293-c7d2_CLAUDE_FULL_GUIDE_CONTENT.md` in new session. Reuse S292 maps/complete synthetic preparation, accepted-for-now v0.3 approach and complete original full-guide content. Produce actual paired HTML/companions/new records at next unused version, normally `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1`. Then Brad reviews the exact pair. Do not repeat build-approval question.
+
+Operational form/configuration/receipt/restriction/merge changes are not authorised by this approval. No account/provider actions, new dependency/agent/schedule/publication/finished skill/master. Full-flow execution retains completed/reviewed full-guide and complete current form/response/receipt gates; S279 bounded isolated authority and S278/S285 completion conditions preserved. Opening/visual/print/provider/participant/Windows limitations retained. Source: `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/APPROVAL_RECORD.md`, SESSION_CONTEXT.md and complete prompt. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-293-c7d2_APPROVED_FULL_GUIDE_HANDOVER.md`. Neutral handover/bounded shared saving only; actual case/assets/guides/private/full histories remain local-only; scoped saving not complete backup.
+
+## Preserved earlier records
+
 # Clarity Engine | Form-content readiness scope v0.30
 
 CE-S292-MOCKPREP-20261026-b6e1, 26 October 2026. D-SAMPLECONTENT-292-b6e1: Brad accepts v0.3 samples for now, defers visual work and prioritises main-form content. Acceptance scope is sample-only; exact opening requests queued, no rendered check. S279 independent review/preparation executed, no operational code or guide changes. Current input set: 191 main candidate answers/seven staff answers, six emails, two people/Projects, original assets, independent voice/visual/merge/task candidates. Full flow NOT RUN: genuine whole-guide/receipt/bridge requirements not met. No real approval or working integration inferred.

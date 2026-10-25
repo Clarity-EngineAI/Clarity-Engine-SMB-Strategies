@@ -1,5 +1,11 @@
 # Clarity Engine user guide
 
+Full Claude guides approved: [start the content build in a new session](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-approved-full-guide-content-work). Use the main form map; visual refinement later; existing versions preserved.
+
+## Preserved earlier records
+
+# Clarity Engine user guide
+
 Claude content and main form: [review the bounded full-guide content proposal](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-form-content-connection). Sample accepted for now; source pack prepared; full flow waits for genuine guide/form/receipt readiness.
 
 ## Preserved earlier records

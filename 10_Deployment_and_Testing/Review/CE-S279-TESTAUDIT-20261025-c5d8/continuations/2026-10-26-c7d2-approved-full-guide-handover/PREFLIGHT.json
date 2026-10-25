@@ -1,0 +1,31 @@
+{
+  "task": "CE-S293-FULLGUIDEPROMPT-20261026-c7d2",
+  "checked_at_utc": "2026-10-25T22:21:22.010289+00:00",
+  "account": "Clarity-EngineAI, existing authorised identity",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "has_pages": false,
+  "workflows": 0,
+  "webhooks": 0,
+  "custom_hooksPath": null,
+  "active_local_hooks": "No non-sample hooks; prior current check retained",
+  "base_branch": "codex/claude-mock-preparation-20261026-b6e1",
+  "base_commit": "bdafb3974933607638652f3ee4b122a71cd96884",
+  "save_branch": "codex/claude-full-guide-prompt-20261026-c7d2",
+  "root_main_unchanged": true,
+  "exclusive_lock_owner": "CE-S293-FULLGUIDEPROMPT-20261026-c7d2",
+  "isolated_worktree_index": true,
+  "fresh_remote_shared_baseline_sha256": {
+    "00_Governance/PROJECT_MANIFEST.md": "f290a06f7f7f3c3428f31a5731b5c5854cb9a80b5852fa413f70c45a1525872b",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "47298dab1a5c8d4f0089b73d7a0f5b91d1827527acf6866813880aefd928d65a",
+    "00_Governance/NEXT_SESSION.md": "22ab9f4f440d3c828f2a79c695b2b2f9035cb9208a8929e2f1cfb9a434b52020",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md": "2aadc9ca096ec2d31cc51a72b8455fc2ec815e7eeb5b1a029183d2cbe497f1e8",
+    "00_Governance/SAVING_STATUS.md": "0109eb6e765ee448df629970632d53f2997a6ecac0201ffd57d273fdc38a310c",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md": "4f5305b0f122b1f12f4f7e1899d75d404fb75127794bc99e8b18134d123ccdb6",
+    "USER_GUIDE.md": "11e065eba2f8353330e5095184ba3009c3498d4c34bda877bed090e92b5652cf",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "40dd32fa4761e95070a24c02fd5d60decc992d172f669b709d528c1cc0214a50"
+  },
+  "prior_outputs_unchanged": 116,
+  "scope": "New original neutral prompt/approval/context/checkpoint/check/scope and bounded shared/practical-guide additions only",
+  "sequence": "Content commit then one final receipt/verification commit, no merge"
+}

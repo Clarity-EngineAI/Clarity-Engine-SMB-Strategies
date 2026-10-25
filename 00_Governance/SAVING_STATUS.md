@@ -1,3 +1,9 @@
+# Approved full-guide prompt saving | 26 October 2026
+
+CE-S293-FULLGUIDEPROMPT-20261026-c7d2. New finite CE-130 sequence: named neutral full execution prompt, approval/context/launcher/check/scope/checkpoint and bounded shared/practical-guide additions. Actual SAVE_RECEIPT.md and REMOTE_VERIFICATION.json in `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover`. No guide authoring or full-flow test in this unit. Preserve S292 finished sequence. Actual case/raw/derived/assets/guides/private/runtime/helpers/website/full local mixed histories remain local-only; scoped save not complete backup.
+
+## Preserved earlier records
+
 # Mock preparation saving | 26 October 2026
 
 CE-S292-MOCKPREP-20261026-b6e1. New finite CE-130 sequence: reviewed neutral authority/method/findings/correction/review/result/check/scope/handovers plus bounded shared/practical-guide/CE-136 additions. Actual receipt and exact remote restore verification in `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2`. All actual raw synthetic emails/assets/answers/field/destination data/derived candidates/guide/source/client/private/runtime/helpers/website/full mixed histories stay local-only. Preserve completed S290/S291 sequences. No full-flow result or complete backup claimed. Separate excluded-file recovery remains unresolved.

@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Start the approved full guide content work
+
+1. **Start** a new chat and use [the approved execution prompt](../../00_Governance/Sessions/Prompts/2026-10-26-293-c7d2_CLAUDE_FULL_GUIDE_CONTENT.md).
+2. **Let the assistant build** both full guides using the main form map and prepared files. Your authoring approval is already recorded; visual refinement comes later.
+3. **Review** the resulting client reference and Brad setup guide for missing information, confusing steps and realistic responsibilities.
+
+**Expected result:** two complete local content guides and matching files for review, with old versions preserved. This does not approve changes to the operational form or account, or skip the full mock-test requirements.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier records
+
+# Clarity Engine user guide
+
 ## Review the form-content connection
 
 1. **Read** the [short content proposal](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/CONTENT_CONNECTION_REVIEW.md). Your v0.3 samples are acceptable for now; visual refinement can wait.
