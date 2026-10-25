@@ -1,0 +1,139 @@
+{
+  "task": "CE-S269-CLAUDE-DESIGN-HANDOVER-20261025-d4c8",
+  "content_commit": "971b1f91ec29046098b4b8e06b505b8192cf0931",
+  "verified_at": "2026-10-25T05:18:01.833805+00:00",
+  "branch": "codex/claude-guide-design-handover-20261025-d4c8",
+  "private_repository": true,
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/148",
+  "draft": true,
+  "merged": false,
+  "restored_files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/APPROVAL_RECORD.md",
+      "bytes": 1364,
+      "sha256": "0a181ebcd8f5d6d2bc1c73dd195ebab79a562323ef104fc0e9fd9fe7fbac2922",
+      "git_blob": "b91353abb3dbe7cece8cf85a954d6f4a0bb9eb9a",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/HANDOVER.md",
+      "bytes": 3954,
+      "sha256": "669f66073caba9dc0dec800dc4b3fbd9bfdd6e1aacb64b9688af602526f5a512",
+      "git_blob": "40b1f1c1573a7b74fa631723506d00ff159e551a",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/CONTINUE_IN_NEW_SESSION.md",
+      "bytes": 8783,
+      "sha256": "0cd46a5b71775d94bafcbf488ae8d9dff87cae3a1e6bc6e794e32414b0eed30b",
+      "git_blob": "a77b38ef46515c0f0dafa8a79384acc9a7419360",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/STARTER_PROMPT.md",
+      "bytes": 728,
+      "sha256": "feba992c3cbaef1072463286af194e8b287a40ca24b52d441203535b1da9237c",
+      "git_blob": "154933644e9335bfe5459f27ce7acf47b50e5e0c",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/PROJECT_SCOPE_SUMMARY_v0.7_Snapshot.md",
+      "bytes": 14761,
+      "sha256": "ddc703806691de55e553e3e05da7751fbb78265c19b533ef6e064507e599e85f",
+      "git_blob": "9e1dcdd937522b2d81593dcc0454ccc3553ba2c3",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/CHECKS.json",
+      "bytes": 928,
+      "sha256": "d05bc0ccdbb2b4b5164d54a164084ee7b74c3fc264d3d045709c29d5f34fb699",
+      "git_blob": "01ac644789c2b7c49af11fc838c958eb01498dff",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/INCLUSION.json",
+      "bytes": 2191,
+      "sha256": "d500fbdf9b3bb667720edf697d7b890a0ebe213a7c96cca8587805bc91f596b5",
+      "git_blob": "c561a74751cce15be73c673bb94ec5ebf06e9a09",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/PREFLIGHT.json",
+      "bytes": 497,
+      "sha256": "bc113351fdcbeba4db858bdd2025f408ba874039f742a9856ac97a7b635eb9da",
+      "git_blob": "4961c7a955ad85fdd29657e9987cae6cfb661a83",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-269-d4c8_CLAUDE_DESIGN_HANDOVER.md",
+      "bytes": 4302,
+      "sha256": "20b6ab9f7861174ef52c2d13d4d4d5e23c7c6f566476806cefd45c6b3feb4c3a",
+      "git_blob": "54d10e05d68e9c39453af2f12b15376bc22ce1fd",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-269-d4c8_CLAUDE_DESIGN_APPLICATION.md",
+      "bytes": 8783,
+      "sha256": "0cd46a5b71775d94bafcbf488ae8d9dff87cae3a1e6bc6e794e32414b0eed30b",
+      "git_blob": "a77b38ef46515c0f0dafa8a79384acc9a7419360",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 327710,
+      "sha256": "d74a7b247648767281fbc14858fb4d2953b22906fc72c5141cc32816aae0dc33",
+      "git_blob": "034aa4139f9da0f416e4bafea82a304efd0a5dbc",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 310310,
+      "sha256": "28a912a067cb7cc174e6a80dc7f2dcf8c2d67054eeed7a3d4a2e9277328a336c",
+      "git_blob": "4864de2093a709249c7d4d3a6c2dce4654248a30",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 608190,
+      "sha256": "76396f69837ee61eba6d3e9ddfd788eca37c4a44903a389a24eec4e6911ca4b7",
+      "git_blob": "2f6fdf8c6815b8990056cbd3e793d7a44f9e2e05",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 15551,
+      "sha256": "b458d328e6bda3fecdd2097700f4167f2dd7be065cdd5b03ad6343c950662fc3",
+      "git_blob": "a7be699d2eeed4754cd10117942aa3bbb6bef40c",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 57252,
+      "sha256": "17f99c5359959660fb64bd27f132f0a9ed41dec8a8bbdb550aec9f81424e0636",
+      "git_blob": "db9b9b18d33d239053306ce0991ac8d1a74479d9",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 24466,
+      "sha256": "5a91befd338c150db964d411817e74b8d2a820594691c904bef25d333ae3edb0",
+      "git_blob": "e4583efc43bacfdd91d506c6e9354966e690134c",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 12444,
+      "sha256": "987056d868fb22179d6e4cd3a8f33cc14b84f8ce70ca05f0f978356a9d8a0050",
+      "git_blob": "001a94a3f4eb3493e84112a116438431de636b99",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 227066,
+      "sha256": "7bcf6bdd51069a8ca640428e811efbe55ef81bae531ed7f18318569f5b3da656",
+      "git_blob": "678ebed4b22878cdc0749e4db8aeff1f00ce3219",
+      "full_network_readback_match": true
+    }
+  ],
+  "scope": "18 original neutral files and bounded shared additions onto prior eligible versions; full mixed root histories/guide/assets excluded"
+}
