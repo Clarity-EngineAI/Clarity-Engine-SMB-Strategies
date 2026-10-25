@@ -1,5 +1,15 @@
 # Clarity Engine | Project scope summary
 
+## Mac correction/capture authority and complete handover | 25 October 2026
+
+Scope v0.15; CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4. D-MACCORRECT-277-b7f4 records Brad's explicit approval of the proposed Mac corrections and clean replacement screenshots, HTML master/full instruction preservation/undecided settings unchanged, then fresh PDF checking, all in a NEW SESSION. Authority/handover complete; implementation NOT STARTED here. [Exact authority](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/APPROVAL_RECORD.md), [full implementation handover](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/CONTINUE_IN_NEW_SESSION.md), [immutable checkpoint](Sessions/Checkpoints/2026-10-25-277-b7f4_CLAUDE_CORRECTION_AUTHORITY.md), [v0.15 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/PROJECT_SCOPE_SUMMARY_v0.15_Snapshot.md).
+
+One next task: assistant performs authorised Mac correction/capture work in next session without re-requesting this approval, then checks every page of a fresh normal PDF. All sixteen S275 findings/full background remain required; preserve every instruction/safeguard/original and all prepared text/companion/tick boundaries. Read-only code/folder-menu/empty-Project captures permit no settings change, folder grant, creation or private task execution. Actual settings remain undecided/as found; no invented business reasons. New revised-result acceptance remains later. Browser restriction/no separate PDF repair and all rights/client/live-form/Windows/skill/publication gates retained. S276 full mock-form test authority stays conditional after completed/reviewed guide, not this correction; S274 skill proposal separately pending. This supersedes old pending correction-scope review, not prior bounded approvals or downstream requirements.
+
+## Preserved scope records
+
+# Clarity Engine | Project scope summary
+
 ## Post-guide mock-form test requested | 25 October 2026
 
 Scope v0.14; CE-S276-MOCKFLOW-20261025-b9e2. D-MOCKTEST-276-b9e2 records Brad's direct request for a full mock-form test after the Claude guide is completed: complete a fresh mock response, use the actual transfer route and check every populated form/preparation/guide/companion destination. Requirement recorded; test execution NOT STARTED. Conditional local mock-data test authority is retained; no current integration success, guide acceptance or wider account/client changes inferred. [Test outline](../10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/TEST_PLAN.md), [authority](../10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/AUTHORITY.md), [checkpoint](Sessions/Checkpoints/2026-10-25-276-b9e2_MOCK_FORM_TEST_REQUIREMENT.md), [v0.14 snapshot](../10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/PROJECT_SCOPE_SUMMARY_v0.14_Snapshot.md).

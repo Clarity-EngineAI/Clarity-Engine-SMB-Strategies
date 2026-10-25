@@ -647,3 +647,5 @@ Snippet: Claude guide correction review: resume Clarity Engine from 00_Governanc
 D-MOCKTEST-276-b9e2 retains the requested full mock-form data/population test without approving current guide corrections or provider/client changes. Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Resolve the guide correction scope and missing settings evidence before the requested form-flow test.
+
+| CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4 | 2026-10-25 | Mac correction/capture scope APPROVED; prompt-only handover COMPLETE; implementation next session; later revised-result/PDF review retained | `00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md` | `00_Governance/Sessions/Checkpoints/2026-10-25-277-b7f4_CLAUDE_CORRECTION_AUTHORITY.md` | Claude Mac guide corrections: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
