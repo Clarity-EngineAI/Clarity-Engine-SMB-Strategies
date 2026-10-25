@@ -720,3 +720,10 @@ Task CE-S285-PAIR-HANDOVER-20261025-d6f2: handover COMPLETE; two documents APPRO
 ID CE-S286-PAIR-20261025-e8c1. Authoring COMPLETE; pair 0.1 REVIEW; skill 0.2 REVIEW/unfinished. Prompt `00_Governance/Sessions/Prompts/2026-10-25-286-e8c1_CLAUDE_PAIR_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-286-e8c1_CLAUDE_PAIR.md`. One next action: Brad's exact-pair content/responsibility review. Full rewrite and all product/print/skill gates retained.
 
 Snippet: Claude account-instructions pair review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## CE-S287-f2a8 | 25 October 2026 | Operating-manual version prompt
+
+Prompt `00_Governance/Sessions/Prompts/2026-10-25-287-f2a8_CLAUDE_OPERATING_MANUAL_PAIR.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-287-f2a8_MANUAL_PROMPT.md`. Prompt COMPLETE, new pair NOT STARTED. Decision D-MANUALREF-287-f2a8 selects supplied manual formatting for future client/Brad guides and a preserved separate next sample version.
+
+Snippet: Claude operating-manual sample pair: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

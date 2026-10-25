@@ -1,3 +1,9 @@
+# Operating-manual prompt saving | 25 October 2026
+
+CE-S287-MANUALPROMPT-20261025-f2a8. Named original neutral prompt/authority/format observations/context/checkpoint/scope and bounded shared/method updates only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own outcome. Exact supplied source path/fingerprint/local evidence, source HTML/fonts/logo/network assets and actual samples/pack/client/private/raw/unrelated/full mixed histories excluded. S286 later final network verification and PR 165 recovered successfully; retain original two-commit history. Scoped saving is not complete backup.
+
+## Preserved saving records
+
 # S286 saving interrupted after reported upload | 25 October 2026
 
 Content `d95b7314e73c247723fa4098c1ea21607f966887` first push reported success. Remote exact readback/restore and draft PR are NOT CONFIRMED because connector/API/GitHub connections failed. Pair remains locally reviewable. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own scope/failure/recovery. Final record commit is local unless separately verified; no complete-backup claim. Next active saving recovery must check the existing branch/possible PR before another creation. No unattended retry. All actual sample/source/client/asset exclusions stay local.

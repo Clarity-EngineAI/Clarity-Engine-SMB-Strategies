@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Create the operating-manual version
+
+1. **Do this:** start a new chat with the [complete saved prompt](../../00_Governance/Sessions/Prompts/2026-10-25-287-f2a8_CLAUDE_OPERATING_MANUAL_PAIR.md).
+2. **Check this:** the assistant creates a separate new client/Brad sample pair with short operating steps and your supplied guide's formatting. The current pair and your reference stay unchanged.
+3. **Expected result:** two new HTML files for wording, responsibilities and formatting review. Full instructions and honest setup state stay intact. Full-guide rewrite and account changes still wait.
+
+The reference is recorded for future client and Brad guides. It selects a format; it does not approve all its product instructions or finish the guide-making skill.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
+# Clarity Engine user guide
+
 ## Review the matching Claude sample pair
 
 1. **Do this:** open the [client page](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/Client_How_Claude_should_reply_v0.1_Review.html) and [Brad’s matching steps](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/Brad_Account_instructions_v0.1_Review.html).

@@ -1,3 +1,11 @@
+# Clarity Engine | Operating-manual reference direction v0.25
+
+CE-S287-MANUALPROMPT-20261025-f2a8. 25 October 2026. D-MANUALREF-287-f2a8: Brad requests a separate manual-style sample version, preserving v0.1, and selects his supplied guide's formatting to underpin future client user guides and his own guides. This newer instruction changes the primary formatting/writing reference, not canonical account text, two-reader scope or live authority. Exact source locator kept protected in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/local-evidence/REFERENCE_INPUT.json`; neutral style/authority in REFERENCE_FORMAT.md and AUTHORITY_AND_DIRECTION.md.
+
+Prompt COMPLETE; next version NOT STARTED. One next action: execute `00_Governance/Sessions/Prompts/2026-10-25-287-f2a8_CLAUDE_OPERATING_MANUAL_PAIR.md` to create the next unused pair version, normally S285/sample-pair-v0.2, then Brad reviews. Short imperative numbered actions may replace repetitive seven-field prose while preserving permission/role/check/record/failure functions. No full rewrite, new brand standard, reference procedure endorsement or account/client/publication scope. S278/S285 skill completion and S283/S276/S279 gates preserved. Reference source inspected without rendering; no new output quality claimed. Immutable scope snapshot in this prompt continuation. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-287-f2a8_MANUAL_PROMPT.md`.
+
+## Preserved scope records
+
 # Clarity Engine | Matching account-instructions sample scope v0.24
 
 CE-S286-PAIR-20261025-e8c1. 25 October 2026, Pacific/Auckland. S285 D-PAIR-285-d6f2 plus current preservation/carry-forward instruction executed as one account-instructions pair only. Pair 0.1 and local guide skill 0.2 remain Review. Original source/companions/assets/earlier versions preserved. Full canonical account text unchanged; shared prepared-only status and real unknowns retained. Scope does not include full rewrite or live operations.
