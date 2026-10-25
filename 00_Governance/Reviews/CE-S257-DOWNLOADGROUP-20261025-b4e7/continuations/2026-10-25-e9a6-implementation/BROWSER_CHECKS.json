@@ -1,0 +1,111 @@
+{
+  "task": "S257-e9a6",
+  "synthetic_only": true,
+  "checks": [
+    {
+      "name": "confirmed initial On/Off and exact workflow choices",
+      "evidence": {}
+    },
+    {
+      "name": "two download drafts, answers, handling and new-view setup survive harmless renders",
+      "evidence": {}
+    },
+    {
+      "name": "Save answers changes answers only, with permission drafts retained",
+      "evidence": {}
+    },
+    {
+      "name": "cancel and confirmed per-row discard preserve answers, other drafts and saved access",
+      "evidence": {}
+    },
+    {
+      "name": "native leave warning cancelled with download-only unfinished choices",
+      "evidence": {}
+    },
+    {
+      "name": "changed source answers require review while all permission choices remain retained",
+      "evidence": {}
+    },
+    {
+      "name": "rejected reply retains choices; uncertain replies require readback or restrictive Disable",
+      "evidence": {}
+    },
+    {
+      "name": "offline reply retains choices; uncertain replies require readback or restrictive Disable",
+      "evidence": {}
+    },
+    {
+      "name": "unreadable reply retains choices; uncertain replies require readback or restrictive Disable",
+      "evidence": {}
+    },
+    {
+      "name": "frozen Enable, held duplicate/opposite action through render, independent other response, later draft retained",
+      "evidence": {}
+    },
+    {
+      "name": "Disable serialises with Enable and preserves newer choices",
+      "evidence": {}
+    },
+    {
+      "name": "external setting change blocks stale grant until explicit saved-state review",
+      "evidence": {}
+    },
+    {
+      "name": "lost successful reply remains unconfirmed until readback and deliberate review, no automatic retry",
+      "evidence": {}
+    },
+    {
+      "name": "real eight-second timeout never auto-retries Enable; explicit Disable settles uncertainty",
+      "evidence": {}
+    },
+    {
+      "name": "unknown saved workflow remains visible for review, without widening permission or erasing other drafts",
+      "evidence": {}
+    },
+    {
+      "name": "five viewport widths, keyboard Space/Tab/Shift+Tab and stable per-response option identity",
+      "evidence": {
+        "geometry": [
+          {
+            "width": 320,
+            "overflow": false,
+            "controls": true
+          },
+          {
+            "width": 390,
+            "overflow": false,
+            "controls": true
+          },
+          {
+            "width": 800,
+            "overflow": false,
+            "controls": true
+          },
+          {
+            "width": 801,
+            "overflow": false,
+            "controls": true
+          },
+          {
+            "width": 1440,
+            "overflow": false,
+            "controls": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "revocation during request blocks grant, with managed answers and saved revision unchanged by permission work",
+      "evidence": {}
+    },
+    {
+      "name": "zero browser script errors",
+      "evidence": {}
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "No participant, native screen reader, physical phone, installed form or actual records trial.",
+    "Representative screenshots are local-only."
+  ]
+}

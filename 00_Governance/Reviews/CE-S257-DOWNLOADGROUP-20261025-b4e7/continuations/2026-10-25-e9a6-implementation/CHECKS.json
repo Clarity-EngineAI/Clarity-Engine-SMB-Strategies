@@ -1,0 +1,52 @@
+{
+  "task": "S257-e9a6",
+  "date": "2026-10-25",
+  "status": "PASS within neutral local scope",
+  "python_tests": {
+    "passed": 114,
+    "failed": 0,
+    "runtime": "existing bundled Python 3.12",
+    "coverage": [
+      "permission/precondition/revocation",
+      "existing app and agreement gates",
+      "instruction template boundaries",
+      "collaboration",
+      "privacy/security",
+      "opening",
+      "output",
+      "rehearsal"
+    ],
+    "warnings": "Existing closed-socket ResourceWarning messages; no failing tests."
+  },
+  "answer_save_concurrency": 14,
+  "answer_retention": 8,
+  "browser_groups": 18,
+  "browser_script_errors": [],
+  "extra_focus_reload_readback": {
+    "actual_focus_restoration": true,
+    "native_reload_cancel_retains_choices": true,
+    "failed_readback_retains_choices": true,
+    "answer_save_stays_disabled_for_download_only_changes": true
+  },
+  "widths_px": [
+    320,
+    390,
+    800,
+    801,
+    1440
+  ],
+  "representative_phone_desktop_screens_viewed": true,
+  "native_leave_and_reload_cancellation_tested": true,
+  "source_25_unchanged_in_shared_workspace": true,
+  "accepted_template_map_hashes_verified": 3,
+  "patch_dry_run_apply_and_all_five_files_byte_match": true,
+  "final_copy_check": "After full browser run, two error messages were made specific to downloads. The focus/readback browser suite and JS syntax check passed again. Permission logic unchanged.",
+  "source_change_log": "Initial test omitted the required source review; corrected. Browser found post-Disable checkbox/state mismatch; corrected and full browser rerun passed. Older concurrency harness adapted with one no-op display stub only.",
+  "limits": [
+    "Synthetic records only; no participant/native screen-reader/physical-phone trial.",
+    "No installed/live form/client account/original answer database/private recovery test or access.",
+    "Scoped keyboard/layout checks are not full accessibility certification.",
+    "Private saving is scoped to the reviewed patch, neutral tests and handovers; actual outcome recorded in SAVE_RECEIPT.md."
+  ],
+  "staged_whitespace_review": "Three blank context lines in the valid unified patch carry the required context-space prefix. No production added-line trailing whitespace was found; no other staged whitespace findings."
+}

@@ -1,0 +1,13 @@
+const {chromium}=require('/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const fs=require('fs'),path=require('path'),assert=require('node:assert/strict');
+(async()=>{const cfg=JSON.parse(fs.readFileSync(path.join(__dirname,'local-only/browser-config.json'))),browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});try{
+const c=await browser.newContext({viewport:{width:1440,height:1000}}),p=await c.newPage();await p.goto(cfg.admin);await p.locator('#record-context').waitFor();
+const go=async id=>p.locator('#navigation').getByRole('button',{name:({access:'Assigned sections',business:'Your business'})[id],exact:false}).click();
+await go('access');const row=p.locator('[data-download-row="'+cfg.recipients['Neutral owner A'].id+'"]');await row.waitFor();const option=row.locator('input[value="workflow-partial"]');await option.check();await option.focus();
+const response=p.waitForResponse(r=>r.url().endsWith('/api/assignments'));await p.evaluate(()=>{const s=document.querySelector('#route');s.value='full';s.dispatchEvent(new Event('change',{bubbles:true}))});await response;await p.waitForFunction(()=>document.activeElement?.dataset.focusKey?.endsWith(':workflow-partial'));assert.equal(await option.isChecked(),true);assert.equal(await option.evaluate(e=>e===document.activeElement),true);
+let warned=0;p.once('dialog',async d=>{assert.equal(d.type(),'beforeunload');warned++;await d.dismiss()});await p.reload({timeout:3000}).catch(()=>{});assert.equal(warned,1);assert.equal(await option.isChecked(),true);
+// Readback failure must retain both the choice and an honest status.
+await c.route('**/api/assignments',r=>r.abort('internetdisconnected'));await row.getByRole('button',{name:'Review saved download settings',exact:true}).click();await p.waitForFunction(()=>document.querySelector('[data-download-status]')?.textContent.includes('could not be checked'));assert.equal(await option.isChecked(),true);assert.doesNotMatch(await row.locator('[data-download-status]').textContent(),/Save answers/);await c.unroute('**/api/assignments');
+assert.equal(await p.locator('#save').isDisabled(),true);console.log('PASS actual focus restoration through asynchronous row rebuild, native cancelled reload, failed readback retention');
+fs.writeFileSync(path.join(__dirname,'FOCUS_CHECKS.json'),JSON.stringify({actual_focus_restoration:true,native_reload_cancel_retains_choices:true,failed_readback_retains_choices:true,answer_save_stays_disabled_for_download_only_changes:true},null,2)+'\n');await c.close();
+}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
