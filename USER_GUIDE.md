@@ -1,3 +1,5 @@
+Claude checklist pair v0.3: [review the client and Brad guides](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-checklist-pair). Short numbered actions, consistent text and separate result fields. Earlier versions preserved.
+
 Claude guide checklist correction: [start the new-session revision](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-clearer-checklist-guides). Short numbered steps, clearer type and separate lines; existing versions preserved.
 
 Claude operating-manual pair v0.2: [review both new guides](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-operating-manual-pair). Numbered steps, complete instructions and honest unfinished setup. Earlier pair preserved.

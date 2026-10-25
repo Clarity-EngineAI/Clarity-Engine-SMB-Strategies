@@ -1,0 +1,49 @@
+{
+  "task": "CE-S290-CHECKLISTPAIR-20261026-f3a7",
+  "pair_version": "0.3 Review",
+  "source_checks": {
+    "result": "PASS",
+    "assertions": 316,
+    "failures": [],
+    "originals_preserved": 104,
+    "local_links_checked": 76,
+    "canonical": "Complete HTML text and TXT byte-exact; six paragraphs; 1335 characters; no trailing newline",
+    "contrast": "Calculated text ratios only; not rendered accessibility evidence"
+  },
+  "layouts": {
+    "Account_instructions_v0.8_Reference.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN / UNFINISHED: existing project local-HTML viewing restriction; no alternate route used",
+      "keyboard_focus_zoom_narrow_wrapping": "NOT RUN / UNFINISHED: same restriction; source focus and responsive rules checked only",
+      "normal_export_every_page": "NOT RUN / UNFINISHED: no normal user export of this exact layout",
+      "physical_print_screen_reader": "NOT RUN / UNFINISHED: no physical print or screen-reader session"
+    },
+    "Client_How_Claude_should_reply_v0.3_Review.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN / UNFINISHED: existing project local-HTML viewing restriction; no alternate route used",
+      "keyboard_focus_zoom_narrow_wrapping": "NOT RUN / UNFINISHED: same restriction; source focus and responsive rules checked only",
+      "normal_export_every_page": "NOT RUN / UNFINISHED: no normal user export of this exact layout",
+      "physical_print_screen_reader": "NOT RUN / UNFINISHED: no physical print or screen-reader session"
+    },
+    "Brad_Account_instructions_v0.3_Review.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN / UNFINISHED: existing project local-HTML viewing restriction; no alternate route used",
+      "keyboard_focus_zoom_narrow_wrapping": "NOT RUN / UNFINISHED: same restriction; source focus and responsive rules checked only",
+      "normal_export_every_page": "NOT RUN / UNFINISHED: no normal user export of this exact layout",
+      "physical_print_screen_reader": "NOT RUN / UNFINISHED: no physical print or screen-reader session"
+    },
+    "Setup_record_v0.3_Review.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN / UNFINISHED: existing project local-HTML viewing restriction; no alternate route used",
+      "keyboard_focus_zoom_narrow_wrapping": "NOT RUN / UNFINISHED: same restriction; source focus and responsive rules checked only",
+      "normal_export_every_page": "NOT RUN / UNFINISHED: no normal user export of this exact layout",
+      "physical_print_screen_reader": "NOT RUN / UNFINISHED: no physical print or screen-reader session"
+    }
+  },
+  "author_scenarios": "Source walkthrough only, see SCENARIO_REVIEW.md; no live or participant result",
+  "official_documentation": "Personalisation help rechecked 26 October 2026; selected-account route/capacity/saving unobserved",
+  "skill_files": "UNCHANGED; canonical Creator confirmed in current catalogue and exists; not loaded or used for skill refinement",
+  "Brad_review": "PENDING",
+  "actual_account_or_client_publication": "NONE",
+  "remote_actual_samples": "EXCLUDED; LOCAL ONLY"
+}

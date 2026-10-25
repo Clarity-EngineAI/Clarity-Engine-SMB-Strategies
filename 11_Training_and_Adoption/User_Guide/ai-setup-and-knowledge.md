@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Review the checklist pair
+
+1. **Open** [the client reference](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.3/Client_How_Claude_should_reply_v0.3_Review.html) and [Brad’s setup steps](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.3/Brad_Account_instructions_v0.3_Review.html).
+2. **Check** whether the steps are clear, the responsibilities are realistic and the format follows your technical-guide example.
+3. **Reply** with sample acceptance or the changes needed. Full rewriting and account changes still wait for separate permission.
+
+**Expected result:** a clear decision on the exact v0.3 pair. Earlier versions and the complete instructions remain unchanged. Screen, keyboard and print checks remain unfinished under the existing viewing restriction. [Review details](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.3/REVIEW.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
+# Clarity Engine user guide
+
 ## Start the clearer checklist guides
 
 1. **Open** a new chat and use [the saved launcher](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/START_HERE.md).

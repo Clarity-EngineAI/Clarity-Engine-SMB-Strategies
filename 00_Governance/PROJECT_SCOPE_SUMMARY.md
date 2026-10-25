@@ -1,3 +1,13 @@
+# Clarity Engine | Checklist sample scope v0.28
+
+CE-S290-CHECKLISTPAIR-20261026-f3a7. 26 October 2026. Direct current execution request fulfils S289’s saved prompt. Separate v0.3 client/Brad checklist HTML, exact complete reference/TXT and matching prepared-only record authored in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.3`. Authoring COMPLETE; assets Review, exact sample acceptance PENDING. S289/v0.2 visual rejection remains recorded. Latest technical screenshot governs numbered actions/type restraint; supplied branded reference governs compatible identity. No global brand standard accepted.
+
+One next action: Brad reviews exact pair through `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.3/REVIEW.md` for checklist clarity, responsibility and format. Sample acceptance only; full rewrite, finished guide/skill, account operations, client issue and publication retain separate gates. New-layout screen/keyboard/narrow/normal-export/participant checks unfinished under existing restriction/no new exports. Old S282/S283 backlog and S278/S276/S279 gates retained. No skill/agent/schedule/installation/live action.
+
+Complete six paragraphs byte-exact; source/earlier versions/supplied reference preserved. Shared status remains prepared only. Normal/failure paths source-checked, not live tested. Background/requirements/checks and immutable snapshot live beside pair. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-290-f3a7_CLAUDE_CHECKLIST_PAIR.md` and prompt `00_Governance/Sessions/Prompts/2026-10-26-290-f3a7_CLAUDE_CHECKLIST_PAIR_REVIEW.md`. Neutral records/bounded shared additions only under CE-130; all HTML/TXT/shared record/assets/protected evidence/mixed histories local-only. Scoped save is not complete backup.
+
+## Preserved scope records
+
 # Clarity Engine | Checklist correction scope v0.27
 
 CE-S289-LAYOUTPROMPT-20261026-e6b4. 26 October 2026. Brad rejects v0.2 font hierarchy/layout and directs separate lines, section checklists and a supplied technical numbered-step pattern. D-CHECKLISTLAYOUT-289-e6b4 records direct instructions; latest technical screenshot controls procedural simplicity, older branded reference controls identity/overall appearance where compatible. No new global brand standard. Prompt COMPLETE, next sample NOT STARTED; current guides and skill untouched.
