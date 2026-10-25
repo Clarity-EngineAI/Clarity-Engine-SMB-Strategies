@@ -1,0 +1,30 @@
+{
+  "task": "CE-S272-CLAUDE-PRINT-20261025-e9a1",
+  "paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/RESULT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/PROJECT_SCOPE_SUMMARY_v0.10_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/BACKGROUND.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/STARTER_PROMPT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-272-e9a1_CLAUDE_PRINT_SOURCE_CHECKS.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-272-e9a1_CLAUDE_PRINT_EXPORT_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/SAVING_STATUS.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/PREFLIGHT.json"
+  ],
+  "eligibility": "Authored neutral evidence summaries, review/checkpoint/full prompt/scope snapshot; bounded shared additions only. No third-party source/asset or confidential client data. Review status preserved.",
+  "exclusions": [
+    "all guide HTML/pack/screens/logo",
+    "user PDF/attachment/exact locator/renders/local-evidence/helpers/assets/fonts/uncertain rights",
+    "client/runtime/form/website/unrelated/full mixed root histories"
+  ],
+  "scope": "No complete backup, finished acceptance or release"
+}

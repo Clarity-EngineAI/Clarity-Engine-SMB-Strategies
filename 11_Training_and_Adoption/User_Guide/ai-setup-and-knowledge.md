@@ -1,3 +1,19 @@
+## Save the corrected Claude guide for checking
+
+The HTML is the guide's master. A PDF is a copy used to check the printed pages.
+
+1. Open the [corrected Mac guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/example/Claude_Setup_Mac_v0.5_Review.html).
+2. Use its **Print or save as PDF** button. Choose A4, 100% scale, background graphics on and browser headers/footers off.
+3. Save a new PDF and keep the old one. Tell the assistant the new full saved path.
+
+**Check this:** pictures should appear, the contents list should be near the beginning, and each page should have Page X of Y at the foot. If the guide says a picture could not be prepared, stop and ask for help.
+
+**Expected result:** the assistant checks every saved page, including margins and page breaks, before you physically print. The source and button logic have been checked; the actual revised printed pages have not. [Current result](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/RESULT.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guide notes
+
 ## Continue the HTML print correction
 
 The HTML is the guide's master source. A PDF is an exported copy used to check the printed pages. Corrections go into HTML, then a fresh export is checked.

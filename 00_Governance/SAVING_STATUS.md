@@ -1,3 +1,11 @@
+# Claude print source checks saving | 25 October 2026
+
+CE-S272-CLAUDE-PRINT-20261025-e9a1. D-SAVE-130-3f82. Sole owned lock; named isolated branch/index, explicit neutral records and bounded shared additions only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own content/record commits and fresh network readback. No merge/publication.
+
+Dated remainder: all HTML/pack/screens/logo, user PDF/attachment/private exact locator/renders/local-evidence/helpers/assets/uncertain rights/client/runtime/website/unrelated/full mixed histories remain local. v0.5 source complete for Review; fresh normal user export pending. Excluded-file recovery unresolved; scoped neutral saving is not complete backup. Active-session remainder checked; no additional recovery exercise beyond this group's required network readback.
+
+## Preserved saving records
+
 # Claude HTML print handover saving | 25 October 2026
 
 CE-S271-CLAUDE-PRINT-20261025-c6b2. D-SAVE-130-3f82. One owned writer/saver lock; clean isolated prior eligible-text checkout reused on a new codex branch. Only neutral findings/handover/checks/scope snapshot and bounded shared additions eligible. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own finite two-commit/remote readback result. No merge.

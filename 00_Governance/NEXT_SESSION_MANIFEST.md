@@ -608,3 +608,12 @@ Task CE-S271-CLAUDE-PRINT-20261025-c6b2. Handover complete; source correction in
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Correct print behaviour in the HTML master, preserve guide content and verify the resulting pages within the browser access limits.
+
+
+## CE-S272-e9a1 | 25 October 2026 | Claude print source checked
+
+CE-S272-CLAUDE-PRINT-20261025-e9a1. Source complete for Review; new Mac PDF pending. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-272-e9a1_CLAUDE_PRINT_EXPORT_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-272-e9a1_CLAUDE_PRINT_SOURCE_CHECKS.md`. Snippet: Clarity Engine Claude print export review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Inspect the fresh exported pages and resolve any remaining print faults while preserving the HTML source and existing approval boundaries.
