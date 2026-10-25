@@ -1,0 +1,40 @@
+{
+  "task": "CE-S280-MACCORRECT-20261025-c8e7",
+  "date": "2026-10-25 Pacific/Auckland",
+  "status": "MAC SOURCE REVISION SAVED; CAPTURE GAP AND FRESH PDF PENDING",
+  "source_integrity": {
+    "result": "PASS",
+    "assertions": 143,
+    "full_copy_blocks": 21,
+    "library_prompts": 13,
+    "written_shortcuts": 8,
+    "ending_controls": 10,
+    "account_characters": 1335,
+    "project_characters": 563,
+    "companions_and_empty_directories": "unchanged",
+    "originals": "unchanged"
+  },
+  "progress_logic": {
+    "result": "PASS",
+    "assertions": 15,
+    "method": "Node VM, not native browser"
+  },
+  "native_images_opened_and_reviewed": 12,
+  "new_clean_captures": {
+    "status": "BLOCKED",
+    "reason": "Computer Use -10005 noWindowsAvailable; no new capture claimed"
+  },
+  "fresh_pdf": {
+    "status": "NOT SUPPLIED",
+    "pages_inspected": [],
+    "print_page_references": "pending actual export"
+  },
+  "html_browser_or_renderer_used": false,
+  "provider_setting_change": false,
+  "participant_trial": false,
+  "screen_reader": false,
+  "physical_print": false,
+  "windows_changed": false,
+  "guide_acceptance": "NOT CONFIRMED",
+  "remote_save": "Read actual SAVE_RECEIPT.md and REMOTE_VERIFICATION.json"
+}

@@ -667,3 +667,12 @@ Snippet: Mock form forensic review and complete guide trial: resume Clarity Engi
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Challenge the method and trace complete synthetic evidence through form, preparation and visible guide output.
+
+
+## 25 October 2026 | CE-S280-MACCORRECT-20261025-c8e7 | Mac v0.7 source correction
+
+- Status: source saved; capture/PDF pending.
+- Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-25-280-c8e7_CLAUDE_MAC_SOURCE_CORRECTIONS.md`.
+- Full prompt: `00_Governance/Sessions/Prompts/2026-10-25-280-c8e7_CLAUDE_MAC_PDF_CHECK.md`.
+- Snippet: Claude Mac PDF check: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+- Next: Brad normal export; assistant every-page check. No renewed correction approval.

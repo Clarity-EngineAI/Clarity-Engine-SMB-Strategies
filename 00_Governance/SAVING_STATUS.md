@@ -1,3 +1,9 @@
+# Mac source correction saving | 25 October 2026
+
+CE-S280-MACCORRECT-20261025-c8e7. Sole owned writer/saver lock; named neutral original result/background/authority/checks/issues/handover/scope and bounded shared/practical-guide additions only. Actual two-commit/readback in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No merge. Guide v0.7/screens/pack/logo/fonts/uncertain rights, PDFs/private locators/renders/helpers/client/form/runtime/website/full mixed histories remain local. Source correction saved; clean captures and fresh PDF checks pending. Off-device recovery for exclusions unresolved; scoped saving is not complete backup.
+
+## Preserved saving records
+
 # Full mock-sequence prompt saving | 25 October 2026
 
 CE-S279-TESTAUDIT-20261025-c5d8. D-SAVE-130-3f82. S278's own lock respected until release; fresh S278 authority/shared records preserved. Sole owned writer/saver lock and isolated checkout/index. Only named original neutral prompt/launcher/authority/checks/coverage/handover/scope records and bounded shared/guide/CE-136 additions eligible. Actual two-commit/readback coverage belongs in `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No merge/publication or completed test claimed.

@@ -1,0 +1,18 @@
+{
+  "task": "CE-S280-MACCORRECT-20261025-c8e7",
+  "timestamp_utc": "2026-10-25T07:35:20.194537+00:00",
+  "private": true,
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "account": "Clarity-EngineAI",
+  "default_branch": "main",
+  "root_branch_unchanged": "main",
+  "pages": false,
+  "workflows": 0,
+  "webhooks": 0,
+  "deployments": 0,
+  "active_local_hooks": [],
+  "custom_hooks_path": null,
+  "other_worktrees_and_dirty_root": "preserved",
+  "connection_inventory": "Existing repo/origin authorised. Optional repository installation endpoint returned HTTP 401 JWT could not be decoded; no connection or access change attempted. This is not a remote write/readback failure.",
+  "policy": "named isolated branch/index; sole owned lock; exact paths; no merge/publication"
+}
