@@ -1,3 +1,15 @@
+## Export Mac edition 0.8 for its page check
+
+1. **Do this:** open the [new Mac guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/example/Claude_Setup_Mac_v0.8_Review.html). Choose **Print or save as PDF**: A4, 100%, background graphics on, browser headers and footers off. Save a new file and give the assistant its path.
+2. **Check this:** the guide says Edition 0.8. Keep its screens and prepared-pack folders beside it. Leave account settings unchanged. The previous 27-page PDF has already been checked; it is not needed again.
+3. **Expected result:** the assistant checks every new page, completes and rechecks the contents page numbers, and reports remaining faults. The new source has passed content checks, but its printed layout has not passed. The code-picture halo remains because native capture navigation is blocked.
+
+No correction approval is needed again. [Findings and limits](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/RESULT.md) · [complete continuation](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/START_HERE.md). Finished-guide acceptance, account actions, client issue and live connection still wait. The guide-making skill and full mock trial retain their existing later gates.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
 ## Start the revised Mac PDF page review
 
 1. **Do this:** start a new chat with the [copyable launcher](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/START_HERE.md), which points to the full saved prompt.

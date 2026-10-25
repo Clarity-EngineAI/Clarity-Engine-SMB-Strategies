@@ -1,3 +1,9 @@
+# Mac every-page corrections saving | 25 October 2026
+
+CE-S282-PDFCORRECT-20261025-f6a3. Reviewed neutral findings/page log/checks/authority/full prompt/checkpoint/scope and bounded shared/guide/CE-136 additions only. Actual finite content/receipt commits and remote restore: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. New HTML v0.8/pack/screens/logo/fonts/uncertain rights/PDF/private locator/renders/raw/helpers/client/runtime/form/website/unrelated/full mixed histories stay local. Excluded-file recovery unresolved. Scoped saving is not complete backup.
+
+## Preserved saving records
+
 # Revised PDF review handover saving | 25 October 2026
 
 CE-S281-PDFNEXT-20261025-e9a6. Named neutral prompt/authority/checks/scope/checkpoint/launcher and bounded shared/practical-guide updates only. Actual finite content/receipt commits and restore evidence: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. PDF/access check only; all-page review not run. PDF/exact locator, guides/screens/pack/logo/fonts/uncertain rights/renders/helpers/client/runtime/form/website/full mixed histories remain local; excluded-file recovery unresolved. Scoped saving is not complete backup.
