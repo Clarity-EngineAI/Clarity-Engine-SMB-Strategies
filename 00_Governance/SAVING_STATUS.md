@@ -1,3 +1,11 @@
+# Claude screenshot/source revision saving | 25 October 2026
+
+CE-S266-CLAUDE-SCREENS-20261025-c2e8. D-SAVE-130-3f82. Sole owned writer/saver lock; private repository, no hooks/workflows/Pages reported by current preflight. Named isolated branch from verified S265 final fae8e6b29f0381cbb6f18282b1b87896a0745ef6. Only reviewed original neutral review/specification/field-map/checks/handovers and bounded shared/guide changes are eligible. Actual 09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c2e8-provider-captures/SAVE_RECEIPT.md and REMOTE_VERIFICATION.json own content/receipt commit results. Two commits only; draft PR, no merge.
+
+Dated local-only exclusions: all derivative HTML/pack/screens, untouched provider originals/crops, all local-evidence/helpers/QA/exact private routes, actual client/raw/private records, assets/fonts/logos/uncertain rights/runtime/form/website/unrelated dirty work and full mixed histories. v0.1/v0.2 preserved locally; scoped neutral saving does not back up guides/screens or resolve wider recovery. Weekly active-session remainder reviewed. No publication, settings or access expansion.
+
+## Preserved earlier saving records
+
 # Claude guide screenshot handover | 25 October 2026
 
 CE-S265-CLAUDE-HANDOVER-20261025-d9c7. Prior S261 work verified in place: 122 files read back; original generated-guide fingerprints and both external local guide/pack copies match. Supplied screenshot preserved byte-exact outside temporary storage. This is local persistence evidence, not a new cloud/backup test. Derivative guides, pack, screenshot, QA and source material remain local under existing rights/privacy exclusions.

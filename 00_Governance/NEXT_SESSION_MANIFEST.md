@@ -570,3 +570,7 @@ Copy: Clarity Engine Claude guide layout and screenshots: resume Clarity Engine 
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Reconcile layout feedback, platform-specific provider screens and form-fed content without changing approved boundaries.
+
+## S266 | 25 October 2026 | Claude screens and instruction sources
+
+CE-S266-CLAUDE-SCREENS-20261025-c2e8; manifest v3.85 Review/context v2.82. Local revision complete, v0.2 Review. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-266-c2e8_CLAUDE_SCREENS_AND_INSTRUCTION_SOURCES.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-266-c2e8_CLAUDE_GUIDE_REVISION_REVIEW.md`. Snippet: Clarity Engine revised Claude guide review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Brad reviews revised Mac wording/screen help/form-source explanation; 8,000/5,000 ceilings required, actual product capacities unknown; live form held.

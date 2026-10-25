@@ -1,5 +1,9 @@
 # Clarity Engine | Project scope summary
 
+## Claude guide source and screenshot update | 25 October 2026
+
+Scope record v0.3; CE-S266-CLAUDE-SCREENS-20261025-c2e8. D-FORMINSTRUCTIONS-266-c2e8 extends the current guide requirements: main-form-supplied combined account, per-Project and additional skill instructions; total-length checks against 8,000/5,000 ceilings plus a lower verified provider limit. Exact vendor limits remain unknown, so client issue stays held. [Current source/limit specification](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c2e8-provider-captures/INSTRUCTION_SOURCE_AND_LIMITS.md) and [review](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c2e8-provider-captures/REVIEW.md) preserve the clarification and next gate. No live schema/runtime, skill installation, account change or publication is authorised by this clarification. Current v0.2 example retains all earlier field/material boundaries and accepted brief/build/menu decisions. One next task is Brad's revised Mac review; then resolve feedback and checks before the live connection. Earlier scope text is preserved below. Immutable current snapshot is in this continuation.
+
 Updated 25 October 2026, Pacific/Auckland. Scope record v0.2; CE-S265-CLAUDE-HANDOVER-20261025-d9c7 addendum. Preserves the S262-S264 response/business-skills scope and adds the S261/S265 Claude guide continuation. Source-linked boundaries remain separate; this is not a full historical audit. Read NEXT_SESSION.md for the active task.
 
 ## Purpose and service boundary
