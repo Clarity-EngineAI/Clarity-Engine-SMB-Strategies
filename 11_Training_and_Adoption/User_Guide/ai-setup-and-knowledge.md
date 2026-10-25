@@ -1,3 +1,19 @@
+## Guide-making skill: waiting for an approved guide
+
+The local guide-making instructions are built and checked. They keep common rules, product details and Mac/Windows directions separate. The skill remains unfinished until a completed guide has been approved, as you requested.
+
+1. Continue the [already authorised Mac guide corrections](../../00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md) in a new session. You do not need to approve that correction scope again.
+2. Review the exact revised guide after its checks. The assistant then uses your accepted corrections to finish checking the skill.
+3. Leave skill installation and wider guide production for their agreed scope. You do not need to change any app settings for this local build.
+
+**Check this:** local skill tests do not mean the guide is approved or Windows/live setup has been tested. [Build results and limits](../Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/TEST_RESULTS.md).
+
+**Expected result:** an approved guide becomes the checked example for the reusable method. The separate full mock-form test keeps its existing later gate.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance, superseded where it conflicts with the current skill authority
+
 ## Start the approved Mac guide corrections
 
 You have approved the Mac guide corrections and clean replacement pictures. HTML stays the master; all instructions stay intact and undecided settings stay unchanged.

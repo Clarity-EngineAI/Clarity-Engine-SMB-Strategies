@@ -1,0 +1,75 @@
+{
+  "task": "CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3",
+  "skill_version": "0.1 Review",
+  "local_build": "PREPARED",
+  "local_checks": "PASS within stated scope; initial application defect corrected",
+  "skill_completion": "HELD until completed approved guide and reconciliation",
+  "cases": [
+    {
+      "case": "Normal mac",
+      "result": "PASS",
+      "evidence": "Exact prepared text/companion; correct supplied platform keys; explicit simulated save; whole block below supplied fixture capacity. Actual account/window/save untested.",
+      "scope": "local authored-output assertions and same-assistant review, no live product/OS/participant proof"
+    },
+    {
+      "case": "Normal windows",
+      "result": "PASS",
+      "evidence": "Exact prepared text/companion; correct supplied platform keys; explicit simulated save; whole block below supplied fixture capacity. Actual account/window/save untested.",
+      "scope": "local authored-output assertions and same-assistant review, no live product/OS/participant proof"
+    },
+    {
+      "case": "Shared versus platform separation",
+      "result": "PASS",
+      "evidence": "Normal sections are byte-exact after only selected platform/editor/key substitutions; no client text duplication drift.",
+      "scope": "local authored-output assertions and same-assistant review, no live product/OS/participant proof"
+    },
+    {
+      "case": "Changed Mac menu",
+      "result": "PASS",
+      "evidence": "Only supplied Mac route changes against corrected baseline; Windows companion unchanged in change case; old progress preserved and new edition blank. No real migration/runtime test.",
+      "scope": "local authored-output assertions and same-assistant review, no live product/OS/participant proof"
+    },
+    {
+      "case": "Missing and withdrawn inputs",
+      "result": "PASS",
+      "evidence": "Held outputs reproduce no account text and offer no completion tick; self-review confirms no invented memory value or permission.",
+      "scope": "local authored-output assertions and same-assistant review, no live product/OS/participant proof"
+    },
+    {
+      "case": "Literal data",
+      "result": "PASS",
+      "evidence": "HTML parser yields original macron, script-looking text, ampersand and literal {{project.name}}; no supplied script element. Browser execution not tested or needed for this parse assertion.",
+      "scope": "local authored-output assertions and same-assistant review, no live product/OS/participant proof"
+    },
+    {
+      "case": "Package structure/references",
+      "result": "PASS",
+      "evidence": "Canonical validator passes; all relative reference links resolve; Review metadata and normal invocation policy retained. Not installed.",
+      "scope": "local authored-output assertions and same-assistant review, no live product/OS/participant proof"
+    },
+    {
+      "case": "Contrary print/readiness evidence",
+      "result": "PASS SELF-REVIEW",
+      "evidence": "REGRESSION_REVIEW.md separates simulated integrity PASS from editorial/settings/image FAIL and independent use NOT RUN. No actual print output assessed here."
+    },
+    {
+      "case": "Unsupported product",
+      "result": "PASS SELF-REVIEW",
+      "evidence": "ChatGPT requested by name substitution is held for scoped current product research; no menus/steps fabricated."
+    },
+    {
+      "case": "Premature completion",
+      "result": "HELD AS REQUIRED",
+      "evidence": "Current failed candidate and visual-direction approval do not meet completed-guide acceptance gate; package remains Review."
+    }
+  ],
+  "not_run": [
+    "independent evaluator",
+    "beginner participant",
+    "live provider or actual Mac/Windows routes",
+    "browser keyboard/narrow/enlargement/screen-reader",
+    "normal guide PDF export/physical print",
+    "live form or production generation"
+  ],
+  "test_method": "Same building assistant applied the skill to supplied neutral/simulated inputs; assertions inspect resulting artifacts, not skill wording; no independent agent used"
+}

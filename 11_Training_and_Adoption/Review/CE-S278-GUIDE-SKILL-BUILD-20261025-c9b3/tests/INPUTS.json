@@ -1,0 +1,53 @@
+{
+  "business": "Kōwhai Studio",
+  "product": "Claude",
+  "surface": "Desktop",
+  "plan": "Pro",
+  "account_text": "Use NZ English and metric units. Keep Kōwhai Studio replies brief. Ask before making commitments.",
+  "account_text_permission": "allowed in neutral test fixture only",
+  "review_existing": "reviewed for fixture",
+  "replacement_authority": "supplied for fixture only",
+  "fixture_capacity": 1000,
+  "fixture_ceiling": 800,
+  "shared_step_id": "account-instructions",
+  "product_revision": "claude-fixture-01",
+  "pack_revision": "neutral-pack-01",
+  "presentation_revision": "specimen-01",
+  "platforms": {
+    "mac": {
+      "open": "TextEdit",
+      "select": "Command+A",
+      "copy": "Command+C",
+      "route": [
+        "Settings",
+        "Account",
+        "Instructions for Claude"
+      ],
+      "workspace": "supplied neutral Mac folder",
+      "evidence": "simulated checked fixture, not observed",
+      "save_control": "Save",
+      "reopen": "Close Settings; reopen Settings, Account, Instructions for Claude"
+    },
+    "windows": {
+      "open": "Notepad",
+      "select": "Ctrl+A",
+      "copy": "Ctrl+C",
+      "route": [
+        "Settings",
+        "Account",
+        "Instructions for Claude"
+      ],
+      "workspace": "supplied neutral Windows folder",
+      "evidence": "separately simulated checked fixture, not inferred from Mac",
+      "save_control": "Save",
+      "reopen": "Close Settings; reopen Settings, Account, Instructions for Claude"
+    }
+  },
+  "literal_text": "Kōwhai <script>alert(\"sample\")</script> & {{project.name}}",
+  "old_progress": {
+    "edition": "fixture-old",
+    "steps": {
+      "account-instructions": true
+    }
+  }
+}

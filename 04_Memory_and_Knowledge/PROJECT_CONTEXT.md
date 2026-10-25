@@ -1,5 +1,29 @@
 # Project context and source map
 
+## Local guide-making skill built and checked; completion held for approved guide
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.98 REVIEW; context v2.95. CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3. D-GUIDESKILL-278-c9b3 records Brad's direct approval of the initial S274 method and local skill build/tests, with skill completion only when an approved guide is completed. CE-GUIDESKILL-278 v0.1 Review is built locally at `11_Training_and_Adoption/Skills/Review/clarity-guide-creator/SKILL.md`, with shared method/quality checks, dated Claude evidence and separate Mac/Windows references. Local build/test unit DONE; overall skill completion HELD. No accepted completed guide or master skill approval inferred. S274's pending build decision is now resolved; do not ask again for local build/test permission.
+
+One next task: assistant performs the already authorised Mac guide corrections in a NEW SESSION from full `00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md`, then normal PDF checking and Brad's revised-result review. D-MACCORRECT-277-b7f4 remains valid without renewed approval. This skill-only build made no actual guide/capture/provider/form/setting change. All sixteen S275 findings and complete S277 boundaries remain; current guide is Review/forensic FAIL, not the superseded broad S273 PASS. Separate S276 D-MOCKTEST-276-b9e2 full mock-form test stays conditional after completed/reviewed guide; local skill fixtures do not execute or prove it.
+
+Exact current skill authority and completion condition: `11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/APPROVAL_RECORD.md`; results `11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/TEST_RESULTS.md` and TEST_RESULTS.json. Canonical Creator catalogue/full instructions/metadata reference/initializer/validator used. Structure and reference checks PASS; neutral self-application/assertions checked exact copy/companion text, platform differences, missing/withdrawn holds, literal markup/macrons/braces, changed Mac-only menu, prior progress and premature-completion refusal. Initial vague simulated save-route failure corrected and rechecked. Ten recorded cases distinguish assertions/self-review/held completion. No independent evaluator, participant, live Mac/Windows/provider/browser/accessibility/print proof. No unresearched other-product procedures or packaged private/third-party assets; no skill installation/registration, generator or background process.
+
+After a completed approved guide exists: verify exact guide/version/Brad acceptance and limits, reconcile the skill with accepted corrections and rerun affected tests before finalising. No file/visual approval automatically clears this gate. Skill build authority does not accept a guide, install the skill, change an account or permit client issue/publication.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-278-c9b3_GUIDE_SKILL_BUILD.md`; full title-first continuation `00_Governance/Sessions/Prompts/2026-10-25-278-c9b3_GUIDE_AND_SKILL_COMPLETION_GATE.md` plus `11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/CONTINUE_IN_NEW_SESSION.md`; scope v0.16 snapshot records the skill approval/completion condition while preserving S277 guide authority and S276 later test. Practical guide/menu and existing CE-136 training candidate updated. Other-owner locks respected throughout unique local build; S278 acquired its own exclusive lock only after S277 released, then reread/snapshotted shared files. No other session's records overwritten.
+
+Routine saving: reviewed original skill instructions, neutral local test artifacts/checker, authority/results/checkpoint/prompt/scope and bounded shared additions only. Actual `11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own finite-save/readback coverage. Actual guide HTML/pack/screens/logo/fonts/uncertain rights, user PDFs/private locators/renders/raw/client/local evidence/helpers/runtime/form/website/unrelated/full mixed root histories remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Correct the guide and inspect its full reading flow while preserving settings, source text and the skill completion gate.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Claude Mac corrections authorised; implementation in a new session
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.97 REVIEW; context v2.94. CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4. Authority and complete handover COMPLETE. D-MACCORRECT-277-b7f4 records Brad's direct approval of the proposed Mac guide corrections and clean replacement screenshots, preserving all instructions, HTML as master and undecided settings unchanged, followed by fresh-PDF checking. He explicitly asks for this work in a NEW SESSION. No guide edit, provider capture, setting change or fresh PDF check occurred during this handover. Finished guide remains Review; existing Mac v0.6 forensic FAIL and superseded broad S273 PASS remain historical evidence, not acceptance.
