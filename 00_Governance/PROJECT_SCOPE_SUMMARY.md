@@ -1,6 +1,6 @@
 # Clarity Engine | Project scope summary
 
-Updated 25 October 2026, Pacific/Auckland. Scope record v0.1; CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2. Internal source-linked scope record for the response setup and business-skills work developed in S262-S264, with its known wider dependencies. It is not an audit of all historical project work. Read the current next-session pointer before choosing the active task.
+Updated 25 October 2026, Pacific/Auckland. Scope record v0.2; CE-S265-CLAUDE-HANDOVER-20261025-d9c7 addendum. Preserves the S262-S264 response/business-skills scope and adds the S261/S265 Claude guide continuation. Source-linked boundaries remain separate; this is not a full historical audit. Read NEXT_SESSION.md for the active task.
 
 ## Purpose and service boundary
 
@@ -41,3 +41,12 @@ Brad reviews the [combined instructions](../05_Instruction_Generators/Review/CE-
 Read this summary at startup through AGENTS and the next-session/source-map links. When a substantive strategy/decision changes, update the relevant row with its state, checked source and next gate. Link detail rather than copying it. Keep historical source versions. Do not silently promote a proposal to approval. CE-136 remains the single skill-opportunity register, so do not create a second candidate list here.
 
 Current session's versioned snapshot: [scope snapshot](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/PROJECT_SCOPE_SUMMARY_v0.1_Snapshot.md). Matched [checkpoint](Sessions/Checkpoints/2026-10-25-264-f8b2_INSTRUCTIONS_SCOPE_SKILLS.md) and [continuation prompt](Sessions/Prompts/2026-10-25-264-f8b2_COMBINED_INSTRUCTIONS_REVIEW.md). [save receipt](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/SAVE_RECEIPT.md) and [remote restore proof](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/REMOTE_VERIFICATION.json) state exactly what was saved and compared. Follow them rather than assuming every linked file is remotely covered. A scoped private repository save is not complete backup or an account-loss recovery plan.
+
+
+## Claude guide continuation | 25 October 2026 addendum
+
+S261 prepared Mac and Windows Claude Desktop Pro/Max examples and the form/material-to-guide contract under Brad's accepted brief/map/build scope. Both retain all ten original controls. [Existing review](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/REVIEW.md) remains pending; live form connection follows Brad's review/feedback. Material collection, per-use permission and accepted prepared voice/brand guidance are separate. Raw samples do not enter the guide.
+
+D-GUIDECONTINUE-265-d9c7: preserve this chat's saved work and user image; open the Mac guide for layout/wording review first, then obtain current provider interface and official-instruction crops beside the relevant guide steps. [Exact continuation](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/CONTINUE_IN_NEW_SESSION.md) and [screenshot requirements](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/SCREENSHOT_REQUIREMENTS.md) retain source/platform/privacy/check limits. Read-only capture does not approve settings or client actions. Current handover verified 122 retained S261 files and byte-exact attachment preservation; the derivative guides/image remain local, not an off-device backup.
+
+This addendum extends the recoverable scope record to the guide continuation. It preserves the settled S263/S264 menus/directions and exact combined-instruction review/trial gate above. Current next task is supplied by NEXT_SESSION.md, rather than an older Next action section in this preserved record. Immutable [v0.2 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/PROJECT_SCOPE_SUMMARY_v0.2_Snapshot.md).

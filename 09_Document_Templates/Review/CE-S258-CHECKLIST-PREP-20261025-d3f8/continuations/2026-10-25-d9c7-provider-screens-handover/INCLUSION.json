@@ -1,0 +1,33 @@
+{
+  "task": "CE-S265-CLAUDE-HANDOVER-20261025-d9c7",
+  "new_full_files": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/SCREENSHOT_REQUIREMENTS.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/STARTER_PROMPT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/PROJECT_SCOPE_SUMMARY_v0.2_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/PREFLIGHT.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-265-d9c7_CLAUDE_GUIDE_SCREENSHOTS_HANDOVER.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-265-d9c7_CLAUDE_LAYOUT_AND_SCREENSHOTS.md"
+  ],
+  "shared_operations_only": [
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "eligibility": "Original neutral requirements/continuation/checks/source-linked scope snapshot and session records only; user image/provider screenshots/guide derivatives excluded",
+  "excluded": [
+    "all local-evidence, attachment/provenance/raw account/UI",
+    "existing/new guide HTML/shared source/pack/source extracts/QA/PDF/helpers",
+    "actual client/private/assets/fonts/logos/uncertain rights",
+    "runtime/form/website/unrelated/full mixed histories"
+  ],
+  "sequence": "one content plus one receipt commit, private draft PR/no merge"
+}

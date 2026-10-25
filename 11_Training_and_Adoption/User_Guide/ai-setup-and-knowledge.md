@@ -1,3 +1,13 @@
+## Continue the Claude layout review and screenshots
+
+Open the [saved continuation](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/CONTINUE_IN_NEW_SESSION.md) in a new chat. Its first action is to show the existing Mac guide in a rendered view so Brad can review wording and layout. That opening request was interrupted earlier.
+
+The guide also needs useful current provider screen/instruction crops beside the relevant steps. The [preserved requirement](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/SCREENSHOT_REQUIREMENTS.md) includes the supplied image and the checks needed. Pictures help find a control; they do not approve changing it. Keep all ten checkboxes and the form-fed prepared content. Live form connection follows review and feedback.
+
+**Expected result:** a clear Mac-first review and a traceable plan for screenshots, without losing the existing Windows example or repeating collection of brand/email material. Saved local guides are not yet an off-device backup.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 ## Review the Claude setup guides
 
 1. Open [the Mac and Windows review](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/REVIEW.md), then open each linked HTML file in a browser. Keep the supplied-pack folder beside it.
