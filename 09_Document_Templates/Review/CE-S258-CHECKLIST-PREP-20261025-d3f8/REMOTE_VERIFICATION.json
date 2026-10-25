@@ -1,0 +1,87 @@
+{
+  "task": "CE-S258-CHECKLIST-PREP-20261025-d3f8",
+  "content_commit": "b24390e847a15238dcade75533db4f01559c6b74",
+  "branch": "codex/checklist-preparation-20261025-d3f8",
+  "verified_at": "2026-10-25T01:19:24.258346+00:00",
+  "fresh_network_clone": true,
+  "files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/REVIEW.md",
+      "sha256": "d5c2fe33ad6c911fbf24f34b64887b442520bd9af0d2ab28c87b17468857f6bd",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/APPROVAL_RECORD.md",
+      "sha256": "8e206e36b66e1598cd5eef1ad44c58a374c5c5e9bbf270159e16ade024d07a03",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/BACKGROUND.md",
+      "sha256": "ec849b225b04f5a1e6d53b913b72a0055af9d78a17c015d5df73db444fecb70c",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/FORM_HANDOFF_REQUIREMENTS.md",
+      "sha256": "f095732ccbc00e746352ec33582b9a0a70e6f69b2552baf616c9cd688ac0d9ab",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/CHECKS.json",
+      "sha256": "471ce440f5a2a40ee959685c906e999bfe06cd5b0419a2ffc79850939c769491",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-258-d3f8_CHECKLIST_ADDITIONS.md",
+      "sha256": "f389fad1a61a8c0abd3c6b4d5747ba0b66a28ddee144705c46c4b27c62712e3c",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-258-d3f8_CHECKLIST_ADDITIONS_REVIEW.md",
+      "sha256": "84f35f9867c92a98991fd0a6c87dfba3e66f3c20b98bc4409bbaaff88bdbb071",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "061dde8557fbb17169397ab5bbb75b7119021b167679665e360bbc9e5a5fa975",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "5cce16f1289231205bababd89d6b3c213c1c61a4db73fc7caa2fb3a4f55759e9",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "bedb3e3bdc3af14d40a637bb7e3aac5af412111b471fab6b08e9c3425a4ab494",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "8651e437931a367933ace524727cf461467f0fc8bcdece9e4fb15588909298c7",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "8983bd0ce0863398d2bde92badd1a3518312df466e900789d31803ded697bd18",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "23fbc841a5231c39ea524de1365a5cb619f48062b10d98fecebaa0e7767e40b0",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/PREFLIGHT.json",
+      "sha256": "0fec6e4989372973c0db397b0bf9e856df6e34cc5604a22b866279111f784beb",
+      "exact_network_restore_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/INCLUSION.json",
+      "sha256": "14a20a850932798cd2e01ce034fb10f537e4b58e9a7fe8538a0e430cc738ecbf",
+      "exact_network_restore_match": true
+    }
+  ],
+  "client_source_excluded": true,
+  "original_and_S252_source_unchanged": true,
+  "scope": "15 explicit neutral content/handovers/bounded shared additions; protected original/raw/private/client source and mixed histories excluded"
+}
