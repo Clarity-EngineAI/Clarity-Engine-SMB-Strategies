@@ -1,0 +1,133 @@
+{
+  "task": "CE-S293-FULLGUIDEPROMPT-20261026-c7d2",
+  "checked_at_utc": "2026-10-25T22:22:05.170311+00:00",
+  "content_commit": "08ac0cc72606f35c45e865ee7629bd31581a2eee",
+  "remote_branch": "codex/claude-full-guide-prompt-20261026-c7d2",
+  "fresh_clone_head": "08ac0cc72606f35c45e865ee7629bd31581a2eee",
+  "PR": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/172",
+  "PR_draft": true,
+  "files": [
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/APPROVAL_RECORD.md",
+      "bytes": 2179,
+      "sha256": "b18322306e7aedb2a86c60cd02ba837829d0b0d34319c3837f23ad0d13380c9b",
+      "git_blob": "e66de0fdd72b1627e3716b4b558f7d46baedb5d1",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/SESSION_CONTEXT.md",
+      "bytes": 2254,
+      "sha256": "f01efe393a6ccbb4f4225d286af2a63a789ce959a2e7e0faf62f00ebabf45035",
+      "git_blob": "ab23b6a1c92359fd17772640b4a6fe7bd2dd9f1e",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/START_HERE.md",
+      "bytes": 840,
+      "sha256": "3d3efa91e076e21271c20e9031530368e90d45388c5afd498ad591f1954e701b",
+      "git_blob": "fff122ac53740a44379cfadb01a355f9f24f739a",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/PROJECT_SCOPE_SUMMARY_v0.31_Snapshot.md",
+      "bytes": 1858,
+      "sha256": "441378d1e52bff16a97d2fc8c8e6b99a32c016ec5aa440ac31138ffc2c055d79",
+      "git_blob": "84d19cd6623f26a0fa7b98af3e1f0cc5c3953f76",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/CHECKS.json",
+      "bytes": 1222,
+      "sha256": "c8da4cc18c54d512de09e819b7efdaf363f0c7abf3f5fb85157f597fb42e7b03",
+      "git_blob": "2bc221296c87e64f67a51e3a80e7ee3bb87ac285",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/PREFLIGHT.json",
+      "bytes": 1933,
+      "sha256": "4328d5b029a79f617c72da212e1fbb70e5717be2803b8ea7ef11de6825da3fe7",
+      "git_blob": "664e533c12176ca71f0edab6b96d554d9a1fa256",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/INCLUSION.json",
+      "bytes": 2631,
+      "sha256": "547b5abb9371c6ea6ff5ec688d60fa52f5e1358e459454e3fb6ab5b9339ff8ca",
+      "git_blob": "4e9849beb1526492011d04b58a4b05770cfa23fe",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-26-293-c7d2_APPROVED_FULL_GUIDE_HANDOVER.md",
+      "bytes": 3846,
+      "sha256": "a9052cdbc0fada7e719d237532a38e649850c4c7c2b0b0cd54b990db49d70b3a",
+      "git_blob": "e7900f20bea92ecbefe5cd598b8bc87e3e0fa8ab",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-26-293-c7d2_CLAUDE_FULL_GUIDE_CONTENT.md",
+      "bytes": 17180,
+      "sha256": "ade36884d7a0535e9d37237519e6981caec817cd2ac20500c94eb9a0db9ecc9c",
+      "git_blob": "3cb4ee4e1e517bcdbb614ee71a0d4ab7e3a42839",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 418215,
+      "sha256": "5b679311dc7f95ee1947ecd57d08157c678b1c0c1c7948aa88ff326bf30312db",
+      "git_blob": "a79458d082e1501e86a25e9efeabe1211136c2d6",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 698503,
+      "sha256": "a97318998c6e2668a6c42e87158fce08ef6083adeb4230b21eb062e5931b8b50",
+      "git_blob": "b097533d294afeff5c2492772b1c51e8e70ba3c5",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 400191,
+      "sha256": "93cc198320122ac8f781c274e70ff4e6cf187d092070fa05a34d64d7b37d6eab",
+      "git_blob": "efc1ee2b158fcb82b2e89da85b0f366c807ae2f7",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 54641,
+      "sha256": "18328910b6557e46ab63018ae0126145203ca0bf9eba069ddb27aa583425dc26",
+      "git_blob": "1bbfcf7834a072596cb7f79db66a5bbdd307d838",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 249375,
+      "sha256": "bbbb76665b7dbe84c34bcad7d3df83a7d67779a3e46175dfa88b1ac23e079c5c",
+      "git_blob": "b9693b91e5fdaed916ba9e01562159925e431f0f",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 52553,
+      "sha256": "33dfdd1df14c920ebcb7ae543dc22377c00a8dc4393450be58c6a3b87706746d",
+      "git_blob": "4b7b3d051f0112ad2b30371214dbff7673aa4fe5",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 19379,
+      "sha256": "59ba0ae69f16e14e62f9cb1c0aa022ac9da91460f32f2f875890ba077445c8b0",
+      "git_blob": "5beb9b394e09bb13271d070dcdaffa6d3f9745ae",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 73482,
+      "sha256": "5bb49d47224cd402a30b7f8026e0a51018c57c9e9696a360b341cb6a7aec0284",
+      "git_blob": "d8eb3f0957f51df5388956dd09bc26dc4783cf19",
+      "full_readback_restore_match": "PASS"
+    }
+  ],
+  "result": "PASS: 17 neutral files freshly restored/read back and bytes/hash/blob matched",
+  "sequence": "One final receipt/verification commit follows, then stop. Prior sequences untouched.",
+  "exclusions": "Actual guide/case/raw/derived/assets/private/runtime/helpers/website/full local mixed histories local-only; scoped save not complete backup."
+}
