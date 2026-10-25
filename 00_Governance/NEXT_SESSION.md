@@ -1,5 +1,37 @@
 # Next session
 
+## Current Claude v0.4 guides saved; print review waiting for PDF
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.90 REVIEW; context v2.87. CE-S270-CLAUDE-DESIGN-20261025-f3a9. Design implementation COMPLETE; CE-GUIDE-261 v0.4 Review. Print formatting NOT VERIFIED; Brad's logo and print feedback remain under review. D-GUIDEDESIGN-269-d4c8 and the resumed direct request reused without reopening design approval. Both editions now use white pages, charcoal text and selective accepted yellow/mint/pale-purple backgrounds. White navigation rail retained for access; grey-panel/cream/purple-text treatment removed.
+
+New feedback: Brad said the Clarity Engine logo was incorrect and will print only after margins/page breaks are checked. The plain-name treatment has been corrected with the byte-exact existing Clarity Engine logomark from the accepted specimen source, alongside the name, in both editions. This is local review use; no third-party mark or font packaged, no new rights/finished-logo acceptance inferred. Initial v0.4 before feedback is preserved locally. All earlier guide versions stay untouched.
+
+One next task: Brad refreshes/opens the exact revised Mac guide, uses its Print or save as PDF button, saves a PDF without physically printing, and supplies the saved filename/path. Assistant then inspects every exported page, corrects formatting and resolves Brad's logo/layout feedback before printing or connecting the existing live form. Recommended export: A4, 100% scale, background graphics on, browser headers/footers off; guide CSS supplies 16 mm margins. These are intended settings, not verified output. No confirmed page count or print readiness.
+
+Exact guides: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/example/Claude_Setup_Mac_v0.4_Review.html` and Windows sibling. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/REVIEW.md` and `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/BACKGROUND.md`, CHECKS.json, protected static/progress/logo-print proof retain evidence and limits. All work text/markup except styling, edition label/storage namespace and added logo is exact to v0.3: 22 sections, 21 copy blocks, thirteen purposes/eight shortcuts, ten ending rows (Back to index left/tick right), nine Done plus separate Projects Tried it. Connections not included/unchecked; progress stays eight included of nine numbered steps. All 30 source example files preserved; 28 companion pack/screens byte-exact; existing screenshot placements byte-exact (12 Mac/five Windows). Form/material map and instruction sources unchanged. New e04-s270 edition starts blank; old completion records untouched.
+
+Fresh checks: content/IDs/labels/links/security-policy/source fingerprint preservation PASS; charcoal contrast against white/yellow/mint/purple exceeds 10:1; syntax PASS; 32 Node-VM progress/storage logic checks PASS. Static print inspection confirms A4, 16 mm margins, heading/row/figure break rules and widow/orphan lines. This is not a rendered margin or page-break check. Mac file open request returned queued; ambient UI later reported the exact guide open. Attempt to observe that existing IAB tab was rejected by browser URL security policy (file protocol). No server/alternate browser/renderer/indirect workaround. Real visual/narrow/enlarged/keyboard/pointer/clipboard/browser-storage/print/native-reader/participant/Windows/Max checks remain unavailable. User-mediated PDF export is the next supported evidence route, not a passed check.
+
+Limits preserved: live form/provider/account/settings/actions untouched; account/Project text 1,335/563; 8,000/5,000 are ceilings, lower verified limit wins, actual capacities unknown and unknown holds delivery. Receipt/per-use permission/preparation/acceptance remain separate; no raw-sample analysis or repeated discovery. S263/S264 exact combined instructions/trial still Review. Font packaging, third-party logo/screenshot rights, master/client/release/publication gates unchanged. No skill/agent/schedule/monitor/configuration change. Current print feedback is not finished-guide acceptance.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-25-270-f3a9_CLAUDE_V04_PRINT_REVIEW.md`. Full continuation: `00_Governance/Sessions/Prompts/2026-10-25-270-f3a9_CLAUDE_V04_PRINT_REVIEW.md` and `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/CONTINUE_IN_NEW_SESSION.md`. Scope v0.8 snapshot preserves the state; practical guide/menu updated. CE-136 existing source-to-action/accepted-design comparison checklist remains sufficient; no new opportunity or skill build. Routine eligible neutral saving follows CE-130; `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual coverage. Guides/pack/screens/logo/derivatives/private/helpers/runtime/unrelated/full mixed root histories remain local; scoped saving is not complete backup.
+
+Copy: Clarity Engine Claude guide print review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check the exported guide page by page and resolve logo/layout feedback without changing preserved content or crossing live-form gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Read for current task
+
+Read the current v0.4 review/full continuation. Print pagination remains unverified; next obtain Brad's PDF, not live form work.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current Claude guide design application approved for next session
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.89 REVIEW; context v2.86. CE-S269-CLAUDE-DESIGN-HANDOVER-20261025-d4c8. Handover COMPLETE; design application NOT STARTED. D-GUIDEDESIGN-269-d4c8 records Brad's direct confirmation of the accepted S251 design and authority to apply it to both guides, keeping wording/screenshots/tick layout. This resolves S268's pending-reference/application question; do not ask it again. v0.3 remains Review and unchanged. No finished-guide acceptance inferred.

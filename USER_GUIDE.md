@@ -1,3 +1,5 @@
+Claude v0.4 guide: [save a PDF for page-by-page checking before printing](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#check-the-revised-claude-guide-before-printing). Both guides restyled and existing logo mark added; print verification and review pending, live connection waits.
+
 Claude guide next session: [apply the confirmed design to both guides, then review Mac](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#continue-the-approved-claude-guide-design-work). Application authorised; implementation next session; live connection waits.
 
 Claude guide visual report: [compare the current guide with the accepted design](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-claude-guide-visual-comparison). Report complete; correction waits for your response.

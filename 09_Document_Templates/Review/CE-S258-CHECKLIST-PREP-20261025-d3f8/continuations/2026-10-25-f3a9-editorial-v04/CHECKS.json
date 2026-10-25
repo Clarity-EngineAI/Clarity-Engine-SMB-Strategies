@@ -1,0 +1,23 @@
+{
+  "task": "CE-S270-CLAUDE-DESIGN-20261025-f3a9",
+  "design_implementation": "COMPLETE",
+  "guides": "v0.4 Review, both editions",
+  "logo_feedback": "existing mark added; Brad visual acceptance pending",
+  "source_files_preserved": 30,
+  "companions_byte_exact": 28,
+  "sections": 22,
+  "copy_blocks": 21,
+  "controls": 10,
+  "Projects": "separate Tried it",
+  "Connections": "not-included/unchecked",
+  "content_and_screen_bytes": "PASS exact comparison",
+  "vm_logic_assertions": 32,
+  "syntax_static_colour_focus_reflow_print_rules": "PASS source checks only",
+  "rendered_margins_page_breaks": "NOT VERIFIED; PDF export pending",
+  "browser": "REJECTED file URL observation under browser security policy; no bypass",
+  "live_form_changed": false,
+  "provider_account_action": false,
+  "subagents_skills_schedule": false,
+  "next_task": "Brad saves revised Mac PDF; assistant inspects all pages and resolves feedback before print/live form",
+  "gate": "print check and feedback unresolved; existing master/client/rights/provider/publication limits retained"
+}
