@@ -1,0 +1,306 @@
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py
+@@ -46,6 +46,12 @@
+             if a:self.db.execute('INSERT INTO returns VALUES (?,?,?,?)',(a['id'],incoming['revision'],time.time(),dumps(incoming)))
+             else:self.db.execute('INSERT INTO revisions VALUES (?,?,?)',(incoming['revision'],time.time(),dumps(incoming)))
+             self.db.commit();return incoming
++
++def download_snapshot(a, master):
++    # Version also changes on an explicit no-op Disable, fencing delayed old grants.
++    state = dict(active=a['active'], enabled=a['downloads'], workflows=a['download_workflows'])
++    stamp = dict(**state, version=a.get('download_version', 0), source_revision=master['revision'])
++    return dict(**state, names={w['id']:w['name'] for w in master['workflows'] if w['id'] in a['download_workflows']}, stamp=hashlib.sha256(dumps(stamp).encode()).hexdigest())
+ 
+ class Conflict(Exception):pass
+ class App:
+@@ -353,7 +359,7 @@
+         if path=='/api/assignments' and not write:
+             rows=[]
+             for raw, in store.db.execute('SELECT data FROM assignments'):
+-                a=json.loads(raw);rows.append({k:a[k] for k in ['id','name','role','fields','active','downloads','download_workflows','workflow_ids']}|{'revision':store.own(a)['revision']})
++                a=json.loads(raw);rows.append({k:a[k] for k in ['id','name','role','fields','active','downloads','download_workflows','workflow_ids']}|{'revision':store.own(a)['revision'],'download_state':download_snapshot(a,store.record())})
+             return self.send(200,{'assignments':rows})
+         if path=='/api/returns' and not write:
+             a=store.assignment(q.get('id',[''])[0])
+@@ -368,10 +374,16 @@
+         if path=='/api/download-control' and write:
+             a=store.assignment(data.get('id'));master=store.record();ids=model.strings(data.get('workflows',[]));enabled=data.get('enabled')
+             if not a or a['role']!='owner' or type(enabled) is not bool:raise ValueError('Only a selected owner/client view can receive workflow diagrams.')
+-            if not set(ids)<={w['id'] for w in master['workflows']}:raise ValueError('Choose existing workflows.')
++            if enabled and (not a['active'] or data.get('expected')!=download_snapshot(a,master)['stamp']):
++                raise Conflict('Download settings or source answers changed, or access was revoked. Review the saved settings before enabling downloads again.')
++            if enabled and not set(ids)<={w['id'] for w in master['workflows']}:raise ValueError('Choose existing workflows.')
+             if enabled and (not ids or model.choice(master,'sharing')!='Yes'):raise PermissionError('Choose explicitly permitted workflows and agree sharing first.')
+             if enabled:app.permitted(master)
+-            a['downloads']=enabled;a['download_workflows']=ids if enabled else [];store.update_assignment(a);return self.send(200,{'message':'Selected workflow diagram access updated. Browser saving and screenshots cannot be prevented.'})
++            # Disabling remains restrictive even from a stale page or after revocation.
++            a['downloads']=enabled;a['download_workflows']=ids if enabled else []
++            a['download_version']=a.get('download_version',0)+1
++            store.update_assignment(a)
++            return self.send(200,{'download_state':download_snapshot(a,master),'message':'Selected workflow diagram access updated. Browser saving and screenshots cannot be prevented.'})
+         if path in ['/api/report','/api/findings'] and not write:
+             from outputs import build_report, report_export
+             record=app.permitted(store.record());fmt=q.get('format',[None])[0]
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_download_permissions.py
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_download_permissions.py
+@@ -16,7 +16,7 @@
+         aid, owner, _ = self.assign('owner')
+         self.current_agreement(owner)
+         self.assertEqual(self.admin.request('/api/download-control', {
+-            'id': aid, 'enabled': True, 'workflows': ['workflow-main']})[0], 200)
++            'id': aid, 'expected': self.admin.download_stamp(aid), 'enabled': True, 'workflows': ['workflow-main']})[0], 200)
+         return aid, owner
+ 
+     def held(self, owner):
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py
+@@ -139,6 +139,11 @@
+         result = json.loads(body) if response.headers.get('Content-Type', '').split(';')[0] == 'application/json' else body
+         return response.code, result, dict(response.headers)
+ 
++    def download_stamp(self, aid):
++        code, body, _ = self.request('/api/assignments')
++        assert code == 200, body
++        return next(a['download_state']['stamp'] for a in body['assignments'] if a['id'] == aid)
++
+     def record(self):
+         code, data, _ = self.request('/api/record')
+         assert code == 200, data
+@@ -397,7 +402,7 @@
+         _, staff, _ = self.assign()
+         self.current_agreement(owner)
+         self.assertEqual(owner.request('/api/diagram?workflow=workflow-main&format=text')[0], 403)
+-        self.assertEqual(self.admin.request('/api/download-control', {'id': aid, 'enabled': True,
++        self.assertEqual(self.admin.request('/api/download-control', {'id': aid, 'expected': self.admin.download_stamp(aid), 'enabled': True,
+                          'workflows': ['workflow-main']})[0], 200)
+         paths = ['/api/report', '/api/findings']
+         paths += [route + '?format=' + fmt for route in ['/api/report', '/api/findings'] for fmt in ['html', 'json', 'pdf']]
+@@ -601,7 +606,7 @@
+         self.seed()
+         aid, owner, _ = self.assign('owner')
+         self.assertEqual(owner.request('/api/diagram?workflow=workflow-main&format=text')[0], 403)
+-        self.assertEqual(self.admin.request('/api/download-control', {'id': aid, 'enabled': True, 'workflows': ['workflow-main']})[0], 200)
++        self.assertEqual(self.admin.request('/api/download-control', {'id': aid, 'expected': self.admin.download_stamp(aid), 'enabled': True, 'workflows': ['workflow-main']})[0], 200)
+         own=owner.record();own['answers']['consent.terms']=answer('Yes');own['answers']['consent.terms_version']=answer(server.policies.fingerprint(TERMS));own['answers']['consent.notes']=answer('Yes');self.assertEqual(owner.save(own)[0],200)
+         code, result, _ = owner.request('/api/diagram?workflow=workflow-main&format=text')
+         self.assertEqual(code, 200, result)
+@@ -657,7 +662,7 @@
+         aid, owner, _ = self.assign('owner')
+         before = self.admin.record()
+         for path, body in [('/api/terms', {'terms': TERMS}), ('/api/revoke', {'id': aid}),
+-                           ('/api/download-control', {'id': aid, 'enabled': True, 'workflows': ['workflow-main']}),
++                           ('/api/download-control', {'id': aid, 'expected': self.admin.download_stamp(aid), 'enabled': True, 'workflows': ['workflow-main']}),
+                            ('/api/restore', {'target': 0, 'revision': before['revision']}),
+                            ('/api/import', {'record': before, 'revision': before['revision']}),
+                            ('/api/assign', {'role': 'owner'})]:
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js
+@@ -405,11 +405,12 @@
+     if(kind==='handling')handlingDraft=d;else assignmentDraft=d;return d;
+   }
+   const draftChanged=d=>!!d&&(JSON.stringify(d.value)!==JSON.stringify(d.baseline)||d.busy||!!d.retry);
+-  const setupPending=()=>draftChanged(handlingDraft)||draftChanged(assignmentDraft);
++  const setupPending=()=>draftChanged(handlingDraft)||draftChanged(assignmentDraft)||[...downloadDrafts.values()].some(downloadChanged);
+   function editSetup(d,change){change();d.message=d.busy?'Saving the submitted setup. Newer entries are still unsaved.':d.retry?'The earlier request is not confirmed. Retry it before creating another view.':'Unsaved setup. Use its own save or create button.';if(!d.busy&&!d.retry)d.phase='unsaved';paintSetupStatus();}
+   function paintSetupStatus(){
+     for(const d of [handlingDraft,assignmentDraft])if(d){const host=document.querySelector('[data-setup-status="'+d.kind+'"]');if(host)host.textContent=(d.kind==='handling'?'Handling details: ':'New assigned view: ')+(d.message||(draftChanged(d)?'Unsaved setup.':d.kind==='handling'?'No unsaved changes.':'Not created.'));}
+     let note=$('setup-save-state');if(!note){note=E('span');note.id='setup-save-state';note.setAttribute('role','status');$('save').before(note);}
++    paintDownloadStatus();
+     note.hidden=!setupPending();note.textContent=setupPending()?'Setup has unsaved or unconfirmed work.':'';
+   }
+   function setupPanel(host,d){
+@@ -463,7 +464,104 @@
+     if(state.result){const result=E('div');result.append(E('p','Assigned view created for '+state.result.name+'. Its recipient makes their own information choices.'));const link=E('a','Open '+state.result.name,'copy-link');link.href=state.result.url;link.target='_blank';link.rel='noopener';result.append(link,E('p','Keep this link private. It works only on the computer running the form. Use separate browser profiles for different people.','small'));form.append(result);}
+     main.append(form);paintSetupStatus();loadAssignments(main);
+   }
+-  async function loadAssignments(main){let host=main.querySelector('#assignment-list');if(!host){host=E('section',undefined,'collection');host.id='assignment-list';main.append(host);}try{const data=await api('/api/assignments');assignments=Array.isArray(data)?data:(data.assignments||[]);host.replaceChildren(E('h2','Existing assigned views'));if(!assignments.length)host.append(E('p','No assigned views yet.','empty'));for(const a of assignments){const row=E('div',undefined,'assignment');row.append(E('h3',a.name||'Assigned view'),E('p',(a.role==='owner'?'Owner':'Staff')+' · '+(a.active?'Active':'Access revoked')+' · version '+a.revision,'small'));if(a.active){row.append(action('Open shared response',async()=>{if(dirty){announce('Save the managed answers before opening a response.',true);return;}try{await api('/api/collab/enable',{response:a.id});location.href='/?response='+encodeURIComponent(a.id);}catch(e){announce(e.message,true);}}));row.append(action('Review permitted returned answers',async()=>{try{const returned=await api('/api/returns?id='+encodeURIComponent(a.id));const d=E('details',undefined,'terms');d.open=true;d.append(E('summary','Separate respondent answers'),E('p','Respondent version '+returned.record.revision+'. These do not replace owner answers.','small'));for(const [id,answer] of Object.entries(returned.record.answers||{})){if(id.startsWith('consent.'))continue;const label=(session.assignment_fields||session.fields).find(f=>f.id===id)?.label||id;d.append(E('h3',label),E('p',(Array.isArray(answer.value)?answer.value.join(', '):answer.value)||states.find(x=>x[0]===answer.state)?.[1]||'Unanswered','readonly'));}row.append(d);}catch(e){announce(e.message,true);}}));row.append(action('Revoke access',async()=>{try{await api('/api/revoke',{id:a.id});announce('Access revoked. Copies already saved or screenshots cannot be recalled.');loadAssignments(main);}catch(e){announce(e.message,true);}}));if(a.role==='owner'){const selected=[];row.append(fieldBox('Explicitly permitted diagram downloads',multi(selected,workflows(),v=>selected.splice(0,selected.length,...v))));row.append(action('Enable selected workflow downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:true,workflows:selected});announce('Downloads enabled only for the selected permitted workflows.');}catch(e){announce(e.message,true);}}),action('Disable downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:false,workflows:[]});announce('Downloads disabled.');}catch(e){announce(e.message,true);}}));}}host.append(row);}}catch(e){host.replaceChildren(E('p',e.message,'error-text'));}}
++  // Download choices are in-tab drafts, separate from answers and other setup.
++  const downloadDrafts=new Map();
++  let assignmentListEpoch=0;
++  const sameChoices=(a,b)=>JSON.stringify([...a].sort())===JSON.stringify([...b].sort());
++  const downloadChanged=d=>!sameChoices(d.selected,d.confirmed.enabled?d.confirmed.workflows:[])||d.busy||!!d.unconfirmed||d.reviewRequired;
++  function ingestDownload(a){
++    const snapshot=a.download_state;let d=downloadDrafts.get(a.id);
++    if(!d){d={id:a.id,info:a,confirmed:clone(snapshot),selected:clone(snapshot.enabled?snapshot.workflows:[]),busy:false,reviewRequired:false,unconfirmed:null,message:'',review:null};downloadDrafts.set(a.id,d);}
++    else if(!d.busy){
++      if(d.confirmed.stamp!==snapshot.stamp){d.reviewRequired=true;d.review=null;d.message=(d.unconfirmed?'Earlier download change is unconfirmed. ':'')+'Saved settings or source answers changed. Your unfinished choices are kept. Review before enabling.';}
++      d.confirmed=clone(snapshot);d.info=a;
++    }
++    return d;
++  }
++  function savedDownloadText(d){const s=d.confirmed;const labels=s.workflows.map(id=>s.names?.[id]||'Unavailable workflow ('+id+')');return 'Confirmed downloads: '+(s.enabled?'On. '+labels.join(', '):'Off.')+(s.active?'':' Access revoked.')+' Current agreements and information limits still apply.';}
++  function paintDownloadStatus(){
++    for(const d of downloadDrafts.values()){
++      const row=document.querySelector('[data-download-row="'+CSS.escape(d.id)+'"]');if(!row)continue;
++      row.querySelectorAll('input[type=checkbox]').forEach(c=>c.checked=d.selected.includes(c.value));
++      row.querySelector('[data-download-saved]').textContent=savedDownloadText(d);
++      row.querySelector('[data-download-status]').textContent=d.message||(downloadChanged(d)?'Unfinished download choices.':'No unfinished download choices.');
++      row.querySelector('[data-download-enable]').disabled=d.busy||!!d.unconfirmed||d.reviewRequired||!d.confirmed.active||!d.selected.length||d.selected.some(id=>!workflows().some(w=>w[0]===id));
++      row.querySelector('[data-download-disable]').disabled=d.busy;
++      row.querySelector('[data-download-discard]').disabled=d.busy||!!d.unconfirmed;
++      row.querySelector('[data-download-review]').disabled=d.busy;
++    }
++  }
++  async function applyDownload(d,enabled){
++    if(d.busy||enabled&&(d.unconfirmed||d.reviewRequired||!d.confirmed.active))return;
++    const sent={id:d.id,enabled,workflows:enabled?clone(d.selected):[],expected:d.confirmed.stamp};
++    const selectedAtStart=clone(d.selected);d.busy=true;d.review=null;assignmentListEpoch++;
++    d.message='Saving submitted download settings. Later choices stay unfinished.';paintDownloadStatus();paintSetupStatus();
++    try{
++      const result=await api('/api/download-control',sent);
++      if(!result.download_state?.stamp)throw Error('The saved download setting could not be confirmed.');
++      d.confirmed=clone(result.download_state);d.info={...d.info,download_state:clone(d.confirmed),active:d.confirmed.active};
++      d.unconfirmed=null;d.reviewRequired=false;
++      // Disable clears only the selection it submitted, never choices made later.
++      if(!enabled&&sameChoices(d.selected,selectedAtStart))d.selected=[];
++      d.message='Submitted settings confirmed. '+(!sameChoices(d.selected,d.confirmed.enabled?d.confirmed.workflows:[])?'Later download choices are still unfinished.':'No unfinished download choices.');
++    }catch(e){
++      if(e.status&&e.status<500){d.reviewRequired=e.status===409;d.message='Download change was not saved. '+(d.reviewRequired?'Review saved settings before enabling again. ':'')+(e.details?.error||'Check the selected workflows and current permission before trying again.');}
++      else{d.unconfirmed=sent;d.message='Download change is unconfirmed. Your choices are kept. Review saved settings. Do not repeat Enable. Disable remains available once this request finishes.';}
++    }finally{d.busy=false;assignmentListEpoch++;paintDownloadStatus();paintSetupStatus();}
++  }
++  function downloadEditor(row,a){
++    const d=downloadDrafts.get(a.id);row.dataset.downloadRow=a.id;
++    const saved=E('p','','download-saved');saved.dataset.downloadSaved='';row.append(saved);
++    const note=E('p','','setup-status');note.dataset.downloadStatus='';note.id='download-status-'+a.id;note.setAttribute('role','status');note.setAttribute('aria-atomic','true');
++    const fs=E('fieldset');fs.append(E('legend','Explicitly permitted diagram downloads'));
++    const options=multi(d.selected,workflows(),v=>{d.selected=v;d.message=d.busy?'Saving the submitted settings. These later choices are unfinished.':d.unconfirmed?'Earlier change is unconfirmed. Your later choices are kept. Review saved settings.':d.reviewRequired?'Your choices are kept. Review saved settings before enabling.':'Unfinished download choices. Use this response’s Enable or Disable button.';paintDownloadStatus();paintSetupStatus();});
++    options.querySelectorAll('input').forEach(c=>{c.dataset.focusKey='download:'+d.id+':'+c.value;c.setAttribute('aria-describedby',note.id);});fs.append(options);row.append(fs,note);
++    row.append(E('p','Save answers does not change downloads. Choices stay in this tab. Leaving after the warning loses unfinished choices.','small'));
++    const buttons=E('div',undefined,'actions');
++    const button=(text,key,fn)=>{const b=action(text,fn);b.dataset[key]='';b.dataset.focusKey='download:'+d.id+':'+key;buttons.append(b);return b;};
++    button('Enable selected workflow downloads','downloadEnable',()=>applyDownload(d,true));
++    button('Disable downloads','downloadDisable',()=>applyDownload(d,false));
++    button('Discard download choices','downloadDiscard',()=>{
++      if(d.busy||d.unconfirmed)return;
++      if(!confirm('Discard only this response’s unfinished download choices? Saved download access, answers and other setup stay as they are.'))return;
++      d.selected=clone(d.confirmed.enabled?d.confirmed.workflows:[]);d.message=d.reviewRequired?'Unfinished choices discarded. Review changed saved settings before enabling.':'Unfinished choices discarded. Saved access is unchanged.';loadAssignments($('content'));paintSetupStatus();
++    });
++    button('Review saved download settings','downloadReview',async()=>{
++      if(d.busy)return;d.busy=true;paintDownloadStatus();
++      try{
++        const data=await api('/api/assignments');const latest=data.assignments.find(a=>a.id===d.id);
++        if(!latest)throw Error('This response is unavailable. Keep the choices and ask Clarity Engine for help.');
++        d.confirmed=clone(latest.download_state);d.info=latest;
++        d.review=clone(d.confirmed);
++        d.message=d.unconfirmed&&d.confirmed.stamp===d.unconfirmed.expected?'The earlier request is still unconfirmed. Use Disable downloads to settle it safely before enabling again.':'Saved settings shown below. Compare them with your choices, then select Use these saved settings. This does not change access.';
++      }catch(e){d.message='Saved settings could not be checked. Your choices are kept. '+(e.details?.error||'Reconnect and select Review saved download settings.');}
++      finally{d.busy=false;assignmentListEpoch++;drawAssignments(row.closest('#assignment-list'));paintSetupStatus();}
++    });row.append(buttons);
++    if(d.review){const review=E('section',undefined,'setup-review');review.append(E('h4','Saved settings to check'),E('p',savedDownloadText(d)));if(!d.unconfirmed||d.review.stamp!==d.unconfirmed.expected){const accept=action('Use these saved settings',()=>{if(d.busy)return;d.unconfirmed=null;d.reviewRequired=false;d.review=null;d.message='Saved settings reviewed. Your choices are kept. Enable or Disable is a separate action.';drawAssignments(row.closest('#assignment-list'));paintSetupStatus();});accept.dataset.focusKey='download:'+d.id+':accept';review.append(accept);}row.append(review);}
++  }
++  function drawAssignments(host){
++    if(!host?.isConnected)return;
++    const focus=document.activeElement,focusKey=host.contains(focus)?focus.dataset.focusKey:null;
++    host.replaceChildren(E('h2','Existing assigned views'));
++    if(!assignments.length)host.append(E('p','No assigned views yet.','empty'));
++    const rows=[...assignments];for(const d of downloadDrafts.values())if(!rows.some(a=>a.id===d.id)&&downloadChanged(d)){d.reviewRequired=true;d.confirmed.active=false;d.message='This response is unavailable. Your choices are kept for review.';rows.push({...d.info,active:false});}
++    for(const a of rows){const row=E('div',undefined,'assignment');row.append(E('h3',a.name||'Assigned view'),E('p',(a.role==='owner'?'Owner':'Staff')+' · '+(a.active?'Active':'Access revoked')+' · version '+a.revision,'small'));
++      if(a.active){
++        row.append(action('Open shared response',async()=>{if(dirty){announce('Save the managed answers before opening a response.',true);return;}try{await api('/api/collab/enable',{response:a.id});location.href='/?response='+encodeURIComponent(a.id);}catch(e){announce(e.message,true);}}));
++        row.append(action('Review permitted returned answers',async()=>{try{const returned=await api('/api/returns?id='+encodeURIComponent(a.id));const detail=E('details',undefined,'terms');detail.open=true;detail.append(E('summary','Separate respondent answers'),E('p','Respondent version '+returned.record.revision+'. These do not replace owner answers.','small'));for(const [id,answer] of Object.entries(returned.record.answers||{})){if(id.startsWith('consent.'))continue;const label=(session.assignment_fields||session.fields).find(f=>f.id===id)?.label||id;detail.append(E('h3',label),E('p',(Array.isArray(answer.value)?answer.value.join(', '):answer.value)||states.find(x=>x[0]===answer.state)?.[1]||'Unanswered','readonly'));}row.append(detail);}catch(e){announce(e.message,true);}}));
++        row.append(action('Revoke access',async()=>{try{await api('/api/revoke',{id:a.id});announce('Access revoked. Copies already saved or screenshots cannot be recalled.');loadAssignments($('content'));}catch(e){announce(e.message,true);}}));
++      }
++      if(a.role==='owner')downloadEditor(row,a);host.append(row);
++    }
++    paintDownloadStatus();if(focusKey)host.querySelector('[data-focus-key="'+CSS.escape(focusKey)+'"]')?.focus();
++  }
++  async function loadAssignments(main){
++    let host=main.querySelector('#assignment-list');if(!host){host=E('section',undefined,'collection');host.id='assignment-list';main.append(host);}
++    drawAssignments(host);const epoch=++assignmentListEpoch;
++    try{const data=await api('/api/assignments');if(epoch!==assignmentListEpoch||!host.isConnected)return;assignments=data.assignments;for(const a of assignments)if(a.role==='owner')ingestDownload(a);drawAssignments(host);paintSetupStatus();}
++    catch(e){if(epoch!==assignmentListEpoch||!host.isConnected)return;host.append(E('p','Saved download settings could not be refreshed. Retained choices stay here. '+e.message,'error-text'));}
++  }
++
+   async function save(){
+     if(shared){await shared.flush();showValidationIssues(shared.lastIssues,true);return;}if(saving||!dirty)return;
+     const editVersion=managedEditVersion;
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_download_editor.py
+@@ -0,0 +1,86 @@
++"""Stale permission requests, independent recipients and preserved answers. Neutral only."""
++import copy
++import unittest
++import test_app as h
++
++class DownloadEditor(unittest.TestCase):
++    setUp=h.HTTPChecks.setUp
++    tearDown=h.HTTPChecks.tearDown
++    terms=h.HTTPChecks.terms
++    seed=h.HTTPChecks.seed
++    assign=h.HTTPChecks.assign
++    current_agreement=h.HTTPChecks.current_agreement
++
++    def prepare(self):
++        self.seed();aid,owner,_=self.assign('owner');self.current_agreement(owner)
++        return aid,owner
++
++    def state(self,aid):
++        return next(a['download_state'] for a in self.admin.request('/api/assignments')[1]['assignments'] if a['id']==aid)
++
++    def apply(self,aid,enabled,expected=None,ids=None,client=None):
++        return (client or self.admin).request('/api/download-control',dict(id=aid,enabled=enabled,expected=expected,workflows=ids if ids is not None else ['workflow-main'] if enabled else []))
++
++    def test_precondition_required_and_success_returns_exact_snapshot(self):
++        aid,_=self.prepare();s=self.state(aid)
++        self.assertEqual(self.apply(aid,True)[0],409)
++        code,body,_=self.apply(aid,True,s['stamp']);self.assertEqual(code,200,body)
++        self.assertEqual(body['download_state'],self.state(aid));self.assertTrue(body['download_state']['enabled'])
++        self.assertNotEqual(s['stamp'],body['download_state']['stamp'])
++
++    def test_delayed_enable_cannot_reverse_later_disable_including_off_to_off(self):
++        aid,_=self.prepare();old=self.state(aid)['stamp']
++        # Disable deliberately fences an Enable delayed before server arrival, even while already Off.
++        self.assertEqual(self.apply(aid,False,'stale',ids=['missing-workflow'])[0],200)
++        self.assertEqual(self.apply(aid,True,old)[0],409);self.assertFalse(self.state(aid)['enabled'])
++        current=self.state(aid)['stamp'];self.assertEqual(self.apply(aid,True,current)[0],200)
++        self.assertEqual(self.apply(aid,False)[0],200)
++        self.assertEqual(self.apply(aid,True,current)[0],409);self.assertFalse(self.state(aid)['enabled'])
++
++    def test_aba_and_duplicate_enable_rejected(self):
++        aid,_=self.prepare();old=self.state(aid)['stamp']
++        self.assertEqual(self.apply(aid,True,old)[0],200)
++        self.assertEqual(self.apply(aid,True,old)[0],409)
++        self.assertEqual(self.apply(aid,False)[0],200)
++        self.assertEqual(self.apply(aid,True,old)[0],409)
++
++    def test_revocation_rejects_enable_and_stale_disable_never_restores_access(self):
++        aid,owner=self.prepare();old=self.state(aid)['stamp']
++        self.admin.request('/api/revoke',{'id':aid})
++        self.assertEqual(self.apply(aid,True,old)[0],409)
++        self.assertEqual(self.apply(aid,True,self.state(aid)['stamp'])[0],409)
++        self.assertEqual(self.apply(aid,False,old)[0],200)
++        self.assertFalse(self.state(aid)['active']);self.assertFalse(self.state(aid)['enabled'])
++        self.assertEqual(owner.request('/api/diagram?workflow=workflow-main&format=text')[0],403)
++
++    def test_source_change_requires_deliberate_review_and_keeps_answers(self):
++        aid,_=self.prepare();old=self.state(aid)['stamp'];record=self.admin.record()
++        record['answers']['business.name']=h.answer('Another neutral workshop')
++        self.assertEqual(self.admin.save(record)[0],200);before=self.admin.record()
++        self.assertEqual(self.apply(aid,True,old)[0],409)
++        self.assertEqual(self.admin.record(),before)
++        self.assertEqual(self.apply(aid,True,self.state(aid)['stamp'])[0],200)
++        self.assertEqual(self.admin.record(),before)
++
++    def test_only_named_workflows_and_independent_rows(self):
++        aid,_=self.prepare();bid,_,_=self.assign('owner');b=copy.deepcopy(self.state(bid));before=self.admin.record()
++        self.assertEqual(self.apply(aid,True,self.state(aid)['stamp'],['missing'])[0],400)
++        self.assertEqual(self.apply(aid,True,self.state(aid)['stamp'],[])[0],403)
++        self.assertEqual(self.apply(aid,True,self.state(aid)['stamp'],['workflow-partial'])[0],200)
++        self.assertEqual(self.state(aid)['workflows'],['workflow-partial']);self.assertEqual(self.state(bid),b)
++        self.assertEqual(self.admin.record(),before)
++
++    def test_token_and_managed_only_gates(self):
++        aid,owner=self.prepare();stamp=self.state(aid)['stamp']
++        self.assertEqual(self.apply(aid,True,stamp,client=owner)[0],403)
++        self.assertEqual(self.admin.request('/api/download-control',dict(id=aid,enabled=True,expected=stamp,workflows=['workflow-main']),headers={'X-CSRF-Token':''})[0],403)
++        self.assertFalse(self.state(aid)['enabled'])
++
++    def test_restrictions_and_sharing_still_hold_after_review(self):
++        aid,_=self.prepare();r=self.admin.record();r['answers']['consent.sharing']=h.answer('No');self.admin.save(r)
++        self.assertEqual(self.apply(aid,True,self.state(aid)['stamp'])[0],403)
++        r=self.admin.record();r['answers']['consent.sharing']=h.answer('Yes');r['answers']['consent.restrictions']=h.answer('Review first');self.admin.save(r)
++        self.assertEqual(self.apply(aid,True,self.state(aid)['stamp'])[0],403)
++        self.assertEqual(self.apply(aid,False)[0],200)
++
++if __name__=='__main__':unittest.main()

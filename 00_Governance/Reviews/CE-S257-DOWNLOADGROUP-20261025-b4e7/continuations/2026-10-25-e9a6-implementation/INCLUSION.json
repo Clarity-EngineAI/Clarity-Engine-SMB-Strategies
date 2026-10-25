@@ -1,0 +1,34 @@
+{
+  "task": "S257-e9a6",
+  "authority": "current bounded implementation instruction and D-SAVE-130-3f82",
+  "files": [
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/.gitignore",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/AUTHORITY.md",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/BASELINE.json",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/BROWSER_CHECKS.json",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/CHECKPOINT.md",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/CHECKS.json",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/CONTINUATION_PROMPT.md",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/DOWNLOAD_CONTROLS.patch",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/FOCUS_CHECKS.json",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/RESULT.md",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/SOURCE_COMPARISON.json",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/STATUS.md",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/test_download_browser.cjs",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/test_download_focus.cjs",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/test_save_concurrency.cjs",
+    "00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/continuations/2026-10-25-e9a6-implementation/INCLUSION.json"
+  ],
+  "review": "Full new source/prose/diff/results reviewed. Patch targets accepted S257 hashes; no full copied application staged. Neutral test code and aggregate results only. No actual records/keys/database/logs/screenshots.",
+  "rights": "Assistant-authored project changes, neutral tests and task records; no new third-party/binary asset redistribution. Accepted templates/map unchanged and not included anew.",
+  "excluded": [
+    "All full copied application/runtime files and older tracked baseline differences",
+    "local-only/ raw synthetic records/config/keys/databases/logs/screenshots/tmp/rehearsals/service helpers",
+    "Shared project handovers/guides/manifest/context/index/saving-status/CE-136",
+    "Other sessions/client/brand/website/editorial/licensed/binary/private/uncertain material"
+  ],
+  "remainder": "Excluded material remains local with no off-device recovery verified. Existing unrelated backlog untouched. A patch save is not a complete application or workspace backup.",
+  "sequence": "One content commit, then one receipt/verification record commit; no merge."
+}
