@@ -1,0 +1,154 @@
+{
+  "task": "CE-S284-GUIDE-AUDIENCE-20261025-b4e9",
+  "content_commit": "8bc791825fb85c8db3f17d42faa44100db971b16",
+  "remote_pr_head": "8bc791825fb85c8db3f17d42faa44100db971b16",
+  "verified_at_utc": "2026-10-25T09:13:16.733382+00:00",
+  "method": "Fresh connected GitHub file reads at exact content commit; restored independently to disk and matched full bytes, SHA-256 and Git blobs, read as UTF-8. PR 163 confirmed exact head.",
+  "transport_failures": "Initial Git push failed then succeeded on one manual retry; two independent HTTPS restore fetches failed. Connected GitHub retrieval completed all 18 files. No settings/access changes.",
+  "files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/START_HERE.md",
+      "bytes": 590,
+      "sha256": "62089728af7dda5eb169892013b147e51423cca94731b9a7fbf67f073fb09ba2",
+      "git_blob": "9ddbcd5735b6cd7767c03cd38cf64607203a7ab3",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/PROJECT_SCOPE_SUMMARY_v0.22_Snapshot.md",
+      "bytes": 1482,
+      "sha256": "fd8fc1c7364d6f0f37ccf91ed112e2fd5a2a567b4c2dddeff46191e933cb4655",
+      "git_blob": "559fe3d7e7dacd670688123518865214156a3a9c",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/ASSESSMENT_REVIEW.md",
+      "bytes": 14675,
+      "sha256": "a289109e73482d00962c3d256c38f6f15db750539fef983a2c1e459ba907b0e9",
+      "git_blob": "4079e0a2d39d5fe11da0e4cce4b6f32ced95a159",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/BACKGROUND_RECORD.md",
+      "bytes": 4824,
+      "sha256": "ad9095891025ce1f647995c869166784cf066bf16bcf4400a10762c5578309b6",
+      "git_blob": "1e5ac0da49c99dc16e9a5ba02d4cbdfecb2c73aa",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/CHECKS.json",
+      "bytes": 1051,
+      "sha256": "69710a5afb819aaf2bfc1763edc0260fc641d83006a9821df438f417c4f32263",
+      "git_blob": "e637d553c02709b1572d983e0664d35a006a1003",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-284-b4e9_CLAUDE_AUDIENCE_ASSESSMENT.md",
+      "bytes": 2330,
+      "sha256": "ef85d91f46e5219f83e48e78c43e78e9d19c9363d6b7879fd7381e72757cea1f",
+      "git_blob": "9ec4c46d859f3c11d4a25e22cf1cd88b52c183da",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-284-b4e9_CLAUDE_TWO_GUIDE_REVIEW.md",
+      "bytes": 5009,
+      "sha256": "afb02b58368495038b823e036f2a32da887d2bb31f2d8aed1fa9f287e23ba8fa",
+      "git_blob": "cb73a6f2d4cd2fa030fb529e96d2d67114191520",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/INCLUSION.json",
+      "bytes": 2376,
+      "sha256": "27656734faba7f09d9eec2068417bf38ba1374462234dc2957eb06262b13a9a2",
+      "git_blob": "b961443636adcb88db72c5663f0d424460fbfca3",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/PREFLIGHT.json",
+      "bytes": 733,
+      "sha256": "bd42c0cfd4d9917062c17823f1bb604500f051be79d6efe610b0bea180bed0a4",
+      "git_blob": "ad3e9ddb27e9ce72b0e2ca366106a4cff758e898",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 388727,
+      "sha256": "17255564725d395e507e825235ac3a744bcd70ba75f1e46bab4fc98a6e62539e",
+      "git_blob": "bca4f79b62d5daa4c6b633bdb055c7e3ea28387f",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 370937,
+      "sha256": "39e527f666d236b14c12eabcbe0c6409f0ed030169df88bc61fc455cc993f7b1",
+      "git_blob": "cf2bdecb5bea48b9ad40e1ed3ecf4f7436dfdfff",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 669087,
+      "sha256": "d52c9c240bbfa3470a694f20033f8a76c05f1bb115f793983a95b6fac2ed3bae",
+      "git_blob": "6fad16eb5edafc15b1fc2e6ba95142feafb1fc75",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 38899,
+      "sha256": "2e86db3cf27715b98df37c7935a2152c7f9e572a3cbe9822a137a28311d3a52a",
+      "git_blob": "ac2a93eef0eaba79cb49f6ab6ee64447c7406dd7",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 241387,
+      "sha256": "1af5b71b65a5e96b4b147b2c7b59f0c988931e899283c48c4d9b90e0f1d23ff0",
+      "git_blob": "9ed7102e7c6e605889d7fad028294acf149a65ea",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 42574,
+      "sha256": "bf1012e32e953b6554bb1fa3674e8f9292f2febddf412a8877cb7a5510735031",
+      "git_blob": "d4da57a7f785055e77b5e82d4839a169d85e6a7d",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 16839,
+      "sha256": "d8e4670f3264dfaa115dd5954060dfadbe629debf7a4a43bf57e4dae25d0b5b9",
+      "git_blob": "886cae4641462bc00625a382de3f1d37ca1064c1",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 67509,
+      "sha256": "6d886306fe99d9a1aca44b0ae064214a2866d5627cfaf07449876a78d44c0594",
+      "git_blob": "3e8c54f6bcda9b80efc3a609ba628f803dbecfe4",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 127594,
+      "sha256": "575e8002947f14c5f8bdca6bce408de915b07bfbe65eb03ec82625884cd660e5",
+      "git_blob": "dccf7f8ff8acfcac59906c1e5cb4ed0be204dff7",
+      "bytes_equal": true,
+      "utf8_readback": true
+    }
+  ]
+}

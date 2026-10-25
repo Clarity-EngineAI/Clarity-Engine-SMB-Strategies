@@ -1,3 +1,17 @@
+# Clarity Engine user guide
+
+## Review who each Claude guide is for
+
+1. **Do this:** read the [audience assessment](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/ASSESSMENT_REVIEW.md). It recommends a client reference for everyday use and a separate setup guide for Brad, using the same checked client information.
+2. **Check this:** Brad's responsibilities are realistic, the client can repeat their usual task afterwards, and important setup choices/files/help are easy to find. The current 24-page PDF was assessed; no guide has been rewritten.
+3. **Expected result:** decide whether to accept the split and authorise one matched account-instructions content sample before a full rewrite. That sample decision would not permit account/access/live-generator changes, client issue or publication. The separate full PDF print review remains unfinished.
+
+[Full continuation](../../00_Governance/Sessions/Prompts/2026-10-25-284-b4e9_CLAUDE_TWO_GUIDE_REVIEW.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
 ## Start the edition 0.8 PDF review in a new session
 
 1. **Do this:** start a new chat with the [copyable launcher](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/START_HERE.md), which points to the complete saved prompt.

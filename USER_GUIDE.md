@@ -1,3 +1,7 @@
+Claude guide roles: [review the proposed client reference and Brad setup guide](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-who-each-claude-guide-is-for). Assessment complete; one matched sample is proposed before rewriting the guide. No guide changes made.
+
+## Preserved earlier menu entries
+
 Edition 0.8 PDF received: [start the every-page review in a new session](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-edition-08-pdf-review-in-a-new-session). The 24-page file is already located; further corrections stay in a new HTML edition.
 
 ## Preserved earlier menu entries

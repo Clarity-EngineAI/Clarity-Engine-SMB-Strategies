@@ -1,5 +1,25 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Claude guide audience assessment complete; two-document approach for review
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v4.04 REVIEW; context v3.01; scope v0.22. CE-S284-GUIDE-AUDIENCE-20261025-b4e9. Brad confirms setup alongside the client and requests feedback. All 24 supplied PDF pages read; overview renders inspected. Current wording explicitly offers solo client setup; final preparation checklist is not a complete Brad procedure. Assessment COMPLETE; proposed structure REVIEW. No guide/account/generator/skill changes or completed setup claimed.
+
+Recommendation: two linked documents from the same checked client information: client everyday reference and Brad's client-specific setup steps. Keep full existing instructions, proper permissions, repeatable client task steps, actual handover results and unfinished items. Full assessment `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/ASSESSMENT_REVIEW.md`; background/authority/checks adjacent. One matched account-instructions content sample proposed before full rewrite. No two-document/sample approval inferred.
+
+One next action: Brad reviews the assessment and decides whether to accept the split and authorise that one matching sample. Check realistic roles, useful independent client steps and missing handover information. Existing narrower Mac correction authority remains valid, but does not authorise this wider restructure. S283 separate full v0.8 print review is retained and unfinished; this is not print acceptance. S278 skill completion and S276/S279 downstream mock trial retain their existing gates. No account/access/Project/setting/live form/client/publication authority expanded.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-284-b4e9_CLAUDE_AUDIENCE_ASSESSMENT.md`; full title-first prompt `00_Governance/Sessions/Prompts/2026-10-25-284-b4e9_CLAUDE_TWO_GUIDE_REVIEW.md`. Earlier other-owner lock respected until release; fresh S283 shared records preserved before own exclusive writer/save lock and bounded additions. Saving covers only reviewed original neutral assessment/handovers/checks and bounded shared additions. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own verification. PDF/private locator/renders/HTML/screens/pack/assets/uncertain rights/helpers/client/runtime/form/website/unrelated/full mixed histories remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve client and Brad responsibilities while preserving exact instructions, permissions and existing guide gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Edition 0.8 PDF received; every-page review in a new session
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v4.03 REVIEW; context v3.00; scope v0.21. CE-S283-V08PDFNEXT-20261025-c7d4. Brad supplied the new edition 0.8 export and explicitly requested a prompt for every-page review in a NEW SESSION, especially contents/page breaks, with corrections in a new HTML edition and originals preserved. Named PDF verified: 24 pages, SHA-256 `59c698c011ff8e4b7540ee1e089ddbad52829c5b3f2c2b501c71b304d22fcd85`; private locator `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/local-evidence/PDF_INPUT.json`. Source v0.8 hash unchanged. Preliminary source/opening extracted text both contain stale Edition 0.7 plus Edition 0.8 labels; visual cover check and correction in new edition required. Handover COMPLETE; visual review/rendering/corrections NOT STARTED. No guide/capture/account/settings change.
