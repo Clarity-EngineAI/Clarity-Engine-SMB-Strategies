@@ -4,11 +4,11 @@ This helps Brad explain the service and prepare a first meeting. You need the bu
 
 ## Current business build priority
 
-The four agreed local corrections are complete. [Review the result](../../00_Governance/Reviews/CE-S246-DRAFTFIX-20261024-f9b3/RESULT.md).
+You accepted the four local corrections. [Review the next small download-control group](../../00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/CORRECTION_GROUP_REVIEW.md).
 
-- **Do this:** Read the four outcomes and tell the assistant whether they match what you authorised. The assistant has completed the neutral checks.
-- **Check this:** Unfinished setup keeps its entries, phone saving stays visible, keyboard choices keep your place and fields are clearer.
-- **Expected result:** Your review is recorded. The existing open or installed form stays untouched until a separate saved reopening or update is agreed. Client use and publication still need their own scope.
+- **Do this:** Read the three outcomes and tell the assistant whether to authorise this local group. The assistant has done the neutral investigation.
+- **Check this:** Each response keeps its unfinished choices, shows what is actually saved and applies Enable/Disable in a clear order.
+- **Expected result:** Your decision is recorded. The assistant implements and tests only if authorised. Your existing open form, actual permissions and saved answers stay untouched during this review.
 
 The earlier neutral walkthrough and corrected-answer retry remain unfinished. Keep the saved answers and six chosen account/project fields. [Answer-retention result](../../00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/RESULT.md). The assistant has not completed a full client trial.
 

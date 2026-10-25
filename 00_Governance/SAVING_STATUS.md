@@ -1,3 +1,11 @@
+# Form download-control preparation saving | 25 October 2026
+
+CE-S257-DOWNLOADGROUP-20261025-b4e7. D-SAVE-130-3f82: sole owned-lock saver/shared writer, isolated codex/download-controls-review-20261025-b4e7 from exact S256 final de44171245f8e9c05b4297175b0bbcf2f74b321b. Explicit reusable neutral diagnosis/proposal/results/S246 acceptance/handovers and bounded shared/guide additions only. Receipt `00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual outcome. Content plus one record commit, draft PR/no merge. Next-group implementation held.
+
+Dated remainder: full application/runtime/private recovery, complete mixed histories, raw synthetic records/access/keys/config/database/logs/screenshots/helpers/before/restores/final proof; all private/client/website/binary/fonts/licensed/uncertain/unrelated material outside GitHub. S256 verified eleven-file approved-library Drive snapshot remains valid separately; it is not a full workspace/account-loss recovery claim. Weekly active-session register checked; no new private restore. Scoped saving is not complete backup.
+
+## Preserved earlier saving records
+
 # Approved-library Drive recovery passed | 25 October 2026
 
 CE-S256-DRIVE-RECOVERY-20261025-a6d8. Exact eleven-file cloud snapshot restored from Brad's manually downloaded ZIP and compared with original/S253 inventory: full bytes/size/SHA-256 all PASS, 3,839,436 bytes. Five-page PDF rendered and inspected, five PNGs and five notes readable. [Private cloud library](https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw). Current detailed result `00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/RECOVERY_CHECK.json`. S255 Restricted/sole-owner checks remain the privacy evidence. No more backup action pending for this snapshot. This does not clear whole-project or Google-account-loss recovery.

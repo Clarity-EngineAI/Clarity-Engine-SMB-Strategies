@@ -1,4 +1,4 @@
-The approved design backup has passed recovery checks. [Find and use the verified private library](11_Training_and_Adoption/User_Guide/resume-project-work.md#use-the-verified-private-library-backup). All eleven cloud files match the originals. The reusable-rules and newsletter-scope review is next.
+The approved design backup has passed recovery checks. [Find and use the verified private library](11_Training_and_Adoption/User_Guide/resume-project-work.md#use-the-verified-private-library-backup). All eleven cloud files match the originals. The reusable-rules and newsletter-scope review remains pending separately.
 
 Approved editorial design: [find the clean newsletter, guide and workbook references](11_Training_and_Adoption/User_Guide/resume-project-work.md#find-the-approved-design-copies). The visual direction is accepted; reusable masters are next.
 
@@ -6,13 +6,13 @@ Approved editorial design: [find the clean newsletter, guide and workbook refere
 
 Both approved encrypted-archive transfers are complete. The card copy and protected Drive download match the original; the card is safely ejected. See [completed copy checks](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#review-the-exact-transfer-destinations). Wider replacement-Mac/app/account recovery remains untested.
 
-The four agreed local corrections are complete. [Review the result](00_Governance/Reviews/CE-S246-DRAFTFIX-20261024-f9b3/RESULT.md): retained setup entries, visible phone saving, stable keyboard choices and clearer fields. The assistant completed neutral checks. Your answers and existing open form were untouched.
+You accepted the four local corrections. [Review the next download-control group](00_Governance/Reviews/CE-S257-DOWNLOADGROUP-20261025-b4e7/CORRECTION_GROUP_REVIEW.md): retain each response’s unfinished choices, show confirmed settings and prevent overlapping permission changes. Neutral diagnosis is complete; implementation awaits your decision. Your answers and open form were untouched.
 
 Practical instructions for Brad. Choose a topic or go straight to a subtopic. These are operating instructions for this workspace; a later client guide will contain only that client's checked setup and lessons.
 
 The form currently runs on Brad's computer. The latest two-Mac walkthrough checked the same response and question both ways. Saved changes appeared on both Macs, and the save message appeared below the edited answer. The run and temporary trust are closed on both Macs. Existing open tabs may still show the older interface. The private window in Brad's screenshot belongs to a different practice meeting from the two-Mac test. Compare both response references before checking updates. Cloudflare is not set up. Your chosen record arrangement is this Mac with personal Google Drive recovery copies initially, readable by you only. The approved local folders and private record are created and access checked. Drive was changed to Restricted with Brad as sole listed owner after approval. Fresh browser checks confirm Restricted sole-owner access on the recovery folder and checked uploaded items. FileVault and Google two-step verification were checked earlier as on. The complete same-Mac recovery check has passed: downloaded contents matched, and both separate restored records opened with their saved answers, agreements, history and returns. All practice services are stopped. The download landed in the parent folder; Brad specifically approved a protected copy into Restore. Direct saving into the intended folder was not demonstrated. Recovery after losing the Mac or Google account remains untested. Setup and support sections explain preparation where a working procedure is not yet available.
 
-- [Review the four correction outcomes](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#current-business-build-priority)
+- [Review the download-control group](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#current-business-build-priority)
 - [Keep unfinished setup entries](11_Training_and_Adoption/User_Guide/service-and-onboarding.md#keep-unfinished-setup-entries)
 - [Website guidance, work paused](11_Training_and_Adoption/User_Guide/website-typeui.md)
 - [Resume project work](11_Training_and_Adoption/User_Guide/resume-project-work.md#start-the-next-chat)

@@ -480,3 +480,7 @@ Manifest v3.75 Review; context v2.72. Eleven downloaded/restored files match sou
 Snippet: Clarity Engine editorial rules and first newsletter: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Assess exact specification and newsletter build conditions.
+
+## 25 October 2026 | S257 b4e7 | Download-control correction proposal
+
+CE-S257-DOWNLOADGROUP-20261025-b4e7; manifest v3.76 REVIEW/context v2.73. S246 four local results accepted under D-DRAFTACCEPT-257-b4e7. Preparation COMPLETE; next-group build NOT CONFIRMED. Next: Brad reviews exact existing-response download-control group. Prompt `00_Governance/Sessions/Prompts/2026-10-25-257-b4e7_DOWNLOAD_CONTROL_DECISION.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-257-b4e7_DOWNLOAD_CONTROL_REVIEW.md`. Snippet: “Clarity Engine download-control correction decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.” Recommended next-session model gpt-6.1-sol, high; permission state/order requires careful preservation. S256 recovery and independent editorial gates retained.

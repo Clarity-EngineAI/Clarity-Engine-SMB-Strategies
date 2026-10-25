@@ -1,0 +1,127 @@
+{
+  "task": "CE-S257-DOWNLOADGROUP-20261025-b4e7",
+  "mode": "diagnosis of unchanged accepted S246 source",
+  "synthetic_only": true,
+  "observations": [
+    {
+      "name": "saved enabled permission and disabled permission both display empty selections",
+      "evidence": {
+        "A_saved": [
+          "General service request"
+        ],
+        "A_checked": 0,
+        "B_saved_disabled": true,
+        "no_saved_download_summary_in_row": true
+      }
+    },
+    {
+      "name": "separate rows initially keep their own temporary selections",
+      "evidence": {}
+    },
+    {
+      "name": "pending existing-response choices have no unsaved header, local status or unload warning",
+      "evidence": {}
+    },
+    {
+      "name": "section navigation loses both pending row selections without changing saved permission",
+      "evidence": {}
+    },
+    {
+      "name": "question-detail render also loses pending download choices",
+      "evidence": {}
+    },
+    {
+      "name": "rejected request keeps pending choices only until the next render",
+      "evidence": {}
+    },
+    {
+      "name": "offline request keeps pending choices only until the next render",
+      "evidence": {}
+    },
+    {
+      "name": "late additional choice remains visible while global success describes only the submitted selection",
+      "evidence": {
+        "submitted": [
+          "Follow-up work"
+        ],
+        "currently_checked": 2,
+        "per_row_status": false
+      }
+    },
+    {
+      "name": "earlier delayed Enable can reverse the later Disable command",
+      "evidence": {
+        "last_clicked": "Disable",
+        "final_saved": "Enabled",
+        "requests": 2
+      }
+    },
+    {
+      "name": "writes for owner A do not enable owner B",
+      "evidence": {}
+    },
+    {
+      "name": "missing request token is rejected",
+      "evidence": {}
+    },
+    {
+      "name": "recipient cannot change managed download permission",
+      "evidence": {}
+    },
+    {
+      "name": "stale revoked-view setting is accepted but revoked recipient access remains blocked",
+      "evidence": {
+        "setting_saved_status": 200,
+        "revoked_download_status": 403,
+        "no_access_bypass_claim": true
+      }
+    },
+    {
+      "name": "all managed answers and their revision unchanged by diagnostics",
+      "evidence": {}
+    },
+    {
+      "name": "representative existing-view controls fit five widths",
+      "evidence": {
+        "rows": [
+          {
+            "width": 320,
+            "overflow": false,
+            "controls": true
+          },
+          {
+            "width": 390,
+            "overflow": false,
+            "controls": true
+          },
+          {
+            "width": 800,
+            "overflow": false,
+            "controls": true
+          },
+          {
+            "width": 801,
+            "overflow": false,
+            "controls": true
+          },
+          {
+            "width": 1440,
+            "overflow": false,
+            "controls": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "no browser script errors",
+      "evidence": {}
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "No proposed correction implemented.",
+    "No participant, native screen-reader, physical-phone, installed-copy, live-account or private-record recovery trial.",
+    "Revoked access remains blocked; accepted stale configuration is not an observed data-access bypass.",
+    "Synthetic beforeunload dispatch checks handler registration; no native close/recovery trial in this session."
+  ]
+}
