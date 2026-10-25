@@ -484,3 +484,12 @@ Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Asse
 ## 25 October 2026 | S257 b4e7 | Download-control correction proposal
 
 CE-S257-DOWNLOADGROUP-20261025-b4e7; manifest v3.76 REVIEW/context v2.73. S246 four local results accepted under D-DRAFTACCEPT-257-b4e7. Preparation COMPLETE; next-group build NOT CONFIRMED. Next: Brad reviews exact existing-response download-control group. Prompt `00_Governance/Sessions/Prompts/2026-10-25-257-b4e7_DOWNLOAD_CONTROL_DECISION.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-257-b4e7_DOWNLOAD_CONTROL_REVIEW.md`. Snippet: “Clarity Engine download-control correction decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.” Recommended next-session model gpt-6.1-sol, high; permission state/order requires careful preservation. S256 recovery and independent editorial gates retained.
+
+
+## CE-S258-d3f8 | 25 October 2026 | Checklist additions review
+
+Preparation COMPLETE; CE-CHECKLIST-PREP-258 v0.1 Review; additions approval pending; design NOT STARTED. Manifest v3.77/context v2.74. Next Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/REVIEW.md`; after decision assistant prepares complete separate design-session prompt only. Original and ten controls preserved; existing approvals independent. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-258-d3f8_CHECKLIST_ADDITIONS.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-258-d3f8_CHECKLIST_ADDITIONS_REVIEW.md`. Snippet: Clarity Engine checklist additions review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the additions decision and prepare a precise design-session prompt while preserving the original, controls and approval boundaries.

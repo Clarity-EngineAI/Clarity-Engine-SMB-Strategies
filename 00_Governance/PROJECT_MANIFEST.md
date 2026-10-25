@@ -1,5 +1,29 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current checklist inspected; proposed additions ready for review
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.77 REVIEW; context v2.74. CE-S258-CHECKLIST-PREP-20261025-d3f8: inspection/proposal COMPLETE; CE-CHECKLIST-PREP-258 v0.1 Review. Source unchanged; redesign, content insertion and complete separate design-session prompt NOT STARTED. Entry was v3.76/context v2.73, superseding the user's older snapshot. Current direct instruction changes next priority; earlier approvals and independent pending work retained.
+
+One next task: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/REVIEW.md` and approves/corrects/declines six additions: agreed setup, prepared account/project instructions, reuse of form answers, approved brand-file handoff, final safe-task/readiness check and tick-storage explanation. Confirm/correct the proposed business/person meaning of the two requested readable name markers. Recommendation: small bridges to existing sections; benefit avoids duplicate discovery; trade-off checked form/asset mapping before reliable automatic population. Additions approval permits the assistant to prepare the complete separate design-session prompt only. Do not design in this preparation session.
+
+Inspection: 22 source sections, 20 copy prompts, 22 valid internal anchors, nine setup ticks plus one Projects tick. All ten mouse/keyboard controls, refresh and isolated browser close/relaunch pass. Storage-denied ticks work but do not survive refresh; no sync/backup claimed. Five widths fit; nine representative images viewed. Three long prompt scroll boxes/thirteen collapsed library entries need print treatment. Exact webfonts intentionally blocked. Physical print, full contrast/native-reader/participant/actual account/full form-to-guide/attachment tests NOT RUN. Source assumptions and factual corrections remain separate review concerns, unchanged.
+
+Authority `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/APPROVAL_RECORD.md`; source/output exact protected routes in local-only local-evidence/SOURCE_REVIEW.md and fingerprints. Neutral background/requirements/checks in the review folder. S251 visual direction approved; S252 exact rules/newsletter/full family stay pending. S233 wording/S234 approach/S235 bounded form implementation, S257 exact S246 result acceptance and S256 recovery retained. S257 download-control correction remains separately proposed. No live records, accounts, settings, agents/skills/schedules/publication or client document upload.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-258-d3f8_CHECKLIST_ADDITIONS.md`; full additions-review prompt `00_Governance/Sessions/Prompts/2026-10-25-258-d3f8_CHECKLIST_ADDITIONS_REVIEW.md`. No operating procedure changed, so no practical user-guide page. CE-136-03/05 receives one existing-checklist refinement, no new skill. D-SAVE-130-3f82: sole owned-lock writer/saver, isolated codex/checklist-preparation-20261025-d3f8 from verified S257 final 2e6d88e3b8162879e801e9f680a5a88f34fb0e00. Eligible neutral text/handovers and bounded shared additions only; SAVE_RECEIPT.md/REMOTE_VERIFICATION.json own actual outcome. Source/client extracts/screenshots/profile/helpers/before/exact client route/full mixed histories/runtime/binaries/website/licensed/uncertain/unrelated work local-only. Scoped saving is not complete backup.
+
+Copy: Clarity Engine checklist additions review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the additions decision and prepare a precise design-session prompt while preserving the original, controls and approval boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current local form result accepted; download-control group ready for review
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.76 REVIEW; context v2.73. CE-S257-DOWNLOADGROUP-20261025-b4e7: preparation and unchanged-source neutral diagnosis COMPLETE; CE-DOWNLOADGROUP-257 v0.1 Review. D-DRAFTACCEPT-257-b4e7 records Brad's direct acceptance of exact S246 F06/F07/F08/F12 local result. Earlier scoped approvals retained. Existing-response download-editor implementation NOT STARTED; authority STATUS: NOT CONFIRMED.
