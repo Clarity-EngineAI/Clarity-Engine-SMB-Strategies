@@ -511,3 +511,13 @@ Manifest v3.79/context v2.76. Strategy/full prompt COMPLETE; CE-GUIDE-STRATEGY-2
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Reconcile the Claude source with verified interface steps and a maintainable generation plan before a bounded build.
+
+## CE-S260-CLAUDE-BRIEF-20261025-c8a1 | 25 October 2026 | G1 completion brief and two-platform build decision
+
+Manifest v3.80 Review/context v2.77. G1 preparation COMPLETE; exact brief/map Review and G2 NOT STARTED. Brad requires Mac and Windows, Desktop Pro or Max. One next task is review of `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/CLAUDE_COMPLETION_BRIEF_v0.1_Review.md` and mapped bounded two-edition scope. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-260-c8a1_CLAUDE_COMPLETION_BRIEF.md`; prompt `00_Governance/Sessions/Prompts/2026-10-25-260-c8a1_CLAUDE_GUIDE_BUILD_DECISION.md`.
+
+Copy: Clarity Engine Claude guide build decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve brief feedback and verify platform-specific steps before the bounded Mac and Windows example build.
