@@ -1,3 +1,19 @@
+## Continue the HTML print correction
+
+The HTML is the guide's master source. A PDF is an exported copy used to check the printed pages. Corrections go into HTML, then a fresh export is checked.
+
+1. Use the [new-session starter](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/STARTER_PROMPT.md).
+2. The assistant inspects the source and the PDF you identified, finishes the prepared HTML corrections and asks for a fresh normal export only when needed. Your PDF location is already recorded privately.
+3. Wait for the revised screenshots, index, page numbers, margins and page breaks to be checked before printing.
+
+**Check this:** v0.5 source candidates are prepared, not verified. v0.4 and earlier guides stay saved. No separate editable PDF master is being made.
+
+**Expected result:** source faults corrected and printed output checked before physical printing or live form connection. [Current findings and limits](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/BACKGROUND.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier guide notes
+
 ## Check the revised Claude guide before printing
 
 1. Refresh or open the [revised Mac v0.4 guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/example/Claude_Setup_Mac_v0.4_Review.html). The existing Clarity Engine mark has been added beside the name. [Windows copy](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/example/Claude_Setup_Windows_v0.4_Review.html) has the same correction.
