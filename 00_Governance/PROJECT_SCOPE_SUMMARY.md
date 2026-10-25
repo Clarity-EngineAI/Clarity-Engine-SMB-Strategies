@@ -1,5 +1,13 @@
 # Clarity Engine | Project scope summary
 
+## Mac print export checked | 25 October 2026
+
+Scope v0.11; CE-S273-CLAUDE-EXPORT-20261025-f7c1. Existing authority unchanged. Mac v0.6 exported-PDF layout PASS after every page checked; 21 A4 pages, screenshots/index/counters/margins/short tree/contact pagination resolved. Source saved separately for both editions, original words/images/pack/ticks retained. Windows source-only and physical printer unverified. Next Brad accepts this exact Mac print layout or lists corrections; acceptance records layout only, no live-form/account/client/publication authority. [Result](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/RESULT.md), [checkpoint](Sessions/Checkpoints/2026-10-25-273-f7c1_CLAUDE_PRINT_EXPORT_CHECK.md), [v0.11 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/PROJECT_SCOPE_SUMMARY_v0.11_Snapshot.md). Current private v0.6 locator known, do not ask again. HTML master/PDF validation only. All prior content/design/provider/rights/finished/client/live-form gates remain.
+
+## Preserved scope records
+
+# Clarity Engine | Project scope summary
+
 ## Claude print source checked | 25 October 2026
 
 Scope v0.10; CE-S272-CLAUDE-PRINT-20261025-e9a1. Existing correction authority unchanged; both HTML v0.5 sources complete for Review. Old PDF diagnosis confirms missing screenshot images/contents/page numbers. 104 print logic/32 progress assertions and source preservation pass; revised rendered result still pending. One next action is Brad's normal Mac export, then assistant page-by-page validation. HTML master/PDF validation only; no browser-policy workaround. [Result](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/RESULT.md), [immutable checkpoint](Sessions/Checkpoints/2026-10-25-272-e9a1_CLAUDE_PRINT_SOURCE_CHECKS.md), [v0.10 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/PROJECT_SCOPE_SUMMARY_v0.10_Snapshot.md). All earlier guide/content/design/provider/rights/master/client/live-form/publication gates retained.

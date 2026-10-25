@@ -1,0 +1,23 @@
+{
+  "task": "CE-S273-CLAUDE-EXPORT-20261025-f7c1",
+  "date": "2026-10-25 Pacific/Auckland",
+  "base_commit": "b5e5df9233dc8aa3e9580c6607937d925a857671",
+  "branch": "codex/claude-print-export-checks-20261025-f7c1",
+  "sole_lock_owner": "CE-S273-CLAUDE-EXPORT-20261025-f7c1",
+  "destination": "Existing private Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "fresh_destination_checks": "PASS",
+  "isolated_worktree": "Reuse clean prior eligible-text checkout and own index; preserve authoritative main",
+  "no_merge": true,
+  "private_repository": true,
+  "has_pages": false,
+  "hooks": [],
+  "workflows": [],
+  "deployments": [],
+  "local_git_configuration": {
+    "core.hooksPath": null,
+    "core.sshCommand": null,
+    "remote.origin.pushurl": null
+  },
+  "active_local_hooks": [],
+  "remote_tip_verified": "b5e5df9233dc8aa3e9580c6607937d925a857671"
+}

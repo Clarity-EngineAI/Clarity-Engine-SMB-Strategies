@@ -1,5 +1,31 @@
 # Next session
 
+## Claude Mac print layout checked; Brad review next
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.93 REVIEW; context v2.90. CE-S273-CLAUDE-EXPORT-20261025-f7c1. HTML correction and exact Mac v0.6 exported-PDF layout check COMPLETE/PASS. CE-GUIDE-261 v0.6 Review; finished/master/client acceptance NOT CONFIRMED. One next action: Brad reviews the exact checked v0.6 export and confirms the print layout or names corrections. Acceptance would record this Mac print layout only; no live-form connection, provider actions, client release or publication is authorised.
+
+Brad supplied both fresh PDF paths; both are recorded privately. Do not ask for them again. Protected `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/local-evidence/s273/USER_PDF_LOCATOR.json` identifies v0.5, and `local-evidence/s273/v06/USER_PDF_LOCATOR.json` identifies the CURRENT checked v0.6. Old S271 locator remains historical. HTML master `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/pagination-v06/example/Claude_Setup_Mac_v0.6_Review.html` and Windows sibling are saved separately under pagination-v06/example; all prior source editions/user PDFs remain unchanged. PDF is validation only, never a separately edited master.
+
+v0.5's 22 pages were all inspected: the original screenshot/index/page-number faults were resolved, but the folder tree split across pages 7-8 and the closing contact note occupied page 22 alone. Bounded print-only v0.6 source changes keep the tree together, reduce glossary row spacing without shrinking text, keep contact with the last glossary page and omit the transient preparation message. Wording, screenshots/alt/captions/larger links, copy blocks, ending controls, source/pack mapping and script logic unchanged. e06-s273 is a separate blank completion edition; old records untouched.
+
+The normal user-exported v0.6 PDF has 21 A4 pages. Every page rendered/visually inspected: all 12 screenshots and logo visible; 22 contents labels on page 1 with matching PDF destinations; Page 1 of 21 through Page 21 of 21; no observed missing images, clipping, overlap or footer collision. All 21 copy blocks plus folder tree present in extracted text. Folder tree intact on page 8; contact shares glossary page 21. Body text-box checks pass around intended 16 mm margins, with page footers separately in bottom margins. v0.6 source/body/companion preservation and syntax PASS; fresh 32 progress/storage assertions PASS. Prior S272 104 print-logic assertions retained as dated evidence; script logic is byte-exact except namespace, not rerun. Both editions' local companion links resolve.
+
+Limits: PASS applies to this exact Mac exported PDF and its current layout, not physical printer margins/colour/duplex, other browser settings, Windows export, native keyboard/reader/participant/narrow/enlarged or provider-capacity checks. Windows v0.6 is source-only checked. No browser local-file policy workaround, new captures/account/settings/form/runtime/skill/agent/schedule/monitor/client/publication action. Earlier S251/D-GUIDEDESIGN-269-d4c8 and source/tick/material authorities retained; finished-guide, provider/rights/client/live-form gates remain. 8,000/5,000 ceilings/lower verified capacity/unknown delivery hold unchanged.
+
+Review/result `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/RESULT.md`; background/checks in the same folder. Protected s273 evidence contains both supplied-PDF locators/inventories/page renders and v0.6 PDF_REVIEW.json. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-273-f7c1_CLAUDE_PRINT_EXPORT_CHECK.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-25-273-f7c1_CLAUDE_LAYOUT_ACCEPTANCE.md`. Existing CE-136 source-to-output checklist refined for intact short folder lists/contact-only endings and excluding page footers when comparing split text; no skill proposed or built.
+
+Routine saving: original neutral records and bounded shared additions only. Guides/HTML/pack/screens/logo, all user PDFs/attachments/exact locators/renders/local evidence/helpers/assets/fonts/uncertain rights/client/runtime/form/website/unrelated/full mixed histories remain local. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual finite save/readback coverage. Scoped neutral saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review Brad's feedback and record a bounded print-layout decision using the completed export checks.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Claude print source corrected; fresh export needed
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.92 REVIEW; context v2.89. CE-S272-CLAUDE-PRINT-20261025-e9a1. HTML correction and source/logic checks COMPLETE for Review; fresh normal Mac PDF export and print readiness PENDING. CE-GUIDE-261 v0.5 Review is the current correction for checking, not an accepted master. v0.4 and all earlier versions remain preserved. The original S271 v0.5 candidates are preserved under protected local-evidence/s272/before.

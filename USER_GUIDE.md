@@ -1,3 +1,5 @@
+Claude Mac print layout: [review the checked 21-page export](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-checked-mac-print-layout). Pictures, contents, counters and pagination pass; your layout acceptance is next.
+
 Claude guide print check: [save the corrected Mac guide as a new PDF](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#save-the-corrected-claude-guide-for-checking). Source checked; actual printed pages still need review.
 
 Claude guide print correction: [continue from the HTML master](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#continue-the-html-print-correction). PDF is validation only; v0.5 candidates unverified. Printing/live connection wait.

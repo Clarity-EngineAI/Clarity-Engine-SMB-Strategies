@@ -1,3 +1,11 @@
+# Claude Mac print export checks saving | 25 October 2026
+
+CE-S273-CLAUDE-EXPORT-20261025-f7c1. D-SAVE-130-3f82. Sole owned lock/isolated branch/index. Only original neutral result/checks/handover/scope records and bounded shared/checklist/guide additions eligible. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own two-commit/network readback coverage. No merge/publication. Mac v0.6 exact export PASS; Brad layout acceptance pending.
+
+Dated local-only remainder: all source HTML/pack/screens/logo, all user PDFs/attachments/private exact locators/page renders/local evidence/helpers/assets/fonts/uncertain rights/client/runtime/form/website/unrelated/full mixed histories. Earlier versions preserved. Windows export/physical printer unverified; wider excluded-file recovery unresolved. Scoped neutral saving is not complete backup.
+
+## Preserved saving records
+
 # Claude print source checks saving | 25 October 2026
 
 CE-S272-CLAUDE-PRINT-20261025-e9a1. D-SAVE-130-3f82. Sole owned lock; named isolated branch/index, explicit neutral records and bounded shared additions only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own content/record commits and fresh network readback. No merge/publication.
