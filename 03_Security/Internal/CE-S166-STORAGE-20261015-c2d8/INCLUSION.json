@@ -1,0 +1,33 @@
+{
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/storage-assessment-20261015-c2d8",
+  "base": "de9474b70881f9a0f5c1284d66f13e63e2d71ff1",
+  "included_paths": [
+    "03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/STORAGE_ASSESSMENT_REVIEW.md",
+    "03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/BACKGROUND_REVIEW.md",
+    "03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/CHECKS.json",
+    "03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/INCLUSION.json",
+    "03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/PREFLIGHT.json",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-166-c2d8_STORAGE_ASSESSMENT.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-166-c2d8_CE-R166-STORAGE.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S166-STORAGE-20261015-c2d8/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy": "Full project-authored neutral prose/JSON. Vendor claims paraphrased and linked. Selected device summary contains no exact private routes/account/keys/answers/identifiers. Five shared originals match S165 saved base. Asset Review preserved. Staged full review required.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all local-evidence/private client paths, Drive IDs, accounts, keys, answers and records",
+    "all originals/client/practice databases/sidecars/registers/ZIPs/runtime/binaries/uncertain-rights/unrelated website/mixed backlog"
+  ],
+  "sequence": "12 content paths and one final two-path receipt commit; no merge or third receipt commit",
+  "restore_limit": "named neutral files only; not private-data or full-workspace recovery"
+}

@@ -1,0 +1,21 @@
+{
+  "task": "CE-S225-GUIDEHANDOFF-20261022-c8e4",
+  "utc": "2026-10-22T06:46:32.923165+00:00",
+  "account": "Clarity-EngineAI",
+  "private": true,
+  "archived": false,
+  "pages": false,
+  "workflows": 0,
+  "runs": 0,
+  "hooks": 0,
+  "deployments": 0,
+  "active_local_hooks": [],
+  "hook_override": false,
+  "root_head": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "root_branch": "main",
+  "base": "faa778f3e9f6f1ebf0863db7caed9010b1ee27ae",
+  "base_branch": "codex/instruction-map-review-20261022-f2d7",
+  "branch": "codex/equipment-guide-handoff-20261022-c8e4",
+  "writer": "root only; owned exclusive lock",
+  "external_connections": "full inventory unverified; no expansion"
+}

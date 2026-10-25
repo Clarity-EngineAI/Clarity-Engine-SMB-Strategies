@@ -1,0 +1,51 @@
+{
+  "task": "CE-S210-HEADLINE-20261021-d5f1",
+  "date_nz": "2026-10-21",
+  "unchanged_file_counts": {
+    "01_Brand_System/Website_Mockup_v8": 71,
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy": 95
+  },
+  "preview_only_changes": "H1 inner contents and one base reference for unchanged local assets",
+  "before_words": 19,
+  "after_words": 6,
+  "widths": [
+    1440,
+    390,
+    320,
+    768
+  ],
+  "desktop_lines": [
+    3,
+    2
+  ],
+  "phone_lines": [
+    7,
+    2
+  ],
+  "narrow_lines": [
+    7,
+    3
+  ],
+  "tablet_lines": [
+    4,
+    2
+  ],
+  "all_240_nonheadline_elements_core_styles_dimensions_and_expected_vertical_flow_checked": true,
+  "no_CSS_or_website_change": true,
+  "button_words_dimensions_styles_href_hover_and_actual_Tab_focus_preserved": true,
+  "visual_inspection": [
+    "desktop opening",
+    "phone opening",
+    "narrow phone opening",
+    "combined comparison at 1120 px"
+  ],
+  "comparison_render_no_overflow_widths": [
+    1120,
+    390
+  ],
+  "limits": [
+    "Existing Chrome only; no physical devices/cross-browser/screen-reader/participant trial",
+    "No full accessibility, conversion or booking transaction claim",
+    "Shorter headline naturally moves later content upwards; identical absolute positions are not claimed"
+  ]
+}

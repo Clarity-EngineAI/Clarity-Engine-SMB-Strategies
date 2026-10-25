@@ -1,0 +1,83 @@
+{
+  "task": "CE-S156-HANDLING-20261014-7a42",
+  "content_commit": "28dd1f0ba78a83fe02c15f60986d5fd90cf4d78d",
+  "branch": "codex/handling-recovery-20261014-7a42",
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/22",
+  "verified_at": "2026-10-14T15:27:28.591405+13:00",
+  "result": "PASS",
+  "method": "Fresh network clone; exact remote tip, full bytes/SHA-256/Git blobs and readable text/JSON",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/HANDLING_PLAN_REVIEW.md",
+      "sha256": "019dd98957e16bdc6906417f4a82a39c449c3f5a017a33f3fd60c3664fbb188b",
+      "blob": "4a8c28b4a1f2245489c84e8db223f6a3b9e7d1c2",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/BACKGROUND_REVIEW.md",
+      "sha256": "49f7c9a8e015306186607ae805a6568544788c2591be28490ee98565bd9b25c3",
+      "blob": "3b30cc1a1c8a4ae6a97ad6af0f269047aec7dbcb",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/CHECKS.json",
+      "sha256": "2ee797501f1f5467a44a8fa0d5189d5c2c0ee8fad857ef7fa5d6bebf430342e3",
+      "blob": "410ffeffd0cbf842c484dec8f04b6ff77ba30b24",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/PREFLIGHT.json",
+      "sha256": "f3826c00d818aab35cb73450fa35d3670b123c4a3a94aae0de450e8a6a052ddb",
+      "blob": "9c35dd7a1a982a37a0f538d2e20d407d2201bf19",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/INCLUSION.json",
+      "sha256": "590c7fc7dca0b79f152676f647b2ab48714516e199be7fda070e42d0955024c5",
+      "blob": "61f11ac5acc1653a14865222d1441b140e59dd8e",
+      "match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "36e9d195a63c11a01132c0872da98172108a1af41bcfd77e39ea950540b2d2bf",
+      "blob": "363dc84a6cecc2daeb798fa8baa2eddeaacf95e0",
+      "match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "8c7aa73a1f556b7b912fdc92faa09db469a7e6971d7ce1481b34f92afddc37d6",
+      "blob": "bd3c6a8d0643cc29ca794efeceed21b43ee93022",
+      "match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "b6fc239ac14c40969341249a2e6b474c2fe28deacef28fd669864094b57462e9",
+      "blob": "5fdb08a8db707e13afd20a38481c52d3f2ae589f",
+      "match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "dc11fdbc51aaaacdbf64389fda6ec3383f1b423df2c5632d256e9153aa909e96",
+      "blob": "ec85efda3d5095cbf34dedcc2b03035e9c7aefd6",
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "e29a63ae9e4d268c007f3db8744ff69556e9f0714c20c2dd21af8d16a67484a7",
+      "blob": "a7f3b11b9b7f0db993654334ea7d23fcc786cb48",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-156-7a42_HANDLING_RECOVERY.md",
+      "sha256": "fc6f0af257dc7119d3e89df05d02778f441ab1af344906645dfce245fbadc4cf",
+      "blob": "dfa9f1845357a68848d73e262739e501c421a028",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-156-7a42_CE-R156-HANDLING.md",
+      "sha256": "250cf631ae8894928785cdb56be606d7e5c64c4e33817f25eb881f3838339a53",
+      "blob": "912af356a26ec7259ffc860105db6be95ea86947",
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "task": "CE-INTRO-REHEARSAL-20261016-a72e",
+  "status": "preparation checks passed; participant rehearsal not run",
+  "checked_at": "2026-10-16T07:04:49.650554+00:00",
+  "original_sources_unchanged": true,
+  "readback_sha256": {
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/AUTHORITY.md": "fc32af237fe7c221ff68266fd14edbae963c35b0166909d1c890dffee9aec7c7",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/BACKGROUND.md": "aa92aed8f138f6a8febb826e128ec2ae25bd97f78d4003da0bbb95ae974ca08a",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/CURRENT_RECORD.md": "ff1d46821dc8747f01a21b1cad9eaaca9a74cf391492c02183c8a0a8226e38f2",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/FACILITATOR_REVIEW.md": "e47f6d502a125774238ee0b864287f6dffcbf00ff437a4ccbd23d85bf9c55bcd",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/FIRST_EXERCISE_REVIEW.md": "7249cccdd62ef2efe9d1519c3850c36aa292d88273fc070300005c1189042625",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/PRACTICE_GUIDE_REVIEW.md": "50109869b35d1d6cc64da3e0ac904b67121218393d890667685cf7759b4317f2",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/PRACTICE_INPUTS_REVIEW.md": "c2391ee1c9f6a88d10b3997738139033427a26e8357aa4aa938b234b05daadd9",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/REHEARSAL_RECORD.md": "67908123d7885b1534f96952104638ae1e913d7a2d0527c712d4812f343df89b",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/REPLY_TEMPLATE_REVIEW.md": "e8bc4a59397b0d91249c2790d096cfb0d8561adae06705c841b862a25a820cd7",
+    "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/SAVE_STATUS_DELTA.md": "e2411256d701b7aeeaadb21c2d9859061e7a55a809cdff3f5a4412bb8bca0b1c",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-intro-a72e_SMALL_REHEARSAL.md": "8fc3afe20edb6bf899d182cf2fb03e21f5eb00b5ffe7f964dbbc676684ffe089",
+    "00_Governance/Sessions/Prompts/2026-10-16-intro-a72e_SMALL_REHEARSAL.md": "db275cde268746b4458c9e7e17c39246e26d10edc64ac0254834ac30a393bfcc"
+  },
+  "new_markdown_links": {
+    "missing": []
+  },
+  "content_checks": [
+    "Source-A/B requested-versus-confirmed facts and missing price/availability retained",
+    "Both weekdays checked and 15-minute overlaps recalculated",
+    "Missing-source case requires fresh chat",
+    "Source-B independent exercise explicitly changes date",
+    "One simple reply template; three jobs maximum",
+    "Beginner business/people/experience/tools/privacy/setup order; unknown choices and operator help",
+    "Pro actual versus ordinary no-dot baseline versus undecided future customer tier separated",
+    "Plan-aligned future scope instruction captured; no lower-plan certification",
+    "Correction time separate from email help; no support date or commercial promise",
+    "Current route/version/checkpoint/prompt/title-first wording and guide/menu matched"
+  ],
+  "official_sources_checked": [
+    "https://learn.chatgpt.com/docs/use-chatgpt",
+    "https://learn.chatgpt.com/docs/quickstart",
+    "https://learn.chatgpt.com/docs/dots"
+  ],
+  "not_tested": [
+    "Actual ChatGPT UI/account connection/permission check",
+    "Model outputs on selected ChatGPT account",
+    "Learner independent performance",
+    "Guided/independent/preparation/support delivery times",
+    "Live mailbox/calendar integration or lower-plan limits",
+    "Visual rendering/screen-reader/full accessibility",
+    "Client delivery/release and full backup"
+  ]
+}

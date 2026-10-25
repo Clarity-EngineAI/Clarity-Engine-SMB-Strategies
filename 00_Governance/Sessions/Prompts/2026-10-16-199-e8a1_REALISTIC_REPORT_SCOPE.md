@@ -1,0 +1,18 @@
+Realistic business report scope: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Manifest version: v3.14 REVIEW; context v2.11.
+Task ID/status: CE-S199-CONTENTREVIEW-20261016-e8a1 COMPLETE; review asset Review. CE-REPORT-199 v1.0 remains Review with business-content acceptance Fail. Next CE-R199-REALISTIC-SCOPE-e8a1.
+Objective: Review the concrete replacement brief and agree or correct the source/workflow boundary before any new report authoring.
+Sources: 00_Governance/NEXT_SESSION.md, PROJECT_MANIFEST.md at 00_Governance, PROJECT_CONTEXT.md at 04_Memory_and_Knowledge; `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/REVIEW.md`, REPLACEMENT_BRIEF_REVIEW.md, BACKGROUND.md, SOURCE_CHECKS.json and CHECKS.json; unchanged c6f2 finished report/authority/inspection; accepted b3c9 authoring scope and f4d8 scope; S196 neutral-fixture background/input.
+Approvals: D-FEEDBACK-199-e8a1 records Brad's completed three-page review: layout significantly improved but not excellent; content unclear and not accepted. D-AUTHOR-199-c6f2 remains approved only for the original unchanged-source report. D-SAVE-130-3f82 permits routine private saving. No replacement-source or finished-replacement approval received.
+Questions/blockers: Approve or correct the proposed realistic neutral pump-repair case, meaningful job steps, worked request/checklist/result and new-case background contract. The existing source cannot supply those facts. Do not present proposed scenario details as real client evidence or claim authored outputs were produced by AI.
+Constraints: Preserve all originals/approvals and independent introductory rehearsal. Keep three reader pages/Clarity Engine branding and complete new-case support if replacement is later approved. Existing 132 technical findings stay with their original case. No app/exporter/schema/full-package/live trial/connection/settings/access/recovery/client/publication/skill/agent changes. Necessary permissions and human decisions stay clear.
+Output/location: Review decision in a new unique continuation under S189. Replacement brief is `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/REPLACEMENT_BRIEF_REVIEW.md`; do not overwrite v1.0. No new finished report until the changed source boundary is agreed.
+Checks: Read plain-text example first. Can Brad explain the job, roles and outputs; find the two missing booking items and quote request; distinguish proposed AI help from tested capability; see the human check and no invented price/diagnosis/booking promise? Repeat affected source-to-page/render/navigation checks only if later authoring occurs. Prior source preservation does not prove business usefulness.
+Next action: Brad reviews the replacement brief and records acceptance or corrections. Pending scope decision means review, not dependent production. Do not ask again for unchanged original authoring authority.
+Approval gate: New source/task/background boundary is proposed. Client use/master adoption/publication and all wider implementation/access/recovery gates remain separate.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-16-199-e8a1_REPORT_CONTENT_REVIEW.md`.
+Saving: `02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json record the actual finite save; full historical/protected/private/client/uncertain-rights/unrelated backlog stays local. Not complete backup.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the changed source contract and verify that the replacement example explains useful business work before further authoring.

@@ -1,0 +1,111 @@
+{
+  "phase": "content",
+  "commit": "faeb41618869a6369cd9b065d81ad58b488d5f57",
+  "exact_remote": "faeb41618869a6369cd9b065d81ad58b488d5f57",
+  "fresh_network_clone": true,
+  "verified_utc": "2026-10-15T19:56:23.813440+00:00",
+  "paths": [
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PLAN_REVIEW.md",
+      "bytes_equal": true,
+      "sha256": "477ab601ff8b63d29718f99e32d864e69079d427d6f9462f678dc41bbc33edc9",
+      "git_blob": "ceb0180f5573c72f41b91d6749ecc4316d1ea11c",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/METHODS_REVIEW.md",
+      "bytes_equal": true,
+      "sha256": "eb7fd93ebb56d5cf6212829d66e80668e0cb9f7cb4a50b2d33d7d28a5358a578",
+      "git_blob": "a9940bf106679ef6b3cebe07e933ef420aeba8e1",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/REPRESENTATIVE_SAMPLE_REVIEW.md",
+      "bytes_equal": true,
+      "sha256": "a754d0f5673ce7646f188d558b198fbe7a0ea13b0b0c712ff2d92d3c59b9156c",
+      "git_blob": "eec559f0926f8869fdd7cf8fc88078747caa17ce",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/BACKGROUND_REVIEW.md",
+      "bytes_equal": true,
+      "sha256": "38300097511d23a5cbd38136dc3a42f765ee932076a93f4e1f8133137d1ad745",
+      "git_blob": "9bd7914ede9b4677b12eff813739e1ea6023a8be",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/CHECKS.json",
+      "bytes_equal": true,
+      "sha256": "3c3ea24c908a978016e99a9eb9f935edf18100e0d35313af977c47231d0c751f",
+      "git_blob": "18640c7c94b99288ad307612774db73638931235",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/INCLUSION.json",
+      "bytes_equal": true,
+      "sha256": "22d53c5a6d7d3615d809c8122b9cd74251a1dbd0c17fcf0354ef57b76e30c1d3",
+      "git_blob": "1223ee390af2ff686a75d97cc430e6e9558e68f8",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/PREFLIGHT.json",
+      "bytes_equal": true,
+      "sha256": "65e07c091634740a7815c6b120a5b4d3583e6e04e0b4c6eee7b520daedf3695e",
+      "git_blob": "ac82233029e864e567538be035211b70367f2c45",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-189-d4e8_WORKFLOW_OUTCOME.md",
+      "bytes_equal": true,
+      "sha256": "b3c48bbcbe8e21bf8ef41658525f07f3908e607dc83da008233e33934d950f34",
+      "git_blob": "de3ea1b67839b2298fcedb80ab35d20ff88e6848",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-189-d4e8_CE-R189-METHOD-REVIEW.md",
+      "bytes_equal": true,
+      "sha256": "3b8b14476c79ac7753e3c280cddfe2a3b6792f2423eff5c327e09fb53a7f4be3",
+      "git_blob": "a122a28e935e93b13efe4f0c6d6216fe93ebc4cc",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes_equal": true,
+      "sha256": "54d6f9c7235764184640868f2cda4fc055d96f51f3a6e2903ea5df0fd72d4506",
+      "git_blob": "bf2784fdbf8343babebc95306d8236fb58cd7ce9",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes_equal": true,
+      "sha256": "a67db77ad0714d48466a91937dfc7b685354c10fe2ca31498ec38ada93da5fc1",
+      "git_blob": "f1e89f2b2e9032dfc68e492cc759d93c8e3edea8",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes_equal": true,
+      "sha256": "b2e53d87ee73aa777d3dd88b027a98fc6edfdcc9b335107aa074ecd573f8d3e6",
+      "git_blob": "dd374c47ed1cd7868bad446680112f82f628131b",
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes_equal": true,
+      "sha256": "4d0b49de5f1a8a264320494eb5be75c1ee1266d31eb9e84ee470197a26e356eb",
+      "git_blob": "34e55cabdab474b6f56d006e3a54891519e3e8e3",
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes_equal": true,
+      "sha256": "698c182bb31e51b64a9426857203be5411369cb82fae79da8a1b91b6a13a4ed3",
+      "git_blob": "ae0e6c41a7af661c2f09a71ae928ed99a3d504d4",
+      "readback": true
+    }
+  ],
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/58",
+  "private_draft": true,
+  "merged": false,
+  "scope": "eligible review and handover only; not complete backup"
+}

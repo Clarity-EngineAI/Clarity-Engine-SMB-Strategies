@@ -1,0 +1,32 @@
+{
+  "task": "CE-S155-WALKTHROUGH-20261014-5d91",
+  "authority": "D-SAVE-130-3f82",
+  "content_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/AUTHORITY.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/PLAN.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/INCLUSION.json",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-155-5d91_MATCHING_WALKTHROUGH.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-155-5d91_CE-R155-WALKTHROUGH.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/two-computers.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md"
+  ],
+  "record_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/CONTENT_REMOTE_VERIFICATION.json"
+  ],
+  "review": "Project-owned neutral text/JSON. Entire new records and exact changes to prior-cleared context/guides/register reviewed. Preserve Review state. No client/pilot raw or private operational values added.",
+  "dependencies": "S154 final source and S146 readiness review already available on base; physical evidence intentionally local-only.",
+  "exclusions": [
+    "Three historical navigation records",
+    "All local-evidence, runtime/database/keys/links/certificate/fingerprint/address/transfer material",
+    "Originals and screenshots",
+    "Uncertain binaries/rights and mixed backlog"
+  ],
+  "backup_limit": "Scoped save only; excluded-file private recovery unresolved"
+}

@@ -1,0 +1,56 @@
+{
+  "time_utc": "2026-10-14T21:44:05.192331+00:00",
+  "archive_bytes": 369,
+  "archive_sha256": "05ba526ea99573b84c63242b23545599abcc012010580ed3d172337b989ef084",
+  "card_sha256": "05ba526ea99573b84c63242b23545599abcc012010580ed3d172337b989ef084",
+  "source_sha256": "d1c18558c55e2fb84ed69746bea5526d6eaa90e0823f617e0611889c64fbb66c",
+  "recovered_sha256": "d1c18558c55e2fb84ed69746bea5526d6eaa90e0823f617e0611889c64fbb66c",
+  "copy_exact": true,
+  "negative_checks": {
+    "missing_list": {
+      "failed_as_expected": true,
+      "inner_filename_absent": true,
+      "returncode": 2
+    },
+    "wrong_list": {
+      "failed_as_expected": true,
+      "inner_filename_absent": true,
+      "returncode": 2
+    },
+    "missing_extract": {
+      "failed_as_expected": true,
+      "inner_filename_absent": true,
+      "returncode": 2
+    },
+    "wrong_extract": {
+      "failed_as_expected": true,
+      "inner_filename_absent": true,
+      "returncode": 2
+    }
+  },
+  "correct_password_list": true,
+  "card_integrity": true,
+  "encryption_method_contains_7zAES": true,
+  "recovered_exact": true,
+  "card_items": [
+    "trial-copy.7z",
+    "._trial-copy.7z"
+  ],
+  "metadata_sidecar_bytes": 4096,
+  "no_plaintext_or_password_in_archive_or_sidecar": true,
+  "original_preserved": true,
+  "disposable_password_local_only": true,
+  "windows_tested": false,
+  "private_files_used": false,
+  "unexpected_item": "macOS AppleDouble metadata sidecar on ExFAT preserved and checked. No inner filename, plaintext or password found.",
+  "task": "CE-S169-PROMPTTITLE-20261015-c7e1",
+  "status": "Mac/card trial PASS; Windows untested",
+  "installed_version": "1.6.8",
+  "signature_valid": true,
+  "gatekeeper_notarized": true,
+  "scoped_folder_access_approved_and_ui_checked": true,
+  "title_first_prompt": "Card storage test review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.",
+  "asset_status": "Review",
+  "private_backup_established": false,
+  "raw_evidence": "Protected local-evidence; excluded from GitHub."
+}

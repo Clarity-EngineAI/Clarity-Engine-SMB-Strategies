@@ -1,0 +1,82 @@
+{
+  "task": "CE-S162-RECOVERY-REVIEW-20261014-b4a7",
+  "content_commit": "acec2b46cefa42b9d26288f21e76ca82480b414d",
+  "branch": "codex/recovery-actions-review-20261014-b4a7",
+  "verified_at": "2026-10-14T19:38:06.508166+13:00",
+  "method": "fresh GitHub network clone, named-path restore, full-byte/SHA-256 and readable UTF-8/JSON comparison",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/RECOVERY_ACTIONS_REVIEW.md",
+      "sha256": "0ddb93d244b0ecba7a4203bda691701c1f180cc04eca82724435d5a0efc0b26a",
+      "bytes": 6112,
+      "result": "MATCH"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/BACKGROUND_REVIEW.md",
+      "sha256": "e43186cb3561813c19b1a1a20c34033eaaee03288f2e67a4620240f242f974ca",
+      "bytes": 5735,
+      "result": "MATCH"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/CHECKS.json",
+      "sha256": "923af6921f032a9b6e0d780905ccaec1835796cfa6d7142069155aca998e146b",
+      "bytes": 1217,
+      "result": "MATCH"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/PREFLIGHT.json",
+      "sha256": "207b20b05e1f81239c4b19b268ac5da34d23065812ba136bf3e16dced6584515",
+      "bytes": 573,
+      "result": "MATCH"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/INCLUSION.json",
+      "sha256": "ec4c7077a2d97cfbf7514defd62f65377477897f4ea337ce4f8bd10c32067c0d",
+      "bytes": 1936,
+      "result": "MATCH"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "2ddce32bce77b2bbbd37ca38fa30dce59a2752dd50420a00863145639e6b2503",
+      "bytes": 6050,
+      "result": "MATCH"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "9b5d1872d0a6a09c9cb13396881078bb0f482a0a71008606ef4cd4612ccff67a",
+      "bytes": 5267,
+      "result": "MATCH"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "9d128081599964704ea5a55477c27c27d96567cd02e7e4731708a22595fb601d",
+      "bytes": 33108,
+      "result": "MATCH"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "b108a4d11114d8e31e87e585d743dc029972b984feb21b997402ae5d1f40e441",
+      "bytes": 144135,
+      "result": "MATCH"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "02cf52353e7b79129420fa40f058a7ed0acbd3d24a939f74039fcf19af51026e",
+      "bytes": 51282,
+      "result": "MATCH"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-162-b4a7_RECOVERY_REVIEW.md",
+      "sha256": "3d46351a8fb560af10cf3de09840064602c0e71fbd3b99384f97d868233bcd5e",
+      "bytes": 3688,
+      "result": "MATCH"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-162-b4a7_CE-R162-RECOVERY.md",
+      "sha256": "9e9d3436e603e390e8a0cc77f14230a0c3da4a5d76b6dd9f488c65115885e10d",
+      "bytes": 3535,
+      "result": "MATCH"
+    }
+  ],
+  "limits": "Neutral records only, no private/client/app recovery. Exclusions in INCLUSION.json. Final receipt commit pending."
+}

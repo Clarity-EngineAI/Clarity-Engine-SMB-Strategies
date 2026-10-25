@@ -1,0 +1,9 @@
+.local/
+__pycache__/
+*.pyc
+Tests/private-runtime/
+
+# Local brand artwork and image-bearing review evidence: rights pending.
+web/assets/
+revisions/*/originals/
+revisions/*/visual/

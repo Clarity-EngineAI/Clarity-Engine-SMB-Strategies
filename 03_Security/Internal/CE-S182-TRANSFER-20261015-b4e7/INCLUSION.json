@@ -1,0 +1,33 @@
+{
+  "owner": "CE-S182-TRANSFER-20261015-b4e7",
+  "authority": "D-SAVE-130-3f82",
+  "base": "84ca781d9480d0c41bce8269cebcb19a34b70d78",
+  "branch": "codex/approved-transfers-20261015-b4e7",
+  "content_paths": [
+    "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/RESULT.md",
+    "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/BACKGROUND.md",
+    "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/CHECKS.json",
+    "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/INCLUSION.json",
+    "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-182-b4e7_TRANSFER_VERIFIED.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-182-b4e7_CE-R182-REPLACEMENT-MAC-REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "rights_privacy": "Original neutral authored records and reviewed shared deltas against verified S181 saved base; statuses preserved. No exact private route/item link/account/card fingerprint/payload. Full review before staging.",
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "exclusions": "All local-evidence/exact routes/item links/access/account/card identity/fingerprints/screenshots; full historical navigation; entire private payload/archive/extracted/client/practice/key/password/runtime/vendor/uncertain-rights/unrelated website/mixed remainder.",
+  "sequence": "One content plus one receipt commit; no merge; actual final identifier only in protected evidence/chat, no self-referential third commit."
+}

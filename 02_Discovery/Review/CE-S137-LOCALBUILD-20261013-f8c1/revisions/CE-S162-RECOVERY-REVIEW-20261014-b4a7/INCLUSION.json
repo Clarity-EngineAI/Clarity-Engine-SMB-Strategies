@@ -1,0 +1,29 @@
+{
+  "authority": "D-SAVE-130-3f82; D-REVIEW-162-b4a7 review only",
+  "branch": "codex/recovery-actions-review-20261014-b4a7",
+  "base": "25f46df33239285e69be9dea0a141d89118841f1",
+  "included_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/RECOVERY_ACTIONS_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S162-RECOVERY-REVIEW-20261014-b4a7/INCLUSION.json",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-162-b4a7_RECOVERY_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-162-b4a7_CE-R162-RECOVERY.md"
+  ],
+  "privacy_rights": "Named project-authored neutral text/JSON only; existing eligible content retained; no exact destinations/accounts/contact values/access keys, actual business answers or binary copied. Review state preserved.",
+  "excluded": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all local-evidence/private locator/private operating record and destinations",
+    "client/runtime/access-key/package/app payloads, artwork/fonts/binaries and mixed backlog"
+  ],
+  "sequence": "Content plus one receipt/verification commit; no merge",
+  "restore_limit": "Named neutral files only. No client or app recovery."
+}

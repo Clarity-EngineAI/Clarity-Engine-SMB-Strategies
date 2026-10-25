@@ -1,0 +1,36 @@
+{
+  "owner": "CE-S176-PERMISSIONS-20261015-d8a3",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/permission-correction-20261015-d8a3",
+  "base": "9ac531f7d09e5e0f66903d209ea99a5afdff0201",
+  "included_paths": [
+    "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/RESULT.md",
+    "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/BACKGROUND.md",
+    "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/CHECKS.json",
+    "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/INCLUSION.json",
+    "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-176-d8a3_PERMISSION_CORRECTION.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-176-d8a3_CE-R176-PRIVATE-PACKAGE.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_changed_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Authored neutral result/prose/JSON and current reviewed shared deltas; all four shared baselines matched verified S175 remote bytes. No private values or uncertain-rights assets. Specific implementation authority preserved; master-standard/content remains Review.",
+  "exclusions": [
+    "full historical manifest/pointer/index",
+    "all protected local evidence/private routes/identities/fingerprints/before copies",
+    "client/practice records/keys/passwords/archives/runtime/vendor/uncertain-rights/unrelated website/mixed backlog"
+  ],
+  "sequence": "one content plus one final receipt commit; no merge"
+}

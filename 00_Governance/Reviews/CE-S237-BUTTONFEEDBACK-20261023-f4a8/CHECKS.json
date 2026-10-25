@@ -1,0 +1,34 @@
+{
+  "task": "CE-S237-BUTTONFEEDBACK-20261023-f4a8",
+  "source_patch_files": 2,
+  "clean_apply_and_exact_results": true,
+  "javascript_syntax": true,
+  "fresh_instruction_api_regression": {
+    "tests": 7,
+    "passed": true,
+    "seconds": 4.035
+  },
+  "browser": {
+    "original_problem_reproduced": "Unsaved setup blocks the three actions; original message was at the distant page top.",
+    "three_dirty_actions_local_message_and_save_action": true,
+    "dirty_actions_did_not_change_saved_revision": true,
+    "feedback_in_viewport_and_status_role": true,
+    "nearby_save_retains_permission_draft": true,
+    "saving_alone_does_not_grant_preparation_permission": true,
+    "confirm_load_21_details_preview_2_copies": true,
+    "conflict_draft_retained_and_preview_held": true,
+    "conflict_message_avoids_retry_loop": true,
+    "entered_target_authority_and_evidence_preserved": true,
+    "open_form_refreshed_and_working": true,
+    "live_viewport_px": 943,
+    "live_page_width_px": 943
+  },
+  "unchanged": "Server/model, terms/permission checks, templates, private records and recovery.",
+  "limits": [
+    "No new full-suite rerun; S236 95 executions are historical evidence",
+    "No screen-reader or phone-width trial",
+    "No client or native-account use",
+    "Permission authority/evidence and exact neutral record routes excluded from remote save."
+  ],
+  "service_state": "The isolated check server/tab are closed. Brad\u2019s separate neutral review remains open by request."
+}

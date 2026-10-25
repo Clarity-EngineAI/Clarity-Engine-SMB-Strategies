@@ -1,0 +1,82 @@
+{
+  "task": "CE-S153-RETRY-20261014-7c6e",
+  "content_commit": "3befcdddb734e115b8370e1f694195a496c44672",
+  "branch": "codex/retry-preflight-20261014-7c6e",
+  "verified_at": "2026-10-14T14:02:24.463671+13:00",
+  "method": "Exact remote tip plus fresh network clone; all twelve files matched by full bytes/SHA-256/blob and text/JSON readback",
+  "result": "PASS",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/AUTHORITY.md",
+      "sha256": "f1d6b58ed957e74809683f9271794c0ac5e99291038ad9d4dc5e195d22ecb31b",
+      "git_blob": "bb8d01ff43fccf9bf894bf4588228d64019639a0",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/REVIEW.md",
+      "sha256": "9e7ca06df573789cfd650e2f6307b13364e675e0257601517fc8a635931598d9",
+      "git_blob": "9b2c69c3cfee85b21c5a9b712daa288506397cda",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/CHECKS.json",
+      "sha256": "a51a31907c7dcb25cb1b612d1c090f6fefe50fa1487e9630fa23b0263b2a1096",
+      "git_blob": "e63556ca28e68e78a8ca3878996102de653bbeb3",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/PREFLIGHT.json",
+      "sha256": "b6f2ed6b2b406f6dfb4c0c4f50937fe9445e5a9dbd25a33ee59a8eb8249541dd",
+      "git_blob": "519c852c19cd7ebf0b5158f662a8cb49f5535a40",
+      "result": "PASS"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/INCLUSION.json",
+      "sha256": "4e71a73327507cb4f72793f9f928e1a0693229da613ffce5f8cbfdc3153bd354",
+      "git_blob": "2a16fbd7c7598bccba06a1f111c7e726b1dfd603",
+      "result": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "79c50d86062712cfed674d317d7b07866d31e349b9492515c367e848b30418c5",
+      "git_blob": "2a2c40dfb991a77461806d5771b7b6d8b2554bbe",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "df0e50f3288a51434e44d795aea654b65f5ffe94fad1e6a43a08d80661a5c9b6",
+      "git_blob": "be389b9e4d7106cbbec22a4e606d2fc12ebea14e",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-153-7c6e_RETRY_PREFLIGHT.md",
+      "sha256": "7eedb1ce3e3718e19c8df6abccba797d060c590c59c0322214e58964774376a4",
+      "git_blob": "fcc5c02aea39a802e29900977cd6769c43aa6089",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-153-7c6e_CE-R153-RETRY.md",
+      "sha256": "4cfb42752755aa77555f4a6ab15e9bf3a24cda3c8e5e69db14b5ac42fa5caa7d",
+      "git_blob": "3c5725e82da1274db2140ac42f78c626eeea1c0f",
+      "result": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "df1d5a3b2951af0c2824e7beac3036d93191429ad37bbf33b0a9ed10282a44a0",
+      "git_blob": "6c804c1cd4d5ddc0a497593b96d3c0ac4d87bceb",
+      "result": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/two-computers.md",
+      "sha256": "8134d4d0f7d8ed681366e3cf8f6c39cc5f3c9e752225f0d26729639d85ed744c",
+      "git_blob": "bc55d362d0fcebd1dffc3fa3357f7910d18b10f9",
+      "result": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "d452f91fd60ab609bd9027fea8da04c90aaafb1432c8c66e50c7c971235a5a22",
+      "git_blob": "c771b2a717a84f5b9c603796c0ff3acd96ce59d1",
+      "result": "PASS"
+    }
+  ]
+}

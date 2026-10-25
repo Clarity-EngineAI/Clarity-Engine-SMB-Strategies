@@ -1,0 +1,103 @@
+{
+  "owner": "CE-S188-CONTINUATION-20261015-a9d7",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/neutral-output-quality-20261015-a9d7",
+  "content_commit": "7c36c9ab28afb531863868e1fc68ceb985409713",
+  "remote_commit": "7c36c9ab28afb531863868e1fc68ceb985409713",
+  "verified_utc": "2026-10-15T09:36:10.268818+00:00",
+  "verification": "Fresh network clone, exact remote tip, every named file restored into a separate protected folder, full bytes/SHA-256/Git blob/readback",
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-15-a9d7/RESULTS.md",
+      "bytes": 9916,
+      "sha256": "88319b0591fd9e49aa60feabaf64a3007a8a557a23263ebd9b5ee305eab7754f",
+      "git_blob": "5afea4d091532d8508a1d09add1979dcf5637604",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-15-a9d7/OUTPUT_MATRIX.json",
+      "bytes": 51965,
+      "sha256": "2ea684704848a304d397bc8cfc94e303d00577698c20d37de46c10cb4427b644",
+      "git_blob": "6d253c8a216cdb9d7cfa3a0f946b781ed822f42a",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-15-a9d7/CHECKS.json",
+      "bytes": 3095,
+      "sha256": "fb74369ed2f86e93b502403bb93490ab1b168017f0adf1c2259412121eb50c97",
+      "git_blob": "df17b2aeff49cead00572a01f62433560cc82be8",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/continuations/2026-10-15-a9d7/INCLUSION.json",
+      "bytes": 2462,
+      "sha256": "261803e5c753b64ab5ba34ee352ed33e43ea7b5fc1ce263f0700d7eed0d19c23",
+      "git_blob": "0ac41e232dd825876939c6eac222745b229fb042",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-188-a9d7_OUTPUT_QUALITY.md",
+      "bytes": 3993,
+      "sha256": "b5dd9cd55b1554fe64e8a86d5331c379af2e411db54858f545b8c1256ce0f2c4",
+      "git_blob": "24f4953747fae3e12686bc2f7ff9400390d12842",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-188-a9d7_CE-R188-SVG-REVIEW.md",
+      "bytes": 3799,
+      "sha256": "ecb11a8a72eed6b6a6c592e74631307d16f1eacbe180fef322de19001e24ab48",
+      "git_blob": "70bd42f3d36d770c6a5671126a98647d563a4742",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 246904,
+      "sha256": "0951c77254b9dd258a47eb50e210460c40180ee1c80de2a44d5c3dadc4f096a0",
+      "git_blob": "e3c16153af42ce933d116ffb80254d1f85ea3d07",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 98324,
+      "sha256": "55620449ffd1ab408989a5d62f4f93065025e2d79d254ee5c181706cd2566afd",
+      "git_blob": "2fdc9388772ebba973ee906b9bf304906fa1ca81",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 56145,
+      "sha256": "368421ea460669aa2b6589b8343179d5006b06bc0c232cddd02f78feaf1ab225",
+      "git_blob": "68ee220ebfbb817f4a68c9c617658a3144ed6c1e",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes": 19308,
+      "sha256": "3d6b78ad79c08c31632cc40baf2db67659b4295124d821d2c219b3feb96e591f",
+      "git_blob": "56470c22a5d999b2e1db5f051bc3c39f890784de",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 7347,
+      "sha256": "f61a4e20ccc6c4b20566d08e8633425898853f3dfa390614ea47b455020386f9",
+      "git_blob": "ad88cb75dda80d7dc6221eb95c359de7c017ecdb",
+      "full_bytes_equal": true,
+      "restored_readback": true
+    }
+  ],
+  "all_passed": true,
+  "raw_excluded": true,
+  "scope": "11 explicit neutral paths only; not complete backup",
+  "finite_sequence": "One final receipt commit remains; no third commit"
+}

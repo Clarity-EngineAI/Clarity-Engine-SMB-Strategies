@@ -1,0 +1,9 @@
+# Clarity Engine local build authority
+
+Asset CE-FORM-137 v1.0 REVIEW. Date 13 October 2026, Pacific/Auckland. Authority: Brad Friis, current pasted user request. D-BUILD-137-f8c1 approves isolated local implementation using neutral information, all nine workflow requirements, approved questions, confidentiality, managed record and staff scope, business coverage review, reports, plan/risk scope, diagrams/exports, preservation and tests. The full exact instruction is preserved in REQUEST.txt. Requirement acceptance is scoped to that instruction, not unseen variants or master standards. Candidate remains Review until Brad inspects the working result. No live client data, account connections, external actions, production deployment, publication or merge.
+
+Limited agents authorised in the current request. Coordinator is sole shared-record writer and Git saver. Coverage helper edits only COVERAGE_REVIEW.md; baseline helper edits only BASELINE_ELIGIBILITY.json. Implementation helpers receive separate files after the eligible baseline save.
+
+Delivery choice within local authority: loopback-only Python standard-library server, SQLite managed revisions, separate server-filtered assigned views with revocable local access tokens, vanilla browser interface. No dependency installation or service connection. Only the new CE managed-record v1 JSON format is supported for restoration. Historical HTML is not automatically migrated; unchanged original files and literal answers are preserved. Manual mapping needs semantic review. This local candidate is not a network/client deployment.
+
+S135 recovery: read_thread confirmed Finish GitHub review phase idle and last turn interrupted after preflight; its save worktree/index is clean. Existing S135 lock bytes preserved in S135_INTERRUPTED_LOCK.json and adopted for continuation, never removed while active. Other active workflow-awareness chat is separate; compare-before-write guards shared records.

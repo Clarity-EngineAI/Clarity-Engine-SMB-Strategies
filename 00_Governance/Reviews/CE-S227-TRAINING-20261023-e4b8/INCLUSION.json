@@ -1,0 +1,37 @@
+{
+  "task": "CE-S227-TRAINING-20261023-e4b8",
+  "date": "2026-10-23",
+  "authority": "D-SAVE-130-3f82",
+  "private_repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "branch": "codex/training-elements-20261023-e4b8",
+  "base": "6f931768f49b17a9b523390a1d69bcbe58bfd4a7",
+  "owner": "root S227 sole saver/shared writer",
+  "content_paths": [
+    "11_Training_and_Adoption/TRAINING_ELEMENTS.md",
+    "05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/BACKGROUND_REVIEW.md",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/ATTRIBUTE_LISTS.json",
+    "00_Governance/Sessions/Prompts/2026-10-23-227-e4b8_TRAINING_AND_ATTRIBUTES_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-23-227-e4b8_TRAINING_ELEMENTS.md",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/CHECKS.json",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/BEFORE_HASHES.json",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/INCLUSION.json"
+  ],
+  "review": "Full newly authored prose/source mappings checked. Original neutral catalogue/attributes; no full copied third-party page, real client/private data, secrets, external account actions or accepted-standard claim. All eight shared paths use exact bounded changes against reviewed S226 remote bodies, not full mixed root histories.",
+  "exclusions": [
+    "raw user-supplied third-party article",
+    "SHARED_UPDATES helper and before/restore/helper evidence",
+    "full mixed local shared histories",
+    "all private/client/memory/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog"
+  ],
+  "save_sequence": "one content commit and one receipt-record commit; private draft PR; no merge",
+  "limit": "Scoped private saving is not complete backup; recovery unresolved"
+}

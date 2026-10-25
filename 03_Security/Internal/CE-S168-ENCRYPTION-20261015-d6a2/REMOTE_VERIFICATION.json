@@ -1,0 +1,95 @@
+{
+  "task": "CE-S168-ENCRYPTION-20261015-d6a2",
+  "commit": "10bc86f4bc44a2dcd679ede04dd4a9d995e645c4",
+  "branch": "codex/encryption-review-20261015-d6a2",
+  "verified_utc": "2026-10-14T21:32:58.395040+00:00",
+  "remote_tip_and_api": "exact match",
+  "fresh_network_clone": "pass",
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/ENCRYPTION_RECOVERY_REVIEW.md",
+      "sha256": "eebaeeabbecbcb03666926bde8cab1c5c10655214b2980ae14ef99c1815815f9",
+      "git_blob": "c4886c394c9331f3d57c1bbf98528cce9e0ceae9",
+      "bytes": 4651,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/BACKGROUND_REVIEW.md",
+      "sha256": "9c24bd1cb1b12bda7d0a20fede5a0317d9b010b9bea03b8f8c4101dd555c8bac",
+      "git_blob": "e8546e3349627447135af80fd0f7117344dcc314",
+      "bytes": 4648,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/CHECKS.json",
+      "sha256": "3c09d8305bfd9b175111850284c26bca9f19343f8a1fcd58223e0011a2d61410",
+      "git_blob": "8ee06e47933bb726c61de7b4cea59a19f442f24c",
+      "bytes": 1577,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/INCLUSION.json",
+      "sha256": "7f8171cc8490a1b13b1531251f50b3e3a5fd132c2393b8f3d7203269d289b062",
+      "git_blob": "3b5d0c519153f854aa87146c3852cf703f910e83",
+      "bytes": 2032,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S168-ENCRYPTION-20261015-d6a2/PREFLIGHT.json",
+      "sha256": "7f883231103043f94e40aef81edd661937c743eafe21492b84598659d1741468",
+      "git_blob": "05f9d0dea4796bc5338aa1d80c729b13563e9f14",
+      "bytes": 688,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "e9f8eac55793ffe89c6c438c0061b5504bab59c401f29969960736e7a00325ce",
+      "git_blob": "062f65b2190988ac5b0df6412805519d4086c390",
+      "bytes": 166382,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "3eacf7dcf4bba0d690224a2065a3a518b58b100461071704227eb2ebc36f9a43",
+      "git_blob": "511dc6dd5578e078891cb5ac37b1b881a154efd1",
+      "bytes": 59094,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "584d70cd467d14770941c86ee947e1beef0620ba09b692d2dc27a2588f729584",
+      "git_blob": "e010805a359bf0d40db7d6f90e9fd9e1887dfd0f",
+      "bytes": 38741,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "277778986f1a068d7362fc1022d6f1f02c6b4eefcd047b2187e786f0d44e40f5",
+      "git_blob": "d65233432f449e2132457c81bcb583b2fbaf4533",
+      "bytes": 6078,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "ff6b921bf682d3905e5bb1af519c1468be2b771b1f2ac6c416766c6b3970ecc5",
+      "git_blob": "bb9d209c62185e676331d425f5b03d43e027fd7d",
+      "bytes": 10575,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-168-d6a2_ENCRYPTION_REVIEW.md",
+      "sha256": "8883e9df759d543744f86f8d475fe4abe5e844633306bcd4864cc4579f37890b",
+      "git_blob": "533a09d9de65b8dd5eba8e502bfaec98550ac2bf",
+      "bytes": 2206,
+      "restored_readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-168-d6a2_CE-R168-ENCRYPTION.md",
+      "sha256": "2540867e2755744c403ea41091cb768836e2cdd236479ea6462ed7097a540006",
+      "git_blob": "2ccd6e98f7396644378d8549598d6a6741640f30",
+      "bytes": 3104,
+      "restored_readback": "pass"
+    }
+  ],
+  "scope": "12 named neutral files only; not private backup or full-workspace recovery"
+}

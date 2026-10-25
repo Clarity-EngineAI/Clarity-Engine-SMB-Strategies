@@ -1,0 +1,35 @@
+{
+  "asset": "CE-HOSTED-141 v1.0 Review",
+  "date": "2026-10-13 Pacific/Auckland",
+  "checks": {
+    "requested_deliverables": 10,
+    "journey_stages": 9,
+    "proposed_release_cases": 15,
+    "local_links_checked": 9,
+    "protected_form_files_unchanged": 25,
+    "cost_arithmetic": {
+      "cognito_30": "261.80",
+      "cognito_100": "304.30",
+      "render_supabase": "130.90",
+      "large_app": "161.50",
+      "cloudflare_paid_minimum": "8.50",
+      "revision_50KB_MB": "100",
+      "revision_200KB_MB": "400"
+    },
+    "user_steering_incorporated": [
+      "lowest cash cost including free Cloudflare",
+      "10 active businesses / 5 simultaneous users / ordinary data / no sensitive attachments",
+      "Brad maintains/supports"
+    ],
+    "no_em_dashes_in_new_assessments": true
+  },
+  "limits": [
+    "No hosted implementation or account test",
+    "No Windows/Mac/device/participant trial",
+    "No rendered diagram or application visual trial",
+    "No specialist security/legal review",
+    "Render legal body and complete GitHub App inventory inaccessible",
+    "Free-tier fit and recovery remain proposed tests"
+  ],
+  "status": "Documentation checks PASS; production checks NOT RUN"
+}

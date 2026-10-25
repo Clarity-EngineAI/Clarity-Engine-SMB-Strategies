@@ -1,0 +1,28 @@
+{
+  "task": "CE-S208-BORDER-20261021-c6a2",
+  "date_nz": "2026-10-21",
+  "authority": "D-SAVE-130-3f82",
+  "base": "82d0a0ceb3b739e72f0019272e6ac973346163ee",
+  "paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-21-208-c6a2_BUTTON_BORDER_PREVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-21-208-c6a2_BUTTON_BORDER_DECISION.md",
+    "01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/RECOMMENDATION.md",
+    "01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/checks/BASELINE.json",
+    "01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/checks/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/checks/FINAL_CHECKS.json",
+    "01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/INCLUSION.json",
+    "01_Brand_System/Review/CE-S208-BORDER-20261021-c6a2/PREFLIGHT.json"
+  ],
+  "review": "Original neutral prose, hashes and measurements; no client data, credentials, proprietary artwork or website source. Shared additions only over prior saved base.",
+  "exclusions": [
+    "HTML previews, screenshots, website/assets/fonts/artwork",
+    "Helpers, before/restore evidence and full local history",
+    "Private/client/uncertain-rights/unrelated backlog"
+  ]
+}

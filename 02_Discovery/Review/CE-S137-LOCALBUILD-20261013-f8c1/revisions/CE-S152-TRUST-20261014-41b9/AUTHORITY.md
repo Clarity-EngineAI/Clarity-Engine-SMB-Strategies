@@ -1,0 +1,11 @@
+# Clarity Engine revised trust authority
+
+Internal decision record. CE-ACCESS-152 v1.0 Approved for this bounded setting and rehearsal only. Task CE-S152-TRUST-20261014-41b9. 14 October 2026, Pacific/Auckland. Authority: Brad Friis. Decision D-TRUST-152-41b9.
+
+Brad answered “Authorise revised trust and fresh rehearsal” to the explicit question describing trust of one exact temporary certificate for SSL in the user account, omission of the Mac address-specific restriction, retention of its single address and one-day expiry, and a fresh run within 60 minutes. Brad also answered “Ready on the same Wi-Fi” for the second controlled Mac. This is direct current-session evidence, superseding only S151's pending revised-trust gate.
+
+Scope: the exact S151 ACCESS_ADJUSTMENT_REVIEW.md proposal plus the unchanged D-IMPLEMENT-151-2d7a boundaries. A fresh certificate, database and role credentials; login-keychain user SSL trust only, no address policy string; exact single IP alternative name, critical CA:FALSE, serverAuth and no certificate-signing usage; protected host-only private key; two exact socket peers, canonical HTTPS, secure cookies, supervised invented information, maximum 60-minute automatic stop and verified withdrawal/closure/host trust removal. Verify host Chrome before preparing any transfer package, then second-Mac Chrome before practice. Stop on any warning.
+
+Brad subsequently confirmed the second Mac still uses the previous exact address. Brad explicitly authorised sending the public setup folder to the named second Mac via AirDrop; native Finder subsequently confirmed Sent. Actual addresses, port, fingerprint, private links, keys and runtime evidence stay outside Git. No broad CA/all-purpose/System trust, warning bypass, installation, firewall/router change, public route/provider, original-service restart, real-client use, third-device trial or subagent. S146 handling/recovery and S148 content gates remain separate. Routine eligible private saving stays authorised under D-SAVE-130-3f82.
+
+The bounded rehearsal seed correction uses retained D-IMPLEMENT-151-2d7a application authority. It changes the initial permitted response snapshot only; no trust or access scope was widened. Its source/result remains Review.

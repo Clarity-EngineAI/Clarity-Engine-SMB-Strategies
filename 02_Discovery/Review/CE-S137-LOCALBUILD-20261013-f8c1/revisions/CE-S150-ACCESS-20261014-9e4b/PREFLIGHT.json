@@ -1,0 +1,53 @@
+{
+  "account": {
+    "exit": 0,
+    "output": "Clarity-EngineAI",
+    "error": ""
+  },
+  "repository": {
+    "exit": 0,
+    "output": "{\"defaultBranchRef\":{\"name\":\"main\"},\"isArchived\":false,\"isPrivate\":true,\"nameWithOwner\":\"Clarity-EngineAI/Clarity-Engine-SMB-Strategies\"}",
+    "error": ""
+  },
+  "hooks": {
+    "exit": 0,
+    "output": "0",
+    "error": ""
+  },
+  "workflows": {
+    "exit": 0,
+    "output": "0",
+    "error": ""
+  },
+  "deployments": {
+    "exit": 0,
+    "output": "0",
+    "error": ""
+  },
+  "pages": {
+    "exit": 1,
+    "output": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}",
+    "error": "gh: Not Found (HTTP 404)"
+  },
+  "app_installations": {
+    "exit": 1,
+    "output": "{\"message\":\"You must authenticate with an access token authorized to a GitHub App in order to list installations\",\"documentation_url\":\"https://docs.github.com/rest/apps/installations#list-app-installations-accessible-to-the-user-access-token\",\"status\":\"403\"}",
+    "error": "gh: You must authenticate with an access token authorized to a GitHub App in order to list installations (HTTP 403)"
+  },
+  "live_tips": {
+    "exit": 0,
+    "output": "8ac1e852025417e65a9c6531d99f20a278590de1\trefs/heads/codex/user-guide-20261014-a7d9\na1b8bd4ff2538917c81be8ed92fa6048b312a909\trefs/heads/main",
+    "error": ""
+  },
+  "hooks_path": {
+    "exit": 1,
+    "output": "",
+    "error": ""
+  },
+  "time": "2026-10-13T22:49:15.091940+00:00",
+  "sole_writer": "CE-S150-ACCESS-20261014-9e4b root",
+  "lock": "owned exclusive lock",
+  "active_hooks": [],
+  "base": "8ac1e852025417e65a9c6531d99f20a278590de1",
+  "connection_inventory_limit": "Pages 404 and App installations 403 are not proof of absent connections; no complete inventory claim"
+}

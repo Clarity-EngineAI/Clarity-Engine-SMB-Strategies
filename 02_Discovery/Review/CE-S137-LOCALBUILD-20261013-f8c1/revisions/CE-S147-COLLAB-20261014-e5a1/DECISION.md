@@ -1,0 +1,7 @@
+# Clarity Engine collaboration build authority
+
+CE-COLLAB-147 v1.0 Review. 14 October 2026. Authority: Brad Friis, current direct request. D-COLLAB-147-e5a1 authorises local implementation and synthetic testing of assisted collaborative editing. It supersedes S146 next-task sequencing only for this build. Real-client handling, email verification, stronger admin login, hosting and publication remain separate gates. No subagents, installation, Cloudflare configuration, public deployment or production data changes authorised.
+
+Design: explicit opt-in per existing assigned response; managed revisions stay separate. Server permission checks on every request, expiring locks, per-field compare-and-save, transactional history and idempotent retries. Poll every two seconds; renew locks every ten seconds; expire after thirty seconds. Stable object IDs identify repeated fields. Explicit additions avoid whole-list overwrites. Credentials identify the assigned role/link, not a verified human. Admin must pass existing response sharing checks; consent remains client-only.
+
+Return point: local-evidence/before contains all current application entry files and web assets plus governance originals. PRESERVATION.json records hashes including runtime files, which are not opened or modified. Return by stopping the new synthetic service and copying preserved application files back; retain any later database separately. Additive collaboration tables can be ignored by the original application. Do not overwrite or delete any real database.

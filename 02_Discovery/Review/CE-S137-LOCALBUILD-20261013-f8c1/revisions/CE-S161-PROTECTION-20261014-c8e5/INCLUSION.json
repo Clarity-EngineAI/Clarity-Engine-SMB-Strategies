@@ -1,0 +1,31 @@
+{
+  "authority": "D-SAVE-130-3f82; D-REVIEW-161-c8e5 review only",
+  "branch": "codex/protection-recovery-review-20261014-c8e5",
+  "base": "f8609987ddd2280801a3a2de673e325d258aff51",
+  "included_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S161-PROTECTION-20261014-c8e5/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S161-PROTECTION-20261014-c8e5/PRACTICE_SCOPE_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S161-PROTECTION-20261014-c8e5/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S161-PROTECTION-20261014-c8e5/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S161-PROTECTION-20261014-c8e5/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S161-PROTECTION-20261014-c8e5/INCLUSION.json",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-161-c8e5_PROTECTION_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-161-c8e5_CE-R161-PROTECTION.md"
+  ],
+  "privacy_rights": "Project-authored neutral review and proposed practice instructions. No actual answers/contact values/keys/private paths. Previously eligible source-route/guide/register content retained; new text reviewed. No binary copied. Asset Review states preserved.",
+  "excluded": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all local-evidence, including PRIVATE_RECORD_ROUTE.json and before-copies",
+    "private LOCATION_RECORD and operational destinations/accounts/access values",
+    "all client/runtime/database/package material, app support payloads, artwork/fonts/binaries and unrelated mixed backlog"
+  ],
+  "sequence": "content commit plus one final receipt/verification commit; no merge",
+  "restore_limit": "Named neutral files only; excludes private locator/record and actual recovery. Not complete backup."
+}

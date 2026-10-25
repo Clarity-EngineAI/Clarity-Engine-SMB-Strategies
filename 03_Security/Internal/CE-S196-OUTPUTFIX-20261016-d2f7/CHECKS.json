@@ -1,0 +1,261 @@
+{
+  "task": "CE-S196-OUTPUTFIX-20261016-d2f7",
+  "asset": "CE-OUTPUTFIX-196 v1.0 Review",
+  "authority": "D-OUTPUTFIX-196-d2f7",
+  "date": "2026-10-16 Pacific/Auckland",
+  "build": "COMPLETE separate local neutral version",
+  "acceptance": "Brad visual review pending",
+  "automated": {
+    "baseline_unchanged": true,
+    "candidate_changed_baseline_paths": [
+      "outputs.py"
+    ],
+    "font_dependencies_unchanged": true,
+    "existing_download_formats_unchanged": true,
+    "report_json_keys_and_plan_findings_usage_preserved": true,
+    "closed_html_background_printed": true,
+    "inactive_followup_absent": true,
+    "stress_answer_end_preserved": true,
+    "renderer": "installed Google Chrome headless local files; Pillow; ReportLab; PDFium",
+    "python": "3.12.14",
+    "packages": {
+      "reportlab": "4.4.9",
+      "pillow": "12.3.0",
+      "pypdf": "6.10.0",
+      "pdfplumber": "0.11.9",
+      "pypdfium2": "5.14.0"
+    },
+    "diagram_panels": 8,
+    "source_sha256": "17037bd7d46f68e0ce5ba6c45c2e315730d0914b15e65c95614b8a593f61d9e1",
+    "limitations": [
+      "Operator acceptance pending",
+      "No target Python 3.15/runtime rebuild/package rerun",
+      "No native Preview, physical print, screen reader or participant trial",
+      "No private recovery, original service, transfer or client use"
+    ],
+    "automated_tests_run": 15,
+    "existing_adapted_tests": 9,
+    "new_targeted_tests": 6
+  },
+  "pdf": {
+    "samples/Clarity-Engine-workflows-r0.pdf": {
+      "pages": 45,
+      "text_bounds_violations": []
+    },
+    "samples/Clarity-Engine-discovery-r0.pdf": {
+      "pages": 61,
+      "text_bounds_violations": []
+    },
+    "local-evidence/stress/Clarity-Engine-discovery-r0.pdf": {
+      "pages": 66,
+      "text_bounds_violations": []
+    }
+  },
+  "visual": {
+    "all_main_report_pages": 61,
+    "all_workflow_pages": 45,
+    "all_stress_report_pages": 66,
+    "method": "Every PDF page reviewed in overview; selected boundary, long-answer, plan and both Panel 7 pages inspected at full size. Eight standalone SVG/PNG and same-style embedded SVG panels inspected. Browser geometry and printed closed-background extraction separately checked.",
+    "selected_full_size_pages": {
+      "discovery": [
+        5,
+        29,
+        37
+      ],
+      "workflow": [
+        26
+      ],
+      "stress": [
+        3
+      ]
+    },
+    "diamond_cases": [
+      "one line",
+      "ordinary title",
+      "Māori macrons",
+      "long two-line shortened title",
+      "long unbroken title"
+    ],
+    "operator": "Pending",
+    "limits": "No attended target browser, Preview, physical print, screen reader or participant trial."
+  },
+  "browser": {
+    "realHeadings": 7,
+    "oneReportTitle": true,
+    "noNarrowPageOverflow": true,
+    "backgroundKeyboard": true,
+    "keyboardDiagramScroll": true,
+    "embeddedPanels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "panels": [
+      "panel-01.svg",
+      "panel-02.svg",
+      "panel-03.svg",
+      "panel-04.svg",
+      "panel-05.svg",
+      "panel-06.svg",
+      "panel-07.svg",
+      "panel-08.svg"
+    ],
+    "diamonds": [
+      [
+        {
+          "text": "Choose suitable route",
+          "centred": true,
+          "inset": 78.91985887096774
+        }
+      ],
+      [
+        {
+          "text": "Check",
+          "centred": true,
+          "inset": 123.91985887096774
+        }
+      ],
+      [
+        {
+          "text": "Check the finished work",
+          "centred": true,
+          "inset": 72.91985887096774
+        }
+      ],
+      [
+        {
+          "text": "Māori ā ē ī ō ū",
+          "centred": true,
+          "inset": 101.06829637096774
+        }
+      ],
+      [
+        {
+          "text": "A very long title A very",
+          "centred": true,
+          "inset": 56.92313508064515
+        },
+        {
+          "text": "long title A very long ti...",
+          "centred": true,
+          "inset": 52.05594758064515
+        }
+      ],
+      [
+        {
+          "text": "WWWWWWWWWWWWWWWWWWW",
+          "centred": true,
+          "inset": 13.688760080645153
+        },
+        {
+          "text": "WWWWWWWWWWWWWWWW...",
+          "centred": true,
+          "inset": 26.001260080645153
+        }
+      ]
+    ],
+    "externalRequests": [],
+    "scriptErrors": [],
+    "method": "Installed Google Chrome, headless, local file URLs only. No listening service or target device. Operator visual acceptance outstanding."
+  },
+  "embedded": {
+    "panels": [
+      {
+        "panel": 1,
+        "allOriginalDomTextInsideViewBox": true
+      },
+      {
+        "panel": 2,
+        "allOriginalDomTextInsideViewBox": true
+      },
+      {
+        "panel": 3,
+        "allOriginalDomTextInsideViewBox": true
+      },
+      {
+        "panel": 4,
+        "allOriginalDomTextInsideViewBox": true
+      },
+      {
+        "panel": 5,
+        "allOriginalDomTextInsideViewBox": true
+      },
+      {
+        "panel": 6,
+        "allOriginalDomTextInsideViewBox": true
+      },
+      {
+        "panel": 7,
+        "allOriginalDomTextInsideViewBox": true
+      },
+      {
+        "panel": 8,
+        "allOriginalDomTextInsideViewBox": true
+      }
+    ],
+    "method": "Original complete HTML DOM geometry checked. For legible screenshots, each original SVG DOM and report CSS rendered at the top of a fresh Chrome page. Scrolled long-document element screenshots had clipping/capture problems and are not used as output-failure evidence.",
+    "operatorAcceptance": "Pending"
+  },
+  "pagination": {
+    "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-workflows-r0.pdf": {
+      "pages": 45,
+      "orphan_headings": [],
+      "diagram_pages": [
+        17,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-discovery-r0.pdf": {
+      "pages": 61,
+      "orphan_headings": [],
+      "diagram_pages": [
+        22,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/local-evidence/stress/Clarity-Engine-discovery-r0.pdf": {
+      "pages": 66,
+      "orphan_headings": [],
+      "diagram_pages": [
+        25,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    }
+  },
+  "preserved_gates": [
+    "target update/preparation",
+    "private archive/records/recovery",
+    "transfers",
+    "client use",
+    "master/release/publication",
+    "M5/S189/Standard D proposals"
+  ],
+  "source_limit": "Only outputs.py changed within copied frozen baseline. Existing PACKAGE_CONTENTS.json and helper are preserved reference files; no new installable recovery package was built.",
+  "truncation": "Initial broad startup output was truncated; operative files, source functions, policy and current routes reread selectively. No blanket historical audit."
+}

@@ -1,0 +1,22 @@
+{
+  "task": "CE-S240-FORMAUDIT-HANDOFF-20261023-c9a1",
+  "prompt_complete": true,
+  "audit_started": false,
+  "live_record_inspected_this_handover": false,
+  "application_source_changed": false,
+  "product_tests_run": false,
+  "prior_walkthrough": "Deferred/incomplete; no acceptance inferred",
+  "coverage_requirements": [
+    "All sections/control families/roles/outputs",
+    "Answer integrity, persistence, failures and recovery",
+    "Conditional logic, provenance and safe reuse",
+    "Rendering/accessibility and measured performance",
+    "Evidence, gaps and one bounded proposed first fix"
+  ],
+  "authority": "New-session review and neutral tests; no broad implementation authority",
+  "handover_route_checks": true,
+  "limitations": [
+    "No claim that every bug can be found",
+    "Current neutral state is last observed S239 evidence, not freshly verified"
+  ]
+}

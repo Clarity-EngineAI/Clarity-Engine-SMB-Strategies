@@ -1,0 +1,34 @@
+{
+  "session": "CE-S200-DELIVERYRESET-20261017-f2a6",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/delivery-scope-reset-20261017-f2a6",
+  "base": "1689a002d9b0ec5138868129596ca5c117a7acaa",
+  "included_paths": [
+    "AGENTS.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET.md",
+    "00_Governance/Sessions/Prompts/2026-10-17-200-f2a6_DOCUMENT_SET_DECISION.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET/CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-17-200-f2a6_DELIVERY_SCOPE_RESET/INCLUSION.json"
+  ],
+  "review": "full authored content and exact neutral deltas reviewed; no raw client/source/brand assets",
+  "rights": "original project planning and user-instructed governance text; no third-party copied content",
+  "privacy": "no client answers, secrets, databases or private access values",
+  "shared_file_rule": "neutral current deltas on saved base; full historical root files excluded",
+  "dependencies": "links to preserved local/saved project sources; no new binary dependency",
+  "excluded": [
+    "full historical root navigation",
+    "protected before/restore/raw evidence",
+    "unchanged source/form/report/logo/image/reference/font files",
+    "private/client/runtime/recovery/uncertain-rights files",
+    "unrelated website/README/mixed backlog"
+  ],
+  "root_before_preserved": true,
+  "sequence": "content commit, exact remote restore verification, one receipt/proof record commit; stop at two"
+}

@@ -1,0 +1,110 @@
+{
+  "owner": "CE-S182-TRANSFER-20261015-b4e7",
+  "content_commit": "924927cfc796efa06c62512fd4efc216e04b5dea",
+  "branch": "codex/approved-transfers-20261015-b4e7",
+  "verified_at_utc": "2026-10-15T02:43:26.652771+00:00",
+  "remote_tip_exact": true,
+  "fresh_network_restore": true,
+  "file_count": 12,
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/RESULT.md",
+      "bytes": 1593,
+      "sha256": "7233e64e62cc971a6ca5319cacfdf34e7bf11a5a982bae89bbafe9796b709d77",
+      "git_blob": "519845549387b7451121a3bf60aaf617ef131720",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/BACKGROUND.md",
+      "bytes": 5136,
+      "sha256": "594db8d163027af372a4395c5ae7ae9a7ae3597f3f676066c6b44b6555f4a05a",
+      "git_blob": "2ec0dab56e0fe64ad59a8311c2b1f7036752f31b",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/CHECKS.json",
+      "bytes": 1545,
+      "sha256": "5aae0e76ccd464f1f14e1aefc55c575ae6bda53375820b5d4dffe21c6072a412",
+      "git_blob": "d655a140c1caebf0c68218827b98b021ed987e9d",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/INCLUSION.json",
+      "bytes": 2043,
+      "sha256": "2dd13b1fad60d0b92c5899e1e9f7416f8652766803fcfeceff8df97f8a8fd32f",
+      "git_blob": "a3d753ceac1deb894ed18d3cce5f815f7eb65ba1",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "03_Security/Internal/CE-S182-TRANSFER-20261015-b4e7/PREFLIGHT.json",
+      "bytes": 586,
+      "sha256": "50c360e20dd717a0e93fbf5c3600eba1ac11f1e73bf13524155bc610f50a01f3",
+      "git_blob": "1bbdba4d652a5de0d05bfab3e1e2fd5d9098ba8c",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-182-b4e7_TRANSFER_VERIFIED.md",
+      "bytes": 2644,
+      "sha256": "672f92753e9ace71d57c81b1823503532b7fef1df9997542ac30cbd8c74ef76d",
+      "git_blob": "ccc4d8087a59d78f2882f3dca159d0443c5c41b2",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-182-b4e7_CE-R182-REPLACEMENT-MAC-REVIEW.md",
+      "bytes": 4224,
+      "sha256": "082d24343c2148dfdcad3f329bd823459a86e64756042d385bb01b45be676336",
+      "git_blob": "0d46db246f59be45519d1b77acc5f25c4503060e",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 227555,
+      "sha256": "21246614a49461019d29ada6054412f44570c1dbe7c9b67542f73acd37b2f4a6",
+      "git_blob": "968a4636c9f82c2c9e31e3e75c04d296e4c26e4f",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 84984,
+      "sha256": "094b4ac91c0c6505676a148cde9ce7118152a3f15cbcb88508953034d25c5658",
+      "git_blob": "8b4a3c35d73e91d997dbb85f760621ef0d1eff49",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 50491,
+      "sha256": "0b229d3664aaa5bb97ffeb5bbf4c14ff6953675c1caba03e36504e6d8dab80dc",
+      "git_blob": "650d1dd3ef93813298d82a65c3a5df94fbb8cfe2",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes": 17771,
+      "sha256": "26b5045b81bbd4c3d7bafbcb10b972f5ad2154a4df0dc6f24c0cb1b5b5a15907",
+      "git_blob": "cf917d81c2bd1401cc1d9ab68b2ca338376ff707",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 7198,
+      "sha256": "3f40ccb4a5433faaf778c67562adf624c508840817576831bf63602574520159",
+      "git_blob": "c906a184d25f88d7c880fef608be5b9a8b33b446",
+      "full_bytes_equal": true,
+      "readback": "PASS"
+    }
+  ],
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/48",
+  "scope": "Named neutral records only; no complete backup or independent private recovery claim",
+  "final_record_commit": "pending one final receipt commit"
+}

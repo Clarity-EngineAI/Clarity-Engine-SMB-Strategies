@@ -1,0 +1,51 @@
+{
+  "authority": "D-SAVE-130-3f82; D-RECOVERY-163-d2a6; D-RECOVERYFIX-163-d2a6",
+  "branch": "codex/recovery-trial-20261014-d2a6",
+  "base": "b6ef3c8e1692c7e832bc218397daa547d8e298b4",
+  "included_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/AUTHORITY.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/RESULT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/BACKGROUND.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/PACKAGE_CORRECTION_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/CONTINUATION_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/INCLUSION.json",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-163-d2a6_RECOVERY_TRIAL.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-163-d2a6_CE-R163-RECOVERY.md"
+  ],
+  "privacy_rights": "Project-authored neutral text/JSON. Existing shared bases exactly match the already-reviewed S162 remote files. New text has no private destinations/account addresses/keys/answers or binaries. Review asset states retained.",
+  "excluded": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "all local-evidence and private locator/operating record/values",
+    "practice databases, keys, registers, originals, ZIPs, runtime, client and uncertain-rights binaries, mixed backlog"
+  ],
+  "sequence": "Verified fifteen-file interim content commit, then one final record commit with late operator evidence/current records and receipt/proof. Seventeen explicit final paths; no third commit or merge.",
+  "restore_limit": "Named neutral session/guide files only; distinct from the private Drive trial",
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/AUTHORITY.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/RESULT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/BACKGROUND.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/PACKAGE_CORRECTION_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/CONTINUATION_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/INCLUSION.json",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-163-d2a6_RECOVERY_TRIAL.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-163-d2a6_CE-R163-RECOVERY.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S163-RECOVERY-TRIAL-20261014-d2a6/REMOTE_VERIFICATION.json"
+  ]
+}

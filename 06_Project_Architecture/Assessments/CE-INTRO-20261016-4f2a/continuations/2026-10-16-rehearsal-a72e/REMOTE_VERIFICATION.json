@@ -1,0 +1,155 @@
+{
+  "task": "CE-INTRO-REHEARSAL-20261016-a72e",
+  "content_commit": "51c0b75b90a168c265af5c30f61a2440242dcd21",
+  "verified_at_utc": "2026-10-16T07:07:36.694701+00:00",
+  "remote_tip_and_api_exact": true,
+  "fresh_network_clone": true,
+  "per_file": [
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/AUTHORITY.md",
+      "sha256": "fc32af237fe7c221ff68266fd14edbae963c35b0166909d1c890dffee9aec7c7",
+      "git_blob": "b5121724c04a1d571aff31cc133cbeeda545e7c5",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/BACKGROUND.md",
+      "sha256": "aa92aed8f138f6a8febb826e128ec2ae25bd97f78d4003da0bbb95ae974ca08a",
+      "git_blob": "d4530ef8fc449914cbbf7d94ce596d571947e3a3",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/CURRENT_RECORD.md",
+      "sha256": "ff1d46821dc8747f01a21b1cad9eaaca9a74cf391492c02183c8a0a8226e38f2",
+      "git_blob": "0372839694ed963dd9b4584ba588f6df674b735d",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/FACILITATOR_REVIEW.md",
+      "sha256": "e47f6d502a125774238ee0b864287f6dffcbf00ff437a4ccbd23d85bf9c55bcd",
+      "git_blob": "4e1b5ae51360bb6966ff6955aaced52d8058a90a",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/FIRST_EXERCISE_REVIEW.md",
+      "sha256": "7249cccdd62ef2efe9d1519c3850c36aa292d88273fc070300005c1189042625",
+      "git_blob": "4f7ac28d0c9ff95e861970c14477cb03f5e89510",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/PRACTICE_GUIDE_REVIEW.md",
+      "sha256": "50109869b35d1d6cc64da3e0ac904b67121218393d890667685cf7759b4317f2",
+      "git_blob": "2e95e323cf9609ec640e276df1c38773148a5b8f",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/PRACTICE_INPUTS_REVIEW.md",
+      "sha256": "c2391ee1c9f6a88d10b3997738139033427a26e8357aa4aa938b234b05daadd9",
+      "git_blob": "63276d4b0a1d5b54c2a829d83a8ba260443fdece",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/REHEARSAL_RECORD.md",
+      "sha256": "67908123d7885b1534f96952104638ae1e913d7a2d0527c712d4812f343df89b",
+      "git_blob": "81edd157687f61c17a319e0304456b6f0c83bfa8",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/REPLY_TEMPLATE_REVIEW.md",
+      "sha256": "e8bc4a59397b0d91249c2790d096cfb0d8561adae06705c841b862a25a820cd7",
+      "git_blob": "d7c3d2b06a4766fb0c29984f8bf5ebe159edf255",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/SAVE_STATUS_DELTA.md",
+      "sha256": "e2411256d701b7aeeaadb21c2d9859061e7a55a809cdff3f5a4412bb8bca0b1c",
+      "git_blob": "3dddb7daa4f045470d88dc38b724bafca1d62f31",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/SOURCE_CHECKS.json",
+      "sha256": "c5540ba7ca722aabf3d7e021af5886635392e541fcb3f77b8e87b8e698eb30de",
+      "git_blob": "55d09817569d97c8c8b486848ad34fb67fdfa6a3",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-intro-a72e_SMALL_REHEARSAL.md",
+      "sha256": "8fc3afe20edb6bf899d182cf2fb03e21f5eb00b5ffe7f964dbbc676684ffe089",
+      "git_blob": "c028c3ab8697857098a1a5787b0b1fb491dd9a28",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-intro-a72e_SMALL_REHEARSAL.md",
+      "sha256": "db275cde268746b4458c9e7e17c39246e26d10edc64ac0254834ac30a393bfcc",
+      "git_blob": "c73ee802beaaa4a855af0db20f6b6d61dd8ad3cd",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/CHECKS.json",
+      "sha256": "533ce12bb4be85704fe4d58713e322a2979f99acffd83de12a53bf7dbc171911",
+      "git_blob": "a43756e36271cb76ffe9d80369504058c53163d1",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/INCLUSION.json",
+      "sha256": "b4d6d316d53a5bdda14374f47ad0cd897047cf98a04c3942f3c1cd5075ea1b6d",
+      "git_blob": "eebc5576a2fc4306fd6c0e1b925a92e4a2af6b8e",
+      "readback": "pass"
+    },
+    {
+      "path": "06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/PREFLIGHT.json",
+      "sha256": "feecf08c2886d64f1e3d581899b5652559d645d201d9108590220ee768bbb07f",
+      "git_blob": "dfafcdec9fc354bbdbacbe4e8d258e9ac6fd8bbb",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "f2e9d8b5d72314abda7a0b0e705800b34b44a1bac432aa00cf52213187f49aaa",
+      "git_blob": "853b06a4d96c88b58c5941758f29c6619b0aa69b",
+      "readback": "pass"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "d587f2c412cabaa2b17b9787ba3e571cad235059c3b7c424623b447b3f9fd5e6",
+      "git_blob": "956e93f4f8bd8cda5b5cab3641310dcbe855303e",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "383712433a304fa14a37b22822db5c933c1a8e7dfc49cdcb9c9a6d3f853ec964",
+      "git_blob": "837631320ce070b86e21703f30b1891ab9d3bcd6",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "a31e48e8d447472845db40265e87c02ac45e159c821326d59aea22bcecb25ddc",
+      "git_blob": "be3d0a7bff10005f83d79de83174418d1cfdca7a",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "de8eddb534895ae0fe87ec2b43ef63168e3f93d999db367ebd7d0c6e507aa2d7",
+      "git_blob": "93a74f720bb03d76239c8e046594d99773d3dfc6",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "1cad07c0c14a495a2dea134ee7e720b86e4c66b89f9ce70b0265493f530ac956",
+      "git_blob": "54b04a48e2a6074575bb5a9f2f852419f9243dd6",
+      "readback": "pass"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/training-and-support.md",
+      "sha256": "56e8218e7c274b4280130a81026b7fe47c793036e362950b6f7baba36f9d8aaf",
+      "git_blob": "3a762b07c7feeea06e7ed685e1dcb0d122c0874b",
+      "readback": "pass"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "e3cfd2e3e1317c2d641830152e38e7ed1aa5ef6d3e0d38cf0100fa8535d2b464",
+      "git_blob": "914d3bd66bdf74331b680ba7e91a303ef7ea4111",
+      "readback": "pass"
+    }
+  ],
+  "scope_limit": "24 eligible files only; shared remote neutral deltas differ from full historical root files; not complete backup",
+  "learner_execution": "not run"
+}

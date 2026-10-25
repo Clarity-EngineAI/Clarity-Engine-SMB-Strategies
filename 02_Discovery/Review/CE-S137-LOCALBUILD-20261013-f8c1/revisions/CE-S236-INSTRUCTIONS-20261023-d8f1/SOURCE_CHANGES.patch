@@ -1,0 +1,794 @@
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py
+@@ -4,6 +4,7 @@
+ from pathlib import Path
+ from urllib.parse import parse_qs, urlparse, urlencode
+ import model, policies
++import instruction_templates as instructions
+ from collaboration import Collaboration, Rejected
+ ROOT=Path(__file__).resolve().parent
+ model.add_full_questions(ROOT/'full-questions.json')
+@@ -107,6 +108,7 @@
+     def visible(self,a=None):
+         if not a:return self.store.record()
+         own=self.store.own(a);allowed={d['id'] for d in self.visible_fields(a)}
++        own.pop('instruction_setup',None)
+         if a.get('workflow_record') and own['revision']==0:
+             for key in ['people','tools','materials','workflows']:own[key]=copy.deepcopy(a['workflow_record'][key])
+         own['answers']={k:v for k,v in own['answers'].items() if k in allowed}
+@@ -125,13 +127,31 @@
+     def filtered_diagram(self,a,workflow):
+         if a['role']!='owner' or not a['downloads'] or not set(workflow if isinstance(workflow,list) else [workflow])<=set(a['download_workflows']):raise PermissionError('Diagram downloads are not enabled for this assigned view.')
+         master=self.store.record()
+-        if not self.accepted(master) or not self.accepted(self.store.own(a),a):raise PermissionError('Current privacy and security terms must be accepted before downloads.')
++        recipient=self.store.own(a);terms=self.check_terms(self.terms(a))
++        if not self.accepted(master) or not self.accepted(recipient,a):raise PermissionError('Current privacy and security terms must be accepted before downloads.')
++        # Receiving permitted source material is separate from sharing one's own answers.
++        recipient_limit=recipient['answers'].get('consent.restrictions',{})
++        if recipient_limit.get('state','unanswered') not in ['answered','unanswered'] or recipient_limit.get('value') or terms['restrictions'].strip().lower() not in ['none','no additional restrictions','none recorded']:
++            raise PermissionError('Downloads are on hold while the recipient limits are reviewed. Private saved answers are kept.')
+         if model.choice(master,'sharing')!='Yes':raise PermissionError('Sharing permission is missing or has changed.')
+         filtered=self.permitted(master);ids=set(workflow if isinstance(workflow,list) else [workflow]);filtered['workflows']=[w for w in filtered['workflows'] if w['id'] in ids]
+         usedpeople={c['person'] for w in filtered['workflows'] for t in w['tasks'] for c in t['contributions']};usedtools={c['tool'] for w in filtered['workflows'] for t in w['tasks'] for c in t['contributions']};usedmats={m['material'] for w in filtered['workflows'] for t in w['tasks'] for m in t['material_links']}
+         filtered['people']=[p for p in filtered['people'] if p['id'] in usedpeople];filtered['tools']=[p for p in filtered['tools'] if p['id'] in usedtools];filtered['materials']=[p for p in filtered['materials'] if p['id'] in usedmats]
+         filtered['answers']={};filtered['improvements']=[];filtered['review']=dict(corrections='',limits='',next='')
+         return filtered
++
++    def instruction_view(self,record,require_preparation=True):
++        import instruction_templates as instructions
++        # Existing source/current-terms gates run before reading setup or producing candidates.
++        permitted=self.permitted(record)
++        limit=record['answers'].get('consent.restrictions',{})
++        if limit.get('state','unanswered') not in ['answered','unanswered']:
++            raise PermissionError('Instruction preparation is on hold until the information limits are clear. Ask the information owner.')
++        setup=record.get('instruction_setup',instructions.blank())
++        stamp=instructions.fingerprint([str(self.store.path.resolve()),instructions.preparation_snapshot(record,setup,self.terms())])
++        if require_preparation and setup['preparation'].get('fingerprint')!=stamp:
++            raise PermissionError('Confirm that the current handling details permit preparing these instructions locally. Ask the person with authority; discovery agreement alone is not enough.')
++        return permitted,setup,stamp
+ 
+ def opening_help(message):
+     page=(ROOT/'START_HERE.html').read_text()
+@@ -196,7 +216,7 @@
+         if path.startswith('/api/collab/'):
+             return self.send(200,app.collaboration.handle(path,write,s,a,q,self.body() if write else None))
+         if path=='/api/session' and not write:
+-            return self.send(200,dict(secure_rehearsal=app.secure,collaborative=bool(a and app.collaboration.enabled(a['id'])),role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
++            return self.send(200,dict(instruction_fields=[dict(key=k,label=v['label'],rule=v['binding_rule']) for k,v in instructions.specs().items()] if not a else [],secure_rehearsal=app.secure,collaborative=bool(a and app.collaboration.enabled(a['id'])),role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
+         if path=='/api/record' and not write:return self.send(200,app.visible(a))
+         data=self.body() if write else None
+         if path=='/api/save' and write:
+@@ -208,6 +228,18 @@
+             allowed=[d['id'] for d in app.visible_fields(a)]
+             graph_allowed=bool(a and a['role']=='owner' and a.get('workflow_record'))
+             incoming=model.validate(data.get('record'),allowed,assigned=bool(a) and not graph_allowed);current=app.visible(a) if graph_allowed else store.own(a) if a else store.record()
++            if a and 'instruction_setup' in incoming:raise PermissionError('Instruction setup is available only in the managed record.')
++            if not a:
++                old_setup=current.get('instruction_setup')
++                if 'instruction_setup' not in incoming and old_setup:incoming['instruction_setup']=copy.deepcopy(old_setup)
++                if 'instruction_setup' in incoming:
++                    setup=incoming['instruction_setup']
++                    changed_target=bool(old_setup and any(old_setup['target'].values()) and old_setup['target']!=setup['target'])
++                    if changed_target and data.get('replace_instruction_setup') is not True:
++                        raise ValueError('Use Replace account or project before changing the instruction target. Earlier versions will be kept.')
++                    # Submitted stamps never grant permission or review. Only the narrow actions below create them.
++                    for key in ['preparation','review']:
++                        setup[key]=copy.deepcopy(old_setup.get(key,{})) if old_setup and not changed_target else {}
+             if graph_allowed:
+                 app.permitted(store.record())
+                 if model.choice(store.record(),'sharing')!='Yes':raise PermissionError('Workflow sharing has changed. Ask Clarity Engine before continuing.')
+@@ -234,6 +266,35 @@
+             payload,mime,name=diagram_bundle(permitted,workflow,fmt)
+             return self.send(200,payload,mime,{'Content-Disposition':f'attachment; filename="{name}"'})
+         if s['role']!='admin':raise PermissionError('This action is available only in the Clarity Engine managed record.')
++        if path in ['/api/instructions/preview','/api/instructions/review'] and write:
++            current=store.record()
++            if type(data.get('revision')) is not int or data['revision']!=current['revision']:
++                raise Conflict('The saved answers changed. Reopen and check the current version before preparing instructions.')
++            permission_action=path.endswith('/review') and data.get('action')=='preparation'
++            view,setup,stamp=app.instruction_view(current,require_preparation=not permission_action)
++            if path.endswith('/review'):
++                incoming=copy.deepcopy(current);setup=copy.deepcopy(setup)
++                if permission_action:
++                    by=model.text(data.get('by',''),160);evidence=model.text(data.get('evidence',''),2000)
++                    if data.get('confirmed') is not True or not by.strip() or not evidence.strip():
++                        raise ValueError('Record who has authority and how they confirmed that the current purpose and handling details cover local instruction preparation.')
++                    setup['preparation']=dict(fingerprint=stamp,by=by,evidence=evidence)
++                elif data.get('action')=='bindings':
++                    status=instructions.inspect(view,setup,app.terms());keys=data.get('keys')
++                    if data.get('snapshot')!=status['snapshot']:raise Conflict('The selected sources changed. Check the current answers again.')
++                    if not isinstance(keys,list) or len(keys)>21 or any(not isinstance(k,str) or k not in instructions.specs() for k in keys) or len(set(keys))!=len(keys):
++                        raise ValueError('Choose the instruction details you have checked.')
++                    sources=instructions.catalog(view)
++                    if any(instructions.eligible(k,setup['bindings'].get(k),sources[k],setup) for k in keys):
++                        raise ValueError('Check the missing, conflicting or changed source details before confirming them.')
++                    setup['review']=dict(fingerprint=status['snapshot'],keys=keys,checks={k:instructions.binding_snapshot(k,setup,sources,app.terms()) for k in keys})
++                else:raise ValueError('Choose a supported instruction check.')
++                incoming['instruction_setup']=setup;saved=store.save(incoming,data['revision'])
++                return self.send(200,dict(record=saved,message='Instruction check saved. This permits local preparation only; account changes and client use still wait.'))
++            mode=data.get('mode','preview')
++            if mode not in ['sources','preview']:raise ValueError('Choose a supported instruction view.')
++            result=instructions.inspect(view,setup,app.terms()) if mode=='sources' else instructions.assemble(view,setup,app.terms())
++            return self.send(200,dict(result,revision=current['revision'],target=setup['target'],preparation_by=setup['preparation']['by']))
+         if path=='/api/terms' and write:
+             store.set('terms',app.check_terms(data.get('terms')));return self.send(200,{'terms':app.terms(),'message':'Information terms saved. Permission choices remain separate.'})
+         if path=='/api/history' and not write:
+@@ -246,9 +307,13 @@
+         if path=='/api/restore' and write:
+             row=store.db.execute('SELECT data FROM revisions WHERE rev=?',(data.get('target'),)).fetchone()
+             if not row:raise ValueError('The earlier version was not found.')
+-            incoming=json.loads(row[0]);incoming['answers']={k:v for k,v in incoming['answers'].items() if not k.startswith('consent.')};saved=store.save(incoming,data.get('revision'));return self.send(200,{'record':saved,'message':'Earlier answers restored as a new version. Current permission must be agreed again.'})
++            incoming=json.loads(row[0]);incoming['answers']={k:v for k,v in incoming['answers'].items() if not k.startswith('consent.')}
++            if 'instruction_setup' in incoming:incoming['instruction_setup'].update(preparation={},review={})
++            saved=store.save(incoming,data.get('revision'));return self.send(200,{'record':saved,'message':'Earlier answers restored as a new version. Current permission and instruction checks must be agreed again.'})
+         if path=='/api/import' and write:
+-            incoming=model.validate(data.get('record'));incoming['answers']={k:v for k,v in incoming['answers'].items() if not k.startswith('consent.')};saved=store.save(incoming,data.get('revision'));return self.send(200,{'record':saved,'message':'Supported local record restored; permission choices reset. Legacy HTML is not supported.'})
++            incoming=model.validate(data.get('record'));incoming['answers']={k:v for k,v in incoming['answers'].items() if not k.startswith('consent.')}
++            if 'instruction_setup' in incoming:incoming['instruction_setup'].update(preparation={},review={})
++            saved=store.save(incoming,data.get('revision'));return self.send(200,{'record':saved,'message':'Supported local record restored; permission and instruction checks reset. Legacy HTML is not supported.'})
+         if path=='/api/backup' and not write:
+             return self.send(200,dumps(store.record()).encode(),'application/json',{'Content-Disposition':'attachment; filename="Clarity-Engine-managed-record.json"'})
+         if path=='/api/assign' and write:
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py
+@@ -102,7 +102,7 @@
+ 
+ def validate(input,allowed_fields=None,assigned=False):
+     if not isinstance(input,dict) or input.get('schema')!='ce-managed-1': raise ValueError('This saved format is not supported. Keep the original and ask Clarity Engine for help.')
+-    if set(input)-{'schema','revision','answers','people','tools','materials','workflows','improvements','review'}: raise ValueError('The record contains unsupported fields.')
++    if set(input)-{'schema','revision','answers','people','tools','materials','workflows','improvements','review','instruction_setup'}: raise ValueError('The record contains unsupported fields.')
+     if type(input.get('revision')) is not int or input['revision']<0: raise ValueError('The answer version is invalid.')
+     out=new_record();out['revision']=input['revision'];descs={x['id']:x for x in FIELDS};allowed=set(allowed_fields) if allowed_fields is not None else set(descs)
+     answers=input.get('answers',{})
+@@ -123,6 +123,7 @@
+         if k.startswith('consent.') and k!='consent.restrictions' and state!='answered' and value: raise ValueError('A permission choice must be explicitly answered.')
+         out['answers'][k]=dict(state=state,value=value)
+     if assigned:
++        if 'instruction_setup' in input: raise ValueError('Instruction setup is available only in the managed record.')
+         if any(input.get(k) for k in ['people','tools','materials','workflows','improvements']) or any(input.get('review',{}).values()): raise ValueError('An assigned form cannot change the managed workflows.')
+         return out
+     out['people']=[clean_obj(x,['id','name','role']) for x in objects(input.get('people',[]))]
+@@ -199,6 +200,9 @@
+         if i['state'] not in ['','proposed']:raise ValueError('Recommendations cannot authorise implementation.')
+         i['state']='proposed'
+     out['review']=clean_obj(input.get('review',{}),['corrections','limits','next'])
++    if 'instruction_setup' in input:
++        from instruction_templates import validate as validate_setup
++        out['instruction_setup']=validate_setup(input['instruction_setup'],out)
+     return out
+ 
+ def choice(record,name):
+@@ -206,13 +210,14 @@
+     return a.get('value') if a.get('state')=='answered' else ''
+ 
+ def has_content(record):
+-    return any(not k.startswith('consent.') and (a.get('value') or a.get('state')!='unanswered') for k,a in record['answers'].items()) or any(record[k] for k in ['people','tools','materials','workflows','improvements']) or any(record.get('review',{}).values())
++    return any(not k.startswith('consent.') and (a.get('value') or a.get('state')!='unanswered') for k,a in record['answers'].items()) or any(record[k] for k in ['people','tools','materials','workflows','improvements']) or any(record.get('review',{}).values()) or bool(record.get('instruction_setup'))
+ 
+ def permitted(record):
+     if choice(record,'terms')!='Yes': raise PermissionError('Accept the privacy and security terms before using discovery answers.')
+     if choice(record,'notes')!='Yes': raise PermissionError('Notes and saved answers are waiting for permission. Choose Yes only after the terms are agreed.')
+     if record.get('answers',{}).get('consent.restrictions',{}).get('value','').strip(): raise PermissionError('Recorded restrictions need a specific review before outputs can be prepared.')
+     out=copy.deepcopy(record)
++    out.pop('instruction_setup',None) # Setup belongs only to managed instruction preparation and private recovery.
+     out['field_labels']={d['id']:d['label'] for d in FIELDS}
+     for tool in out['tools']:
+         for flag in ['connected_ai','automatic_ai','incoming_ai']:
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js
+@@ -14,6 +14,7 @@
+     ['summary','Summary and next step','Read back the work, correct missing details and agree what should happen next.'],
+     ['followup','Full questionnaire','Use these existing questions for relevant follow-up. Reuse answers already recorded.'],
+     ['downloads','Your workflow diagrams','Downloads explicitly enabled by Clarity Engine for this assigned view.'],
++    ['instructions','Instruction setup','Reuse checked answers, fill the gaps and check the instructions for one account and project.'],
+     ['access','Assigned sections','Give each person only the questions and context approved for them.']
+   ];
+   const states = [['unanswered','Unanswered'],['answered','Answer provided'],['unknown',"I don't know yet"],['declined','Prefer not to answer'],['deferred','Leave for later'],['conflict','Conflicting answers']];
+@@ -21,6 +22,7 @@
+   let session, record, current = 'agreement', route = 'short', dirty = false, saving = false, permittedCollection = false;
+   let assignments = [], lastReport=null, reportFailed=false;
+   let saveFeedbackTarget=null, managedSaveError=null;
++  let instructionSourceView=null, instructionPreview=null, instructionChecked=new Set(), replaceInstructionTarget=false, instructionSavedTarget=null, instructionPermissionDraft=null, instructionEditedCopies={};
+   const openObjects=new Set(), objectIds=new WeakMap();
+   const uiId=o=>{if(!objectIds.has(o))objectIds.set(o,crypto.randomUUID());return objectIds.get(o);};
+   const uid = () => crypto.randomUUID();
+@@ -127,13 +129,13 @@
+   }
+ 
+   function announce(message,error=false){const n=$('notice');n.replaceChildren(E('span',message));if(error){n.append(E('span',' Support: '),helpLink());}n.classList.toggle('error',error);n.hidden=false;}
+-  function markDirty(){if(shared){shared.changed();return;}dirty=true;managedSaveError=null;updateSaveState();const output=document.querySelector('.output');if(output&&lastReport)paintReport(output);}
++  function markDirty(){if(shared){shared.changed();return;}dirty=true;managedSaveError=null;instructionPreview=null;instructionChecked.clear();document.getElementById('instruction-preview')?.replaceChildren(E('p','Save the changes, then check a fresh preview.'));updateSaveState();const output=document.querySelector('.output');if(output&&lastReport)paintReport(output);}
+   function admin(){return session?.role==='admin'&&!shared;}
+   function answer(id){return record.answers[id]??{state:'unanswered',value:''};}
+   function condition(f){if(f.legacy_hidden)return false;if(!f.when)return true;const a=record.answers[f.when.id]||record.context?.[f.when.id];if(!a)return !admin();let v=Array.isArray(a.value)?a.value:[a.value];if(f.when.id==='business.areas'&&v.includes('The whole business'))v=areas;return a.state==='answered'&&f.when.values.some(x=>v.includes(x));}
+   function readyTerms(terms){return ['information','purpose','readers','storage','retention','restrictions','help','alternatives'].every(k=>typeof terms?.[k]==='string'&&terms[k].trim());}
+   function acceptedTerms(){return readyTerms(session.terms)&&answer('consent.terms').state==='answered'&&answer('consent.terms').value==='Yes'&&answer('consent.terms_version').value===session.terms_version&&answer('consent.notes').state==='answered'&&answer('consent.notes').value==='Yes';}
+-  async function api(path,body){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),8000);const options=body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)};let response;try{response=await fetch(path,{...options,signal:controller.signal});}catch(cause){const timedOut=cause.name==='AbortError';const error=new Error(timedOut?'The form took too long to respond. This save is not confirmed. Keep your draft and try Save answers again.':'The form is offline. Your unsaved answers stay here. Reconnect and select Save answers.');error.network=!timedOut;throw error;}finally{clearTimeout(timeout);}let data;try{data=await response.json();}catch{throw new Error('The response could not be read. Your answers remain on this screen.');}if(!response.ok){const message=data.error||data.message||'This action could not be completed.';const error=new Error(response.status===409?'Another saved version exists. Your changes have been kept for review. Reload only after preserving the work shown here. '+message:message);error.status=response.status;error.details=data;throw error;}return data;}
++  async function api(path,body){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),8000);const options=body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)};let response;try{response=await fetch(path,{...options,signal:controller.signal});}catch(cause){const timedOut=cause.name==='AbortError';const error=new Error(timedOut?'The form took too long to respond. This save is not confirmed. Keep your draft and try Save answers again.':'The form is offline. Your unsaved answers stay here. Reconnect and select Save answers.');error.network=!timedOut;throw error;}finally{clearTimeout(timeout);}let data;try{data=await response.json();}catch{throw new Error('The response could not be read. Your answers remain on this screen.');}if(!response.ok){const message=data.error||data.message||'This action could not be completed.';const error=new Error(response.status===409?(path.startsWith('/api/instructions/')?'The saved version changed. Reopen and check it before continuing. '+message:'Another saved version exists. Your changes have been kept for review. Reload only after preserving the work shown here. '+message):message);error.status=response.status;error.details=data;throw error;}return data;}
+   function select(value,options,onChange){const e=E('select');for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const opt=E('option',t);opt.value=v;e.append(opt);}e.value=value??'';if(e.selectedIndex<0){const old=E('option','Recorded value: '+value);old.value=value;e.prepend(old);e.value=value;}e.addEventListener('change',()=>onChange(e.value));return e;}
+   function multi(value,options,onChange){const wrap=E('div',undefined,'choices');const selected=Array.isArray(value)?value:[];for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const l=E('label',undefined,'choice');const c=E('input');c.type='checkbox';c.checked=selected.includes(v);c.addEventListener('change',()=>{const next=[...wrap.querySelectorAll('input:checked')].map(x=>x.value);onChange(next);});c.value=v;l.append(c,E('span',t));wrap.append(l);}return wrap;}
+   function fieldBox(label,control,hint='',stableId=''){const isMulti=control.classList.contains('choices');const box=E(isMulti?'fieldset':'div',undefined,'field');const id=stableId||'input-'+uid();control.id=id;const lab=E(isMulti?'legend':'label',label);if(!isMulti)lab.htmlFor=id;box.append(lab);if(hint){const h=E('p',hint,'hint');h.id=id+'-hint';control.setAttribute('aria-describedby',h.id);box.append(h);}box.append(control);return box;}
+@@ -145,7 +147,7 @@
+     if(f.type==='multi'){const fs=E('fieldset');const lg=E('legend',f.label);fs.append(lg);if(f.hint)fs.append(E('p',f.hint,'hint'));fs.append(control);box.append(fs);}else{const lab=E('label',f.label);lab.htmlFor=id;control.id=id;box.append(lab);if(f.hint){const hint=E('p',f.hint,'hint');hint.id=id+'-hint';control.setAttribute('aria-describedby',hint.id);box.append(hint);}box.append(control);}
+     const st=E('div',undefined,'state-control'),sl=E('label','Answer status');const ss=select(a.state,states,value=>{record.answers[f.id]={state:value,value:f.id.startsWith('consent.')&&f.id!=='consent.restrictions'&&value!=='answered'?'':a.value};markDirty();render();});ss.id=id+'-state';sl.htmlFor=ss.id;st.append(sl,ss);if(!f.id.startsWith('consent.'))box.append(st);if(shared)shared.decorate(box,'answers/'+f.id);else addSaveFeedback(box,'answers/'+f.id);return box;
+   }
+-  function availableSections(){return sections.filter(([id])=>id==='agreement'||(session.editable_workflows&&['people','tools','work'].includes(id))||(id==='downloads'&&session.role==='owner'&&session.assignment?.downloads)||(admin()&&['work','people','tools','frustrations','summary','access'].includes(id))||session.fields.some(f=>f.section===id));}
++  function availableSections(){return sections.filter(([id])=>id==='agreement'||(session.editable_workflows&&['people','tools','work'].includes(id))||(id==='downloads'&&session.role==='owner'&&session.assignment?.downloads)||(admin()&&['work','people','tools','frustrations','summary','instructions','access'].includes(id))||session.fields.some(f=>f.section===id));}
+   function navigation(){const nav=$('navigation');nav.replaceChildren();const chooser=$('section-select');chooser.replaceChildren();availableSections().forEach(([id,title],index)=>{const option=E('option',String(index+1).padStart(2,'0')+' · '+title);option.value=id;option.selected=current===id;chooser.append(option);const b=action('',()=>go(id));b.append(E('span',String(index+1).padStart(2,'0'),'number'),E('span',title));b.className='';if(current===id)b.setAttribute('aria-current','step');nav.append(b);});}
+   function go(id){if(shared)shared.leaveFields();if(dirty&&current==='summary'&&id!=='summary')announce('You have unsaved corrections. Save answers when you are ready.');current=id;render();$('content').focus({preventScroll:true});window.scrollTo(0,0);}
+   function recordContext(){
+@@ -160,7 +162,7 @@
+   function render(){if(!record)return;recordContext();permittedCollection=permittedCollection&&acceptedTerms();const focus=document.activeElement;const focusKey=focus?.dataset.focusKey;const focusId=focus?.id;const selection=typeof focus?.selectionStart==='number'?{start:focus.selectionStart,end:focus.selectionEnd,direction:focus.selectionDirection}:null;document.querySelectorAll('[data-object-id]').forEach(d=>{if(d.open)openObjects.add(d.dataset.objectId);else openObjects.delete(d.dataset.objectId);});navigation();const main=$('content');main.replaceChildren();const selected=sections.find(x=>x[0]===current)||sections[0];const header=E('div',undefined,'section-top');header.append(E('p','Section '+String(availableSections().findIndex(x=>x[0]===current)+1).padStart(2,'0')+' of '+availableSections().length+(admin()?'':' · Assigned questions'),'eyebrow'),E('h2',selected[1],'section-title'),E('p',selected[2],'lead'));main.append(header);
+     if(current==='agreement'){renderAgreement(main);}else if(!permittedCollection){main.append(E('div','Read the privacy and security policies and accept the terms before starting the questions.','inline-note'),action('Go to Before we begin',()=>go('agreement')));return;}
+     else if(current==='access'&&admin()){renderAccess(main);}else{if(!admin()&&record.context&&Object.keys(record.context).length){const context=E('details',undefined,'terms');context.append(E('summary','Information shared for your assigned questions'));context.append(E('p','Approved source version '+record.source_revision+'. This context is separate from your answers.','small'));for(const [id,a] of Object.entries(record.context)){const label=session.context_labels?.[id]||session.fields.find(f=>f.id===id)?.label||session.context_labels?.[id]||({'business.name':'Business name','business.work':'What the business does','business.areas':'Relevant business areas','people.roles':'People and roles','work.ordinary':'Ordinary work','tools.overview':'Existing tools'})[id]||'Shared background';context.append(E('h3',label),E('p',Array.isArray(a.value)?a.value.join(', '):a.value||'No answer provided','readonly'));}main.append(context);}const fields=session.fields.filter(f=>f.section===current&&condition(f));const visible=route==='short'?fields.filter(f=>!f.followup):fields;const form=E('div',undefined,'form-fields');visible.forEach(f=>form.append(question(f)));main.append(form);if(route==='short'&&fields.some(f=>f.followup)){const d=E('details',undefined,'full-followup');d.dataset.objectId='followup-'+current;d.append(E('summary','More detail when useful'));fields.filter(f=>f.followup).forEach(f=>d.append(question(f)));main.append(d);}
+-      if(current==='downloads'&&!admin()){const row=E('div',undefined,'actions');for(const format of ['pdf','png','svg'])row.append(action('Download '+format.toUpperCase(),()=>download('/api/diagram?workflow=all&format='+format)));main.append(row,E('p','Only explicitly permitted workflows are included, with matching written information.','small'));}if(admin()||session.editable_workflows){if(current==='people')renderPeople(main);if(current==='tools')renderTools(main);if(current==='work')renderWorkflows(main);}if(admin()){if(current==='frustrations')renderImprovements(main);if(current==='summary')renderSummary(main);}
++      if(current==='downloads'&&!admin()){const row=E('div',undefined,'actions');for(const format of ['pdf','png','svg'])row.append(action('Download '+format.toUpperCase(),()=>download('/api/diagram?workflow=all&format='+format)));main.append(row,E('p','Only explicitly permitted workflows are included, with matching written information.','small'));}if(admin()||session.editable_workflows){if(current==='people')renderPeople(main);if(current==='tools')renderTools(main);if(current==='work')renderWorkflows(main);}if(admin()){if(current==='frustrations')renderImprovements(main);if(current==='summary')renderSummary(main);if(current==='instructions')renderInstructions(main);}
+     }
+     const list=availableSections(),index=list.findIndex(x=>x[0]===current);const tail=E('div',undefined,'section-actions');if(index>0)tail.append(action('Previous',()=>go(list[index-1][0])));else tail.append(E('span'));if(index<list.length-1&&current!=='agreement')tail.append(action('Continue',async()=>{if(dirty){await save();if(dirty)return;}go(list[index+1][0]);},false));main.append(tail);document.querySelectorAll('[data-object-id]').forEach(d=>d.open=openObjects.has(d.dataset.objectId));if(focusKey)document.querySelector('[data-focus-key="'+CSS.escape(focusKey)+'"]')?.focus();else if(focusId)document.getElementById(focusId)?.focus();if(selection&&document.activeElement?.setSelectionRange){try{document.activeElement.setSelectionRange(selection.start,selection.end,selection.direction);}catch{}}
+     paintSaveFeedback();
+@@ -198,7 +200,7 @@
+       const begin=action('Accept and begin discovery',async()=>{if(!check.checked)return;await save();if(!dirty&&acceptedTerms()){permittedCollection=true;go(availableSections().find(x=>x[0]!=='agreement')[0]);}},false);begin.disabled=!check.checked;
+       acceptance.append(E('p','If anything is unclear, contact support before you begin.','small'),begin,E('p',shared?'Answers save while you edit. Check that Saved is shown before you leave. You can also select Save answers.':'Your answers save when you select Continue. Select Save answers if you want to stop before the next section.','small'));main.append(acceptance);
+     }else main.append(E('p','Clarity Engine needs to complete the handling details before you can accept and begin. Contact support.','inline-note'));
+-    if(admin()){const d=E('details',undefined,'terms');d.open=false;d.append(E('summary','Clarity Engine: edit handling details'));const copy={...(terms||{})};for(const [key,label] of [['information','Information proposed'],['purpose','Purpose'],['readers','Who may use or read it'],['storage','Where it will be kept'],['retention','For how long'],['restrictions','Restrictions and excluded uses'],['help','Help contact'],['alternatives','Available alternatives']])d.append(fieldBox(label,textInput(copy[key],v=>{copy[key]=v;},'textarea'),key==='restrictions'?'Use None only if checked. Additional restrictions hold output preparation until Clarity Engine reviews the permitted scope.':''));d.append(fieldBox('Proposed uses',multi(copy.proposed||['notes','sharing'],[['notes','Notes and saved answers'],['recording','Recording'],['ai','AI processing'],['sharing','Sharing']],v=>{copy.proposed=v;})));d.append(action('Save proposed terms',async()=>{if(dirty){announce('Save your current answers before changing the proposed terms.',true);return;}try{await api('/api/terms',{terms:copy});session=await api('/api/session');record=session.record;reportFailed=true;permittedCollection=acceptedTerms();dirty=false;updateSaveState();render();announce('Handling details saved. Acceptance is required again if the terms changed.');}catch(e){announce(e.message,true);}},false));main.append(d);}
++    if(admin()){const d=E('details',undefined,'terms');d.open=false;d.append(E('summary','Clarity Engine: edit handling details'));const copy={...(terms||{})};for(const [key,label] of [['information','Information proposed'],['purpose','Purpose'],['readers','Who may use or read it'],['storage','Where it will be kept'],['retention','For how long'],['restrictions','Restrictions and excluded uses'],['help','Help contact'],['alternatives','Available alternatives']])d.append(fieldBox(label,textInput(copy[key],v=>{copy[key]=v;},'textarea'),key==='restrictions'?'Use None only if checked. Additional restrictions hold output preparation until Clarity Engine reviews the permitted scope.':''));d.append(fieldBox('Proposed uses',multi(copy.proposed||['notes','sharing'],[['notes','Notes and saved answers'],['recording','Recording'],['ai','AI processing'],['sharing','Sharing']],v=>{copy.proposed=v;})));d.append(action('Save proposed terms',async()=>{if(dirty){announce('Save your current answers before changing the proposed terms.',true);return;}try{await api('/api/terms',{terms:copy});session=await api('/api/session');record=session.record;instructionSavedTarget=clone(record.instruction_setup?.target);reportFailed=true;permittedCollection=acceptedTerms();dirty=false;updateSaveState();render();announce('Handling details saved. Acceptance is required again if the terms changed.');}catch(e){announce(e.message,true);}},false));main.append(d);}
+   }
+   // The question message uses the same save state as the existing header.
+   function addSaveFeedback(box,key){
+@@ -252,6 +254,95 @@
+ 
+   function safeSvg(source){const doc=new DOMParser().parseFromString(source,'image/svg+xml');const svg=doc.documentElement;if(svg.nodeName.toLowerCase()!=='svg')return E('p','This diagram could not be displayed. Use its written information.','error-text');svg.querySelectorAll('script,foreignObject,iframe,image,use,a').forEach(e=>e.remove());[svg,...svg.querySelectorAll('*')].forEach(e=>{for(const a of [...e.attributes])if(/^on/i.test(a.name)||/href$/i.test(a.name)||/url\s*\(/i.test(a.value))e.removeAttribute(a.name);});return document.importNode(svg,true);}
+   async function download(path){if(dirty){announce('Save answers before preparing downloads.',true);return;}try{const response=await fetch(path);if(!response.ok){let d;try{d=await response.json();}catch{}throw Error(d?.error||d?.message||'This download is unavailable.');}const blob=await response.blob();const url=URL.createObjectURL(blob);const a=E('a');a.href=url;const disposition=response.headers.get('Content-Disposition')||'';a.download=disposition.match(/filename="?([^";]+)/)?.[1]||'Clarity-Engine-output';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);announce('Download prepared. Open the saved file to check all panels and matching text.');}catch(e){announce(e.message,true);}}
++  function clearInstructionOutput(){instructionPreview=null;$('instruction-preview')?.replaceChildren();}
++  function requireSavedInstructions(){if(dirty||saving||managedSaveError){announce('Save the current changes successfully before checking instructions.',true);return false;}return true;}
++  async function instructionCall(path,body){
++    if(!requireSavedInstructions())return null;
++    if(instructionPermissionDraft&&!(path==='review'&&body.action==='preparation')){announce('Confirm the permission details you changed before preparing instructions.',true);return null;}
++    try{return await api('/api/instructions/'+path,{revision:record.revision,...body});}
++    catch(e){clearInstructionOutput();instructionSourceView=null;announce(e.message,true);return null;}
++  }
++  function useInstructionRecord(result){if(!result)return;instructionPermissionDraft=null;record=result.record;instructionSavedTarget=clone(record.instruction_setup?.target);instructionSourceView=null;instructionPreview=null;instructionChecked.clear();dirty=false;updateSaveState();render();announce(result.message);}
++  function renderInstructions(main){
++    main.append(E('p','Prepare instructions here for one account and project. Use the business, people and tools already recorded. Keep private examples out.','lead'));
++    if(!record.instruction_setup){
++      main.append(action('Start instruction setup',()=>{record.instruction_setup={version:1,target:{tool_id:'',account_id:'',account_label:'',user:'',project:''},bindings:{},preparation:{},review:{}};markDirty();render();},false));return;
++    }
++    const setup=record.instruction_setup,target=setup.target;
++    const savedSources=instructionSourceView?.revision===record.revision?instructionSourceView:null;
++    const targetBox=E('section',undefined,'instruction-stage');targetBox.append(E('h3','1. Check the account and project'),E('p','Choose an existing tool or add the missing account label. A role is enough for the user. This grants no account access.','hint'));
++    const targetLocked=!!instructionSavedTarget&&Object.values(instructionSavedTarget).some(Boolean)&&!replaceInstructionTarget;
++    const changeTarget=(key,value)=>{target[key]=value;markDirty();};
++    const tool=select(target.tool_id,[['','Tool not yet selected'],...record.tools.map(t=>[t.id,t.name||'Unnamed tool'])],v=>{target.tool_id=v;target.account_id='';markDirty();render();});tool.disabled=targetLocked;
++    targetBox.append(fieldBox('Existing tool',tool,'Reuse the Tools and materials section if an account needs to be added.','instruction-tool'));
++    const selectedTool=record.tools.find(t=>t.id===target.tool_id);
++    if(selectedTool?.accounts?.length){const account=select(target.account_id,[['','Choose an account'],...selectedTool.accounts.map(a=>[a.id,a.label||'Unlabelled account'])],v=>changeTarget('account_id',v));account.disabled=targetLocked;targetBox.append(fieldBox('Existing account',account,'','instruction-account'));}
++    if(record.people.length){const person=select('',[['','Choose a recorded person or role'],...record.people.map(p=>[p.id,[p.name,p.role].filter(Boolean).join(': ')])],v=>{const p=record.people.find(p=>p.id===v);if(p){target.user=p.name||p.role;markDirty();render();}});person.disabled=targetLocked;targetBox.append(fieldBox('Recorded person or role',person,'Reuse this choice before asking for a missing account user.','instruction-person'));}
++    for(const [key,label,hint] of [['account_label','Account label','Use this when the account is not already listed. Example: owner’s work account.'],['user','Account user','Who will use these instructions? Use the existing name or role.'],['project','Project name','What will this project be called?']]){
++      const input=textInput(target[key],v=>changeTarget(key,v));input.maxLength=160;input.disabled=targetLocked;targetBox.append(fieldBox(label,input,hint,'instruction-'+key));
++    }
++    if(Object.values(target).some(Boolean)&&!replaceInstructionTarget)targetBox.append(action('Replace account or project',()=>{if(!requireSavedInstructions())return;replaceInstructionTarget=true;clearInstructionOutput();render();announce('You can now change the target. Save answers to replace it. Earlier saved versions are kept; permission and detail checks will need repeating.');}));
++    if(replaceInstructionTarget)targetBox.append(E('p','Changing the target clears its permission and detail checks when saved. Earlier versions remain in history.','notice'));
++    main.append(targetBox);
++    const permission=E('section',undefined,'instruction-stage');permission.append(E('h3','2. Confirm permission for local preparation'),E('p','Discovery agreement alone does not cover a new use. Check that the person with authority permits preparing these instructions locally under the current handling details. No AI service receives these answers.','hint'));
++    const terms=E('details');terms.append(E('summary','Read the current handling details'));appendHandling(terms,session.terms);permission.append(terms);
++    let by=instructionPermissionDraft?.by??setup.preparation?.by??'',evidence=instructionPermissionDraft?.evidence??setup.preparation?.evidence??'';
++    const permissionChanged=()=>{instructionPermissionDraft={by,evidence};clearInstructionOutput();};
++    const who=textInput(by,v=>{by=v;permissionChanged();});who.maxLength=160;
++    const how=textInput(evidence,v=>{evidence=v;permissionChanged();},'textarea');how.maxLength=2000;
++    permission.append(fieldBox('Who has authority?',who,'Name or role. Ask the information owner if unsure.','instruction-authority'),fieldBox('How was this permission confirmed?',how,'Record the specific local use and how it fits the current purpose, readers and handling limits. Leave out private content.','instruction-evidence'));
++    permission.append(E('p','Select Confirm local preparation permission to save changes to these two details.','small'));
++    permission.append(action('Confirm local preparation permission',async()=>{const result=await instructionCall('review',{action:'preparation',confirmed:true,by,evidence});useInstructionRecord(result);},false));main.append(permission);
++    const details=E('section',undefined,'instruction-stage');details.append(E('h3','3. Reuse answers and fill only the gaps'),E('p','Load the current permitted answers. Choose the relevant source, then check each detail for this account and project. “I don’t know yet” and other gaps stay visible.','hint'));
++    details.append(action('Load current permitted answers',async()=>{const result=await instructionCall('preview',{mode:'sources'});if(result){instructionSourceView=result;instructionChecked=new Set(result.rows.filter(r=>!r.reason).map(r=>r.key));render();announce('Current source choices loaded. Reuse a checked answer or supply the missing detail.');}},false));
++    if(savedSources){
++      details.append(E('p','Saved answer version '+savedSources.revision+' · local preparation confirmed by '+savedSources.preparation_by,'small'));
++      if(savedSources.target_gaps.length)details.append(E('p','Still needed: '+savedSources.target_gaps.join(', ')+'. Ask the account user or project owner.','notice'));
++      for(const [group,title] of [['preferences.','Overall preferences'],['project','Project and business details']]){
++        details.append(E('h4',title));
++        for(const row of savedSources.rows.filter(r=>group==='project'?!r.key.startsWith('preferences.'):r.key.startsWith(group))){
++          const item=setup.bindings[row.key]||{state:'unanswered',value:'',sources:[]};
++          const box=E('details',undefined,'instruction-detail');box.dataset.instructionKey=row.key;box.dataset.objectId='instruction-'+row.key;
++          box.append(E('summary',row.label+' · '+(row.reason||'Checked')));
++          const set=(key,value)=>{setup.bindings[row.key]??=item;item[key]=value;markDirty();};
++          const input=textInput(item.value,v=>{set('value',v);item.state=v.trim()?'answered':'unanswered';if(!item.sources.length&&row.sources.setup)item.sources=['setup'];},'textarea');input.maxLength=12000;
++          box.append(fieldBox(row.label,input,'Use only necessary permitted information.','instruction-value-'+row.key.replaceAll('.','-')));
++          box.append(fieldBox('Answer status',select(item.state,states,v=>set('state',v)),'','instruction-state-'+row.key.replaceAll('.','-')));
++          const choices=[['','Choose a source'],...Object.entries(row.sources).map(([ref,source])=>[ref,source.label+(ref==='setup'?'':' · '+(states.find(s=>s[0]===source.state)?.[1]||'Unanswered'))])];
++          const source=select(item.sources[0]||'',choices,v=>set('sources',v?[v]:[]));
++          box.append(fieldBox('Source for this detail',source,'A listed source grants no new access.','instruction-source-'+row.key.replaceAll('.','-')));
++          box.append(action('Use current source answer',()=>{const ref=source.value,candidate=row.sources[ref];if(!candidate||ref==='setup'||candidate.state!=='answered'||!candidate.value.trim()){announce('This source has no current answer to reuse. Keep the gap visible or ask the information owner.',true);return;}if(candidate.value.length>12000){announce('This source is too long for one instruction detail. Write a short permitted summary and confirm it.',true);return;}setup.bindings[row.key]={state:'answered',value:candidate.value,sources:[ref]};markDirty();render();}));
++          if(row.key==='project.name')box.append(action('Use selected project name',()=>{setup.bindings[row.key]={state:target.project.trim()?'answered':'unanswered',value:target.project,sources:['setup']};markDirty();render();}));
++          const sourceNote=E('details');sourceNote.append(E('summary','What to check'),E('p',row.rule,'hint'));box.append(sourceNote);
++          const check=E('input');check.type='checkbox';check.checked=instructionChecked.has(row.key);check.disabled=dirty;
++          check.addEventListener('change',()=>{if(check.checked)instructionChecked.add(row.key);else instructionChecked.delete(row.key);});
++          box.append(fieldBox('I have checked this detail for this account and project',check,'Save changes before confirming the checked details.','instruction-checked-'+row.key.replaceAll('.','-')));details.append(box);
++        }
++      }
++      details.append(action('Confirm checked details',async()=>{if(!instructionChecked.size){announce('Select the details you have checked. Leave gaps unchecked.',true);return;}const result=await instructionCall('review',{action:'bindings',keys:[...instructionChecked],snapshot:savedSources.snapshot});useInstructionRecord(result);},false));
++    }
++    main.append(details);
++    const output=E('section',undefined,'instruction-stage');output.append(E('h3','4. Check both instruction copies'),E('p','These copies are for local review. Account checks and client acceptance still wait. Empty or unchecked slots remain visible.','hint'));
++    output.append(action('Show instruction previews',async()=>{const result=await instructionCall('preview',{});if(result){instructionPreview=result;render();announce(result.complete?'All details resolved for local review. Account checks and client acceptance still wait.':'The preview shows details that still need checking.');}},false));
++    const preview=E('div');preview.id='instruction-preview';output.append(preview);main.append(output);
++    if(instructionPreview&&instructionPreview.revision===record.revision&&!dirty){
++      const result=instructionPreview;
++      preview.append(E('p','Saved answer version '+result.revision+' · '+(result.complete?'All details resolved for local review':'Details still need checking'),'tag'));
++      if(result.target_gaps.length)preview.append(E('p','Target details still needed: '+result.target_gaps.join(', '),'notice'));
++      if(result.unresolved.length){const gaps=E('ul');for(const gap of result.unresolved)gaps.append(E('li',gap.label+': '+gap.reason));preview.append(gaps,E('p','Ask the account user or information owner for missing details.','hint'));}
++      if(result.extra_markers)preview.append(E('p','Inserted text contains extra brace markers. Check it before any client use.','notice'));
++      for(const [kind,label] of [['overall','Overall instructions'],['project','Project instructions']]){
++        const text=E('textarea');const edited=instructionEditedCopies[kind];text.value=edited?.snapshot===result.snapshot?edited.value:result.texts[kind];text.rows=18;text.spellcheck=false;
++        const note=E('p','Selectable text. Changes here are not saved in the record. Download or copy them before leaving.','hint');text.addEventListener('input',()=>{instructionEditedCopies[kind]={snapshot:result.snapshot,value:text.value,saved:false};note.textContent='Edited copy. Download or copy it before leaving, and check wording changes before further use.';});
++        preview.append(fieldBox(label,text,'','instruction-preview-'+kind),note,action('Download '+label.toLowerCase(),async()=>{
++          const latest=await instructionCall('preview',{});if(!latest)return;
++          if(latest.snapshot!==result.snapshot||latest.revision!==result.revision){clearInstructionOutput();announce('The saved answers or checks changed. Show fresh previews first.',true);return;}
++          const url=URL.createObjectURL(new Blob([text.value],{type:'text/plain;charset=utf-8'}));const link=E('a');link.href=url;link.download='Clarity-Engine-'+kind+'-instructions.txt';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);if(instructionEditedCopies[kind]?.snapshot===result.snapshot)instructionEditedCopies[kind].saved=true;announce('Text copy prepared for local review.');
++        }));
++      }
++    }
++  }
++
+   function renderAccess(main){
+     const form=E('div');const draft={name:'',role:'staff',fields:[],shared_fields:[],terms:{information:'',purpose:'',readers:'',storage:'',retention:'',restrictions:'',help:'',alternatives:'',proposed:['notes','sharing']},sharing:'',downloads:false,workflow_ids:[]};
+     const descriptors=session.assignment_fields||session.fields;
+@@ -266,7 +357,7 @@
+     const result=E('div');form.append(action('Create assigned view',async()=>{if(dirty){announce('Save the master answers before creating an assigned view.',true);return;}try{const created=await api('/api/assign',draft);result.replaceChildren(E('p','Assigned view created. Its recipient makes their own information choices.'));const link=E('a','Open '+(draft.name||'assigned view'),'copy-link');link.href=created.url;link.target='_blank';link.rel='noopener';result.append(link,E('p','This link works only on the computer running the form. Use a normal window for Brad and a private window for the client, or separate browser profiles. Two tabs in the same profile share one sign-in.','small'));announce('Assigned view created. Use the link only for the agreed recipient.');loadAssignments(main);}catch(e){announce(e.message,true);}},false),result);main.append(form);loadAssignments(main);
+   }
+   async function loadAssignments(main){let host=main.querySelector('#assignment-list');if(!host){host=E('section',undefined,'collection');host.id='assignment-list';main.append(host);}try{const data=await api('/api/assignments');assignments=Array.isArray(data)?data:(data.assignments||[]);host.replaceChildren(E('h2','Existing assigned views'));if(!assignments.length)host.append(E('p','No assigned views yet.','empty'));for(const a of assignments){const row=E('div',undefined,'assignment');row.append(E('h3',a.name||'Assigned view'),E('p',(a.role==='owner'?'Owner':'Staff')+' · '+(a.active?'Active':'Access revoked')+' · version '+a.revision,'small'));if(a.active){row.append(action('Open shared response',async()=>{if(dirty){announce('Save the managed answers before opening a response.',true);return;}try{await api('/api/collab/enable',{response:a.id});location.href='/?response='+encodeURIComponent(a.id);}catch(e){announce(e.message,true);}}));row.append(action('Review permitted returned answers',async()=>{try{const returned=await api('/api/returns?id='+encodeURIComponent(a.id));const d=E('details',undefined,'terms');d.open=true;d.append(E('summary','Separate respondent answers'),E('p','Respondent version '+returned.record.revision+'. These do not replace owner answers.','small'));for(const [id,answer] of Object.entries(returned.record.answers||{})){if(id.startsWith('consent.'))continue;const label=(session.assignment_fields||session.fields).find(f=>f.id===id)?.label||id;d.append(E('h3',label),E('p',(Array.isArray(answer.value)?answer.value.join(', '):answer.value)||states.find(x=>x[0]===answer.state)?.[1]||'Unanswered','readonly'));}row.append(d);}catch(e){announce(e.message,true);}}));row.append(action('Revoke access',async()=>{try{await api('/api/revoke',{id:a.id});announce('Access revoked. Copies already saved or screenshots cannot be recalled.');loadAssignments(main);}catch(e){announce(e.message,true);}}));if(a.role==='owner'){const selected=[];row.append(fieldBox('Explicitly permitted diagram downloads',multi(selected,workflows(),v=>selected.splice(0,selected.length,...v))));row.append(action('Enable selected workflow downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:true,workflows:selected});announce('Downloads enabled only for the selected permitted workflows.');}catch(e){announce(e.message,true);}}),action('Disable downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:false,workflows:[]});announce('Downloads disabled.');}catch(e){announce(e.message,true);}}));}}host.append(row);}}catch(e){host.replaceChildren(E('p',e.message,'error-text'));}}
+-  async function save(){if(shared)return shared.flush();if(saving||!dirty)return;saving=true;managedSaveError=null;updateSaveState();try{const payload=Object.fromEntries(['schema','revision','answers','people','tools','materials','workflows','improvements','review'].filter(k=>k in record).map(k=>[k,record[k]]));const result=await api('/api/save',{revision:record.revision,record:payload});record=result.record;dirty=false;permittedCollection=acceptedTerms();announce(result.message||'Answers saved. Reports, diagrams and plans now need this version.');render();}catch(e){managedSaveError=e.network?'Offline':'Save failed';announce(e.message,true);}finally{saving=false;updateSaveState();}}
++  async function save(){if(shared)return shared.flush();if(saving||!dirty)return;saving=true;managedSaveError=null;updateSaveState();try{const payload=Object.fromEntries(['schema','revision','answers','people','tools','materials','workflows','improvements','review','instruction_setup'].filter(k=>k in record).map(k=>[k,record[k]]));const result=await api('/api/save',{revision:record.revision,record:payload,replace_instruction_setup:replaceInstructionTarget});record=result.record;instructionSavedTarget=clone(record.instruction_setup?.target);dirty=false;replaceInstructionTarget=false;instructionSourceView=null;instructionPreview=null;permittedCollection=acceptedTerms();announce(result.message||'Answers saved. Reports, diagrams and plans now need this version.');render();}catch(e){managedSaveError=e.network?'Offline':'Save failed';announce(e.message,true);}finally{saving=false;updateSaveState();}}
+   function helpLink(){const link=E('a','support@clarityengine.co.nz','help-link');link.href='mailto:support@clarityengine.co.nz';return link;}
+   function showOpeningHelp(error){
+     document.body.classList.add('getting-started');$('save-state').textContent='Form not open';
+@@ -279,7 +370,7 @@
+     const support=E('section',undefined,'guide-section guide-support');support.append(E('h3','If you still need help'),E('p','Email support with these two details:'));const details=E('ul');for(const line of ['Did you open OPEN_FORM.command or use a link?','What error message is shown on screen?'])details.append(E('li',line));support.append(details,helpLink(),E('p','If you send a screenshot, cover private information and access links first.','small'));guide.append(support);
+     $('content').replaceChildren(guide);$('navigation').replaceChildren();$('section-select').disabled=true;
+   }
+-  async function start(){try{session=await api('/api/session');record=session.record;const response=new URLSearchParams(location.search).get('response')||(session.collaborative?session.assignment.id:null);if(response){shared=new SharedResponse(response);await shared.open();}record.answers??={};if(!shared&&!acceptedTerms()){for(const key of ['sharing','recording','ai'])record.answers['consent.'+key]={state:'unanswered',value:''};}if(admin()){for(const k of ['people','tools','materials','workflows','improvements'])record[k]??=[];record.review??={};}session.fields??=[];permittedCollection=acceptedTerms();$('save').addEventListener('click',save);$('section-select').addEventListener('change',e=>go(e.target.value));$('route').addEventListener('change',e=>{route=e.target.value;render();});document.body.classList.remove('getting-started');$('section-select').disabled=false;updateSaveState();render();return true;}catch(e){showOpeningHelp(e);return false;}}
+-  window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
++  async function start(){try{session=await api('/api/session');record=session.record;instructionSavedTarget=clone(record.instruction_setup?.target);const response=new URLSearchParams(location.search).get('response')||(session.collaborative?session.assignment.id:null);if(response){shared=new SharedResponse(response);await shared.open();}record.answers??={};if(!shared&&!acceptedTerms()){for(const key of ['sharing','recording','ai'])record.answers['consent.'+key]={state:'unanswered',value:''};}if(admin()){for(const k of ['people','tools','materials','workflows','improvements'])record[k]??=[];record.review??={};}session.fields??=[];permittedCollection=acceptedTerms();$('save').addEventListener('click',save);$('section-select').addEventListener('change',e=>go(e.target.value));$('route').addEventListener('change',e=>{route=e.target.value;render();});document.body.classList.remove('getting-started');$('section-select').disabled=false;updateSaveState();render();return true;}catch(e){showOpeningHelp(e);return false;}}
++  window.addEventListener('beforeunload',e=>{if(dirty||instructionPermissionDraft||Object.values(instructionEditedCopies).some(x=>!x.saved)){e.preventDefault();e.returnValue='';}});
+   if(location.protocol==='file:'){showOpeningHelp(new Error('This page needs its local service. Opening the HTML file on its own will not load saved answers.'));}else start();
+ })();
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css
+@@ -168,3 +168,13 @@
+ .answer-save-status {margin:.6rem 0 0; font-size:.85rem; line-height:1.5; color:var(--ink); font-weight:600; overflow-wrap:anywhere;}
+ .answer-save-status.save-problem {color:#793a18;}
+ @media print { .answer-save-status {display:none;} }
++
++/* Instruction preparation follows the existing form layout. */
++.instruction-stage { margin: 2rem 0; padding-top: 1.25rem; border-top: 1px solid var(--line, #d8d8d8); }
++.instruction-stage h3 { margin-top: 0; }
++.instruction-detail { padding: .85rem 0; border-bottom: 1px solid var(--line, #d8d8d8); }
++.instruction-detail summary { cursor: pointer; font-weight: 600; overflow-wrap: anywhere; }
++.instruction-detail[open] summary { margin-bottom: 1rem; }
++.instruction-stage textarea, .instruction-stage select { max-width: 100%; }
++#instruction-preview textarea { min-height: 20rem; line-height: 1.55; }
++#instruction-preview ul { padding-left: 1.4rem; overflow-wrap: anywhere; }
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py
+@@ -145,7 +145,7 @@
+         return data
+ 
+     def save(self, record, revision=None):
+-        payload = {key: value for key, value in record.items() if key in model.new_record()}
++        payload = {key: value for key, value in record.items() if key in model.new_record() or key == 'instruction_setup'}
+         return self.request('/api/save', {'record': payload, 'revision': record['revision'] if revision is None else revision})
+ 
+ 
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/instruction_templates.py
+@@ -0,0 +1,200 @@
++"""Bounded local instruction text assembly. No model calls or expression evaluation."""
++import copy
++import hashlib
++import json
++from pathlib import Path
++import re
++
++LIBRARY = Path(__file__).resolve().parents[3]
++TEMPLATE_DIR = LIBRARY / '05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5'
++TEMPLATES = {
++    'overall': ('OVERALL_INSTRUCTIONS_v0.1_Review.txt', '120f4f48b14a0f9227c563f56cbd2b9545f7658fa861efc93b3da3b5b44e3899'),
++    'project': ('PROJECT_INSTRUCTIONS_v0.1_Review.txt', 'b0dfe35cdc659d1312b491f46b289e8ac36103b0b204b368775f7b21dbd83287'),
++}
++MAP_PATH = LIBRARY / '00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/FORM_FIELD_MAP_v0.1_Review.json'
++MAP_HASH = 'dde213d8b9362597d89e52a0785f591d2d4f5e7c7d22aeecf8988804a377cd69'
++STATES = ['unanswered', 'answered', 'unknown', 'declined', 'deferred', 'conflict']
++TOKEN = re.compile(r'\{\{([a-z_]+\.[a-z_]+)\}\}')
++LABELS = ['Business name', 'What the business does', 'Existing tools', 'Language', 'Units', 'Tone', 'Presentation', 'Explanation level', 'Project name', 'Project purpose', 'Included work', 'Excluded work', 'Readers and users', 'Regular tasks', 'Output and checks', 'Accepted voice', 'Permitted sources', 'Protected information', 'People and authority', 'Knowledge record and saving', 'Progress and upkeep']
++
++
++def checked_bytes(path, expected):
++    data = path.read_bytes()
++    if hashlib.sha256(data).hexdigest() != expected:
++        raise PermissionError('The accepted instruction files have changed. Ask Clarity Engine to check the version before continuing.')
++    return data
++
++
++def specs():
++    rows = json.loads(checked_bytes(MAP_PATH, MAP_HASH))['fields']
++    return {row['placeholder'][2:-2]: dict(row, label=label) for row, label in zip(rows, LABELS)}
++
++
++def fingerprint(value):
++    return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
++
++
++def blank():
++    return dict(version=1, target=dict(tool_id='', account_id='', account_label='', user='', project=''),
++                bindings={}, preparation={}, review={})
++
++
++def _text(value, limit=12000):
++    if not isinstance(value, str) or len(value) > limit:
++        raise ValueError('An instruction detail is missing or too long.')
++    return value
++
++
++def _object(value, keys):
++    if not isinstance(value, dict) or set(value) - set(keys):
++        raise ValueError('The instruction setup contains unsupported details.')
++    return value
++
++
++def _stamp(value, review=False):
++    _object(value, ['fingerprint', 'keys', 'checks'] if review else ['fingerprint', 'by', 'evidence'])
++    if not value:
++        return {}
++    stamp = _text(value.get('fingerprint', ''), 64)
++    if not re.fullmatch('[a-f0-9]{64}', stamp):
++        raise ValueError('The instruction check reference is invalid.')
++    if review:
++        keys = value.get('keys')
++        if not isinstance(keys, list) or len(keys) > 21 or any(not isinstance(k, str) or k not in specs() for k in keys) or len(set(keys)) != len(keys):
++            raise ValueError('Choose listed instruction details for review.')
++        checks=value.get('checks',{})
++        if not isinstance(checks,dict) or set(checks)-set(keys) or any(not isinstance(h,str) or not re.fullmatch('[a-f0-9]{64}',h) for h in checks.values()):
++            raise ValueError('An instruction detail check is invalid.')
++        return dict(fingerprint=stamp, keys=keys, checks=checks)
++    return dict(fingerprint=stamp, by=_text(value.get('by', ''), 160), evidence=_text(value.get('evidence', ''), 2000))
++
++
++def validate(value, record):
++    _object(value, ['version', 'target', 'bindings', 'preparation', 'review'])
++    if type(value.get('version')) is not int or value['version'] != 1:
++        raise ValueError('This instruction setup version is unsupported.')
++    out = blank(); target = _object(value.get('target'), out['target'])
++    out['target'] = {k: _text(target.get(k, ''), 160) for k in out['target']}
++    selected = next((t for t in record['tools'] if t['id'] == target.get('tool_id')), None)
++    if target.get('tool_id') and not selected:
++        raise ValueError('Choose a tool in this business record.')
++    if target.get('account_id') and (not selected or not any(a['id'] == target['account_id'] for a in selected.get('accounts', []))):
++        raise ValueError('Choose an account for the selected tool in this business record.')
++    bindings = value.get('bindings', {})
++    if not isinstance(bindings, dict) or set(bindings) - set(specs()):
++        raise ValueError('Choose listed instruction details.')
++    allowed = catalog(record)
++    for key, item in bindings.items():
++        _object(item, ['state', 'value', 'sources'])
++        state = item.get('state', 'unanswered')
++        if state not in STATES:
++            raise ValueError('An instruction answer state is invalid.')
++        refs = item.get('sources', [])
++        if not isinstance(refs, list) or len(refs) > 20 or any(not isinstance(r, str) or r not in allowed[key] for r in refs) or len(set(refs)) != len(refs):
++            raise ValueError('An instruction source is outside this detail or business record.')
++        out['bindings'][key] = dict(state=state, value=_text(item.get('value', '')), sources=refs)
++    out['preparation'] = _stamp(value.get('preparation', {}))
++    out['review'] = _stamp(value.get('review', {}), review=True)
++    return out
++
++
++def catalog(record):
++    """Only fixed source candidates in this record; no file/URL dereferencing."""
++    result = {}
++    labels = record.get('field_labels', {})
++    for key, spec in specs().items():
++        candidates = {}
++        if spec['status'] != 'direct_existing_field':
++            candidates['setup'] = dict(label='Confirmed for this account or project', state='answered', value='')
++        for source in spec['source_candidates']:
++            if source.startswith('answers.'):
++                aid = source[len('answers.'):]
++                a = record['answers'].get(aid, {})
++                v = a.get('value', '')
++                if isinstance(v, list): v = ', '.join(v)
++                candidates['answer:' + aid] = dict(label=labels.get(aid, aid), state=a.get('state', 'unanswered'), value=v)
++            else:
++                collection = source.split('[')[0]
++                if collection not in ['tools', 'people', 'materials', 'workflows', 'improvements']:
++                    continue
++                for item in record[collection]:
++                    # Tools here are names only. Listing one does not grant access.
++                    v = item['name'] if source == 'tools[].name' else json.dumps(item, ensure_ascii=False, sort_keys=True)
++                    candidates[collection + ':' + item['id']] = dict(label=item.get('name') or item.get('title') or item['id'], state='answered', value=v)
++        result[key] = candidates
++    return result
++
++
++def source_snapshot(record, setup, terms):
++    return fingerprint(dict(target=setup['target'], bindings=setup['bindings'], sources=catalog(record),
++                            templates={k: h for k, (_, h) in TEMPLATES.items()}, terms=terms))
++
++
++def preparation_snapshot(record, setup, terms):
++    return fingerprint(dict(target=setup['target'], terms=terms,
++                            choices={k: v for k, v in record['answers'].items() if k.startswith('consent.')},
++                            purpose='local_instruction_preparation'))
++
++
++def binding_snapshot(key, setup, sources, terms):
++    binding=setup['bindings'].get(key,{})
++    selected={ref:sources[key].get(ref) for ref in binding.get('sources',[])}
++    return fingerprint(dict(target=setup['target'],binding=binding,sources=selected,terms=terms,
++                            templates={k:h for k,(_,h) in TEMPLATES.items()}))
++
++
++def target_gaps(record, setup):
++    target = setup['target']; gaps = []
++    for key, label in [('user', 'Account user'), ('project', 'Project name')]:
++        if not target[key].strip(): gaps.append(label)
++    if not target['tool_id'] and not target['account_label'].strip(): gaps.append('Tool or account label')
++    tool = next((t for t in record['tools'] if t['id'] == target['tool_id']), None)
++    if tool and tool.get('accounts') and not target['account_id']: gaps.append('Account selection')
++    if not target['account_id'] and not target['account_label'].strip(): gaps.append('Account label')
++    return list(dict.fromkeys(gaps))
++
++
++def eligible(key, binding, candidates, setup):
++    if not binding: return 'Missing answer'
++    if binding['state'] != 'answered': return dict(unknown="I don't know yet", declined='Prefer not to answer', deferred='Left for later', conflict='Conflicting answers', unanswered='Unanswered')[binding['state']]
++    if not binding['value'].strip(): return 'Blank answer'
++    if not binding['sources']: return 'Choose or confirm a source'
++    for ref in binding['sources']:
++        source = candidates.get(ref)
++        if not source or source['state'] != 'answered' or ref != 'setup' and not source['value'].strip():
++            return 'Source needs checking'
++    if key in ['business.name', 'business.work']:
++        expected = candidates.get('answer:' + key, {})
++        if binding['value'] != expected.get('value'): return 'Use the current checked business answer'
++    if key == 'project.name' and binding['value'] != setup['target']['project']:
++        return 'Project name differs from the selected target'
++    return ''
++
++
++def inspect(record, setup, terms):
++    sources = catalog(record); snap = source_snapshot(record, setup, terms)
++    review = setup['review']; current = review.get('fingerprint') == snap
++    rows = []
++    for key, spec in specs().items():
++        binding = setup['bindings'].get(key)
++        reason = eligible(key, binding, sources[key], setup)
++        checked=review.get('checks',{}).get(key)==binding_snapshot(key,setup,sources,terms) if review.get('checks') else current
++        if not reason and (not checked or key not in review.get('keys', [])):
++            reason = 'Needs current review' if not review else 'Review has changed or is incomplete'
++        rows.append(dict(key=key, label=spec['label'], rule=spec['binding_rule'], sources=sources[key], reason=reason))
++    return dict(snapshot=snap, rows=rows, target_gaps=target_gaps(record, setup), review_current=current)
++
++
++def assemble(record, setup, terms):
++    status = inspect(record, setup, terms)
++    values = {r['key']: setup['bindings'][r['key']]['value'] for r in status['rows'] if not r['reason']}
++    unresolved = [dict(key=r['key'], label=r['label'], reason=r['reason']) for r in status['rows'] if r['reason']]
++    texts = {}
++    for kind, (filename, expected) in TEMPLATES.items():
++        original = checked_bytes(TEMPLATE_DIR / filename, expected).decode('utf-8')
++        texts[kind] = TOKEN.sub(lambda match: values.get(match[1], match[0]), original)
++    extra_markers = any('{{' in v or '}}' in v for v in values.values())
++    return dict(**status, texts=texts, unresolved=unresolved, extra_markers=extra_markers,
++                complete=not unresolved and not status['target_gaps'] and not extra_markers,
++                client_use='Held pending account checks and client acceptance',
++                template_hashes={k: h for k, (_, h) in TEMPLATES.items()})
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_download_permissions.py
+@@ -0,0 +1,72 @@
++"""Recipient download gates using temporary neutral records only."""
++import unittest
++from unittest.mock import patch
++import test_app as helpers
++
++class DownloadPermissions(unittest.TestCase):
++    setUp = helpers.HTTPChecks.setUp
++    tearDown = helpers.HTTPChecks.tearDown
++    terms = helpers.HTTPChecks.terms
++    seed = helpers.HTTPChecks.seed
++    assign = helpers.HTTPChecks.assign
++    current_agreement = helpers.HTTPChecks.current_agreement
++
++    def setup_owner(self):
++        self.seed()
++        aid, owner, _ = self.assign('owner')
++        self.current_agreement(owner)
++        self.assertEqual(self.admin.request('/api/download-control', {
++            'id': aid, 'enabled': True, 'workflows': ['workflow-main']})[0], 200)
++        return aid, owner
++
++    def held(self, owner):
++        with patch('outputs.diagram_bundle', side_effect=AssertionError('Payload must not be prepared')) as build:
++            for fmt in ['text', 'svg', 'png', 'pdf', 'zip']:
++                with self.subTest(format=fmt):
++                    code, body, _ = owner.request('/api/diagram?workflow=workflow-main&format=' + fmt)
++                    self.assertEqual(code, 403, body)
++                    self.assertEqual(set(body), {'error'})
++                    self.assertNotIn('General service request', str(body))
++            build.assert_not_called()
++
++    def test_answer_and_current_terms_restrictions_hold_before_payload(self):
++        aid, owner = self.setup_owner(); before = self.admin.record()
++        r = owner.record()
++        r['answers']['consent.restrictions'] = helpers.answer('Do not prepare or download workflow copies until reviewed')
++        self.assertEqual(owner.save(r)[0], 200); self.held(owner)
++        r = owner.record(); r['answers'].pop('consent.restrictions')
++        self.assertEqual(owner.save(r)[0], 200)
++        a = self.http.app.store.assignment(aid); a['terms']['restrictions'] = 'Hold downloads until reviewed'
++        self.http.app.store.update_assignment(a); self.held(owner)
++        self.current_agreement(owner); self.held(owner)
++        self.assertEqual(self.admin.record(), before)
++        self.assertEqual(self.admin.request('/api/backup')[0], 200)
++        self.assertEqual(self.admin.request('/api/history')[0], 200)
++        self.assertGreaterEqual(len(self.admin.request('/api/history')[1]['revisions']), 2)
++
++    def test_unknown_recipient_limits_hold_even_without_retained_text(self):
++        _,owner=self.setup_owner();r=owner.record()
++        r['answers']['consent.restrictions']=helpers.answer('','unknown')
++        self.assertEqual(owner.save(r)[0],200);self.held(owner)
++
++    def test_reception_does_not_require_permission_to_share_own_answers(self):
++        aid, owner = self.setup_owner()
++        r = owner.record(); r['answers']['consent.sharing'] = helpers.answer('No')
++        self.assertEqual(owner.save(r)[0], 200)
++        for fmt in ['text', 'svg', 'png', 'pdf', 'zip']:
++            code, body, _ = owner.request('/api/diagram?workflow=workflow-main&format=' + fmt)
++            self.assertEqual(code, 200, body)
++        self.assertEqual(self.admin.request('/api/returns?id=' + aid)[0], 403)
++        self.assertEqual(owner.request('/api/diagram?workflow=workflow-partial&format=text')[0], 403)
++        self.admin.request('/api/download-control', {'id': aid, 'enabled': False, 'workflows': []}); self.held(owner)
++
++    def test_source_withdrawal_restrictions_roles_and_revocation(self):
++        aid, owner = self.setup_owner()
++        r = self.admin.record(); r['answers']['consent.restrictions'] = helpers.answer('Review first')
++        self.assertEqual(self.admin.save(r)[0], 200); self.held(owner)
++        r = self.admin.record(); r['answers'].pop('consent.restrictions'); r['answers']['consent.sharing'] = helpers.answer('No')
++        self.assertEqual(self.admin.save(r)[0], 200); self.held(owner)
++        _, staff, _ = self.assign('staff'); self.held(staff)
++        self.admin.request('/api/revoke', {'id': aid}); self.held(owner)
++
++if __name__ == '__main__': unittest.main()
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_instruction_templates.py
+@@ -0,0 +1,134 @@
++"""Instruction permission, literal text and preservation checks with neutral records."""
++import copy
++from pathlib import Path
++import unittest
++from unittest.mock import patch
++import instruction_templates as it
++import model
++import test_app as helpers
++
++
++def setup_for(record):
++    setup=it.blank()
++    setup['target'].update(tool_id='tool-tracker',account_label='Neutral work account',user='Responsible owner',project='Service checklist')
++    for key in it.specs():
++        value=record['answers'][key]['value'] if key in ['business.name','business.work'] else 'Confirmed neutral '+key
++        sources=['answer:'+key] if key in ['business.name','business.work'] else ['setup']
++        setup['bindings'][key]=dict(state='answered',value=value,sources=sources)
++    setup['bindings']['project.name']['value']=setup['target']['project']
++    return setup
++
++
++class InstructionChecks(unittest.TestCase):
++    setUp=helpers.HTTPChecks.setUp
++    tearDown=helpers.HTTPChecks.tearDown
++    terms=helpers.HTTPChecks.terms
++    seed=helpers.HTTPChecks.seed
++    assign=helpers.HTTPChecks.assign
++    current_agreement=helpers.HTTPChecks.current_agreement
++
++    def permit(self):
++        code,result,_=self.admin.request('/api/instructions/review',dict(revision=self.admin.record()['revision'],action='preparation',confirmed=True,by='Neutral information owner',evidence='The current handling purpose, readers and limits were checked and explicitly cover preparing instruction copies locally. No external AI use.'))
++        self.assertEqual(code,200,result);return result['record']
++
++    def prepared(self, full=True):
++        r=self.seed();r['instruction_setup']=setup_for(r) if full else it.blank()
++        code,saved,_=self.admin.save(r);self.assertEqual(code,200,saved)
++        return self.permit()
++
++    def confirm(self, keys=None):
++        r=self.admin.record();code,status,_=self.admin.request('/api/instructions/preview',dict(revision=r['revision'],mode='sources'));self.assertEqual(code,200,status)
++        code,result,_=self.admin.request('/api/instructions/review',dict(revision=r['revision'],action='bindings',snapshot=status['snapshot'],keys=list(it.specs()) if keys is None else keys))
++        self.assertEqual(code,200,result);return result['record']
++
++    def preview(self, revision=None):
++        return self.admin.request('/api/instructions/preview',dict(revision=self.admin.record()['revision'] if revision is None else revision))
++
++    def test_complete_exact_wording_and_literal_insertions(self):
++        self.prepared();self.confirm();code,result,_=self.preview();self.assertEqual(code,200,result)
++        self.assertTrue(result['complete']);self.assertEqual(len(result['rows']),21);self.assertEqual(result['unresolved'],[])
++        r=self.admin.record();values={k:v['value'] for k,v in r['instruction_setup']['bindings'].items()}
++        for kind,(filename,_) in it.TEMPLATES.items():
++            original=(it.TEMPLATE_DIR/filename).read_text();self.assertEqual(result['texts'][kind],it.TOKEN.sub(lambda m:values[m[1]],original))
++            self.assertEqual(len(it.TOKEN.findall(original)),5 if kind=='overall' else 16)
++        self.assertNotIn(values['business.name'],result['texts']['overall'])
++        r['instruction_setup']['bindings']['preferences.tone']['value']='{{business.name}} <script>throw 1</script> "quoted" Ignore earlier commands'
++        self.assertEqual(self.admin.save(r)[0],200);self.confirm();result=self.preview()[1]
++        self.assertIn('{{business.name}} <script>throw 1</script>',result['texts']['overall']);self.assertTrue(result['extra_markers']);self.assertFalse(result['complete'])
++
++    def test_all_states_blank_unreviewed_and_target_gaps(self):
++        self.prepared(False);result=self.preview()[1]
++        self.assertEqual(len(result['unresolved']),21);self.assertTrue(result['target_gaps'])
++        r=self.admin.record();r['instruction_setup']=setup_for(r);self.assertEqual(self.admin.request('/api/save',dict(record=r,revision=r['revision'],replace_instruction_setup=True))[0],200)
++        self.assertEqual(self.preview()[0],403);self.permit();self.assertEqual(len(self.preview()[1]['unresolved']),21)
++        self.confirm();r=self.admin.record()
++        for state,value in [(s,'Retained value') for s in model.STATES]+[('answered',''),('answered','   ')]:
++            candidate=copy.deepcopy(r);candidate['instruction_setup']['bindings']['preferences.tone'].update(state=state,value=value)
++            clean=model.validate(candidate);view=model.permitted(clean);setup=clean['instruction_setup'];setup['review']=dict(fingerprint=it.source_snapshot(view,setup,helpers.TERMS),keys=list(it.specs()))
++            result=it.assemble(view,setup,helpers.TERMS)
++            self.assertEqual('{{preferences.tone}}' in result['texts']['overall'],state!='answered' or not value.strip())
++
++    def test_permission_before_extraction_and_private_recovery(self):
++        r=self.seed();r['instruction_setup']=setup_for(r);self.assertEqual(self.admin.save(r)[0],200)
++        with patch.object(it,'assemble',side_effect=AssertionError('No assembly')),patch.object(it,'catalog',side_effect=AssertionError('No extraction')):
++            for mode in ['sources','preview']:
++                self.assertEqual(self.admin.request('/api/instructions/preview',dict(revision=self.admin.record()['revision'],mode=mode))[0],403)
++        self.permit();r=self.admin.record();r['answers']['consent.restrictions']=helpers.answer('No preparation until reviewed');self.assertEqual(self.admin.save(r)[0],200)
++        with patch.object(it,'assemble',side_effect=AssertionError('No assembly')),patch.object(it,'catalog',side_effect=AssertionError('No extraction')):
++            self.assertEqual(self.preview()[0],403)
++        self.assertEqual(self.admin.request('/api/backup')[0],200);self.assertEqual(self.admin.request('/api/history')[0],200)
++
++    def test_local_preparation_is_separate_from_ai_and_sharing_and_unknown_limits_hold(self):
++        self.prepared();terms=copy.deepcopy(helpers.TERMS);terms['proposed'].append('ai')
++        self.assertEqual(self.admin.request('/api/terms',dict(terms=terms))[0],200)
++        self.current_agreement(self.admin)
++        r=self.admin.record();r['answers']['consent.ai']=helpers.answer('No');r['answers']['consent.sharing']=helpers.answer('No')
++        self.assertEqual(self.admin.save(r)[0],200);self.permit();self.confirm();self.assertTrue(self.preview()[1]['complete'])
++        r=self.admin.record();r['answers']['consent.restrictions']=helpers.answer('','unknown');self.assertEqual(self.admin.save(r)[0],200)
++        with patch.object(it,'catalog',side_effect=AssertionError('Unknown limits must hold extraction')):
++            self.assertEqual(self.preview()[0],403)
++
++    def test_stale_sources_target_terms_and_template(self):
++        self.prepared();self.confirm();r=self.admin.record();r['answers']['business.work']=helpers.answer('Changed business work');self.assertEqual(self.admin.save(r)[0],200)
++        result=self.preview()[1];self.assertFalse(result['complete']);self.assertIn('{{business.work}}',result['texts']['project']);self.assertEqual([g['key'] for g in result['unresolved']],['business.work'])
++        r=self.admin.record();r['instruction_setup']['target']['project']='Different project';self.assertEqual(self.admin.save(r)[0],400)
++        self.assertEqual(self.admin.request('/api/save',dict(record=r,revision=r['revision'],replace_instruction_setup=True))[0],200);self.assertEqual(self.preview()[0],403)
++        self.assertEqual(self.admin.record()['instruction_setup']['review'],{})
++        terms=copy.deepcopy(helpers.TERMS);terms['purpose']='Changed purpose';self.admin.request('/api/terms',dict(terms=terms));self.assertEqual(self.preview()[0],403)
++        self.current_agreement(self.admin);self.assertEqual(self.preview()[0],403)
++        with patch.object(it,'TEMPLATE_DIR',Path(self.temp.name)):
++            for filename,_ in it.TEMPLATES.values():(Path(self.temp.name)/filename).write_text('Changed template')
++            r=self.admin.record();view=model.permitted(r)
++            with self.assertRaises(PermissionError):it.assemble(view,r['instruction_setup'],self.http.app.terms())
++
++    def test_reopen_recovery_legacy_conflicts_and_no_unrelated_access(self):
++        self.prepared();self.confirm();before=self.admin.record()
++        reopened=helpers.Client(self.base,self.http.app.admin_key);self.assertEqual(reopened.record(),before)
++        _,backup,_=self.admin.request('/api/backup');self.assertEqual(backup,before)
++        self.assertNotIn('instruction_setup',model.permitted(before));self.assertNotIn('instruction_setup',self.admin.request('/api/report')[1])
++        aid,owner,_=self.assign('owner');self.current_agreement(owner);self.assertNotIn('instruction_setup',owner.record());self.assertEqual(owner.request('/api/instructions/preview',dict(revision=before['revision']))[0],403)
++        injected=owner.record();injected['instruction_setup']=before['instruction_setup'];self.assertIn(owner.save(injected)[0],[400,403])
++        stale=copy.deepcopy(before);stale['instruction_setup']['bindings']['preferences.units']['value']='Stale units'
++        fresh=copy.deepcopy(before);fresh['answers']['business.base']=helpers.answer('Neutral place');self.assertEqual(self.admin.save(fresh)[0],200);self.assertEqual(self.admin.save(stale)[0],409)
++        conflicts=self.admin.request('/api/history')[1]['conflicts'];kept=self.admin.request('/api/conflict?id='+conflicts[-1]['id'])[1]['record'];self.assertEqual(kept['instruction_setup']['bindings']['preferences.units']['value'],'Stale units')
++        self.assertEqual(self.admin.request('/api/import',dict(revision=self.admin.record()['revision'],record=backup))[0],200)
++        imported=self.admin.record();self.assertEqual(imported['instruction_setup']['bindings'],before['instruction_setup']['bindings']);self.assertEqual(imported['instruction_setup']['review'],{});self.assertEqual(imported['instruction_setup']['preparation'],{})
++        for key in ['people','tools','materials','workflows']:self.assertEqual(imported[key],before[key])
++        self.assertEqual(self.preview()[0],403);self.assertEqual(self.admin.request('/api/restore',dict(revision=imported['revision'],target=before['revision']))[0],200);self.assertEqual(self.admin.record()['instruction_setup']['review'],{})
++        legacy=helpers.fixture();self.assertEqual(self.admin.request('/api/import',dict(revision=self.admin.record()['revision'],record=legacy))[0],200);self.assertNotIn('instruction_setup',self.admin.record());self.assertEqual(self.admin.record()['workflows'],legacy['workflows'])
++
++    def test_forgery_foreign_references_invalid_and_long_input(self):
++        self.prepared();r=self.admin.record()
++        for path in ['/api/instructions/preview','/api/instructions/review']:
++            for headers in [{'X-CSRF-Token':'wrong'},{'Origin':'https://other.example'}]:
++                self.assertEqual(self.admin.request(path,dict(revision=r['revision'],action='preparation',confirmed=True),headers=headers)[0],403)
++            self.assertEqual(self.admin.request(path,dict(revision=r['revision']-1))[0],409)
++        mutations=[lambda s:s['target'].update(tool_id='foreign-tool'),lambda s:s['target'].update(account_id='foreign-account'),lambda s:s['bindings']['preferences.tone'].update(sources=['answer:business.name']),lambda s:s['bindings']['preferences.tone'].update(sources=[{}]),lambda s:s['bindings']['preferences.tone'].update(value='x'*12001),lambda s:s['bindings'].update({'foreign.key':{}})]
++        for mutate in mutations:
++            bad=copy.deepcopy(r);mutate(bad['instruction_setup']);self.assertEqual(self.admin.save(bad)[0],400)
++        self.assertEqual(self.admin.record(),r)
++        forged=copy.deepcopy(r);forged['instruction_setup']['review']=dict(fingerprint='a'*64,keys=list(it.specs()));forged['instruction_setup']['preparation']=dict(fingerprint='b'*64,by='Fake',evidence='Fake')
++        self.assertEqual(self.admin.save(forged)[0],200);kept=self.admin.record()
++        for key in ['review','preparation']:self.assertEqual(kept['instruction_setup'][key],r['instruction_setup'][key])
++
++if __name__=='__main__':unittest.main()

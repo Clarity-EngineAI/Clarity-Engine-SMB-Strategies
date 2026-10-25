@@ -1,0 +1,20 @@
+{
+  "session": "CE-S201-STAGEONE-20261017-c8a1",
+  "checked_utc": "2026-10-16T19:24:18.538791+00:00",
+  "account": "Clarity-EngineAI",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "root_branch": "main preserved",
+  "save_branch": "codex/stage-one-plan-20261017-c8a1",
+  "base_branch": "codex/delivery-scope-reset-20261017-f2a6",
+  "base_commit": "620b0d152bd1c152a955b482faf1de468fdf6d73",
+  "base_verified": "GitHub PR 78 API head and network ls-remote matched",
+  "hooks": 0,
+  "workflows": 0,
+  "pages": "404 absent",
+  "full_external_connections": "unverified",
+  "other_pending_work": "dirty root and other worktrees preserved; no prune/reset/stash",
+  "lock": "exclusive owned CE-S201-STAGEONE-20261017-c8a1",
+  "sequence": "one content commit then one receipt commit, no merge",
+  "active_local_hooks": []
+}

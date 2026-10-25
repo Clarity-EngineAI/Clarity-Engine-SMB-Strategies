@@ -1,0 +1,79 @@
+{
+  "task": "CE-S184-DEPENDENCIES-20261015-a7e9",
+  "scope": "neutral candidate only on current Mac",
+  "checks": {
+    "missing_explicit_fonts_refused": true,
+    "all_ten_maori_macrons": true,
+    "report_html": true,
+    "report_json": true,
+    "report_pdf": true,
+    "pdf_macron_text_preserved": true,
+    "diagram_text": true,
+    "diagram_svg": true,
+    "diagram_png": true,
+    "png_licence_carried": true,
+    "diagram_pdf": true,
+    "pdf_licence_carried": true,
+    "diagram_zip": true,
+    "unsupported_glyph_refused_without_text_loss": true,
+    "explicit_protected_record_accepted": true,
+    "relative_path_refused": true,
+    "missing_record_not_created": true,
+    "missing_record_remains_absent": true,
+    "wrong_fingerprint_refused": true,
+    "readable_by_others_refused": true,
+    "symlink_refused": true,
+    "pending_journal_refused": true,
+    "occupied_port_refused": true,
+    "occupied_port_no_record_change": true,
+    "neutral_service_ready": true,
+    "loopback_only_address": true,
+    "health_selects_exact_neutral_record": true,
+    "opening_help_no_artwork_or_ordinary_shortcut": true,
+    "second_opener_same_record_refused": true,
+    "safe_shutdown": true,
+    "no_access_key_in_logs": true,
+    "service_closed": true,
+    "existing_build_destination_refused": true,
+    "existing_candidate_preserved": true,
+    "changed_source_refused_before_output": true,
+    "generated_python_syntax": true,
+    "all_eleven_original_app_inputs_unchanged": true,
+    "seventeen_archive_entries_safe_and_read_back": true,
+    "all_sixteen_payload_fingerprints_match": true
+  },
+  "python": "3.12.14",
+  "limitations": [
+    "No target-Mac execution test",
+    "No private records/archive",
+    "No Python/package installer compatibility test",
+    "No participant trial"
+  ],
+  "font_source": "Exact public Liberation Sans 2.1.5 files staged with OFL licence, not host cache",
+  "visual": {
+    "opening_help": [
+      {
+        "width": 1280,
+        "overflow": false,
+        "brand": 1,
+        "heading": 1,
+        "images": 0
+      },
+      {
+        "width": 390,
+        "overflow": false,
+        "brand": 1,
+        "heading": 1,
+        "images": 0
+      }
+    ],
+    "mobile_opening_help_inspected": true,
+    "report_pdf_visual": "Representative first page rendered with Poppler and inspected; all pages not visually checked.",
+    "diagram_png_visual": "representative panel inspected",
+    "desktop_opening_help_inspected": true
+  },
+  "package_checks_file": "PACKAGE_CHECKS.json",
+  "final_package": "ClarityEngine-recovery-source-184-py314.zip",
+  "target_runtime": "Python 3.14.0 installed reported; 3.14.8 update recommended, unverified",
+  "package_check_scope": "32 neutral smoke checks cover identical twelve source/three font files; final wheel requirement switched to verified standard Python 3.14 Apple silicon release file. Final 17-entry/16-payload readback repeated."
+}

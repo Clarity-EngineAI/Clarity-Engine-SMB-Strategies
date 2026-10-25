@@ -1,0 +1,643 @@
+{
+  "date_nz": "2026-10-21",
+  "method": "Separate saved headline-only AFTER.html using base reference to unchanged website assets; existing Chrome, default security, local HTTP only. Actual Tab reach/leave; no booking activation. Every non-headline element compared for core styles, dimensions and expected vertical reflow.",
+  "checks": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "headlineHeightDelta": -85.53125,
+      "unchangedOtherElementCount": 240,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "onlyExpectedVerticalFlowShift": true,
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "headline": {
+          "text": "Equip Your Team To Use AI.\nMake AI Work Your Way.\nStart With AI Set Up For Your Business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "71.28px",
+            "fontWeight": "500",
+            "lineHeight": "85.536px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 51.828125,
+            "y": 181.4375,
+            "width": 1336.34375,
+            "height": 256.59375
+          },
+          "lineCount": 3
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "19.44px 25.92px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 51.828125,
+            "y": 554.03125,
+            "width": 219.3125,
+            "height": 56.875
+          }
+        },
+        "height": 6027,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "headline": {
+          "text": "AI set up\nfor your business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "71.28px",
+            "fontWeight": "500",
+            "lineHeight": "85.536px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 51.828125,
+            "y": 181.4375,
+            "width": 1336.34375,
+            "height": 171.0625
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "19.44px 25.92px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 51.828125,
+            "y": 468.5,
+            "width": 219.3125,
+            "height": 56.875
+          }
+        },
+        "height": 5941,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "headlineHeightDelta": -240,
+      "unchangedOtherElementCount": 240,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "onlyExpectedVerticalFlowShift": true,
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "headline": {
+          "text": "Equip Your Team To Use AI.\nMake AI Work Your Way.\nStart With AI Set Up For Your Business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "500",
+            "lineHeight": "48px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 28,
+            "y": 152,
+            "width": 334,
+            "height": 336
+          },
+          "lineCount": 7
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 28,
+            "y": 642.375,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 6111,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "headline": {
+          "text": "AI set up\nfor your business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "500",
+            "lineHeight": "48px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 28,
+            "y": 152,
+            "width": 334,
+            "height": 96
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 28,
+            "y": 402.375,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5871,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "narrow",
+      "width": 320,
+      "height": 900,
+      "headlineHeightDelta": -172.75,
+      "unchangedOtherElementCount": 240,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "onlyExpectedVerticalFlowShift": true,
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "headline": {
+          "text": "Equip Your Team To Use AI.\nMake AI Work Your Way.\nStart With AI Set Up For Your Business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "36px",
+            "fontWeight": "500",
+            "lineHeight": "43.2px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 152,
+            "width": 272,
+            "height": 302.3125
+          },
+          "lineCount": 7
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 634.28125,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 6389,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "headline": {
+          "text": "AI set up\nfor your business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "36px",
+            "fontWeight": "500",
+            "lineHeight": "43.2px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 152,
+            "width": 272,
+            "height": 129.5625
+          },
+          "lineCount": 3
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 461.53125,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 6216,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "headlineHeightDelta": -118.53125,
+      "unchangedOtherElementCount": 240,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "onlyExpectedVerticalFlowShift": true,
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "headline": {
+          "text": "Equip Your Team To Use AI.Make AI Work Your Way.\nStart With AI Set Up For Your Business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "49.384px",
+            "fontWeight": "500",
+            "lineHeight": "59.2608px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 224,
+            "width": 720,
+            "height": 237.0625
+          },
+          "lineCount": 4
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 567.0625,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5616,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "headline": {
+          "text": "AI set up\nfor your business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "49.384px",
+            "fontWeight": "500",
+            "lineHeight": "59.2608px",
+            "letterSpacing": "normal",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 224,
+            "width": 720,
+            "height": 118.53125
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 448.53125,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5497,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "line_count_method": "Heading block height divided by computed line-height; excludes duplicate span/mark range rectangles."
+}

@@ -1,0 +1,23 @@
+test_client_cannot_change_managed_access_or_outputs (__main__.HTTPChecks.test_client_cannot_change_managed_access_or_outputs) ... ok
+test_collection_terms_and_independent_consent (__main__.HTTPChecks.test_collection_terms_and_independent_consent) ... ok
+test_csrf_origin_host_and_unauthed_access (__main__.HTTPChecks.test_csrf_origin_host_and_unauthed_access) ... ok
+test_explicit_owner_workflow_copy_return_and_scope (__main__.HTTPChecks.test_explicit_owner_workflow_copy_return_and_scope) ... ok
+test_malformed_unsupported_import_export_no_mutation (__main__.HTTPChecks.test_malformed_unsupported_import_export_no_mutation) ... ok
+test_owner_downloads_selected_workflow_only_and_withdrawal (__main__.HTTPChecks.test_owner_downloads_selected_workflow_only_and_withdrawal) ... ok
+test_restrictions_hold_outputs_and_shared_context (__main__.HTTPChecks.test_restrictions_hold_outputs_and_shared_context) ... ok
+test_save_reopen_conflict_kept_restore_resets_permissions (__main__.HTTPChecks.test_save_reopen_conflict_kept_restore_resets_permissions) ... ok
+test_server_restart_keeps_versions_terms_and_assignments (__main__.HTTPChecks.test_server_restart_keeps_versions_terms_and_assignments) ... ok
+test_shared_fields_frozen_context_withdrawal (__main__.HTTPChecks.test_shared_fields_frozen_context_withdrawal) ... ok
+test_staff_conflicts_not_owner_overwrite (__main__.HTTPChecks.test_staff_conflicts_not_owner_overwrite) ... ok
+test_staff_owner_canary_isolation_paths (__main__.HTTPChecks.test_staff_owner_canary_isolation_paths) ... ok
+test_staff_permissions_return_separation_escalation_revoke (__main__.HTTPChecks.test_staff_permissions_return_separation_escalation_revoke) ... ok
+test_complex_graph_roundtrip_stable_links (__main__.ModelChecks.test_complex_graph_roundtrip_stable_links) ... ok
+test_full_followup_retained_explicit_not_migration (__main__.ModelChecks.test_full_followup_retained_explicit_not_migration) ... ok
+test_long_input_urls_and_no_unknown_fields (__main__.ModelChecks.test_long_input_urls_and_no_unknown_fields) ... ok
+test_one_level_completion_rules_and_invalid_links (__main__.ModelChecks.test_one_level_completion_rules_and_invalid_links) ... ok
+test_unknown_unanswered_no_and_conditional_business_ai (__main__.ModelChecks.test_unknown_unanswered_no_and_conditional_business_ai) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 7.668s
+
+OK

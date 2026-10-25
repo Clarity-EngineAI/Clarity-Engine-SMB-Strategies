@@ -1,0 +1,402 @@
+{
+  "asset": "CE-DISCOVERY-TREATMENTS-123",
+  "version": "1.0",
+  "assetStatus": "Review",
+  "decision": "D135",
+  "decisions": [
+    {
+      "id": "D135-R07",
+      "commentId": "R07",
+      "priorCommentRecord": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S122-COMMENTS-20261013-e881/Background/COMMENT_RECORDS.json",
+      "priorOutcome": "clarification needed",
+      "acceptedBy": "Brad Friis",
+      "date": "2026-10-13",
+      "timezone": "Pacific/Auckland",
+      "evidence": "Background/REQUEST.md",
+      "evidenceType": "Direct user acceptance, not inferred",
+      "scope": "Accepted treatment applied locally: answer remains empty until the reviewer records actual limits; exact instruction retained; no sample observation. Proposed label remains Review. No actual review result entered.",
+      "questionRecords": [
+        {
+          "id": "Q-1dccf7f66495",
+          "treatmentId": "B/linked.versions/limits",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_ASSESSMENT.json",
+          "jsonPointer": "/691",
+          "sourceContexts": [
+            {
+              "sourceKey": "L112::/versions/fields/8",
+              "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/linked-model.json",
+              "sourceLocator": "/versions/fields/8",
+              "namespace": "linked.versions",
+              "context": {
+                "condition": null,
+                "section": "next"
+              },
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "B112H::const LINK_MODEL/versions/fields/8",
+              "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+              "sourceLocator": "const LINK_MODEL/versions/fields/8",
+              "namespace": "linked.versions",
+              "context": {
+                "condition": null,
+                "section": "next"
+              },
+              "archivedSource": false
+            }
+          ]
+        }
+      ],
+      "sharedRecords": [
+        {
+          "id": "N-copy-review",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SHARED_RECORD_ASSESSMENT.json",
+          "jsonPointer": "/15"
+        },
+        {
+          "id": "N-control",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SHARED_RECORD_ASSESSMENT.json",
+          "jsonPointer": "/16"
+        }
+      ],
+      "treatmentAccepted": true,
+      "wordingAssetStatus": "Review",
+      "wholeQuestionDesignAccepted": false,
+      "blueprintAccepted": false,
+      "implementationAuthorised": false,
+      "clientInformationPermissionGranted": false
+    },
+    {
+      "id": "D135-R08",
+      "commentId": "R08",
+      "priorCommentRecord": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S122-COMMENTS-20261013-e881/Background/COMMENT_RECORDS.json",
+      "priorOutcome": "clarification needed",
+      "acceptedBy": "Brad Friis",
+      "date": "2026-10-13",
+      "timezone": "Pacific/Auckland",
+      "evidence": "Background/REQUEST.md",
+      "evidenceType": "Direct user acceptance, not inferred",
+      "scope": "Accepted presentation applied locally: one short reusable agreement, separate initially unselected Yes / No / Discuss first per proposed use. Four conditional row patterns; no real use proposed or permitted. Exact wording and real terms remain unset for acceptance/use.",
+      "questionRecords": [
+        {
+          "id": "Q-1aced507f464",
+          "treatmentId": "O/CE-PERM-NOTES/NOTES",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_ASSESSMENT.json",
+          "jsonPointer": "/251",
+          "sourceContexts": [
+            {
+              "sourceKey": "O::/agreement/3",
+              "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+              "sourceLocator": "/agreement/3",
+              "namespace": "agreement",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "O::/olderSchemas/0.3/3",
+              "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+              "sourceLocator": "/olderSchemas/0.3/3",
+              "namespace": "older.0.3",
+              "context": {},
+              "archivedSource": true
+            },
+            {
+              "sourceKey": "OH::/agreement/3",
+              "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+              "sourceLocator": "/agreement/3",
+              "namespace": "agreement",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "OH::/olderSchemas/0.3/3",
+              "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+              "sourceLocator": "/olderSchemas/0.3/3",
+              "namespace": "older.0.3",
+              "context": {},
+              "archivedSource": true
+            },
+            {
+              "sourceKey": "N106O::/agreement/3",
+              "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+              "sourceLocator": "/agreement/3",
+              "namespace": "agreement",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "N106O::/olderSchemas/0.3/3",
+              "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+              "sourceLocator": "/olderSchemas/0.3/3",
+              "namespace": "older.0.3",
+              "context": {},
+              "archivedSource": true
+            }
+          ]
+        },
+        {
+          "id": "Q-2df9de66f166",
+          "treatmentId": "B/notesPermission",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_ASSESSMENT.json",
+          "jsonPointer": "/719",
+          "sourceContexts": [
+            {
+              "sourceKey": "N106P::/3",
+              "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-permission.json",
+              "sourceLocator": "/3",
+              "namespace": "permission",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "B108H::const PERMISSIONS/3",
+              "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+              "sourceLocator": "const PERMISSIONS/3",
+              "namespace": "permission",
+              "context": {},
+              "archivedSource": false
+            }
+          ]
+        },
+        {
+          "id": "Q-813b8db30607",
+          "treatmentId": "B/notesPermission",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_ASSESSMENT.json",
+          "jsonPointer": "/721",
+          "sourceContexts": [
+            {
+              "sourceKey": "B112H::const PERMISSIONS/3",
+              "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+              "sourceLocator": "const PERMISSIONS/3",
+              "namespace": "permission",
+              "context": {},
+              "archivedSource": false
+            }
+          ]
+        },
+        {
+          "id": "Q-706cb62ebb30",
+          "treatmentId": "O/CE-PERM-RECORD/RECORDING",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_ASSESSMENT.json",
+          "jsonPointer": "/252",
+          "sourceContexts": [
+            {
+              "sourceKey": "O::/agreement/4",
+              "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+              "sourceLocator": "/agreement/4",
+              "namespace": "agreement",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "O::/olderSchemas/0.3/4",
+              "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+              "sourceLocator": "/olderSchemas/0.3/4",
+              "namespace": "older.0.3",
+              "context": {},
+              "archivedSource": true
+            },
+            {
+              "sourceKey": "OH::/agreement/4",
+              "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+              "sourceLocator": "/agreement/4",
+              "namespace": "agreement",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "OH::/olderSchemas/0.3/4",
+              "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+              "sourceLocator": "/olderSchemas/0.3/4",
+              "namespace": "older.0.3",
+              "context": {},
+              "archivedSource": true
+            },
+            {
+              "sourceKey": "N106O::/agreement/4",
+              "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+              "sourceLocator": "/agreement/4",
+              "namespace": "agreement",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "N106O::/olderSchemas/0.3/4",
+              "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+              "sourceLocator": "/olderSchemas/0.3/4",
+              "namespace": "older.0.3",
+              "context": {},
+              "archivedSource": true
+            }
+          ]
+        },
+        {
+          "id": "Q-435e98e73e94",
+          "treatmentId": "B/recordPermission",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_ASSESSMENT.json",
+          "jsonPointer": "/720",
+          "sourceContexts": [
+            {
+              "sourceKey": "N106P::/4",
+              "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-permission.json",
+              "sourceLocator": "/4",
+              "namespace": "permission",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "B108H::const PERMISSIONS/4",
+              "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+              "sourceLocator": "const PERMISSIONS/4",
+              "namespace": "permission",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "B112H::const PERMISSIONS/4",
+              "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+              "sourceLocator": "const PERMISSIONS/4",
+              "namespace": "permission",
+              "context": {},
+              "archivedSource": false
+            }
+          ]
+        },
+        {
+          "id": "Q-ca2f264ee327",
+          "treatmentId": "O/CE-MAT-01-USE/MAT-USE",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_ASSESSMENT.json",
+          "jsonPointer": "/226",
+          "sourceContexts": [
+            {
+              "sourceKey": "O::/sections/3/questions/8",
+              "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+              "sourceLocator": "/sections/3/questions/8",
+              "namespace": "Help and next steps",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "O::/olderSchemas/0.3/80",
+              "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+              "sourceLocator": "/olderSchemas/0.3/80",
+              "namespace": "older.0.3",
+              "context": {},
+              "archivedSource": true
+            },
+            {
+              "sourceKey": "OH::/sections/3/questions/8",
+              "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+              "sourceLocator": "/sections/3/questions/8",
+              "namespace": "Help and next steps",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "OH::/olderSchemas/0.3/80",
+              "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+              "sourceLocator": "/olderSchemas/0.3/80",
+              "namespace": "older.0.3",
+              "context": {},
+              "archivedSource": true
+            },
+            {
+              "sourceKey": "N106O::/sections/3/questions/8",
+              "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+              "sourceLocator": "/sections/3/questions/8",
+              "namespace": "Help and next steps",
+              "context": {},
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "N106O::/olderSchemas/0.3/80",
+              "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+              "sourceLocator": "/olderSchemas/0.3/80",
+              "namespace": "older.0.3",
+              "context": {},
+              "archivedSource": true
+            }
+          ]
+        },
+        {
+          "id": "Q-d90300f5b7f7",
+          "treatmentId": "B/linked.materials/permission",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_ASSESSMENT.json",
+          "jsonPointer": "/678",
+          "sourceContexts": [
+            {
+              "sourceKey": "L112::/materials/fields/12",
+              "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/linked-model.json",
+              "sourceLocator": "/materials/fields/12",
+              "namespace": "linked.materials",
+              "context": {
+                "condition": null,
+                "section": "next"
+              },
+              "archivedSource": false
+            },
+            {
+              "sourceKey": "B112H::const LINK_MODEL/materials/fields/12",
+              "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+              "sourceLocator": "const LINK_MODEL/materials/fields/12",
+              "namespace": "linked.materials",
+              "context": {
+                "condition": null,
+                "section": "next"
+              },
+              "archivedSource": false
+            }
+          ]
+        }
+      ],
+      "sharedRecords": [
+        {
+          "id": "N-authority",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SHARED_RECORD_ASSESSMENT.json",
+          "jsonPointer": "/2"
+        },
+        {
+          "id": "N-purpose",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SHARED_RECORD_ASSESSMENT.json",
+          "jsonPointer": "/1"
+        },
+        {
+          "id": "N-current-use",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SHARED_RECORD_ASSESSMENT.json",
+          "jsonPointer": "/5"
+        },
+        {
+          "id": "N-review-decision",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SHARED_RECORD_ASSESSMENT.json",
+          "jsonPointer": "/29"
+        },
+        {
+          "id": "N-save-return",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SHARED_RECORD_ASSESSMENT.json",
+          "jsonPointer": "/30"
+        },
+        {
+          "id": "N-attribution",
+          "assessmentPath": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SHARED_RECORD_ASSESSMENT.json",
+          "jsonPointer": "/3"
+        }
+      ],
+      "treatmentAccepted": true,
+      "wordingAssetStatus": "Review",
+      "wholeQuestionDesignAccepted": false,
+      "blueprintAccepted": false,
+      "implementationAuthorised": false,
+      "clientInformationPermissionGranted": false
+    }
+  ],
+  "conflicts": {
+    "recordedLaterApprovalConflictFound": false,
+    "scope": "Checked S122 pointer, manifest v2.23, current revision directory, D128-D134, targeted S119-S122 records. No assertion about unseen sources.",
+    "historicalDifferences": [
+      "S119 sample observation is superseded only in current local treatment; original preserved.",
+      "S122 R07/R08 pending is resolved only for the two treatments.",
+      "Earlier geographical-choice prompt remains historical under D134."
+    ]
+  },
+  "noHistoricalAnswerConversion": true
+}

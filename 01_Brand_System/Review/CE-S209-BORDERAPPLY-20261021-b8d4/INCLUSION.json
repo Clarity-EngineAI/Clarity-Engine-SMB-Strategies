@@ -1,0 +1,28 @@
+{
+  "task": "CE-S209-BORDERAPPLY-20261021-b8d4",
+  "date_nz": "2026-10-21",
+  "authority": "D-SAVE-130-3f82",
+  "base": "52df04006a4be0bae3999a8c0a74993197898c02",
+  "paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-21-209-b8d4_BUTTON_BORDER_APPLIED.md",
+    "00_Governance/Sessions/Prompts/2026-10-21-209-b8d4_NEXT_HOMEPAGE_REVIEW.md",
+    "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/RESULT.md",
+    "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/checks/BASELINE.json",
+    "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/checks/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/checks/FINAL_CHECKS.json",
+    "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/INCLUSION.json",
+    "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/PREFLIGHT.json"
+  ],
+  "review": "Original neutral result, source fingerprints and measurements; no client data, secrets or third-party assets. Shared current additions only over prior saved base.",
+  "exclusions": [
+    "Edited copied homepage and all website/fonts/artwork/assets",
+    "Screenshots/helpers/before/restore and full local history",
+    "Private/client/uncertain-rights/unrelated remainder"
+  ]
+}

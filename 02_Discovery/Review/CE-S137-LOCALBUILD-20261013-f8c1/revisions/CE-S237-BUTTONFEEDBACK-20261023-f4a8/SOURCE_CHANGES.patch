@@ -1,0 +1,115 @@
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js
+@@ -21,7 +21,7 @@
+   const areas = ['Sales and customer relationships','Marketing and promotion','People and HR','Finance and administration','Operations, jobs and service delivery','Purchasing, suppliers and stock','Customer support','IT, information and security','Management and planning','Something else'];
+   let session, record, current = 'agreement', route = 'short', dirty = false, saving = false, permittedCollection = false;
+   let assignments = [], lastReport=null, reportFailed=false;
+-  let saveFeedbackTarget=null, managedSaveError=null;
++  let saveFeedbackTarget=null, managedSaveError=null, managedSaveMessage=null, managedSaveStatus=null;
+   let instructionSourceView=null, instructionPreview=null, instructionChecked=new Set(), replaceInstructionTarget=false, instructionSavedTarget=null, instructionPermissionDraft=null, instructionEditedCopies={};
+   const openObjects=new Set(), objectIds=new WeakMap();
+   const uiId=o=>{if(!objectIds.has(o))objectIds.set(o,crypto.randomUUID());return objectIds.get(o);};
+@@ -129,7 +129,7 @@
+   }
+ 
+   function announce(message,error=false){const n=$('notice');n.replaceChildren(E('span',message));if(error){n.append(E('span',' Support: '),helpLink());}n.classList.toggle('error',error);n.hidden=false;}
+-  function markDirty(){if(shared){shared.changed();return;}dirty=true;managedSaveError=null;instructionPreview=null;instructionChecked.clear();document.getElementById('instruction-preview')?.replaceChildren(E('p','Save the changes, then check a fresh preview.'));updateSaveState();const output=document.querySelector('.output');if(output&&lastReport)paintReport(output);}
++  function markDirty(){if(shared){shared.changed();return;}dirty=true;managedSaveError=null;managedSaveMessage=null;managedSaveStatus=null;instructionPreview=null;instructionChecked.clear();document.getElementById('instruction-preview')?.replaceChildren(E('p','Save the changes, then check a fresh preview.'));updateSaveState();const output=document.querySelector('.output');if(output&&lastReport)paintReport(output);}
+   function admin(){return session?.role==='admin'&&!shared;}
+   function answer(id){return record.answers[id]??{state:'unanswered',value:''};}
+   function condition(f){if(f.legacy_hidden)return false;if(!f.when)return true;const a=record.answers[f.when.id]||record.context?.[f.when.id];if(!a)return !admin();let v=Array.isArray(a.value)?a.value:[a.value];if(f.when.id==='business.areas'&&v.includes('The whole business'))v=areas;return a.state==='answered'&&f.when.values.some(x=>v.includes(x));}
+@@ -255,14 +255,32 @@
+   function safeSvg(source){const doc=new DOMParser().parseFromString(source,'image/svg+xml');const svg=doc.documentElement;if(svg.nodeName.toLowerCase()!=='svg')return E('p','This diagram could not be displayed. Use its written information.','error-text');svg.querySelectorAll('script,foreignObject,iframe,image,use,a').forEach(e=>e.remove());[svg,...svg.querySelectorAll('*')].forEach(e=>{for(const a of [...e.attributes])if(/^on/i.test(a.name)||/href$/i.test(a.name)||/url\s*\(/i.test(a.value))e.removeAttribute(a.name);});return document.importNode(svg,true);}
+   async function download(path){if(dirty){announce('Save answers before preparing downloads.',true);return;}try{const response=await fetch(path);if(!response.ok){let d;try{d=await response.json();}catch{}throw Error(d?.error||d?.message||'This download is unavailable.');}const blob=await response.blob();const url=URL.createObjectURL(blob);const a=E('a');a.href=url;const disposition=response.headers.get('Content-Disposition')||'';a.download=disposition.match(/filename="?([^";]+)/)?.[1]||'Clarity-Engine-output';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);announce('Download prepared. Open the saved file to check all panels and matching text.');}catch(e){announce(e.message,true);}}
+   function clearInstructionOutput(){instructionPreview=null;$('instruction-preview')?.replaceChildren();}
+-  function requireSavedInstructions(){if(dirty||saving||managedSaveError){announce('Save the current changes successfully before checking instructions.',true);return false;}return true;}
+-  async function instructionCall(path,body){
+-    if(!requireSavedInstructions())return null;
+-    if(instructionPermissionDraft&&!(path==='review'&&body.action==='preparation')){announce('Confirm the permission details you changed before preparing instructions.',true);return null;}
++  function instructionFeedback(id){const host=E('div',undefined,'instruction-feedback');host.id=id;host.hidden=true;host.setAttribute('role','status');host.setAttribute('aria-live','polite');return host;}
++  function instructionNotice(message,error=false,id='instruction-preview-feedback',offerSave=false){
++    const host=$(id);if(!host){announce(message,error);return;}
++    host.replaceChildren(E('p',message));host.hidden=false;host.classList.toggle('error',error);
++    if(offerSave)host.append(action('Save setup changes',()=>saveInstructionChanges(id),false));
++    host.scrollIntoView({block:'nearest'});
++  }
++  async function saveInstructionChanges(feedbackId){
++    if(saving){instructionNotice('Saving is still in progress. Wait for the saved message.',false,feedbackId);return;}
++    await save();
++    if(dirty||managedSaveError){instructionNotice(managedSaveStatus===409?'Another version was saved. Your incoming changes were kept separately. Copy the draft shown here before reopening the current version.':managedSaveMessage||'Your changes have not been saved. Keep this page open and try Save setup changes again.',true,feedbackId,managedSaveStatus!==409);return;}
++    instructionNotice('Setup changes saved. You can now confirm permission, then load the current answers. Your permission details stay as entered.',false,feedbackId);
++  }
++  function requireSavedInstructions(feedbackId='instruction-target-feedback'){
++    if(saving){instructionNotice('Saving is still in progress. Wait for the saved message.',false,feedbackId);return false;}
++    if(dirty||managedSaveError){instructionNotice(managedSaveStatus===409?'Another version was saved. Copy the draft shown here before reopening the current version.':managedSaveMessage||'Save the setup changes first. Your entries will stay here. Then select this button again.',true,feedbackId,managedSaveStatus!==409);return false;}
++    return true;
++  }
++  async function instructionCall(path,body,feedbackId='instruction-preview-feedback'){
++    if(!requireSavedInstructions(feedbackId))return null;
++    if(instructionPermissionDraft&&!(path==='review'&&body.action==='preparation')){instructionNotice('Confirm the permission details you entered in step 2 before loading answers or previews.',true,feedbackId);return null;}
++    instructionNotice('Checking the saved setup and current permission…',false,feedbackId);
+     try{return await api('/api/instructions/'+path,{revision:record.revision,...body});}
+-    catch(e){clearInstructionOutput();instructionSourceView=null;announce(e.message,true);return null;}
+-  }
+-  function useInstructionRecord(result){if(!result)return;instructionPermissionDraft=null;record=result.record;instructionSavedTarget=clone(record.instruction_setup?.target);instructionSourceView=null;instructionPreview=null;instructionChecked.clear();dirty=false;updateSaveState();render();announce(result.message);}
++    catch(e){clearInstructionOutput();instructionSourceView=null;instructionNotice(e.message,true,feedbackId);return null;}
++  }
++  function useInstructionRecord(result,feedbackId,message){if(!result)return;instructionPermissionDraft=null;record=result.record;instructionSavedTarget=clone(record.instruction_setup?.target);instructionSourceView=null;instructionPreview=null;instructionChecked.clear();dirty=false;updateSaveState();render();instructionNotice(message||result.message,false,feedbackId);}
+   function renderInstructions(main){
+     main.append(E('p','Prepare instructions here for one account and project. Use the business, people and tools already recorded. Keep private examples out.','lead'));
+     if(!record.instruction_setup){
+@@ -283,6 +301,7 @@
+     }
+     if(Object.values(target).some(Boolean)&&!replaceInstructionTarget)targetBox.append(action('Replace account or project',()=>{if(!requireSavedInstructions())return;replaceInstructionTarget=true;clearInstructionOutput();render();announce('You can now change the target. Save answers to replace it. Earlier saved versions are kept; permission and detail checks will need repeating.');}));
+     if(replaceInstructionTarget)targetBox.append(E('p','Changing the target clears its permission and detail checks when saved. Earlier versions remain in history.','notice'));
++    targetBox.append(action('Save setup changes',()=>saveInstructionChanges('instruction-target-feedback'),false),instructionFeedback('instruction-target-feedback'));
+     main.append(targetBox);
+     const permission=E('section',undefined,'instruction-stage');permission.append(E('h3','2. Confirm permission for local preparation'),E('p','Discovery agreement alone does not cover a new use. Check that the person with authority permits preparing these instructions locally under the current handling details. No AI service receives these answers.','hint'));
+     const terms=E('details');terms.append(E('summary','Read the current handling details'));appendHandling(terms,session.terms);permission.append(terms);
+@@ -292,9 +311,9 @@
+     const how=textInput(evidence,v=>{evidence=v;permissionChanged();},'textarea');how.maxLength=2000;
+     permission.append(fieldBox('Who has authority?',who,'Name or role. Ask the information owner if unsure.','instruction-authority'),fieldBox('How was this permission confirmed?',how,'Record the specific local use and how it fits the current purpose, readers and handling limits. Leave out private content.','instruction-evidence'));
+     permission.append(E('p','Select Confirm local preparation permission to save changes to these two details.','small'));
+-    permission.append(action('Confirm local preparation permission',async()=>{const result=await instructionCall('review',{action:'preparation',confirmed:true,by,evidence});useInstructionRecord(result);},false));main.append(permission);
++    permission.append(action('Confirm local preparation permission',async()=>{const result=await instructionCall('review',{action:'preparation',confirmed:true,by,evidence},'instruction-preparation-feedback');useInstructionRecord(result,'instruction-preparation-feedback','Local preparation permission saved. Next, select Load current permitted answers in step 3.');},false),instructionFeedback('instruction-preparation-feedback'));main.append(permission);
+     const details=E('section',undefined,'instruction-stage');details.append(E('h3','3. Reuse answers and fill only the gaps'),E('p','Load the current permitted answers. Choose the relevant source, then check each detail for this account and project. “I don’t know yet” and other gaps stay visible.','hint'));
+-    details.append(action('Load current permitted answers',async()=>{const result=await instructionCall('preview',{mode:'sources'});if(result){instructionSourceView=result;instructionChecked=new Set(result.rows.filter(r=>!r.reason).map(r=>r.key));render();announce('Current source choices loaded. Reuse a checked answer or supply the missing detail.');}},false));
++    details.append(action('Load current permitted answers',async()=>{const result=await instructionCall('preview',{mode:'sources'},'instruction-sources-feedback');if(result){instructionSourceView=result;instructionChecked=new Set(result.rows.filter(r=>!r.reason).map(r=>r.key));render();instructionNotice('Current answers loaded below. Open a detail to reuse an answer or fill a gap.',false,'instruction-sources-feedback');}},false),instructionFeedback('instruction-sources-feedback'));
+     if(savedSources){
+       details.append(E('p','Saved answer version '+savedSources.revision+' · local preparation confirmed by '+savedSources.preparation_by,'small'));
+       if(savedSources.target_gaps.length)details.append(E('p','Still needed: '+savedSources.target_gaps.join(', ')+'. Ask the account user or project owner.','notice'));
+@@ -319,11 +338,11 @@
+           box.append(fieldBox('I have checked this detail for this account and project',check,'Save changes before confirming the checked details.','instruction-checked-'+row.key.replaceAll('.','-')));details.append(box);
+         }
+       }
+-      details.append(action('Confirm checked details',async()=>{if(!instructionChecked.size){announce('Select the details you have checked. Leave gaps unchecked.',true);return;}const result=await instructionCall('review',{action:'bindings',keys:[...instructionChecked],snapshot:savedSources.snapshot});useInstructionRecord(result);},false));
++      details.append(action('Confirm checked details',async()=>{if(!instructionChecked.size){instructionNotice('Select the details you have checked. Leave gaps unchecked.',true,'instruction-review-feedback');return;}const result=await instructionCall('review',{action:'bindings',keys:[...instructionChecked],snapshot:savedSources.snapshot},'instruction-review-feedback');useInstructionRecord(result,'instruction-sources-feedback','Detail checks saved. Select Show instruction previews in step 4.');},false),instructionFeedback('instruction-review-feedback'));
+     }
+     main.append(details);
+     const output=E('section',undefined,'instruction-stage');output.append(E('h3','4. Check both instruction copies'),E('p','These copies are for local review. Account checks and client acceptance still wait. Empty or unchecked slots remain visible.','hint'));
+-    output.append(action('Show instruction previews',async()=>{const result=await instructionCall('preview',{});if(result){instructionPreview=result;render();announce(result.complete?'All details resolved for local review. Account checks and client acceptance still wait.':'The preview shows details that still need checking.');}},false));
++    output.append(action('Show instruction previews',async()=>{const result=await instructionCall('preview',{},'instruction-preview-feedback');if(result){instructionPreview=result;render();instructionNotice(result.complete?'Both instruction copies are below. Account checks and client acceptance still wait.':'Both copies are below, with any missing or unchecked details shown as markers.',false,'instruction-preview-feedback');}},false),instructionFeedback('instruction-preview-feedback'));
+     const preview=E('div');preview.id='instruction-preview';output.append(preview);main.append(output);
+     if(instructionPreview&&instructionPreview.revision===record.revision&&!dirty){
+       const result=instructionPreview;
+@@ -357,7 +376,7 @@
+     const result=E('div');form.append(action('Create assigned view',async()=>{if(dirty){announce('Save the master answers before creating an assigned view.',true);return;}try{const created=await api('/api/assign',draft);result.replaceChildren(E('p','Assigned view created. Its recipient makes their own information choices.'));const link=E('a','Open '+(draft.name||'assigned view'),'copy-link');link.href=created.url;link.target='_blank';link.rel='noopener';result.append(link,E('p','This link works only on the computer running the form. Use a normal window for Brad and a private window for the client, or separate browser profiles. Two tabs in the same profile share one sign-in.','small'));announce('Assigned view created. Use the link only for the agreed recipient.');loadAssignments(main);}catch(e){announce(e.message,true);}},false),result);main.append(form);loadAssignments(main);
+   }
+   async function loadAssignments(main){let host=main.querySelector('#assignment-list');if(!host){host=E('section',undefined,'collection');host.id='assignment-list';main.append(host);}try{const data=await api('/api/assignments');assignments=Array.isArray(data)?data:(data.assignments||[]);host.replaceChildren(E('h2','Existing assigned views'));if(!assignments.length)host.append(E('p','No assigned views yet.','empty'));for(const a of assignments){const row=E('div',undefined,'assignment');row.append(E('h3',a.name||'Assigned view'),E('p',(a.role==='owner'?'Owner':'Staff')+' · '+(a.active?'Active':'Access revoked')+' · version '+a.revision,'small'));if(a.active){row.append(action('Open shared response',async()=>{if(dirty){announce('Save the managed answers before opening a response.',true);return;}try{await api('/api/collab/enable',{response:a.id});location.href='/?response='+encodeURIComponent(a.id);}catch(e){announce(e.message,true);}}));row.append(action('Review permitted returned answers',async()=>{try{const returned=await api('/api/returns?id='+encodeURIComponent(a.id));const d=E('details',undefined,'terms');d.open=true;d.append(E('summary','Separate respondent answers'),E('p','Respondent version '+returned.record.revision+'. These do not replace owner answers.','small'));for(const [id,answer] of Object.entries(returned.record.answers||{})){if(id.startsWith('consent.'))continue;const label=(session.assignment_fields||session.fields).find(f=>f.id===id)?.label||id;d.append(E('h3',label),E('p',(Array.isArray(answer.value)?answer.value.join(', '):answer.value)||states.find(x=>x[0]===answer.state)?.[1]||'Unanswered','readonly'));}row.append(d);}catch(e){announce(e.message,true);}}));row.append(action('Revoke access',async()=>{try{await api('/api/revoke',{id:a.id});announce('Access revoked. Copies already saved or screenshots cannot be recalled.');loadAssignments(main);}catch(e){announce(e.message,true);}}));if(a.role==='owner'){const selected=[];row.append(fieldBox('Explicitly permitted diagram downloads',multi(selected,workflows(),v=>selected.splice(0,selected.length,...v))));row.append(action('Enable selected workflow downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:true,workflows:selected});announce('Downloads enabled only for the selected permitted workflows.');}catch(e){announce(e.message,true);}}),action('Disable downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:false,workflows:[]});announce('Downloads disabled.');}catch(e){announce(e.message,true);}}));}}host.append(row);}}catch(e){host.replaceChildren(E('p',e.message,'error-text'));}}
+-  async function save(){if(shared)return shared.flush();if(saving||!dirty)return;saving=true;managedSaveError=null;updateSaveState();try{const payload=Object.fromEntries(['schema','revision','answers','people','tools','materials','workflows','improvements','review','instruction_setup'].filter(k=>k in record).map(k=>[k,record[k]]));const result=await api('/api/save',{revision:record.revision,record:payload,replace_instruction_setup:replaceInstructionTarget});record=result.record;instructionSavedTarget=clone(record.instruction_setup?.target);dirty=false;replaceInstructionTarget=false;instructionSourceView=null;instructionPreview=null;permittedCollection=acceptedTerms();announce(result.message||'Answers saved. Reports, diagrams and plans now need this version.');render();}catch(e){managedSaveError=e.network?'Offline':'Save failed';announce(e.message,true);}finally{saving=false;updateSaveState();}}
++  async function save(){if(shared)return shared.flush();if(saving||!dirty)return;saving=true;managedSaveError=null;managedSaveMessage=null;managedSaveStatus=null;updateSaveState();try{const payload=Object.fromEntries(['schema','revision','answers','people','tools','materials','workflows','improvements','review','instruction_setup'].filter(k=>k in record).map(k=>[k,record[k]]));const result=await api('/api/save',{revision:record.revision,record:payload,replace_instruction_setup:replaceInstructionTarget});record=result.record;instructionSavedTarget=clone(record.instruction_setup?.target);dirty=false;replaceInstructionTarget=false;instructionSourceView=null;instructionPreview=null;permittedCollection=acceptedTerms();announce(result.message||'Answers saved. Reports, diagrams and plans now need this version.');render();}catch(e){managedSaveError=e.network?'Offline':'Save failed';managedSaveMessage=e.message;managedSaveStatus=e.status;announce(e.message,true);}finally{saving=false;updateSaveState();}}
+   function helpLink(){const link=E('a','support@clarityengine.co.nz','help-link');link.href='mailto:support@clarityengine.co.nz';return link;}
+   function showOpeningHelp(error){
+     document.body.classList.add('getting-started');$('save-state').textContent='Form not open';
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css
+@@ -178,3 +178,9 @@
+ .instruction-stage textarea, .instruction-stage select { max-width: 100%; }
+ #instruction-preview textarea { min-height: 20rem; line-height: 1.55; }
+ #instruction-preview ul { padding-left: 1.4rem; overflow-wrap: anywhere; }
++
++.instruction-feedback { margin: .8rem 0 1rem; padding: .75rem 1rem; border-left: 3px solid currentColor; background: #f3f2ee; overflow-wrap: anywhere; }
++.instruction-feedback p { margin: 0 0 .5rem; }
++.instruction-feedback p:last-child { margin-bottom: 0; }
++.instruction-feedback.error { color: #742b23; background: #fff3ef; }
++.instruction-feedback[hidden] { display: none; }

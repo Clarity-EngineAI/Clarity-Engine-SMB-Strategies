@@ -1,0 +1,36 @@
+{
+  "task": "CE-S245-DRAFTGROUP-20261024-e8c2",
+  "diagnostic_observations": 22,
+  "browser_script_errors": 0,
+  "status_layout_role_width_combinations": 25,
+  "roles": [
+    "managed",
+    "owner",
+    "staff",
+    "owner-shared",
+    "staff-shared"
+  ],
+  "widths_px": [
+    320,
+    390,
+    800,
+    801,
+    1440
+  ],
+  "existing_correction_regressions": {
+    "passed": 15,
+    "runtime": "existing bundled Python 3.12",
+    "initial_system_runtime": "14 pass, 1 export test blocked by missing ReportLab; unchanged bundled rerun all pass"
+  },
+  "save_concurrency_passed": 14,
+  "question_retention_passed": 8,
+  "source_identity_25_unchanged": true,
+  "representative_phone_desktop_inspected": true,
+  "scope": "Diagnosis and proposal only, no correction implemented.",
+  "neutral_service_stopped": true,
+  "limitations": [
+    "No participant/native screen-reader/physical-phone/installed-copy/live-account/private-recovery trial.",
+    "Synthetic unload dispatch is not a native close/recovery trial.",
+    "Full shared transitions and exhaustive checkbox/branch coverage await authorised implementation."
+  ]
+}

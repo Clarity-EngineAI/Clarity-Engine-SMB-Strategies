@@ -1,0 +1,11 @@
+# Local rendering and source treatment
+
+CE-FORM-137 v1.0 Review. Existing CE-S106 document palette adapted locally: paper #f6f5f1, ink #242424, yellow #f1ff42, lilac #e9e3f5. System Helvetica Neue/Arial used in the browser. This does not adopt an unfinished master standard. No purchased font was copied, installed or embedded.
+
+The diagram-design workflow and type-flowchart rules were read. The default-skin setup question was resolved by the current user's instruction to use existing project patterns: use the existing local CE document styling for this isolated candidate. No installed skill, profile or global configuration was changed. User-required completeness takes priority over deleting recorded paths. Task inventories establish no order. Parent/subtask panels and separate connection panels preserve large graphs. Diamonds identify recorded conditional-path origins; gap boxes differ from finishes. Full condition/identity text is in the matching key, with short display labels where needed.
+
+PDF/PNG use the existing bundled ReportLab/Pillow runtime and Liberation Sans Regular/Bold from pdfjs-dist/standard_fonts. The installed LICENSE_LIBERATION grants SIL Open Font License 1.1 embedding; metadata or ZIP licence records preserve its notice. No font binaries are added to the repository. Runtime lookup is explicit and fails clearly if missing. Māori macrons pass; unrepresented glyphs are held. PDF skill marker was run by the bounded export helper before authoring.
+
+Legacy generated HTML embeds PNG logos whose exact redistribution evidence was not established in this review. Those HTML/PNG sources remain unchanged locally and excluded from the source save. The saved baseline source group is not independently rebuildable without its excluded image dependencies. New UI branding is text, with no copied image or licensed font payload.
+
+All included code, neutral fixtures, review prose and screenshots are reusable project work. No actual client answers, credentials, access tokens, runtime database, purchased binary, external service configuration or live client record is included. `.local/` and local governance histories are excluded. A supporting credential scan does not replace this content/rights review.

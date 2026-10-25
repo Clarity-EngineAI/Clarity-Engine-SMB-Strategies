@@ -1,0 +1,542 @@
+[
+  {
+    "function": "renderPeople",
+    "key": "name",
+    "label_literal": "'Person or team'",
+    "line": 234
+  },
+  {
+    "function": "renderPeople",
+    "key": "role",
+    "label_literal": "'Role or responsibility'",
+    "line": 234
+  },
+  {
+    "function": "renderTools",
+    "key": "name",
+    "label_literal": "'Software name'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "business_use",
+    "label_literal": "'What is it used for?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "website",
+    "label_literal": "'Official website, if known'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "help_link",
+    "label_literal": "\"Maker's help link, if known\"",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "limitations",
+    "label_literal": "\"Is there anything this software can't do that would improve your workflow?\"",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "connected_ai",
+    "label_literal": "'Does AI use connected tools or services for this work?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "connected_ai_detail",
+    "label_literal": "'Which connected tools, and how?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "automatic_ai",
+    "label_literal": "'Does anything run automatically when you use an AI tool?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "automatic_ai_detail",
+    "label_literal": "'What runs automatically?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "incoming_ai",
+    "label_literal": "'Do other apps send information to AI or request work automatically?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "incoming_ai_detail",
+    "label_literal": "'Which apps, and what do they send or request?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "label",
+    "label_literal": "'Account label'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "use",
+    "label_literal": "'Is this account used for personal work, business work, or both?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "controller",
+    "label_literal": "'Who controls this account?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "settings",
+    "label_literal": "'Who looks after its settings?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "users",
+    "label_literal": "'Who uses this account?'",
+    "line": 235
+  },
+  {
+    "function": "renderTools",
+    "key": "name",
+    "label_literal": "'Template, file or material name'",
+    "line": 236
+  },
+  {
+    "function": "renderTools",
+    "key": "kind",
+    "label_literal": "'Which kind of material?'",
+    "line": 236
+  },
+  {
+    "function": "renderTools",
+    "key": "version",
+    "label_literal": "'Relevant version or date'",
+    "line": 236
+  },
+  {
+    "function": "renderTools",
+    "key": "location",
+    "label_literal": "'Permitted reference or location'",
+    "line": 236
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "name",
+    "label_literal": "'Workflow name'",
+    "line": 239
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "purpose",
+    "label_literal": "'What is this work for?'",
+    "line": 239
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "start",
+    "label_literal": "'What starts the work?'",
+    "line": 239
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "finish",
+    "label_literal": "'What is the intended finish?'",
+    "line": 239
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "areas",
+    "label_literal": "'Which parts of the business does it involve?'",
+    "line": 239
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "performer_mode",
+    "label_literal": "'Who normally carries out the work?'",
+    "line": 239
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "from",
+    "label_literal": "'From task'",
+    "line": 241
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "kind",
+    "label_literal": "'What happens next?'",
+    "line": 241
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "workflow",
+    "label_literal": "'Destination workflow'",
+    "line": 241
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "to",
+    "label_literal": "'Destination task'",
+    "line": 241
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "condition",
+    "label_literal": "'Condition or reason'",
+    "line": 241
+  },
+  {
+    "function": "renderWorkflows",
+    "key": "required",
+    "label_literal": "'Which work must finish before this connection continues?'",
+    "line": 241
+  },
+  {
+    "function": "renderTask",
+    "key": "name",
+    "label_literal": "'Task name'",
+    "line": 245
+  },
+  {
+    "function": "renderTask",
+    "key": "parent",
+    "label_literal": "'Is this a subtask?'",
+    "line": 245
+  },
+  {
+    "function": "renderTask",
+    "key": "inputs",
+    "label_literal": "'What information or work is needed?'",
+    "line": 245
+  },
+  {
+    "function": "renderTask",
+    "key": "outputs",
+    "label_literal": "'What does this task produce?'",
+    "line": 245
+  },
+  {
+    "function": "renderTask",
+    "key": "completion_rule",
+    "label_literal": "'What must be finished before this task is complete?'",
+    "line": 245
+  },
+  {
+    "function": "renderTask",
+    "key": "combination",
+    "label_literal": "'Which subtasks or results are needed?'",
+    "line": 245
+  },
+  {
+    "function": "renderTask",
+    "key": "finished",
+    "label_literal": "'Task finished'",
+    "line": 245
+  },
+  {
+    "function": "renderTask",
+    "key": "join_rule",
+    "label_literal": "'Where work joins, what must finish before continuing?'",
+    "line": 245
+  },
+  {
+    "function": "renderTask",
+    "key": "join_required",
+    "label_literal": "'Work required at this join'",
+    "line": 245
+  },
+  {
+    "function": "renderTask",
+    "key": "person",
+    "label_literal": "'Person or team'",
+    "line": 247
+  },
+  {
+    "function": "renderTask",
+    "key": "tool",
+    "label_literal": "'Software, if known'",
+    "line": 247
+  },
+  {
+    "function": "renderTask",
+    "key": "kind",
+    "label_literal": "'How is this contribution carried out?'",
+    "line": 247
+  },
+  {
+    "function": "renderTask",
+    "key": "work",
+    "label_literal": "'What does this contributor do?'",
+    "line": 247
+  },
+  {
+    "function": "renderTask",
+    "key": "continues",
+    "label_literal": "'Who continues to the next task?'",
+    "line": 247
+  },
+  {
+    "function": "renderTask",
+    "key": "material",
+    "label_literal": "'Material'",
+    "line": 248
+  },
+  {
+    "function": "renderTask",
+    "key": "action",
+    "label_literal": "'What happens to it here?'",
+    "line": 248
+  },
+  {
+    "function": "renderTask",
+    "key": "purpose",
+    "label_literal": "'Purpose at this task'",
+    "line": 248
+  },
+  {
+    "function": "renderTask",
+    "key": "version",
+    "label_literal": "'Relevant version at this task'",
+    "line": 248
+  },
+  {
+    "function": "renderTask",
+    "key": "methods",
+    "label_literal": "'How is this result checked before it is used? Choose all that apply.'",
+    "line": 249
+  },
+  {
+    "function": "renderTask",
+    "key": "other",
+    "label_literal": "'What other checking method?'",
+    "line": 249
+  },
+  {
+    "function": "renderTask",
+    "key": "who",
+    "label_literal": "'Who checks it?'",
+    "line": 249
+  },
+  {
+    "function": "renderTask",
+    "key": "what",
+    "label_literal": "'What is checked?'",
+    "line": 249
+  },
+  {
+    "function": "renderTask",
+    "key": "when",
+    "label_literal": "'When is it checked?'",
+    "line": 249
+  },
+  {
+    "function": "renderTask",
+    "key": "wrong",
+    "label_literal": "'What could happen if this result is wrong?'",
+    "line": 249
+  },
+  {
+    "function": "renderTask",
+    "key": "who",
+    "label_literal": "'Who must approve the next action?'",
+    "line": 250
+  },
+  {
+    "function": "renderTask",
+    "key": "action",
+    "label_literal": "'What requires approval?'",
+    "line": 250
+  },
+  {
+    "function": "renderTask",
+    "key": "wait",
+    "label_literal": "'What must wait?'",
+    "line": 250
+  },
+  {
+    "function": "renderTask",
+    "key": "evidence",
+    "label_literal": "'Has approval actually been obtained? Record the evidence, date and scope.'",
+    "line": 250
+  },
+  {
+    "function": "renderTask",
+    "key": "recipient",
+    "label_literal": "'Who receives the work?'",
+    "line": 251
+  },
+  {
+    "function": "renderTask",
+    "key": "receives",
+    "label_literal": "'What does this recipient receive?'",
+    "line": 251
+  },
+  {
+    "function": "renderTask",
+    "key": "next",
+    "label_literal": "'What do they do next?'",
+    "line": 251
+  },
+  {
+    "function": "renderImprovements",
+    "key": "title",
+    "label_literal": "'Possible improvement'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "workflow",
+    "label_literal": "'Related workflow'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "task",
+    "label_literal": "'Related task'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "type",
+    "label_literal": "'Possible approach'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "dependency",
+    "label_literal": "'Setup tasks and prerequisites first'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "effort",
+    "label_literal": "'Estimated effort'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "complexity",
+    "label_literal": "'Complexity'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "value",
+    "label_literal": "'Expected value and basis'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "uncertainty",
+    "label_literal": "'What is uncertain?'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "risk",
+    "label_literal": "'Risk and consequences'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "included",
+    "label_literal": "'Included work'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "excluded",
+    "label_literal": "'Excluded work'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "exposure",
+    "label_literal": "'What information could be exposed?'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "access",
+    "label_literal": "'What access would be needed?'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "incorrect",
+    "label_literal": "'What if the output is wrong?'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "external",
+    "label_literal": "'What external actions could occur?'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "cost",
+    "label_literal": "'Cost and limits'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "failure",
+    "label_literal": "'What could fail?'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "safeguards",
+    "label_literal": "'Safeguards'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "human_checks",
+    "label_literal": "'Human checks'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "fallback",
+    "label_literal": "'Fallback arrangements'",
+    "line": 252
+  },
+  {
+    "function": "renderImprovements",
+    "key": "approvals",
+    "label_literal": "'Required approvals and matters awaiting agreement'",
+    "line": 252
+  },
+  {
+    "function": "renderSummary",
+    "key": "corrections",
+    "label_literal": "'Does this show how the work happens? What is missing or wrong?'",
+    "line": 253
+  },
+  {
+    "function": "renderSummary",
+    "key": "limits",
+    "label_literal": "'What was not checked or could not be seen?'",
+    "line": 253
+  },
+  {
+    "function": "renderSummary",
+    "key": "next",
+    "label_literal": "'Next step and who will follow it up'",
+    "line": 253
+  }
+]

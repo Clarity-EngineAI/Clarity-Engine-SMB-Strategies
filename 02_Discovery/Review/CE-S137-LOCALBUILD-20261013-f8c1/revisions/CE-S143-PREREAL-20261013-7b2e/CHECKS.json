@@ -1,0 +1,183 @@
+{
+  "session": "CE-S143-PREREAL-20261013-7b2e",
+  "date": "13 October 2026 Pacific/Auckland",
+  "method": "Unmodified application modules, temporary invented records and ephemeral loopback HTTP services; no original record API, device/account settings, network client or confidential material. Policy-version mutation was in-memory harness only and reset.",
+  "checks": [
+    {
+      "check": "Distinct chosen data paths start with empty independent records",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Fixed launchers select review data paths rather than create a client",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Unauthenticated record access rejected",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Explicit neutral handling terms saved",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Ordinary discovery save requires current acceptance",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Explicit neutral acceptance and answers save",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "A save cannot populate B",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Acceptance evidence lacks participant, authority and facilitator-attribution columns",
+      "result": "PASS",
+      "kind": "gap confirmed"
+    },
+    {
+      "check": "Approved minimal assigned context created",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Assigned view sees only selected business context, not private owner answers",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Assigned respondent saves own choices and statement",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Permitted respondent return available",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Changed handling terms invalidate current master agreement",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Report correctly holds after handling terms change",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Assigned API still serves frozen context after master terms become stale",
+      "result": "PASS",
+      "kind": "gap confirmed"
+    },
+    {
+      "check": "Simulated policy-version change invalidates respondent agreement",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Admin returns API still releases stale respondent agreement",
+      "result": "PASS",
+      "kind": "gap confirmed"
+    },
+    {
+      "check": "Restoring original exact terms matches original agreement",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Sharing withdrawal saves",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Sharing No hides previously frozen assigned context",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Additional restriction saves",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Additional restrictions hold reports and assigned source context",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "JSON download lacks full database tables",
+      "result": "PASS",
+      "kind": "gap confirmed"
+    },
+    {
+      "check": "Database retains earlier answer revisions after restriction changes",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Client A assignments remain absent from B",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "JSON import goes into selected B and resets permission rather than creating a client",
+      "result": "PASS",
+      "kind": "gap confirmed"
+    },
+    {
+      "check": "Neutral SQLite backup preserves populated rows in all six persistent tables",
+      "result": "PASS",
+      "kind": "capability check only"
+    },
+    {
+      "check": "Revocation rejects an already logged-in assigned session",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Reopening neutral full copy preserves answers, history, terms and respondent return",
+      "result": "PASS",
+      "kind": "control"
+    },
+    {
+      "check": "Preserved neutral assignment token can reopen copied record",
+      "result": "PASS",
+      "kind": "capability check only"
+    },
+    {
+      "check": "All protected source, prior evidence and existing runtime fingerprints unchanged",
+      "result": "PASS",
+      "kind": "control"
+    }
+  ],
+  "findings": [
+    {
+      "id": "G01",
+      "actual": "Assigned /api/session and /api/record still return approved frozen business context after master handling terms change; report is 403.",
+      "expected": "Hold assigned source context until current source terms are agreed again.",
+      "source": "server.py App.visible; compare App.permitted"
+    },
+    {
+      "id": "G02",
+      "actual": "With a policy-version change simulated in memory, respondent current acceptance is false but /api/returns still returns the statement (200).",
+      "expected": "Require current recipient terms/notes/sharing and restrictions before preparing a respondent return.",
+      "source": "server.py /api/returns"
+    }
+  ],
+  "protected_files": 103,
+  "limitations": [
+    "No native launch, visual, screen-sharing, participant or accessibility test",
+    "No actual device/storage/backup destination/access/deletion/return or breach exercise",
+    "Neutral SQLite backup proves technical table preservation only, not authorised or configured real-client recovery",
+    "Not a full security audit or legal compliance certification"
+  ]
+}

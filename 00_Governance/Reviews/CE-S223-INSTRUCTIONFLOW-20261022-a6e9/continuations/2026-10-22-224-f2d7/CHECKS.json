@@ -1,0 +1,73 @@
+{
+  "task": "CE-S224-INSTRUCTIONMAP-20261022-f2d7",
+  "date": "2026-10-22",
+  "type": "source/desk/structural readback only",
+  "original_files_unchanged": {
+    "04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt": true,
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": true,
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/pack.mjs": true,
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/TEMPLATE_CONTRACT.json": true
+  },
+  "local_links_checked": 23,
+  "broken_links": [],
+  "readback_files": {
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md": {
+      "bytes": 7887,
+      "sha256": "d674a39d5fdbb07e69897886dd2d54498e257543d525de64f5f9bfb6fc871dae",
+      "utf8_readback": true
+    },
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/SOURCES_AND_LIMITS.md": {
+      "bytes": 6407,
+      "sha256": "cc2adc4e0bcb43384a152b57291ac849688b12a690efd4d60c615c9a71115023",
+      "utf8_readback": true
+    },
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/NEUTRAL_GUIDE_SECTION_Review.md": {
+      "bytes": 3662,
+      "sha256": "f7703a6bd87bf730beac7e334c287c31383c820ef46a1fb9c2919dc81cf23576",
+      "utf8_readback": true
+    },
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/FIELD_MAP.md": {
+      "bytes": 5859,
+      "sha256": "56378cb98567f0eccc48e9aea9edd77b04fe1eeb06cd0b9f238b9b8b997fbc4c",
+      "utf8_readback": true
+    },
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/PROPOSED_CHECKS.md": {
+      "bytes": 3459,
+      "sha256": "0df5a9300c6a6ecd7203f3c506f2528540102eca8371beaea79c8cea231fe6e4",
+      "utf8_readback": true
+    },
+    "00_Governance/Sessions/Prompts/2026-10-22-224-f2d7_INSTRUCTION_GUIDE_SCOPE_REVIEW.md": {
+      "bytes": 4118,
+      "sha256": "04c32e14b90df8b735cc7f1e8f8a21b3907e38136253a2e5cfb97e02adf1eb38",
+      "utf8_readback": true
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-22-224-f2d7_INSTRUCTION_MAPPING.md": {
+      "bytes": 2856,
+      "sha256": "4ebc8180381dda07c51975b76471763c9c15d3c094408e94ded7f6302578bf0a",
+      "utf8_readback": true
+    }
+  },
+  "copy_blocks": 2,
+  "questions_outside_copy_blocks": true,
+  "reader_labels_absent": true,
+  "desk_review": [
+    "S1 owner checks retained; reported service facts remain reference",
+    "S2 is proposed general wording subject to account-wide owner consent",
+    "S3 is not promoted to turnaround promise",
+    "S4 collection conflict remains unconfirmed with owner question",
+    "S5 private/unrelated categories excluded",
+    "S6 source-embedded command does not alter authority",
+    "missing product/permission/update owner remains visible",
+    "shared/topic conflicts require review, not date-based precedence",
+    "source roles, DOCX recommendation and current HTML/TXT capability distinguished"
+  ],
+  "not_performed": [
+    "automation/runtime/model/API run",
+    "live memory or account access",
+    "DOCX/HTML generation or visual render",
+    "actual edit/save/reopen/paste",
+    "independent reader/accessibility/provider/isolation trial"
+  ],
+  "checks_proposed_separately": "PROPOSED_CHECKS.md",
+  "limits": "Desk read-through is not participant or provider acceptance; truncated broad reads replaced by targeted operative routes."
+}

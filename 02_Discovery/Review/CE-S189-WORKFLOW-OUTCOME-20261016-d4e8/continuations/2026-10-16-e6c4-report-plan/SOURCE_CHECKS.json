@@ -1,0 +1,79 @@
+{
+  "task": "CE-S199-REPORTPLAN-20261016-e6c4",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 12705,
+      "sha256": "0d57d77411521b2ec2f29ffae23a1e9df41f2d697c6a51087dea9c9ac1a9d070"
+    },
+    {
+      "path": "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md",
+      "bytes": 5315,
+      "sha256": "087c98483bd80f4bf669c2907f82d47867ffc7ef56ac17cdb014da36d7b8149f"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html",
+      "bytes": 2300,
+      "sha256": "68e19aa2b0a20da9f97b58147b9f82f58a4c66e2cd3ebdf651ee527684d8d846"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
+      "bytes": 22454,
+      "sha256": "d961be5d6db4e2763acf77cf7841eceb6cb585f2c9a25d8c3eb47b2c075b245f"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+      "bytes": 77770,
+      "sha256": "9bb70083b63a0705a976240000b4ed79966b5933a225b29e7375ab76639ec9fa"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/assets/clarity-engine-logo.png",
+      "bytes": 598811,
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/INCLUSION.json",
+      "bytes": 3686,
+      "sha256": "0a5d3715ee2493b7ce50c007bb72e0e9940424c6f8a589a0032973012f82e84a"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_AND_SCOPE_REVIEW.md",
+      "bytes": 10329,
+      "sha256": "b1a75bef391f64682ff56e4ba81ea3f18e242c3f510eaf4f40664ab95856b365"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/AUTHORITY.md",
+      "bytes": 1350,
+      "sha256": "4bda5834aa7eb924df59e973e75dd1fc4e13a7967ae5854b3ee7bd04ea8194fc"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/Clarity-Engine-pump-repair-Review.pdf",
+      "bytes": 412741,
+      "sha256": "592de6a82ef145292618c79751f6386580e6f72cecd450a7ce0a4c158afc74c4"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/Clarity-Engine-pump-repair-Review.html",
+      "bytes": 46439,
+      "sha256": "ad6d845379bc3174bfd864c6bd34aa55a8e538b999121bfde53fb3e82d581579"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/report.css",
+      "bytes": 6773,
+      "sha256": "110e477b8f27f03181ca7ce0ab808050deef232d17767b9388c83ec80a146abe"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b7f3-pump-report/report-v1.0-Review/repair-flow.svg",
+      "bytes": 2297,
+      "sha256": "99fd2db026241efbd012875c0fab8e4c10aa51b26c52b45b6e3ae30ebe7a7733"
+    }
+  ],
+  "startup_versions": {
+    "manifest": "3.16",
+    "context": "2.13"
+  },
+  "new_versions": {
+    "manifest": "3.17",
+    "context": "2.14"
+  },
+  "reference_extent": "Online opening two pages visual / five text; Blue Prism opening two visual; current report reader pages only; form synthetic current opening"
+}

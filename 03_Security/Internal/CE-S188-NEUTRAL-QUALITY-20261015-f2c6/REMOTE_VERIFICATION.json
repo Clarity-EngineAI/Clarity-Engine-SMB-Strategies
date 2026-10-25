@@ -1,0 +1,77 @@
+{
+  "commit": "55ba8eb30c24348caa23bdff84bce5a5b95f204e",
+  "branch": "codex/neutral-quality-checks-20261015-f2c6",
+  "verified_at": "2026-10-15T07:30:36.582458+00:00",
+  "private": true,
+  "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/54",
+  "exact_remote_and_fresh_clone_match": true,
+  "files": {
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/REVIEW_AND_AUTHORITY.md": {
+      "sha256": "56f90341538478d1d8bb0f2c6bbaf628fb2a6269660c471fd85a511906ab7a50",
+      "git_blob": "d35eeca9e4b5010a975fc502f747221ef47e2dbc",
+      "bytes": 6711,
+      "restored_readback_matches": true
+    },
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/CHECK_SEQUENCE.md": {
+      "sha256": "92bd068314e5aa0a93838da2bb20a8bf84d98f35bb090fae38ea2fa457d4a5fd",
+      "git_blob": "facafc1f57d7b8b234193e2be148dc93997da405",
+      "bytes": 4777,
+      "restored_readback_matches": true
+    },
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/CHECKS.json": {
+      "sha256": "2fbd3d296305d9dd3781764529db7183036d34005d809d44601edfb74a381740",
+      "git_blob": "d30bd6829f5c1f91a20a4c943d791b14ed1c419d",
+      "bytes": 1326,
+      "restored_readback_matches": true
+    },
+    "03_Security/Internal/CE-S188-NEUTRAL-QUALITY-20261015-f2c6/INCLUSION.json": {
+      "sha256": "4b1b9d517a818a600b88e75b1cbcc34fc3b8a8ac27093ae09656dc4f610fc2ff",
+      "git_blob": "9ebab3d670f4b5418e4617cfd3ff798597dc462b",
+      "bytes": 2100,
+      "restored_readback_matches": true
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-15-188-f2c6_NEUTRAL_QUALITY.md": {
+      "sha256": "4db3cda765be0d9f698a4c951b515e92e2c575a66f0fc1e29a42b7a31a163b8e",
+      "git_blob": "872d1051578fa61e3382ebfad008d0ef6e69542f",
+      "bytes": 2006,
+      "restored_readback_matches": true
+    },
+    "00_Governance/Sessions/Prompts/2026-10-15-188-f2c6_CE-R188-NEUTRAL-CHECKS.md": {
+      "sha256": "f885c8ef275538bd30ab5164bb8e07dfe7d70673186829b51ffff5c266bd6d2b",
+      "git_blob": "78fb5f65d103dd05647180848b519936348690fb",
+      "bytes": 3374,
+      "restored_readback_matches": true
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "sha256": "4fae8e508749a565606105eb3c989a573628fd4d468ce1bb66011988a87a7f6d",
+      "git_blob": "0848fe8df5addb4bc73aab6a0061625618949f20",
+      "bytes": 244247,
+      "restored_readback_matches": true
+    },
+    "00_Governance/SAVING_STATUS.md": {
+      "sha256": "aab0e9989c3f96b8fe21e1cf657cce1098abc6e167661eff3540126f29c478e0",
+      "git_blob": "62a50d4c9060adefd3279df9fc043cfdfa100d7e",
+      "bytes": 96520,
+      "restored_readback_matches": true
+    },
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": {
+      "sha256": "a33dbbfa863295cee3a844dfc80f5d215c4ecd87b6c93e764892612713e2e5a1",
+      "git_blob": "ceaff3f050f80f7ca0237ed16ab774097cb5195b",
+      "bytes": 55120,
+      "restored_readback_matches": true
+    },
+    "USER_GUIDE.md": {
+      "sha256": "21aef6d8a40ce47f49d150c71832fd1a38b833663e45ef137e3536c530bd6561",
+      "git_blob": "b7455fb63789db19f21c2a2d5f9fa90aae17eeab",
+      "bytes": 7325,
+      "restored_readback_matches": true
+    },
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md": {
+      "sha256": "7a1173e197710c71bfa476a7611921f5abd9e77eb2bbe6eb64f00a0855ee1516",
+      "git_blob": "c99654ad56273eb44102a799d5f7702b4d240a82",
+      "bytes": 19186,
+      "restored_readback_matches": true
+    }
+  },
+  "limits": "Named neutral paths only; no complete backup or target-result verification"
+}

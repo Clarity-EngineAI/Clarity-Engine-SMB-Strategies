@@ -1,0 +1,92 @@
+{
+  "content_commit": "174ee2bbe17ed7266d7646b5a209ff425fe9f724",
+  "branch": "codex/permission-correction-20261015-d8a3",
+  "verified_at_utc": "2026-10-15T00:06:59.201964+00:00",
+  "exact_remote_tip": true,
+  "fresh_clone_restore_readback": true,
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/RESULT.md",
+      "sha256": "0de290c89664fb37fdeefd83e5b9f9a150ec8adb31d46a4c6f71339d31b13c9f",
+      "bytes": 1295,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/BACKGROUND.md",
+      "sha256": "db2cbf7eb4098637b1f707fda9eb8a4a12ae083d0b4e781c3ed1fa979e352471",
+      "bytes": 4915,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/CHECKS.json",
+      "sha256": "702ac6a12e76076380d1e7967f99da503324bc305818d3ff1e8f75f3d877c697",
+      "bytes": 502,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/INCLUSION.json",
+      "sha256": "68656e87dac589f6a3a93e6b940a7d41b5abc4b3111c31fffc2c18759e144ff0",
+      "bytes": 1968,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S176-PERMISSIONS-20261015-d8a3/PREFLIGHT.json",
+      "sha256": "e8c33ee07fbd2a8544af6bdae27be2424c8cb089d7beb4804915e0a702735a80",
+      "bytes": 527,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-176-d8a3_PERMISSION_CORRECTION.md",
+      "sha256": "9ca9d4c6b386fd8ac3108ed58eea893bbeea428acb95e60829de9cf8da5c8269",
+      "bytes": 3392,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-176-d8a3_CE-R176-PRIVATE-PACKAGE.md",
+      "sha256": "6a1dd9460fde4f8e47997e5a31957e714504a239804165e22f3060aae35f1d52",
+      "bytes": 3475,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "ef12e9149b762cb4a2966a1a116d49889c87967372454d79dc49575c839c5126",
+      "bytes": 200758,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "f31dead028458b473f0125086414b60ece98e96b6d5f75db3cb75ff8d37461df",
+      "bytes": 71146,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "fc6d9da05b9901ca05377a75c5e71a939ab30b9718670a7fa056590f43f9b585",
+      "bytes": 6403,
+      "readback": "PASS",
+      "git_blob_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "978baca26da9bf669d4175ab2635e44b438f8798738198531dbb43b2687c46c2",
+      "bytes": 13405,
+      "readback": "PASS",
+      "git_blob_match": true
+    }
+  ],
+  "exclusions": [
+    "full historical manifest/pointer/index",
+    "all protected local evidence/private routes/identities/fingerprints/before copies",
+    "client/practice records/keys/passwords/archives/runtime/vendor/uncertain-rights/unrelated website/mixed backlog"
+  ],
+  "complete_backup": false
+}

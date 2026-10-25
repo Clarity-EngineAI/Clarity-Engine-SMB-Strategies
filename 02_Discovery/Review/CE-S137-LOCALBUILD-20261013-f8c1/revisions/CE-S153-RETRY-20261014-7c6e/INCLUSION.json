@@ -1,0 +1,27 @@
+{
+  "task": "CE-S153-RETRY-20261014-7c6e",
+  "content_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/AUTHORITY.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S153-RETRY-20261014-7c6e/INCLUSION.json",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-153-7c6e_RETRY_PREFLIGHT.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-153-7c6e_CE-R153-RETRY.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/two-computers.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md"
+  ],
+  "basis": "New neutral records authored in this session; changed practical use text; context already fully cleared under S133, prior exact reviewed base retained; only session prefix changes and navigation updates. Review status preserved.",
+  "exclusions": [
+    "Three historical navigation records: PROJECT_MANIFEST.md, NEXT_SESSION.md, NEXT_SESSION_MANIFEST.md",
+    "All local-evidence and before copies; runtime/databases/keys/certificates/addresses/private links/transfer files/browser drafts/screenshots",
+    "Uncertain binaries and redistribution rights; nine previously recorded technical-reference gaps; mixed backlog",
+    "Existing original services and all unchanged application code"
+  ],
+  "dependencies": "Rehearsal and collaboration source/test already present in S152 base; previous decision/review/guide routes retained. Earlier unresolved reference gaps remain.",
+  "not_complete_backup": true,
+  "record_paths_pending": "Exact receipt and content verification plus changed neutral record files in one final commit only."
+}
