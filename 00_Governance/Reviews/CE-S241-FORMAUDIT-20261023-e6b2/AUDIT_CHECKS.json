@@ -1,0 +1,213 @@
+{
+  "checks": [
+    {
+      "id": "roundtrip-admin-unanswered",
+      "observed": "PASS",
+      "fields": 187,
+      "revision": 2
+    },
+    {
+      "id": "roundtrip-admin-answered",
+      "observed": "PASS",
+      "fields": 187,
+      "revision": 3
+    },
+    {
+      "id": "roundtrip-admin-unknown",
+      "observed": "PASS",
+      "fields": 187,
+      "revision": 4
+    },
+    {
+      "id": "roundtrip-admin-declined",
+      "observed": "PASS",
+      "fields": 187,
+      "revision": 5
+    },
+    {
+      "id": "roundtrip-admin-deferred",
+      "observed": "PASS",
+      "fields": 187,
+      "revision": 6
+    },
+    {
+      "id": "roundtrip-admin-conflict",
+      "observed": "PASS",
+      "fields": 187,
+      "revision": 7
+    },
+    {
+      "id": "roundtrip-staff-unanswered",
+      "observed": "PASS",
+      "fields": 7,
+      "revision": 2
+    },
+    {
+      "id": "roundtrip-staff-answered",
+      "observed": "PASS",
+      "fields": 7,
+      "revision": 3
+    },
+    {
+      "id": "roundtrip-staff-unknown",
+      "observed": "PASS",
+      "fields": 7,
+      "revision": 4
+    },
+    {
+      "id": "roundtrip-staff-declined",
+      "observed": "PASS",
+      "fields": 7,
+      "revision": 5
+    },
+    {
+      "id": "roundtrip-staff-deferred",
+      "observed": "PASS",
+      "fields": 7,
+      "revision": 6
+    },
+    {
+      "id": "roundtrip-staff-conflict",
+      "observed": "PASS",
+      "fields": 7,
+      "revision": 7
+    },
+    {
+      "id": "managed-limits-unknown",
+      "observed": "report and diagram prepared",
+      "http": [
+        200,
+        200
+      ]
+    },
+    {
+      "id": "managed-limits-declined",
+      "observed": "report and diagram prepared",
+      "http": [
+        200,
+        200
+      ]
+    },
+    {
+      "id": "managed-limits-deferred",
+      "observed": "report and diagram prepared",
+      "http": [
+        200,
+        200
+      ]
+    },
+    {
+      "id": "managed-limits-conflict",
+      "observed": "report and diagram prepared",
+      "http": [
+        200,
+        200
+      ]
+    },
+    {
+      "id": "inactive-shared-context",
+      "observed": "inactive answer copied to assigned context",
+      "context": {
+        "ai.tried": {
+          "state": "answered",
+          "value": "INACTIVE-DETAIL-S241"
+        }
+      }
+    },
+    {
+      "id": "assigned-handover-output",
+      "observed": "recipient name omitted from permitted export",
+      "snippet": [
+        "      Who continues: handover-only",
+        "  Handover handover-only-use recipient: handover-only",
+        "      Who continues: handover-only",
+        "  Handover handover-only-use recipient: handover-only"
+      ]
+    },
+    {
+      "id": "all-outputs",
+      "observed": "PASS",
+      "measurements": {
+        "/api/report": {
+          "ms": 7.17,
+          "bytes": 299161,
+          "sha256": "b71711c00dd8366683a9fa094ee5b0e5b93a5aac717b0cffd67b8bab74e73f17",
+          "mime": "application/json"
+        },
+        "/api/report?format=pdf": {
+          "ms": 173.24,
+          "bytes": 111452,
+          "sha256": "8de9f4918d63b7c08ae6ec6deef177b6c6f7a415e8d55521e585b3062972132d",
+          "mime": "application/pdf"
+        },
+        "/api/report?format=html": {
+          "ms": 6.55,
+          "bytes": 123102,
+          "sha256": "102f72088a11564eac7e685615531ca325ce19c45cdb4ad5b35332d6e82c58fa",
+          "mime": "text/html; charset=utf-8"
+        },
+        "/api/diagram?format=svg": {
+          "ms": 7.98,
+          "bytes": 16198,
+          "sha256": "f0a8ede964547d3dcf3b00f1178fd5e6eadf1455bedb1cbbe3212af4844812ac",
+          "mime": "application/zip"
+        },
+        "/api/diagram?format=pdf": {
+          "ms": 71.38,
+          "bytes": 136343,
+          "sha256": "7aef259edae73bb2c0a5523a7a9066027c0df6154f0b458409ac6855f50ac8df",
+          "mime": "application/zip"
+        },
+        "/api/diagram?format=png": {
+          "ms": 440.95,
+          "bytes": 556052,
+          "sha256": "8579f2742404c73db0ef43b5477e19cadafb10b5381dcfa5b0858644ce649f25",
+          "mime": "application/zip"
+        },
+        "/api/diagram?format=text": {
+          "ms": 7.57,
+          "bytes": 6740,
+          "sha256": "339429c7f6f0aa06a0735db91c28ac162813a81451e55d04e43089b8ea88c0b7",
+          "mime": "application/zip"
+        },
+        "/api/backup": {
+          "ms": 1.0,
+          "bytes": 12496,
+          "sha256": "c21c9183bd4c617505712ba862842d58aab91da12b0c106c1c3fc695b5c41b05",
+          "mime": "application/json"
+        }
+      }
+    },
+    {
+      "id": "answered-blank",
+      "observed": "saved answered with empty value"
+    },
+    {
+      "id": "oversize",
+      "observed": "whole save rejected",
+      "error": {
+        "error": "A text answer is missing or too long. Keep it under 12000 characters."
+      }
+    },
+    {
+      "id": "stale-destination",
+      "observed": "save rejected; no field location",
+      "error": {
+        "error": "A linked item is missing. Keep its record or correct the link."
+      }
+    },
+    {
+      "id": "repeat-managed-save",
+      "observed": "first saved; same revision retry reported conflict",
+      "error": {
+        "error": "Another copy has been saved. Your incoming answers were kept separately for review; reopen the current version before applying specific corrections."
+      }
+    },
+    {
+      "id": "recovery-exact",
+      "observed": "PASS"
+    }
+  ],
+  "field_cases": 1422,
+  "field_count": 201
+}

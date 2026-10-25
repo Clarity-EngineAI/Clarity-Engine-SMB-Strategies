@@ -1,0 +1,54 @@
+{
+  "task": "CE-S199-PUMPREPORT-20261016-b7f3",
+  "scope": "Complete accepted source and background; relevant canonical current routes, policy, style and broad design reference. No full historical audit.",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 12705,
+      "sha256": "0d57d77411521b2ec2f29ffae23a1e9df41f2d697c6a51087dea9c9ac1a9d070",
+      "use": "checked local source"
+    },
+    {
+      "path": "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md",
+      "bytes": 5315,
+      "sha256": "087c98483bd80f4bf669c2907f82d47867ffc7ef56ac17cdb014da36d7b8149f",
+      "use": "checked local source"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 68862,
+      "sha256": "7dab992a670e5b8078e5a0aa93a7900ead2f4b1afaa05e63648572893e93ea9c",
+      "use": "checked local source"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/SOURCE_AND_SCOPE_REVIEW.md",
+      "bytes": 10329,
+      "sha256": "b1a75bef391f64682ff56e4ba81ea3f18e242c3f510eaf4f40664ab95856b365",
+      "use": "checked local source"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-a4d7-replacement-scope/BACKGROUND.md",
+      "bytes": 4303,
+      "sha256": "d8d9c12b54d194fd1d8e89c2844207bbeb955685b761ed2e8dfb1fcea8238a1e",
+      "use": "checked local source"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/VISUAL_PLAN_REVIEW.md",
+      "bytes": 18433,
+      "sha256": "a253168726c236827713525c35449e247b6d1577d75d998cc2fdcdc52aa520af",
+      "use": "checked local source"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/report-v1.0-Review/report.css",
+      "bytes": 7894,
+      "sha256": "cb41c7e5cada0341c2f69671226742b322a681b024a06e7d5a10e894bd2d7865",
+      "use": "checked local source"
+    },
+    {
+      "path": "Archive/Workflow tools/other provider examples/tb-0319-Building-a-Business-Case-for-AI-Agents-ebook.pdf",
+      "bytes": 1233639,
+      "sha256": "10820f793c8fac3b82720d94fcf77685b18b0a9f51a473e32c1b09c8f0e44603",
+      "use": "broad design quality only, excluded from upload"
+    }
+  ]
+}

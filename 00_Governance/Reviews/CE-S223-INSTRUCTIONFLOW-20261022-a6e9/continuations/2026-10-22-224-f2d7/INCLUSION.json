@@ -1,0 +1,35 @@
+{
+  "task": "CE-S224-INSTRUCTIONMAP-20261022-f2d7",
+  "authority": "Direct exploration request; mandatory handover; D-SAVE-130-3f82 routine private saving",
+  "explicit_paths": [
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/BEFORE_HASHES.json",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/CHECKS.json",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/FIELD_MAP.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/INCLUSION.json",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/NEUTRAL_GUIDE_SECTION_Review.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/PROPOSED_CHECKS.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/RECOMMENDATION.md",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/SOURCES_AND_LIMITS.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-22-224-f2d7_INSTRUCTION_MAPPING.md",
+    "00_Governance/Sessions/Prompts/2026-10-22-224-f2d7_INSTRUCTION_GUIDE_SCOPE_REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "privacy_rights_review": "Original neutral project-authored prose, source links/small summaries and bounded current-route changes only; no third-party assets or client data",
+  "shared_method": "Apply only this session's recorded prepend/append/exact replacements to verified S223 remote bodies; exclude full mixed local histories",
+  "excluded_local_only": [
+    "local-evidence before/operations/helpers/network restores",
+    "full mixed local historical shared bodies",
+    "all private/client memory/data, runtime, website, assets/fonts, recovery and uncertain-rights/unrelated backlog"
+  ],
+  "finite_sequence": "One content commit, exact fresh remote restore, one receipt-record commit; no merge",
+  "not_complete_backup": true
+}

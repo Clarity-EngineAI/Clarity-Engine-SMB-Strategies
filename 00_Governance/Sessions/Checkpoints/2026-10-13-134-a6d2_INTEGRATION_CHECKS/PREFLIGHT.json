@@ -1,0 +1,50 @@
+{
+  "session": "CE-S134-INTEGRATION-20261013-a6d2",
+  "checked_at": "2026-10-13T15:56:17.601269+13:00",
+  "repo": {
+    "full_name": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+    "private": true,
+    "has_pages": false,
+    "default_branch": "main",
+    "archived": false
+  },
+  "user": "Clarity-EngineAI",
+  "refs": [
+    {
+      "ref": "refs/heads/codex/routine-saving-20261013-3f82",
+      "sha": "cbfd47fbec1454bc68d8aea60b5214a172e9a489"
+    },
+    {
+      "ref": "refs/heads/codex/the-machine-diagram-20261010",
+      "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+    }
+  ],
+  "prs": [
+    {
+      "number": 2,
+      "draft": true,
+      "head": "cbfd47fbec1454bc68d8aea60b5214a172e9a489",
+      "base": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+    },
+    {
+      "number": 1,
+      "draft": true,
+      "head": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+      "base": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+    }
+  ],
+  "workflows": 0,
+  "runs": 0,
+  "webhooks": 0,
+  "deployments": 0,
+  "custom_hooks_path": null,
+  "active_local_hooks": [],
+  "connections": {
+    "error": "gh: A JSON web token could not be decoded (HTTP 401)"
+  },
+  "connection_limit": "Installation inventory may be unavailable; external consumers incompletely mapped. Only non-sensitive project-authored prose/JSON eligible."
+}

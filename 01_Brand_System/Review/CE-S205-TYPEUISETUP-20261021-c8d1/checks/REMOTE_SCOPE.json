@@ -1,0 +1,18 @@
+{
+  "date_nz": "2026-10-21",
+  "projects": [
+    {
+      "name": "Clarity Engine Imported",
+      "id": "d48106d6-b47e-430f-98cf-382313c3e85e",
+      "currentPackageId": "6302dbef-b3b5-442a-a751-8e71e483d255",
+      "updatedAt": "2026-10-21T00:58:49.100518+00:00"
+    },
+    {
+      "name": "Minimal",
+      "id": "035035fb-3058-4405-b4b3-3c877b2ab556",
+      "currentPackageId": "d45c3c1d-fbc8-4f0a-b086-46abde92b997",
+      "updatedAt": "2026-10-20T23:06:29.398338+00:00"
+    }
+  ],
+  "actions": "Package preparation/retrieval and read-only metadata only. No registry theme install, no Minimal target, no settings edit, no upload/publication workflow. Clarity currentPackageId and updatedAt match pre-install metadata."
+}

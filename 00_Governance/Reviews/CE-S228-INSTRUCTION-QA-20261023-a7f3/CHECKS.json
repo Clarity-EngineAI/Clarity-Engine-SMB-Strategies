@@ -1,0 +1,54 @@
+{
+  "task": "CE-S228-INSTRUCTION-QA-20261023-a7f3",
+  "date": "2026-10-23",
+  "manifest_version": "3.46",
+  "context_version": "2.43",
+  "prepared": "full prompt, short starter and handover",
+  "qa_held": false,
+  "preferences_added_or_approved": false,
+  "embedded_starting_attributes": {
+    "overall": 12,
+    "project": 12,
+    "all_exact": true
+  },
+  "conversation_requirements": [
+    "brief full walkthrough first",
+    "reuse confirmed answers with scope",
+    "distinguish confirmed/proposed/vague/open",
+    "one focused question and wait",
+    "adaptive gap prompts, no compulsory long survey",
+    "unknown option and safe examples",
+    "reflect actual answers; no invented consent",
+    "separate overall/project/reference/task",
+    "proposed revised version plus open questions; preserve originals",
+    "review separate from account/master application"
+  ],
+  "linked_paths_and_anchors_checked": 12,
+  "title_first_prompt_and_starter_match": true,
+  "beginner_readthrough": "PASS assistant reading judgement only; brief language, concrete examples, no assumed AI expertise, no current interview",
+  "unchanged_sources": {
+    "05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt": "d1053ddbff3554ed584336d56f8d32806e19e30021d32962644f5d337c7d0801",
+    "11_Training_and_Adoption/TRAINING_ELEMENTS.md": "33ea814904242bb6439c9e827b85de7d5104887e025f2d278ab20865f19cb94e",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/ATTRIBUTE_LISTS.json": "c6ba7c49eea4242b0288e7007e56f2d4a3f775dcf231544bb49d5197307fbe16",
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": "a11559d007109775349e7b0338d582cfebe619c35fa384c4e0cac48570633bef"
+  },
+  "unchanged_word_example": {
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/EQUIPMENT_ENQUIRY_INSTRUCTIONS_v0.1_Review.txt": "869de0bc8c607bee3b98b445e3857cf192016c7627d938104f3a364c61edca2e",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/CLARITY_ENGINE_EQUIPMENT_CARE_ONBOARDING_v0.1_Review.docx": "2704d2fb77ba13e7d7cf302abd6914c00cc46352d57d8ec9aae96a5f507605fd",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/ONBOARDING_GUIDE_v0.1_Review.txt": "ab8b29b114745d98705d836d1dc3ef7f38a597bae5ed9304d323a3d5c7f8af4d",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/GENERAL_INSTRUCTIONS_v0.1_Review.txt": "902b5d1a043887ca06bb5727b89df7477d908b5533a798bd7fd9e3333b6d7853"
+  },
+  "unperformed": [
+    "actual Q&A",
+    "new preferences or final instruction wording",
+    "participant/provider/account/clipboard tests",
+    "Word render because original unchanged"
+  ],
+  "limits": "No current completeness or master acceptance; no account/automation/lesson work; source/privacy/human approval gates preserved. Initial long source outputs narrowed to operative sections.",
+  "new_files": {
+    "00_Governance/Sessions/Prompts/2026-10-23-228-a7f3_CUSTOM_INSTRUCTIONS_QA.md": "ac25c21eca478187bd6773d8274f726aed84e27b3b1b141e6c47850e48e6cd51",
+    "00_Governance/Sessions/Checkpoints/2026-10-23-228-a7f3_INSTRUCTION_QA_HANDOFF.md": "315613c1b94a21330724c3f4fd00f3569adadb5a68ce025b1e94a20f16ae1cc1",
+    "00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/START_NEXT_SESSION.txt": "11dd4bcaea54eddcee54232808111c1285aa07e0c9c24223e063a85533d17eab",
+    "00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/BACKGROUND_REVIEW.md": "681ce4ea8458fbb83a9052ef62ae66da8b73591dc2405fbaee8e743983635ca7"
+  }
+}

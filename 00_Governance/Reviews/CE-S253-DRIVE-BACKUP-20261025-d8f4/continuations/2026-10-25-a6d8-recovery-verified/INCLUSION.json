@@ -1,0 +1,36 @@
+{
+  "task": "CE-S256-DRIVE-RECOVERY-20261025-a6d8",
+  "base": "3b2928cb1706ed372363c062fdda5b32ea712893",
+  "branch": "codex/approved-library-recovery-20261025-a6d8",
+  "authority": "D-SAVE-130-3f82 for reviewed original records only; Drive recovery D-DRIVE-253-d8f4",
+  "paths": [
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/USER_CONFIRMATION.md",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/RECOVERY_CHECK.json",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/RESULT.json",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/REVIEW.md",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/INCLUSION.json",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/BACKUP_RESULT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-256-a6d8_DRIVE_RECOVERY_VERIFIED.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-256-a6d8_EDITORIAL_SPEC_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/resume-project-work.md",
+    "USER_GUIDE.md"
+  ],
+  "privacy_and_rights_review": "Original neutral authored confirmation/result/checks/review/handovers/guide and current parent status. Folder IDs and business account metadata already authorised for this backup. No tokens/signed URLs/client/confidential or uncertain licensed material included. Source SHA-256 identities are evidence, not redistributed visual assets.",
+  "shared_files": "Only bounded additions replayed on verified S255 baseline; full mixed root history not copied",
+  "exclusions": [
+    "All PDFs/PNGs/ZIPs/extracted/restored binaries/render contact sheets/screenshots/raw evidence",
+    "Original fonts/artwork/uncertain licensed material",
+    "Full mixed histories/private/client/runtime/unrelated work"
+  ],
+  "final_record_paths": [
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/REMOTE_VERIFICATION.json"
+  ]
+}

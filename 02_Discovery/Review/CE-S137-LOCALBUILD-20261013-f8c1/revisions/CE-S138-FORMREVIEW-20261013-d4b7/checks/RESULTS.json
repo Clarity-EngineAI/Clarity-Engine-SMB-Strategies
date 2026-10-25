@@ -1,0 +1,36 @@
+{
+  "task": "CE-S138-FORMREVIEW-20261013-d4b7",
+  "time": "2026-10-13T19:43:07.302349+13:00",
+  "automated": {
+    "passed": 32,
+    "log": "checks/automated.txt",
+    "warnings": "Existing test harness emitted ResourceWarning for closed sockets; no test failures. No harness cleanup in this design scope."
+  },
+  "browser": {
+    "surface": "Codex in-app browser",
+    "desktop": [
+      1440,
+      1000
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "logo_loaded": true,
+    "horizontal_overflow": false,
+    "keyboard": "business-name input -> answer-status select",
+    "save_continue_reopen": "changed neutral answer saved at version 2, reopened, original restored at version 3",
+    "report_panels": 9,
+    "invalid_link_help": "HTML with email and opening instructions",
+    "console_errors_warnings": [],
+    "section_scroll": 0
+  },
+  "launch": "Repeated --no-open launches reuse same service. Service restarted once with same SQLite record during this task. Native Finder/default-browser dispatch untested.",
+  "limits": [
+    "No requested screenshot attachment available",
+    "No participant/full accessibility/physical device/other browser/security audit",
+    "No full backup or excluded runtime restore",
+    "Logo and screenshots local-only rights pending"
+  ],
+  "blank_runtime": "Actual blank launcher started separate record at 8771: revision 0, answers empty."
+}

@@ -1,0 +1,88 @@
+{
+  "task": "CE-S155-WALKTHROUGH-20261014-5d91",
+  "content_commit": "88d4fe275b304f30ed717d490b19f763c9fc5336",
+  "branch": "codex/matching-walkthrough-20261014-5d91",
+  "verified_at": "2026-10-14T15:14:52.962066+13:00",
+  "method": "Fresh network clone, exact branch tip, full bytes/SHA-256/Git blob and UTF-8/JSON readback",
+  "result": "PASS",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/AUTHORITY.md",
+      "sha256": "2b2714433befdc53db00bf0d6cdb073b8a40c89ba03ea73e5d82056a61114f49",
+      "blob": "ecb60f541b7bba796935a00e3ae37ae7c9cf8f1b",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/PLAN.md",
+      "sha256": "0611bbf2c3ea5896c9785021486a7454232a2eef8745dd484cfe7d50d86c31e9",
+      "blob": "ef4b00d226de29c7eac8a562601e5a6136a19844",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/REVIEW.md",
+      "sha256": "f906441e0d1f1d25409e36cdc6ddafbfe67c12cfaef28224d13fb93992aa776e",
+      "blob": "e337df595300cf82caad79b6acb8af2b25d1bf06",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/CHECKS.json",
+      "sha256": "76543f3dd0ead3f561833ec193532c089390db42bd581ac2fec4874f9dc5f876",
+      "blob": "5338b695ad7f7d8a251eb449b161f5ab1db0d67a",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/PREFLIGHT.json",
+      "sha256": "2fde3db78ea9d79ab7023944933e7e7d12e843cd237ae6dc15f2cc85ee9a7261",
+      "blob": "1b039ba7f263eba9fcf3d785981c6c49cdb908bc",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S155-WALKTHROUGH-20261014-5d91/INCLUSION.json",
+      "sha256": "91ae350dd412afc1649460e390202ffb8c8852eda27abe5258d562a78c6c81e2",
+      "blob": "8bff0d7d9c0fc2c2c7f8f3a0d77c46bf470cbbb0",
+      "match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "cef2011ee489bf3ee1e87caa56b23fde29638c27f58f9706f9e5ff3c0f6965e4",
+      "blob": "910c62d6b318c486c00e2f3554fabc908f9b16c3",
+      "match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "b7ccbc6b89ffa1ef9ffe0eaf2308b336b0e8e7704f8ac20b42da66d9d78a4e01",
+      "blob": "43890c8807113ce4762fa83b443676a61183ac4e",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-155-5d91_MATCHING_WALKTHROUGH.md",
+      "sha256": "77e416731b49fafeb2ed1304db8dfbefadb620cd07935966ebabce6c9ad0bae5",
+      "blob": "4554b22ffc5d8a5e5d28fe1497eb19b2bcfc9c1f",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-155-5d91_CE-R155-WALKTHROUGH.md",
+      "sha256": "6231abeb15835f17adc356869dc35f2ddfb724a24662aac2e4cc47797cbeec92",
+      "blob": "8bc904b4307faade63dec65a41ab18cc393f7228",
+      "match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "eb0ceed8ee2017725aef3a1950ce01279d173612d82b375bcd33b38d438a4d6f",
+      "blob": "64e2cf99a02a68a1db46c029220b8b0936326e2a",
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/two-computers.md",
+      "sha256": "c49e4019ab11793a13efaf535ba4c74c88c8f8d4950a68e2db3f67ab6acad8db",
+      "blob": "a2f6f4935ad0759bca2643eafe04379a6a1ae351",
+      "match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "c9c52cb9ca0e4995b5a9ad5013141b50ef74d72cfb6a66bb3d9f9ad17e07c46c",
+      "blob": "a5009f897faf8d9f1648dd200ce51a5361177797",
+      "match": true
+    }
+  ]
+}

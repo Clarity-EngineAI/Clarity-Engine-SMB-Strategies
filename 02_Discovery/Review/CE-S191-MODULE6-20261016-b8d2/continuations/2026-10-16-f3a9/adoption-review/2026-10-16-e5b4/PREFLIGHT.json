@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-10-16T02:29:13.606173+00:00",
+  "account": "Clarity-EngineAI",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "has_pages": false,
+  "workflows": 0,
+  "webhooks": 0,
+  "active_local_hooks": [],
+  "core_hooks_path": null,
+  "base_branch": "codex/module6-authoring-20261016-c7e2",
+  "base_commit": "94214725661ce95b2c0d9f0fedc0ce93fa64a139",
+  "base_remote_exact_match": true,
+  "base_pr": {
+    "number": 63,
+    "state": "OPEN",
+    "draft": true
+  },
+  "installation_inventory": {
+    "exit": 1,
+    "stdout": "{\"message\":\"A JSON web token could not be decoded\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"401\"}",
+    "stderr": "gh: A JSON web token could not be decoded (HTTP 401)"
+  },
+  "root_branch": "main",
+  "root_preservation": "Dirty root preserved; isolated named branch/index; no settings or access changes",
+  "sole_writer_saver": "CE-S194-M6ADOPTREVIEW-20261016-e5b4"
+}

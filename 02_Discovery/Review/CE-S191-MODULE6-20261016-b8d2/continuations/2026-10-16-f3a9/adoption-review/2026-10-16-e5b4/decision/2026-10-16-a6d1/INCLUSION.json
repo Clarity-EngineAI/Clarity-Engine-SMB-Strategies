@@ -1,0 +1,37 @@
+{
+  "owner": "CE-S195-M6ADOPT-20261016-a6d1",
+  "authority": "D-SAVE-130-3f82",
+  "decision": "D-ADOPT-195-a6d1",
+  "base": "3040db199822a95a7e39c2a811b936690ebae69f",
+  "branch": "codex/module6-adoption-20261016-a6d1",
+  "content_paths": [
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/ADOPTION_DECISION.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/BACKGROUND.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/CHECKS.json",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/INCLUSION.json",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-195-a6d1_MODULE6_ADOPTION.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-195-a6d1_CE-R195-OUTPUT-CORRECTION-DECISION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "approved_files_unchanged": {
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md": "9533f4f75e5494555859abbdfef48208eff4db26e2dc16e3e4a73256f755e2b7",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md": "038c9aed9863a66b2f34226c280f7111a282c84ab4042ba9ff66c8d55451173b"
+  },
+  "rights_privacy": "Original neutral Clarity Engine decision/evidence/handovers; hashes and short scoped references only. Four reviewed shared baselines match S194; only reviewed neutral deltas. No private/client/third-party body/secret material.",
+  "exclusions": "Full historical navigation; protected before/raw/scripts/source; private/client/runtime/uncertain-rights/unrelated website/README/mixed backlog. Scoped save is not complete backup.",
+  "sequence": "One content plus one receipt commit; private draft PR/no merge."
+}

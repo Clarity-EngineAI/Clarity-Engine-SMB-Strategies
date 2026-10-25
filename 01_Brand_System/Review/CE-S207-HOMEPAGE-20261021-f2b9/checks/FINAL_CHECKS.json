@@ -1,0 +1,37 @@
+{
+  "task": "CE-S207-HOMEPAGE-20261021-f2b9",
+  "date_nz": "2026-10-21",
+  "original_files": 71,
+  "all_original_files_unchanged": true,
+  "copy_files": 95,
+  "copied_runtime_changes": [
+    "index.html: one outline class removed from hero booking anchor"
+  ],
+  "runtime_only_exact_class_removal": true,
+  "copied_guidance_changes": [
+    ".agents/skills/typeui-design-system/SKILL.md",
+    ".agents/skills/typeui-design-system/components/button.md",
+    ".agents/skills/typeui-design-system/components/layout.md"
+  ],
+  "other_copied_files_unchanged": 91,
+  "files_added_or_removed_in_site": 0,
+  "all_70_other_runtime_files_match_original": true,
+  "full_page_pixel_difference_confined_to_button_all_three_widths": true,
+  "widths_css_px": [
+    1440,
+    390,
+    320
+  ],
+  "visual_inspection": [
+    "desktop opening",
+    "phone opening"
+  ],
+  "unverified": [
+    "physical devices",
+    "cross-browser",
+    "full accessibility audit",
+    "user attention or conversion benefit",
+    "live booking submission"
+  ],
+  "other_local_work": "preserved; original site and previous proposal not edited"
+}

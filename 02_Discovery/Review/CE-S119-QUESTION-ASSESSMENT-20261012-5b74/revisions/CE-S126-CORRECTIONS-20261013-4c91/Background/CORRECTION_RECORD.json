@@ -1,0 +1,54 @@
+{
+  "authority": "Current direct request preserved in REQUEST.md; authorises resolving F01/F02 in a preserved Review revision, not exact-version acceptance.",
+  "priorFindings": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S125-LINKED-REVIEW-20261013-2a96/REVIEW.md",
+  "baseVersion": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S124-WORKFLOWS-20261013-8f31",
+  "revisedAsset": "CE-DISCOVERY-WORKFLOW-124 v1.1 Review",
+  "decision": "D138",
+  "date": "2026-10-13",
+  "findings": [
+    {
+      "id": "F01",
+      "disposition": "Applied within local Review scope",
+      "conflict": "Earlier three-choice menu expressly requested. Current instruction to resolve the two linked corrections permits the additional Software only choice; original request and S124 remain preserved.",
+      "sourceHistory": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S124-WORKFLOWS-20261013-8f31/Background/REQUEST.md",
+      "historicalFieldPointers": [
+        "/434",
+        "/615"
+      ],
+      "currentDesignPointer": "Background/ADDED_DESIGN_REQUIREMENTS.json#/2",
+      "currentDocuments": [
+        "WORKFLOW_QUESTIONS_REVIEW.md",
+        "FACILITATOR_NOTES_REVIEW.md",
+        "LINKED_STRUCTURE_REVIEW.md",
+        "AFFECTED_FIELD_MAP_REVIEW.md",
+        "EXAMPLES_AND_CHECKS_REVIEW.md"
+      ],
+      "limits": "No historical answer conversion; no access, action or automation authority."
+    },
+    {
+      "id": "F02",
+      "disposition": "Applied within local Review scope",
+      "sourceRule": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S124-WORKFLOWS-20261013-8f31/LINKED_STRUCTURE_REVIEW.md#task-and-subtask-boundaries",
+      "currentDesignPointer": "Background/ADDED_DESIGN_REQUIREMENTS.json#/1",
+      "currentDocuments": [
+        "WORKFLOW_QUESTIONS_REVIEW.md",
+        "FACILITATOR_NOTES_REVIEW.md",
+        "LINKED_STRUCTURE_REVIEW.md",
+        "AFFECTED_FIELD_MAP_REVIEW.md",
+        "EXAMPLES_AND_CHECKS_REVIEW.md",
+        "REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+        "DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md"
+      ],
+      "limits": "No deeper nesting, inferred connections, completed checks or approval."
+    }
+  ],
+  "retainedApprovals": [
+    "D128 planning only",
+    "D134 scoped agreements",
+    "D135-R07 accepted treatment",
+    "D135-R08 accepted presentation"
+  ],
+  "exactVersionAccepted": false,
+  "widerQuestionDesignAccepted": false,
+  "blueprintAccepted": false
+}

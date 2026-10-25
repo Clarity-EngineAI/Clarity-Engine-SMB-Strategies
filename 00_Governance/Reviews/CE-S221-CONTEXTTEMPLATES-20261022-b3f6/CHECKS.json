@@ -1,0 +1,35 @@
+{
+  "task": "CE-S221-CONTEXTTEMPLATES-20261022-b3f6",
+  "date": "2026-10-22 Pacific/Auckland",
+  "asset_status": "v0.1 Review, not accepted standard",
+  "template_sha256": {
+    "04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt": "1527e0772bcc1a51b0a8decca019464b504f8b4d7d4bce233ce8d26c996f090a",
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": "a11559d007109775349e7b0338d582cfebe619c35fa384c4e0cac48570633bef"
+  },
+  "baseline_characters": 1340,
+  "desk_examination": {
+    "representative_case": "six neutral supplied source notes; assistant-only application",
+    "extractor_boundary_wording_cases": 8,
+    "baseline_wording_cases": 5,
+    "result": "Candidate passed source/uncertainty/placement read-through; no measured provider behaviour"
+  },
+  "structural_checks": {
+    "links_and_anchors_checked": 59,
+    "issues": [],
+    "prompt_title_and_handover_paths_match": true,
+    "text_readback": true
+  },
+  "unverified": [
+    "actual client memory retrieval/completeness",
+    "chosen tool/plan and memory/project control behaviour",
+    "actual custom-instruction field limits and inheritance",
+    "participant use/understanding/effectiveness",
+    "technical isolation from wider context"
+  ],
+  "authority": "two local candidate templates and documentation; no account/memory/settings/application/repair action",
+  "practical_guide": "bounded preparation section, relevant first-task wording and contents subtopic updated",
+  "no_live_test_or_model_api": true,
+  "s220_correction_pending": true,
+  "s219_acceptance_pending": true,
+  "website_paused": true
+}

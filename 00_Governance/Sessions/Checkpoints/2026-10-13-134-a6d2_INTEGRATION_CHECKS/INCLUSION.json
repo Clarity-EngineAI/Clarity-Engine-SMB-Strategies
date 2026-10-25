@@ -1,0 +1,471 @@
+{
+  "session": "CE-S134-INTEGRATION-20261013-a6d2",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "base": "cbfd47fbec1454bc68d8aea60b5214a172e9a489",
+  "pull_request": 2,
+  "content_paths": [
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/FACILITATOR_NOTES_REVIEW.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/ADDED_DESIGN_REQUIREMENTS.json",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CORRECTION_RECORD.json",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CHECKS.json",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REQUEST.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/INFORMATION_AGREEMENT_REVIEW.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/AGREEMENT_PREPARATION.md",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/ACCEPTANCE_RECORD.json",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/REQUEST.md",
+    "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/Background/FILE_REGISTER.json",
+    "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/Background/REVIEW_RECORD.md",
+    "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+    "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/INTEGRATION_GAPS_REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-134-a6d2_CE-R134-INTEGRATION.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/CHECKS.json"
+  ],
+  "receipt_paths": [
+    "00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/RESTORE.json",
+    "00_Governance/SAVING_STATUS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-134-a6d2_CE-R134-INTEGRATION.md"
+  ],
+  "distinct_paths": 32,
+  "review": {
+    "scope": "Nineteen unchanged project-authored S126/S123 reusable Markdown/JSON documents, four new integration/decision/register documents and seven current governance/evidence records. Full text reviewed; source identifiers and generic examples are references, not real client answers.",
+    "rights": "Project-authored prose/JSON only. No binaries, fonts, third-party document excerpts, executable/deployment changes or real private client facts.",
+    "states": "All content remains REVIEW. D135 treatment acceptance preserved separately; no new content/build approval.",
+    "dependencies": "Remote package is a reader/design save point, not a self-contained build or complete evidence archive. Linked availability recorded below."
+  },
+  "links": [
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/AFFECTED_FIELD_MAP.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/SOURCE_VERIFICATION.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REPEAT_TREATMENT.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DYNAMIC_FIELD_TREATMENTS.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/SHARED_RECORD_TREATMENTS.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/ACTIVITY_FIELD_TREATMENTS.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/ADDED_DESIGN_REQUIREMENTS.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CORRECTION_RECORD.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CHECKS.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/FACILITATOR_NOTES_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/FACILITATOR_NOTES_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/FACILITATOR_NOTES_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CORRECTION_RECORD.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CHECKS.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/INFORMATION_AGREEMENT_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/ACCEPTANCE_RECORD.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/FACILITATOR_NOTES_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REQUEST.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S124-WORKFLOWS-20261013-8f31/Background/REQUEST.md",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S125-LINKED-REVIEW-20261013-2a96/Background/REVIEW_RECORD.md",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/AFFECTED_FIELD_MAP.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/ADDED_DESIGN_REQUIREMENTS.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S124-WORKFLOWS-20261013-8f31/LINKED_STRUCTURE_REVIEW.md",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S125-LINKED-REVIEW-20261013-2a96/Background/REVIEW_RECORD.md",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/ADDED_DESIGN_REQUIREMENTS.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/ACCEPTANCE_RECORD.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/INFORMATION_AGREEMENT_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/AGREEMENT_PREPARATION.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CHECKS.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CONCURRENT_GOVERNANCE.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/INFORMATION_AGREEMENT_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/AGREEMENT_PREPARATION.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/ACCEPTANCE_RECORD.json",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/COMMENT_RECORDS.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/WORDING_MAP.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/INFORMATION_AGREEMENT_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/AGREEMENT_PREPARATION.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/COMMENT_RECORDS.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/PERMISSION_RECORD.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/AGREEMENT_PREPARATION.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/PERMISSION_RECORD.json",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/INTEGRATION_GAPS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/INTEGRATION_GAPS_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/INFORMATION_AGREEMENT_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/AGREEMENT_PREPARATION.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md",
+      "availability": "included_this_save"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/DISCOVERY_SESSION_ADDITIONS_REVIEW.md",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/REVIEW.md",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/CONDITIONS_REVIEW.md",
+      "availability": "local_dependency; remote state not asserted"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "target": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/Background/REVIEW_RECORD.md",
+      "availability": "included_this_save"
+    }
+  ],
+  "excluded_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "excluded_groups": [
+    "Detailed source/field maps and historical evidence/snapshots outside named paths",
+    "Baseline shared forms, source code, builders and assets: eligibility/save still due before implementation",
+    "Client originals, actual prompts, account information and operational evidence",
+    "Mixed website/brand/trial backlog, uncertain licences/binaries and external configuration",
+    "LOCAL_* inventory/readback/final-verification and original shared-file snapshots",
+    "PR #1 remains separate"
+  ],
+  "finite_sequence": "One content commit, one receipt-record commit; no recursive receipt commit.",
+  "whole_workspace_backup": false
+}

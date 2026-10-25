@@ -1,0 +1,10 @@
+{
+  "baseline": "exact S245 source identity / accepted S244 result",
+  "source_files": [
+    "server.py",
+    "web/style.css",
+    "web/app.js"
+  ],
+  "all_25_after_bytes_match": true,
+  "applied_to_disposable_copy_only": true
+}

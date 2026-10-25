@@ -1,0 +1,28 @@
+{
+  "task": "CE-S215-DISCOVERAPPLY-20261022-d8b3",
+  "date_nz": "2026-10-22",
+  "authority": "D-SAVE-130-3f82",
+  "base": "4d6fd70a0fcf7ec5901fbc926a507e63f1813400",
+  "paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-22-215-d8b3_DISCOVER_APPLIED.md",
+    "00_Governance/Sessions/Prompts/2026-10-22-215-d8b3_COPY_AND_HEADER_CONTINUATION.md",
+    "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/RESULT.md",
+    "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/checks/BASELINE.json",
+    "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/checks/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/checks/FINAL_CHECKS.json",
+    "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/INCLUSION.json",
+    "01_Brand_System/Review/CE-S215-DISCOVERAPPLY-20261022-d8b3/PREFLIGHT.json"
+  ],
+  "review": "Neutral original prose/checks/source hashes/current additions. No confidential client data/secrets or third-party code/assets.",
+  "exclusions": [
+    "Website/runtime/fonts/artwork/assets",
+    "Screenshots/helpers/before/restore/full historical shared files",
+    "Private/client/uncertain-rights/unrelated remainder"
+  ]
+}

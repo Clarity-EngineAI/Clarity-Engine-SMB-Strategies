@@ -1,0 +1,30 @@
+{
+  "session": "CE-S146-READINESS-20261014-c4a8",
+  "authority": "D-SAVE-130-3f82; review D-REVIEW-146-c4a8",
+  "content_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/READINESS_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-146-c4a8_REAL_CLIENT_READINESS.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-146-c4a8_CE-R146-READINESS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/INCLUSION.json"
+  ],
+  "record_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/REMOTE_CONTENT_VERIFICATION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-146-c4a8_REAL_CLIENT_READINESS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "privacy_rights_review": "Own-authored neutral review/checkpoint/prompt and governance additions. No client answers, access keys, third-party text reproductions or binaries. Existing context/saving records inherited from previously reviewed S145 record; exact unchanged bytes checked before reviewed additions. Review status preserved.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S146-READINESS-20261014-c4a8/local-evidence",
+    "All private client/runtime/key/binary/font/image/uncertain-rights and unrelated mixed backlog"
+  ],
+  "restore_limit": "Named documentation only; no private client recovery or complete backup"
+}

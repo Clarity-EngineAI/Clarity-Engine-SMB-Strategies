@@ -1,0 +1,23 @@
+{
+  "owner": "CE-S175-PROTECTION-REVIEW-20261015-c4f2",
+  "review": "COMPLETE",
+  "implementation": "NOT AUTHORISED",
+  "parent_mode": "0755",
+  "zip_mode": "0644",
+  "proposed_parent": "0700",
+  "proposed_zip": "0600",
+  "owned_by_current_account": true,
+  "no_target_or_ancestor_symlinks": true,
+  "no_extra_target_acl": true,
+  "no_flags": true,
+  "zip_matches_S174": true,
+  "private_source_permissions_changed": false,
+  "private_source_contents_changed": false,
+  "database_key_restore_repeated": false,
+  "card_or_drive_rechecked": false,
+  "human_trial": false,
+  "model_catalogue": "gpt-6.1-sol supports high in current tool catalogue",
+  "local_readback_and_links": "PASS: UTF-8/JSON readback, new local links, versions and title-first prompt checked",
+  "new_local_links_checked": 3,
+  "two_sources_unchanged_at_closeout": true
+}

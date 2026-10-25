@@ -1,0 +1,49 @@
+{
+  "owner": "CE-S184-DEPENDENCIES-20261015-a7e9",
+  "authority": "D-SAVE-130-3f82",
+  "base": "d95b1ac3c8d3c96e4baef63ba03a9fbdf6748ba0",
+  "branch": "codex/recovery-dependencies-20261015-a7e9",
+  "content_paths": [
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/DEPENDENCIES_REVIEW.md",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/PREPARATION_SCOPE.md",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/BACKGROUND.md",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/build_candidate.py",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/recovery_open.py",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/make_package.py",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/check_candidate.py",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/BASELINE.json",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/CANDIDATE_FINGERPRINTS.json",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/SOFTWARE_SOURCES.json",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/PACKAGE.json",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/CHECKS.json",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/PACKAGE_CHECKS.json",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/requirements-macos-arm64-py314.txt",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/ClarityEngine-recovery-source-184-py314.zip",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/resources/fonts/LiberationSans-Regular.ttf",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/resources/fonts/LiberationSans-Bold.ttf",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/resources/fonts/LICENSE",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/PREFLIGHT.json",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-184-a7e9_DEPENDENCIES.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-184-a7e9_CE-R184-TARGET-PREPARATION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "rights_privacy": "Neutral original authored code/review/metadata and reviewed prior neutral source bytes. Exact unchanged upstream public fonts with complete OFL/copyright included together; hashes/source and rights review in SOFTWARE_SOURCES. Source ZIP reviewed by all entries and complete payload hashes. No client/private/password/key/held artwork/vendor runtime or installers. Review states preserved.",
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "exclusions": "Protected operating sheet/raw/neutral runtime evidence, earlier Python 3.13 proposal/ZIP/requirements; full historical navigation, private/client/practice/keys/passwords/encrypted archives/runtime/vendor/held artwork/uncertain-rights/unrelated website/mixed remainder. No complete backup.",
+  "sequence": "One content plus one receipt commit; private draft PR; no merge or third commit.",
+  "archive_inclusion_review": "Global *.zip ignore is retained. Explicit reviewed exception only for the named neutral source ZIP: all seventeen entries/bytes reviewed, no private archive/payload, only confirmed original source and licensed unchanged fonts. Stage this one path explicitly; no other ignored files or ignore/config changes."
+}

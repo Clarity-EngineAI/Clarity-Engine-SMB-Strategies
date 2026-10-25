@@ -1,0 +1,37 @@
+{
+  "task": "CE-S245-DRAFTGROUP-20261024-e8c2",
+  "authority": "D-SAVE-130-3f82",
+  "files": [
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/APPROVAL_RECORD.md",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/CHECKS.json",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/CORRECTION_GROUP_REVIEW.md",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/ISSUE_MATRIX.md",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/PRESERVATION.json",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/PROBE_RESULTS.json",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/SOURCE_IDENTITY.json",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/probe_drafts_feedback.cjs",
+    "00_Governance/Sessions/Checkpoints/2026-10-24-245-e8c2_DRAFT_FEEDBACK_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-24-245-e8c2_DRAFT_FEEDBACK_DECISION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "00_Governance/Reviews/CE-S245-DRAFTGROUP-20261024-e8c2/INCLUSION.json"
+  ],
+  "eligibility": "New assistant-authored reusable neutral diagnosis/proposal/results, local-result acceptance and current handover; no third-party source/media included. Existing private repo rights preserved.",
+  "privacy": "Entire new files and bounded shared additions reviewed; synthetic-only examples and diagnostics. No raw keys, URLs, config, client answers, credentials, private routes or screenshots included.",
+  "shared_strategy": "Only present neutral additions replayed on verified S244 safe base; full mixed root historical records excluded.",
+  "exclusions": [
+    "Complete production/runtime/private recovery",
+    "Complete mixed historical root records",
+    "Raw neutral records/access/keys/database/config/logs/screenshots/helpers/before/restore/final proof",
+    "All private/client/website/fonts/licensed/uncertain-rights/unrelated material"
+  ],
+  "limitations": "Scoped saving is not complete backup. No implementation authority inferred."
+}

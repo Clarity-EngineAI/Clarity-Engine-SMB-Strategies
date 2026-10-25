@@ -1,0 +1,28 @@
+{
+  "commit": "f3491753a9c52560a1024988a3c1e92b826b0de8",
+  "remote_tip": "f3491753a9c52560a1024988a3c1e92b826b0de8",
+  "branch": "codex/collaboration-labels-20261014-6c2d",
+  "verified_at": "2026-10-14T10:53:39.155233+13:00",
+  "fresh_clone_sha256_matches": {
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py": "0f1c61b62f7f7e861977e6d70303d88182e895f07fcee079eab1fad955f89417",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/collaboration_demo.py": "99c2aa2a693bc85394adb2ae4db91bf9dea2a2d15f361773595a309ff4fc422b",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js": "f3186af7a6c20fcb889e68545250a6038c55027f1e543a4ba2934da1a89cae72",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css": "a7cd4a0df270dbd3b34f04f986717da3990b2c745b85b8529fe472a611af6666",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration.py": "cc34ced0277cdc97f87b484a6772306f2291535648b6b2e1fb8f9dbb56aaa3ae",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration_browser.cjs": "222772506b3554f0fff4f2298bad7319f8c3dae8dd35a472cbcd1c657897a0e1",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/REVIEW.md": "22879b20c2fb33c81cc5d5c20df72ae5dcde554a3ba5acf21d8afbe93568b569",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/ACCESS_REVIEW.md": "367f1d7eca30945b8881fd5dc7cba87d51fbc0b7286112df26adf55f95b3e05d",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/BACKGROUND_REVIEW.md": "ad21d0f7fed8ac724c921545fbf3d85793d2191db5e126683cf9ea8543baee74",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/CHECKS.json": "b69770ca7ff9e71d1d8a099713f7d61627fbc09b82d9f5cc2c6e1b4d93696e98",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/PREFLIGHT.json": "8c80ae1098045ec5e0dfa2439a381e2b5617c13b1aebba82830721961d98d27b",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S148-LABELS-20261014-6c2d/INCLUSION.json": "7b9083ee045620aa264f7ae348d09b52b66a5c605e3ffbaf9c4d8aec37f6c0e2",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-148-6c2d_COLLABORATION_LABELS.md": "38a97496578120899474f6d16ee7bdc62354e366f4d1f0bcaba0aa912d7f697c",
+    "00_Governance/Sessions/Prompts/2026-10-14-148-6c2d_CE-R148-LABELS.md": "2e66ebe3b9ec3b2fd0bfa4ab6b0944b1ef2a5e641a45bd58d443be25d7d1df49",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": "aa419f7271e3697452094893175db05c9cda2411c264c5110416351bf8940bec",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "02c42efb25607f09ef00caf43e38dd5b13bdf685f0782650d917c0e9eeaa6043",
+    "00_Governance/SAVING_STATUS.md": "1802b2f42262e509959e52ac54e551aaab537c5ed2a48ab68c3d9ee0ab848c6b"
+  },
+  "readback": "UTF-8; JSON parses; Markdown/source read back",
+  "restore_scope": "17 named content paths only; no private client/runtime/logo/binary/excluded recovery claim",
+  "passed": true
+}

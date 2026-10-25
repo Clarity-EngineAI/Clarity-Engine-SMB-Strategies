@@ -1,0 +1,35 @@
+{
+  "task": "CE-S239-ANSWERRETENTION-20261023-b8e2",
+  "status": "Review",
+  "before_failure": "Production status handler overwrote newly typed multiline text with an empty earlier value; visible status also remained Unanswered until another render.",
+  "syntax": "PASS",
+  "handler_regressions": {
+    "executions": 8,
+    "result": "PASS",
+    "method": "Production handlers with minimal simulated form elements; before fails, after passes"
+  },
+  "related_unittest": {
+    "executions": 36,
+    "result": "PASS",
+    "modules": [
+      "test_app",
+      "test_instruction_templates",
+      "test_download_permissions"
+    ],
+    "notes": "ResourceWarning messages about closed/unclosed test sockets observed; no test failure."
+  },
+  "record_preservation": {
+    "earlier_versions_unchanged": true,
+    "remaining_entries_match_before_save": true,
+    "saved_revision": 5,
+    "after_reopen_dom_matches": true,
+    "instruction_setup_unchanged": true,
+    "lost_service_area_text_in_saved_history": false
+  },
+  "limits": [
+    "Brad has not yet retried typing the corrected field",
+    "No new full native-browser typing/status interaction, participant completion, phone-width, screen-reader or AI-account check",
+    "An attempted local-file test entry was blocked by browser URL policy; not retried or bypassed. Separate check service stopped."
+  ],
+  "security": "Existing plain-text controls, permission/server validation, consent clearing and access remain unchanged; no dependency or configuration expansion."
+}

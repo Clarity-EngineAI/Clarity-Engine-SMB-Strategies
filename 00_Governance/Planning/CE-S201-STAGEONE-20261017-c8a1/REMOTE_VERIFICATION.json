@@ -1,0 +1,125 @@
+{
+  "session": "CE-S201-STAGEONE-20261017-c8a1",
+  "verified_utc": "2026-10-16T19:25:46.911747+00:00",
+  "content_commit": "c8bfd69a664de1b46648946c462bf222045a8708",
+  "network_ref_commit": "c8bfd69a664de1b46648946c462bf222045a8708",
+  "github_ref_commit": "c8bfd69a664de1b46648946c462bf222045a8708",
+  "fresh_network_clone_commit": "c8bfd69a664de1b46648946c462bf222045a8708",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 16247,
+      "sha256": "753f46ef891c705b26e6a9d4125f83ea9a3f1b008bcceefab32b64b0dfa1f326",
+      "git_blob": "f5ba15aeed32eb0694d37f593b67f88ce02ba69a",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 53756,
+      "sha256": "1f0ea8f6559dc10f4f0aba094b46052663a361ba2ef9c03628c20e24687b229f",
+      "git_blob": "34f432687ad06bdc9bb5a798ed73fd53789db035",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 334780,
+      "sha256": "0ef4d80bcf11c82eab795784d4089d6d422382e7e0908dac421f117b98e7147b",
+      "git_blob": "bbe0b5a5af72c77681bb837b6abd0c272461030a",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 40162,
+      "sha256": "c714cd25a2447e18c96de7d548c2e7eb928ab00862c2ab1ba9abfbbdb316fe8e",
+      "git_blob": "d28f0a458c0c9a83472c5a4f9dd371fea62573a4",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 7011,
+      "sha256": "46d0dbe08bb4b88ffef0b70db17dc8cce6d0fe55c29754194c63b6401414f5a6",
+      "git_blob": "226b1558a09bf28707f6637e3f81e009c1ec9ad6",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 72978,
+      "sha256": "b2bda2070236cf8604f541fec8124f4edde32f93b71c4d87076e19d41eb949ca",
+      "git_blob": "68601b33b90308ec02a3bd5c9619f913ab7c37e7",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 145881,
+      "sha256": "d7ff4828c868ffd07789b66860c7a97673a0fb1a6003b8cf39871b5e6872af0c",
+      "git_blob": "bd1c363d1589caf2039711a70412811baebf4f1d",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/STAGE_ONE_PLAN_REVIEW.md",
+      "bytes": 6269,
+      "sha256": "adaaa5f2ec4073b732a85f3953b5f22a72fbb4be1f25d665eb37db8e7a135de0",
+      "git_blob": "b6ccb920801561cfd38efc16e3f8f826e45ddb05",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/BACKGROUND_REVIEW.md",
+      "bytes": 21781,
+      "sha256": "67e8fe3a4fa6ca53d7dcba454046cd2d4b9be8e828e2567c692fb7e99c0dd8ca",
+      "git_blob": "6ce48144ce43cee2e67bf15e5768987cadb928ea",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/CHECKS.json",
+      "bytes": 2459,
+      "sha256": "6dcbe684fa597345324ebd7f693fa2b1121b9d5875ee7deb1bdeb8be3e4057a3",
+      "git_blob": "719978ec0810cc874d3fdd9e05ff5ef820de8cbd",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/PREFLIGHT.json",
+      "bytes": 857,
+      "sha256": "b94ef58f02e6216423cbb85d8aea52c9da073c09032c10eb4549cd0f309ad8f7",
+      "git_blob": "c5a78b90504944b8db79a70e14f0272b798eab71",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-17-201-c8a1_STAGE_ONE_PLAN.md",
+      "bytes": 4484,
+      "sha256": "1bc9c323e3d082193f0c1907b29afe17931a30b2208d85fd2264d1770952a564",
+      "git_blob": "fdfe52ac2aea2c96cb83f1424ca13fcf3dfbf6ca",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-17-201-c8a1_STAGE_ONE_PLAN_REVIEW.md",
+      "bytes": 3678,
+      "sha256": "1cf25790c80bc6f0132b21848e9a5daf933e163becf2b82d0514a366eee8e90b",
+      "git_blob": "f28ac08c3c09961daeb88e6302060cb1ccfd4ff6",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/INCLUSION.json",
+      "bytes": 2063,
+      "sha256": "72afd0a864e23916cd59c98604fed854eee19aa19b8ae482c141138c3ae82c59",
+      "git_blob": "0986164fce0d8eab604dd5ca122f83b049cf0438",
+      "full_bytes_equal": true,
+      "utf8_readback": true
+    }
+  ],
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/79",
+  "merged": false,
+  "scope": "14 explicit planning/current-delta files, not complete root history or private backup"
+}

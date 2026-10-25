@@ -1,0 +1,37 @@
+{
+  "task": "CE-S239-ANSWERRETENTION-20261023-b8e2",
+  "content_paths": [
+    "00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/RESULT.md",
+    "00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/BACKGROUND.md",
+    "00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/CHECKS.json",
+    "00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/START_NEXT_SESSION.txt",
+    "00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/INCLUSION.json",
+    "00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S239-ANSWERRETENTION-20261023-b8e2/SOURCE_CHANGES.patch",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S239-ANSWERRETENTION-20261023-b8e2/SOURCE_IDENTITY.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S239-ANSWERRETENTION-20261023-b8e2/README.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S239-ANSWERRETENTION-20261023-b8e2/test_question_retention.cjs",
+    "00_Governance/Sessions/Prompts/2026-10-23-239-b8e2_ANSWER_RETENTION_RETRY.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-23-239-b8e2_ANSWER_RETENTION.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "receipt_paths": [
+    "00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S239-ANSWERRETENTION-20261023-b8e2/REMOTE_VERIFICATION.json"
+  ],
+  "rights_privacy_review": "Project-authored focused source patch and neutral simulated tests, checked outcome and bounded shared/guide additions only. No entered values, source credentials, original app assets or third-party material.",
+  "shared_boundary": "Replay only current session additions on verified safe S238 base; complete mixed root histories excluded.",
+  "exclusions": [
+    "Raw entries/screenshot/database/access locator/keys and protected recovery",
+    "Complete app/baseline/runtime and local snapshots/helpers/check service/restore/final proof",
+    "Full mixed histories, private/client/website/licensed/uncertain-rights/unrelated material"
+  ],
+  "status": "Review; no client release, master acceptance or wider authority"
+}

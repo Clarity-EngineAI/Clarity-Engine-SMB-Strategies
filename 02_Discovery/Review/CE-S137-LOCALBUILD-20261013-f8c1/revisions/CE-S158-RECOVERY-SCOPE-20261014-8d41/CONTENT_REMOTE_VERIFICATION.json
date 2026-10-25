@@ -1,0 +1,88 @@
+{
+  "task": "CE-S158-RECOVERY-SCOPE-20261014-8d41",
+  "commit": "a678f0d0e6c310455af44c810560238d290d955d",
+  "branch": "codex/recovery-scope-20261014-8d41",
+  "verified_at": "2026-10-14T17:13:42.018627+13:00",
+  "result": "PASS",
+  "method": "Exact remote tip and fresh network clone; every named content file full bytes/SHA-256/Git blob/UTF-8 readback",
+  "files": [
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "4bd9a2ba7fd9ec5e638eaa6eefebe857080eebd28729cd46ca5b9627df115048",
+      "blob": "ef80646d997c18abf7c0c7d00d1100b63adf5389",
+      "match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "7b9d60aa52106c4226140a1a17afabba6cf4d35e3a9c725ca6cb33d52636390b",
+      "blob": "656037a86f03591548ae5b8e58f4062aad6e9621",
+      "match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "119b25432627d83e955cb51067366f146b9126066fe148c4e49ccaa4f12d0fd6",
+      "blob": "27f567f1e9845083e686086e6f335d767827c22b",
+      "match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "53eace657d5733a81220a73bddceb53f37c44094e6ab69b71320b8088a2097b5",
+      "blob": "caa2065430fb7a4a63cd1e2bc1f3595f49c542b0",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/HANDLING_PLAN_REVIEW.md",
+      "sha256": "ca133dc1d7b0ab306682fc1fb512e31ef72fb6b81d654656f267d839f85da161",
+      "blob": "b8416d3647db7796e8a9a3f6ee0998e0bb1265bb",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/BACKGROUND_REVIEW.md",
+      "sha256": "7dcf2a4bdca23daa0209425123218324dca79590d08b2faf14eb06be55bf8c24",
+      "blob": "9851776d18a299b6c93f8646e29dff1dc2bdf583",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/RECOVERY_SCOPE_REVIEW.md",
+      "sha256": "bd2ce7d86c4328978b3bda78ebe2d045f73614df13cb4e808f85ac72e26283fc",
+      "blob": "eddf1d6703407fcbabe5f8690de14a70f4ab8b6f",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/BACKGROUND_REVIEW.md",
+      "sha256": "cfa474c578731653494e4c3a2ab6fb99a9f652c68fbd59b31ea8d93f199af68a",
+      "blob": "8b14cc7743335c2bcd59ab5b0f94aa630e9ec049",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-158-8d41_RECOVERY_SCOPE.md",
+      "sha256": "c191eac6dc7c6317d3db6f1a7223cdc5f3c94a1aa9bef30f475a82d783c4bcfe",
+      "blob": "9ed28fc807f0f82cb29f9270d22899d0679f50e1",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-158-8d41_CE-R158-RECOVERY.md",
+      "sha256": "d482eee5649a1d185191161512cf518466ab3379a9cdad3a649042bf9447d991",
+      "blob": "d5265cc08b983b3f29c3645811148352dde2c3c8",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/CHECKS.json",
+      "sha256": "391375c022e140f0ad99b9dbd9beece0b4f9c26d7e11e837e868c716e6c84f87",
+      "blob": "75352458b536e9d1b12e9a1368910e7ece80b1f4",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/PREFLIGHT.json",
+      "sha256": "3a5145f025dc5b52f28694156ec7cfef6dbf748ae18adac05317a8150a00b479",
+      "blob": "e3a4a20a04e70c5be4909f6632e3c5149820da90",
+      "match": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S158-RECOVERY-SCOPE-20261014-8d41/INCLUSION.json",
+      "sha256": "738917538f033eee210b22b4242d1c62ca531ae06679e4bf62c4de47a04340fd",
+      "blob": "8419830bd7ffc026851e884189d8f7e07f5bbbc1",
+      "match": true
+    }
+  ]
+}

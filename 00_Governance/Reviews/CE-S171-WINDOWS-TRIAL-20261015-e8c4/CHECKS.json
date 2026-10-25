@@ -1,0 +1,89 @@
+{
+  "task": "CE-S171-WINDOWS-TRIAL-20261015-e8c4",
+  "asset_status": "Review",
+  "decision": "D-WINDOWSTEST-171-e8c4",
+  "date_nz": "2026-10-15",
+  "test_execution_approved": true,
+  "password_available_operator_report": true,
+  "password_value_accessed": false,
+  "direct_windows_access": false,
+  "archive_bytes_expected": 369,
+  "archive_sha256_expected": "05ba526ea99573b84c63242b23545599abcc012010580ed3d172337b989ef084",
+  "recovered_sha256_expected": "d1c18558c55e2fb84ed69746bea5526d6eaa90e0823f617e0611889c64fbb66c",
+  "first_instruction_issued": true,
+  "windows_results": {
+    "archive_identity": {
+      "evidence": "operator report",
+      "name": "trial-copy.7z",
+      "bytes": 369,
+      "sha256": {
+        "matches_expected": true,
+        "evidence": "Brad replied Yes, the complete value matches"
+      }
+    },
+    "blank_password": {
+      "result": "PASS",
+      "evidence": "operator report",
+      "rejected": true,
+      "inner_filename_or_text_visible": false
+    },
+    "wrong_password": {
+      "result": "PASS",
+      "evidence": "operator report",
+      "rejected": true,
+      "inner_filename_or_text_visible": false
+    },
+    "correct_password": {
+      "result": "PASS",
+      "evidence": "operator report",
+      "inner_filename_appeared": true
+    },
+    "integrity": {
+      "result": "PASS",
+      "evidence": "operator report",
+      "test_no_errors": true
+    },
+    "extraction": {
+      "result": "PASS",
+      "evidence": "operator report",
+      "agreed_target": true,
+      "errors": false,
+      "replacement_prompt": false
+    },
+    "recovered_fingerprint": {
+      "result": "PASS",
+      "evidence": "operator report",
+      "matches_original": true
+    },
+    "text_read": {
+      "result": "PASS",
+      "evidence": "operator report",
+      "expected_made_up_text": true,
+      "closed_without_changes_instruction": true
+    },
+    "safe_removal": {
+      "result": "PASS",
+      "evidence": "operator report",
+      "apps_closed": true,
+      "card_safely_ejected": true,
+      "trial_files_preserved": true
+    },
+    "windows_version": {
+      "edition_version": "Windows 11 Pro 25H2",
+      "evidence": "operator report"
+    }
+  },
+  "extraction_target": {
+    "neutral_route": "Windows Downloads > Clarity Engine Windows Trial 171",
+    "new_empty_confirmed": true,
+    "evidence": "operator report",
+    "private_absolute_route_recorded": false
+  },
+  "private_records_accessed": false,
+  "prior_mac_evidence_reused": true,
+  "sources": "S169 CHECKS.json; S170 plan and handover; current official menu source",
+  "local_checks": "PASS: 13 explicit files read back; JSON parse; relative links; exact title-first prompt; matching checkpoint/prompt/current routes; five reusable shared bases match S170. Windows results remain NOT REPORTED.",
+  "save_result": "13-file content commit exact verified; later results in explicit final receipt group. Actual final proof in protected local-evidence/FINAL_REMOTE_VERIFICATION.json and chat after verification.",
+  "current_instruction": "No remaining Windows test step; review private-copy/password recovery scope only",
+  "status": "COMPLETE / PASS BY OPERATOR REPORT"
+}

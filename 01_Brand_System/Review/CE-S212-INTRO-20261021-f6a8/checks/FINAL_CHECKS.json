@@ -1,0 +1,55 @@
+{
+  "task": "CE-S212-INTRO-20261021-f6a8",
+  "date_nz": "2026-10-21",
+  "unchanged_file_counts": {
+    "01_Brand_System/Website_Mockup_v8": 71,
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy": 95
+  },
+  "preview_only_changes": "Opening paragraph text plus one base reference for unchanged local assets",
+  "word_count": [
+    26,
+    15
+  ],
+  "widths": [
+    1440,
+    390,
+    320,
+    768
+  ],
+  "paragraph_line_counts": {
+    "desktop": [
+      2,
+      1
+    ],
+    "phone": [
+      4,
+      2
+    ],
+    "narrow": [
+      5,
+      2
+    ],
+    "tablet": [
+      2,
+      1
+    ]
+  },
+  "all_243_other_elements_styles_dimensions_and_expected_vertical_flow_preserved": true,
+  "approved_headline_and_button_unchanged": true,
+  "outside_paragraph_text_identical": true,
+  "hover_and_actual_Tab_focus_pass": true,
+  "visual_inspection": [
+    "desktop opening",
+    "phone opening",
+    "combined comparison at 1120 px"
+  ],
+  "comparison_render_no_overflow_widths": [
+    1120,
+    390
+  ],
+  "limits": [
+    "Existing Chrome emulation; no physical-device/cross-browser/screen-reader/participant trial",
+    "No full accessibility, conversion or booking transaction claim",
+    "Content below moves upwards naturally; unchanged absolute y positions not claimed"
+  ]
+}

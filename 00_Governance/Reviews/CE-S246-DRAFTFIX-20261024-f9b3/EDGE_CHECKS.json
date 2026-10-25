@@ -1,0 +1,1256 @@
+{
+  "task": "CE-S246-DRAFTFIX-20261024-f9b3",
+  "checks": [
+    {
+      "name": "assignment-only draft guards closing independently of handling and answers",
+      "evidence": {}
+    },
+    {
+      "name": "separate setup warning fits every scoped width alongside answer saving",
+      "evidence": {}
+    },
+    {
+      "name": "handling discard cancellation and confirmation preserve the separate recipient draft",
+      "evidence": {}
+    },
+    {
+      "name": "native leave-form warning preserves the assignment-only draft when cancelled",
+      "evidence": {}
+    },
+    {
+      "name": "discarding both setup drafts removes only their unload guard",
+      "evidence": {}
+    },
+    {
+      "name": "real request timeout retains setup across navigation with its own retry guidance",
+      "evidence": {}
+    },
+    {
+      "name": "managed save-state transitions and failed-draft retention at five widths",
+      "evidence": {}
+    },
+    {
+      "name": "owner save-state transitions and failed-draft retention at five widths",
+      "evidence": {}
+    },
+    {
+      "name": "staff save-state transitions and failed-draft retention at five widths",
+      "evidence": {}
+    },
+    {
+      "name": "owner-shared save-state transitions and failed-draft retention at five widths",
+      "evidence": {}
+    },
+    {
+      "name": "staff-shared save-state transitions and failed-draft retention at five widths",
+      "evidence": {}
+    }
+  ],
+  "save_state_rows": [
+    {
+      "role": "status",
+      "width": 320,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saved",
+      "text": "Saved version 7",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saved",
+      "text": "Saved version 7",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saved",
+      "text": "Saved version 7",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saved",
+      "text": "Saved version 7",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saved",
+      "text": "Saved version 7",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saved",
+      "text": "Saved version 2",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "unsaved",
+      "text": "Unsaved changes",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saving",
+      "text": "Saving",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "saved",
+      "text": "Saved",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "failed",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "offline",
+      "text": "Offline",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 320,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 390,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 800,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 801,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    },
+    {
+      "role": "status",
+      "width": 1440,
+      "label": "conflict",
+      "text": "Save failed",
+      "display": "block",
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Synthetic browser checks, no participant or native screen-reader trial.",
+    "No new storage for unfinished administrative drafts."
+  ]
+}

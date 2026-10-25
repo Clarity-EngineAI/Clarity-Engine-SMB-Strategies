@@ -1,0 +1,15 @@
+{
+  "exact_before": true,
+  "patch_check_pass": true,
+  "patched_bytes_match": [
+    "model.py",
+    "server.py",
+    "collaboration.py",
+    "web/app.js",
+    "web/style.css",
+    "test_first_corrections.py",
+    "test_save_concurrency.cjs"
+  ],
+  "new_test_copy_matches": true,
+  "scope": "Seven existing changed sources/tests only; no complete runtime or private recovery test."
+}

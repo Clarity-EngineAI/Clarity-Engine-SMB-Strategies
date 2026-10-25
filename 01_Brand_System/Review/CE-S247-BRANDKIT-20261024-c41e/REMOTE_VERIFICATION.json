@@ -1,0 +1,149 @@
+{
+  "task": "CE-S247-BRANDKIT-20261024-c41e",
+  "date_nz": "2026-10-24",
+  "verified_utc": "2026-10-24T00:34:03.057601+00:00",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "branch": "codex/brand-kit-analysis-20261024-c41e",
+  "content_commit": "1abe633b5736d23270f887558209b9e190f0977e",
+  "verification": "Fresh network clone of explicit branch, exact commit and every included path restored and fully read back with byte/SHA-256/Git-blob comparison",
+  "paths": [
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/BACKGROUND.md",
+      "sha256": "a3dacedf2d01f26f1bd5eba9759a6c2d21ec6749dccd70e30179b2d9fd7fe650",
+      "git_blob": "d11f71cbeab96ccadfe4cdfbf872acbcc4bf8efb",
+      "bytes": 8420,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/BRAND_KIT_RECOMMENDATION_v0.1_Review.md",
+      "sha256": "83411d7b8d71251f42e63f9bdf62005ba68628903dbdf7b8d0ef8a17b7f3a284",
+      "git_blob": "8327d8e42cc87cbb533eded76b05c2d814b1a34e",
+      "bytes": 5427,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/CHECKS.json",
+      "sha256": "868bc809c89aee80c1003361982b391fea256d5017fa03c7613ea549f0541c83",
+      "git_blob": "5142da40bbfdb6e4bd6ce61266299025ce8b5c50",
+      "bytes": 2674,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/CLIENT_POPULATION_PLAN_v0.1_Review.md",
+      "sha256": "66b67f4926bf4409cf69ab56c914d8352b46496ed25eb484b5cd4818577986fe",
+      "git_blob": "3c8c40fd0d9cb75b3e8bc1e55221b300ad3d9abd",
+      "bytes": 6520,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/KIT_CONTENTS_v0.1_Review.md",
+      "sha256": "96a744f4a4d143e12a121dcb4870cf7c703b2bd63440b33b0576356698ff29c2",
+      "git_blob": "c578b006578f55262cf4c332e581c2b7bbbbc91b",
+      "bytes": 4772,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/PREFLIGHT.json",
+      "sha256": "d840d23b54ef7122239840c2d5ce688b296a44d5f8a7ccfe2ba94a2d79c35020",
+      "git_blob": "46f8495604a63557d48c117bd237eec1b6124616",
+      "bytes": 772,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/SESSION_INDEX.md",
+      "sha256": "98eb44c458a717a4c5ed74be77975b4ac28f1a07fb6e6164bb192072d674ceaa",
+      "git_blob": "966a510f8f379038e76322bdb60d19704df7588d",
+      "bytes": 1180,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/SHARED_UPDATES_PENDING.md",
+      "sha256": "d7593b2b11bc6e5c81b29b184b5abe1d0f92711e063a894e27f58c8df45396d5",
+      "git_blob": "887839dab1b26f491fc6cb57d107507c272588fe",
+      "bytes": 3725,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/SOURCE_IDENTITY.json",
+      "sha256": "a9edbbfb9b90766024fe96df002ece9d68f8d33e9bb6a351f67617c8cecfc929",
+      "git_blob": "cf891494ea5dbe87a3785eed7647148535014c36",
+      "bytes": 6261,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/WEBSITE_TO_DOCUMENT_MAP_v0.1_Review.md",
+      "sha256": "976e219c857c76d1381bed10aa49ed9c08daa9889b2abc509072a308c34a46f3",
+      "git_blob": "679c0fe2d2ee396a900af78aec6cfbf7858a1414",
+      "bytes": 11031,
+      "restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-24-247-c41e_BRAND_KIT_ANALYSIS.md",
+      "sha256": "514aaa86d1d2dab262a1f4e7570e3859657e9f517bada992d7b496e88453e833",
+      "git_blob": "f2c99196bd323d2fb7458b45451a08ddc58a2892",
+      "bytes": 1974,
+      "restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-24-247-c41e_BRAND_KIT_DIRECTION.md",
+      "sha256": "56a019e1fb8b657278ec7e4c1a4bbf9f2328fae7a20ab9750d36eff25728cf68",
+      "git_blob": "98533cb82585478be314bf1c0c647f4208cad640",
+      "bytes": 4965,
+      "restored_readback_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/INCLUSION.json",
+      "sha256": "a6d16e5f67a9d7bf604dd7edc0f6c0302e5b69df1cebce2d145ac5f529763cb5",
+      "git_blob": "4cf9ca0a579bd27f0b3cc53f2675cd6ce4251f5f",
+      "bytes": 2370,
+      "restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "7b527874f4e7dbad523e5ce9aeef20b9bec9d7ba7eb426970d3b7fd25c5d4974",
+      "git_blob": "cdb7626f25dd2fd46b68af6a76c661d0d1ae0073",
+      "bytes": 229020,
+      "restored_readback_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "a4c8a135a73a54ec4915d6b28438f62c363a403f88306b44b4bed12dae48eb04",
+      "git_blob": "dea507799f04a6b9f6f502a61b2c51a1313517ca",
+      "bytes": 509676,
+      "restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "1aa8e5aa036186bfa98123edb507cc899eab71c0aac0daf208e0c0940287f947",
+      "git_blob": "6f96695db08355f80e2cbba7ff78ddf0e46863ad",
+      "bytes": 214250,
+      "restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "0a3ffc86d20109d1cfda959c1e6e1ba3058b2d1a2f2c52c230fda438e29ca953",
+      "git_blob": "9f4d7e3b8473a36f87b47a9acdb8ba878a1ed96b",
+      "bytes": 36437,
+      "restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "10f034d021dfda48f5d826c10dfa7f42cc6e7b34feb077c5c6ebf9600ff64010",
+      "git_blob": "d9f1b9742106cb9af2759ed62a65b55c05d37485",
+      "bytes": 98415,
+      "restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "0000ae326d65c149f60a45f7609d11a486eeb73f775e1056dd03e10f266755ba",
+      "git_blob": "2826602d3ecb2dd551b513945d555ecb9b127e77",
+      "bytes": 197989,
+      "restored_readback_match": true
+    }
+  ],
+  "scope_limit": "Only these 19 neutral content paths; root mixed histories and excluded website/private/runtime/binary/client material not backed up",
+  "pr_url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/125",
+  "pr_draft": true,
+  "merged": false
+}

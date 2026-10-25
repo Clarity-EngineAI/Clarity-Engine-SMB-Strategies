@@ -1,0 +1,57 @@
+{
+  "files": [
+    {
+      "file": "SKILL.md",
+      "exact": false,
+      "diff": "--- prepared ZIP\n+++ TypeUI delivered\n@@ -1,6 +1,18 @@\n ---\n-name: clarity-engine-v8-1-continuation\n-description: Preserve and continue the existing Clarity Engine v8.1 static website using its local source, artwork, responsive layouts and interactions.\n+name: \"untitled-design-system-3\"\n+description: \"Clarity Engine Imported design skill for AI coding agents.\"\n+metadata:\n+  author: typeui.sh\n+  source: workspace-importer\n+  projectName: \"Untitled Design System 3\"\n+  projectLogoUrl: \"\"\n+  importSource: \"Manual TypeUI setup\"\n+  primaryColorReference: \"#18181b\"\n+  surfaceColorReference: \"#ffffff\"\n+  textColorReference: \"#09090b\"\n+  typographyScale: \"Inter-style sans serif, 12/14/16/20/24/32 scale, medium labels, semibold headings.\"\n+  spacingScale: \"4px base grid with 8px, 12px, 16px, 24px, and 32px layout steps.\"\n+  radiusScale: \"6px controls, 8px cards, 12px overlays, nested radii reduced by inner padding.\"\n ---\n # Clarity Engine website continuation\n \n@@ -39,3 +51,25 @@\n Preserve the original page composition, title line breaks, image crops, human-check messages, consent choices, scope boundaries and truthful messages about unavailable features. Keep Clarity Engine branding and NZ English. Never substitute Minimal or another TypeUI theme, generate replacement artwork, standardise all pages into one template, add a framework, install a tool or change settings without separate authority.\n \n Observed inconsistencies and proposed improvements belong in the local background review. They are not instructions to redesign. If a new request conflicts with a preservation rule, explain the conflict and obtain scope for that change. Uploading, design-system publication, website publication and later installation each need their own authority.\n+\n+## Critical Rules\n+\n+- **Brand color precedence:** When `brand.md` is available, color tokens from `brand.md` overwrite same-name tokens in `colors.md`.\n+\n+## Module Index\n+\n+### Foundation (read first for any UI work)\n+- [brand.md](brand.md) \u2014 Brand\n+- [colors.md](colors.md) \u2014 Color\n+- [components/typography.md](components/typography.md) \u2014 Typography\n+- [components/layout.md](components/layout.md) \u2014 Layout\n+\n+### Components\n+- [components/button.md](components/button.md) \u2014 Button\n+- [components/content.md](components/content.md) \u2014 Content\n+- [pages.md](pages.md) \u2014 Pages\n+- [assets.md](assets.md) \u2014 Assets\n+- [checks.md](checks.md) \u2014 Checks\n+- [components/examples.md](components/examples.md) \u2014 Examples\n+- [components/surfaces.md](components/surfaces.md) \u2014 Surfaces\n+- [components/navigation.md](components/navigation.md) \u2014 Navigation"
+    },
+    {
+      "file": "brand.md",
+      "exact": true
+    },
+    {
+      "file": "colors.md",
+      "exact": true
+    },
+    {
+      "file": "components/typography.md",
+      "exact": true
+    },
+    {
+      "file": "components/layout.md",
+      "exact": true
+    },
+    {
+      "file": "components/button.md",
+      "exact": true
+    },
+    {
+      "file": "components/content.md",
+      "exact": true
+    },
+    {
+      "file": "pages.md",
+      "exact": true
+    },
+    {
+      "file": "assets.md",
+      "exact": true
+    },
+    {
+      "file": "checks.md",
+      "exact": true
+    },
+    {
+      "file": "components/examples.md",
+      "exact": true
+    },
+    {
+      "file": "components/surfaces.md",
+      "exact": true
+    },
+    {
+      "file": "components/navigation.md",
+      "exact": true
+    }
+  ]
+}

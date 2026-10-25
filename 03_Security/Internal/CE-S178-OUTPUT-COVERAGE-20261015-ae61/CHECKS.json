@@ -1,0 +1,30 @@
+{
+  "task": "CE-S178-OUTPUT-COVERAGE-20261015-ae61",
+  "scope_documentation": "COMPLETE FOR REVIEW",
+  "original_eight_file_selection": "accepted by Brad",
+  "per_client_requirement": "whatever is needed; current follow-up recorded",
+  "private_inventory": "not performed",
+  "private_payload_creation_or_transfer": false,
+  "source_inspection": [
+    "server.py Store/save/report route",
+    "outputs.py build_report/report_export/diagram writer",
+    "S177 scope/background",
+    "discovery-form guide"
+  ],
+  "known_current_outputs": [
+    "reports",
+    "workflow diagrams",
+    "matching text and diagram indexes"
+  ],
+  "generator_not_found_in_checked_source": [
+    "custom instructions",
+    "brand voice",
+    "slash commands"
+  ],
+  "live_runtime_or_restore_test": false,
+  "interface_or_participant_trial": false,
+  "originals_preserved": true,
+  "shared_baselines_match_S177": true,
+  "model_catalogue": "gpt-6.1-sol/high supported by current Codex app tool catalogue",
+  "next_task": "bounded read-only actual-file inventory and final local preparation proposal"
+}

@@ -1,0 +1,82 @@
+{
+  "commit": "542c5c9192ff37af67743ff1a214ab8276d5391a",
+  "branch": "codex/card-review-20261015-e4b7",
+  "verified_at": "2026-10-14T21:21:06.380126+00:00",
+  "method": "exact live remote ref and fresh separate network clone; authoritative full bytes/SHA-256/Git blobs/UTF-8 or JSON readback",
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S167-CARD-20261015-e4b7/CARD_REVIEW.md",
+      "sha256": "b46921895ef51bde8c344a2e2a21a5b4a2e2541e44ac1d2cc9bf38b7e65f3da2",
+      "git_blob": "328ee836228d7fcbcfec36cdf816cba112d5521d",
+      "readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S167-CARD-20261015-e4b7/BACKGROUND_REVIEW.md",
+      "sha256": "81417bc85722874533ecf6289f59e44ea491836526b291edb402a4ebf4fc1e4b",
+      "git_blob": "0612bd49ae6c2a84a20c255c2cf353e62acc2a10",
+      "readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S167-CARD-20261015-e4b7/CHECKS.json",
+      "sha256": "fc6f442397c6d1b0c878824c0a1dc69e9d9373a0b62ade1e7b50ac5b6397e980",
+      "git_blob": "020407dc854d032b2189b746232e81cb85222b2d",
+      "readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S167-CARD-20261015-e4b7/INCLUSION.json",
+      "sha256": "24300b9d22bc637b08ea050667df1a84ca37533946e7af6995280cb266c6b4da",
+      "git_blob": "b708b088b4956b363768232ec3679415fb4834b0",
+      "readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S167-CARD-20261015-e4b7/PREFLIGHT.json",
+      "sha256": "a934dfe6989e9a300d963e49649ac3ee95a87ad3f31e55d0e4fd5e5802b6aa11",
+      "git_blob": "61d2a175103804b90b37c653922dc202f33d3406",
+      "readback": "pass"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "62bf3d216a8425039bdf878e417e62a8a07d902af1add1642e1445f2dc73981e",
+      "git_blob": "789218aba65da39c88066d5fb0215d44dcdb96cf",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "6242ca641023f00f27f754e150d6d9b5ff796c07f22cc4fbe4604e76b61de7cc",
+      "git_blob": "f58e3e6c64f2aae517fc9f34577dc83070753428",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "0c2f8261dcab8f01428ecbb5a37a53d72ee3f76be3eee68366a42197ca0fe3b3",
+      "git_blob": "b1c05ff54975db87abcc4e9d184355efbcfc8a60",
+      "readback": "pass"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "ba86da60f9e6eada194ca16147d9e3139d281a3c4034d57a06d93f74646ee6f0",
+      "git_blob": "f3823082bffefacc3bae1366c9fb9d87e76b8273",
+      "readback": "pass"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "a73d4c92173eb882ac4e91109342c9733e37ba75681e157063e69d49df9b0f54",
+      "git_blob": "395b76ca0e84e6c0e39ddcf6ee654549d53efe5d",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-167-e4b7_CARD_REVIEW.md",
+      "sha256": "238050a6d5502f8c166e8da613d0d6e752a9380c12662a7646a2395872e666c6",
+      "git_blob": "86804d698bcdf625ed15fbdc7e2554cb4290133a",
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-167-e4b7_CE-R167-CARD.md",
+      "sha256": "50b70e2947d2bb848e40ccf2b2142a8547956329c36edd418e1a019d074ec19f",
+      "git_blob": "0cee5fb8c26d453d3640c0c8fd0ec4b23d0429e4",
+      "readback": "pass"
+    }
+  ],
+  "result": "pass",
+  "scope": "12 neutral files only; not card/private-client recovery or full backup"
+}

@@ -1,0 +1,32 @@
+{
+  "owner": "CE-S192-M6SCOPE-20261016-f3a9",
+  "authority": "D-SAVE-130-3f82",
+  "base": "28d35a52d26a5dc5858a24d23fcfc3bb0fe7d712",
+  "branch": "codex/module6-scope-review-20261016-f3a9",
+  "content_paths": [
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADOPTION_SCOPE_REVIEW.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CHECKS.json",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/INCLUSION.json",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-192-f3a9_MODULE6_SCOPE.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-192-f3a9_CE-R192-MODULE6-DECISION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ],
+  "final_record_paths": [
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Original reusable scope review and brief attributed source/requirement summaries; five shared before-files matched prior saved baseline, only four changed. New deltas reviewed. No secrets/private client facts or third-party binary/source body. Review status preserved.",
+  "exclusions": "Full historical navigation, unchanged CE-136 register, Word originals/source pack/raw/render/before/scripts, prior private/client/archive/database/key/password/runtime/vendor/prototype/uncertain-rights/unrelated website/README/mixed remainder. Scoped save is not complete backup.",
+  "sequence": "One content plus one receipt commit; private draft PR/no merge."
+}

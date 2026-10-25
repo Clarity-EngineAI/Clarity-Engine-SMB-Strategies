@@ -1,0 +1,32 @@
+{
+  "owner": "CE-S197-VISUALREVIEW-20261016-6b4e",
+  "authority": "D-SAVE-130-3f82",
+  "base": "7072c0322022f2e0c48f577d6493844aa3b7ca6e",
+  "branch": "codex/visual-output-review-20261016-6b4e",
+  "content_paths": [
+    "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/VISUAL_REVIEW.md",
+    "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/BACKGROUND.md",
+    "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/SOURCE_CHECKS.json",
+    "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/CHECKS.json",
+    "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/INCLUSION.json",
+    "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-16-197-6b4e_EXACT_OUTPUT_VISUAL_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-16-197-6b4e_CE-R197-REPRESENTATIVE-PACKAGE-REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S197-VISUALREVIEW-20261016-6b4e/REMOTE_VERIFICATION.json",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "local_only_navigation": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Original Clarity Engine internal review/session text and hashes of previously reviewed neutral samples; no private/client values, keys, binary assets, external source redistribution or new dependencies. Three shared starting files exactly match S196 remote base before these reviewed additions.",
+  "exclusions": "Full historical navigation, raw/renders/scripts, unchanged source/samples, private/client/runtime/uncertain-rights/unrelated website/README/mixed backlog; scoped saving is not complete backup.",
+  "sequence": "One content plus one receipt commit; private draft PR/no merge."
+}

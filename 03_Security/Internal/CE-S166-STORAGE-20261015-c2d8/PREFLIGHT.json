@@ -1,0 +1,27 @@
+{
+  "date": "15 October 2026, Pacific/Auckland",
+  "account": "existing authorised Clarity-EngineAI account confirmed",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "visibility": "PRIVATE",
+  "base_branch": "codex/backup-review-20261015-b7c4",
+  "base_remote_tip": "de9474b70881f9a0f5c1284d66f13e63e2d71ff1",
+  "prior_pr": {
+    "baseRefName": "codex/recovery-retry-20261014-a9b3",
+    "headRefName": "codex/backup-review-20261015-b7c4",
+    "isDraft": true,
+    "state": "OPEN"
+  },
+  "workflows": 0,
+  "hooks": 0,
+  "deployments_returned": 0,
+  "local_hooks": "sample-only; no custom core.hooksPath",
+  "repo_installation_inventory": "unavailable (404); no access expansion; same prior limitation",
+  "owner": "CE-S166-STORAGE-20261015-c2d8",
+  "lock": "exclusive owned .git/clarity-engine-save.lock",
+  "shared_bases": "five prior saved shared files exact byte match S165; eight current before snapshots retained",
+  "scope": "12 explicit neutral files; historical/private/mixed exclusions preserved",
+  "card": "not connected; no configuration",
+  "client_preservation": "44 file inventory/bytes/modes unchanged",
+  "staged_review": "required before commit",
+  "remote_restore": "required after push"
+}

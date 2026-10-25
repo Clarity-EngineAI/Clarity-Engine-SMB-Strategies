@@ -1,0 +1,47 @@
+{
+  "task": "CE-S255-DRIVE-COPY-20261025-f2c7",
+  "date_nz": "2026-10-25",
+  "authority": [
+    "D-DRIVE-253-d8f4",
+    "D-FILEACCESS-254-e9a1",
+    "Brad manual-setting confirmation: Done, the setting is enabled"
+  ],
+  "user_manual_setting": "reported done; supported regular-file chooser upload now succeeds",
+  "upload_state": "COMPLETE: 11 uploads complete observed, all eleven items present in expected hierarchy",
+  "destination": "https://drive.google.com/drive/folders/1NHlkPn4HvqxLJ5UwPcNRv4YJp8aTQaTc",
+  "cloud_library": "https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw",
+  "cloud_design": "https://drive.google.com/drive/u/1/folders/1yp1K6ww7IsKt7_Xg3xGExKvNiG7hWwRw",
+  "structure": {
+    "Approved_Library": "root README.md plus Editorial_Design_v1.0 folder",
+    "Editorial_Design_v1.0": "one PDF, five PNGs, four reference/index/manifests"
+  },
+  "bytes_expected": 3839436,
+  "privacy": {
+    "parent": "Restricted, sole named owner Brad Friis / clarityengineai@gmail.com verified before upload",
+    "design_folder": "Restricted, sole named owner Brad Friis / clarityengineai@gmail.com verified after upload",
+    "cloud_pdf": "Drive viewer says Share. Private only to me."
+  },
+  "cloud_pdf_opened": {
+    "pages": 5,
+    "viewer_loaded": true,
+    "actual_readback": "Drive displays Page 1 of 5, thumbnails and rendering"
+  },
+  "recovery_attempted": true,
+  "downloaded_file_obtained": false,
+  "cloud_file_bytes_sha256_comparison": "NOT_RUN: no downloaded file available",
+  "recovery_limit": "Folder download generated a takeout ZIP link but download event timed out. Link/frame download attempt found no matching locator. A fresh about-blank-tab observer was rejected because browser download authority could not establish source context; stopped that path. Reconnected documented Drive context; direct archive navigation aborted and PDF Download event timed out. No archive/PDF returned in expected Downloads folder. No hidden network/cookie/API or policy bypass used.",
+  "next_action": "Brad downloads Approved_Library normally through Drive and reports local ZIP path; assistant then compares all eleven bytes and SHA-256. Asynchronous manual-download request pending, no answer assumed.",
+  "source_integrity": "all eleven local source hashes still match S253 upload manifest; six accepted visual bytes unchanged",
+  "not_claimed": [
+    "exact cloud byte/hash identity",
+    "completed recovery trial",
+    "whole-project backup",
+    "production editable/accessible PDF templates"
+  ],
+  "source_snapshot": "S253 UPLOAD_MANIFEST.json, versioned eleven-file library unchanged after transfer",
+  "evidence_local_only": [
+    "local-evidence/drive-files-uploaded.png",
+    "local-evidence/drive-design-restricted.png",
+    "local-evidence/drive-pdf-opens.png"
+  ]
+}

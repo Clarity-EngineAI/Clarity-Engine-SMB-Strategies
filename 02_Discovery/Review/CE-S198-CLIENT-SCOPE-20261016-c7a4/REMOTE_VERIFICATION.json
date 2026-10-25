@@ -1,0 +1,66 @@
+{
+  "content_commit": "104966c1647ea2571cf184fbba6136deb13f9255",
+  "branch": "codex/client-report-scope-pause-20261016-c7a4",
+  "verified_utc": "2026-10-16T06:23:39.594007+00:00",
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/68",
+  "remote_api_clone_match": true,
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S198-CLIENT-SCOPE-20261016-c7a4/PAUSE_RECORD.md",
+      "sha256": "df9b5c733f5ba519ad9b8ddfc834deca66e13c4a125282382c98ba5745ec9209",
+      "bytes": 4874,
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S198-CLIENT-SCOPE-20261016-c7a4/CHECKS.json",
+      "sha256": "7afe702e97cd86562076bcdf72096e87ff177b91294803e5cb6dc998ef0bddb7",
+      "bytes": 958,
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S198-CLIENT-SCOPE-20261016-c7a4/INCLUSION.json",
+      "sha256": "a3e63b5c7db68e7eec2703342bd772a21cfd13c2d31d8256ba9aa41f62ab51d1",
+      "bytes": 1657,
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S198-CLIENT-SCOPE-20261016-c7a4/PREFLIGHT.json",
+      "sha256": "7f762720bc5e7f0c4809f61993dfdf503c3722961ff0fbe96dba460c1e1a9668",
+      "bytes": 1376,
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-198-c7a4_CLIENT_SCOPE_PAUSED.md",
+      "sha256": "7e8a5bcef05dec4b0e801774f9795dd45d9319502c5893fc180a308dbebcd578",
+      "bytes": 4975,
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-198-c7a4_CE-R198-CLIENT-SCOPE.md",
+      "sha256": "cd79467fe0be26abc60257d0547f4296aa0d5551214f33806fba9862fe383309",
+      "bytes": 3478,
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "418e659487def09cbc647f6c70c03e990e481ebce8b65352b281410e808222fe",
+      "bytes": 288416,
+      "matched": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "80e6c31a3b58a1d7435d386f1b2089eba718f3b291a563d23bd4eee24d684d17",
+      "bytes": 125003,
+      "matched": true,
+      "readback": true
+    }
+  ],
+  "scope": "Eight explicit eligible pause/session files only; no complete backup"
+}

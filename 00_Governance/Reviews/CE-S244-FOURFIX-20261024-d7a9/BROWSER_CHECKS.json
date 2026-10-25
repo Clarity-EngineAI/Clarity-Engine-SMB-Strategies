@@ -1,0 +1,30 @@
+{
+  "checks": [
+    "old blank shown with original state and located review link",
+    "blank correction saves and keeps exact macron text",
+    "whitespace and deliberate empty Answer provided choice stay truthful",
+    "inactive long historic answer is reachable without activating it as an output source",
+    "rejected 12,001 code points preserves whole text, other draft and confirmed revision; focus locates answer",
+    "320 px error summary and field fit viewport",
+    "390 px error summary and field fit viewport",
+    "1440 px error summary and field fit viewport",
+    "exact 12,000 supplementary characters save and reopen",
+    "workflow change keeps incompatible selected task and save focuses exact connection",
+    "deliberate task reselection resolves connection without deleting it",
+    "repeated-row long error uses stable item and keeps full draft",
+    "offline save retains full draft and retries",
+    "conflict response keeps draft without claiming saved",
+    "late success retains later typing and separate second save",
+    "owner located rejection, full draft, phone fit and corrected save",
+    "staff located rejection, full draft, phone fit and corrected save",
+    "owner-shared located rejection, full draft, phone fit and corrected save",
+    "staff-shared located rejection, full draft, phone fit and corrected save",
+    "no browser script errors",
+    "final retained task label uses its name; review link focuses exact selection"
+  ],
+  "errors": [],
+  "limitations": [
+    "Native clipboard, participant, screen-reader and physical-phone trials unavailable."
+  ],
+  "synthetic_only": true
+}

@@ -1,0 +1,35 @@
+{
+  "task": "CE-S248-COORDINATION-20261024-d62b",
+  "authority": "D-SAVE-130-3f82",
+  "baseline": "2277a0f90260f5f68474576cd6064a1143fcbd15",
+  "branch": "codex/brand-pdf-coordination-20261024-d62b",
+  "content_paths": [
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/COORDINATED_REVIEW_v0.2_Review.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/PDF_ACCEPTANCE_CONTRACT_v0.1_Review.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/BACKGROUND.md",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/SOURCE_CHECK.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/PREFLIGHT.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/CHECKS.json",
+    "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-24-248-d62b_BRAND_PDF_COORDINATION.md",
+    "00_Governance/Sessions/Prompts/2026-10-24-248-d62b_BRAND_PDF_SAMPLE_CHOICE.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "eligibility": "Original neutral project prose, requirements, source hashes, checks and handovers only; no copied font/artwork/client sample",
+  "shared_handling": "Only six named current additions replayed onto verified S247 remote baseline; full mixed root histories excluded",
+  "privacy_rights_review": "New text fully read; no client/private answers, credentials, binaries, font/software/artwork redistribution or uncertain source excerpts included. Source paths/hashes are provenance, not bundled assets. No new dependency required.",
+  "asset_status": "Review; saving does not approve design, sample, integration or release",
+  "exclusions": [
+    "local-evidence entire subtree and temporary save/restore helpers",
+    "full mixed authoritative-root historical records",
+    "all original website/assets/fonts/artwork/licensed binaries",
+    "full form/runtime/saved answers/private recovery/client/private/uncertain/unrelated material"
+  ],
+  "sequence": "Content commit and exact remote restore, then one receipt/verification record commit; stop after two",
+  "full_backup": false
+}

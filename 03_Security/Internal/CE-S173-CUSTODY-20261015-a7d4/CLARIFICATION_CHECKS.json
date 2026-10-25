@@ -1,0 +1,13 @@
+{
+  "continuation": "CE-R173C-CUSTODY",
+  "operator_reports": {
+    "two_step_login": "enabled",
+    "independent_email": "yes",
+    "master_password": "known",
+    "paper_fingerprint_phrase": "recorded; not credential custody"
+  },
+  "paper_master_password_current_recovery_code_retrievability": "not yet reported",
+  "validation": "PASS: named path UTF-8 readback, JSON, new links/menu anchors, current header/formal manifest metadata/routes, matching checkpoint/prompt/index and title-first wording",
+  "remote_save": "C/B local-only; prior saved group receipt unchanged",
+  "limits": "operator report only; paper/recovery code custody not yet reported; no Bitwarden UI/private secret inspection or settings change"
+}

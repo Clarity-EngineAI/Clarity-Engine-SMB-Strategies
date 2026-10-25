@@ -1,0 +1,51 @@
+{
+  "task": "CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2",
+  "authority": [
+    "D-SAVE-130-3f82",
+    "D-EDITORIAL-251-b7e2"
+  ],
+  "branch": "codex/editorial-approved-library-20261025-b7e2",
+  "base": "dfc951007f68fd7c1653433415efb66c55f04893",
+  "paths": [
+    "00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/APPROVAL_RECORD.md",
+    "00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/REUSABILITY_PLAN.md",
+    "00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/CHECKS.json",
+    "00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/INCLUSION.json",
+    "Approved_Library/README.md",
+    "Approved_Library/Editorial_Design_v1.0/README.md",
+    "Approved_Library/Editorial_Design_v1.0/DESIGN_DIRECTION.md",
+    "Approved_Library/Editorial_Design_v1.0/SOURCE_REFERENCES.json",
+    "Approved_Library/Editorial_Design_v1.0/FILE_MANIFEST.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-251-b7e2_APPROVED_EDITORIAL_LIBRARY.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-251-b7e2_REUSABLE_EDITORIAL_TEMPLATES.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/resume-project-work.md",
+    "USER_GUIDE.md"
+  ],
+  "review": "Original neutral acceptance/plan/index/manifests/handovers/user instructions only; current bounded shared additions replayed on verified remote baseline. No copied private/client/runtime/font/artwork binaries or full mixed local history. Local approved visual copies excluded.",
+  "local_only_visual_files": [
+    "Approved_Library/Editorial_Design_v1.0/Clarity_Engine_Editorial_Design_Reference_v1.0.pdf",
+    "Approved_Library/Editorial_Design_v1.0/01_Newsletter.png",
+    "Approved_Library/Editorial_Design_v1.0/02_Guide_Quick_Reference.png",
+    "Approved_Library/Editorial_Design_v1.0/03_Guide_Flowchart.png",
+    "Approved_Library/Editorial_Design_v1.0/04_Workbook_Worked_Example.png",
+    "Approved_Library/Editorial_Design_v1.0/05_Workbook_Exercise.png"
+  ],
+  "exclusions": [
+    "All original and copied PDF/PNG visuals",
+    "Original fonts/logo/image and licensed binaries",
+    "Original/withdrawn prototypes and raw evidence",
+    "Full mixed shared histories",
+    "Runtime/private recovery/client/confidential/uncertain/unrelated work"
+  ],
+  "final_record_paths": [
+    "00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/REMOTE_VERIFICATION.json"
+  ]
+}

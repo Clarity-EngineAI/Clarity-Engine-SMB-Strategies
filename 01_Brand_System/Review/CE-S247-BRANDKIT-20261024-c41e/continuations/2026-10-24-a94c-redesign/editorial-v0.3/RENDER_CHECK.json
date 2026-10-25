@@ -1,0 +1,622 @@
+[
+  {
+    "kind": "harbour",
+    "bodyStyle": {
+      "family": "CEInstrument, Arial, sans-serif",
+      "size": "20px",
+      "lineHeight": "31px",
+      "fontStretch": "100%"
+    },
+    "images": [
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      }
+    ],
+    "iconCount": 12,
+    "flowCount": 1,
+    "yellowText": 0,
+    "fonts": [
+      {
+        "family": "CESatoshi",
+        "status": "loaded"
+      },
+      {
+        "family": "CEInstrument",
+        "status": "loaded"
+      }
+    ],
+    "pages": [
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H1",
+            "cls": "",
+            "bottom": 252.40625
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 332.40625
+          },
+          {
+            "tag": "FIGURE",
+            "cls": "cover-image",
+            "bottom": 580.40625
+          },
+          {
+            "tag": "DIV",
+            "cls": "news-columns",
+            "bottom": 987.796875
+          }
+        ],
+        "contentBottom": 987.796875,
+        "links": [
+          {
+            "target": "#brief",
+            "rect": [
+              483.875,
+              790.28125,
+              737.984375,
+              813.53125
+            ]
+          },
+          {
+            "target": "#example",
+            "rect": [
+              483.875,
+              827.53125,
+              737.984375,
+              850.78125
+            ]
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "bottom": 201.1875
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 280.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "reference-list",
+            "bottom": 758.1875
+          },
+          {
+            "tag": "ASIDE",
+            "cls": "attention",
+            "bottom": 891.03125
+          },
+          {
+            "tag": "P",
+            "cls": "help",
+            "bottom": 924.21875
+          }
+        ],
+        "contentBottom": 924.21875,
+        "links": [],
+        "overflow": false
+      },
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "bottom": 201.1875
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 280.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "flow-wrap",
+            "bottom": 863.515625
+          },
+          {
+            "tag": "P",
+            "cls": "caption",
+            "bottom": 896.515625
+          },
+          {
+            "tag": "ASIDE",
+            "cls": "attention",
+            "bottom": 1001.65625
+          }
+        ],
+        "contentBottom": 1001.65625,
+        "links": [],
+        "overflow": false
+      },
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "bottom": 251.78125
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 300.78125
+          },
+          {
+            "tag": "ASIDE",
+            "cls": "source-note",
+            "bottom": 440.578125
+          },
+          {
+            "tag": "TABLE",
+            "cls": "worked-table",
+            "bottom": 783.8125
+          },
+          {
+            "tag": "SPAN",
+            "cls": "work-arrow",
+            "bottom": 820.8125
+          },
+          {
+            "tag": "DIV",
+            "cls": "worked-result",
+            "bottom": 1014.640625
+          }
+        ],
+        "contentBottom": 1014.640625,
+        "links": [],
+        "overflow": false
+      },
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "bottom": 201.1875
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 280.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "exercise-step",
+            "bottom": 437.71875
+          },
+          {
+            "tag": "DIV",
+            "cls": "exercise-step",
+            "bottom": 691.25
+          },
+          {
+            "tag": "DIV",
+            "cls": "exercise-step",
+            "bottom": 863.421875
+          },
+          {
+            "tag": "P",
+            "cls": "result",
+            "bottom": 924.3125
+          },
+          {
+            "tag": "A",
+            "cls": "endlink",
+            "bottom": 979.3125
+          }
+        ],
+        "contentBottom": 979.3125,
+        "links": [
+          {
+            "target": "#brief",
+            "rect": [
+              56,
+              950.3125,
+              247.640625,
+              979.3125
+            ]
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "errors": []
+  },
+  {
+    "kind": "kowhai",
+    "bodyStyle": {
+      "family": "CEInstrument, Arial, sans-serif",
+      "size": "20px",
+      "lineHeight": "31px",
+      "fontStretch": "100%"
+    },
+    "images": [
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      },
+      {
+        "src": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+        "loaded": true
+      }
+    ],
+    "iconCount": 12,
+    "flowCount": 1,
+    "yellowText": 0,
+    "fonts": [
+      {
+        "family": "CESatoshi",
+        "status": "loaded"
+      },
+      {
+        "family": "CEInstrument",
+        "status": "loaded"
+      }
+    ],
+    "pages": [
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H1",
+            "cls": "",
+            "bottom": 252.40625
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 332.40625
+          },
+          {
+            "tag": "FIGURE",
+            "cls": "cover-image",
+            "bottom": 580.40625
+          },
+          {
+            "tag": "DIV",
+            "cls": "news-columns",
+            "bottom": 987.796875
+          }
+        ],
+        "contentBottom": 987.796875,
+        "links": [
+          {
+            "target": "#brief",
+            "rect": [
+              483.875,
+              790.28125,
+              737.984375,
+              813.53125
+            ]
+          },
+          {
+            "target": "#example",
+            "rect": [
+              483.875,
+              827.53125,
+              737.984375,
+              850.78125
+            ]
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "bottom": 201.1875
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 280.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "reference-list",
+            "bottom": 758.1875
+          },
+          {
+            "tag": "ASIDE",
+            "cls": "attention",
+            "bottom": 891.03125
+          },
+          {
+            "tag": "P",
+            "cls": "help",
+            "bottom": 924.21875
+          }
+        ],
+        "contentBottom": 924.21875,
+        "links": [],
+        "overflow": false
+      },
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "bottom": 201.1875
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 280.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "flow-wrap",
+            "bottom": 863.515625
+          },
+          {
+            "tag": "P",
+            "cls": "caption",
+            "bottom": 896.515625
+          },
+          {
+            "tag": "ASIDE",
+            "cls": "attention",
+            "bottom": 1001.65625
+          }
+        ],
+        "contentBottom": 1001.65625,
+        "links": [],
+        "overflow": false
+      },
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "bottom": 251.78125
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 300.78125
+          },
+          {
+            "tag": "ASIDE",
+            "cls": "source-note",
+            "bottom": 440.578125
+          },
+          {
+            "tag": "TABLE",
+            "cls": "worked-table",
+            "bottom": 783.8125
+          },
+          {
+            "tag": "SPAN",
+            "cls": "work-arrow",
+            "bottom": 820.8125
+          },
+          {
+            "tag": "DIV",
+            "cls": "worked-result",
+            "bottom": 1014.640625
+          }
+        ],
+        "contentBottom": 1014.640625,
+        "links": [],
+        "overflow": false
+      },
+      {
+        "height": 1123,
+        "footerTop": 1057,
+        "children": [
+          {
+            "tag": "HEADER",
+            "cls": "top",
+            "bottom": 80
+          },
+          {
+            "tag": "DIV",
+            "cls": "eyebrow",
+            "bottom": 128.59375
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "bottom": 201.1875
+          },
+          {
+            "tag": "P",
+            "cls": "intro",
+            "bottom": 280.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "exercise-step",
+            "bottom": 437.71875
+          },
+          {
+            "tag": "DIV",
+            "cls": "exercise-step",
+            "bottom": 691.25
+          },
+          {
+            "tag": "DIV",
+            "cls": "exercise-step",
+            "bottom": 863.421875
+          },
+          {
+            "tag": "P",
+            "cls": "result",
+            "bottom": 924.3125
+          },
+          {
+            "tag": "A",
+            "cls": "endlink",
+            "bottom": 979.3125
+          }
+        ],
+        "contentBottom": 979.3125,
+        "links": [
+          {
+            "target": "#brief",
+            "rect": [
+              56,
+              950.3125,
+              247.640625,
+              979.3125
+            ]
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "errors": []
+  }
+]

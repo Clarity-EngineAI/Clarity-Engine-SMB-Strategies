@@ -1,0 +1,124 @@
+{
+  "task": "CE-S169-PROMPTTITLE-20261015-c7e1",
+  "branch": "codex/keka-card-trial-20261015-c7e1",
+  "content_commit": "57e4577f40e5d518f5fddea19c1ee2e84e318ed2",
+  "verified_utc": "2026-10-14T21:48:29.937619+00:00",
+  "remote_tip_matches": true,
+  "network_clone_restore": true,
+  "files": [
+    {
+      "path": "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/RESULT.md",
+      "sha256": "f1a99b0ba77af0c4512591a58dbab2fa911d9c78bb53865532ae2ba5c677ed7f",
+      "git_blob": "539710d5196228a68ab2c72e1ca7850c441a3487",
+      "bytes": 2266,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/BACKGROUND.md",
+      "sha256": "2b70e57ccdf80d4776d7fc49ccae84f0dfa5a6c05f4073ef82d62c7d1721c4b9",
+      "git_blob": "9e9d82e2129ffb8fd4146c58e99d115ca5b3264c",
+      "bytes": 6527,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/CHECKS.json",
+      "sha256": "76f61ea94ee326c94f764d1d81346300cbc62591afc4133a3e61c335249c8221",
+      "git_blob": "086b3484be16370652e66a2485bde4ae2f0ccd67",
+      "bytes": 2017,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/INCLUSION.json",
+      "sha256": "926a4398eb64542d612452a3125b5be3009497fd17f3fbbaf0e861eee48383a2",
+      "git_blob": "f91fdd20f1618a8f7e6124059c3f51c434f0774d",
+      "bytes": 2152,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S169-PROMPTTITLE-20261015-c7e1/PREFLIGHT.json",
+      "sha256": "c9d4097a8e1e52ad110d5750d93f343162208bae4259d1361f1bb5bd273bfa4a",
+      "git_blob": "eaf7752c2a1ce8d1246343c81931aeaf3de24ab0",
+      "bytes": 768,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "0d57d77411521b2ec2f29ffae23a1e9df41f2d697c6a51087dea9c9ac1a9d070",
+      "git_blob": "e28f81e4fb5217b7cec2c4956b020d1a1498926e",
+      "bytes": 12705,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "9f3ac29f7d325868dd55dd67acc0e8294418b613edadf8d13c6142e0db264b88",
+      "git_blob": "f4543e90215f26f92290d01c8bab4abd4e077eab",
+      "bytes": 169217,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "e8cf172ca759bd8599cd0d1d79f898018df2be1abe88737ac6e33859225633d1",
+      "git_blob": "ca2e319d78c0cf2059fc7b588cbebcaaed70cb63",
+      "bytes": 60048,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "1d634211aecdbd29e372597cbe541ae017b16533f79513270538ce247e7bb788",
+      "git_blob": "46f6cc036fd73020b9ebd0d1856bbf5e46593504",
+      "bytes": 39749,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "5aa74d8aa1fab300d3f8edab5906575e066919db32a0e0c6e57ff2d6a53a5437",
+      "git_blob": "cf955ec47ba121fec8a3b357c5eecb2d92c2c00c",
+      "bytes": 6200,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "01b085eded7c2e3a3c469761649cbe74105784dba3f1b1c29ff453f44001d376",
+      "git_blob": "2f3a32dc01a38ad8d00732c28cf9ae05361e1681",
+      "bytes": 11006,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/resume-project-work.md",
+      "sha256": "3adcb792bfa318dd84799cf5b7525f9c0b1fcd02d9637f4821a4abf61adc3883",
+      "git_blob": "53dcdbd5157eeb6d5ee5784379142ed4219845f1",
+      "bytes": 769,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-169-c7e1_KEKA_CARD_TRIAL.md",
+      "sha256": "d84a890b006b220228e91e29fe94a3e85cd72ac218869501f45d2d2d188eaf6c",
+      "git_blob": "adfb3ea2e618cb120c38f0794fea0d6c9b0247a0",
+      "bytes": 2700,
+      "matches_local": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-169-c7e1_CE-R169-CARD.md",
+      "sha256": "e4bf4d8f630216408bd3ab12a4d8126e48890f91a081a76558a8bb91e52c6659",
+      "git_blob": "52ba6e95cb5e3bb13c73ef6b92f4104894bcbd15",
+      "bytes": 3448,
+      "matches_local": true,
+      "readback": true
+    }
+  ],
+  "scope_limit": "14 named neutral files only; no private/card/app/full-workspace recovery.",
+  "final_record_commit": "One final receipt/proof commit follows; its own identifier is reported outside itself."
+}

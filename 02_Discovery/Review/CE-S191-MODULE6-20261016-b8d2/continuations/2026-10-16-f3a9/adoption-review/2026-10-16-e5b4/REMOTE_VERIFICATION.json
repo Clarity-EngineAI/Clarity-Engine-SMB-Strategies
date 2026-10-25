@@ -1,0 +1,110 @@
+{
+  "owner": "CE-S194-M6ADOPTREVIEW-20261016-e5b4",
+  "stage": "CONTENT",
+  "branch": "codex/module6-adoption-review-20261016-e5b4",
+  "commit": "8ca5f46941e7734d100cf651b4ab0078da91f376",
+  "verified_at_utc": "2026-10-16T02:36:10.727584+00:00",
+  "exact_remote_tip": true,
+  "fresh_network_clone_match": true,
+  "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/64",
+  "no_merge": true,
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/ADOPTION_RECOMMENDATION_REVIEW.md",
+      "bytes": 12143,
+      "sha256": "401b88fe6df9f2d641d43c9a678acdba779a132d23a190ab4d1c2c943df79391",
+      "git_blob": "2a0b6cbcef7e84556137395bc66031df2791e6b0",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/BACKGROUND_REVIEW.md",
+      "bytes": 6959,
+      "sha256": "fd7789bb853e1cf0ba917acdc4e3cf3895c5cb7de55a80e078d73b301d94fe34",
+      "git_blob": "018a146dbd188698c9e05e934a7a52e76da3ae97",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/CHECKS.json",
+      "bytes": 17923,
+      "sha256": "6cd0ec542554493c7c3b73ea39a4cfc65e52a2f78663116a4de501464793635c",
+      "git_blob": "e5020e0ad8fe97bf437cb5da7939b64bd309e25f",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/INCLUSION.json",
+      "bytes": 2405,
+      "sha256": "70176a9e38d8cbd2ad1e501008b75e497936ceb021fc7e7370f25a0d3e4069f6",
+      "git_blob": "3fc3b8c3ed47d4b38dcdb97e62163bb153f1629f",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/PREFLIGHT.json",
+      "bytes": 980,
+      "sha256": "81a42d7325d56b52d9b93a482c78f9bf88f087d460725f6e4d52ab5857084b3b",
+      "git_blob": "d3281669df001a8cc2fa62395d6c5d012afdb15f",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-194-e5b4_MODULE6_ADOPTION_REVIEW.md",
+      "bytes": 4565,
+      "sha256": "9ffca823b5e339b248dd7003723e2d6d11d3b8f81485baa6c361faa1adf06b60",
+      "git_blob": "15928ddac1a7dc359cf9d93b3683b77c0c967897",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-194-e5b4_CE-R194-MODULE6-ADOPTION-DECISION.md",
+      "bytes": 3663,
+      "sha256": "104bf07f0cf3e8ba6ed92a0e9a353e32d73be3b756164ed77ebdf3e6229edf08",
+      "git_blob": "db27b47d468fe568b2bcecedcd778a256963ab45",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 275533,
+      "sha256": "ca3cb07852ddf6791eded07f5ac0283b3c1a5b76da58380ed4983ab4c072cf2a",
+      "git_blob": "7f4d71def5112fd3b948356a1a9682cb78a6f096",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 116707,
+      "sha256": "376a53cbbdfd424e5ac4a481d9c4e3e69998f4862ba0c887daaf7bdd9e663870",
+      "git_blob": "28c3b1336f97ba9f870aa9a9c9e630e5a809f41d",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 62326,
+      "sha256": "595b96061af32489ecf8bfaaf4323105cd9438f65b909210a6048f130bba9583",
+      "git_blob": "c7ac0907c080069b7af3f4e77e69939802ab84f7",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes": 20277,
+      "sha256": "168f053d13fbe2f461065464c0b1424e8d283afade2add81dc9a4e58d9cd4770",
+      "git_blob": "6bbbd0933a1cab521b8b48fedc5d8eb0de74f452",
+      "complete_byte_match": true,
+      "restored_readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 7511,
+      "sha256": "4a98027045817682bdf69de002f1759f61fbae5d8f6bc286c40dbb7f7ce05fd6",
+      "git_blob": "b83fa97508222e00e7f927a2c308778ad600f84c",
+      "complete_byte_match": true,
+      "restored_readback": true
+    }
+  ],
+  "scope": "Twelve exact content paths; second receipt commit pending; no complete backup or adoption"
+}

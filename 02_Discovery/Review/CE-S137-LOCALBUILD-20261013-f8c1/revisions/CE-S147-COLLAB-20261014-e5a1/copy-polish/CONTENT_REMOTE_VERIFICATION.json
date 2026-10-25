@@ -1,0 +1,58 @@
+{
+  "content_commit": "f946331aa32e6eb6ac2ee769432bfd83bd99265d",
+  "verified_at": "2026-10-14T10:00:02.638645+13:00",
+  "private_repository": true,
+  "fresh_clone": "/Users/admin/Documents/Codex/2026-10-14/clarity-collaboration-copy-restore",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+      "sha256": "f56ee62119a3eaa8ea5fd9e48c453a8e55ea85c807494c1c686a982ffc4e8a95"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration_browser.cjs",
+      "sha256": "75211089b05d0de1b25b1afe44a30731567f089ad2d8a0509f2efcc07afd5477"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/REVIEW.md",
+      "sha256": "5be67a21d2ba75e98708ce359816f4c12e58f80cdb58f560aee5c1238f4eeaf2"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/BACKGROUND_REVIEW.md",
+      "sha256": "533de5ac6da8db35e4a8b1ae4cf249a31066bdbb6bd5eafe2bdfcca0f41f83ee"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/CHECKS.json",
+      "sha256": "fdcc76ce9c1a32e831026f9bdbc082c1c000fa28241206c5e24bc1156675f736"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/copy-polish/REVIEW.md",
+      "sha256": "4a995eb579b15d59b5adbd45a13affb864b1eb4a6f99562f2867e6e140df0a62"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/copy-polish/INCLUSION.json",
+      "sha256": "1a28d98215cdfd4e0d34bbb7d3ccdc6a1d7e14b929727f2184df0cd076ce1788"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-147-f2c7_COLLABORATION_COPY_REVIEW.md",
+      "sha256": "ea9b578040a9df1222921e8feeec667d9312709a284660fe16136e1364cd6a32"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-147-f2c7_CE-R147-COLLAB-COPY.md",
+      "sha256": "5ad6bf4ceacd109315ba47da1edfa4a9511b580e60279565defe427b239a254f"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "052d2c0cec1ee1b6b38a174aa66a5930b8ba0e2eeb3eb26cae3156b30901ee3e"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "7f9d9e77d5be2889f62beef9ffd66eded21f6ef029190fd6e427940ddc36d036"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "366fbc323d9753a3fbf8c55a29cf173d9e832802c19a5b2889a20491a93fcedc"
+    }
+  ],
+  "all_match": true,
+  "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/13"
+}

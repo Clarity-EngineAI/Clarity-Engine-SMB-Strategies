@@ -1,0 +1,94 @@
+{
+  "session": "CE-S131-GOVSAVE-20261013-b61e",
+  "checked_at": "2026-10-13T14:57:20.874083+13:00",
+  "content_commit": "20b4959540db9361f34fc8f30d9d2ad247a9a292",
+  "result": "PASS",
+  "scope": "Thirteen named content files restored from fresh network clone and checked against GitHub tree; all UTF-8 readable and JSON parsed. Does not restore supporting historical evidence or the whole workspace.",
+  "files": [
+    {
+      "path": "00_Governance/CE-128_SESSION_RECORD_RECONCILIATION_REVIEW.md",
+      "sha256": "1aef373c41700e8609715c336db132889952d14da72be8df925192225f29bbbd",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-126_GITHUB_WORKFLOW_PLAN.md",
+      "sha256": "39e5c58fd452d49674000beee3953535f25f1354a4a32062fd1f53fb1b9e7ac0",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-126_CE-R126-GITHUB.md",
+      "sha256": "87229f0a6376f2687ed0a8b9e110625fa6524ce1db98738d9daab2b9160aa1c9",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-128-6e2a_SESSION_RECORD_RECONCILIATION.md",
+      "sha256": "e96b96ea8b46d748b10aacbf6281f460a39b3d12f236ced114efeb604b838d23",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-128-6e2a_CE-R128-RECORDS.md",
+      "sha256": "c759908518dbfd56b5565a1344250fe279fc3e395be90216818a4bfd01d33de3",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_REVIEW.md",
+      "sha256": "ef434f862628fb13fd113a1d259c1dee3f4e0a7797874300c99959762accbdfd",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-129-9d71_CE-R129-GITHUB-STRATEGY.md",
+      "sha256": "623cbaaffb38698f90058914d80176e29cf309ef1dddbd87f515a399b60454ec",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/CE-131_GOVERNANCE_SAVE_REVIEW.md",
+      "sha256": "e696d3cf29c65eabb182887012011a6a3ecb0ab501f37b336fa98e1a35bdf38a",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "59841e16f57eee936c2f0dab05e6a007bc9f180efe6f87478cc9bad25e483baa",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVERNANCE_SAVE.md",
+      "sha256": "83cdcd4b8f758318f63b7f7782d96e003e4ff43e835af6564b9e4d23fadee349",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-131-b61e_CE-R131-GOVSAVE.md",
+      "sha256": "762e63038ba71e23509d683a1080c177ada0961cce870b945adc593ac2f83e72",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVSAVE_CHECKS/PREFLIGHT.json",
+      "sha256": "35ff45fdaec81fdcce6d6e864fbdf46c75747ba6f765706c0e42d7bbace0eda3",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVSAVE_CHECKS/INCLUSION.json",
+      "sha256": "e7a5df0a2832b4e1c7d3ca6a42179475cd7a2d6fdd942f2e059eb152a512decf",
+      "match": true,
+      "readable": true
+    }
+  ],
+  "after_push": {
+    "private": true,
+    "workflows": 0,
+    "runs": 0,
+    "hooks": 0,
+    "deployments": 0
+  }
+}

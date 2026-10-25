@@ -1,0 +1,132 @@
+{
+  "date_nz": "2026-10-21",
+  "designSystem": {
+    "source": "workspace",
+    "name": "Clarity Engine Imported",
+    "slug": "untitled-design-system-3",
+    "description": null,
+    "designSystemId": "d48106d6-b47e-430f-98cf-382313c3e85e",
+    "workspaceId": "bb61ccb8-5029-436d-940a-82edee2d9c60",
+    "workspaceName": "Brad Friis's workspace",
+    "workspaceSlug": "brad-friis-s-workspace",
+    "workspaceRole": "owner",
+    "templateSlug": null,
+    "currentPackageId": "6302dbef-b3b5-442a-a751-8e71e483d255",
+    "currentPackageUpdatedAt": "2026-10-21T00:58:49.100518+00:00",
+    "packageUpdatedAt": "2026-10-21T00:58:49.100518+00:00",
+    "updatedAt": "2026-10-21T00:58:49.100518+00:00"
+  },
+  "package": {
+    "id": "6302dbef-b3b5-442a-a751-8e71e483d255",
+    "packageNumber": 1,
+    "updatedAt": "2026-10-21T00:58:49.100518+00:00",
+    "storageBucket": null,
+    "storagePath": null,
+    "zipPath": null,
+    "changelogMd": null
+  },
+  "files": [
+    {
+      "path": ".agents/skills/typeui-design-system/SKILL.md",
+      "sourcePath": "SKILL.md",
+      "delivered_sha256": "72f99b7ec71a6fe42f307b243bbceee0752b5f4dc153e503bc4fb6e0cc240760",
+      "installed_sha256": "a870d8f3fb0188709ab0d9ec4478c8836fb5a07acde8b40b690a6bbe3ba98915"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/typeui.json",
+      "sourcePath": "typeui.json",
+      "delivered_sha256": "dee3d3c26850e5f56b959f03893842cf256e26c2a374263bf59a198c0f027e62",
+      "installed_sha256": "dee3d3c26850e5f56b959f03893842cf256e26c2a374263bf59a198c0f027e62"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/brand.md",
+      "sourcePath": "brand.md",
+      "delivered_sha256": "f260701bb9ef5fc42b72d4ca1f26b3209c37525190a1de2a4a0de28e2614d474",
+      "installed_sha256": "f260701bb9ef5fc42b72d4ca1f26b3209c37525190a1de2a4a0de28e2614d474"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/colors.md",
+      "sourcePath": "colors.md",
+      "delivered_sha256": "053e3f12e018309f2776b221ea29855a8ee63bfae3e7b7a708613677bc841107",
+      "installed_sha256": "053e3f12e018309f2776b221ea29855a8ee63bfae3e7b7a708613677bc841107"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/components/typography.md",
+      "sourcePath": "components/typography.md",
+      "delivered_sha256": "519a9ab66293142ad6a0b733d46fedfb60fd0ba13d656814aa0f9dfb4d803a6b",
+      "installed_sha256": "519a9ab66293142ad6a0b733d46fedfb60fd0ba13d656814aa0f9dfb4d803a6b"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/components/layout.md",
+      "sourcePath": "components/layout.md",
+      "delivered_sha256": "dac88cd32649b5f61702c65f3fe25ab1966c1b809364938d596c3ba8a3603d91",
+      "installed_sha256": "dac88cd32649b5f61702c65f3fe25ab1966c1b809364938d596c3ba8a3603d91"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/components/button.md",
+      "sourcePath": "components/button.md",
+      "delivered_sha256": "f9dd773e7f84e3c85414022c68cf51d628a753a2be7ea8acd348475330b44908",
+      "installed_sha256": "f9dd773e7f84e3c85414022c68cf51d628a753a2be7ea8acd348475330b44908"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/components/content.md",
+      "sourcePath": "components/content.md",
+      "delivered_sha256": "c349f6601d99888b7d0b14fb8b49d361099628b799d3f6274bc8c7550b9b41b1",
+      "installed_sha256": "c349f6601d99888b7d0b14fb8b49d361099628b799d3f6274bc8c7550b9b41b1"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/pages.md",
+      "sourcePath": "pages.md",
+      "delivered_sha256": "41e9d55cf58d4b09f353205134d13c140286277627575bf99530325359bfa680",
+      "installed_sha256": "41e9d55cf58d4b09f353205134d13c140286277627575bf99530325359bfa680"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/assets.md",
+      "sourcePath": "assets.md",
+      "delivered_sha256": "68d39df31f29184d79a649f54638e1bb93d7105f970dcf9e9158ba7204ab10a6",
+      "installed_sha256": "68d39df31f29184d79a649f54638e1bb93d7105f970dcf9e9158ba7204ab10a6"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/checks.md",
+      "sourcePath": "checks.md",
+      "delivered_sha256": "0db94fc2e7b9a02df3645f00e411eccdcac7dd2f38eca335bad0432b4834e4ea",
+      "installed_sha256": "e8c9fd5c104aa5889e341a981ee0f7fc8dabbe26ad19a77b975478b8a9c65917"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/components/examples.md",
+      "sourcePath": "components/examples.md",
+      "delivered_sha256": "e9fbb99ba6369491058a0679eace0f7cee4b160e26c2f7a58a791e1e6b637b7e",
+      "installed_sha256": "e9fbb99ba6369491058a0679eace0f7cee4b160e26c2f7a58a791e1e6b637b7e"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/components/surfaces.md",
+      "sourcePath": "components/surfaces.md",
+      "delivered_sha256": "cb876304499eb9d9ca610d2f0143a17220eb71a0ff80e3d9ebf9186cd3a7b31f",
+      "installed_sha256": "cb876304499eb9d9ca610d2f0143a17220eb71a0ff80e3d9ebf9186cd3a7b31f"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/components/navigation.md",
+      "sourcePath": "components/navigation.md",
+      "delivered_sha256": "179af8d99ebedc275506908398da310ca6328330c0e533b0a27d4049596bb60c",
+      "installed_sha256": "179af8d99ebedc275506908398da310ca6328330c0e533b0a27d4049596bb60c"
+    },
+    {
+      "path": ".agents/skills/typeui-design-system/.typeui-design-system.json",
+      "sourcePath": ".typeui-design-system.json",
+      "delivered_sha256": "263c3a47b36ad06f2050218f9572716cc45f6f7dff43a65197f5036eb487e54d",
+      "installed_sha256": "263c3a47b36ad06f2050218f9572716cc45f6f7dff43a65197f5036eb487e54d"
+    }
+  ],
+  "local_changes": [
+    "Corrected generated SKILL metadata: colours/type/spacing/radii/project name",
+    "Added local preservation boundary and workspace-root path guidance",
+    "Updated stale import-check statement in local checks.md",
+    "Added scoped AGENTS.md and TYPEUI_SETUP.md",
+    "Included official MIT notice for fundamentals"
+  ],
+  "remote_changes": false,
+  "global_install": false,
+  "claude_target_install": false,
+  "fundamentals_source": "bergside/typeui@2a977f1f6616ae8a5ea84a478ca35601c67f4322:skills/fundamentals",
+  "installation_method": "Codex skill-installer helper with explicit --dest inside copied website, then MCP file payload written to same project only"
+}

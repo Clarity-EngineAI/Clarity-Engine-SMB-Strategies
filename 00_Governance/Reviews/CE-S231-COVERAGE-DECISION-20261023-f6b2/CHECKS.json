@@ -1,0 +1,28 @@
+{
+  "task": "CE-S231-COVERAGE-DECISION-20261023-f6b2",
+  "date": "2026-10-23",
+  "manifest_version": "3.49",
+  "context_version": "2.46",
+  "decision": "D-COVERAGE-231-f6b2",
+  "actual_checks": {
+    "evidence": "direct reply confirms v0.3 topic/requirement coverage only",
+    "boundary": "no exact-wording/master/account acceptance or reusable-template creation inferred",
+    "source_preservation": "both v0.3 files unchanged; coverage approval stored separately",
+    "readback": "all authored changes saved/read back UTF-8",
+    "paths": "matching unique prompt/checkpoint in pointer, manifest/context and next-session index",
+    "guide": "current next step updated with Do this/Check this/Expected result and main-menu return",
+    "workflow": "existing S230 CE-136 entry sufficient; no duplicate/skill build"
+  },
+  "unchanged_coverage_sha256": {
+    "CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md": "7c1e88ee39d00d3a4ab6c705c7fffee8f3e0e3d953808f667d7d3055928af282",
+    "INSTRUCTION_ATTRIBUTES_v0.3_Review.txt": "abe973dea954c67ede8a2352abe4abb7f222f69fa29000ee372c90f368b247dd"
+  },
+  "creation_authority": "NOT CONFIRMED",
+  "unverified": [
+    "product/account procedure or field fit",
+    "participant or reader trial",
+    "screen-reader/mobile/clipboard",
+    "retrieval/save or actual usage reading"
+  ],
+  "prohibited_actions_performed": false
+}

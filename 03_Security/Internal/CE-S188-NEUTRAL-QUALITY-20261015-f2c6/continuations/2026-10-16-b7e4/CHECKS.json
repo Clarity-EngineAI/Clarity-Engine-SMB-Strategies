@@ -1,0 +1,35 @@
+{
+  "task": "CE-S188-NEUTRAL-QUALITY-20261015-f2c6",
+  "continuation": "2026-10-16-b7e4",
+  "asset_status": "Review",
+  "review_status": "COMPLETE WITH FAILURES",
+  "checks": {
+    "supplied_image_preserved_exact": true,
+    "operator_other_seven_recorded": true,
+    "only_panel_7_has_decision_polygon": true,
+    "svg_coordinates_source_cause_checked": true,
+    "existing_png_7_reinspected": true,
+    "existing_workflow_pdf_7_reinspected": true,
+    "prior_discovery_pdf_7_equivalence_retained": true,
+    "prior_125_matrix_rows_retained": true,
+    "no_output_source_modification": true,
+    "repair_scope_concrete": true
+  },
+  "acceptance": {
+    "svg_1_6_8": "Pass: operator appearance report",
+    "svg_7": "Fail: placement",
+    "png_7": "Fail: placement",
+    "pdf_7": "Fail: placement",
+    "html_pdf_narrative": "Fail retained",
+    "content_fidelity": "Prior Pass retained",
+    "independent_native_browser": "Not checked",
+    "exact_operator_viewer": "Not explicitly confirmed"
+  },
+  "authority": {
+    "neutral_review": "D-UNTIMED-188-f2c6",
+    "saving": "D-SAVE-130-3f82",
+    "repair": "NOT CONFIRMED",
+    "private_recovery": "Held"
+  },
+  "next_action": "Brad reviews CORRECTION_SCOPE_REVIEW.md; no dependent repair until approval."
+}

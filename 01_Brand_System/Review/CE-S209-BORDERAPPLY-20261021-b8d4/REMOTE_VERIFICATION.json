@@ -1,0 +1,96 @@
+{
+  "task": "CE-S209-BORDERAPPLY-20261021-b8d4",
+  "verified_at_utc": "2026-10-21T07:47:32.630335+00:00",
+  "content_commit": "5494c77ecdaad6ad060d5b67eb5476820a2dd538",
+  "branch": "codex/homepage-border-apply-20261021-b8d4",
+  "github_ref_api_and_network_tip_match": true,
+  "fresh_network_clone_head_match": true,
+  "full_bytes_sha256_git_blob_utf8_readback": "pass",
+  "files": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "d1c8ad476005cd4341f8fefbe5fdd16ce2b2a0370f4f0eafa17ffaff97ef5d3f",
+      "git_blob": "fdcf5ec1328057256122d0811d6fd3d62cbade7a",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "30267b50eed82cd099fd3388ca874c54945734a0da9f9de0efd408db8e42081b",
+      "git_blob": "0f8cbabce64d062f0208493484e119ccc2803064",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "0e4d4cff55c6db14721dfd7770deb02bed961d6acdb9cd597b78d4bdc331819e",
+      "git_blob": "74cb3f4a567fb1c490e96d030efbc520f53f9364",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "71361b5a3e984103b067edb6ea2a90eb12b1319fd8f8f13d965cd078e24182d3",
+      "git_blob": "5566e8a72a3b3a3e8b5d4bfec59bb3b1c840ed7f",
+      "exact_restore": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "39a1e0044a76632689601b7a0d27a3d60dad7c89967a3a3c61d2ae91c5b1be6f",
+      "git_blob": "1c38639051b084d32eab3fa581d10fa9353e7323",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-21-209-b8d4_BUTTON_BORDER_APPLIED.md",
+      "sha256": "e25fecb601b3d12ac967348c40834ace22b32087b7155b78e5dc5b4f7d9203cd",
+      "git_blob": "31ee69519af2a1132e46b5ad8e8f802d8af8ebeb",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-21-209-b8d4_NEXT_HOMEPAGE_REVIEW.md",
+      "sha256": "a3fa0055bf9743888fe09b81c5b3672ebf4c115918fcde5fb01cb184d1d0f868",
+      "git_blob": "f3fd7aa6881cbb422b85fcb39e121b129cc1c082",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/RESULT.md",
+      "sha256": "4dd9b79d377c071f88be0a46847b02145e95c13dbdb54568f14d5ee74c90324e",
+      "git_blob": "db519cbdfe40b3fc6e71f6db9b0548a831187dd2",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/BACKGROUND_REVIEW.md",
+      "sha256": "65ddf916653d61b3e5576a36bf18d3293292f3f703ca848c1354227c249a2929",
+      "git_blob": "c0f8b0fe815c886424a27b548573c8a19f91ec02",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/checks/BASELINE.json",
+      "sha256": "7184ad0e786e766f02573b329e9219db4dc646005fa17117a8fae2662eae835d",
+      "git_blob": "7c77d9f5cc0db7e2b314f0ec732ea247d5fb42fe",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/checks/BROWSER_CHECKS.json",
+      "sha256": "37e5cb1741ffdc287ee81167edca2686e9b346a8801ca27d88a5baf40ae96fb2",
+      "git_blob": "59d1764a9645509f4fa51049660c346173027c19",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/checks/FINAL_CHECKS.json",
+      "sha256": "a341fb2df690b60c25860abed908cef1b88a2b5993608e65f9f437678234e705",
+      "git_blob": "7f9c6571631fe177f93a9d6782cd06a778bc4b6c",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/INCLUSION.json",
+      "sha256": "24cecbabce74260c1df9b830b559f2b70fdba30fa459a329b8484c40b4ebbd7a",
+      "git_blob": "c830431efb05506877dc213ed29c4ceced90aec3",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S209-BORDERAPPLY-20261021-b8d4/PREFLIGHT.json",
+      "sha256": "5765e3771717b6c3aa9e04ac617f2cba8273fccb8fa4444580c0d15a9a5dabe0",
+      "git_blob": "0eecf3651394c382de855b6e62c5757b68b915ca",
+      "exact_restore": true
+    }
+  ],
+  "limit": "Only named neutral records/current additions saved; Edited website source/screenshots/assets/history/helpers/private/unrelated remainder local. Not full backup."
+}

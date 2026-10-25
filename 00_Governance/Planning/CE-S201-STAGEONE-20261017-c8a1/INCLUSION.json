@@ -1,0 +1,34 @@
+{
+  "session": "CE-S201-STAGEONE-20261017-c8a1",
+  "authority": "D-SAVE-130-3f82",
+  "included_paths": [
+    "AGENTS.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/STAGE_ONE_PLAN_REVIEW.md",
+    "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/BACKGROUND_REVIEW.md",
+    "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/CHECKS.json",
+    "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-17-201-c8a1_STAGE_ONE_PLAN.md",
+    "00_Governance/Sessions/Prompts/2026-10-17-201-c8a1_STAGE_ONE_PLAN_REVIEW.md",
+    "00_Governance/Planning/CE-S201-STAGEONE-20261017-c8a1/INCLUSION.json"
+  ],
+  "review": "full authored text and exact neutral deltas reviewed; no copied third-party content/assets or client answers",
+  "rights": "original project planning and direct user-instructed governance wording",
+  "privacy": "no credentials, confidential client data, account links or raw request",
+  "dependencies": "local source/evidence links preserved, no binary dependency",
+  "shared_rule": "current neutral deltas on verified saved base only; full historical root excluded. Full current AGENTS directly supplied user instructions reviewed and included. Local historical 2.1 correction absent from saved base remains local; current header/route included",
+  "excluded": [
+    "full historical root navigation/registers",
+    "protected before/raw request/restore evidence",
+    "unchanged form/source/report/logo/image/font/reference files",
+    "all private/client/runtime/recovery/uncertain-rights material",
+    "unrelated website/README/mixed changes"
+  ],
+  "root_branch_unchanged": true,
+  "sequence": "content, fresh network clone/fingerprint/readback, one receipt/proof commit; stop after two"
+}

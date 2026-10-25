@@ -1,0 +1,29 @@
+{
+  "task": "CE-S257-DOWNLOADGROUP-20261025-b4e7",
+  "mode": "unchanged-source diagnosis, not correction acceptance",
+  "diagnostic_observations": 16,
+  "browser_script_errors": 0,
+  "regression_tests": {
+    "download_permissions_and_S246_guards": 10,
+    "save_concurrency": 14,
+    "question_retention": 8,
+    "runtime": "existing bundled Python/Node; no installs"
+  },
+  "source_25_match_before_after": true,
+  "geometry_widths_px": [
+    320,
+    390,
+    800,
+    801,
+    1440
+  ],
+  "representative_phone_desktop_screens_viewed": true,
+  "observed_race": "Enable sent first but delayed; Disable completes; earlier Enable then applies and leaves enabled. Only synthetic response affected.",
+  "revoked_state": "Setting write accepted with status 200 after revocation; actual revoked download status 403, no access bypass claimed.",
+  "limitations": [
+    "No proposed correction implemented or accepted.",
+    "No full new audit, participant, native screen reader, physical phone, installed-copy, live-account or private-record recovery trial.",
+    "Synthetic unload dispatch only.",
+    "This session does not test future discard/version/retry controls that are not yet implemented."
+  ]
+}

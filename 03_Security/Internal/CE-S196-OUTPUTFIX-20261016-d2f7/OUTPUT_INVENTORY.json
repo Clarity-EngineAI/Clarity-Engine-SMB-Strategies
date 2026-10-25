@@ -1,0 +1,137 @@
+{
+  "source_revision": 0,
+  "candidate_outputs_sha256": "17037bd7d46f68e0ce5ba6c45c2e315730d0914b15e65c95614b8a593f61d9e1",
+  "files": [
+    {
+      "path": "samples/Clarity-Engine-discovery-r0.html",
+      "bytes": 105692,
+      "sha256": "8423dd5d61e3c30c1b03958e06aa0296bc5ccfab3913ad24c73ff0164a6292ea"
+    },
+    {
+      "path": "samples/Clarity-Engine-discovery-r0.json",
+      "bytes": 316460,
+      "sha256": "c1b247ba3dd013e3441b4b28e705227ab1e7348b1383fe9992eb11e14973f7ee"
+    },
+    {
+      "path": "samples/Clarity-Engine-discovery-r0.pdf",
+      "bytes": 125947,
+      "sha256": "8208cd1baa662656c16984096e30c61ea6f3050884e88af41d635c5927606695"
+    },
+    {
+      "path": "samples/Clarity-Engine-workflows-r0-png.zip",
+      "bytes": 492180,
+      "sha256": "399ddf9517ad5e7400faa815c9aba3e6c4267506b6d80749e166b4c0f60b82e4"
+    },
+    {
+      "path": "samples/Clarity-Engine-workflows-r0-svg.zip",
+      "bytes": 14139,
+      "sha256": "0156f04157d25f55135720e0933196a5be9fa29fc56480fb25d90c0b7e868a42"
+    },
+    {
+      "path": "samples/Clarity-Engine-workflows-r0-zip.zip",
+      "bytes": 14141,
+      "sha256": "76f2f0de0aa90433e55931200dbca85b79c1351a4894107fc15463f4c75d520c"
+    },
+    {
+      "path": "samples/Clarity-Engine-workflows-r0.pdf",
+      "bytes": 104718,
+      "sha256": "39c2ef356608a47090ef1c2791a887852c06344fbe366c4fd877e1663f13dd1c"
+    },
+    {
+      "path": "samples/Clarity-Engine-workflows-r0.txt",
+      "bytes": 36719,
+      "sha256": "488a041c172d982f9919ff24c8dc88dfbc3314af977a76fa4666a66bac6ec5e8"
+    },
+    {
+      "path": "samples/README.md",
+      "bytes": 1324,
+      "sha256": "4b95149877678235ca8c1558d3a4586c3078aee91e4b467a67590db82fc8424f"
+    },
+    {
+      "path": "samples/panels/panel-01.png",
+      "bytes": 81166,
+      "sha256": "c08fc1fc3e2ccc122011b523e3b90e813091f78b86d16ebbbe9eab292323bc60"
+    },
+    {
+      "path": "samples/panels/panel-01.svg",
+      "bytes": 5260,
+      "sha256": "da7297f0fc8f0ecc0da856597dd4bf8dd5ac64cc5f692c48122402ee94348cae"
+    },
+    {
+      "path": "samples/panels/panel-02.png",
+      "bytes": 68180,
+      "sha256": "b254be8ed7a89170d897a43c1e535d5318310903956fa5b54014f4f066837ec4"
+    },
+    {
+      "path": "samples/panels/panel-02.svg",
+      "bytes": 3065,
+      "sha256": "3a9175adc14ff8690c7ad36497df4bb0dc5912ce000d16c828efb963786de39a"
+    },
+    {
+      "path": "samples/panels/panel-03.png",
+      "bytes": 67592,
+      "sha256": "c919ad1c277ff3184df1ca1e3525e0a6fa30f7a58b856d28389fbd6f6546e866"
+    },
+    {
+      "path": "samples/panels/panel-03.svg",
+      "bytes": 3058,
+      "sha256": "dfbe76fcb7a08b0b732188fae7ac765ba563142555b49dfd3f438e1c772f419a"
+    },
+    {
+      "path": "samples/panels/panel-04.png",
+      "bytes": 68624,
+      "sha256": "ac303b1fbc66fddf11d52e61c46088f51f9b1ad716311580bebb17f6e45ace40"
+    },
+    {
+      "path": "samples/panels/panel-04.svg",
+      "bytes": 3066,
+      "sha256": "a5e445dfb20c5f656a39418cfaf13128e9c194c4ad08dc577b59d901af556945"
+    },
+    {
+      "path": "samples/panels/panel-05.png",
+      "bytes": 69074,
+      "sha256": "73c0978636edc213e28b18851bf757fe36d94423fad7dbede2e912a62d38e036"
+    },
+    {
+      "path": "samples/panels/panel-05.svg",
+      "bytes": 2543,
+      "sha256": "4b3120339010eec37b2526555cb285273aea47fe21d78a2da114f84677bf42ba"
+    },
+    {
+      "path": "samples/panels/panel-06.png",
+      "bytes": 77765,
+      "sha256": "8d87e8c9c4946fa729932bd89d4ccd71f1587bf6a462118f6b882f356a7e7c83"
+    },
+    {
+      "path": "samples/panels/panel-06.svg",
+      "bytes": 4561,
+      "sha256": "a5964fa5fb013dd774f6bfe87b283a0093e32243fd437e8525576352529457c7"
+    },
+    {
+      "path": "samples/panels/panel-07.png",
+      "bytes": 95945,
+      "sha256": "1baadaf455a2d39d356d419fb4f58cb407e3e0d8711b306e59ca791caeaf17e5"
+    },
+    {
+      "path": "samples/panels/panel-07.svg",
+      "bytes": 4943,
+      "sha256": "7037de2a12ec6972d2fdc128a70ea47b43c0fd3e67f25ab9a15093454b215a1a"
+    },
+    {
+      "path": "samples/panels/panel-08.png",
+      "bytes": 75568,
+      "sha256": "1e87dc66d3a9775065ba1574c56218b0c331386bba10f28e960106bc1990efe4"
+    },
+    {
+      "path": "samples/panels/panel-08.svg",
+      "bytes": 3646,
+      "sha256": "02aeb14650907b3a0909a227d10f311c668860a29411494ab497527aff2e7084"
+    },
+    {
+      "path": "samples/permitted-neutral-input.json",
+      "bytes": 22790,
+      "sha256": "4effc50ee3a3248fad00f7af6e13d0a26f5d284d418358c7a602e5630927ad9e"
+    }
+  ],
+  "provenance": "Existing neutral fixture, separate permitted working copy only; synthetic acceptance is not an actual person or client agreement."
+}

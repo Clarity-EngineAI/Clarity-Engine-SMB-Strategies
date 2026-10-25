@@ -1,0 +1,123 @@
+{
+  "task": "CE-S217-HEADER-20261022-f6c2",
+  "content_commit": "95f5b5b2bbc6089b6163476827ba069fa6ad18ae",
+  "verified_at_utc": "2026-10-21T20:13:49.529251+00:00",
+  "api_ref_network_tip_fresh_clone": "pass",
+  "files": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "5167dbbda905da18368e3e3ee772ba3a21076eee873e7456e5043f9e87afc843",
+      "git_blob": "f71d52f0637c4b7e943115faaceec6e0efd972b9",
+      "bytes": 111195,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "d78b71656a77599e2ddaf91be2050b0bc5e24df2d6b12d520592617d0a6966a5",
+      "git_blob": "2172ac4855d8bb70fbaf1aa35743c93960e9fdfb",
+      "bytes": 392091,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "cf69709fa78ea53d57f02bb571ef98104e5aa7dda3cdbaf7b897b0bcb50a34eb",
+      "git_blob": "bc6c3bfcd66b647e38c4d417c3b103a38ac956cc",
+      "bytes": 97205,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "1e27f7e4a71953a216310ba23bccac682370433e32fc785b249cf826c341bbf9",
+      "git_blob": "a20f9072356dccc4857888e6b599edbba1c008da",
+      "bytes": 16158,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "cceb8835fd6afe9b83c24e7580c5ed3c5a41a02516697edd64f07003480e650a",
+      "git_blob": "a05c205214fd46ca26f0c9feed59a613a8549e05",
+      "bytes": 164276,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-22-217-f6c2_HEADER_PREVIEW.md",
+      "sha256": "c507582623376570415124e79e7f919beb51b58eccfe779b85307377f41a0e11",
+      "git_blob": "514a46c570750cf4746cc61b1a9dbbec5a0be9e0",
+      "bytes": 3595,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-22-217-f6c2_HEADER_DECISION.md",
+      "sha256": "65b4fd5bb30e173e89be4b59bd9c5e1b4943693c36affb63f304c6c6c3cc227c",
+      "git_blob": "d9b21ed5414fb904c76c44db81ce5800fd2fea17",
+      "bytes": 5635,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/RECOMMENDATION.md",
+      "sha256": "255bac6feb97ae56f3ebfabbac1c5f27942960a5317b1ed16c590d3b1fdb9758",
+      "git_blob": "a89a9575a4ff3786d9f4bbb08e240ad504e56482",
+      "bytes": 1277,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/BACKGROUND_REVIEW.md",
+      "sha256": "828d80f753d26a2db96910b6dacc833ef2fd421d6eae74a8a207ace44cc7070f",
+      "git_blob": "dae8c4e917b7262c00a3c31d115b7a41981890ad",
+      "bytes": 5441,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/REVIEW_PROGRESS.md",
+      "sha256": "8821173069e1847d710369b3c60ccf5549741652f2ac5e911d73708477b23514",
+      "git_blob": "a6944264bfc4757033022b40299291ef206c98f9",
+      "bytes": 545,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/COPYABLE_NEXT_SESSION.txt",
+      "sha256": "139b1fc58da2fd53ffc0219f23b9d3df330110c7140ba17414a39faf055ff8b6",
+      "git_blob": "cd2c12d9c05d62327bb0ea418045cee9a35ab832",
+      "bytes": 252,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/checks/BASELINE.json",
+      "sha256": "76c12bcd29ec849db76f6601bf8a96bd7fe67be83165e40e1a856949bdc09efd",
+      "git_blob": "a717ec637c833d47643e4d6718f0ef42c5e1fbcb",
+      "bytes": 17135,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/checks/BROWSER_CHECKS.json",
+      "sha256": "207d433ba6740d66ab3e884a72518b3a73ca572eadd9357b174db958ea255014",
+      "git_blob": "da12e0d9b637e014333e4b64c3db151ffb68a65b",
+      "bytes": 40404,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/checks/FINAL_CHECKS.json",
+      "sha256": "369375d5290a8cf132fc41cd86cf368e402856181aafeab971b9b1cb999db7b7",
+      "git_blob": "6765ae4b24422473683ac30869db7bf387b843d2",
+      "bytes": 704,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/INCLUSION.json",
+      "sha256": "698a613d749cac1330718763681ae20f0dda767e022a8f5b6fcf7efa99721e8a",
+      "git_blob": "9f077f99101e0a8a814889333cd925610f530f1b",
+      "bytes": 1708,
+      "fresh_clone_readback": "pass"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S217-HEADER-20261022-f6c2/PREFLIGHT.json",
+      "sha256": "6e49453fa28fe073945e1ba6dec4c49ffde62cff7befe47bc6c8fd9dc54d8977",
+      "git_blob": "c975ae8eec1c4d340ffda19bfced60cbbcff7453",
+      "bytes": 762,
+      "fresh_clone_readback": "pass"
+    }
+  ],
+  "restore": "All 16 named records match full bytes, SHA-256, Git blobs and UTF-8 readback",
+  "scope_limit": "Neutral group only; excluded website/private/uncertain material not backed up",
+  "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/95"
+}

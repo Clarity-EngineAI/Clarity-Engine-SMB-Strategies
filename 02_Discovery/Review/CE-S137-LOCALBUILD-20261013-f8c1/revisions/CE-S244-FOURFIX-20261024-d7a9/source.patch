@@ -1,0 +1,382 @@
+--- a/model.py
++++ b/model.py
+@@ -1,5 +1,6 @@
+ """Clarity Engine local managed-record schema. No external services."""
+ import copy, json, re, uuid, ipaddress
++from contextvars import ContextVar
+ from urllib.parse import urlparse
+ STATES = ['unanswered','answered','unknown','declined','deferred','conflict']
+ UNKNOWN = "I don't know yet"
+@@ -72,8 +73,10 @@
+ def new_record():
+     return dict(schema='ce-managed-1',revision=0,answers={},people=[],tools=[],materials=[],workflows=[],improvements=[],review=dict(corrections='',limits='',next=''))
+ 
++_historic_long_text = ContextVar('historic_long_text', default=frozenset())
++
+ def text(value,limit=12000):
+-    if not isinstance(value,str) or len(value)>limit: raise ValueError('A text answer is missing or too long. Keep it under '+str(limit)+' characters.')
++    if not isinstance(value,str) or (len(value)>limit and not (limit==12000 and value in _historic_long_text.get())): raise ValueError('A text answer is missing or too long. Keep it to '+format(limit,',')+' characters or fewer.')
+     return value
+ 
+ def ident(value,empty=False):
+@@ -100,7 +103,104 @@
+     if not isinstance(value,list) or len(value)>200 or not all(isinstance(x,str) and len(x)<=160 for x in value): raise ValueError('A selection list is invalid.')
+     return list(dict.fromkeys(value))
+ 
+-def validate(input,allowed_fields=None,assigned=False):
++class ValidationError(ValueError):
++    """Located, role-scoped feedback; the original error string remains available."""
++    def __init__(self, issues):
++        self.issues = issues
++        super().__init__(issues[0]['message'])
++
++
++def meaningful(value):
++    return bool(value) if isinstance(value, list) else isinstance(value, str) and bool(value.strip())
++
++
++def scoped_issues(record, allowed_fields=None, baseline=None, include_historic=False):
++    """Only caller-visible paths; no answer contents are echoed in messages.
++
++    Baseline is supplied by the server from this same persisted record, never HTTP.
++    Historic exceptions cover exact blank answer objects and exact long strings only.
++    """
++    if not isinstance(record, dict): return []
++    issues = []
++    allowed = set(allowed_fields) if allowed_fields is not None else {d['id'] for d in FIELDS}
++    baseline = baseline if isinstance(baseline, dict) else {}
++    def add(code, path, message, historic=False):
++        if not historic or include_historic:
++            issues.append(dict(code=code, path=path, message=message, **({'historic':True} if historic else {})))
++    def rows(value):
++        return [x for x in value if isinstance(x,dict) and isinstance(x.get('id'),str) and re.fullmatch(r'[A-Za-z0-9_-]{1,80}',x['id'])] if isinstance(value,list) else []
++    answers = record.get('answers',{})
++    if isinstance(answers,dict):
++        for key,a in answers.items():
++            if key not in allowed or not isinstance(a,dict): continue
++            if a.get('state')=='answered' and not meaningful(a.get('value','')):
++                historic = a == baseline.get('answers',{}).get(key)
++                add('blank_answer',['answers',key], 'No answer is recorded here. Add an answer or choose another status.',historic)
++            value=a.get('value')
++            if isinstance(value,str) and len(value)>12000:
++                historic=value == baseline.get('answers',{}).get(key,{}).get('value')
++                add('text_too_long',['answers',key], f'This answer has {len(value):,} characters. Keep it to 12,000 characters or fewer. All your words are kept.',historic)
++    collections={'people','tools','materials','workflows','improvements','accounts','tasks','connections','contributions','material_links','handovers'}
++    def walk(value, old, path):
++        if isinstance(value,dict):
++            for key,child in value.items():
++                if key!='id': walk(child,old.get(key) if isinstance(old,dict) else None,path+[key])
++        elif isinstance(value,list) and path[-1] in collections:
++            old_ids={x['id']:x for x in rows(old)}
++            for item in rows(value):walk(item,old_ids.get(item['id']),path+['@'+item['id']])
++        elif isinstance(value,str) and len(value)>12000:
++            add('text_too_long',path,f'This answer has {len(value):,} characters. Keep it to 12,000 characters or fewer. All your words are kept.',value==old)
++    for key in ['people','tools','materials','workflows','improvements','review']:
++        walk(record.get(key),baseline.get(key),[key])
++    workflows=rows(record.get('workflows'))
++    tasksets={w['id']:{t['id'] for t in rows(w.get('tasks'))} for w in workflows}
++    def reference(value, choices, path, label):
++        if value and value not in choices:
++            add('invalid_reference',path,label+' no longer matches this workflow. Choose the intended item. The recorded choice is kept until you change it.')
++    for w in workflows:
++        wp=['workflows','@'+w['id']];ids=tasksets[w['id']]
++        for t in rows(w.get('tasks')):
++            tp=wp+['tasks','@'+t['id']]
++            reference(t.get('parent'),ids,tp+['parent'],'The parent task')
++            for item in t.get('join_required',[]) if isinstance(t.get('join_required',[]),list) else []:
++                reference(item,ids,tp+['join_required'],'A required task')
++        for c in rows(w.get('connections')):
++            cp=wp+['connections','@'+c['id']]
++            reference(c.get('from'),ids,cp+['from'],'The starting task')
++            reference(c.get('workflow'),tasksets,cp+['workflow'],'The destination workflow')
++            reference(c.get('to'),tasksets.get(c.get('workflow'),set()) if c.get('workflow') else ids,cp+['to'],'The destination task')
++            for item in c.get('required',[]) if isinstance(c.get('required',[]),list) else []:
++                reference(item,ids,cp+['required'],'A required task')
++            if c.get('kind') in ['finished','unknown'] and (c.get('to') or c.get('workflow')):
++                add('invalid_reference',cp+['kind'],'An end or unknown path still has a destination. Choose the intended connection type or deliberately clear the destination.')
++    for i in rows(record.get('improvements')):
++        ip=['improvements','@'+i['id']]
++        reference(i.get('workflow'),tasksets,ip+['workflow'],'The related workflow')
++        reference(i.get('task'),tasksets.get(i.get('workflow'),set()),ip+['task'],'The related task')
++    # Several missing required links share one control. Keep one useful message per path/code.
++    return list({(tuple(i['path']),i['code']):i for i in issues}.values())
++
++
++def validate(input,allowed_fields=None,assigned=False,*,baseline=None):
++    issues=scoped_issues(input,allowed_fields,baseline)
++    if issues:raise ValidationError(issues)
++    # The preflight checked every default-limit leaf against its exact stable path.
++    # ContextVar keeps the narrow legacy exception isolated across request threads.
++    historic=set()
++    def collect(value):
++        if isinstance(value,str) and len(value)>12000:historic.add(value)
++        elif isinstance(value,dict):
++            for k,v in value.items():
++                if k!='instruction_setup':collect(v)
++        elif isinstance(value,list):
++            for v in value:collect(v)
++    if baseline is not None:collect(input)
++    token=_historic_long_text.set(frozenset(historic))
++    try:return _validate(input,allowed_fields,assigned)
++    finally:_historic_long_text.reset(token)
++
++
++def _validate(input,allowed_fields=None,assigned=False):
+     if not isinstance(input,dict) or input.get('schema')!='ce-managed-1': raise ValueError('This saved format is not supported. Keep the original and ask Clarity Engine for help.')
+     if set(input)-{'schema','revision','answers','people','tools','materials','workflows','improvements','review','instruction_setup'}: raise ValueError('The record contains unsupported fields.')
+     if type(input.get('revision')) is not int or input['revision']<0: raise ValueError('The answer version is invalid.')
+@@ -225,6 +325,8 @@
+     out=copy.deepcopy(record)
+     out.pop('instruction_setup',None) # Setup belongs only to managed instruction preparation and private recovery.
+     out['field_labels']={d['id']:d['label'] for d in FIELDS}
++    for a in out['answers'].values():
++        if a.get('state')=='answered' and not meaningful(a.get('value')):a['state']='unanswered'
+     for tool in out['tools']:
+         for flag in ['connected_ai','automatic_ai','incoming_ai']:
+             if tool.get(flag)!='Yes':tool[flag+'_detail']=''
+--- a/server.py
++++ b/server.py
+@@ -93,7 +93,7 @@
+         allowed=a['fields'] if a else [d['id'] for d in model.FIELDS if not d['id'].startswith('staff.')]
+         return [d for d in model.FIELDS if (d['id'] in allowed or d['id'] in ['consent.restrictions','consent.terms','consent.terms_version'] or d['id'].startswith('consent.') and d['id'].split('.')[1] in proposed) and (not d['id'].startswith('consent.') or d['id'] in ['consent.restrictions','consent.terms','consent.terms_version'] or d['id'].split('.')[1] in proposed)]
+     def workflow_subset(self,master,ids):
+-        result=model.new_record();ids=set(ids)
++        result=model.new_record();result['revision']=master['revision'];ids=set(ids)
+         result['workflows']=copy.deepcopy([w for w in master['workflows'] if w['id'] in ids])
+         people=set();tools=set();materials=set()
+         for w in result['workflows']:
+@@ -105,13 +105,16 @@
+                 if c['workflow'] and c['workflow'] not in ids:
+                     c.update(workflow='',to='',kind='unknown',condition='Related work is outside this assigned scope. Ask Clarity Engine for the next detail.')
+         for key,used in [('people',people),('tools',tools),('materials',materials)]:result[key]=copy.deepcopy([x for x in master[key] if x['id'] in used])
++        # Workflows link products, never individual accounts. Source account entries stay private.
++        for tool in result['tools']:tool['accounts']=[]
+         return result
+     def visible(self,a=None):
+         if not a:return self.store.record()
+         own=self.store.own(a);allowed={d['id'] for d in self.visible_fields(a)}
+         own.pop('instruction_setup',None)
+         if a.get('workflow_record') and own['revision']==0:
+-            for key in ['people','tools','materials','workflows']:own[key]=copy.deepcopy(a['workflow_record'][key])
++            snapshot=self.workflow_subset(a['workflow_record'],a['workflow_ids'])
++            for key in ['people','tools','materials','workflows']:own[key]=snapshot[key]
+         own['answers']={k:v for k,v in own['answers'].items() if k in allowed}
+         master=self.store.record()
+         # One source decision covers initial loads, refreshes and save responses.
+@@ -137,11 +140,7 @@
+         if terms['restrictions'].strip().lower() not in ['none','no additional restrictions','none recorded']:
+             raise PermissionError('Downloads are on hold while the recipient limits are reviewed. Private saved answers are kept.')
+         if model.choice(master,'sharing')!='Yes':raise PermissionError('Sharing permission is missing or has changed.')
+-        filtered=self.permitted(master);ids=set(workflow if isinstance(workflow,list) else [workflow]);filtered['workflows']=[w for w in filtered['workflows'] if w['id'] in ids]
+-        usedpeople={c['person'] for w in filtered['workflows'] for t in w['tasks'] for c in t['contributions']};usedtools={c['tool'] for w in filtered['workflows'] for t in w['tasks'] for c in t['contributions']};usedmats={m['material'] for w in filtered['workflows'] for t in w['tasks'] for m in t['material_links']}
+-        filtered['people']=[p for p in filtered['people'] if p['id'] in usedpeople];filtered['tools']=[p for p in filtered['tools'] if p['id'] in usedtools];filtered['materials']=[p for p in filtered['materials'] if p['id'] in usedmats]
+-        filtered['answers']={};filtered['improvements']=[];filtered['review']=dict(corrections='',limits='',next='')
+-        return filtered
++        return self.workflow_subset(self.permitted(master),workflow if isinstance(workflow,list) else [workflow])
+ 
+     def instruction_view(self,record,require_preparation=True):
+         import instruction_templates as instructions
+@@ -222,12 +221,13 @@
+         if path=='/api/save' and write:
+             if a and app.collaboration.enabled(a['id']):
+                 allowed=[d['id'] for d in app.visible_fields(a)]
+-                incoming=model.validate(data.get('record'),allowed,assigned=not bool(a.get('workflow_record') and a['role']=='owner'))
++                incoming=model.validate(data.get('record'),allowed,assigned=not bool(a.get('workflow_record') and a['role']=='owner'),baseline=store.own(a))
+                 app.collaboration.retain_conflict(a['id'],dict(legacy_record=incoming),store.own(a)['revision'])
+                 raise Rejected('This response uses shared field saves. Your incoming answers were kept separately for review. Preserve your screen draft, then reopen the shared response.',status=409)
+             allowed=[d['id'] for d in app.visible_fields(a)]
+             graph_allowed=bool(a and a['role']=='owner' and a.get('workflow_record'))
+-            incoming=model.validate(data.get('record'),allowed,assigned=bool(a) and not graph_allowed);current=app.visible(a) if graph_allowed else store.own(a) if a else store.record()
++            baseline=store.own(a) if a else store.record()
++            incoming=model.validate(data.get('record'),allowed,assigned=bool(a) and not graph_allowed,baseline=baseline);current=app.visible(a) if graph_allowed else baseline
+             if a and 'instruction_setup' in incoming:raise PermissionError('Instruction setup is available only in the managed record.')
+             if not a:
+                 old_setup=current.get('instruction_setup')
+@@ -366,6 +366,7 @@
+     def run_dispatch(self,write=False):
+         try:
+             with self.server.app.store.lock:self.dispatch(write)
++        except model.ValidationError as e:self.send(400,{'error':str(e),'issues':e.issues})
+         except Rejected as e:self.send(e.status,e.payload)
+         except PermissionError as e:self.send(403,{'error':str(e)})
+         except Conflict as e:self.send(409,{'error':str(e)})
+--- a/collaboration.py
++++ b/collaboration.py
+@@ -212,7 +212,7 @@
+                 put(candidate, field, value, kind)
+             graph = bool(assignment['role'] == 'owner' and assignment.get('workflow_record'))
+             allowed = [d['id'] for d in self.app.visible_fields(assignment)]
+-            candidate = model.validate(candidate, allowed, assigned=not graph)
++            candidate = model.validate(candidate, allowed, assigned=not graph, baseline=self.store.own(assignment))
+             if graph and {w['id'] for w in candidate['workflows']} != set(assignment['workflow_ids']): raise PermissionError('Keep the explicitly assigned workflows.')
+             if any(not field.startswith('answers/consent.') for field in touched):
+                 self.app.check_terms(self.app.terms(assignment))
+--- a/web/app.js
++++ b/web/app.js
+@@ -23,6 +23,7 @@
+   let assignments = [], lastReport=null, reportFailed=false;
+   let saveFeedbackTarget=null, managedSaveError=null, managedSaveMessage=null, managedSaveStatus=null;
+   let managedEditVersion=0;
++  let forcedReviewQuestion=null;
+   let instructionSourceView=null, instructionPreview=null, instructionChecked=new Set(), replaceInstructionTarget=false, instructionSavedTarget=null, instructionPermissionDraft=null, instructionEditedCopies={};
+   const openObjects=new Set(), objectIds=new WeakMap();
+   const uiId=o=>{if(!objectIds.has(o))objectIds.set(o,crypto.randomUUID());return objectIds.get(o);};
+@@ -103,18 +104,18 @@
+           if(!this.held.has(field)){const result=await this.call('lock',{field});this.held.add(field);if(result.version!==draft.version){this.failed[field]='A newer answer was saved. Compare your draft below.';continue;}}
+           changes.push({field,version:draft.version,value:clone(draft.value),...(draft.kind?{kind:draft.kind}:{})});
+         }if(!changes.length){this.state='Save failed';return;}this.retry={operation:uid(),changes:changes.slice(0,30)};this.persist();}
+-      const sent=clone(this.retry.changes);const data=await this.call('patch',this.retry);this.retry=null;this.ingest(data,sent);
++      const sent=clone(this.retry.changes);const data=await this.call('patch',this.retry);this.lastIssues=null;this.retry=null;this.ingest(data,sent);
+       for(const field of [...this.held])if(!this.pending[field]&&field!==this.active&&!field.startsWith('answers/consent.')){await this.call('release',{field});this.held.delete(field);}
+       this.state=dirty?'Unsaved changes':'Saved';if(!dirty)announce('Answers saved. Both people can see this version.');if(!dirty&&this.recoveredFrom){try{localStorage.removeItem(this.recoveredFrom);this.recoveredFrom=null;}catch{announce('Answers saved. The earlier browser recovery copy could not be removed.',true);}}render();
+       if(dirty&&!Object.keys(this.failed).length)setTimeout(()=>this.flush(),100);
+-    }catch(e){this.state=e.network?'Offline':'Save failed';if(e.status&&e.status!==409){this.retry=null;this.persist();}if(e.status===409){const field=e.details?.field;if(field){if(e.details.expired){this.held.delete(field);setTimeout(()=>this.flush(),200);}else this.failed[field]=e.message;}this.retry=null;this.persist();}if(e.status===403){this.stopped=true;this.held.clear();}announce(e.message,true);}
++    }catch(e){this.lastIssues=e.details?.issues;showValidationIssues(this.lastIssues);this.state=e.network?'Offline':'Save failed';if(e.status&&e.status!==409){this.retry=null;this.persist();}if(e.status===409){const field=e.details?.field;if(field){if(e.details.expired){this.held.delete(field);setTimeout(()=>this.flush(),200);}else this.failed[field]=e.message;}this.retry=null;this.persist();}if(e.status===403){this.stopped=true;this.held.clear();}announce(e.message,true);}
+       finally{saving=false;this.persist();updateSaveState();this.paint();}}
+     async poll(){if(this.polling||this.stopped)return;this.polling=true;try{const data=await api('/api/collab/state?response='+encodeURIComponent(this.id)+'&revision='+this.base.revision);const changed=!!data.record||data.terms_hash!==session.terms_version;this.ingest(data);if(changed)render();this.paint();if(this.state==='Offline'||this.state==='Save failed'&&!dirty){this.state=dirty?'Unsaved changes':'Saved';if(dirty)await this.flush();}updateSaveState();}
+       catch(e){this.state=e.network?'Offline':'Save failed';if(e.status===403){this.stopped=true;this.held.clear();}updateSaveState();this.paint();}finally{this.polling=false;}}
+     async leaveFields(){this.active=null;for(const field of [...this.held])if(!this.pending[field]){try{await this.call('release',{field});this.held.delete(field);}catch{}}}
+     async heartbeat(){if(this.stopped||!this.held.size)return;try{const result=await this.call('heartbeat',{});this.locks=result.locks;const owned=new Set(this.locks.filter(l=>l.editor===this.editor).map(l=>l.field));for(const f of this.held)if(!owned.has(f))this.held.delete(f);this.paint();}catch(e){this.held.clear();this.state=e.network?'Offline':'Save failed';if(e.status===403)this.stopped=true;this.paint();updateSaveState();}}
+     fieldLabel(field){if(field.startsWith('answers/'))return session.fields.find(f=>f.id===field.slice(8))?.label||'Assigned answer';
+-      const labels={name:'Name',label:'Account label',role:'Role or responsibility',business_use:'What this software is used for',purpose:'Purpose',start:'What starts the work',finish:'Intended finish',inputs:'Information or work needed',outputs:'Result of the task',review:'Corrections or missing information',methods:'How the result is checked',who:'Who is responsible',what:'What is checked',when:'When it is checked',wrong:'What could go wrong',action:'Action needing approval',wait:'What must wait',evidence:'Approval evidence',person:'Person or team',tool:'Software',kind:'Type',work:'Work involved',continues:'Who continues',recipient:'Who receives the work',receives:'What they receive',next:'What they do next','$items':'Entries in this section'};
++      const labels={from:'From task',to:'Destination task',workflow:'Related workflow',required:'Required tasks',parent:'Parent task',join_required:'Tasks required at this join',condition:'Condition or reason',name:'Name',label:'Account label',role:'Role or responsibility',business_use:'What this software is used for',purpose:'Purpose',start:'What starts the work',finish:'Intended finish',inputs:'Information or work needed',outputs:'Result of the task',review:'Corrections or missing information',methods:'How the result is checked',who:'Who is responsible',what:'What is checked',when:'When it is checked',wrong:'What could go wrong',action:'Action needing approval',wait:'What must wait',evidence:'Approval evidence',person:'Person or team',tool:'Software',kind:'Type',work:'Work involved',continues:'Who continues',recipient:'Who receives the work',receives:'What they receive',next:'What they do next','$items':'Entries in this section'};
+       const parts=field.split('/');const names=[];let node=record;for(const part of parts.slice(0,-1)){if(part.startsWith('@')){node=Array.isArray(node)?node.find(x=>x.id===part.slice(1)):null;if(node)names.push(node.name||node.title||node.label||node.work||'Recorded entry');}else node=node?.[part];}
+       const key=parts.at(-1);const label=labels[key]||key.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase());return names.length?names.join(' / ')+' · '+label:label;}
+     displayValue(value,field=''){if(value===null||value===undefined)return 'No earlier answer';if(value&&typeof value==='object'&&!Array.isArray(value)&&'state' in value){const text=Array.isArray(value.value)?value.value.join(', '):value.value;const status=states.find(s=>s[0]===value.state)?.[1]||'Unanswered';return text?(value.state==='answered'?text:status+': '+text):status;}if(Array.isArray(value)&&field.endsWith('/$items'))return value.length+' recorded '+(value.length===1?'entry':'entries');if(Array.isArray(value))return value.length?value.map(v=>typeof v==='object'?v.name||v.label||'Recorded entry':v).join(', '):'Nothing selected';if(typeof value==='boolean')return value?'Yes':'No';if(typeof value==='object')return value.name||value.label||'Recorded entry';return String(value)||'No answer provided';}
+@@ -137,17 +138,42 @@
+   function readyTerms(terms){return ['information','purpose','readers','storage','retention','restrictions','help','alternatives'].every(k=>typeof terms?.[k]==='string'&&terms[k].trim());}
+   function acceptedTerms(){return readyTerms(session.terms)&&answer('consent.terms').state==='answered'&&answer('consent.terms').value==='Yes'&&answer('consent.terms_version').value===session.terms_version&&answer('consent.notes').state==='answered'&&answer('consent.notes').value==='Yes';}
+   async function api(path,body){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),8000);const options=body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)};let response;try{response=await fetch(path,{...options,signal:controller.signal});}catch(cause){const timedOut=cause.name==='AbortError';const error=new Error(timedOut?'The form took too long to respond. This save is not confirmed. Keep your draft and try Save answers again.':'The form is offline. Your unsaved answers stay here. Reconnect and select Save answers.');error.network=!timedOut;throw error;}finally{clearTimeout(timeout);}let data;try{data=await response.json();}catch{throw new Error('The response could not be read. Your answers remain on this screen.');}if(!response.ok){const message=data.error||data.message||'This action could not be completed.';const error=new Error(response.status===409?(path.startsWith('/api/instructions/')?'The saved version changed. Reopen and check it before continuing. '+message:'Another saved version exists. Your changes have been kept for review. Reload only after preserving the work shown here. '+message):message);error.status=response.status;error.details=data;throw error;}return data;}
+-  function select(value,options,onChange){const e=E('select');for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const opt=E('option',t);opt.value=v;e.append(opt);}e.value=value??'';if(e.selectedIndex<0){const old=E('option','Recorded value: '+value);old.value=value;e.prepend(old);e.value=value;}e.addEventListener('change',()=>onChange(e.value));return e;}
+-  function multi(value,options,onChange){const wrap=E('div',undefined,'choices');const selected=Array.isArray(value)?value:[];for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const l=E('label',undefined,'choice');const c=E('input');c.type='checkbox';c.checked=selected.includes(v);c.addEventListener('change',()=>{const next=[...wrap.querySelectorAll('input:checked')].map(x=>x.value);onChange(next);});c.value=v;l.append(c,E('span',t));wrap.append(l);}return wrap;}
++  function recordedChoice(value){let label='item unavailable';const scan=node=>{if(Array.isArray(node)){for(const child of node)scan(child);}else if(node&&typeof node==='object'){if(node.id===value)label=node.name||node.title||node.label||'recorded item';for(const [key,child] of Object.entries(node))if(key!=='answers'&&key!=='context'&&child&&typeof child==='object')scan(child);}};scan(record);return 'Earlier choice: '+label;}
++  function select(value,options,onChange){const e=E('select');for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const opt=E('option',t);opt.value=v;e.append(opt);}e.value=value??'';if(e.selectedIndex<0){const old=E('option',recordedChoice(value));old.value=value;e.prepend(old);e.value=value;}e.addEventListener('change',()=>onChange(e.value));return e;}
++  function multi(value,options,onChange){const wrap=E('div',undefined,'choices');const selected=Array.isArray(value)?value:[];const listed=options.map(o=>Array.isArray(o)?o[0]:o);options=[...options,...selected.filter(v=>!listed.includes(v)).map(v=>[v,recordedChoice(v)])];for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const l=E('label',undefined,'choice');const c=E('input');c.type='checkbox';c.checked=selected.includes(v);c.addEventListener('change',()=>{const next=[...wrap.querySelectorAll('input:checked')].map(x=>x.value);onChange(next);});c.value=v;l.append(c,E('span',t));wrap.append(l);}return wrap;}
+   function fieldBox(label,control,hint='',stableId=''){const isMulti=control.classList.contains('choices');const box=E(isMulti?'fieldset':'div',undefined,'field');const id=stableId||'input-'+uid();control.id=id;const lab=E(isMulti?'legend':'label',label);if(!isMulti)lab.htmlFor=id;box.append(lab);if(hint){const h=E('p',hint,'hint');h.id=id+'-hint';control.setAttribute('aria-describedby',h.id);box.append(h);}box.append(control);return box;}
++  // Stable paths also locate errors after rows move. Values are never inserted as HTML.
++  function fieldValue(path){let node=record;for(const part of path.split('/'))node=part.startsWith('@')?node?.find?.(x=>x.id===part.slice(1)):node?.[part];return node;}
++  function validationIssues(){const issues=[];const add=(code,path,message)=>issues.push({code,path:path.split('/'),message});
++    for(const f of session.fields||[]){const a=answer(f.id);if(a.state==='answered'&&!(Array.isArray(a.value)?a.value.length:String(a.value||'').trim()))add('blank_answer','answers/'+f.id,'No answer is recorded here. Add an answer or choose another status.');}
++    for(const [path,a] of Object.entries(flatRecord(record))){const value=path.startsWith('answers/')?a?.value:a;if(typeof value==='string'&&Array.from(value).length>12000)add('text_too_long',path,'This answer has '+Array.from(value).length.toLocaleString('en-NZ')+' characters. Keep it to 12,000 characters or fewer. All your words are kept.');}
++    const ws=record.workflows||[],taskIds=w=>(w?.tasks||[]).map(t=>t.id);
++    const ref=(v,ids,path,label)=>{if(v&&!ids.includes(v))add('invalid_reference',path,label+' no longer matches this workflow. Choose the intended item. The recorded choice is kept until you change it.');};
++    for(const w of ws){const wp='workflows/@'+w.id,ids=taskIds(w);for(const t of w.tasks||[]){ref(t.parent,ids,wp+'/tasks/@'+t.id+'/parent','The parent task');for(const v of t.join_required||[])ref(v,ids,wp+'/tasks/@'+t.id+'/join_required','A required task');}
++      for(const c of w.connections||[]){const cp=wp+'/connections/@'+c.id;ref(c.from,ids,cp+'/from','The starting task');ref(c.workflow,ws.map(x=>x.id),cp+'/workflow','The destination workflow');ref(c.to,c.workflow?taskIds(ws.find(x=>x.id===c.workflow)):ids,cp+'/to','The destination task');for(const v of c.required||[])ref(v,ids,cp+'/required','A required task');if(['finished','unknown'].includes(c.kind)&&(c.to||c.workflow))add('invalid_reference',cp+'/kind','An end or unknown path still has a destination. Choose the intended type or deliberately clear the destination.');}}
++    for(const i of record.improvements||[]){const ip='improvements/@'+i.id;ref(i.workflow,ws.map(x=>x.id),ip+'/workflow','The related workflow');ref(i.task,taskIds(ws.find(x=>x.id===i.workflow)),ip+'/task','The related task');}
++    return [...new Map(issues.map(i=>[i.code+':'+i.path.join('/'),i])).values()];
++  }
++  function issueSection(path){if(path[0]==='answers')return session.fields.find(f=>f.id===path[1])?.section||current;return {people:'people',tools:'tools',materials:'tools',workflows:'work',improvements:'frustrations',review:'summary'}[path[0]]||current;}
++  function issueLabel(path){if(path[0]==='answers')return session.fields.find(f=>f.id===path[1])?.label||'Recorded answer';return SharedResponse.prototype.fieldLabel.call({},path.join('/'));}
++  function paintFieldValidation(box,key){const issues=validationIssues().filter(i=>i.path.join('/')===key);let note=box.querySelector(':scope > .field-validation');if(!note){note=E('p','','field-validation');note.id='validation-'+key.replace(/[^\w-]/g,'-');note.setAttribute('aria-live','polite');box.append(note);}
++    const a=fieldValue(key),value=key.startsWith('answers/')?a?.value:a,count=typeof value==='string'?Array.from(value).length:0;
++    note.hidden=!issues.length&&count<11000;note.textContent=issues.map(i=>i.message).join(' ')||(count>=11000?count.toLocaleString('en-NZ')+' of 12,000 characters.':'');
++    box.querySelectorAll('input,textarea,select').forEach(c=>{c.setAttribute('aria-describedby',[...(c.getAttribute('aria-describedby')||'').split(' ').filter(Boolean),note.id].filter((v,i,a)=>a.indexOf(v)===i).join(' '));if(issues.length)c.setAttribute('aria-invalid','true');else c.removeAttribute('aria-invalid');});
++  }
++  function paintValidationSummary(){let host=$('answer-issues');if(!host){host=E('section',undefined,'answer-issues');host.id='answer-issues';host.setAttribute('aria-label','Answers to check');$('notice').after(host);}const issues=validationIssues();host.replaceChildren();host.hidden=!issues.length;if(!issues.length)return;
++    host.append(E('h2','Answers to check'),E('p','Earlier saved answers stay as they are. Check these items before relying on them.','small'));const list=E('ul');for(const i of issues){const li=E('li');const link=E('a',issueLabel(i.path));link.href='#content';link.addEventListener('click',event=>{event.preventDefault();focusIssue(i);});li.append(link,E('span',' '+i.message));list.append(li);}host.append(list);
++  }
++  function focusIssue(issue){if(!issue?.path)return;const path=issue.path,key=path.join('/');current=issueSection(path);if(path[0]==='answers'){forcedReviewQuestion=path[1];route='full';$('route').value=route;}for(const part of path)if(part.startsWith('@'))openObjects.add(part.slice(1));render();const box=[...document.querySelectorAll('[data-save-feedback]')].find(x=>x.dataset.saveFeedback===key);if(box){for(let p=box.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;const control=box.querySelector('input,textarea,select');(control&&!control.disabled?control:box.querySelector('.shared-edit')||box).focus();box.scrollIntoView({block:'center'});}else announce('This recorded item needs review. Keep your draft and ask Clarity Engine for help.',true);}
++  function showValidationIssues(issues,focus=false){if(!issues?.length)return;paintValidationSummary();document.querySelectorAll('[data-save-feedback]').forEach(box=>paintFieldValidation(box,box.dataset.saveFeedback));if(focus)focusIssue(issues[0]);}
+   // Status changes must retain the latest typed answer, not the value from rendering.
+-  function question(f){if(admin()&&f.reuse_of){const reused=session.fields.find(x=>x.id===f.reuse_of);if(reused)f={...reused,section:f.section};}const a=answer(f.id);const box=E('div',undefined,'field');const id='question-'+f.id.replace(/[^\w-]/g,'-');let control;
+-    const update=value=>{const latest=answer(f.id);if(f.id==='business.areas'&&Array.isArray(value)&&value.includes('The whole business')&&value.length>1)value=Array.isArray(latest.value)&&latest.value.includes('The whole business')?value.filter(v=>v!=='The whole business'):['The whole business'];if(Array.isArray(value)&&value.includes("I don't know yet")&&value.length>1)value=latest.value?.includes("I don't know yet")?value.filter(v=>v!=="I don't know yet"):["I don't know yet"];record.answers[f.id]={state:value===''||(Array.isArray(value)&&!value.length)?'unanswered':'answered',value};ss.value=record.answers[f.id].state;markDirty();if(f.type==='select'||f.type==='multi')render();};
++  function question(f){if(admin()&&f.reuse_of&&forcedReviewQuestion!==f.id){const reused=session.fields.find(x=>x.id===f.reuse_of);if(reused)f={...reused,section:f.section};}const a=answer(f.id);const box=E('div',undefined,'field');const id='question-'+f.id.replace(/[^\w-]/g,'-');let control;
++    const update=value=>{const latest=answer(f.id);if(f.id==='business.areas'&&Array.isArray(value)&&value.includes('The whole business')&&value.length>1)value=Array.isArray(latest.value)&&latest.value.includes('The whole business')?value.filter(v=>v!=='The whole business'):['The whole business'];if(Array.isArray(value)&&value.includes("I don't know yet")&&value.length>1)value=latest.value?.includes("I don't know yet")?value.filter(v=>v!=="I don't know yet"):["I don't know yet"];record.answers[f.id]={state:(Array.isArray(value)?!value.length:!String(value).trim())?'unanswered':'answered',value};ss.value=record.answers[f.id].state;markDirty();if(f.type==='select'||f.type==='multi')render();};
+     if(f.type==='select')control=select(a.value,[['','Choose an answer'],...(f.options||[])],update);
+     else if(f.type==='multi')control=multi(a.value,f.options||[],update);
+     else control=textInput(a.value,update,['business.name','business.base','business.other_area','business.location_other'].includes(f.id)&&!String(a.value||'').includes('\n')?'text':'textarea');
+     if(f.type==='multi'){const fs=E('fieldset');const lg=E('legend',f.label);fs.append(lg);if(f.hint)fs.append(E('p',f.hint,'hint'));fs.append(control);box.append(fs);}else{const lab=E('label',f.label);lab.htmlFor=id;control.id=id;box.append(lab);if(f.hint){const hint=E('p',f.hint,'hint');hint.id=id+'-hint';control.setAttribute('aria-describedby',hint.id);box.append(hint);}box.append(control);}
+-    const st=E('div',undefined,'state-control'),sl=E('label','Answer status');const ss=select(a.state,states,value=>{record.answers[f.id]={state:value,value:f.id.startsWith('consent.')&&f.id!=='consent.restrictions'&&value!=='answered'?'':answer(f.id).value};markDirty();render();});ss.id=id+'-state';sl.htmlFor=ss.id;st.append(sl,ss);if(!f.id.startsWith('consent.'))box.append(st);if(shared)shared.decorate(box,'answers/'+f.id);else addSaveFeedback(box,'answers/'+f.id);return box;
++    const st=E('div',undefined,'state-control'),sl=E('label','Answer status');const ss=select(a.state,states,value=>{const v=answer(f.id).value;if(value==='answered'&&!(Array.isArray(v)?v.length:String(v||'').trim())){ss.value=answer(f.id).state;announce('Add an answer before choosing Answer provided.',true);return;}record.answers[f.id]={state:value,value:f.id.startsWith('consent.')&&f.id!=='consent.restrictions'&&value!=='answered'?'':answer(f.id).value};markDirty();render();});ss.id=id+'-state';sl.htmlFor=ss.id;st.append(sl,ss);if(!f.id.startsWith('consent.'))box.append(st);if(shared)shared.decorate(box,'answers/'+f.id);else addSaveFeedback(box,'answers/'+f.id);return box;
+   }
+   function availableSections(){return sections.filter(([id])=>id==='agreement'||(session.editable_workflows&&['people','tools','work'].includes(id))||(id==='downloads'&&session.role==='owner'&&session.assignment?.downloads)||(admin()&&['work','people','tools','frustrations','summary','instructions','access'].includes(id))||session.fields.some(f=>f.section===id));}
+   function navigation(){const nav=$('navigation');nav.replaceChildren();const chooser=$('section-select');chooser.replaceChildren();availableSections().forEach(([id,title],index)=>{const option=E('option',String(index+1).padStart(2,'0')+' · '+title);option.value=id;option.selected=current===id;chooser.append(option);const b=action('',()=>go(id));b.append(E('span',String(index+1).padStart(2,'0'),'number'),E('span',title));b.className='';if(current===id)b.setAttribute('aria-current','step');nav.append(b);});}
+@@ -163,11 +189,11 @@
+   }
+   function render(){if(!record)return;recordContext();permittedCollection=permittedCollection&&acceptedTerms();const focus=document.activeElement;const focusKey=focus?.dataset.focusKey;const focusId=focus?.id;const selection=typeof focus?.selectionStart==='number'?{start:focus.selectionStart,end:focus.selectionEnd,direction:focus.selectionDirection}:null;document.querySelectorAll('[data-object-id]').forEach(d=>{if(d.open)openObjects.add(d.dataset.objectId);else openObjects.delete(d.dataset.objectId);});navigation();const main=$('content');main.replaceChildren();const selected=sections.find(x=>x[0]===current)||sections[0];const header=E('div',undefined,'section-top');header.append(E('p','Section '+String(availableSections().findIndex(x=>x[0]===current)+1).padStart(2,'0')+' of '+availableSections().length+(admin()?'':' · Assigned questions'),'eyebrow'),E('h2',selected[1],'section-title'),E('p',selected[2],'lead'));main.append(header);
+     if(current==='agreement'){renderAgreement(main);}else if(!permittedCollection){main.append(E('div','Read the privacy and security policies and accept the terms before starting the questions.','inline-note'),action('Go to Before we begin',()=>go('agreement')));return;}
+-    else if(current==='access'&&admin()){renderAccess(main);}else{if(!admin()&&record.context&&Object.keys(record.context).length){const context=E('details',undefined,'terms');context.append(E('summary','Information shared for your assigned questions'));context.append(E('p','Approved source version '+record.source_revision+'. This context is separate from your answers.','small'));for(const [id,a] of Object.entries(record.context)){const label=session.context_labels?.[id]||session.fields.find(f=>f.id===id)?.label||session.context_labels?.[id]||({'business.name':'Business name','business.work':'What the business does','business.areas':'Relevant business areas','people.roles':'People and roles','work.ordinary':'Ordinary work','tools.overview':'Existing tools'})[id]||'Shared background';context.append(E('h3',label),E('p',Array.isArray(a.value)?a.value.join(', '):a.value||'No answer provided','readonly'));}main.append(context);}const fields=session.fields.filter(f=>f.section===current&&condition(f));const visible=route==='short'?fields.filter(f=>!f.followup):fields;const form=E('div',undefined,'form-fields');visible.forEach(f=>form.append(question(f)));main.append(form);if(route==='short'&&fields.some(f=>f.followup)){const d=E('details',undefined,'full-followup');d.dataset.objectId='followup-'+current;d.append(E('summary','More detail when useful'));fields.filter(f=>f.followup).forEach(f=>d.append(question(f)));main.append(d);}
++    else if(current==='access'&&admin()){renderAccess(main);}else{if(!admin()&&record.context&&Object.keys(record.context).length){const context=E('details',undefined,'terms');context.append(E('summary','Information shared for your assigned questions'));context.append(E('p','Approved source version '+record.source_revision+'. This context is separate from your answers.','small'));for(const [id,a] of Object.entries(record.context)){const label=session.context_labels?.[id]||session.fields.find(f=>f.id===id)?.label||session.context_labels?.[id]||({'business.name':'Business name','business.work':'What the business does','business.areas':'Relevant business areas','people.roles':'People and roles','work.ordinary':'Ordinary work','tools.overview':'Existing tools'})[id]||'Shared background';context.append(E('h3',label),E('p',Array.isArray(a.value)?a.value.join(', '):a.value||'No answer provided','readonly'));}main.append(context);}const fields=session.fields.filter(f=>f.section===current&&condition(f));const visible=route==='short'?fields.filter(f=>!f.followup):fields;const form=E('div',undefined,'form-fields');visible.forEach(f=>form.append(question(f)));main.append(form);const retained=session.fields.find(f=>f.id===forcedReviewQuestion&&f.section===current&&!condition(f));if(retained){const review=E('section',undefined,'retained-answer-review');review.append(E('h3','Check an earlier answer'),E('p','This question is currently inactive. Its answer is kept privately and is left out of prepared outputs.','small'),question(retained));main.append(review);}if(route==='short'&&fields.some(f=>f.followup)){const d=E('details',undefined,'full-followup');d.dataset.objectId='followup-'+current;d.append(E('summary','More detail when useful'));fields.filter(f=>f.followup).forEach(f=>d.append(question(f)));main.append(d);}
+       if(current==='downloads'&&!admin()){const row=E('div',undefined,'actions');for(const format of ['pdf','png','svg'])row.append(action('Download '+format.toUpperCase(),()=>download('/api/diagram?workflow=all&format='+format)));main.append(row,E('p','Only explicitly permitted workflows are included, with matching written information.','small'));}if(admin()||session.editable_workflows){if(current==='people')renderPeople(main);if(current==='tools')renderTools(main);if(current==='work')renderWorkflows(main);}if(admin()){if(current==='frustrations')renderImprovements(main);if(current==='summary')renderSummary(main);if(current==='instructions')renderInstructions(main);}
+     }
+     const list=availableSections(),index=list.findIndex(x=>x[0]===current);const tail=E('div',undefined,'section-actions');if(index>0)tail.append(action('Previous',()=>go(list[index-1][0])));else tail.append(E('span'));if(index<list.length-1&&current!=='agreement')tail.append(action('Continue',async()=>{if(dirty){await save();if(dirty)return;}go(list[index+1][0]);},false));main.append(tail);document.querySelectorAll('[data-object-id]').forEach(d=>d.open=openObjects.has(d.dataset.objectId));if(focusKey)document.querySelector('[data-focus-key="'+CSS.escape(focusKey)+'"]')?.focus();else if(focusId)document.getElementById(focusId)?.focus();if(selection&&document.activeElement?.setSelectionRange){try{document.activeElement.setSelectionRange(selection.start,selection.end,selection.direction);}catch{}}
+-    paintSaveFeedback();
++    paintSaveFeedback();paintValidationSummary();
+   }
+   function showPolicy(kind,button){
+     const dialog=E('dialog',undefined,'policy-dialog');const heading=E('h2',kind==='privacy'?'Privacy policy':'Security policy');heading.id='policy-heading';dialog.setAttribute('aria-labelledby',heading.id);
+@@ -207,6 +233,8 @@
+   // The question message uses the same save state as the existing header.
+   function addSaveFeedback(box,key){
+     box.dataset.saveFeedback=key;
++    paintFieldValidation(box,key);
++    const validateHere=()=>{paintFieldValidation(box,key);paintValidationSummary();};box.addEventListener('input',validateHere);box.addEventListener('change',validateHere);
+     const note=E('p','','answer-save-status');note.hidden=true;note.setAttribute('role','status');note.setAttribute('aria-atomic','true');
+     note.id='save-feedback-'+key.replace(/[^\w-]/g,'-');
+     const stateControl=box.querySelector(':scope > .state-control');if(stateControl)stateControl.before(note);else box.append(note);
+@@ -239,8 +267,8 @@
+   function renderWorkflows(main){collection(main,'Workflows',record.workflows,()=>({name:'',purpose:'',start:'',finish:'',areas:[],performer_mode:'',tasks:[],connections:[],review:''}),(p,w)=>{
+       objectFields(p,w,[{key:'name',label:'Workflow name',type:'text'},{key:'purpose',label:'What is this work for?'},{key:'start',label:'What starts the work?'},{key:'finish',label:'What is the intended finish?'},{key:'areas',label:'Which parts of the business does it involve?',type:'multi',options:areas},{key:'performer_mode',label:'Who normally carries out the work?',type:'select',options:['One person','More than one person','Software only',"I don't know yet"],hint:'Keep human checking and approval separate from doing the work.'}]);
+       collection(p,'Tasks',w.tasks,newTask,(tp,t)=>renderTask(tp,t,w),'Add each task once. A subtask is one smaller task inside a task. Keep one level of subtasks. Display order does not create a connection.');
+-      collection(p,'Connections',w.connections,()=>({from:'',to:'',workflow:'',kind:'',condition:'',required:[]}),(cp,c)=>{const destination=record.workflows.find(x=>x.id===c.workflow)||w;objectFields(cp,c,[{key:'from',label:'From task',type:'select',options:()=>tasks(w)},{key:'kind',label:'What happens next?',type:'select',options:[['next','Next task'],['parallel','Parallel work'],['conditional','Conditional path'],['related','Related existing work'],['return','Return for correction'],['finished','Workflow finished'],['unknown','Next work unknown']],refresh:true,change:(value,c)=>{if(['finished','unknown'].includes(value)){c.to='';c.workflow='';}}},{key:'workflow',label:'Destination workflow',type:'select',empty:'This workflow',options:workflows,refresh:true,when:c=>!['finished','unknown'].includes(c.kind)},{key:'to',label:'Destination task',type:'select',options:()=>tasks(destination),when:c=>!['finished','unknown'].includes(c.kind)},{key:'condition',label:'Condition or reason',when:c=>['conditional','return'].includes(c.kind)},{key:'required',label:'Which work must finish before this connection continues?',type:'multi',options:()=>tasks(w)}]);});
+-      const review=E('div',undefined,'workflow-review');review.append(E('h3','Does this show how the work happens? What is missing or wrong?'));review.append(fieldBox('Corrections or missing information',textInput(w.review,v=>{w.review=v;markDirty();},'textarea'),'Update the task answers above to correct the record. Saving invalidates earlier reports and diagrams.'));if(shared)shared.decorate(review,stablePath(w)+'/review');p.append(review);
++      collection(p,'Connections',w.connections,()=>({from:'',to:'',workflow:'',kind:'',condition:'',required:[]}),(cp,c)=>{const destination=record.workflows.find(x=>x.id===c.workflow)||w;objectFields(cp,c,[{key:'from',label:'From task',type:'select',options:()=>tasks(w)},{key:'kind',label:'What happens next?',type:'select',options:[['next','Next task'],['parallel','Parallel work'],['conditional','Conditional path'],['related','Related existing work'],['return','Return for correction'],['finished','Workflow finished'],['unknown','Next work unknown']],refresh:true},{key:'workflow',label:'Destination workflow',type:'select',empty:'This workflow',options:workflows,refresh:true,when:c=>!['finished','unknown'].includes(c.kind)||!!c.workflow||!!c.to},{key:'to',label:'Destination task',type:'select',options:()=>tasks(destination),when:c=>!['finished','unknown'].includes(c.kind)||!!c.workflow||!!c.to},{key:'condition',label:'Condition or reason',when:c=>['conditional','return'].includes(c.kind)},{key:'required',label:'Which work must finish before this connection continues?',type:'multi',options:()=>tasks(w)}]);});
++      const review=E('div',undefined,'workflow-review');review.append(E('h3','Does this show how the work happens? What is missing or wrong?'));review.append(fieldBox('Corrections or missing information',textInput(w.review,v=>{w.review=v;markDirty();},'textarea'),'Update the task answers above to correct the record. Saving invalidates earlier reports and diagrams.'));if(shared)shared.decorate(review,stablePath(w)+'/review');else addSaveFeedback(review,stablePath(w)+'/review');p.append(review);
+     },'Reuse an existing workflow wherever it applies. Similar names do not prove two workflows are the same.');
+     if(!record.people.length||!record.tools.length)main.append(E('p','Record people, tools and materials in their sections first, then select them here. Software-only work can have an unknown software name.','small'));}
+   function renderTask(p,t,w){t.checks??={methods:[]};t.approval??={};t.handovers??=[];t.contributions??=[];t.material_links??=[];const children=w.tasks.filter(x=>x.parent===t.id);objectFields(p,t,[{key:'name',label:'Task name',type:'text'},{key:'parent',label:'Is this a subtask?',type:'select',empty:'Top-level task',options:()=>w.tasks.filter(x=>x.id!==t.id&&!x.parent&&!children.length).map(x=>[x.id,x.name||'Unnamed task']),refresh:true},{key:'inputs',label:'What information or work is needed?'},{key:'outputs',label:'What does this task produce?'},{key:'completion_rule',label:'What must be finished before this task is complete?',type:'select',options:['All subtasks','Any one','A particular combination',"I don't know yet"],when:()=>children.length>0,refresh:true},{key:'combination',label:'Which subtasks or results are needed?',when:()=>children.length>0&&t.completion_rule==='A particular combination'},{key:'finished',label:'Task finished',type:'check',hint:"The client's final confirmation. This does not confirm missing facts, checks, approvals or next work."},{key:'join_rule',label:'Where work joins, what must finish before continuing?',when:()=>w.connections.filter(c=>c.to===t.id).length>1||!!t.join_rule||!!t.join_required?.length,type:'select',options:['All','Any one','A particular combination',"I don't know yet"]},{key:'join_required',label:'Work required at this join',when:()=>w.connections.filter(c=>c.to===t.id).length>1||!!t.join_rule||!!t.join_required?.length,type:'multi',options:()=>w.tasks.filter(x=>x.id!==t.id).map(x=>[x.id,x.name||'Unnamed task'])}]);
+@@ -379,7 +407,7 @@
+   }
+   async function loadAssignments(main){let host=main.querySelector('#assignment-list');if(!host){host=E('section',undefined,'collection');host.id='assignment-list';main.append(host);}try{const data=await api('/api/assignments');assignments=Array.isArray(data)?data:(data.assignments||[]);host.replaceChildren(E('h2','Existing assigned views'));if(!assignments.length)host.append(E('p','No assigned views yet.','empty'));for(const a of assignments){const row=E('div',undefined,'assignment');row.append(E('h3',a.name||'Assigned view'),E('p',(a.role==='owner'?'Owner':'Staff')+' · '+(a.active?'Active':'Access revoked')+' · version '+a.revision,'small'));if(a.active){row.append(action('Open shared response',async()=>{if(dirty){announce('Save the managed answers before opening a response.',true);return;}try{await api('/api/collab/enable',{response:a.id});location.href='/?response='+encodeURIComponent(a.id);}catch(e){announce(e.message,true);}}));row.append(action('Review permitted returned answers',async()=>{try{const returned=await api('/api/returns?id='+encodeURIComponent(a.id));const d=E('details',undefined,'terms');d.open=true;d.append(E('summary','Separate respondent answers'),E('p','Respondent version '+returned.record.revision+'. These do not replace owner answers.','small'));for(const [id,answer] of Object.entries(returned.record.answers||{})){if(id.startsWith('consent.'))continue;const label=(session.assignment_fields||session.fields).find(f=>f.id===id)?.label||id;d.append(E('h3',label),E('p',(Array.isArray(answer.value)?answer.value.join(', '):answer.value)||states.find(x=>x[0]===answer.state)?.[1]||'Unanswered','readonly'));}row.append(d);}catch(e){announce(e.message,true);}}));row.append(action('Revoke access',async()=>{try{await api('/api/revoke',{id:a.id});announce('Access revoked. Copies already saved or screenshots cannot be recalled.');loadAssignments(main);}catch(e){announce(e.message,true);}}));if(a.role==='owner'){const selected=[];row.append(fieldBox('Explicitly permitted diagram downloads',multi(selected,workflows(),v=>selected.splice(0,selected.length,...v))));row.append(action('Enable selected workflow downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:true,workflows:selected});announce('Downloads enabled only for the selected permitted workflows.');}catch(e){announce(e.message,true);}}),action('Disable downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:false,workflows:[]});announce('Downloads disabled.');}catch(e){announce(e.message,true);}}));}}host.append(row);}}catch(e){host.replaceChildren(E('p',e.message,'error-text'));}}
+   async function save(){
+-    if(shared)return shared.flush();if(saving||!dirty)return;
++    if(shared){await shared.flush();showValidationIssues(shared.lastIssues,true);return;}if(saving||!dirty)return;
+     const editVersion=managedEditVersion;
+     saving=true;managedSaveError=null;managedSaveMessage=null;managedSaveStatus=null;updateSaveState();
+     try{
+@@ -397,7 +425,7 @@
+       instructionSourceView=null;instructionPreview=null;permittedCollection=acceptedTerms();
+       announce(newerEdits?'Earlier changes saved. Your newer changes are still unsaved. Select Save answers again.':result.message||'Answers saved. Reports, diagrams and plans now need this version.');
+       render();
+-    }catch(e){managedSaveError=e.network?'Offline':'Save failed';managedSaveMessage=e.message;managedSaveStatus=e.status;announce(e.message,true);}
++    }catch(e){managedSaveError=e.network?'Offline':'Save failed';managedSaveMessage=e.message;managedSaveStatus=e.status;announce(e.message,true);showValidationIssues(e.details?.issues,true);}
+     finally{saving=false;updateSaveState();}
+   }
+   function helpLink(){const link=E('a','support@clarityengine.co.nz','help-link');link.href='mailto:support@clarityengine.co.nz';return link;}
+--- a/web/style.css
++++ b/web/style.css
+@@ -184,3 +184,10 @@
+ .instruction-feedback p:last-child { margin-bottom: 0; }
+ .instruction-feedback.error { color: #742b23; background: #fff3ef; }
+ .instruction-feedback[hidden] { display: none; }
++
++/* Located answer review stays within the existing visual system. */
++.answer-issues,.retained-answer-review{border:1px solid currentColor;padding:1rem;margin:1rem 0;overflow-wrap:anywhere}
++.answer-issues h2{font-size:1.1rem;margin:0 0 .5rem}.answer-issues ul{padding-left:1.3rem;margin:.5rem 0}
++.answer-issues li+li{margin-top:.6rem}.answer-issues a{text-decoration:underline}
++.field-validation{font-size:.9rem;line-height:1.5;margin:.5rem 0;overflow-wrap:anywhere}
++.field:has([aria-invalid="true"]){border-left:3px solid currentColor;padding-left:.7rem}
+--- a/test_first_corrections.py
++++ b/test_first_corrections.py
+@@ -28,7 +28,9 @@
+                 saved=self.admin.record();self.assertEqual(saved['answers']['consent.restrictions'],h.answer(value,state))
+                 self.assertEqual(self.admin.request('/api/backup')[1],saved);self.assertEqual(self.admin.request('/api/history')[0],200)
+         self.assertEqual(self.http.app.store.db.execute('SELECT data FROM revisions WHERE rev=?',(original['revision'],)).fetchone()[0],server.dumps(original))
+-        for state in ['answered','unanswered']:
++        # F05 now rejects a newly blank Answer provided; no-extra-limits use stays available.
++        r=self.admin.record();r['answers']['consent.restrictions']=h.answer('');self.assertEqual(self.admin.save(r)[0],400)
++        for state in ['unanswered']:
+             r=self.admin.record();r['answers']['consent.restrictions']=h.answer('',state);self.assertEqual(self.admin.save(r)[0],200)
+             self.assertEqual(self.admin.request('/api/report')[0],200);self.assertIn('business.name',owner.record()['context'])
+         r=self.admin.record();r['answers'].pop('consent.restrictions');self.assertEqual(self.admin.save(r)[0],200);self.assertEqual(self.admin.request('/api/report')[0],200)
+--- a/test_save_concurrency.cjs
++++ b/test_save_concurrency.cjs
+@@ -3,7 +3,7 @@
+ const src=fs.readFileSync(process.argv[2]||__dirname+'/web/app.js','utf8');
+ function harness(){
+  const requests=[],messages=[];
+- const c=vm.createContext({record:{schema:'ce-managed-1',revision:1,answers:{a:{state:'answered',value:'First draft'},b:{state:'answered',value:'Second field'}},people:[{id:'p1',name:'Reviewer'}]},shared:null,saving:false,dirty:true,managedEditVersion:0,replaceInstructionTarget:false,instructionChecked:new Set(),clone:structuredClone,document:{getElementById(){return null},querySelector(){return null}},updateSaveState(){},acceptedTerms:()=>true,announce(m){messages.push(m)},render(){},api:(_,body)=>new Promise((resolve,reject)=>requests.push({body:structuredClone(body),resolve,reject}))});
++ const c=vm.createContext({record:{schema:'ce-managed-1',revision:1,answers:{a:{state:'answered',value:'First draft'},b:{state:'answered',value:'Second field'}},people:[{id:'p1',name:'Reviewer'}]},shared:null,saving:false,dirty:true,managedEditVersion:0,replaceInstructionTarget:false,instructionChecked:new Set(),clone:structuredClone,document:{getElementById(){return null},querySelector(){return null}},updateSaveState(){},acceptedTerms:()=>true,announce(m){messages.push(m)},render(){},showValidationIssues(){},api:(_,body)=>new Promise((resolve,reject)=>requests.push({body:structuredClone(body),resolve,reject}))});
+  vm.runInContext(src.slice(src.indexOf('  function markDirty(){'),src.indexOf('  function admin(){'))+src.slice(src.indexOf('  async function save(){'),src.indexOf('  function helpLink(){')),c);
+  const edit=fn=>{fn(c.record);c.markDirty()};
+  const finish=index=>requests[index].resolve({record:{...structuredClone(requests[index].body.record),revision:requests[index].body.revision+1},message:'Saved'});

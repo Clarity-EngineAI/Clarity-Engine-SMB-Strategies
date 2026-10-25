@@ -1,0 +1,135 @@
+{
+  "purpose": "One synthetic representative check of candidate text substitution; no real client data",
+  "current_shaped_source_record": {
+    "schema": "ce-managed-1",
+    "revision": 0,
+    "answers": {
+      "business.name": {
+        "state": "answered",
+        "value": "Harbour Workshop"
+      },
+      "business.work": {
+        "state": "answered",
+        "value": "Repairing garden equipment"
+      }
+    },
+    "people": [],
+    "tools": [],
+    "materials": [],
+    "workflows": [],
+    "improvements": [],
+    "review": {
+      "corrections": "",
+      "limits": "",
+      "next": ""
+    }
+  },
+  "proposed_reviewed_setup_view": {
+    "preferences.language": {
+      "state": "answered",
+      "value": "English",
+      "reviewed": true
+    },
+    "preferences.units": {
+      "state": "answered",
+      "value": "Metric; keep units in quoted sources",
+      "reviewed": true
+    },
+    "preferences.tone": {
+      "state": "answered",
+      "value": "Clear and friendly",
+      "reviewed": true
+    },
+    "preferences.presentation": {
+      "state": "answered",
+      "value": "Short paragraphs or useful bullets",
+      "reviewed": true
+    },
+    "preferences.explanation_level": {
+      "state": "answered",
+      "value": "Explain unfamiliar terms using workshop examples",
+      "reviewed": true
+    },
+    "business.name": {
+      "state": "answered",
+      "value": "Harbour Workshop",
+      "reviewed": true
+    },
+    "business.work": {
+      "state": "answered",
+      "value": "Repairing garden equipment",
+      "reviewed": true
+    },
+    "business.systems": {
+      "state": "answered",
+      "value": "Email and a spreadsheet; no connected access assumed",
+      "reviewed": true
+    },
+    "project.name": {
+      "state": "answered",
+      "value": "Equipment care questions",
+      "reviewed": true
+    },
+    "project.purpose": {
+      "state": "answered",
+      "value": "Help explain routine equipment care using the current permitted guide",
+      "reviewed": true
+    },
+    "project.scope": {
+      "state": "answered",
+      "value": "Prepare general care explanations for owner review",
+      "reviewed": true
+    },
+    "project.exclusions": {
+      "state": "answered",
+      "value": "No diagnosis, safety-critical repair directions, sending or booking work",
+      "reviewed": true
+    },
+    "project.readers": {
+      "state": "answered",
+      "value": "Owner reviews; general explanations may later be shared only when permitted",
+      "reviewed": true
+    },
+    "project.tasks": {
+      "state": "answered",
+      "value": "Explain the permitted guide and prepare short general care replies",
+      "reviewed": true
+    },
+    "project.outputs": {
+      "state": "answered",
+      "value": "Short reply; check the quoted care steps against the current guide and flag gaps",
+      "reviewed": true
+    },
+    "project.voice": {
+      "state": "answered",
+      "value": "Clear everyday wording; no private writing sample supplied",
+      "reviewed": true
+    },
+    "project.sources": {
+      "state": "answered",
+      "value": "Workshop care guide, version 1, maintained by the owner; this neutral view grants no actual file access",
+      "reviewed": true
+    },
+    "project.protected_information": {
+      "state": "answered",
+      "value": "Keep customer identities, private messages and payment details out",
+      "reviewed": true
+    },
+    "project.roles": {
+      "state": "answered",
+      "value": "Owner maintains the guide, checks replies and decides whether any reply is sent; no sending authorised",
+      "reviewed": true
+    },
+    "project.knowledge_record": {
+      "state": "answered",
+      "value": "Owner-kept current brief; ready-to-copy updates after confirmation; direct saving unavailable",
+      "reviewed": true
+    },
+    "project.upkeep": {
+      "state": "answered",
+      "value": "Owner keeps the task note and guide current; review after the guide changes; ask the owner about missing information",
+      "reviewed": true
+    }
+  },
+  "provenance": "Additional preferences/project view is a proposed contract, not fields installed in the master form. These values are synthetic and reviewed only for this text check. No actual access/consent verified."
+}

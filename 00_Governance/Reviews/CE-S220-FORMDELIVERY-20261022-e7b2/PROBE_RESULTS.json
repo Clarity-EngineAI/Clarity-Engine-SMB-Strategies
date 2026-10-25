@@ -1,0 +1,175 @@
+[
+  {
+    "id": "P01",
+    "expected": "Two distinct new records start empty",
+    "actual": [
+      0,
+      0
+    ],
+    "passed": true,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P02",
+    "expected": "Saving business A leaves B empty",
+    "actual": {},
+    "passed": true,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P03",
+    "expected": "Several workflows survive validation/save",
+    "actual": [
+      "General service request",
+      "Weekly stock review"
+    ],
+    "passed": true,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P04",
+    "expected": "Report carries current revision and all workflows",
+    "actual": {
+      "revision": 1,
+      "workflow_count": 2
+    },
+    "passed": true,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P05",
+    "expected": "Over-limit answer rejected without mutation",
+    "actual": {
+      "status": 400,
+      "revision": 1
+    },
+    "passed": true,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P06",
+    "expected": "New report reflects edits; saved old export remains old",
+    "actual": {
+      "old_revision": 1,
+      "new_revision": 2,
+      "new_marker": true
+    },
+    "passed": true,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P07",
+    "expected": "JSON recovery is latest managed answers, not complete database",
+    "actual": [
+      "answers",
+      "improvements",
+      "materials",
+      "people",
+      "review",
+      "revision",
+      "schema",
+      "tools",
+      "workflows"
+    ],
+    "passed": true,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P08",
+    "expected": "All supported current formats return a download",
+    "actual": {
+      "html": {
+        "status": 200,
+        "bytes": 122973,
+        "type": "text/html; charset=utf-8"
+      },
+      "json": {
+        "status": 200,
+        "bytes": null,
+        "type": "application/json"
+      },
+      "pdf": {
+        "status": 200,
+        "bytes": 111556,
+        "type": "application/pdf"
+      },
+      "diagram-text": {
+        "status": 200,
+        "bytes": 19928,
+        "type": "text/plain; charset=utf-8"
+      },
+      "diagram-svg": {
+        "status": 200,
+        "bytes": 13991,
+        "type": "application/zip"
+      },
+      "diagram-png": {
+        "status": 200,
+        "bytes": 514940,
+        "type": "application/zip"
+      },
+      "diagram-pdf": {
+        "status": 200,
+        "bytes": 93189,
+        "type": "application/pdf"
+      },
+      "diagram-zip": {
+        "status": 200,
+        "bytes": 13992,
+        "type": "application/zip"
+      }
+    },
+    "passed": true,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P09",
+    "expected": "Respondent answer restrictions hold every enabled output pending review",
+    "actual": {
+      "text": 200,
+      "svg": 200,
+      "png": 200,
+      "pdf": 200,
+      "zip": 200
+    },
+    "passed": false,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P10",
+    "expected": "Current assignment-term restrictions hold enabled outputs even after agreement",
+    "actual": {
+      "text": 200,
+      "svg": 200,
+      "png": 200,
+      "pdf": 200,
+      "zip": 200
+    },
+    "passed": false,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P11",
+    "expected": "Source restriction still holds output",
+    "actual": 403,
+    "passed": true,
+    "method": "fresh local API test"
+  },
+  {
+    "id": "P12",
+    "expected": "Source after-guidance survives conversion into runtime question",
+    "actual": {
+      "source_has_after": true,
+      "runtime_has_after": false
+    },
+    "passed": false,
+    "method": "fresh schema inspection"
+  },
+  {
+    "id": "P13",
+    "expected": "App-side AI processing not implemented; no AI calls in this run",
+    "actual": "Local deterministic report only",
+    "passed": true,
+    "method": "implementation inspection and local call trace"
+  }
+]

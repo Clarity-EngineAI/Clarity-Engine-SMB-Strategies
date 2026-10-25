@@ -1,0 +1,27 @@
+# Clarity Engine | Local recovery preparation checkpoint
+
+ID: CE-S180-LOCAL-PREPARATION-20261015-e7c2. Date: 15 October 2026, Pacific/Auckland.
+Manifest v2.85 REVIEW; context v1.82. Asset CE-LOCALPREP-180 v1.0 Review.
+
+## Current S180 approved local recovery preparation
+
+Updated 15 October 2026, Pacific/Auckland. Manifest v2.85 REVIEW; context v1.82. Task CE-S180-LOCAL-PREPARATION-20261015-e7c2: nine-file preparation COMPLETE; encryption/extraction verification PENDING archive-specific password. Asset CE-LOCALPREP-180 v1.0 Review. D-LOCALPREP-180-e7c2 records Brad's explicit approval of the exact S179 nine-file scope and bounded local preparation with its checks. Card and Drive transfers still need separate approval. No master standard, form completion, app rebuild or client release inferred.
+
+Nine files, 224,466 bytes, prepared in the exact approved protected local preparation folder: six unchanged existing copies plus three new minimal access/contents/opening files. All nine read back; contents list covers the other eight, with its own fingerprint recorded separately. Six sources byte-identical, all forty prior originals unchanged, no open source handles or pending journals. New folder allows only Brad's Mac account (0700); files 0600. No app started, archive built, extraction performed, Keka access changed or transfer made. Exact local routes/fingerprints/access information remain protected local-only.
+
+D-VAULTCONFIRM-180-e7c2: Brad confirms Bitwarden is set up on two Macs and one Windows computer, and he knows the master password. Record this and do not ask him to repeat basic vault installation, device setup or master-password knowledge. Preserve S173's earlier custody/independent-access reports. This latest reply does not confirm a fresh password for this specific archive was saved and retrieved; it is a separate operational step, not renewed preparation approval. Never request a password in chat or inspect the vault.
+
+D-FUTUREOUTPUTS-180-e7c2: Brad reiterates that the completed form will produce multiple files to save in each client's folder, and believes the form is unfinished with no output-producing run yet. Checked source already contains report and diagram browser-download functions; this does not establish finished delivery, automatic client-folder saving or a completed client run. Earlier practice/collaboration/recovery runs are preserved and are distinct from a full client discovery/output run. No separate finished output files were found in S179's selected folders. Keep future reports, diagrams and matching text, plans and other needed client work in the correct protected client folder, including human edits/versions; update the exact recovery inventory when they exist. Nine is the currently approved pair's selection, not a universal limit. No new output generated or feature built here.
+
+One next task: complete the already approved local archive creation and full nine-file extraction verification once Brad privately enters a fresh archive password and confirms retrieval on a trusted second device. Do not re-request the nine-file scope, local preparation approval or completed vault setup. Recheck source/payload stability and exact folder protection if time has passed; grant Keka only the exact approved preparation/extraction access if required, stopping for wider requests. Verify encrypted inner names with missing/wrong passwords, correct-password integrity, protected extraction and all nine file fingerprints. Only then prepare exact transfer review; card and Drive transfers remain separately held. App/account/device-loss recovery and real-client release remain unproven.
+
+Evidence: `03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/RESULT.md`, BACKGROUND.md, CHECKS.json and INCLUSION.json; exact preparation proof in protected local-evidence/PRIVATE_PREPARATION_RESULT.json. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-15-180-e7c2_LOCAL_PREPARATION.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-15-180-e7c2_CE-R180-ARCHIVE-VERIFICATION.md`. D-SAVE-130-3f82: reviewed neutral outputs/guide/handover only, isolated codex/local-preparation-20261015-e7c2 branch from S179 verified final; one content plus one receipt commit, no merge. Full historical manifest/pointer/index and private/client/practice/key/password/archive/runtime/vendor/uncertain-rights/unrelated website/mixed material excluded. Scoped saving is not complete backup. Actual save result belongs in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json after verification.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Complete private archive and extraction checks while keeping access, transfers and wider recovery within their agreed boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+Changed files and save eligibility: `03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/INCLUSION.json`. Initial reads were truncated and operative routes reread. All nine private files read back and checked; all forty originals unchanged. Beginner read-through only, no UI/participant/archive/extraction/app run. Exact private paths remain protected in `03_Security/Internal/CE-S180-LOCAL-PREPARATION-20261015-e7c2/local-evidence/PRIVATE_PREPARATION_RESULT.json`. Matching prompt `00_Governance/Sessions/Prompts/2026-10-15-180-e7c2_CE-R180-ARCHIVE-VERIFICATION.md`. One next task is already approved local archive verification, not repeated scope/vault approval.

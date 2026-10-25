@@ -1,0 +1,86 @@
+{
+  "task": "CE-S248-COORDINATION-20261024-d62b",
+  "source_check": "Named source bytes only; no runtime or records opened",
+  "sources": {
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html": {
+      "sha256": "9ffd94929fc6351c356e8a6dd956229733081380cdd72286f23a936e2020f64b",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/style.css": {
+      "sha256": "c212fa3e713956b81f8c9209c556afd4fd297600b3ad4a02cb4f9878781565ac",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/home.css": {
+      "sha256": "40033480d146ffe2e531ba3bc32448485bdd4d89fe0cc80c676ce0d5a61190d5",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/experience.css": {
+      "sha256": "1474d665661c39b0d32545b6b41b97ebb18f69f65d3b1301558f9b054995f822",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/services.html": {
+      "sha256": "045ffb07c9603aa62e911e5242f0a5158578714cc980d82f488f4cef93e3a069",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/services.css": {
+      "sha256": "dcf084ae5bff51b95423567e53a668e43bb38978dbc441cdaaabd2338a193a5a",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/resources/chatgpt-cheat-sheet.html": {
+      "sha256": "5da082b3bb9a56faa6e39c8467726f4e92708ebd5b8048dd8eeb063264471a22",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/resources/resources.css": {
+      "sha256": "f4717f8b84238a7c32479feaa8901c877fe6d34dc283da3e45e765913696ad42",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/PROVENANCE.json": {
+      "sha256": "c5873f24616bbcc8591104d2d6fd44fb515eeafa9a59d4618b6bb037798a7470",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/PROVENANCE.json": {
+      "sha256": "d3fc5a1c36bd6a9bffa560966016319347bf8b91ac0f41651ee8744cc979c349",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/Satoshi-ITF-FFL.txt": {
+      "sha256": "a325a22570687d24d4f0595dbee35c2635c90b0a75c8dd1798e48d5897b0601f",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/InstrumentSans-OFL.txt": {
+      "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png": {
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp": {
+      "sha256": "b9d8d6783e44d58613fb83068e2b0350f5215923f3380d4f349e01eec12520cc",
+      "matches_s247": true
+    },
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/people-checking.webp": {
+      "sha256": "dc8e240bf57c581ccb32ef35e47a03293df6c98343ff620c48afa742bd9bd607",
+      "matches_s247": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py": {
+      "sha256": "306a27dba1225115f8bf6eb501bf4c91231ab626b1639c607b8ef3eb12921a06",
+      "matches_s247": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/instruction_templates.py": {
+      "sha256": "72051653c6a686a74129eb96702031944e61aafac2aceae91cb13b8f448b04bf",
+      "matches_s247": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py": {
+      "sha256": "faf9723d8c29158d4bca0637a3acd6cf8245174014364d78b371474e0f2067e2",
+      "matches_s247": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py": {
+      "sha256": "5c5b731b0dbdb2a27525f2878072eb1ffea01047bac1a15a3398b79777be3d0c",
+      "matches_s247": true
+    },
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/FORM_FIELD_MAP_v0.1_Review.json": {
+      "sha256": "dde213d8b9362597d89e52a0785f591d2d4f5e7c7d22aeecf8988804a377cd69",
+      "matches_s247": true
+    }
+  }
+}
