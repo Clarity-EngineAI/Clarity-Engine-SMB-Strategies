@@ -734,3 +734,10 @@ Snippet: Claude operating-manual sample pair: resume Clarity Engine from 00_Gove
 Prompt `00_Governance/Sessions/Prompts/2026-10-26-288-c4e9_CLAUDE_MANUAL_PAIR_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-288-c4e9_CLAUDE_MANUAL_PAIR.md`. Pair v0.2 authoring COMPLETE; exact version REVIEW; Brad review next. Canonical instructions/prepared status and v0.1/reference preserved; new layout checks unfinished.
 
 Snippet: Claude operating-manual pair review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## CE-S289-e6b4 | 26 October 2026 | Checklist layout correction prompt
+
+Prompt `00_Governance/Sessions/Prompts/2026-10-26-289-e6b4_CLAUDE_CHECKLIST_LAYOUT.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-289-e6b4_CHECKLIST_LAYOUT_PROMPT.md`. Prompt COMPLETE; new sample NOT STARTED. Brad rejects v0.2 layout; latest numbered-step reference and all three supplied screenshots retained. No guide/skill/account changes.
+
+Snippet: Claude checklist guide layout: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

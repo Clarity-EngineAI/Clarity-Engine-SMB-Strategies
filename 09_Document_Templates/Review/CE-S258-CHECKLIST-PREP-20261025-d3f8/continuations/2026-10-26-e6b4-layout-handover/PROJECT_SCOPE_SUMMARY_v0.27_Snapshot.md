@@ -1,0 +1,7 @@
+# Clarity Engine | Checklist correction scope v0.27
+
+CE-S289-LAYOUTPROMPT-20261026-e6b4. 26 October 2026. Brad rejects v0.2 font hierarchy/layout and directs separate lines, section checklists and a supplied technical numbered-step pattern. D-CHECKLISTLAYOUT-289-e6b4 records direct instructions; latest technical screenshot controls procedural simplicity, older branded reference controls identity/overall appearance where compatible. No new global brand standard. Prompt COMPLETE, next sample NOT STARTED; current guides and skill untouched.
+
+One next action: execute `00_Governance/Sessions/Prompts/2026-10-26-289-e6b4_CLAUDE_CHECKLIST_LAYOUT.md` in the new chat to create a separate next sample pair, normally v0.3. Then Brad reviews. Preserve exact account companion, all source/old versions and shared prepared-only facts. Two-reader approach and safeguards retained. Full rewrite, account/client/publication, finished-guide/skill and downstream gates remain separate. Supplied images are evidence/source material only; no Shopify or mobile actions authorised. New layout/print/participant checks remain required and cannot inherit source assertions.
+
+Authority/design/context/immutable snapshot in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/`. Protected images/locators remain local-only. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-289-e6b4_CHECKLIST_LAYOUT_PROMPT.md`. CE-130 eligible neutral text and bounded additions only; no whole-backup claim.
