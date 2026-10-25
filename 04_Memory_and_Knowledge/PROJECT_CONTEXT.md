@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Guide-making skill harvest prepared; Brad scope review next
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.94 REVIEW; context v2.91. CE-S274-GUIDE-SKILL-20261025-d8a6. Harvest/proposal COMPLETE; CE-GUIDESKILL-274 v0.1 Review. Brad asks to reuse the Claude process across five products and Mac/Windows, ten guide editions. Recommend one shared method with product references and small platform differences, separate private prepared packs and versioned output. This changes the active task to the skill-method proposal; S273's exact Mac print-layout acceptance remains pending and parked, not approved or lost.
+
+One next action: Brad reviews `11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/PROPOSAL.md` and approves the initial harvested method and bounded local skill build/tests, or names corrections. Review shared/product/platform separation, useful reuse and the first-test scope. No SKILL.md, skill installation, generator, guide edits, form/account action, subagent, schedule or publication performed. Project AGENTS.md's accepted-method/bounded-build rule is the reason for the gate, not a Skill Creator approval requirement. Current possibility question establishes direction; it does not silently clear the method/guide/master/release gates.
+
+Evidence and proposed normal/missing-permission/changed-menu checks: `11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/HARVEST_AND_SCOPE.md`. Canonical Codex Creator available and fully read for this proposal. Reuse beginner action/destination/check, exact design reference, screenshot provenance, local ticks, copy/companion matching and HTML-master/PDF-output checks. Do not universalise Claude menu labels, ten controls, page count or 8,000/5,000 ceilings. Exact Mac export passed previously; Windows/participant/provider checks and Brad acceptance remain unresolved. Other products need their own current research and checks; no name-only conversion. CE-136 existing opportunity 02 refined with 03 support, not a duplicate candidate. No measured time saving or behavioural skill test claimed.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-274-d8a6_GUIDE_SKILL_HARVEST.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-25-274-d8a6_GUIDE_SKILL_SCOPE_REVIEW.md`. Scope summary v0.12 and immutable snapshot retain changed direction and earlier held decisions. Routine saving covers only original neutral proposal/harvest/handover/checks/scope plus bounded shared additions. Source HTML/screens/logo/pack/PDF/private locators/raw/client/uncertain-rights assets/helpers/local evidence/runtime/form/website/unrelated/full mixed histories stay local. `11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual finite-save results. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Package and test a reusable method with product/platform differences and unresolved evidence, after Brad decides the scope.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Claude Mac print layout checked; Brad review next
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.93 REVIEW; context v2.90. CE-S273-CLAUDE-EXPORT-20261025-f7c1. HTML correction and exact Mac v0.6 exported-PDF layout check COMPLETE/PASS. CE-GUIDE-261 v0.6 Review; finished/master/client acceptance NOT CONFIRMED. One next action: Brad reviews the exact checked v0.6 export and confirms the print layout or names corrections. Acceptance would record this Mac print layout only; no live-form connection, provider actions, client release or publication is authorised.
