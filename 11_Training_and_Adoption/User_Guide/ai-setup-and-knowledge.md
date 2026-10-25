@@ -1,3 +1,19 @@
+## Start the approved Mac guide corrections
+
+You have approved the Mac guide corrections and clean replacement pictures. HTML stays the master; all instructions stay intact and undecided settings stay unchanged.
+
+1. Start a new chat using the [saved starter prompt](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/STARTER_PROMPT.md).
+2. The assistant reads the [complete handover](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/CONTINUE_IN_NEW_SESSION.md), corrects a new Mac edition and takes only the permitted clean pictures. It does not ask you to approve that same scope again.
+3. Once the revised HTML is ready, export a fresh PDF through the usual print button. The assistant checks every page, then shows you the revised result and any remaining limits.
+
+**Check this:** the current handover has not changed the guide or account. Missing settings decisions stay on hold. Your approval does not allow settings changes, broader folder access, Project creation, live-form connection or client release. The separately recorded full mock-form test follows completed/reviewed guide; the skill proposal remains separate.
+
+**Expected result:** a revised Mac HTML master and honestly checked fresh PDF for your review, with all original instructions, versions and safeguards preserved. [Exact authority](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/APPROVAL_RECORD.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance, superseded where it conflicts with the approved scope
+
 ## Full form test after the Claude guide
 
 Your requested full test is recorded for after the Claude guide is completed and reviewed.

@@ -1,5 +1,29 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Claude Mac corrections authorised; implementation in a new session
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.97 REVIEW; context v2.94. CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4. Authority and complete handover COMPLETE. D-MACCORRECT-277-b7f4 records Brad's direct approval of the proposed Mac guide corrections and clean replacement screenshots, preserving all instructions, HTML as master and undecided settings unchanged, followed by fresh-PDF checking. He explicitly asks for this work in a NEW SESSION. No guide edit, provider capture, setting change or fresh PDF check occurred during this handover. Finished guide remains Review; existing Mac v0.6 forensic FAIL and superseded broad S273 PASS remain historical evidence, not acceptance.
+
+One next action: assistant implements the approved Mac corrections in the next session from `00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md`. Do not ask Brad to reapprove the correction/capture scope. Full title-first prompt and matching continuation in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority` carry all sixteen findings, the complete S275 report and exact sources, preservation/capture/settings/browser/privacy/print/accessibility checks and next gate. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/APPROVAL_RECORD.md` retains Brad's exact instruction and bounded authority. Clean captures are read-only code control/folder menu/empty Project form where needed; no settings toggles, folder grants, Project creation or task execution. Move duplicate help-text pictures into supporting reference as approved. Do not invent agreed settings or business reasons; leave states unchanged, show clear holds and continue independent document work.
+
+Preserve all previous source editions/PDFs/pack/capture evidence, full instructions and safeguards, all twenty-one copy blocks with companion consistency, thirteen library prompts/eight written shortcuts/ten ending controls with Projects separate and a new progress namespace without migrated ticks. Retain accepted S251 design and existing logo/font/rights/source boundaries. No fixed page count or global font shrink. HTML is sole editable master; PDF is validation only. Existing local HTML browser restriction remains: no server, alternate browser/surface/headless/renderer bypass. A fresh normal user export is requested only when the new HTML is ready; old PDF locator already known privately. Inspect every fresh page individually before any bounded layout PASS, and keep integrity/editorial/participant results separate.
+
+Earlier correction-scope review is now RESOLVED/APPROVED within this scope. Next gate after implementation and actual PDF check is Brad's review of the revised Mac result; if no fresh export yet, the single next action is Brad's normal export. Actual business setting decisions/changes, live product save/picker/Project tests, Windows propagation, skill build, real client data/issue, live-form connection and publication are not authorised here. S274 skill proposal stays separately pending. Preserve S276 D-MOCKTEST-276-b9e2 full mock-form data-flow test AFTER guide completion/review; its TEST_PLAN.md remains the later method/source. Do not run it during this guide correction or treat prefilled output as integration proof.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-277-b7f4_CLAUDE_CORRECTION_AUTHORITY.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md`; immutable scope v0.15 snapshot, APPROVAL_RECORD.md, COVERAGE.json and CHECKS.json in the output folder. All sixteen findings mapped into the full prompt and full report remains mandatory reading. Thirty existing example files and both exact reviewed inputs fingerprinted/unchanged. No participant/physical print/screen-reader/Windows/live provider action test claimed. Practical guide/menu now route to approved new-session implementation, not a repeated scope review. Existing CE-136 refinement remains sufficient; no new recurring evidence or skill build in this prompt-only task.
+
+Routine saving: reviewed neutral authority/full prompt/starter/checkpoint/checks/scope and bounded shared additions only. Other S276 writer released its lock before S277 acquired its own exclusive lock; fresh shared content preserved. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own finite-save/readback coverage after verification. All guides/HTML/pack/screens/logo/fonts/uncertain rights, PDFs/attachments/private locators/renders/local evidence/helpers/client/runtime/form/website/unrelated/full mixed histories remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Correct wording, settings boundaries, screenshot quality and pagination together, then inspect every fresh exported page.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Full mock-form test requested after Claude guide completion
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.96 REVIEW; context v2.93. CE-S276-MOCKFLOW-20261025-b9e2. Requirement and test outline recorded; execution NOT STARTED, waiting for completed/reviewed Claude guide. D-MOCKTEST-276-b9e2 records Brad's direct request to complete the mock form and test data passing through the form into all populated areas. This is conditional authority for a bounded mock-data test after guide completion, not a claim that existing integration works or permission to alter real client records or provider account settings.

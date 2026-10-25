@@ -1,3 +1,7 @@
+Claude Mac corrections approved: [start the new-session work](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-approved-mac-guide-corrections). Full instructions preserved, undecided settings unchanged, then a fresh PDF check. The correction scope no longer needs approval.
+
+## Preserved earlier menu entries
+
 Claude form-flow test: [see what will be checked after the guide is completed](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#full-form-test-after-the-claude-guide). Your requested test is recorded. The current next step remains your review of the guide corrections.
 
 ## Preserved earlier menu entries

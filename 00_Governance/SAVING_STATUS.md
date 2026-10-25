@@ -1,3 +1,11 @@
+# Claude Mac correction-authority handover saving | 25 October 2026
+
+CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4. D-SAVE-130-3f82. Exact correction/capture authority and complete new-session prompt saved; no guide/provider/PDF implementation in this handover. Only reviewed original neutral authority/prompt/checkpoint/checks/scope and bounded shared additions eligible. Other S276 owner released its lock; S277 acquired a fresh exclusive lock and preserved shared content before additions. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own the two-commit/exact network readback result. No merge/publication or complete-backup claim.
+
+Dated local-only remainder: all guide versions/HTML/pack/screens/logo/fonts/uncertain-rights assets, user PDFs/attachments/private locators/renders, local evidence/helpers/client/runtime/form/website/unrelated/full mixed histories. Thirty current example files and both old inputs unchanged. Wider excluded-file recovery unresolved. S276 downstream test/S274 skill proposal remain saved with original gates. No source assets or confidential client data included.
+
+## Preserved saving records
+
 # Mock-form test requirement saving | 25 October 2026
 
 CE-S276-MOCKFLOW-20261025-b9e2. D-SAVE-130-3f82. Sole owned writer/saver lock; explicit neutral paths in `10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/INCLUSION.json`. Save records and actual remote verification belong in `10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Only new original neutral test/authority/check/handover/scope records and bounded shared/practical-guide additions are eligible. No merge/publication.

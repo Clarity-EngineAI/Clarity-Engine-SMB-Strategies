@@ -1,0 +1,9 @@
+# Clarity Engine | Mac correction authority scope snapshot
+
+Scope v0.15. CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4. 25 October 2026, Pacific/Auckland. D-MACCORRECT-277-b7f4.
+
+Brad approved proposed Mac guide wording/page-flow/image corrections and clean replacement pictures, HTML master, full instruction preservation, undecided settings unchanged and fresh normal PDF checking, explicitly in a new session. Current handover complete; implementation not started. No repeated correction/capture approval. All sixteen S275 findings/full sources/limits carried in the complete prompt. Read-only captures only; no account setting changes/folder grants/Project creation. Guide remains Review pending revised-result/check/acceptance. Existing S273 broad PASS superseded, accepted S251 design and other boundaries retained.
+
+S276 downstream full mock-form flow test remains after completed/reviewed guide, with actual-route/field inventory/negative cases and no fabricated integration proof. S274 skill proposal remains separately pending; no build/install/Windows propagation/client issue/live-form/publication. No guide/provider/PDF change this handover. Both baseline inputs/thirty example files unchanged.
+
+Authority `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/APPROVAL_RECORD.md`; complete source `00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md`; immutable checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-277-b7f4_CLAUDE_CORRECTION_AUTHORITY.md`. Main next task is approved Mac implementation in the new session. This is a bounded current-scope snapshot, not full mixed project history. Routine saving only neutral records with receipt/exact proof; source/private/mixed exclusions remain local.
