@@ -1,0 +1,21 @@
+{
+  "task": "CE-S272-CLAUDE-PRINT-20261025-e9a1",
+  "date": "2026-10-25 Pacific/Auckland",
+  "private_repository": true,
+  "has_pages": false,
+  "hooks": [],
+  "workflows": [],
+  "deployments": [],
+  "branch": "codex/claude-print-source-checks-20261025-e9a1",
+  "base_commit": "c773c74ecf80c30debf3370b34a7cb58cb95c90d",
+  "sole_lock_owner": "CE-S272-CLAUDE-PRINT-20261025-e9a1",
+  "isolated_worktree": "Reuse checked clean prior eligible-text checkout; own index; root main preserved",
+  "no_merge": true,
+  "remote_tip_verified": "c773c74ecf80c30debf3370b34a7cb58cb95c90d",
+  "local_git_configuration": {
+    "core.hooksPath": null,
+    "core.sshCommand": null,
+    "remote.origin.pushurl": null
+  },
+  "active_local_hooks": []
+}

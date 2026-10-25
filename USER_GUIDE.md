@@ -1,3 +1,5 @@
+Claude guide print check: [save the corrected Mac guide as a new PDF](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#save-the-corrected-claude-guide-for-checking). Source checked; actual printed pages still need review.
+
 Claude guide print correction: [continue from the HTML master](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#continue-the-html-print-correction). PDF is validation only; v0.5 candidates unverified. Printing/live connection wait.
 
 Claude v0.4 guide: [save a PDF for page-by-page checking before printing](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#check-the-revised-claude-guide-before-printing). Both guides restyled and existing logo mark added; print verification and review pending, live connection waits.

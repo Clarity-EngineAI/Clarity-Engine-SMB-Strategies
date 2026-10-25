@@ -1,5 +1,13 @@
 # Clarity Engine | Project scope summary
 
+## Claude print source checked | 25 October 2026
+
+Scope v0.10; CE-S272-CLAUDE-PRINT-20261025-e9a1. Existing correction authority unchanged; both HTML v0.5 sources complete for Review. Old PDF diagnosis confirms missing screenshot images/contents/page numbers. 104 print logic/32 progress assertions and source preservation pass; revised rendered result still pending. One next action is Brad's normal Mac export, then assistant page-by-page validation. HTML master/PDF validation only; no browser-policy workaround. [Result](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/RESULT.md), [immutable checkpoint](Sessions/Checkpoints/2026-10-25-272-e9a1_CLAUDE_PRINT_SOURCE_CHECKS.md), [v0.10 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/source-checks-s272/PROJECT_SCOPE_SUMMARY_v0.10_Snapshot.md). All earlier guide/content/design/provider/rights/master/client/live-form/publication gates retained.
+
+## Preserved scope records
+
+# Clarity Engine | Project scope summary
+
 ## Claude HTML print correction handover | 25 October 2026
 
 Scope record v0.9; CE-S271-CLAUDE-PRINT-20261025-c6b2. Brad reports blank screenshots/no page numbers/no top index in exported PDF. He confirms HTML is the master and asks for new-session work; PDF diagnosis/validation only, no separate PDF master. Source faults and unverified v0.5 candidates preserved; v0.4 remains current Review. [Full continuation](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/CONTINUE_IN_NEW_SESSION.md), [background](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/BACKGROUND.md) and immutable [checkpoint](Sessions/Checkpoints/2026-10-25-271-c6b2_CLAUDE_HTML_PRINT_HANDOVER.md). Exact user PDF path verified and retained only in protected locator; no PDF inspection yet. Next assistant finishes HTML correction and verifies a normal exported output before printing/live form. No browser-policy workaround. Earlier content/design/rights/provider/client/master/publication gates retained. Immutable [v0.9 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/PROJECT_SCOPE_SUMMARY_v0.9_Snapshot.md).
