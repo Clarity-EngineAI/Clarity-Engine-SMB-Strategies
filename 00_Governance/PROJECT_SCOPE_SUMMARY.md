@@ -1,3 +1,13 @@
+# Clarity Engine | Guide review and mock readiness scope v0.29
+
+CE-S291-REVIEWTESTPROMPT-20261026-a4d8. 26 October 2026. D-OPENMOCK-291-a4d8 records direct request for a new-session prompt to open both v0.3 guides, followed by work towards S276 once forms are full and complete. Prompt/readiness handover COMPLETE; opening/forensic execution/mock assets/flow NOT STARTED here. Existing v0.3 remains Review, prepared only; no acceptance or completed full-guide/form route inferred.
+
+One next action: assistant executes `00_Governance/Sessions/Prompts/2026-10-26-291-a4d8_CLAUDE_OPEN_GUIDES_AND_MOCK_READINESS.md` in Brad’s new chat: open exact client and Brad guides through normal supported tools, obtain focused layout feedback and progress independent S279 method/implementation review and complete synthetic preparation while review waits. Full flow executes only when actual form/response/receipt and completed/reviewed guide prerequisites are met. Preserve S276 v0.1 and expanded S279 direction, six emails and upstream generated voice/brand/instructions; do not substitute a manually filled guide.
+
+New direct opening authority covers only normal display of exact local files; no workaround for rejection or access expansion. Full rewrite/live account/client/publication/finished guide-skill standards remain separate. No guide/code/skill/real form change, new chat, agent/schedule or background work here. Existing gate/source/rights restrictions retained. Source-based readiness note is not forensic code audit or test evidence. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-291-a4d8_GUIDE_REVIEW_TEST_READINESS.md`; authority/readiness/snapshot in `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness`. CE-130 neutral records/bounded additions only; actual HTML/TXT/shared record/assets/mock raw/private evidence/mixed histories local-only; scoped save not full backup.
+
+## Preserved scope records
+
 # Clarity Engine | Checklist sample scope v0.28
 
 CE-S290-CHECKLISTPAIR-20261026-f3a7. 26 October 2026. Direct current execution request fulfils S289’s saved prompt. Separate v0.3 client/Brad checklist HTML, exact complete reference/TXT and matching prepared-only record authored in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.3`. Authoring COMPLETE; assets Review, exact sample acceptance PENDING. S289/v0.2 visual rejection remains recorded. Latest technical screenshot governs numbered actions/type restraint; supplied branded reference governs compatible identity. No global brand standard accepted.

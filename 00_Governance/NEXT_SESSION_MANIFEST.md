@@ -748,3 +748,12 @@ Snippet: Claude checklist guide layout: resume Clarity Engine from 00_Governance
 Authoring COMPLETE; pair Review; exact decision PENDING. Prompt `00_Governance/Sessions/Prompts/2026-10-26-290-f3a7_CLAUDE_CHECKLIST_PAIR_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-290-f3a7_CLAUDE_CHECKLIST_PAIR.md`. Snippet: `Claude checklist pair review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.` One next action: Brad reviews exact v0.3 clarity/responsibilities/format. Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Reconcile exact checklist feedback with complete instructions, reader roles and unfinished visual checks.
+
+
+## CE-S291-REVIEWTESTPROMPT-20261026-a4d8 | 26 October 2026 | Open pair and progress mock readiness
+
+Prompt `00_Governance/Sessions/Prompts/2026-10-26-291-a4d8_CLAUDE_OPEN_GUIDES_AND_MOCK_READINESS.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-291-a4d8_GUIDE_REVIEW_TEST_READINESS.md`. Prompt COMPLETE; review/opening/test execution pending. Snippet: `Claude v0.3 guide review and mock-test preparation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.` One ordered next task: normal opening/review then independent S279 preparation; flow after genuine prerequisites.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Trace test readiness and permitted preparation without confusing sample acceptance with completed form-to-guide testing.

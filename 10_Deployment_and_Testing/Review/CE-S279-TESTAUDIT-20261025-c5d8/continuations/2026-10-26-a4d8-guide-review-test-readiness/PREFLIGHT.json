@@ -1,0 +1,20 @@
+{
+  "task": "CE-S291-REVIEWTESTPROMPT-20261026-a4d8",
+  "date_nz": "2026-10-26",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "visibility": "private, freshly confirmed by connector",
+  "account": "Clarity-EngineAI / Brad Friis, existing connected account",
+  "base": "d0768f93947e88e3d4fe2c38b0a71d0fc9bce70c",
+  "save_branch": "codex/guide-review-mock-readiness-20261026-a4d8",
+  "live_refs": "d0768f93947e88e3d4fe2c38b0a71d0fc9bce70c\trefs/heads/codex/claude-checklist-pair-20261026-f3a7\na1b8bd4ff2538917c81be8ed92fa6048b312a909\trefs/heads/main\n",
+  "hooks": "No executable local hooks or custom hooksPath",
+  "webhooks": 0,
+  "workflows": 0,
+  "deployments": 0,
+  "pages": "404, no site returned",
+  "operational_changes": "None; root main/unrelated pending work preserved",
+  "isolation": "Own exclusive saver/shared writer lock; separate worktree/index; only named paths and bounded additions",
+  "rights_privacy": "Original neutral prompt/readiness/handover prose only. No actual guide/source/assets/raw synthetic/private/client material or full mixed histories",
+  "scope": "Prompt-only; no opening/guide edit/forensic execution/test or new chat/schedule",
+  "checks": "Named files exist, original fingerprints/shared freshness/Markdown paths read back; existing visual/print/live/participant tests remain unperformed"
+}
