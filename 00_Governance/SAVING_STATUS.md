@@ -1,3 +1,11 @@
+# Clarity Engine editorial specification saving | 25 October 2026
+
+CE-S252-EDITORIAL-SPEC-20261025-c6d9. Preparation COMPLETE; exact rules/scope Review. D-SAVE-130-3f82 covers reviewed neutral specification/research/checks/handovers and bounded shared additions on exact S251 final. Sole owned lock and isolated codex/editorial-specification-20261025-c6d9. Content plus one final receipt/proof commit, private draft PR, no merge. Actual verification: `09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json; no remote outcome presumed here.
+
+Dated remainder: all existing accepted/original PDF/PNG visuals, fonts/logo/image/rights-held dependencies, raw before/helper/network-restore/final proof, full mixed shared histories, private recovery/client/runtime/uncertain/unrelated work remain local. No new visual files produced. Same-Mac library remains unchanged, separate off-device visual backup unresolved. Weekly active-session remainder reviewed; this group's recovery checked through the fresh eligible-text restore only. Scoped save is not complete backup. No existing excluded backlog is cleared.
+
+## Preserved earlier saving records
+
 # Clarity Engine accepted editorial library saving | 25 October 2026
 
 CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2. D-SAVE-130-3f82 and direct accepted-copy/rollover request. D-EDITORIAL-251-b7e2 settles visual direction only. Owned saver/shared-writer lock; isolated codex/editorial-approved-library-20261025-b7e2 from exact S250 dfc951007f68fd7c1653433415efb66c55f04893. Eligible original acceptance/library indexes/plan/checks/guide/handovers and bounded current shared additions only. Actual two-commit outcome `00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No merge/publication.

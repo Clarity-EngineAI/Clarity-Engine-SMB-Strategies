@@ -1,5 +1,31 @@
 # Project context and source map
 
+## Current editorial specification ready for review
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.71 REVIEW; context v2.68. CE-S252-EDITORIAL-SPEC-20261025-c6d9: specification preparation COMPLETE; exact guide/specification/build-scope review PENDING. CE-EDITORIAL-GUIDE-252, CE-EDITORIAL-SPEC-252 and CE-NEWSLETTER-SCOPE-252 v0.1 Review. D-EDITORIAL-251-b7e2 visual direction remains accepted; no repeat visual choice or finished-template approval inferred.
+
+One next task: Brad reviews `09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md` and its exact DESIGN_GUIDE_v0.1_Review.md, TEMPLATE_SPEC_v0.1_Review.md and NEWSLETTER_BUILD_SCOPE_v0.1_Review.md. Decide whether to accept those rules/structures and permit the conditional local newsletter-only prototype/checks. Recommendation: one shared style, three content structures, newsletter first; benefit consistent reuse, trade-off preparation before production. Build waits for exact approval and font/asset-use evidence before embedding; no substitute/install/framework/settings change. Newsletter result acceptance, guide/workbook builds, live form/website changes, client use/publication remain separate. S246 acceptance independently pending.
+
+Preparation: editable editorial slots distinct from allowed personalisation, generic mode without client records, conservative explicit personalised holds, content-led page count, no yellow type, writing space only for exercises, role-specific type and proposed A4 page/continuation rules. Existing sample values separated from proposed rules. Current primary Playwright/W3C docs inform candidate checks, not a passed output. Online Fontshare licence body unavailable; rights unresolved. Twenty-two source hashes checked; accepted references preserved. Existing newsletter/workbook previews inspected; no new render/PDF/template or participant/native/print test. All build cases NOT RUN. No operating change requiring a user-guide page. Background/checks/source fingerprints in the new review folder.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-252-c6d9_EDITORIAL_SPEC.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-252-c6d9_EDITORIAL_SPEC_REVIEW.md`. Routine authorised private text saving: owned lock, isolated codex/editorial-specification-20261025-c6d9 from S251 exact final 1f82b1ec0ac64c6f3f34fdbb7c82d4991f028917; explicit eligible files and bounded shared additions only. Actual outcome `09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. All held visual/font/artwork binaries, raw/private/client/runtime/uncertain/unrelated material and mixed historical records remain local-only. Existing Approved_Library unchanged, same-Mac visuals are not independent recovery. Proposed separate Drive visual-copy scope is background only, not executed/approved. No agents/skills/schedules/publication or merge.
+
+Copy: Clarity Engine editorial rules and first newsletter: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Assess exact specification feedback and font/output conditions before any bounded newsletter build.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Read for current task
+
+Use this S252 header and `09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md`, its three exact versioned linked specifications, BACKGROUND.md, CHECKS.json and SOURCE_CHECK.json. S251 approved direction and library remain authoritative visual sources. S248's older pending-direction language is history; its PDF contract is supporting proposed checks. No dependent build before the exact new decision.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Current editorial direction accepted and clean library saved
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.70 REVIEW; context v2.67. CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2 acceptance/library/rollover COMPLETE. D-EDITORIAL-251-b7e2 records Brad's direct “Let’s use this design direction for the newsletter, guide and workbook templates”. CE-EDITORIAL-DIRECTION-251 v1.0 Approved for visual direction only; exact reusable guide/masters/exporter still to prepare and accept. Do not reopen the settled direction or resume S250's pending visual-choice question.

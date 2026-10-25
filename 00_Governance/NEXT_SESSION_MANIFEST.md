@@ -433,3 +433,14 @@ Manifest v3.70 Review; context v2.67. D-EDITORIAL-251-b7e2: visual direction acc
 Snippet: Clarity Engine reusable editorial templates: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Convert accepted visual direction into reusable rules/content structures with production-output constraints explicit.
+
+
+## CE-R252-c6d9 | 25 October 2026 | Editorial specification review
+
+Task CE-S252-EDITORIAL-SPEC-20261025-c6d9: preparation COMPLETE; exact guide/specification and conditional newsletter-build authority PENDING. Manifest v3.71 Review; context v2.68.
+
+Full prompt: [Editorial rules and first newsletter](Sessions/Prompts/2026-10-25-252-c6d9_EDITORIAL_SPEC_REVIEW.md). Checkpoint: [Editorial specification](Sessions/Checkpoints/2026-10-25-252-c6d9_EDITORIAL_SPEC.md).
+
+Snippet: Clarity Engine editorial rules and first newsletter: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: Assess exact specification feedback and font/output conditions before any bounded newsletter build.
