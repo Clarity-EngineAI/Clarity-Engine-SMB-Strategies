@@ -1,0 +1,13 @@
+# Clarity Engine | Mac correction records save receipt
+
+CE-S280-MACCORRECT-20261025-c8e7. 25 October 2026, Pacific/Auckland. D-SAVE-130-3f82. Mac v0.7 Review, source corrections saved; clean captures/PDF still pending.
+
+Content commit `80b9f3484e62df3456d5fa447834dc3434a0e8f7` verified by fresh network fetch at `2026-10-25T07:37:21.996216+00:00`. All twenty explicit eligible text paths restored separately and read back with complete bytes, SHA-256 and Git blobs matching. REMOTE_VERIFICATION.json holds the complete path list/proof. Only original neutral task/result/background/authority/check/issue/scope/prompt/checkpoint records and bounded shared/practical-guide additions included. Full mixed local root histories were not copied; the isolated base retains previously eligible S279 records.
+
+[Private draft PR 159](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/159), branch `codex/claude-mac-source-corrections-20261025-c8e7`, base `codex/mock-form-forensic-prompt-20261025-c5d8`, parent `e96254758e316a5db68b8454f1831c6fd4ca22a6`. No merge or publication. Sole owned root saving/shared-writer lock, fresh shared snapshots/fingerprints and isolated checkout/index. Private repository; Pages off; zero workflows/webhooks/deployments; no active local/custom hooks. Optional installation endpoint returned 401 JWT decoding failure; connection inventory beyond checked repo/origin remains unverified. No access/configuration changed. Actual commit/ref/blob fetch and push succeeded.
+
+This receipt and REMOTE_VERIFICATION.json receive one final record commit, ending the two-commit sequence. Its identifier is reported separately. Final exact remote proof stays protected locally, avoiding a recursive third commit.
+
+Work evidence: 143 source assertions and 15 progress VM assertions pass; all twelve retained crops inspected individually at native size. All 21 canonical blocks, companions, tree/empty directories and Mac/Windows originals preserved. Actual guide remains local. New native captures blocked by noWindowsAvailable; old code picture halo held. No fresh PDF or page map exists; no print/browser/reader/participant/provider acceptance claimed. Next is Brad's normal export, then assistant every-page inspection under existing approval.
+
+Local-only exclusions: all guide HTML/screens/prepared-pack/logo/fonts/uncertain-rights assets, source helpers, private capture/PDF locators/renders, raw/client data, form/runtime/website/unrelated changes and full mixed root histories. Earlier excluded material remains preserved, wider off-device recovery unresolved. This scoped save is not a complete backup. S278 skill completion and S276/S279 downstream full trial remain at their existing gates.
