@@ -1,0 +1,21 @@
+{
+  "task": "CE-S267-CLAUDE-REVIEW-HANDOVER-20261025-a6d4",
+  "handover": "COMPLETE, pending save verification",
+  "layout_implementation": "NOT STARTED; explicitly next session",
+  "existing_guides": "v0.2 both fingerprints match prior static record; unchanged",
+  "preserved_example_files": 30,
+  "reader_crops_verified": 13,
+  "unique_original_capture_files_verified": 12,
+  "pack_matches_prior": true,
+  "latest_open": "open_in_codex queued v0.2; no confirmed rendered display; browser inventory showed old v0.1",
+  "browser_restriction": "Previous file URL rejection respected; no workaround/retry",
+  "new_render_product_tests": "NOT RUN",
+  "live_form_modified": false,
+  "provider_settings_changed": false,
+  "subagents": false,
+  "new_skill_or_schedule": false,
+  "new_chat_created": false,
+  "next_task": "Assistant implements authorised ending-row layout in new v0.3, then Brad reviews Mac",
+  "approval_gate": "Resolve review and relevant checks before existing live connection; guide/settings/client acceptance remain separate",
+  "handover_readback": "PASS: eighteen eligible paths, JSON, local Markdown links, title-first matching prompt/checkpoint routes and all thirty preserved example files"
+}

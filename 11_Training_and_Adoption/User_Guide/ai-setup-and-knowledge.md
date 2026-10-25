@@ -1,3 +1,17 @@
+## Continue the Claude tick-layout and review work
+
+1. Copy the [new-session starter](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/STARTER_PROMPT.md) into a new chat. Its linked full continuation preserves the guide, screenshots, form mapping and current limits.
+2. The assistant moves the ten existing tick boxes below their work: Back to index on the left, labelled tick on the right. Previous guide versions stay saved.
+3. Review the new Mac version for layout, wording and screenshots. Tell the assistant what remains unclear before the live form connection.
+
+**Check this:** all ten controls remain, including Projects; no duplicate ticks remain in headings. Small-screen and print layouts must stay readable. Instructions and source/material boundaries stay unchanged.
+
+**Expected result:** a focused layout revision ready for your review. The current [v0.2 Mac guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c2e8-provider-captures/example/Claude_Setup_Mac_v0.2_Review.html) is available now, but the latest automated open was queued and display was not confirmed. An earlier tab may still show v0.1. Keep the screens and prepared-pack folders beside the guide.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier guide notes
+
 ## Review the revised Claude guide with screen help
 
 1. Open the [revised Mac guide review](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c2e8-provider-captures/REVIEW.md), then its Mac HTML link in your browser. Keep the `screens` and `prepared-pack` folders beside it.

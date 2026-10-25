@@ -1,3 +1,11 @@
+# Claude review/tick-layout handover saving | 25 October 2026
+
+CE-S267-CLAUDE-REVIEW-HANDOVER-20261025-a6d4. D-SAVE-130-3f82. Owned exclusive writer/saver lock and named isolated branch from verified S266 final ae2c21aebb5660c2b625e4a913dc1b09d3d00db1. Eligible neutral full/starter handover, layout requirement, scope snapshot, checks and matched checkpoint/prompt plus bounded shared/practical-guide updates only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own the two-commit result. Private draft PR, no merge/deployment/publication.
+
+Dated remainder: guide v0.1/v0.2, pack/screens/provider originals/crops, all local-evidence/helpers/inventory/exact private routes, assets/fonts/logos/uncertain rights/client/raw/runtime/form/website/unrelated and full mixed histories remain local. Rechecking thirty example files and thirteen crop/twelve original fingerprints proves preservation, not off-device backup, rendering or provider success. v0.3 layout not built, live connection held. Wider excluded-file recovery unresolved; existing active-session remainder reviewed.
+
+## Preserved earlier saving records
+
 # Claude screenshot/source revision saving | 25 October 2026
 
 CE-S266-CLAUDE-SCREENS-20261025-c2e8. D-SAVE-130-3f82. Sole owned writer/saver lock; private repository, no hooks/workflows/Pages reported by current preflight. Named isolated branch from verified S265 final fae8e6b29f0381cbb6f18282b1b87896a0745ef6. Only reviewed original neutral review/specification/field-map/checks/handovers and bounded shared/guide changes are eligible. Actual 09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c2e8-provider-captures/SAVE_RECEIPT.md and REMOTE_VERIFICATION.json own content/receipt commit results. Two commits only; draft PR, no merge.

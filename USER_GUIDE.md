@@ -1,3 +1,5 @@
+Claude guide next session: [move the ticks below each section and review the Mac guide](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#continue-the-claude-tick-layout-and-review-work). Layout change pending; live connection follows resolved review.
+
 Claude guide revision: [review the form-supplied instructions and matching screen help](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-revised-claude-guide-with-screen-help). Live connection follows your review and resolved checks.
 
 Claude guide continuation: [start with the Mac layout and wording review, then matching provider screenshots](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#continue-the-claude-layout-review-and-screenshots). Existing examples and the supplied reference are preserved.
