@@ -1,3 +1,5 @@
+The reply styles and command menu are agreed. [See the combined instructions](11_Training_and_Adoption/User_Guide/response-styles-and-commands.md#use-one-combined-instruction-set), [recover the strategy](00_Governance/PROJECT_SCOPE_SUMMARY.md), or [explore suitable business skills](11_Training_and_Adoption/User_Guide/improvements.md#explore-suitable-business-skills).
+
 The four reply styles are agreed. Each client chooses a default; Plain explanation is the recommended starting point.
 
 - [Choose reply styles and try specific-result commands](11_Training_and_Adoption/User_Guide/response-styles-and-commands.md)

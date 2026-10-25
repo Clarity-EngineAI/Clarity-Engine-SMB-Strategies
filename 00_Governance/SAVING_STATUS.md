@@ -1,3 +1,11 @@
+# Combined instructions and recoverable scope | 25 October 2026
+
+CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2. D-SAVE-130-3f82; owned sole-writer/saver lock after earlier S257 lock release; isolated codex/instructions-scope-skills-20261025-f8b2 from verified S263 final c3e1a24e12ae32e646d153b325ba3918dbd265b8. Original neutral combined text, examples, skills exploration prompt, authority/background/checks/preflight/inclusion, stable scope/snapshot and matching handovers plus bounded AGENTS/shared/practical-guide additions. Actual `05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own outcome. One content plus one record commit/private draft PR, no merge/publication.
+
+Dated exclusions: all local-evidence/before/helpers/restores/raw exact proof, full mixed root histories, actual client/private data/runtime/form/website/binaries/fonts/logos/assets/derivative sources/uncertain/unrelated work. No client record, memory or global skill configuration changed. Wider excluded-file recovery remains unresolved; weekly active-session remainder reviewed. Only the named neutral group is covered; scoped saving is not complete backup.
+
+## Preserved earlier saving records
+
 # Response styles and command strategy saving | 25 October 2026
 
 CE-S263-RESPONSE-COMMANDS-20261025-e6c4. D-SAVE-130-3f82; owned sole-writer/saver lock and isolated codex/response-styles-commands-20261025-e6c4 from verified S261 final f13af03c85307a0603bca33b49d63fd547c6a34a. Explicit original neutral S262 catch-up and S263 instructions/menu/authority/checks/handovers plus bounded shared/practical-guide additions. Actual `05_Instruction_Generators/Review/CE-S263-RESPONSE-COMMANDS-20261025-e6c4/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own outcome. One content plus one record commit, private draft PR/no merge. Saving records Review content and accepted menu direction; no exact master/client implementation approval.

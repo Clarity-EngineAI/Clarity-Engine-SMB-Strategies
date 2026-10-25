@@ -48,6 +48,8 @@ Before recommending a build, name the trigger, expected result, evidence, existi
 
 **Next decision:** Decide whether to scope a template/checker or a skill. No implementation requested yet.
 
+**25 October S264 scope/Creator clarification:** Brad requested recoverable scope and repeated-work skill proposals. The [stable scope summary](PROJECT_SCOPE_SUMMARY.md) now keeps checked decisions and linked immutable snapshots; CE-136 remains the sole candidate register. Canonical Skill Creator availability/current full read is recorded in [S264 authority](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/APPROVAL_RECORD.md). Extend this existing handover method: save each substantive strategy's state/source/next gate, and report available-versus-loaded-versus-running accurately. Benefit: recover ideas without a long chat reconstruction; upkeep one bounded scope update per material change, unmeasured. Use a summary/instruction refinement first; no new watcher or handover skill built/installed, and no independent skill-behaviour test claimed.
+
 ### CE-OPP-136-02: Beginner discovery review
 
 **State:** Review. First recorded: 13 October 2026. Priority: second candidate. Build authority: NOT CONFIRMED.

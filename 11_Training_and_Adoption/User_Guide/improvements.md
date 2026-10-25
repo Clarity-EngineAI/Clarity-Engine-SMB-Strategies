@@ -42,3 +42,20 @@ This helps Brad turn discovery answers into one useful, checkable improvement. Y
 - [Security checks and human decisions](../../03_Security/CE-004_SECURITY_BASELINE.md)
 
 [Back to main menu](../../USER_GUIDE.md)
+
+
+## Explore suitable business skills
+
+- **Do this:** Use the [business-skills exploration prompt](../../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/BUSINESS_SKILLS_EXPLORATION_PROMPT_v0.1_Review.md) in a focused later chat. Start with existing discovery answers, then repeated or frustrating work. Compare common needs with the business's specific tasks.
+- **Check this:** A skill is a saved method for recurring work. A simple instruction, command or template may be enough. Check available skills before recommending a named tool. The prompt recommends; it does not install, connect or build.
+- **Expected result:** A small prioritised shortlist with evidence, likely benefit, upkeep, human checker and one first trial. No compulsory pack of skills or promised savings is assumed.
+
+## Notice useful repeated work
+
+During active authorised project work, Codex should notice repeated steps and corrections and record useful opportunities in [the existing register](../../00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md). It should propose the simplest useful aid at a sensible stopping point.
+
+Skill Creator is currently available in this Codex environment and its instructions were read for this task. It helps design a skill when relevant; it does not independently watch the computer. Current project instructions carry the active-session habit forward. Recheck the selected client environment before promising the same feature there. Creating or changing a skill still requires an agreed scope.
+
+For help, Brad coordinates the scope and the client's authorised IT contact checks their account capabilities. Keep protected examples out of general support messages.
+
+[Back to main menu](../../USER_GUIDE.md)

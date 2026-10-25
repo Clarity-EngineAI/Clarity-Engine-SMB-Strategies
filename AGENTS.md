@@ -116,7 +116,7 @@ Framework installation, settings, automations and permission expansion need auth
 
 1. Read 00_Governance/NEXT_SESSION.md.
 2. Verify manifest header, task routes and approvals.
-3. Read PROJECT_CONTEXT.md startup routes; use handovers for scope/evidence/conflicts/continuation.
+3. Read `04_Memory_and_Knowledge/PROJECT_CONTEXT.md` startup routes and `00_Governance/PROJECT_SCOPE_SUMMARY.md`; use handovers for scope/evidence/conflicts/continuation.
 4. Check required file access and output locations.
 5. Briefly state active task, next task, blocker and approval gate.
 
@@ -132,6 +132,12 @@ At task start, check relevant open entries in `00_Governance/CE-136_WORKFLOW_SKI
 
 At close-out, briefly surface the strongest actionable opportunity, if any, without interrupting the main task or repeating unchanged suggestions. Follow the register's evidence and review process. This request authorises observation, recording and recommendations; build or change a skill only within an explicitly agreed scope. Preserve existing approvals and client boundaries. Do not claim model training, automatic cross-tool learning or unattended monitoring.
 
+
+Brad confirmed the scope-retention and skill-proposal direction on 25 October 2026 (D-SCOPERETAIN-264-f8b2, D-SKILLEXPLORE-264-f8b2). Keep substantive strategies, approved choices, open proposals and next gates recoverable in `00_Governance/PROJECT_SCOPE_SUMMARY.md`, linking the checked source and immutable session snapshot. Update it when scope/authority materially changes; CE-136 remains the sole skill-opportunity register.
+
+At task start, confirm the canonical Codex Skill Creator is available in the current skill catalogue when skill work is relevant. For this environment its checked entry is `/Users/admin/.codex/skills/.system/skill-creator/SKILL.md`; recheck availability rather than assuming another client/platform has it. Read the full skill when using it to shape a useful skill proposal or an explicitly authorised skill build. Prefer this canonical Creator over a similarly named generic skill. Available metadata, full instructions loaded for a task and background execution are different states: do not claim permanent loading or an independent watcher.
+
+When active work shows a useful recurring sequence, record evidence and propose the smallest maintainable aid. If a new skill is justified, state its trigger/result, simpler alternative, likely benefit, upkeep, permission needs and normal/failure check. Existing instructions/templates may be enough. Observation and proposals are authorised; actual skill creation, installation or configuration change still needs an explicitly agreed scope.
 
 ## MODEL CHOICE
 

@@ -1,0 +1,43 @@
+# Clarity Engine | Project scope summary
+
+Updated 25 October 2026, Pacific/Auckland. Scope record v0.1; CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2. Internal source-linked scope record for the response setup and business-skills work developed in S262-S264, with its known wider dependencies. It is not an audit of all historical project work. Read the current next-session pointer before choosing the active task.
+
+## Purpose and service boundary
+
+Clarity Engine builds reusable business AI setup, governance and use assets. Current Stage One direction is to stabilise each client's AI environment, teach everyday use and demonstrate useful assistance. Start with the business, experience, people, existing accounts/tools and protected information, then familiar work. Preserve discovery answers. Setup/education, ongoing support and complex projects need their agreed scopes; no new price, date, benefit or commitment is created here. Source: [project instructions](../AGENTS.md).
+
+## Strategies and decisions to retain
+
+| Workstream | Current scope and state | Source and next gate |
+| --- | --- | --- |
+| Four reply styles | APPROVED direction: Quick update, Plain explanation, Step by step, Help me decide. | D-STYLEMENU-263-e6c4 in [S263 authority](../05_Instruction_Generators/Review/CE-S263-RESPONSE-COMMANDS-20261025-e6c4/APPROVAL_RECORD.md). Exact tested instruction master remains separate. |
+| Client choice | APPROVED: recommend Plain explanation initially; each client chooses one default and may switch when needed. Brad's own three-bullet rule is not imposed on clients. | Same authority; client-selected value is prepared during their setup. |
+| Specific-result commands | APPROVED menu/meaning direction: Log this; Pros and cons; Summarise this; Action list; Check this; Handover; Show commands as help. | D-COMMANDMENU-264-f8b2 in [current authority](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/APPROVAL_RECORD.md). Do not ask to keep the menu again. |
+| One instruction assembly | PREPARED, Review: one default plus style definitions, command-result priority, return to default, complete requested outputs, accuracy/privacy/permission and active-session improvement rules. | [combined text](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/CUSTOM_INSTRUCTIONS_v0.1_Review.txt) and [how it fits](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/HOW_THE_INSTRUCTIONS_FIT_v0.1_Review.md). Exact wording, selected-product fit and intended-user trial before master acceptance. |
+| Honest logging | ACCEPTED command direction: prepare an accurately labelled entry; actual saving is a separate authorised, checkable operation. Do not turn an idea into an approved decision or pretend chat memory is a business database. | [command meanings](../05_Instruction_Generators/Review/CE-S263-RESPONSE-COMMANDS-20261025-e6c4/COMMAND_MENU_v0.1_Review.md). Actual client log/destination/access/retention/recovery/tool setup remain unset. |
+| Client session method | PREPARED: reuse permitted discovery; compare same facts in different styles; try useful commands; agree exact wording and permission before saving. | [session strategy](../05_Instruction_Generators/Review/CE-S263-RESPONSE-COMMANDS-20261025-e6c4/CLIENT_SESSION_STRATEGY_v0.2_Review.md). No independent reader/live product trial claimed. |
+| Skills at the outset | REQUESTED exploration; full prompt PREPARED. Investigate common business needs, business-specific workflows and later evidence-based opportunities. No compulsory skill pack selected. | [skills exploration prompt](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/BUSINESS_SKILLS_EXPLORATION_PROMPT_v0.1_Review.md). Research business/app/available skills, compare simpler aids, recommend one first candidate. |
+| Repeated-work proposals | AUTHORISED active-session habit: observe authorised project work, merge useful evidence into the existing opportunities register, propose the smallest useful aid with benefit/upkeep/checks. | [existing CE-136 register](CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md) and AGENTS workflow rule. Skill build/change needs explicit bounded scope. No monitoring of other apps/chats or unattended schedule. |
+| Skill Creator availability | CONFIRMED for this task: canonical Codex Skill Creator is in the available catalogue and its full local instructions were read. No install/config change needed; no disable entry found for that path. | [verification and limits](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/APPROVAL_RECORD.md). Future/other-client environments must be checked; it is not a permanently running watcher. |
+| Recoverable project knowledge | AUTHORISED: maintain this concise record, source-linked approvals, immutable session snapshots, matching handovers and routine eligible-text recovery checks. | D-SCOPERETAIN-264-f8b2. [saving policy](CE-130_ROUTINE_SAVING_POLICY.md) and current session receipt/proof own actual remote coverage. No claim of whole-workspace backup. |
+
+## Related project work remains separate
+
+- S261 Claude Mac/Windows examples and field contract: prepared for Brad review; live form connection/generator/client issue not approved by this response-style task. Follow the latest authoritative pointer; [S261 review](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/REVIEW.md).
+- S252 exact editorial rules/newsletter scope and S257 form corrections have their own decisions and sessions. This summary does not supersede them or infer completion from another task.
+- Client voice/brand, teaching-material methods and personal morning-report methods retain their separate discovery/testing/acceptance/build gates. No fixed email/calendar report or writing lesson inferred.
+- Reusable master IP stays separate from client records and protected samples. Accepted menus do not approve account changes, integrations, sending, spending, schedules or publication.
+
+## What remains unverified
+
+Current combined set has written/file consistency checks only. Actual instruction-field fit, default/command behaviour in a selected client app, fresh-chat persistence, logging tools, intended-user independence and rendered/native-reader/print checks remain unperformed. A clear example or read-through is not a participant trial. See [current checks](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/CHECKS.json).
+
+## Next action
+
+Brad reviews the [combined instructions](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/CUSTOM_INSTRUCTIONS_v0.1_Review.txt) for confusing wording, missing needs and whether the interaction of defaults/commands matches the intended setup. Accepted menus remain settled. After corrections, agree one representative product/user trial before exact standard acceptance. The business-skills exploration prompt is ready for a later focused chat; it has not been executed.
+
+## Keep and recover this work
+
+Read this summary at startup through AGENTS and the next-session/source-map links. When a substantive strategy/decision changes, update the relevant row with its state, checked source and next gate. Link detail rather than copying it. Keep historical source versions. Do not silently promote a proposal to approval. CE-136 remains the single skill-opportunity register, so do not create a second candidate list here.
+
+Current session's versioned snapshot: [scope snapshot](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/PROJECT_SCOPE_SUMMARY_v0.1_Snapshot.md). Matched [checkpoint](Sessions/Checkpoints/2026-10-25-264-f8b2_INSTRUCTIONS_SCOPE_SKILLS.md) and [continuation prompt](Sessions/Prompts/2026-10-25-264-f8b2_COMBINED_INSTRUCTIONS_REVIEW.md). [save receipt](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/SAVE_RECEIPT.md) and [remote restore proof](../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/REMOTE_VERIFICATION.json) state exactly what was saved and compared. Follow them rather than assuming every linked file is remotely covered. A scoped private repository save is not complete backup or an account-loss recovery plan.
