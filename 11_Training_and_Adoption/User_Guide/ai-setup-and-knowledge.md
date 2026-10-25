@@ -1,3 +1,17 @@
+## Continue the approved Claude guide design work
+
+1. Copy the [new-session starter](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/STARTER_PROMPT.md) into a new chat. It links the full saved continuation.
+2. The assistant applies the confirmed white-page design to both guides as new v0.4 copies, keeping wording, screenshots, prepared files and all ten ending-row ticks. Projects stays separate.
+3. Review the revised Mac guide before connecting the live form. Tell the assistant what still needs correction.
+
+**Check this:** white reading area, charcoal text and selective yellow, mint and pale purple backgrounds; useful navigation without the grey-panel treatment. No repeated design-application permission is needed. Earlier versions stay saved.
+
+**Expected result:** both guides corrected for Mac-first review. No restyle has happened in this handover. Unavailable screen/keyboard/print and product/rights checks must be reported; live connection waits for resolved review and relevant checks.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier guide notes
+
 ## Review the Claude guide visual comparison
 
 1. Read the [short visual report](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/VISUAL_COMPARISON.md) beside the accepted guide reference linked there.

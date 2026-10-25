@@ -1,3 +1,11 @@
+# Claude guide design handover saving | 25 October 2026
+
+CE-S269-CLAUDE-DESIGN-HANDOVER-20261025-d4c8. D-SAVE-130-3f82. Owned exclusive writer/saver lock and clean isolated prior S268 checkout reused on codex/claude-guide-design-handover-20261025-d4c8 from verified 928908b938162ebd75422e3ed2a34cb0ccf5d563. Only original neutral authority/handover/prompts/checks/scope snapshot and bounded shared/practical-guide additions eligible. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own the two-commit result, private draft PR/no merge.
+
+Dated remainder: all guide versions/pack/screens/capture originals/source derivatives, local-evidence/helpers/private/exact routes/assets/fonts/logos/uncertain rights/client/raw/runtime/form/website/unrelated and full mixed local histories remain local. Thirty current example files preserved; no new render/provider/form action. v0.4 not built. Wider excluded-file recovery unresolved; active-session remainder checked. Scoped neutral text saving is not complete backup.
+
+## Preserved earlier saving records
+
 Current S268 feedback update: visual comparison report and matching continuation are additionally eligible neutral text. Latest task is report review/application scope, no visual correction. v0.3 guide fingerprints unchanged after feedback; all guide/assets/private exclusions remain.
 
 # Claude v0.3 layout review saving | 25 October 2026

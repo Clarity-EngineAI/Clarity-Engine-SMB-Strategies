@@ -1,0 +1,16 @@
+{
+  "task": "CE-S269-CLAUDE-DESIGN-HANDOVER-20261025-d4c8",
+  "handover": "COMPLETE pending save verification",
+  "authority": "D-GUIDEDESIGN-269-d4c8: both-guide visual correction approved for next session",
+  "current_guides": "v0.3 Review unchanged",
+  "next_guides": "v0.4 NOT BUILT",
+  "preserved_example_files": 30,
+  "source_guide_hashes_match_S268": true,
+  "new_render_keyboard_print_provider_tests": "NOT RUN; handover only",
+  "live_form_changed": false,
+  "new_chat_created": false,
+  "subagents_skills_schedule": false,
+  "CE136": "Existing accepted-reference/source-to-action checks reviewed; no new material pattern",
+  "next_task": "Assistant applies confirmed design in new session, preserving wording/screens/tick layout, then shows Mac for Brad review",
+  "gate": "Resolve revised Mac review and relevant checks before existing live connection; all rights/provider/client/master/publication gates retained"
+}
