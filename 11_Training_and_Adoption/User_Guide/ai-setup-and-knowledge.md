@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Start the clearer checklist guides
+
+1. **Open** a new chat and use [the saved launcher](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/START_HERE.md).
+2. **Check** that the assistant creates a separate version of both guides as short numbered section checklists, with separate items on separate lines and clearer headings, following your latest technical example.
+3. **Review** the two new HTML files when supplied. Earlier versions, full instructions and honest setup status remain intact. Full rewriting and account changes still wait.
+
+**Expected result:** actual revised files, with checks and any unavailable visual/print checks stated. No guide is being changed during this prompt-only session.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
+# Clarity Engine user guide
+
 ## Review the operating-manual pair
 
 1. **Open** [the client reference](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/Client_How_Claude_should_reply_v0.2_Review.html) and [Brad’s setup steps](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/Brad_Account_instructions_v0.2_Review.html).

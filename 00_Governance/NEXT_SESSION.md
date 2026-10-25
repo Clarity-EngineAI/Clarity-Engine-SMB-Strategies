@@ -1,5 +1,25 @@
 # Next session
 
+## Claude checklist layout correction prompt ready
+
+26 October 2026, Pacific/Auckland. Manifest v4.09 REVIEW; context v3.06; scope v0.27. CE-S289-LAYOUTPROMPT-20261026-e6b4. D-CHECKLISTLAYOUT-289-e6b4 records Brad’s rejection of v0.2 font hierarchy/layout, separate-line request, section-checklist requirement and latest technical numbered-step example. Prompt COMPLETE; new v0.3 NOT STARTED; no guide or skill edited. v0.2 and all previous sources/reference preserved.
+
+One next action: assistant executes `00_Governance/Sessions/Prompts/2026-10-26-289-e6b4_CLAUDE_CHECKLIST_LAYOUT.md` in Brad’s new chat and creates the next unused pair version, normally S285/sample-pair-v0.3, then Brad reviews. Latest screenshot controls compact numbered procedures, stable body text/bold interface terms and simple separators; earlier supplied branded guide retains identity/overall styling. Checklist means clear numbered operating steps, not new widgets or a mobile edition. Three supplied screenshots saved locally under `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/local-evidence/`, with locator/fingerprints; no need to request them again.
+
+Canonical complete six paragraphs, exact companion/shared prepared-only status, two-reader responsibilities and all authority/conflict/capacity/save/reopen/behaviour checks remain. No setup/full rewrite/publication/finished skill authority. Prior 278 source checks are not a layout pass; user visual rejection is recorded, not overruled by source counts. New layout needs independent checks; existing HTML restriction/old S282/S283 backlog and S278/S276/S279 gates persist. No agents, schedule, installation or live changes.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-289-e6b4_CHECKLIST_LAYOUT_PROMPT.md`; launcher `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/START_HERE.md`; feedback/design/context beside it. S285 method/CE-136 and practical-guide/menu updated. CE-130 named neutral prompt/feedback/design/context/check/scope/handovers and bounded shared additions only. Actual save in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. All attachment images/actual HTML/TXT/shared client record/source assets/uncertain rights/private locator/protected evidence/pack/PDF/raw/helpers/runtime/form/website/unrelated/full mixed histories local-only. Preserve S288 finite sequence; scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Rebuild the two reader layouts from specific visual feedback while preserving complete instructions and permission gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Claude operating-manual pair v0.2 ready for review
 
 Completed 26 October 2026, Pacific/Auckland; authoring began 25 October. Manifest v4.08 REVIEW; context v3.05; scope v0.26. CE-S288-MANUALPAIR-20261025-c4e9. S285/S287 and direct execution authority fulfilled: separate v0.2 client/Brad HTML, exact complete account companion/reference and shared setup record saved in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/`. Supplied manual direction applied using self-contained CSS; v0.1, reference and all 103 checked sources/pack files unchanged. Canonical six paragraphs remain exact, 1,335 characters. Setup remains prepared only; actual permissions, existing text, final wording, capacity, save/reopen and behaviour unconfirmed. No full rewrite or account action.

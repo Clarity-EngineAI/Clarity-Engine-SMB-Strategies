@@ -1,0 +1,25 @@
+{
+  "task": "CE-S289-LAYOUTPROMPT-20261026-e6b4",
+  "prompt_status": "COMPLETE",
+  "new_sample_status": "NOT STARTED",
+  "checks": {
+    "title_first_resume": true,
+    "latest_checklist_technical_reference_retained": true,
+    "produce_actual_new_pair": true,
+    "canonical_roles_status_gates_retained": true,
+    "no_new_ui_features_from_screenshot": true,
+    "independent_layout_limits_retained": true,
+    "all_original_pair_and_reference_files_unchanged": true,
+    "three_saved_attachments_match": true,
+    "no_new_pair_created": true,
+    "new_navigation_links_resolve": true,
+    "handover_paths_versions_match": true
+  },
+  "scope": "Prompt/source/retention/path checks only, not a generated-layout or participant test",
+  "visual_evidence": "Three user-supplied screenshots inspected; first two show rejected v0.2 portions, third is formatting preference only",
+  "guide_skill_account_changes": "NONE",
+  "new_layout_screen_print_accessibility_participant": "NOT RUN; no new layout produced",
+  "initial_read_limit": "Aggregate startup output truncated; required active context/scope/feedback routes reread separately",
+  "new_links_checked": 4,
+  "check_correction": "Initial checker expected an arbitrary link count; replaced with validation that every actual new link resolves. No output-link fault found."
+}

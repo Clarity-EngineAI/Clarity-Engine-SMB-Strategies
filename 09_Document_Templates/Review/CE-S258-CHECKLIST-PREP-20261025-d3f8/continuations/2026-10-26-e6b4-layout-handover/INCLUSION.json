@@ -1,0 +1,35 @@
+{
+  "task": "CE-S289-LAYOUTPROMPT-20261026-e6b4",
+  "authority": "D-SAVE-130-3f82",
+  "original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/AUTHORITY_AND_FEEDBACK.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/DESIGN_HANDOVER.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/SESSION_CONTEXT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/START_HERE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/PROJECT_SCOPE_SUMMARY_v0.27_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/PREFLIGHT.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-e6b4-layout-handover/INCLUSION.json",
+    "00_Governance/Sessions/Prompts/2026-10-26-289-e6b4_CLAUDE_CHECKLIST_LAYOUT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-26-289-e6b4_CHECKLIST_LAYOUT_PROMPT.md"
+  ],
+  "bounded_shared_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md"
+  ],
+  "eligibility": "Original neutral prompt/direction/design/context/check/handovers and bounded new shared additions to previous remote neutral records only; no guide or skill edit",
+  "exclusions": [
+    "three attachment images and protected input locators/fingerprints",
+    "all actual guide HTML/TXT/shared client records, original source/assets/fonts/logo/uncertain rights/pack/PDF/private/raw/evidence/helpers/runtime/form/website/unrelated/full mixed histories"
+  ],
+  "base": "2fcd57b3f94cf109ee7fcc15f6d1e7f9b8b978d7",
+  "branch": "codex/claude-checklist-prompt-20261026-e6b4"
+}
