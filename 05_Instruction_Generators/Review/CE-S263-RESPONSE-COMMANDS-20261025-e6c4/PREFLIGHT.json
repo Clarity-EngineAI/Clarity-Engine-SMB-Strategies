@@ -1,0 +1,26 @@
+{
+  "task": "CE-S263-RESPONSE-COMMANDS-20261025-e6c4",
+  "date_nz": "2026-10-25",
+  "authority": "D-SAVE-130-3f82",
+  "owner_lock": {
+    "owner": "CE-S263-RESPONSE-COMMANDS-20261025-e6c4",
+    "at": "2026-10-25T03:18:02.500843+00:00",
+    "role": "sole saver/shared-record writer"
+  },
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "visibility": "PRIVATE",
+  "viewer_permission": "ADMIN",
+  "remote_base_branch": "codex/claude-guide-examples-20261025-b6d2",
+  "remote_base_commit": "f13af03c85307a0603bca33b49d63fd547c6a34a",
+  "branch": "codex/response-styles-commands-20261025-e6c4",
+  "root_branch": "main",
+  "root_head": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "root_index_sha256": "c84e152f779319190bb8c831abc043235b0b090974e8e4cd7b380d6a7595d59c",
+  "active_local_hooks": 0,
+  "repository_webhooks": 0,
+  "github_actions_workflows": 0,
+  "github_pages": false,
+  "homepage": null,
+  "scope": "Original neutral text only; no deployment or client write; isolated index/worktree; reviewed operations replayed onto remote baseline",
+  "weekly_remainder_review": "Reviewed current SAVING_STATUS at active-session preflight; excluded-file recovery still unresolved"
+}

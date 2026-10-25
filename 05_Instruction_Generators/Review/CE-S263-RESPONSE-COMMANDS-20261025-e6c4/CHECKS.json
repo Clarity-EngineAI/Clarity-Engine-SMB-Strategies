@@ -1,0 +1,41 @@
+{
+  "task": "CE-S263-RESPONSE-COMMANDS-20261025-e6c4",
+  "date_nz": "2026-10-25",
+  "status": "PASS",
+  "issues": [],
+  "files_readback_sha256": {
+    "05_Instruction_Generators/Review/CE-S262-RESPONSE-STYLES-20261025-d9a3/BACKGROUND_REVIEW.md": "b23fb07722a70f4f94d94fb4d0c18b1eb0a045a1034c671ba34fb5e9f4a78fcd",
+    "05_Instruction_Generators/Review/CE-S262-RESPONSE-STYLES-20261025-d9a3/RESPONSE_STYLES_v0.1_Review.md": "618e802e2d502b14730aaa19c74e07d754c101a1e1ae022a504a633a45724885",
+    "05_Instruction_Generators/Review/CE-S262-RESPONSE-STYLES-20261025-d9a3/CHECKS.json": "ce705aafe4b704d62cfdbc06486173a15420557cf0a7e0ccd137a029fab4b00c",
+    "05_Instruction_Generators/Review/CE-S262-RESPONSE-STYLES-20261025-d9a3/CLIENT_SESSION_STRATEGY_v0.1_Review.md": "42e49f9f1296d38b80f986a29bb6aef8ab6d4a768cafbf08aba0ab154cce7988",
+    "05_Instruction_Generators/Review/CE-S263-RESPONSE-COMMANDS-20261025-e6c4/CLIENT_SESSION_STRATEGY_v0.2_Review.md": "9045dd20881b017840378d90c96c7365d44d5eba8f14fb2cfecdf1ddbf3fce05",
+    "05_Instruction_Generators/Review/CE-S263-RESPONSE-COMMANDS-20261025-e6c4/COMMAND_MENU_v0.1_Review.md": "6036b1efb645f748943c1b72b48a5d8b2018e7e85180e43a5b88e0780b334497",
+    "05_Instruction_Generators/Review/CE-S263-RESPONSE-COMMANDS-20261025-e6c4/BACKGROUND_REVIEW.md": "ca1f7e1696dc05c5e2e4143a1394139da6c872809f575b07945af5e34720b27b",
+    "05_Instruction_Generators/Review/CE-S263-RESPONSE-COMMANDS-20261025-e6c4/RESPONSE_STYLES_v0.2_Review.md": "6558d6b2edff12f6be15960d54ec87c7494cfe6378a36ccf3713550cc4e53a2c",
+    "05_Instruction_Generators/Review/CE-S263-RESPONSE-COMMANDS-20261025-e6c4/APPROVAL_RECORD.md": "a1cb36bb2555aff6e789cc10e5434f7261175d80d77df7cd7e252c794080280b",
+    "11_Training_and_Adoption/User_Guide/response-styles-and-commands.md": "a26729141002451beaf937f47b1318e206fcc2973bf5f6b41b2ab509fa916a60",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-262-d9a3_RESPONSE_STYLES.md": "e929fac9fe457b676328828043b3d6312d7409d6fb122ff0e59ca0cc5e699d9b",
+    "00_Governance/Sessions/Prompts/2026-10-25-262-d9a3_RESPONSE_STYLE_REVIEW.md": "a959f1ae65dec10ae90334abc1bd126f6f83ab32d2014a3fbd4c6fe29b39e2e7",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-263-e6c4_STYLES_AND_COMMANDS.md": "7ece0d23a7d2fa8d573267576c55a05ec6b889080b04e5153b277459ef535fec",
+    "00_Governance/Sessions/Prompts/2026-10-25-263-e6c4_COMMAND_MENU_REVIEW.md": "240633e795c1309aad2b72394a1213c3201982935e14c128f267ba26bcec84a1"
+  },
+  "written_review": {
+    "four_menu_approval_separate_from_exact_master": true,
+    "client_default_and_switching_retained": true,
+    "neutral_comparison_not_automatic_recommendation": true,
+    "entry_preparation_and_verified_authorised_saving_separate": true,
+    "no_false_claim_native_commands_or_cross_chat_memory": true,
+    "existing_permission_reused": true,
+    "S262_original_fingerprints_unchanged": true,
+    "all_new_local_links_exist": true,
+    "shared_handover_routes_match": true
+  },
+  "not_run": [
+    "independent LLM output trials",
+    "intended-reader trial",
+    "live settings or logging/persistence trial",
+    "render and native screen-reader",
+    "physical print"
+  ],
+  "note": "PASS is a written and file consistency check, not a behavioural test or master approval."
+}
