@@ -1,3 +1,7 @@
+Claude sample pair approved: [start the new-chat sample work](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-approved-claude-sample-pair). Client page and Brad setup section come first; decisions and skill notes are recorded as they develop. Full rewrite follows review.
+
+## Preserved earlier menu entries
+
 Claude guide roles: [review the proposed client reference and Brad setup guide](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-who-each-claude-guide-is-for). Assessment complete; one matched sample is proposed before rewriting the guide. No guide changes made.
 
 ## Preserved earlier menu entries

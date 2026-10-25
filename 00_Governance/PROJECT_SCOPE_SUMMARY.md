@@ -1,3 +1,13 @@
+# Clarity Engine | Approved matching-guide scope v0.23
+
+CE-S285-PAIR-HANDOVER-20261025-d6f2. 25 October 2026, Pacific/Auckland. D-PAIR-285-d6f2 approves two linked documents, a client everyday reference and Brad's client-specific setup guide, plus one matching account-instructions sample pair before full rewrite. Current task is complete handover only; specimens/skill edits NOT STARTED. Full rewrite remains held for review.
+
+Brad asks for ongoing context/decision recording and skill development for both documents. Use existing S278 local build/test authority for bounded evidence-led refinements, preserving v0.1, product/platform separation and Review status. One shared skill with reader-specific modes is the preferred working implementation, not a new master acceptance. Overall exact-approved-guide completion/reconciliation/retest gate preserved; no installation or operational integration. CE-136 remains sole opportunity register. No agents/watcher/schedule or live/client/access/publication scope inferred.
+
+One next action: assistant executes `00_Governance/Sessions/Prompts/2026-10-25-285-d6f2_CLAUDE_ACCOUNT_SAMPLE_PAIR.md` in Brad's new chat; do not re-request approved sample authority or stop with another plan. Exact message `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/APPROVAL_RECORD.md`; full source/decision/limit snapshot SESSION_CONTEXT.md; ongoing METHOD_AND_SKILL_NOTES.md; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-285-d6f2_APPROVED_CLAUDE_PAIR_HANDOVER.md`. Preserve full S284 assessment, source HTML/canonical text, actual-status truth, S283 print-review backlog and S276/S279 conditional mock-trial gates. Immutable v0.23 snapshot alongside this record.
+
+## Preserved scope records
+
 # Clarity Engine | Supported Claude setup scope v0.22
 
 CE-S284-GUIDE-AUDIENCE-20261025-b4e9. 25 October 2026, Pacific/Auckland. Current user confirms Brad implements setup alongside the client and requests an assessment. Confirmed delivery context is now Brad-led setup; client independent use remains the everyday handover goal. Assessment COMPLETE. Proposed two linked documents and one matching sample remain Review, not an approved restructure or new standard. No guide rewrite, generator/skill or account change.
