@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Open both guides and prepare the mock test
+
+1. **Start** a new chat using [the saved launcher](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/START_HERE.md).
+2. **Review** both v0.3 guides when the assistant opens them. Look for clear numbered steps, consistent text and realistic responsibilities.
+3. **Check** the assistant’s [route towards the full test](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/TEST_READINESS.md). It can review the method and prepare invented inputs while your feedback is pending. The full flow waits for complete forms and the completed/reviewed guide.
+
+**Expected result:** the actual guides available for review and concrete test preparation, with missing prerequisites stated. A blocked or queued opening must be reported honestly. No guide, form or account has changed in this prompt session.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
+# Clarity Engine user guide
+
 ## Review the checklist pair
 
 1. **Open** [the client reference](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.3/Client_How_Claude_should_reply_v0.3_Review.html) and [Brad’s setup steps](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.3/Brad_Account_instructions_v0.3_Review.html).
