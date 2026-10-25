@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Review the matching Claude sample pair
+
+1. **Do this:** open the [client page](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/Client_How_Claude_should_reply_v0.1_Review.html) and [Brad’s matching steps](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/Brad_Account_instructions_v0.1_Review.html).
+2. **Check this:** the client knows what to do later; Brad has clear responsibilities, complete instructions and sensible pause points. Note confusing steps, missing information or unrealistic responsibilities. The complete rules and shared setup record are linked from both files.
+3. **Expected result:** accept this sample's wording/role split or name corrections. Full rewrite and account changes still need their own authority. New visual/print checks remain unfinished. Existing source guides and earlier versions are preserved.
+
+The client page is shorter; Brad's steps carry the one-off preparation and checks. This adds operator detail to maintain, while one shared source keeps the pair aligned. The local guide skill is refined but remains unfinished. [Review details](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/REVIEW.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
+# Clarity Engine user guide
+
 ## Start the approved Claude sample pair
 
 1. **Do this:** start a new chat with the [copyable launcher](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/START_HERE.md). It points to the full prompt and recorded context.

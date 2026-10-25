@@ -1,0 +1,45 @@
+{
+  "task": "CE-S286-PAIR-20261025-e8c1",
+  "asset_version": "sample pair 0.1 Review",
+  "source_integrity": "PASS",
+  "source_assertion_count": 173,
+  "structural_skill_validator": "PASS",
+  "retained_S278_artifact_tests": "PASS; local simulated fixtures only, not product tests",
+  "scenario_walkthrough": "see SCENARIO_REVIEW.md; author evaluation only",
+  "layouts": {
+    "Client_How_Claude_should_reply_v0.1_Review.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN: existing local-page observation restriction; no alternate surface or renderer bypass",
+      "keyboard_zoom_mobile": "NOT RUN",
+      "normal_export_every_page": "NOT RUN: no new normal user export yet; UNFINISHED",
+      "physical_print_screen_reader": "NOT RUN"
+    },
+    "Account_instructions_v0.8_Reference.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN: existing local-page observation restriction; no alternate surface or renderer bypass",
+      "keyboard_zoom_mobile": "NOT RUN",
+      "normal_export_every_page": "NOT RUN: no new normal user export yet; UNFINISHED",
+      "physical_print_screen_reader": "NOT RUN"
+    },
+    "Brad_Account_instructions_v0.1_Review.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN: existing local-page observation restriction; no alternate surface or renderer bypass",
+      "keyboard_zoom_mobile": "NOT RUN",
+      "normal_export_every_page": "NOT RUN: no new normal user export yet; UNFINISHED",
+      "physical_print_screen_reader": "NOT RUN"
+    },
+    "Setup_record_v0.1_Review.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN: existing local-page observation restriction; no alternate surface or renderer bypass",
+      "keyboard_zoom_mobile": "NOT RUN",
+      "normal_export_every_page": "NOT RUN: no new normal user export yet; UNFINISHED",
+      "physical_print_screen_reader": "NOT RUN"
+    }
+  },
+  "product_route": "DOCUMENTATION CHECKED; selected-account route/capacity/save NOT RUN",
+  "participant_trial": "NOT RUN",
+  "Brad_acceptance": "PENDING",
+  "skill_completion": "HELD",
+  "full_rewrite": "NOT AUTHORISED",
+  "remote_sample_assets": "EXCLUDED"
+}

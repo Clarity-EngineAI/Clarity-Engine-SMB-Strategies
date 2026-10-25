@@ -713,3 +713,10 @@ Task CE-S284-GUIDE-AUDIENCE-20261025-b4e9: assessment COMPLETE, proposed two-doc
 ## CE-R285-d6f2 | 25 October 2026 | Approved Claude matching account-instructions sample pair
 
 Task CE-S285-PAIR-HANDOVER-20261025-d6f2: handover COMPLETE; two documents APPROVED; sample pair AUTHORISED/NOT STARTED; full rewrite held. Prompt `00_Governance/Sessions/Prompts/2026-10-25-285-d6f2_CLAUDE_ACCOUNT_SAMPLE_PAIR.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-285-d6f2_APPROVED_CLAUDE_PAIR_HANDOVER.md`. Exact approval/context/working skill notes in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover`. Next: assistant creates both samples in new chat and records evidence-led skill development. Snippet: Claude account-instructions sample pair: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Model gpt-6.1-sol, high; keep shared facts, beginner roles and permission/completion states consistent.
+
+
+## CE-S286-e8c1 | 25 October 2026 | Matching account-instructions sample pair
+
+ID CE-S286-PAIR-20261025-e8c1. Authoring COMPLETE; pair 0.1 REVIEW; skill 0.2 REVIEW/unfinished. Prompt `00_Governance/Sessions/Prompts/2026-10-25-286-e8c1_CLAUDE_PAIR_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-286-e8c1_CLAUDE_PAIR.md`. One next action: Brad's exact-pair content/responsibility review. Full rewrite and all product/print/skill gates retained.
+
+Snippet: Claude account-instructions pair review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

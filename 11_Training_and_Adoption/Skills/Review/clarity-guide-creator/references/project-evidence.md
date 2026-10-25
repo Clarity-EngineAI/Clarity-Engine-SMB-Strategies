@@ -35,3 +35,7 @@ No client samples, private PDF locators, captures or third-party artwork are pac
 ## Later continuation checked during the build
 
 S277's current continuation authorises bounded Mac guide corrections and clean read-only captures in a new session, not an accepted finished guide. Source: 00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md and its linked approval record. Do not ask Brad to repeat that correction approval. Do not perform it as an unrequested extension of a skill-only task. S276's separately authorised full mock-form test remains conditional after completed/reviewed guide; these local fixtures do not execute it. Skill completion remains held.
+
+## Bounded two-reader refinement, 25 October 2026
+
+Package v0.2 Review. S285 D-PAIR-285-d6f2 approves two linked documents and one matching account-instructions sample before full rewrite, with local skill refinements as work develops under S278. S286 applies the focused reader modes; prior v0.1 preserved locally. Authority/context/method log: S258 continuations/2026-10-25-d6f2-approved-pair-handover/APPROVAL_RECORD.md, SESSION_CONTEXT.md and METHOD_AND_SKILL_NOTES.md. Sample background/check results are in sample-pair-v0.1/. Those client-specific specimens/assets are not packaged here. This is a local working implementation; sample acceptance is pending and cannot complete both full guides or this skill. All earlier completion, installation and operational gates remain.

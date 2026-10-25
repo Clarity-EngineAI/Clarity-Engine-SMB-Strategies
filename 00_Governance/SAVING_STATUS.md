@@ -1,3 +1,9 @@
+# Matching Claude sample pair saving | 25 October 2026
+
+CE-S286-PAIR-20261025-e8c1. Named original neutral review/check/scenario/carry-forward, bounded local skill edits and handovers only, with bounded shared additions against the prior verified remote branch. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own verified outcomes. Own lock, fresh comparisons, isolated codex branch/index; prior S285 finite sequence untouched. All HTML/exact account TXT/shared client setup record/screens/pack/logo/fonts/uncertain rights/PDF/private locators/renders/local evidence/helpers/client/runtime/form/website/unrelated/full mixed histories stay local. Separate excluded-file recovery unresolved; scoped saving is not complete backup.
+
+## Preserved saving records
+
 # Approved Claude matching-pair prompt saving | 25 October 2026
 
 CE-S285-PAIR-HANDOVER-20261025-d6f2. Named neutral approval/full prompt/context/working-method notes/checks/scope/checkpoint/launcher and bounded shared/practical-guide/CE-136 additions only. Actual receipt/readback `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Handover complete; no sample/skill edit or live action. All PDF/exact private locator/renders/guide HTML/screens/pack/logo/fonts/uncertain rights/raw/helpers/client/runtime/form/website/unrelated/full mixed histories remain local. S284's completed sequence preserved. Scoped saving is not complete backup.

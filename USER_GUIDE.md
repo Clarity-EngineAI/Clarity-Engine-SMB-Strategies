@@ -1,3 +1,5 @@
+Claude sample pair: [review the client page and Brad’s matching steps](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-matching-claude-sample-pair). Exact instructions preserved; content review next, new visual/print checks unfinished. Full rewrite waits.
+
 Claude sample pair approved: [start the new-chat sample work](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-approved-claude-sample-pair). Client page and Brad setup section come first; decisions and skill notes are recorded as they develop. Full rewrite follows review.
 
 ## Preserved earlier menu entries
