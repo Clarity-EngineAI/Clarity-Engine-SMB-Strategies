@@ -1,5 +1,25 @@
 # Project context and source map
 
+## All 27 Mac PDF pages reviewed; edition 0.8 export next
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v4.02 REVIEW; context v2.99; scope v0.20. CE-S282-PDFCORRECT-20261025-f6a3. Supplied v0.7 PDF (27 pages) inspected individually; editorial FAIL. New v0.8 HTML corrections SAVED; new normal export/final section page map PENDING. Contents underlines/filler, duplicate opening, large keep groups, split shortcut, detached checks/return link/worked example and incorrect shortcut references addressed in source. All 21 canonical copy blocks, 13 prompts, eight definitions, ten controls, tree/companions/empty folders/screens/logo and originals preserved. 236 source/content assertions and 15 VM progress assertions PASS; not v0.8 layout proof. Step 3 Done explicitly held while decisions/processing/practical checks missing. Settings unchanged.
+
+One next action: Brad normally exports `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/example/Claude_Setup_Mac_v0.8_Review.html` with Print or save as PDF, A4, 100%, backgrounds on, browser headers/footers off; supplies the NEW PDF path. Assistant then inspects every new page and completes/checks final contents destinations through normal re-export where needed. Previous PDF is already reviewed; do not request it or correction permission again. No browser/server/headless/alternate HTML renderer bypass or PDF repair. Code halo unresolved: native navigation failed noWindowsAvailable. Soft empty-Project capture candidate rejected; no new image adopted and form closure unconfirmed. No account/permission/Project changes.
+
+Result `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/RESULT.md`; full findings/pages/map/issues/checks/authority/source and protected evidence adjacent. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-282-f6a3_CLAUDE_MAC_ALL_PAGE_CORRECTIONS.md`; matching complete title-first prompt `00_Governance/Sessions/Prompts/2026-10-25-282-f6a3_CLAUDE_MAC_V08_PRINT_CHECK.md`. v0.7 broad improvement rejected. No broad layout/independent-use/finished acceptance. Table collision initially suspected but disproved by native-detail crop; do not carry it forward as a fault. S278 skill completion and S276/S279 mock trial remain gated after approved completed/reviewed guide. All existing setting/fit/save/rights/Windows/client/live-form/publication boundaries preserved.
+
+Only eligible neutral findings/authority/checks/handover/scope and bounded shared/practical-guide/CE-136 additions receive routine saving. Actual coverage in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. HTML/screens/pack/logo/fonts/uncertain rights/PDF/exact private locator/renders/helpers/raw/client/runtime/form/website/full mixed histories stay local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check the revised page flow against the actual export while preserving complete text and approval boundaries.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Revised Mac PDF received; all-page review in a new session
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v4.01 REVIEW; context v2.98; scope v0.19. CE-S281-PDFNEXT-20261025-e9a6. Brad supplied the fresh revised Mac PDF and explicitly requested a new-session prompt for checking every page, flagging faults and keeping corrections in HTML. Named file verified: 27 pages, SHA-256 `b0238ba3dab781501001fee99e5cd6e5a130e56fa127babfea4f7fb6bf5a75e6`; exact private path in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/local-evidence/PDF_INPUT.json`. PDF receipt/handover COMPLETE; visual page review/corrections NOT STARTED. No guide/PDF/capture/account change. Current HTML v0.7 and originals unchanged.

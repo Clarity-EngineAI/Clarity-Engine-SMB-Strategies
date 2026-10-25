@@ -1,3 +1,7 @@
+Mac edition 0.8: [export the new guide for its page check](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#export-mac-edition-08-for-its-page-check). All 27 old pages reviewed; new HTML corrections saved. Final print/map checks still needed.
+
+## Preserved earlier menu entries
+
 Revised Mac PDF received: [start the new-session page review](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-revised-mac-pdf-page-review). The 27-page file is already located. Corrections stay in the HTML master.
 
 ## Preserved earlier menu entries

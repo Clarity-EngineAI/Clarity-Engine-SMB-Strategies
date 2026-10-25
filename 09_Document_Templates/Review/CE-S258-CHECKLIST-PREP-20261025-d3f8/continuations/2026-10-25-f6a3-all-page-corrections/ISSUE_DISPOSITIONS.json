@@ -1,0 +1,82 @@
+[
+  {
+    "id": "F01",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; business choices/reasons/processing permission held"
+  },
+  {
+    "id": "F02",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; selected control/site decision held"
+  },
+  {
+    "id": "F03",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; processing permission held"
+  },
+  {
+    "id": "F04",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; native setup/opening/reader use unproven"
+  },
+  {
+    "id": "F05",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; new print placement and save/reopen held"
+  },
+  {
+    "id": "F06",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; new print adjacency and native chooser held"
+  },
+  {
+    "id": "F07",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; new print opening and native saving held"
+  },
+  {
+    "id": "F08",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; new full-page export required"
+  },
+  {
+    "id": "F09",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; code and print legibility not broadly passed"
+  },
+  {
+    "id": "F10",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; code halo unresolved; navigation blocked"
+  },
+  {
+    "id": "F11",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; save/Project description held; soft candidate rejected"
+  },
+  {
+    "id": "F12",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; final v0.8 page map pending"
+  },
+  {
+    "id": "F13",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; new source/VM checks only"
+  },
+  {
+    "id": "F14",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; new export/accessibility/physical checks pending"
+  },
+  {
+    "id": "F15",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; native file opening/participant unperformed"
+  },
+  {
+    "id": "F16",
+    "status": "REVIEWED; see exact S282 reconciliation",
+    "evidence": "BACKGROUND_REVIEW.md F01-F16 table and PAGE_REVIEW.json; accepted task/voice/templates held"
+  }
+]
