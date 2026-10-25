@@ -637,3 +637,13 @@ Reasoning level: high.
 Reason: Package and test a reusable method with product/platform differences and unresolved evidence, after Brad decides the scope.
 
 | CE-S275-CLAUDE-FORENSIC-20261025-e4d7 | 2026-10-25 | Entire Mac guide forensic review COMPLETE; broad layout PASS superseded; Brad chose print corrections first; scope review pending | `00_Governance/Sessions/Prompts/2026-10-25-275-e4d7_CLAUDE_CORRECTION_SCOPE_REVIEW.md` | `00_Governance/Sessions/Checkpoints/2026-10-25-275-e4d7_CLAUDE_FORENSIC_REVIEW.md` | Claude guide correction scope review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+## CE-R276-b9e2 | 25 October 2026 | Post-guide mock-form test requirement
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-25-276-b9e2_CLAUDE_CORRECTION_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-25-276-b9e2_MOCK_FORM_TEST_REQUIREMENT.md`. Requirement recorded; test waiting for completed/reviewed guide. Current next task: Brad reviews S275 guide correction scope.
+
+Snippet: Claude guide correction review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+D-MOCKTEST-276-b9e2 retains the requested full mock-form data/population test without approving current guide corrections or provider/client changes. Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the guide correction scope and missing settings evidence before the requested form-flow test.

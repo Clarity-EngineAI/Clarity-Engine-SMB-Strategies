@@ -1,3 +1,11 @@
+# Mock-form test requirement saving | 25 October 2026
+
+CE-S276-MOCKFLOW-20261025-b9e2. D-SAVE-130-3f82. Sole owned writer/saver lock; explicit neutral paths in `10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/INCLUSION.json`. Save records and actual remote verification belong in `10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Only new original neutral test/authority/check/handover/scope records and bounded shared/practical-guide additions are eligible. No merge/publication.
+
+Dated local-only remainder: full mixed root histories, all guide/HTML/pack/screens/logo/fonts/uncertain rights, private/raw/client data, exact locators, local evidence/helpers, form/runtime and unrelated website work. Preserve everything excluded. No form-flow test run or implementation change. Wider excluded-file recovery remains unresolved; scoped saving is not complete backup.
+
+## Preserved saving records
+
 # Claude forensic review saving | 25 October 2026
 
 CE-S275-CLAUDE-FORENSIC-20261025-e4d7. D-SAVE-130-3f82. Review complete, implementation pending scope review. The concurrent S274 saver released its lock; S275 acquired its own exclusive lock and preserved all fresh shared content before adding this review. Brad explicitly prioritised print-guide corrections. Only original neutral reports/handovers/checks/scope and bounded shared additions are eligible. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual two-commit/readback coverage; no remote success claimed until they exist. No merge/publication.

@@ -1,3 +1,7 @@
+Claude form-flow test: [see what will be checked after the guide is completed](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#full-form-test-after-the-claude-guide). Your requested test is recorded. The current next step remains your review of the guide corrections.
+
+## Preserved earlier menu entries
+
 Claude guide correction plan: [review the proposed fixes](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-claude-guide-correction-plan). Review all-page findings before authorising changes. Earlier print-layout acceptance is superseded; the separate skill proposal remains saved.
 
 ## Preserved earlier menu entries

@@ -1,0 +1,29 @@
+{
+  "task": "CE-S276-MOCKFLOW-20261025-b9e2",
+  "authority": "D-SAVE-130-3f82",
+  "base": "4e4127239a427b3236f273c443a045a1fccc8810",
+  "eligible": [
+    "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/TEST_PLAN.md",
+    "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/AUTHORITY.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-276-b9e2_MOCK_FORM_TEST_REQUIREMENT.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-276-b9e2_CLAUDE_CORRECTION_REVIEW.md",
+    "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/PROJECT_SCOPE_SUMMARY_v0.14_Snapshot.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/CHECKS.json",
+    "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/INCLUSION.json"
+  ],
+  "review": "Original neutral project records; shared changes limited to exact S276 additions, prior eligible history retained remotely. No third-party assets, raw samples, client data or secrets included.",
+  "exclusions": [
+    "full mixed root histories",
+    "source guides/assets/uncertain rights",
+    "private/raw/client/local-evidence/helpers",
+    "form/runtime and unrelated website work"
+  ]
+}

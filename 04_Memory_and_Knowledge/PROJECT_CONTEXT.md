@@ -1,5 +1,27 @@
 # Project context and source map
 
+## Full mock-form test requested after Claude guide completion
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.96 REVIEW; context v2.93. CE-S276-MOCKFLOW-20261025-b9e2. Requirement and test outline recorded; execution NOT STARTED, waiting for completed/reviewed Claude guide. D-MOCKTEST-276-b9e2 records Brad's direct request to complete the mock form and test data passing through the form into all populated areas. This is conditional authority for a bounded mock-data test after guide completion, not a claim that existing integration works or permission to alter real client records or provider account settings.
+
+One next action remains Brad's review of `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/REVIEW_FOR_BRAD.md`: approve the bounded correction scope or name changes. The current request does not approve those corrections or settle the missing business settings. S274 guide-making skill review remains separately pending.
+
+Saved test outline: `10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/TEST_PLAN.md`. Complete a fresh mock response through the actual form route, save/reopen, follow permitted answers through preparation into every applicable form/guide/companion destination, compare expected and actual values, check missing/declined/stale/withdrawn inputs and existing length guards. Inventory the actual current fields and destinations before running; an absent connection is a reported gap, never a manually filled output counted as a passing connection. No form, guide, account, configuration or client changes performed; no test run, participant trial or scheduled watcher claimed.
+
+Changed files: test plan, authority, checks, immutable scope snapshot, this current header, scope summary, saving status, practical guide/menu, checkpoint, full prompt and index. Original histories/approvals preserved. Checks this session cover saved records and routes only. Prior truncated startup output was narrowed to the authoritative headers and named source sections; no whole-history audit claimed. No new recurring method evidence warrants a CE-136 entry or skill build.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-276-b9e2_MOCK_FORM_TEST_REQUIREMENT.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-276-b9e2_CLAUDE_CORRECTION_REVIEW.md`. Routine save actual coverage belongs in `10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Only new original neutral records and bounded additions are eligible; full mixed histories, source guides/assets, private/raw/client material, form/runtime and unrelated website work remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the guide correction scope and missing settings evidence before the requested form-flow test.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Claude print guide forensic review complete; Brad correction-scope review next
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.95 REVIEW; context v2.92. CE-S275-CLAUDE-FORENSIC-20261025-e4d7. Review COMPLETE; CE-GUIDE-261 v0.6 remains Review and FAILS independent-use/reading-flow assessment. S273's broad print-layout PASS is superseded; narrow content/image/index/counter observations retained as dated evidence. Brad explicitly chose **Review the print-guide corrections first** when asked about concurrent S274 work. The guide-making skill proposal remains saved and pending, not accepted, cancelled or silently changed.
