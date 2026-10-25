@@ -1,5 +1,53 @@
 # Next session
 
+## Current Claude guide visual mismatch reported; correction held
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.88 REVIEW; context v2.85. CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2. v0.3 tick-row implementation COMPLETE, guide Review; visual comparison COMPLETE, design correction NOT STARTED. Brad's new feedback requests a report before changes: cream page/grey left panel/purple text differ from earlier white/vibrant template. No guide file changed after that feedback. Original v0.3 review request and evidence remain preserved below.
+
+One next task: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/VISUAL_COMPARISON.md`, confirms the intended reference/application scope, and says whether to apply the existing accepted direction to this Claude guide. Recommendation: white reading area/charcoal text with selective yellow/mint/pale-purple blocks; preserve content/screens/pack/all ten ending-row ticks and separate Projects. Decide navigation treatment within that correction. Do not redesign or connect live form before his response and relevant checks. This does not reopen S251's approved direction or infer finished-template, font/logo, account, skill/client/publication approval.
+
+Finding: approved S251 guide reference is white with charcoal text and selective coloured backgrounds, no fixed grey sidebar; purple is background emphasis, not text. Current guide CSS uses cream #fcfaf7, grey #eeebe6 sidebar, purple links #3e386c and small text #504775. These rules match v0.1/v0.2/v0.3: mismatch predates the tick move. Accepted CSS fingerprint verified; saved accepted guide PNG and historical v0.1 desktop image visually inspected. Current guide implementation did not faithfully apply the accepted direction. No new v0.3 render or live form inspection claimed.
+
+Preserve completed tick/source/image/static/32 logic checks, all previous versions/pack/screens/instruction text/main-form mapping and prior approvals/limits. Exact provider capacities, real keyboard/pointer/clipboard/browser persistence/narrow/enlarged/print/native-reader/participant/Windows/Max checks and screenshot/font/logo/client-release gates remain open. Earlier browser-opening restriction respected; no alternate route. No provider/form/account/skill/agent/schedule/publication action.
+
+Records: visual report, local-evidence/VISUAL_COMPARISON.json and original v0.3 review/background/checks. Latest checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-268-b8e2_CLAUDE_VISUAL_COMPARISON.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-25-268-b8e2_CLAUDE_VISUAL_REVIEW.md` and CONTINUE_VISUAL_REVIEW.md. Scope v0.6/snapshot, practical guide/menu and CE-136 existing comparison checklist retain feedback. Earlier implementation handover preserved. CE-130 eligible neutral report/handovers and bounded additions only; actual receipt/remote proof own save coverage. Guides/screens/pack/private/source derivatives/assets/runtime/unrelated/full mixed histories stay local; scoped saving is not complete backup.
+
+Copy: Clarity Engine Claude guide visual review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: The next task is a focused design-application decision and bounded correction using an accepted reference.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
+## Current Claude v0.3 guide ready for Brad review
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.87 REVIEW; context v2.84. CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2. Layout implementation COMPLETE; CE-GUIDE-261 v0.3 Review; Brad layout/wording/screenshot review PENDING. D-TICKLAYOUT-267-a6d4 and the resumed direct request reused; no repeated brief/build/layout approval. Both editions now have ten labelled controls after their own work, Back to index left/tick right; nine Done plus separate Projects Tried it. No heading duplicates; Connections stays not included/unchecked. Previous versions, pack/screens, full text and main-form mapping preserved.
+
+One next task: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/REVIEW.md` and its exact Mac v0.3 link. Assistant resolves feedback and relevant checks before the existing live connection. Review does not approve settings, skill installation, client issue, publication or master acceptance. Live form remains untouched.
+
+Fresh checks: 30 prior example files preserved; 22 sections/21 exact copy blocks/thirteen purposes/eight shortcuts and control IDs/states/revisions unchanged. Screenshots byte-exact, embedded to match inherited data-only image policy without loosening it; adjacent images/larger links retained. Edition label 0.3; new e03-s268 namespace starts blank, old records untouched. Static row/label/link/focus/wrap/print/syntax checks and 32 logic-only VM progress/storage assertions PASS. No real browser/keyboard/pointer/clipboard/narrow/enlarged/print/native-reader/participant result claimed. Exact v0.3 open request queued; display unconfirmed. Earlier local-file browser restriction respected, no retry/server/alternate route.
+
+Preserve form-supplied combined account/Project/extra-skill requirements and separate receipt/permission/preparation/acceptance. Text remains 1,335/563; 8,000/5,000 ceilings required, actual Claude capacities unknown and lower verified limit wins. Unknown holds client delivery. Native Windows/Max, screenshot rights/logo/font/client release remain open; old S261/v0.1 evidence is not current proof. No provider setting/task/action/capture, form connection, new skill/agent/monitor/schedule or publication.
+
+Records: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/BACKGROUND.md`, CHECKS.json, full CONTINUE_IN_NEW_SESSION.md, STARTER_PROMPT.md and local static/progress/source evidence. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-268-b8e2_CLAUDE_TICK_LAYOUT.md`; matching prompt `00_Governance/Sessions/Prompts/2026-10-25-268-b8e2_CLAUDE_V03_REVIEW.md`. Scope v0.5/snapshot retains prior gates. Practical guide/menu updated; CE-136 existing source-to-action checklist refined for image policy/source alignment. CE-130 routine save only original neutral records and bounded shared additions; actual SAVE_RECEIPT.md/REMOTE_VERIFICATION.json own result. Guides/pack/screens/private/helpers/assets/runtime/website/unrelated/full mixed histories stay local; scoped save is not full backup.
+
+Copy: Clarity Engine Claude v0.3 guide review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Focused review and bounded corrections using the saved guides and evidence.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current Claude guide handover saved; tick layout next
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.86 REVIEW; context v2.83. CE-S267-CLAUDE-REVIEW-HANDOVER-20261025-a6d4. Handover/preservation checks COMPLETE; CE-GUIDE-261 v0.2 Review unchanged. D-TICKLAYOUT-267-a6d4 records Brad's new-session request and bounded change: put each of the ten existing completion controls below its own work, opposite Back to index, link left/tick right. Nine Done controls plus separate Projects Tried it remain; no duplicate header ticks. Apply both editions consistently, preserve IDs/content/states/progress and responsive/keyboard/print usability. v0.3 NOT BUILT in this handover.

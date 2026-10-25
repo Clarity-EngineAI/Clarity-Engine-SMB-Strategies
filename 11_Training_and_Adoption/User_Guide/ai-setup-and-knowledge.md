@@ -1,3 +1,30 @@
+## Review the Claude guide visual comparison
+
+1. Read the [short visual report](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/VISUAL_COMPARISON.md) beside the accepted guide reference linked there.
+2. Confirm whether that is the earlier white-page design you meant, and whether to apply it to the Claude guide.
+
+**Check this:** the report compares backgrounds, the left panel, text colour and colour blocks. Purple text/grey sidebar were present before the latest tick move. No design correction has been made after your feedback.
+
+**Expected result:** a clear bounded correction scope before more changes. Keep all content, screenshots, prepared files and ten ending-row ticks. Live form connection remains held.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier guide notes
+
+## Review the Claude v0.3 ending rows
+
+1. Open the [Mac guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/example/Claude_Setup_Mac_v0.3_Review.html). Keep its adjacent folders. A queued preview request does not confirm display; use your usual file-opening method if needed.
+2. Read a complete step, open its screen help, then check the ending row: Back to index on the left, labelled tick on the right. Projects has its own Tried it tick.
+3. Tell the assistant which layout, wording or screenshot needs changing. The [review note](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/REVIEW.md) keeps the review scope short.
+
+**Check this:** there are ten ticks, none duplicated in headings. Written instructions still make sense with pictures closed. A new v0.3 progress record starts unticked; older versions and records remain. Pictures now use the same embedded bytes; larger-image links and prepared files stay beside the guide.
+
+**Expected result:** your corrections are resolved before connecting the live form. Real keyboard, narrow-screen and print checks remain unavailable, not passed. Product limits, Windows/Max, image rights and client-release checks remain separate. [Background](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b8e2-tick-layout/BACKGROUND.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier guide notes
+
 ## Continue the Claude tick-layout and review work
 
 1. Copy the [new-session starter](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-a6d4-review-handover/STARTER_PROMPT.md) into a new chat. Its linked full continuation preserves the guide, screenshots, form mapping and current limits.
