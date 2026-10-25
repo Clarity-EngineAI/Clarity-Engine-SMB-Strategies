@@ -1,3 +1,11 @@
+# Claude Mac and Windows example records | 25 October 2026
+
+CE-S261-CLAUDE-EXAMPLES-20261025-b6d2. D-SAVE-130-3f82 owned lock/sole writer and isolated codex/claude-guide-examples-20261025-b6d2 from verified S260 final 5b241d86121ee68e6653b1b8a9e2e9b15b00fe91. Reviewed original neutral field/review/background/checks/preflight/inclusion and matching handovers, plus bounded shared/practical-guide additions only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own result. One content plus one receipt commit, private draft PR, no merge.
+
+Dated local-only remainder: derivative guide HTML/shared source, copied prompt/reference text and neutral prepared pack; all local-evidence/helpers/screens/PDF QA/exact protected paths/restores; any actual client/private/material/asset/font/logo/runtime/form/website/unrelated dirty work and full mixed histories. Local examples have matching local external copies, not an off-device backup. Logo and font inclusion remain held. The new neutral field contract is independently eligible; unresolved source rights do not cancel its saving authority. Weekly active-session remainder reviewed; wider private recovery remains unresolved. This scoped record save is not complete backup.
+
+## Preserved earlier saving records
+
 # Claude completion brief saving | 25 October 2026
 
 CE-S260-CLAUDE-BRIEF-20261025-c8a1. D-SAVE-130-3f82; owned sole-writer/saver lock and isolated codex/claude-guide-brief-20261025-c8a1 from verified S259 final 72be2a037f6aafeeae3084d9c9239792cd7d6477. Eligible original brief/map/evidence/method/checks/preflight/inclusion and matching checkpoint/prompt, bounded shared current additions only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own result. Private draft PR, exact fresh-network bytes, one content plus one receipt commit maximum; no merge. G1 COMPLETE, exact build decision pending.
