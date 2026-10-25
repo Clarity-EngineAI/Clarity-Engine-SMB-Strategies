@@ -521,3 +521,14 @@ Copy: Clarity Engine Claude guide build decision: resume Clarity Engine from 00_
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Resolve brief feedback and verify platform-specific steps before the bounded Mac and Windows example build.
+
+
+## CE-S261-CLAUDE-EXAMPLES-20261025-b6d2 | 25 October 2026 | Claude example review
+
+Manifest v3.81 Review/context v2.78. Local Mac/Windows examples and form contract complete, G3 review pending. Ten controls per edition; collection/permission/preparation distinct; no live form connection. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-261-b6d2_CLAUDE_MAC_WINDOWS_EXAMPLES.md`; prompt `00_Governance/Sessions/Prompts/2026-10-25-261-b6d2_CLAUDE_EXAMPLE_REVIEW.md`. Review `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/REVIEW.md`.
+
+Copy: Clarity Engine Claude example review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Assess guide feedback, preparation fields and unresolved product checks before connecting the form.

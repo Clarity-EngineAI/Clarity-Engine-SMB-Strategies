@@ -1,3 +1,15 @@
+## Review the Claude setup guides
+
+1. Open [the Mac and Windows review](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/REVIEW.md), then open each linked HTML file in a browser. Keep the supplied-pack folder beside it.
+2. Check the step wording, file names, index, copy buttons and all ten ticks. Use the form map to check what should be filled in later. Ticks belong to this browser/edition and are not proof of account setup.
+3. Tell the assistant what is confusing, missing or unrealistic. The next task is your review; the live form connection comes after that feedback is resolved.
+
+**Expected result:** a clear guide structure and agreed inputs before automation. The main form confirms actual collection of brand assets, permitted email samples and other copies. Collection, permission to analyse and accepted voice/brand guidance are separate checks. Raw samples stay in protected preparation storage; the guide applies the resulting files without another interview.
+
+**Limit:** these local examples do not change a form or account. Product actions and real-client issue still need their relevant checks. Missing material goes back to preparation.
+
+[Back to main menu](../../USER_GUIDE.md)
+
 # Clarity Engine | Prepare the client's AI setup and business knowledge
 
 This helps Brad prepare a setup with the business owner. You need the discovery answers, an authorised account holder and a list of information that must stay private. No complete account setup procedure has yet been checked for this service. These steps prepare the decisions and information before any settings change or upload.

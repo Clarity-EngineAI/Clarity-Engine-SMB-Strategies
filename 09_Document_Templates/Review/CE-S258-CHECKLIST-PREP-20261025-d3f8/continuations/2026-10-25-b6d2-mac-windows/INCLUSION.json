@@ -1,0 +1,34 @@
+{
+  "task": "CE-S261-CLAUDE-EXAMPLES-20261025-b6d2",
+  "asset_state": "Review, brief/build scope accepted only",
+  "new_full_files": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/FORM_TO_GUIDE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/BACKGROUND.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/PREFLIGHT.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-261-b6d2_CLAUDE_MAC_WINDOWS_EXAMPLES.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-261-b6d2_CLAUDE_EXAMPLE_REVIEW.md"
+  ],
+  "shared_delta_only": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "privacy_rights_review": "Original neutral specifications/review/results/handovers only; no source prompts/actual client/raw samples/derivative guides/font/logo binaries in staged scope",
+  "dependencies": "Local examples referenced intentionally excluded; this is not an example backup or runnable generation system",
+  "excluded": [
+    "example/ and all local-evidence/",
+    "Both originals and source extracts",
+    "All derivatives/QA/PDF/screens/pack/helpers/exact protected paths",
+    "Any client/private/runtime/form/website/font/logo/licensed/uncertain/unrelated work",
+    "Full mixed shared histories"
+  ],
+  "sequence": "one content commit plus one receipt record commit; private draft PR/no merge"
+}

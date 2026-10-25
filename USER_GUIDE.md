@@ -1,3 +1,5 @@
+Claude setup guides are ready for your review. [Check the Mac/Windows examples and main-form inputs](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-claude-setup-guides). Brand/email collection is confirmed in preparation; the live connection follows your review.
+
 The approved design backup has passed recovery checks. [Find and use the verified private library](11_Training_and_Adoption/User_Guide/resume-project-work.md#use-the-verified-private-library-backup). All eleven cloud files match the originals. The reusable-rules and newsletter-scope review remains pending separately.
 
 Approved editorial design: [find the clean newsletter, guide and workbook references](11_Training_and_Adoption/User_Guide/resume-project-work.md#find-the-approved-design-copies). The visual direction is accepted; reusable masters are next.
