@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Review the full Claude guide content
+
+1. **Open** [the client reference](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/Client_Claude_reference_v0.1_Review.html) and [your setup guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/Brad_Claude_setup_v0.1_Review.html). Both are new versions; earlier files are preserved.
+2. **Check** for missing form information, confusing steps and unrealistic responsibilities. Visual refinement comes later.
+3. **Reply** using [the short review note](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/REVIEW.md): accept this exact content, or name corrections.
+
+**Expected result:** one clear content decision. Account/form changes and client issue remain separate. The files passed source checks, but both opening requests queued, so display was not confirmed. Visual, participant and real-account checks are still unfinished.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier records
+
+# Clarity Engine user guide
+
 ## Start the approved full guide content work
 
 1. **Start** a new chat and use [the approved execution prompt](../../00_Governance/Sessions/Prompts/2026-10-26-293-c7d2_CLAUDE_FULL_GUIDE_CONTENT.md).

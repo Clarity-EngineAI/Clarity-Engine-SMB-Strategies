@@ -1,0 +1,161 @@
+{
+  "task": "CE-S294-FULLPAIR-20261026-d8f3",
+  "result": "PASS",
+  "checked_at_utc": "2026-10-25T22:46:55.234735+00:00",
+  "content_commit": "9c7107f0a14c241f1347758ada315fb28604fd25",
+  "remote_tip": "9c7107f0a14c241f1347758ada315fb28604fd25",
+  "fetched_commit": "9c7107f0a14c241f1347758ada315fb28604fd25",
+  "branch": "codex/claude-full-content-pair-20261026-d8f3",
+  "restored_files": [
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "b23670195021509080bb8c9c3c971e1a8336126bd7c5d114de51cd6d4655ec00",
+      "bytes": 403021,
+      "restored_readback": "PASS",
+      "git_blob": "ccf9ec270a915ab7204b89ccf458976537812022"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "c0899d0b355195764b02fd04ab13e99269b8ebbece252573fea05edc7e3c77be",
+      "bytes": 421071,
+      "restored_readback": "PASS",
+      "git_blob": "186fb21d75e65b8432b284b70543852e29060b46"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "a1329e0cc09cbac3b4567d4d875469ede4e8e8f1eb93dcd7e7749b5309581a7c",
+      "bytes": 701351,
+      "restored_readback": "PASS",
+      "git_blob": "9f61b39ccef0c254476a45caf2ec9b199d3a2dc2"
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "sha256": "f65b1db1edda4ab9e784fa555f1142b6464392975d67f96df0d7d86684802476",
+      "bytes": 57018,
+      "restored_readback": "PASS",
+      "git_blob": "e286ecdee179b16c1cb251e3044b50458c62710d"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "5d23cfeda73852bdb09a4763c42baedc9281c3d65fd5feee459644e2b0088ff8",
+      "bytes": 74297,
+      "restored_readback": "PASS",
+      "git_blob": "0e29c2ed76618c88b8b7b2eb0f83153789c54744"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "e144f64b1bd4e511cdcfff7dcbf452620e456d2ff478d45bb762203beaa3626d",
+      "bytes": 250219,
+      "restored_readback": "PASS",
+      "git_blob": "f14cdc20d333f9bd1d499bec46baecfa532b63ae"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "sha256": "92e2db34104d75d29f41216417b5a2cec9c779434853e8fe1f4851fdbfe14405",
+      "bytes": 53787,
+      "restored_readback": "PASS",
+      "git_blob": "9d261db5f3f7b4834c18b84f33e93a28a786025b"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "79f0ede3761d5722b9ba3945a857834c9a4580e6ecc53ef4ad9070b34c3880a9",
+      "bytes": 19704,
+      "restored_readback": "PASS",
+      "git_blob": "6c1d219a3d9adfbd1a9bdded2205c6c128a22bac"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "18b1dc0161cc03fe3cd4e87f9e550688016c03477c372092dd84a581619f00c6",
+      "bytes": 137255,
+      "restored_readback": "PASS",
+      "git_blob": "3c56d9d94657bbe5394ed21e9be5ba36c6c85532"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md",
+      "sha256": "d98770f53974ce38321fd0881bdcb55b8dbd3a65ec0ad9625bee5bab3ef77877",
+      "bytes": 19376,
+      "restored_readback": "PASS",
+      "git_blob": "be27a0c3df60dbd0b347caffa47390b4a23a210a"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/AUTHORITY_AND_SCOPE.md",
+      "sha256": "90c1d90a62f458ffd886e3b5f2bac053303927d21a7bc6412d3601a6255aaf3e",
+      "bytes": 1326,
+      "restored_readback": "PASS",
+      "git_blob": "c849cdb974b1792c90a37d9847b3ac1d2f2f5a45"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/REVIEW.md",
+      "sha256": "0d8fef9d1706c7f44e15bd4469c91a90b14939bc4e3a5791b17283780f5dd5f6",
+      "bytes": 1931,
+      "restored_readback": "PASS",
+      "git_blob": "ed08d57380711767954ebf4c44a6cce02b94437a"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/RETENTION_MAP.md",
+      "sha256": "7e36f6167cbbc9e67974901a5699bd46e8e4a4f8caf067dc0d701ddad109c91e",
+      "bytes": 9639,
+      "restored_readback": "PASS",
+      "git_blob": "179590312c347d46b7c4b105ea47327201d0c5f8"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/CONFORMANCE.md",
+      "sha256": "531118e94a31b3f6376faf6bb9a4635d520a3e72feea6d71fac8dd60ee0126c8",
+      "bytes": 1894,
+      "restored_readback": "PASS",
+      "git_blob": "0eb10cc079b6fda9f0354d9e1ff599419bb11675"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/CHECK_SUMMARY.json",
+      "sha256": "0a51c9a280e305777352c5e373101698a393e03c1b014eb976b7eaedbc2010b8",
+      "bytes": 1333,
+      "restored_readback": "PASS",
+      "git_blob": "1fa0fac6ae387cd9f082368a4c08dd77b1c99a65"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/PROJECT_SCOPE_SUMMARY_v0.32_Snapshot.md",
+      "sha256": "4052e2cbabb3580443a34ea4dee4bf8b9702ae210d66f62c3a762eb9cc6ccc40",
+      "bytes": 2348,
+      "restored_readback": "PASS",
+      "git_blob": "34efa7bd98dbfa5b0e1c3338a8bdcebf8684f138"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/START_HERE.md",
+      "sha256": "789dd360958eea0ac1d33deac88d3e864ec6da8a6cecbe9e43badd3f9abc2980",
+      "bytes": 722,
+      "restored_readback": "PASS",
+      "git_blob": "6895e1db4d6da1160c2c9aa316ee953d763d53ea"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT_REVIEW.md",
+      "sha256": "276591159cb615159c3697f66f0bf802d6944dbfd543f04c3ef5e6b9c95e6614",
+      "bytes": 6306,
+      "restored_readback": "PASS",
+      "git_blob": "6394898a77da9fcf1d6a2ce2d5ab3a55723bcbc3"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT.md",
+      "sha256": "ef12ad5ab4aebda2dc792197b0807bd46b6875b126cddf1ed5cab7c1559070d1",
+      "bytes": 2973,
+      "restored_readback": "PASS",
+      "git_blob": "1b8ede38be9160250c4fe013b9bd1d216b0aa03b"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/PREFLIGHT.json",
+      "sha256": "e483527874213bfbd74e758305e638cabffbf168e6509f107b04d20eccb5fc17",
+      "bytes": 3432,
+      "restored_readback": "PASS",
+      "git_blob": "539d6f35c05f89d9c33b7df09e8c11926e426c35"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/INCLUSION.json",
+      "sha256": "52cb0d35d55369c9ffbc70eb0ad3a8b2694591ccc781a9c34e584c6c7ee1a27e",
+      "bytes": 3333,
+      "restored_readback": "PASS",
+      "git_blob": "97a3e13a34f05d39b77464d5df1cf9196af1b4ed"
+    }
+  ],
+  "count": 21,
+  "scope": "Exact 21 eligible neutral paths/bounded shared additions only; actual guide/case/assets excluded",
+  "backup": "Not complete backup; no excluded-file recovery tested"
+}

@@ -1,0 +1,41 @@
+{
+  "task": "CE-S294-FULLPAIR-20261026-d8f3",
+  "status": "Reviewed for bounded private save, not content approval",
+  "new_original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/AUTHORITY_AND_SCOPE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/RETENTION_MAP.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/CONFORMANCE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/CHECK_SUMMARY.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/PROJECT_SCOPE_SUMMARY_v0.32_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/START_HERE.md",
+    "00_Governance/Sessions/Prompts/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT.md"
+  ],
+  "bounded_shared_additions": [
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md"
+  ],
+  "record_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/PREFLIGHT.json"
+  ],
+  "eligible_basis": "New original neutral review/authority/retention/conformance/check-summary/scope/handovers and explicitly bounded shared additions; no raw text or case-bearing guide/derived payload",
+  "privacy_rights_review": "Authored neutral records, no email bodies/credentials/third-party source extracts/assets; old mixed root histories are not copied",
+  "local_only_exclusions": [
+    "All five full guide/reference/outcome HTML files",
+    "All complete TXT, shared JSON and prepared pack including derived case/voice/visual/source/asset/exercise material",
+    "Detailed field/binding/repeating/copy/new-content/known-answer maps and actual CHECKS, raw source/evaluation files",
+    "All protected local-evidence/screens/PDF/source/uncertain rights/assets/helpers",
+    "Operational form/runtime/configuration/skill/private/unrelated website/README files and full local mixed histories"
+  ],
+  "backup": "Scoped save only; excluded-file recovery unresolved"
+}
