@@ -1,3 +1,17 @@
+## Check the revised Claude guide before printing
+
+1. Refresh or open the [revised Mac v0.4 guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/example/Claude_Setup_Mac_v0.4_Review.html). The existing Clarity Engine mark has been added beside the name. [Windows copy](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/example/Claude_Setup_Windows_v0.4_Review.html) has the same correction.
+2. Choose **Print or save as PDF**, then **Save as PDF**. Use A4, 100% scale, background graphics on and browser headers/footers off. The file supplies 16 mm margins.
+3. Save the PDF beside the guide and tell the assistant its filename. Wait for every page to be checked before physically printing.
+
+**Check this:** the assistant must inspect the exported margins, page breaks, pictures and ending-row ticks. Reading the print rules is not enough. Browser security currently blocks automated access to this local guide; no print-ready confirmation has been made.
+
+**Expected result:** corrections and your logo/layout feedback are resolved before printing or live form connection. Wording, screenshots, prepared files and all ten ending ticks are preserved; Projects stays separate. [Review and current limits](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/REVIEW.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier guide notes
+
 ## Continue the approved Claude guide design work
 
 1. Copy the [new-session starter](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d4c8-design-handover/STARTER_PROMPT.md) into a new chat. It links the full saved continuation.

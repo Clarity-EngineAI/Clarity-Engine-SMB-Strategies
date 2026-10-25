@@ -590,3 +590,12 @@ CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2; manifest v3.88 Review/context v2.85. V
 ## S269 | 25 October 2026 | Claude design application handover
 
 CE-S269-CLAUDE-DESIGN-HANDOVER-20261025-d4c8; manifest v3.89 Review/context v2.86. D-GUIDEDESIGN-269-d4c8 confirms intended reference and authorises both-guide design application next session; v0.3 unchanged. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-269-d4c8_CLAUDE_DESIGN_HANDOVER.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-269-d4c8_CLAUDE_DESIGN_APPLICATION.md`. Snippet: Clarity Engine Claude guide design application: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Apply accepted design preserving wording/screens/ticks, then show revised Mac before live connection.
+
+
+## CE-S270-f3a9 | 25 October 2026 | Claude v0.4 design and print review
+
+Task CE-S270-CLAUDE-DESIGN-20261025-f3a9. Design implemented, guides Review; logo corrected to existing accepted-source mark; rendered print verification waiting for user PDF export. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-270-f3a9_CLAUDE_V04_PRINT_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-270-f3a9_CLAUDE_V04_PRINT_REVIEW.md`. Snippet: Clarity Engine Claude guide print review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check the exported guide page by page and resolve logo/layout feedback without changing preserved content or crossing live-form gates.
