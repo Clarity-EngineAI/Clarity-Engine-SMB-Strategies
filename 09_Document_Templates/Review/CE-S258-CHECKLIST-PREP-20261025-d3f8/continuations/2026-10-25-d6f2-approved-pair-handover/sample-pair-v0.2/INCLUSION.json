@@ -1,0 +1,37 @@
+{
+  "task": "CE-S288-MANUALPAIR-20261025-c4e9",
+  "authority": "D-SAVE-130-3f82",
+  "original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/RETENTION_MAP.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/CARRY_FORWARD.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/SCENARIO_REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/BACKGROUND_NOTES.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/PROJECT_SCOPE_SUMMARY_v0.26_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-26-288-c4e9_CLAUDE_MANUAL_PAIR.md",
+    "00_Governance/Sessions/Prompts/2026-10-26-288-c4e9_CLAUDE_MANUAL_PAIR_REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/INCLUSION.json"
+  ],
+  "bounded_shared_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md"
+  ],
+  "eligibility": "New original neutral records only; bounded new additions to prior remote neutral records, not full mixed root histories. No skill files changed. Actual sample/source/client/asset/evidence material excluded.",
+  "exclusions": [
+    "all actual HTML/TXT/shared setup JSON and client record",
+    "source artwork/fonts/assets/uncertain rights/pack/PDF/private/raw/exact external source locator/fingerprints",
+    "protected evidence/helpers/runtime/form/website/unrelated/full mixed histories"
+  ],
+  "base": "b8510726388fe65bb1355cb565beb0a87560b5f7",
+  "branch": "codex/claude-manual-pair-20261026-c4e9"
+}

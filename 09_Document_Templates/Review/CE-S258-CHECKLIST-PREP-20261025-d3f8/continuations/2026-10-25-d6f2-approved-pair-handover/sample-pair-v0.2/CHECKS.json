@@ -1,0 +1,52 @@
+{
+  "task": "CE-S288-MANUALPAIR-20261025-c4e9",
+  "pair_version": "0.2 Review",
+  "source_checks": {
+    "result": "PASS",
+    "assertions": 278,
+    "failures": 0,
+    "originals_preserved": 103,
+    "canonical_companion": "byte-for-byte unchanged; six paragraphs, 1335 characters",
+    "shared_state": "prior facts unchanged except pair ID/version; prepared only",
+    "links_anchors_network_policy": "PASS",
+    "text_contrast_calculation": "PASS for five sampled primary text/background pairs; not a rendered accessibility pass"
+  },
+  "layouts": {
+    "Account_instructions_v0.8_Reference.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN / UNFINISHED: existing project local-HTML viewing restriction; no alternate surface, server or renderer used",
+      "keyboard_focus_zoom_mobile": "NOT RUN / UNFINISHED: same viewing restriction",
+      "normal_export_every_page": "NOT RUN / UNFINISHED: no normal user export of this exact layout supplied",
+      "physical_print_screen_reader": "NOT RUN / UNFINISHED: no physical print or screen-reader session"
+    },
+    "Setup_record_v0.2_Review.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN / UNFINISHED: existing project local-HTML viewing restriction; no alternate surface, server or renderer used",
+      "keyboard_focus_zoom_mobile": "NOT RUN / UNFINISHED: same viewing restriction",
+      "normal_export_every_page": "NOT RUN / UNFINISHED: no normal user export of this exact layout supplied",
+      "physical_print_screen_reader": "NOT RUN / UNFINISHED: no physical print or screen-reader session"
+    },
+    "Brad_Account_instructions_v0.2_Review.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN / UNFINISHED: existing project local-HTML viewing restriction; no alternate surface, server or renderer used",
+      "keyboard_focus_zoom_mobile": "NOT RUN / UNFINISHED: same viewing restriction",
+      "normal_export_every_page": "NOT RUN / UNFINISHED: no normal user export of this exact layout supplied",
+      "physical_print_screen_reader": "NOT RUN / UNFINISHED: no physical print or screen-reader session"
+    },
+    "Client_How_Claude_should_reply_v0.2_Review.html": {
+      "source_structure": "PASS",
+      "rendered_screen": "NOT RUN / UNFINISHED: existing project local-HTML viewing restriction; no alternate surface, server or renderer used",
+      "keyboard_focus_zoom_mobile": "NOT RUN / UNFINISHED: same viewing restriction",
+      "normal_export_every_page": "NOT RUN / UNFINISHED: no normal user export of this exact layout supplied",
+      "physical_print_screen_reader": "NOT RUN / UNFINISHED: no physical print or screen-reader session"
+    }
+  },
+  "author_beginner_scenarios": "PASS as authored conditional paths; see SCENARIO_REVIEW.md; not independent or participant use",
+  "current_product_evidence": "Official account-instructions help rechecked 25 October 2026; actual account/capacity/save/reopen/response NOT RUN",
+  "skill_files": "UNCHANGED; canonical Creator/current skill read; validation not rerun because no skill files changed",
+  "participant_trial": "NOT RUN",
+  "Brad_exact_pair_review": "PENDING",
+  "full_guide_rewrite": "NOT AUTHORISED",
+  "live_account_changes_publication": "NOT AUTHORISED",
+  "remote_actual_samples": "EXCLUDED; local only"
+}

@@ -727,3 +727,10 @@ Snippet: Claude account-instructions pair review: resume Clarity Engine from 00_
 Prompt `00_Governance/Sessions/Prompts/2026-10-25-287-f2a8_CLAUDE_OPERATING_MANUAL_PAIR.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-287-f2a8_MANUAL_PROMPT.md`. Prompt COMPLETE, new pair NOT STARTED. Decision D-MANUALREF-287-f2a8 selects supplied manual formatting for future client/Brad guides and a preserved separate next sample version.
 
 Snippet: Claude operating-manual sample pair: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## CE-S288-c4e9 | 26 October 2026 | Operating-manual pair review
+
+Prompt `00_Governance/Sessions/Prompts/2026-10-26-288-c4e9_CLAUDE_MANUAL_PAIR_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-288-c4e9_CLAUDE_MANUAL_PAIR.md`. Pair v0.2 authoring COMPLETE; exact version REVIEW; Brad review next. Canonical instructions/prepared status and v0.1/reference preserved; new layout checks unfinished.
+
+Snippet: Claude operating-manual pair review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
