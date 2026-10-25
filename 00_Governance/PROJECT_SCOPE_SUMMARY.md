@@ -1,5 +1,15 @@
 # Clarity Engine | Project scope summary
 
+## Local skill build authority and approved-guide completion gate | 25 October 2026
+
+Scope v0.16; CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3. D-GUIDESKILL-278-c9b3 accepts S274 initial method and local build/tests, keeping shared/product/Mac/Windows differences separate. Skill v0.1 Review built and locally checked; **completion HELD until an approved guide has been completed**. Exact acceptance/version, skill reconciliation and affected reruns required before finalising. No installation/master-guide/client acceptance. [Authority](../11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/APPROVAL_RECORD.md), [local results](../11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/TEST_RESULTS.md), [skill](../11_Training_and_Adoption/Skills/Review/clarity-guide-creator/SKILL.md), [checkpoint](Sessions/Checkpoints/2026-10-25-278-c9b3_GUIDE_SKILL_BUILD.md), [v0.16 snapshot](../11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/PROJECT_SCOPE_SUMMARY_v0.16_Snapshot.md).
+
+One next task remains S277's already authorised Mac correction/capture work in a NEW SESSION, followed by fresh normal export/full-page checks and Brad's exact result review. No repeat correction approval; no guide edit/provider action in this skill build. S275 contrary evidence incorporated; broad S273 PASS is not restored. Preserve separate S276 mock-form data-flow authority conditional after completed/reviewed guide. Skill fixtures are local self-application/artifact assertions, not live integration, participant or actual Mac/Windows proof. Keep all prior setting/rights/Windows/client/live-form/publication gates and full S277 prompt details. No background learning, skill installation or new generator.
+
+## Preserved scope records
+
+# Clarity Engine | Project scope summary
+
 ## Mac correction/capture authority and complete handover | 25 October 2026
 
 Scope v0.15; CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4. D-MACCORRECT-277-b7f4 records Brad's explicit approval of the proposed Mac corrections and clean replacement screenshots, HTML master/full instruction preservation/undecided settings unchanged, then fresh PDF checking, all in a NEW SESSION. Authority/handover complete; implementation NOT STARTED here. [Exact authority](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/APPROVAL_RECORD.md), [full implementation handover](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/CONTINUE_IN_NEW_SESSION.md), [immutable checkpoint](Sessions/Checkpoints/2026-10-25-277-b7f4_CLAUDE_CORRECTION_AUTHORITY.md), [v0.15 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/PROJECT_SCOPE_SUMMARY_v0.15_Snapshot.md).

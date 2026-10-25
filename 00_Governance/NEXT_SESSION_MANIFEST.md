@@ -649,3 +649,12 @@ Reasoning level: high.
 Reason: Resolve the guide correction scope and missing settings evidence before the requested form-flow test.
 
 | CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4 | 2026-10-25 | Mac correction/capture scope APPROVED; prompt-only handover COMPLETE; implementation next session; later revised-result/PDF review retained | `00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md` | `00_Governance/Sessions/Checkpoints/2026-10-25-277-b7f4_CLAUDE_CORRECTION_AUTHORITY.md` | Claude Mac guide corrections: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. |
+
+
+## CE-S278-c9b3 | 25 October 2026 | Local guide-making skill build and completion gate
+
+Manifest v3.98/context v2.95/scope v0.16. D-GUIDESKILL-278-c9b3: initial method/local build/tests approved; skill v0.1 Review prepared and locally checked, completion HELD until completed approved guide/reconciliation. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-278-c9b3_GUIDE_AND_SKILL_COMPLETION_GATE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-278-c9b3_GUIDE_SKILL_BUILD.md`. Snippet: Clarity Engine Mac guide corrections and skill completion gate: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. One next task: already-authorised S277 Mac corrections in new session; preserve separate S276 later full mock-form test.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Correct the guide and inspect its full reading flow while preserving settings, source text and the skill completion gate.

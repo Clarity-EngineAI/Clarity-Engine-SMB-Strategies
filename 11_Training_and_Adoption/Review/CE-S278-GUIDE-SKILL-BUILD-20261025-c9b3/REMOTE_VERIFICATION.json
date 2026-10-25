@@ -1,0 +1,312 @@
+{
+  "task": "CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3",
+  "content_commit": "862b179f54f8f5a19ad7adbe5fc502924cb18139",
+  "verified_at_utc": "2026-10-25T07:19:04.088580+00:00",
+  "files": [
+    {
+      "path": "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/SKILL.md",
+      "bytes": 4971,
+      "sha256": "faf6af90abb2697918b89f52b5325a7b10c92e2d81a70de3596a1faf4112293e",
+      "git_blob": "d41227379263a13957f1a6255c8d175da299b209",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/agents/openai.yaml",
+      "bytes": 131,
+      "sha256": "d65d6ac4a1fffa1fe76febcf70536f2afb2f86650aa5973a7a3f950d1771fb65",
+      "git_blob": "ca53daea0a919b43f1fbc6ec3af07c3fad2a4750",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/references/guide-method.md",
+      "bytes": 4324,
+      "sha256": "bbdfe3ce8b188e65bf6b6ed8b650bce510a1f1a02927a8c36f2b284909fa6029",
+      "git_blob": "b9466dfbbbae7b2f61357e5fc23d5d5baa5dc93b",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/references/platforms/mac.md",
+      "bytes": 1071,
+      "sha256": "4200ef66201b02176881929b3bb616b6ff369d6c09b87c4e4cfe0be2f2a33a96",
+      "git_blob": "d20ff5f19fc48d620a863ca02d939b236f1b45e0",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/references/platforms/windows.md",
+      "bytes": 1079,
+      "sha256": "256a02a5322b23733aff2c5cb182334abfa5fd6d1daa50185268c112632bac9e",
+      "git_blob": "edccdb7ca6ee6fdf6e6e95f5500f8215579d3da1",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/references/products/claude.md",
+      "bytes": 2493,
+      "sha256": "ca385e03dbde8b0f1bc405f60de232d140fe3d46dcf6c058f8e2324a02f79f16",
+      "git_blob": "5be5416ccd7963e19d68a30c6c6be4291c494e89",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/references/project-evidence.md",
+      "bytes": 4286,
+      "sha256": "ec2b0292c70ab6e2c27bdf28a9fdd0d11964f9040ecff005c33529ec35410c93",
+      "git_blob": "1b3ff4d00ac1618f6e1ad0cbf01a755292d8fd1f",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/references/quality-checks.md",
+      "bytes": 4340,
+      "sha256": "37d2bd2b3914be17328f0f48067bf51192095a3856c0253f0e30607cdd38f612",
+      "git_blob": "695c9d7787f89cf48e08bce0af4155db9cce8296",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/APPROVAL_RECORD.md",
+      "bytes": 2502,
+      "sha256": "199ba5bc2636d7e67669285c6468f09d0e93181aea53852684b73f0e791def62",
+      "git_blob": "7de946eb1ff09c7e58bd03fc8625e368ac0d8b05",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/BUILD_INVENTORY.json",
+      "bytes": 1779,
+      "sha256": "54be50c83962c3bc2395ca1c86001b74fa11eeacd614ba58922a65c42ed822b4",
+      "git_blob": "5179d8c58e878cd4e5c1a593d98a367eef13da2f",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/CHECKPOINT.md",
+      "bytes": 3315,
+      "sha256": "ef0ef88050b2b9bb0077c953b32595b7a8a0d02ac38cbbe4eb17139192188ee2",
+      "git_blob": "552dcab4e70af36934097a57d195972296c1fd62",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/CHECKS.json",
+      "bytes": 1026,
+      "sha256": "4893eb0a33991139a9d1c78491bf6b8b7a69d1e2614ad8e8809d96c00d74dbf2",
+      "git_blob": "58c2ded4a99dedaad11080ab884356acedcbb7c5",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/CLOSEOUT_STATE.json",
+      "bytes": 496,
+      "sha256": "d2ff5c68f9b3b16820101e275f8cb0765a969ce4cf3ccd5a7afffe04b79bdc43",
+      "git_blob": "ce1a2800a9f995996857e23c0b32e154378328aa",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/CONTINUE_IN_NEW_SESSION.md",
+      "bytes": 4997,
+      "sha256": "2ef85e1035142e225a98cfcfe77c52b9e04d0a51423ea206c1d42f066d30e031",
+      "git_blob": "75c6ec71dda391b94c4914242e6e3c2dbff72d84",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/PROJECT_SCOPE_SUMMARY_v0.16_Snapshot.md",
+      "bytes": 29062,
+      "sha256": "1d640f812b6b6c5085fdde8fceb353d627988af4f815cb6b82c1c165edc17a4e",
+      "git_blob": "636ec810e942a99a0880806131617368b0d5bd30",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/TEST_RESULTS.json",
+      "bytes": 4050,
+      "sha256": "28bcfbbe497e1e2605cb2f2012ab336fc3579b92ca07613d4762061cbb0b3fc1",
+      "git_blob": "e22446a54bff16b8a26d08eff829beb850b52a51",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/TEST_RESULTS.md",
+      "bytes": 1481,
+      "sha256": "c62275263ba58afe6b08fb5102fcfcdca3734c2571784201c00980112fa3454b",
+      "git_blob": "f1cbbb45bb9d22de2b650278d6225cfaa89e6cef",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/HOLD_MISSING.md",
+      "bytes": 496,
+      "sha256": "07450fb8fbc41e84f9249a6da8a838b377d4622a7bffa1a991e689644fad5c85",
+      "git_blob": "aaee37759894f5a4cc3b83027e450c52a665dec9",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/HOLD_WITHDRAWN.md",
+      "bytes": 242,
+      "sha256": "f7729fcb504f44887bed2995f4f1cbcf6588b889725ac93df2238a3b65fd0465",
+      "git_blob": "cdd58e287f243cb02a97d36745f2b4b5c210f2a1",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/INPUTS.json",
+      "bytes": 1698,
+      "sha256": "7d184cc9c0586ca5560261884158b2dd6fa003225c3f41ff1b7fdf1d6bc1984f",
+      "git_blob": "b79a19c26cbea92df06a0be882ec379a8f68fdf0",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/Mac_changed_section.md",
+      "bytes": 1133,
+      "sha256": "6a6eacc9b788e205cf79e93bba28eac6814b018404c8fdba3649a0d292ab53dc",
+      "git_blob": "5d42145a9312fb0636985516652c564a9cacc2b7",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/Mac_section.md",
+      "bytes": 1129,
+      "sha256": "94bbcfaab8ac8c0ed54b7fbf028952166aea22f3073c05aeeb186648983c57bc",
+      "git_blob": "5befa8d5bc62b37e9aa9d66e345d0cf8365432c5",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/REGRESSION_REVIEW.md",
+      "bytes": 1285,
+      "sha256": "a249c530cf1d09f393d17ccd5e28a0ca73e2c0e73bb71a5ad2ae5dd20b037120",
+      "git_blob": "55d8d2777571add71c3f8b5a936646d767bbde88",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/TEST_BRIEF.md",
+      "bytes": 2831,
+      "sha256": "bd3af22dcc0376fa49e61cc0c07a77858b9f5d7125ef2745174f13915a7a3845",
+      "git_blob": "352f27a0be5c529c0963be21613cf66e012b214d",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/Windows_section.md",
+      "bytes": 1123,
+      "sha256": "55ce1b2fcf8f0c82f984224d570bd3cf3704314917531ab3c56705c0142ab69a",
+      "git_blob": "77489340d3fc9a7cc90336bb1440497a404a5e2f",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/account-instructions.txt",
+      "bytes": 99,
+      "sha256": "9f87adc0fdfe51686db55d57e15b03507206e85bb8e37fd6e280723a21295fe2",
+      "git_blob": "4660a944cbe3727a8b7206254648b9801a5e0c3e",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/check_artifacts.py",
+      "bytes": 2848,
+      "sha256": "a806627b3d46a272d558fefebbbf5124b6dc299395f7492280259cc6d1cfdfaf",
+      "git_blob": "dcc778893547584452f5aba81346c36fcc037f7c",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/literal_section.html",
+      "bytes": 253,
+      "sha256": "464d36f67c83b50df4f69098cd453e7eeb301446dc5050fe08af3919e122c910",
+      "git_blob": "ae5057bec78cb55a1eaa6ffd906444a58507fd03",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/progress_new.json",
+      "bytes": 46,
+      "sha256": "27144eb5ee0206631c0e10b5aa6b83a4caf10166e08f7f82c50718255b300393",
+      "git_blob": "88569fc100a36ab671307f9924c91599b8cc9d7b",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/tests/progress_old.json",
+      "bytes": 82,
+      "sha256": "db608c98ca98d5bf05510937c8b8a9770c76865453a4d8a038ff2ecd58874215",
+      "git_blob": "a6551694907a5afad740bcdaa744dfe7a6988bca",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-278-c9b3_GUIDE_SKILL_BUILD.md",
+      "bytes": 3315,
+      "sha256": "ef0ef88050b2b9bb0077c953b32595b7a8a0d02ac38cbbe4eb17139192188ee2",
+      "git_blob": "552dcab4e70af36934097a57d195972296c1fd62",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-278-c9b3_GUIDE_AND_SKILL_COMPLETION_GATE.md",
+      "bytes": 4997,
+      "sha256": "2ef85e1035142e225a98cfcfe77c52b9e04d0a51423ea206c1d42f066d30e031",
+      "git_blob": "75c6ec71dda391b94c4914242e6e3c2dbff72d84",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 369846,
+      "sha256": "e5fd9091e1b22f40e7ebbb62513c9bc90ed9b36db217e7e86ca1ec901cac864f",
+      "git_blob": "31ee23b2b82077cd81181a7ccc998a589534ff57",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 352212,
+      "sha256": "f255689696303e000b22e40fd2cd5c772d802200469307fde2c3382f5b760bf4",
+      "git_blob": "3976698870bf45cf768f28c2d62f15fc615ff668",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 650254,
+      "sha256": "3f5e80488126b70676e98fd74680621cec7e695426e9c85be6b9ebc97dd067fc",
+      "git_blob": "14b97794abc55ba5008bd5e50103195f38a35cb9",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 29062,
+      "sha256": "1d640f812b6b6c5085fdde8fceb353d627988af4f815cb6b82c1c165edc17a4e",
+      "git_blob": "636ec810e942a99a0880806131617368b0d5bd30",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 236520,
+      "sha256": "3ea9102fd5bbc1d80c4edd0be959ca2e5127c979b0cbaed85f1c196993e934db",
+      "git_blob": "e2a4a7552f445a1540ffe8b828cf46bab2165c78",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 35449,
+      "sha256": "cd762044f72ffe6a5dd3a035ab3c75aac609b054b109c53c5f8236f5942e5e23",
+      "git_blob": "ebb9c4a945be189fe54115e840713d257087d9f3",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 14923,
+      "sha256": "78ef6e2bf887890082b5c7a5cbbb4b3ae42a4a1074b0e4dea007a896942c07ab",
+      "git_blob": "9b34a8d1af80071a9730caa9554db683236ca132",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 63588,
+      "sha256": "8b7bb04163d2919fe5c8c6975f1b50f337d8d12d6f075e57fcb93648486ec6b1",
+      "git_blob": "1d8638d1d4de2c946a3dec3d387caf8b679c4a64",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 123062,
+      "sha256": "4078999033c6251f69fafa05a1566086656e3a5d2512ff0530be6e0117386a79",
+      "git_blob": "b68ec5a06e663a9029ec6876004163e5460228eb",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/PREFLIGHT.json",
+      "bytes": 695,
+      "sha256": "af34b8767aa525984132b275e02831272cb928eaebfbb234d522944a04b121e3",
+      "git_blob": "e0c1e6e6cb0d53faa1eb4292437f5e0780b4c708",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/INCLUSION.json",
+      "bytes": 4713,
+      "sha256": "167e090b8a1f591cf8522ad1e780616b89775110fb4fb3531165730e51e4ef12",
+      "git_blob": "6bd4adf22ebaf2744078c4c537df50b465a0f818",
+      "full_network_readback_match": true
+    }
+  ],
+  "method": "Fresh GitHub ref/commit/tree/blob readback to separate folder; full UTF-8 bytes/SHA-256 matched isolated worktree",
+  "scope": "43 explicit original authored skill/test/neutral records and bounded shared additions",
+  "skill_status": "Review; not installed; completion HELD for completed approved guide and reconciliation",
+  "local_checks": "PASS within stated self-application/artifact scope; not independent/live/reader/print proof"
+}

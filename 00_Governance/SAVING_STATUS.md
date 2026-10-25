@@ -1,3 +1,11 @@
+# Local guide-making skill review build saving | 25 October 2026
+
+CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3. D-SAVE-130-3f82. Original authored Review skill, neutral test artifacts/checker, authority/results/handover/scope and bounded shared/practical-guide additions eligible. Actual `11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own finite two-commit/readback coverage. Own lock acquired only after S277 released; fresh shared files preserved. Skill completion held by Brad's approved-guide condition; no installation/actual guide edit or live provider/form action.
+
+Dated local-only exclusions: actual guide HTML/pack/screens/logo/fonts/uncertain-rights assets; user PDFs/attachments/exact locators/renders/raw/client/local evidence/helpers; runtime/form/website/unrelated/full mixed root histories. Wider excluded-file recovery unresolved. Scoped saving is not complete backup. Separate S276 downstream form test and S277 new-session correction authority retained.
+
+## Preserved earlier saving records
+
 # Claude Mac correction-authority handover saving | 25 October 2026
 
 CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4. D-SAVE-130-3f82. Exact correction/capture authority and complete new-session prompt saved; no guide/provider/PDF implementation in this handover. Only reviewed original neutral authority/prompt/checkpoint/checks/scope and bounded shared additions eligible. Other S276 owner released its lock; S277 acquired a fresh exclusive lock and preserved shared content before additions. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b7f4-correction-authority/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own the two-commit/exact network readback result. No merge/publication or complete-backup claim.

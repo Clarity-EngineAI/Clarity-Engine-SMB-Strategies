@@ -1,3 +1,7 @@
+The local guide-making skill is built and checked, with completion waiting for an approved completed guide. [See the skill completion gate](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#guide-making-skill-waiting-for-an-approved-guide). The next work remains the already authorised Mac guide corrections in a new session, without another scope approval.
+
+## Earlier project notes, superseded where they conflict with the current skill authority
+
 Claude Mac corrections approved: [start the new-session work](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-approved-mac-guide-corrections). Full instructions preserved, undecided settings unchanged, then a fresh PDF check. The correction scope no longer needs approval.
 
 ## Preserved earlier menu entries
