@@ -1,0 +1,77 @@
+{
+  "task": "CE-S259-GUIDE-STRATEGY-20261025-f7c2",
+  "content_commit": "346060a05f158417b29d6230df3b968b3204c6bf",
+  "verified_at": "2026-10-25T01:47:16.422434+00:00",
+  "branch": "codex/client-guide-strategy-20261025-f7c2",
+  "private_repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "fresh_network_clone_restore": true,
+  "files": [
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/STRATEGY_v0.1_Review.md",
+      "sha256": "85a4d6aa08cd2b2734a41c686b0e571b2aa90feea3d55298e61fcda6a7ed6e9a",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/BACKGROUND_AND_AUTHORITY.md",
+      "sha256": "1a1ced6715e09ba493eea0f18e93f0c50924edb74f7a01169f3e3bd5f754025a",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/CHECKS.json",
+      "sha256": "5f431d626a38e797f4d60b7165be49794545835d376f14916d7ace61fb5e4b7a",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-259-f7c2_CLIENT_GUIDE_SEQUENCE.md",
+      "sha256": "001c96784d963689c304f0177e956bbbd4817efb1d169e13dc29671638f3e651",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-259-f7c2_CLAUDE_GUIDE_COMPLETION_BRIEF.md",
+      "sha256": "7e0b726a12db070365601987d733f5e991ecb452441b9f24aae33fea083372c4",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "61671508551fc209eab3b876bfddd0545245b68c6c207c6457b18c0e89135807",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "a82d92ece304ac7f81be48e082120d9c6b7becf9dea5832257772e1d8e95a2c4",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "0ebdaff7ff9943de97f765aa2c8a56b34ff23c9f330bba80384f2e7bbad95cb2",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "ac017014f8422a5cc6a581a5acadd824f2b956c471d76299bb65cf5a46719e70",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "a34f6019039453aa8621a81a40716a1e1490b65c8819e18b8a279edbaef36af0",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "a45219b1dbe12f44dc749c077cd84fa1aacf80e183b9b03eb84248dba597bee8",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/PREFLIGHT.json",
+      "sha256": "074e769167c7e3882d3581235fc85ffd23cb53a7d356f7b0e328a51d7fe89947",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/INCLUSION.json",
+      "sha256": "024f829701f71da5bba2b914351acd308e23c1969d8f876d9430b25a9fa619d1",
+      "exact_network_bytes_match": true
+    }
+  ],
+  "original_S252_S258_v02_unchanged": true,
+  "client_source_assets_raw_excluded": true
+}

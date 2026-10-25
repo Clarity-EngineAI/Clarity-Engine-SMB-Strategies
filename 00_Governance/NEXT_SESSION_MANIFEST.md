@@ -502,3 +502,12 @@ Manifest v3.78/context v2.75. Purpose correction COMPLETE; CE-CHECKLIST-PREP-258
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Review the bounded instructional changes and prepare the later design prompt without repeating discovery or changing the source.
+
+
+## CE-S259-f7c2 | 25 October 2026 | Client guide sequence
+
+Manifest v3.79/context v2.76. Strategy/full prompt COMPLETE; CE-GUIDE-STRATEGY-259 v0.1 Review. Next assistant G1 Claude completion brief; design/generator not started. Plan `11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/STRATEGY_v0.1_Review.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-259-f7c2_CLIENT_GUIDE_SEQUENCE.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-259-f7c2_CLAUDE_GUIDE_COMPLETION_BRIEF.md`. Snippet: Clarity Engine Claude guide completion brief: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the Claude source with verified interface steps and a maintainable generation plan before a bounded build.

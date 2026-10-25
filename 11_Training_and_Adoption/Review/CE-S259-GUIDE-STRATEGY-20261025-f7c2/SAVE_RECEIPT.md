@@ -1,0 +1,13 @@
+# Clarity Engine | Client-guide strategy save receipt
+
+25 October 2026, Pacific/Auckland. CE-S259-GUIDE-STRATEGY-20261025-f7c2. D-SAVE-130-3f82. Content commit `346060a05f158417b29d6230df3b968b3204c6bf` verified at 2026-10-25T01:47:16.422434+00:00 on codex/client-guide-strategy-20261025-f7c2 in private Clarity-EngineAI/Clarity-Engine-SMB-Strategies. [Draft PR 138](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/138) open; no merge/publication.
+
+Thirteen explicit eligible neutral files restored/read from a fresh network clone and compared byte-for-byte with the isolated committed group. SHA-256 proof REMOTE_VERIFICATION.json. Current shared additions replayed on exact S258 final 43521e388dde4bfb81242debdc8da229aad9c6c5; full mixed root histories and unrelated dirty work not copied. Root main/index preserved; sole owned-lock saver/shared writer.
+
+Included: Claude-first G1–G6 strategy, current requirements/authority/narrow official-source evidence, requested appropriate product logos/Markdown explanation, checks/inclusion/preflight, complete title-first G1 continuation prompt/checkpoint and bounded manifest/context/pointer/index/remainder/opportunity additions. Strategy/full prompt preparation COMPLETE; CE-GUIDE-STRATEGY-259 v0.1 Review; G1 completion brief next. No design/build, original-guide change, logo acquisition/embedding, generator/form integration, real client/account action, agent/skill/monitoring/scheduling or publication.
+
+Checked original/S252/S258-v0.2 fingerprints, Markdown/Claude-Code source-topic absence, planning source attribution, independent content/product/template/issued-output versions, dependencies/approval separation, all-ten-controls preservation requirements, full prompt/path/local link/JSON/whitespace/readthrough. No new render/browser/participant/native-reader/physical-print/actual account/capability/integration test. Exact provider logo asset and use conditions unresolved; no clearance claimed.
+
+Dated exclusions: supplied client HTML/extracts/exact protected source route, any generated/populated client guide, client records/assets, all logo/font/artwork binaries, raw topic/before/helpers/network restore/final proof; full mixed histories/runtime/private recovery/website/licensed/uncertain/unrelated work. No source/client/asset upload authorised. Earlier S258 saves/S256 scoped recovery preserved; scoped original-text recovery is not complete workspace/client backup. No eligible save/restore failure occurred.
+
+One final two-file receipt/verification record commit follows. Its identifier/fresh-network proof belong in chat and protected local-evidence/FINAL_REMOTE_VERIFICATION.json. Stop after two commits; no recursive receipt or dependent guide build.

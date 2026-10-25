@@ -1,5 +1,29 @@
 # Next session
 
+## Current client-guide sequence prepared; Claude completion brief next
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.79 REVIEW; context v2.76. CE-S259-GUIDE-STRATEGY-20261025-f7c2. CE-GUIDE-STRATEGY-259 v0.1 Review. Strategy/full continuation prompt COMPLETE; guide build/design and generator NOT STARTED. Current request asks assistant to manage sequence, product-specific accuracy, logos and Markdown. “Ford” treated as Claude from context.
+
+One next task G1: assistant prepares the verified Claude completion brief and exact source-change/prepared-input/action map for Brad review, with simple generation/version structure and bounded G2 build decision. Strategy `11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/STRATEGY_v0.1_Review.md`; authority/evidence BACKGROUND_AND_AUTHORITY.md. First establish Claude, then checked example/acceptance, repeatable generation, and ChatGPT/Grok/Gemini/Copilot separately. Do not start five builds or a full system now. Exact S258 proposed adaptations remain for consolidation/agreement in G1; no repeat approval of the settled instructional purpose or visual direction. Latest request authorises full planning prompt now.
+
+Primary form gathers content; guide applies prepared text/files with verified destinations and checks. Keep client-content, product-step, template/builder and issued-guide versions separate. Check selected interface before issue; change affected source steps and deliberately regenerate/release needed copies. Old issued copies stay immutable. Model/app/UI versions are distinct; client voice/brand/instructions can also change. Proposed monthly active-session review is not an automation. All ten original controls and source-preservation requirements remain.
+
+Requested later additions: official Claude logo, Claude Code logo only if an agreed relevant section exists, and plain Markdown definition beside first .md reference/Words to know. Original has no Markdown definition or Claude Code text; original unchanged. Exact logo artwork/use unresolved, no asset acquired. Narrow official docs checked; no actual interface or new browser/render/participant proof. No form/client/LLM setup, design, source rewrite, skills/agents/schedules or publication. Earlier scoped approvals and S252/S257 independent pending work retained.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-259-f7c2_CLIENT_GUIDE_SEQUENCE.md`; full title-first prompt `00_Governance/Sessions/Prompts/2026-10-25-259-f7c2_CLAUDE_GUIDE_COMPLETION_BRIEF.md`. D-GUIDEPLAN-259-f7c2 and D-GUIDEREQS-259-f7c2 record current authority/requirements. CE-136 existing checklist refinement only; no implemented operation change/user-guide page. Routine saving D-SAVE-130-3f82: owned lock/sole writer, isolated codex/client-guide-strategy-20261025-f7c2 from verified S258 final 43521e388dde4bfb81242debdc8da229aad9c6c5. Reviewed original neutral plan/handovers and bounded shared additions only; actual SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Source/client/assets/raw/private/runtime/full mixed histories/unrelated work excluded; scoped saving not complete backup.
+
+Copy: Clarity Engine Claude guide completion brief: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile the Claude source with verified interface steps and a maintainable generation plan before a bounded build.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Current guide purpose corrected; instructional proposal ready for review
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.78 REVIEW; context v2.75. CE-S258-INSTRUCTION-ONLY-20261025-e4b6. CE-CHECKLIST-PREP-258 v0.2 Review. Purpose correction/proposal update COMPLETE; additions and exact adaptations pending; original unchanged; design and complete design-session prompt NOT STARTED.
