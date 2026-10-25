@@ -1,3 +1,9 @@
+# Operating-manual pair saving | 26 October 2026
+
+CE-S288-MANUALPAIR-20261025-c4e9. Eligible neutral review/retention/carry-forward/scenario/check/scope/checkpoint/prompt and bounded new shared/method/practical-guide additions only. Own lock and isolated named branch; source fingerprints and staged paths checked. Actual content/restore/final outcome belongs in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. All actual sample HTML/TXT/shared setup record/source assets/uncertain rights/exact external reference/protected evidence/client/pack/PDF/raw/helpers/runtime/form/website/unrelated/full mixed histories remain local-only. No previous finite sequence extended. Separate private recovery unresolved; scoped saving is not complete backup.
+
+## Preserved saving records
+
 # Operating-manual prompt saving | 25 October 2026
 
 CE-S287-MANUALPROMPT-20261025-f2a8. Named original neutral prompt/authority/format observations/context/checkpoint/scope and bounded shared/method updates only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own outcome. Exact supplied source path/fingerprint/local evidence, source HTML/fonts/logo/network assets and actual samples/pack/client/private/raw/unrelated/full mixed histories excluded. S286 later final network verification and PR 165 recovered successfully; retain original two-commit history. Scoped saving is not complete backup.

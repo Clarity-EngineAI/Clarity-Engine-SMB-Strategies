@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Review the operating-manual pair
+
+1. **Open** [the client reference](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/Client_How_Claude_should_reply_v0.2_Review.html) and [Brad’s setup steps](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/Brad_Account_instructions_v0.2_Review.html).
+2. **Check** whether the client can correct/check an answer and request a lasting change, and whether Brad can follow the exact setup order without guessing. Look for confusing wording, missing checks or unrealistic responsibilities.
+3. **Reply** with corrections or acceptance of this sample’s wording, responsibilities and manual format. Screen/print/participant checks remain unfinished; full rewriting and account changes require separate authority.
+
+**Expected result:** an exact sample decision with clear remaining checks. v0.1 and your supplied guide remain unchanged. Full instructions and truthful setup status are shared by both files. [Review details](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/REVIEW.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
+# Clarity Engine user guide
+
 ## Create the operating-manual version
 
 1. **Do this:** start a new chat with the [complete saved prompt](../../00_Governance/Sessions/Prompts/2026-10-25-287-f2a8_CLAUDE_OPERATING_MANUAL_PAIR.md).

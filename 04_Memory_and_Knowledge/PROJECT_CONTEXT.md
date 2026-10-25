@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Claude operating-manual pair v0.2 ready for review
+
+Completed 26 October 2026, Pacific/Auckland; authoring began 25 October. Manifest v4.08 REVIEW; context v3.05; scope v0.26. CE-S288-MANUALPAIR-20261025-c4e9. S285/S287 and direct execution authority fulfilled: separate v0.2 client/Brad HTML, exact complete account companion/reference and shared setup record saved in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/`. Supplied manual direction applied using self-contained CSS; v0.1, reference and all 103 checked sources/pack files unchanged. Canonical six paragraphs remain exact, 1,335 characters. Setup remains prepared only; actual permissions, existing text, final wording, capacity, save/reopen and behaviour unconfirmed. No full rewrite or account action.
+
+One next action: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/Client_How_Claude_should_reply_v0.2_Review.html` and `Brad_Account_instructions_v0.2_Review.html`, following REVIEW.md. Decide whether sample wording, responsibilities and operating-manual format are right or name corrections. Recommendation: use this exact version for focused review; trade-off is a slightly longer indexed client page and one shared companion/record to maintain. Acceptance covers this sample only; full rewrite, finished guide/skill, account changes, client issue and publication stay separate.
+
+278 source checks PASS plus author beginner/scenario walkthrough; not participant/live/rendered evidence. Every one of four new layouts has independent screen/keyboard/mobile/normal-export print checks NOT RUN / UNFINISHED under existing HTML viewing restriction/no new normal exports; physical print and screen-reader also unperformed. S282/S283 old edition/navigation/page-break/detached-action/check/screenshot backlog retained in CARRY_FORWARD. Current official account route read; actual account/capacity/save unobserved. Canonical Creator/current skill read; no skill files changed. S285 method log and CE-136 refined; S278 completion and S276/S279 downstream gates remain.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-26-288-c4e9_CLAUDE_MANUAL_PAIR.md`; full title-first prompt `00_Governance/Sessions/Prompts/2026-10-26-288-c4e9_CLAUDE_MANUAL_PAIR_REVIEW.md`. Current review/check/retention/scenario/background files in sample-pair-v0.2. Save scope: named neutral records and bounded new shared additions only, own lock/isolated branch/index/exact remote restore and one final receipt commit. Actual outcome in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. All HTML/TXT/shared client record/source/assets/uncertain rights/exact external locator/protected evidence/pack/PDF/private/raw/helpers/runtime/form/website/unrelated/full mixed histories stay local-only. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile exact sample feedback with responsibilities, complete instructions and separate unfinished visual/print gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Operating-manual revision prompt ready
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v4.07 REVIEW; context v3.04; scope v0.25. CE-S287-MANUALPROMPT-20261025-f2a8. D-MANUALREF-287-f2a8 records direct request for a separate manual-style version and supplied guide as the primary formatting reference for future client/Brad guides. Prompt COMPLETE; pair v0.2 NOT STARTED; no specimen/skill rewrite now. v0.1 and old sources preserved.
