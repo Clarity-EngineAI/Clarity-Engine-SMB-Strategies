@@ -1,5 +1,23 @@
 # Project context and source map
 
+## Edition 0.8 PDF received; every-page review in a new session
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v4.03 REVIEW; context v3.00; scope v0.21. CE-S283-V08PDFNEXT-20261025-c7d4. Brad supplied the new edition 0.8 export and explicitly requested a prompt for every-page review in a NEW SESSION, especially contents/page breaks, with corrections in a new HTML edition and originals preserved. Named PDF verified: 24 pages, SHA-256 `59c698c011ff8e4b7540ee1e089ddbad52829c5b3f2c2b501c71b304d22fcd85`; private locator `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/local-evidence/PDF_INPUT.json`. Source v0.8 hash unchanged. Preliminary source/opening extracted text both contain stale Edition 0.7 plus Edition 0.8 labels; visual cover check and correction in new edition required. Handover COMPLETE; visual review/rendering/corrections NOT STARTED. No guide/capture/account/settings change.
+
+One next action: assistant runs full `00_Governance/Sessions/Prompts/2026-10-25-283-c7d4_CLAUDE_V08_ALL_PAGE_REVIEW.md` in Brad’s new session, starting with the already supplied 24-page file. Launcher `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/START_HERE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-283-c7d4_CLAUDE_V08_PDF_HANDOVER.md`. Do not request this file/export/path or D-MACCORRECT-277-b7f4 correction approval again. Inspect every actual page individually; read complete S282/S281/S277/S275/S280 sources; reconcile all content, R/F faults, image/reading-flow/page maps/annotations. Further changes only in next unused HTML edition, normally v0.9, then genuinely fresh normal export/recheck where needed. No HTML access bypass or PDF repair. Existing code halo/native capture gap unresolved. S282 source/VM assertions are not print proof and missed stale edition metadata.
+
+S278 approved skill completion condition and S276/S279 downstream full mock trial remain gated. All undecided settings, processing/fit/save/folder/Project/Windows/client/live-form/rights/publication boundaries preserved. PDF receipt does not accept layout or finished guide. Only neutral handover/authority/checks/scope and bounded shared/practical-guide/CE-136 additions receive routine saving; actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own coverage. Guides/screens/pack/logo/fonts/uncertain rights/PDF/exact private locator/renders/helpers/raw/client/runtime/form/website/full mixed histories remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Inspect all 24 exported pages and trace contents, version labels and page-break regressions into a safely versioned HTML correction.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## All 27 Mac PDF pages reviewed; edition 0.8 export next
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v4.02 REVIEW; context v2.99; scope v0.20. CE-S282-PDFCORRECT-20261025-f6a3. Supplied v0.7 PDF (27 pages) inspected individually; editorial FAIL. New v0.8 HTML corrections SAVED; new normal export/final section page map PENDING. Contents underlines/filler, duplicate opening, large keep groups, split shortcut, detached checks/return link/worked example and incorrect shortcut references addressed in source. All 21 canonical copy blocks, 13 prompts, eight definitions, ten controls, tree/companions/empty folders/screens/logo and originals preserved. 236 source/content assertions and 15 VM progress assertions PASS; not v0.8 layout proof. Step 3 Done explicitly held while decisions/processing/practical checks missing. Settings unchanged.

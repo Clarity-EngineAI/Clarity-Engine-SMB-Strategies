@@ -1,3 +1,15 @@
+## Start the edition 0.8 PDF review in a new session
+
+1. **Do this:** start a new chat with the [copyable launcher](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/START_HERE.md), which points to the complete saved prompt.
+2. **Check this:** the assistant starts with the new 24-page PDF you already supplied, checks every page and keeps further corrections in a new HTML edition. You do not need to export or supply this same file again.
+3. **Expected result:** remaining faults, corrected HTML and honest page/content checks. The source and opening extracted text already show both old and new edition labels; the printed cover must be checked. Contents, page breaks and all other pages still need visual review in the new session.
+
+Originals and undecided settings stay unchanged. A genuinely new normal export is needed after actual HTML corrections. Finished acceptance, account changes, skill completion and the full mock-form trial retain their separate gates. [Receipt and limits](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/RESULT.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
 ## Export Mac edition 0.8 for its page check
 
 1. **Do this:** open the [new Mac guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/example/Claude_Setup_Mac_v0.8_Review.html). Choose **Print or save as PDF**: A4, 100%, background graphics on, browser headers and footers off. Save a new file and give the assistant its path.
