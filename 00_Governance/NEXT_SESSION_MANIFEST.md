@@ -626,3 +626,12 @@ CE-S273-CLAUDE-EXPORT-20261025-f7c1. Exact Mac v0.6 exported layout PASS; Brad a
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: medium.
 Reason: Review Brad's feedback and record a bounded print-layout decision using the completed export checks.
+
+
+## CE-S274-d8a6 | 25 October 2026 | Guide-making skill harvest and scope review
+
+CE-S274-GUIDE-SKILL-20261025-d8a6. Harvest/proposal COMPLETE; method/local skill build PENDING Brad decision. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-274-d8a6_GUIDE_SKILL_SCOPE_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-274-d8a6_GUIDE_SKILL_HARVEST.md`. Snippet: Clarity Engine guide-making skill scope review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. S273 layout acceptance preserved as unresolved. No skill created/installed.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Package and test a reusable method with product/platform differences and unresolved evidence, after Brad decides the scope.

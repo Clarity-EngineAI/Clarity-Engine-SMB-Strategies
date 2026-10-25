@@ -1,5 +1,13 @@
 # Clarity Engine | Project scope summary
 
+## Guide-making skill harvest | 25 October 2026
+
+Scope v0.12; CE-S274-GUIDE-SKILL-20261025-d8a6. Brad requests reuse of the Claude guide method for five products and two platforms. Harvest/proposal complete; one common skill with product references/platform differences recommended. Exact method/local pilot build authority pending Brad's combined decision. No skill or generator built/installed; existing guide files unchanged. Prior S273 Mac print-layout acceptance remains pending, parked while this requested proposal is reviewed. Guide/client/provider/rights/live-form/production gates unchanged. [Proposal](../11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/PROPOSAL.md), [harvest and bounded scope](../11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/HARVEST_AND_SCOPE.md), [immutable checkpoint](Sessions/Checkpoints/2026-10-25-274-d8a6_GUIDE_SKILL_HARVEST.md), [v0.12 snapshot](../11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/PROJECT_SCOPE_SUMMARY_v0.12_Snapshot.md). CE-136 retains the single training-material opportunity with source/output-check support; no separate register or background learning. Next Brad approves this initial method/local skill scope or requests corrections.
+
+## Preserved scope records
+
+# Clarity Engine | Project scope summary
+
 ## Mac print export checked | 25 October 2026
 
 Scope v0.11; CE-S273-CLAUDE-EXPORT-20261025-f7c1. Existing authority unchanged. Mac v0.6 exported-PDF layout PASS after every page checked; 21 A4 pages, screenshots/index/counters/margins/short tree/contact pagination resolved. Source saved separately for both editions, original words/images/pack/ticks retained. Windows source-only and physical printer unverified. Next Brad accepts this exact Mac print layout or lists corrections; acceptance records layout only, no live-form/account/client/publication authority. [Result](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/RESULT.md), [checkpoint](Sessions/Checkpoints/2026-10-25-273-f7c1_CLAUDE_PRINT_EXPORT_CHECK.md), [v0.11 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/PROJECT_SCOPE_SUMMARY_v0.11_Snapshot.md). Current private v0.6 locator known, do not ask again. HTML master/PDF validation only. All prior content/design/provider/rights/finished/client/live-form gates remain.

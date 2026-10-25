@@ -1,3 +1,11 @@
+# Guide-making skill harvest saving | 25 October 2026
+
+CE-S274-GUIDE-SKILL-20261025-d8a6. D-SAVE-130-3f82. Owned sole shared-writer/saver lock. Original neutral proposal/harvest/checkpoint/prompt/checks/scope snapshot and bounded shared additions only eligible. Actual `11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own finite two-commit/readback coverage. Skill/method scope awaiting Brad; no skill build or guide edits.
+
+Dated local-only remainder: source guides/HTML/pack/screens/logo, all user PDFs/attachments/exact locators/renders/raw/private/client/uncertain-rights assets/fonts, local evidence/helpers, runtime/form/website/unrelated and full mixed histories. Earlier local material preserved; wider excluded-file recovery unresolved. Scoped saving is not complete backup. No new practical user-guide procedure because the proposed skill is unavailable.
+
+## Preserved earlier saving records
+
 # Claude Mac print export checks saving | 25 October 2026
 
 CE-S273-CLAUDE-EXPORT-20261025-f7c1. D-SAVE-130-3f82. Sole owned lock/isolated branch/index. Only original neutral result/checks/handover/scope records and bounded shared/checklist/guide additions eligible. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own two-commit/network readback coverage. No merge/publication. Mac v0.6 exact export PASS; Brad layout acceptance pending.
