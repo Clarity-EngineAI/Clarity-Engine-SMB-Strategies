@@ -1,3 +1,11 @@
+# Client guide strategy saving | 25 October 2026
+
+CE-S259-GUIDE-STRATEGY-20261025-f7c2. D-SAVE-130-3f82; owned sole-writer/saver lock, isolated codex/client-guide-strategy-20261025-f7c2 from verified S258 final 43521e388dde4bfb81242debdc8da229aad9c6c5. Neutral strategy/authority/research/checks/full prompt/checkpoint and bounded shared additions only. Content plus one receipt/proof commit, draft PR/no merge. Actual `11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No guide design/build or generator.
+
+Dated exclusions: original client HTML/extracts/exact protected source route and any future client output; logo/font/artwork/assets/client records; raw topic/before/helper/restore/final proof; all private/runtime/recovery/website/binaries/licensed/uncertain/unrelated work and full mixed histories. Prior S258 saves and S256 scoped recovery unaffected. Weekly active-session remainder checked; no new excluded-material recovery. Scoped private text saving is not full backup.
+
+## Preserved earlier saving records
+
 # Instruction-only guide correction saving | 25 October 2026
 
 CE-S258-INSTRUCTION-ONLY-20261025-e4b6. D-SAVE-130-3f82. Owned sole writer/saver lock, isolated codex/checklist-instruction-only-20261025-e4b6 from verified S258 final c622dfbc3c1e215267d506c4cebb7c8e70e7be4e. Explicit original neutral correction/review/requirements/checks/handovers plus bounded shared additions. Actual receipt/proof in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Two commits, draft PR, no merge. Purpose clarified; revised additions/adaptations pending; no design or guide edits.

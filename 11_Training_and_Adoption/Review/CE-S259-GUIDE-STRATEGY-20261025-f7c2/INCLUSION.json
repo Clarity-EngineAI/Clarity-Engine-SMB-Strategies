@@ -1,0 +1,27 @@
+{
+  "task": "CE-S259-GUIDE-STRATEGY-20261025-f7c2",
+  "authority": "D-SAVE-130-3f82",
+  "included": [
+    "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/STRATEGY_v0.1_Review.md",
+    "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/BACKGROUND_AND_AUTHORITY.md",
+    "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-259-f7c2_CLIENT_GUIDE_SEQUENCE.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-259-f7c2_CLAUDE_GUIDE_COMPLETION_BRIEF.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/PREFLIGHT.json",
+    "11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/INCLUSION.json"
+  ],
+  "review": "Full authored neutral strategy and prompt reviewed; original source is not included. Shared deltas replayed on safe base, not full mixed root histories. External sources paraphrased within limits with direct attribution; no pages/assets copied.",
+  "dependencies": "Existing protected original and S258/S252/current source/approval records remain in their existing locations; original required for G1. No vendor artwork/font or client material redistributed.",
+  "excluded": [
+    "supplied client HTML/extracts/exact source route, logos/fonts/artwork/assets/client records and any populated guide",
+    "local-evidence including topic matches/before/helpers/network restore/final proof",
+    "all full mixed histories/private recovery/runtime/website/binary/licensed/uncertain/unrelated material"
+  ],
+  "rights": "Original neutral planning/metadata only; official-source short paraphrases and original Markdown wording, no asset-use clearance claimed"
+}
