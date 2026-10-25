@@ -1,5 +1,25 @@
 # Next session
 
+## Two Claude guides approved; matching sample pair in a new chat
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v4.05 REVIEW; context v3.02; scope v0.23. CE-S285-PAIR-HANDOVER-20261025-d6f2. D-PAIR-285-d6f2 records Brad's direct approval of two documents and one matching account-instructions client page/Brad setup section, before full rewrite. He requests a complete new-chat prompt, retained context and the skill developed for both documents as work proceeds. Handover COMPLETE; sample pair NOT STARTED; no guide/skill edit here. S284 pending choice now resolved; do not ask again.
+
+One next action: assistant executes full `00_Governance/Sessions/Prompts/2026-10-25-285-d6f2_CLAUDE_ACCOUNT_SAMPLE_PAIR.md` in Brad's new chat. Launcher `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/START_HERE.md`; exact authority APPROVAL_RECORD.md; complete retained findings/source/decisions/limits SESSION_CONTEXT.md; ongoing working evidence METHOD_AND_SKILL_NOTES.md. Actually create both samples; no further plan-only response. Use one checked source, preserve full account text and actual setup states, keep client reference separate from Brad's detailed sequence. Full rewrite waits for sample review.
+
+Existing S278 local build/tests support bounded incremental two-reader skill refinements. Prefer one shared existing guide skill with separate reader modes; preserve v0.1 and use canonical Creator before edits. Record decisions/corrections/checks/feedback during work; keep hypotheses and accepted rules distinct. No completion/installation: approved exact guide, reconciliation and retests still required. CE-136 remains sole opportunity register. S283 detailed print review and S276/S279 downstream trial retained, not self-cleared. No live account/access/setting/Project/capture/generator/client/publication/agent/schedule authority expanded.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-285-d6f2_APPROVED_CLAUDE_PAIR_HANDOVER.md`. Neutral prompt/authority/context/working-note/check/scope/handover and bounded shared/practical-guide additions saved under CE-130; actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own coverage. PDF/private locator/renders/all guide HTML/screens/pack/assets/uncertain rights/client/runtime/form/website/unrelated/full mixed histories excluded. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Create a consistent beginner-readable sample pair and refine the shared skill while distinguishing prepared instructions, permission and verified setup.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Claude guide audience assessment complete; two-document approach for review
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v4.04 REVIEW; context v3.01; scope v0.22. CE-S284-GUIDE-AUDIENCE-20261025-b4e9. Brad confirms setup alongside the client and requests feedback. All 24 supplied PDF pages read; overview renders inspected. Current wording explicitly offers solo client setup; final preparation checklist is not a complete Brad procedure. Assessment COMPLETE; proposed structure REVIEW. No guide/account/generator/skill changes or completed setup claimed.

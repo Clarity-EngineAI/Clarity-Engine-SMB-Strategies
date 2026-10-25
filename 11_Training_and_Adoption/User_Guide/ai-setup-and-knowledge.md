@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Start the approved Claude sample pair
+
+1. **Do this:** start a new chat with the [copyable launcher](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/START_HERE.md). It points to the full prompt and recorded context.
+2. **Check this:** the assistant creates a client page about how Claude should reply and matching setup instructions for Brad. Your two-document/sample approval is already recorded. It also saves developing decisions, checks and skill notes; you do not need to repeat the background.
+3. **Expected result:** two actual linked samples for your review, with honest check results. The shared guide-making skill develops alongside them and stays unfinished until the recorded approval conditions are met. Full rewrite and actual account changes still wait.
+
+[Recorded approval](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/APPROVAL_RECORD.md).
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
+# Clarity Engine user guide
+
 ## Review who each Claude guide is for
 
 1. **Do this:** read the [audience assessment](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/ASSESSMENT_REVIEW.md). It recommends a client reference for everyday use and a separate setup guide for Brad, using the same checked client information.

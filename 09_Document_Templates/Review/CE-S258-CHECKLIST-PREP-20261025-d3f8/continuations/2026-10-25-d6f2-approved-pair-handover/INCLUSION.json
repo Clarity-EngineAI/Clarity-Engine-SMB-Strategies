@@ -1,0 +1,36 @@
+{
+  "task": "CE-S285-PAIR-HANDOVER-20261025-d6f2",
+  "authority": "D-SAVE-130-3f82",
+  "new_original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/PROJECT_SCOPE_SUMMARY_v0.23_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/START_HERE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/APPROVAL_RECORD.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/SESSION_CONTEXT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/CHECKS.json",
+    "00_Governance/Sessions/Prompts/2026-10-25-285-d6f2_CLAUDE_ACCOUNT_SAMPLE_PAIR.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-285-d6f2_APPROVED_CLAUDE_PAIR_HANDOVER.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/PREFLIGHT.json"
+  ],
+  "bounded_shared_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md"
+  ],
+  "eligibility": "Original neutral authority, prompt, source-context summary and development-note instructions. No actual guide, canonical text, source asset, private locator or client data. Shared root mixed histories excluded; only authored bounded additions applied to prior eligible remote text.",
+  "exclusions": [
+    "PDF/exact private locator/renders/raw/local evidence/helpers",
+    "guide HTML/screens/prepared-pack/logo/fonts/uncertain rights",
+    "client/form/runtime/website/unrelated/full mixed histories"
+  ],
+  "base": "992ac50abe6ee3915f0088fd7064937cc2a9d5a9",
+  "branch": "codex/claude-pair-prompt-20261025-d6f2",
+  "isolated_worktree": "/private/tmp/ce-pair-d6f2-save"
+}
