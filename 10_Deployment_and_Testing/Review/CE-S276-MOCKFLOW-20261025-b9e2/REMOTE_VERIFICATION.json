@@ -1,0 +1,117 @@
+{
+  "task": "CE-S276-MOCKFLOW-20261025-b9e2",
+  "branch": "codex/claude-mock-flow-test-20261025-b9e2",
+  "content_commit": "e8a31d7e1a17da919c22d0361959368f02ed9af9",
+  "verified_at_utc": "2026-10-25T07:09:46.081510+00:00",
+  "exact_remote_commit_verified": true,
+  "all_named_files_full_bytes_utf8_readback_match": true,
+  "files": [
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/TEST_PLAN.md",
+      "sha256": "0623040e2dfcb9f3dad2a78fc83bf0416fa853eccbde3aff33690eade7733ec0",
+      "git_blob": "eda9b42a512b0826c6b96c7dfe6d7661b59471f8",
+      "bytes": 7840,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/AUTHORITY.md",
+      "sha256": "dd26aea1ccb3ae30a1d8ff7e8724dd4030aa0561a48c0ef0c911f78fa0c223aa",
+      "git_blob": "aaf37a9b3e71a5088d1242342b0f31ad449a9596",
+      "bytes": 1028,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-276-b9e2_MOCK_FORM_TEST_REQUIREMENT.md",
+      "sha256": "21f7acf09ad7be5d95a964b32e0cab21cfec225fe6449dc158804b94ef89bae2",
+      "git_blob": "881f792e8684de95eda2ac1ee27800d405d58cbc",
+      "bytes": 1692,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-276-b9e2_CLAUDE_CORRECTION_REVIEW.md",
+      "sha256": "03631d9668f4992f6ba9747a8df376fdf6878d594a66fbc87ff22836307762e3",
+      "git_blob": "edd4115b14058a1e2636ae977c37ebe2a2dfffc3",
+      "bytes": 2983,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/PROJECT_SCOPE_SUMMARY_v0.14_Snapshot.md",
+      "sha256": "3aabd69e380f986666b1474d777e6d165eebe280e20b5c1e999f5b6eb6d867c3",
+      "git_blob": "0bffe0ff51d98dcf07fbbb3c1d8ddbbb29a8b193",
+      "bytes": 1761,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "89f7153eba594b618505db734c5c94284419f0d74e7e622f6fce22bbcc91998a",
+      "git_blob": "1bec79cc334657383f90ede84d9da03b3eac938f",
+      "bytes": 360107,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "5c162f6d3e3998ba577c27d8b0ffdda3f997faf8a5a09eb355f63546fc896683",
+      "git_blob": "da8cf616e98b4cc66c110f53ef54cf7fbdb01cf8",
+      "bytes": 342525,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "5c43b922bcc4f96842f1b8e2a151fe9d7c880729b46465725872d281b574f404",
+      "git_blob": "96041a195b29b4de49cf6e92a6b39d8d277d62ec",
+      "bytes": 640531,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "sha256": "454dece943f2da6813277a96a373dd228929a9837d4fc1ab06020e2ab678e568",
+      "git_blob": "8cd510b615f3610da347644442d9b9e985e5873a",
+      "bytes": 25174,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "90ea77e00493d6a180e4b6604ea4b28afcc0934ed8ee352bab3614263730f724",
+      "git_blob": "203754c3541741602883a765ba3ac8d7edddbe0f",
+      "bytes": 234187,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "332182c1dcf6430c47924157113b108b883823a42980382f1a5f4dbe05274225",
+      "git_blob": "531f6d3f7f8302159cb8551b81ca996e74fbb910",
+      "bytes": 14128,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "sha256": "48bb29d95f75233031ec58fc692d8c377a8cae826dffbbd318f5d50da5f4bf56",
+      "git_blob": "108d8fa8ccce9252d8921173aa6d33967ea6d511",
+      "bytes": 32470,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "93641647cbe19a6a7533493b867e6bf6217bb4145ba876cc591a5db7c79e09e1",
+      "git_blob": "27f7a388542f89dc0c5fbc9c0c07279c656c96d7",
+      "bytes": 62170,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/CHECKS.json",
+      "sha256": "2b90fddfbf1bdd8367a899a6e60e30c07e65877248d466697937caab57b4efcc",
+      "git_blob": "4e1ee39fe881e81e24183779cf4c09fabbde6327",
+      "bytes": 747,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/INCLUSION.json",
+      "sha256": "0c1b738d6d431918b8dbcc51f9f6fed2ae28e7784635595b93fb26cdff22a56d",
+      "git_blob": "5c299481bf5698c6356fb5feda0d801b784682da",
+      "bytes": 1533,
+      "remote_restored_readback_match": true
+    }
+  ],
+  "scope": "neutral records only; no mock-form test executed",
+  "exclusions": "full mixed histories; guides/assets/private/raw/client/local-evidence/helpers/form/runtime/unrelated website work"
+}
