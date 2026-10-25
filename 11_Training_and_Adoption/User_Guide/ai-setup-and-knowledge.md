@@ -1,3 +1,15 @@
+## Start the complete mock-form review and trial
+
+1. **Do this:** start a new session with the [copyable launcher](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/START_HERE.md). It points to the complete instructions.
+2. **Check this:** the assistant first challenges the test plan, then prepares a complete mock business, six company emails and all supporting files. Once the Claude guide is completed and reviewed, it completes the form and follows the actual process into custom instructions, writing voice, separate visual guidance and the personalised guide.
+3. **Expected result:** direct links to the filled form, generated guide and prepared files, with a short account of what worked and what failed. A manually filled guide does not prove the data travelled through the form. Mock decisions are recorded as test assumptions in background records, not your real approval.
+
+The [approved Mac corrections](../../00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md) and existing local guide-making skill authority remain valid. This prompt has been prepared; the forensic review and full trial have not run yet. Real clients and accounts stay outside the test.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
 ## Guide-making skill: waiting for an approved guide
 
 The local guide-making instructions are built and checked. They keep common rules, product details and Mac/Windows directions separate. The skill remains unfinished until a completed guide has been approved, as you requested.

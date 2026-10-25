@@ -1,0 +1,106 @@
+{
+  "task": "CE-S279-TESTAUDIT-20261025-c5d8",
+  "scope": "Prompt completeness/readback only; no forensic test-plan examination or form execution claimed",
+  "items": [
+    {
+      "requirement": "forensic_findings_and_corrections",
+      "prompt_line": 30,
+      "present": true
+    },
+    {
+      "requirement": "missed_opportunities",
+      "prompt_line": 34,
+      "present": true
+    },
+    {
+      "requirement": "complete_synthetic_source_pack",
+      "prompt_line": 44,
+      "present": true
+    },
+    {
+      "requirement": "fully_answered_success_case",
+      "prompt_line": 56,
+      "present": true
+    },
+    {
+      "requirement": "asset_receipt_and_per_use_permissions",
+      "prompt_line": 50,
+      "present": true
+    },
+    {
+      "requirement": "actual_form_save_reopen",
+      "prompt_line": 58,
+      "present": true
+    },
+    {
+      "requirement": "upstream_generation",
+      "prompt_line": 61,
+      "present": true
+    },
+    {
+      "requirement": "separate_account_project_targets",
+      "prompt_line": 60,
+      "present": true
+    },
+    {
+      "requirement": "visual_brand_separate_from_voice",
+      "prompt_line": 48,
+      "present": true
+    },
+    {
+      "requirement": "visible_guide_and_companions",
+      "prompt_line": 74,
+      "present": true
+    },
+    {
+      "requirement": "no_hardcoded_integration_proof",
+      "prompt_line": 70,
+      "present": true
+    },
+    {
+      "requirement": "voice_holdout_and_circular_limits",
+      "prompt_line": 66,
+      "present": true
+    },
+    {
+      "requirement": "synthetic_acceptance_not_real_approval",
+      "prompt_line": 68,
+      "present": true
+    },
+    {
+      "requirement": "failure_limits_update_cases",
+      "prompt_line": 80,
+      "present": true
+    },
+    {
+      "requirement": "guide_prerequisite",
+      "prompt_line": 11,
+      "present": true
+    },
+    {
+      "requirement": "latest_mac_and_skill_authority",
+      "prompt_line": 26,
+      "present": true
+    },
+    {
+      "requirement": "html_pdf_restriction",
+      "prompt_line": 78,
+      "present": true
+    },
+    {
+      "requirement": "output_evidence_and_resumption",
+      "prompt_line": 84,
+      "present": true
+    },
+    {
+      "requirement": "smallest_opportunity_no_skill_build",
+      "prompt_line": 86,
+      "present": true
+    },
+    {
+      "requirement": "local_isolated_implementation_boundary",
+      "prompt_line": 70,
+      "present": true
+    }
+  ]
+}

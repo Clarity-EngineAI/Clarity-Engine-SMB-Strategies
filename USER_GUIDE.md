@@ -1,3 +1,7 @@
+Full mock-form trial: [start with the forensic review prompt](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-complete-mock-form-review-and-trial). The assistant will prepare the emails/assets, complete the form and show the generated guide. Full execution follows the completed/reviewed Claude guide; earlier Mac correction and skill authorities remain valid.
+
+## Preserved earlier menu entries
+
 The local guide-making skill is built and checked, with completion waiting for an approved completed guide. [See the skill completion gate](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#guide-making-skill-waiting-for-an-approved-guide). The next work remains the already authorised Mac guide corrections in a new session, without another scope approval.
 
 ## Earlier project notes, superseded where they conflict with the current skill authority

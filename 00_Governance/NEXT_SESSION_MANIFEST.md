@@ -658,3 +658,12 @@ Manifest v3.98/context v2.95/scope v0.16. D-GUIDESKILL-278-c9b3: initial method/
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Correct the guide and inspect its full reading flow while preserving settings, source text and the skill completion gate.
+## CE-R279-c5d8 | 25 October 2026 | Full mock-sequence forensic review prompt
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-25-279-c5d8_MOCK_FORM_FORENSIC_TEST.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-25-279-c5d8_MOCK_SEQUENCE_PROMPT.md`. Prompt complete; forensic review/assets/test execution not started. Next new session reviews the method and actual implementation, prepares all synthetic sources, then executes after completed/reviewed guide.
+
+Snippet: Mock form forensic review and complete guide trial: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Challenge the method and trace complete synthetic evidence through form, preparation and visible guide output.

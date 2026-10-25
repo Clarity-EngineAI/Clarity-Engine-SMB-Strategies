@@ -1,0 +1,32 @@
+{
+  "task": "CE-S279-TESTAUDIT-20261025-c5d8",
+  "authority": "D-SAVE-130-3f82",
+  "base": "6a36e5d910b9d974077a598c1ce2d1d9cf712126",
+  "eligible": [
+    "00_Governance/Sessions/Prompts/2026-10-25-279-c5d8_MOCK_FORM_FORENSIC_TEST.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-279-c5d8_MOCK_SEQUENCE_PROMPT.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/AUTHORITY_AND_SCOPE.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/START_HERE.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/PROMPT_COVERAGE.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/PROJECT_SCOPE_SUMMARY_v0.17_Snapshot.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/CHECKS.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/INCLUSION.json"
+  ],
+  "review": "Original neutral prompt/authority/handover/checks; bounded exact new shared additions on eligible remote S278 base. No third-party assets, confidential client data or raw samples included.",
+  "exclusions": [
+    "full mixed root histories",
+    "all source guides/assets/fonts/uncertain rights",
+    "raw synthetic email and asset packs",
+    "private/raw/client/local-evidence/helpers",
+    "form/runtime/unrelated website work"
+  ]
+}

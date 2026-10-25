@@ -1,5 +1,17 @@
 # Clarity Engine | Project scope summary
 
+## Full mock-sequence forensic review and output requirement | 25 October 2026
+
+Scope v0.17; CE-S279-TESTAUDIT-20261025-c5d8. D-FULLMOCK-279-c5d8 expands S276: forensic plan/implementation review for hazards and missed opportunities; assistant creates a coherent synthetic business with six emails and all source assets, entirely completes a fresh form, generates instructions/voice/separate visual brand and related prepared files, passes them through the actual route and shows the populated guide/companions. Prompt-only handover COMPLETE; forensic review/assets/execution NOT STARTED. [Full prompt](Sessions/Prompts/2026-10-25-279-c5d8_MOCK_FORM_FORENSIC_TEST.md), [launcher](../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/START_HERE.md), [authority and implementation interpretation](../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/AUTHORITY_AND_SCOPE.md), [checkpoint](Sessions/Checkpoints/2026-10-25-279-c5d8_MOCK_SEQUENCE_PROMPT.md), [v0.17 snapshot](../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/PROJECT_SCOPE_SUMMARY_v0.17_Snapshot.md).
+
+One next action: launch the requested forensic-review session. Review/preparation can proceed first; full execution waits for completed/reviewed guide as originally requested. S276 v0.1 preserved for challenge. Existing-stack isolated test fixtures/minimal test-only connection may make the mock sequence concrete; do not bypass validation or patch operational form/configuration/access/dependencies without their scope. Synthetic fixture acceptance is not Brad/client sign-off. Genuine review and unavailable participant/provider/accessibility/platform checks remain explicit. Complete independent work; do not manufacture approval or a passing end-to-end result.
+
+Preserve S277's approved Mac corrections/capture/new-session scope and S278's newly approved initial skill method/local build/tests, with skill completion held until an approved guide is completed. No guide/form/asset/skill implementation in this prompt-only task. Existing real-client/account/setting/browser/rights/Windows/live operational integration/publication gates remain. No subagents/installation/monitoring/scheduling. Existing CE-136 checklist refined, no new register or skill build.
+
+## Preserved scope records
+
+# Clarity Engine | Project scope summary
+
 ## Local skill build authority and approved-guide completion gate | 25 October 2026
 
 Scope v0.16; CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3. D-GUIDESKILL-278-c9b3 accepts S274 initial method and local build/tests, keeping shared/product/Mac/Windows differences separate. Skill v0.1 Review built and locally checked; **completion HELD until an approved guide has been completed**. Exact acceptance/version, skill reconciliation and affected reruns required before finalising. No installation/master-guide/client acceptance. [Authority](../11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/APPROVAL_RECORD.md), [local results](../11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/TEST_RESULTS.md), [skill](../11_Training_and_Adoption/Skills/Review/clarity-guide-creator/SKILL.md), [checkpoint](Sessions/Checkpoints/2026-10-25-278-c9b3_GUIDE_SKILL_BUILD.md), [v0.16 snapshot](../11_Training_and_Adoption/Review/CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3/PROJECT_SCOPE_SUMMARY_v0.16_Snapshot.md).

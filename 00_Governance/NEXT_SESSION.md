@@ -1,5 +1,27 @@
 # Next session
 
+## Complete mock-form trial prompt ready; forensic review first
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.99 REVIEW; context v2.96. CE-S279-TESTAUDIT-20261025-c5d8. Full prompt/launcher/authority and handover COMPLETE; forensic plan review, synthetic assets and test execution NOT STARTED. D-FULLMOCK-279-c5d8 records Brad's request for a new session to challenge S276's proposed test for problems and missed opportunities, then run the entire sequence personally using an entirely completed mock form, six company emails, all supporting assets, generated account/Project instructions, writing voice, visual brand guidance and actual populated guide/companion output. Creating/analysing synthetic material is explicitly in scope; real client/account actions are not.
+
+One next action: Brad launches the new session with `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/START_HERE.md`, which requires full `00_Governance/Sessions/Prompts/2026-10-25-279-c5d8_MOCK_FORM_FORENSIC_TEST.md`. The assistant first reviews the plan and actual implementation, corrects the method and prepares the coherent synthetic pack. Full data-flow execution stays after completed/reviewed guide. Do not stop with another plan once prerequisites are met, bypass the form by hardcoding a filled guide, invent human acceptance or call a test-only connection an operational integration. Necessary isolated fixtures/minimal test-only connection use existing stack/validation/permission checks; operational-form/configuration/access/dependency changes remain separately gated. Complete independent work and identify any exact remaining decision.
+
+S277 D-MACCORRECT-277-b7f4 remains approved: Mac corrections/read-only captures/new-session implementation under `00_Governance/Sessions/Prompts/2026-10-25-277-b7f4_CLAUDE_MAC_CORRECTIONS.md`; actual revised guide/PDF/acceptance still needed. S278 D-GUIDESKILL-278-c9b3 now approves initial method/local build/tests; the skill is locally built/checked but completion is held until an approved guide is completed. Preserve these newer decisions, no repeated approval. This prompt does not complete either dependency. Existing browser/HTML-master/PDF/rights/setting/Windows/client/publication boundaries remain. S276 v0.1 plan preserved for forensic review; no claim its method has now been audited.
+
+Changed: full 2,000-plus-word prompt, title-first launcher, authority/scope, coverage map, checks, checkpoint, scope snapshot and bounded manifest/context/pointer/index/saving/practical-guide/menu/CE-136 additions. Twenty requirements mapped into prompt; named paths/readback/new links and staged group checked before save. No guide/form/runtime/account/settings/skill changes, asset generation, voice analysis, participant test, agent/schedule/monitor/publication action. New evidence refines existing CE-136-02/03 checklist: successful complete source pack and observable preparation are required alongside separate failure cases; fixture decisions and author/evaluator overlap must stay visible.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-279-c5d8_MOCK_SEQUENCE_PROMPT.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-279-c5d8_MOCK_FORM_FORENSIC_TEST.md`. Another S278 owner held the shared-writer/save lock; this session prepared only unique local files until that owner released it, then acquired its own lock and re-read/preserved S278 shared updates. Routine saving covers only original neutral prompt/authority/checks/handover/scope and bounded shared additions. `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual two-commit/network-readback results. All source guides/HTML/pack/screens/logo/fonts/uncertain rights, raw/mock assets/emails, private/client/local evidence/helpers/form/runtime/website/unrelated/full mixed histories stay local unless separately cleared. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Challenge the method and trace complete synthetic evidence through form, preparation and visible guide output.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Local guide-making skill built and checked; completion held for approved guide
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.98 REVIEW; context v2.95. CE-S278-GUIDE-SKILL-BUILD-20261025-c9b3. D-GUIDESKILL-278-c9b3 records Brad's direct approval of the initial S274 method and local skill build/tests, with skill completion only when an approved guide is completed. CE-GUIDESKILL-278 v0.1 Review is built locally at `11_Training_and_Adoption/Skills/Review/clarity-guide-creator/SKILL.md`, with shared method/quality checks, dated Claude evidence and separate Mac/Windows references. Local build/test unit DONE; overall skill completion HELD. No accepted completed guide or master skill approval inferred. S274's pending build decision is now resolved; do not ask again for local build/test permission.
