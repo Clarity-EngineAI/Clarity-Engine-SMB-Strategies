@@ -1,0 +1,36 @@
+{
+  "task": "CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2",
+  "date_nz": "2026-10-25",
+  "authority": "D-SAVE-130-3f82",
+  "lock": {
+    "owner": "CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2",
+    "at": "2026-10-25T03:32:24.033738+00:00",
+    "role": "sole saver/shared-record writer"
+  },
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "visibility": "PRIVATE",
+  "viewer_permission": "ADMIN",
+  "remote_base_branch": "codex/response-styles-commands-20261025-e6c4",
+  "remote_base_commit": "c3e1a24e12ae32e646d153b325ba3918dbd265b8",
+  "branch": "codex/instructions-scope-skills-20261025-f8b2",
+  "root_head": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "root_index_sha256": "c84e152f779319190bb8c831abc043235b0b090974e8e4cd7b380d6a7595d59c",
+  "active_hooks": 0,
+  "webhooks": 0,
+  "workflows": 0,
+  "pages": false,
+  "homepage": null,
+  "canonical_creator": {
+    "path": "/Users/admin/.codex/skills/.system/skill-creator/SKILL.md",
+    "catalogue_present": true,
+    "full_instructions_read": true,
+    "frontmatter_name": "skill-creator",
+    "ui_metadata_present": true,
+    "implicit_invocation_opt_out": false,
+    "disabled_path_entry_found": false,
+    "config_modified": false,
+    "installation_performed": false
+  },
+  "prior_other_lock": "Respected until released; then exclusively claimed with fresh shared reads",
+  "weekly_remainder": "Current saving status read; broader excluded-file recovery unresolved"
+}

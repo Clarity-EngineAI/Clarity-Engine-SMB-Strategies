@@ -27,3 +27,14 @@ These are Brad's instructions for working through the choices with a client. No 
 For help, use the client's agreed contact or Clarity Engine support at support@clarityengine.co.nz. Keep protected examples out of general support messages. Written checks of this strategy do not establish a beginner or live-account trial.
 
 [Back to main menu](../../USER_GUIDE.md)
+
+
+## Use one combined instruction set
+
+- **Do this:** Open [the combined instructions](../../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/CUSTOM_INSTRUCTIONS_v0.1_Review.txt). Replace the example default with the client's chosen style. Reuse their business, experience, people, accounts and protected-information answers. Keep existing business/privacy instructions.
+- **Check this:** A specific command gives its result for one answer, then the chosen default resumes. Pros and cons stays neutral. Log this accurately distinguishes prepared text from a verified authorised save. Check the actual app's instruction destination and capacity before saving; adapt and test a shorter edition if needed.
+- **Expected result:** One coherent response/command component, with [examples showing how it fits](../../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/HOW_THE_INSTRUCTIONS_FIT_v0.1_Review.md). Exact client setup and behavioural checks remain to be completed. No account has changed through this document.
+
+The choices and source records are retained in the [project scope summary](../../00_Governance/PROJECT_SCOPE_SUMMARY.md). Read it when resuming and keep material changes linked there. The [session receipt](../../05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/SAVE_RECEIPT.md) states actual private save coverage and exclusions; it is not a claim of whole-workspace backup.
+
+[Back to main menu](../../USER_GUIDE.md)

@@ -548,3 +548,14 @@ Copy: Clarity Engine client command menu: resume Clarity Engine from 00_Governan
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: medium.
 Reason: Refine the command meanings and plan focused checks for style switching and honest logging behaviour.
+
+
+## CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2 | 25 October 2026 | Combined instructions, scope and skills prompt
+
+Manifest v3.83/context v2.80. Command menu accepted; four-style/default/switching direction retained. Combined component, stable scope/snapshot and exploration prompt prepared; exact wording/client trials remain Review. Current task Brad reviews `05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/CUSTOM_INSTRUCTIONS_v0.1_Review.txt`. Scope `00_Governance/PROJECT_SCOPE_SUMMARY.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-264-f8b2_INSTRUCTIONS_SCOPE_SKILLS.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-264-f8b2_COMBINED_INSTRUCTIONS_REVIEW.md`. Canonical Skill Creator available/read for current task; active-session proposal rule clarified, no watcher/skill build.
+
+Copy: Clarity Engine combined instruction review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the combined wording and agree focused product checks without reopening accepted menus.
