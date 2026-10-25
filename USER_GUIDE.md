@@ -1,3 +1,7 @@
+Claude guide correction plan: [review the proposed fixes](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-claude-guide-correction-plan). Review all-page findings before authorising changes. Earlier print-layout acceptance is superseded; the separate skill proposal remains saved.
+
+## Preserved earlier menu entries
+
 Claude Mac print layout: [review the checked 21-page export](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-checked-mac-print-layout). Pictures, contents, counters and pagination pass; your layout acceptance is next.
 
 Claude guide print check: [save the corrected Mac guide as a new PDF](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#save-the-corrected-claude-guide-for-checking). Source checked; actual printed pages still need review.

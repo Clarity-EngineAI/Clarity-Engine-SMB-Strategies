@@ -1,5 +1,29 @@
 # Next session
 
+## Claude print guide forensic review complete; Brad correction-scope review next
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.95 REVIEW; context v2.92. CE-S275-CLAUDE-FORENSIC-20261025-e4d7. Review COMPLETE; CE-GUIDE-261 v0.6 remains Review and FAILS independent-use/reading-flow assessment. S273's broad print-layout PASS is superseded; narrow content/image/index/counter observations retained as dated evidence. Brad explicitly chose **Review the print-guide corrections first** when asked about concurrent S274 work. The guide-making skill proposal remains saved and pending, not accepted, cancelled or silently changed.
+
+One next action: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/REVIEW_FOR_BRAD.md` and approves the bounded correction scope or names changes. Proposed: new Mac HTML wording/page-flow/image revision, moving duplicate help-text pictures into supporting reference, limited read-only replacement pictures of code control/folder menu/empty Project form if needed, then a fresh normal PDF check. This is a proposal only. It permits no setting choice/change, folder grant, Project creation, live-form connection, skill build, client issue or publication. Actual business settings/reasons still need checked evidence. Current review required no implementation.
+
+All 21 supplied PDF pages opened and inspected individually at readable size; all twelve printed screenshot placements assessed, seven native images reinspected. Sixteen findings cover missing settings decisions/reasons, unexplained network access and understated cloud processing, incomplete independent-use preparation, Step 4/6/8 gaps, other fragmented lists, full-width soft/oversized pictures, embedded pointer halo, paper/digital navigation, excluded Done label and first-use wording. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/BACKGROUND_REVIEW.md` contains exact page/source evidence, authority trace, image inventory/corrections, flow plan, proposed wording and future PASS criteria. Seven official provider articles checked; no live account test or new screenshot. PDF/HTML fingerprints unchanged. HTML stays master; PDF is observed output only. No client-folder scan, local HTML browser/server/renderer workaround, provider/form/runtime/configuration/skill/agent/schedule/monitor/client/publication action.
+
+Current authoritative task route is this S275 header and its files; all lower Current/next sections are preserved history. Existing S251 direction, S269 bounded design/source/tick/material approvals, 8,000/5,000 ceilings/lower verified limit/unknown delivery hold and rights/provider/client/master/live-form gates remain. No fixed page count or global type shrink. Prior S274 skill proposal is separately pending; do not reuse the overturned broad layout PASS as proof of an accepted guide-making method.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-275-e4d7_CLAUDE_FORENSIC_REVIEW.md`; matching full prompt `00_Governance/Sessions/Prompts/2026-10-25-275-e4d7_CLAUDE_CORRECTION_SCOPE_REVIEW.md`; starter/continuation, immutable scope v0.13 snapshot, authority and checks in the output folder. CE-136's existing source-to-output checklist refined with separate integrity/editorial/participant results and action/material adjacency. No new skill proposed or built. Practical guide/menu now route to correction-scope review, not layout acceptance. No participant/physical print/screen-reader/native keyboard/Windows/live save-picker-Project tests claimed.
+
+Routine saving: reviewed original neutral reports/checks/handover/scope and bounded shared additions only. Full mixed histories, all guides/HTML/pack/screens/logo/fonts/uncertain rights, user PDFs/attachments/exact locators/renders/local evidence/helpers/client/runtime/form/website/unrelated material stay local. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual finite-save coverage after verification. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review correction scope and settings evidence without treating illustrated states or export integrity as approval.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Guide-making skill harvest prepared; Brad scope review next
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.94 REVIEW; context v2.91. CE-S274-GUIDE-SKILL-20261025-d8a6. Harvest/proposal COMPLETE; CE-GUIDESKILL-274 v0.1 Review. Brad asks to reuse the Claude process across five products and Mac/Windows, ten guide editions. Recommend one shared method with product references and small platform differences, separate private prepared packs and versioned output. This changes the active task to the skill-method proposal; S273's exact Mac print-layout acceptance remains pending and parked, not approved or lost.

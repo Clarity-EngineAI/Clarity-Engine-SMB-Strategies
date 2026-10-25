@@ -1,5 +1,15 @@
 # Clarity Engine | Project scope summary
 
+## Claude forensic review and priority decision | 25 October 2026
+
+Scope v0.13; CE-S275-CLAUDE-FORENSIC-20261025-e4d7. Brad requests critical review instead of layout acceptance, then explicitly chooses **Review the print-guide corrections first** over concurrent S274 skill review. All 21 exact PDF pages inspected; sixteen findings. Broad S273 print-layout PASS superseded by FAIL for independent use/reading flow, narrow integrity evidence retained. HTML/PDF unchanged, no new capture or provider action. [Short decision note](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/REVIEW_FOR_BRAD.md), [background](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/BACKGROUND_REVIEW.md), [immutable checkpoint](Sessions/Checkpoints/2026-10-25-275-e4d7_CLAUDE_FORENSIC_REVIEW.md), [v0.13 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/PROJECT_SCOPE_SUMMARY_v0.13_Snapshot.md).
+
+One next task: Brad reviews proposed new Mac wording/flow/image treatment and expressly scoped read-only replacement captures, then approves correction scope or names changes. No implementation yet; actual settings choices/changes, finished acceptance, live form, skill build, client issue and publication wait. S274's shared/product/platform skill proposal and its pending method/build decision remain recoverable, but do not rely on the overturned broad PASS. Accepted design and prior bounded approvals remain. HTML master/PDF validation only; no browser restriction bypass. No participant/physical/accessibility/live-save test inferred.
+
+## Preserved scope records
+
+# Clarity Engine | Project scope summary
+
 ## Guide-making skill harvest | 25 October 2026
 
 Scope v0.12; CE-S274-GUIDE-SKILL-20261025-d8a6. Brad requests reuse of the Claude guide method for five products and two platforms. Harvest/proposal complete; one common skill with product references/platform differences recommended. Exact method/local pilot build authority pending Brad's combined decision. No skill or generator built/installed; existing guide files unchanged. Prior S273 Mac print-layout acceptance remains pending, parked while this requested proposal is reviewed. Guide/client/provider/rights/live-form/production gates unchanged. [Proposal](../11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/PROPOSAL.md), [harvest and bounded scope](../11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/HARVEST_AND_SCOPE.md), [immutable checkpoint](Sessions/Checkpoints/2026-10-25-274-d8a6_GUIDE_SKILL_HARVEST.md), [v0.12 snapshot](../11_Training_and_Adoption/Review/CE-S274-GUIDE-SKILL-20261025-d8a6/PROJECT_SCOPE_SUMMARY_v0.12_Snapshot.md). CE-136 retains the single training-material opportunity with source/output-check support; no separate register or background learning. Next Brad approves this initial method/local skill scope or requests corrections.
