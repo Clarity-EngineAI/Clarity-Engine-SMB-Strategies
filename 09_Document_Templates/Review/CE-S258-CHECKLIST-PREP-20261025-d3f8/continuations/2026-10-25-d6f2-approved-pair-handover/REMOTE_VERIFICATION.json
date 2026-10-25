@@ -1,0 +1,161 @@
+{
+  "task": "CE-S285-PAIR-HANDOVER-20261025-d6f2",
+  "content_commit": "d26ca3e527f341dfe5dcd34c243da1de4f907942",
+  "remote_pr_head": "d26ca3e527f341dfe5dcd34c243da1de4f907942",
+  "verified_at_utc": "2026-10-25T09:29:16.007638+00:00",
+  "method": "Fresh connected GitHub file reads at exact content commit, independent disk restore, complete bytes/SHA-256/Git blob comparisons and UTF-8 readback for every named file; created draft PR confirms exact head.",
+  "files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/PROJECT_SCOPE_SUMMARY_v0.23_Snapshot.md",
+      "bytes": 1779,
+      "sha256": "c5d933323af4da2b9f7a710b506a14e70f45429a363e9ca8bb27e72528e19a3e",
+      "git_blob": "21120b24266399df81f831e1a94d9d4526ee1ff2",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/START_HERE.md",
+      "bytes": 809,
+      "sha256": "b24daf08b02de78348a6b82c1563d6e8b98a4c447c1dac28663cd6ead53c796c",
+      "git_blob": "7289e08cebbbf6ae25a5dc227011712b4bd106d0",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/APPROVAL_RECORD.md",
+      "bytes": 2341,
+      "sha256": "fde4b041a6e511b66ef1e3044a448691c0a5ac930fa07e904efa5f19220ff574",
+      "git_blob": "f0083d920f059c3d3f340f45ffb5c2d3ef22d08f",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/SESSION_CONTEXT.md",
+      "bytes": 7930,
+      "sha256": "13043c51ad269bbc1245b00ab45937fffbfac682647e1363d7277508338a348f",
+      "git_blob": "9c42b9fb5d7e6f8595cceb53a807978c95819327",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md",
+      "bytes": 2734,
+      "sha256": "10539835f1506edf48e450e20c57fee39b219b7b3b3286732d9861ccd3d85c29",
+      "git_blob": "1cd0ec94a29c77ee96fe9cedca4b3230a03fc295",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/CHECKS.json",
+      "bytes": 1190,
+      "sha256": "85adbe886035856848d07023d44c65746faba87b10569acd5212b2e333ef79c5",
+      "git_blob": "ba82a114ef2478b20dc0a1266df714d331acc8f4",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-285-d6f2_CLAUDE_ACCOUNT_SAMPLE_PAIR.md",
+      "bytes": 17534,
+      "sha256": "35ac5423c7ea40b2e40d3f99f6091a0b44f10d3f76d0e9b83b4e2b030aa48d75",
+      "git_blob": "7f9f8912be235caa85556dcd44aa22afebc6a57b",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-285-d6f2_APPROVED_CLAUDE_PAIR_HANDOVER.md",
+      "bytes": 2238,
+      "sha256": "b95cffec0c0bced879f1f1be7ecf88b3d2415aa72085a38bbce85dbc4669594e",
+      "git_blob": "6ede0f2e1a0a864bcc66e2b4d9591e3622b606ce",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/INCLUSION.json",
+      "bytes": 2606,
+      "sha256": "e49e1c565b001613dfc66cc561387856bf816e99dee8eb19f9fa6b0893948830",
+      "git_blob": "8642998f3c13c5972a42bab9538f543dadf5ea1a",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/PREFLIGHT.json",
+      "bytes": 703,
+      "sha256": "393e123f00110af5294d2778adcc37c02945ac6c8efab6bafbb70622e4528095",
+      "git_blob": "cf4742b0ca36dd41c921022f3e73243626fc0e52",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 391624,
+      "sha256": "cd632854323766966b8a9acd31335c64c1b62773c8fe839d2fda6a9f39a969e5",
+      "git_blob": "7b3f21bc19304d5ddbc308f81991ca8f0919e696",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 373808,
+      "sha256": "a9a45bfd941a6b9ea241f7471d911dac275d9b0834c97561a4749f30d5a6c54c",
+      "git_blob": "10c2387c12fa3adfeee5108c155e78a7fc9aa35c",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 671976,
+      "sha256": "333bc7da5df0fed44fe22d3759d5a9d32f94cbdcb6397fd53cc3b0433e7ca839",
+      "git_blob": "a2b8068c478bda311d54a8a8dac785b8a5ccf4fc",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 40707,
+      "sha256": "e9b9620aa2f399357ed5aa1eeea4ac12f6094cd042b3dd33c9b9de5bb6754fd7",
+      "git_blob": "325fa7e0e64ac6a318f218d12f71b22805329cc9",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 242171,
+      "sha256": "9d9904201fb5f097224513bec4354f39b128dd007f02ba9ff0af6f39376e87d7",
+      "git_blob": "01a760a96ca778a4f7343f712da1819bad3aa60c",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 43683,
+      "sha256": "ba04a00e20fb771058d08176405cdcf89fa5363f42223f175aee725de426e6cf",
+      "git_blob": "a37a4b39fa398f59b8ec88ee0e43d0d400daba73",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 17171,
+      "sha256": "704db938b56d70f72c2771c8426ac122b49fb708d39c5c9397cb4133ce12b42a",
+      "git_blob": "d3daf823d3b7f805ae75042c163a1ee92774c408",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 68412,
+      "sha256": "476af34b7eb47109942833fb1b442f0b2dbf3be499748abac24bf03a1e0660d3",
+      "git_blob": "9ad45ca16f80d4823de25d74f084a33509c0de0a",
+      "bytes_equal": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 128980,
+      "sha256": "438a11a698eeb2f114ebd92f85134445b8220eddc648f446691ac4d25419f4e8",
+      "git_blob": "230d91248bc91ac09c767346dae6436fabb8d2f7",
+      "bytes_equal": true,
+      "utf8_readback": true
+    }
+  ]
+}
