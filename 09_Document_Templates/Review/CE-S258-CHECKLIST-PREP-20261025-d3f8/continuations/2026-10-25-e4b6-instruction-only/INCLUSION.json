@@ -1,0 +1,28 @@
+{
+  "task": "CE-S258-INSTRUCTION-ONLY-20261025-e4b6",
+  "authority": "D-SAVE-130-3f82",
+  "included": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/HANDOFF_REQUIREMENTS.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/CORRECTION_RECORD.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-258-e4b6_INSTRUCTION_ONLY.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-258-e4b6_INSTRUCTIONAL_GUIDE_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/PREFLIGHT.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/INCLUSION.json"
+  ],
+  "review": "Full new original neutral documents/readthrough and current bounded shared deltas, no source excerpts/client identifiers/private paths/asset copies.",
+  "exclusions": [
+    "original supplied HTML and source extracts/exact client route",
+    "client assets/records/output, raw screenshots/profile/helpers/before/restores/final proof",
+    "full mixed root histories, private recovery/runtime/website/fonts/binaries/licensed/uncertain/unrelated work"
+  ],
+  "dependencies": "Earlier S258/S252 and scoped approval records referenced unchanged; no originals copied.",
+  "rights": "Original neutral text/metadata only; no external content/assets redistribution"
+}

@@ -1,0 +1,28 @@
+{
+  "task": "CE-S258-INSTRUCTION-ONLY-20261025-e4b6",
+  "asset_version": "0.2 Review",
+  "confirmed_boundary": "Primary form gathers content; guide instructs client to apply prepared text/files",
+  "revised_proposal_saved": true,
+  "source_S252_and_parent_v01_hashes_unchanged": true,
+  "original_html_edits": false,
+  "design_started": false,
+  "complete_design_session_prompt_started": false,
+  "new_content_inserted_into_guide": false,
+  "actual_attachments_or_account_changes": false,
+  "form_or_client_data_accessed": false,
+  "browser_checks": "Prior S258 evidence only; not rerun for document correction",
+  "readthrough": [
+    "No guide intake, interview, sample analysis or brand collection",
+    "Missing inputs return upstream",
+    "Exact filenames/destinations must be verified, not invented",
+    "All ten original checkboxes preserved in later scope",
+    "Four existing-content adaptations require explicit agreement",
+    "Earlier approvals and independent pending gates preserved"
+  ],
+  "limitations": [
+    "No new rendered output",
+    "No participant/native accessibility/print test",
+    "No live form-to-guide generator or actual chosen-tool/file compatibility test"
+  ],
+  "practical_guide_update": "No implemented procedure change; not required"
+}

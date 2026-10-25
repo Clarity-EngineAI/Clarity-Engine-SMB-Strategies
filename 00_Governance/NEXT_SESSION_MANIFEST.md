@@ -493,3 +493,12 @@ Preparation COMPLETE; CE-CHECKLIST-PREP-258 v0.1 Review; additions approval pend
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Resolve the additions decision and prepare a precise design-session prompt while preserving the original, controls and approval boundaries.
+
+
+## CE-S258-e4b6 | 25 October 2026 | Instructional guide boundary correction
+
+Manifest v3.78/context v2.75. Purpose correction COMPLETE; CE-CHECKLIST-PREP-258 v0.2 Review. Next Brad reviews revised additions/four adaptations at `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-258-e4b6_INSTRUCTION_ONLY.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-258-e4b6_INSTRUCTIONAL_GUIDE_REVIEW.md`. Snippet: Clarity Engine instructional guide review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the bounded instructional changes and prepare the later design prompt without repeating discovery or changing the source.
