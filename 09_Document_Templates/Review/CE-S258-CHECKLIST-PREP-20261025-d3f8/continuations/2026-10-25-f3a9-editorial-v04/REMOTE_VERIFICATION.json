@@ -1,0 +1,142 @@
+{
+  "task": "CE-S270-CLAUDE-DESIGN-20261025-f3a9",
+  "content_commit": "b7e3dfe6ad67fae2ca96976eaf3f8595495df1b8",
+  "verified_at_utc": "2026-10-25T05:36:28.732580+00:00",
+  "files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/REVIEW.md",
+      "bytes": 1791,
+      "sha256": "b4dc0e07d49b0a367712a642b502a95a4cfd3c61efbb8dd24042079f84f8b7d1",
+      "git_blob": "30badbfe9586faa97b76e2d24d552e00e2dd985e",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/BACKGROUND.md",
+      "bytes": 5994,
+      "sha256": "fcf1a88b6d6262df2df6a6ffa3f2e8b13cac9e384622ac4ca595e2c7757b12f9",
+      "git_blob": "2ffe2c4cf6a29a26d83994557ed64dd822925e49",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/CONTINUE_IN_NEW_SESSION.md",
+      "bytes": 6296,
+      "sha256": "6ab169a48a7982e366c428b57644e347cc44228a3017b777eb3f0c3da58c4f67",
+      "git_blob": "f81050a2b99be2e043506d8e91db58b51bae9f27",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/STARTER_PROMPT.md",
+      "bytes": 621,
+      "sha256": "6e8c7fa5c390ace2dd8237889fb97bad447c1008efb6daa4a85f698854471394",
+      "git_blob": "2455ab28129c6b939e10f029d0af1a31bb81abf9",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/PROJECT_SCOPE_SUMMARY_v0.8_Snapshot.md",
+      "bytes": 16910,
+      "sha256": "b4c3dc8722a2f41cc8fcf8defd67dd40c0bc2eb07844c72ff58e2319f6992ebc",
+      "git_blob": "9c408b712fbd08f1ddf2b9e1c66fcfd25e792c96",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/CHECKS.json",
+      "bytes": 1065,
+      "sha256": "1effa289eff25e2c0e51c5c0c86eb70624ec9839afb512becd90da30df012e06",
+      "git_blob": "bc9ba1832fb2718aca2c17f3db7b064c7cc8c5e6",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/INCLUSION.json",
+      "bytes": 2188,
+      "sha256": "bf6b179aa4a33b46c7b76d37f0f1c421f3e36c7686786866afff4d3b4d9a2252",
+      "git_blob": "3b6edcfe2760cc45916668899e0887d2e0c86b3b",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/PREFLIGHT.json",
+      "bytes": 494,
+      "sha256": "c5ce1c294b830c0087025f54e88a32a6d8e38a520125f247493c8e772307cd07",
+      "git_blob": "1306d6ea7c6cdc42263a332eaa12e9e2642d1412",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-270-f3a9_CLAUDE_V04_PRINT_REVIEW.md",
+      "bytes": 5625,
+      "sha256": "aece332a3e33135c0c165849ce8d8a0a3cf6b39e6e3964adaf007ac21c49c990",
+      "git_blob": "d5b5ad15029b0c4daa8c89f91b46279aa0ad9005",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-270-f3a9_CLAUDE_V04_PRINT_REVIEW.md",
+      "bytes": 6296,
+      "sha256": "6ab169a48a7982e366c428b57644e347cc44228a3017b777eb3f0c3da58c4f67",
+      "git_blob": "f81050a2b99be2e043506d8e91db58b51bae9f27",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 333496,
+      "sha256": "fd46e1aa1a9cd813ee8ae9dfede443f6e07acf451b1388dd7478c552816ea992",
+      "git_blob": "8a12822a870194325f2c54ad3e45b7e594ab3b00",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 316070,
+      "sha256": "cae0df6e854f74e5048605b887422e1f7bbf2ed0a03a945d6dd40de6c7d63682",
+      "git_blob": "1a4716919f602fbb8eedf62b533024865b7fefc6",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 613968,
+      "sha256": "7b60ece9e2d38f8df478b5013bff27399462b143a5da310ed3f8b63abff5f6d8",
+      "git_blob": "3668278b9efe0d9beead80bd5eb8af162be02d30",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 16910,
+      "sha256": "b4c3dc8722a2f41cc8fcf8defd67dd40c0bc2eb07844c72ff58e2319f6992ebc",
+      "git_blob": "9c408b712fbd08f1ddf2b9e1c66fcfd25e792c96",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 58020,
+      "sha256": "1b62793fefc121760a4586736e62242f5e8cddd2043b92ee7fff734a02550258",
+      "git_blob": "fb0a7ecf81fe071ad00ba8dc55e5157ab39b6c52",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 26009,
+      "sha256": "3e1b1388f8651bb9cd75069685e96f483b99781c2ead5b5496fd8a642717b1e5",
+      "git_blob": "e8479c1400988da52b454cdb5f3d4e67ff13637e",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 12743,
+      "sha256": "210efce5b9b15332ca62b8173fab7c250c5d640ab338ffe48c5ce8f4ce4d8ac6",
+      "git_blob": "cbb621ea06e20b7d66a697a6747b864c1526d677",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 228127,
+      "sha256": "152f46ebdaf79cc044841a8af3bcbbebe9cc29715b4cf880f5f325d35e736239",
+      "git_blob": "c086c62903a115db876531a24bf4d79270872715",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 116510,
+      "sha256": "0fe6d941a422ed0bafe175801db7039eaff8aa0fef654e9249b5a3389054dbbd",
+      "git_blob": "b9d41f342f18d950887530a5c28b9e9f8908db95",
+      "full_network_readback_match": true
+    }
+  ],
+  "scope": "19 original neutral records and bounded shared additions. Excludes guides/assets/private/full mixed local histories.",
+  "print": "NOT VERIFIED; user PDF export needed"
+}
