@@ -1,3 +1,9 @@
+# S286 saving interrupted after reported upload | 25 October 2026
+
+Content `d95b7314e73c247723fa4098c1ea21607f966887` first push reported success. Remote exact readback/restore and draft PR are NOT CONFIRMED because connector/API/GitHub connections failed. Pair remains locally reviewable. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own scope/failure/recovery. Final record commit is local unless separately verified; no complete-backup claim. Next active saving recovery must check the existing branch/possible PR before another creation. No unattended retry. All actual sample/source/client/asset exclusions stay local.
+
+## Preserved saving records
+
 # Matching Claude sample pair saving | 25 October 2026
 
 CE-S286-PAIR-20261025-e8c1. Named original neutral review/check/scenario/carry-forward, bounded local skill edits and handovers only, with bounded shared additions against the prior verified remote branch. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own verified outcomes. Own lock, fresh comparisons, isolated codex branch/index; prior S285 finite sequence untouched. All HTML/exact account TXT/shared client setup record/screens/pack/logo/fonts/uncertain rights/PDF/private locators/renders/local evidence/helpers/client/runtime/form/website/unrelated/full mixed histories stay local. Separate excluded-file recovery unresolved; scoped saving is not complete backup.
