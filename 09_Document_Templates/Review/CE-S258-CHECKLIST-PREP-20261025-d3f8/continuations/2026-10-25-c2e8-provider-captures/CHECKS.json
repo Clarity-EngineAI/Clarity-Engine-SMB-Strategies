@@ -1,0 +1,51 @@
+{
+  "task": "CE-S266-CLAUDE-SCREENS-20261025-c2e8",
+  "status": "Local static/crop checks PASS; guide Review, rendered/provider limits held",
+  "editions": [
+    {
+      "edition": "Mac",
+      "old_sha256": "3da7f7f8bf3c6dc790abf5ba098b2351f671898ce50b76e3c3fc4186f8675296",
+      "new_sha256": "7d1b0f2b8584fa3fc02b79d493e045cc673362f5a6a2ff9499d76b31521726f5",
+      "checkboxes": 10,
+      "anchors_preserved": true,
+      "copy_blocks_unchanged": 21,
+      "screenshots": 12,
+      "account_characters": 1335,
+      "project_characters": 563,
+      "ceiling_boundary_checks": "8000/8001, 5000/5001, whitespace and UTF-16 pass",
+      "actual_provider_limits": "NOT CONFIRMED",
+      "browser_render_copy_storage_keyboard_print": "NOT RUN: local URL blocked by browser policy; no alternate browser workaround"
+    },
+    {
+      "edition": "Windows",
+      "old_sha256": "36754bbadec026030fcf70c61cd56d1ad4f72f865cd80f0ae536967bb9abbbbf",
+      "new_sha256": "2681c5f5a4632cfa0ea72c7df950a07e353e82a840ef12846eda176fc8c91fc6",
+      "checkboxes": 10,
+      "anchors_preserved": true,
+      "copy_blocks_unchanged": 21,
+      "screenshots": 5,
+      "account_characters": 1335,
+      "project_characters": 563,
+      "ceiling_boundary_checks": "8000/8001, 5000/5001, whitespace and UTF-16 pass",
+      "actual_provider_limits": "NOT CONFIRMED",
+      "browser_render_copy_storage_keyboard_print": "NOT RUN: local URL blocked by browser policy; no alternate browser workaround"
+    }
+  ],
+  "originals": 12,
+  "distinct_crops": 13,
+  "visual_check": "All crops in overview; clipped Project line and app-version fragment corrected and reread",
+  "preserved": "S261 originals, all 22 sections/ten controls/21 copy blocks/thirteen purposes/eight shortcuts and unchanged pack",
+  "not_run": [
+    "Revised rendered/browser/mobile/copy/storage/keyboard/print/native reader/participant",
+    "Native Windows/Max",
+    "Actual provider field capacities/save/upload/read/write tasks",
+    "Live form/two-record integration"
+  ],
+  "provider_actions": "Read-only only; no account setting/instruction/access/client change or task send",
+  "local_preview": "open_in_codex queued; browser policy blocked file URL; no workaround",
+  "actual_limits": "NOT CONFIRMED; user ceilings 8000/5000, lower verified limit wins; unknown holds client delivery",
+  "feedback_resolved": "Source/ceiling requirements reflected; revised layout review pending",
+  "subagents": false,
+  "new_dependencies": false,
+  "additional_static_checks": "PASS: all relative links, unique IDs, alt text, unchecked defaults, exact pack, matched prompt and both script syntax checks"
+}

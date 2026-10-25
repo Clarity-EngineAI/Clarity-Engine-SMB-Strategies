@@ -1,3 +1,17 @@
+## Review the revised Claude guide with screen help
+
+1. Open the [revised Mac guide review](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c2e8-provider-captures/REVIEW.md), then its Mac HTML link in your browser. Keep the `screens` and `prepared-pack` folders beside it.
+2. Check the form-source explanation and open the screen help beside steps 3, 4, 6 and Projects. Written instructions must still make sense with pictures closed.
+3. Tell the assistant what remains confusing. The account, Project and extra skill requirements come from the main form. It prepares one checked account block, rather than pasting a second competing default.
+
+**Check this:** the revised guide is easy to follow, keeps all ten ticks and uses the main form's checked content. The current text has 1,335 account and 563 Project characters. The agreed ceilings are 8,000/5,000, subject to any lower verified product limit; exact provider limits remain unconfirmed.
+
+**Expected result:** clear review feedback before connecting the live form. No account setting or form was changed. Windows/Max and the revised rendered/print layout remain unverified. If a local file link does not display, open that saved HTML through your usual browser's file opening; automatic preview was blocked and no workaround is being run.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier guide notes
+
 ## Continue the Claude layout review and screenshots
 
 Open the [saved continuation](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d9c7-provider-screens-handover/CONTINUE_IN_NEW_SESSION.md) in a new chat. Its first action is to show the existing Mac guide in a rendered view so Brad can review wording and layout. That opening request was interrupted earlier.
