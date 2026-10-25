@@ -1,0 +1,35 @@
+{
+  "task": "CE-S260-CLAUDE-BRIEF-20261025-c8a1",
+  "at": "2026-10-25T02:01:28.366975+00:00",
+  "sole_writer_saver": true,
+  "owned_lock": {
+    "owner": "CE-S260-CLAUDE-BRIEF-20261025-c8a1",
+    "at": "2026-10-25T01:53:34.378901+00:00",
+    "role": "sole saver and shared-record writer"
+  },
+  "root_branch": "main",
+  "root_head": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "root_index_sha256": "c84e152f779319190bb8c831abc043235b0b090974e8e4cd7b380d6a7595d59c",
+  "existing_dirty_work_preserved": true,
+  "private_repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "visibility_checked": "PRIVATE",
+  "active_account_checked": "Clarity-EngineAI",
+  "base_branch": "codex/client-guide-strategy-20261025-f7c2",
+  "base_commit": "72be2a037f6aafeeae3084d9c9239792cd7d6477",
+  "base_live_tip_matches": true,
+  "new_branch": "codex/claude-guide-brief-20261025-c8a1",
+  "custom_local_hooks": [],
+  "remote_hooks": [],
+  "actions_workflows": [],
+  "workflow_files_at_base": [],
+  "connection_settings_changed": false,
+  "scope": "Neutral original brief/maps/evidence/method/checks/handovers and bounded shared additions only",
+  "exclusions": [
+    "Supplied HTML/source text/exact private paths",
+    "actual client files/records/assets",
+    "all local-evidence/screens/raw/before/helpers/restores",
+    "logo/font/artwork/binaries/uncertain rights",
+    "full mixed histories and unrelated work",
+    "runtime/form/website/private recovery"
+  ]
+}

@@ -1,5 +1,31 @@
 # Project context and source map
 
+## Current Claude completion brief ready for review; Mac and Windows required
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.80 REVIEW; context v2.77. CE-S260-CLAUDE-BRIEF-20261025-c8a1. G1 preparation COMPLETE; CE-CLAUDE-BRIEF-260 v0.1 Review. Exact completion brief/change map and bounded G2 decision pending Brad. G2 HTML redesign/build and G4 generator NOT STARTED. Other product guides remain parked until Claude checked/accepted.
+
+One next task: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/CLAUDE_COMPLETION_BRIEF_v0.1_Review.md` and linked SOURCE_CHANGE_ACTION_MAP.md. Decide whether to authorise one neutral example package with two new HTML editions, Mac and Windows, for Claude Desktop Pro or Max. Brad's direct G1 answer requires both platforms (D-G1SCOPE-260-c8a1); this corrects the assistant's initial Mac-only recommendation. It is not build authority. No repeated discovery/brand collection; primary form prepares all content. Both originals and all ten controls preserved. Proposed content changes cover every 22 source sections/20 prompt bodies/eight embedded commands, including interview replacement, supplied files/voice/brand, prepared first task and dated UI/safety corrections. Main review item is the short brief; detail stays linked.
+
+Proposed design: concise setup then reference, readable desktop side menu, compact small-screen index and Back to index links, restrained Clarity Engine family, no fixed page count or compressed type. Additional supplied guide is layout/navigation reference only; its Claude Code/agents/skills/schedules are excluded. Four separate versions: client pack, product steps with OS/layout variants, presentation/builder, immutable issued guide. No generator/form integration built. Existing S251 visual direction settled; S252 exact rules/newsletter/full-family and S257 correction stay independent.
+
+Current official Claude documentation checked. Available Mac Pro/English native app 3.6556.2 on macOS 26.6.2 shows combined conversations with older Settings layout: Account → Instructions for Claude, Capabilities → Run code in the cloud, Memory and Privacy labels, Project or folder → Add folder, connector routes/Gmail tool permissions. Read-only only; existing prompt/settings preserved. Windows/Max/client variants, text-save behaviour, actual picker/upload/attach/task/brand fidelity unverified. No client account setup. Source claims about information walls, fixed token stops, universal saving and laptop-only scheduling require mapped corrections. Official scheduling documentation contains variant-dependent paths; no schedule included.
+
+Claude logo is required but embedding/issue held: published Anthropic terms now read require permission/material approval and supplied artwork; neither established. No logo acquired/redrawn, no Code logo in scope. Font packaging/embedding rights remain unresolved. .md explanation beside first rendered reference plus glossary required. Browser rejected file-URL preview; no workaround/render made. New source inventory confirms original bytes/prompt hashes and ten IDs, second guide has 13 return links. Current visual/participant/native-reader/physical-print/product-action tests NOT RUN.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-260-c8a1_CLAUDE_COMPLETION_BRIEF.md`; full title-first prompt `00_Governance/Sessions/Prompts/2026-10-25-260-c8a1_CLAUDE_GUIDE_BUILD_DECISION.md`. CE-136 existing opening/source-to-action checklist refined, no skill or agent build. No operating behaviour changed, so no new practical guide page. D-SAVE-130-3f82: sole owned-lock writer/saver, isolated codex/claude-guide-brief-20261025-c8a1 from verified S259 final 72be2a037f6aafeeae3084d9c9239792cd7d6477. Reviewed neutral files and bounded shared additions only; actual SAVE_RECEIPT.md/REMOTE_VERIFICATION.json own outcome. Source/client/exact paths/raw/screens/assets/fonts/binaries/uncertain/runtime/full mixed histories/unrelated work excluded. Scoped save is not complete backup.
+
+Copy: Clarity Engine Claude guide build decision: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve brief feedback and verify platform-specific steps before the bounded Mac and Windows example build.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Current client-guide sequence prepared; Claude completion brief next
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.79 REVIEW; context v2.76. CE-S259-GUIDE-STRATEGY-20261025-f7c2. CE-GUIDE-STRATEGY-259 v0.1 Review. Strategy/full continuation prompt COMPLETE; guide build/design and generator NOT STARTED. Current request asks assistant to manage sequence, product-specific accuracy, logos and Markdown. “Ford” treated as Claude from context.

@@ -1,3 +1,11 @@
+# Claude completion brief saving | 25 October 2026
+
+CE-S260-CLAUDE-BRIEF-20261025-c8a1. D-SAVE-130-3f82; owned sole-writer/saver lock and isolated codex/claude-guide-brief-20261025-c8a1 from verified S259 final 72be2a037f6aafeeae3084d9c9239792cd7d6477. Eligible original brief/map/evidence/method/checks/preflight/inclusion and matching checkpoint/prompt, bounded shared current additions only. Actual `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own result. Private draft PR, exact fresh-network bytes, one content plus one receipt commit maximum; no merge. G1 COMPLETE, exact build decision pending.
+
+Dated exclusions: both supplied HTML sources/full extracts/exact protected source/output paths; any client pack/records/assets or future populated guide; account/raw/screen evidence; all local-evidence/before/helper/restore/final proof; logo/font/artwork/binaries/uncertain rights; runtime/form/website/private recovery/unrelated dirty work/full mixed histories. No client/source/asset upload. Existing off-device snapshots retain their limited scope. Weekly active-session remainder reviewed; excluded-file recovery unresolved. This neutral text save is not complete backup.
+
+## Preserved earlier saving records
+
 # Client guide strategy saving | 25 October 2026
 
 CE-S259-GUIDE-STRATEGY-20261025-f7c2. D-SAVE-130-3f82; owned sole-writer/saver lock, isolated codex/client-guide-strategy-20261025-f7c2 from verified S258 final 43521e388dde4bfb81242debdc8da229aad9c6c5. Neutral strategy/authority/research/checks/full prompt/checkpoint and bounded shared additions only. Content plus one receipt/proof commit, draft PR/no merge. Actual `11_Training_and_Adoption/Review/CE-S259-GUIDE-STRATEGY-20261025-f7c2/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. No guide design/build or generator.
