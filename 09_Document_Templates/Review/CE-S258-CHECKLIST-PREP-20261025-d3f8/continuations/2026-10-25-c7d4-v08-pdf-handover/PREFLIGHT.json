@@ -1,0 +1,18 @@
+{
+  "task": "CE-S283-V08PDFNEXT-20261025-c7d4",
+  "account": "Clarity-EngineAI",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "pages": false,
+  "workflows": 0,
+  "webhooks": 0,
+  "deployments": 0,
+  "active_local_hooks": [],
+  "custom_hooks_path": null,
+  "root_branch": "main",
+  "base": "2fb0df433a8527f62c7abd5b37b1f882c9b0a58f",
+  "branch": "codex/claude-v08-pdf-handover-20261025-c7d4",
+  "isolated_worktree": "/private/tmp/ce-v08pdf-c7d4-save",
+  "sole_owned_lock": true,
+  "connection": "Existing CLI/origin checked; no configuration/access expansion"
+}

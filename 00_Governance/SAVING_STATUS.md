@@ -1,3 +1,9 @@
+# Edition 0.8 PDF handover saving | 25 October 2026
+
+CE-S283-V08PDFNEXT-20261025-c7d4. Named neutral full prompt/launcher/authority/checks/scope/checkpoint and bounded shared/practical-guide/CE-136 updates only. Actual finite content/receipt commits and exact restore: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Receipt/access/source metadata only; no visual page review or guide change. PDF/exact private locator/HTML/pack/screens/logo/fonts/uncertain rights/renders/helpers/raw/client/runtime/form/website/full mixed histories remain local. Excluded-file recovery unresolved; scoped saving is not complete backup.
+
+## Preserved saving records
+
 # Mac every-page corrections saving | 25 October 2026
 
 CE-S282-PDFCORRECT-20261025-f6a3. Reviewed neutral findings/page log/checks/authority/full prompt/checkpoint/scope and bounded shared/guide/CE-136 additions only. Actual finite content/receipt commits and remote restore: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. New HTML v0.8/pack/screens/logo/fonts/uncertain rights/PDF/private locator/renders/raw/helpers/client/runtime/form/website/unrelated/full mixed histories stay local. Excluded-file recovery unresolved. Scoped saving is not complete backup.

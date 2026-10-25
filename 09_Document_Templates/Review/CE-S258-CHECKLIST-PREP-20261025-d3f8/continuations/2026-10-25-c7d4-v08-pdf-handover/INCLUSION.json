@@ -1,0 +1,36 @@
+{
+  "task": "CE-S283-V08PDFNEXT-20261025-c7d4",
+  "authority": "D-SAVE-130-3f82",
+  "new_original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/AUTHORITY.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/RESULT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/START_HERE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/PROJECT_SCOPE_SUMMARY_v0.21_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c7d4-v08-pdf-handover/PREFLIGHT.json",
+    "00_Governance/Sessions/Prompts/2026-10-25-283-c7d4_CLAUDE_V08_ALL_PAGE_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-283-c7d4_CLAUDE_V08_PDF_HANDOVER.md"
+  ],
+  "bounded_shared_paths": [
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md"
+  ],
+  "eligibility": "Original neutral prompt/authority/check summaries/scope/handover only. No private PDF locator, raw evidence, guide text or image data. Authored additions applied to prior eligible remote histories, not full mixed root copies.",
+  "exclusions": [
+    "PDF/exact private locator",
+    "guide HTML/screens/prepared-pack/logo/fonts/uncertain rights",
+    "renders/raw capture/helpers/local evidence/client/runtime/form/website/unrelated/full mixed histories"
+  ],
+  "base": "2fb0df433a8527f62c7abd5b37b1f882c9b0a58f",
+  "branch": "codex/claude-v08-pdf-handover-20261025-c7d4",
+  "isolated_index": "/private/tmp/ce-v08pdf-c7d4-save"
+}

@@ -694,3 +694,12 @@ Reason: Challenge the method and trace complete synthetic evidence through form,
 - Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-25-282-f6a3_CLAUDE_MAC_ALL_PAGE_CORRECTIONS.md`.
 - Snippet: Claude Mac edition 0.8 print check: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 - Next: Brad normal v0.8 export; assistant every-page/final-map check. No repeated PDF or correction permission.
+
+
+## 25 October 2026 | CE-S283-V08PDFNEXT-20261025-c7d4 | Edition 0.8 PDF received/new-session prompt
+
+- Status: 24-page PDF accessible; prompt complete; all-page visual review/corrections not started.
+- Prompt: `00_Governance/Sessions/Prompts/2026-10-25-283-c7d4_CLAUDE_V08_ALL_PAGE_REVIEW.md`.
+- Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-25-283-c7d4_CLAUDE_V08_PDF_HANDOVER.md`.
+- Snippet: Claude Mac edition 0.8 PDF review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+- Next: assistant checks supplied PDF in new session, especially contents/page breaks; corrections in new HTML edition. No repeated file/approval request.

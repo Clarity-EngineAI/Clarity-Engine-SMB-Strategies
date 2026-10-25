@@ -1,3 +1,7 @@
+Edition 0.8 PDF received: [start the every-page review in a new session](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-edition-08-pdf-review-in-a-new-session). The 24-page file is already located; further corrections stay in a new HTML edition.
+
+## Preserved earlier menu entries
+
 Mac edition 0.8: [export the new guide for its page check](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#export-mac-edition-08-for-its-page-check). All 27 old pages reviewed; new HTML corrections saved. Final print/map checks still needed.
 
 ## Preserved earlier menu entries
