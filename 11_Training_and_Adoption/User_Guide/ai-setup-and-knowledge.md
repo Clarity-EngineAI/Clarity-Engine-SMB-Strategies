@@ -1,3 +1,17 @@
+## Full form test after the Claude guide
+
+Your requested full test is recorded for after the Claude guide is completed and reviewed.
+
+1. **Do this:** finish the current [guide correction review](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/REVIEW_FOR_BRAD.md) first. The assistant then follows the agreed correction work and checks.
+2. **Check this:** afterwards, the assistant completes a fresh mock form, saves and reopens it, passes the answers through the actual process, and checks each area that should fill automatically. This includes the form, prepared instructions and guide files where supported. Missing answers and declined permissions are checked too.
+3. **Expected result:** a short report showing what filled correctly, what failed and what still needs work. The test has not run yet. Existing answers and real client records stay protected.
+
+[Background test outline](../../10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/TEST_PLAN.md). The outline records the scope and checks; it does not claim the connection already works or change your Claude account.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
 ## Review the Claude guide correction plan
 
 The full print-guide review found missing settings choices, instructions separated from their prepared text and pictures that need a better size or clean capture. The earlier broad layout pass has been withdrawn. The guide itself is unchanged.

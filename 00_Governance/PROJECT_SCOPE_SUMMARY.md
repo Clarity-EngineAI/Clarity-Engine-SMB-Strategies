@@ -1,5 +1,15 @@
 # Clarity Engine | Project scope summary
 
+## Post-guide mock-form test requested | 25 October 2026
+
+Scope v0.14; CE-S276-MOCKFLOW-20261025-b9e2. D-MOCKTEST-276-b9e2 records Brad's direct request for a full mock-form test after the Claude guide is completed: complete a fresh mock response, use the actual transfer route and check every populated form/preparation/guide/companion destination. Requirement recorded; test execution NOT STARTED. Conditional local mock-data test authority is retained; no current integration success, guide acceptance or wider account/client changes inferred. [Test outline](../10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/TEST_PLAN.md), [authority](../10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/AUTHORITY.md), [checkpoint](Sessions/Checkpoints/2026-10-25-276-b9e2_MOCK_FORM_TEST_REQUIREMENT.md), [v0.14 snapshot](../10_Deployment_and_Testing/Review/CE-S276-MOCKFLOW-20261025-b9e2/PROJECT_SCOPE_SUMMARY_v0.14_Snapshot.md).
+
+One next action remains Brad's S275 correction-scope review. This request does not approve the corrections or choose unresolved settings. After the guide is completed/reviewed, inventory actual fields/destinations and run the requested bounded test; report missing implementation rather than bypassing it with prefilled outputs. S274 skill-method proposal and prior approvals remain preserved. No form/runtime/guide/provider/configuration change, skill/agent/schedule/monitor action or test run performed.
+
+## Preserved scope records
+
+# Clarity Engine | Project scope summary
+
 ## Claude forensic review and priority decision | 25 October 2026
 
 Scope v0.13; CE-S275-CLAUDE-FORENSIC-20261025-e4d7. Brad requests critical review instead of layout acceptance, then explicitly chooses **Review the print-guide corrections first** over concurrent S274 skill review. All 21 exact PDF pages inspected; sixteen findings. Broad S273 print-layout PASS superseded by FAIL for independent use/reading flow, narrow integrity evidence retained. HTML/PDF unchanged, no new capture or provider action. [Short decision note](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/REVIEW_FOR_BRAD.md), [background](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/BACKGROUND_REVIEW.md), [immutable checkpoint](Sessions/Checkpoints/2026-10-25-275-e4d7_CLAUDE_FORENSIC_REVIEW.md), [v0.13 snapshot](../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4d7-forensic-review/PROJECT_SCOPE_SUMMARY_v0.13_Snapshot.md).
