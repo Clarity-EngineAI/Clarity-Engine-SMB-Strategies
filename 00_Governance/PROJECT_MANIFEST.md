@@ -1,5 +1,27 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Claude account-instructions pair prepared for review
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v4.06 REVIEW; context v3.03; scope v0.24. CE-S286-PAIR-20261025-e8c1. Approved S285 pair authoring COMPLETE; exact pair 0.1 REVIEW, not accepted. Separately openable client and Brad HTML plus complete instruction reference/TXT and shared record saved in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/`. Mac v0.8 CSS/embedded logo and relevant instruction/check patterns carried forward, with reader-specific structure. Source HTML/screens/pack/PDF/earlier editions preserved; 1,335-character six-paragraph canonical text remains exact. Actual status prepared only; owner/account/permission/existing text/capacity/save results unresolved. No live change or full rewrite.
+
+One next action: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/Client_How_Claude_should_reply_v0.1_Review.html` and `Brad_Account_instructions_v0.1_Review.html` in that folder. Check realistic responsibilities, understandable steps and retained information. Accept the sample wording/role split or identify corrections. This review cannot approve full rewrite, finished guide/skill, account changes, client issue or publication. Exact review/prompt `00_Governance/Sessions/Prompts/2026-10-25-286-e8c1_CLAUDE_PAIR_REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-286-e8c1_CLAUDE_PAIR.md`.
+
+Full S282 findings and S283 prompt carried into BACKGROUND_NOTES.md / CARRY_FORWARD.md. 173 source assertions PASS; canonical Creator validator and retained S278 local simulated-artifact checks PASS. Author beginner/scenario walkthrough includes corrections, not participant evidence. Every new layout has its own UNFINISHED visual/mobile/keyboard/normal-export print check; existing local-page restriction respected without workaround. Old whole-guide duplicate edition/navigation/page-break/detached-check/screenshot backlog remains unresolved, not superseded by this sample. Current official account menu guidance read; selected-account route/capacity/save unobserved.
+
+Local guide skill v0.2 Review adds focused reader modes, with v0.1 preserved and S278 completed-approved-guide condition unchanged. Meaningful choices/corrections/checks in S285 METHOD_AND_SKILL_NOTES.md; CE-136 existing opportunity refined. S283 whole-guide review and S276/S279 downstream gates retained. No skill installation, generator integration, new capture, agent, monitoring or schedule.
+
+CE-130 saving: only named neutral review/check/scenario/carry-forward/skill/handovers and bounded shared additions eligible. `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json own actual remote outcome. All guide HTML/TXT/setup record/screens/pack/logo/fonts/uncertain rights/PDF/private locators/local evidence/helpers/client/runtime/form/website/unrelated/full mixed histories remain local-only. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Reconcile focused feedback across the matching guides while preserving exact instructions, setup evidence and separate approval gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Two Claude guides approved; matching sample pair in a new chat
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v4.05 REVIEW; context v3.02; scope v0.23. CE-S285-PAIR-HANDOVER-20261025-d6f2. D-PAIR-285-d6f2 records Brad's direct approval of two documents and one matching account-instructions client page/Brad setup section, before full rewrite. He requests a complete new-chat prompt, retained context and the skill developed for both documents as work proceeds. Handover COMPLETE; sample pair NOT STARTED; no guide/skill edit here. S284 pending choice now resolved; do not ask again.

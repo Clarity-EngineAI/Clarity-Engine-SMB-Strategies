@@ -1,0 +1,126 @@
+{
+  "task": "CE-S286-PAIR-20261025-e8c1",
+  "content_commit": "d95b7314e73c247723fa4098c1ea21607f966887",
+  "branch": "codex/claude-account-pair-20261025-e8c1",
+  "base": "7a15fcd08e74996d894455e83620e5c4cdfce73b",
+  "status": "INCOMPLETE: content push reported success; exact remote readback/restore and PR not confirmed",
+  "first_push": "Git reported new branch successfully sent to existing private origin",
+  "remote_readback": "NOT RUN: API/connector transport failure and github.com connection refused",
+  "independent_restore": "NOT RUN",
+  "draft_pr": "creation tool transport error; listing also connection refused, outcome NOT CONFIRMED; check existing head before creating a duplicate",
+  "files": {
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/CHECKS.json": {
+      "local_commit_sha256": "b3a1df8be2ccb1826626f01a0c78cd22ec90eb35908a3743769aa38e3bad699d",
+      "bytes": 2196,
+      "remote_match": "NOT VERIFIED"
+    },
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/SCENARIO_REVIEW.md": {
+      "local_commit_sha256": "ec253e3d5ff97d6ca6c6b7b20b578c2f01043bdadd9c9415290fd613e02f7fd0",
+      "bytes": 4120,
+      "remote_match": "NOT VERIFIED"
+    },
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/CARRY_FORWARD.md": {
+      "local_commit_sha256": "2c36fc4547ad880d2fab1c3cf55d6f769a966276ca45fb18aa2dcb2a384603a7",
+      "bytes": 4060,
+      "remote_match": "NOT VERIFIED"
+    },
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/REVIEW.md": {
+      "local_commit_sha256": "19c9611d38a85b3d1121e4dd85223857d9a8e4cd404cba74e9b962ce7a424c12",
+      "bytes": 2446,
+      "remote_match": "NOT VERIFIED"
+    },
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/PROJECT_SCOPE_SUMMARY_v0.24_Snapshot.md": {
+      "local_commit_sha256": "a240afc410b92df8da9adc1126e112bcccda90f629b08f4261f047c69af14779",
+      "bytes": 1574,
+      "remote_match": "NOT VERIFIED"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-25-286-e8c1_CLAUDE_PAIR_REVIEW.md": {
+      "local_commit_sha256": "6a7156316e98a2dd7d9d83a2e1151bbc107793ca5c78164c46eb208cd3848596",
+      "bytes": 5404,
+      "remote_match": "NOT VERIFIED"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-25-286-e8c1_CLAUDE_PAIR.md": {
+      "local_commit_sha256": "ccc067c46eace1e394a11c5e88946a5bcf1988c251acc1c6511ed77f43db303a",
+      "bytes": 5185,
+      "remote_match": "NOT VERIFIED"
+    },
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md": {
+      "local_commit_sha256": "756a1cdebfea4cc8c2e85c4ecbaba992d5f73cb9a6fbc32e7a72f9552c7f4617",
+      "bytes": 7528,
+      "remote_match": "NOT VERIFIED"
+    },
+    "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/SKILL.md": {
+      "local_commit_sha256": "35002548fe18d030a9426f381bc4a22b9b7e34ab8752157e9d687abd3e1dd610",
+      "bytes": 5398,
+      "remote_match": "NOT VERIFIED"
+    },
+    "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/references/reader-modes.md": {
+      "local_commit_sha256": "550cc2f080b2445dd255671b784e294f976565bd921adebe978bf0f58ea7ef0a",
+      "bytes": 3773,
+      "remote_match": "NOT VERIFIED"
+    },
+    "11_Training_and_Adoption/Skills/Review/clarity-guide-creator/references/project-evidence.md": {
+      "local_commit_sha256": "7554def9cb582d26ce7a7b9e73088f12e77470fbb91cb979c9c945d31473e14e",
+      "bytes": 5069,
+      "remote_match": "NOT VERIFIED"
+    },
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/PREFLIGHT.json": {
+      "local_commit_sha256": "81d6034c1e1955160c376a8e263e1d1a8b5ae5a41346844ff4cf30183fbbb5e5",
+      "bytes": 625,
+      "remote_match": "NOT VERIFIED"
+    },
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/INCLUSION.json": {
+      "local_commit_sha256": "53ce0dcaa371f6be3b8e46c064af999bc634cbb5756dce16c63342858ea5d2fe",
+      "bytes": 3073,
+      "remote_match": "NOT VERIFIED"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "local_commit_sha256": "8843c405bc8430451eaaa6a55ff3a980d8e29e7ad357eaf7b25930d8c339697a",
+      "bytes": 395192,
+      "remote_match": "NOT VERIFIED"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "local_commit_sha256": "cc82750bd67bfdd7d488e4bce0c7990db5c25ed677d65600c69b7b2f45f5fac9",
+      "bytes": 377350,
+      "remote_match": "NOT VERIFIED"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "local_commit_sha256": "a4c97cf6a7b88dfe7256d30cf2f96f9869718a6fa8a20d23de58bf5eed5c97b9",
+      "bytes": 675536,
+      "remote_match": "NOT VERIFIED"
+    },
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md": {
+      "local_commit_sha256": "47bb7819a928c30edf1c8d541b3e6da17b83addac1a8a7df7f1613a8576ee34d",
+      "bytes": 42310,
+      "remote_match": "NOT VERIFIED"
+    },
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md": {
+      "local_commit_sha256": "fd2508f0d7c6e665e93a3f2831ae11ed54b32d9a63dbb3073a1a9489373fe587",
+      "bytes": 45199,
+      "remote_match": "NOT VERIFIED"
+    },
+    "USER_GUIDE.md": {
+      "local_commit_sha256": "6e3e67898caba8d4384f9676c6fac2a5c396993eaa05a4ef29425c6e24f7938a",
+      "bytes": 17455,
+      "remote_match": "NOT VERIFIED"
+    },
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": {
+      "local_commit_sha256": "c04803ed2d0118f4cff0b5db8977f393ef86e76cb0fcdcdadd7295be7e399b5f",
+      "bytes": 130286,
+      "remote_match": "NOT VERIFIED"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "local_commit_sha256": "cc91a007713828e0ccf91a353a1199baa5874bafba873f77a51e2b94682f7e75",
+      "bytes": 68989,
+      "remote_match": "NOT VERIFIED"
+    },
+    "00_Governance/SAVING_STATUS.md": {
+      "local_commit_sha256": "b21f758226d3c6a50aafa009645ac04efa5d6b48c42c15577c3bf0f5fe7f40cf",
+      "bytes": 243072,
+      "remote_match": "NOT VERIFIED"
+    }
+  },
+  "last_verified_prior_save": "S285 final 7a15fcd08e74996d894455e83620e5c4cdfce73b retained; preflight live remote tip matched",
+  "recovery": "In a later active session, recheck branch/PR head and exact content commit; retrieve every named file and compare/restore, then save any later recovery record as a separate finite sequence. No unattended retry or schedule.",
+  "local_samples": "all actual sample HTML/TXT/setup record/assets intentionally excluded from remote; protected locally only"
+}

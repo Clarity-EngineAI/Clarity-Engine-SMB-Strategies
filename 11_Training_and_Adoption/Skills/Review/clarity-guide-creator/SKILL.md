@@ -1,8 +1,8 @@
 ---
 name: clarity-guide-creator
-description: Create or revise Clarity Engine beginner AI setup guides from an agreed brief and permitted prepared inputs, keeping shared guidance, product instructions and Mac or Windows differences separate. Use for guide authoring and checks rather than discovery collection or developing a client's brand or writing voice.
+description: Create or revise Clarity Engine beginner client-reference and supported-setup guides from an agreed brief and permitted prepared inputs, keeping shared sources, reader roles, product instructions and Mac or Windows differences separate. Use for guide authoring and checks rather than discovery collection or developing a client's brand or writing voice.
 metadata:
-  version: "0.1"
+  version: "0.2"
   status: "Review"
 ---
 
@@ -16,6 +16,10 @@ Local review package. Build and local tests are authorised. The skill is **not c
 2. Read [the shared method](references/guide-method.md). Keep four independently recorded versions: prepared pack, product steps, presentation, output. Record a builder version separately if one exists.
 3. Load only the chosen product reference. [Claude](references/products/claude.md) contains dated evidence and holds. ChatGPT, Grok, Gemini and Copilot have no researched reference in this package yet. Within an agreed product-guide scope, research current official sources and authorised screens before adding that reference. Never convert Claude steps by changing names.
 4. Load the selected [Mac](references/platforms/mac.md) or [Windows](references/platforms/windows.md) reference. For a two-edition task use both separately. A platform reference describes how to handle differences; it does not prove the product's screens or save route were tested there.
+
+## Choose the reader view
+
+For a supported-setup/client-reference task, read [reader modes](references/reader-modes.md). Use one checked source record and complete versioned instructions for both views. Preserve an existing agreed design and record unresolved findings before adapting the structure. The local two-reader implementation remains Review, not an accepted master standard.
 
 ## Prepare, author and check
 
