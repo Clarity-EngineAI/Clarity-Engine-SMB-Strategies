@@ -1,3 +1,11 @@
+# Clarity Engine | Supported Claude setup scope v0.22
+
+CE-S284-GUIDE-AUDIENCE-20261025-b4e9. 25 October 2026, Pacific/Auckland. Current user confirms Brad implements setup alongside the client and requests an assessment. Confirmed delivery context is now Brad-led setup; client independent use remains the everyday handover goal. Assessment COMPLETE. Proposed two linked documents and one matching sample remain Review, not an approved restructure or new standard. No guide rewrite, generator/skill or account change.
+
+One next action: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/ASSESSMENT_REVIEW.md`, then decides on the split and bounded sample. Preserve complete instructions and existing source/companions; refresh client setup summaries only from actual observed results, not prepared plans. Existing AGENTS no-facilitator assumption yields to this direct context for setup; no permanent rule change. Keep all earlier authority and gates, including S283 independent print-review work, S278 accepted-guide skill completion and S276/S279 conditional mock trial. Sources: assessment/BACKGROUND_RECORD.md; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-284-b4e9_CLAUDE_AUDIENCE_ASSESSMENT.md`; prompt `00_Governance/Sessions/Prompts/2026-10-25-284-b4e9_CLAUDE_TWO_GUIDE_REVIEW.md`. Immutable v0.22 snapshot in this continuation. No expanded live/client/access/publication authority.
+
+## Preserved scope records
+
 # Clarity Engine | Edition 0.8 PDF received scope v0.21
 
 CE-S283-V08PDFNEXT-20261025-c7d4. 25 October 2026, Pacific/Auckland. Brad supplies the new 24-page v0.8 PDF and requests every-page review, particularly contents/page breaks, with further corrections in a new HTML edition and originals preserved, explicitly in a new session. Named input verified, SHA-256 59c698c011ff8e4b7540ee1e089ddbad52829c5b3f2c2b501c71b304d22fcd85. Source hash unchanged. Preliminary source/opening-text duplicate Edition 0.7/0.8 labels recorded. No visual page review/rendering, guide edit or capture/account action now.

@@ -703,3 +703,8 @@ Reason: Challenge the method and trace complete synthetic evidence through form,
 - Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-25-283-c7d4_CLAUDE_V08_PDF_HANDOVER.md`.
 - Snippet: Claude Mac edition 0.8 PDF review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 - Next: assistant checks supplied PDF in new session, especially contents/page breaks; corrections in new HTML edition. No repeated file/approval request.
+
+
+## CE-R284-b4e9 | 25 October 2026 | Claude client and Brad guide assessment
+
+Task CE-S284-GUIDE-AUDIENCE-20261025-b4e9: assessment COMPLETE, proposed two-document split Review; no rewrite/sample authority. Prompt: `00_Governance/Sessions/Prompts/2026-10-25-284-b4e9_CLAUDE_TWO_GUIDE_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-25-284-b4e9_CLAUDE_AUDIENCE_ASSESSMENT.md`. One next action: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/ASSESSMENT_REVIEW.md` and decides on split plus one matched sample. Snippet: Review the two Claude guides: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Model gpt-6.1-sol, high; resolve responsibilities while preserving source/permission and existing guide gates.
