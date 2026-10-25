@@ -765,3 +765,11 @@ Reason: Trace test readiness and permitted preparation without confusing sample 
 - Result/review: `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/CONTENT_CONNECTION_REVIEW.md`
 - Snippet: Claude main-form content connection review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 - State: independent mock preparation complete; v0.3 sample acceptable for now; full-guide/receipt/bridge gates retained.
+
+## CE-S293-FULLGUIDEPROMPT-20261026-c7d2 | 26 October 2026 | Approved full guide content execution
+
+- Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-26-293-c7d2_APPROVED_FULL_GUIDE_HANDOVER.md`
+- Full prompt: `00_Governance/Sessions/Prompts/2026-10-26-293-c7d2_CLAUDE_FULL_GUIDE_CONTENT.md`
+- Authority/context: `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/APPROVAL_RECORD.md` and SESSION_CONTEXT.md
+- Snippet: Claude full client and Brad guide content: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+- State: approval/prompt complete; new-session full authoring approved/not started; exact-result review and operational/test gates preserved.
