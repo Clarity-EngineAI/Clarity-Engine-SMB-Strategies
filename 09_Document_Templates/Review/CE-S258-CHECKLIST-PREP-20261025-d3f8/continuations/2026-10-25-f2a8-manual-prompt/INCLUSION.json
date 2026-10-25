@@ -1,0 +1,35 @@
+{
+  "task": "CE-S287-MANUALPROMPT-20261025-f2a8",
+  "authority": "D-SAVE-130-3f82",
+  "original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/AUTHORITY_AND_DIRECTION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/REFERENCE_FORMAT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/SESSION_CONTEXT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/PROJECT_SCOPE_SUMMARY_v0.25_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/PREFLIGHT.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f2a8-manual-prompt/INCLUSION.json",
+    "00_Governance/Sessions/Prompts/2026-10-25-287-f2a8_CLAUDE_OPERATING_MANUAL_PAIR.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-287-f2a8_MANUAL_PROMPT.md"
+  ],
+  "bounded_shared_paths": [
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md"
+  ],
+  "eligibility": "Original user-direction/format summary/prompt/check/handovers only; no external exact locator, copied source guide/CSS/assets or client sample. Bounded new additions applied to prior remote neutral files, not mixed root histories.",
+  "exclusions": [
+    "exact external reference path/fingerprint and protected local evidence",
+    "reference HTML/Tailwind/Google-font/logo/uncertain rights/source assets",
+    "all actual guide samples/complete instruction TXT/setup record/pack/PDF/client/private/raw/helpers/runtime/form/website/unrelated/full mixed histories"
+  ],
+  "base": "d279beb0176c79afdf1733d5651a079ac60ea0b3",
+  "branch": "codex/claude-manual-prompt-20261025-f2a8"
+}
