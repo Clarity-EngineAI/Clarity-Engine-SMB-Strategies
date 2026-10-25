@@ -1,3 +1,11 @@
+# Instruction-only guide correction saving | 25 October 2026
+
+CE-S258-INSTRUCTION-ONLY-20261025-e4b6. D-SAVE-130-3f82. Owned sole writer/saver lock, isolated codex/checklist-instruction-only-20261025-e4b6 from verified S258 final c622dfbc3c1e215267d506c4cebb7c8e70e7be4e. Explicit original neutral correction/review/requirements/checks/handovers plus bounded shared additions. Actual receipt/proof in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Two commits, draft PR, no merge. Purpose clarified; revised additions/adaptations pending; no design or guide edits.
+
+Dated remainder: client source/extracts/exact source route/assets/screenshots/raw/profile/helpers/before/restore/final evidence; full mixed histories/runtime/private recovery/website/binary/fonts/licensed/uncertain/unrelated work excluded. No source/client upload. Prior S258 save and S256 scoped recovery preserved. Scoped saving is not complete backup; no new excluded-file recovery test.
+
+## Preserved earlier saving records
+
 # Checklist preparation saving | 25 October 2026
 
 CE-S258-CHECKLIST-PREP-20261025-d3f8. D-SAVE-130-3f82, sole owned-lock writer/saver, isolated codex/checklist-preparation-20261025-d3f8 from verified S257 final 2e6d88e3b8162879e801e9f680a5a88f34fb0e00. Explicit neutral additions proposal/requirements/authority/checks and matched handovers, bounded current shared additions only. Content plus one receipt/proof commit; draft PR/no merge. Actual outcome `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Additions pending, design not started.

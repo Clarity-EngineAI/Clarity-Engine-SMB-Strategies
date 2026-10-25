@@ -1,5 +1,29 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Current guide purpose corrected; instructional proposal ready for review
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v3.78 REVIEW; context v2.75. CE-S258-INSTRUCTION-ONLY-20261025-e4b6. CE-CHECKLIST-PREP-258 v0.2 Review. Purpose correction/proposal update COMPLETE; additions and exact adaptations pending; original unchanged; design and complete design-session prompt NOT STARTED.
+
+Brad confirms the primary form gathers all content. The guide is its instructional output: use the prepared text/file, put it in the verified place in the chosen AI tool, check the result, then tick. It does not collect brand files, repeat discovery, interview the client or develop their voice/brand. Missing inputs return to the main-form/preparation process. No new upload system inferred as a prerequisite for a manually prepared guide.
+
+One next task: Brad reviews `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/REVIEW.md`, the revised six instructional elements and four transparent adaptations: Step 4 prepared instructions; Step 6 prepared files rather than blanks; Step 7 apply profile/voice rather than interview; Documents apply supplied brand guidance rather than derive it again. All ten ticks/order/useful reference content retained, with any cross-reference changes mapped explicitly after agreement. Approve/correct/decline; approval permits complete separate design-session prompt preparation only. Recommend this direct setup path; benefit avoids duplicate discovery; trade-off prepared inputs/destinations must be ready before issue. No design in preparation.
+
+Current boundary authority D-INSTRUCTIONONLY-258-e4b6 in CORRECTION_RECORD.md; current requirements HANDOFF_REQUIREMENTS.md and checks CHECKS.json. Parent v0.1 records/source/S252 files unchanged, protected exact source/fresh-output path in parent local-evidence/SOURCE_REVIEW.md. Earlier mouse/keyboard/persistence/print inspection remains previous evidence, not rerun or account proof. Do not apply parent ask-for-gaps wording inside the guide. Name-marker meanings and all broader gates remain pending independently; S251/S233/S234/S235/S257/S256 scoped approvals retained.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-258-e4b6_INSTRUCTION_ONLY.md`; full review-only continuation prompt `00_Governance/Sessions/Prompts/2026-10-25-258-e4b6_INSTRUCTIONAL_GUIDE_REVIEW.md`. CE-136 existing source/purpose checklist refined; no skill. No operational procedure changed, so no practical user-guide page. Routine D-SAVE-130-3f82 saving: sole owned-lock writer, isolated codex/checklist-instruction-only-20261025-e4b6 from verified S258 final c622dfbc3c1e215267d506c4cebb7c8e70e7be4e. Original neutral continuation/handovers and bounded shared additions only. Actual SAVE_RECEIPT.md/REMOTE_VERIFICATION.json in current continuation. Client source/extracts/assets/raw/private/runtime/full mixed histories/unrelated work excluded; scoped saving is not complete backup.
+
+Copy: Clarity Engine instructional guide review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the bounded instructional changes and prepare the later design prompt without repeating discovery or changing the source.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Current checklist inspected; proposed additions ready for review
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.77 REVIEW; context v2.74. CE-S258-CHECKLIST-PREP-20261025-d3f8: inspection/proposal COMPLETE; CE-CHECKLIST-PREP-258 v0.1 Review. Source unchanged; redesign, content insertion and complete separate design-session prompt NOT STARTED. Entry was v3.76/context v2.73, superseding the user's older snapshot. Current direct instruction changes next priority; earlier approvals and independent pending work retained.
