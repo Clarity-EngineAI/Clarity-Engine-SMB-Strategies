@@ -1,0 +1,132 @@
+{
+  "task": "CE-S292-MOCKPREP-20261026-b6e1",
+  "checked_at_utc": "2026-10-25T22:06:55.775016+00:00",
+  "preparation_checks": [
+    {
+      "name": "Current schema round trip",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "Every current question inventoried exactly once",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "191 main answers and 7 separate staff answers, 3 genuinely inactive/legacy",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "Target deliberately selects second person/account and second Project",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "21 candidate bindings; no forged permission/review stamps",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "UI material/account/check options",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "Six complete emails, reserved non-deliverable address domain",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "Every inventoried input reopens byte/hash exact",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "Every material reference is an existing file inside continuation",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "All preserved guide/method/code originals unchanged",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "Canonical full 1335 chars retained exact, no trailing newline",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "account existing text retained as complete prefix",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "workshop existing text retained as complete prefix",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "account 8000 whitespace length fixture/count expectation",
+      "result": "PASS",
+      "scope": "Fixture/count only; actual assembler enforcement NOT RUN"
+    },
+    {
+      "name": "account 8001 whitespace length fixture/count expectation",
+      "result": "PASS",
+      "scope": "Fixture/count only; actual assembler enforcement NOT RUN"
+    },
+    {
+      "name": "account Unicode conservative count holds fixture",
+      "result": "PASS",
+      "scope": "Fixture/count only; actual route enforcement NOT RUN"
+    },
+    {
+      "name": "project 5000 whitespace length fixture/count expectation",
+      "result": "PASS",
+      "scope": "Fixture/count only; actual assembler enforcement NOT RUN"
+    },
+    {
+      "name": "project 5001 whitespace length fixture/count expectation",
+      "result": "PASS",
+      "scope": "Fixture/count only; actual assembler enforcement NOT RUN"
+    },
+    {
+      "name": "project Unicode conservative count holds fixture",
+      "result": "PASS",
+      "scope": "Fixture/count only; actual route enforcement NOT RUN"
+    },
+    {
+      "name": "Explicit no-extra-limits text reproduces current hold",
+      "result": "PASS",
+      "scope": "Offline current guard call, not full normal flow"
+    },
+    {
+      "name": "Preset rubric unchanged",
+      "result": "PASS",
+      "scope": "local preparation"
+    },
+    {
+      "name": "New document file links resolve",
+      "result": "PASS",
+      "scope": "local preparation"
+    }
+  ],
+  "count": 22,
+  "preserved_originals": 24,
+  "local_links_checked": 10,
+  "local_asset_files": 27,
+  "coverage": {
+    "normal_form_entry_save_reopen": "NOT RUN: genuine full-guide prerequisite incomplete",
+    "actual_form_asset_receipt": "BLOCKED: receipt route absent in inspected implementation",
+    "form_to_voice_brand_guide_generation": "BLOCKED: actual bridge absent and full-guide gate unfinished",
+    "voice_exercises": "Initial 2 FAIL preserved; corrected 2 PASS with same-author limits; contrasting example FAIL as expected",
+    "opening": "Both queued, rendered display NOT CONFIRMED",
+    "v0.3_sample_acceptance": "Acceptable for now; visual work deferred; content/main-form fit prioritised",
+    "whole_guide_review": "UNFINISHED; no new approval inferred",
+    "provider_account_capacity_save": "NOT RUN",
+    "participant_accessibility_windows_normal_export_physical_print": "NOT RUN",
+    "case_execution": "Failure/update/retry/target/whole-text fixtures prepared; integrated cases NOT RUN"
+  }
+}
