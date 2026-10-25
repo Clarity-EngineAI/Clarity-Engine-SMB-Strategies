@@ -1,5 +1,23 @@
 # Project context and source map
 
+## Mac source corrections saved; fresh PDF export next
+
+Updated 25 October 2026, Pacific/Auckland. Manifest v4.00 REVIEW; context v2.97; scope v0.18. CE-S280-MACCORRECT-20261025-c8e7. D-MACCORRECT-277-b7f4 reused without repeated approval. Mac v0.7 source correction unit SAVED; clean replacements BLOCKED by native noWindowsAvailable; fresh PDF/page inspection/page map PENDING. Guide remains Review, no broad layout/usability PASS. All 21 copy blocks, companions, 13 prompts, eight shortcuts, ten controls and originals preserved. 143 source and 15 VM progress assertions pass. All twelve retained images opened natively; code halo remains a named unresolved defect. Settings unchanged.
+
+One next action: Brad exports `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/example/Claude_Setup_Mac_v0.7_Review.html` normally: Print or save as PDF, A4, 100%, backgrounds on, browser headers/footers off; supplies new file/path. Assistant then inspects every page and finalises checked paper navigation, retrying only existing authorised captures if possible. No HTML rendering bypass, no separate PDF master. Full S277 prompt/S275 report remain mandatory, not replaced by this summary. No actual provider setup/save/fit/folder/Project, Windows, participant/physical/screen-reader/client/publication proof.
+
+Result `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/RESULT.md`; full background/issue/check evidence adjacent; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-280-c8e7_CLAUDE_MAC_SOURCE_CORRECTIONS.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-25-280-c8e7_CLAUDE_MAC_PDF_CHECK.md`. S278 approved skill build/completion gate and S276/S279 downstream full mock trial preserved, not executed or self-cleared. Current user explicitly resumed Mac corrections ahead of the newer test launcher. Actual routine-save coverage: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/SAVE_RECEIPT.md` and REMOTE_VERIFICATION.json. Guide/pack/screens/logo/fonts/uncertain rights, PDFs/private locators/renders/helpers/client/form/runtime/website/full mixed histories remain local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Inspect every fresh exported page, resolve the remaining picture gap and verify paper navigation without losing source content.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Complete mock-form trial prompt ready; forensic review first
 
 Updated 25 October 2026, Pacific/Auckland. Manifest v3.99 REVIEW; context v2.96. CE-S279-TESTAUDIT-20261025-c5d8. Full prompt/launcher/authority and handover COMPLETE; forensic plan review, synthetic assets and test execution NOT STARTED. D-FULLMOCK-279-c5d8 records Brad's request for a new session to challenge S276's proposed test for problems and missed opportunities, then run the entire sequence personally using an entirely completed mock form, six company emails, all supporting assets, generated account/Project instructions, writing voice, visual brand guidance and actual populated guide/companion output. Creating/analysing synthetic material is explicitly in scope; real client/account actions are not.

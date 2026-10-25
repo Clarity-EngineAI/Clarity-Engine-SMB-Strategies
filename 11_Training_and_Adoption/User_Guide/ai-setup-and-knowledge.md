@@ -1,3 +1,15 @@
+## Export the revised Mac guide for checking
+
+1. **Do this:** open the [revised Mac guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/example/Claude_Setup_Mac_v0.7_Review.html) and choose **Print or save as PDF**. Set A4, 100%, background graphics on and browser headers/footers off. Save a new file and give the assistant its path.
+2. **Check this:** the guide says Edition 0.7. Keep its screens and prepared-pack folders beside it. Leave account settings unchanged.
+3. **Expected result:** the assistant checks every exported page and gives the remaining corrections. The printed layout has not passed yet. Clean pictures remain outstanding because the Claude control tool could not open their screens.
+
+No approval is needed to repeat the already agreed correction work. [Result and limits](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/RESULT.md). Account changes, client issue and the live form still wait. The skill and full mock-form trial remain saved for their existing later gates.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Earlier guidance
+
 ## Start the complete mock-form review and trial
 
 1. **Do this:** start a new session with the [copyable launcher](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/START_HERE.md). It points to the complete instructions.

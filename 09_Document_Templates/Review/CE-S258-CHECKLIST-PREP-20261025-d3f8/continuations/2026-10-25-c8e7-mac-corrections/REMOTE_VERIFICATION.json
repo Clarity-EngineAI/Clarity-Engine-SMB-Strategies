@@ -1,0 +1,152 @@
+{
+  "task": "CE-S280-MACCORRECT-20261025-c8e7",
+  "content_commit": "80b9f3484e62df3456d5fa447834dc3434a0e8f7",
+  "verified_utc": "2026-10-25T07:37:21.996216+00:00",
+  "method": "Fresh network git fetch into independent repository; exact ref/commit and every explicit blob restored to separate folder, UTF-8 readback and complete-byte/SHA-256 comparison",
+  "result": "PASS",
+  "file_count": 20,
+  "files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/AUTHORITY.md",
+      "bytes": 1583,
+      "sha256": "866bfe24678874f8aa284244ed94dbba2d0413c675d60db56e37e0c498704e80",
+      "git_blob": "5ab04074c2a13d7fb8a8e2278be57c735cd01fa2",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/BACKGROUND.md",
+      "bytes": 11468,
+      "sha256": "a2d436bcb999aff0cb77888b93bfc058574c434eeab87ce2aaa27e5460151b65",
+      "git_blob": "a1fb0096b7ac7bc88120187382ec3180adcb292c",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/RESULT.md",
+      "bytes": 1408,
+      "sha256": "afd6b94783facef803345f3e425ae2f11bd78a2adf2606c3ef2c5d645e680101",
+      "git_blob": "d3921d200dd27b36e6e672a8e6866037a1636bd1",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/CHECKS.json",
+      "bytes": 1225,
+      "sha256": "d80f16f5867dc20ca295a6ec2ce35b36d5cdac800b2cd0dbbdb55cb1d3a85e4b",
+      "git_blob": "6c4467586090822c0950cbddb596090ff03cd31a",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/ISSUE_DISPOSITIONS.json",
+      "bytes": 3943,
+      "sha256": "b30f10eae9a6feb8c541f527feb663b09391460888e7dfbb53726d4d0d4ce8c4",
+      "git_blob": "3fb3a191231e2e1ba9bef09ee1cc83d5a588a563",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/PROJECT_SCOPE_SUMMARY_v0.18_Snapshot.md",
+      "bytes": 1640,
+      "sha256": "7139456a495d758c0d676f28e4767ae9f1bccf9ccc27aa39e7ea49acb0dcc66a",
+      "git_blob": "561cfc84feda237c210a7613fd4deebc9d3b971c",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/CONTINUE_IN_NEW_SESSION.md",
+      "bytes": 6219,
+      "sha256": "e430315a7188aa9995440e45028d67809f44f8e8834a2bf5101a6e8f64bddc9a",
+      "git_blob": "039b0e1c46e7ee3faad3a6fe5e18c8a3cb2d1ca3",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/START_HERE.md",
+      "bytes": 369,
+      "sha256": "f6f1f0b266a4d3f5aab29a8dc0ca2797b5d4df595eb8eae13629f665facfb536",
+      "git_blob": "52e3a8ebe1ebb418ef6c85ef1a97d0cccccc2988",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-280-c8e7_CLAUDE_MAC_SOURCE_CORRECTIONS.md",
+      "bytes": 2232,
+      "sha256": "c47cf8c4d16e795cf9281cc644a4f2f9b6f788f72aeb03d0ae6719031e8dc5e6",
+      "git_blob": "a4ec30b7d760f2c01321503fd288dd68df941a08",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-280-c8e7_CLAUDE_MAC_PDF_CHECK.md",
+      "bytes": 6219,
+      "sha256": "e430315a7188aa9995440e45028d67809f44f8e8834a2bf5101a6e8f64bddc9a",
+      "git_blob": "039b0e1c46e7ee3faad3a6fe5e18c8a3cb2d1ca3",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/INCLUSION.json",
+      "bytes": 2667,
+      "sha256": "0cc7bd167eb767d0672a51d6b585384b6788c6bfeb0666fb4ac1a2afaba27b3a",
+      "git_blob": "574ccb57f93d983015253c9bbb607d84c64d4f61",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/PREFLIGHT.json",
+      "bytes": 794,
+      "sha256": "59bb4f8a4686485f44932c0cd3f398368b4c628f97e25d5c2a080a9c63ea136c",
+      "git_blob": "d3f4539d3e920f271fea4019fc5d3c5f4c945c94",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 376786,
+      "sha256": "1f0b3e5138131be2b14eccf2a9c7385705d8c3ec44cd5a9c065e9e44224d9a0e",
+      "git_blob": "6e4b9f633fcf027e67e97f80d0e5a4283d6a6bc7",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 359100,
+      "sha256": "b1eb213e1c3bfceaef9cba0c77b478ada58924ac4b74ce0fa730ed4eb397a32a",
+      "git_blob": "cec2ffbe9983183201ce1db752d43a628296e6ba",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 657178,
+      "sha256": "2fbbafdc89499eed8f2ccb9159a198670ddbdd0ac21bfca1bc099df1cff5e83d",
+      "git_blob": "81cedb636021cddf18cb589f0792afe21b3ae9eb",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 33075,
+      "sha256": "0c902232644a18c9d89070b16c13ab5930aaf82659583ecf47619e4bf6afc67b",
+      "git_blob": "0ff3ebd90ee4447a2fc530d1af536c34623c4886",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 238365,
+      "sha256": "f5ba7af3d8960d00f0abd6e5c9790d3aeb2867f7df6ab955aa8dc254ba42f03a",
+      "git_blob": "9bd254f86bdabf5dd031306db7268d77ae05ea3f",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 37932,
+      "sha256": "801cd75a8d639b7a8a104b450de5a72891d7a600eb9c4f65e3d619fd0a257ecd",
+      "git_blob": "47b49aa010ce63c2f08b381783856ddcfad4d533",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 15647,
+      "sha256": "fb30de1a3bb5bd7b8571d04f8ec0a49068d455381f7bac430cd57da20828034a",
+      "git_blob": "99e38d6d402684af26d693e7e2d5885b6435b338",
+      "restored_and_read_back": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 64875,
+      "sha256": "ac61c3439aa978e80d4ba4442948a1f346fc719d063b82c352f1de9deb2936bf",
+      "git_blob": "655a6d095e70e0e61af5c64be3e995b21970617c",
+      "restored_and_read_back": true
+    }
+  ],
+  "scope": "Named neutral text records/bounded additions only, not source-guide or complete backup",
+  "private_draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/159"
+}

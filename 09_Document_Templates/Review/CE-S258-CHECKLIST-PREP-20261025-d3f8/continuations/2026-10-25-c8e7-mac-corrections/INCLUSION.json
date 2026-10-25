@@ -1,0 +1,38 @@
+{
+  "task": "CE-S280-MACCORRECT-20261025-c8e7",
+  "date": "2026-10-25 Pacific/Auckland",
+  "basis": "D-SAVE-130-3f82",
+  "new_original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/AUTHORITY.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/BACKGROUND.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/RESULT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/ISSUE_DISPOSITIONS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/PROJECT_SCOPE_SUMMARY_v0.18_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8e7-mac-corrections/START_HERE.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-280-c8e7_CLAUDE_MAC_SOURCE_CORRECTIONS.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-280-c8e7_CLAUDE_MAC_PDF_CHECK.md"
+  ],
+  "bounded_shared_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "review": "Full authored neutral records and bounded additions reviewed; no copied third-party image/text source blocks, raw guide or private locators included. Background uses short sourced summaries. Shared remote histories start from previously eligible S279 branch; full mixed root histories not copied.",
+  "dependencies": "Guide paths in records are local-only references, not a promise of remote asset presence.",
+  "exclusions": [
+    "all guide HTML/screens/prepared-pack/logo/fonts/uncertain rights",
+    "source helpers/private capture/PDF locators/renders/raw/client data",
+    "form/runtime/website/unrelated changes",
+    "full mixed root histories"
+  ],
+  "isolated_worktree": "/private/tmp/ce-mac-c8e7-save",
+  "branch": "codex/claude-mac-source-corrections-20261025-c8e7",
+  "base": "e96254758e316a5db68b8454f1831c6fd4ca22a6"
+}

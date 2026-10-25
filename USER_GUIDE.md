@@ -1,3 +1,7 @@
+Revised Mac guide: [export Edition 0.7 for page-by-page checking](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#export-the-revised-mac-guide-for-checking). Source corrections are saved; clean pictures and fresh printed-page checks remain outstanding.
+
+## Preserved earlier menu entries
+
 Full mock-form trial: [start with the forensic review prompt](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#start-the-complete-mock-form-review-and-trial). The assistant will prepare the emails/assets, complete the form and show the generated guide. Full execution follows the completed/reviewed Claude guide; earlier Mac correction and skill authorities remain valid.
 
 ## Preserved earlier menu entries
