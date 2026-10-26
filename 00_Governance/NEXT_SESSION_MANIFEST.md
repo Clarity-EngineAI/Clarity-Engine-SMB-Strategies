@@ -797,3 +797,12 @@ Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-296-f9a2_CLAUDE_WIRIN
 Snippet: "Claude audit findings review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md."
 Output: `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/REPORT_FOR_BRAD.md`.
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: review reproduced failures and bounded repair authority.
+
+
+## 27 October 2026 | CE-S297-CLAUDE-HANDOVER-20261027-b8e4
+
+Task: saved full Claude handover and actual understanding test before implementation. Manifest v4.17/context v3.14/scope v0.35. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-297-b8e4_CLAUDE_UNDERSTANDING_VERIFICATION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-297-b8e4_CLAUDE_HANDOVER.md`. Brief: `CLAUDE_HANDOVER.md`. Test/actual outcome: `00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/TEST_STATUS.md` and CODEX_VERIFICATION.md. Next: Brad reviews bounded F06/F01 repair scope; actual revised Claude understanding verified, no repair/guide acceptance implied.
+
+Snippet: Claude handover and first repair-scope review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: agree bounded repair scope after the verified handover.

@@ -1,5 +1,13 @@
 # Clarity Engine workflow and skill opportunities
 
+## 27 October 2026 evidence update for CE-OPP-136-01
+
+Brad requested a full cross-tool handover and an actual Claude reply checked by Codex before implementation. [S297 brief](../CLAUDE_HANDOVER.md) and [test/criteria](Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/UNDERSTANDING_TEST.md) add an original-source ledger, live-version check, approval-conflict scenarios and one-owner response-file return route. Actual supervised test needed corrections for a misread total, unverified execution ID and omitted bounded recovery; revised understanding then passed. Preserve the first reply and check corrections against originals. This does not prove unsupervised readiness. Extend the existing handover template/checklist; no new skill or build proposal needed. Likely benefit: catch stale-state/permission misunderstandings before edits, unmeasured. Upkeep: refresh source links/snapshot and rerun affected questions when scope changes. Normal check: sourced current explanation. Failure: repeated old pending approval or invented integration/test pass. Actual PASS-after-correction result and supervision limits remain in CODEX_VERIFICATION.md. No watcher, agent delegation or automatic learning.
+
+## Preserved register
+
+# Clarity Engine workflow and skill opportunities
+
 Use this list to turn useful working patterns into better instructions, templates or skills. A skill is a saved set of instructions for a recurring task. Start with the smallest change that helps.
 
 ## During project work

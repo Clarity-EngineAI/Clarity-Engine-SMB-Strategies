@@ -1,5 +1,25 @@
 # Clarity Engine | Resume project work
 
+## Hand this project to Claude
+
+1. Open Claude Desktop, choose Code and select this existing project folder on your Mac.
+2. Open [the saved handover brief](../../CLAUDE_HANDOVER.md). It explains the business, current form, guides, decisions and where the work lives.
+3. Ask Claude to read that brief and follow its [understanding test](../../00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/UNDERSTANDING_TEST.md). The current assistant can submit this test when the app is available.
+4. Claude saves its answers in the named handover folder and stops. Codex reads those files and checks the answers against the project records. If file writing is unavailable, Claude answers in its chat for Codex to read.
+5. Check [Codex's verification](../../00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/CODEX_VERIFICATION.md). Corrections need another answer before work starts. Passing the understanding check does not approve repairs or accept the guides.
+
+**Current result, 27 October 2026:** Claude completed the test and corrected its answer after Codex feedback. Codex verified the revised understanding. Claude is waiting for Brad to agree any repair scope.
+
+**Expected result:** Claude can explain the current work and its limits, with sources, before proposing the next scope. This does not transfer every chat or create an automatic cross-app watcher.
+
+**If it cannot read the folder or needs a login/extra access:** stop and report the exact issue. Do not grant broad access or use another route to bypass a denied action.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier instructions
+
+# Clarity Engine | Resume project work
+
 For Brad's work in this project. Updated 15 October 2026.
 
 ## Start the next chat
