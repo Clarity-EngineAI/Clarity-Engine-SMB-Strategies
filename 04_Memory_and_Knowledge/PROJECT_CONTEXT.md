@@ -1,5 +1,25 @@
 # Project context and source map
 
+## Claude handover and understanding test
+
+27 October 2026 Pacific/Auckland. Manifest v4.17 REVIEW; context v3.14; scope v0.35. CE-S297-CLAUDE-HANDOVER-20261027-b8e4. D-CLAUDEHANDOVER-297-b8e4 records Brad's direct request for a saved full project brief and actual Claude response checked by Codex before implementation. Handover COMPLETE; actual Claude Desktop understanding test COMPLETE; Codex verification PASS after focused correction. First and revised responses preserved locally; supervised understanding only, no implementation authority.
+
+Root CLAUDE_HANDOVER.md gives purpose/service journey, folder map, actual form source, current full-guide pair/audit, wider retained strategies and original approval routes. Unique support: 00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4 with versioned brief, UNDERSTANDING_TEST.md, VERIFICATION_CRITERIA.md, SOURCE_INDEX.json, TEST_STATUS.md and CODEX_VERIFICATION.md. This is a curated source-led handover with a completed supervised response test, not an exhaustive history audit or full application trial.
+
+One next action: Brad reviews the proposed bounded local S296 F06 save-integrity and F01 explicit-limits repairs and their normal/failure checks. Claude has acknowledged the verification result and is waiting; no repairs begin without that exact separate decision. Claude completed the permitted response writes and has acknowledged no further writes or implementation. Codex sole shared writer/saver. A PASS never approves repairs, guides/master standards, account changes, full-flow tests without prerequisites, skill completion/installation, client release or publication. Prior S296 findings, exact S294 guide acceptance and separate repair scope remain pending; wider S251/S257/S278/S285 approvals preserved accurately.
+
+Matching checkpoint 00_Governance/Sessions/Checkpoints/2026-10-27-297-b8e4_CLAUDE_HANDOVER.md; full prompt 00_Governance/Sessions/Prompts/2026-10-27-297-b8e4_CLAUDE_UNDERSTANDING_VERIFICATION.md. Practical guide/menu updated; CE-136 existing handover opportunity refined, no new skill/config/agent/watcher. Routine CE-130 new finite eligible neutral brief/test/criteria/authority/checks/handovers and bounded shared additions only. Exact save outcome in support SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Raw Claude response/transcript/source hashes/case/assets/runtime/private/website/unrelated work/full mixed histories local-only. Scoped save is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Agree the smallest repair scope while preserving saved answers and separate acceptance gates.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Project context and source map
+
 ## Claude guide wiring audit complete within available scope
 
 27 October 2026, Pacific/Auckland. Manifest v4.16 REVIEW; context v3.13; scope v0.34. CE-S296-WIRINGAUDIT-20261027-f9a2. Executed S295 under Brad's direct current test/report instruction. Available independent audit COMPLETE; full form-to-guide flow BLOCKED; isolated prompt behaviour NOT RUN. Both full guides/companions remain unchanged v0.1 Review, exact S294 acceptance PENDING. No repair/account/skill/live change made.

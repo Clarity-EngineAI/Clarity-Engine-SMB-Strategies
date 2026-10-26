@@ -1,5 +1,11 @@
 # Clarity Engine user guide
 
+[Hand this project to Claude and check its understanding](11_Training_and_Adoption/User_Guide/resume-project-work.md#hand-this-project-to-claude). The saved brief supplies current scope and source links. Claude reports its understanding; Codex checks it before changes begin.
+
+## Preserved earlier menu entries
+
+# Clarity Engine user guide
+
 Claude guide audit: [review results and proposed fixes](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-claude-wiring-test-result). Testing complete within available scope; repairs and guide acceptance remain separate decisions.
 
 ## Preserved earlier records

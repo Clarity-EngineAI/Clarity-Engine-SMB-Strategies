@@ -1,3 +1,9 @@
+# Clarity Engine | Claude handover saving, 27 October 2026
+
+CE-S297-CLAUDE-HANDOVER-20261027-b8e4. New finite CE-130 sequence: reviewed original neutral handover/test/criteria/authority/check-summary/scope/handovers and bounded shared/practical-guide/CE-136 additions only. Actual save/restore result in 00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Raw Claude replies/transcripts/source fingerprints/private/case/assets/form/runtime/skill/website/unrelated/full mixed histories remain local-only. Existing sequences preserved. Scoped saving is not complete backup; whole-project/excluded recovery unresolved. Claude is not authorised to save or edit shared records during the test.
+
+## Preserved saving records
+
 # Clarity Engine | Guide wiring audit saving, 27 October 2026
 
 CE-S296-WIRINGAUDIT-20261027-f9a2. New finite CE-130 neutral report/authority/summary/scope/handovers and bounded shared additions only. Actual receipt/remote verification at `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1`. Detailed cases/maps/raw/derived/source/assets/fixtures/transcripts/helpers/runtime/private/website/full mixed histories excluded and local-only. No complete backup; separate private recovery remains unresolved. Save failure, if any, must be recorded in that receipt. Preserve completed S294/S295 sequences.
