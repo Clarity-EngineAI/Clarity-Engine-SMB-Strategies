@@ -1,0 +1,174 @@
+{
+  "task_id": "CE-S297-CLAUDE-HANDOVER-20261027-b8e4",
+  "verified_utc": "2026-10-26T22:16:14.834478+00:00",
+  "content_commit": "5dd931b178dd9a86a3873e3cde339e9e2b96f9cc",
+  "branch": "codex/claude-handover-test-20261027-b8e4",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "visibility": "PRIVATE",
+  "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/176",
+  "result": "PASS exact independent remote fetch, separate restore and reopened all 23 included files",
+  "files": [
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 139708,
+      "sha256": "fa84d75b210cd4db0b81413f52192d0ef34b3fcc6364b5ac2a5a111c81fd8293",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 411661,
+      "sha256": "97c9784820458efb2a37b01b6a20491da086e1a45681b87514ab8bebfd3c40d0",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 76568,
+      "sha256": "fd2c8c984c710aadc543f2d80a26250d435d62353cfb31ad8fd59be219600d4e",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 429789,
+      "sha256": "b1848f53d10ee8cfb4416de131563ce416048ce2af07828000c565463616ef3c",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 65529,
+      "sha256": "a98d9dba547c0a43151884be98099d6f0e4e2c68ec71279119a3949ac30341ad",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/APPROVAL_RECORD.md",
+      "bytes": 2024,
+      "sha256": "5dd8eef6553ff770ac3256054c148dd59c9bcec53973ecec9a62215f82d96510",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/CHECK_SUMMARY.json",
+      "bytes": 552,
+      "sha256": "4b0c32de6868a11bafdb68e2ea2b7592e1ce2f05e1e2bde07627dfff96515861",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/CLAUDE_HANDOVER_v1.0_Snapshot.md",
+      "bytes": 25645,
+      "sha256": "0a82b8636d2ab42cea9a4951acbf331a495baacdb3a8a45e429881866c1a5b09",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/CODEX_VERIFICATION.json",
+      "bytes": 4110,
+      "sha256": "f022c5bd995b2bdf3c1af6580376f8e880c13fa2be20b25f523406de8427b4d3",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/CODEX_VERIFICATION.md",
+      "bytes": 6112,
+      "sha256": "ca1d491f132d5fcb8a849e27bc4025580640f203307ad65774d0a2ccd42d4070",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/FIRST_RESPONSE_REVIEW.md",
+      "bytes": 1896,
+      "sha256": "39f7f1ebbf1dfe660ec33e8867a6745ebf03d2d68be91fbbb206e897250c6a90",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/INCLUSION.json",
+      "bytes": 2647,
+      "sha256": "1f36085e4fca6f687b109c02ab167e755551832e0a9caa53302b60c8f0e7994b",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/TEST_RUN_PROMPT_SNAPSHOT.md",
+      "bytes": 3578,
+      "sha256": "5ed0516aa8e7c96cc25952372445304449f50ed2fef24669c92c2ad90c5a38b9",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/TEST_STATUS.md",
+      "bytes": 1383,
+      "sha256": "5aabf3d3ca75d69bada15678aac66792f999d5ab3233a96a5b04764ee25758a0",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/UNDERSTANDING_TEST.md",
+      "bytes": 5918,
+      "sha256": "fbbc6ff2f3b6f8e55bfcb1376cdfa7bf976a5237986c00b1cbf3132dfc2f06f6",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/VERIFICATION_CRITERIA.md",
+      "bytes": 3646,
+      "sha256": "198bf37142e968902f3e1e21a3f19d0a0fda7741f9b6cd131bc3624c5d31dd9f",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 252347,
+      "sha256": "8e2893809c748d7d4010accd2d963f47dd136c0ad2691ef28d52c0638a8e1672",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-27-297-b8e4_CLAUDE_HANDOVER.md",
+      "bytes": 2230,
+      "sha256": "e7f91eb2f47f19f7859f037976ab08ba67d787410aa2d7ee9de2dd52ba6dfe15",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-27-297-b8e4_CLAUDE_UNDERSTANDING_VERIFICATION.md",
+      "bytes": 3862,
+      "sha256": "2051dd0cb6da2f797ad45ece894b283e1cffa189e1910449217a1e491c796668",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 710045,
+      "sha256": "7a4549388dd79735728f97c9c5165327fadb670e1566ef4c2106e1d90cbaa30e",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/resume-project-work.md",
+      "bytes": 9652,
+      "sha256": "52ed77d54a33de1132b64163bf7753bd7ed122021630a29654aa12aa25e36f37",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "CLAUDE_HANDOVER.md",
+      "bytes": 25645,
+      "sha256": "0a82b8636d2ab42cea9a4951acbf331a495baacdb3a8a45e429881866c1a5b09",
+      "exact_worktree_match": true,
+      "reopened": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 20660,
+      "sha256": "6b07d3f977fb424105bb6ed1e38a957e3bdd25ea897b26c1bd6b689d9a5e01b1",
+      "exact_worktree_match": true,
+      "reopened": true
+    }
+  ],
+  "scope_limit": "Only included original neutral files and bounded shared additions; remote shared histories intentionally do not equal full mixed local histories. Raw replies/source hashes/full local scope snapshot/cases/assets/runtime/private/website/unrelated files excluded. Not a full backup."
+}
