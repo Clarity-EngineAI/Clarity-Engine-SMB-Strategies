@@ -1,0 +1,37 @@
+{
+  "task": "CE-S296-WIRINGAUDIT-20261027-f9a2",
+  "eligible_basis": "New original neutral summary/authority/documentation check/scope and mandatory handovers; bounded shared additions only. Reviewed for privacy and redistribution, not asset acceptance.",
+  "new_original_neutral_paths": [
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/AUTHORITY_AND_SCOPE.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/REPORT_FOR_BRAD.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/CHECK_SUMMARY.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/PRODUCT_CHECKS.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/PROJECT_SCOPE_SUMMARY_v0.34_Snapshot.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/START_HERE.md",
+    "00_Governance/Sessions/Prompts/2026-10-27-296-f9a2_CLAUDE_AUDIT_FINDINGS_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-27-296-f9a2_CLAUDE_WIRING_AUDIT.md"
+  ],
+  "bounded_shared_additions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md"
+  ],
+  "record_paths": [
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/INCLUSION.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/PREFLIGHT.json"
+  ],
+  "local_only_exclusions": [
+    "FINDINGS_AND_FIXES.md, RESULTS.md, SOURCE_TO_DESTINATION.md, CONTENT_CONTRACT_REVIEW.md, TEST_COVERAGE.json, PROMPT_INVENTORY.json",
+    "All source/case/raw/derived/asset copies, fixture prompts, transcript/output/hash/field/repeated/binding evidence, all local-evidence/helpers and actual guide HTML/TXT/JSON",
+    "Full mixed local governance histories, runtime/operational form/skill/configuration/website/private/unrelated work"
+  ],
+  "rights_privacy": "Authored neutral summaries only. No raw emails, business-case identities/figures, credential/private records, licensed asset or third-party source extract. Official source links with brief paraphrase. Full local histories are not copied.",
+  "recovery": "Only included paths verified; excluded recovery unresolved; no complete backup"
+}

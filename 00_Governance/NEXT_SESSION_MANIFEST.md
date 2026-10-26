@@ -787,3 +787,13 @@ Snippet: Claude full guide content review: resume Clarity Engine from 00_Governa
 Task CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4. Prompt/handover COMPLETE; new testing NOT RUN. Prompt `00_Governance/Sessions/Prompts/2026-10-27-295-e7b4_CLAUDE_PAIR_WIRING_AND_GAP_TEST.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-295-e7b4_GUIDE_WIRING_TEST_PROMPT.md`. Support `00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4`. Next: assistant executes audit; exact guide acceptance and dependent full-flow prerequisites retained.
 
 Snippet: Claude guide wiring and gap test: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## 27 October 2026 | CE-S296-WIRINGAUDIT-20261027-f9a2
+
+Task: Claude guide wiring audit available work COMPLETE; exact review next, repairs not authorised.
+Prompt: `00_Governance/Sessions/Prompts/2026-10-27-296-f9a2_CLAUDE_AUDIT_FINDINGS_REVIEW.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-296-f9a2_CLAUDE_WIRING_AUDIT.md`.
+Snippet: "Claude audit findings review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md."
+Output: `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/REPORT_FOR_BRAD.md`.
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: review reproduced failures and bounded repair authority.

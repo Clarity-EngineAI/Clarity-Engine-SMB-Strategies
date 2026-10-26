@@ -1,0 +1,133 @@
+{
+  "task": "CE-S296-WIRINGAUDIT-20261027-f9a2",
+  "verified_at_utc": "2026-10-26T20:14:53.574359+00:00",
+  "source": "Fresh depth1 fetch from GitHub HTTPS into new bare repository; each explicit path restored into separate local folder and reopened",
+  "content_commit": "006976e78e72d2ac31c99e5e8804067fbb940411",
+  "branch": "codex/claude-guide-wiring-audit-20261027-f9a2",
+  "remote_tip": "006976e78e72d2ac31c99e5e8804067fbb940411",
+  "fetched_tip": "006976e78e72d2ac31c99e5e8804067fbb940411",
+  "files": [
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/AUTHORITY_AND_SCOPE.md",
+      "sha256": "03e756b080659134e5a3b0e14a41e53e239fe2602ed14741d3e8a7d9b1c68f08",
+      "bytes": 1774,
+      "readback": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/REPORT_FOR_BRAD.md",
+      "sha256": "c4a1b3658c654d4cdc4467baf5bd1f1301ba0a35f671cc151b2746ca97b81ccb",
+      "bytes": 2946,
+      "readback": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/CHECK_SUMMARY.json",
+      "sha256": "4600e98373a5a88c95cdd14681a69ef2b83964e63537720e4fbf091938d620c9",
+      "bytes": 952,
+      "readback": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/PRODUCT_CHECKS.md",
+      "sha256": "8ac9516f0f72a73cbed89e2b7ac7518c6485db1aef97c4f167afbbf9242d1b1e",
+      "bytes": 1341,
+      "readback": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/PROJECT_SCOPE_SUMMARY_v0.34_Snapshot.md",
+      "sha256": "3bc25239c23c75215205b0feb4cf1c96334dbdafeaf05fc2a6caf3b79b590bb1",
+      "bytes": 3353,
+      "readback": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/START_HERE.md",
+      "sha256": "59b8f54afb7577620ffee56c871b3fee440e361e8f65e792f447ed396ca8c1cc",
+      "bytes": 486,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-27-296-f9a2_CLAUDE_AUDIT_FINDINGS_REVIEW.md",
+      "sha256": "18c93dbe35e1c9ad35bf95f3234e75252cbdb44e1cd64b856c7822f273a49483",
+      "bytes": 4571,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-27-296-f9a2_CLAUDE_WIRING_AUDIT.md",
+      "sha256": "9e283e92090832a6aa211e9668e2b8d2bef240965a2e09881b8e2cf280269312",
+      "bytes": 3657,
+      "readback": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/INCLUSION.json",
+      "sha256": "56453a257209c56a86d9c46a79b1c6d18c0c6a372c11f7117a9344c0b25e04a6",
+      "bytes": 3083,
+      "readback": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/PREFLIGHT.json",
+      "sha256": "e348cc5c45a6d13404e0726a9affa9bd9c5852825c7d5d53db4e4b1c3ba16d03",
+      "bytes": 1110,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "5527bfee7dfb18385b0cbda5594f391333b554aa34336c3ab7a35195eb9efee0",
+      "bytes": 427019,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "2b5d9b82eb3d3d997ec9eb3da0a5a7970f839e35f36420ba027180458adb7c1c",
+      "bytes": 408917,
+      "readback": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "c1e5450ec9f30c8dc302f3c81873264bc64e57f836c6cb8f17e19392c807a832",
+      "bytes": 707283,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "sha256": "0e0caeb5db6b2e4c9b6dee61928f49742ba2d9c5d074ec6c4f35281536116a7a",
+      "bytes": 62746,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "daa307d62fb9ed36471fd3d4b5c06a81133792f5935450265bf3ba54c2cc75b2",
+      "bytes": 75657,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "93142b5e4d47dc7dbb602cc5afc6a3123a9d94f46cb6efedef5bb152c6b7c08c",
+      "bytes": 251574,
+      "readback": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "sha256": "7f4e85786b51a7d26e2fa3ca35f9ab5cfe7d030b346f5681646634d599c13559",
+      "bytes": 55827,
+      "readback": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "52f25420ac56f35833738c52eafc4adf77a6d902f328b4990d114345e6712f58",
+      "bytes": 20319,
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "24ff9b5206873c03079e18a890d35f905b9887d1572ca8ea2c8a412f0f9e2d7c",
+      "bytes": 138437,
+      "readback": "PASS"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/METHOD_AND_SKILL_NOTES.md",
+      "sha256": "edcf24197506de14dc5eba1e0fb1155cce0a03bcf8e915e3b562c419e1e8f639",
+      "bytes": 20529,
+      "readback": "PASS"
+    }
+  ],
+  "result": "PASS",
+  "scope": "20 explicit eligible paths, bounded shared histories from remote base, no excluded-source recovery or backup claim"
+}
