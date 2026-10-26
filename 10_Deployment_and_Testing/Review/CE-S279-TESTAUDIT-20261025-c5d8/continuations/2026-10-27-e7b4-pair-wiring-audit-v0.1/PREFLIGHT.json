@@ -1,0 +1,39 @@
+{
+  "account": {
+    "exit": 0,
+    "output": "Clarity-EngineAI",
+    "error": ""
+  },
+  "hooks": {
+    "exit": 0,
+    "output": "[]",
+    "error": ""
+  },
+  "workflows": {
+    "exit": 0,
+    "output": "{\"total_count\":0,\"workflows\":[]}",
+    "error": ""
+  },
+  "pages": {
+    "exit": 1,
+    "output": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site\",\"status\":\"404\"}",
+    "error": "gh: Not Found (HTTP 404)"
+  },
+  "deployments": {
+    "exit": 0,
+    "output": "[]",
+    "error": ""
+  },
+  "task": "CE-S296-WIRINGAUDIT-20261027-f9a2",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private_verified": true,
+  "root_branch": "main",
+  "root_head": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "base_branch": "codex/claude-pair-test-prompt-20261027-e7b4",
+  "base_tip": "5288f12370fa6e92261217a43528f7c3adbe9cd7",
+  "branch": "codex/claude-guide-wiring-audit-20261027-f9a2",
+  "worktree": "/tmp/ce296-save",
+  "local_hooks": [],
+  "tracked_workflows": [],
+  "lock_owner": "CE-S296-WIRINGAUDIT-20261027-f9a2"
+}

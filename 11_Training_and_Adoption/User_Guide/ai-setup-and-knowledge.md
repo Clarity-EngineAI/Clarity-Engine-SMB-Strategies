@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Review the Claude wiring test result
+
+1. **Read** [the short result](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/REPORT_FOR_BRAD.md) for what passed, failed and could not be tested.
+2. **Check** [the proposed fixes](../../10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1/FINDINGS_AND_FIXES.md) for anything missing, changes larger than needed or an unrealistic owner.
+3. **Decide** the exact next repair scope with the assistant. Guide content acceptance is a separate decision. No repair or account change has been made by this audit.
+
+**Expected result:** one clear, bounded next action and its checks. Start with save reliability and the permission-state issue, then file receipt and full-text checks. Complete-flow, visible use and prompt behaviour remain unproved where their required route or authority is unavailable.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier records
+
+# Clarity Engine user guide
+
 ## Test both guides and their connections
 
 1. **Start** a new chat using [the saved testing prompt](../../00_Governance/Sessions/Prompts/2026-10-27-295-e7b4_CLAUDE_PAIR_WIRING_AND_GAP_TEST.md). It covers both full guides and the prompts inside them.

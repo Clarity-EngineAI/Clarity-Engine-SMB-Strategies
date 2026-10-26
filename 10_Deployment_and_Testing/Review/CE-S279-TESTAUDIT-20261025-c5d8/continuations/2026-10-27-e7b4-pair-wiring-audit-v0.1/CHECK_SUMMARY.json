@@ -1,0 +1,26 @@
+{
+  "task": "CE-S296-WIRINGAUDIT-20261027-f9a2",
+  "date": "2026-10-27 Pacific/Auckland",
+  "audit": "Available independent source/contract/unit testing COMPLETE",
+  "full_flow": "BLOCKED",
+  "isolated_prompt_behaviour": "NOT RUN",
+  "guides": "0.1 Review, exact acceptance PENDING, unchanged",
+  "coverage_records": 301,
+  "statuses": {
+    "PASS": 136,
+    "BLOCKED": 35,
+    "FAIL": 17,
+    "NOT RUN": 113
+  },
+  "count_limit": "Mixed evidence levels, not a completion rate. 39 existing tests separately: 38 pass, one missing PNG converter.",
+  "repairs": "None",
+  "new_evidence": [
+    "Over-limit actual neutral instruction previews complete",
+    "Injected commit failure exposes same/new-connection disagreement",
+    "Supplementary source retention map omissions",
+    "Prepared versus persisted wording mismatch"
+  ],
+  "next": "Brad reviews exact findings and chooses bounded repair scope",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high"
+}

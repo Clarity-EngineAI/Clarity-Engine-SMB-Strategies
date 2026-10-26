@@ -1,3 +1,9 @@
+# Clarity Engine | Guide wiring audit saving, 27 October 2026
+
+CE-S296-WIRINGAUDIT-20261027-f9a2. New finite CE-130 neutral report/authority/summary/scope/handovers and bounded shared additions only. Actual receipt/remote verification at `10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1`. Detailed cases/maps/raw/derived/source/assets/fixtures/transcripts/helpers/runtime/private/website/full mixed histories excluded and local-only. No complete backup; separate private recovery remains unresolved. Save failure, if any, must be recorded in that receipt. Preserve completed S294/S295 sequences.
+
+## Preserved saving records
+
 # Both-guide testing prompt saving | 27 October 2026
 
 CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4. New finite CE-130 sequence for named neutral prompt/authority/context/checks/scope/checkpoint/launcher and eight bounded shared/practical-guide additions. Actual SAVE_RECEIPT.md/REMOTE_VERIFICATION.json at `00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4`. Prompt-only, no tests or guide changes. Preserve S294 sequence. Actual guides/case/raw/derived/assets/protected evidence/runtime/helpers/website/full mixed histories remain local-only; separate private recovery unresolved. Scoped saving is not complete backup.
