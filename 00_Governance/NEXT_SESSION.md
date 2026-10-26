@@ -1,5 +1,25 @@
 # Next session
 
+## Both-guide wiring and gap test prompt ready
+
+27 October 2026, Pacific/Auckland. Manifest v4.15 REVIEW; context v3.12; scope v0.33. CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4. D-TESTPROMPT-295-e7b4 records Brad's request for a new-session prompt testing both guides/their prompts and all wiring, finding gaps and reporting required fixes. Prompt/handover COMPLETE; new testing NOT RUN. S294 exact content acceptance remains PENDING, no guide changed.
+
+One next action: assistant executes `00_Governance/Sessions/Prompts/2026-10-27-295-e7b4_CLAUDE_PAIR_WIRING_AND_GAP_TEST.md` in Brad's new chat. Inspect both full guides, complete instruction/task/shortcut/library purposes, companions/outcome record and actual form/source/preparation edges. Fresh per-case evidence, semantic source comparison, failure paths and exact minimal fix/owner/authority/retest report required. Report PASS/FAIL/BLOCKED/NOT RUN; do not repeat prior counts as live evidence. Independent testing proceeds now; genuine S276/S279 guide-review/form/response/receipt gates still hold dependent full-flow execution. No repair/operational/account/upload/publication authority inferred. Visual refinement later; original guide/source versions preserved.
+
+Authority/context/checks/immutable scope and launcher: `00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-295-e7b4_GUIDE_WIRING_TEST_PROMPT.md`. No test, guide rewrite, runtime, skill, account, installation, agent or schedule in this prompt-only unit. Current normal supported guide inspection can be tested in the next session; prior queued opening neither confirms display nor a permanent current block. No alternate surface/access workaround. Practical guide/menu updated; CE-136 unchanged, no new execution evidence.
+
+CE-130 separate finite neutral prompt/handover/bounded shared saving only; actual coverage in SAVE_RECEIPT.md/REMOTE_VERIFICATION.json in support folder. Actual guides/case/raw/derived/assets/protected evidence/helpers/runtime/website/full histories remain local-only; scoped saving not complete backup. Preserve S294 completed sequence.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Trace both guides and their prompts through actual files, form routes and failure cases without confusing source checks with working integration.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
 ## Full Claude guide content pair ready for review
 
 26 October 2026, Pacific/Auckland. Manifest v4.14 REVIEW; context v3.11; scope v0.32. CE-S294-FULLPAIR-20261026-d8f3. Executed S293 under D-FULLPAIR-293-c7d2 and Brad's direct current request. New full client/Brad HTML, complete account/separate Project TXT and HTML reference, separate voice/visual guidance, file plan, first task and shared actual-outcome record at `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1`. Authoring COMPLETE; exact pair 0.1 Review; acceptance PENDING. Visual refinement deferred; older versions preserved.

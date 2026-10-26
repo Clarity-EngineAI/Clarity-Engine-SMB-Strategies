@@ -1,5 +1,11 @@
 # Clarity Engine user guide
 
+Both-guide testing: [start the wiring and gap audit](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#test-both-guides-and-their-connections). Test the guides and their prompts, then report gaps and the smallest required fixes.
+
+## Preserved earlier records
+
+# Clarity Engine user guide
+
 Full Claude content pair built: [review both full guides](11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md#review-the-full-claude-guide-content). Check missing information, clarity and responsibilities. Visual refinement later; old versions preserved.
 
 ## Preserved earlier records

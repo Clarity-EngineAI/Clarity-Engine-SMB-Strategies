@@ -1,5 +1,19 @@
 # Clarity Engine user guide
 
+## Test both guides and their connections
+
+1. **Start** a new chat using [the saved testing prompt](../../00_Governance/Sessions/Prompts/2026-10-27-295-e7b4_CLAUDE_PAIR_WIRING_AND_GAP_TEST.md). It covers both full guides and the prompts inside them.
+2. **Let the assistant test** the files, links, instructions and form connections that can be checked within the agreed scope. It must distinguish a working connection from prepared content or an unavailable test.
+3. **Read** the resulting short gap report. Each finding should explain the problem, smallest fix, who acts and how to check that fix.
+
+**Expected result:** evidence of what works, what fails and what still cannot be tested. This is testing and reporting, not permission to repair the form, change an account or publish. The pending content decision and full-flow prerequisites remain separate.
+
+[Back to main menu](../../USER_GUIDE.md)
+
+## Preserved earlier records
+
+# Clarity Engine user guide
+
 ## Review the full Claude guide content
 
 1. **Open** [the client reference](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/Client_Claude_reference_v0.1_Review.html) and [your setup guide](../../09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/Brad_Claude_setup_v0.1_Review.html). Both are new versions; earlier files are preserved.
