@@ -1,3 +1,9 @@
+# Both-guide testing prompt saving | 27 October 2026
+
+CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4. New finite CE-130 sequence for named neutral prompt/authority/context/checks/scope/checkpoint/launcher and eight bounded shared/practical-guide additions. Actual SAVE_RECEIPT.md/REMOTE_VERIFICATION.json at `00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4`. Prompt-only, no tests or guide changes. Preserve S294 sequence. Actual guides/case/raw/derived/assets/protected evidence/runtime/helpers/website/full mixed histories remain local-only; separate private recovery unresolved. Scoped saving is not complete backup.
+
+## Preserved saving records
+
 # Full guide content pair saving | 26 October 2026
 
 CE-S294-FULLPAIR-20261026-d8f3. New finite CE-130 sequence for reviewed neutral review/authority/retention/conformance/check-summary/scope/handovers and bounded shared/practical-guide/method/CE-136 additions. Actual SAVE_RECEIPT.md and REMOTE_VERIFICATION.json beside `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1`. Existing S292/S293 finished sequences preserved. Actual HTML/TXT/shared case record/maps/raw/derived/assets/protected evidence/helpers/runtime/website/unrelated/full mixed histories remain local-only. Separate private recovery unresolved; scoped remote save is not complete backup. Exact pair content review is next; no form/account/full-flow action performed.

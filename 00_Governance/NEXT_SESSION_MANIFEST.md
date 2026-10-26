@@ -780,3 +780,10 @@ Reason: Trace test readiness and permitted preparation without confusing sample 
 Task: CE-S294-FULLPAIR-20261026-d8f3. Authoring COMPLETE; exact pair v0.1 Review, acceptance PENDING. Prompt: `00_Governance/Sessions/Prompts/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-26-294-d8f3_CLAUDE_FULL_PAIR_CONTENT.md`. Outputs/review: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1/REVIEW.md`. Same-author source checks only; both normal openings queued, no rendered confirmation. Old versions preserved; actual form/provider/full-flow NOT RUN. One next action: Brad exact content review.
 
 Snippet: Claude full guide content review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+## S295 | 27 October 2026 | Both-guide wiring and gap test prompt
+
+Task CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4. Prompt/handover COMPLETE; new testing NOT RUN. Prompt `00_Governance/Sessions/Prompts/2026-10-27-295-e7b4_CLAUDE_PAIR_WIRING_AND_GAP_TEST.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-295-e7b4_GUIDE_WIRING_TEST_PROMPT.md`. Support `00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4`. Next: assistant executes audit; exact guide acceptance and dependent full-flow prerequisites retained.
+
+Snippet: Claude guide wiring and gap test: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

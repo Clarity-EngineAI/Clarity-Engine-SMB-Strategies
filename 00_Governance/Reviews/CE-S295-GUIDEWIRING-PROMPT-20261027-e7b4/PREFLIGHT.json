@@ -1,0 +1,40 @@
+{
+  "task": "CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4",
+  "checked_at_utc": "2026-10-26T19:48:13.894991+00:00",
+  "account": "Clarity-EngineAI",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "has_pages": false,
+  "workflows": 0,
+  "webhooks": 0,
+  "deployments": 0,
+  "hooks": "Only sample local hooks; no custom hooksPath",
+  "base_branch": "codex/claude-full-content-pair-20261026-d8f3",
+  "base_commit": "ee41089b2368141b8306c69654e30c6a310d49a8",
+  "save_branch": "codex/claude-pair-test-prompt-20261027-e7b4",
+  "root_main_unchanged": true,
+  "exclusive_owner": "CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4",
+  "isolated_worktree_index": true,
+  "remote_shared_baselines": {
+    "00_Governance/NEXT_SESSION.md": "b23670195021509080bb8c9c3c971e1a8336126bd7c5d114de51cd6d4655ec00",
+    "00_Governance/PROJECT_MANIFEST.md": "c0899d0b355195764b02fd04ab13e99269b8ebbece252573fea05edc7e3c77be",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "a1329e0cc09cbac3b4567d4d875469ede4e8e8f1eb93dcd7e7749b5309581a7c",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md": "f65b1db1edda4ab9e784fa555f1142b6464392975d67f96df0d7d86684802476",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "5d23cfeda73852bdb09a4763c42baedc9281c3d65fd5feee459644e2b0088ff8",
+    "00_Governance/SAVING_STATUS.md": "e144f64b1bd4e511cdcfff7dcbf452620e456d2ff478d45bb762203beaa3626d",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md": "92e2db34104d75d29f41216417b5a2cec9c779434853e8fe1f4851fdbfe14405",
+    "USER_GUIDE.md": "79f0ede3761d5722b9ba3945a857834c9a4580e6ecc53ef4ad9070b34c3880a9"
+  },
+  "root_fresh_shared_fingerprints": {
+    "00_Governance/NEXT_SESSION.md": "7dcadc3c5517fd08fd31bcffeb81fd4e7792a81da626afeceeae9c04197f3502",
+    "00_Governance/PROJECT_MANIFEST.md": "a979b77ab419ad273ba64640a70b81710f6103440ed5d27009eac39cdcb7d95e",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "ad24cce79d2f7afa0a86780f1050fffdc76d384ea3cb9f5f6dde0022e1afd0f7",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md": "cfb82d87789d1b49d8e47bbc5694726580e77fdfc4e34bf4acf4a5fa8540e60d",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "c38a736b71028acbbe6e67b2ce614ed4cd2d8ad7eca6a018cedef6edba260e81",
+    "00_Governance/SAVING_STATUS.md": "e29aaccb0c04cd01ae6366852dce99b6c51e8f2e58a3c9e1f84cff69ead61eaf",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md": "5eeeb0927f0a88100b8ae2ae8dd36c8cd40beecd3617b558c451fb048b77eb4b",
+    "USER_GUIDE.md": "acb13a6474a56bf65133bbb638b9c101a64c69f2a71def3cc037c8d4e057066c"
+  },
+  "shared_copy_rule": "Only bounded new additions onto freshly fetched remote history; full mixed root histories excluded",
+  "sequence": "Content then one receipt/verification commit; draft PR, no merge"
+}
