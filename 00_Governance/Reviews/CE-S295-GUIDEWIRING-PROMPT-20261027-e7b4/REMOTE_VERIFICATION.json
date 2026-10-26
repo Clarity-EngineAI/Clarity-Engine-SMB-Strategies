@@ -1,0 +1,127 @@
+{
+  "task": "CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4",
+  "result": "PASS",
+  "session_date": "27 October 2026 Pacific/Auckland",
+  "checked_at_utc": "2026-10-26T19:48:45.223204+00:00",
+  "content_commit": "56b64d422d24ed7a18b39cec8578f11e2999d632",
+  "remote_tip": "56b64d422d24ed7a18b39cec8578f11e2999d632",
+  "fetched_commit": "56b64d422d24ed7a18b39cec8578f11e2999d632",
+  "branch": "codex/claude-pair-test-prompt-20261027-e7b4",
+  "restored_files": [
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "35070423d18ae8775aba0c05981cc5613820df5816e20025140081ceb4aa31bb",
+      "bytes": 405506,
+      "readback": "PASS",
+      "git_blob": "b4502b3a13df8fa0325e9199ea35b7fc4b18936d"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "68bcfe1a3434a454e0d3b1b867534b1325b4216cb52ff4d0b303f90acdb2b94f",
+      "bytes": 423582,
+      "readback": "PASS",
+      "git_blob": "b62fa31ea1c36ad5fbf05f4c232cbbb1025511ac"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "4f83b2efe9eea95ac36aeedd86a30a1660661b281757ff7d63cdbe1de32501fa",
+      "bytes": 703854,
+      "readback": "PASS",
+      "git_blob": "562d464f2343832fec228722c6a3a076f74f2852"
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "sha256": "cfb82d87789d1b49d8e47bbc5694726580e77fdfc4e34bf4acf4a5fa8540e60d",
+      "bytes": 59364,
+      "readback": "PASS",
+      "git_blob": "8ba0a78c3c89afaa2975ad392bfcaa93e5ecffcb"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "d38e016d02a0dbc58885d36aa42af1e1b58a6d6acf50de526557050c8d9372de",
+      "bytes": 74932,
+      "readback": "PASS",
+      "git_blob": "cd85617a480b1674b4de012d4fd698a404916dbb"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "e29aaccb0c04cd01ae6366852dce99b6c51e8f2e58a3c9e1f84cff69ead61eaf",
+      "bytes": 250878,
+      "readback": "PASS",
+      "git_blob": "6578735e394cb2054ad356c647d0c06f6c4c2181"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "sha256": "5eeeb0927f0a88100b8ae2ae8dd36c8cd40beecd3617b558c451fb048b77eb4b",
+      "bytes": 54748,
+      "readback": "PASS",
+      "git_blob": "95f49b0a05385940fcf342b91bda4f81db08bda4"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "acb13a6474a56bf65133bbb638b9c101a64c69f2a71def3cc037c8d4e057066c",
+      "bytes": 20005,
+      "readback": "PASS",
+      "git_blob": "72da746fdf7889dc8240d6a64c7a8015ede91dc0"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4/AUTHORITY_AND_CONTEXT.md",
+      "sha256": "d3917fce18304d83a164a57622d00ffaf1a214a9919f07b502fdb2427fcc6407",
+      "bytes": 2331,
+      "readback": "PASS",
+      "git_blob": "b71e5ffc3ef49256ad98397e4df47708d2965f4e"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4/CHECKS.json",
+      "sha256": "be051e22fc044697b8c0b1ae606f2dcf57983beab880f610f76a6829e9bc6ed4",
+      "bytes": 1766,
+      "readback": "PASS",
+      "git_blob": "8902a947525d7f43c7482fb046ea85a468d69344"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4/PROJECT_SCOPE_SUMMARY_v0.33_Snapshot.md",
+      "sha256": "1f7fb6cec3b7fe4c5621fc7776b28fe9d5eefbf079adb8677a6e01abbab92eac",
+      "bytes": 2317,
+      "readback": "PASS",
+      "git_blob": "c17f228cfd9e6fafb97df7c4ec89e1d6c5c55fa9"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4/START_HERE.md",
+      "sha256": "a7c6318d62939dd1f2aa9fe3a3aee1ab48aef24560979e3fedabed872af3c13e",
+      "bytes": 894,
+      "readback": "PASS",
+      "git_blob": "37b25c5abb3817604c8ff92a4e4297a33d1f50c0"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-27-295-e7b4_CLAUDE_PAIR_WIRING_AND_GAP_TEST.md",
+      "sha256": "3b46eb49b9c4f232e8d1ed7b097b4a812d684b14d17188d3888152c8cb5a3717",
+      "bytes": 18539,
+      "readback": "PASS",
+      "git_blob": "b6e7296b5d119613ee665a6c59bd93408f22ddf9"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-27-295-e7b4_GUIDE_WIRING_TEST_PROMPT.md",
+      "sha256": "b93e607742f6a5716d0acec12154f999a2d512d51f522cc5db8f6619aaa278f1",
+      "bytes": 1968,
+      "readback": "PASS",
+      "git_blob": "c4b80b7a770e9be91d7e9e63c96020fdff68bf4a"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4/PREFLIGHT.json",
+      "sha256": "069d78ae6fc02e6596db6c1a958cf060870a92fb39328fcbe9b1cdb02011225c",
+      "bytes": 2755,
+      "readback": "PASS",
+      "git_blob": "cc570f9421f444f8bdca80ba282e28b93a1c68ab"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4/INCLUSION.json",
+      "sha256": "0d18951687cde7eb44c67c4125baba3871b86d8f478899592aeff27adbbc2b93",
+      "bytes": 2241,
+      "readback": "PASS",
+      "git_blob": "b34729e66b2353174f3ca29a3bcb28632c24b1c7"
+    }
+  ],
+  "count": 16,
+  "scope": "Prompt/handover only, 16 neutral paths/bounded additions; no actual tests/guides/case/assets",
+  "backup": "Scoped save, not complete backup"
+}
