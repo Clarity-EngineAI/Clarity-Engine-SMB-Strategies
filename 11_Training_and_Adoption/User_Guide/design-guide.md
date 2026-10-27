@@ -30,3 +30,15 @@ Tell the assistant which version you want and why. It will show the relevant dif
 **Checked result:** On 28 October 2026 a fresh download was restored and all 156 source files matched, including the nine-page PDF, retained history and exact unfinished website reference. The archive is restricted to Brad’s Clarity Engine account. Wrong-logo files are retained as history, not usable current assets. This does not recover the whole workspace or accounts.
 
 [Recovery receipt](../../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md) · [Proposed brand-system consolidation](../../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md) · [Back to main menu](../../USER_GUIDE.md)
+
+## Give Claude the approved preparation task
+
+1. Open [the full saved Claude prompt](../../00_Governance/Sessions/Prompts/2026-10-28-BRAND-d49c_CLAUDE_SPECIFICATION_AND_LOGOS.md). Copy the whole file.
+2. In Claude, use the existing Clarity Engine project folder and paste the complete prompt. It includes the current position, exact references and your approval to begin preparation.
+3. Claude prepares the specification, exact logo list and a visual comparison. It leaves the website unchanged and keeps the existing guide and history.
+4. When Claude has saved its review package, give its complete Codex check prompt to Codex. Claude pauses edits to those files during the check.
+5. Bring Codex’s actual findings back to Claude for any corrections. Then review the exact finished version for approval. A passed check does not approve the new standard for you.
+
+**Expected result:** One source-led review package, independently checked, with clear remaining logo choices. You do not need to repeat permission to start this preparation. Website changes and publication remain later decisions.
+
+[Preparation authority](../../00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/AUTHORITY.md) · [Back to main menu](../../USER_GUIDE.md)
