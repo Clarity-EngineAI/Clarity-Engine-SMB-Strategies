@@ -1,5 +1,13 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Step 5 APPROVED; step 6 release check next
+
+27 October 2026 Pacific/Auckland. Manifest v4.27. CE-S302-CONNECT-20261027-e5a9: step 5 APPROVED. Brad in chat: "I approve step 5" (D-STEP5-APPROVED-302-e5a9), after Codex five PASS (151 tests OK). Covers the form's reply.style and reply.tried questions, the Instruction setup line and two guide lines. Open: save concurrency Node test fails on the original too, cause unknown. Not run: screen reader, beginner read, real owner. Not approved: account instruction text, release, publication. Record: `00_Governance/Reviews/CE-S302-CONNECT-20261027-e5a9/CODEX_RESULT_AND_APPROVAL.md`. Next: step 6, release check. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-302-e5a9_STEP5_APPROVED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-302-e5a9_STEP6_RELEASE_CHECK.md`.
+
+Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: a release check weighs several risks across the whole build.
+
+## Preserved earlier records
+
 ## Step 5 built: form saves the reply style (REVIEW)
 
 27 October 2026 Pacific/Auckland. Manifest v4.26. CE-S302-CONNECT-20261027-e5a9, status REVIEW. Brad agreed the plan in chat ("Yes, build step 5 as planned."). Form (local-only): new reply.style and reply.tried questions in Experience with AI; Instruction setup shows the saved style. Guide pair 0.2: two lines changed with reason recorded. Tests 145 before, 151 after, OK; browser save and reopen seen on a throwaway copy. Save concurrency Node test fails on the original too (not fixed). Not run: screen reader, beginner, real owner. Not approved: step 5, account text, release, publication. Review: `00_Governance/Reviews/CE-S302-CONNECT-20261027-e5a9/REVIEW.md`. Next: Codex checks, then Brad approves. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-302-e5a9_STEP5_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-302-e5a9_STEP5_CHECK.md`.

@@ -1,5 +1,24 @@
 # Next session
 
+## Step 5 APPROVED; next: step 6, release check
+
+27 October 2026 Pacific/Auckland. CE-S302-CONNECT-20261027-e5a9. Manifest v4.27. Record: `00_Governance/Reviews/CE-S302-CONNECT-20261027-e5a9/CODEX_RESULT_AND_APPROVAL.md`.
+
+- Done: Brad approved step 5 (D-STEP5-APPROVED-302-e5a9). Codex passed all five checks; 151 tests OK.
+- Open: save concurrency Node test fails on the original too; cause unknown.
+- Not run: screen reader, beginner read, real owner.
+- Not approved: account instruction text, client release, publication.
+
+One next action: Claude lists what the release check must cover and Brad agrees it, then Claude runs it. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-302-e5a9_STEP6_RELEASE_CHECK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-302-e5a9_STEP5_APPROVED.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: a release check weighs several risks across the whole build.
+
+Release check, step 6 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 ## Step 5 built; waiting for Codex check and Brad
 
 27 October 2026 Pacific/Auckland. CE-S302-CONNECT-20261027-e5a9. Manifest v4.26. Status REVIEW. Record: `00_Governance/Reviews/CE-S302-CONNECT-20261027-e5a9/REVIEW.md`.

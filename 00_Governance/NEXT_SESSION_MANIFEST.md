@@ -2120,3 +2120,9 @@ Task: step 5 built (CE-S302-CONNECT-20261027-e5a9), 2026-10-27. Next: Codex chec
 Snippet: Step 5 check and approval: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
+
+Task: step 5 approved (CE-S302-CONNECT-20261027-e5a9), 2026-10-27. Next: step 6, release check. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-302-e5a9_STEP5_APPROVED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-302-e5a9_STEP6_RELEASE_CHECK.md`.
+
+Snippet: Release check, step 6 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: a release check weighs several risks across the whole build.
