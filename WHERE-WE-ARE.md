@@ -1,0 +1,52 @@
+# Where we are
+
+Updated 27 October 2026, after step 1 of 6.
+
+## What this project is
+
+Clarity Engine helps New Zealand small businesses set up and use AI tools such as ChatGPT and Claude safely. This folder holds the reusable parts of that service: a discovery form the owner fills in, setup guides built from the answers, training material, governance records and the website mock-up.
+
+Client material stays separate from the reusable master files.
+
+## Who does what
+
+- Claude leads the design and builds the judgement work: form, guides, code and wording.
+- Codex does simple, repeatable jobs and checks Claude's finished steps.
+- Brad approves each finished step.
+- Decision: `00_Governance/Reviews/CE-S298-CLEAN-HANDOVER-20261027-dfe8/ROLE_DECISION.md`.
+
+## The six steps to client-ready
+
+1. Clean handover. **Finished 27 October 2026.**
+2. Protect saved answers, so the form never loses or overwrites what an owner typed (findings S296 F06 and F01).
+3. Make the form work for an owner filling it in alone.
+4. Make the guides use the approved reply styles and commands, then Brad accepts them.
+5. Connect the form to the guides, so answers flow in.
+6. Release check before anything goes to a client.
+
+## What is finished
+
+- Discovery form and two full guides exist, in review.
+- Full form and guides review, with findings: `00_Governance/Reviews/CE-REVIEW-FORM-GUIDES-20261027-61dj/`.
+- Project brief for Claude: `CLAUDE_HANDOVER.md`.
+- Roles recorded; the saving rule now lets Claude save (`00_Governance/CE-130_ROUTINE_SAVING_POLICY.md` v1.1).
+- Start files cut from 2.6 MB to about 20 KB. Old entries are moved, unchanged, to `00_Governance/Archive/2026-10-27_S298/`, with hash proof.
+
+## Known problems still open
+
+- The guides teach eight older shortcuts instead of Brad's approved commands.
+- The client "Getting started" page opens a sample business, not a blank form.
+- 23 questions say "your facilitator will help", but an owner may be alone.
+- Nothing moves form answers into the guides automatically yet.
+
+## Next three steps
+
+1. Step 2: protect saved answers. Prompt: `00_Governance/Reviews/CE-S298-CLEAN-HANDOVER-20261027-dfe8/NEXT_PROMPT_STEP2_PROTECT_ANSWERS.md`.
+2. Codex checks step 2, then Brad approves it.
+3. Step 3: make the form fit for a solo owner.
+
+## Where to start reading
+
+1. This file.
+2. `00_Governance/NEXT_SESSION.md`.
+3. The prompt for the current step.

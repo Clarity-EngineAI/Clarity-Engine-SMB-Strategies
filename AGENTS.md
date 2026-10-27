@@ -6,6 +6,14 @@ Build reusable business ChatGPT/OpenAI setup, governance and use assets.
 
 BOOST is pilot evidence, not a master standard without recorded approval.
 
+## ROLES
+
+From 27 October 2026 (D-ROLES-298-dfe8, `00_Governance/Reviews/CE-S298-CLEAN-HANDOVER-20261027-dfe8/ROLE_DECISION.md`):
+- Claude is lead architect and main builder: form, guides, code and wording. Claude is the default saver and shared-record writer and does not need per-write review.
+- Codex does simple, repeatable jobs and independently checks Claude's finished steps. Codex saves or writes shared records only when Brad hands it a step.
+- Brad approves each finished step and every master standard.
+- One writer at a time. Do not write while the other assistant holds `.git/clarity-engine-save.lock` or has unsaved changes in the same file.
+
 ## STYLE AND BEGINNER WRITING
 
 Be direct. Use short chat bullets; explain what/how/why/tradeoffs as needed. Challenge weak assumptions. Put detail in files.
@@ -152,7 +160,7 @@ Reason: [one sentence tied to the next task]
 
 ## ROUTINE GITHUB SAVING
 
-Brad authorised “Save routinely within agreed limits” on 13 October 2026. Follow `00_Governance/CE-130_ROUTINE_SAVING_POLICY.md` (D-SAVE-130-3f82): review and save eligible reusable files and session records to the existing private repository at safe milestones and close-out. No repeated routine approval inside that scope. Preserve asset approval states; exclude secrets, confidential client material without separate authority, and uncertain redistribution rights. Use named `codex/` branches and an isolated index/worktree; direct-main saving remains held. One active saver/shared-record writer, exclusive `.git/clarity-engine-save.lock`, explicit paths, fresh shared-file checks, staged-content review and exact remote verification. Stop for conflicts, unexpected visibility/deployment or unclear inclusion. No automatic merge, force push, reset, stash, history rewrite, deletion, settings/access expansion, publication or unattended schedule. Keep a dated remainder and finite receipt sequence. A scoped remote save is not a complete backup. Separate private recovery remains unresolved.
+Brad authorised “Save routinely within agreed limits” on 13 October 2026. Follow `00_Governance/CE-130_ROUTINE_SAVING_POLICY.md` (D-SAVE-130-3f82): review and save eligible reusable files and session records to the existing private repository at safe milestones and close-out. No repeated routine approval inside that scope. Preserve asset approval states; exclude secrets, confidential client material without separate authority, and uncertain redistribution rights. Use a named branch for the active saver (`claude/` or `codex/`) and an isolated index/worktree; direct-main saving remains held. One active saver/shared-record writer, exclusive `.git/clarity-engine-save.lock`, explicit paths, fresh shared-file checks, staged-content review and exact remote verification. Stop for conflicts, unexpected visibility/deployment or unclear inclusion. No automatic merge, force push, reset, stash, history rewrite, deletion, settings/access expansion, publication or unattended schedule. Keep a dated remainder and finite receipt sequence. A scoped remote save is not a complete backup. Separate private recovery remains unresolved.
 
 ## MANDATORY CLOSE-OUT
 
