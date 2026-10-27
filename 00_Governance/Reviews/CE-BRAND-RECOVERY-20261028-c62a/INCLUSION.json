@@ -1,0 +1,36 @@
+{
+  "task": "CE-BRAND-RECOVERY-20261028-c62a",
+  "eligible_paths": [
+    "01_Brand_System/CURRENT_DESIGN_GUIDE.md",
+    "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+    "Approved_Library/README.md",
+    "11_Training_and_Adoption/User_Guide/design-guide.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-28-BRAND-c62a_RECOVERY_AND_SOURCE_PLAN.md",
+    "00_Governance/Sessions/Prompts/2026-10-28-BRAND-c62a_SINGLE_SOURCE_REVIEW.md",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/AUTHORITY.md",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/SESSION_SNAPSHOT.md",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BACKUP_MANIFEST.json",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_README.md",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BACKUP_CHECKS.json",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/PRESERVATION_CHECKS.json",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/ROUTE_CHANGES.patch",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/SHARED_UPDATES_PENDING.md",
+    "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/INCLUSION.json"
+  ],
+  "eligibility": "New original neutral backup/proposal/manifest/check/handovers, complete small neutral current/history/library/practical pages and bounded shared-route diffs only. No raw visual/font/website binaries or client material.",
+  "excluded": [
+    "Recovery ZIP and all PDFs/images/fonts/website snapshot binaries: protected in tested private Drive archive",
+    "Downloaded and restored copies",
+    "Private browser sharing proof image",
+    "Existing dirty shared session/form/website/root files",
+    "Full mixed context/scope/menu/register/saving histories: only new bounded diffs saved"
+  ],
+  "verification": {
+    "local_links_checked": 38,
+    "archive_hash_still_matches": true,
+    "restored_source_files": 156,
+    "current_pdf_pages": 9
+  }
+}

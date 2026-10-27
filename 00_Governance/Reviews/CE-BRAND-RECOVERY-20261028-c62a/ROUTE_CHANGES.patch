@@ -1,0 +1,79 @@
+--- a/01_Brand_System/CURRENT_DESIGN_GUIDE.md
++++ b/01_Brand_System/CURRENT_DESIGN_GUIDE.md
+@@ -11,0 +12,8 @@
++
++## Checked source boundaries and backup
++
++Updated 28 October 2026. The PDF Brad placed at `Brand_Kit_v3/Clarity_Engine_Web_and_Print_Style_Guidelines_2026-10-28_Review.pdf` exactly matches the canonical v1.0 copy linked above. `Website_v8_1_TypeUI_Working_Copy/index.html` is his latest unfinished implementation reference; use it to compare styling, not to assume every page is complete or approved.
++
++Do not use `Brand_Kit_v3/assets/Wrong brand logo`, the old kit’s colour tokens or its legacy logo-generating code as current brand authority. Existing unsegregated logos still need an explicit usable-asset list. Do not select a new logo variant just because it exists in a folder.
++
++[Verified private backup and recovery result](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md) · [Concrete single-source consolidation proposal](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md). The current recovery receipt supersedes earlier “local-only/not yet backed up” statements about this guide in immutable version metadata.
+--- a/01_Brand_System/DESIGN_GUIDE_HISTORY.md
++++ b/01_Brand_System/DESIGN_GUIDE_HISTORY.md
+@@ -31,0 +32,6 @@
++
++## 28 October 2026 | Source clarification and verified recovery snapshot
++
++Brad identified the accurate PDF inside Brand_Kit_v3 and the latest unfinished v8.1 working website. The PDF is identical to current guide v1.0, so there is no new design version. His already segregated wrong logos remain in place and are not current assets. The old kit’s lime/blue tokens are historical.
++
++[The private recovery snapshot](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md) was uploaded to the existing restricted Drive library, freshly downloaded and all 156 source files restored and matched. It includes the complete named working website as a preserved reference, not a finished release. The archive retains earlier source documents and wrong-logo files with explicit roles. It is not a complete project backup. [Next consolidation proposal](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md).
+--- a/Approved_Library/README.md
++++ b/Approved_Library/README.md
+@@ -1,0 +2,4 @@
++
++## Current brand recovery copy
++
++The current web/print guide and its history now have a [verified private Drive recovery snapshot](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md), downloaded and compared on 28 October 2026. The ZIP also preserves the latest unfinished website reference and segregated old assets. Earlier local-only notes in version metadata describe the earlier state; use this receipt for current recovery status.
+--- a/11_Training_and_Adoption/User_Guide/design-guide.md
++++ b/11_Training_and_Adoption/User_Guide/design-guide.md
+@@ -19 +19 @@
+-**Check this:** [The current version entry](../../Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md) links its decision and source record. A saved local copy is not proof of an off-device backup. The new PDF has not been added to the earlier Drive copy.
++**Check this:** [The current version entry](../../Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md) links its decision and source record. A saved local copy is not proof of an off-device backup. The new PDF and its history now have a verified private recovery snapshot; use the section below for its current status.
+@@ -21,0 +22,11 @@
++
++## Recover the guide and history
++
++1. Open [the private Drive library](https://drive.google.com/drive/u/1/folders/19-UTSYHvd_Kw6ruBfsJaSNZtGFwvTQvw).
++2. Download `Clarity_Engine_Brand_Recovery_2026-10-28_c62a.zip`.
++3. Extract it into a new empty folder. Do not overwrite the working project.
++4. Ask the assistant to follow RECOVERY_README.md and compare every file with BACKUP_MANIFEST.json. Then choose the specific version or files to restore.
++
++**Checked result:** On 28 October 2026 a fresh download was restored and all 156 source files matched, including the nine-page PDF, retained history and exact unfinished website reference. The archive is restricted to Brad’s Clarity Engine account. Wrong-logo files are retained as history, not usable current assets. This does not recover the whole workspace or accounts.
++
++[Recovery receipt](../../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md) · [Proposed brand-system consolidation](../../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md) · [Back to main menu](../../USER_GUIDE.md)
+--- a/00_Governance/SAVING_STATUS.md
++++ b/00_Governance/SAVING_STATUS.md
+@@ -0,0 +1,6 @@
++# Brand recovery snapshot | 28 October 2026
++
++CE-BRAND-RECOVERY-20261028-c62a. Current guide/history, retained visual sources and exact named unfinished website snapshot privately saved to the existing restricted Drive library. Fresh download and all 156-file restore checks PASS; archive fingerprint and scope in RECOVERY_RESULT.md/BACKUP_CHECKS.json under this task. This clears the earlier local-only gap for this exact snapshot, not later edits or the whole project. Original assets/notices retained; no public redistribution or publication. New neutral proposal/receipt/checkpoint/prompt and bounded route diffs receive a separate finite CE-130 save, actual result SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Archive, images, download and restored source binaries excluded from GitHub. Occupied shared manifest/pointer/index remain unchanged; bounded pending additions saved.
++
++## Preserved saving records
++
+--- a/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
++++ b/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
+@@ -1,0 +2,4 @@
++
++## 28 October 2026 source-selection and recovery refinement for CE-OPP-136-03
++
++[Brand source audit and tested backup](Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md) found byte-identical current PDF copies alongside incompatible old tokens and generators capable of recreating rejected logo names. A wrong-assets folder alone is insufficient. Extend the existing current-pointer/checklist to require explicit asset roles, active-consumer source lists and a tested recovery manifest. Smallest aid is one specification/asset register and current pointer; no new skill needed. Benefit: prevent stale source choice while preserving reversibility, unmeasured. Upkeep: revise current roles, consumer list and snapshot when Brad accepts changes. Normal check: current consumers select the same registered sources. Failure check: wrong assets or old tokens cannot be selected just because their files still exist. Browser upload success must be followed by fresh download/file checks; Edge required its normal Save control before a real file existed. No skill, agent or monitoring build.
+--- a/04_Memory_and_Knowledge/PROJECT_CONTEXT.md
++++ b/04_Memory_and_Knowledge/PROJECT_CONTEXT.md
+@@ -1,0 +2,4 @@
++
++## Brand recovery and current source clarification | 28 October 2026
++
++Current task CE-BRAND-RECOVERY-20261028-c62a: private backup/restore COMPLETE; consolidation proposal prepared, not implemented. [Recovery result](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md) proves all 156 source files match a fresh Drive download. PDF in Brand_Kit_v3 is identical to current v1.0. Brad identifies Website_v8_1_TypeUI_Working_Copy as the latest unfinished styling reference; Wrong brand logo is excluded from active selection. Old kit tokens/builders remain historical, not defaults. [One-source proposal](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md): reconcile usable logos and exact rules before a current-area/consumer update. Next brand action: Brad reviews the bounded consolidation proposal. Existing S303 work and its separate gates are preserved, not silently cancelled. Occupied main session records are unchanged; prepared additions linked in this task’s SHARED_UPDATES_PENDING.md.
+--- a/00_Governance/PROJECT_SCOPE_SUMMARY.md
++++ b/00_Governance/PROJECT_SCOPE_SUMMARY.md
+@@ -1,0 +2,4 @@
++
++## Brand recovery scope | 28 October 2026
++
++Brad directly requested backup of the current design guide/history, identified its identical Brand_Kit_v3 PDF, segregated wrong logos and named the unfinished v8.1 current website reference. CE-BRAND-RECOVERY-20261028-c62a completed a restricted Drive archive and actual 156-file download/restore comparison. [Result](Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md); [immutable snapshot](Reviews/CE-BRAND-RECOVERY-20261028-c62a/SESSION_SNAPSHOT.md). [Concrete proposal](Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md) is pending Brad’s next scope decision: reconcile usable assets and one editable brand specification, preserving accepted direction and history, before reconnecting consumers. No logo/website/template implementation, publication or new master rule inferred. Current PDF is not superseded; current working website remains unfinished. Prior S303 and other bounded approvals/gates retained.
+--- a/USER_GUIDE.md
++++ b/USER_GUIDE.md
+@@ -1,0 +2,2 @@
++
++[Recover the current design guide and history from the verified private backup](11_Training_and_Adoption/User_Guide/design-guide.md#recover-the-guide-and-history).

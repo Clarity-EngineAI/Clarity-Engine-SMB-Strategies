@@ -1,0 +1,3 @@
+# Brand recovery and proposal authority
+
+28 October 2026, Pacific/Auckland. CE-BRAND-RECOVERY-20261028-c62a. Brad directly requested backing up the current design guide/history so they can be recovered, identified the accurate PDF and latest unfinished website and asked what is needed for a single source of truth. Existing private Drive recovery destination is recorded and reused with unchanged restricted access. This authorises this specific recovery copy, verification and concrete proposal. It does not authorise logo replacement, website completion, publication, new master-spec adoption or blanket implementation. No additional account/access change. Current PDF is unchanged. The user’s source clarification is preserved in SESSION_SNAPSHOT.md.
