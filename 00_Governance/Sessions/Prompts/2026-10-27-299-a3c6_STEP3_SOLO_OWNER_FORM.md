@@ -1,16 +1,16 @@
 Form fit for a solo owner (step 3 of 6): resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-In plain words: step 2 fixed two save and permission faults; Codex passed both repairs and Brad's approval is the last gate. This step makes the form work for an owner filling it in alone.
+In plain words: step 2 is approved; saved answers are protected. This step makes the form work for an owner filling it in alone.
 
 Model: Sonnet on the Mac (Claude Sonnet 5.5, medium reasoning).
 Folder: /Users/admin/Developer/____Clarity Engine Business Setup
-Manifest v4.19 REVIEW. Task ID: pick a new CE-S300 ID. Status at start: CE-S299-PROTECTANSWERS-20261027-a3c6 checked by Codex (repairs PASS); waiting on Brad's approval of step 2.
+Manifest v4.19 REVIEW. Task ID: pick a new CE-S300 ID. Status at start: step 2 (CE-S299-PROTECTANSWERS-20261027-a3c6) APPROVED by Brad on 27 October 2026, D-STEP2-APPROVED-299-a3c6.
 
 # Read first, in this order
 
 1. `WHERE-WE-ARE.md`.
 2. `00_Governance/NEXT_SESSION.md` (top entry only).
-3. `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/CODEX_RESULT_AND_RESPONSE.md`. If Brad has not approved step 2, ask him to before any form change, and stop if he declines.
+3. `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/CODEX_RESULT_AND_RESPONSE.md` (step 2 result and approval).
 4. `00_Governance/Reviews/CE-REVIEW-FORM-GUIDES-20261027-61dj/`, the form findings only.
 
 # Known form problems for this step
@@ -28,7 +28,7 @@ Manifest v4.19 REVIEW. Task ID: pick a new CE-S300 ID. Status at start: CE-S299-
 
 # Rules
 
-- Claude writes shared records directly (D-ROLES-298-dfe8). Brad approves the finished step.
+- Claude writes shared records directly (D-ROLES-298-dfe8). Claude acts as project manager: at the end, assess Codex's check, recommend whether Brad should approve, and give the next-session prompt. Brad approves the finished step.
 - Check `.git/clarity-engine-save.lock` before writing.
 - Save on a `claude/` branch per CE-130 v1.1. Form code stays local-only until the older-branch mix-in question is settled.
 - Do not touch the guides (step 4) or form-to-guide wiring (step 5).

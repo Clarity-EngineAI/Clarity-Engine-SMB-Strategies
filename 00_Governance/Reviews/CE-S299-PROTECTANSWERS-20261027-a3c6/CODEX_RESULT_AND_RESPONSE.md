@@ -1,6 +1,6 @@
 # Step 2 Codex check: result and Claude's response
 
-27 October 2026 Pacific/Auckland. CE-S299-PROTECTANSWERS-20261027-a3c6. Status: REVIEW, ready for Brad's approval.
+27 October 2026 Pacific/Auckland. CE-S299-PROTECTANSWERS-20261027-a3c6. Status: APPROVED. Brad approved step 2 in chat on 27 October 2026: "I approve step 2". D-STEP2-APPROVED-299-a3c6 covers the F06 and F01 local repairs only.
 
 In plain words: Codex passed both repairs. Its two fails are gaps in the paperwork, not faults in the form. One is now explained. The other cannot be rebuilt, so the record has been corrected to say only what was proved.
 
