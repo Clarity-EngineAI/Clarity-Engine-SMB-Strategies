@@ -1,5 +1,24 @@
 # Next session
 
+## Release blockers B1 and B2 fixed; waiting for Codex check and Brad
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.29. Status REVIEW. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.
+
+- Done: Brad chose Mac-only for now (D-DELIVERY-303-f1a3). Owners get their own owner view. The form has its own private Python.
+- Checked: 151 Python tests OK; Node 8 and 14 passed; owner view on a throwaway copy shows no admin parts.
+- Not run: start page phone width, screen reader, beginner read, real owner.
+- Not approved: the fix, release check result, account instruction text, client release, publication, client-run delivery. IP plan in review on branch `claude/magical-wu-ae9b18`.
+
+One next action: Brad pastes the Codex block from `RELEASE_CHECK.md` (Paste into Codex), then Claude assesses it and records Brad's decision. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_FIX_CHECK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_BLOCKERS_FIXED.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: assess a check and record an approval.
+
+Blocker fix check and approval: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 ## Step 6 release check run: not ready yet, three blockers
 
 27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.28. Status REVIEW. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.

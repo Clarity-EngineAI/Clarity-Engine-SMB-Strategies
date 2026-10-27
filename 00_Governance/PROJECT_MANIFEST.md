@@ -1,5 +1,13 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Release blockers B1 and B2 fixed for Mac-only use (REVIEW)
+
+27 October 2026 Pacific/Auckland. Manifest v4.29. CE-S303-RELEASE-20261027-f1a3, status REVIEW. Decision D-DELIVERY-303-f1a3 (Brad: "get it working on my mac to start with, iron out all the bugs"; fix plan: "Yes, go."). Changed: form folder `SET_UP_PYTHON.command` (new), three launchers, `outputs.py` `_fonts()`, `.gitignore`, `START_HERE.html`; `11_Training_and_Adoption/User_Guide/discovery-form.md`; `WHERE-WE-ARE.md`; `DELIVERY_DECISION.md` and `RELEASE_CHECK.md` in the S303 review folder. Checks: 151 Python tests OK with `.venv`; Node 8 and 14 passed; owner view on throwaway copy shows no admin heading or handling-terms link. Not run: start page phone width, screen reader, beginner read, real owner. IP plan on branch `claude/magical-wu-ae9b18`, Review. Next: Codex checks the fix, Brad approves. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
+
+## Preserved earlier records
+
 ## Step 6 release check run: not ready, three blockers (REVIEW)
 
 27 October 2026 Pacific/Auckland. Manifest v4.28. CE-S303-RELEASE-20261027-f1a3, status REVIEW. Brad agreed the check list in chat ("Agreed, run the release check list."). Passed: 151 Python tests (launcher Python), Node retention 8 and concurrency 14, blank start, 0 facilitator, guide searches and 217 links, reply style save and reload, 375 px width, secrets scan. Blockers: B1 owner sees Brad admin view and handling-terms edit link; B2 form depends on S232 files three folders up and Codex Python; B3 form code untracked (0 files in git); then saved on Brad's yes, commit `30dde143`, 68 files, `.local/`, revisions and Tests left out. Changed: `test_save_concurrency.cjs` (harness fix, original in `revisions/CE-S303-RELEASE-20261027-f1a3/originals/`), `WHERE-WE-ARE.md`, this record set. Next: Brad's delivery decision. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.

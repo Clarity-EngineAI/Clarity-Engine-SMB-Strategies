@@ -1,6 +1,6 @@
 # Where we are
 
-Updated 27 October 2026, after the step 6 release check.
+Updated 27 October 2026, after fixing release blockers B1 and B2.
 
 ## What this project is
 
@@ -22,7 +22,7 @@ Client material stays separate from the reusable master files.
 3. Make the form work for an owner filling it in alone. **Approved 27 October 2026.**
 4. Make the guides use the approved reply styles and commands. **Accepted 27 October 2026.**
 5. Connect the form to the guides, so the chosen reply style is saved. **Approved 27 October 2026.**
-6. Release check before anything goes to a client. **Run 27 October 2026: not ready yet, three blockers.**
+6. Release check before anything goes to a client. **Run 27 October 2026. Blockers fixed for Mac-only use; waiting for Codex check and Brad.**
 
 ## What is finished
 
@@ -34,18 +34,19 @@ Client material stays separate from the reusable master files.
 
 ## Known problems still open
 
-From the release check, `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`:
+Brad decided (D-DELIVERY-303-f1a3): the form runs on his Mac first, bugs get fixed, client-run use comes later.
 
-- An owner who opens the form gets Brad's admin view, including a link to edit the privacy terms.
-- The form only works inside this project folder, with Codex's Python for PDF and picture downloads.
-- The form code is backed up (27 October 2026); its old evidence copies are not.
+- Fixed, in review: owners now use their own owner view; the form has its own private Python (`SET_UP_PYTHON.command`).
+- The form still lives inside this project folder. Fine for Mac-only use.
+- Clients cannot run the form themselves yet. Not decided.
+- IP protection plan written, not approved, on branch `claude/magical-wu-ae9b18`.
 - Not run: screen reader, beginner read-through, real owner trial.
 
 ## Next three steps
 
-1. Brad decides where the form runs and how an owner reaches it.
-2. Claude fixes the admin view and the folder dependency to match.
-3. Claude reruns the release check and Codex checks it.
+1. Codex checks the fix (block in `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`) and Brad approves it.
+2. Claude runs a bug hunt through Brad's and the owner's steps on a throwaway copy.
+3. Brad reviews the IP protection plan.
 
 ## Where to start reading
 

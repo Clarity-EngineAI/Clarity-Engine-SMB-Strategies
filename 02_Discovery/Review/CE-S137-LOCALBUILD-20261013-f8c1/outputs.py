@@ -56,8 +56,10 @@ def _fonts():
             raise ExportUnavailable("The local ReportLab font renderer is unavailable. SVG and text remain available.") from error
         roots = [p for p in Path(reportlab.__file__).resolve().parents if p.name == "dependencies"]
         roots += [p for p in Path(sys.executable).resolve().parents if p.name == "dependencies" and p not in roots]
-        for root in roots:
-            folder = root / "node" / "node_modules" / "pdfjs-dist" / "standard_fonts"
+        # The private .venv set up by SET_UP_PYTHON.command keeps its own copy, used first.
+        folders = [Path(__file__).resolve().parent / ".venv" / "fonts"]
+        folders += [root / "node" / "node_modules" / "pdfjs-dist" / "standard_fonts" for root in roots]
+        for folder in folders:
             regular, bold, licence = (folder / name for name in ("LiberationSans-Regular.ttf", "LiberationSans-Bold.ttf", "LICENSE_LIBERATION"))
             if all(p.is_file() for p in (regular, bold, licence)):
                 normal_face = TTFont("CELiberation", str(regular))

@@ -43,3 +43,32 @@ The save concurrency test was out of date, not the form. `save()` now reads `ses
 
 1. Save the form code to the private GitHub backup now (B3). It is reusable work with no client answers; `.local/` stays excluded. Con: it puts working code in the shared history before release, which is acceptable for a private repository.
 2. Next session: Brad decides where the form runs. Then Claude fixes B1 and B2 to match.
+
+## B1 and B2 fixed (27 October 2026, REVIEW)
+
+Decision: D-DELIVERY-303-f1a3, `DELIVERY_DECISION.md` in this folder. The form runs on Brad's Mac only; owners use an assigned owner view Brad opens.
+
+Changed (form folder `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`):
+- `SET_UP_PYTHON.command` (new): makes `.venv` with reportlab 4.4.9, pillow 12.3.0, pypdf 6.10.0 and copies Liberation Sans Regular, Bold and its SIL licence into `.venv/fonts`.
+- `OPEN_FORM.command`, `START_LOCAL.command`, `START_WALKTHROUGH.command`: use `.venv/bin/python` first, then Codex's Python, then `python3`; say plainly when downloads will not work.
+- `outputs.py` `_fonts()`: looks in `.venv/fonts` first.
+- `.gitignore`: `.venv/` added.
+- `START_HERE.html`: now Brad's guide (set up once, open the managed record, give an owner their own view, return); one line tells an owner to ask Brad.
+- `11_Training_and_Adoption/User_Guide/discovery-form.md`: setup step and owner-view step added.
+
+Kept: the form still reads the S232 templates from this project. Approved for Mac-only use.
+
+Rerun checks:
+- `.venv/bin/python -m unittest discover -p 'test_*.py'`: Ran 151 tests, OK (5 failed before with ordinary Python).
+- Fonts load from `.venv/fonts/LiberationSans-Regular.ttf`.
+- Node: question retention 8 passed; save concurrency 14 passed.
+- Throwaway copy in the scratchpad, own port 8793: opened with no error; owner view created; in the same browser the role was `owner`, title "Client: your response", no "Brad: managed" text, no "edit handling details" link.
+- Bad link shows the new Getting started text.
+
+Not run: phone width of the new start page, screen reader, beginner read, real owner. Browser test scripts still use Codex's Playwright (test tools only).
+
+### Codex check (Paste into Codex)
+
+```text
+Check Claude's B1/B2 fix in Clarity Engine. Read 00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md, section "B1 and B2 fixed". Do not write files. 1) Run 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/.venv/bin/python -m unittest discover -p 'test_*.py' from that folder; report the count. 2) Read the three .command launchers and SET_UP_PYTHON.command; report any path that still needs Codex's Python. 3) Read START_HERE.html as a beginner owner and as Brad; report anything unclear. 4) Confirm owner sessions cannot see the admin heading or the handling-terms edit link (web/app.js lines 187 to 190). Reply PASS or FAIL per item with evidence.
+```
