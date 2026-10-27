@@ -79,7 +79,7 @@ fs.mkdirSync(output,{recursive:true});
   await ac.route('**/api/save',route=>route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'Synthetic managed save unavailable.'})}));
   await a.getByRole('button',{name:'Save answers',exact:true}).click();await status(a,'Save failed');await scroll(a,'business.work');await inline(a,'business.work','Save failed. Your changes are not confirmed saved.');
   await ac.unroute('**/api/save');await a.getByRole('button',{name:'Save answers',exact:true}).click();
-  await a.waitForFunction(()=>document.querySelector('#save-state').textContent.startsWith('Saved version '));await scroll(a,'business.work');await inline(a,'business.work','Answers saved');
+  await a.waitForFunction(()=>document.querySelector('#save-state').textContent.startsWith('All changes saved'));await scroll(a,'business.work');await inline(a,'business.work','Answers saved');
   checks.push('Managed record stays separate; manual save success/failure also displays beside the answer');
   assert.deepEqual(errors,[]);fs.writeFileSync(output+'/RESULTS.json',JSON.stringify({passed:true,checks,pageErrors:errors},null,2)+'\n');console.log('Save feedback browser checks PASS ('+checks.length+' groups)');
  }catch(error){fs.writeFileSync(output+'/FAILURE.json',JSON.stringify({message:error.message,pageErrors:errors},null,2)+'\n');await a.screenshot({path:output+'/failure-host.png'}).catch(()=>{});await c.screenshot({path:output+'/failure.png'}).catch(()=>{});throw error;}

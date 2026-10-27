@@ -70,7 +70,7 @@ class App:
     def check_terms(self,terms):
         if not isinstance(terms,dict) or set(terms)-set(TERMS_KEYS)-{'proposed'}:raise ValueError('Information terms are invalid.')
         out={k:model.text(terms.get(k,''),2000) for k in TERMS_KEYS}
-        if not all(out[k].strip() for k in TERMS_KEYS):raise ValueError('Fill the information, purpose, readers, storage, keeping period, restrictions, help contact and alternatives first. Use None only if checked.')
+        if not all(out[k].strip() for k in TERMS_KEYS):raise ValueError('Fill the information, purpose, readers, storage, keeping period, restrictions, support contact and alternatives first. Use None only if checked.')
         proposed=terms.get('proposed',['notes','sharing'])
         if not isinstance(proposed,list) or set(proposed)-{'notes','sharing','recording','ai'}:raise ValueError('The proposed uses are invalid.')
         if 'notes' not in proposed:raise ValueError('This saved-answer application needs notes as a proposed use.')
