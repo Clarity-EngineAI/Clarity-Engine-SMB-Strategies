@@ -12,7 +12,7 @@ B1. The owner sees Brad's admin view. The client Getting started page tells the 
 
 B2. The form is not a stand-alone folder. `instruction_templates.py` line 8 reads files three folders up (`LIBRARY = Path(__file__).resolve().parents[3]`): the S232 instruction templates and the S232 form field map. A copy of the form folder on its own gives "This action could not finish" on opening (seen: `/api/session` 500, `FileNotFoundError` for `FORM_FIELD_MAP_v0.1_Review.json`). PDF and picture downloads also need Codex's private Python (`START_LOCAL.command` uses `~/.cache/codex-runtimes/.../python3`). With the Mac's ordinary Python, 5 of 151 tests fail for missing `reportlab`, `PIL` and `pypdf`.
 
-B3. The form code has no backup. `git ls-files 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1` returns 0 files. The S232 field map it needs is also unsaved. The project has 16,225 unsaved or changed files in all (`git status --short --untracked-files=all`).
+B3. The form code has no backup. `git ls-files 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1` returns 0 files. The S232 field map it needs is also unsaved. The project has 16,225 unsaved or changed files in all (`git status --short --untracked-files=all`). Update: Brad said "Yes, save the form code to the private GitHub backup, excluding .local." Saved in commit `30dde143` on `claude/step5-connect-302`: 65 form files (top-level code, `web/`, `Background/`), the S232 templates and field map. Left out: `.local/`, `revisions/`, `Tests/` and `originals_accept_fix/`. B3 closed for the code.
 
 B1 and B2 both depend on one decision: where the form runs and how an owner reaches it. That decision is Brad's.
 

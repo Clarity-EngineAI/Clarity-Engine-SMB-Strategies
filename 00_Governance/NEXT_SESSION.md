@@ -5,7 +5,7 @@
 27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.28. Status REVIEW. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.
 
 - Done: eight-point check run. Tests, blank start, guides, reply style save, phone width and secrets scan pass. Save concurrency test fixed (14 pass).
-- Blockers: owner gets Brad's admin view; form only runs inside this project folder with Codex's Python; form code has no backup.
+- Blockers: owner gets Brad's admin view; form only runs inside this project folder with Codex's Python; form code had no backup (now saved, commit `30dde143`).
 - Not run: screen reader, beginner read, real owner, client link route.
 - Not approved: release check result, account instruction text, client release, publication.
 

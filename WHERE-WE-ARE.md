@@ -38,14 +38,14 @@ From the release check, `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/REL
 
 - An owner who opens the form gets Brad's admin view, including a link to edit the privacy terms.
 - The form only works inside this project folder, with Codex's Python for PDF and picture downloads.
-- The form code has no backup.
+- The form code is backed up (27 October 2026); its old evidence copies are not.
 - Not run: screen reader, beginner read-through, real owner trial.
 
 ## Next three steps
 
-1. Save the form code to the private GitHub backup (waiting on Brad's yes).
-2. Brad decides where the form runs and how an owner reaches it.
-3. Claude fixes the admin view and the folder dependency to match, then reruns the release check.
+1. Brad decides where the form runs and how an owner reaches it.
+2. Claude fixes the admin view and the folder dependency to match.
+3. Claude reruns the release check and Codex checks it.
 
 ## Where to start reading
 

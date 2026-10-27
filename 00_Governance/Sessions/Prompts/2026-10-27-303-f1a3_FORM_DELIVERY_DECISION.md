@@ -8,7 +8,7 @@ Sources: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`,
 
 Approvals: steps 1 to 5 approved. Release check list agreed. Not approved: release check result, account instruction text, client release, publication.
 
-Questions: does the form run only on Brad's Mac, with owners answering through a link, or on the owner's own computer? How does a link reach an owner if the form runs at 127.0.0.1? Has Brad said yes to saving the form code (B3)?
+Questions: does the form run only on Brad's Mac, with owners answering through a link, or on the owner's own computer? How does a link reach an owner if the form runs at 127.0.0.1?
 
 Constraints: no sending, publishing or client contact. Test on throwaway copies, never the real .local records.
 
