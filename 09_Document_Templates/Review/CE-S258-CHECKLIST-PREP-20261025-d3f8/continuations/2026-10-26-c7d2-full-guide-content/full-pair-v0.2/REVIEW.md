@@ -27,11 +27,32 @@ CE-S301-GUIDES-20261027-c4f1. Step 4 of 6. 27 October 2026 Pacific/Auckland. Sta
 
 ## Not checked
 
-- Not opened in a browser; layout of the two new tables not seen.
+- Not opened in a browser for the first build (the later additions were; see above).
 - Not read by a beginner or a real owner.
-- Codex has not checked this version.
+- Codex checked the first build (`00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CODEX_RESULT.md`, five PASS), not the additions.
 - The account instructions text (`prepared-pack/account-instructions_v0.1_Review.txt`) does not yet include a chosen style or the command block. That waits for the client's choice and the instruction setup work; the guides say so.
 - The 23 "your facilitator will help" form questions are a form change and are not part of step 4.
+
+## Added before acceptance: reply-style samples and switching (27 October 2026)
+
+Brad asked for these in chat ("roll this into the plan"). Built after Codex's first check, so `CODEX_RESULT.md` does not cover them.
+
+- Client reference section 4: the same workshop question answered in all four styles, in four closed "open to compare" samples. Adapted from the approved Friday-delivery example (job became bench build, materials became timber).
+- New client reference section 5, "Change your reply style": the four reviewed style paragraphs as copy blocks, each with a one-line sample; seven swap steps; a "for one answer" option; a safety line. The route is the documented one from Brad guide section 6, marked "confirm it matches your screen". Old sections 5 to 18 are now 6 to 19.
+- Brad guide section 6: try one real question in two styles before Leon chooses; write the choice in the setup record.
+- Brad guide section 8: show Leon one swap and back, then recheck the saved text.
+- Setup record "Account wording and conflicts": new line for the chosen style and the two styles tried.
+- RETENTION_MAP.md: three client section numbers updated (voice 11, correct 8, projects 10).
+
+Checks run on the additions:
+- Four copy blocks match the source style wordings exactly (scripted comparison): 4 of 4.
+- Local links and in-page anchors in the five HTML files: 214 checked, 0 broken.
+- Em dashes in pair 0.2 HTML and MD files: 0.
+- Client headings and contents list both run 1 to 19 with no gaps.
+- Browser at about 505 pixels wide: samples open and close, tables and copy blocks fit, no sideways scroll.
+- Printed to PDF in headless Chrome: client 18 pages, Brad 12, record 11. All four closed samples print.
+
+Not checked for the additions: screen reader, beginner read, real owner use, and the swap route on a real Claude account. The logo is missing in the in-app browser preview only, because that preview loads a snapshot; it appears in the printed PDF.
 
 ## Approval
 

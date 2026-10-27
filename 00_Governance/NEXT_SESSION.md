@@ -1,5 +1,23 @@
 # Next session
 
+## Step 4 guides: reply-style additions built; Brad review and Codex recheck
+
+27 October 2026 Pacific/Auckland. CE-S301-GUIDES-20261027-c4f1. Manifest v4.23. Status REVIEW. Record: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/REVIEW.md`.
+
+- Done: Codex's first check passed five of five, before the additions. The additions are now built: four style samples, a "Change your reply style" section, try-it-live and one-swap steps for Brad, and a setup record line.
+- Checked: copy blocks match the source, 0 broken links, 0 em dashes, numbering 1 to 19, browser and print look.
+- Not run: screen reader, beginner read, real owner, swap route on a real account, Codex recheck.
+
+One next action: Brad reviews pair 0.2 while Codex rechecks the additions (Paste into Codex), then Claude records both. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_RECHECK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STYLE_ADDITIONS.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: assess a check and record an approval.
+
+Guide review and recheck, step 4 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 ## Step 4 guides built; waiting for Brad and Codex
 
 27 October 2026 Pacific/Auckland. CE-S301-GUIDES-20261027-c4f1. Manifest v4.22. Status REVIEW. Record: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/REVIEW.md`.
@@ -8,7 +26,7 @@
 - Not run: browser look, beginner read, Codex check.
 - Account instructions text not changed; the guides say Brad adds the chosen style later.
 
-One next action: Brad reviews pair 0.2 and Codex checks it (Paste into Codex), then Claude records both. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_ACCEPT.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STEP4_GUIDES.md`.
+One next action: Claude adds the reply-style samples and "Change your reply style" section (prompt's last section), then Brad reviews pair 0.2 and Codex checks it (Paste into Codex), then Claude records both. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_ACCEPT.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STEP4_GUIDES.md`.
 
 Recommended next-session model: Claude Sonnet 5.5.
 Reasoning level: medium.

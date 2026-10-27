@@ -1,5 +1,11 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Step 4 guides: reply-style additions (REVIEW)
+
+27 October 2026 Pacific/Auckland. Manifest v4.23. CE-S301-GUIDES-20261027-c4f1, status REVIEW. Codex first check (`00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CODEX_RESULT.md`): five PASS, before Brad's additions. Additions built in pair 0.2: client section 4 samples, new client section 5 "Change your reply style" (old 5 to 18 now 6 to 19), Brad sections 6 and 8, setup record style line, RETENTION_MAP section numbers. Checks in pair `REVIEW.md`. Not run: screen reader, beginner, real owner, account route, Codex recheck. Next: Brad review and Codex recheck, `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_RECHECK.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STYLE_ADDITIONS.md`. Acceptance does not approve step 5, account text changes, release or publication.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
+
 ## Step 4 guides built (REVIEW)
 
 27 October 2026 Pacific/Auckland. Manifest v4.22. CE-S301-GUIDES-20261027-c4f1, status REVIEW. Guide pair 0.2 at `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/`: four reply styles (D-STYLEMENU-263-e6c4) and six commands (D-COMMANDMENU-264-f8b2) replace the eight shortcuts; F07 and F08 fixed; pair 0.1 unchanged. Not run: browser look, beginner read, Codex check. Approval needed: Brad accepts pair 0.2 (does not cover step 5, account text changes, release or publication). Next: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_ACCEPT.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STEP4_GUIDES.md`. Saved on `claude/step4-guides-301`.

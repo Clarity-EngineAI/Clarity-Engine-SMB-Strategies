@@ -59,9 +59,9 @@ CE-S294-FULLPAIR-20261026-d8f3. Pair 0.1 Review, revised as pair 0.2 Review on 2
 - `/log-this`: replaced by Log this. Prepares an entry; saving needs agreed place and permission.
 - `/pros-cons`: replaced by Pros and cons. Neutral; recommends only when asked.
 - `/morning-brief`: removed. No morning method is defined yet, and S202 says not to presume an email or calendar summary. Waits for its own tested method.
-- `/draft-replies`: removed as a shortcut. Reply drafting stays in Client voice (section 10) and the writing guidance; no inbox access or sending.
-- `/teach`: removed as a shortcut. Voice corrections stay in Client correct (section 7) and Brad correction (section 14).
-- `/new-project`: removed as a shortcut. Project setup stays in Client projects (section 9) and Brad projects (section 11).
+- `/draft-replies`: removed as a shortcut. Reply drafting stays in Client voice (section 11) and the writing guidance; no inbox access or sending.
+- `/teach`: removed as a shortcut. Voice corrections stay in Client correct (section 8) and Brad correction (section 14).
+- `/new-project`: removed as a shortcut. Project setup stays in Client projects (section 10) and Brad projects (section 11).
 - `/new-doc`: removed as a shortcut. Documents use the Formal letter prompt (p14) and the selected visual guide.
 - `/new-deck`: removed as a shortcut. Report to deck prompt (p19) keeps its rules without the slash.
 

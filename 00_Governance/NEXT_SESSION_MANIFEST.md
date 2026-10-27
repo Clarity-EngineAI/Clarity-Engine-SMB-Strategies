@@ -2096,3 +2096,9 @@ Task: step 4 guides built (CE-S301-GUIDES-20261027-c4f1), 2026-10-27. Next: Brad
 Snippet: Guide acceptance, step 4 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
+
+Task: step 4 reply-style additions built (CE-S301-GUIDES-20261027-c4f1), 2026-10-27. Next: Brad review and Codex recheck of pair 0.2. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STYLE_ADDITIONS.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_RECHECK.md`.
+
+Snippet: Guide review and recheck, step 4 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
