@@ -28,3 +28,13 @@ Nothing is sent automatically. This computer must be running; links cannot be op
 The existing Python runtime is used; no installation is automatic. PDF/PNG require the existing bundled rendering tools and licensed Liberation Sans font. The local logo retains its original bytes and proportions; its binary is excluded from Git saving while exact redistribution rights remain unresolved. A source-only restore needs that local artwork for the logo.
 
 [Internal review and checks](REVIEW.md). [Original implementation scope](Background/APPROVALS.md). [Current correction scope](revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md). Client use, adoption, remote hosting and publication remain separate decisions.
+
+## Running the tests
+
+Run the Python tests from this folder with the form's private Python, not the Mac's built-in one (that one lacks the PDF and image libraries, so 5 tests fail for the wrong reason):
+
+```
+.venv/bin/python -m unittest discover -p "test_*.py"
+```
+
+If `.venv` is missing, run SET_UP_PYTHON.command first.
