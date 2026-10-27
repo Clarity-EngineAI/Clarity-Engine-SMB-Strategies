@@ -1,5 +1,9 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Small owner trial fixes F4 to F17 made; Brad repeats the owner part next
+
+28 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.35. Status REVIEW. Changed: discovery form `web/app.js`, `web/index.html`, `web/style.css`, `server.py` (one message), `START_HERE.html`, `test_save_feedback.cjs` (one expected text); RELEASE_CHECK.md section "Small fixes made". F4 to F17 fixed or checked (F14 needed no change). Checks: 151 Python OK, 16 save, 8 retention, browser on a throwaway copy. Not tested: phone width, screen reader, save feedback browser test, the owner part on Brad's Mac. Not approved: F1 to F17, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad. Next: Brad repeats the owner part from step 2. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_SMALL_FIXES_MADE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_REPEAT_OWNER_FROM_STEP2.md`.
+
 ## Repeat owner trial stopped at step 2; small fixes F4 to F17 next
 
 28 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.34. Status REVIEW. Changed: RELEASE_CHECK.md only (section "Repeat owner trial"). Found: setup survives a save in the same tab; "Create assigned view" fails on blank terms (F6); new F15 to F17. Not tested: F3 server check, F1, F2, reading returned answers. Decision: Brad confirmed stop, fix F4 to F17 (F6 first) in a new session, then repeat from step 2. Not approved: F1 to F3, release, client-run delivery, account instruction text, publication. Next: Claude fixes F4 to F17. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_REPEAT_TRIAL_STOPPED.md`.

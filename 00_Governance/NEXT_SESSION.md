@@ -1,5 +1,18 @@
 # Next session
 
+In plain words: the small owner trial problems F4 to F17 are fixed and tested on a throwaway copy, so Brad can repeat the owner part from step 2.
+
+**Latest (28 October 2026, S303, small fixes):** Claude fixed F4 to F17 (F14 needed no change). The new view terms now start filled from Brad's own, errors show beside the button and name the empty boxes. Tests: 151 Python OK, 16 save checks, 8 retention checks; seen in a browser on a throwaway copy. Not tested: phone width, screen reader, the owner part on Brad's Mac. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Small fixes made"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_SMALL_FIXES_MADE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_REPEAT_OWNER_FROM_STEP2.md`.
+Not approved: F1 to F17, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: guide a short owner trial and note results.
+
+Repeat owner part from step 2: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 In plain words: the repeat owner trial stopped at step 2 because known small problems got in the way, so they get fixed first.
 
 **Latest (28 October 2026, S303, repeat owner trial):** Brad's save no longer wipes a half-done owner view (in the same tab), but "Create assigned view" fails because the terms boxes start blank (F6). New findings F15 to F17. F1, F2 and F3's server check not tested. Brad confirmed: fix F4 to F17 (F6 first) in a new session, then repeat the owner part from step 2. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Repeat owner trial"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_REPEAT_TRIAL_STOPPED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_FIX_SMALL_FINDINGS.md`.

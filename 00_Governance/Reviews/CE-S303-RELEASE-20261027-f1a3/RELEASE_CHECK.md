@@ -221,3 +221,28 @@ New findings:
 Brad also expected F4 to F14 (including F7 "Support contact" and F10 "Back to top") in the reopened form. They were not made in S303; the section above says "F4 to F14 ... are not done". The S303 recommendation said they "can go in the same pass", and that pass did not include them.
 
 Recommendation: stop the trial. Fix F4 to F17 in one pass, with F6 (prefill terms from Brad's own) first, then repeat the owner part from step 2.
+
+## Small fixes made (28 October 2026, F4 to F17)
+
+Status: REVIEW. Brad has not approved these fixes. Code: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/` (`web/app.js`, `web/index.html`, `web/style.css`, `server.py` one message, `START_HERE.html`, `test_save_feedback.cjs` one expected text). Originals kept with hashes in `revisions/CE-S303-RELEASE-20261027-f1a3/originals_small_fixes/`. `model.py` not changed; its safety rules stay.
+
+- F6 fixed. A new view's terms start as a copy of Brad's own saved handling details. Seen in a browser: Purpose and Support contact were filled.
+- F15 fixed. Errors from "Create assigned view" and "Save proposed terms" show right under that button, not in the top banner. Seen in a browser.
+- F16 fixed. Before sending, the form names each empty needed box ("Nothing was sent. Fill these boxes first: Recipient label, Questions this person may answer."). A refused request no longer says "not confirmed saved". Seen in a browser.
+- F17 fixed. Needed boxes say "(needed)". Terms sit in a folded box that says "copied from your own handling details" and opens itself if a box is empty. Sharing extras sit in a folded "Optional" box. START_HERE step updated.
+- F7 fixed. "Help contact" and "Contact" now read "Support contact" (form, handling details, server message). Seen in the owner view.
+- F10 fixed. "Back to top" link at the bottom of every page. Seen in a browser.
+- F11 fixed. Header note now reads "Setup not finished yet." in grey. Error banners at the top have a Close button. Setup errors no longer go to the top banner.
+- F12 fixed. After a view is created, the form shows the link and "Set up another view" instead of a second Create button. The diagram download box is hidden when there are no workflows, and renamed "Workflow diagrams this owner may download". Seen in a browser.
+- F4 fixed. After "Accept and begin discovery" the banner says "Your agreement is saved. You can start answering the questions now." The header says "All changes saved" instead of "Saved version 1". Seen in a browser. Opening on section 2 after accepting is kept on purpose.
+- F5 fixed in START_HERE: "It is the last item in the section list, so scroll down the list to find it." The list order is unchanged.
+- F8 fixed. "Save the master answers..." now reads "Save your own answers first (Save answers, top right), then create the view."
+- F9 fixed in the picker only. The retired "Earlier location choice" is no longer offered. "Which other part?" now says when it shows. Labels in `model.py` unchanged.
+- F13 fixed. Owners and staff no longer see "Business name not yet provided", the version line or the "Question detail" switch. They now see every assigned question, including follow-up ones that the short route used to hide. Seen in a browser.
+- F14 checked, nothing to fix. With "Have you used AI before?" ticked, the owner view showed "Experience with AI". The trial view most likely did not have it ticked.
+
+Checks run: `node --check web/app.js` OK; private Python `Ran 151 tests ... OK`; `16 save concurrency checks passed`; `8 question retention checks passed`. Browser: a throwaway copy in the scratchpad with made-up details. Brad's .local records were not touched.
+
+Not tested: `test_save_feedback.cjs` (needs access-link set-up files, as before); phone width; screen reader; F1 to F3 in a browser; the owner part on Brad's Mac. The prefilled terms copy Brad's details at the time the setup starts, so if he changes his own terms after that, the new view keeps the older copy.
+
+Next: Brad repeats the owner part from step 2 on his Mac, then approves or rejects F1 to F17.
