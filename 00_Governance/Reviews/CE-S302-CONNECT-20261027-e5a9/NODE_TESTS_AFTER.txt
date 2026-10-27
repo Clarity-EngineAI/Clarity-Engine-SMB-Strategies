@@ -1,0 +1,20 @@
+PASS business.service_areas: typing updates status; selecting status keeps latest text
+PASS business.base: typing updates status; selecting status keeps latest text
+PASS Changing to unknown retains current non-consent text
+PASS Changing to declined retains current non-consent text
+PASS Changing to deferred retains current non-consent text
+PASS Changing to conflict retains current non-consent text
+PASS Clearing text also clears Answer provided in the visible status
+PASS Separate answer edit and later rerender retain both typed values
+8 question retention checks passed
+TypeError: Cannot read properties of undefined (reading 'resolve')
+    at Object.finish (/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_save_concurrency.cjs:9:38)
+    at /Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_save_concurrency.cjs:14:102
+    at check (/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_save_concurrency.cjs:12:49)
+    at /Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_save_concurrency.cjs:14:8
+    at Object.<anonymous> (/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_save_concurrency.cjs:28:3)
+    at Module._compile (node:internal/modules/cjs/loader:1829:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1969:10)
+    at Module.load (node:internal/modules/cjs/loader:1552:32)
+    at Module._load (node:internal/modules/cjs/loader:1354:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)

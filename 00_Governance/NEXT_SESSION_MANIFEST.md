@@ -2114,3 +2114,9 @@ Task: step 4 accepted (CE-S301-GUIDES-20261027-c4f1), 2026-10-27. Next: step 5, 
 Snippet: Connect form to guides, step 5 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: form and guide wiring across several files.
+
+Task: step 5 built (CE-S302-CONNECT-20261027-e5a9), 2026-10-27. Next: Codex checks, then Brad approves step 5. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-302-e5a9_STEP5_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-302-e5a9_STEP5_CHECK.md`.
+
+Snippet: Step 5 check and approval: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.

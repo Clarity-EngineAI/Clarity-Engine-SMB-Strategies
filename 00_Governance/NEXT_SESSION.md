@@ -1,5 +1,25 @@
 # Next session
 
+## Step 5 built; waiting for Codex check and Brad
+
+27 October 2026 Pacific/Auckland. CE-S302-CONNECT-20261027-e5a9. Manifest v4.26. Status REVIEW. Record: `00_Governance/Reviews/CE-S302-CONNECT-20261027-e5a9/REVIEW.md`.
+
+- Done: the form saves the chosen reply style and Instruction setup shows it. Brad guide section 6 updated to match.
+- Checked: 151 tests OK; browser save, reload and Instruction setup on a throwaway copy.
+- Not fixed: save concurrency Node test fails on the original app.js too.
+- Not run: screen reader, beginner read, real owner.
+- Not approved: step 5, account instruction text, release, publication.
+
+One next action: Brad pastes the Codex block from the review (Paste into Codex), then Claude assesses it and records Brad's decision. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-302-e5a9_STEP5_CHECK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-302-e5a9_STEP5_BUILT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: assess a check and record an approval.
+
+Step 5 check and approval: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 ## Step 4 ACCEPTED; next: step 5, connect the form to the guides
 
 27 October 2026 Pacific/Auckland. CE-S301-GUIDES-20261027-c4f1. Manifest v4.25. Record: `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STEP4_ACCEPTED.md`.
