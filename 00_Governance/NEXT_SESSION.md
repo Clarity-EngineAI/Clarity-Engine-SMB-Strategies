@@ -1,5 +1,24 @@
 # Next session
 
+## Step 6 release check run: not ready yet, three blockers
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.28. Status REVIEW. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.
+
+- Done: eight-point check run. Tests, blank start, guides, reply style save, phone width and secrets scan pass. Save concurrency test fixed (14 pass).
+- Blockers: owner gets Brad's admin view; form only runs inside this project folder with Codex's Python; form code has no backup.
+- Not run: screen reader, beginner read, real owner, client link route.
+- Not approved: release check result, account instruction text, client release, publication.
+
+One next action: Brad says where the form runs and how an owner reaches it, then Claude fixes B1 and B2. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_FORM_DELIVERY_DECISION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_RELEASE_CHECKED.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: a delivery design choice with privacy effects across several files.
+
+Form delivery decision, release blockers: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 ## Step 5 APPROVED; next: step 6, release check
 
 27 October 2026 Pacific/Auckland. CE-S302-CONNECT-20261027-e5a9. Manifest v4.27. Record: `00_Governance/Reviews/CE-S302-CONNECT-20261027-e5a9/CODEX_RESULT_AND_APPROVAL.md`.

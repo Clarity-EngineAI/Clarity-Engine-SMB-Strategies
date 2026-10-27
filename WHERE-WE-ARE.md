@@ -1,6 +1,6 @@
 # Where we are
 
-Updated 27 October 2026, after step 5 of 6.
+Updated 27 October 2026, after the step 6 release check.
 
 ## What this project is
 
@@ -22,7 +22,7 @@ Client material stays separate from the reusable master files.
 3. Make the form work for an owner filling it in alone. **Approved 27 October 2026.**
 4. Make the guides use the approved reply styles and commands. **Accepted 27 October 2026.**
 5. Connect the form to the guides, so the chosen reply style is saved. **Approved 27 October 2026.**
-6. Release check before anything goes to a client.
+6. Release check before anything goes to a client. **Run 27 October 2026: not ready yet, three blockers.**
 
 ## What is finished
 
@@ -34,17 +34,18 @@ Client material stays separate from the reusable master files.
 
 ## Known problems still open
 
-- The guides teach eight older shortcuts instead of Brad's approved commands.
-- The client "Getting started" page opens a sample business, not a blank form.
-- 23 questions say "your facilitator will help", but an owner may be alone.
-- Nothing moves form answers into the guides automatically yet.
-- The form code on this computer is newer than the saved copy. Saving it needs a separate decision.
+From the release check, `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`:
+
+- An owner who opens the form gets Brad's admin view, including a link to edit the privacy terms.
+- The form only works inside this project folder, with Codex's Python for PDF and picture downloads.
+- The form code has no backup.
+- Not run: screen reader, beginner read-through, real owner trial.
 
 ## Next three steps
 
-1. Codex checks step 2 (`00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/CODEX_CHECK_PROMPT.md`), then Brad approves it.
-2. Step 3: make the form fit for a solo owner. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-299-a3c6_STEP3_SOLO_OWNER_FORM.md`.
-3. Step 4: guides use the approved reply styles and commands.
+1. Save the form code to the private GitHub backup (waiting on Brad's yes).
+2. Brad decides where the form runs and how an owner reaches it.
+3. Claude fixes the admin view and the folder dependency to match, then reruns the release check.
 
 ## Where to start reading
 

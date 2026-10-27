@@ -2126,3 +2126,9 @@ Task: step 5 approved (CE-S302-CONNECT-20261027-e5a9), 2026-10-27. Next: step 6,
 Snippet: Release check, step 6 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: a release check weighs several risks across the whole build.
+
+Task: step 6 release check run (CE-S303-RELEASE-20261027-f1a3), 2026-10-27. Result: not ready, three blockers. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_RELEASE_CHECKED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_FORM_DELIVERY_DECISION.md`.
+
+Snippet: Form delivery decision, release blockers: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: a delivery design choice with privacy effects across several files.
