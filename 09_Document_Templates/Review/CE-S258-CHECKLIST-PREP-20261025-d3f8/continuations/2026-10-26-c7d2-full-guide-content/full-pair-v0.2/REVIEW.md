@@ -57,3 +57,7 @@ Not checked for the additions: screen reader, beginner read, real owner use, and
 ## Approval
 
 Brad accepting these guides permits treating pair 0.2 as the accepted guide content. It does not approve step 5 (connecting the form to the guides), changes to the account instructions text, client release or publication.
+
+## Codex recheck fixes (27 October 2026)
+
+Codex recheck: seven PASS, two FAIL (`00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CODEX_RECHECK.md`). Three slips fixed with source wording: Help me decide "cause an unacceptable customer problem", Step by step "authorised person", Brad section 12 link label "client section 7". After the fixes: 214 links, 0 broken; 0 em dashes. Detail: `CLAUDE_RECHECK_RESPONSE.md` in the same review folder.

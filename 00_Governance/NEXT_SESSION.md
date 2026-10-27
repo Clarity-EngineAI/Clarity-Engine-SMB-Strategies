@@ -1,5 +1,23 @@
 # Next session
 
+## Step 4 guides: Codex recheck fixed; waiting for Brad
+
+27 October 2026 Pacific/Auckland. CE-S301-GUIDES-20261027-c4f1. Manifest v4.24. Status REVIEW. Record: `00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CLAUDE_RECHECK_RESPONSE.md`.
+
+- Done: Codex rechecked the additions (seven PASS, two FAIL). Its three findings are fixed with the source wording.
+- Checked after fixes: 214 links, 0 broken; 0 em dashes; old wordings gone.
+- Not run: screen reader, beginner read, real owner, swap route on a real account.
+
+One next action: Brad accepts pair 0.2 or names changes, then Claude records it and closes step 4. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_BRAD_ACCEPT.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_RECHECK_FIXED.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: record an approval and close a step.
+
+Guide acceptance, step 4 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 ## Step 4 guides: reply-style additions built; Brad review and Codex recheck
 
 27 October 2026 Pacific/Auckland. CE-S301-GUIDES-20261027-c4f1. Manifest v4.23. Status REVIEW. Record: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/REVIEW.md`.

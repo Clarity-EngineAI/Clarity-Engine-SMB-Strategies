@@ -1,5 +1,11 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Step 4 guides: Codex recheck fixed (REVIEW)
+
+27 October 2026 Pacific/Auckland. Manifest v4.24. CE-S301-GUIDES-20261027-c4f1, status REVIEW. Codex recheck (`00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CODEX_RECHECK.md`): seven PASS, two FAIL. Three slips fixed with source wording in client section 4 (two samples) and Brad section 12 (link label); response `00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CLAUDE_RECHECK_RESPONSE.md`. After fixes: 214 links, 0 broken; 0 em dashes. Not run: screen reader, beginner, real owner, account route. Approval needed: Brad accepts pair 0.2. Next: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_BRAD_ACCEPT.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_RECHECK_FIXED.md`. Acceptance does not approve step 5, account text changes, release or publication.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: record an approval and close a step.
+
 ## Step 4 guides: reply-style additions (REVIEW)
 
 27 October 2026 Pacific/Auckland. Manifest v4.23. CE-S301-GUIDES-20261027-c4f1, status REVIEW. Codex first check (`00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CODEX_RESULT.md`): five PASS, before Brad's additions. Additions built in pair 0.2: client section 4 samples, new client section 5 "Change your reply style" (old 5 to 18 now 6 to 19), Brad sections 6 and 8, setup record style line, RETENTION_MAP section numbers. Checks in pair `REVIEW.md`. Not run: screen reader, beginner, real owner, account route, Codex recheck. Next: Brad review and Codex recheck, `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_RECHECK.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STYLE_ADDITIONS.md`. Acceptance does not approve step 5, account text changes, release or publication.
