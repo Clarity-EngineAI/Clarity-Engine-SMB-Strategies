@@ -72,3 +72,12 @@ Not run: phone width of the new start page, screen reader, beginner read, real o
 ```text
 Check Claude's B1/B2 fix in Clarity Engine. Read 00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md, section "B1 and B2 fixed". Do not write files. 1) Run 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/.venv/bin/python -m unittest discover -p 'test_*.py' from that folder; report the count. 2) Read the three .command launchers and SET_UP_PYTHON.command; report any path that still needs Codex's Python. 3) Read START_HERE.html as a beginner owner and as Brad; report anything unclear. 4) Confirm owner sessions cannot see the admin heading or the handling-terms edit link (web/app.js lines 187 to 190). Reply PASS or FAIL per item with evidence.
 ```
+
+### Codex check result and START_HERE fix (27 October 2026, REVIEW)
+
+Codex: 3 PASS, 1 FAIL (START_HERE.html unclear for a beginner). Fixed in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_HERE.html`:
+- Owners are told to wait for Brad to open their view; the Open form button is marked "For Brad only".
+- Brad's steps now follow the real form: "Assigned sections", then "Assigned owner sections" (the box starts on "Short staff version"), recipient label and questions, "Is this exact sharing approved?" set to Yes plus all eight "Terms for this recipient" boxes (server `check_terms`, `server.py` line 72, rejects any empty one), then "Create assigned view".
+- The "Client: your response" check stays.
+
+Checked: 151 tests OK; 0 em dashes; every quoted label found in `web/app.js`. Not run: the page in a browser, phone width, beginner read, real owner. Not approved: the fix, release, client-run delivery.
