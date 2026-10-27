@@ -1,0 +1,63 @@
+{
+  "date_nz": "2026-10-28",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "branch": "codex/claude-brand-handoff-20261028-d49c",
+  "content_commit": "b2f338c2852198ffe9ce36a2331b11a5f6862610",
+  "pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/179",
+  "draft": true,
+  "files": [
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-28-BRAND-d49c_CLAUDE_SPECIFICATION_AND_LOGOS.md",
+      "sha256": "b40a0c633b21abdb8a66d730569b712c95e711238d77b6be1461400f70b02db2",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-28-BRAND-d49c_CLAUDE_HANDOVER_READY.md",
+      "sha256": "8e72580a045ef1b73467dfc5a8c270bbd526ea54ba1727970c79813f2124c21d",
+      "restored_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/design-guide.md",
+      "sha256": "9fea429f81575df2e7a6096e67354d08d3be35048d39252de509820e98fecd6b",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/AUTHORITY.md",
+      "sha256": "1322dafd5e34c7efcdf9f12492fb647cf2c0778296d3b36d0a2df314cdcc54d6",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/SOURCE_INDEX.json",
+      "sha256": "3207ec3a1356ecd394eb5f0c02a79237beb9d1078932403345825de2fc441c1a",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/SESSION_SNAPSHOT.md",
+      "sha256": "6efbf18c28c50d6cf6df19ef95c18f4f699f5b20a9f3ee268dc7e7be9d83a42b",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/SHARED_UPDATES_PENDING.md",
+      "sha256": "24dde2237dccefa3ee91596e5a6f7b2dedafa886cdb375c1d79231f178cdc5d9",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/ROUTE_CHANGES.patch",
+      "sha256": "aa170814083cd0c2f73f7c52fff17502c8447aef30ac0c3581788f9911b2a087",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/CHECKS.json",
+      "sha256": "2a5c97fc00e951e1392cecb921879cd33974f2527a8c6e95bc32b3c18d258426",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/INCLUSION.json",
+      "sha256": "a6421386091cbbe99235d94306321549cb3e53bfc6599c23fc3a1d0424fb4b03",
+      "restored_match": true
+    }
+  ],
+  "all_10_restored_and_match": true,
+  "scope": "Neutral handover source/records only; no binary/client/full-history scope"
+}
