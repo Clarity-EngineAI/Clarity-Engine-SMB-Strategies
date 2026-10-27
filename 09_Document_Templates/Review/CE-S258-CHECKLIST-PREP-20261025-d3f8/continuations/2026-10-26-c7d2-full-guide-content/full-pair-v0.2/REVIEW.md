@@ -61,3 +61,7 @@ Brad accepting these guides permits treating pair 0.2 as the accepted guide cont
 ## Codex recheck fixes (27 October 2026)
 
 Codex recheck: seven PASS, two FAIL (`00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CODEX_RECHECK.md`). Three slips fixed with source wording: Help me decide "cause an unacceptable customer problem", Step by step "authorised person", Brad section 12 link label "client section 7". After the fixes: 214 links, 0 broken; 0 em dashes. Detail: `CLAUDE_RECHECK_RESPONSE.md` in the same review folder.
+
+## Brad's acceptance (27 October 2026)
+
+Status: APPROVED. Brad wrote in chat on 27 October 2026: "I accept guide pair 0.2." Decision D-STEP4-ACCEPTED-301-c4f1. Covers pair 0.2 guide content as saved at commit `3708c5b7` (after the Codex recheck fixes). Does not approve step 5 (connecting the form to the guides), changes to the account instructions text, client release or publication. File names keep the `_Review` label; the approval state lives in this record and the manifest.

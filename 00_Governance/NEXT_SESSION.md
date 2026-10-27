@@ -1,5 +1,23 @@
 # Next session
 
+## Step 4 ACCEPTED; next: step 5, connect the form to the guides
+
+27 October 2026 Pacific/Auckland. CE-S301-GUIDES-20261027-c4f1. Manifest v4.25. Record: `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STEP4_ACCEPTED.md`.
+
+- Done: Brad accepted guide pair 0.2 (D-STEP4-ACCEPTED-301-c4f1). Codex checks passed after three fixes.
+- Not run: screen reader, beginner read, real owner, swap route on a real account.
+- Not approved: step 5, account instruction text changes, client release, publication.
+
+One next action: Claude proposes the step 5 plan (form saves the chosen reply style and other guide links), Brad agrees, then Claude builds. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP5_CONNECT.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: form and guide wiring across several files.
+
+Connect form to guides, step 5 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 ## Step 4 guides: Codex recheck fixed; waiting for Brad
 
 27 October 2026 Pacific/Auckland. CE-S301-GUIDES-20261027-c4f1. Manifest v4.24. Status REVIEW. Record: `00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CLAUDE_RECHECK_RESPONSE.md`.

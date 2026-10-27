@@ -1,5 +1,11 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Step 4 accepted; step 5 next
+
+27 October 2026 Pacific/Auckland. Manifest v4.25. CE-S301-GUIDES-20261027-c4f1: step 4 APPROVED. Brad in chat: "I accept guide pair 0.2." (D-STEP4-ACCEPTED-301-c4f1), covering pair 0.2 guide content at commit `3708c5b7`. Codex checks: first five PASS; recheck seven PASS, two FAIL, fixed. Not run: screen reader, beginner, real owner, account route. Not approved: step 5, account text changes, release, publication. Next: step 5 connect form to guides, `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP5_CONNECT.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STEP4_ACCEPTED.md`.
+
+Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: form and guide wiring across several files.
+
 ## Step 4 guides: Codex recheck fixed (REVIEW)
 
 27 October 2026 Pacific/Auckland. Manifest v4.24. CE-S301-GUIDES-20261027-c4f1, status REVIEW. Codex recheck (`00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CODEX_RECHECK.md`): seven PASS, two FAIL. Three slips fixed with source wording in client section 4 (two samples) and Brad section 12 (link label); response `00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CLAUDE_RECHECK_RESPONSE.md`. After fixes: 214 links, 0 broken; 0 em dashes. Not run: screen reader, beginner, real owner, account route. Approval needed: Brad accepts pair 0.2. Next: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_BRAD_ACCEPT.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_RECHECK_FIXED.md`. Acceptance does not approve step 5, account text changes, release or publication.
