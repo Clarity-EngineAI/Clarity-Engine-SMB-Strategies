@@ -1,6 +1,19 @@
 # Next session
 
-**Latest (27 October 2026, S303, owner trial fixes):** Claude fixed F1 (warning at the limits box; errors shown beside Brad's buttons), F2 ("I have finished" message for owners) and F3 (setup no longer breaks after Brad saves). Tests: 151 Python OK, 16 save checks, 8 retention checks. Not seen in a browser yet. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Fixes after the real owner trial"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_FIXES_MADE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_REPEAT_OWNER_PART.md`.
+In plain words: the repeat owner trial stopped at step 2 because known small problems got in the way, so they get fixed first.
+
+**Latest (28 October 2026, S303, repeat owner trial):** Brad's save no longer wipes a half-done owner view (in the same tab), but "Create assigned view" fails because the terms boxes start blank (F6). New findings F15 to F17. F1, F2 and F3's server check not tested. Brad confirmed: fix F4 to F17 (F6 first) in a new session, then repeat the owner part from step 2. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Repeat owner trial"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_REPEAT_TRIAL_STOPPED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_FIX_SMALL_FINDINGS.md`.
+Not approved: F1 to F3, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: many small, well-described code and wording fixes with tests.
+
+Fix small owner trial findings F4 to F17: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+**Earlier (27 October 2026, S303, owner trial fixes):** Claude fixed F1 (warning at the limits box; errors shown beside Brad's buttons), F2 ("I have finished" message for owners) and F3 (setup no longer breaks after Brad saves). Tests: 151 Python OK, 16 save checks, 8 retention checks. Not seen in a browser yet. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Fixes after the real owner trial"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_FIXES_MADE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_REPEAT_OWNER_PART.md`.
 Not approved: the fixes, release, client-run delivery, account instruction text, publication. F4 to F14, B1, B2, T7 wait for Brad.
 
 Recommended next-session model: Claude Sonnet 5.5.

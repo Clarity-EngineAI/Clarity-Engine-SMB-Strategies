@@ -204,3 +204,20 @@ Checks run: `node --check web/app.js` OK; Python `Ran 151 tests ... OK`; `16 sav
 Not tested: none of the three fixes was seen in a browser. The "Thank you" message may reset to "Finished?" if the page redraws itself after a shared save. The earlier "Use this saved version" recovery was read but not reproduced. F4 to F14, B1, B2 and T7 are not done.
 
 Next: Brad repeats the owner part on his Mac (leave the limits box empty, save, press I have finished, then read the answers with "Review permitted returned answers"), and tries one save part-way through a new view setup.
+
+## Repeat owner trial (28 October 2026, stopped at step 2)
+
+Brad on his Mac, made-up details. Claude guided in chat and read the code; nothing was changed.
+
+- Step 1, open the form: worked.
+- Step 2, save part-way then create an owner view (F3): partly checked. First try: after saving, the new view setup was empty ("New assigned view: Not created."). Cause not found; the setup is only lost if the tab reloads or closes (`web/app.js` keeps it in `assignmentDraft`, cleared only by discard or create). Second try, same tab: "Owner test 2" and the owner choice stayed after a save. Pressing "Create assigned view" then failed with the top banner "Setup was not confirmed saved. Fill the information, purpose, readers, storage, keeping period, restrictions, help contact and alternatives first." This is F6 (blank terms boxes), not F3. F3's server version check was not reached, so F3 is still not proven.
+- Steps 3 to 5 (F1 warning, F2 "I have finished", reading returned answers): not run.
+
+New findings:
+- F15 The "Create assigned view" error shows only in the top banner, not next to the button. The F1 fix covered the buttons on existing views only.
+- F16 The banner says "not confirmed saved" when nothing was sent; the real problem is empty boxes. Say which boxes are empty.
+- F17 Brad: "the whole workflow here is a bit confusing and not very intuitive." The new view setup asks for eight terms boxes with no prefill and no sign of which are required.
+
+Brad also expected F4 to F14 (including F7 "Support contact" and F10 "Back to top") in the reopened form. They were not made in S303; the section above says "F4 to F14 ... are not done". The S303 recommendation said they "can go in the same pass", and that pass did not include them.
+
+Recommendation: stop the trial. Fix F4 to F17 in one pass, with F6 (prefill terms from Brad's own) first, then repeat the owner part from step 2.

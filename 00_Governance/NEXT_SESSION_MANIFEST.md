@@ -2159,3 +2159,4 @@ Snippet: Fix owner trial findings: resume Clarity Engine from 00_Governance/NEXT
 Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: small, well-described code and wording fixes with tests.
 
 - CE-S303-RELEASE-20261027-f1a3, 27 October 2026, owner trial fixes F1 to F3 made. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_REPEAT_OWNER_PART.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_FIXES_MADE.md`. Snippet: "Repeat owner part after fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md."
+- CE-S303-RELEASE-20261027-f1a3, 28 October 2026, repeat owner trial stopped at step 2. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_FIX_SMALL_FINDINGS.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_REPEAT_TRIAL_STOPPED.md`. Snippet: "Fix small owner trial findings F4 to F17: resume Clarity Engine from 00_Governance/NEXT_SESSION.md."
