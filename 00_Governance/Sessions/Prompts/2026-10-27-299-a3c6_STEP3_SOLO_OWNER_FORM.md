@@ -1,16 +1,16 @@
 Form fit for a solo owner (step 3 of 6): resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-In plain words: step 2 fixed two save and permission faults and is waiting for the Codex check. This step makes the form work for an owner filling it in alone.
+In plain words: step 2 fixed two save and permission faults; Codex passed both repairs and Brad's approval is the last gate. This step makes the form work for an owner filling it in alone.
 
 Model: Sonnet on the Mac (Claude Sonnet 5.5, medium reasoning).
 Folder: /Users/admin/Developer/____Clarity Engine Business Setup
-Manifest v4.19 REVIEW. Task ID: pick a new CE-S300 ID. Status at start: waiting on Codex check of CE-S299-PROTECTANSWERS-20261027-a3c6 and Brad's approval.
+Manifest v4.19 REVIEW. Task ID: pick a new CE-S300 ID. Status at start: CE-S299-PROTECTANSWERS-20261027-a3c6 checked by Codex (repairs PASS); waiting on Brad's approval of step 2.
 
 # Read first, in this order
 
 1. `WHERE-WE-ARE.md`.
 2. `00_Governance/NEXT_SESSION.md` (top entry only).
-3. Codex's check result for step 2, if Brad has passed it on. If step 2 failed the check, fix that first and stop.
+3. `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/CODEX_RESULT_AND_RESPONSE.md`. If Brad has not approved step 2, ask him to before any form change, and stop if he declines.
 4. `00_Governance/Reviews/CE-REVIEW-FORM-GUIDES-20261027-61dj/`, the form findings only.
 
 # Known form problems for this step
@@ -23,7 +23,7 @@ Manifest v4.19 REVIEW. Task ID: pick a new CE-S300 ID. Status at start: waiting 
 
 1. Say "About N files, about N minutes, helpers: yes/no. Go?" and wait for Brad's yes. His yes authorises the form fixes listed above and nothing else.
 2. Fix the smallest set of wording and flow problems so a solo owner can finish the form. Keep every saved answer.
-3. Test normal and failure cases; write a Codex check prompt labelled "Paste into Codex".
+3. Before changing any code, save the full test run to the review folder and copy every test file you will edit. Then test normal and failure cases after the change; write a Codex check prompt labelled "Paste into Codex". (Lesson from step 2's Codex FAIL 1 and FAIL 2.)
 4. Close out, save, write the step 4 prompt. Then stop.
 
 # Rules
