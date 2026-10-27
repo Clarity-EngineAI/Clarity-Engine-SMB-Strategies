@@ -1,5 +1,55 @@
 # Next session
 
+**Latest (27 October 2026, S303, owner trial fixes):** Claude fixed F1 (warning at the limits box; errors shown beside Brad's buttons), F2 ("I have finished" message for owners) and F3 (setup no longer breaks after Brad saves). Tests: 151 Python OK, 16 save checks, 8 retention checks. Not seen in a browser yet. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Fixes after the real owner trial"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_FIXES_MADE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_REPEAT_OWNER_PART.md`.
+Not approved: the fixes, release, client-run delivery, account instruction text, publication. F4 to F14, B1, B2, T7 wait for Brad.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: guide a short owner trial and note results.
+
+Repeat owner part after fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
+**Earlier (27 October 2026, S303, owner trial part 1):** Brad ran a real owner trial. It found 3 problems to fix before release (F1 a written limit silently blocks sharing, F2 the owner has no "finished" message, F3 setup breaks after a save), 11 small fixes and 3 bigger choices. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Real owner trial"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_TRIAL_PART1.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_FIX_OWNER_TRIAL_FINDINGS.md`.
+Not done: Brad reading the owner's answers. No form code changed. Not approved: release, client-run delivery, account instruction text, publication.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: fix three described problems and run the tests.
+
+Fix owner trial findings: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# Next session
+
+**Latest (27 October 2026, S303):** Brad asked for a helper agent to play a pretend client. Its final report logged 20 unchecked findings (T1 to T20; an earlier note said 23, which was wrong). Read `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_SIMULATED_CLIENT_TRIAL.md` first. The real owner trial below still has not happened.
+
+**Update (27 October 2026, later in S303):** Claude checked the helper's findings against the source and recorded them in `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Simulated client trial"). Recommendation: do not release. Next: Brad decides whether Claude fixes START_HERE (T2) and the sharing question (T6) before the real owner trial. T7 (owner answers never reach Brad's record) is a bigger change and waits for Brad. Nothing was fixed or saved to git in this pass. Recommended next-session model: Claude Sonnet 5.5, medium.
+
+## Remaining release checks run; owner trial recommended before release
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.31. Status REVIEW. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.
+
+- Done: start page opened in a browser and checked at 375 px (no sideways scroll). Every label in Brad's steps exists in the form code.
+- Not run: screen reader, beginner read, real owner trial, client link route repeat (earlier throwaway run only), sample business fiction check.
+- Not approved: release, client-run delivery, account instruction text, publication.
+
+Decision: Brad confirmed one real owner trial on his Mac as the next step, in chat on 27 October 2026 ("Confirm the recommended path: run one real owner trial on my Mac next."). This does not approve release, client-run delivery, account instruction text or publication.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_OWNER_TRIAL.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_RELEASE_CHECKS_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: note owner trial findings and make small fixes.
+
+Owner trial on Brad's Mac: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 ## B1 and B2 closed for Mac-only use; remaining release checks next
 
 27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.30. Status REVIEW. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.

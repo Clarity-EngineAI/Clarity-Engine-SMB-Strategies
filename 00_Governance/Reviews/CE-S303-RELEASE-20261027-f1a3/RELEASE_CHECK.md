@@ -81,3 +81,126 @@ Codex: 3 PASS, 1 FAIL (START_HERE.html unclear for a beginner). Fixed in `02_Dis
 - The "Client: your response" check stays.
 
 Checked: 151 tests OK; 0 em dashes; every quoted label found in `web/app.js`. Not run: the page in a browser, phone width, beginner read, real owner. Not approved: the fix, release, client-run delivery.
+
+## Remaining release checks (27 October 2026, REVIEW)
+
+Brad approved the start page fix earlier (D-BLOCKERFIX-APPROVED-303-f1a3). This section records the checks that were still open. Nothing here approves release.
+
+### Result in one line
+
+The start page reads clearly and fits a phone. Brad's steps match the form. Release to a client still waits on four human checks nobody has run.
+
+### Run this session
+
+1. Start page in a browser. Served on a spare local port (8797, since stopped) so the stylesheet loaded. The page shows the heading, the owner "please wait for Brad" line, the "For Brad only" Open form button and both step lists. The Open form button cannot connect on a plain file server; that is expected, because the real form server was not running.
+2. Phone width, 375 px. `innerWidth` 375, `scrollWidth` 375, no element past the right edge, button 44 px high. A first reading (scrollWidth 1995) was wrong: the file-view snapshot did not load the stylesheet. It was discarded.
+3. Steps match the form. Every label the page quotes was found in `web/app.js`: "Assigned sections", "Assigned owner sections", "Short staff version", "Recipient label", "Questions this person may answer", "Is this exact sharing approved", "Terms for this recipient", "Create assigned view", "Client: your response". This checks the words exist, not that the buttons work in that order.
+4. Client link route. Not tried again this session. The earlier throwaway-copy run (B1 and B2 fix) created an owner view, opened it in the same browser and saw role `owner`, "Client: your response", and the new Getting started text for a bad link. The old "If Clarity Engine sent you a link" wording no longer exists on the page.
+
+### Still not run
+
+- Screen reader read of the start page and form.
+- Beginner read-through by someone who is not Brad or Claude.
+- Real owner trial on Brad's Mac with Brad opening their view.
+- Sample business (Tūī Bench Workshop) not re-confirmed as fictional.
+- `test_save_feedback.cjs` and the collaboration browser test, which need access-link set-up files.
+
+### Recommendation
+
+Do not release to a client yet. Run one real owner trial on Brad's Mac, with Brad following START_HERE.html step by step. It covers the beginner read, the owner link route and the Brad steps at once, and it costs about 30 minutes. Fix what it finds, then ask for release approval. Main reason: every other check passes, so the owner trial is the only way left to find a real problem. Trade-off: it needs a willing owner and Brad's time; a screen reader check can follow later without blocking the trial.
+
+Decision for Brad: confirm the owner trial as the next step. Approval of this record does not approve release, client-run delivery, account instruction text or publication.
+
+## Simulated client trial (helper agent playing an owner), 27 October 2026
+
+This is a pretend run on a throwaway copy, not a real owner trial. The helper logged 20 findings (T1 to T20) in its scratchpad file. Claude checked what it could against the form source. Nothing was fixed in this pass.
+
+### Confirmed in the source
+
+- T1 (missing library files): `instruction_templates.py:8` finds the library three folders above the form. The 3 files it needs exist and are tracked in git here. Safe on Brad's Mac in place. Fails with a vague message if the form is moved or copied alone.
+- T2 (START_HERE steps incomplete): `START_HERE.html` has no step for accepting the terms, ticking "No extra limits", saving the answers, or setting sharing to Yes in section 1. Brad would hit these as errors in the helper's run.
+- T8 (no warning for IRD numbers or passwords): the form has only hint text (`web/app.js:216`, `model.py:43`). No pattern check found.
+- T9 (hints that point at nothing): the wording is in `model.py` lines 41, 43, 48 and 59.
+- T12 ("Optional permissions: recording, AI and sharing"): at `web/app.js:222`.
+- T14 (two contact emails): `policies.py` gives brad@ and the rest of the form gives support@.
+
+### Helper claims not yet reproduced by Claude
+
+- T5 and T6: Brad cannot read an owner's answers until the owner says Yes to sharing and ticks "No extra limits". These sit in a collapsed block marked "Optional".
+- T7: owner answers never reach Brad's report or Instruction setup. The source has the hint "Review returned answers before choosing what to add here" (`web/app.js:188`) but a search found no button that adds them. Not seen in a browser by Claude.
+- T3, T10, T11, T13, T15 to T20: not reproduced.
+
+### Held up well (helper's report, not reproduced)
+
+No admin items shown to the owner. Odd characters saved safely. No sideways scroll at 375 px. No em dashes.
+
+### Not tested
+
+Download buttons, recovery copies, revoke access, real typing, screen reader, other browsers, Brad's own copy.
+
+### Recommendation
+
+Do not release. T6 and T7 mean an owner's answers may never reach Brad, which is the point of the form. Fix order: (1) START_HERE prerequisites (T2), (2) make the sharing question required and plain (T6), (3) decide how owner answers reach Brad's record (T7, a bigger change). The real owner trial would meet T2 and T6 straight away, so fix (1) and (2) first. Release, client-run delivery, account instruction text and publication stay unapproved.
+
+### Fixes after the simulated trial (T2, T3 naming, T6), 27 October 2026
+
+- `START_HERE.html`: new step "Get your own record ready first" (accept terms, sharing Yes, No extra limits, Save, use saved version). New step "Tell the owner about the sharing choice". The list to leave empty is now named.
+- `web/app.js`: the permissions block is renamed "Your permission choices: recording, AI and sharing" (no longer "Optional"), opens by default, and the sharing question now says Brad cannot read the answers until the owner chooses Yes.
+- `server.py`: the "Sharing is on hold" message now says what the record owner must do in section 1.
+- Checked: 151 Python tests OK; Node retention 8 and concurrency 14 passed; block seen open with new title and hint in a browser on a throwaway copy.
+- Not changed: sharing is still not forced (Discuss first is still allowed). T7 (owner answers reaching Brad's record) is untouched and needs Brad's decision. Not retried: the full START_HERE steps end to end.
+- Next: the real owner trial on Brad's Mac (Brad's action).
+
+## Real owner trial on Brad's Mac (27 October 2026, partly done)
+
+Done: Brad ran the real steps with made-up details (OPEN_FORM.command, own record, owner view, owner answers). Claude noted each stumble. Stopped at the last check (Brad reading the owner's answers) when the session was closed. Nothing was fixed in the form during the trial. Not approved: release, client-run delivery, account instruction text, publication.
+
+What worked: the form opened; own record set up; owner view created (after a restart of the setup, see F6); owner link showed "Client: your response" with only 2 sections and no admin parts; owner accepted terms, chose sharing Yes, ticked No extra limits and saved answers (saved version 2).
+
+### Blocking findings (fix before any release)
+
+- F1 (this is T6, now reproduced and explained). The owner typed text in "Are there any limits on these uses?" and ticked "No extra limits". The form saved both without a warning. Brad's "Review permitted returned answers" then did nothing visible. The error ("Recorded information limits need clarification...") appeared only at the top of the page, off screen. Cause: `model.py` `check_restrictions` (line 319) blocks sharing when any limit is written, even with the tick. Fix: warn the owner at the box, and show errors next to the button that caused them.
+- F2 Owner dead end. After the last section is saved there is no "you are finished" message and no instruction to tell Brad. Brad: "i have no idea what to do."
+- F3 Setup breaks if Brad saves his own record part-way (web/app.js about lines 426 and 456). "Create assigned view" then fails with three stacked warnings, and the recovery on the start page ("Review saved settings", then "Use this saved version for my setup") did not clear it. Only discard, reload and redo worked.
+
+### Small fixes (wording and layout; not yet made)
+
+- F4 Opens on section 2 with a "Saved." banner and "Saved version 1" before anything is saved.
+- F5 "Assigned sections" is the last item (13) in the left list and off screen. START_HERE step does not say so.
+- F6 "Terms for this recipient" boxes start blank although Brad's own terms are filled (`assignmentDefaults`, web/app.js about line 401). Prefill them.
+- F7 "Help contact" and "Contact" should both read "Support contact" (Brad's request).
+- F8 "Save the master answers..." (web/app.js line 453): say "your own answers".
+- F9 Odd question names in the owner picker: "Earlier location choice", "Which other part?".
+- F10 No "Back to top" link at the bottom of the form (Brad's request).
+- F11 Red "Setup has unsaved or unconfirmed work." reads like an error; the red banner at the top stays after the problem is fixed.
+- F12 After a view is created, the Create button stays and an empty heading "Explicitly permitted diagram downloads" shows.
+- F13 Owner first screen shows "Business name not yet provided", "Saved version 0" and "Version 0 . Assigned record", which mean nothing to an owner. The "Question detail" box may not belong in an owner view.
+- F14 "Have you used AI before?" was in the question list but did not show for the owner. Unchecked whether Brad ticked it.
+
+### Bigger changes, for Brad to decide (one recommendation each)
+
+- B1 Retention ("How long it is kept") should be a short list, not a blank box. The options are Brad's call because they set what a client is promised. Recommendation: offer 3 options, "Until the setup is finished", "For the months of support agreed", "Until the owner asks for deletion", and keep a free-text option.
+- B2 A short start form for client name, business name and contact details that fills the other places. Recommendation: do it after F1 to F3, as its own task.
+- T7 Owner answers do not reach Brad's report or Instruction setup. Read in the code: this is by design ("Client responses stay separate"). Brad sees them read-only through "Review permitted returned answers" and copies across by hand. Not tested end to end because of F1. Recommendation: keep the separation and add a "Copy into my record" step, as its own task after F1 to F3.
+
+### Not tested
+
+Brad reading the owner's answers (blocked by F1); T7 end to end; the owner path with the limits box left empty; screen reader; a real owner (Brad played one).
+
+### Recommendation
+
+Do not release. Fix F1, F2 and F3 first, then repeat only the owner part and the "Review permitted returned answers" check on Brad's Mac. The small fixes (F4 to F14) can go in the same pass.
+
+## Fixes after the real owner trial (27 October 2026)
+
+Status: REVIEW. Brad has not yet approved these fixes. Code: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js`. Originals kept with hashes in `revisions/CE-S303-RELEASE-20261027-f1a3/originals_owner_trial_fix/` (app.js, model.py; model.py was not changed in the end).
+
+- F1 fixed in the page, not the rule. The safety rule in `model.py` `check_restrictions` stays: a written limit still holds sharing. New: the owner sees a warning right under the limits box as soon as they type there, and a stronger one if they also tick No extra limits. Brad's buttons on each assigned view ("Review permitted returned answers", "Open shared response", "Revoke access", downloads) now show their error next to the button instead of only at the top of the page.
+- F2 fixed. An owner or staff member on their last section sees "Finished?" and an "I have finished" button. It saves, then says "Thank you, you are finished", asks them to email Brad, gives the support email and says they can close the tab.
+- F3 fixed. Cause: the new-view setup remembered the record version from when it was started, so Brad's own save made the server reject it as out of date (`server.py` line 335). Now a successful save in the same tab moves the unfinished setup to the new version. An unconfirmed earlier request keeps its own version.
+
+Checks run: `node --check web/app.js` OK; Python `Ran 151 tests ... OK`; `16 save concurrency checks passed` (the test set-up gained `assignmentDraft:null`, plus 2 new F3 checks); `8 question retention checks passed`.
+
+Not tested: none of the three fixes was seen in a browser. The "Thank you" message may reset to "Finished?" if the page redraws itself after a shared save. The earlier "Use this saved version" recovery was read but not reproduced. F4 to F14, B1, B2 and T7 are not done.
+
+Next: Brad repeats the owner part on his Mac (leave the limits box empty, save, press I have finished, then read the answers with "Review permitted returned answers"), and tries one save part-way through a new view setup.

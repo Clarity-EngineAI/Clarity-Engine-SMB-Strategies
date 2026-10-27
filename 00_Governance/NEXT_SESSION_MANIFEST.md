@@ -2144,3 +2144,18 @@ Task: B1 and B2 closed (CE-S303-RELEASE-20261027-f1a3), 2026-10-27. Status REVIE
 Snippet: Remaining release checks: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: run small checks and write a recommendation.
+
+Task: Remaining release checks run (CE-S303-RELEASE-20261027-f1a3), 2026-10-27. Status REVIEW. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_RELEASE_CHECKS_DONE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_OWNER_TRIAL.md`.
+
+Snippet: Owner trial on Brad's Mac: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: note owner trial findings and make small fixes.
+
+
+Task: Real owner trial part 1 done (CE-S303-RELEASE-20261027-f1a3), 2026-10-27. Status REVIEW. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_TRIAL_PART1.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_FIX_OWNER_TRIAL_FINDINGS.md`.
+
+Snippet: Fix owner trial findings: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: small, well-described code and wording fixes with tests.
+
+- CE-S303-RELEASE-20261027-f1a3, 27 October 2026, owner trial fixes F1 to F3 made. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_REPEAT_OWNER_PART.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_FIXES_MADE.md`. Snippet: "Repeat owner part after fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md."

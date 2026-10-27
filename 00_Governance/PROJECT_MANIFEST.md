@@ -1,5 +1,17 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Owner trial fixes F1 to F3 made; Brad repeats the owner part next
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.33. Status REVIEW. Changed: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js` (F1 limits warning and errors beside buttons, F2 finished message, F3 setup version), `test_save_concurrency.cjs` (set-up plus 2 checks), RELEASE_CHECK.md (section "Fixes after the real owner trial"). Checks: 151 Python OK, 16 save checks, 8 retention checks. Not tested: the fixes in a browser. Not approved: the fixes, release, client-run delivery, account instruction text, publication. Next: Brad repeats the owner part. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_FIXES_MADE.md`.
+
+## Real owner trial part 1 done; fixes needed before release
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.32. Status REVIEW. Changed: RELEASE_CHECK.md only (new section). Brad ran a real owner trial: 3 blocking findings (F1 limits box blocks sharing silently, F2 owner dead end, F3 setup breaks after a save), 11 small fixes, 3 bigger decisions. Not tested: Brad reading the owner's answers. Not approved: release, client-run delivery, account instruction text, publication. Next: Claude fixes F1 to F3. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_TRIAL_PART1.md`.
+
+## Remaining release checks run; owner trial recommended
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.31. Status REVIEW. Start page checked in a browser and at 375 px; labels match `web/app.js`. Not run: screen reader, beginner read, real owner, client link repeat. No file other than RELEASE_CHECK.md changed in the form. Not approved: release, client-run delivery, publication. Next: Brad confirms the owner trial. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_RELEASE_CHECKS_DONE.md`.
+
 ## B1 and B2 closed for Mac-only use; remaining release checks next
 
 27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.30. Status REVIEW. Changed: START_HERE.html wording, RELEASE_CHECK.md. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.
