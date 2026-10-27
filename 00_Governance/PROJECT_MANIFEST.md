@@ -1,109 +1,67 @@
-# CLARITY ENGINE — MASTER BUILD MANIFEST
+# CLARITY ENGINE - MASTER BUILD MANIFEST
 
-**Document ID:** CE-GOV-001
-**Version:** 0.2 REVIEW
-**Updated:** 2026-10-08
-**Approval authority:** Brad Friis
-**Status:** REVIEW — CE-001 setup is complete and awaits Brad's approval
-**Authoritative location:** `/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/PROJECT_MANIFEST.md`
-**Working copy:** Clarity Engine ChatGPT Project source file
+## Step 4 guides built (REVIEW)
 
-## 1. Purpose and operating rules
+27 October 2026 Pacific/Auckland. Manifest v4.22. CE-S301-GUIDES-20261027-c4f1, status REVIEW. Guide pair 0.2 at `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/`: four reply styles (D-STYLEMENU-263-e6c4) and six commands (D-COMMANDMENU-264-f8b2) replace the eight shortcuts; F07 and F08 fixed; pair 0.1 unchanged. Not run: browser look, beginner read, Codex check. Approval needed: Brad accepts pair 0.2 (does not cover step 5, account text changes, release or publication). Next: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_ACCEPT.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STEP4_GUIDES.md`. Saved on `claude/step4-guides-301`.
 
-This is the single index of the Clarity Engine master-system build: what has happened, what is active, what is next, and what remains unresolved. Do not use chats as the only record of project decisions or progress.
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
 
-- One active main build task at a time; downstream tasks remain queued unless Brad authorises parallel work.
-- Each task must have an ID, destination, dependency, outcome, status, owner, evidence or artefact, and approval gate.
-- Status vocabulary: BACKLOG, READY, IN PROGRESS, BLOCKED, REVIEW, APPROVED, SUPERSEDED.
-- Draft content is not an approved standard. Completed drafting does not equal approval.
-- At each meaningful session close, update this manifest, create a short checkpoint, and supply the exact next-session prompt. Never claim to have updated a local file or a Project attachment without confirmation.
-- Local folder is authoritative; the Project is the development workspace. Detect and flag version divergence.
-- Client operational files and BOOST confidential material are not part of reusable master IP.
+## Step 3 closed; step 4 guides next
 
-## 2. Current position
+27 October 2026 Pacific/Auckland. Manifest v4.21. CE-S300-SOLOOWNER-20261027-b7e2: step 3 APPROVED (D-STEP3-APPROVED-300-b7e2) and Codex-checked (five PASS; record wording on `CODEX_FAIL_FIX.md` line 24 corrected). Not run: browser look at blank form, access-link browser tests, owner trial. Form code local-only. Next: step 4 guides, `00_Governance/Sessions/Prompts/2026-10-27-300-b7e2_STEP4_GUIDES.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-300-b7e2_STEP3_CLOSE.md`.
 
-**Last event:** CE-001 established the authoritative local library structure, connected it to the existing GitHub repository without replacing its history, and added repository controls.
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: guide writing from approved styles.
 
-**Current active task:** CE-001 — Brad reviews and approves the project-control rules, manifest and repository setup.
+## Form fit for a solo owner (step 3 of 6)
 
-**Next task after approval:** CE-002 — Reconcile original source inventory and execution-prompt provenance.
+27 October 2026 Pacific/Auckland. Manifest v4.20 REVIEW. CE-S300-SOLOOWNER-20261027-b7e2, status REVIEW. Step 2 approved earlier (D-STEP2-APPROVED-299-a3c6). Step 3: 30 facilitator lines reworded in `full-questions.json` (local form code), new `test_solo_owner.py`, full set 143 OK, tick box seen in a browser. Held: launcher and Open form button still use the sample record because the blank record has no handling terms (Finding 1, needs Brad). Not run: four browser tests needing access-link config. Next: Codex check, then Brad's approval. Review: `00_Governance/Reviews/CE-S300-SOLOOWNER-20261027-b7e2/REVIEW.md`.
 
-**Current blocking issue:** CE-001 requires Brad's approval before CE-002 begins. GitHub backup is manual; no automatic sync is approved. D05 minimum assessment definition awaits Brad's approval.
+## Protect saved answers (step 2 of 6)
 
-## 3. Decision register
+27 October 2026 Pacific/Auckland. Manifest v4.19 REVIEW; context v3.15; scope v0.36. CE-S299-PROTECTANSWERS-20261027-a3c6. Step 2 of 6 APPROVED: Codex check done (repairs PASS, two record gaps answered). Brad approved step 2 in chat on 27 October 2026: "I approve step 2". D-STEP2-APPROVED-299-a3c6 covers the F06 and F01 local repairs only. Response: `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/CODEX_RESULT_AND_RESPONSE.md`.
 
-| ID | Decision | State | Evidence/notes |
-|---|---|---|---|
-| D01 | Local `admin/developer/____Clarity Engine Business Setup` is authoritative version-controlled master; this Project is development and review | CONFIRMED by Brad | No automatic sync established |
-| D02 | Brad Friis is the master-asset approval authority | CONFIRMED by Brad | |
-| D03 | Fixed core controls with flexible client-specific implementation | CONFIRMED direction | Detailed module/gate specification pending |
-| D04 | Standard three-part client package: Setup Workbook, AI Configuration Pack, Quick Guide | APPROVED by Brad | |
-| D05 | Mandatory discovery/security baseline and conditional higher-risk checks | PROPOSED — awaiting approval | Discussed in previous chat; not yet an approved policy |
-| D06 | Develop visual design and client-branding rules within the build | CONFIRMED direction | Design standards not approved |
-| D07 | Standardise an end-of-implementation acceptance test | CONFIRMED requirement | Actual procedure/thresholds to develop |
-| D08 | Standardise scheduled post-implementation assurance and retainer value evidence | CONFIRMED requirement | Actual cadence, test set, scope and pricing not approved |
-| D09 | Maintain manifest and give end-of-session restart prompts | REQUESTED by Brad | Instruction settings not yet confirmed updated |
-| D10 | Use the approved `00_Governance` to `11_Training_and_Adoption` library at the local master root | IMPLEMENTED — awaiting approval | Empty areas use `.gitkeep` so GitHub preserves the structure |
-| D11 | Preserve the existing GitHub commit and add local work as a later commit | IMPLEMENTED — awaiting approval | Repository `Clarity-EngineAI/Clarity-Engine-SMB-Strategies`, branch `main` |
-| D12 | Leave root source files, `Archive` and `LIve files` unchanged until CE-002 | IMPLEMENTED — awaiting approval | Avoids guessing destinations or deleting duplicate source material |
+Brad's go in chat on 27 October 2026 authorised the S296 F06 and F01 local repairs, including one new "No extra limits" tick box. Review folder: `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/`.
 
-## 4. Ordered build tasks
+- F06 fixed: a failed save now rolls back, so the form shows the last confirmed version and the caller's copy is not advanced.
+- F01 fixed: only the separate "No extra limits" tick, with no written limit, lets outputs and sharing go ahead. Typed "None" and a blank answer now wait.
+- Tests: new `test_protect_answers.py` 6 of 12 failed before the fix, 12 of 12 pass after. Full set after the fix: 139 run, 134 pass, 5 fail from missing PDF and picture tools (F09). No full-set run was saved before the fix; the earlier "same 5 before and after" claim is withdrawn (Codex FAIL 1).
+- Not tested: browser tests; the tick box has not been seen in a browser. Existing records with a blank limits answer now wait until the owner ticks; nothing migrates them.
+- Form code stays local-only: the saved branch copy is older than this computer's copy, so saving it would mix in earlier unchecked changes (unclear inclusion under CE-130). Brad or Codex decides that separately. Originals with SHA-256 are in its `revisions/CE-S299-PROTECTANSWERS-20261027-a3c6/originals/`.
 
-| ID | Deliverable / task | Master library area | Dependency | Status | Approval gate |
-|---|---|---|---|---|---|
-| CE-001 | Governance operating rules, manifest, update/restart process | 00_Governance | None | REVIEW | Brad approves control mechanism and repository setup |
-| CE-002 | Original source inventory, duplicates, provenance and 12-/17-stage reconciliation record | 00_Governance | CE-001 | BACKLOG | Brad accepts provenance register and unresolved conflicts |
-| CE-003 | Fixed-core versus configurable/optional-module architecture | 00_Governance / 10_Deployment_and_Testing | CE-002 | BACKLOG | Brad approves stage adaptation rules |
-| CE-004 | Minimum discovery and security assessment (D05) | 02_Discovery / 03_Security | CE-003 | BACKLOG | Brad approves scope, risk triggers, stop gates |
-| CE-005 | Business profile, current-state mapping and evidence worksheets | 02_Discovery | CE-004 | BACKLOG | Usable with a non-BOOST example |
-| CE-006 | Source authority, knowledge/memory review and placement rules | 04_Memory_and_Knowledge | CE-005 | BACKLOG | Reliable source precedence and privacy checks |
-| CE-007 | Account/Project instruction generators and tests | 05_Instruction_Generators | CE-006 | BACKLOG | Outputs trace to approved evidence |
-| CE-008 | Project selection/boundary matrix and tests | 06_Project_Architecture | CE-007 | BACKLOG | Justified minimal Project design |
-| CE-009 | Facilitator programme and controlled master execution prompt | 00_Governance / 10_Deployment_and_Testing | CE-003 to CE-008 | BACKLOG | Stage gates, source preservation and explicit sign-off |
-| CE-010 | Integration intake, permissions and revocation procedures | 07_Integrations | CE-004 / CE-006 | BACKLOG | Least privilege, human actions, rollback tested |
-| CE-011 | Core prompting model and sample verified workflows | 08_Workflows_and_Prompts | CE-010 | BACKLOG | Functional sample tests |
-| CE-012 | Clarity Engine brand and client-branding rules | 01_Brand_System | CE-001 | BACKLOG | Brad approves visual/system specification |
-| CE-013 | Essential master document layouts/templates | 09_Document_Templates | CE-012 | BACKLOG | Source-safe, reusable, consistent |
-| CE-014 | Client setup workbook and configuration pack shells | 10_Deployment_and_Testing | CE-009 / CE-013 | BACKLOG | Reproducible client handover |
-| CE-015 | End-of-implementation acceptance testing (D07) | 10_Deployment_and_Testing | CE-014 | BACKLOG | Critical safety tests pass, results logged |
-| CE-016 | 30-/90-day and recurring assurance/regression tests (D08) | 10_Deployment_and_Testing / 00_Governance | CE-015 | BACKLOG | Repeatable evidence, measurable client value |
-| CE-017 | Training, quick guide and adoption evaluation | 11_Training_and_Adoption | CE-014 | BACKLOG | Client can use solution independently |
-| CE-018 | Cross-library QA and first controlled release | 00_Governance | CE-001 through CE-017 as applicable | BACKLOG | Brad final approval and local publication |
+One next action: step 3, form fit for a solo owner, from `00_Governance/Sessions/Prompts/2026-10-27-299-a3c6_STEP3_SOLO_OWNER_FORM.md`. Step 2 approval does not cover guide acceptance, other form changes, client release or publication.
 
-**Sequence rule:** This is a dependency-aware sequence, not proof all tasks must be performed without overlap. Parallel work requires an explicit recorded decision.
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-299-a3c6_PROTECT_ANSWERS.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-27-299-a3c6_STEP3_SOLO_OWNER_FORM.md`.
 
-## 5. Sources and source constraints
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: form wording and flow fixes for a solo owner are standard build work once step 2 is checked.
 
-Current source families include: conversation handover, complete handover ZIP, OpenAI Setup Systems knowledge transfer report, Business AI Setup and BOOST Pilot knowledge transfer report, original BOOST readiness assessment, setup playbook, brand HTML/image references, facilitator guide and the 17-stage prompt preserved in the Business AI transfer appendix. The original prompt's independent verbatim fidelity and brand specification conflicts require review at CE-002 and CE-012. The prior audit identified overlap among these reports; source status must not be upgraded silently.
+Form fit for a solo owner (step 3 of 6): resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-## 6. Risks and open questions
+## Preserved earlier records
 
-| ID | Risk / question | Owner | Next action |
-|---|---|---|---|
-| R01 | Local master and Project reference become out of sync | Brad / facilitator | Use the manifest version and commit ID when publishing changes |
-| R02 | GitHub backup is manual, so uncommitted local changes are not protected | Brad / facilitator | Check Git status and push approved work at each meaningful checkpoint |
-| R03 | Drafts inadvertently represented as approved | Facilitator | Check asset headers and decision log |
-| R04 | BOOST confidential information enters reusable master | Facilitator | Sanitise and review every derivative |
-| R05 | Unverified current OpenAI feature behavior | Facilitator | Verify at actual client deployment |
-| Q01 | Approve D05 proposed mandatory/conditional assessment? | Brad | Address under CE-004 |
-| Q02 | Exact ongoing retainer cadence and inclusions? | Brad | Address under CE-016 |
-| Q03 | How will Project working-copy changes be reflected in local authoritative folder? | Brad | Address CE-001 |
+# CLARITY ENGINE - MASTER BUILD MANIFEST
 
-## 7. Session close-out (living section)
+## Clean handover and roles (step 1 of 6)
 
-**Session:** 2026-10-08 — CE-001 local master and GitHub setup.
-**Completed:** Created the approved 12-area library; placed the living manifest at `00_Governance/PROJECT_MANIFEST.md`; added `.gitignore` and a repository README; preserved the existing remote commit; connected local `main` to `origin/main`; recorded the setup in a versioned commit.
-**File locations:** Authoritative manifest at `00_Governance/PROJECT_MANIFEST.md`; repository controls at `.gitignore` and `README.md`; legacy source material remains unchanged at the master root, `LIve files` and `Archive`.
-**Repository:** `https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies`; default branch `main`; remote began with commit `a75a311f8ce3430e4764aec46941f3fb35b76afc`.
-**Decisions:** Preserve original sources; defer duplicates and final destinations to CE-002; use manual, reviewed Git commits as the backup method; do not commit ZIP transfer archives or local system files.
-**Blockers:** None for setup. CE-001 remains at REVIEW until Brad approves it. GitHub command-line login reports an invalid token, although Git transport is available through the computer's stored credentials.
-**Approval needed:** Brad approves CE-001 controls, structure and backup method.
-**Next:** After approval, begin CE-002 to inventory source files, compare duplicate content and record provenance without altering originals.
+27 October 2026 Pacific/Auckland. Manifest v4.18 REVIEW; context v3.15; scope v0.36. CE-S298-CLEAN-HANDOVER-20261027-dfe8. Step 1 of 6 COMPLETE.
 
-### Copy-ready next-session prompt
+D-ROLES-298-dfe8 (`00_Governance/Reviews/CE-S298-CLEAN-HANDOVER-20261027-dfe8/ROLE_DECISION.md`): Claude is lead architect, main builder and default saver/shared-record writer, without per-write review; Codex does simple jobs and checks finished steps; Brad approves each finished step. This replaces "Codex sole shared writer/saver" and the per-write review in SHARED_RECORD_AUTHORITY.md, both preserved. AGENTS.md ROLES section added; CE-130 v1.1 allows `claude/` branches.
 
-> Continue the Clarity Engine master-system build using `/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/PROJECT_MANIFEST.md`, version 0.2 REVIEW. First confirm Brad has approved CE-001. If approved, start CE-002 only: inventory the unchanged root source files, both ZIP archives, `LIve files` and `Archive`; compare duplicates and provenance; identify the approved destination for each item; and record unresolved conflicts without moving or deleting originals. Follow decisions D01 to D12, keep BOOST client evidence separate from reusable master IP, and update the manifest. Expected output: a review-ready source and provenance register in `00_Governance`, with an explicit approval gate before any source migration.
+D-ARCHIVE-298-dfe8: the four start files kept their top entry; older entries moved unchanged to `00_Governance/Archive/2026-10-27_S298/` with hash proof (PASS, all four). One-page map: `WHERE-WE-ARE.md`.
 
-## 8. Required update protocol
+One next action: step 2, protect saved answers (S296 F06 and F01), from `00_Governance/Reviews/CE-S298-CLEAN-HANDOVER-20261027-dfe8/NEXT_PROMPT_STEP2_PROTECT_ANSWERS.md`. Brad's go at the start of that session authorises those two local repairs only. Guide acceptance, form changes, client release and publication still wait.
 
-At the start of a session: read the latest manifest, check version, state active task and next approval gate. During work: update proposed changes without claiming approval. At close: update task status and decisions, note new artefacts with version/location, record blockers, set next single task, and provide a restart prompt. If the connected/local file is not writable, produce an updated downloadable manifest and explicitly say the user must replace the older working/source copy. Never pretend a generated chat file automatically overwrites Project attachments or local master files.
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-298-dfe8_CLEAN_HANDOVER.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-27-298-dfe8_STEP2_PROTECT_ANSWERS.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: save-integrity code must be changed without losing any answer.
+
+Protect saved answers (step 2 of 6): resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+The S297 entry was moved unchanged on 27 October 2026 to `00_Governance/Archive/2026-10-27_S299/PROJECT_MANIFEST_S297_entry.md`. SHA-256: b2c62482ac41a36d5619ac9af05e7b689353439952ce218be28a507c5ec1b9bb. Proof: `00_Governance/Archive/2026-10-27_S299/HASH_PROOF.json`.
+
+Earlier entries were moved unchanged on 27 October 2026 to `00_Governance/Archive/2026-10-27_S298/PROJECT_MANIFEST_before_S297.md` (D-ARCHIVE-298-dfe8). SHA-256 of the moved text: 24454e26ee57ce71d261c7bf77ee4a394ed33dc7e2926b84ea9ffcb26190c8fb. Proof: `00_Governance/Archive/2026-10-27_S298/HASH_PROOF.json`.
