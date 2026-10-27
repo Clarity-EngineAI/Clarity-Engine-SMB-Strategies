@@ -83,7 +83,7 @@ class App:
         if not self.accepted(record,a):
             raise PermissionError('Sharing is on hold until the current privacy and security terms are agreed. Private saved answers are kept.')
         if model.choice(record,'notes')!='Yes' or model.choice(record,'sharing')!='Yes':
-            raise PermissionError('Sharing is on hold because notes or sharing permission is missing or has changed. Private saved answers are kept.')
+            raise PermissionError('Sharing is on hold. In section 1, the record owner needs to tick the agreement box, choose Yes to sharing and tick No extra limits. Private saved answers are kept.')
         model.check_restrictions(record)
         if terms['restrictions'].strip().lower() not in ['none','no additional restrictions','none recorded']:
             raise PermissionError('Sharing is on hold while the recorded limits are reviewed. Private saved answers are kept.')
