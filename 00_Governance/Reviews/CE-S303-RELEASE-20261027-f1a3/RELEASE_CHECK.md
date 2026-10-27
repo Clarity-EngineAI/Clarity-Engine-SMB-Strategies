@@ -246,3 +246,21 @@ Checks run: `node --check web/app.js` OK; private Python `Ran 151 tests ... OK`;
 Not tested: `test_save_feedback.cjs` (needs access-link set-up files, as before); phone width; screen reader; F1 to F3 in a browser; the owner part on Brad's Mac. The prefilled terms copy Brad's details at the time the setup starts, so if he changes his own terms after that, the new view keeps the older copy.
 
 Next: Brad repeats the owner part from step 2 on his Mac, then approves or rejects F1 to F17.
+
+## Second repeat owner trial (28 October 2026, steps 2 to 5)
+
+Brad on his Mac, made-up details (owner view "Owner test 3", owner typed "Doug's Haberdashery"). Claude guided in chat and read the code; nothing was changed.
+
+- Step 2, save part-way then create an owner view (F3, F6, F15 to F17): worked. Brad saw "Assigned view created for Owner test 3. Its recipient makes their own information choices." and the new view in "Existing assigned views". Brad did not check whether the terms boxes started filled; the create succeeding means they were not blank (F6).
+- Step 3, owner types a limit and sees the warning (F1): not run. Brad ticked "No extra limits" without typing a limit first, so the warning had no chance to show. F1 is still untested in a browser.
+- Step 4, owner ticks No extra limits, saves, presses "I have finished" (F2): worked. Owner view showed "Thank you, you are finished", "Your answers are saved. Please email Brad to say you have finished, so he knows to read them." and "All changes saved" in the header.
+- Step 5, Brad uses "Review permitted returned answers": failed first, then worked. First try: the Owner test 3 buttons were gone and the page said "This action is available only in the Clarity Engine managed record." Cause (from the code, `server.py` line 273 and the single cookie `ce_session_<port>` set at line 208): the owner link was opened in the same browser profile, which replaced Brad's sign-in with the owner's. Retry after reopening with OPEN_FORM.command: worked. Brad saw "Separate respondent answers", "Respondent version 2. These do not replace owner answers." and all five answers (Doug's Haberdashery, Seels knick-knacks, Business premises, Auck, South Auck).
+- Support contact: seen. The owner view's left column shows "Support" with support@clarityengine.co.nz.
+- Back to top: not seen in Brad's screenshot of the owner view. Not checked further.
+
+New findings:
+- F18 Brad filled in "Your business" in his own record and expected those answers to appear in the owner view. They did not: owner answer boxes always start blank, and Brad's answers only travel if he ticks them under "Owner answer sections explicitly approved for this recipient", where they show as read-only context. Working as built, but nothing tells Brad this. Choice for Brad: should owner boxes start with his answers filled in, for the owner to change?
+- F19 Brad: "the difference between the client's version and my version is a bit confusing... I often don't know which one I'm looking at." The only clue is a small box at the top ("Client: your response" or "Business: Paul's Plumbing"). Recommended: a clear visual difference for Brad's view, such as a coloured band saying it is Brad's Clarity Engine view.
+- F20 Opening an owner link in the same browser profile silently signs Brad out of his own view. His tab still looks like his view, but his actions fail with "This action is available only in the Clarity Engine managed record." The only warning is the small line "Use separate browser profiles for different people." Recommended: when the sign-in changes under an open tab, say so plainly and tell Brad how to get back (reopen OPEN_FORM.command).
+
+Result: F2, F3, F6 and F15 to F17 worked in this trial. F1 untested. F18 to F20 are new and wait for Brad. Not approved: F1 to F20, release, client-run delivery, account instruction text, publication. B1, B2 and T7 still wait for Brad.

@@ -1,5 +1,9 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Second repeat owner trial done; view confusion fixes F18 to F20 next
+
+28 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.36. Status REVIEW. Changed: RELEASE_CHECK.md section "Second repeat owner trial". No code changed. Brad ran steps 2 to 5 on his Mac: step 2 (F3, F6, F15 to F17), step 4 (F2) and step 5 worked; step 5 first failed because the owner link was opened in the same browser (F20). Step 3 (F1) not run. New: F18 owner boxes do not take Brad's answers (unexplained), F19 Brad's and client views look alike, F20 silent sign-out. Not approved: F1 to F20, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad. Next: Brad confirms the recommended path, then fix F19, F20, explain F18, test F1. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_SECOND_REPEAT_TRIAL_DONE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_FIX_VIEW_CONFUSION.md`.
+
 ## Small owner trial fixes F4 to F17 made; Brad repeats the owner part next
 
 28 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.35. Status REVIEW. Changed: discovery form `web/app.js`, `web/index.html`, `web/style.css`, `server.py` (one message), `START_HERE.html`, `test_save_feedback.cjs` (one expected text); RELEASE_CHECK.md section "Small fixes made". F4 to F17 fixed or checked (F14 needed no change). Checks: 151 Python OK, 16 save, 8 retention, browser on a throwaway copy. Not tested: phone width, screen reader, save feedback browser test, the owner part on Brad's Mac. Not approved: F1 to F17, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad. Next: Brad repeats the owner part from step 2. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_SMALL_FIXES_MADE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_REPEAT_OWNER_FROM_STEP2.md`.

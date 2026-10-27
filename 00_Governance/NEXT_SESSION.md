@@ -1,5 +1,18 @@
 # Next session
 
+In plain words: the owner trial mostly worked, but Brad cannot easily tell his view from the client's, so that gets fixed next.
+
+**Latest (28 October 2026, S303, second repeat owner trial):** Steps 2, 4 and 5 worked (F2, F3, F6, F15 to F17). Step 3 (F1 limit warning) not run. New: F18 owner boxes do not take Brad's answers, F19 views look alike, F20 opening an owner link in the same browser silently signs Brad out. No code changed. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Second repeat owner trial"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_SECOND_REPEAT_TRIAL_DONE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_FIX_VIEW_CONFUSION.md`.
+Not approved: F1 to F20, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad. Starts once Brad confirms the recommended path.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: two small screen changes, one line of wording and a browser check.
+
+Fix view confusion F18 to F20: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 In plain words: the small owner trial problems F4 to F17 are fixed and tested on a throwaway copy, so Brad can repeat the owner part from step 2.
 
 **Latest (28 October 2026, S303, small fixes):** Claude fixed F4 to F17 (F14 needed no change). The new view terms now start filled from Brad's own, errors show beside the button and name the empty boxes. Tests: 151 Python OK, 16 save checks, 8 retention checks; seen in a browser on a throwaway copy. Not tested: phone width, screen reader, the owner part on Brad's Mac. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Small fixes made"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_SMALL_FIXES_MADE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_REPEAT_OWNER_FROM_STEP2.md`.
