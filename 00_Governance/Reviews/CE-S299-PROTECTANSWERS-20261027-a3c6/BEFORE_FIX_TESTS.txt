@@ -1,0 +1,107 @@
+test_changed_terms_hold_even_with_tick (test_protect_answers.NoExtraLimits.test_changed_terms_hold_even_with_tick) ... ok
+test_missing_answer_holds (test_protect_answers.NoExtraLimits.test_missing_answer_holds) ... FAIL
+test_specific_or_conflicting_limits_hold (test_protect_answers.NoExtraLimits.test_specific_or_conflicting_limits_hold) ... ok
+test_tick_is_a_saved_choice_only (test_protect_answers.NoExtraLimits.test_tick_is_a_saved_choice_only) ... FAIL
+test_ticked_no_extra_limits_permits_local_preparation (test_protect_answers.NoExtraLimits.test_ticked_no_extra_limits_permits_local_preparation) ... ok
+test_typed_none_is_not_treated_as_the_tick (test_protect_answers.NoExtraLimits.test_typed_none_is_not_treated_as_the_tick) ... ok
+test_withdrawn_tick_holds (test_protect_answers.NoExtraLimits.test_withdrawn_tick_holds) ... FAIL
+test_assigned_form_commit_failure (test_protect_answers.SaveIntegrity.test_assigned_form_commit_failure) ... FAIL
+test_commit_failure_keeps_last_confirmed_version (test_protect_answers.SaveIntegrity.test_commit_failure_keeps_last_confirmed_version) ... FAIL
+test_conflict_still_keeps_incoming_answers (test_protect_answers.SaveIntegrity.test_conflict_still_keeps_incoming_answers) ... ok
+test_insert_failure_keeps_last_confirmed_version (test_protect_answers.SaveIntegrity.test_insert_failure_keeps_last_confirmed_version) ... FAIL
+test_normal_save_and_reopen_is_exact (test_protect_answers.SaveIntegrity.test_normal_save_and_reopen_is_exact) ... ok
+
+======================================================================
+FAIL: test_missing_answer_holds (test_protect_answers.NoExtraLimits.test_missing_answer_holds)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_protect_answers.py", line 153, in test_missing_answer_holds
+    self.assertFalse(self.allowed(self.record()))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_tick_is_a_saved_choice_only (test_protect_answers.NoExtraLimits.test_tick_is_a_saved_choice_only)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_protect_answers.py", line 171, in test_tick_is_a_saved_choice_only
+    self.assertIn('consent.no_limits', [f['id'] for f in self.app.visible_fields()])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'consent.no_limits' not found in ['consent.terms', 'consent.terms_version', 'consent.notes', 'consent.sharing', 'consent.restrictions', 'business.name', 'business.work', 'business.areas', 'business.other_area', 'business.arrangements', 'business.locations', 'business.location_other', 'business.location_relevant', 'business.base', 'business.service_areas', 'ai.personal', 'ai.tried', 'ai.business', 'ai.business.detail', 'ai.help', 'people.roles', 'people.outside', 'tools.overview', 'protection.information', 'protection.backup_help', 'protection.signin_help', 'protection.setup', 'work.ordinary', 'work.sales', 'work.sales_gaps', 'work.marketing', 'work.marketing_checks', 'work.marketing_results', 'work.people', 'work.people_privacy', 'exceptions.case', 'frustrations.work', 'frustrations.frequency', 'summary.review', 'summary.limits', 'summary.next', 'CE-Q01-01', 'CE-Q01-02', 'CE-Q01-03', 'CE-Q01-04', 'CE-Q01-05', 'CE-Q01-06', 'CE-Q01-07', 'CE-Q01-08', 'CE-Q01-09', 'CE-Q01-10', 'CE-Q01-11', 'CE-Q02-01', 'CE-Q02-02', 'CE-Q02-03', 'CE-Q02-04', 'CE-Q02-05', 'CE-Q02-06', 'CE-Q02-07', 'CE-Q02-08', 'CE-Q02-09', 'CE-Q02-10', 'CE-Q03-01', 'CE-Q03-02', 'CE-Q03-03', 'CE-Q03-04', 'CE-Q03-05', 'CE-Q03-06', 'CE-Q04-01', 'CE-Q04-02', 'CE-Q04-03', 'CE-Q04-04', 'CE-Q04-05', 'CE-Q04-06', 'CE-SETUP-01', 'CE-SETUP-02', 'CE-SETUP-03', 'CE-SETUP-04', 'CE-SETUP-05', 'CE-SETUP-06', 'CE-SETUP-07', 'CE-SETUP-08', 'CE-SETUP-09', 'CE-SETUP-10', 'CE-SETUP-11', 'CE-SETUP-12', 'CE-SETUP-13', 'CE-SETUP-14', 'CE-Q05-01', 'CE-Q05-02', 'CE-Q05-03', 'CE-Q05-04', 'CE-Q05-05', 'CE-Q05-06', 'CE-Q05-07', 'CE-Q05-08', 'CE-Q05-09', 'CE-Q05-10', 'CE-Q05-11', 'CE-Q06-01', 'CE-Q06-02', 'CE-Q06-03', 'CE-Q06-04', 'CE-Q06-05', 'CE-Q07-01', 'CE-Q07-02', 'CE-Q07-03', 'CE-Q07-04', 'CE-Q07-05', 'CE-Q08-01', 'CE-Q08-02', 'CE-Q08-03', 'CE-Q08-04', 'CE-Q08-05', 'CE-Q08-06', 'CE-Q08-07', 'CE-Q08-08', 'CE-Q08-09', 'CE-Q08-10', 'CE-Q08-11', 'CE-Q08-12', 'CE-Q08-13', 'CE-Q08-14', 'CE-Q08-15', 'CE-Q08-16', 'CE-Q08-17', 'CE-Q08-18', 'CE-Q09-01', 'CE-Q09-02', 'CE-Q09-03', 'CE-Q09-04', 'CE-Q09-05', 'CE-Q09-06', 'CE-Q10-01', 'CE-Q10-02', 'CE-Q10-03', 'CE-Q10-04', 'CE-Q10-05', 'CE-Q10-06', 'CE-Q10-07', 'CE-Q10-08', 'CE-Q10-09', 'CE-Q10-10', 'CE-Q10-11', 'CE-Q10-12', 'CE-Q10-13', 'CE-Q10-14', 'CE-Q10-15', 'CE-Q11-01', 'CE-Q11-02', 'CE-Q11-03', 'CE-Q11-04', 'CE-Q11-05', 'CE-Q11-06', 'CE-Q11-07', 'CE-Q11-08', 'CE-Q11-09', 'CE-Q11-10', 'CE-Q11-11', 'CE-Q11-12', 'CE-Q11-13', 'CE-Q11-14', 'CE-Q11-15', 'CE-Q11-16', 'CE-Q11-17', 'CE-Q11-18', 'CE-Q12-01', 'CE-Q12-02', 'CE-Q12-03', 'CE-Q12-04', 'CE-Q12-05', 'CE-Q12-06', 'CE-Q12-07', 'CE-Q12-08', 'CE-Q12-09', 'CE-Q12-10', 'CE-Q13-01', 'CE-Q13-02', 'CE-Q13-03', 'CE-Q13-04', 'CE-Q14-01', 'CE-Q14-02', 'CE-Q14-03', 'CE-Q14-04', 'CE-Q14-05', 'CE-Q14-06', 'CE-Q14-07', 'CE-Q14-08', 'CE-Q14-09', 'CE-Q15-01', 'CE-Q15-02', 'CE-Q15-03']
+
+======================================================================
+FAIL: test_withdrawn_tick_holds (test_protect_answers.NoExtraLimits.test_withdrawn_tick_holds)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_protect_answers.py", line 163, in test_withdrawn_tick_holds
+    self.assertFalse(self.allowed(self.record(no_limits=answer('', 'unanswered'))))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_assigned_form_commit_failure (test_protect_answers.SaveIntegrity.test_assigned_form_commit_failure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_protect_answers.py", line 98, in test_assigned_form_commit_failure
+    self.assertEqual(self.store.own(a)['revision'], 0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+======================================================================
+FAIL: test_commit_failure_keeps_last_confirmed_version (test_protect_answers.SaveIntegrity.test_commit_failure_keeps_last_confirmed_version)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_protect_answers.py", line 87, in test_commit_failure_keeps_last_confirmed_version
+    self.check_failed_save('commit')
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_protect_answers.py", line 77, in check_failed_save
+    self.assertEqual(incoming, before, 'A failed save must not advance the caller copy.')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'sch[29 chars]on': 1, 'answers': {'business.name': {'state':[178 chars] ''}} != {'sch[29 chars]on': 0, 'answers': {'business.name': {'state':[178 chars] ''}}
+  {'answers': {'business.name': {'state': 'answered',
+                                 'value': 'Unconfirmed answer'}},
+   'improvements': [],
+   'materials': [],
+   'people': [],
+   'review': {'corrections': '', 'limits': '', 'next': ''},
+-  'revision': 1,
+?              ^
+
++  'revision': 0,
+?              ^
+
+   'schema': 'ce-managed-1',
+   'tools': [],
+   'workflows': []} : A failed save must not advance the caller copy.
+
+======================================================================
+FAIL: test_insert_failure_keeps_last_confirmed_version (test_protect_answers.SaveIntegrity.test_insert_failure_keeps_last_confirmed_version)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_protect_answers.py", line 90, in test_insert_failure_keeps_last_confirmed_version
+    self.check_failed_save('insert')
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_protect_answers.py", line 77, in check_failed_save
+    self.assertEqual(incoming, before, 'A failed save must not advance the caller copy.')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'sch[29 chars]on': 1, 'answers': {'business.name': {'state':[178 chars] ''}} != {'sch[29 chars]on': 0, 'answers': {'business.name': {'state':[178 chars] ''}}
+  {'answers': {'business.name': {'state': 'answered',
+                                 'value': 'Unconfirmed answer'}},
+   'improvements': [],
+   'materials': [],
+   'people': [],
+   'review': {'corrections': '', 'limits': '', 'next': ''},
+-  'revision': 1,
+?              ^
+
++  'revision': 0,
+?              ^
+
+   'schema': 'ce-managed-1',
+   'tools': [],
+   'workflows': []} : A failed save must not advance the caller copy.
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.087s
+
+FAILED (failures=6)

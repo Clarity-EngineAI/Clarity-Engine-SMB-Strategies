@@ -806,3 +806,11 @@ Task: saved full Claude handover and actual understanding test before implementa
 Snippet: Claude handover and first repair-scope review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: agree bounded repair scope after the verified handover.
+
+## 27 October 2026 | CE-S299-PROTECTANSWERS-20261027-a3c6
+
+Task: step 2 of 6, protect saved answers. F06 save rollback and F01 "No extra limits" tick made and tested; REVIEW, waiting on Codex check and Brad. Manifest v4.19. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-299-a3c6_STEP3_SOLO_OWNER_FORM.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-299-a3c6_PROTECT_ANSWERS.md`. Codex check: `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/CODEX_CHECK_PROMPT.md`.
+
+Snippet: Form fit for a solo owner (step 3 of 6): resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: form wording and flow fixes for a solo owner are standard build work.

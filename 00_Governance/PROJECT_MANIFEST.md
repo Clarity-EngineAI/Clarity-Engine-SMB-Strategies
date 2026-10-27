@@ -1,5 +1,31 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Protect saved answers (step 2 of 6)
+
+27 October 2026 Pacific/Auckland. Manifest v4.19 REVIEW; context v3.15; scope v0.36. CE-S299-PROTECTANSWERS-20261027-a3c6. Step 2 of 6 REVIEW: repairs made and tested, waiting for the Codex check and Brad's approval.
+
+Brad's go in chat on 27 October 2026 authorised the S296 F06 and F01 local repairs, including one new "No extra limits" tick box. Review folder: `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/`.
+
+- F06 fixed: a failed save now rolls back, so the form shows the last confirmed version and the caller's copy is not advanced.
+- F01 fixed: only the separate "No extra limits" tick, with no written limit, lets outputs and sharing go ahead. Typed "None" and a blank answer now wait.
+- Tests: new `test_protect_answers.py` 6 of 12 failed before the fix, 12 of 12 pass after. The full set shows the same 5 failures before and after, all from missing PDF and picture tools (F09).
+- Not tested: browser tests; the tick box has not been seen in a browser. Existing records with a blank limits answer now wait until the owner ticks; nothing migrates them.
+- Form code stays local-only: the saved branch copy is older than this computer's copy, so saving it would mix in earlier unchecked changes (unclear inclusion under CE-130). Brad or Codex decides that separately. Originals with SHA-256 are in its `revisions/CE-S299-PROTECTANSWERS-20261027-a3c6/originals/`.
+
+One next action: Codex checks step 2 with `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/CODEX_CHECK_PROMPT.md` (Paste into Codex), then Brad approves. Then step 3, form fit for a solo owner, from `00_Governance/Sessions/Prompts/2026-10-27-299-a3c6_STEP3_SOLO_OWNER_FORM.md`. Step 2 approval does not cover guide acceptance, other form changes, client release or publication.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-299-a3c6_PROTECT_ANSWERS.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-27-299-a3c6_STEP3_SOLO_OWNER_FORM.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: form wording and flow fixes for a solo owner are standard build work once step 2 is checked.
+
+Form fit for a solo owner (step 3 of 6): resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
 ## Clean handover and roles (step 1 of 6)
 
 27 October 2026 Pacific/Auckland. Manifest v4.18 REVIEW; context v3.15; scope v0.36. CE-S298-CLEAN-HANDOVER-20261027-dfe8. Step 1 of 6 COMPLETE.
@@ -20,30 +46,6 @@ Protect saved answers (step 2 of 6): resume Clarity Engine from 00_Governance/NE
 
 ## Preserved earlier records
 
-# CLARITY ENGINE - MASTER BUILD MANIFEST
-
-## Claude review helpers and shared-record authority
-
-27 October 2026 Pacific/Auckland. Brad authorised, in chat with Claude: (1) up to four read-only helpers for the form and guides review only (00_Governance/Reviews/CE-REVIEW-CLAUDE-FULL-P2-20261027-d8da/HELPER_AUTHORITY.md); (2) Claude may write shared records when needed, after Brad reviews and approves each specific write (SHARED_RECORD_AUTHORITY.md, same folder). Codex is no longer the sole shared writer: Codex or Claude, one at a time, under the CE-130 lock rule. Neither authority approves repairs, commits, guides, standards or publication.
-
-Claude review part 2 (CE-REVIEW-CLAUDE-FULL-P2-20261027-d8da) stopped early at the context limit. Its findings are ready for Codex to check. Next: form and guides assessment from NEXT_SESSION_PROMPT_FORM_AND_GUIDES.md.
-
-## Claude handover and understanding test
-
-27 October 2026 Pacific/Auckland. Manifest v4.17 REVIEW; context v3.14; scope v0.35. CE-S297-CLAUDE-HANDOVER-20261027-b8e4. D-CLAUDEHANDOVER-297-b8e4 records Brad's direct request for a saved full project brief and actual Claude response checked by Codex before implementation. Handover COMPLETE; actual Claude Desktop understanding test COMPLETE; Codex verification PASS after focused correction. First and revised responses preserved locally; supervised understanding only, no implementation authority.
-
-Root CLAUDE_HANDOVER.md gives purpose/service journey, folder map, actual form source, current full-guide pair/audit, wider retained strategies and original approval routes. Unique support: 00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4 with versioned brief, UNDERSTANDING_TEST.md, VERIFICATION_CRITERIA.md, SOURCE_INDEX.json, TEST_STATUS.md and CODEX_VERIFICATION.md. This is a curated source-led handover with a completed supervised response test, not an exhaustive history audit or full application trial.
-
-One next action: Brad reviews the proposed bounded local S296 F06 save-integrity and F01 explicit-limits repairs and their normal/failure checks. Claude has acknowledged the verification result and is waiting; no repairs begin without that exact separate decision. Claude completed the permitted response writes and has acknowledged no further writes or implementation. Codex sole shared writer/saver. A PASS never approves repairs, guides/master standards, account changes, full-flow tests without prerequisites, skill completion/installation, client release or publication. Prior S296 findings, exact S294 guide acceptance and separate repair scope remain pending; wider S251/S257/S278/S285 approvals preserved accurately.
-
-Matching checkpoint 00_Governance/Sessions/Checkpoints/2026-10-27-297-b8e4_CLAUDE_HANDOVER.md; full prompt 00_Governance/Sessions/Prompts/2026-10-27-297-b8e4_CLAUDE_UNDERSTANDING_VERIFICATION.md. Practical guide/menu updated; CE-136 existing handover opportunity refined, no new skill/config/agent/watcher. Routine CE-130 new finite eligible neutral brief/test/criteria/authority/checks/handovers and bounded shared additions only. Exact save outcome in support SAVE_RECEIPT.md/REMOTE_VERIFICATION.json. Raw Claude response/transcript/source hashes/case/assets/runtime/private/website/unrelated work/full mixed histories local-only. Scoped save is not complete backup.
-
-Recommended next-session model: gpt-6.1-sol.
-Reasoning level: high.
-Reason: Agree the smallest repair scope while preserving saved answers and separate acceptance gates.
-
-Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
-
-## Preserved earlier records
+The S297 entry was moved unchanged on 27 October 2026 to `00_Governance/Archive/2026-10-27_S299/PROJECT_MANIFEST_S297_entry.md`. SHA-256: b2c62482ac41a36d5619ac9af05e7b689353439952ce218be28a507c5ec1b9bb. Proof: `00_Governance/Archive/2026-10-27_S299/HASH_PROOF.json`.
 
 Earlier entries were moved unchanged on 27 October 2026 to `00_Governance/Archive/2026-10-27_S298/PROJECT_MANIFEST_before_S297.md` (D-ARCHIVE-298-dfe8). SHA-256 of the moved text: 24454e26ee57ce71d261c7bf77ee4a394ed33dc7e2926b84ea9ffcb26190c8fb. Proof: `00_Governance/Archive/2026-10-27_S298/HASH_PROOF.json`.
