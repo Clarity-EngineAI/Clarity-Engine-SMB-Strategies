@@ -29,3 +29,9 @@ This is a source-led progression, not a claim that every past proposal was appro
 5. Check links and fingerprints. Do not delete files, reset Git history or automatically roll back the website.
 
 This is a reversible guide-selection process. It does not restore an entire application or guarantee an off-device backup. Exact retained-file hashes are recorded with [this change’s checks](../00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/CHECKS.json).
+
+## 28 October 2026 | Source clarification and verified recovery snapshot
+
+Brad identified the accurate PDF inside Brand_Kit_v3 and the latest unfinished v8.1 working website. The PDF is identical to current guide v1.0, so there is no new design version. His already segregated wrong logos remain in place and are not current assets. The old kit’s lime/blue tokens are historical.
+
+[The private recovery snapshot](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md) was uploaded to the existing restricted Drive library, freshly downloaded and all 156 source files restored and matched. It includes the complete named working website as a preserved reference, not a finished release. The archive retains earlier source documents and wrong-logo files with explicit roles. It is not a complete project backup. [Next consolidation proposal](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md).

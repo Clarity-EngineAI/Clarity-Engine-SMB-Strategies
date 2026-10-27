@@ -1,0 +1,99 @@
+{
+  "date_nz": "2026-10-28",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "branch": "codex/brand-recovery-20261028-c62a",
+  "content_commit": "893baced0c63af65121582faf846e88937108791",
+  "pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/178",
+  "draft": true,
+  "files": [
+    {
+      "path": "01_Brand_System/CURRENT_DESIGN_GUIDE.md",
+      "sha256": "0808877d1e2de3b87dd4a2dfc1c4c9745fe959510a2cc2c525875b19d0e51fba",
+      "restored_match": true
+    },
+    {
+      "path": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "sha256": "dde8579436256e43236763a5814ed5d4022408ff582eb01c8000b4d52c3447fb",
+      "restored_match": true
+    },
+    {
+      "path": "Approved_Library/README.md",
+      "sha256": "22b82558de96d58e073983686fb2d751aa9d5be686727d0147926649cd4ce647",
+      "restored_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/design-guide.md",
+      "sha256": "87699c32da30a0c7099b340635909a532c202a0cf2180a96acaa89aa921f95fc",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-28-BRAND-c62a_RECOVERY_AND_SOURCE_PLAN.md",
+      "sha256": "0888b49ab72839e21396289e6099ac8c0a794f25fb1f4e83e893d94885343cbf",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-28-BRAND-c62a_SINGLE_SOURCE_REVIEW.md",
+      "sha256": "82fc8410d79d49e4ef5aa311dc1ef2d728342515a147132033da6cda0f6679f5",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md",
+      "sha256": "c275c4c8379c8dc329734ad6892ec8a70d62c8e83e887a95fa8c64de51d99ff9",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md",
+      "sha256": "762e830771975a295762cb17213497f571bfa26a1d865909dc24d5b21a0c99f5",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/AUTHORITY.md",
+      "sha256": "851d74245e488ccae86a95923db70f7041cb5efdd413089701c61e0bfffec62b",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/SESSION_SNAPSHOT.md",
+      "sha256": "bb3c32958f3ce2f72b14cabe767d173596dff79d3f96f54acf4466e3889c5eef",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BACKUP_MANIFEST.json",
+      "sha256": "261c62a37ec63ae24484f1c5260a40cacbcdc78d15490ad3d40a5c060e4e2a17",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_README.md",
+      "sha256": "c5045c565684c136b5675d6f18b5040dc402ad2d1fd5751a60f078596e7d8a34",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BACKUP_CHECKS.json",
+      "sha256": "ba220cbd06836eb70ceced2d41895a6860638e6b677ef0e0b8410485235e00c5",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/PRESERVATION_CHECKS.json",
+      "sha256": "4b408a0e58cedb83f30c692b7c386f102ed86c02302fab354f4769296e447a3f",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/ROUTE_CHANGES.patch",
+      "sha256": "3176e71938ecd66e8f4ae83415a1ae66c9dfa4abbe694049d99629639524f8c4",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/SHARED_UPDATES_PENDING.md",
+      "sha256": "76521d845437f02d7c50b0f34da5efe52916ebe6798d8c0855cc9ef5654de1ec",
+      "restored_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/INCLUSION.json",
+      "sha256": "42684228a83758784362ec87f1d7d951191611c215fe85a9f78534e1f45e71e7",
+      "restored_match": true
+    }
+  ],
+  "all_17_restored_and_match": true,
+  "drive_recovery": "complete: 156 source files, separate private archive",
+  "binary_scope": "Private Drive only, excluded from this GitHub save"
+}
