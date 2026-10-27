@@ -1,0 +1,29 @@
+{
+  "task": "CE-DESIGN-CURRENT-20261028-b83e",
+  "eligible_paths": [
+    "01_Brand_System/CURRENT_DESIGN_GUIDE.md",
+    "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+    "Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md",
+    "Approved_Library/Web_and_Print_Style_Guide_v1.0/GUIDE_TEXT.md",
+    "Approved_Library/Web_and_Print_Style_Guide_v1.0/SOURCE_MAP.json",
+    "Approved_Library/Web_and_Print_Style_Guide_v1.0/FILE_MANIFEST.json",
+    "11_Training_and_Adoption/User_Guide/design-guide.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-28-DESIGN-b83e_CURRENT_GUIDE_ADDED.md",
+    "00_Governance/Sessions/Prompts/2026-10-28-DESIGN-b83e_CURRENT_GUIDE_HANDOVER.md",
+    "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md",
+    "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/SESSION_SNAPSHOT.md",
+    "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/CHECKS.json",
+    "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/SHARED_UPDATES_PENDING.md",
+    "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/ROUTE_CHANGES.patch",
+    "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/INCLUSION.json"
+  ],
+  "eligibility": "Original neutral current-guide text, pointers, progression, decision/check/handovers and bounded route diffs only. No private client content or original visual/font software.",
+  "excluded": [
+    "Current and historical PDF/PNG/font binaries",
+    "Full AGENTS/context/scope/menu/register/saving histories; only bounded additions in ROUTE_CHANGES.patch saved",
+    "All existing dirty shared session/form/website/root changes",
+    "Before-copies and raw local evidence"
+  ],
+  "local_changes": "Fresh source fingerprints checked before clean-route edits; pre-existing content retained verbatim in edited files.",
+  "rights": "No new binary redistribution claim; exact current PDF remains local-only."
+}

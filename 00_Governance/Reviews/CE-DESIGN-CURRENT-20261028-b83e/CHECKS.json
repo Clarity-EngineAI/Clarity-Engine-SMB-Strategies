@@ -1,0 +1,198 @@
+{
+  "task": "CE-DESIGN-CURRENT-20261028-b83e",
+  "date_nz": "2026-10-28",
+  "canonical_pdf_exact_selected_copy": true,
+  "pdf_sha256": "7eb3057404ae2317b0bd601dfb2398d2526c1ce0f1c8757e2d95e283f8255894",
+  "preserved_files": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "3b963fbe9a61b4ce837deb7f6509a773cd3b727c8400a58183d859afbf4fc0b0",
+      "kind": "protected"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "68183b8696317f1e810c17af1aa33a0efbb3a60f364637564044a65e598be5a2",
+      "kind": "protected"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "6b6698ac03c984ffa789abae007fd4cc6490aee09fee54e1f2e3be02c7416dcc",
+      "kind": "protected"
+    },
+    {
+      "path": "README.md",
+      "sha256": "688b98c9933eee6513078a3836a589d181395ae18f9059a1fadeae90af639865",
+      "kind": "protected"
+    },
+    {
+      "path": "01_Brand_System/CE-012_DOCUMENT_STYLE_GUIDE.md",
+      "sha256": "c86951a89ce5a70f89e44a0f372411c298ddbefa977add026d757de86f6d3fd2",
+      "kind": "protected"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/OLD - clarity-engine-marketing-brand-guide.pdf",
+      "sha256": "e0feaf0587aa97019a94995abe8918310bdcf60402c57c5e6163a4215c9e4454",
+      "kind": "protected"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/README.md",
+      "sha256": "9a5f056cd52043622657a4775c0b4ed84774ed9e9649600b7e2cc36c6f650cc6",
+      "kind": "protected"
+    },
+    {
+      "path": "Approved_Library/Editorial_Design_v1.0/DESIGN_DIRECTION.md",
+      "sha256": "642ef9a1baff60541d3abbb395b38c93aa574993e0ab9e9340fe0d471cef696d",
+      "kind": "protected"
+    },
+    {
+      "path": "Approved_Library/Editorial_Design_v1.0/README.md",
+      "sha256": "c56463dc3b4b7606420a52d1e633b549d383271a220cd28f98c3d933c0d185b2",
+      "kind": "protected"
+    },
+    {
+      "path": "Approved_Library/Editorial_Design_v1.0/Clarity_Engine_Editorial_Design_Reference_v1.0.pdf",
+      "sha256": "3ab42cf827cec97e3e0c6335cc99a164a58cc32f814ae63e61d23ee62767690c",
+      "kind": "protected"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md",
+      "sha256": "905ce98d01d9a4b70f88d66ae49802799216a4e39b7157b0b9c73a41f8e5d0ea",
+      "kind": "protected"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBPRINT-PDF-20261028-7c41/output/pdf/Clarity_Engine_Web_and_Print_Style_Guidelines_2026-10-28_Review.pdf",
+      "sha256": "7eb3057404ae2317b0bd601dfb2398d2526c1ce0f1c8757e2d95e283f8255894",
+      "kind": "protected"
+    }
+  ],
+  "version_manifest_verified": true,
+  "current_and_history_links_checked": [
+    {
+      "from": "01_Brand_System/CURRENT_DESIGN_GUIDE.md",
+      "target": "Approved_Library/Web_and_Print_Style_Guide_v1.0/Clarity_Engine_Web_and_Print_Style_Guide_v1.0.pdf"
+    },
+    {
+      "from": "01_Brand_System/CURRENT_DESIGN_GUIDE.md",
+      "target": "Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md"
+    },
+    {
+      "from": "01_Brand_System/CURRENT_DESIGN_GUIDE.md",
+      "target": "01_Brand_System/DESIGN_GUIDE_HISTORY.md"
+    },
+    {
+      "from": "01_Brand_System/CURRENT_DESIGN_GUIDE.md",
+      "target": "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/CURRENT_DESIGN_GUIDE.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/CE-012_DOCUMENT_STYLE_GUIDE.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/CE-012_DOCUMENT_STYLE_PREVIEW.html"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/Brand_Kit_v3/OLD - clarity-engine-marketing-brand-guide.pdf"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/Brand_Kit_v3/README.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/brand.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/colors.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/components/typography.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/TypeUI_v8_1_Design_Package_Review/components/layout.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/WEBSITE_TO_DOCUMENT_MAP_v0.1_Review.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/COLOUR_FEEDBACK_RECORD.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "Approved_Library/Editorial_Design_v1.0/README.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/APPROVAL_RECORD.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md"
+    },
+    {
+      "from": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "target": "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md"
+    },
+    {
+      "from": "Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md",
+      "target": "Approved_Library/Web_and_Print_Style_Guide_v1.0/Clarity_Engine_Web_and_Print_Style_Guide_v1.0.pdf"
+    },
+    {
+      "from": "Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md",
+      "target": "Approved_Library/Web_and_Print_Style_Guide_v1.0/GUIDE_TEXT.md"
+    },
+    {
+      "from": "Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md",
+      "target": "01_Brand_System/DESIGN_GUIDE_HISTORY.md"
+    },
+    {
+      "from": "Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md",
+      "target": "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md"
+    },
+    {
+      "from": "Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md",
+      "target": "Approved_Library/README.md"
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/design-guide.md",
+      "target": "Approved_Library/Web_and_Print_Style_Guide_v1.0/Clarity_Engine_Web_and_Print_Style_Guide_v1.0.pdf"
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/design-guide.md",
+      "target": "01_Brand_System/DESIGN_GUIDE_HISTORY.md"
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/design-guide.md",
+      "target": "Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md"
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/design-guide.md",
+      "target": "Approved_Library/Editorial_Design_v1.0/README.md"
+    },
+    {
+      "from": "11_Training_and_Adoption/User_Guide/design-guide.md",
+      "target": "USER_GUIDE.md"
+    }
+  ],
+  "dirty_shared_records_unchanged": true,
+  "implementation_or_rollback_executed": false,
+  "limitations": [
+    "Main session manifest/pointer/index pending due pre-existing unsaved Claude changes.",
+    "Current PDF not copied to Drive or GitHub; no new off-device visual recovery claim.",
+    "Original export visual/physical-print/accessibility limitations preserved."
+  ]
+}

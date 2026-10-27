@@ -1,0 +1,31 @@
+# Clarity Engine design guide history
+
+[Open the current guide](CURRENT_DESIGN_GUIDE.md).
+
+This is a source-led progression, not a claim that every past proposal was approved. Earlier guides and accepted references remain at their original locations. The current PDF has its own immutable version folder.
+
+| Date | Step | What changed and how it was treated | Retained source |
+| --- | --- | --- | --- |
+| 10 October 2026 | CE-012 document style v0.2 | Earlier light A4 document proposal, including Inter Tight and 11 pt reading text. Retained as historical Review, not current guidance. | [Earlier document rules](CE-012_DOCUMENT_STYLE_GUIDE.md) and [visual preview](CE-012_DOCUMENT_STYLE_PREVIEW.html). |
+| 10 October 2026 | Marketing brand kit v3 v0.1 | Earlier website-v3-based identity, sales and advertising proposal. Retained as historical Review. The PDF was already named “OLD” when this history was made. | [Earlier PDF](<Brand_Kit_v3/OLD - clarity-engine-marketing-brand-guide.pdf>) and [original kit record](Brand_Kit_v3/README.md). |
+| 21 October 2026 | Website v8.1 continuation reference | Records Satoshi Medium, Instrument Sans, charcoal, warm white and yellow, with existing differences between website page families. Observed website specification, not blanket master approval. | [Website brand reference](TypeUI_v8_1_Design_Package_Review/brand.md), [colours](TypeUI_v8_1_Design_Package_Review/colors.md), [type](TypeUI_v8_1_Design_Package_Review/components/typography.md) and [layout](TypeUI_v8_1_Design_Package_Review/components/layout.md). |
+| 24 October 2026 | S247 website-to-document analysis | Proposed carrying the website identity into lighter print pages. Later direct feedback ruled out yellow document text and headings. | [Analysis](Review/CE-S247-BRANDKIT-20261024-c41e/WEBSITE_TO_DOCUMENT_MAP_v0.1_Review.md) and [colour feedback](Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/COLOUR_FEEDBACK_RECORD.md). |
+| 24–25 October 2026 | Purpose-led editorial design, S250 to S251 | Newsletter, guide and workbook layouts gained useful images, icons, tables, flowcharts and selected mint/purple/yellow backgrounds. Brad accepted the shown direction on 25 October. This remains a supporting visual reference. | [Accepted five-page reference](../Approved_Library/Editorial_Design_v1.0/README.md) and [approval](../00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/APPROVAL_RECORD.md). Earlier S249 and withdrawn S250 proposals remain in their review folders, not accepted alternatives. |
+| 25 October 2026 | S252 detailed editorial rules v0.1 | Set out precise colour roles, larger role-specific type, A4 spacing, page parts and checks. Full original specification remains a separate Review record; the current PDF selects and describes its starting rules. | [Detailed source rules](../09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md). |
+| 28 October 2026 | Web and print guide v1.0, CURRENT | Combined the current web specification and accepted editorial direction in one nine-page reference. Brad designated this exact PDF as the current project design guide and asked for an easy progression and rewind trail. | [Current version](../Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md) and [decision](../00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md). |
+
+## Compare before changing
+
+1. Open the current PDF and the earlier source above.
+2. Compare only the affected areas, such as fonts, colour roles or print spacing. Earlier proposals can contain conflicting rules.
+3. Check the recorded approval scope. A retained proposal does not become approved because it is available.
+
+## Return to an earlier version
+
+1. Brad identifies the exact earlier file and decides which rules should apply again. If it was only a proposal, approval is part of that decision.
+2. Preserve the current version. Make the selected earlier version available as an unchanged versioned copy and verify it against the retained original.
+3. Update CURRENT_DESIGN_GUIDE.md and the approved-library entry point, then add a dated history entry linking the decision and both versions.
+4. Update the assistant instructions, project source map and practical guide. Any changes to existing website or template implementations need their own scope.
+5. Check links and fingerprints. Do not delete files, reset Git history or automatically roll back the website.
+
+This is a reversible guide-selection process. It does not restore an entire application or guarantee an off-device backup. Exact retained-file hashes are recorded with [this change’s checks](../00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/CHECKS.json).
