@@ -2,7 +2,7 @@
    Builds on ../kit.css. Every example is drawn in its own real units, so it scales on screen and keeps its proportions:
    .art sets the container and --w (the real width: 210 for A4 in mm, 1920 for a slide in px, 1080 for a social post).
    Inside, --u is one real unit, so calc(24 * var(--u)) is 24 mm on A4 or 24 px on a slide.
-   Documents, slides, cards and email use Arial: the PP fonts cannot go inside a PDF, PowerPoint or email (FONT_DECISION.md). */
+   Documents, slides and cards use PP Frama and PP Neue Montreal (D-DOCFONTS-316-9d2c in FONT_DECISION.md). Email keeps a backup font. */
 
 .art{container-type:inline-size;width:100%;margin:0 auto}
 .art > *{--u:calc(100cqw / var(--w))}
@@ -25,12 +25,12 @@
 .copy dd{margin:0 0 var(--s2)}
 .copy code{font-size:14px;background:var(--mist);padding:1px 4px;border-radius:2px}
 
-/* ---------- A4 documents (Arial) ---------- */
+/* ---------- A4 documents (PP pair) ---------- */
 .a4 .pg{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:210/297;background:var(--white);color:var(--ink);
-  font:400 calc(3.7 * var(--u))/1.5 Arial,Helvetica,sans-serif;padding:calc(20 * var(--u)) calc(20 * var(--u)) calc(16 * var(--u));
+  font:400 calc(3.7 * var(--u))/1.5 'PP Neue Montreal',sans-serif;padding:calc(20 * var(--u)) calc(20 * var(--u)) calc(16 * var(--u));
   display:flex;flex-direction:column;border:1px solid var(--rule)}
 .a4 .pg + .pg{margin-top:var(--s5)}
-.a4 .pg h1,.a4 .pg h2,.a4 .pg h3{font-family:Arial,Helvetica,sans-serif;font-weight:400;letter-spacing:-.01em;color:inherit}
+.a4 .pg h1,.a4 .pg h2,.a4 .pg h3{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;letter-spacing:-.01em;color:inherit}
 .a4 .pg h1{font-size:calc(12.5 * var(--u));line-height:1.05;margin:0 0 calc(5 * var(--u))}
 .a4 .pg h2{font-size:calc(7 * var(--u));line-height:1.15;margin:0 0 calc(4 * var(--u))}
 .a4 .pg h3{font-size:calc(4.6 * var(--u));line-height:1.25;margin:calc(6 * var(--u)) 0 calc(2 * var(--u))}
@@ -69,11 +69,11 @@
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 
-/* ---------- Slides, 1920 x 1080 (Arial, as in PowerPoint) ---------- */
+/* ---------- Slides, 1920 x 1080 (PP pair, as in PowerPoint) ---------- */
 .slide .sl{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:16/9;background:var(--white);color:var(--ink);
-  font:400 calc(30 * var(--u))/1.4 Arial,Helvetica,sans-serif;padding:calc(96 * var(--u)) calc(120 * var(--u)) calc(168 * var(--u));display:flex;flex-direction:column;border:1px solid var(--rule)}
+  font:400 calc(30 * var(--u))/1.4 'PP Neue Montreal',sans-serif;padding:calc(96 * var(--u)) calc(120 * var(--u)) calc(168 * var(--u));display:flex;flex-direction:column;border:1px solid var(--rule)}
 /* Bottom padding 168 = logo 48 tall at 72 from the edge, plus 48 clear space above it. */
-.slide .sl h1,.slide .sl h2,.slide .sl h3{font-family:Arial,Helvetica,sans-serif;font-weight:400;letter-spacing:-.015em;color:inherit;margin:0}
+.slide .sl h1,.slide .sl h2,.slide .sl h3{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;letter-spacing:-.015em;color:inherit;margin:0}
 .slide .sl h1{font-size:calc(104 * var(--u));line-height:1.02}
 .slide .sl h2{font-size:calc(64 * var(--u));line-height:1.08;margin-bottom:calc(40 * var(--u))}
 .slide .sl h3{font-size:calc(36 * var(--u));line-height:1.2;margin-bottom:calc(14 * var(--u))}

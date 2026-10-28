@@ -21,8 +21,8 @@ const HEX = {
 };
 const THEME = {
   name: "Clarity Engine",
-  headFontFace: "Arial",
-  bodyFontFace: "Arial",
+  headFontFace: "PP Frama",
+  bodyFontFace: "PP Neue Montreal",
   colors: {
     dk1: HEX.ink, lt1: HEX.white, dk2: HEX.slate, lt2: HEX.chalk,
     accent1: HEX.tide, accent2: HEX.kowhai, accent3: HEX.mist, accent4: HEX.foam,
@@ -32,7 +32,7 @@ const THEME = {
 
 const pres = new pptxgen();
 pres.layout = "LAYOUT_WIDE"; // 13.333 x 7.5 in, 16:9
-pres.theme = { headFontFace: "Arial", bodyFontFace: "Arial" };
+pres.theme = { headFontFace: "PP Frama", bodyFontFace: "PP Neue Montreal" };
 pres.title = "Clarity Engine slides";
 pres.company = "Clarity Engine";
 pres.author = "Clarity Engine";
@@ -55,13 +55,13 @@ const bgmark = () => ({ image: {
 } });
 const pageNo = (colour) => ({
   x: 13.333 - L - 1, y: px(1080 - 80) - 0.2, w: 1, h: 0.2,
-  fontFace: "Arial", fontSize: pt(20), color: colour, align: "right", margin: 0, valign: "bottom",
+  fontFace: "PP Neue Montreal", fontSize: pt(20), color: colour, align: "right", margin: 0, valign: "bottom",
 });
 
 // Placeholder styles. Never bold.
 const REG = {}; let cur = null; // layout name -> [{name, valign}] in order, for the XML fix-up below
 const ph = (name, type, x, y, w, h, o) => (REG[cur].push({ name, valign: (o && o.valign) || "top" }), { placeholder: {
-  options: Object.assign({ name, type, x, y, w, h, bold: false, margin: 0, valign: "top", align: "left", fontFace: "Arial" }, o),
+  options: Object.assign({ name, type, x, y, w, h, bold: false, margin: 0, valign: "top", align: "left", fontFace: (type === "title" || / head$/.test(name)) ? "PP Frama" : "PP Neue Montreal" }, o),
   text: o.prompt || "",
 } });
 const KICK = { fontSize: pt(22), charSpacing: 1.5, prompt: "LABEL IN CAPITALS" };

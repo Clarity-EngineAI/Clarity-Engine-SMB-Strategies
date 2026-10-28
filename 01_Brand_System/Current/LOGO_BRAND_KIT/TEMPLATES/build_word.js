@@ -105,7 +105,8 @@ const inkGround = () => block(HEX.ink, "ce-ink-ground", 0, PAGE.h, 0);
 const shade = (hex) => ({ type: ShadingType.CLEAR, color: "auto", fill: hex });
 
 // Named styles. Never bold: every style says so, because Word's own headings are bold by default.
-const R = (pt, color, o) => Object.assign({ font: "Arial", size: Math.round(pt * 2), color, bold: false }, o);
+const R = (pt, color, o) => Object.assign({ font: "PP Neue Montreal", size: Math.round(pt * 2), color, bold: false }, o);
+const HF = { font: "PP Frama" }; // headings: PP Frama Regular, never bold
 const st = (id, name, run, para, basedOn) => ({ id, name, basedOn: basedOn || "Normal", next: "Normal", quickFormat: true, run, paragraph: para });
 const line = (mult) => ({ line: Math.round(240 * mult), lineRule: LineRuleType.AUTO });
 const rule = { style: BorderStyle.SINGLE, size: 6, color: HEX.rule, space: 8 };
@@ -114,24 +115,24 @@ const STYLES = {
     document: { run: R(10.5, HEX.ink), paragraph: { spacing: { after: tw(2.6), line: 310, lineRule: LineRuleType.AT_LEAST } } },
   },
   paragraphStyles: [
-    st("Title", "Title", R(35, HEX.ink, { characterSpacing: -7 }), { spacing: Object.assign({ before: 0, after: tw(5) }, line(1.05)) }),
-    st("Heading1", "heading 1", R(20, HEX.ink, { characterSpacing: -4 }), { spacing: Object.assign({ before: 0, after: tw(4) }, line(1.15)), keepNext: true, outlineLevel: 0 }),
-    st("Heading2", "heading 2", R(13, HEX.ink), { spacing: Object.assign({ before: tw(6), after: tw(2) }, line(1.25)), keepNext: true, outlineLevel: 1 }),
+    st("Title", "Title", R(35, HEX.ink, Object.assign({ characterSpacing: -7 }, HF)), { spacing: Object.assign({ before: 0, after: tw(5) }, line(1.05)) }),
+    st("Heading1", "heading 1", R(20, HEX.ink, Object.assign({ characterSpacing: -4 }, HF)), { spacing: Object.assign({ before: 0, after: tw(4) }, line(1.15)), keepNext: true, outlineLevel: 0 }),
+    st("Heading2", "heading 2", R(13, HEX.ink, HF), { spacing: Object.assign({ before: tw(6), after: tw(2) }, line(1.25)), keepNext: true, outlineLevel: 1 }),
     st("CEKicker", "CE Label", R(8, HEX.slate, { allCaps: true, characterSpacing: 13 }), { spacing: { after: tw(3) }, keepNext: true }),
     st("CELede", "CE Lede", R(14, HEX.slate), { spacing: Object.assign({ after: tw(2.6) }, line(1.4)) }),
     st("CESmall", "CE Small", R(8.5, HEX.slate), { spacing: { after: tw(2.6) } }),
     st("CELogo", "CE Logo", R(10.5, HEX.ink), { spacing: { after: tw(5.5) } }),
-    st("CECoverTitle", "CE Cover Title", R(35, HEX.chalk, { characterSpacing: -7 }), { spacing: Object.assign({ before: tw(46), after: tw(5) }, line(1.05)) }, "Title"),
+    st("CECoverTitle", "CE Cover Title", R(35, HEX.chalk, Object.assign({ characterSpacing: -7 }, HF)), { spacing: Object.assign({ before: tw(46), after: tw(5) }, line(1.05)) }, "Title"),
     st("CECoverLede", "CE Cover Lede", R(14, HEX.chalk), { spacing: Object.assign({ after: tw(2.6) }, line(1.4)) }, "CELede"),
     st("CECoverSmall", "CE Cover Small", R(8.5, HEX.chalk), { spacing: { before: tw(8), after: 0 } }, "CESmall"),
     st("CEBand", "CE Band", R(12, HEX.ink), { spacing: { after: 0 } }),
-    st("CEEndHeading", "CE End Heading", R(28, HEX.ink, { characterSpacing: -6 }), { spacing: Object.assign({ before: tw(30), after: tw(4) }, line(1.05)), outlineLevel: 0 }, "Heading1"),
+    st("CEEndHeading", "CE End Heading", R(28, HEX.ink, Object.assign({ characterSpacing: -6 }, HF)), { spacing: Object.assign({ before: tw(30), after: tw(4) }, line(1.05)), outlineLevel: 0 }, "Heading1"),
     st("CENoteLabel", "CE Notice Label", R(8, HEX.ink, { allCaps: true, characterSpacing: 10 }), { spacing: { after: tw(1) }, keepNext: true }),
     st("CENoteText", "CE Notice Text", R(10.5, HEX.ink), { spacing: { after: 0 } }),
     st("CEFigure", "CE Figure", R(31, HEX.ink, { characterSpacing: -12 }), { spacing: Object.assign({ after: tw(1) }, line(1)) }),
     st("CEFigureLabel", "CE Figure Label", R(9, HEX.slate), { spacing: { after: 0 } }),
     st("CEStepNumber", "CE Step Number", R(25.5, HEX.ink), { spacing: Object.assign({ after: 0 }, line(1)) }),
-    st("CEStepHeading", "CE Step Heading", R(13, HEX.ink), { spacing: Object.assign({ before: 0, after: tw(1.5) }, line(1.25)), keepNext: true }, "Heading2"),
+    st("CEStepHeading", "CE Step Heading", R(13, HEX.ink, HF), { spacing: Object.assign({ before: 0, after: tw(1.5) }, line(1.25)), keepNext: true }, "Heading2"),
     st("CEStepText", "CE Step Text", R(10.5, HEX.ink), { spacing: { after: 0 } }),
     st("CEHabitNumber", "CE Habit Number", R(22.5, HEX.ink), { spacing: Object.assign({ after: tw(2) }, line(1)) }),
     st("CETableHead", "CE Table Head", R(9.5, HEX.ink), { spacing: { before: tw(2), after: tw(2) } }),
@@ -343,7 +344,7 @@ function cheatSheet() {
   ];
   const styles = JSON.parse(JSON.stringify(STYLES));
   // Cheat sheet title is 10 mm (28 pt), smaller than the plan's 35 pt Title.
-  styles.paragraphStyles.push(st("CECheatTitle", "CE Sheet Title", R(28, HEX.ink, { characterSpacing: -6 }), { spacing: Object.assign({ before: 0, after: tw(5) }, line(1.05)) }, "Title"));
+  styles.paragraphStyles.push(st("CECheatTitle", "CE Sheet Title", R(28, HEX.ink, Object.assign({ characterSpacing: -6 }, HF)), { spacing: Object.assign({ before: 0, after: tw(5) }, line(1.05)) }, "Title"));
   // The header holds the lockup: 20 mm from the top, then 5.5 mm to the label.
   return new Document(Object.assign(docProps("Clarity Engine cheat sheet"), { styles, sections: [{
     properties: Object.assign(A4(20 + 11 + 5.5, 16)),
@@ -364,7 +365,7 @@ const THEME_COLOURS = `<a:clrScheme name="Clarity Engine">` +
 
 async function fixUp(buf) {
   const zip = await JSZip.loadAsync(buf);
-  // 1. Theme: Direction A colours and Arial, so Word's colour and font pickers offer the brand.
+  // 1. Theme: Direction A colours and the PP fonts, so Word's colour and font pickers offer the brand.
   // docx-js writes no theme, so take the one in the PowerPoint template (same DrawingML format) and set its colours again here.
   const themePath = "word/theme/theme1.xml";
   let theme = await (await JSZip.loadAsync(fs.readFileSync(OUT + "clarity-engine-slides.pptx"))).file("ppt/theme/theme1.xml").async("string");
@@ -375,7 +376,8 @@ async function fixUp(buf) {
   zip.file(ct, (await zip.file(ct).async("string")).replace("</Types>",
     '<Override PartName="/word/theme/theme1.xml" ContentType="application/vnd.openxmlformats-officedocument.theme+xml"/></Types>'));
   theme = theme.replace(/<a:clrScheme[\s\S]*?<\/a:clrScheme>/, THEME_COLOURS)
-    .replace(/(<a:(?:major|minor)Font>\s*<a:latin typeface=")[^"]*"/g, '$1Arial"')
+    .replace(/(<a:majorFont>\s*<a:latin typeface=")[^"]*"/, '$1PP Frama"')
+    .replace(/(<a:minorFont>\s*<a:latin typeface=")[^"]*"/, '$1PP Neue Montreal"')
     .replace(/<a:clrScheme name="[^"]*"/, '<a:clrScheme name="Clarity Engine"');
   zip.file(themePath, theme);
   // 2. Background mark strength: picture transparency 92% (8% strength) or 94% (6%), LOGO_RULES.md section 11.

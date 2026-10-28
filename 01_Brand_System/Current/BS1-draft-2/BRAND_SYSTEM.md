@@ -101,11 +101,11 @@ Tested 28 October 2026: all four faces load in a browser and render on the revie
 | Website files | PP pair once permitted; today Satoshi and Instrument Sans stay | Unconfirmed: needs the web licence for the plan bought | Do not upload or copy PP files into the website. Do not restyle the website. |
 | PDFs Brad makes | PP pair once permitted | Unconfirmed: embedding has conditions | Hold. A PDF today embeds Satoshi and Instrument Sans (licence confirmed). |
 | Discovery form on Brad's Mac | PP pair once permitted; Helvetica Neue today | Unconfirmed for app use | The form pass links the pack in place only if Brad confirms; otherwise Arial. |
-| Word, Google Docs, editable templates | Arial | Not allowed until confirmed; font files must not go to clients | Arial. |
-| Email | Arial | Email shows only fonts on the reader's computer | Arial. |
+| Word, PowerPoint, editable templates | PP Frama (headings), PP Neue Montreal (reading) | Brad's decision D-DOCFONTS-316-9d2c, 29 October 2026. Word and PowerPoint name the fonts and do not carry them; font files must not go to clients until the licence is read | Built in the PP pair. Sending a file outside waits for the licence check. |
+| Email | PP pair, with Arial as a hidden backup at the end of the font list | Email shows only fonts on the reader's computer | Draw and check the design in the PP pair; keep the backup font. |
 | Anything given to a client, printer or designer | No font files | Unconfirmed; the pack licence is Brad's | Give the finished file, never the font. |
 
-Fallback chain wherever the PP pair is permitted: PP Frama, then Arial (headings); PP Neue Montreal, then Arial (reading). The Satoshi and Instrument Sans files stay where they are and are the licensed stand-in until permission for the PP pair is confirmed; they are not part of the brand once it is.
+Fallback chain wherever the PP pair is permitted: PP Frama, then PP Neue Montreal, then the device sans-serif (headings); PP Neue Montreal, then the device sans-serif (reading). Email adds Arial as a hidden backup. The Satoshi and Instrument Sans files stay where they are and are the licensed stand-in until permission for the PP pair is confirmed; they are not part of the brand once it is.
 
 What would unlock production use (Brad's part): the order number, the plan name and the licence terms from the Pangram account or receipt email. Then one line per use above can be changed from "unconfirmed" to "allowed", with the evidence recorded.
 
