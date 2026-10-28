@@ -1,5 +1,17 @@
 # Next session
 
+In plain words: audit session 6 is done: the icons and logo picture files are well made, but the Burst moving mark has a glitch in every file, the logo with the name sits in ready-to-use templates before its licence is settled, and ChatGPT pictures come out too small for the hero and slide sizes. The last audit session, across all media, is next.
+
+**Latest (29 October 2026, S323):** Done: 13 moving-mark files checked frame by frame, movement chapter at 375 and 1200 px, Reduce motion tested in headless Chrome, two inbox pictures and the prompts checked, 24 icons and 48 logo PNGs measured; 14 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S6_MOVEMENT_PICTURES.md`; ledger rows 187 to 224 in `AUDIT_LEDGER.md` (38 listed, 38 looked at, 29 with findings, 9 clean). Next: Claude runs audit session 7, across all media. Decision needed: none to start. Brad later: do not pick Burst from the current files (finding 6.1); the Logo Licence (finding 6.2); the animated mark choice (recommended Sweep). Not checked: Safari, Firefox, real phones, a real dark tab bar, real social posting, Reduce motion in a full browser.
+
+Impeccable full audit, session 7 (across all media): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-323-9d2c_AUDIT_S7_ACROSS_MEDIA.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-323-9d2c_AUDIT_S6_DONE.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: comparing rules across many files and ranking all findings needs careful judgement.
+
+## Earlier: S322
+
 In plain words: audit session 5 is done: the newsletter shows well in Apple Mail, but the email signature uses an old moving logo marked "do not use", most readers will see Arial instead of the brand fonts, and the social, banner and video pieces do not exist yet as usable files. The next session audits movement and pictures.
 
 **Latest (29 October 2026, S322):** Done: newsletter and signature opened in Apple Mail from local files (nothing sent), newsletter checked without the brand fonts, signature animation checked frame by frame, social, banner, card and video background measured at real size; 12 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S5_EMAIL_SOCIAL.md`; ledger rows 167 to 186 in `AUDIT_LEDGER.md` (20 listed, 20 looked at, 15 with findings, 4 clean). Next: Claude runs audit session 6, movement and pictures. Decision needed: none to start. Brad later: a yes before any test email to Gmail or Outlook; signature contact details; the animated mark choice (recommended Sweep), which finding 5.1 depends on. Not checked: Gmail, Outlook, phone mail, real social posting, a real video call, a printed card.

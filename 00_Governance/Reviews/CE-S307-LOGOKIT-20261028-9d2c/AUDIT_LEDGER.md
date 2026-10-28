@@ -270,3 +270,57 @@ Rows added 29 October 2026 (S322) before anything was looked at, from `ls` of `K
 - Clean: 4 (rows 169 for Apple Mail, 174, 176, 181)
 - Not checked inside looked-at rows: Gmail, Outlook (Mac and Windows), phone email apps, email dark mode outside Apple Mail, real LinkedIn and Instagram posting, a real video call. Each needs a test send or a post, which needs Brad's yes.
 - Detector: ran in reduced mode, so an undercount.
+
+## Session 6 rows (movement and pictures)
+
+Rows added 29 October 2026 (S323) before anything was looked at, from `ls` and `find` of `MOTION/`, `IMAGES/`, `ICONS/`, `MASTER_FILES/`, plus `MOVEMENT_RULES.md`, `KIT/motion.js` and `KIT/10-movement.html`. Paths under `01_Brand_System/Current/LOGO_BRAND_KIT/`. Results filled in as each row was checked.
+
+| # | Medium | Path | How checked | Result |
+|---|---|---|---|---|
+| 187 | Movement notes | `MOTION/README.md` | source read, claims checked against files | finding 5.1 still stands; claims on Sweep timing see 6.10 |
+| 188 | Movement check record | `MOTION/check_results.txt` | read; compared with frame-by-frame brightness | finding 6.1 (only first and last frames checked) |
+| 189 | Draft moving mark | `MOTION/ce-mark-animated-240.gif` | ffprobe: 80 frames, 4 s, loop forever | finding 5.1 (already in use in the signature) |
+| 190 | Preview moving mark, Burst | `MOTION/preview/ce-mark-anim-burst-240.gif` | ffprobe, loop flag, brightness per frame, frames tiled and seen | findings 6.1, 6.9 |
+| 191 | Preview moving mark, Pulse | `MOTION/preview/ce-mark-anim-pulse-240.gif` | ffprobe, loop flag, brightness per frame, frames tiled and seen | finding 6.9 |
+| 192 | Preview moving mark, Sweep | `MOTION/preview/ce-mark-anim-sweep-240.gif` | ffprobe, loop flag, brightness per frame, frames tiled and seen | finding 6.9 |
+| 193 | Signature moving mark, Burst | `MOTION/signature/ce-mark-anim-burst-96.gif` | ffprobe, loop flag (2), size, brightness per frame | finding 6.1 |
+| 194 | Signature moving mark, Pulse | `MOTION/signature/ce-mark-anim-pulse-96.gif` | ffprobe, loop flag (2), size 96 KB, brightness per frame | clean |
+| 195 | Signature moving mark, Sweep | `MOTION/signature/ce-mark-anim-sweep-96.gif` | ffprobe, loop flag (2), size 47 KB, brightness per frame | clean |
+| 196 | Social video, Burst, ink ground | `MOTION/social/ce-mark-anim-burst-1080-ink-ground.mp4` | ffprobe, brightness per frame, frames seen, ground colour read | findings 6.1, 6.11, 6.12 |
+| 197 | Social video, Burst, white ground | `MOTION/social/ce-mark-anim-burst-1080-white-ground.mp4` | ffprobe, brightness per frame | findings 6.1, 6.11 |
+| 198 | Social video, Pulse, ink ground | `MOTION/social/ce-mark-anim-pulse-1080-ink-ground.mp4` | ffprobe, brightness per frame, frame 50 seen | findings 6.11, 6.12 |
+| 199 | Social video, Pulse, white ground | `MOTION/social/ce-mark-anim-pulse-1080-white-ground.mp4` | ffprobe, brightness per frame | finding 6.11 |
+| 200 | Social video, Sweep, ink ground | `MOTION/social/ce-mark-anim-sweep-1080-ink-ground.mp4` | ffprobe, frame 0 colour and colour tags read | findings 6.11, 6.12 |
+| 201 | Social video, Sweep, white ground | `MOTION/social/ce-mark-anim-sweep-1080-white-ground.mp4` | ffprobe, frame 0 seen | finding 6.11 |
+| 202 | Movement build tools | `MOTION/build_animated_mark.sh`, `make_animated_mark.html`, `make_gif.html` | build script read (frame writing, encode settings) | finding 6.1 (cause), 6.12 |
+| 203 | Movement rules | `MOVEMENT_RULES.md` | read in full (40 lines) | findings 6.9, 6.10 |
+| 204 | Reduced motion path | `KIT/motion.js` and the pages that load it | source read; headless Chrome with and without forced reduced motion (DevTools would not connect) | finding 6.6; the rest works |
+| 205 | Movement chapter and waiting state | `KIT/10-movement.html` | E375 + E1200 + M (overflow, link heights) + D | findings 6.6, 6.10, 6.13 |
+| 206 | Image style guide | `IMAGES/IMAGE_STYLE_GUIDE.md` | read in full (68 lines), against prompts and inbox pictures | finding 6.8 |
+| 207 | Image prompts | `IMAGES/CHATGPT_IMAGE_PROMPTS.md` | read in full (115 lines) | findings 6.3, 6.4, 6.8 |
+| 208 | Image register | `IMAGES/IMAGE_REGISTER.md` | read in full (45 lines) | finding 6.7 |
+| 209 | Image terms check | `IMAGES/OPENAI_TERMS_CHECK.md` | read in full (35 lines); web pages not re-read | clean (its own limits stated) |
+| 210 | Image inbox | `IMAGES/INBOX/README.md` and two PNG files | both pictures seen and sized (1672 x 941), brand check applied | findings 6.3, 6.7, 6.8 |
+| 211 | Icon register | `ICONS/ICON_REGISTER.md` | read in full; contrast recalculated (13 pairs, all match) | finding 6.14 |
+| 212 | Icon set, 24 single files | `ICONS/svg/ce-icon-*.svg` | viewBox, line width, colour read for all 24; shapes compared with Lucide | clean |
+| 213 | Icon sprite | `ICONS/ce-icons.svg` | symbol count (24) | clean |
+| 214 | Icons on every ground | the 24 icons drawn on paper, ink and gold grounds | E1200 on 09-icons.html, computed colours on 11 grounds | clean (Kōwhai on white shown as Never) |
+| 215 | Icon sources and licence | `ICONS/lucide/` (24 SVGs and LICENSE), `ICONS/build_icons.py` | 24 originals and LICENSE present, credit checked | clean |
+| 216 | Favicon set | `MASTER_FILES/favicon/` (8 files) | sizes, clear pixels, SVG dark rule read; 16 to 192 px seen enlarged | finding 6.5 |
+| 217 | Master files notes | `MASTER_FILES/README.md`, `svg/BUILD_REPORT.txt`, `scripts/check_results.json` | read; BUILD_REPORT and check_results read | finding 6.2 |
+| 218 | Lockup review page | `MASTER_FILES/LOCKUP_REVIEW.html` | E1200 (three screens) + E375 overflow + 47 images load | finding 6.2 (warning shown correctly); otherwise clean |
+| 219 | Master SVG files | `MASTER_FILES/svg/` (4 files) | viewBox and notice read | finding 6.2 |
+| 220 | Lockup PNGs, black | `MASTER_FILES/png/ce-lockup-black-*` (12 files) | all 12 sized, 1x/2x/3x checked, ink measured, seen on the review page | finding 6.2 |
+| 221 | Lockup PNGs, white | `MASTER_FILES/png/ce-lockup-white-*` (12 files) | all 12 sized, seen on dark grounds on the review page | finding 6.2 |
+| 222 | Mark PNGs, black | `MASTER_FILES/png/ce-mark-black-*` (12 files) | all 12 sized, ink width to height measured (0.969 to 0.97) | clean |
+| 223 | Mark PNGs, white | `MASTER_FILES/png/ce-mark-white-*` (12 files) | all 12 sized | clean |
+| 224 | Detector | impeccable detector over the session 6 HTML files | ran over 5 HTML files, reduced mode (parser modules missing) | 1 result (09-icons.html:16); an undercount, not clean |
+
+## Counts, session 6
+
+- Listed: 38 (rows 187 to 224)
+- Looked at: 38
+- With findings: 29 (see `AUDIT_S6_MOVEMENT_PICTURES.md`, findings 6.1 to 6.14; row 189 carries 5.1)
+- Clean: 9 (rows 194, 195, 209, 212, 213, 214, 215, 222, 223)
+- Not checked inside looked-at rows: Safari, Firefox, real phones, the favicon on a real dark tab bar, videos posted to a real account, Reduce motion in a full browser (headless Chrome only), screen reader.
+- Detector: ran in reduced mode, so an undercount.
