@@ -6,7 +6,7 @@
 // broken images, any text heavier than 500 (a faked bold), sideways scroll, and every logo
 // that is not whole-pixel, out of proportion, under 32 px tall or on a ground LOGO_RULES.md section 6 does not allow.
 // The favicon and the deliberate "do not" examples on LOGO_CHAPTER.html are expected to show up there.
-const KIT_PAGES = ['index.html','01-idea.html','../LOGO_CHAPTER.html','03-colour.html','04-type.html','05-layout.html','06-buttons.html','07-applications.html','08-examples.html','09-icons.html',
+const KIT_PAGES = ['index.html','01-idea.html','../LOGO_CHAPTER.html','03-colour.html','04-type.html','05-layout.html','06-buttons.html','07-applications.html','08-examples.html','09-icons.html','10-movement.html',
   ...['setup-plan','letter','flyer','slides','signature','newsletter','website','social','business-card','video-background','cheat-sheet','form','colour-in-use'].map(n => `examples/${n}.html`)];
 // Inside [data-scaled] (A4 pages, slides and posts drawn at real size and shrunk to fit the screen) the
 // 32 px minimum and whole-pixel checks do not apply: those sizes are set in mm or in the export's own pixels.

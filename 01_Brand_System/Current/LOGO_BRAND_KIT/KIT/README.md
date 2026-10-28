@@ -80,3 +80,12 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - New chapter `09-icons.html`, `.ico` styles in `kit.css`, Icons in the navigation of every kit page, contents entry 09 on `index.html`, Next link on `08-examples.html`, and `09-icons.html` added to `KIT_PAGES` in `../TESTS/kit_check.js`.
 - Not checked: a real phone, Safari, Firefox, print, Word or PowerPoint with the SVGs, email apps (they need PNG copies, not built), a screen reader, a person reading it.
 - Checks re-run at close-out (28 October 2026): kit check "fails 0" on every page at 375 and 1200 px, `09-icons.html` included; only the logo chapter's deliberate bad examples are flagged, as before. Wrap check "TOTAL fails 0"; `09-icons.html` "blocks 89; sentences 96; fails 0" at 375, 768 and 1200 px; negative control "PASS".
+
+## Movement, Part B3 (S313, 28 October 2026). Status: Review, not approved
+
+- New chapter `10-movement.html`: background mark, numbered steps, large figures, pull quote, section bands, split layout, fade and rise, waiting state, timing, less motion, rules. Each element has a working example.
+- Rules and values: `../MOVEMENT_RULES.md`. Styles: "Movement and interest" block in `kit.css` (also adds 150 ms colour fades to buttons and links on every page). Script: `motion.js`.
+- Movement in the navigation of every kit page, contents entry 10 on `index.html`, Next link on `09-icons.html`, `10-movement.html` in `KIT_PAGES`.
+- New check `../TESTS/motion_check.html`. It found a fault: blocks skipped by a jump (a link or the End key) stayed hidden. Fixed in `motion.js`.
+- The waiting state moves the mark's rays, so it waits with the animated mark (Part B4). The split layout's picture side waits for the image plan (Part B2).
+- Not checked: real phone, Safari, Firefox, print, screen reader, a person reading it. Less motion tested by Chrome's forced setting, not a real Mac or iPhone setting.
