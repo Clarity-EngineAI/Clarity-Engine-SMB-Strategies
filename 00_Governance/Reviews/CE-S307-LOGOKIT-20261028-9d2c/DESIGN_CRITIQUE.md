@@ -88,7 +88,7 @@ Locked and not critiqued: logo and master files, fonts, colours, Title case of t
 ## Detector results
 
 `detect.mjs` ran, but DEGRADED (its HTML parser modules are missing, so it fell back to text matching and undercounts). 16 hits:
-- 14 "overused font: Arial": expected. Arial is the chosen font for documents and email.
+- 14 "overused font: Arial" (`07-applications.html`, `examples/business-card.html`, `examples/cheat-sheet.html`, `examples/email/newsletter.html`, `examples/ex.css`): a known fault. Brad rejected Arial for documents on 29 October 2026 (D-DOCFONTS-316-9d2c, end of `01_Brand_System/Current/FONT_DECISION.md`). A separate rebuild moves documents, templates and examples to PP Frama and PP Neue Montreal: `00_Governance/Sessions/Prompts/2026-10-29-316-9d2c_BRAND_FONTS_IN_DOCUMENTS.md`. Not fixed by this critique.
 - 2 "flat type hierarchy" (`05-layout.html`, `09-icons.html`): these are small caption sizes in diagrams, not page hierarchy. Not a finding.
 - 1 "side tab" (`kit.css` line 158, the pull quote's 4 px left line): deliberate, matches the Movement rules. Not a finding.
 - 1 "marketing buzzword" (`01-idea.html`): it found the words in the "Avoid" list. False positive.

@@ -33,3 +33,14 @@ Selection is locked. Permission is not. The pack has no receipt or licence docum
 Only Brad changes this, by a new recorded decision. Later specifications carry this table unchanged.
 
 Files: `/Users/admin/Downloads/the-pangram-pangram-font/PPF Fonts - v7.8/Frama/web/PPFrama-Regular.woff2`; `.../Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2`, `-Medium.woff2`, `-Italic.woff2`. Detail and use-by-use table: `BS1-draft-2/BRAND_SYSTEM.md`, section 2.
+
+## Documents use the brand fonts, not Arial (added 29 October 2026)
+
+Decision D-DOCFONTS-316-9d2c. Brad Friis in chat, 29 October 2026: "I DO NOT want arial as the font for documents! it should follow the style guide!" Then: "Confirm the recommended path: rebuild all documents and templates in PP Frama and PP Neue Montreal. I will send the Pangram licence details separately."
+
+This replaces the Arial fallback line above for documents, templates, slides, the business card and the kit's examples. They use PP Frama for headings and PP Neue Montreal for reading text, as in the table above.
+
+Still true:
+- Email apps only show fonts already on the reader's computer. Email keeps a hidden backup font in its font list; the design is drawn in the PP pair.
+- The licence is still unread. Sending a Word file, PowerPoint file or PDF with these fonts to anyone outside waits for Brad's Pangram order number, plan name and terms. Building and checking the files locally does not.
+- Web and print style guide v1.0 (which names Satoshi and Instrument Sans) stays unchanged as a retained version.

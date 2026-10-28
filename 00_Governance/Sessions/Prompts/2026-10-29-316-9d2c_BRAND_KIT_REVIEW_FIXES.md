@@ -8,6 +8,7 @@ Apply only the critique findings Brad picked, then re-run the kit checks. If Bra
 
 ## Carried decisions
 
+- Brad rejected Arial for documents (D-DOCFONTS-316-9d2c). The brand fonts rebuild (`00_Governance/Sessions/Prompts/2026-10-29-316-9d2c_BRAND_FONTS_IN_DOCUMENTS.md`) runs before this session. Check it is finished before editing any example page.
 - Locked: logo and master files, fonts, colours, Title case of the name, the name never bold.
 - `LOGO_CHAPTER.html` is approved: findings 5 (section 7) and 6 change it only with Brad's yes.
 - Brad still to decide at review: which findings to fix, approve the image plan, pick the animated mark (recommended Sweep), confirm signature contact details.
