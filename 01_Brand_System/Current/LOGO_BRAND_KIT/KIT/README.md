@@ -71,3 +71,12 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - Line endings in Word are checked by eye, not by script (`../SENTENCE_WRAP_RULE.md`). Read every line end again once real text replaces the fields.
 - Not checked: Word on Windows, Google Docs, Pages, print on paper, a screen reader, a person filling one in, a filled-in version with real client text. LibreOffice cannot open Office files here, so only Word for Mac rendered them.
 - The lockup PNG carries the wordmark font. The licence warning in `../LOGO_RULES.md` section 0 applies.
+
+## Icons, Part B1 (S312, 28 October 2026). Status: Review, not approved
+
+- 24 line icons from Lucide 1.56.0 (ISC licence, read and quoted with its date in `../ICONS/ICON_REGISTER.md`). Brad said yes to the download from unpkg.com. Nothing drawn by AI.
+- Files: `../ICONS/lucide/` (originals and LICENSE, untouched), `../ICONS/svg/` (our copies, line width 1.75), `../ICONS/ce-icons.svg` (all 24 in one file for web pages), `../ICONS/build_icons.py` (makes both and prints the contrast numbers).
+- The register gives each icon one meaning, where to use it and where never, plus the colour rules: Tidal ink or Tide on light grounds, Tidal ink on Kōwhai, Chalk on dark, never Kōwhai on white (1.71 to 1, fails).
+- New chapter `09-icons.html`, `.ico` styles in `kit.css`, Icons in the navigation of every kit page, contents entry 09 on `index.html`, Next link on `08-examples.html`, and `09-icons.html` added to `KIT_PAGES` in `../TESTS/kit_check.js`.
+- Not checked: a real phone, Safari, Firefox, print, Word or PowerPoint with the SVGs, email apps (they need PNG copies, not built), a screen reader, a person reading it.
+- Checks re-run at close-out (28 October 2026): kit check "fails 0" on every page at 375 and 1200 px, `09-icons.html` included; only the logo chapter's deliberate bad examples are flagged, as before. Wrap check "TOTAL fails 0"; `09-icons.html` "blocks 89; sentences 96; fails 0" at 375, 768 and 1200 px; negative control "PASS".

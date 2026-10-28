@@ -122,3 +122,11 @@ Status: REVIEW, not approved. Detail: `01_Brand_System/Current/LOGO_BRAND_KIT/KI
 - Kit check: the three example pages "fails 0" at 375 and 1200 px; only the logo chapter's deliberate bad examples are flagged, as before. Wrap check: "TOTAL fails 0", bad page still caught (66 fails).
 - Judgement call recorded: the setup plan keeps its lockup on the cover and end page only, as its "Copy this" list says, not in a header on every page.
 - Part B (icons, movement, animated mark, image plan) not started. Moved to the next session at about 200,000 tokens.
+
+## Icons built, Part B1 (S312, 28 October 2026)
+
+Status: REVIEW, not approved. Detail: `01_Brand_System/Current/LOGO_BRAND_KIT/ICONS/ICON_REGISTER.md` and `KIT/README.md`, section "Icons, Part B1".
+- Brad said yes in chat to downloading 24 Lucide icons and the licence from unpkg.com. Licence read and quoted with its date.
+- 24 icons, a register, a sprite file, a build script and an Icons chapter page built and added to the kit navigation and the kit check.
+- Close-out was cut short by a usage limit in S312 and finished in a follow-on session the same day.
+- Not checked: real phone, Safari, Firefox, print, Office apps with the SVGs, email apps, screen reader, a person reading it.

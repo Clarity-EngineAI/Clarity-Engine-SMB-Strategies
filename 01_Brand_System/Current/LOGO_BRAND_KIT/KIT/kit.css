@@ -111,6 +111,12 @@ footer.kitfoot a{color:var(--chalk)}
 .state-row figure{margin:0}
 .state-row figcaption{font-size:13px;color:var(--slate);margin-top:var(--s2)}
 
+/* Icons (proposal, ICONS/ICON_REGISTER.md). Lucide line icons from ICONS/ce-icons.svg, 1.75 line, 24 px or 20 px.
+   They take the colour of the words around them. Use: <svg class="ico" aria-hidden="true"><use href="../ICONS/ce-icons.svg#ce-email"/></svg> */
+.ico{width:24px;height:24px;flex:none;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.ico.s20{width:20px;height:20px}
+.withico{display:inline-flex;align-items:center;gap:var(--s2)}
+
 /* Background mark (proposal, LOGO_RULES.md section 11). A graphic device, not the logo:
    master mark file only, at least 60% of the area's height, cropped only by the area's edge,
    black at 6% on light grounds, white at 8% on Tidal ink. One per area. Never moves.
