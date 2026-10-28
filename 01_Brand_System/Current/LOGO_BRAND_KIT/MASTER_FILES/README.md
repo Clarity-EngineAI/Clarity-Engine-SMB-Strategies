@@ -1,10 +1,10 @@
 # Clarity Engine master logo files
 
-**NOT SAFE TO USE IN PUBLIC.** The name is drawn in PP Neue Gstaad. Pangram's licence needs a separate Logo Licence for a logo. Brad confirmed on 28 October 2026 there is none. The lockup files stay out of public use until one is bought or the name is redrawn. The mark alone is Brad's own drawing. Status: Approved (D-LOGORULES-307-9d2c), not for public use until licensed. CE-S307-LOGOKIT-20261028-9d2c, Stage 3, 28 October 2026.
+Status: Approved (D-LOGORULES-307-9d2c). CE-S307-LOGOKIT-20261028-9d2c, Stage 3, 28 October 2026.
 
 ## What is here
 
-- `svg/ce-mark-black.svg`, `svg/ce-mark-white.svg`: the approved master mark (D-MARKMASTER-307-9d2c). Same paths as `../SOURCE_VECTOR/`, with only a title and a notice added.
+- `svg/ce-mark-black.svg`, `svg/ce-mark-white.svg`: the approved master mark (D-MARKMASTER-307-9d2c). Same paths as `../SOURCE_VECTOR/`, with only a title and a file note added.
 - `svg/ce-lockup-black.svg`, `svg/ce-lockup-white.svg`: mark with the name to its right. The letters are outlines, so no font is needed to show them.
 - `png/`: mark at 32, 64, 128 and 256 px tall, and lockup at 32, 48, 64 and 96 px tall. Each comes in black and white, at 1x, 2x and 3x. That makes 48 files.
 - `favicon/`: `favicon.svg` (black, turns white in dark mode), `favicon.ico` (16, 32 and 48 px), the matching PNGs, plus `apple-touch-icon.png` (180 px), `icon-192.png` and `icon-512.png` (black mark on white).

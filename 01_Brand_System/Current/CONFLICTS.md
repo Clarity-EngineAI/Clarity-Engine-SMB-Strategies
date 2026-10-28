@@ -1,5 +1,7 @@
 # The real conflicts, for Brad
 
+**Superseded on 29 October 2026 (S326).** Kept as history only. Brad confirmed the kit in `01_Brand_System/Current/` as the one current brand (D-ONEBRAND-325-9d2c). Colours now come from `COLOUR_IDENTITY/DIRECTION_A/values.md`, fonts from `FONT_DECISION.md`, and the logo from `LOGO_BRAND_KIT/LOGO_RULES.md`. Every recommendation below that names #ffd64e, Satoshi, Instrument Sans or a typed name beside the mark is retired.
+
 Status: Review (draft). 28 October 2026. Each one has my recommendation and one example. The recommendations are already written into `BS1-draft-1/BRAND_SYSTEM.md`, so "accept" means no change to that file.
 
 Rule used: the style guide you designated on 28 October 2026 wins, except fonts (conflict 4), where your 12 October approval and today's instruction win. The website working copy is supporting evidence. The form and the old kit lose when they disagree.

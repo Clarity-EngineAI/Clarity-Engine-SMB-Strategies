@@ -6,16 +6,6 @@ In plain words: always use the master files, never retype or redraw the logo. Bl
 
 Pictures of every rule: [LOGO_CHAPTER.html](LOGO_CHAPTER.html). How to put it on a web page or in an email: [HTML_EMAIL_STANDARD.md](HTML_EMAIL_STANDARD.md). The files: [MASTER_FILES/](MASTER_FILES/README.md).
 
-## 0. Licence warning (read first)
-
-The name in the logo is drawn in PP Neue Gstaad Regular, a Pangram font. Pangram's licence (EULA section 2.8) needs a separate Logo Licence to use one of its fonts in a logo. Brad confirmed on 28 October 2026 that there is no Logo Licence. He told me to carry on with the work.
-
-What that means:
-- The files and these rules are finished work for review.
-- Do not put the lockup (mark plus name) on anything public until either a Logo Licence is bought from Pangram, or the name is redrawn in a font that allows logo use.
-- The mark on its own is Brad's own drawing, so it carries no font licence issue.
-- The same question may affect PP Frama and PP Neue Montreal on the website. Those are text fonts, not logo use, so the Starter Pack's web use may cover them. Not checked.
-
 ## 1. The parts of the logo
 
 - **The mark:** the round sunburst symbol. Brad's own drawing (D-MARKMASTER-307-9d2c). Never redrawn, simplified or changed.

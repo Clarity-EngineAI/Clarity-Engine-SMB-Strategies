@@ -19,7 +19,7 @@ In plain words: one linked brand kit in seven chapters. Open `index.html` from t
 ## Where each part comes from
 
 - Logo sizes, grounds, clear space, placements: `../LOGO_RULES.md` (approved, D-LOGORULES-307-9d2c). Only master files from `../MASTER_FILES/` are used.
-- Colours and contrast numbers: `COLOUR_IDENTITY/DIRECTION_A/values.md` and `TESTS/results.txt` (quoted, not re-run). Brad approved Direction A in chat; the formal colour write-up is still queued.
+- Colours and contrast numbers: `COLOUR_IDENTITY/DIRECTION_A/values.md` and `TESTS/results.txt` (quoted, not re-run). Approved and current (D-ONEBRAND-325-9d2c; colour decision in `../../COLOUR_IDENTITY/DIRECTION_A/values.md`).
 - Fonts: `FONT_DECISION.md` (locked). Wordmark shown only as the outlined file.
 - Type sizes, print page, web widths: `BS1-draft-2/BRAND_SYSTEM.md` sections 2d and 4 (from the current style guide; starting rules).
 
@@ -29,10 +29,6 @@ In plain words: one linked brand kit in seven chapters. Open `index.html` from t
 - Spacing steps 64 and 96 px; 4 px corners on screen, square in print; 48 px control height.
 - Second-choice button outline in Slate; ink main button on a kōwhai band; disabled style (Mist, dashed Slate).
 - Social tile and avatar layouts.
-
-## Licence
-
-The licence warning is kept out of the visual pages at Brad's request (28 October 2026, recorded in the review). It still applies: there is no PP Neue Gstaad Logo Licence, so the lockup is not for public use (`../LOGO_RULES.md` section 0). The kit is for review only. Nothing is published.
 
 ## Checks run
 
@@ -47,7 +43,7 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - New chapter `08-examples.html` and 14 pages in `examples/` (setup plan, letter, flyer, slides, signature, newsletter with `email/newsletter.html`, website, social, business card, video background, cheat sheet, form, colour in use). Shared styles `examples/ex.css`: each example is drawn in its real units and scales to the screen.
 - Sentence wrap rule: `../SENTENCE_WRAP_RULE.md`, tool `../TESTS/wrap_sentences.py`, checker `../TESTS/wrap_check.html` (0 fails over 66 runs). Type chapter section "Line endings".
 - Background mark proposal: `../LOGO_RULES.md` section 11, `.bgmark` in `kit.css`, checked by `kit_check.js`.
-- Fonts: PP Frama for headings, PP Neue Montreal for reading text, in web pages, Word, PowerPoint, the business card and examples (D-DOCFONTS-316-9d2c). Email lists PP first and Arial as a hidden backup. Sending any file with these fonts outside waits for the licence check.
+- Fonts: PP Frama for headings, PP Neue Montreal for reading text, in web pages, Word, PowerPoint, the business card and examples (D-DOCFONTS-316-9d2c). Email lists PP first and Arial as a hidden backup.
 - Not built at S309 close: the .pptx (done in S310, below).
 
 ## Stage 5 Part A finish (S310, 28 October 2026). Status: Review, not approved
@@ -57,7 +53,6 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - Looked at by eye at 375 and 1200 px: letter, flyer, signature, newsletter, business card, video background, cheat sheet, form, colour in use, 08-examples. Fixed: list numbers sat on the wrong line when a sentence wrapped (`.sent` now `vertical-align:top`, all pages); the signature preview was cut off on a phone; Back and Next links touched the screen edge on a phone (all pages); Back and Next links on six example pages pointed to the wrong pages (now follow the index order); grey text on the kōwhai card in Colour in use was 4.12 to 1 (now ink); the examples index footer said "04 Type".
 - Checks after the fixes: wrap check "TOTAL fails 0" and the bad page still caught; kit check 44 runs, every page clean except the logo chapter's deliberate bad examples.
 - Not checked: PowerPoint on Windows, Keynote, Google Slides, a real phone, Safari, print, email apps, screen reader, a person using the template. LibreOffice here cannot open any .pptx, so only PowerPoint for Mac rendered it.
-- The lockup PNG carries the wordmark font. The licence warning in `../LOGO_RULES.md` section 0 applies: no public use of the template until that is settled.
 
 ## Word templates (S311, 28 October 2026). Status: Review, not approved
 
@@ -70,7 +65,6 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - Differences from the HTML: notice boxes have square corners (Word tables cannot round them). Labels set in capitals show fields in capitals too (`{{TOOL.NAME}}`); the stored text is lower case.
 - Line endings in Word are checked by eye, not by script (`../SENTENCE_WRAP_RULE.md`). Read every line end again once real text replaces the fields.
 - Not checked: Word on Windows, Google Docs, Pages, print on paper, a screen reader, a person filling one in, a filled-in version with real client text. LibreOffice cannot open Office files here, so only Word for Mac rendered them.
-- The lockup PNG carries the wordmark font. The licence warning in `../LOGO_RULES.md` section 0 applies.
 
 ## Icons, Part B1 (S312, 28 October 2026). Status: Review, not approved
 

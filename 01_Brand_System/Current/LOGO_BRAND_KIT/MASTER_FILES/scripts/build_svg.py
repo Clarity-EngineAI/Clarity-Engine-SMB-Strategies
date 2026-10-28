@@ -32,8 +32,8 @@ NAME_SIZE = 0.46   # x mark height
 GAP = 0.28         # x mark height
 TRACKING = -0.01   # em
 
-NOTICE = ("NOT SAFE TO USE until the PP Neue Gstaad Logo Licence is settled. "
-          "CE-S307-LOGOKIT-20261028-9d2c, Review.")
+NOTICE = ("Clarity Engine master file. "
+          "CE-S307-LOGOKIT-20261028-9d2c, Approved (D-LOGORULES-307-9d2c).")
 
 
 def read_mark(path):

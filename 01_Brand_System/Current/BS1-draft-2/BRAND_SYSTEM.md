@@ -1,5 +1,7 @@
 # Clarity Engine Brand System, BS1 draft 2
 
+**Note, 29 October 2026 (S326):** the kit in `01_Brand_System/Current/` is the one current brand (D-ONEBRAND-325-9d2c). Where this draft disagrees, the kit wins: colours from `../COLOUR_IDENTITY/DIRECTION_A/values.md` (the #ffd64e yellow and v1.0 colours here are retired), fonts from `../FONT_DECISION.md` (section 2's use-by-use hold rows no longer apply), logo from `../LOGO_BRAND_KIT/LOGO_RULES.md`. Type sizes, print page and web widths in sections 2d and 4 still apply.
+
 Status: Review (draft). Not accepted as a whole. **Fonts locked by Brad on 28 October 2026 (`../FONT_DECISION.md`, D-FONTS-LOCKED-304-9d2c): PP Frama Regular headings, PP Neue Montreal Regular, Medium and Italic.** Colours are under expert review before sign-off (`00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_COLOUR_REVIEW.md`). CE-S304-BRANDBASICS-20261028-9d2c. 28 October 2026.
 
 Name: "BS1 draft 2" is the version of this file. Draft 2 adds the purchased Pangram Pangram fonts (section 2). Draft 1 is kept unchanged beside it. It is not the same thing as "Web and print style guide v1.0", which is the older PDF this builds on. When Brad accepts, the accepted copy is renamed "BS1 accepted" with the date and its hash recorded. Later changes become BS2, never edits to an accepted file.

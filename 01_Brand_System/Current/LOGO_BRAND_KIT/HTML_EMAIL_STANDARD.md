@@ -59,7 +59,6 @@ Insert the SVG if the program accepts it (current Word and PowerPoint do). Other
 - Black on light, white on dark (see LOGO_RULES.md section 6).
 - Clear space of half the mark's height all round.
 - No filter, shadow, outline or bold.
-- The Logo Licence is settled (see LOGO_RULES.md section 0). Until it is, the lockup is not used in public.
 
 ## Not checked
 

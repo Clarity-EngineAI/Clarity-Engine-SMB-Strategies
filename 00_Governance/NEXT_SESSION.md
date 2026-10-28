@@ -1,5 +1,17 @@
 # Next session
 
+In plain words: the brand records are fixed (F2). Every pointer now says the kit in `01_Brand_System/Current/` is the one current brand, and the old v1.0 guide is retired and kept.
+
+**Latest (29 October 2026, S326):** Done: Brad confirmed F1 in chat; F2 done: AGENTS.md, `01_Brand_System/CURRENT_DESIGN_GUIDE.md` and `DESIGN_GUIDE_HISTORY.md` lead to the kit; colour decision written in `01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md` (Direction A, Kōwhai, Approved); `CONFLICTS.md` superseded; `CONSUMERS.md` line on the website corrected (2.2); font fallback line fixed (7.4); licence-hold wording removed from logo and font rules and file comments. Checks: old-brand names only on lines marked retired; 59 links resolve. Not done: website, form and PDFs still in the old brand (F4). Next: Brad reviews F2, then Claude runs F3. Decision needed: Brad's review of F2.
+
+Kit and templates fix (F3): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-326-9d2c_F3_KIT_TEMPLATES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-326-9d2c_F2_RECORDS_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: many bounded fixes to known kit and template files.
+
+## Earlier: S325
+
 In plain words: Brad made the five audit decisions and fix session F1 is done. The email signature's moving version now shows the logo with the name, and the Burst glitch is fixed.
 
 **Latest (29 October 2026, S325):** Done: D1 to D5 recorded (one brand: the kit; Brad settles licences; Sweep; PDFs fine; contact m +64 22 854 9696, e brad@clarityengine.co.nz), see `00_Governance/PROJECT_SCOPE_SUMMARY.md`; F1 done: signature Version 2 uses `EMAIL_SIGNATURE/ce-lockup-anim-sweep-96.gif`, Burst build fixed with a frame count check, website and form fixes saved to git (form `revisions/`, 352 MB, left local). Next: Brad reviews the signature, then Claude runs F2 brand records. Decision needed: Brad's review of F1. Later in S325, at Brad's request: signature details now come first, then the logo, then a confidentiality line and a print line with a leaf icon (`EMAIL_SIGNATURE/ce-icon-leaf-16px@2x.png`, from Lucide 'leaf', ISC); phone, email and website share one size (14 px) and colour (#005860). Checked in the browser pane at desktop and 375 px: all images load, no sideways scroll. Not checked: Gmail, Outlook, phone mail, a real sent email.

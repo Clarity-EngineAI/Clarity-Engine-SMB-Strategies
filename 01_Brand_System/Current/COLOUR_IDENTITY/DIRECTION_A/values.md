@@ -1,6 +1,10 @@
 # Direction A: Kōwhai values
 
-Task CE-S306-COLOURIDENTITY-20261028-9d2c. Proposal only. Hex values are computed from the OKLCH rule in [../TESTS/directions.py](../TESTS/directions.py); test output in [../TESTS/results.txt](../TESTS/results.txt).
+Task CE-S306-COLOURIDENTITY-20261028-9d2c. Status: Approved, current brand colours (colour decision recorded 29 October 2026, S326).
+
+**Colour decision.** Direction A, Kōwhai, is the Clarity Engine colour set. Brad approved Direction A in chat during the logo kit work (recorded in the kit README and quoted in audit finding 7.1, `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S7_ACROSS_MEDIA.md`), and on 29 October 2026 confirmed the kit in `01_Brand_System/Current/` as the one current brand (D-ONEBRAND-325-9d2c). The 12 colours, their roles, the proportion limits and the one-kōwhai-moment rule below are the rule. The older yellow #ffd64e, charcoal #1c1b1f, warm white #f9f6f0 and pale purple #cec8f4 from style guide v1.0 are retired. Directions B and C stay as history.
+
+Hex values are computed from the OKLCH rule in [../TESTS/directions.py](../TESTS/directions.py); test output in [../TESTS/results.txt](../TESTS/results.txt).
 
 Idea: Warm light on a cool, clean page. The signature is a deep kōwhai gold, the yellow of the native flowering tree, placed on near-white paper that has no beige in it, with sea-teal ink doing the quiet work.
 
