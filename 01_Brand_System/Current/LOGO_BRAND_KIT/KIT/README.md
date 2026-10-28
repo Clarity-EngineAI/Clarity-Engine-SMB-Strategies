@@ -95,3 +95,9 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - Three options in `../MOTION/` (see its `README.md`), shown in a new "Animated mark" section of `10-movement.html`. Brad picks one at review; recommended Sweep, which matches the waiting state.
 - Waiting state fixed in `motion.js`: it had dimmed the centre ring. `../TESTS/motion_check.html` now checks 27 rays and 4 fixed shapes.
 - Not checked: Gmail, Outlook, Apple Mail, phones, Safari, Firefox, real social posting.
+
+## Image plan, Part B2 (S315, 29 October 2026). Status: Review, not approved
+
+- `../IMAGES/`: one-page style guide, four "Paste into ChatGPT" prompts (website hero, article header, social post background, slide image), register with a 10-point brand check, `INBOX/` for Brad's pictures, and the OpenAI terms check with dated quotes.
+- Split layout note in `10-movement.html` now points to the image plan. The frame stays empty until a picture is approved.
+- No pictures made yet. Not checked: any prompt in ChatGPT, NZ copyright law on AI pictures.

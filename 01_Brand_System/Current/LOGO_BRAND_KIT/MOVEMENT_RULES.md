@@ -17,7 +17,7 @@ In plain words: seven ways to give a page life, each with one job (help people f
 3. **Large figures** `.figures` / `.figure`. One to three per view. PP Frama 56 to 88 px. Every number is true and checkable and has its words beside it. Never rounded up.
 4. **Pull quote** `.pullquote`. A line repeated from the same page, or a real person's words with their permission and name. Never a made-up testimonial. 4 px left rule: Tide on light, Kōwhai on Tidal ink.
 5. **Section bands** `.band-mist`, `.band-foam`, `.band-ink`, `.band-kowhai`. One idea per band. Plain Chalk between two bands of the same colour. One Kōwhai band per page, for the ask, with the ink button. Not Tide.
-6. **Split layout** `.split` (`.flip` puts the picture first on wide screens). Words first on a phone. The picture side waits for the image plan (Part B2); until then it is an empty Mist frame.
+6. **Split layout** `.split` (`.flip` puts the picture first on wide screens). Words first on a phone. The picture side follows `IMAGES/IMAGE_STYLE_GUIDE.md` (Part B2). Until a picture is approved it is an empty Mist frame.
 7. **Gentle web motion.**
    - Fade and rise: add `.reveal` to a whole block (section, card, list). 400 ms, rises 16 px, once. Blocks on screen at load show at once. Blocks a jump carries past show too, so nothing is left hidden.
    - Hover and focus: colour only, 150 ms, on `.btn`, nav links and `.textlink`.
