@@ -36,7 +36,7 @@ field('ai.tried','ai','What have you tried?',when={'id':'ai.personal','values':[
 yes('ai.business','ai','Does anyone use AI for this business?','What do staff or outside helpers use it for?')
 field('ai.help','ai','What would you like help understanding?')
 REPLY_STYLES=['Quick update','Plain explanation','Step by step','Help me decide']
-field('reply.style','ai','Which everyday reply style would you like?','Your reference guide shows each style in "Choose how replies look". Plain explanation is a good start. You can change it later.',type='select',options=[*REPLY_STYLES,UNKNOWN])
+field('reply.style','ai','Which everyday reply style would you like?','Plain explanation is a good start. You can change it later.',type='select',options=[*REPLY_STYLES,UNKNOWN])
 field('reply.tried','ai','Which styles did you try before choosing?','For example: Plain explanation and Quick update.',when={'id':'reply.style','values':REPLY_STYLES})
 field('people.roles','people','Who does the work?','Roles or teams are enough. Add shared people below if you need to link them to tasks.')
 field('people.outside','people','Who helps from outside the business?','A role or support company is enough.')

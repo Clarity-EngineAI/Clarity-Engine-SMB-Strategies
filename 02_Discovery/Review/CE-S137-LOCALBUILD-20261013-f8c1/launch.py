@@ -14,7 +14,7 @@ import urllib.request
 import webbrowser
 
 ROOT = Path(__file__).resolve().parent
-CONTACT = 'support@clarityengine.co.nz'
+CONTACT = 'brad@clarityengine.co.nz'
 
 
 HANDLING_TERMS = dict(information='General descriptions of your business, tools and everyday work',

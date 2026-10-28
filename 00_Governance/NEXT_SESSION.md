@@ -1,5 +1,16 @@
 # Next session
 
+In plain words: the discovery form and its reports are fixed (F5). The website restyle (F4) waits for your website scope; if you want, polish (F6) can go next.
+
+**Latest (29 October 2026, S329):** Done: F5. A wrong link now shows only "Ask Brad for a new link". The form uses the brand fonts, colours and logo. "Which other part?" and the consent question are fixed. The reports no longer show internal codes and use the brand font in the PDF. Checked in the browser at phone and desktop width; all 151 tests pass. Not done: the AI wording shown twice (3.12), JavaScript-off page not seen, PDF pages not looked at by eye. Details: `00_Governance/Sessions/Checkpoints/2026-10-29-329-9d2c_F5_DONE.md`.
+
+Website restyle (F4) or polish (F6): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-329-9d2c_F4_OR_F6.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-329-9d2c_F5_DONE.md`.
+
+Recommended next-session model: Claude Opus 5.5 for F4, Claude Sonnet 5.5 for F6.
+Reasoning level: high.
+Reason: F4 restyles a whole site; F6 is bounded sweeps.
+
+## Earlier: S328
 In plain words: the slide, Word, email and social templates are fixed (F3b), so F3 is finished. The discovery form (F5) is next.
 
 **Latest (29 October 2026, S328):** Done: F3b. Slide text is bigger for a room, the slide picture and build-note faults are gone, the Word files are set to New Zealand English with 10 pt reading text, the email standard has an email rules section, the newsletter has preview text and a bigger stop link, and the LinkedIn banner, story and portrait posts keep words clear of the app's own buttons. Checked in PowerPoint and Word for Mac and in the browser. No test email sent. Details: `00_Governance/Sessions/Checkpoints/2026-10-29-328-9d2c_F3B_DONE.md`. Brad reviews F3b; the email rules section also needs his approval.

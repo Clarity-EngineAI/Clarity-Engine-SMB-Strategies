@@ -58,11 +58,12 @@ class OpeningTests(unittest.TestCase):
             self.assertEqual(error.code, 403)
             self.assertIn('text/html', error.headers['Content-Type'])
             text = error.read().decode()
-            self.assertIn('support@clarityengine.co.nz', text)
-            self.assertEqual(text.count('support@clarityengine.co.nz'),2)
-            self.assertIn('Getting started',text)
-            self.assertNotIn('Let’s get your form open',text)
-            self.assertIn('OPEN_FORM.command', text)
+            self.assertIn('This access link is invalid or has been withdrawn.', text)
+            self.assertIn('Ask Brad for a new link', text)
+            self.assertIn('brad@clarityengine.co.nz', text)
+            # F5 3.3: an owner with a bad link never sees Brad's private setup steps.
+            for private in ['For Brad', 'OPEN_FORM.command', 'Getting started', 'Set up once', 'Open form']:
+                self.assertNotIn(private, text)
             self.assertNotIn('Set-Cookie', error.headers)
             self.assertEqual(len(self.http.app.sessions), 0)
         finally:

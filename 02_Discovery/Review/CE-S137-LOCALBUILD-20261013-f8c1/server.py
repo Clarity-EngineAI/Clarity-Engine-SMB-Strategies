@@ -91,7 +91,7 @@ class App:
         if not self.accepted(record):raise PermissionError('Accept the current privacy and security terms before preparing outputs.')
         self.check_terms(self.terms())
         if self.terms().get('restrictions','').strip().lower() not in ['none','no additional restrictions','none recorded']:
-            raise PermissionError('The proposed terms contain restrictions. Review the specific permitted subset before preparing outputs or shared copies. This candidate holds that preparation.')
+            raise PermissionError('The proposed terms contain restrictions. Review the specific permitted subset before preparing outputs or shared copies. Reports are paused until you check the extra limits.')
         return model.permitted(record)
     def visible_fields(self,a=None):
         terms=self.terms(a);proposed=terms.get('proposed',['notes','sharing'])
@@ -159,8 +159,20 @@ class App:
 
 def opening_help(message):
     page=(ROOT/'START_HERE.html').read_text()
-    page=page.replace('href="web/style.css"','href="/style.css"').replace('src="web/assets/clarity-engine-logo.png"','src="/assets/clarity-engine-logo.png"').replace('href="START_HERE.html"','href="/"').replace('src="web/reopen.js"','src="/reopen.js"')
+    page=page.replace('href="web/style.css"','href="/style.css"').replace('src="web/assets/ce-lockup-black.svg"','src="/assets/ce-lockup-black.svg"').replace('href="START_HERE.html"','href="/"').replace('src="web/reopen.js"','src="/reopen.js"')
     return page.replace('<!-- opening-status -->','<p class="opening-status" role="status">'+html.escape(message)+'</p>')
+
+def bad_link_page(message):
+    # An owner with a wrong or withdrawn link sees only this. Brad's setup steps stay on his own page.
+    return ('<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Link problem | Clarity Engine</title><link rel="stylesheet" href="/style.css"></head>'
+        '<body class="getting-started"><header class="masthead"><a class="brand" href="/"><img src="/assets/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine home"></a></header>'
+        '<main class="welcome error-view"><h1 class="section-title">This link will not open</h1><p class="lead bad-link-message" role="alert">'+html.escape(message)+'</p>'
+        '<p class="lead"><strong>Ask Brad for a new link.</strong> Your answers are safe.</p>'
+        '<p class="lead">Brad: +64 22 854 9696 or <a class="help-link" href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a></p></main></body></html>')
+
+STATIC_ASSETS={'/assets/clarity-engine-logo.png':('web/assets/clarity-engine-logo.png','image/png'),'/assets/ce-lockup-black.svg':('web/assets/ce-lockup-black.svg','image/svg+xml')}
+BRAND_FONTS={'PPFrama-Regular.woff2','PPNeueMontreal-Regular.woff2','PPNeueMontreal-Medium.woff2','PPNeueMontreal-Italic.woff2'}
+FONT_DIR=ROOT.parents[2]/'01_Brand_System/Current/fonts/web'
 
 class Handler(BaseHTTPRequestHandler):
     server_version='ClarityEngineLocal/1'
@@ -175,7 +187,7 @@ class Handler(BaseHTTPRequestHandler):
         if not s or s['expires']<time.time():raise PermissionError('Open your current Clarity Engine access link to continue.')
         if s['id']:
             a=self.server.app.store.assignment(s['id'])
-            if not a or not a['active']:raise PermissionError('This access link has been withdrawn. Email support@clarityengine.co.nz for help.')
+            if not a or not a['active']:raise PermissionError('This access link has been withdrawn. Email brad@clarityengine.co.nz for help.')
         else:a=None
         return s,a
     def body(self):
@@ -197,21 +209,25 @@ class Handler(BaseHTTPRequestHandler):
         if app.secure and (getattr(self.server,'stopped',False) or time.monotonic()>=self.server.deadline):raise PermissionError('This rehearsal has ended.')
         if path=='/access' and not write:
             sid=app.login(q.get('key',[''])[0])
-            if not sid:return self.send(403,opening_help('This access link is invalid or has been withdrawn.'),'text/html; charset=utf-8')
+            if not sid:return self.send(403,bad_link_page('This access link is invalid or has been withdrawn.'),'text/html; charset=utf-8')
             response=q.get('response',[''])[0];destination='/'
             if response:
                 selected=store.assignment(response);signed_in=app.sessions[sid]
                 if not selected or not selected['active'] or not app.collaboration.enabled(response) or (signed_in['id'] and signed_in['id']!=response):
-                    return self.send(403,opening_help('This shared response is unavailable for this access link. Ask Clarity Engine for the current link.'),'text/html; charset=utf-8')
+                    return self.send(403,bad_link_page('This shared response is unavailable for this access link.'),'text/html; charset=utf-8')
                 # Selection is a local route only. The collaboration API still checks permission.
                 destination='/?'+urlencode({'response':response})
             return self.send(303,b'','text/plain',{'Location':destination,'Set-Cookie':f'{app.cookie_name}={sid}; HttpOnly; SameSite=Strict; Path=/'+('; Secure' if app.secure else '')})
         if path=='/health' and not write:
             return self.send(200,{'application':'clarity-discovery','version':'1.1','record_id':tokenhash(str(store.path.resolve()))})
-        if path=='/assets/clarity-engine-logo.png' and not write:
-            logo=ROOT/'web/assets/clarity-engine-logo.png'
-            if not logo.is_file():return self.send(404,{'error':'Logo unavailable. Email support@clarityengine.co.nz.'})
-            return self.send(200,logo.read_bytes(),'image/png')
+        if path in STATIC_ASSETS and not write:
+            name,mime=STATIC_ASSETS[path];logo=ROOT/name
+            if not logo.is_file():return self.send(404,{'error':'Logo unavailable. Email brad@clarityengine.co.nz.'})
+            return self.send(200,logo.read_bytes(),mime)
+        if path.startswith('/fonts/') and path[7:] in BRAND_FONTS and not write:
+            font=FONT_DIR/path[7:]
+            if not font.is_file():return self.send(404,{'error':'Font unavailable.'})
+            return self.send(200,font.read_bytes(),'font/woff2')
         if path in ['/','/app.js','/style.css','/reopen.js'] and not write:
             name={'/':'index.html','/app.js':'app.js','/style.css':'style.css','/reopen.js':'reopen.js'}[path];mime={'/':'text/html; charset=utf-8','/app.js':'text/javascript; charset=utf-8','/style.css':'text/css; charset=utf-8','/reopen.js':'text/javascript; charset=utf-8'}[path]
             return self.send(200,(ROOT/'web'/name).read_bytes(),mime)
@@ -263,7 +279,7 @@ class Handler(BaseHTTPRequestHandler):
             if app.accepted(incoming,a) and not app.accepted(current,a):
                 store.db.execute('INSERT INTO acceptances VALUES (?,?,?,?,?)',(a['id'] if a else '',saved['revision'],time.time(),policies.fingerprint(app.terms(a)),dumps(dict(policies=policies.bundle(),terms=app.terms(a)))))
                 store.db.commit()
-            return self.send(200,dict(record=app.visible(a),message='Saved. Earlier answer versions are kept. Refresh outputs after any change.'))
+            return self.send(200,dict(record=app.visible(a),message='Saved.'))
         if path=='/api/diagram' and not write:
             from outputs import diagram_bundle
             workflow=q.get('workflow',['all'])[0];fmt=q.get('format',['svg'])[0]
@@ -393,7 +409,7 @@ class Handler(BaseHTTPRequestHandler):
         except Conflict as e:self.send(409,{'error':str(e)})
         except (ValueError,TypeError,KeyError,OverflowError) as e:self.send(400,{'error':str(e) if isinstance(e,ValueError) else 'The submitted record is incomplete or invalid. The previous save remains available.'})
         except (ImportError,RuntimeError) as e:self.send(503,{'error':'This output is unavailable: '+str(e)+'. Previous saved answers are unchanged.'})
-        except Exception:self.send(500,{'error':'This action could not finish. Saved answers remain available. Email support@clarityengine.co.nz for help.'})
+        except Exception:self.send(500,{'error':'This action could not finish. Saved answers remain available. Email brad@clarityengine.co.nz for help.'})
     def do_GET(self):self.run_dispatch()
     def do_POST(self):self.run_dispatch(True)
 

@@ -23,11 +23,12 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 
-PAPER = "#f6f5f1"
-INK = "#242424"
-YELLOW = "#f1ff42"
-LILAC = "#e9e3f5"
-MUTED = "#555555"
+# Direction A colours (01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md). LILAC now holds Foam.
+PAPER = "#F8FAFD"
+INK = "#051C1F"
+YELLOW = "#FCBB20"
+LILAC = "#D7F4F3"
+MUTED = "#445D60"
 _FONT_LOCK = threading.Lock()
 _FONT_CACHE = None
 KEY = ("Key: rectangles are tasks; diamonds mark tasks with conditional paths; rounded boxes are recorded finishes; dashed boxes are gaps. "
@@ -59,6 +60,18 @@ def _fonts():
         # The private .venv set up by SET_UP_PYTHON.command keeps its own copy, used first.
         folders = [Path(__file__).resolve().parent / ".venv" / "fonts"]
         folders += [root / "node" / "node_modules" / "pdfjs-dist" / "standard_fonts" for root in roots]
+        # Brand fonts first (PDF-ready copies made by make_pdf_fonts.py), then the Liberation Sans fallback.
+        brand = Path(__file__).resolve().parent / ".venv" / "fonts"
+        names = ("PPNeueMontreal-Regular.ttf", "PPNeueMontreal-Medium.ttf", "PPFrama-Regular.ttf")
+        if all((brand / n).is_file() for n in names):
+            normal_face = TTFont("CEMontreal", str(brand / names[0]))
+            bold_face = TTFont("CEMontrealMedium", str(brand / names[1]))
+            pdfmetrics.registerFont(normal_face)
+            pdfmetrics.registerFont(bold_face)
+            _FONT_CACHE = {"regular": str(brand / names[0]), "bold": str(brand / names[1]), "normal_name": "CEMontreal",
+                           "bold_name": "CEMontrealMedium", "glyphs": set(normal_face.face.charToGlyph) & set(bold_face.face.charToGlyph),
+                           "licence": "", "licence_path": "", "family": "PP Neue Montreal"}
+            return _FONT_CACHE
         for folder in folders:
             regular, bold, licence = (folder / name for name in ("LiberationSans-Regular.ttf", "LiberationSans-Bold.ttf", "LICENSE_LIBERATION"))
             if all(p.is_file() for p in (regular, bold, licence)):
@@ -68,7 +81,7 @@ def _fonts():
                 pdfmetrics.registerFont(bold_face)
                 _FONT_CACHE = {"regular": str(regular), "bold": str(bold), "normal_name": "CELiberation",
                                "bold_name": "CELiberationBold", "glyphs": set(normal_face.face.charToGlyph) & set(bold_face.face.charToGlyph),
-                               "licence": licence.read_text(), "licence_path": str(licence)}
+                               "licence": licence.read_text(), "licence_path": str(licence), "family": "Liberation Sans"}
                 return _FONT_CACHE
         raise ExportUnavailable("The bundled Liberation Sans font and licence were not found. Use SVG or text; no answer text has been dropped.")
 
@@ -277,6 +290,8 @@ def _gaps(record):
     gaps = []
     for key, answer in record.get("answers", {}).items():
         state = answer.get("state", "unanswered")
+        if _s(key).startswith("consent."):
+            continue
         if state in ("unanswered", "unknown", "declined", "deferred", "conflict"):
             gaps.append({"reference": _s(key), "state": state, "detail": _value(answer.get("value"))})
     for workflow in record.get("workflows", []):
@@ -388,7 +403,7 @@ def _box(primitives, x, y, width, height, title, identifier, subtitle="", termin
 
 def _base_panel(title, revision, label, height=720):
     p = [{"type": "rect", "x": 0, "y": 0, "w": 1120, "h": height, "fill": PAPER, "stroke": "none", "radius": 0}]
-    _text(p, 40, 42, "CLARITY ENGINE", 12, weight="bold")
+    _text(p, 40, 42, "Clarity Engine", 12)
     _text(p, 40, 78, _short(title, 37, 1)[0], 28)
     _text(p, 40, 108, label + " | Source revision " + _s(revision), 12, MUTED)
     p.append({"type": "rect", "x": 40, "y": 124, "w": 64, "h": 4, "fill": YELLOW, "stroke": "none", "radius": 0})
@@ -461,7 +476,7 @@ def _svg(panel, identifier):
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + identifier + '-title ' + identifier + '-desc" viewBox="0 0 ' + str(panel["width"]) + ' ' + str(panel["height"]) + '" width="' + str(panel["width"]) + '" height="' + str(panel["height"]) + '">',
              '<title id="' + identifier + '-title">' + escape(panel["title"][:60]) + '</title>',
              '<desc id="' + identifier + '-desc">Recorded workflow tasks and explicit connections; the matching text preserves all details and gaps.</desc>',
-             '<g font-family="Helvetica, Arial, sans-serif">']
+             '<g font-family="PP Neue Montreal, Arial, Helvetica, sans-serif">']
     for item in panel["primitives"]:
         kind = item["type"]
         if kind == "rect":
@@ -501,17 +516,22 @@ def _plain_report(record, diagrams, gaps, plan, usage):
         refs.update({_s(x.get("id")): _s(x.get("name")) or "Name not recorded" for x in record.get(group, [])})
     for workflow in record.get("workflows", []):
         refs.update({_s(x.get("id")): _s(x.get("name")) or "Task name not recorded" for x in workflow.get("tasks", [])})
-    refs.update({_s(k): _s(labels.get(k)) or _label(k) for k in record.get("answers", {})})
+    # Reader copy: never show a question code. The permission records and codes stay in the background section.
+    refs.update({_s(k): _s(labels.get(k)) or "A question without a title" for k in record.get("answers", {})})
     lines = ["Clarity Engine | Discovery report", "Source revision: " + _s(record.get("revision", 0)), "",
              "1. Discovery: reported current practice", "These are saved statements, not independent checks.",
              "Business and setup"]
+    shown = 0
     for key, answer in record.get("answers", {}).items():
+        if _s(key).startswith("consent."):
+            continue
+        shown += 1
         value = answer.get("value", "")
         if isinstance(value, list):
             value = "; ".join(map(_s, value))
-        lines.extend(["", _s(labels.get(key)) or _label(key),
+        lines.extend(["", _s(labels.get(key)) or "A question without a title",
                       "  " + state_labels.get(answer.get("state"), _value(answer.get("state"))) + ": " + _value(value)])
-    if not record.get("answers"):
+    if not shown:
         lines.append("No business or setup answers recorded.")
     for group, heading in (("people", "People and responsibilities"), ("tools", "Software and accounts"), ("materials", "Templates and documents")):
         lines.extend(["", heading])
@@ -598,9 +618,10 @@ def build_report(record):
                       for d in diagrams)
     page = ('<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Clarity Engine | Discovery report</title><style>'
-            'body{margin:0;background:' + PAPER + ';color:' + INK + ';font:16px/1.55 Helvetica,Arial,sans-serif}'
-            'main{max-width:1120px;margin:40px auto;padding:24px}h1{font-size:36px;line-height:1.15;font-weight:500}'
-            'h2{font-weight:500;margin-top:40px}pre{font:14px/1.6 Helvetica,Arial,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}'
+            '@font-face{font-family:"PP Neue Montreal";src:url(/fonts/PPNeueMontreal-Regular.woff2) format("woff2")}@font-face{font-family:"PP Frama";src:url(/fonts/PPFrama-Regular.woff2) format("woff2")}'
+            'body{margin:0;background:' + PAPER + ';color:' + INK + ';font:16px/1.55 "PP Neue Montreal",Arial,Helvetica,sans-serif}'
+            'main{max-width:1120px;margin:40px auto;padding:24px}h1,h2{font-family:"PP Frama","PP Neue Montreal",Arial,sans-serif}h1{font-size:36px;line-height:1.15;font-weight:400}'
+            'h2{font-weight:400;margin-top:40px}pre{font:14px/1.6 "PP Neue Montreal",Arial,Helvetica,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}'
             'header{border-bottom:3px solid ' + INK + ';padding-bottom:18px}section{margin-top:32px}'
             '.diagram-container{width:100%;max-width:100%;min-width:0;overflow-x:auto;margin:20px 0}svg{display:block;width:100%;min-width:1120px}'
             'summary{cursor:pointer;padding:12px 0}summary:focus-visible{outline:3px solid ' + INK + '}'
@@ -714,6 +735,9 @@ def _pdf(text, panels=()):
                     c.line(x, height - y, x - 10, height - y - 5)
             c.restoreState()
 
+    # Start every page in the brand font, so no standard Helvetica reference is written into the PDF.
+    from reportlab import rl_config
+    rl_config.canvas_basefontname = font_bundle["normal_name"]
     output = io.BytesIO()
     doc = SimpleDocTemplate(output, pagesize=landscape(A4), rightMargin=40, leftMargin=40,
                             topMargin=30, bottomMargin=34, title="Clarity Engine | Discovery", author="Clarity Engine")
@@ -734,7 +758,8 @@ def _pdf(text, panels=()):
         canvas.setFont(font_bundle["normal_name"], 8)
         # The SIL licence permits notices in easily viewed metadata. No font
         # binaries are copied into the repository; PDFs embed needed glyphs.
-        canvas.setSubject("Rendering font: Liberation Sans, SIL Open Font License 1.1.\n" + font_bundle["licence"])
+        if font_bundle["licence"]:
+            canvas.setSubject("Rendering font: Liberation Sans, SIL Open Font License 1.1.\n" + font_bundle["licence"])
         canvas.setFillColor(colors.HexColor(MUTED))
         canvas.drawString(40, 18, "Clarity Engine | Source version is recorded in the content")
         canvas.drawRightString(landscape(A4)[0] - 40, 18, str(document.page))
@@ -805,7 +830,8 @@ def diagram_bundle(record, workflow_id="all", format="svg"):
         archive.writestr("index.json", json.dumps(index, ensure_ascii=False, indent=2).encode())
         archive.writestr("READ-ME.txt", combined.encode())
         if format in ("png", "pdf"):
-            archive.writestr("font-licence.txt", _fonts()["licence"].encode())
+            if _fonts()["licence"]:
+                archive.writestr("font-licence.txt", _fonts()["licence"].encode())
     return output.getvalue(), "application/zip", stem + "-" + format + ".zip"
 
 
