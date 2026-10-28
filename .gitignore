@@ -39,3 +39,9 @@ tmp/
 .claude/
 .codex/
 .cursor/
+
+# Licensed font files: the licences do not allow passing them on, so they stay on this Mac only
+/01_Brand_System/Current/fonts/
+/01_Brand_System/Current/fonts-local
+__pycache__/
+*.pyc

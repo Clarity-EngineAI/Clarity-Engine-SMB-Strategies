@@ -1,0 +1,364 @@
+=== BASELINE: the old palette, signature yellow #ffd64e against its neutrals ===
+Mud test: a neutral that shares the signature's hue family (hue gap under 35 degrees) and has any tint (chroma over 0.006)
+reads as a washed-out or darkened version of the signature, i.e. khaki, beige or mud. A cool or truly neutral ground does not.
+  yellow vs warm_white #f9f6f0  contrast  1.30  distance  17.0  hue gap     7  neutral chroma 0.009  MUD=True
+  yellow vs sand       #eae7e1  contrast  1.14  distance  15.2  hue gap     7  neutral chroma 0.009  MUD=True
+  yellow vs white      #ffffff  contrast  1.40  distance  19.1  hue gap     2  neutral chroma 0.000  MUD=False
+  yellow vs charcoal   #1c1b1f  contrast 12.22  distance  68.2  hue gap   155  neutral chroma 0.008  MUD=False
+  Pale purple #cec8f4 hue 291 and chroma 0.061 is the cliche set Brad named; it is removed in all three directions.
+
+
+######## DIRECTION A: Kōwhai ########
+
+-- Palette (HEX, RGB, HSL, OKLCH)
+White          #ffffff  rgb(255,255,255)  hsl(0,0%,100%)  oklch(1.000 0.000 90)  [surface]
+Chalk          #f8fafd  rgb(248,250,253)  hsl(216,56%,98%)  oklch(0.984 0.005 258)  [surface]
+Mist           #ebf1f4  rgb(235,241,244)  hsl(200,29%,94%)  oklch(0.954 0.008 229)  [surface]
+Rule           #d0d9dd  rgb(208,217,221)  hsl(198,16%,84%)  oklch(0.880 0.011 226)  [surface]
+Foam           #d7f4f3  rgb(215,244,243)  hsl(178,57%,90%)  oklch(0.946 0.030 194)  [surface]
+Tidal ink      #051c1f  rgb(5,28,31)  hsl(187,72%,7%)  oklch(0.210 0.030 207)  [ink]
+Slate          #445d60  rgb(68,93,96)  hsl(186,17%,32%)  oklch(0.459 0.030 205)  [ink]
+Kōwhai         #fcbb20  rgb(252,187,32)  hsl(42,97%,56%)  oklch(0.830 0.165 82)  [signature]
+Kōwhai pressed #e5a700  rgb(229,167,0)  hsl(44,100%,45%)  oklch(0.767 0.158 82)  [state]
+Tide           #005860  rgb(0,88,96)  hsl(185,100%,19%)  oklch(0.420 0.072 205)  [state]
+Deep red       #8d1b19  rgb(141,27,25)  hsl(1,70%,33%)  oklch(0.420 0.150 27)  [state]
+Leaf           #276438  rgb(39,100,56)  hsl(137,44%,27%)  oklch(0.451 0.095 150)  [state]
+Colour count: 12 (limit about 12 including functional)
+
+-- Signature against each neutral (the "does it sit well" test)
+  Kōwhai vs White        contrast  1.71  distance  23.7  hue gap    8  neutral chroma 0.000  MUD=False
+  Kōwhai vs Chalk        contrast  1.64  distance  22.9  hue gap  176  neutral chroma 0.005  MUD=False
+  Kōwhai vs Mist         contrast  1.50  distance  21.2  hue gap  147  neutral chroma 0.008  MUD=False
+  Kōwhai vs Foam         contrast  1.48  distance  21.3  hue gap  112  neutral chroma 0.030  MUD=False
+  Kōwhai vs Tide         contrast  4.78  distance  46.2  hue gap  123  neutral chroma 0.072  MUD=False
+  Kōwhai vs Tidal ink    contrast 10.29  distance  64.7  hue gap  125  neutral chroma 0.030  MUD=False
+
+-- Contrast, every foreground on every background (text needs 4.5, large text and graphics 3)
+                     White     Chalk      Mist      Rule      Foam Tidal ink     Slate    Kōwhai Kōwhai pr      Tide  Deep red      Leaf
+White                  n/a      1.05      1.14      1.43      1.16     17.61      7.05      1.71      2.13      8.19      9.12      7.08
+Chalk                 1.05       n/a      1.09      1.37      1.11     16.84      6.74      1.64      2.04      7.83      8.72      6.77
+Mist                  1.14      1.09       n/a      1.26      1.02     15.45      6.18      1.50      1.87      7.18      8.00      6.21
+Rule                  1.43      1.37      1.26       n/a      1.24     12.29      4.92      1.19      1.49      5.71      6.36      4.94
+Foam                  1.16      1.11      1.02      1.24       n/a     15.20      6.08      1.48      1.84      7.07      7.87      6.11
+Tidal ink            17.61     16.84     15.45     12.29     15.20       n/a      2.50     10.29      8.27      2.15      1.93      2.49
+Slate                 7.05      6.74      6.18      4.92      6.08      2.50       n/a      4.12      3.31      1.16      1.29      1.00
+Kōwhai                1.71      1.64      1.50      1.19      1.48     10.29      4.12       n/a      1.24      4.78      5.33      4.14
+Kōwhai pressed        2.13      2.04      1.87      1.49      1.84      8.27      3.31      1.24       n/a      3.84      4.28      3.32
+Tide                  8.19      7.83      7.18      5.71      7.07      2.15      1.16      4.78      3.84       n/a      1.11      1.16
+Deep red              9.12      8.72      8.00      6.36      7.87      1.93      1.29      5.33      4.28      1.11       n/a      1.29
+Leaf                  7.08      6.77      6.21      4.94      6.11      2.49      1.00      4.14      3.32      1.16      1.29       n/a
+
+-- Approved text pairs (must be 4.5 or more, or marked graphic)
+  Tidal ink      on White         17.61  AAA
+  Tidal ink      on Chalk         16.84  AAA
+  Tidal ink      on Mist          15.45  AAA
+  Tidal ink      on Foam          15.20  AAA
+  Tidal ink      on Kōwhai        10.29  AAA
+  Slate          on Chalk          6.74  AA text
+  Slate          on White          7.05  AAA
+  Slate          on Foam           6.08  AA text
+  Tide           on White          8.19  AAA
+  Tide           on Chalk          7.83  AAA
+  Chalk          on Tidal ink     16.84  AAA
+  Kōwhai         on Tidal ink     10.29  AAA
+  Deep red       on White          9.12  AAA
+  Deep red       on Chalk          8.72  AAA
+  Leaf           on White          7.08  AAA
+  White          on Tide           8.19  AAA
+
+-- Forbidden pairs (must fail or be unsafe for text)
+  Kōwhai         on White          1.71  FAIL
+  Kōwhai         on Chalk          1.64  FAIL
+  White          on Kōwhai         1.71  FAIL
+  Slate          on Kōwhai         4.12  large/graphic only
+  Tide           on Tidal ink      2.15  FAIL
+  Slate          on Tidal ink      2.50  FAIL
+
+-- Logo mark (black and white) on every surface. Graphics need 3.
+  on White        black mark  21.00 ok   white mark   1.00 NO
+  on Chalk        black mark  20.08 ok   white mark   1.05 NO
+  on Mist         black mark  18.42 ok   white mark   1.14 NO
+  on Foam         black mark  18.12 ok   white mark   1.16 NO
+  on Kōwhai       black mark  12.27 ok   white mark   1.71 NO
+  on Tide         black mark   2.56 NO   white mark   8.19 ok
+  on Tidal ink    black mark   1.19 NO   white mark  17.61 ok
+  on Rule         black mark  14.65   white mark   1.43  (decoration colour, never a ground)
+
+-- Colour-blind simulation (protan = red-blind, deutan = green-blind, tritan = blue-blind)
+  protan: weakest approved text pair Slate on Foam = 6.01
+      Kōwhai         vs Chalk        distance  25.6  contrast  1.83
+      Deep red       vs Tidal ink    distance  13.2  contrast  1.47
+      Deep red       vs Leaf         distance  13.4  contrast  1.75
+      Kōwhai         vs Deep red     distance  46.7  contrast  6.16
+      Tide           vs Tidal ink    distance  22.5  contrast  2.28
+      Foam           vs Chalk        distance   2.7  contrast  1.08
+  deutan: weakest approved text pair Slate on Foam = 6.12
+      Kōwhai         vs Chalk        distance  22.1  contrast  1.54
+      Deep red       vs Tidal ink    distance  24.2  contrast  2.23
+      Deep red       vs Leaf         distance   4.3  contrast  1.08
+      Kōwhai         vs Deep red     distance  42.0  contrast  4.98
+      Tide           vs Tidal ink    distance  20.7  contrast  2.05
+      Foam           vs Chalk        distance   4.2  contrast  1.13
+  tritan: weakest approved text pair Slate on Foam = 6.08
+      Kōwhai         vs Chalk        distance  20.4  contrast  1.78
+      Deep red       vs Tidal ink    distance  30.9  contrast  2.02
+      Deep red       vs Leaf         distance  24.6  contrast  1.20
+      Kōwhai         vs Deep red     distance  38.3  contrast  4.64
+      Tide           vs Tidal ink    distance  22.0  contrast  2.23
+      Foam           vs Chalk        distance   5.4  contrast  1.11
+
+-- Greyscale (what a black-and-white printer or photocopier gives)
+  Kōwhai         vs Chalk        contrast  1.64  separates by tone
+  Foam           vs Chalk        contrast  1.11  merges: the written label must carry it
+  Mist           vs Chalk        contrast  1.09  merges: the written label must carry it
+  Kōwhai         vs Foam         contrast  1.48  merges: the written label must carry it
+  Deep red       vs Tidal ink    contrast  1.93  separates by tone
+  Tide           vs Tidal ink    contrast  2.15  separates by tone
+
+-- On the dark ground
+  White          on Tidal ink     17.61  AAA
+  Kōwhai         on Tidal ink     10.29  AAA
+  Chalk          on Tidal ink     16.84  AAA
+  Slate          on Tidal ink      2.50  FAIL
+  Tide           on Tidal ink      2.15  FAIL
+
+-- Projector (contrast cut by mixing 40 percent toward mid grey) and glare (25 percent white veil)
+  Weakest on projector: Slate on Foam 3.32
+  Weakest in glare:     Tidal ink on Kōwhai 2.36
+  Main ink on its backgrounds on a projector: 5.19, 4.99, 4.66, 4.60, 3.36
+
+
+######## DIRECTION B: The Dot ########
+
+-- Palette (HEX, RGB, HSL, OKLCH)
+White          #ffffff  rgb(255,255,255)  hsl(0,0%,100%)  oklch(1.000 0.000 90)  [surface]
+Paper          #f7f7f7  rgb(247,247,247)  hsl(0,0%,97%)  oklch(0.976 0.000 90)  [surface]
+Fog            #ebebeb  rgb(235,235,235)  hsl(0,0%,92%)  oklch(0.940 0.000 90)  [surface]
+Rule           #d4d4d4  rgb(212,212,212)  hsl(0,0%,83%)  oklch(0.870 0.000 90)  [surface]
+Ink            #0f0f0f  rgb(15,15,15)  hsl(0,0%,6%)  oklch(0.168 0.000 90)  [ink]
+Graphite       #555555  rgb(85,85,85)  hsl(0,0%,33%)  oklch(0.450 0.000 90)  [ink]
+Ember          #e84e10  rgb(232,78,16)  hsl(17,87%,49%)  oklch(0.631 0.200 38)  [signature]
+Ember pressed  #cc3f00  rgb(204,63,0)  hsl(19,100%,40%)  oklch(0.568 0.186 38)  [state]
+Ember deep     #af2f02  rgb(175,47,2)  hsl(16,98%,35%)  oklch(0.500 0.171 36)  [state]
+Deep red       #8d1925  rgb(141,25,37)  hsl(354,70%,33%)  oklch(0.420 0.150 22)  [state]
+Leaf           #236436  rgb(35,100,54)  hsl(138,48%,26%)  oklch(0.449 0.099 150)  [state]
+Colour count: 11 (limit about 12 including functional)
+
+-- Signature against each neutral (the "does it sit well" test)
+  Ember vs White        contrast  3.80  distance  41.9  hue gap   52  neutral chroma 0.000  MUD=False
+  Ember vs Paper        contrast  3.55  distance  39.9  hue gap   52  neutral chroma 0.000  MUD=False
+  Ember vs Fog          contrast  3.19  distance  36.8  hue gap   52  neutral chroma 0.000  MUD=False
+  Ember vs Ink          contrast  5.05  distance  50.4  hue gap   52  neutral chroma 0.000  MUD=False
+
+-- Contrast, every foreground on every background (text needs 4.5, large text and graphics 3)
+                     White     Paper       Fog      Rule       Ink  Graphite     Ember Ember pre Ember dee  Deep red      Leaf
+White                  n/a      1.07      1.19      1.48     19.17      7.46      3.80      4.91      6.50      9.14      7.12
+Paper                 1.07       n/a      1.11      1.38     17.89      6.96      3.55      4.58      6.07      8.53      6.65
+Fog                   1.19      1.11       n/a      1.24     16.08      6.25      3.19      4.12      5.45      7.66      5.98
+Rule                  1.48      1.38      1.24       n/a     12.93      5.03      2.56      3.31      4.39      6.16      4.81
+Ink                  19.17     17.89     16.08     12.93       n/a      2.57      5.05      3.91      2.95      2.10      2.69
+Graphite              7.46      6.96      6.25      5.03      2.57       n/a      1.96      1.52      1.15      1.23      1.05
+Ember                 3.80      3.55      3.19      2.56      5.05      1.96       n/a      1.29      1.71      2.41      1.88
+Ember pressed         4.91      4.58      4.12      3.31      3.91      1.52      1.29       n/a      1.32      1.86      1.45
+Ember deep            6.50      6.07      5.45      4.39      2.95      1.15      1.71      1.32       n/a      1.41      1.10
+Deep red              9.14      8.53      7.66      6.16      2.10      1.23      2.41      1.86      1.41       n/a      1.28
+Leaf                  7.12      6.65      5.98      4.81      2.69      1.05      1.88      1.45      1.10      1.28       n/a
+
+-- Approved text pairs (must be 4.5 or more, or marked graphic)
+  Ink            on White         19.17  AAA
+  Ink            on Paper         17.89  AAA
+  Ink            on Fog           16.08  AAA
+  Graphite       on White          7.46  AAA
+  Graphite       on Paper          6.96  AA text
+  Graphite       on Fog            6.25  AA text
+  White          on Ink           19.17  AAA
+  Ember deep     on White          6.50  AA text
+  Ember deep     on Paper          6.07  AA text
+  Deep red       on White          9.14  AAA
+  Deep red       on Paper          8.53  AAA
+  Leaf           on White          7.12  AAA
+  Ink            on Ember          5.05  AA text
+  Ember          on Ink            5.05  AA text
+
+-- Forbidden pairs (must fail or be unsafe for text)
+  Ember          on White          3.80  large/graphic only
+  Ember          on Paper          3.55  large/graphic only
+  White          on Ember          3.80  large/graphic only
+  Graphite       on Ember          1.96  FAIL
+  Graphite       on Ink            2.57  FAIL
+  Deep red       on Ember          2.41  FAIL
+
+-- Logo mark (black and white) on every surface. Graphics need 3.
+  on White        black mark  21.00 ok   white mark   1.00 NO
+  on Paper        black mark  19.60 ok   white mark   1.07 NO
+  on Fog          black mark  17.62 ok   white mark   1.19 NO
+  on Ember        black mark   5.53 ok   white mark   3.80 ok
+  on Ink          black mark   1.10 NO   white mark  19.17 ok
+  on Rule         black mark  14.17   white mark   1.48  (decoration colour, never a ground)
+
+-- Colour-blind simulation (protan = red-blind, deutan = green-blind, tritan = blue-blind)
+  protan: weakest approved text pair Ember on Ink = 3.69
+      Ember          vs Paper        distance  45.7  contrast  4.85
+      Deep red       vs Ink          distance  17.5  contrast  1.63
+      Deep red       vs Leaf         distance  13.3  contrast  1.73
+      Ember          vs Deep red     distance  20.8  contrast  2.26
+      Ember deep     vs Ink          distance  26.1  contrast  2.23
+      Fog            vs Paper        distance   3.6  contrast  1.11
+  deutan: weakest approved text pair Ember deep on Paper = 5.23
+      Ember          vs Paper        distance  35.4  contrast  3.00
+      Deep red       vs Ink          distance  27.3  contrast  2.40
+      Deep red       vs Leaf         distance   3.0  contrast  1.08
+      Ember          vs Deep red     distance  22.7  contrast  2.48
+      Ember deep     vs Ink          distance  36.2  contrast  3.42
+      Fog            vs Paper        distance   3.6  contrast  1.11
+  tritan: weakest approved text pair Ember on Ink = 4.98
+      Ember          vs Paper        distance  42.0  contrast  3.59
+      Deep red       vs Ink          distance  32.2  contrast  2.22
+      Deep red       vs Leaf         distance  24.9  contrast  1.20
+      Ember          vs Deep red     distance  21.3  contrast  2.24
+      Ember deep     vs Ink          distance  40.1  contrast  3.01
+      Fog            vs Paper        distance   3.6  contrast  1.11
+
+-- Greyscale (what a black-and-white printer or photocopier gives)
+  Ember          vs Paper        contrast  3.55  separates by tone
+  Fog            vs Paper        contrast  1.11  merges: the written label must carry it
+  Fog            vs Paper        contrast  1.11  merges: the written label must carry it
+  Ember          vs Fog          contrast  3.19  separates by tone
+  Deep red       vs Ink          contrast  2.10  separates by tone
+  Ember deep     vs Ink          contrast  2.95  separates by tone
+
+-- On the dark ground
+  White          on Ink           19.17  AAA
+  Ember          on Ink            5.05  AA text
+  Paper          on Ink           17.89  AAA
+  Graphite       on Ink            2.57  FAIL
+  Ember deep     on Ink            2.95  FAIL
+
+-- Projector (contrast cut by mixing 40 percent toward mid grey) and glare (25 percent white veil)
+  Weakest on projector: Ink on Ember 1.97
+  Weakest in glare:     Ink on Ember 1.54
+  Main ink on its backgrounds on a projector: 5.31, 5.01, 4.57, 1.97
+
+
+######## DIRECTION C: Bush ########
+
+-- Palette (HEX, RGB, HSL, OKLCH)
+White          #ffffff  rgb(255,255,255)  hsl(0,0%,100%)  oklch(1.000 0.000 90)  [surface]
+Ivory          #f6f8f2  rgb(246,248,242)  hsl(80,30%,96%)  oklch(0.976 0.008 122)  [surface]
+Sage           #d6ebdc  rgb(214,235,220)  hsl(137,34%,88%)  oklch(0.920 0.030 155)  [surface]
+Rule           #cbd8cf  rgb(203,216,207)  hsl(138,14%,82%)  oklch(0.870 0.019 156)  [surface]
+Night bush     #031b13  rgb(3,27,19)  hsl(160,80%,6%)  oklch(0.200 0.035 169)  [ink]
+Moss grey      #3c5a4e  rgb(60,90,78)  hsl(156,20%,29%)  oklch(0.440 0.041 168)  [ink]
+Bush           #004633  rgb(0,70,51)  hsl(164,100%,14%)  oklch(0.350 0.071 168)  [signature]
+Bush hover     #145843  rgb(20,88,67)  hsl(161,63%,21%)  oklch(0.413 0.075 168)  [state]
+Fern           #29734e  rgb(41,115,78)  hsl(150,47%,31%)  oklch(0.499 0.095 158)  [state]
+Butter         #eae59f  rgb(234,229,159)  hsl(56,64%,77%)  oklch(0.910 0.089 105)  [state]
+Deep red       #8d1b19  rgb(141,27,25)  hsl(1,70%,33%)  oklch(0.420 0.150 27)  [state]
+Colour count: 11 (limit about 12 including functional)
+
+-- Signature against each neutral (the "does it sit well" test)
+  Bush vs White        contrast 10.92  distance  65.4  hue gap   78  neutral chroma 0.000  MUD=False
+  Bush vs Ivory        contrast 10.20  distance  62.9  hue gap   46  neutral chroma 0.008  MUD=False
+  Bush vs Sage         contrast  8.72  distance  57.2  hue gap   13  neutral chroma 0.030  MUD=False
+  Bush vs Night bush   contrast  1.64  distance  15.4  hue gap    1  neutral chroma 0.035  MUD=False
+  Bush vs Butter       contrast  8.42  distance  56.6  hue gap   63  neutral chroma 0.089  MUD=False
+
+-- Contrast, every foreground on every background (text needs 4.5, large text and graphics 3)
+                     White     Ivory      Sage      Rule Night bus Moss grey      Bush Bush hove      Fern    Butter  Deep red
+White                  n/a      1.07      1.25      1.47     17.95      7.60     10.92      8.38      5.74      1.30      9.12
+Ivory                 1.07       n/a      1.17      1.38     16.78      7.10     10.20      7.83      5.37      1.21      8.52
+Sage                  1.25      1.17       n/a      1.18     14.34      6.07      8.72      6.69      4.59      1.04      7.28
+Rule                  1.47      1.38      1.18       n/a     12.19      5.16      7.41      5.69      3.90      1.14      6.19
+Night bush           17.95     16.78     14.34     12.19       n/a      2.36      1.64      2.14      3.13     13.85      1.97
+Moss grey             7.60      7.10      6.07      5.16      2.36       n/a      1.44      1.10      1.32      5.86      1.20
+Bush                 10.92     10.20      8.72      7.41      1.64      1.44       n/a      1.30      1.90      8.42      1.20
+Bush hover            8.38      7.83      6.69      5.69      2.14      1.10      1.30       n/a      1.46      6.47      1.09
+Fern                  5.74      5.37      4.59      3.90      3.13      1.32      1.90      1.46       n/a      4.43      1.59
+Butter                1.30      1.21      1.04      1.14     13.85      5.86      8.42      6.47      4.43       n/a      7.04
+Deep red              9.12      8.52      7.28      6.19      1.97      1.20      1.20      1.09      1.59      7.04       n/a
+
+-- Approved text pairs (must be 4.5 or more, or marked graphic)
+  Night bush     on White         17.95  AAA
+  Night bush     on Ivory         16.78  AAA
+  Night bush     on Sage          14.34  AAA
+  Night bush     on Butter        13.85  AAA
+  Moss grey      on Ivory          7.10  AAA
+  Moss grey      on White          7.60  AAA
+  Moss grey      on Sage           6.07  AA text
+  Ivory          on Bush          10.20  AAA
+  White          on Bush          10.92  AAA
+  Butter         on Bush           8.42  AAA
+  Butter         on Night bush    13.85  AAA
+  Fern           on White          5.74  AA text
+  Fern           on Ivory          5.37  AA text
+  Deep red       on White          9.12  AAA
+  Deep red       on Ivory          8.52  AAA
+  Ivory          on Night bush    16.78  AAA
+
+-- Forbidden pairs (must fail or be unsafe for text)
+  Butter         on White          1.30  FAIL
+  Butter         on Ivory          1.21  FAIL
+  Bush           on Night bush     1.64  FAIL
+  Moss grey      on Bush           1.44  FAIL
+  Fern           on Bush           1.90  FAIL
+  Deep red       on Bush           1.20  FAIL
+
+-- Logo mark (black and white) on every surface. Graphics need 3.
+  on White        black mark  21.00 ok   white mark   1.00 NO
+  on Ivory        black mark  19.63 ok   white mark   1.07 NO
+  on Sage         black mark  16.78 ok   white mark   1.25 NO
+  on Bush         black mark   1.92 NO   white mark  10.92 ok
+  on Night bush   black mark   1.17 NO   white mark  17.95 ok
+  on Butter       black mark  16.21 ok   white mark   1.30 NO
+  on Rule         black mark  14.26   white mark   1.47  (decoration colour, never a ground)
+
+-- Colour-blind simulation (protan = red-blind, deutan = green-blind, tritan = blue-blind)
+  protan: weakest approved text pair Fern on Ivory = 5.05
+      Bush           vs Ivory        distance  60.5  contrast  9.69
+      Deep red       vs Night bush   distance  13.7  contrast  1.51
+      Deep red       vs Fern         distance  18.4  contrast  2.17
+      Bush           vs Deep red     distance   4.1  contrast  1.13
+      Fern           vs Night bush   distance  31.6  contrast  3.28
+      Sage           vs Ivory        distance   4.9  contrast  1.15
+  deutan: weakest approved text pair Fern on Ivory = 5.62
+      Bush           vs Ivory        distance  62.8  contrast 10.62
+      Deep red       vs Night bush   distance  24.5  contrast  2.27
+      Deep red       vs Fern         distance   8.3  contrast  1.33
+      Bush           vs Deep red     distance  10.9  contrast  1.42
+      Fern           vs Night bush   distance  30.0  contrast  3.01
+      Sage           vs Ivory        distance   5.5  contrast  1.18
+  tritan: weakest approved text pair Fern on Ivory = 5.42
+      Bush           vs Ivory        distance  62.4  contrast 10.03
+      Deep red       vs Night bush   distance  31.7  contrast  2.08
+      Deep red       vs Fern         distance  26.7  contrast  1.49
+      Bush           vs Deep red     distance  25.0  contrast  1.24
+      Fern           vs Night bush   distance  30.1  contrast  3.09
+      Sage           vs Ivory        distance   6.2  contrast  1.17
+
+-- Greyscale (what a black-and-white printer or photocopier gives)
+  Bush           vs Ivory        contrast 10.20  separates by tone
+  Sage           vs Ivory        contrast  1.17  merges: the written label must carry it
+  Sage           vs Ivory        contrast  1.17  merges: the written label must carry it
+  Bush           vs Sage         contrast  8.72  separates by tone
+  Deep red       vs Night bush   contrast  1.97  separates by tone
+  Fern           vs Night bush   contrast  3.13  separates by tone
+
+-- On the dark ground
+  White          on Bush          10.92  AAA
+  Ivory          on Bush          10.20  AAA
+  Moss grey      on Bush           1.44  FAIL
+  Fern           on Bush           1.90  FAIL
+
+-- Projector (contrast cut by mixing 40 percent toward mid grey) and glare (25 percent white veil)
+  Weakest on projector: Moss grey on Sage 3.22
+  Weakest in glare:     Moss grey on Sage 2.43
+  Main ink on its backgrounds on a projector: 5.21, 4.92, 4.31, 4.19
+
+
+######## SUMMARY ########
+Direction A Kōwhai: 12 colours; approved pairs below 4.5: 0
+    signature mud flags: none
+Direction B The Dot: 11 colours; approved pairs below 4.5: 0
+    signature mud flags: none
+Direction C Bush: 11 colours; approved pairs below 4.5: 0
+    signature mud flags: none

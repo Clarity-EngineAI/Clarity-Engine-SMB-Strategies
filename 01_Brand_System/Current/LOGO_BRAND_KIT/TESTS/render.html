@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-NZ"><head><meta charset="utf-8"><title>Mark render test</title>
+<!-- CE-S307 Stage 1 test page. Draws the mark the way a web page does (an <img> at a set CSS width,
+     height auto), at seven sizes, for each logo file. run_tests.sh screenshots it at 1x, 2x and 3x.
+     Cell positions are fixed so analyse.html can crop them: left = 20 + col*150, top = 40 + row*170, image at +30. -->
+<style>
+html,body{margin:0;background:#fff}
+.cell{position:absolute;width:150px;height:170px}
+.lab{position:absolute;left:4px;top:4px;font:11px/1 Arial,sans-serif;color:#666;white-space:nowrap}
+img{position:absolute;display:block}
+.dark{background:#051c1f}
+.dark .lab{color:#9ab}
+.footerfilter img{filter:invert(1)}
+</style></head><body>
+<div id="g"></div>
+<script>
+const SIZES=[16,24,32,48,64,96,128];
+const A='../../assets/', F='fixtures/';
+const ROWS=[
+ {id:'svg_supplied',   src:A+'ce-logomark-black.svg', note:'Black SVG as supplied (no viewBox)'},
+ {id:'svg_viewbox',    src:F+'TEST-ONLY_black-svg-with-viewbox.svg', note:'Same SVG, viewBox added (test copy)'},
+ {id:'png_black',      src:A+'ce-logomark-black.png', note:'Black PNG 1987 x 2048 (website and form)'},
+ {id:'png_black_halfpx',src:A+'ce-logomark-black.png', note:'Black PNG, placed half a pixel off', dy:.5},
+ {id:'png_white',      src:A+'ce-logomark-white.png', note:'White PNG 913 x 941 on Tidal ink', dark:true},
+ {id:'png_invert',     src:A+'ce-logomark-black.png', note:'Black PNG with CSS invert filter (website footer)', dark:true, filter:true},
+ {id:'png_rightsized', src:null, note:'After: PNG made at the exact pixel size needed'},
+ {id:'favicon_svg',    src:A+'ce-favicon-website.svg', note:'Favicon SVG (a PNG inside an SVG)'}
+];
+const dpr=window.devicePixelRatio||1, g=document.getElementById('g');
+// Exact-size raster made from the vector by area averaging (8 x 8 supersample). This is the
+// "right-sized PNG" fix: one file per size per screen density, shown at its own pixel size.
+function rightSized(svgImg,w){
+  const W=Math.round(w*dpr), H=Math.round(w*941/913*dpr), k=8;
+  const big=document.createElement('canvas'); big.width=W*k; big.height=H*k;
+  big.getContext('2d').drawImage(svgImg,0,0,W*k,H*k);
+  const s=big.getContext('2d').getImageData(0,0,W*k,H*k).data;
+  const out=document.createElement('canvas'); out.width=W; out.height=H;
+  const o=out.getContext('2d').createImageData(W,H);
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){let a=0;
+    for(let j=0;j<k;j++)for(let i=0;i<k;i++)a+=s[((y*k+j)*W*k+(x*k+i))*4+3];
+    const p=(y*W+x)*4;o.data[p]=o.data[p+1]=o.data[p+2]=0;o.data[p+3]=Math.round(a/(k*k));}
+  out.getContext('2d').putImageData(o,0,0);
+  return {url:out.toDataURL('image/png'),cssH:H/dpr};
+}
+const vb=new Image();
+vb.onload=()=>{
+  ROWS.forEach((r,ri)=>{
+    SIZES.forEach((w,ci)=>{
+      const c=document.createElement('div');
+      c.className='cell'+(r.dark?' dark':'')+(r.filter?' footerfilter':'');
+      c.style.left=(20+ci*150)+'px'; c.style.top=(40+ri*170)+'px';
+      if(ci===0){const l=document.createElement('div');l.className='lab';l.textContent=r.note;c.appendChild(l);}
+      const im=document.createElement('img');
+      if(r.src){im.src=r.src;im.style.width=w+'px';}
+      else{const rs=rightSized(vb,w);im.src=rs.url;im.style.width=w+'px';im.style.height=rs.cssH+'px';}
+      im.style.left='0px'; im.style.top=(30+(r.dy||0))+'px';
+      c.appendChild(im); g.appendChild(c);
+    });
+  });
+  document.title='ready';
+};
+vb.src=F+'TEST-ONLY_black-svg-with-viewbox.svg';
+</script></body></html>

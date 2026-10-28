@@ -1,0 +1,26 @@
+TOTAL fails 0
+NEGATIVE CONTROL fixtures/wrap_bad.html: 66 fails (must be above 0) PASS; kinds: mid-start, lone, split
+KIT/index.html @375: blocks 20; sentences 22; fails 0
+KIT/index.html @768: blocks 20; sentences 22; fails 0
+KIT/index.html @1200: blocks 20; sentences 22; fails 0
+KIT/01-idea.html @375: blocks 49; sentences 58; fails 0
+KIT/01-idea.html @768: blocks 49; sentences 58; fails 0
+KIT/01-idea.html @1200: blocks 49; sentences 58; fails 0
+LOGO_BRAND_KIT/LOGO_CHAPTER.html @375: blocks 75; sentences 114; fails 0
+LOGO_BRAND_KIT/LOGO_CHAPTER.html @768: blocks 75; sentences 114; fails 0
+LOGO_BRAND_KIT/LOGO_CHAPTER.html @1200: blocks 75; sentences 114; fails 0
+KIT/03-colour.html @375: blocks 51; sentences 71; fails 0
+KIT/03-colour.html @768: blocks 51; sentences 71; fails 0
+KIT/03-colour.html @1200: blocks 51; sentences 71; fails 0
+KIT/04-type.html @375: blocks 74; sentences 82; fails 0
+KIT/04-type.html @768: blocks 74; sentences 82; fails 0
+KIT/04-type.html @1200: blocks 74; sentences 82; fails 0
+KIT/05-layout.html @375: blocks 31; sentences 40; fails 0
+KIT/05-layout.html @768: blocks 31; sentences 40; fails 0
+KIT/05-layout.html @1200: blocks 31; sentences 40; fails 0
+KIT/06-buttons.html @375: blocks 54; sentences 62; fails 0
+KIT/06-buttons.html @768: blocks 54; sentences 62; fails 0
+KIT/06-buttons.html @1200: blocks 54; sentences 62; fails 0
+KIT/07-applications.html @375: blocks 36; sentences 49; fails 0
+KIT/07-applications.html @768: blocks 36; sentences 49; fails 0
+KIT/07-applications.html @1200: blocks 36; sentences 49; fails 0

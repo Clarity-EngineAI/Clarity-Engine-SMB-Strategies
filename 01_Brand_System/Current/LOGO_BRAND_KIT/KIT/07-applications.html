@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In use · Clarity Engine brand kit</title>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Stage 4. Status: Review. Samples only: nothing here changes the website, the form or any template. Logo placements follow LOGO_RULES.md section 10; email follows HTML_EMAIL_STANDARD.md. Clear space notes beside each logo give the check. -->
+<link rel="icon" href="../MASTER_FILES/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kit.css">
+<style>
+.frame{border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden;background:var(--white)}
+.frame + .cap{margin-bottom:var(--s7)}
+
+/* Website. Header lockup 40 px (165 x 40), clear space 20 px; 32 px (132 x 32) below 640 px, clear space 16 px. */
+.site-hd{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);padding:20px 24px;background:var(--chalk);border-bottom:1px solid var(--rule)}
+.site-hd nav{display:flex;gap:var(--s5);font-size:15px}
+.site-hd nav a{color:var(--ink);text-decoration:none}
+.site-hd .menu{display:none;font-size:15px;color:var(--ink)}
+.site-hd .lk32{display:none}
+@media(max-width:639px){.site-hd{padding:16px}.site-hd nav,.site-hd .lk40{display:none}.site-hd .menu,.site-hd .lk32{display:block}}
+.site-hero{background:var(--chalk);padding:var(--s8) 24px}
+.site-hero h2{font-size:clamp(34px,6vw,60px);line-height:1.05;max-width:14ch;margin:0 0 var(--s4)}
+.site-hero p{font-size:19px;color:var(--slate);max-width:44ch;margin-bottom:var(--s5)}
+.site-hero .acts{display:flex;gap:var(--s4);align-items:center;flex-wrap:wrap}
+.site-ft{background:var(--ink);color:var(--chalk);padding:var(--s6) 24px;display:flex;justify-content:space-between;align-items:center;gap:var(--s4);flex-wrap:wrap;font-size:14px}
+
+/* Document. Lockup 40 px tall (about 10.6 mm at 96 per inch), clear space 20 px. */
+.doc{padding:var(--s7) var(--s5);max-width:760px}
+@media(min-width:768px){.doc{padding:var(--s7)}}
+.doc .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--s5);flex-wrap:wrap;padding-bottom:var(--s5);border-bottom:1px solid var(--rule);margin-bottom:var(--s6)}
+.doc .hd .meta{font-size:13px;color:var(--slate);text-align:right;padding-top:var(--s1)}
+.doc h2{font-size:clamp(28px,4.4vw,37px);margin-bottom:var(--s3)}
+.doc .sub{font-size:18px;color:var(--slate);margin-bottom:var(--s6)}
+.doc h3{font-size:20px;margin-top:var(--s5)}
+.doc .ft{margin-top:var(--s7);padding-top:var(--s3);border-top:1px solid var(--ink);display:flex;justify-content:space-between;font-size:12px;color:var(--slate)}
+
+/* Form. Lockup 32 px, clear space 16 px. */
+.form-hd{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);padding:16px 24px;background:var(--white);border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.form-hd .step{font-size:14px;color:var(--slate)}
+.form-body{background:var(--chalk);padding:var(--s7) 24px}
+.form-body .q{max-width:560px}
+.form-body h2{font-size:clamp(26px,4vw,34px);margin-bottom:var(--s3)}
+.form-body .opts{display:grid;gap:var(--s2);margin:var(--s5) 0}
+.opt{display:flex;gap:var(--s3);align-items:center;background:var(--white);border:1px solid var(--slate);border-radius:var(--radius);padding:var(--s3) var(--s4);font-size:16px}
+.opt.sel{background:var(--mist);border:2px solid var(--tide)}
+.opt i{width:18px;height:18px;border-radius:50%;border:1px solid var(--slate);flex:none;background:var(--white)}
+.opt.sel i{border:6px solid var(--tide)}
+.form-body .acts{display:flex;gap:var(--s4);align-items:center;flex-wrap:wrap}
+
+/* Email. Built with Arial, as real email apps need. PNG 48 px tall from the 2x file, inside a white cell. */
+.mailbg{background:var(--mist);padding:var(--s6) var(--s4)}
+.mail{max-width:600px;margin:0 auto;background:#FFFFFF;font-family:Arial,sans-serif;color:var(--ink)}
+.mail td{font-family:Arial,sans-serif}
+.mail h2{font-family:Arial,sans-serif;font-size:24px;line-height:1.25;letter-spacing:0;margin:0 0 12px;font-weight:400}
+.mail p{font-size:16px;line-height:1.5;margin:0 0 16px}
+.mail .mbtn{display:inline-block;background:var(--kowhai);color:var(--ink);font-family:Arial,sans-serif;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:4px}
+.mail .mft{font-size:13px;color:var(--slate);border-top:1px solid var(--rule)}
+
+/* Social. Avatar: mark 64 px in a 128 px circle, so 32 px (0.5 H) clear inside. Post tiles 1:1. */
+.social{display:grid;gap:var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));align-items:start}
+.avatars{display:flex;gap:var(--s5);flex-wrap:wrap}
+.avatar{width:128px;height:128px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.tile{aspect-ratio:1/1;border-radius:var(--radius);padding:var(--s6);display:flex;flex-direction:column;justify-content:space-between}
+.tile .display{font-size:clamp(26px,3.4vw,34px);line-height:1.1;margin:0}
+.tabbar{display:flex;align-items:center;gap:var(--s2);background:var(--mist);border:1px solid var(--rule);border-radius:var(--radius) var(--radius) 0 0;padding:var(--s2) var(--s3);max-width:280px;font-size:13px}
+</style>
+</head>
+<body>
+<header class="kitbar"><div class="wrap">
+  <a href="index.html"><img src="../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine brand kit home"></a>
+  <nav aria-label="Brand kit chapters"><a href="01-idea.html">Idea</a><a href="../LOGO_CHAPTER.html">Logo</a><a href="03-colour.html">Colour</a><a href="04-type.html">Type</a><a href="05-layout.html">Layout</a><a href="06-buttons.html">Buttons</a><a href="07-applications.html" aria-current="page">In&nbsp;use</a><a href="08-examples.html">Examples</a></nav>
+</div></header>
+
+<main>
+<div class="wrap chapter-head">
+  <p class="label">07 · In&nbsp;use</p>
+  <h1>All the parts&nbsp;together</h1>
+  <p class="lede"><span class="sent">Five everyday places, each built only from the parts in this&nbsp;kit.</span> <span class="sent">These are&nbsp;samples.</span> <span class="sent">Nothing on the live website or form has&nbsp;changed.</span></p>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Website</h2>
+    <div class="frame">
+      <div class="site-hd">
+        <img class="lk40" src="../MASTER_FILES/svg/ce-lockup-black.svg" width="165" height="40" alt="Clarity Engine home">
+        <img class="lk32" src="../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine home">
+        <nav aria-label="Sample site"><a href="#">How it&nbsp;works</a><a href="#">Guides</a><a href="#">Pricing</a><a href="#">Contact</a></nav>
+        <a class="menu" href="#">Menu</a>
+      </div>
+      <div class="site-hero">
+        <h2>AI that works the way your business&nbsp;does</h2>
+        <p>We set it up properly, teach your team to use it on everyday jobs, and keep improving it with&nbsp;you.</p>
+        <div class="acts"><a class="btn" href="#">Book a&nbsp;chat</a><a class="textlink" href="#">See how it&nbsp;works</a></div>
+      </div>
+      <div class="site-ft">
+        <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+        <span>Auckland, New Zealand</span>
+      </div>
+    </div>
+    <p class="cap"><span class="sent">Header lockup 40&nbsp;px tall, 32&nbsp;px on phones, 20&nbsp;px clear.</span> <span class="sent">Footer: white lockup 32&nbsp;px on Tidal&nbsp;ink.</span> <span class="sent">One gold&nbsp;button.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Document</h2>
+    <div class="frame">
+      <div class="doc">
+        <div class="hd">
+          <img src="../MASTER_FILES/svg/ce-lockup-black.svg" width="165" height="40" alt="Clarity Engine">
+          <div class="meta">Setup plan<br>Prepared for {{business.name}}</div>
+        </div>
+        <h2>Your AI setup&nbsp;plan</h2>
+        <p class="sub">What we will set up, what your team will learn, and what waits until&nbsp;later.</p>
+        <h3>What we&nbsp;heard</h3>
+        <p><span class="sent">Quotes take too long to write, and the same customer questions come in every&nbsp;week.</span> <span class="sent">Those are the two jobs we start&nbsp;with.</span></p>
+        <h3>What happens&nbsp;first</h3>
+        <p><span class="sent">We check your current accounts and what information needs&nbsp;protecting.</span> <span class="sent">Nothing is switched on until you&nbsp;agree.</span></p>
+        <div class="ft"><span>Clarity Engine</span><span>Page 1</span></div>
+      </div>
+    </div>
+    <p class="cap"><span class="sent">Lockup top left, 40&nbsp;px on screen, about 10 to 11&nbsp;mm in&nbsp;print.</span> <span class="sent">No gold needed: a document can be all&nbsp;ink.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Form</h2>
+    <div class="frame">
+      <div class="form-hd">
+        <img src="../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine">
+        <span class="step">Step 2 of 6 · Your team</span>
+      </div>
+      <div class="form-body">
+        <div class="q">
+          <h2>How much has your team used AI so&nbsp;far?</h2>
+          <p class="small"><span class="sent">Pick the&nbsp;closest.</span> <span class="sent">There is no wrong&nbsp;answer.</span></p>
+          <div class="opts">
+            <div class="opt"><i></i>Not at all</div>
+            <div class="opt sel"><i></i>A few people try it now and then</div>
+            <div class="opt"><i></i>Most people use it every week</div>
+            <div class="opt"><i></i>I don't know yet</div>
+          </div>
+          <div class="acts"><span class="btn">Next question</span><a class="textlink" href="#">Back</a></div>
+        </div>
+      </div>
+    </div>
+    <p class="cap"><span class="sent">Lockup 32&nbsp;px on a white header bar, 16&nbsp;px clear.</span> <span class="sent">Selected answer: Mist fill and a Tide border, not colour&nbsp;alone.</span> <span class="sent">"I don't know yet" is always an&nbsp;answer.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Email</h2>
+    <div class="frame">
+      <div class="mailbg">
+        <table class="mail" role="presentation" width="100%" cellpadding="0" cellspacing="0">
+          <tr><td bgcolor="#FFFFFF" style="padding:24px 24px 24px 24px"><img src="../MASTER_FILES/png/ce-lockup-black-48px@2x.png" width="198" height="48" alt="Clarity Engine" style="display:block;border:0"></td></tr>
+          <tr><td style="padding:8px 24px 8px 24px">
+            <h2>Your setup notes are&nbsp;ready</h2>
+            <p><span class="sent">Kia&nbsp;ora {{business.owner_name}}, thanks for the chat on&nbsp;Tuesday.</span> <span class="sent">Your notes cover what we heard and the two jobs we suggest starting&nbsp;with.</span></p>
+            <p><a class="mbtn" href="#">Read your&nbsp;notes</a></p>
+            <p>Reply to this email with any&nbsp;questions.</p>
+          </td></tr>
+          <tr><td class="mft" style="padding:16px 24px 24px 24px">Clarity&nbsp;Engine, Auckland</td></tr>
+        </table>
+      </div>
+    </div>
+    <p class="cap"><span class="sent">Arial, because email apps cannot load the brand&nbsp;fonts.</span> <span class="sent">Logo: the 2x PNG shown at 48&nbsp;px, inside a cell set to white for email dark&nbsp;mode.</span> <span class="sent">Not yet tested in Outlook, Gmail or Apple&nbsp;Mail.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Social</h2>
+    <div class="social">
+      <div>
+        <h3>Profile&nbsp;picture</h3>
+        <div class="avatars">
+          <div class="avatar" style="background:var(--ink)"><img src="../MASTER_FILES/svg/ce-mark-white.svg" width="62" height="64" alt="Clarity Engine"></div>
+          <div class="avatar" style="background:var(--kowhai)"><img src="../MASTER_FILES/svg/ce-mark-black.svg" width="62" height="64" alt="Clarity Engine"></div>
+        </div>
+        <p class="cap">Mark alone, 64&nbsp;px in a 128&nbsp;px circle: half its height clear all&nbsp;round.</p>
+        <h3 style="margin-top:var(--s5)">Browser&nbsp;tab</h3>
+        <div class="tabbar"><img src="../MASTER_FILES/favicon/favicon.svg" width="16" height="16" alt="">Clarity Engine</div>
+        <p class="cap">The favicon is the only place the mark goes below 32&nbsp;px.</p>
+      </div>
+      <div class="tile" style="background:var(--ink);color:var(--chalk)">
+        <p class="display">Three jobs AI can take off your plate this&nbsp;week.</p>
+        <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+      </div>
+      <div class="tile" style="background:var(--kowhai);color:var(--ink)">
+        <img src="../MASTER_FILES/svg/ce-mark-black.svg" width="47" height="48" alt="Clarity Engine">
+        <p class="display">Start with the work you already&nbsp;do.</p>
+      </div>
+    </div>
+    <p class="cap"><span class="sent">Post tiles,&nbsp;square.</span> <span class="sent">Lockup or mark sits 32&nbsp;px in from the edges, more than its clear&nbsp;space.</span></p>
+  </div>
+</section>
+
+<div class="wrap pager"><a href="06-buttons.html">Back: Buttons and&nbsp;states</a><a href="08-examples.html">Next:&nbsp;Examples</a></div>
+</main>
+<footer class="kitfoot"><div class="wrap">
+  <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+  <p>Brand kit · 07 In&nbsp;use</p>
+</div></footer>
+</body>
+</html>

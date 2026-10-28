@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lockup review</title>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Stage 3. Review. NOT SAFE TO USE: no PP Neue Gstaad Logo Licence. Colours from COLOUR_IDENTITY/DIRECTION_A/values.md. -->
+<style>
+@font-face{font-family:'Gstaad';src:url('../../fonts-local/Neue%20Gstaad%20-%20NEWLY%20ADDED/web/PPNeueGstaad-Regular.woff2')}
+:root{--white:#FFFFFF;--chalk:#F8FAFD;--mist:#EBF1F4;--rule:#D0D9DD;--foam:#D7F4F3;--ink:#051C1F;--slate:#445D60;--kowhai:#FCBB20;--tide:#005860}
+body{margin:0;background:var(--chalk);color:var(--ink);font:16px/1.5 Arial,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:26px;font-weight:400;margin:0 0 8px}
+h2{font-size:19px;font-weight:400;margin:40px 0 8px}
+p{margin:0 0 12px;max-width:68ch}
+.warn{border:2px solid #8D1B19;color:#8D1B19;padding:10px 14px;margin:0 0 20px}
+.ask{background:var(--white);border:1px solid var(--rule);padding:14px 16px;margin:16px 0}
+.ask ul{margin:6px 0 0;padding-left:20px}
+.grid{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:24px 40px;padding:20px 24px}
+.row .lbl{flex:0 0 100%;font-size:13px;color:var(--slate)}
+.row.dark .lbl{color:#D0D9DD}
+.row img{display:block}
+.cut3{display:inline-flex;align-items:center;gap:28px;white-space:nowrap}
+.cut3 span{font-family:'Gstaad';font-size:46px;line-height:1;letter-spacing:-.01em;color:#000}
+.pair{display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:var(--white);padding:20px 24px;border:1px solid var(--rule)}
+.pair figure{margin:0}.pair figcaption{font-size:13px;color:var(--slate);margin-top:6px}
+.scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>Clarity Engine lockup review</h1>
+<p class="warn"><b>Not safe to use in public.</b> The name is drawn in PP Neue Gstaad. There is no Logo Licence from Pangram. Every file here stays private until one is bought or the name is redrawn in a font that allows logo use.</p>
+<div class="ask">
+<p><b>What to look at.</b> Does the name sit well beside the mark at every size? Check these four measurements:</p>
+<ul>
+<li>Name size: 0.46 of the mark's height (capitals are 0.35).</li>
+<li>Gap between mark and name: 0.28 of the mark's height.</li>
+<li>Capital letters centred on the mark.</li>
+<li>Smallest mark: 32 px tall on screen.</li>
+</ul>
+</div>
+
+<h2>1. Same as what you chose</h2>
+<p>Left: the live page you picked from (ALL_FONTS cut 3, typed font). Right: the new master file at the same size (outlines, no font needed). They should look the same. "Engine" sits a hair closer in the master, because it keeps the designer's y-to-space kern that browsers drop.</p>
+<div class="pair scroll">
+<figure><div class="cut3"><img src="../SOURCE_VECTOR/ce-logomark-black-rotated.svg" width="97" height="100" alt=""><span>Clarity Engine</span></div><figcaption>Cut 3, typed (browser)</figcaption></figure>
+<figure><img src="svg/ce-lockup-black.svg" width="412" height="100" alt="Clarity Engine"><figcaption>Master SVG, 100 px tall</figcaption></figure>
+</div>
+
+<h2>2. Black lockup on light grounds</h2>
+<p>PNG files at their exact size, with sharper versions for phone screens. White, Chalk, Mist, Foam and Kōwhai all pass (Kōwhai 12.27 to 1).</p>
+<div class="grid scroll" id="light"></div>
+
+<h2>3. White lockup on dark grounds</h2>
+<p>The white version, made from the same drawing as the black. Tidal ink (17.61 to 1) and Tide (8.19 to 1) both pass.</p>
+<div class="grid scroll" id="dark"></div>
+
+<h2>4. SVG at the same sizes</h2>
+<p>The SVG should look the same as the PNGs. Websites use the SVG; email uses the PNG.</p>
+<div class="grid scroll" id="svg"></div>
+
+<h2>5. Mark on its own</h2>
+<div class="grid scroll" id="mark"></div>
+
+<p style="margin-top:32px;font-size:13px;color:var(--slate)">Not checked here: a real phone, Safari, print, email apps, a person reading it. Background: <a href="README.md">README.md</a>, <a href="../LOGO_RULES.md">LOGO_RULES.md</a>.</p>
+</main>
+<script>
+var sizes=[96,64,48,32];
+var W={96:396,64:264,48:198,32:132};
+var MW={128:125,64:63,32:32};
+var light=[['White','#FFFFFF'],['Chalk','#F8FAFD'],['Mist','#EBF1F4'],['Foam','#D7F4F3'],['Kōwhai','#FCBB20']];
+var dark=[['Tidal ink','#051C1F'],['Tide','#005860']];
+function png(kind,col,h,w){var b='png/ce-'+kind+'-'+col+'-'+h+'px@';return '<img src="'+b+'1x.png" srcset="'+b+'1x.png 1x, '+b+'2x.png 2x, '+b+'3x.png 3x" width="'+w+'" height="'+h+'" alt="Clarity Engine">';}
+function rows(id,grounds,col,fn){var html='';grounds.forEach(function(g){html+='<div class="row'+(col==='white'?' dark':'')+'" style="background:'+g[1]+'"><div class="lbl">'+g[0]+' '+g[1]+'</div>'+fn(col)+'</div>';});document.getElementById(id).innerHTML=html;}
+function lock(col){return sizes.map(function(h){return png('lockup',col,h,W[h]);}).join('');}
+rows('light',light,'black',lock);
+rows('dark',dark,'white',lock);
+rows('svg',[['White','#FFFFFF'],['Tidal ink','#051C1F']],'',function(){return '';});
+var s=document.getElementById('svg').children;
+s[0].innerHTML+=sizes.map(function(h){return '<img src="svg/ce-lockup-black.svg" width="'+W[h]+'" height="'+h+'" alt="Clarity Engine">';}).join('');
+s[1].className+=' dark';s[1].innerHTML+=sizes.map(function(h){return '<img src="svg/ce-lockup-white.svg" width="'+W[h]+'" height="'+h+'" alt="Clarity Engine">';}).join('');
+rows('mark',[['Chalk','#F8FAFD'],['Kōwhai','#FCBB20'],['Tidal ink','#051C1F']],'',function(){return '';});
+var m=document.getElementById('mark').children;
+[0,1,2].forEach(function(i){var col=i===2?'white':'black';if(i===2)m[i].className+=' dark';m[i].innerHTML+=[128,64,32].map(function(h){return png('mark',col,h,MW[h]);}).join('');});
+</script>
+</body>
+</html>

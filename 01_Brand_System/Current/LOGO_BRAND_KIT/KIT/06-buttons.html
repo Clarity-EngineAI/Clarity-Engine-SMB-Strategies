@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buttons and states · Clarity Engine brand kit</title>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Stage 4. Status: Review. Colours and state roles: COLOUR_IDENTITY/DIRECTION_A/values.md and its kit page (button, disabled, notice styles). One-solid-button rule: BS1-draft-2 section 5. 48 px button height and 4 px corners are proposals. -->
+<link rel="icon" href="../MASTER_FILES/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kit.css">
+<style>
+.dark{background:var(--ink);color:var(--chalk);border-radius:var(--radius);padding:var(--s6) var(--s5)}
+.dark figcaption{color:var(--chalk)!important}
+.gold{background:var(--kowhai);border-radius:var(--radius);padding:var(--s6) var(--s5)}
+.gold figcaption{color:var(--ink)!important}
+.kinds{display:grid;gap:var(--s5)}
+.kinds > div{display:grid;gap:var(--s3);padding:var(--s5) 0;border-top:1px solid var(--rule)}
+@media(min-width:768px){.kinds > div{grid-template-columns:240px 1fr;align-items:start}}
+.kinds h3{margin:0}
+.kinds p{margin:0;color:var(--slate);font-size:15px}
+.fields{display:grid;gap:var(--s6);grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.notices{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+</style>
+</head>
+<body>
+<header class="kitbar"><div class="wrap">
+  <a href="index.html"><img src="../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine brand kit home"></a>
+  <nav aria-label="Brand kit chapters"><a href="01-idea.html">Idea</a><a href="../LOGO_CHAPTER.html">Logo</a><a href="03-colour.html">Colour</a><a href="04-type.html">Type</a><a href="05-layout.html">Layout</a><a href="06-buttons.html" aria-current="page">Buttons</a><a href="07-applications.html">In&nbsp;use</a><a href="08-examples.html">Examples</a></nav>
+</div></header>
+
+<main>
+<div class="wrap chapter-head">
+  <p class="label">06 · Buttons and&nbsp;states</p>
+  <h1>One clear next&nbsp;step</h1>
+  <p class="lede"><span class="sent">Each screen has one gold button: the thing we hope the person does&nbsp;next.</span> <span class="sent">Everything else is&nbsp;quieter.</span></p>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Three kinds of&nbsp;button</h2>
+    <p><span class="sent">This page shows several gold buttons so each state can be&nbsp;seen.</span> <span class="sent">A real screen has only&nbsp;one.</span></p>
+    <div class="kinds">
+      <div>
+        <div><h3>Main</h3><p><span class="sent">Kōwhai, ink words, Medium&nbsp;weight.</span> <span class="sent">One per&nbsp;screen.</span></p></div>
+        <div class="state-row">
+          <figure><span class="btn">Book a chat</span><figcaption>Normal</figcaption></figure>
+          <figure><span class="btn is-hover">Book a chat</span><figcaption>Hover and&nbsp;pressed</figcaption></figure>
+          <figure><span class="btn is-focus">Book a chat</span><figcaption>Keyboard&nbsp;focus</figcaption></figure>
+          <figure><span class="btn is-disabled" aria-disabled="true">Book a chat</span><figcaption>Not&nbsp;available</figcaption></figure>
+        </div>
+      </div>
+      <div>
+        <div><h3>Second&nbsp;choice</h3><p><span class="sent">Outline in Slate, no&nbsp;fill.</span> <span class="sent">Sits beside the main&nbsp;button.</span></p></div>
+        <div class="state-row">
+          <figure><span class="btn secondary">See the guide</span><figcaption>Normal</figcaption></figure>
+          <figure><span class="btn secondary is-hover">See the guide</span><figcaption>Hover</figcaption></figure>
+          <figure><span class="btn secondary is-focus">See the guide</span><figcaption>Keyboard&nbsp;focus</figcaption></figure>
+          <figure><span class="btn secondary is-disabled" aria-disabled="true">See the guide</span><figcaption>Not&nbsp;available</figcaption></figure>
+        </div>
+      </div>
+      <div>
+        <div><h3>Text&nbsp;link</h3><p><span class="sent">Tide,&nbsp;underlined.</span> <span class="sent">For back, skip, read more and everything&nbsp;else.</span></p></div>
+        <div class="state-row">
+          <figure><a class="textlink" href="#">Read how it&nbsp;works</a><figcaption>Normal</figcaption></figure>
+          <figure><a class="textlink" href="#" style="outline:3px solid var(--tide);outline-offset:3px">Read how it&nbsp;works</a><figcaption>Keyboard&nbsp;focus</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>On dark and on&nbsp;gold</h2>
+    <p><span class="sent">On Tidal&nbsp;ink the focus ring turns&nbsp;gold.</span> <span class="sent">On a kōwhai band, the main button turns ink so there is still only one gold&nbsp;thing.</span></p>
+    <div class="grid g2">
+      <div class="dark">
+        <div class="state-row">
+          <figure><span class="btn on-dark">Book a chat</span><figcaption>Main</figcaption></figure>
+          <figure><span class="btn on-dark is-focus">Book a chat</span><figcaption>Focus</figcaption></figure>
+          <figure><span class="btn secondary on-dark">See the guide</span><figcaption>Second&nbsp;choice</figcaption></figure>
+        </div>
+      </div>
+      <div class="gold">
+        <div class="state-row">
+          <figure><span class="btn ink">Book a chat</span><figcaption>Main, on&nbsp;gold</figcaption></figure>
+          <figure><span class="btn ink is-hover">Book a chat</span><figcaption>Hover</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Text&nbsp;boxes</h2>
+    <p><span class="sent">White box, Slate border, label above, help line under the&nbsp;label.</span> <span class="sent">A problem gets a red border and words that say what to&nbsp;do.</span></p>
+    <div class="fields">
+      <div class="field"><label for="f1">Business&nbsp;name</label><p class="hint">As your customers know&nbsp;it.</p><input id="f1" class="input" value="Harbour Plumbing"></div>
+      <div class="field"><label for="f2">How many people work&nbsp;there?</label><p class="hint">A rough number is&nbsp;fine.</p><input id="f2" class="input is-focus" value="12"></div>
+      <div class="field"><label for="f3">Email</label><p class="hint">We only use it to&nbsp;reply.</p><input id="f3" class="input is-error" value="harbourplumbing.co.nz" aria-invalid="true" aria-describedby="e3"><p class="err" id="e3"><b>Problem:</b> this needs an @, like&nbsp;name@business.co.nz</p></div>
+      <div class="field"><label for="f4">Account&nbsp;number</label><p class="hint">Filled in by us&nbsp;later.</p><input id="f4" class="input" disabled value="Not needed yet"></div>
+    </div>
+    <p class="cap">Shown: normal, keyboard focus, problem, not&nbsp;available.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Notices</h2>
+    <p>Every notice has a word that says what it is, so colour is never the only&nbsp;signal.</p>
+    <div class="notices">
+      <div class="notice info"><p class="label">Good to&nbsp;know</p>You can stop and come back to this later.</div>
+      <div class="notice check"><p class="label">Check&nbsp;this</p>Ask the person who looks after your IT before changing any sign-in settings.</div>
+      <div class="notice done"><p class="label">Done</p>Your answers are ready. Nothing has been sent.</div>
+      <div class="notice problem"><p class="label">Problem</p>Two questions still need an answer. They are marked in red.</div>
+    </div>
+    <p class="cap">The gold "Check this" notice counts as the screen's one kōwhai&nbsp;moment.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Rules for every&nbsp;control</h2>
+    <div class="grid g2">
+      <div>
+        <h3>Do</h3>
+        <ul>
+          <li>Make every control at least 48&nbsp;px tall, so it is easy to&nbsp;tap.</li>
+          <li>Show a 3&nbsp;px focus ring when it is reached by keyboard: Tide on light, kōwhai on&nbsp;dark.</li>
+          <li>Say what happens on the button: "Book a&nbsp;chat".</li>
+          <li>Make a button that does not work yet look unavailable, and say why&nbsp;nearby.</li>
+          <li>Put a word with every state: Problem, Done, Check&nbsp;this.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Do&nbsp;not</h3>
+        <ul>
+          <li>Write "Submit" or "Click here" on a&nbsp;button.</li>
+          <li>Let a button pretend to work when it does&nbsp;not.</li>
+          <li>Show a state by colour&nbsp;alone.</li>
+          <li>Use more than one kōwhai button in a&nbsp;view.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap pager"><a href="05-layout.html">Back: Layout and&nbsp;spacing</a><a href="07-applications.html">Next: In&nbsp;use</a></div>
+</main>
+<footer class="kitfoot"><div class="wrap">
+  <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+  <p>Brand kit · 06 Buttons and&nbsp;states</p>
+</div></footer>
+</body>
+</html>

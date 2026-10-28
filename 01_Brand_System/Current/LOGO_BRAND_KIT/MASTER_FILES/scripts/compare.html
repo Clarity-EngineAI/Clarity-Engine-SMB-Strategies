@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf-8><!-- Checks the outlined name against the live font. Outline drawn in magenta, live text in green on top with "difference" blending: matching ink turns black-ish, mismatches show colour. Counts differing pixels. ?f= lockup svg, ?nospace=1 to drop the y-space kern from the live text comparison -->
+<style>@font-face{font-family:G;src:url('../../../fonts-local/Neue%20Gstaad%20-%20NEWLY%20ADDED/web/PPNeueGstaad-Regular.woff2')}body{margin:0;background:#fff}canvas{display:block;width:100%}</style>
+<canvas id=v></canvas><pre id=out>running</pre><script>
+(async()=>{await document.fonts.load("100px G");const q=new URLSearchParams(location.search);
+const f=q.get('f')||'../svg/ce-lockup-black.svg';const img=new Image();img.src=f;await img.decode();
+const H=314,W=img.naturalWidth,k=2,size=0.46*H,cw=W*k|0,ch=H*k;
+const a=new OffscreenCanvas(cw,ch).getContext('2d');a.drawImage(img,0,0,W*k,H*k);a.clearRect(0,0,(305+60)*k,ch);
+const b=new OffscreenCanvas(cw,ch).getContext('2d');b.font=`${size*k}px G`;b.letterSpacing=`${-0.01*size*k}px`;
+const m=b.measureText('C');const left=+q.get('left');b.fillText('Clarity Engine',left*k+m.actualBoundingBoxLeft,211.553*k);
+const A=a.getImageData(0,0,cw,ch).data,B=b.getImageData(0,0,cw,ch).data;
+let ink=0,diff=0;for(let p=3;p<A.length;p+=4){if(A[p]>0||B[p]>0)ink++;if(Math.abs(A[p]-B[p])>128)diff++;}
+const v=document.getElementById('v');v.width=cw;v.height=ch;const c=v.getContext('2d');const o=c.createImageData(cw,ch);
+for(let p=0;p<A.length;p+=4){o.data[p]=255-B[p+3];o.data[p+1]=255-A[p+3];o.data[p+2]=255;o.data[p+3]=255;}c.putImageData(o,0,0);
+document.getElementById('out').textContent=JSON.stringify({ink,diffOver128:diff,share:+(diff/ink).toFixed(4)});})();
+</script>

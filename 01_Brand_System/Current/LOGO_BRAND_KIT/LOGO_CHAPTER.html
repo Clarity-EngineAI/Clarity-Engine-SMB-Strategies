@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarity Engine logo</title>
+<!-- Edited 28 October 2026 with Brad's yes (S308): removed height:auto so logos sit on whole pixels, smaller parts lockup below 600 px, links back to the kit. CE-S307-LOGOKIT-20261028-9d2c, Stage 3. Approved by Brad 28 October 2026 (D-LOGORULES-307-9d2c). Rules in LOGO_RULES.md. Colours from COLOUR_IDENTITY/DIRECTION_A/values.md. The "do not" examples deliberately break the rules to show them. -->
+<style>
+/* Sentence wrap rule (Stage 5 A1 proposal): see KIT/kit.css. */
+.sent{display:inline-block;max-width:100%}
+p,li,dd,dt,td,th,figcaption,blockquote,label{text-wrap:pretty}
+h1,h2,h3,h4{text-wrap:balance}
+@font-face{font-family:'PP Frama';src:url('../fonts/web/PPFrama-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal';src:url('../fonts/web/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal';src:url('../fonts/web/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500}
+:root{--white:#FFFFFF;--chalk:#F8FAFD;--mist:#EBF1F4;--rule:#D0D9DD;--foam:#D7F4F3;--ink:#051C1F;--slate:#445D60;--kowhai:#FCBB20;--tide:#005860;--red:#8D1B19;--leaf:#276438}
+*{box-sizing:border-box}
+body{margin:0;background:var(--chalk);color:var(--ink);font:400 17px/1.55 'PP Neue Montreal',Arial,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:40px 16px 80px}
+h1,h2,h3{font-family:'PP Frama','PP Neue Montreal',Arial,sans-serif;font-weight:400;letter-spacing:-.015em;line-height:1.1;margin:0}
+h1{font-size:44px;margin:0 0 12px}
+h2{font-size:30px;margin:64px 0 12px;padding-top:24px;border-top:1px solid var(--rule)}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:66ch}
+.lede{font-size:20px;color:var(--slate)}
+nav ol{columns:2;padding-left:20px;margin:16px 0 0}
+nav a,a{color:var(--tide)}
+.stage{background:var(--white);border:1px solid var(--rule);padding:40px 24px;display:flex;justify-content:center;align-items:center;overflow:hidden}
+.stage img{display:block;max-width:100%}
+.stage img.lk-sm{display:none}
+@media(max-width:599px){.stage img.lk-lg{display:none}.stage img.lk-sm{display:block}}
+.back{font-size:15px;margin:0 0 24px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{margin:0}
+.card .stage{min-height:150px;padding:24px 16px}
+.card figcaption{font-size:15px;margin-top:8px}
+.tag{display:inline-block;font-weight:500;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}
+.do .tag{color:var(--leaf)}.dont .tag{color:var(--red)}
+.dont .stage{border:2px solid var(--red)}
+.grouphead{font-size:21px;margin:24px 0 12px}
+.do .stage{border:2px solid var(--leaf)}
+.space{position:relative;display:inline-block;padding:24px;outline:1px dashed var(--tide);background:repeating-linear-gradient(45deg,transparent 0 6px,rgba(0,88,96,.08) 6px 7px)}
+.space img{background:var(--white)}
+.anat{display:flex;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.anat dl{margin:0;font-size:15px}.anat dt{font-weight:500}.anat dd{margin:0 0 10px}
+.sizes{display:flex;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.sizes figure{margin:0;text-align:center;font-size:13px;color:var(--slate)}
+.ground{padding:28px 20px;display:flex;align-items:center;justify-content:center;min-height:120px}
+.ground + p{font-size:14px;margin-top:6px}
+.photo{background:linear-gradient(115deg,#7a5a2f,#c6a46b 30%,#2f4a3a 55%,#d9d2c3 75%,#3c2e22)}
+.real img{width:100%;height:auto;display:block;border:1px solid var(--rule)}
+table{border-collapse:collapse;font-size:15px;margin:8px 0}td,th{border-bottom:1px solid var(--rule);padding:6px 12px 6px 0;text-align:left;font-weight:400}th{font-weight:500}
+footer{margin-top:64px;font-size:14px;color:var(--slate)}
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="KIT/index.html">Back to the brand&nbsp;kit</a></p>
+<h1>Clarity Engine&nbsp;logo</h1>
+<p class="lede"><span class="sent">How the logo can and cannot be&nbsp;used.</span> <span class="sent">Use the master files every&nbsp;time.</span> <span class="sent">Never retype, redraw or decorate&nbsp;it.</span></p>
+
+<nav><ol>
+<li><a href="#parts">The&nbsp;parts</a></li>
+<li><a href="#space">Clear&nbsp;space</a></li>
+<li><a href="#size">Minimum&nbsp;size</a></li>
+<li><a href="#colour">Which logo on which&nbsp;colour</a></li>
+<li><a href="#name">How the name is&nbsp;set</a></li>
+<li><a href="#do">Do and do&nbsp;not</a></li>
+<li><a href="#real">Two real&nbsp;mistakes</a></li>
+<li><a href="#files">Files and&nbsp;code</a></li>
+</ol></nav>
+
+<h2 id="parts">1. The&nbsp;parts</h2>
+<div class="stage"><img class="lk-lg" src="MASTER_FILES/svg/ce-lockup-black.svg" width="494" height="120" alt="Clarity Engine"><img class="lk-sm" src="MASTER_FILES/svg/ce-lockup-black.svg" width="264" height="64" alt="Clarity Engine"></div>
+<div class="anat" style="margin-top:16px">
+<dl>
+<dt>Mark</dt><dd><span class="sent">The round&nbsp;sunburst.</span> <span class="sent">Brad's own&nbsp;drawing.</span> <span class="sent">Never&nbsp;changed.</span></dd>
+<dt>Name</dt><dd>"Clarity&nbsp;Engine" in PP Neue Gstaad Regular, Title case, as&nbsp;shapes.</dd>
+<dt>Lockup</dt><dd><span class="sent">Mark with the name to the&nbsp;right.</span> <span class="sent">The only approved&nbsp;arrangement.</span></dd>
+</dl>
+<dl>
+<dt>H</dt><dd><span class="sent">The mark's&nbsp;height.</span> <span class="sent">Every measurement uses&nbsp;it.</span></dd>
+<dt>Name&nbsp;size</dt><dd>0.46&nbsp;H (capitals 0.35&nbsp;H), centred on the&nbsp;mark.</dd>
+<dt>Gap</dt><dd><span class="sent">0.28&nbsp;H from mark to the&nbsp;"C".</span> <span class="sent">Width of the whole lockup 4.12&nbsp;H.</span></dd>
+</dl>
+</div>
+
+<h2 id="space">2. Clear&nbsp;space</h2>
+<p><span class="sent">Keep empty space of at least half the mark's height (0.5&nbsp;H) on every&nbsp;side.</span> <span class="sent">No text, lines, photo edges or other logos inside&nbsp;it.</span> <span class="sent">The page edge counts&nbsp;too.</span></p>
+<div class="stage" style="background:var(--mist)"><span class="space"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine"></span></div>
+<p style="font-size:14px;margin-top:6px">Lockup 48&nbsp;px tall, clear space 24&nbsp;px (shaded).</p>
+
+<h2 id="size">3. Minimum&nbsp;size</h2>
+<p><span class="sent">Never smaller than 32&nbsp;px tall on&nbsp;screen.</span> <span class="sent">Below that the rays run&nbsp;together.</span> <span class="sent">Email: 48&nbsp;px.</span> <span class="sent">Print: 10&nbsp;mm (print a proof&nbsp;first).</span></p>
+<div class="stage"><div class="sizes">
+<figure><img src="MASTER_FILES/png/ce-lockup-black-64px@1x.png" srcset="MASTER_FILES/png/ce-lockup-black-64px@2x.png 2x, MASTER_FILES/png/ce-lockup-black-64px@3x.png 3x" width="264" height="64" alt="Clarity Engine"><figcaption>64&nbsp;px</figcaption></figure>
+<figure><img src="MASTER_FILES/png/ce-lockup-black-48px@1x.png" srcset="MASTER_FILES/png/ce-lockup-black-48px@2x.png 2x, MASTER_FILES/png/ce-lockup-black-48px@3x.png 3x" width="198" height="48" alt="Clarity Engine"><figcaption>48&nbsp;px, email</figcaption></figure>
+<figure><img src="MASTER_FILES/png/ce-lockup-black-32px@1x.png" srcset="MASTER_FILES/png/ce-lockup-black-32px@2x.png 2x, MASTER_FILES/png/ce-lockup-black-32px@3x.png 3x" width="132" height="32" alt="Clarity Engine"><figcaption>32&nbsp;px, smallest</figcaption></figure>
+<figure><img src="MASTER_FILES/png/ce-mark-black-32px@1x.png" srcset="MASTER_FILES/png/ce-mark-black-32px@2x.png 2x, MASTER_FILES/png/ce-mark-black-32px@3x.png 3x" width="32" height="32" alt="Clarity Engine"><figcaption>Mark, 32&nbsp;px</figcaption></figure>
+</div></div>
+
+<h2 id="colour">4. Which logo on which&nbsp;colour</h2>
+<p><span class="sent">Black logo on light&nbsp;colours.</span> <span class="sent">White logo on dark&nbsp;colours.</span> <span class="sent">Only these seven&nbsp;backgrounds.</span> <span class="sent">The logo itself is only ever black or&nbsp;white.</span></p>
+<div class="grid3">
+<div><div class="ground" style="background:var(--white);border:1px solid var(--rule)"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine"></div><p>White&nbsp;#FFFFFF</p></div>
+<div><div class="ground" style="background:var(--chalk);border:1px solid var(--rule)"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine"></div><p>Chalk&nbsp;#F8FAFD</p></div>
+<div><div class="ground" style="background:var(--mist)"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine"></div><p>Mist&nbsp;#EBF1F4</p></div>
+<div><div class="ground" style="background:var(--foam)"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine"></div><p>Foam&nbsp;#D7F4F3</p></div>
+<div><div class="ground" style="background:var(--kowhai)"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine"></div><p>Kōwhai&nbsp;#FCBB20</p></div>
+<div><div class="ground" style="background:var(--ink)"><img src="MASTER_FILES/svg/ce-lockup-white.svg" width="198" height="48" alt="Clarity Engine"></div><p>Tidal&nbsp;ink #051C1F</p></div>
+<div><div class="ground" style="background:var(--tide)"><img src="MASTER_FILES/svg/ce-lockup-white.svg" width="198" height="48" alt="Clarity Engine"></div><p>Tide&nbsp;#005860</p></div>
+</div>
+
+<h2 id="name">5. How the name is&nbsp;set</h2>
+<table>
+<tr><th>Font</th><td><span class="sent">PP Neue Gstaad Regular&nbsp;(400).</span> <span class="sent">Never Medium, Bold or faked&nbsp;bold.</span></td></tr>
+<tr><th>Case</th><td><span class="sent">Title case: Clarity&nbsp;Engine.</span> <span class="sent">Never CLARITY ENGINE or clarity&nbsp;engine.</span></td></tr>
+<tr><th>Spacing</th><td>Tracking -0.01&nbsp;em, the font's own&nbsp;kerning.</td></tr>
+<tr><th>In the&nbsp;logo</th><td><span class="sent">Always the outlined&nbsp;file.</span> <span class="sent">Never&nbsp;typed.</span></td></tr>
+<tr><th>In a&nbsp;sentence</th><td>Normal text font and weight, like any other&nbsp;word.</td></tr>
+</table>
+
+<h2 id="do">6. Do and do&nbsp;not</h2>
+<h3 class="grouphead">Do</h3>
+<div class="grid3">
+<figure class="card do"><div class="stage"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine"></div><figcaption><span class="tag">Do</span>Use the master file at its proper&nbsp;shape.</figcaption></figure>
+<figure class="card do"><div class="stage" style="background:var(--ink)"><img src="MASTER_FILES/svg/ce-lockup-white.svg" width="198" height="48" alt="Clarity Engine"></div><figcaption><span class="tag">Do</span>Use the white file on Tidal&nbsp;ink or&nbsp;Tide.</figcaption></figure>
+<figure class="card do"><div class="stage" style="background:var(--kowhai)"><img src="MASTER_FILES/svg/ce-mark-black.svg" width="62" height="64" alt="Clarity Engine"></div><figcaption><span class="tag">Do</span>Use the mark alone where space is small or&nbsp;square.</figcaption></figure>
+</div>
+<h3 class="grouphead">Do&nbsp;not</h3>
+<div class="grid3">
+
+<figure class="card dont"><div class="stage"><div style="display:flex;align-items:center;gap:10px"><img src="MASTER_FILES/svg/ce-mark-black.svg" width="47" height="48" alt=""><b style="font-family:Arial;font-size:24px;white-space:nowrap">Clarity Engine</b></div></div><figcaption><span class="tag">Do not</span>Retype the name beside the mark, or make it&nbsp;bold.</figcaption></figure>
+<figure class="card dont"><div class="stage"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="" style="width:240px;height:36px"></div><figcaption><span class="tag">Do not</span>Stretch or squash&nbsp;it.</figcaption></figure>
+<figure class="card dont"><div class="stage"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="" style="transform:rotate(-12deg)"></div><figcaption><span class="tag">Do not</span>Rotate or tilt&nbsp;it.</figcaption></figure>
+
+<figure class="card dont"><div class="stage"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="" style="filter:invert(58%) sepia(80%) saturate(900%) hue-rotate(5deg)"></div><figcaption><span class="sent"><span class="tag">Do not</span>Recolour&nbsp;it.</span> <span class="sent">Black or white&nbsp;only.</span></figcaption></figure>
+<figure class="card dont"><div class="stage"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="" style="filter:drop-shadow(3px 4px 3px rgba(0,0,0,.45))"></div><figcaption><span class="tag">Do not</span>Add a shadow, glow or&nbsp;outline.</figcaption></figure>
+<figure class="card dont"><div class="stage"><div style="display:flex;flex-direction:column;align-items:center;gap:6px"><img src="MASTER_FILES/svg/ce-mark-black.svg" width="47" height="48" alt=""><span style="font-size:20px">Clarity Engine</span></div></div><figcaption><span class="sent"><span class="tag">Do not</span>Rearrange&nbsp;it.</span> <span class="sent">No stacked or left-hand&nbsp;name.</span></figcaption></figure>
+
+<figure class="card dont"><div class="stage" style="background:var(--ink)"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt=""></div><figcaption><span class="tag">Do not</span>Put the black logo on a dark&nbsp;colour.</figcaption></figure>
+<figure class="card dont"><div class="stage" style="background:var(--rule)"><img src="MASTER_FILES/svg/ce-lockup-white.svg" width="198" height="48" alt=""></div><figcaption><span class="tag">Do not</span>Use the Rule colour, or white on&nbsp;light.</figcaption></figure>
+<figure class="card dont"><div class="stage photo"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt=""></div><figcaption><span class="tag">Do not</span>Put it on a busy photo or&nbsp;pattern.</figcaption></figure>
+
+<figure class="card dont"><div class="stage"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="83" height="20" alt=""></div><figcaption><span class="tag">Do not</span>Go smaller than 32&nbsp;px tall.</figcaption></figure>
+<figure class="card dont"><div class="stage"><span style="display:inline-block;padding:10px 14px;border:2px solid var(--ink);border-radius:999px"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="" style="display:block"></span></div><figcaption><span class="tag">Do not</span>Put it in a box, pill or&nbsp;badge.</figcaption></figure>
+<figure class="card dont"><div class="stage" style="justify-content:flex-start;padding-left:0"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="" style="margin-left:-60px"></div><figcaption><span class="tag">Do not</span>Crop it or let it run off an&nbsp;edge.</figcaption></figure>
+</div>
+
+<h2 id="real">7. Two real&nbsp;mistakes</h2>
+<p><span class="sent">Both came from Clarity&nbsp;Engine's own colour&nbsp;pages.</span> <span class="sent">In each picture the left side is the&nbsp;mistake.</span> <span class="sent">The right side was a quick test fix from the&nbsp;audit.</span> <span class="sent">The real fix is now the master file below, used at 32&nbsp;px or&nbsp;more.</span></p>
+<div class="stage" style="margin-bottom:16px"><img src="MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine"></div>
+<div class="grid2 real">
+<figure class="card"><img src="AUDIT/pictures/c3_before_after.png" alt="Fake bold name above the mark, then the fixed lockup" loading="lazy"><figcaption><span class="sent"><span class="tag" style="color:var(--red)">Mistake 1</span>The page asked for bold with <code>&lt;b&gt;</code>, but no bold font was loaded, so the browser faked one: heavy and&nbsp;blurry.</span> <span class="sent">A line break pushed the name above the mark's&nbsp;centre.</span></figcaption></figure>
+<figure class="card"><img src="AUDIT/pictures/c2_before_after.png" alt="Blurry mark at 28 px, then a sharp mark at a proper size" loading="lazy"><figcaption><span class="sent"><span class="tag" style="color:var(--red)">Mistake 2</span>The mark was shown at 28&nbsp;px.</span> <span class="sent">Too few pixels for the rays to stay apart, so it looked&nbsp;blurry.</span> <span class="sent">Now the smallest size is 32&nbsp;px.</span></figcaption></figure>
+</div>
+
+<h2 id="files">8. Files and&nbsp;code</h2>
+<p><span class="sent">Websites: the SVG with whole-number width and&nbsp;height.</span> <span class="sent">Email: the 2x PNG shown at half size, 48&nbsp;px tall.</span> <span class="sent">Browser tab: the favicon&nbsp;folder.</span> <span class="sent">Full detail: <a href="HTML_EMAIL_STANDARD.md">HTML and email standard</a>.</span> <span class="sent">Every rule in words: <a href="LOGO_RULES.md">LOGO_RULES.md</a>.</span> <span class="sent">The files: <a href="MASTER_FILES/README.md">MASTER_FILES</a>.</span></p>
+
+<footer><a href="KIT/index.html">Back to the brand&nbsp;kit</a> · <a href="KIT/03-colour.html">Next:&nbsp;Colour</a><br>Clarity Engine. Logo chapter. 28 October 2026. Not yet checked on a real phone, Safari, paper or in email apps.</footer>
+</main>
+</body>
+</html>

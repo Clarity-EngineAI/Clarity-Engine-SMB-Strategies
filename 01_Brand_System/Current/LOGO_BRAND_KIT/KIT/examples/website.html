@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website · Clarity Engine brand kit</title>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part A4. Status: Review. The example business is invented; contact details are template fields until real ones exist. -->
+<link rel="icon" href="../../MASTER_FILES/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../kit.css">
+<link rel="stylesheet" href="ex.css">
+<style>
+.demo-note{font-size:14px;color:var(--slate);margin:var(--s7) 0 var(--s3)}
+.site{border:1px solid var(--rule);background:var(--chalk)}
+.s-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);padding:var(--s4) var(--s5);background:var(--white);border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.s-head nav{display:none;gap:var(--s5);font-size:15px}
+.s-head nav a{color:var(--ink);text-decoration:none}
+@media(min-width:900px){.s-head nav{display:flex}}
+.hero{background:var(--ink);color:var(--chalk);padding:var(--s8) var(--s5) var(--s8)}
+@media(min-width:768px){.hero{padding:var(--s9) var(--s7)}}
+.hero h2{font-size:clamp(40px,7vw,72px);line-height:1.04;max-width:13em;margin:0 0 var(--s5)}
+.hero p{color:var(--chalk);font-size:20px;max-width:34ch;margin-bottom:var(--s6)}
+.hero .acts{display:flex;flex-wrap:wrap;gap:var(--s3)}
+.svc{padding:var(--s8) var(--s5);background:var(--mist)}
+@media(min-width:768px){.svc{padding:var(--s9) var(--s7)}}
+.svc .cards{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:var(--s6)}
+.svc .c{background:var(--white);border-radius:var(--radius);padding:var(--s6) var(--s5);display:flex;flex-direction:column}
+.svc .c ul{padding-left:20px;margin:0 0 var(--s5)}
+.svc .c li{margin-bottom:var(--s2)}
+.svc .c .price{margin-top:auto;padding-top:var(--s4);border-top:1px solid var(--rule);font-size:15px;color:var(--slate)}
+.svc .c.main{background:var(--ink);color:var(--chalk)}
+.svc .c.main .label,.svc .c.main .price{color:var(--chalk)}
+.art-page{background:var(--white);padding:var(--s8) var(--s5)}
+@media(min-width:768px){.art-page{padding:var(--s9) var(--s7)}}
+.art-page .inner{max-width:680px;margin:0 auto}
+.art-page h2{font-size:clamp(32px,5vw,48px);line-height:1.1;margin-bottom:var(--s4)}
+.art-page h3{font-size:24px;margin:var(--s6) 0 var(--s3)}
+.art-page .meta{font-size:14px;color:var(--slate);margin-bottom:var(--s6)}
+.art-page blockquote{margin:var(--s6) 0;padding:0 0 0 var(--s5);border-left:2px solid var(--ink);font-family:'PP Frama',Arial,sans-serif;font-size:28px;line-height:1.25}
+.contact{background:var(--foam);padding:var(--s8) var(--s5)}
+@media(min-width:768px){.contact{padding:var(--s9) var(--s7)}}
+.contact .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:var(--s7);align-items:start}
+.contact .field{margin-bottom:var(--s5)}
+.contact textarea.input{min-height:120px;resize:vertical}
+.s-foot{background:var(--ink);color:var(--chalk);padding:var(--s7) var(--s5);display:flex;flex-wrap:wrap;gap:var(--s5);justify-content:space-between;align-items:center;font-size:14px}
+.s-foot p{margin:0;color:var(--chalk)}
+</style>
+</head>
+<body>
+<header class="kitbar"><div class="wrap">
+  <a href="../index.html"><img src="../../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine brand kit home"></a>
+  <nav aria-label="Brand kit chapters"><a href="../01-idea.html">Idea</a><a href="../../LOGO_CHAPTER.html">Logo</a><a href="../03-colour.html">Colour</a><a href="../04-type.html">Type</a><a href="../05-layout.html">Layout</a><a href="../06-buttons.html">Buttons</a><a href="../07-applications.html">In&nbsp;use</a><a href="../08-examples.html" aria-current="page">Examples</a></nav>
+</div></header>
+<main>
+<div class="wrap chapter-head">
+  <p class="label">Examples ·&nbsp;Website</p>
+  <h1>Website&nbsp;pages</h1>
+  <p class="lede"><span class="sent">A home page hero, service cards, an article and a contact section, built live in the brand&nbsp;fonts.</span> <span class="sent">Make the window narrow to see the phone&nbsp;layout.</span></p>
+</div>
+<section>
+<div class="wrap">
+
+<p class="demo-note">Home page: header and&nbsp;hero</p>
+<div class="site">
+  <div class="s-head">
+    <img src="../../MASTER_FILES/svg/ce-lockup-black.svg" width="148" height="36" alt="Clarity Engine">
+    <nav aria-label="Example site"><a href="#">How it&nbsp;works</a><a href="#">Services</a><a href="#">Guides</a><a href="#">About</a></nav>
+    <a class="btn secondary" href="#">Contact</a>
+  </div>
+  <div class="hero has-bgmark">
+    <img class="bgmark on-ink" src="../../MASTER_FILES/svg/ce-mark-white.svg" alt="" aria-hidden="true" style="--bgmark-h:125%;--bgmark-x:40%">
+    <p class="label" style="color:var(--chalk)">For New&nbsp;Zealand small&nbsp;businesses</p>
+    <h2>AI that works the way your business&nbsp;does</h2>
+    <p>We set it up safely, then teach your team to use it on the work you already&nbsp;do.</p>
+    <div class="acts"><a class="btn" href="#">Book a first&nbsp;chat</a><a class="btn secondary on-dark" href="#">See how it&nbsp;works</a></div>
+  </div>
+</div>
+
+<p class="demo-note">Services: three cards, the main one in Tidal&nbsp;ink</p>
+<div class="site">
+  <div class="svc">
+    <h2>Three ways we&nbsp;help</h2>
+    <p><span class="sent">Start with setup and&nbsp;learning.</span> <span class="sent">Keep going with monthly&nbsp;support.</span> <span class="sent">Bigger projects are scoped on their&nbsp;own.</span></p>
+    <div class="cards">
+      <div class="c main"><p class="label">Start&nbsp;here</p><h3>Setup and&nbsp;learning</h3><ul><li>Business accounts set up&nbsp;safely</li><li>Your house style, written and&nbsp;tested</li><li>Three everyday jobs, taught on real&nbsp;work</li></ul><p class="price">Price agreed after your first&nbsp;chat</p></div>
+      <div class="c"><p class="label">Keep&nbsp;going</p><h3>Monthly&nbsp;support</h3><ul><li>A regular&nbsp;check-in</li><li>Help when something is not&nbsp;working</li><li>A new skill each&nbsp;month</li></ul><p class="price"><span class="sent">At least six&nbsp;months.</span> <span class="sent">Price agreed after your first&nbsp;chat.</span></p></div>
+      <div class="c"><p class="label">Bigger&nbsp;work</p><h3>Separate&nbsp;projects</h3><ul><li>Connecting AI to your other&nbsp;systems</li><li>Larger changes to how work&nbsp;flows</li><li>Scoped and priced on their&nbsp;own</li></ul><p class="price">Scoped with you&nbsp;first</p></div>
+    </div>
+  </div>
+</div>
+
+<p class="demo-note">Article&nbsp;page</p>
+<div class="site">
+  <div class="art-page">
+    <div class="inner">
+      <p class="label">Guides</p>
+      <h2>What to keep out of AI, and&nbsp;why</h2>
+      <p class="meta">5&nbsp;minute read</p>
+      <p class="lede"><span class="sent">Most AI tools are safe to use for everyday&nbsp;writing.</span> <span class="sent">The risk is in what you paste&nbsp;in.</span> <span class="sent">Here is a simple rule your whole team can&nbsp;follow.</span></p>
+      <h3>The&nbsp;rule</h3>
+      <p><span class="sent">If you would not put it on a postcard, take it out before you&nbsp;paste.</span> <span class="sent">That means customer names, phone numbers, addresses, bank details and anything about someone's&nbsp;health.</span></p>
+      <blockquote><span class="sent">AI still writes a good reply without the customer's&nbsp;name.</span> <span class="sent">Add it back at the&nbsp;end.</span></blockquote>
+      <h3>What this looks&nbsp;like</h3>
+      <p><span class="sent">Instead of pasting a whole email thread, copy only the&nbsp;question.</span> <span class="sent">Replace names with Customer A and Customer&nbsp;B.</span> <span class="sent">Then check the reply before it goes&nbsp;anywhere.</span></p>
+      <div class="notice info"><p class="label">Good to&nbsp;know</p><p style="margin:0"><span class="sent">A business account gives you more control over what is&nbsp;kept.</span> <span class="sent">A free account is fine for practice, with nothing private in&nbsp;it.</span></p></div>
+    </div>
+  </div>
+</div>
+
+<p class="demo-note">Contact section and&nbsp;footer</p>
+<div class="site">
+  <div class="contact">
+    <div class="grid">
+      <div>
+        <h2>Tell us what takes too&nbsp;long</h2>
+        <p><span class="sent">One short message is&nbsp;enough.</span> <span class="sent">We reply within two working days, and nothing is set up until you say&nbsp;yes.</span></p>
+      </div>
+      <form onsubmit="return false">
+        <div class="field"><label for="n">Your&nbsp;name</label><input class="input" id="n" autocomplete="name"></div>
+        <div class="field"><label for="e">Email</label><input class="input" id="e" type="email" autocomplete="email"></div>
+        <div class="field"><label for="m">What takes too&nbsp;long?</label><p class="hint"><span class="sent">For example: quotes, replies,&nbsp;rosters.</span> <span class="sent">Or write "I don't know&nbsp;yet".</span></p><textarea class="input" id="m"></textarea></div>
+        <button class="btn" type="submit">Send&nbsp;message</button>
+      </form>
+    </div>
+  </div>
+  <div class="s-foot">
+    <img src="../../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+    <p>{{clarity.email}} · Made in Aotearoa New&nbsp;Zealand</p>
+  </div>
+</div>
+
+</div>
+</section>
+<section class="copy">
+<div class="wrap">
+  <h2>Copy&nbsp;this</h2>
+  <dl>
+    <dt>Fonts</dt><dd><span class="sent">PP Frama for headings, PP Neue Montreal for reading, labels and&nbsp;buttons.</span> <span class="sent">Website only: the font licence for other uses is not yet&nbsp;checked.</span></dd>
+    <dt>Header</dt><dd><span class="sent">White bar, black lockup 36 tall at the left, links in ink, an outline Contact&nbsp;button.</span> <span class="sent">The kōwhai button is saved for the&nbsp;hero.</span></dd>
+    <dt>Hero</dt><dd>Tidal&nbsp;ink, white background mark at 8%, heading 40 to 72, one kōwhai button and one outline&nbsp;button.</dd>
+    <dt>Cards</dt><dd><span class="sent">Mist section, white cards, the main card in Tidal&nbsp;ink.</span> <span class="sent">No prices until they are&nbsp;agreed.</span></dd>
+    <dt>Article</dt><dd><span class="sent">Text column no wider than&nbsp;680.</span> <span class="sent">A pull quote in Frama with a 2&nbsp;px ink line on its&nbsp;left.</span> <span class="sent">One Foam&nbsp;notice.</span></dd>
+    <dt>Contact</dt><dd>Foam section, fields from the Buttons chapter, an "I don't know yet" hint, one kōwhai&nbsp;button.</dd>
+    <dt>Footer</dt><dd>Tidal&nbsp;ink, white lockup 32&nbsp;tall.</dd>
+  </dl>
+</div>
+</section>
+<div class="wrap pager"><a href="newsletter.html">Back:&nbsp;Newsletter</a><a href="social.html">Next:&nbsp;Social</a></div>
+</main>
+<footer class="kitfoot"><div class="wrap">
+  <img src="../../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+  <p>Brand kit ·&nbsp;Examples</p>
+</div></footer>
+</body>
+</html>
