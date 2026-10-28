@@ -324,3 +324,48 @@ Rows added 29 October 2026 (S323) before anything was looked at, from `ls` and `
 - Clean: 9 (rows 194, 195, 209, 212, 213, 214, 215, 222, 223)
 - Not checked inside looked-at rows: Safari, Firefox, real phones, the favicon on a real dark tab bar, videos posted to a real account, Reduce motion in a full browser (headless Chrome only), screen reader.
 - Detector: ran in reduced mode, so an undercount.
+
+## Session 7 rows: across all media (S324, 29 October 2026)
+
+Built before looking: one row per rule, checked in every medium where it applies. Media: K = kit pages, W = website, F = discovery form, O = Word and slides, P = website PDFs, E = email and signature, S = social and screen pieces, M = movement files, I = picture prompts. Method: `grep -rn` over the named folders, both sides of every contradiction quoted with file and line. No new visual checks; earlier sessions' eye checks are reused and cited.
+
+| # | Rule checked across media | Media | How checked | Result |
+|---|---|---|---|---|
+| 225 | Lockup (logo with the name) only where cleared for public use | K W F O P E S | grep `ce-lockup` over the kit, templates, website, form | finding 7.2 |
+| 226 | One animated mark, the right file, used the same way | K E S M | grep `.gif` and `anim` over kit and signature | finding 7.3 |
+| 227 | Movement words agree (waiting state, loops, timing) | K M | grep loop, waiting, light up, 1.6, 2.2 over rule files, kit, MOTION | finding 7.3 |
+| 228 | One gold thing per view | K W O S I | grep the rule and `FCBB20` or kōwhai use per medium | finding 7.11 |
+| 229 | Brand fonts everywhere; Arial only as hidden email backup | K W F O P E | grep font-family and font names per medium | finding 7.4 |
+| 230 | Colour values the same in every medium | K W F O E | hex values per medium against `DIRECTION_A/values.md` | finding 7.1 (kit, templates and email use only the 12 colours; website, form and PDFs use the old guide colours) |
+| 231 | "Clarity Engine" Title case, never bold, approved wordmark | K W F O P E | grep name spellings and bold around it | finding 7.7 |
+| 232 | One rule for real versus field contact details | K O E S | grep phone, email, `{{clarity.` across pieces | finding 7.5 |
+| 233 | One placeholder style for readers | K W O P E | grep `{{` and `[your` in reader text | finding 7.12 |
+| 234 | One tap target size rule | K W F E | grep 44, 48, 24 px in rule files and kit | finding 7.8 |
+| 235 | Lines are 1 px, never decoration | K W F | grep `border-left` thicker than 1 px | finding 7.10 |
+| 236 | One tagline and one way to describe the business | K W O P E S | grep taglines across media | finding 7.6 |
+| 237 | Voice: kit pages against the voice page | K | voice page rules read, kit text searched | clean (banned words only as Not us examples on the voice page; build notes already 1.3) |
+| 238 | Voice: website against the voice page | W | earlier findings plus grep for banned words | finding 7.6 |
+| 239 | Voice: discovery form against the voice page | F | earlier findings plus grep for banned words | no new finding (3.2, 3.9 confirmed) |
+| 240 | Voice: Word and slides against the voice page | O | build scripts' text searched | clean (0 banned words in build_word.js and build_slides.js; build note already 4.6) |
+| 241 | Voice: email and signature against the voice page | E | newsletter and signature text read | no new finding (5.2, 5.8 confirmed) |
+| 242 | Voice: social, card and video pieces against the voice page | S | social example text read | clean (0 banned words; word count already 5.9) |
+| 243 | NZ English spelling in every medium | K W F O E | grep US spellings | clean (US spellings only in code: CSS color, schema Organization, licence names) |
+| 244 | No em dashes in reader text in any medium | K W F O E S | grep for the em dash character | clean (0 files with an em dash in kit, templates, signature, website, form) |
+| 245 | No build notes or approval labels on reader pages | K W F O P E S | earlier findings plus grep for draft, review, test, version | no new finding (1.3, 2.3, 3.9, 4.2, 4.6 form one theme in the summary) |
+| 246 | Rule files agree with each other and with the current design guide | all | rule files read side by side | findings 7.1, 7.3 |
+| 247 | Logo size rules (minimum size, display size) the same everywhere | K O E S | grep min size rule against display sizes | finding 7.9 |
+| 248 | Reduce motion respected in every medium that moves | K W F E | earlier findings plus grep `prefers-reduced-motion` | finding 7.3 |
+| 249 | Records describe the live work truthfully | all | README, CONSUMERS and manifest claims against findings | finding 7.1 |
+
+## Counts, session 7
+
+- Listed: 25 (rows 225 to 249)
+- Looked at: 25 (all by mechanical search over every medium, both sides quoted in `AUDIT_S7_ACROSS_MEDIA.md`)
+- With findings: 17 (findings 7.1 to 7.12)
+- Clean: 5 (rows 237, 240, 242, 243, 244)
+- No new finding, earlier findings confirmed: 3 (rows 239, 241, 245)
+- Not checked: no new screen, print or app checks were made; this session compared text and rules. What sessions 1 to 6 could not check still stands (see `AUDIT_SUMMARY.md`).
+
+## Counts, all seven sessions
+
+Listed 249, findings 105 (16 + 21 + 16 + 14 + 12 + 14 + 12). Per-session row counts are under each session's heading above.

@@ -1,5 +1,17 @@
 # Next session
 
+In plain words: the brand audit is finished: 105 findings, ranked into one fix list. Most come from five decisions only Brad can make. The biggest: two different brands are both still called "current".
+
+**Latest (29 October 2026, S324):** Done: audit session 7 compared 25 rules across every medium; 12 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S7_ACROSS_MEDIA.md`; all 105 findings ranked in `AUDIT_SUMMARY.md` with decisions D1 to D5 and fix sessions F1 to F6; ledger rows 225 to 249 (249 rows in all). Next: Brad reviews `AUDIT_SUMMARY.md` and confirms the order; then Claude runs F1 (safety fixes). Decision needed: D1 to D5 in the summary (one brand, Logo Licence, animated mark, font licence terms, contact details). Not checked this session: no new screen, print or app checks.
+
+Audit fix review and safety fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-324-9d2c_AUDIT_FIX_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-324-9d2c_AUDIT_S7_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: a short review with Brad, then bounded fixes to known files.
+
+## Earlier: S323
+
 In plain words: audit session 6 is done: the icons and logo picture files are well made, but the Burst moving mark has a glitch in every file, the logo with the name sits in ready-to-use templates before its licence is settled, and ChatGPT pictures come out too small for the hero and slide sizes. The last audit session, across all media, is next.
 
 **Latest (29 October 2026, S323):** Done: 13 moving-mark files checked frame by frame, movement chapter at 375 and 1200 px, Reduce motion tested in headless Chrome, two inbox pictures and the prompts checked, 24 icons and 48 logo PNGs measured; 14 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S6_MOVEMENT_PICTURES.md`; ledger rows 187 to 224 in `AUDIT_LEDGER.md` (38 listed, 38 looked at, 29 with findings, 9 clean). Next: Claude runs audit session 7, across all media. Decision needed: none to start. Brad later: do not pick Burst from the current files (finding 6.1); the Logo Licence (finding 6.2); the animated mark choice (recommended Sweep). Not checked: Safari, Firefox, real phones, a real dark tab bar, real social posting, Reduce motion in a full browser.
