@@ -1,5 +1,17 @@
 # Next session
 
+In plain words: audit session 5 is done: the newsletter shows well in Apple Mail, but the email signature uses an old moving logo marked "do not use", most readers will see Arial instead of the brand fonts, and the social, banner and video pieces do not exist yet as usable files. The next session audits movement and pictures.
+
+**Latest (29 October 2026, S322):** Done: newsletter and signature opened in Apple Mail from local files (nothing sent), newsletter checked without the brand fonts, signature animation checked frame by frame, social, banner, card and video background measured at real size; 12 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S5_EMAIL_SOCIAL.md`; ledger rows 167 to 186 in `AUDIT_LEDGER.md` (20 listed, 20 looked at, 15 with findings, 4 clean). Next: Claude runs audit session 6, movement and pictures. Decision needed: none to start. Brad later: a yes before any test email to Gmail or Outlook; signature contact details; the animated mark choice (recommended Sweep), which finding 5.1 depends on. Not checked: Gmail, Outlook, phone mail, real social posting, a real video call, a printed card.
+
+Impeccable full audit, session 6 (movement and pictures): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-322-9d2c_AUDIT_S6_MOVEMENT_PICTURES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-322-9d2c_AUDIT_S5_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: frame-by-frame and size-by-size checks of finished files, no building.
+
+## Earlier: S321
+
 In plain words: audit session 4 is done: the Word and PowerPoint templates look right on Brad's Mac, but the kit's A4 pages print onto extra sheets, the website's cheat sheet PDFs are still in the old brand, and the setup plan is missing section 2. The next session audits email, social and screen backgrounds.
 
 **Latest (29 October 2026, S321):** Done: Word files opened in Word, slides in PowerPoint, both saved as PDF and looked at; five website PDFs and two form test PDFs read; four A4 kit pages printed through Chrome; 14 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S4_PRINT.md`; ledger rows 148 to 166 in `AUDIT_LEDGER.md` (19 listed, 18 looked at, 17 with findings, 1 not checked). Next: Claude runs audit session 5, email, social and screen backgrounds. Decision needed: none to start. Brad later: a yes before a paper print proof (best after the print fix), and the font licence terms from the Pangram receipt (finding 4.4). Not checked: paper print, Windows Office, Keynote, Pages, Google Docs, a computer without the brand fonts, Safari and Firefox print, screen reader.

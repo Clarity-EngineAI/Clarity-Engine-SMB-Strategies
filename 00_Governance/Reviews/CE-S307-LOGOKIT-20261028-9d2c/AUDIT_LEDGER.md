@@ -234,3 +234,39 @@ Paths under `01_Brand_System/Current/LOGO_BRAND_KIT/` unless shown in full. Webs
 - Clean: 0. Rows 149 and 150 are clean apart from the shared findings 4.4 and 4.9.
 - Detector: ran in reduced mode, so an undercount.
 - Session 2 rows 73 to 77 (the five PDFs) are now checked here as rows 154 to 158.
+
+## Session 5 rows (email, social and screen backgrounds)
+
+Rows added 29 October 2026 (S322) before anything was looked at, from `ls` of `KIT/examples/`, `KIT/examples/email/`, `EMAIL_SIGNATURE/` and the kit root. Paths under `01_Brand_System/Current/LOGO_BRAND_KIT/`. Kit pages already looked at as web pages in session 1 (rows 18, 20 to 24, 26) are judged here as the email, social or screen item they show.
+
+| # | Medium | Path | How checked | Result |
+|---|---|---|---|---|
+| 167 | Email newsletter (the file a sending tool would use) | `KIT/examples/email/newsletter.html` | eye at 375 px in the browser, measured, opened in Apple Mail from a local file | findings 5.8 (and 1.7) |
+| 168 | Email newsletter, reader without the brand fonts | same file, brand fonts blocked | brand fonts removed from the font lists, looked at at 375 px | finding 5.2 (layout holds in Arial) |
+| 169 | Email newsletter, dark mode | same file | opened in Apple Mail with Mail in dark mode | clean in Apple Mail (light body kept). Gmail and Outlook dark mode not checked: needs a test send, which needs Brad's yes |
+| 170 | Email newsletter in a real email app | Apple Mail (local file, nothing sent) | local .eml opened in Apple Mail, nothing sent, top and bottom looked at | findings 5.1 (signature), 5.8 |
+| 171 | Email signature, master | `EMAIL_SIGNATURE/signature.html` | source read, opened in Apple Mail from a local file | findings 5.1, 5.3 |
+| 172 | Email signature, kit preview | `KIT/examples/signature-preview.html` | source read (row 21 saw it by eye in session 1) | finding 5.1 |
+| 173 | Email signature, set-up steps | `KIT/examples/signature.html` | source read | finding 5.10 (and 1.3) |
+| 174 | Email signature picture | `EMAIL_SIGNATURE/ce-lockup-black-48px@2x.png` | file read (396 x 96), compared byte for byte with the master | clean (same file as MASTER_FILES) |
+| 175 | Email signature moving mark | `EMAIL_SIGNATURE/ce-mark-animated-240.gif` | ffprobe: 80 frames, 4 s, loop flag read; frames 0, 20, 40, 60 looked at; seen moving in Apple Mail | finding 5.1 |
+| 176 | Email logo pictures | `MASTER_FILES/png/ce-lockup-black-48px@2x.png`, `ce-lockup-white-48px@2x.png` | file sizes read (396 x 96 each), shown at 198 x 48 in the newsletter | clean |
+| 177 | Social square post | `KIT/examples/social.html` (1080 x 1080) | eye at 1200 px, positions measured in real pixels | finding 5.9 (label size) |
+| 178 | Social portrait post | `KIT/examples/social.html` (1080 x 1350) | eye at 1200 px, positions measured, words counted | finding 5.9 |
+| 179 | Social story | `KIT/examples/social.html` (1080 x 1920) | positions measured in real pixels | finding 5.6 |
+| 180 | LinkedIn banner | `KIT/examples/social.html` (1584 x 396) | positions measured in real pixels | finding 5.5 |
+| 181 | Profile pictures | `KIT/examples/social.html` (two circles) | measured (mark 78 x 80 in a 160 circle) | clean |
+| 182 | Business card, front and back | `KIT/examples/business-card.html` | positions measured in mm and pt | findings 5.7, 5.12 (margins and sizes match the page) |
+| 183 | Video call background | `KIT/examples/video-background.html` | eye at 1200 px, positions measured in real pixels | findings 5.7, 5.11 |
+| 184 | Ready-to-use picture files for social, banner, video background, card | searched `0*` folders for exported files | find over every 0* folder for png, jpg, pdf named video, social, banner, linkedin, story, card, zoom, teams | finding 5.7 (only the old Brand_Kit_v3 specimen found) |
+| 185 | Email standard | `HTML_EMAIL_STANDARD.md` | read in full (66 lines) | findings 5.4, 5.2 |
+| 186 | Detector | impeccable detector over the session 5 HTML files | ran, reduced mode (parser modules missing) | 0 results; an undercount, not clean |
+
+## Counts, session 5
+
+- Listed: 20 (rows 167 to 186)
+- Looked at: 20 (row 169 in Apple Mail only)
+- With findings: 15 (see `AUDIT_S5_EMAIL_SOCIAL.md`, findings 5.1 to 5.12)
+- Clean: 4 (rows 169 for Apple Mail, 174, 176, 181)
+- Not checked inside looked-at rows: Gmail, Outlook (Mac and Windows), phone email apps, email dark mode outside Apple Mail, real LinkedIn and Instagram posting, a real video call. Each needs a test send or a post, which needs Brad's yes.
+- Detector: ran in reduced mode, so an undercount.
