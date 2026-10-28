@@ -26,7 +26,7 @@ Clear light on everyday work. Real, practical, a little warm. The picture should
 
 - Mostly cool, clean whites and pale grey-blues, like our Chalk and Mist.
 - Shadows lean deep sea-green, like Tidal ink, not grey or brown.
-- One warm patch of gold sun, like Kōwhai, falling on the subject. The rest stays cool. One patch only, never gold across the whole picture.
+- One warm patch of gold sun, like Kōwhai, falling on the subject. The rest stays cool. One kōwhai moment per view: one button, one band, or one gold touch in a picture. Never two of these together. Never gold across the whole picture.
 - No beige, cream, sepia or yellow tint over the whole picture. That turns our gold into mud.
 - Prompts describe colours in words, because ChatGPT does not follow colour codes reliably.
 

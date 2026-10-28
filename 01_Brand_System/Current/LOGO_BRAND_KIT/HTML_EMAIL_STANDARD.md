@@ -55,7 +55,7 @@ Status: Review. Added 29 October 2026 (F3b, finding 5.4). The logo rules above a
 2. Fonts: write `'PP Neue Montreal',Arial,Helvetica,sans-serif` (headings `'PP Frama'` first). Most readers do not have the brand fonts, so they see Arial. That is the normal view, so check every email in Arial before sending. A hosted web font waits until the font terms are read.
 3. Colour: a light body (white inside a chalk page). Set `color-scheme` to light. Black logo on a white cell (see Email rule 5 above).
 4. Preview text: a hidden line first in the body, 40 to 90 characters, saying what is inside. Without it the inbox shows the logo's alt text and the first heading.
-5. Links and buttons: a button at least 44 px tall; a text link needs padding so its tap area is at least 44 px tall. Never rely on colour alone to show a link.
+5. Links and buttons: a button at least 48 px tall; a link that stands on its own needs padding so its tap area is at least 44 px tall (a link inside a sentence is exempt). Never rely on colour alone to show a link.
 6. Sender and stopping: the footer names Clarity Engine, says why the reader is getting the email, and has a stop link. Check the exact wording needed against New Zealand's marketing email rules before the first send.
 7. Pictures: hosted at a public web address, with `width`, `height` and `alt` written in. Meaningful pictures get a short description; decoration gets `alt=""`.
 8. Fields: every `{{field}}` in the file is listed in a comment at the top, with who fills it (the sending tool or the person).

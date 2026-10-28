@@ -20,6 +20,7 @@
 .sw .role{color:var(--slate);margin-top:var(--s1)!important}
 .bar{display:flex;height:72px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--rule)}
 .bar div{display:flex;align-items:flex-end;padding:var(--s2);font-size:13px;font-weight:500;min-width:0;white-space:nowrap;overflow:hidden}
+.share{list-style:none;margin:var(--s3) 0 0;padding:0;display:grid;gap:var(--s1) var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));font-size:14px}
 .pairs{display:grid;gap:var(--s3);grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr))}
 .pair{border-radius:var(--radius);padding:var(--s3);min-height:104px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--rule)}
 .pair .display{font-size:32px;line-height:1}
@@ -50,7 +51,7 @@
 <section style="margin-top:var(--s7)">
   <div class="wrap">
     <h2>One kōwhai moment per&nbsp;view</h2>
-    <p><span class="sent">Use the gold once on any screen or page: one button, or one&nbsp;band.</span> <span class="sent">Never&nbsp;two.</span> <span class="sent">This rule is what keeps it looking like light and not like a hazard&nbsp;sign.</span></p>
+    <p><span class="sent">One kōwhai moment per view: one button, one band, or one gold touch in a&nbsp;picture.</span> <span class="sent">Never two of these&nbsp;together.</span> <span class="sent">This rule is what keeps it looking like light and not like a hazard&nbsp;sign.</span></p>
   </div>
 </section>
 
@@ -94,11 +95,12 @@
     <h2>How much of&nbsp;each</h2>
     <p><span class="sent">Most of any page is white or&nbsp;chalk.</span> <span class="sent">Ink carries the&nbsp;words.</span> <span class="sent">Gold is a small, bright&nbsp;part.</span></p>
     <div class="bar" role="img" aria-label="Chalk and white 78 percent, Tidal ink 12 percent, Kōwhai 7 percent, Tide, Foam and status colours 3 percent">
-      <div style="flex:78;background:var(--chalk)">Chalk and white 78%</div>
-      <div style="flex:12;background:var(--ink);color:var(--chalk)">Ink 12%</div>
-      <div style="flex:7;background:var(--kowhai)">7%</div>
+      <div style="flex:78;background:var(--chalk)"></div>
+      <div style="flex:12;background:var(--ink);color:var(--chalk)"></div>
+      <div style="flex:7;background:var(--kowhai)"></div>
       <div style="flex:3;background:var(--tide)"></div>
     </div>
+    <ul class="share"><li>Chalk and white:&nbsp;78%</li><li>Tidal&nbsp;ink: 12%</li><li>Kōwhai:&nbsp;7%</li><li>Tide, Foam and status colours:&nbsp;3%</li></ul>
     <p class="cap"><span class="sent">Upper limits by&nbsp;area.</span> <span class="sent">The last sliver is Tide, Foam and the status colours together,&nbsp;3%.</span></p>
   </div>
 </section>
@@ -106,7 +108,7 @@
 <section>
   <div class="wrap">
     <h2>Which text on which&nbsp;colour</h2>
-    <p><span class="sent">Normal text needs a contrast of 4.5&nbsp;to&nbsp;1 or&nbsp;more.</span> <span class="sent">Every approved pair&nbsp;passes.</span> <span class="sent">The crossed-out pairs are never used for&nbsp;text.</span></p>
+    <p><span class="sent">Normal text needs a contrast of 4.5&nbsp;to&nbsp;1 or&nbsp;more.</span> <span class="sent">Every approved pair&nbsp;passes.</span> <span class="sent">The pairs under Never for text are never used for&nbsp;text.</span></p>
     <div class="pairs">
       <div class="pair" style="background:var(--white)"><span class="display">Aa</span><span>Ink on white · 17.61</span></div>
       <div class="pair" style="background:var(--chalk)"><span class="display">Aa</span><span>Ink on chalk · 16.84</span></div>

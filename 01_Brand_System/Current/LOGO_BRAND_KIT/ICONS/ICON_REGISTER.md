@@ -82,4 +82,9 @@ Do not:
 
 ## Not checked
 
-Real phone, Safari, Firefox, print on paper, Word or PowerPoint with these SVGs, email apps (many do not show SVG, so email needs PNG copies, not built), screen reader, a person reading it.
+Real phone, Safari, Firefox, print on paper, Word or PowerPoint with these SVGs, email apps (PNG copies for email are built, see below, but not sent in a real email), screen reader, a person reading it.
+
+## PNG copies for email (F6, finding 6.14, 29 October 2026)
+
+- `png/ce-icon-<name>-24px@2x.png`: all 24 icons, 48 x 48 pixels, shown at 24 px (2x), Tidal ink #051C1F on a clear background. Made by `make_email_png.py` from `svg/`. Checked: 24 files, 48 x 48, clear corner, ink colour.
+- In an email, set `width="24" height="24"` and a short `alt` that says what the icon means. White versions are not made; make them only when an email needs one.

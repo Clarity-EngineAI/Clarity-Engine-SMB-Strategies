@@ -22,3 +22,8 @@ body:not(.home) #main{padding-top:110px}body:not(.home):before{content:'';positi
 
 /* V6: static page and navigation. */
 html{scroll-behavior:auto}.ce-js .header{position:absolute;transform:none!important;transition:none!important}.header-hidden{transform:none!important}
+
+/* F6 (audit 2.14, rule 7.8): a link that stands on its own is 44 px tall; a tick box is 24 px with a 44 px row. */
+.underlink,.breadcrumb,footer a[href$="privacy.html"]{display:inline-flex;align-items:center;min-height:44px}
+input[type=checkbox]{width:24px;height:24px;flex:none}
+label:has(>input[type=checkbox]){display:flex;align-items:center;gap:12px;min-height:44px}

@@ -9,7 +9,8 @@ CE-S307-LOGOKIT-20261028-9d2c, built 29 October 2026 (S314). Status: REVIEW. Bra
 - `signature/ce-mark-anim-<option>-96.gif`: 96 x 96, black on white, for showing at 48 px. 2 second rest, the animation, 6 second rest; plays three times, then stays on the full mark.
 - `signature/ce-lockup-anim-sweep-96.gif`: the chosen Sweep as the full logo with the name, for the email signature. Made by the same script (`logo=lockup`).
 - `preview/ce-mark-anim-<option>-240.gif`: the same at 240 px, loops, for the kit page only.
-- `social/ce-mark-anim-<option>-1080-white-ground.mp4` and `-ink-ground.mp4`: 1080 x 1080, 30 frames a second, 5.7 seconds. Ink ground is white mark on Tidal ink #051C1F.
+- `social/ce-mark-anim-<option>-1080-white-ground.mp4` and `-ink-ground.mp4`: 1080 x 1080, 30 frames a second, 5.7 seconds. Ink ground is white mark on Tidal ink #051C1F. All four colour details are written into the file (BT.709, limited range), so players do not shift the colour.
+- `social/ce-mark-anim-sweep-1080x1350-<ground>.mp4` (post, 4:5) and `-1080x1920-<ground>.mp4` (story, 9:16): the chosen Sweep only, the square animation centred on the ground colour. Made by the same script (F6, finding 6.11).
 - `make_gif.html` and `ce-mark-animated-240.gif`: the earlier draft. Kept as history. It loops forever and for part of each loop shows only the centre ring. Do not use. (An earlier note said its first frame was blank; S321 found frame 0 is the full mark.)
 
 ## The three options
@@ -24,7 +25,7 @@ Chosen: Sweep (Brad, 29 October 2026). The email signature now uses `signature/c
 
 - All 9 GIFs: first and last decoded frame equal the master render pixel for pixel ("maxdiff=0").
 - Signature GIFs, rebuilt 29 October 2026 (S325): Sweep 47.1 KB and Pulse 95.7 KB, 205 frames, 10.25 seconds; Burst 39.8 KB, 191 frames, 9.55 seconds.
-- MP4s cannot be pixel exact (video compression). Mean difference from the master is 1.8 (white) and 2.0 (ink) out of 255. Tidal ink comes out about #03191E in the video.
+- MP4s cannot be pixel exact (video compression). Mean difference from the master is 1.8 (white) and 2.0 (ink) out of 255. Tidal ink decodes to #051C20 in the video (one level off in blue, not visible), checked 29 October 2026 (F6, finding 6.12) by decoding with the BT.709 matrix the file is tagged with. The earlier #03191E came from converting to RGB with the wrong matrix, in the encode and in the check; the encode now uses BT.709 throughout.
 - Watched playing in the kit page (`KIT/10-movement.html#animated-mark`) and in frames taken from each video.
 - Fault found and fixed (S325, audit finding 6.1): the build never emptied its frame folder, so Burst kept Pulse's last 14 frames and flickered a second time. The script now empties the folder and stops if any file's frame count is not animation frames plus hold frames. Burst brightness now falls and rises once.
 - Fault found and fixed: the first build, and the kit waiting state from S313, treated the centre ring or side dot as rays. Both now keep them still; `TESTS/motion_check.html` checks it.

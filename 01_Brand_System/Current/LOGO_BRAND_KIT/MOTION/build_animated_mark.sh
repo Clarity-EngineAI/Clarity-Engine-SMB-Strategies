@@ -13,6 +13,10 @@ CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 URL="http://127.0.0.1:18309/LOGO_BRAND_KIT/MOTION/make_animated_mark.html"
 TMP=$(mktemp -d)
 mkdir -p signature preview social
+# F6 (finding 6.12): convert with the same colour matrix the file is tagged with, and write all four colour tags into the H.264 stream,
+# so players show Tidal ink as #051C1F and not a shifted dark teal.
+VID_CONVERT="scale=in_range=pc:out_range=tv:out_color_matrix=bt709:flags=accurate_rnd+full_chroma_int,format=yuv420p"
+VID_ENCODE="-c:v libx264 -crf 16 -preset slow -movflags +faststart -x264-params colorprim=bt709:transfer=bt709:colormatrix=bt709:fullrange=off -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv"
 REPORT=check_results.txt
 : > $REPORT
 
@@ -68,9 +72,8 @@ for opt in sweep pulse burst; do
   for v in "black #ffffff white-ground" "white #051C1F ink-ground"; do
     set -- ${=v}
     frames $opt 1080 0.5 $1 $2 30 v$3 | tee -a $REPORT
-    ffmpeg -v error -y -framerate 30 -i "$TMP/v$3/f_%03d.png" -vf "tpad=start_duration=1:stop_duration=2.5:start_mode=clone:stop_mode=clone,format=yuv420p" \
-      -c:v libx264 -crf 16 -preset slow -movflags +faststart -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv \
-      "social/ce-mark-anim-$opt-1080-$3.mp4"
+    ffmpeg -v error -y -framerate 30 -i "$TMP/v$3/f_%03d.png" -vf "tpad=start_duration=1:stop_duration=2.5:start_mode=clone:stop_mode=clone,$VID_CONVERT" \
+      ${=VID_ENCODE} "social/ce-mark-anim-$opt-1080-$3.mp4"
     check "social/ce-mark-anim-$opt-1080-$3.mp4" "$TMP/v$3/master.png" 1080 105 "$TMP/v$3" | tee -a $REPORT
   done
 done
@@ -81,5 +84,17 @@ echo "== sweep lockup" | tee -a $REPORT
 frames sweep 96 1 black '#ffffff' 20 l96 lockup | tee -a $REPORT
 ffmpeg -v error -y -framerate 20 -i "$TMP/l96/f_%03d.png" -vf "tpad=start_duration=2:stop_duration=6:start_mode=clone:stop_mode=clone,split[a][b];[a]palettegen=stats_mode=full[p];[b][p]paletteuse=dither=none" -loop 2 "signature/ce-lockup-anim-sweep-96.gif"
 check "signature/ce-lockup-anim-sweep-96.gif" "$TMP/l96/master.png" 96 160 "$TMP/l96" | tee -a $REPORT
+# F6 (finding 6.11): the chosen option (Sweep) in the two other social sizes, 1080 x 1350 (post) and 1080 x 1920 (story).
+# The square animation is centred on the ground colour; the mark keeps its size.
+echo "== sweep post and story sizes" | tee -a $REPORT
+for v in "black #ffffff white-ground ffffff" "white #051C1F ink-ground 051C1F"; do
+  set -- ${=v}
+  frames sweep 1080 0.5 $1 $2 30 v$3 | tee -a $REPORT
+  for dim in 1350 1920; do
+    ffmpeg -v error -y -framerate 30 -i "$TMP/v$3/f_%03d.png" -vf "tpad=start_duration=1:stop_duration=2.5:start_mode=clone:stop_mode=clone,pad=1080:$dim:0:($dim-1080)/2:color=0x$4,$VID_CONVERT" \
+      ${=VID_ENCODE} "social/ce-mark-anim-sweep-1080x$dim-$3.mp4"
+    echo "social/ce-mark-anim-sweep-1080x$dim-$3.mp4: $(ffprobe -v error -show_entries stream=width,height,color_space,color_transfer,color_primaries,color_range -of csv=p=0 social/ce-mark-anim-sweep-1080x$dim-$3.mp4)" | tee -a $REPORT
+  done
+done
 rm -rf "$TMP"
 echo "Report: MOTION/$REPORT"

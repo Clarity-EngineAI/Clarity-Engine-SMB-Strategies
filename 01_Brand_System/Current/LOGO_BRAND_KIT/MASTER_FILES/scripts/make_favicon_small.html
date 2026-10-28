@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf-8><!-- F6, finding 6.5. Draws favicon-16/32/48.png from favicon-small.svg: black simplified mark on a white rounded square
+(so it still shows on a dark tab bar). Same method as make.html: draw 8 times larger, average each 8 x 8 block. Output: JSON {file: dataURL} in #out. -->
+<pre id=out>running</pre><script>
+const K=8,load=s=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(s);i.src=s;});
+(async()=>{const img=await load('../favicon/favicon-small.svg'),out={};
+for(const s of [16,32,48]){const S=s*K,c=new OffscreenCanvas(S,S).getContext('2d');
+ const r=S*0.2;c.fillStyle='#fff';c.beginPath();c.roundRect(0,0,S,S,r);c.fill();
+ const m=S*0.08;c.drawImage(img,m,m,S-2*m,S-2*m);
+ const d=c.getImageData(0,0,S,S).data,o=new OffscreenCanvas(s,s),x=o.getContext('2d'),od=x.createImageData(s,s);
+ for(let py=0;py<s;py++)for(let px=0;px<s;px++){let a=0,v=0;
+  for(let yy=0;yy<K;yy++)for(let xx=0;xx<K;xx++){const i=((py*K+yy)*S+px*K+xx)*4;const al=d[i+3];a+=al;v+=al*d[i];}
+  const o4=(py*s+px)*4,A=a/(K*K);od.data.set([A?Math.round(v/a):0,A?Math.round(v/a):0,A?Math.round(v/a):0,Math.round(A)],o4);}
+ x.putImageData(od,0,0);const b=await o.convertToBlob({type:'image/png'});
+ out[`favicon/favicon-${s}.png`]=await new Promise(ok=>{const fr=new FileReader();fr.onload=()=>ok(fr.result);fr.readAsDataURL(b);});}
+document.getElementById('out').textContent=JSON.stringify(out);})();
+</script>

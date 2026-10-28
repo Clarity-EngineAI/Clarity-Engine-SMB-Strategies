@@ -73,6 +73,9 @@ th{font-weight:500;color:var(--slate)}
 .tablewrap{overflow-x:auto}
 
 .pager{display:flex;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;padding-top:var(--s6);padding-bottom:var(--s6);border-top:1px solid var(--rule);font-size:15px}
+.linklist{list-style:none;margin:0 0 var(--s4);padding:0}
+.linklist a{display:inline-flex;align-items:center;min-height:44px}
+.pager a{display:inline-flex;align-items:center;min-height:44px}
 footer.kitfoot{background:var(--ink);color:var(--chalk);padding:var(--s7) 0}
 footer.kitfoot .wrap{display:flex;justify-content:space-between;align-items:center;gap:var(--s5);flex-wrap:wrap}
 footer.kitfoot p{margin:0;font-size:14px;color:var(--chalk)}
@@ -143,6 +146,7 @@ footer.kitfoot a{color:var(--chalk)}
 
 /* Numbered steps: for an order people follow, three to six steps. The number is the only large thing in each step. */
 .numsteps{list-style:none;margin:0;padding:0;display:grid;gap:var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+@media(min-width:1000px){.numsteps.five{grid-template-columns:repeat(5,1fr)}}
 .numsteps li{border-top:1px solid var(--ink);padding-top:var(--s4)}
 .numsteps .n{display:block;font-family:'PP Frama','PP Neue Montreal',sans-serif;font-size:48px;line-height:1;color:var(--tide);margin-bottom:var(--s4);font-variant-numeric:tabular-nums}
 .numsteps p{margin:0;color:var(--slate)}
@@ -157,10 +161,9 @@ footer.kitfoot a{color:var(--chalk)}
 .band-ink .figure .big{color:var(--kowhai)}
 
 /* Pull quote: one line repeated from the same page, or a real person's words used with their permission. */
-.pullquote{margin:0;padding:0 0 0 var(--s5);border-left:4px solid var(--tide);max-width:30ch}
-.pullquote p{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-size:clamp(26px,3.6vw,36px);line-height:1.2;letter-spacing:-.01em;margin:0}
+.pullquote{margin:0;padding:0;max-width:30ch}
+.pullquote p{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-size:clamp(30px,4.4vw,44px);line-height:1.15;letter-spacing:-.01em;margin:0}
 .pullquote footer{margin-top:var(--s3);font-size:15px;color:var(--slate)}
-.band-ink .pullquote{border-color:var(--kowhai)}
 .band-ink .pullquote footer{color:var(--chalk)}
 
 /* Split layout: words on one side, one picture or one large element on the other. Words come first on a phone. */

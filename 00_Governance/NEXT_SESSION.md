@@ -1,5 +1,16 @@
 # Next session
 
+In plain words: the polish sweep (F6) is done. Only the website restyle (F4) is left, and it waits for your website scope.
+
+**Latest (29 October 2026, S330):** Done: F6. Links and buttons now follow one tap size rule (44 and 48 px). The quote bar is gone, small text is 12 px or more, and the one gold rule is worded once and repeated. The favicon has a simpler mark that stays clear at 16 px. The 24 icons have email PNGs. The videos have the right colour and also come in post and story sizes. A video call background PNG exists. Website links and tick boxes are 44 px. Checked in the browser; 151 form tests pass. Not done: 3.12 form wording, website thick bars and blanks (F4), real tab, phone and email-app checks. Your part: send the website scope for F4. Decision needed: is a picture's gold touch plus a gold button two gold moments? F6 says yes.
+
+Website restyle (F4): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-330-9d2c_F4_WEBSITE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-330-9d2c_F6_DONE.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: F4 restyles a whole site and rebuilds the PDFs.
+
+## Earlier: S329
 In plain words: the discovery form and its reports are fixed (F5). The website restyle (F4) waits for your website scope; if you want, polish (F6) can go next.
 
 **Latest (29 October 2026, S329):** Done: F5. A wrong link now shows only "Ask Brad for a new link". The form uses the brand fonts, colours and logo. "Which other part?" and the consent question are fixed. The reports no longer show internal codes and use the brand font in the PDF. Checked in the browser at phone and desktop width; all 151 tests pass. Not done: the AI wording shown twice (3.12), JavaScript-off page not seen, PDF pages not looked at by eye. Details: `00_Governance/Sessions/Checkpoints/2026-10-29-329-9d2c_F5_DONE.md`.

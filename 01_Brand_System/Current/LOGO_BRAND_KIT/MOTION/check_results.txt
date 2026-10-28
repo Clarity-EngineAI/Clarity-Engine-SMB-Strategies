@@ -28,3 +28,10 @@ social/ce-mark-anim-burst-1080-ink-ground.mp4: 157.5 KB, 151 frames, 5.03 s; fir
 == sweep lockup
   frames page: opt=sweep logo=lockup size=396x96 rays=27 paths=31 frames=45 first-vs-master maxdiff=0 last-vs-master maxdiff=0
 signature/ce-lockup-anim-sweep-96.gif: 61.7 KB, 205 frames, 10.25 s; first vs master maxdiff=0 mean=0.00 differing-values=0/114048; last vs master maxdiff=0 mean=0.00 differing-values=0/114048
+== sweep post and story sizes
+  frames page: opt=sweep logo=mark size=1080x1080 rays=27 paths=31 frames=67 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+social/ce-mark-anim-sweep-1080x1350-white-ground.mp4: 1080,1350,tv,bt709,bt709,bt709
+social/ce-mark-anim-sweep-1080x1920-white-ground.mp4: 1080,1920,tv,bt709,bt709,bt709
+  frames page: opt=sweep logo=mark size=1080x1080 rays=27 paths=31 frames=67 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+social/ce-mark-anim-sweep-1080x1350-ink-ground.mp4: 1080,1350,tv,bt709,bt709,bt709
+social/ce-mark-anim-sweep-1080x1920-ink-ground.mp4: 1080,1920,tv,bt709,bt709,bt709
