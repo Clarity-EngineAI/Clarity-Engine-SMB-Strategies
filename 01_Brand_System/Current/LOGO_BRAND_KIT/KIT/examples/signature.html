@@ -12,6 +12,7 @@
 .frames{display:flex;flex-wrap:wrap;gap:var(--s5);align-items:flex-start}
 .frames figure{margin:0;max-width:100%}
 .frames iframe{display:block;border:1px solid var(--rule);background:var(--white);max-width:100%}
+@media (max-width:600px){.frames iframe{height:640px}} /* the signature tables wrap and grow taller on a phone */
 .frames figcaption{font-size:14px;color:var(--slate);margin-top:var(--s2)}
 ol.how li{margin-bottom:var(--s2)}
 </style>

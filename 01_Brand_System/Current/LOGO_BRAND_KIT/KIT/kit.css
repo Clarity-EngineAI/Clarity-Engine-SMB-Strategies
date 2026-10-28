@@ -29,8 +29,9 @@ p{margin:0 0 var(--s3);max-width:var(--measure)}
 /* Sentence wrap rule (proposal, Stage 5 A1). TESTS/wrap_sentences.py puts each sentence of a
    multi-sentence block in .sent. Inline-block means a sentence that will not fit on the rest of a
    line moves down whole; a long one still wraps inside itself. Pairs such as 10&nbsp;mm are joined
-   with &nbsp; in the HTML. TESTS/wrap_check.html measures the result at 375, 768 and 1200 px. */
-.sent{display:inline-block;max-width:100%}
+   with &nbsp; in the HTML. TESTS/wrap_check.html measures the result at 375, 768 and 1200 px.
+   vertical-align:top keeps a list number on the first line when the first sentence wraps. */
+.sent{display:inline-block;max-width:100%;vertical-align:top}
 p,li,dd,dt,td,th,figcaption,blockquote,label{text-wrap:pretty}
 h1,h2,h3,h4,.display{text-wrap:balance}
 .lede{font-size:20px;line-height:1.5;color:var(--slate);max-width:52ch}
@@ -69,7 +70,7 @@ th,td{text-align:left;vertical-align:top;padding:var(--s2) var(--s3) var(--s2) 0
 th{font-weight:500;color:var(--slate)}
 .tablewrap{overflow-x:auto}
 
-.pager{display:flex;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;padding:var(--s6) 0;border-top:1px solid var(--rule);font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;padding-top:var(--s6);padding-bottom:var(--s6);border-top:1px solid var(--rule);font-size:15px}
 footer.kitfoot{background:var(--ink);color:var(--chalk);padding:var(--s7) 0}
 footer.kitfoot .wrap{display:flex;justify-content:space-between;align-items:center;gap:var(--s5);flex-wrap:wrap}
 footer.kitfoot p{margin:0;font-size:14px;color:var(--chalk)}

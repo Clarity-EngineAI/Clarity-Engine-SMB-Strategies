@@ -48,4 +48,13 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - Sentence wrap rule: `../SENTENCE_WRAP_RULE.md`, tool `../TESTS/wrap_sentences.py`, checker `../TESTS/wrap_check.html` (0 fails over 66 runs). Type chapter section "Line endings".
 - Background mark proposal: `../LOGO_RULES.md` section 11, `.bgmark` in `kit.css`, checked by `kit_check.js`.
 - Fonts: PP fonts only on web pages. Documents, slides, email and the business card use Arial. Saving social or video pictures with PP fonts waits for the licence check.
-- Not built: the .pptx. Not looked at by eye: letter, flyer, signature, newsletter, business card, video background, cheat sheet, form, colour in use, 08-examples.
+- Not built at S309 close: the .pptx (done in S310, below).
+
+## Stage 5 Part A finish (S310, 28 October 2026). Status: Review, not approved
+
+- PowerPoint template: `../TEMPLATES/clarity-engine-slides.pptx`. Nine layouts named "CE Title" to "CE Closing", one example slide each, wording from `examples/slides.html`. Arial, theme colours from Direction A, lockup 3x PNG on each layout (none on the chart layout), white background mark at 92% transparency on title and closing. Speaker notes on each slide say the layout's rule. Labels show in capitals even when typed in lower case.
+- Build script: `../TEMPLATES/build_slides.js` (how to run it is on its second line). pptxgenjs 3.12.0 was installed in the session scratchpad only, with Brad's yes. The skill's validator passed. Opened in PowerPoint for Mac, exported to PDF and all nine slides looked at. Fixed after the first look: a lone "AI" on the title slide, the chart running into the page number, the section slide sitting high.
+- Looked at by eye at 375 and 1200 px: letter, flyer, signature, newsletter, business card, video background, cheat sheet, form, colour in use, 08-examples. Fixed: list numbers sat on the wrong line when a sentence wrapped (`.sent` now `vertical-align:top`, all pages); the signature preview was cut off on a phone; Back and Next links touched the screen edge on a phone (all pages); Back and Next links on six example pages pointed to the wrong pages (now follow the index order); grey text on the kōwhai card in Colour in use was 4.12 to 1 (now ink); the examples index footer said "04 Type".
+- Checks after the fixes: wrap check "TOTAL fails 0" and the bad page still caught; kit check 44 runs, every page clean except the logo chapter's deliberate bad examples.
+- Not checked: PowerPoint on Windows, Keynote, Google Slides, a real phone, Safari, print, email apps, screen reader, a person using the template. LibreOffice here cannot open any .pptx, so only PowerPoint for Mac rendered it.
+- The lockup PNG carries the wordmark font. The licence warning in `../LOGO_RULES.md` section 0 applies: no public use of the template until that is settled.
