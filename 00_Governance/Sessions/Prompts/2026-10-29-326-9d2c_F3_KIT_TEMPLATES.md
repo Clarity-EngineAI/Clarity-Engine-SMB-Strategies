@@ -4,7 +4,7 @@ Task CE-S307-LOGOKIT-20261028-9d2c, Stage 5 fixes, F3. Written 29 October 2026 (
 
 ## Objective
 
-First ask Brad whether F2 (brand records) is reviewed and fine. Only then run F3 from `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_SUMMARY.md` (line starting "F3. Kit and templates"). F3 is large: before starting, give Brad the size in the shape "About N files, about N minutes, helpers: yes/no. Go?" and split it into two sessions if it will not fit.
+Brad confirmed F2 (brand records) fine in chat on 29 October 2026 and asked for F3. Run F3 from `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_SUMMARY.md` (line starting "F3. Kit and templates"). F3 is large: before starting, give Brad the size in the shape "About N files, about N minutes, helpers: yes/no. Go?" and split it into two sessions if it will not fit.
 
 ## Decisions to follow
 
