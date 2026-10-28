@@ -1,0 +1,97 @@
+{
+  "scope": "Neutral localhost API and managed model checks",
+  "fixture": "Tests/neutral-record.json",
+  "client_data_used": false,
+  "network": "Loopback only; ephemeral ports and temporary SQLite databases",
+  "source_hashes": {
+    "model.py": "76a867ebd161105aa34089c5895f5ff408557505564bf7e294440b88fedd75cd",
+    "server.py": "f98767b297f42c03334288225c0eb16e1c2a8389be6fe41792037a0864a43f4c",
+    "full-questions.json": "1e4d2fbde47fadb6a220ff9f13f65b6fee9eb1092161eb26d09d3763bb9c2221",
+    "test_app.py": "4861d9443646f283dd1829a1fabe91036c4365cf6a655c9773658dcacfacb4ca"
+  },
+  "run_seconds": 7.669,
+  "tests_run": 18,
+  "passed": true,
+  "results": [
+    {
+      "test": "__main__.HTTPChecks.test_client_cannot_change_managed_access_or_outputs",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_collection_terms_and_independent_consent",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_csrf_origin_host_and_unauthed_access",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_explicit_owner_workflow_copy_return_and_scope",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_malformed_unsupported_import_export_no_mutation",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_owner_downloads_selected_workflow_only_and_withdrawal",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_restrictions_hold_outputs_and_shared_context",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_save_reopen_conflict_kept_restore_resets_permissions",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_server_restart_keeps_versions_terms_and_assignments",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_shared_fields_frozen_context_withdrawal",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_staff_conflicts_not_owner_overwrite",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_staff_owner_canary_isolation_paths",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.HTTPChecks.test_staff_permissions_return_separation_escalation_revoke",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ModelChecks.test_complex_graph_roundtrip_stable_links",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ModelChecks.test_full_followup_retained_explicit_not_migration",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ModelChecks.test_long_input_urls_and_no_unknown_fields",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ModelChecks.test_one_level_completion_rules_and_invalid_links",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ModelChecks.test_unknown_unanswered_no_and_conditional_business_ai",
+      "status": "passed"
+    }
+  ],
+  "limits": [
+    "No real participant trial",
+    "No remote or production deployment test",
+    "API tests do not verify rendered UI, PDF/PNG visual layout, or every export detail",
+    "No independent security audit or penetration test",
+    "Restart test creates a fresh HTTP server and Store in the same Python process, not an operating-system process restart",
+    "No backup/recovery simulation beyond local server and SQLite reopen"
+  ]
+}

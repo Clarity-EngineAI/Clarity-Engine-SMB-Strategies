@@ -202,3 +202,7 @@ input[aria-invalid="true"],textarea[aria-invalid="true"],select[aria-invalid="tr
 .notice-close{margin-left:1rem;padding:2px 10px;font-size:13px}
 .back-to-top{margin:0;padding:24px 36px 40px;font-size:14px}
 @media(max-width:800px){.back-to-top{padding:20px 16px 32px}}
+
+.admin-band{background:var(--ink);color:var(--white);padding:8px 36px;font-size:14px;border-bottom:4px solid var(--yellow)}
+@media(max-width:800px){.admin-band{padding:8px 20px}}
+.sign-in-advice{font-weight:600;border-left:4px solid var(--focus);padding-left:.75rem;margin:.75rem 0}
