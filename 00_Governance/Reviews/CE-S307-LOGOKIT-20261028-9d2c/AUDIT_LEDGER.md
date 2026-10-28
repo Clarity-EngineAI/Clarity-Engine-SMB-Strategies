@@ -198,3 +198,39 @@ Built from `ls` of `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/`, 
 - Not checked: 9 (owner downloads section, reduced motion, answer history, older forms rows 142 to 145, the pack tool row 146, the older copies row 147). Row 136 has a finding and also leaves the diagram downloads not checked.
 - Clean: 10
 - Detector: ran in reduced mode, so an undercount.
+
+## Session 4 rows (print and office documents)
+
+Paths under `01_Brand_System/Current/LOGO_BRAND_KIT/` unless shown in full. Website is `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/`.
+
+| # | Medium | Path | How checked | Result |
+|---|---|---|---|---|
+| 148 | Word file | `TEMPLATES/clarity-engine-setup-plan.docx` | opened in Word for Mac, saved as PDF, 5 pages looked at; fonts and XML read | findings 4.3, 4.4, 4.8, 4.9, 4.10, 4.11 |
+| 149 | Word file | `TEMPLATES/clarity-engine-letter.docx` | opened in Word for Mac, saved as PDF, 1 page looked at; fonts and XML read | findings 4.4, 4.9 (otherwise clean) |
+| 150 | Word file | `TEMPLATES/clarity-engine-cheat-sheet.docx` | opened in Word for Mac, saved as PDF, 1 page looked at; fonts and XML read | findings 4.4, 4.9 (otherwise clean) |
+| 151 | PowerPoint file | `TEMPLATES/clarity-engine-slides.pptx` (all nine layouts) | opened in PowerPoint for Mac, saved as PDF, 9 slides looked at; fonts, sizes, layouts and descriptions read | findings 4.4, 4.5, 4.6, 4.7, 4.12, 4.13 |
+| 152 | Build script | `TEMPLATES/build_word.js` | source read (colours, sections, field names) | findings 4.3, 4.8, 4.11 (source of) |
+| 153 | Build script | `TEMPLATES/build_slides.js` | source read (photo note, fonts) | findings 4.5, 4.6 (source of) |
+| 154 | PDF download | website `downloads/clarity-engine-chatgpt-cheat-sheet.pdf` (row 73) | fonts read, text read, 2 pages looked at | finding 4.2 (also "a enquiry") |
+| 155 | PDF download | website `downloads/clarity-engine-claude-cheat-sheet.pdf` (row 74) | fonts read, text read, 2 pages looked at | finding 4.2 |
+| 156 | PDF download | website `downloads/clarity-engine-copilot-cheat-sheet.pdf` (row 75) | fonts read, text read, 2 pages looked at | finding 4.2 |
+| 157 | PDF download | website `downloads/clarity-engine-gemini-cheat-sheet.pdf` (row 76) | fonts read, text read, 2 pages looked at | finding 4.2 |
+| 158 | PDF download | website `downloads/clarity-engine-grok-cheat-sheet.pdf` (row 77) | fonts read, text read, 2 pages looked at | finding 4.2 |
+| 159 | Form PDF | `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Tests/exports/Clarity-Engine-discovery-r7.pdf` (finding 3.2) | fonts read, text read, pages 1 to 3 looked at, pages 12 and 13 read | finding 4.14 (adds to 3.2) |
+| 160 | Form PDF | `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Tests/exports/Clarity-Engine-workflows-r7.pdf` | fonts read, pages 1 to 3 looked at | finding 4.14 (adds to 3.2) |
+| 161 | A4 example, print preview | `KIT/examples/cheat-sheet.html` | served on 18309, printed by Chrome's print engine (headless), 2 pages looked at | finding 4.1 |
+| 162 | A4 example, print preview | `KIT/examples/flyer.html` | served on 18309, printed by Chrome's print engine (headless), 2 pages looked at | finding 4.1 |
+| 163 | A4 example, print preview | `KIT/examples/letter.html` | served on 18309, printed by Chrome's print engine (headless), 2 pages looked at | finding 4.1 |
+| 164 | A4 example, print preview | `KIT/examples/setup-plan.html` | served on 18309, printed by Chrome's print engine (headless), 7 pages looked at | finding 4.1 (and 4.3 in the HTML) |
+| 165 | Print proof | real paper print of one A4 example | not possible: printer Canon MG3000 is available but printing needs Brad's yes | not checked. To make possible: Brad says yes, best after 4.1 is fixed |
+| 166 | Detector | impeccable detector over the four A4 example pages | ran, reduced mode (parser modules missing) | 0 results; an undercount, not clean |
+
+## Counts, session 4
+
+- Listed: 19 (rows 148 to 166)
+- Looked at: 18
+- With findings: 17 (see `AUDIT_S4_PRINT.md`, findings 4.1 to 4.14)
+- Not checked: 1 (row 165, paper print proof, needs Brad's yes)
+- Clean: 0. Rows 149 and 150 are clean apart from the shared findings 4.4 and 4.9.
+- Detector: ran in reduced mode, so an undercount.
+- Session 2 rows 73 to 77 (the five PDFs) are now checked here as rows 154 to 158.

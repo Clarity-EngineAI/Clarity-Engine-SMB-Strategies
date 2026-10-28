@@ -1,5 +1,17 @@
 # Next session
 
+In plain words: audit session 4 is done: the Word and PowerPoint templates look right on Brad's Mac, but the kit's A4 pages print onto extra sheets, the website's cheat sheet PDFs are still in the old brand, and the setup plan is missing section 2. The next session audits email, social and screen backgrounds.
+
+**Latest (29 October 2026, S321):** Done: Word files opened in Word, slides in PowerPoint, both saved as PDF and looked at; five website PDFs and two form test PDFs read; four A4 kit pages printed through Chrome; 14 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S4_PRINT.md`; ledger rows 148 to 166 in `AUDIT_LEDGER.md` (19 listed, 18 looked at, 17 with findings, 1 not checked). Next: Claude runs audit session 5, email, social and screen backgrounds. Decision needed: none to start. Brad later: a yes before a paper print proof (best after the print fix), and the font licence terms from the Pangram receipt (finding 4.4). Not checked: paper print, Windows Office, Keynote, Pages, Google Docs, a computer without the brand fonts, Safari and Firefox print, screen reader.
+
+Impeccable full audit, session 5 (email, social and screen backgrounds): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-321-9d2c_AUDIT_S5_EMAIL_SOCIAL.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-321-9d2c_AUDIT_S4_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: careful looking at emails and social pieces in their real apps, no building.
+
+## Earlier: S320
+
 In plain words: audit session 3 is done: the discovery form works, but it does not use the brand, its reports show internal codes in the wrong fonts, and some questions confuse owners. The next session audits print and office documents.
 
 **Latest (29 October 2026, S320):** Done: the discovery form clicked through at 375 and 1200 px in Brad's and an owner view; 16 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S3_FORM.md`; ledger rows 110 to 147 in `AUDIT_LEDGER.md` (38 listed, 29 looked at, 19 with findings, 9 not checked). Next: Claude runs audit session 4, print and office documents. Decision needed: none to start. Not checked: answer history, diagram downloads, reduced motion (DevTools not connected), older forms, real phone, Safari, screen reader. Note: the form's latest fixes (S303 F18 to F20) are still not saved in git.
