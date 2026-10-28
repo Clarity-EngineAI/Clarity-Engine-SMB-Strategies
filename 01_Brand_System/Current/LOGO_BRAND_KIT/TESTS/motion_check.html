@@ -33,7 +33,10 @@
   ok('every block shows after a jump to the end', reveals.every(el => op(el) === 1), reveals.map(op).join(','));
   const rays = [...d.querySelectorAll('.rayload .ray')];
   const anim = rays.map(r => w.getComputedStyle(r).animationName);
-  ok('waiting state has 30 rays', rays.length === 30, String(rays.length));
+  // The master has 27 rays, a centre ring and a side dot drawn three times (31 shapes). Only the rays may move.
+  ok('waiting state has 27 rays', rays.length === 27, String(rays.length));
+  const fixed = [...d.querySelectorAll('.rayload svg path:not(.ray)')];
+  ok('centre ring and side dot never change', fixed.length === 4 && fixed.every(p => w.getComputedStyle(p).animationName === 'none'), `${fixed.length} shapes`);
   ok(calm ? 'rays stay still' : 'rays move', calm ? anim.every(a => a === 'none') : anim.every(a => a === 'ray-sweep'), [...new Set(anim)].join(','));
   const still = [...d.querySelectorAll('.kitbar img, footer img, .bgmark')];
   ok('logo and background mark never move', still.every(el => el.getAnimations().length === 0 && w.getComputedStyle(el).transitionDuration === '0s'), `${still.length} checked`);

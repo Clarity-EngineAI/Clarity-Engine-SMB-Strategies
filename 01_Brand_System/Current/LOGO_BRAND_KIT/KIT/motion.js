@@ -41,9 +41,10 @@
       box.prepend(svg);
       const paths = [...svg.querySelectorAll('path')], at = p => { const b = p.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2, b.width * b.height]; };
       const info = paths.map(p => ({ p, c: at(p) }));
-      const dot = info.reduce((a, b) => (b.c[2] < a.c[2] ? b : a));
-      const rays = info.filter(i => i !== dot)
-        .map(i => ({ p: i.p, a: (Math.atan2(i.c[0] - dot.c[0], -(i.c[1] - dot.c[1])) + 2 * Math.PI) % (2 * Math.PI) }))
+      // The centre ring (largest shape) and the side dot (drawn three times in the master) never change.
+      const ring = info.reduce((a, b) => (b.c[2] > a.c[2] ? b : a)), dot = info.reduce((a, b) => (b.c[2] < a.c[2] ? b : a));
+      const rays = info.filter(i => i !== ring && Math.hypot(i.c[0] - dot.c[0], i.c[1] - dot.c[1]) >= 3)
+        .map(i => ({ p: i.p, a: (Math.atan2(i.c[0] - ring.c[0], -(i.c[1] - ring.c[1])) + 2 * Math.PI) % (2 * Math.PI) }))
         .sort((x, y) => x.a - y.a);
       rays.forEach((r, i) => { r.p.classList.add('ray'); r.p.style.setProperty('--i', i); r.p.style.setProperty('--n', rays.length); });
     } catch (e) {

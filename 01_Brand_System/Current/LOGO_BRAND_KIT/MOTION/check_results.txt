@@ -1,0 +1,27 @@
+== sweep
+  frames page: opt=sweep size=96 rays=27 paths=31 frames=45 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+signature/ce-mark-anim-sweep-96.gif: 47.1 KB, 205 frames, 10.25 s; first vs master maxdiff=0 mean=0.00 differing-values=0/27648; last vs master maxdiff=0 mean=0.00 differing-values=0/27648
+  frames page: opt=sweep size=240 rays=27 paths=31 frames=45 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+preview/ce-mark-anim-sweep-240.gif: 122.5 KB, 205 frames, 10.25 s; first vs master maxdiff=0 mean=0.00 differing-values=0/172800; last vs master maxdiff=0 mean=0.00 differing-values=0/172800
+  frames page: opt=sweep size=1080 rays=27 paths=31 frames=67 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+social/ce-mark-anim-sweep-1080-white-ground.mp4: 160.6 KB, 172 frames, 5.73 s; first vs master maxdiff=66 mean=1.80 differing-values=3113787/3499200; last vs master maxdiff=14 mean=1.79 differing-values=3116688/3499200
+  frames page: opt=sweep size=1080 rays=27 paths=31 frames=67 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+social/ce-mark-anim-sweep-1080-ink-ground.mp4: 172.0 KB, 172 frames, 5.73 s; first vs master maxdiff=70 mean=2.04 differing-values=3462352/3499200; last vs master maxdiff=26 mean=2.04 differing-values=3460498/3499200
+== pulse
+  frames page: opt=pulse size=96 rays=27 paths=31 frames=45 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+signature/ce-mark-anim-pulse-96.gif: 95.7 KB, 205 frames, 10.25 s; first vs master maxdiff=0 mean=0.00 differing-values=0/27648; last vs master maxdiff=0 mean=0.00 differing-values=0/27648
+  frames page: opt=pulse size=240 rays=27 paths=31 frames=45 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+preview/ce-mark-anim-pulse-240.gif: 261.7 KB, 205 frames, 10.25 s; first vs master maxdiff=0 mean=0.00 differing-values=0/172800; last vs master maxdiff=0 mean=0.00 differing-values=0/172800
+  frames page: opt=pulse size=1080 rays=27 paths=31 frames=67 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+social/ce-mark-anim-pulse-1080-white-ground.mp4: 220.1 KB, 172 frames, 5.73 s; first vs master maxdiff=67 mean=1.80 differing-values=3113646/3499200; last vs master maxdiff=15 mean=1.80 differing-values=3119601/3499200
+  frames page: opt=pulse size=1080 rays=27 paths=31 frames=67 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+social/ce-mark-anim-pulse-1080-ink-ground.mp4: 242.3 KB, 172 frames, 5.73 s; first vs master maxdiff=70 mean=2.04 differing-values=3463080/3499200; last vs master maxdiff=30 mean=2.05 differing-values=3458406/3499200
+== burst
+  frames page: opt=burst size=96 rays=27 paths=31 frames=31 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+signature/ce-mark-anim-burst-96.gif: 66.8 KB, 205 frames, 10.25 s; first vs master maxdiff=0 mean=0.00 differing-values=0/27648; last vs master maxdiff=0 mean=0.00 differing-values=0/27648
+  frames page: opt=burst size=240 rays=27 paths=31 frames=31 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+preview/ce-mark-anim-burst-240.gif: 178.3 KB, 205 frames, 10.25 s; first vs master maxdiff=0 mean=0.00 differing-values=0/172800; last vs master maxdiff=0 mean=0.00 differing-values=0/172800
+  frames page: opt=burst size=1080 rays=27 paths=31 frames=46 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+social/ce-mark-anim-burst-1080-white-ground.mp4: 192.9 KB, 172 frames, 5.73 s; first vs master maxdiff=67 mean=1.80 differing-values=3113043/3499200; last vs master maxdiff=13 mean=1.80 differing-values=3119613/3499200
+  frames page: opt=burst size=1080 rays=27 paths=31 frames=46 first-vs-master maxdiff=0 last-vs-master maxdiff=0
+social/ce-mark-anim-burst-1080-ink-ground.mp4: 204.3 KB, 172 frames, 5.73 s; first vs master maxdiff=68 mean=2.04 differing-values=3459973/3499200; last vs master maxdiff=32 mean=2.04 differing-values=3463131/3499200

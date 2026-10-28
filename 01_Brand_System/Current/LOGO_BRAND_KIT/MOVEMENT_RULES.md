@@ -21,7 +21,7 @@ In plain words: seven ways to give a page life, each with one job (help people f
 7. **Gentle web motion.**
    - Fade and rise: add `.reveal` to a whole block (section, card, list). 400 ms, rises 16 px, once. Blocks on screen at load show at once. Blocks a jump carries past show too, so nothing is left hidden.
    - Hover and focus: colour only, 150 ms, on `.btn`, nav links and `.textlink`.
-   - Waiting state: `<div class="rayload" data-rayload="(path to ce-mark-black.svg)" role="status"><span>Words</span></div>`. Only for waits over 1 second. Rays brighten in turn, 1.6 seconds a round; the centre dot and the drawing never change. Waits for the animated mark choice (Part B4).
+   - Waiting state: `<div class="rayload" data-rayload="(path to ce-mark-black.svg)" role="status"><span>Words</span></div>`. Only for waits over 1 second. The 27 rays brighten in turn, 1.6 seconds a round; the centre ring, the side dot and the drawing never change. Waits for the animated mark choice (Part B4). Fixed 29 October 2026 (S314): it had dimmed the centre ring and measured the turn from the side dot.
 
 ## Timing values (in `kit.css` `:root`)
 

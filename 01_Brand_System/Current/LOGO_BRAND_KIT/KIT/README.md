@@ -89,3 +89,9 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - New check `../TESTS/motion_check.html`. It found a fault: blocks skipped by a jump (a link or the End key) stayed hidden. Fixed in `motion.js`.
 - The waiting state moves the mark's rays, so it waits with the animated mark (Part B4). The split layout's picture side waits for the image plan (Part B2).
 - Not checked: real phone, Safari, Firefox, print, screen reader, a person reading it. Less motion tested by Chrome's forced setting, not a real Mac or iPhone setting.
+
+## Animated mark, Part B4 (S314, 29 October 2026)
+
+- Three options in `../MOTION/` (see its `README.md`), shown in a new "Animated mark" section of `10-movement.html`. Brad picks one at review; recommended Sweep, which matches the waiting state.
+- Waiting state fixed in `motion.js`: it had dimmed the centre ring. `../TESTS/motion_check.html` now checks 27 rays and 4 fixed shapes.
+- Not checked: Gmail, Outlook, Apple Mail, phones, Safari, Firefox, real social posting.
