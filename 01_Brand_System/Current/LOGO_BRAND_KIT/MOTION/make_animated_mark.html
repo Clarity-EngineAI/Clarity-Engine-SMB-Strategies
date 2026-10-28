@@ -2,18 +2,21 @@
 <!-- CE-S307 Part B4. Draws the master mark as PNG frames for three animation options.
      Only each ray's opacity changes. The centre ring, the side dot and the drawing never change.
      The first and last frames are the master SVG with nothing added, and the page checks them pixel for pixel.
-     Query: ?opt=sweep|pulse|burst&size=96&mark=0.8&fg=black|white&bg=%23ffffff&fps=25
+     Query: ?opt=sweep|pulse|burst&size=96&mark=0.8&fg=black|white&bg=%23ffffff&fps=25&logo=mark|lockup
+     logo=lockup draws the mark with the name (ce-lockup-*.svg): size is the height, the width follows the logo, and the name never changes.
      Holds before and after are added by build_animated_mark.sh, not here. -->
 <pre id="out"></pre>
 <script>
 (async()=>{
 const q=new URLSearchParams(location.search);
 const OPT=q.get('opt')||'sweep',S=+(q.get('size')||96),MARK=+(q.get('mark')||0.8),
-      FG=q.get('fg')||'black',BG=q.get('bg')||'#ffffff',FPS=+(q.get('fps')||25);
-const src=await (await fetch('../MASTER_FILES/svg/ce-mark-'+FG+'.svg')).text();
+      FG=q.get('fg')||'black',BG=q.get('bg')||'#ffffff',FPS=+(q.get('fps')||25),
+      LOGO=q.get('logo')==='lockup'?'lockup':'mark',VW=LOGO==='lockup'?1293:305,VH=314,
+      H=S,W=LOGO==='lockup'?Math.ceil(S*VW/VH):S;
+const src=await (await fetch('../MASTER_FILES/svg/ce-'+LOGO+'-'+FG+'.svg')).text();
 const doc=new DOMParser().parseFromString(src,'image/svg+xml');
 const host=document.body.appendChild(document.importNode(doc.documentElement,true));
-const paths=[...host.querySelectorAll('path')];
+const paths=[...host.querySelectorAll('g path')];  // the mark only; the lockup's name sits outside the group
 const hb=host.getBoundingClientRect();
 const pts=paths.map(p=>{const b=p.getBoundingClientRect();return {x:b.x-hb.x+b.width/2,y:b.y-hb.y+b.height/2};});
 // Parts that never change: the centre ring (the largest shape) and the small side dot.
@@ -45,13 +48,13 @@ async function frame(ops){
  rays.forEach((r,k)=>{if(ops===null)r.p.removeAttribute('opacity');else r.p.setAttribute('opacity',ops[k].toFixed(3));});
  const svg=new XMLSerializer().serializeToString(host);
  const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await img.decode();
- const c=document.createElement('canvas');c.width=c.height=S;const g=c.getContext('2d');
- g.fillStyle=BG;g.fillRect(0,0,S,S);
- const h=S*MARK,w=h*305/314;g.drawImage(img,(S-w)/2,(S-h)/2,w,h);
+ const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
+ g.fillStyle=BG;g.fillRect(0,0,W,H);
+ const h=H*MARK,w=h*VW/VH;g.drawImage(img,(W-w)/2,(H-h)/2,w,h);
  return c;
 }
-const master=await frame(null),mdata=master.getContext('2d').getImageData(0,0,S,S).data;
-const same=c=>{const d=c.getContext('2d').getImageData(0,0,S,S).data;let m=0;for(let i=0;i<d.length;i++)m=Math.max(m,Math.abs(d[i]-mdata[i]));return m;};
+const master=await frame(null),mdata=master.getContext('2d').getImageData(0,0,W,H).data;
+const same=c=>{const d=c.getContext('2d').getImageData(0,0,W,H).data;let m=0;for(let i=0;i<d.length;i++)m=Math.max(m,Math.abs(d[i]-mdata[i]));return m;};
 const frames=[];let first=-1,last=-1;
 for(let f=0;f<N;f++){
  const t=f/FPS;
@@ -60,7 +63,7 @@ for(let f=0;f<N;f++){
  if(f===0)first=same(c);if(f===N-1)last=same(c);
  frames.push(c.toDataURL('image/png'));
 }
-document.getElementById('out').textContent=JSON.stringify({opt:OPT,size:S,fg:FG,bg:BG,fps:FPS,rays:n,total:paths.length,
+document.getElementById('out').textContent=JSON.stringify({opt:OPT,logo:LOGO,width:W,size:S,fg:FG,bg:BG,fps:FPS,rays:n,total:paths.length,
  frames:N,firstMaxDiff:first,lastMaxDiff:last,master:master.toDataURL('image/png'),pngs:frames});
 document.title='done';
 })();
