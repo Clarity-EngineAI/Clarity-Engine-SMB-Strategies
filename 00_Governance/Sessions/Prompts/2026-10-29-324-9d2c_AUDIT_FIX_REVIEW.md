@@ -4,8 +4,10 @@ Task CE-S307-LOGOKIT-20261028-9d2c, Stage 5 close. Written 29 October 2026 (S324
 
 ## Objective
 
-1. Show Brad `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_SUMMARY.md` and get his answer on decisions D1 to D5 and the fix order F1 to F6. Record each answer with a decision ID in the manifest and `00_Governance/PROJECT_SCOPE_SUMMARY.md`.
-2. Only after Brad confirms the order: run F1 (safety first) as listed in the summary. Nothing else.
+Brad confirmed the recommended path in chat on 29 October 2026 (D-AUDITORDER-324-9d2c): decisions D1 to D5 first, then fix sessions F1 to F6 in order. This permits F1 only after D1 to D5 are answered; each later fix session still needs his review of the one before. Do not ask him to confirm the order again.
+
+1. Show Brad `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_SUMMARY.md` and get his answer on decisions D1 to D5. Record each answer with a decision ID in the manifest and `00_Governance/PROJECT_SCOPE_SUMMARY.md`.
+2. Only after D1 to D5 are answered: run F1 (safety first) as listed in the summary. Nothing else.
 
 ## Sources, in order
 
