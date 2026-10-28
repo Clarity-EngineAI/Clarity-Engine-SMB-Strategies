@@ -144,3 +144,57 @@ Built by `find` over `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/` (96 fil
 - With findings: 46 (see `AUDIT_S2_WEBSITE.md`, findings 2.1 to 2.21)
 - Not checked: 9 (five PDFs left for session 4, `experience.js`, `services.js`, website favicon, reduced motion; each row says what would make it possible)
 - Detector: ran in reduced mode, so an undercount.
+
+## Session 3 rows: discovery form and web apps (S320, 29 October 2026)
+
+Built from `ls` of `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/`, the `sections` list in `web/app.js` lines 4 to 19 (14 sections), and a `find` for HTML files with scripts or inputs under `02_*` to `11_*`. Current form confirmed as the CE-S137 local build: it is the only copy named in `11_Training_and_Adoption/User_Guide/discovery-form.md` (line 10) and in the S303 manifest entries. The other copies are not named in the manifest or the user guide. Paths under `CE-S137/` mean `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`. Results filled in as checked.
+
+| # | Medium | Path or screen | How checked | Result |
+|---|---|---|---|---|
+| 110 | Form page | `CE-S137/START_HERE.html` (getting started) | source read; seen styled at 375 px via the wrong-link page | findings 3.3, 3.14 |
+| 111 | Form shell | `CE-S137/web/index.html`, Brad's view on opening | E375 + E1200 + M | findings 3.1, 3.8 |
+| 112 | Form section 01 | Before we begin (`agreement`) | E375 + M; errors and accept clicked | findings 3.6, 3.7, 3.8 |
+| 113 | Form section 02 | Your business | E375 + E1200 + M; answers typed, saved, reloaded | findings 3.4, 3.5, 3.8 |
+| 114 | Form section 03 | Experience with AI | E375 + M | finding 3.12 |
+| 115 | Form section 04 | People and responsibilities | M at 375 | clean |
+| 116 | Form section 05 | Tools and materials | M at 375 | clean |
+| 117 | Form section 06 | Information and setup | M at 375 | clean |
+| 118 | Form section 07 | How the work happens | M at 375 | clean |
+| 119 | Form section 08 | Useful exceptions | M at 375 | clean |
+| 120 | Form section 09 | Work to improve | M at 375 | clean |
+| 121 | Form section 10 | Summary and next step | M at 375; output buttons clicked | findings 3.2, 3.9 |
+| 122 | Form section 11 | Full questionnaire | M at 375 (302 fields, collapsed) | clean |
+| 123 | Form section 12 | Your workflow diagrams (owner only) | not possible: owner had no downloads enabled | not checked. To make possible: enable downloads on an owner view |
+| 124 | Form section 13 | Instruction setup (Brad only) | M at 375 (locked until outputs ready) | clean |
+| 125 | Form section 14 | Assigned sections (Brad only) | M at 375; owner view created | finding 3.14 |
+| 126 | Form view | Owner (client) view through an access link | E375; agreement, questions and finish clicked | findings 3.4, 3.5, 3.11 |
+| 127 | Form state | Errors: answers to check, save failure, conflict | clicked empty terms, outputs with limits | findings 3.7, 3.9 |
+| 128 | Form state | Empty: brand new blank record | blank record opened | finding 3.6 (locked sections explained clearly) |
+| 129 | Form state | "I don't know yet" answers | both kinds tried, saved, reloaded | finding 3.5 |
+| 130 | Form state | Save and resume (reload, reopen) | saved, reloaded, section jump with unsaved typing | finding 3.10 |
+| 131 | Form state | Long and very short answers | 5,600 characters and one letter saved and reloaded | clean |
+| 132 | Form state | Keyboard route and focus | 22 Tab presses, focus style read | finding 3.5 (extra stop per question) |
+| 133 | Form state | JavaScript off | source read only; no way to turn JavaScript off in the pane | finding 3.13 (not seen) |
+| 134 | Form state | Reduced motion | not possible: Chrome DevTools not connected; CSS read (line 116, 0 animations) | not checked. To make possible: connect Chrome remote debugging or use the Mac Reduce motion setting |
+| 135 | Form state | Answer history and restore dialog | "Show saved versions" clicked, no dialog in 1.2 s | not checked. To make possible: recheck with a longer wait |
+| 136 | Form output | Report and downloads (PDF, diagrams) | Report PDF and HTML fetched; diagrams and recovery copy not clicked | finding 3.2; diagrams not checked (saves files, needs Brad yes) |
+| 137 | Form state | Withdrawn or wrong access link | wrong link opened at 375 px | finding 3.3 |
+| 138 | Form file | `CE-S137/web/reopen.js` | source read; port 8773 matches launch.py line 137 | clean |
+| 139 | Form file | `CE-S137/web/style.css` (brand applied?) | source read | findings 3.1, 3.16 |
+| 140 | Form picture | `CE-S137/web/assets/clarity-engine-logo.png` | measured: 1987 px shown at 32 px | finding 3.1 |
+| 141 | Detector | impeccable detector over `CE-S137/web/` | ran, reduced mode (5 results) | finding 3.16 (undercount) |
+| 142 | Older form | `02_Discovery/Client-facing/Owner_Discovery/START_HERE.html` | listed only; not named as current in manifest or user guide | not checked. To make possible: Brad confirms whether it is still used |
+| 143 | Older form | `02_Discovery/Client-facing/Full_Discovery/START_HERE.html` | listed only; not named as current in manifest or user guide | not checked. To make possible: Brad confirms whether it is still used |
+| 144 | Older form | `02_Discovery/Client-facing/Staff_Discovery/START_HERE.html` | listed only; not named as current in manifest or user guide | not checked. To make possible: Brad confirms whether it is still used |
+| 145 | Older form | `02_Discovery/Client-facing/Interview_Test/` (3 HTML files) | listed only; not named as current in manifest or user guide | not checked. To make possible: Brad confirms whether it is still used |
+| 146 | Other web app | `08_Workflows_and_Prompts/Discovery_Pack_Tool/` | listed only; not named as current in manifest or user guide | not checked. To make possible: Brad confirms whether it is still used |
+| 147 | Older copies | 18 HTML forms in `02_Discovery/Review/CE-S10x/S112/` and `Internal/*/Trials/` | listed only; not named as current in manifest or user guide | not checked. To make possible: Brad confirms whether it is still used |
+
+## Counts, session 3
+
+- Listed: 38 (rows 110 to 147)
+- Looked at: 29
+- With findings: 19 (see `AUDIT_S3_FORM.md`, findings 3.1 to 3.16)
+- Not checked: 9 (owner downloads section, reduced motion, answer history, older forms rows 142 to 145, the pack tool row 146, the older copies row 147). Row 136 has a finding and also leaves the diagram downloads not checked.
+- Clean: 10
+- Detector: ran in reduced mode, so an undercount.

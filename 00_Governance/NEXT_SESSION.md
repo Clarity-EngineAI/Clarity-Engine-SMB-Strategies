@@ -1,5 +1,17 @@
 # Next session
 
+In plain words: audit session 3 is done: the discovery form works, but it does not use the brand, its reports show internal codes in the wrong fonts, and some questions confuse owners. The next session audits print and office documents.
+
+**Latest (29 October 2026, S320):** Done: the discovery form clicked through at 375 and 1200 px in Brad's and an owner view; 16 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S3_FORM.md`; ledger rows 110 to 147 in `AUDIT_LEDGER.md` (38 listed, 29 looked at, 19 with findings, 9 not checked). Next: Claude runs audit session 4, print and office documents. Decision needed: none to start. Not checked: answer history, diagram downloads, reduced motion (DevTools not connected), older forms, real phone, Safari, screen reader. Note: the form's latest fixes (S303 F18 to F20) are still not saved in git.
+
+Impeccable full audit, session 4 (print and office documents): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-320-9d2c_AUDIT_S4_PRINT.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-320-9d2c_AUDIT_S3_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: careful looking at real documents in Word, PowerPoint and print preview, no building.
+
+## Earlier: S319
+
 In plain words: audit session 2 is done: the website works, but it does not use the new brand yet and still has build notes, a form that sends nothing and a placeholder privacy page. The next session audits the discovery form.
 
 **Latest (29 October 2026, S319):** Done: all 21 website pages measured at 375 and 1200 px, 11 seen by eye on a phone and 6 on desktop; 21 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S2_WEBSITE.md`; ledger rows 43 to 109 in `AUDIT_LEDGER.md` (67 listed, 58 looked at, 46 with findings, 9 not checked). Next: Claude runs audit session 3, the discovery form and web apps. Decision needed: none to start. Not checked: real phone, Safari, screen reader, reduced motion, the home and services interactive buttons. Note: the website folder is not saved in git.
