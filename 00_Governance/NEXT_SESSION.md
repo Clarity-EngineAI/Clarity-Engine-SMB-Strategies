@@ -1,5 +1,17 @@
 # Next session
 
+In plain words: Brad made the five audit decisions and fix session F1 is done. The email signature's moving version now shows the logo with the name, and the Burst glitch is fixed.
+
+**Latest (29 October 2026, S325):** Done: D1 to D5 recorded (one brand: the kit; Brad settles licences; Sweep; PDFs fine; contact m +64 22 854 9696, e brad@clarityengine.co.nz), see `00_Governance/PROJECT_SCOPE_SUMMARY.md`; F1 done: signature Version 2 uses `EMAIL_SIGNATURE/ce-lockup-anim-sweep-96.gif`, Burst build fixed with a frame count check, website and form fixes saved to git (form `revisions/`, 352 MB, left local). Next: Brad reviews the signature, then Claude runs F2 brand records. Decision needed: Brad's review of F1. Not checked: Gmail, Outlook, phone mail, a real sent email.
+
+Brand records fix (F2): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-325-9d2c_F2_BRAND_RECORDS.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-325-9d2c_F1_SAFETY_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: careful edits to a small set of record files with cross-checks.
+
+## Earlier: S324
+
 In plain words: the brand audit is finished: 105 findings, ranked into one fix list. Most come from five decisions only Brad can make. The biggest: two different brands are both still called "current".
 
 **Latest (29 October 2026, S324):** Done: audit session 7 compared 25 rules across every medium; 12 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S7_ACROSS_MEDIA.md`; all 105 findings ranked in `AUDIT_SUMMARY.md` with decisions D1 to D5 and fix sessions F1 to F6; ledger rows 225 to 249 (249 rows in all). Next: Brad answers D1 to D5; then Claude runs F1 (safety fixes). Brad confirmed the recommended path in chat on 29 October 2026 (D-AUDITORDER-324-9d2c): decisions D1 to D5 first, then fix sessions F1 to F6 in order. This permits F1 only after D1 to D5 are answered; each later fix session still needs his review of the one before. Decision needed: D1 to D5 in the summary (one brand, Logo Licence, animated mark, font licence terms, contact details). Not checked this session: no new screen, print or app checks.
