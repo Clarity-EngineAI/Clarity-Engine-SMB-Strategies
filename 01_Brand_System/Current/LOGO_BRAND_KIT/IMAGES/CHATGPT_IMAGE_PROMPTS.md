@@ -1,120 +1,122 @@
 # ChatGPT image prompts
 
-Status: Review. Not approved. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part B2. Written 29 October 2026 by Claude (Opus 5.5). Not yet run in ChatGPT.
+Status: Review. Not approved. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part B2. Version 2, 29 October 2026, Claude (Opus 5.5).
 
 In plain words: four ready-made prompts, one for each common picture. Copy one whole box, paste it into ChatGPT, and save what comes back into [INBOX/](INBOX/README.md). Claude checks it from there.
+
+Why version 2: Brad's first two test pictures looked staged and fake, with blank paper and empty rooms. Version 1 had too many "keep it plain" and "do not" lines, so ChatGPT drew nothing real. Version 2 describes a real photograph of a real moment, the way a photographer would brief it, and allows people seen from behind, side-on or out of focus.
 
 ## How to use one
 
 1. Open ChatGPT and start a new chat.
 2. Pick the prompt for the picture you need.
-3. If you want a different subject, change only the line that starts "Subject:". Pick from the examples under the prompt, or write your own in the same style.
+3. To change the scene, change only the paragraph that starts "The moment:". Ideas are under each prompt.
 4. Copy the whole box and paste it into ChatGPT.
-5. If you like the picture, download it and drop it into `IMAGES/INBOX/`. Write in the chat to Claude which prompt you used and any change you made.
-6. If you do not like it, say what is wrong in plain words in the same ChatGPT chat, for example "less yellow" or "more empty space on the left". Try up to three times, then stop and tell Claude.
+5. If you like the picture, download it and drop it into `IMAGES/INBOX/`. Tell Claude which prompt you used and any change you made.
+6. If not, say what is wrong in plain words in the same ChatGPT chat, for example "make it messier" or "less orange". Try up to three times, then stop and tell Claude.
 
 Never type client names, places, numbers or anything private into these prompts. Never ask ChatGPT to add the logo, the name or any words. Those go on afterwards.
 
-Sizes: ChatGPT gives a square or a landscape picture. The final crop is made afterwards, so every prompt asks for empty space around the subject.
+## Size: enlarge every hero and slide picture
+
+ChatGPT gives pictures about 1672 by 941 pixels (checked 29 October 2026). Hero and slide pictures need at least 1920 wide. After you like a picture, ask for a larger one in the same chat.
+
+Paste into ChatGPT:
+
+```
+Make this exact picture larger, at the highest resolution you can, at least 1920 pixels wide, keeping the 16:9 shape. Change nothing else: same people, pose, room, light and colours. Keep all handwriting and paper text blurred so it cannot be read.
+```
+
+Claude checks the enlarged picture again, because enlarging can change details.
 
 ## 1. Website hero
 
-Used at the top of a web page. Final crop 16 by 9, at least 1920 pixels wide. Words sit on the left.
+Final crop 16 by 9, at least 1920 pixels wide. Words sit on the left.
 
 Paste into ChatGPT:
 
 ```
-Make a landscape photograph.
+A candid documentary photograph, wide 16:9, taken on a 35mm lens at eye level, natural light only, real and unstaged.
 
-Subject: a tidy wooden desk by a window in a small New Zealand business, with a closed laptop, an open paper notebook and a cup of tea.
+The moment: 7am in the small office at the back of a plumbing business in a New Zealand town. The owner, a man in his 50s in a navy work jacket, is seen from behind and slightly to the side, standing at a cluttered bench, reading a printed job sheet in one hand while holding a mug of tea in the other. His face is turned away. The bench is properly used: scribbled handwritten notes, a whiteboard behind with half-rubbed-out marker, job cards in a wire tray, a phone on charge, van keys, a tape measure, a work jacket on a hook.
 
-Place the subject in the right third of the picture. Keep the left half plain and calm, a soft out-of-focus wall or window with nothing in it, so words can sit there later.
+Light: low early sun through a side window on the right. One patch of warm gold sun falls on the bench and his shoulder. The rest of the room is cool, slightly blue-green and in soft shadow.
 
-Light: soft early-morning daylight from the right, gentle shadows.
-Colours: mostly cool clean whites and pale grey-blue. Shadows lean deep sea-green, not grey or brown. One small warm touch of golden yellow only, such as a patch of sunlight. No beige, cream or yellow tint over the whole picture.
-Camera: eye level or a little above, natural lens, background softly out of focus.
+Composition: he and the bench sit in the right half. The left side of the frame is the soft, out-of-focus office wall in shadow.
 
-Do not include: any people, faces or hands; any words, letters, numbers, signs or logos; screens or papers with readable content; robots, glowing effects, holograms, circuit boards or light bulbs; gradients, glows, lens flare or filters.
+Look: like a frame from a quiet New Zealand documentary. Slight film grain, true-to-life colour, nothing glossy or polished. Handwriting is real but blurred by focus, never sharp enough to read. No logos or brand names on anything.
 ```
 
-Other subjects to swap in:
-- a workbench in a small workshop with a few hand tools laid out neatly
-- a café counter before opening, with a clean coffee machine and stacked cups
-- a kitchen table set up as a home office, with a notebook and pen
+Other moments to swap in:
+- a café owner wiping down the counter before opening, seen side-on, chalkboard menu blurred behind
+- a builder in a ute cab with a clipboard on the steering wheel, seen over the shoulder
+- a hairdresser at the front desk checking a paper appointment book, face turned to the book
 
 ## 2. Article header
 
-Used at the top of a blog article and when the link is shared. Final crop 1200 by 630. Nothing important near the edges, because some apps crop it more.
+Final crop 1200 by 630. Nothing important near the edges.
 
 Paste into ChatGPT:
 
 ```
-Make a landscape photograph.
+A candid documentary photograph, wide 16:9, taken on a 50mm lens from slightly above, natural light only, real and unstaged.
 
-Subject: an open paper diary and a pen on a desk, early in the morning, ready to plan the day.
+The moment: a small business owner's hands and forearms at a kitchen table early in the morning, writing a to-do list in a well-worn spiral notebook with a pencil. The page is half full of messy handwriting and crossed-out lines. Around it: a laptop open to the side, a half-eaten piece of toast, a mug of tea, reading glasses, a power bill folded in half.
 
-Place the subject in the centre, small enough that there is wide plain space on every side. Nothing important near the edges.
+Light: soft morning window light from the left, one small patch of warm gold sun on the table. Shadows cool and slightly blue-green.
 
-Light: soft early-morning daylight from the left, gentle shadows.
-Colours: mostly cool clean whites and pale grey-blue. Shadows lean deep sea-green, not grey or brown. One small warm touch of golden yellow only, such as a patch of sunlight. No beige, cream or yellow tint over the whole picture.
-Camera: looking down at a gentle angle, natural lens, background softly out of focus.
+Composition: the hands and notebook in the centre, with breathing room on every side.
 
-Do not include: any people, faces or hands; any words, letters, numbers, signs or logos; screens or papers with readable content; robots, glowing effects, holograms, circuit boards or light bulbs; gradients, glows, lens flare or filters.
+Look: true-to-life colour, slight film grain, shallow depth of field so the handwriting is soft and cannot be read. No faces. No logos or brand names on anything.
 ```
 
-Other subjects to swap in, matched to the article:
-- choosing a tool: three different notebooks side by side on a plain table
-- better results: a single sharpened pencil next to a neat stack of paper
-- keeping things private: a closed folder with a plain paperclip on a clean desk
+Other moments to swap in, matched to the article:
+- choosing a tool: two hands holding a phone and comparing it against notes on a printed sheet
+- keeping things private: a hand sliding a folder of papers into a desk drawer
+- saving time: a hand ticking off the last line of a long handwritten list
 
 ## 3. Social post background
 
-Used behind a short message on a square or portrait post. Final crop 1080 by 1080, or 1080 by 1350. The words and the logo go on top later, so the picture must be very plain.
+Final crop 1080 by 1080, or 1080 by 1350. Words and logo go on top later.
 
 Paste into ChatGPT:
 
 ```
-Make a square photograph.
+A quiet documentary photograph, square, natural light only, real and unstaged.
 
-Subject: a corner of a clean, pale wall with soft morning sunlight falling across it, and the edge of a small plant at the bottom right.
+The moment: the corner of a real small workshop at first light. Morning sun comes through a dusty window and lands as a warm gold patch on a plain painted wall. At the bottom of the frame, just in view and out of focus, the edge of a workbench with a mug and a few tools.
 
-Keep at least two thirds of the picture plain, even and calm, with almost no detail, so words can sit on top later. The subject stays small and near one corner.
+Composition: most of the frame is the calm wall in soft cool blue-green shade, with the patch of sun near one corner. Plenty of even, uncluttered space for words on top.
 
-Light: soft early-morning daylight, gentle shadows.
-Colours: mostly cool clean whites and pale grey-blue. Shadows lean deep sea-green, not grey or brown. One small warm touch of golden yellow only, such as the patch of sunlight. No beige, cream or yellow tint over the whole picture.
-Camera: straight on, natural lens.
-
-Do not include: any people, faces or hands; any words, letters, numbers, signs or logos; robots, glowing effects, holograms, circuit boards or light bulbs; gradients, glows, lens flare or filters.
+Look: true-to-life colour, slight film grain, nothing glossy. No people, no writing, no logos.
 ```
 
-Other subjects to swap in:
-- the edge of a plain table with a single cup at the bottom left
-- a window sill with soft light and nothing else on it
+Other moments to swap in:
+- early sun on the wall of a café, the edge of a stacked chair in the corner
+- the pale wall of a home office with the shadow of a window frame across it
 
 ## 4. Slide image
 
-Used on a slide beside or behind a few words. Final crop 16 by 9, 1920 by 1080. Words sit on the left or on a colour band next to it.
+Final crop 16 by 9, 1920 by 1080. Words sit on the left or on a colour band next to it.
 
 Paste into ChatGPT:
 
 ```
-Make a landscape photograph.
+A candid documentary photograph, wide 16:9, taken on a 35mm lens at eye level, natural light only, real and unstaged.
 
-Subject: a neat stack of paper folders and a closed laptop on a desk, in a calm small office.
+The moment: two people in a small New Zealand office at a laptop, seen from behind and slightly to the side, one turning the laptop towards the other. The screen is blurred and unreadable. The desk is lived in: a notepad with scribbled notes, a phone, two mugs, a pile of printed emails.
 
-Place the subject in the right half of the picture. Keep the left half plain and calm, a soft out-of-focus wall, so words can sit there later.
+Light: morning light from a window on the right, one small patch of warm gold sun on the desk. The rest of the room cool and slightly blue-green.
 
-Light: soft early-morning daylight from the right, gentle shadows.
-Colours: mostly cool clean whites and pale grey-blue. Shadows lean deep sea-green, not grey or brown. One small warm touch of golden yellow only, such as a patch of sunlight. No beige, cream or yellow tint over the whole picture.
-Camera: eye level, natural lens, background softly out of focus.
+Composition: the people and desk sit in the right half. The left side is a soft, out-of-focus wall in shadow.
 
-Do not include: any people, faces or hands; any words, letters, numbers, signs or logos; screens or papers with readable content; robots, glowing effects, holograms, circuit boards or light bulbs; gradients, glows, lens flare or filters.
+Look: true-to-life colour, slight film grain, nothing glossy. Faces turned away or out of focus. No logos or brand names on anything.
 ```
 
-Other subjects to swap in:
-- a phone face down beside a notebook (for a slide about email or messages)
-- a set of keys on a plain shelf (for a slide about passwords and access)
-- a wall calendar with blank squares, slightly out of focus (for a slide about planning)
+Other moments to swap in:
+- someone on the phone at a desk, seen from behind, writing a note at the same time (email or messages)
+- a hand hanging a set of keys on a hook by the door (passwords and access)
+- a hand writing on a wall planner covered in real, blurred entries (planning)
 
 ## Background
 
@@ -122,3 +124,4 @@ Other subjects to swap in:
 - What happens after you drop a picture in: [IMAGE_REGISTER.md](IMAGE_REGISTER.md).
 - Who owns the picture: [OPENAI_TERMS_CHECK.md](OPENAI_TERMS_CHECK.md).
 - Sizes come from the kit examples: social sizes from `../KIT/examples/social.html`, slide size from `../KIT/examples/slides.html`. The 1200 by 630 article size is the common link-preview size; it was not checked against each app.
+- Test pictures and their results: [IMAGE_REGISTER.md](IMAGE_REGISTER.md).
