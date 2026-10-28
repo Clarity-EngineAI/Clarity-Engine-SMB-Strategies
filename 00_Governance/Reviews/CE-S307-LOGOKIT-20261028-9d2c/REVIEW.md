@@ -114,3 +114,11 @@ Status: REVIEW, not approved. Detail: `01_Brand_System/Current/LOGO_BRAND_KIT/KI
 - Brad said yes to installing pptxgenjs in the scratchpad only. PowerPoint template built with nine layouts, validated, and checked slide by slide in PowerPoint for Mac.
 - The ten pages not yet seen were looked at at 375 and 1200 px. Six faults found and fixed, including a contrast failure (4.12 to 1) on the kōwhai card and wrong Back and Next links on six pages.
 - Brad's order (28 October 2026): Part A finish, then Part B design, then one impeccable critique over everything, then Brad reviews. The critique no longer runs before Part B.
+
+## Word templates built (S311, 28 October 2026)
+
+Status: REVIEW, not approved. Detail: `01_Brand_System/Current/LOGO_BRAND_KIT/KIT/README.md`, section "Word templates".
+- Three Word templates (letter, setup plan, cheat sheet) built by `LOGO_BRAND_KIT/TEMPLATES/build_word.js`, validated, and checked page by page in Word for Mac. Seven faults found on first look and fixed.
+- Kit check: the three example pages "fails 0" at 375 and 1200 px; only the logo chapter's deliberate bad examples are flagged, as before. Wrap check: "TOTAL fails 0", bad page still caught (66 fails).
+- Judgement call recorded: the setup plan keeps its lockup on the cover and end page only, as its "Copy this" list says, not in a header on every page.
+- Part B (icons, movement, animated mark, image plan) not started. Moved to the next session at about 200,000 tokens.

@@ -58,3 +58,16 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - Checks after the fixes: wrap check "TOTAL fails 0" and the bad page still caught; kit check 44 runs, every page clean except the logo chapter's deliberate bad examples.
 - Not checked: PowerPoint on Windows, Keynote, Google Slides, a real phone, Safari, print, email apps, screen reader, a person using the template. LibreOffice here cannot open any .pptx, so only PowerPoint for Mac rendered it.
 - The lockup PNG carries the wordmark font. The licence warning in `../LOGO_RULES.md` section 0 applies: no public use of the template until that is settled.
+
+## Word templates (S311, 28 October 2026). Status: Review, not approved
+
+- Templates: `../TEMPLATES/clarity-engine-letter.docx`, `clarity-engine-setup-plan.docx`, `clarity-engine-cheat-sheet.docx`, built from `examples/letter.html`, `setup-plan.html` and `cheat-sheet.html` and their "Copy this" lists. Each example page's "Copy this" list now links its template. Brad said yes to Word templates before Part B (28 October 2026).
+- Arial only, never bold, brand colours as the Word theme (taken from the PowerPoint template), named styles starting "CE" (for example "CE Label", "CE Notice Label", "CE Figure") plus Title, Heading 1 and Heading 2. Client details are `{{fields}}`; the cheat sheet and the generic plan steps keep the example's wording.
+- Logo: lockup 3x PNG, 11 mm tall. Letter and cheat sheet: in the first-page header. Setup plan: on the cover and end page only, per its "Copy this" list ("not on body pages"); this follows the page rather than the session prompt's "lockup in the header".
+- Background mark: setup plan cover (white, 8%) and end page (black, 6%) only, set as picture transparency. Measured on the end page in Word's PDF: 241 of 255, about 5.5%.
+- Build script: `../TEMPLATES/build_word.js` (how to run it is on its second line). docx 9.5.1 and jszip 3.10.1 installed in the session scratchpad only. The docx skill's validator passed all three. Word for Mac saved each as PDF and every page was looked at: letter 1 page, cheat sheet 1 page, setup plan 5 pages.
+- Fixed after the first look: the cover's kōwhai band fell onto its own page (now a colour block plus a fixed text frame); the cover mark was hidden under the Tidal ink ground (stacking order); big figure fields wrapped; the cheat sheet's prompt box drew broken borders; the letter's top gap was too deep; "It" sat alone at a line end (sentences of four words or fewer now stay whole); the Word library's own leftover styles (a bold "Strong", blue headings, two copies of Title and Heading 1 and 2) removed or brought into the brand.
+- Differences from the HTML: notice boxes have square corners (Word tables cannot round them). Labels set in capitals show fields in capitals too (`{{TOOL.NAME}}`); the stored text is lower case.
+- Line endings in Word are checked by eye, not by script (`../SENTENCE_WRAP_RULE.md`). Read every line end again once real text replaces the fields.
+- Not checked: Word on Windows, Google Docs, Pages, print on paper, a screen reader, a person filling one in, a filled-in version with real client text. LibreOffice cannot open Office files here, so only Word for Mac rendered them.
+- The lockup PNG carries the wordmark font. The licence warning in `../LOGO_RULES.md` section 0 applies.
