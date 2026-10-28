@@ -1,0 +1,146 @@
+# Audit ledger (session 1: kit web pages)
+
+In plain words: this list shows every kit web page, how it was checked and the result. Session 1 rows only; later sessions add their own rows below.
+
+Built 29 October 2026 (S318 audit session 1) by listing folders with `ls`, not from memory. Layout: `KIT/` has 10 pages (cover plus chapters 01, 03 to 10), `KIT/examples/` has 13 example pages plus the signature preview and the email newsletter page, and the logo chapter sits one folder up.
+
+Check methods: E375 = by eye in the built-in browser at 375 px; E1200 = by eye at 1200 px; M = measured by script in the page (overflow, tap targets, text size, images, console); D = impeccable detector (ran in DEGRADED mode: HTML parser modules missing, regex fallback, so it undercounts).
+
+| # | Medium | Path (under `01_Brand_System/Current/LOGO_BRAND_KIT/`) | How checked | Result |
+|---|---|---|---|---|
+| 1 | Kit web page | `KIT/index.html` | E375 + E1200 + M + D | finding 1.16 |
+| 2 | Kit web page | `KIT/01-idea.html` | E375 + E1200 + M + D | clean |
+| 3 | Kit web page | `KIT/03-colour.html` | E375 + E1200 + M + D | findings 1.12, 1.13 |
+| 4 | Kit web page | `KIT/04-type.html` | E375 + E1200 + M + D | finding 1.11 |
+| 5 | Kit web page | `KIT/05-layout.html` | E375 + E1200 + M + D | finding 1.15 |
+| 6 | Kit web page | `KIT/06-buttons.html` | E375 + E1200 + M + D | clean (shared 1.8) |
+| 7 | Kit web page | `KIT/07-applications.html` | E375 + E1200 + M + D | findings 1.3, 1.8, 1.14 |
+| 8 | Kit web page | `KIT/08-examples.html` | E375 + E1200 + M + D | clean (thumbnails small at 375 px, see 1.8 for shared links) |
+| 9 | Kit web page | `KIT/09-icons.html` | E375 + E1200 + M + D | finding 1.3 |
+| 10 | Kit web page | `KIT/10-movement.html` | E375 + E1200 + M + D | findings 1.5, 1.6, 1.9, 1.10 |
+| 11 | Kit web page | `LOGO_CHAPTER.html` | E375 + E1200 + M + D | finding 1.3 (approved file, held); Arial line 134 is the deliberate do-not example |
+| 12 | Kit web page | `KIT/examples/business-card.html` | E375 + E1200 + M + D | finding 1.15 |
+| 13 | Kit web page | `KIT/examples/cheat-sheet.html` | E375 + E1200 + M + D | findings 1.2, 1.3 |
+| 14 | Kit web page | `KIT/examples/colour-in-use.html` | E375 + E1200 + M + D | clean (links 26 px tall: 1.8) |
+| 15 | Kit web page | `KIT/examples/flyer.html` | E375 + E1200 + M + D | finding 1.2 |
+| 16 | Kit web page | `KIT/examples/form.html` | E375 + E1200 + M + D | clean |
+| 17 | Kit web page | `KIT/examples/letter.html` | E375 + E1200 + M + D | findings 1.2, 1.3 |
+| 18 | Kit web page | `KIT/examples/newsletter.html` | E375 + E1200 + M + D | findings 1.3, 1.4 |
+| 19 | Kit web page | `KIT/examples/setup-plan.html` | E375 + E1200 + M + D | findings 1.2, 1.3 |
+| 20 | Kit web page | `KIT/examples/signature.html` | E375 + E1200 + M + D | findings 1.2, 1.3 |
+| 21 | Kit web page | `KIT/examples/signature-preview.html` | E375 + E1200 + M | finding 1.16 (test frame, fields shown, no real details) |
+| 22 | Kit web page | `KIT/examples/slides.html` | E375 + E1200 + M + D | findings 1.2, 1.15 |
+| 23 | Kit web page | `KIT/examples/social.html` | E375 + E1200 + M + D | findings 1.2, 1.3, 1.15 |
+| 24 | Kit web page | `KIT/examples/video-background.html` | E375 + E1200 + M + D | finding 1.2 |
+| 25 | Kit web page | `KIT/examples/website.html` | E375 + E1200 + M + D | findings 1.3, 1.10 |
+| 26 | Kit web page | `KIT/examples/email/newsletter.html` | E375 + E1200 + M | finding 1.7 |
+| 27 | Example preview picture | `KIT/examples/thumbs/business-card.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 28 | Example preview picture | `KIT/examples/thumbs/cheat-sheet.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 29 | Example preview picture | `KIT/examples/thumbs/colour-in-use.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 30 | Example preview picture | `KIT/examples/thumbs/flyer.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 31 | Example preview picture | `KIT/examples/thumbs/form.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 32 | Example preview picture | `KIT/examples/thumbs/letter.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 33 | Example preview picture | `KIT/examples/thumbs/newsletter.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 34 | Example preview picture | `KIT/examples/thumbs/setup-plan.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 35 | Example preview picture | `KIT/examples/thumbs/signature.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 36 | Example preview picture | `KIT/examples/thumbs/slides.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 37 | Example preview picture | `KIT/examples/thumbs/social.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 38 | Example preview picture | `KIT/examples/thumbs/video-background.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 39 | Example preview picture | `KIT/examples/thumbs/website.jpg` | seen in context on 08-examples.html at 375 + 1200; file not opened full size | clean (right example, none broken) |
+| 40 | Shared stylesheet | `KIT/kit.css` | source read (lines 49, 51, 73, 75, 160) + effect seen on every page | findings 1.1, 1.8, 1.10 |
+| 41 | Shared stylesheet | `KIT/examples/ex.css` | effect seen on 8 example pages (scaled boxes); source not read in full | finding 1.2 |
+| 42 | Shared script | `KIT/motion.js` | not possible: script not read; fade and rise it drives seen working on page 10 | not checked. To make possible: read motion.js and test with reduced motion emulated (DevTools tool would not connect this session) |
+
+## Counts, session 1
+
+- Listed: 42
+- Looked at: 41 (26 pages by eye at 375 and 1200 px and measured; 13 thumbnails in context; 2 stylesheets)
+- With findings: 23 (see `AUDIT_S1_KIT_PAGES.md`, findings 1.1 to 1.16)
+- Not checked: 1 (`KIT/motion.js`, reason and what would make it possible are in its row)
+- Detector: ran in reduced mode, so an undercount.
+
+## Later sessions
+
+Sessions 2 to 7 add their rows below this line before they start looking.
+
+## Session 2 rows: public website (S319, 29 October 2026)
+
+Built by `find` over `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/` (96 files). Font files and the `.agents/` TypeUI skill notes are build tools, not reader-facing, so they are listed as one row each. Check methods as above.
+
+| # | Medium | Path (under `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/`) | How checked | Result |
+|---|---|---|---|---|
+| 43 | Website page | `about.html` | E375 + M + D | findings 2.9, 2.14, 2.19 |
+| 44 | Website page | `blog/ai-setup-auckland.html` | E375 + M + D | findings 2.3, 2.7, 2.8, 2.14, 2.19 |
+| 45 | Website page | `blog/better-ai-business-results.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.8, 2.14, 2.19 |
+| 46 | Website page | `blog/index.html` | E375 + M + D | findings 2.3, 2.10 |
+| 47 | Website page | `blog/which-ai-for-small-business.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.8, 2.14, 2.19 |
+| 48 | Website page | `contact.html` | E375 + E1200 + M + D + empty submit tried | findings 2.4, 2.14 |
+| 49 | Website page | `guides.html` | E375 + M + D | findings 2.3, 2.5, 2.7, 2.14 |
+| 50 | Website page | `index.html` | E375 + E1200 + M + D + home task cards seen, not clicked | findings 2.1, 2.9, 2.14, 2.15, 2.16, 2.17 |
+| 51 | Website page | `pricing.html` | E375 + E1200 + M + D + phone menu opened | findings 2.11, 2.12, 2.13 |
+| 52 | Website page | `privacy.html` | E375 + M + D | findings 2.3, 2.6 |
+| 53 | Website page | `resources/chatgpt-cheat-sheet.html` | E375 + E1200 + M + D | findings 2.3, 2.7, 2.18 |
+| 54 | Website page | `resources/claude-cheat-sheet.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.18 |
+| 55 | Website page | `resources/copilot-cheat-sheet.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.18 |
+| 56 | Website page | `resources/gemini-cheat-sheet.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.18 |
+| 57 | Website page | `resources/grok-cheat-sheet.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.18 |
+| 58 | Website page | `services.html` | E375 + E1200 + M + D | findings 2.1, 2.15 |
+| 59 | Website page | `setups/chatgpt.html` | E375 + E1200 + M + D | findings 2.3, 2.7, 2.14 |
+| 60 | Website page | `setups/claude.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.7, 2.14 |
+| 61 | Website page | `setups/copilot.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.7, 2.14 |
+| 62 | Website page | `setups/gemini.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.7, 2.14 |
+| 63 | Website page | `setups/grok.html` | M + D + text search; template seen on its ChatGPT twin, not by eye | findings 2.3, 2.7, 2.14 |
+| 64 | Website style or script | `config.js` | source read | clean (no secrets; booking link only) |
+| 65 | Website style or script | `experience.css` | detector + source lines 32, 44 | finding 2.15 |
+| 66 | Website style or script | `experience.js` | not possible this session: not read, home task buttons and "Reveal what needs checking" not clicked | not checked. To make possible: click each control at 375 and 1200 px |
+| 67 | Website style or script | `home.css` | source read (font rules) | finding 2.1 |
+| 68 | Website style or script | `resources/resources.css` | effect seen on two cheat sheets; source not read | clean |
+| 69 | Website style or script | `services.css` | detector + source lines 1 to 4, 20 | findings 2.1, 2.15 |
+| 70 | Website style or script | `services.js` | not possible this session: not read, tool buttons (Microsoft 365, Google Workspace, Other apps) not clicked | not checked. To make possible: click each button at 375 and 1200 px |
+| 71 | Website style or script | `site.js` | source read (menu, booking, both forms) | findings 2.4, 2.5, 2.11 |
+| 72 | Website style or script | `style.css` | source read (lines 1, 2, 10, 14, 16) | findings 2.1, 2.12 |
+| 73 | Download (PDF) | `downloads/clarity-engine-chatgpt-cheat-sheet.pdf` | link fetched (file present); content deferred to session 4 | not checked here: session 4 (print and office documents) |
+| 74 | Download (PDF) | `downloads/clarity-engine-claude-cheat-sheet.pdf` | link fetched (file present); content deferred to session 4 | not checked here: session 4 (print and office documents) |
+| 75 | Download (PDF) | `downloads/clarity-engine-copilot-cheat-sheet.pdf` | link fetched (file present); content deferred to session 4 | not checked here: session 4 (print and office documents) |
+| 76 | Download (PDF) | `downloads/clarity-engine-gemini-cheat-sheet.pdf` | link fetched (file present); content deferred to session 4 | not checked here: session 4 (print and office documents) |
+| 77 | Download (PDF) | `downloads/clarity-engine-grok-cheat-sheet.pdf` | link fetched (file present); content deferred to session 4 | not checked here: session 4 (print and office documents) |
+| 78 | Website picture | `assets/business-work.webp` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 79 | Website picture | `assets/chatgpt.webp` | seen in context on guides, ChatGPT setup | clean |
+| 80 | Website picture | `assets/clarity-engine-logomark.png` | seen in every header | finding 2.16 |
+| 81 | Website picture | `assets/claude.png` | seen in context on guides, Claude setup | clean |
+| 82 | Website picture | `assets/copilot.svg` | seen in context on guides, Copilot setup | clean |
+| 83 | Website picture | `assets/create-brief.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 84 | Website picture | `assets/discover-work.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 85 | Website picture | `assets/favicon.svg` | not possible: browser tab icon not looked at | not checked. To make possible: open the file at 16 and 32 px (session 6 covers the brand favicon) |
+| 86 | Website picture | `assets/gemini.png` | seen in context on guides, Gemini setup | clean |
+| 87 | Website picture | `assets/google-workspace.svg` | seen in context on services | clean |
+| 88 | Website picture | `assets/grok.svg` | seen in context on guides, Grok setup | clean |
+| 89 | Website picture | `assets/hero-collage-mobile.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 90 | Website picture | `assets/hero-collage.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 91 | Website picture | `assets/icon-create.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 92 | Website picture | `assets/icon-discover.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 93 | Website picture | `assets/icon-launch.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 94 | Website picture | `assets/icon-sun.svg` | seen in context on home | clean |
+| 95 | Website picture | `assets/icon-test.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 96 | Website picture | `assets/launch-pack.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 97 | Website picture | `assets/microsoft-365.png` | seen in context on services | clean |
+| 98 | Website picture | `assets/people-checking.webp` | seen in context on home | finding 2.17 (text over photo not measured) |
+| 99 | Website picture | `assets/people-together.webp` | seen in context on home, services | finding 2.17 (text over photo not measured) |
+| 100 | Website picture | `assets/team-learning.webp` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 101 | Website picture | `assets/test-together.svg` | searched every page, style and script: not used | finding 2.21 (unused) |
+| 102 | Website file | `robots.txt` | source read | clean (blocks search engines while unpublished) |
+| 103 | Website fonts | `assets/fonts/` and `assets/*OFL.txt` | listed; licence files present | finding 2.1 (not brand fonts) |
+| 104 | Build notes (not reader-facing) | `README.md`, `AGENTS.md`, `TYPEUI_SETUP.md`, `.agents/` | README read; others not reader-facing, not read | clean for readers (README is a build note, correctly kept off pages) |
+| 105 | Expected page | `404 page` | wrong address tried | finding 2.19 (missing) |
+| 106 | State | `Contact form: empty, error, sent` | empty submit tried; handler read | findings 2.4, 2.5 (errors are browser bubbles only) |
+| 107 | State | `Phone menu open and closed, current page` | opened at 375 px, link sizes measured | finding 2.11 (current page shown, clean) |
+| 108 | State | `Keyboard route and focus` | focus style read (style.css line 3, 3 px outline); skip link present; full tab route not walked | finding 2.14 only; tab route not walked |
+| 109 | State | `Reduced motion` | not possible: no emulation; code rule read (style.css line 16 turns off all motion) | not checked. To make possible: Chrome DevTools emulation or the Mac Reduce motion setting |
+
+## Counts, session 2
+
+- Listed: 67 (rows 43 to 109)
+- Looked at: 58
+- With findings: 46 (see `AUDIT_S2_WEBSITE.md`, findings 2.1 to 2.21)
+- Not checked: 9 (five PDFs left for session 4, `experience.js`, `services.js`, website favicon, reduced motion; each row says what would make it possible)
+- Detector: ran in reduced mode, so an undercount.

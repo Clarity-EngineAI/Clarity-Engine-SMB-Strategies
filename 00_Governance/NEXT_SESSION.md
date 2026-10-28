@@ -1,5 +1,326 @@
 # Next session
 
+In plain words: audit session 2 is done: the website works, but it does not use the new brand yet and still has build notes, a form that sends nothing and a placeholder privacy page. The next session audits the discovery form.
+
+**Latest (29 October 2026, S319):** Done: all 21 website pages measured at 375 and 1200 px, 11 seen by eye on a phone and 6 on desktop; 21 findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S2_WEBSITE.md`; ledger rows 43 to 109 in `AUDIT_LEDGER.md` (67 listed, 58 looked at, 46 with findings, 9 not checked). Next: Claude runs audit session 3, the discovery form and web apps. Decision needed: none to start. Not checked: real phone, Safari, screen reader, reduced motion, the home and services interactive buttons. Note: the website folder is not saved in git.
+
+Impeccable full audit, session 3 (discovery form and web apps): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-319-9d2c_AUDIT_S3_FORM.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-319-9d2c_AUDIT_S2_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: careful clicking and measuring through one long form, no building.
+
+## Earlier: S318
+
+In plain words: audit session 1 is done: the kit web pages are mostly sound, with 16 smaller findings to fix later. The next session audits the public website.
+
+**Latest (29 October 2026, S318):** Done: every kit web page looked at at 375 and 1200 px and measured; findings in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S1_KIT_PAGES.md`, coverage in `AUDIT_LEDGER.md` (42 rows, 41 looked at, 23 with findings, 1 not checked). S317 fixes confirmed except wording and file names (finding 1.3). Next: Claude runs audit session 2, the public website. Decision needed: none to start. Not checked: real phone, Safari, screen reader, reduced motion. Not saved to git: nothing committed.
+
+Impeccable full audit, session 2 (public website): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-318-9d2c_AUDIT_S2_WEBSITE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-318-9d2c_AUDIT_S1_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: careful looking and measuring across many website pages, no building.
+
+## Earlier: S317
+
+**Latest (29 October 2026, S317):** Done: fixes from both critiques (list and held items in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/FIXES_RECORD.md`); audit prompt written. Next: Claude runs audit session 1, the kit web pages. Decision needed: none to start. Brad still decides the held items: logo chapter changes, image plan, animated mark (recommended Sweep), signature details. Not checked: pages 04, signature, colour in use and newsletter by eye after the edits; real phone, Safari, Firefox, print. Not saved to git: nothing committed.
+
+Impeccable full audit, session 1 (kit web pages): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-317-9d2c_IMPECCABLE_FULL_AUDIT.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-317-9d2c_REVIEW_FIXES_DONE.md`.
+
+## Earlier: S316
+In plain words: the whole brand kit is built and one design critique is written. Brad reviews the kit and the critique next, then a short session makes the fixes he picks.
+
+**Latest (29 October 2026, S316):** Done: design critique, 12 findings, no kit file changed (`00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/DESIGN_CRITIQUE.md`). Next: Brad reviews and picks fixes, approves the image plan, picks the animated mark (recommended Sweep), confirms signature details. Decision needed: those four. After Brad's review, the brand fonts rebuild runs first (Brad rejected Arial for documents, D-DOCFONTS-316-9d2c): `00_Governance/Sessions/Prompts/2026-10-29-316-9d2c_BRAND_FONTS_IN_DOCUMENTS.md`. Then the review fixes below, so the two never edit the same example files at once. Not checked: most pages by eye on a phone, Safari, Firefox, print, email apps, screen reader.
+
+Brand kit review fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-316-9d2c_BRAND_KIT_REVIEW_FIXES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-316-9d2c_DESIGN_CRITIQUE_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: small, listed edits to a finished kit plus its checks.
+
+
+## Earlier: S315
+In plain words: all of Part B is built. The image plan (style guide, ChatGPT prompts, register) is written. One design critique is next, then Brad reviews everything.
+
+**Latest (29 October 2026, S315):** Done: image style guide, four "Paste into ChatGPT" prompts, image register and inbox, OpenAI terms check (we own the pictures, but they may not be unique and may have no copyright). Next: one impeccable design critique over the kit, findings only (Claude, own session). Decision needed: none now; at review Brad approves the image plan, picks the animated mark (recommended Sweep) and confirms signature contact details. Not checked: no prompt run in ChatGPT yet, NZ copyright law on AI pictures.
+
+Brand kit design critique: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-315-9d2c_DESIGN_CRITIQUE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-315-9d2c_IMAGE_PLAN_WRITTEN.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: a findings-only design critique with a set checklist; no building.
+
+## Earlier: S314
+In plain words: three animated mark options are built and checked. The image plan (B2) is next, then one design critique, then Brad reviews everything.
+
+**Latest (29 October 2026, S314):** Done: animated mark options Sweep, Pulse and Burst (signature GIFs, social videos), shown on the Movement page; the kit waiting state was also fixed (it dimmed the centre ring). Next: Part B2 image plan (Claude). Decision needed: none now; at review Brad picks one option (recommended: Sweep) and confirms signature contact details. Not checked: Gmail, Outlook, Apple Mail, phones, Safari, Firefox, real social posting.
+
+Brand kit Part B2 image plan: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-314-9d2c_PART_B2_IMAGE_PLAN.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-314-9d2c_ANIMATED_MARK_BUILT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: a written guide, ready-made prompts and a terms check, with less design judgement than the earlier parts.
+
+## Earlier: S313
+
+In plain words: the Movement chapter (steps, figures, quotes, bands, gentle motion) is built and checked. The animated mark (B4) is next.
+
+**Latest (28 October 2026, S313):** Done: Movement chapter, movement rules, motion script and a motion check; one fault found and fixed. Next: Part B4 animated mark (Claude), then image plan. Decision needed: confirm signature contact details (still open). Not checked: real phone, Safari, Firefox, print, screen reader, real Reduce motion settings, a person reading it.
+
+Brand kit Part B4 animated mark: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-313-9d2c_PART_B4_ANIMATED_MARK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-313-9d2c_MOVEMENT_BUILT.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: comparing animation options and frame-exact checks against the master mark.
+
+## Earlier: S312
+In plain words: 24 brand icons, their rules and an Icons page are built and checked. Movement (B3) is next.
+
+**Latest (28 October 2026, S312):** Done: 24 Lucide icons (ISC licence, recorded with date), icon register, Icons chapter page, added to the kit navigation and kit check. Next: Part B3 movement (Claude), then animated mark and image plan. Decision needed: confirm signature contact details (still open). Not checked: real phone, Safari, Firefox, print, Office apps, email apps, screen reader, a person reading it.
+
+Brand kit Part B3 movement: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-312-9d2c_PART_B3_MOVEMENT.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-312-9d2c_ICONS_BUILT.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: movement rules are design judgement that every later page copies.
+
+## Earlier: S311
+
+In plain words: the Word templates (letter, setup plan, cheat sheet) are built and checked. Part B design starts next, with icons.
+
+**Latest (28 October 2026, S311):** Done: three Word templates built from the kit examples, checked page by page in Word for Mac, seven faults fixed, linked from their example pages. Next: Part B icons (Claude), then movement, animated mark and image plan. Decision needed: confirm signature contact details (still open). Not checked: Word on Windows, Google Docs, print, a person filling one in.
+
+Brand kit Part B icons: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-311-9d2c_PART_B_ICONS.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-311-9d2c_WORD_TEMPLATES_BUILT.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: icon meanings and where each one may be used are design judgement that later work copies.
+
+## Preserved earlier records
+
+In plain words: brand kit version 2 Part A is finished, PowerPoint template included. Word templates, then Part B design (icons, movement, animated mark, image plan), are next.
+
+**Latest (28 October 2026, S310):** Done: PowerPoint template built and checked in PowerPoint; ten pages looked at, six faults fixed; both checks clean. Next: Part B design (Claude), then one design critique over everything, then Brad reviews. Brad said yes to Word templates (letter, setup plan, cheat sheet), built first. Decision needed: confirm signature contact details. Brand kit files saved to git; this file and the manifests are held (they carry other sessions' unsaved entries).
+
+Brand kit Part B design: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-310-9d2c_PART_B_DESIGN.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-310-9d2c_PART_A_FINISHED.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: icon meanings, motion rules and the animated mark are design judgement that later work copies.
+
+## Preserved earlier records
+
+In plain words: most of brand kit version 2 Part A is built and checked. The PowerPoint file and a last look at ten pages remain, then Brad reviews Part A.
+
+**Latest (28 October 2026, S309):** Done: sentence wrap rule with a tool and a checker, do and do not grouped, background mark rule (proposal), 14 real example pages. Next: Part A finish, PowerPoint file (Claude). Then one design critique (impeccable, its own Sonnet session, findings only, on `KIT/examples/`), then Brad reviews Part A and picks fixes. Decision needed: Brad says yes or no to installing pptxgenjs locally, and confirms the contact details in the signature draft. Not saved to git (folder untracked, holds fonts).
+
+Brand kit Part A finish, PowerPoint file: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-309-9d2c_PART_A_FINISH_PPTX.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-309-9d2c_PART_A_BUILT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: building and checking one PowerPoint file from finished designs, plus a careful look at ten pages.
+
+## Preserved earlier records
+
+In plain words: Brad wants the brand kit rebuilt with real, finished examples of everything. That starts next and takes two sessions or more.
+
+**Latest (28 October 2026, S308):** Done: brand kit version 1 built; logo chapter fixed with Brad's yes. Next: Stage 5 Part A (Claude): sentence wrap rule, grouped do and do not, background mark, real examples of every common item. Then Part B: icons, images, movement, animated mark. Decision needed: None until Part A is ready to review. Not saved to git (folder untracked, holds fonts).
+
+Brand kit version 2, real examples: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-308-9d2c_BRAND_KIT_V2.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-308-9d2c_BRAND_KIT_FEEDBACK.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: many real designed examples and new layout and logo rules that later work copies.
+
+## Preserved earlier records
+
+In plain words: the brand kit is built and checked. Brad looks through it and says what to change.
+
+**Latest (28 October 2026, S308 Stage 4):** Done: brand kit in `01_Brand_System/Current/LOGO_BRAND_KIT/KIT/` (open `index.html` from the port 18309 server). Next: Brad reviews it. Decision needed: approve the kit, or list changes; and say yes or no to a small fix in the approved logo chapter (logos sit on part pixels). Not checked: phone, Safari, print, email apps, a person reading it. Not saved to git (folder untracked, holds fonts).
+
+Brand kit review fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-308-9d2c_BRAND_KIT_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-308-9d2c_BRAND_KIT_BUILT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: small edits to a finished kit from Brad's comments.
+
+## Preserved earlier records
+
+In plain words: Brad approved the logo files and rules. Next is putting the whole brand kit together. The name's font has no logo licence, so the logo with the name stays out of public use.
+
+**Latest (28 October 2026, S307 Stage 3 approved):** Done: lockup measurements, logo rules, visual logo chapter and web and email standard approved by Brad (D-LOGORULES-307-9d2c). Next: Stage 4, brand kit assembly (Claude). Decision needed: None. Brad confirmed there is no Pangram Logo Licence. Not checked: phone, Safari, print, email apps, a person reading it. Not saved to git (folder untracked, holds fonts).
+
+Brand kit assembly: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE4_BRAND_KIT.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-307-9d2c_LOGO_RULES_WRITTEN.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: a whole brand kit is design judgement across many pages.
+
+## Preserved earlier records
+
+In plain words: the master logo files are built and pass every script check. They are not safe to use until the font's logo licence is sorted. Next, Brad checks the lockup spacing, then the logo rules are written.
+
+**Latest (28 October 2026, S307 Stage 3 first half):** Done: Title case and the master mark approved; 4 SVGs, 48 PNGs and a favicon set built in `01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/` (54 checked, 0 failed). Next: a lockup review page, then Brad approves the spacing. Decision needed: Brad emails Pangram with order PPF-#125085 to ask whether logo use is covered (EULA section 2.8 says a Logo Licence is needed). Not checked: phone, Safari, print, email, a person reading it.
+
+Logo lockup check and rules: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE3B_LOCKUP_AND_RULES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-307-9d2c_MASTER_FILES_BUILT.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: strict logo rules every later file depends on.
+
+## Preserved earlier records
+
+In plain words: Brad chose the wordmark font (PP Neue Gstaad Regular, no dot). Next is making the master logo files and rules.
+
+**Latest (28 October 2026, S307 Stage 2b closed):** Done: Brad locked PP Neue Gstaad Regular as the wordmark and rejected any dot treatment (D-WORDMARK-307-9d2c). Next: Stage 3, master logo files and rules. Decision needed: confirm Title case, then send the Pangram order email for the licence. Look at `01_Brand_System/Current/LOGO_BRAND_KIT/WORDMARK_OPTIONS/ALL_FONTS.html`. Not checked: licence, phone, Safari, print, email, a person reading it.
+
+Logo master files and rules: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE3_MASTER_FILES.md` (read its "Brad's wordmark decision" block first).
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: master logo files and strict rules every later file depends on.
+
+## Preserved earlier records
+
+# Next session
+
+In plain words: Brad wants a more unique, ownable wordmark. Next is a custom round built on two of his five chosen fonts.
+
+**Latest (28 October 2026, S307 Stage 2b):** Brad found the Stage 2 options underwhelming. His five fonts are shown in `01_Brand_System/Current/LOGO_BRAND_KIT/WORDMARK_OPTIONS/ROUND2_FONTS.html`. The mark rendering was fixed (whole-pixel placement). Decision needed: Brad names two fonts and sends style references.
+
+**Brad ruled (28 October 2026):** no dot treatment. The Echo dot (D) and any i dot echoing the mark are rejected: too busy, clashes with the mark's dot. Recorded in the Stage 2b prompt. Still open: the two fonts and the style references.
+
+Custom wordmark round: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE2B_CUSTOM_WORDMARK.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: custom lettering is design judgement.
+
+In plain words: four ways to write the name are ready beside the real mark. Brad picks one; then the master logo files are made.
+
+**Latest (28 October 2026, S307 Stage 2, wordmark options):** Done: four options (A Heading voice, B Quiet lowercase, C Editorial, D Echo dot) shown on white, Kōwhai gold, Tidal ink and black, at sizes from large down to 16 px, measured against the mark. Recommendation: D, Echo dot. Look at `01_Brand_System/Current/LOGO_BRAND_KIT/WORDMARK_OPTIONS/OPTIONS.html` (open from a local server, command in `RECOMMENDATION.md`) and `RECOMMENDATION.md`. Decision needed: Brad picks A, B, C or D. Open: the Pangram order number, plan and licence terms, needed before any master file is safe to use. Not checked: phone, Safari, print, email, a person reading it, font licences. Record: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`.
+
+Logo master files and rules: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE3_MASTER_FILES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-307-9d2c_WORDMARK_OPTIONS_DONE.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: master logo files and strict rules are design work every later file depends on.
+
+The colour write-up job is still queued: `00_Governance/Sessions/Prompts/2026-10-28-306-9d2c_COLOUR_DECISION_WRITEUP.md`.
+
+## Preserved earlier records
+
+In plain words: the logo audit is done. The SVG is sharp; pages make the logo blurry. Brad reviews, then wordmark options come next.
+
+**Latest (28 October 2026, S307 Stage 1, logo audit):** Done: every logo file and use checked, sharpness measured at 16 to 128 px on 1x, 2x and 3x screens, the name's font traced in each place, 10 defects ranked. Look at `01_Brand_System/Current/LOGO_BRAND_KIT/AUDIT/DEFECTS.md` and `AUDIT/AUDIT_SHEET.html` (open from a local server). Brad accepted Stage 1 in chat on 28 October 2026 (D-LOGOAUDIT-307-9d2c); Stage 2 may start. The original vector is found (Brad's own mark, rotated copies in `01_Brand_System/Current/LOGO_BRAND_KIT/SOURCE_VECTOR/`, not yet approved as master). Record: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`. Not checked: real phone, Safari, print, email, a person reading it, font licences.
+
+Wordmark options: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE2_WORDMARK_OPTIONS.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-307-9d2c_LOGO_AUDIT_DONE.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: choosing and checking a wordmark is design judgement every later logo file depends on.
+
+The colour write-up job is still queued: `00_Governance/Sessions/Prompts/2026-10-28-306-9d2c_COLOUR_DECISION_WRITEUP.md`.
+
+## Preserved earlier records
+
+In plain words: three new colour directions are ready to look at. Brad picks one. Recommendation: Direction A, Kōwhai (deep gold on a clean cool-white page, no purple, no beige).
+
+**Latest (28 October 2026, S306, colour identity):** Done: three different directions, tested by script, each laid out as a brand-kit colour chapter, plus a side-by-side page. Next: Brad looks at `01_Brand_System/Current/COLOUR_IDENTITY/COMPARE.html` and `RECOMMENDATION.md`. Decision needed: confirm Direction A (or say B or C, or what to change). Open the pages from a local server (command in `RECOMMENDATION.md`) so the fonts load. Not checked: real print, email dark mode, a person reading it, screen reader. The earlier S304 colour review and background options below are history and are replaced by this.
+
+Colour decision write-up: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-306-9d2c_COLOUR_DECISION_WRITEUP.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-306-9d2c_COLOUR_IDENTITY_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: writing an already-chosen palette into documents is routine.
+
+After Brad accepts the whole specification, the form restyle can start straight away (CE-S305-FORMSTYLE-20261028-4e7a, `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_APPLY_STYLE_GUIDE_TO_FORM.md`).
+
+**Update (28 October 2026):** Brad approved Direction A, Kōwhai, in chat. Two jobs are queued. First, the logo, wordmark and brand kit work, because the logo looks pixelated and the name font was never defined: `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_LOGO_WORDMARK_BRAND_KIT.md` (CE-S307-LOGOKIT-20261028-9d2c, Claude Opus 5.5, reasoning high). Second, the small colour write-up for his lock: `00_Governance/Sessions/Prompts/2026-10-28-306-9d2c_COLOUR_DECISION_WRITEUP.md`.
+
+Logo, wordmark and brand kit: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+In plain words: the colour review is done. The main colours stay; two greys and two lines are merged. Brad decides.
+
+**Latest (28 October 2026, S304, colour review):** Claude tested the palette by script and built a before and after sheet. Recommendation: keep charcoal, white, warm white, yellow, mint and pale purple; merge the two supporting greys and the two line colours (12 values, none new); add written hover, selected and disabled rules. Look at `01_Brand_System/Current/COLOUR_REVIEW/COMPARISON_SHEET.html`, then `PALETTE_RECOMMENDED.md`. Record: `00_Governance/Reviews/CE-S304-BRANDBASICS-20261028-9d2c/COLOUR_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-304-9d2c_COLOUR_REVIEW_DONE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_COLOUR_DECISION_APPLY.md`. Not approved: the palette, the whole specification, pointer changes, logo, website, form, release. Not saved to git: other staged work is in the repository, and `01_Brand_System/Current/` is untracked.
+
+**Second pass (28 October 2026, backgrounds):** Brad dislikes yellow on the grey-brown background. Eight options are on `01_Brand_System/Current/COLOUR_REVIEW/BACKGROUND_OPTIONS/COMPARISON_BACKGROUNDS.html`; recommendation A, Cool white (#fafafc, quiet fill #f0eff4); runners-up B and F. Brad picks a letter before the colour decision is written. Analysis: `.../BACKGROUND_OPTIONS/ANALYSIS.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: applying an already-decided palette and pointer text is routine.
+
+Colour decision and specification accept: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+In plain words: your fonts are locked; the colours get a full designer's review next, before anything is signed off.
+
+**Latest (28 October 2026, S304, fonts locked):** Brad locked PP Frama Regular (headings) and PP Neue Montreal Regular (reading text, with Medium and Italic). Record: `01_Brand_System/Current/FONT_DECISION.md`. This is selection only; using the font files anywhere still needs the Pangram order number, plan and licence terms. Next: a new session reviews the colour palette (theory, grouping, pairing, accessibility, brand fit) and recommends one outcome. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_COLOUR_REVIEW.md`. Not approved: the colours, the whole specification, pointer changes, logo change, website, templates, release, publication.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: design judgement across colour theory, accessibility and brand fit.
+
+Colour palette expert review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+In plain words: the brand specification is drafted for Brad to look at; once he accepts it, the form gets its new look.
+
+**Latest (28 October 2026, S304, brand basics drafted):** Claude built a draft brand specification (BS1 draft 2, with the purchased PP fonts), an asset register, seven conflicts with recommendations and a review sheet in `01_Brand_System/Current/`. Nothing is accepted and nothing outside that folder changed. Look at `01_Brand_System/Current/REVIEW_SHEET.html` then `01_Brand_System/Current/CONFLICTS.md`. Record: `00_Governance/Reviews/CE-S304-BRANDBASICS-20261028-9d2c/REVIEW.md` (includes the Codex check block). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-304-9d2c_BRAND_BASICS_DRAFTED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_BRAND_ACCEPT.md`. The form pass still waits: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_APPLY_STYLE_GUIDE_TO_FORM.md`.
+Not approved: the specification, logo change, website work, templates, checker script, release, publication. Not tested: screen reader, print, Word, Google Docs, email. Not saved to git yet.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: record Brad's decision and edit three pointer files.
+
+Brand specification review and pointers: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+In plain words: before the form gets its new look, we lock one brand specification, so everything Clarity Engine produces matches.
+
+**Latest (28 October 2026, S304, brand basics planned):** Brad confirmed: settle the brand basics first (colours, fonts, logo files, button and panel rules, and how the lock works), then the form pass. F1 to F9 and F11 to F20 are approved; F10 rejected. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (sections "Decision" and the update below it). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-304-9d2c_BRAND_BASICS_PLANNED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_BRAND_BASICS.md`. The form pass waits: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_APPLY_STYLE_GUIDE_TO_FORM.md`.
+Not approved: logo change, website work, document templates, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: one brand decision set that every later output depends on, with conflicting sources to reconcile.
+
+Brand basics: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+In plain words: F1 to F20 are decided, and the next job is one design pass that gives the form a clear look, using the style guide.
+
+**Latest (28 October 2026, S303, F1 to F20 decided):** Brad passed three Mac checks. Approved F1 to F9 and F11 to F20. Rejected F10 (Back to top). New: F21 to F24 and a general lack of hierarchy. Brad directed the style guide be applied to the form in one pass. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Decision"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_F1_F20_DECIDED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_APPLY_STYLE_GUIDE_TO_FORM.md`.
+Not approved: release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: one design pass across the whole form where the hierarchy has to be right first time.
+
+Apply the style guide to the discovery form: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+In plain words: the view confusion is fixed and tested on a throwaway copy, so Brad checks it on his Mac and approves or rejects F1 to F20.
+
+**Latest (28 October 2026, S303, view confusion fixed):** F19 a dark band across the top of Brad's view, F20 a plain notice when the browser's sign-in changes under an open tab (and bold advice above a new owner link), F18 one line explaining owner boxes stay blank. F1 limit warning and Back to top tested. Tests: 151 Python OK, 16 save checks, 8 retention checks; seen in a browser on a throwaway copy. Not tested: phone width of the band, screen reader, the real owner part on Brad's Mac. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "View confusion fixes"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_VIEW_CONFUSION_FIXED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_APPROVE_F1_TO_F20.md`.
+Not approved: F1 to F20, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: short guided check on Brad's Mac and a recorded decision.
+
+Approve or reject F1 to F20: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
 In plain words: the owner trial mostly worked, but Brad cannot easily tell his view from the client's, so that gets fixed next.
 
 **Latest (28 October 2026, S303, second repeat owner trial):** Steps 2, 4 and 5 worked (F2, F3, F6, F15 to F17). Step 3 (F1 limit warning) not run. New: F18 owner boxes do not take Brad's answers, F19 views look alike, F20 opening an owner link in the same browser silently signs Brad out. No code changed. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md` (section "Second repeat owner trial"). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_SECOND_REPEAT_TRIAL_DONE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_FIX_VIEW_CONFUSION.md`.
