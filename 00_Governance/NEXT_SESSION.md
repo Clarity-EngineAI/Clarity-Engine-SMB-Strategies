@@ -1,5 +1,17 @@
 # Next session
 
+In plain words: the slide, Word, email and social templates are fixed (F3b), so F3 is finished. The discovery form (F5) is next.
+
+**Latest (29 October 2026, S328):** Done: F3b. Slide text is bigger for a room, the slide picture and build-note faults are gone, the Word files are set to New Zealand English with 10 pt reading text, the email standard has an email rules section, the newsletter has preview text and a bigger stop link, and the LinkedIn banner, story and portrait posts keep words clear of the app's own buttons. Checked in PowerPoint and Word for Mac and in the browser. No test email sent. Details: `00_Governance/Sessions/Checkpoints/2026-10-29-328-9d2c_F3B_DONE.md`. Brad reviews F3b; the email rules section also needs his approval.
+
+F5 discovery form fix: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-328-9d2c_F5_FORM.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-328-9d2c_F3B_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: bounded fixes to a known form and its report templates.
+
+## Earlier: S327
+
 In plain words: the kit pages, the print fix and setup plan section 2 are fixed (F3a). The slide, Word, email and social template fixes are next (F3b).
 
 **Latest (29 October 2026, S327):** Done: F3a. A4 pages now print on 1, 1, 1 and 5 sheets; the setup plan has section 2 and a real Word contents field; the kit menu shows where you are on a phone; pictured examples show whole with an Enlarge button; build notes are out of reader pages; the movement words match Sweep; a field guide for the Word templates is in `01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/FIELD_GUIDE.md`. Checks: `kit_check` and `wrap_check` pass. Not checked: paper print, a real phone, Windows Word. Saved: see the close-out receipt.

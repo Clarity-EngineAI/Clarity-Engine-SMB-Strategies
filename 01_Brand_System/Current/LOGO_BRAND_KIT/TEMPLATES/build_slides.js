@@ -54,8 +54,8 @@ const bgmark = () => ({ image: {
   path: PNG + "ce-mark-white-256px@3x.png", transparency: 92, altText: "",
 } });
 const pageNo = (colour) => ({
-  x: 13.333 - L - 1, y: px(1080 - 80) - 0.2, w: 1, h: 0.2,
-  fontFace: "PP Neue Montreal", fontSize: pt(20), color: colour, align: "right", margin: 0, valign: "bottom",
+  x: 13.333 - L - 1, y: px(1080 - 80) - 0.3, w: 1, h: 0.3,
+  fontFace: "PP Neue Montreal", fontSize: pt(28), color: colour, align: "right", margin: 0, valign: "bottom",
 });
 
 // Placeholder styles. Never bold.
@@ -64,9 +64,9 @@ const ph = (name, type, x, y, w, h, o) => (REG[cur].push({ name, valign: (o && o
   options: Object.assign({ name, type, x, y, w, h, bold: false, margin: 0, valign: "top", align: "left", fontFace: (type === "title" || / head$/.test(name)) ? "PP Frama" : "PP Neue Montreal" }, o),
   text: o.prompt || "",
 } });
-const KICK = { fontSize: pt(22), charSpacing: 1.5, prompt: "LABEL IN CAPITALS" };
+const KICK = { fontSize: pt(32), charSpacing: 1.5, prompt: "LABEL IN CAPITALS" };
 const H2 = { fontSize: pt(64), lineSpacingMultiple: 0.95, prompt: "Slide heading" };
-const BODY = { fontSize: pt(30), lineSpacingMultiple: 1.2, paraSpaceAfter: 9, prompt: "No more than three points" };
+const BODY = { fontSize: pt(40), lineSpacingMultiple: 1.2, paraSpaceAfter: 9, prompt: "No more than three points" };
 
 const kicker = (colour) => () => ph("kicker", "body", L, T, W, 0.3, Object.assign({}, KICK, { color: colour }));
 const heading = (o) => () => ph("title", "title", L, T + 0.5, W, 1.0, Object.assign({}, H2, { color: C.text1, valign: "top" }, o));
@@ -111,10 +111,10 @@ pres.defineSlideMaster({
   background: { color: HEX.white },
   objects: [
     kicker(C.text2)(), heading()(),
-    ph("left head", "body", L, T + 1.75, COLW, 0.5, { fontSize: pt(36), color: C.text1, prompt: "Short heading" }),
-    ph("left body", "body", L, T + 2.3, COLW, 3.1, Object.assign({}, BODY, { color: C.text1, prompt: "A few words" })),
-    ph("right head", "body", L + COLW + px(80), T + 1.75, COLW, 0.5, { fontSize: pt(36), color: C.text1, prompt: "Short heading" }),
-    ph("right body", "body", L + COLW + px(80), T + 2.3, COLW, 3.1, Object.assign({}, BODY, { color: C.text1, prompt: "A few words" })),
+    ph("left head", "body", L, T + 1.75, COLW, 0.5, { fontSize: pt(48), color: C.text1, prompt: "Short heading" }),
+    ph("left body", "body", L, T + 2.4, COLW, 3.0, Object.assign({}, BODY, { color: C.text1, prompt: "A few words" })),
+    ph("right head", "body", L + COLW + px(80), T + 1.75, COLW, 0.5, { fontSize: pt(48), color: C.text1, prompt: "Short heading" }),
+    ph("right body", "body", L + COLW + px(80), T + 2.4, COLW, 3.0, Object.assign({}, BODY, { color: C.text1, prompt: "A few words" })),
     logo("black"),
   ],
   slideNumber: pageNo(C.text2),
@@ -136,7 +136,7 @@ pres.defineSlideMaster({
   background: { color: HEX.white },
   objects: [
     ph("quote", "body", L, 1.2, W, 3.6, { fontSize: pt(88), lineSpacingMultiple: 0.95, color: C.text1, valign: "bottom", prompt: "Words someone really said" }),
-    ph("source", "body", L, 5.0, W, 0.4, { fontSize: pt(30), color: C.text2, prompt: "Who said it, or where it comes from" }),
+    ph("source", "body", L, 5.0, W, 0.4, { fontSize: pt(40), color: C.text2, prompt: "Who said it, or where it comes from" }),
     logo("black"),
   ],
   slideNumber: pageNo(C.text2),
@@ -150,7 +150,7 @@ pres.defineSlideMaster({
     kicker(C.text2)(),
     ph("title", "title", L, T + 0.5, px(1680 * 0.44), 1.6, Object.assign({}, H2, { color: C.text1 })),
     ph("body", "body", L, T + 2.25, px(1680 * 0.44), 2.6, Object.assign({}, BODY, { color: C.text1, prompt: "One or two sentences" })),
-    ph("photo", "pic", HALF, 0, HALF, 7.5, { color: C.text2, fontSize: pt(24), prompt: "Photo from the image library" }),
+    ph("photo", "pic", HALF, 0, HALF, 7.5, { color: C.text2, fontSize: pt(40), prompt: "Photo from the image library" }),
     logo("black"),
   ],
   slideNumber: pageNo(C.text2),
@@ -173,7 +173,7 @@ pres.defineSlideMaster({
   objects: [
     bgmark(),
     ph("title", "title", L, 3.3, 9.6, 1.4, { fontSize: pt(64), lineSpacingMultiple: 0.95, color: C.background2, valign: "bottom", prompt: "Questions, and the next step" }),
-    ph("body", "body", L, 4.9, 9.6, 1.2, { fontSize: pt(30), lineSpacingMultiple: 1.2, color: C.background2, prompt: "Contact details" }),
+    ph("body", "body", L, 4.9, 9.6, 1.2, { fontSize: pt(40), lineSpacingMultiple: 1.2, color: C.background2, prompt: "Contact details" }),
     logo("white"),
   ],
 });
@@ -225,10 +225,6 @@ s.addText(nb("ON SITE"), { placeholder: "kicker" });
 s.addText(nb("Notes from the van become a quote"), { placeholder: "title" });
 s.addText(nb("Voice notes on the drive back turn into a first draft before the office closes."), { placeholder: "body" });
 s.addShape(pres.shapes.RECTANGLE, { x: HALF, y: 0, w: HALF, h: 7.5, fill: { color: C.accent3 }, line: { type: "none" }, objectName: "Photo stand-in" });
-s.addText(nb("Photo from the image library: a real working moment, no posed smiles"), {
-  x: HALF + px(80), y: 3.2, w: HALF - px(160), h: 1.1, isTextBox: true, align: "center", valign: "middle",
-  fontSize: pt(24), color: C.text2, margin: 0, objectName: "Photo note",
-});
 s.addNotes("Image layout. Words on the left half; the photo fills the right half to the edges. Click the picture icon on the right half to add a photo, then delete the grey stand-in.");
 
 s = pres.addSlide({ masterName: "CE Chart", sectionTitle: "What we found" });
@@ -237,8 +233,8 @@ s.addText(nb("Hours each week"), { placeholder: "title" });
 s.addChart(pres.charts.BAR, [{ name: "Hours each week", labels: ["Quotes", "Follow-ups", "Supplier emails", "Other"], values: [6, 4, 3, 2] }], {
   placeholder: "chart", barDir: "col", barGapWidthPct: 60,
   chartColors: [HEX.kowhai, HEX.tide, HEX.tide, HEX.tide],
-  showValue: true, dataLabelPosition: "outEnd", dataLabelFontSize: pt(28), dataLabelColor: HEX.ink, dataLabelFontFace: "+mn-lt",
-  catAxisLabelFontSize: pt(24), catAxisLabelColor: HEX.slate, catAxisLabelFontFace: "+mn-lt",
+  showValue: true, dataLabelPosition: "outEnd", dataLabelFontSize: pt(40), dataLabelColor: HEX.ink, dataLabelFontFace: "+mn-lt",
+  catAxisLabelFontSize: pt(36), catAxisLabelColor: HEX.slate, catAxisLabelFontFace: "+mn-lt",
   catAxisLineShow: true, catAxisLineColor: HEX.ink, catAxisLineSize: 1.5,
   valAxisHidden: true, valGridLine: { style: "none" }, catGridLine: { style: "none" }, valAxisMinVal: 0, valAxisMaxVal: 7.5,
   showLegend: false, showTitle: false, objectName: "Hours chart",
@@ -276,7 +272,29 @@ s.addNotes("Closing layout. Same as the title slide, with contact details. Repla
       return sp;
     });
     if (i !== list.length) throw new Error(`${f}: ${i} placeholders found, ${list.length} expected`);
+    // The background mark is decoration: pptxgenjs writes the file path when the description is empty, so replace it and flag it decorative.
+    x = x.replace(/(<p:cNvPr [^>]*?) descr="\/[^"]*"([^>]*?)>\s*<\/p:cNvPr>/g, (m, a, b) => `${a} descr=""${b}><a:extLst><a:ext uri="{C183D7F6-B498-43B3-948B-1728B52AA6E4}"><adec:decorative xmlns:adec="http://schemas.microsoft.com/office/drawing/2017/decorative" val="1"/></a:ext></a:extLst></p:cNvPr>`);
     zip.file(f, x);
+  }
+  // Bullet dots follow the text font (not Arial); the chart's default text is the theme body font.
+  const master = "ppt/slideMasters/slideMaster1.xml";
+  zip.file(master, (await zip.file(master).async("string")).replace(/<a:buFont typeface="Arial"[^>]*\/>/g, "<a:buFontTx/>"));
+  for (const f of Object.keys(zip.files).filter((f) => /ppt\/charts\/chart\d+\.xml$/.test(f))) {
+    zip.file(f, (await zip.file(f).async("string")).replace(/<a:latin typeface="Arial"\/>/g, '<a:latin typeface="+mn-lt"/>'));
+  }
+  // Drop the empty "DEFAULT" layout pptxgenjs adds ahead of the CE layouts.
+  for (const f of Object.keys(zip.files).filter((f) => /slideLayouts\/slideLayout\d+\.xml$/.test(f))) {
+    if (!/<p:cSld name="DEFAULT"/.test(await zip.file(f).async("string"))) continue;
+    const base = path.basename(f);
+    const mr = "ppt/slideMasters/_rels/slideMaster1.xml.rels";
+    let rels = await zip.file(mr).async("string");
+    const rid = (rels.match(new RegExp(`Id="(rId\\d+)"[^>]*Target="\\.\\./slideLayouts/${base}"`)) || [])[1];
+    if (!rid) throw new Error("DEFAULT layout relationship not found");
+    zip.file(mr, rels.replace(new RegExp(`<Relationship [^>]*Id="${rid}"[^>]*/>`), ""));
+    zip.file(master, (await zip.file(master).async("string")).replace(new RegExp(`<p:sldLayoutId [^>]*r:id="${rid}"/>`), ""));
+    const ct = "[Content_Types].xml";
+    zip.file(ct, (await zip.file(ct).async("string")).replace(new RegExp(`<Override PartName="/ppt/slideLayouts/${base}"[^>]*/>`), ""));
+    zip.remove(f); zip.remove(`ppt/slideLayouts/_rels/${base}.rels`);
   }
   fs.writeFileSync(OUT, await zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE" }));
   console.log("Wrote " + OUT);

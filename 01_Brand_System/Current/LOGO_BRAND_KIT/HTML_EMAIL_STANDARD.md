@@ -1,4 +1,4 @@
-# Logo on web pages and in email
+# Logo on web pages and in email, and the email rules
 
 Status: Approved by Brad, 28 October 2026 (D-LOGORULES-307-9d2c). CE-S307-LOGOKIT-20261028-9d2c, Stage 3. 28 October 2026. Part of [LOGO_RULES.md](LOGO_RULES.md).
 
@@ -47,6 +47,20 @@ Many email apps (Outlook especially) do not show SVG. Use PNG.
 <img src="https://example.co.nz/brand/ce-lockup-black-48px@2x.png" width="198" height="48" alt="Clarity Engine" style="display:block;border:0">
 ```
 
+## Email rules
+
+Status: Review. Added 29 October 2026 (F3b, finding 5.4). The logo rules above are approved; this section is not yet. It writes down what `KIT/examples/email/newsletter.html` already does, so the next email follows it.
+
+1. Width: one column, 600 px wide, built with tables and inline styles. Under 620 px wide the column goes full width and the side space drops to 20 px.
+2. Fonts: write `'PP Neue Montreal',Arial,Helvetica,sans-serif` (headings `'PP Frama'` first). Most readers do not have the brand fonts, so they see Arial. That is the normal view, so check every email in Arial before sending. A hosted web font waits until the font terms are read.
+3. Colour: a light body (white inside a chalk page). Set `color-scheme` to light. Black logo on a white cell (see Email rule 5 above).
+4. Preview text: a hidden line first in the body, 40 to 90 characters, saying what is inside. Without it the inbox shows the logo's alt text and the first heading.
+5. Links and buttons: a button at least 44 px tall; a text link needs padding so its tap area is at least 44 px tall. Never rely on colour alone to show a link.
+6. Sender and stopping: the footer names Clarity Engine, says why the reader is getting the email, and has a stop link. Check the exact wording needed against New Zealand's marketing email rules before the first send.
+7. Pictures: hosted at a public web address, with `width`, `height` and `alt` written in. Meaningful pictures get a short description; decoration gets `alt=""`.
+8. Fields: every `{{field}}` in the file is listed in a comment at the top, with who fills it (the sending tool or the person).
+9. Text: sentence case, no bold, no more than about 120 words before the first button.
+
 ## Word, PowerPoint, PDF
 
 Insert the SVG if the program accepts it (current Word and PowerPoint do). Otherwise use the `@3x` PNG and size it down in the program, keeping the proportions locked. Never stretch it by dragging one side.
@@ -62,4 +76,4 @@ Insert the SVG if the program accepts it (current Word and PowerPoint do). Other
 
 ## Not checked
 
-Outlook, Gmail, Apple Mail, email dark mode, Safari, a real phone, Word and PowerPoint import.
+Outlook, Gmail, Apple Mail, email dark mode, Safari, a real phone, Word and PowerPoint import. The email rules section is not tested in any sending tool.

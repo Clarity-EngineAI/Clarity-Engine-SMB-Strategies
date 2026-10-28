@@ -112,7 +112,7 @@ const line = (mult) => ({ line: Math.round(240 * mult), lineRule: LineRuleType.A
 const rule = { style: BorderStyle.SINGLE, size: 6, color: HEX.rule, space: 8 };
 const STYLES = {
   default: {
-    document: { run: R(10.5, HEX.ink), paragraph: { spacing: { after: tw(2.6), line: 310, lineRule: LineRuleType.AT_LEAST } } },
+    document: { run: R(10.5, HEX.ink, { language: { value: "en-NZ" } }), paragraph: { spacing: { after: tw(2.6), line: 310, lineRule: LineRuleType.AT_LEAST } } },
   },
   paragraphStyles: [
     st("Title", "Title", R(35, HEX.ink, Object.assign({ characterSpacing: -7 }, HF)), { spacing: Object.assign({ before: 0, after: tw(5) }, line(1.05)) }),
@@ -121,24 +121,24 @@ const STYLES = {
     st("CEKicker", "CE Label", R(8, HEX.slate, { allCaps: true, characterSpacing: 13 }), { spacing: { after: tw(3) }, keepNext: true }),
     st("CESection", "CE Section", R(8, HEX.slate, { allCaps: true, characterSpacing: 13 }), { spacing: { after: tw(3) }, keepNext: true }),
     st("CELede", "CE Lede", R(14, HEX.slate), { spacing: Object.assign({ after: tw(2.6) }, line(1.4)) }),
-    st("CESmall", "CE Small", R(8.5, HEX.slate), { spacing: { after: tw(2.6) } }),
+    st("CESmall", "CE Small", R(10, HEX.slate), { spacing: { after: tw(2.6) } }),
     st("CELogo", "CE Logo", R(10.5, HEX.ink), { spacing: { after: tw(5.5) } }),
     st("CECoverTitle", "CE Cover Title", R(35, HEX.chalk, Object.assign({ characterSpacing: -7 }, HF)), { spacing: Object.assign({ before: tw(46), after: tw(5) }, line(1.05)) }, "Title"),
     st("CECoverLede", "CE Cover Lede", R(14, HEX.chalk), { spacing: Object.assign({ after: tw(2.6) }, line(1.4)) }, "CELede"),
-    st("CECoverSmall", "CE Cover Small", R(8.5, HEX.chalk), { spacing: { before: tw(8), after: 0 } }, "CESmall"),
+    st("CECoverSmall", "CE Cover Small", R(10, HEX.chalk), { spacing: { before: tw(8), after: 0 } }, "CESmall"),
     st("CEBand", "CE Band", R(12, HEX.ink), { spacing: { after: 0 } }),
     st("CEEndHeading", "CE End Heading", R(28, HEX.ink, Object.assign({ characterSpacing: -6 }, HF)), { spacing: Object.assign({ before: 0, after: tw(4) }, line(1.05)), outlineLevel: 0 }, "Heading1"),
     st("CENoteLabel", "CE Notice Label", R(8, HEX.ink, { allCaps: true, characterSpacing: 10 }), { spacing: { after: tw(1) }, keepNext: true }),
     st("CENoteText", "CE Notice Text", R(10.5, HEX.ink), { spacing: { after: 0 } }),
     st("CEFigure", "CE Figure", R(31, HEX.ink, { characterSpacing: -12 }), { spacing: Object.assign({ after: tw(1) }, line(1)) }),
-    st("CEFigureLabel", "CE Figure Label", R(9, HEX.slate), { spacing: { after: 0 } }),
+    st("CEFigureLabel", "CE Figure Label", R(10, HEX.slate), { spacing: { after: 0 } }),
     st("CEStepNumber", "CE Step Number", R(25.5, HEX.ink), { spacing: Object.assign({ after: 0 }, line(1)) }),
     st("CEStepHeading", "CE Step Heading", R(13, HEX.ink, HF), { spacing: Object.assign({ before: 0, after: tw(1.5) }, line(1.25)), keepNext: true }, "Heading2"),
     st("CEStepText", "CE Step Text", R(10.5, HEX.ink), { spacing: { after: 0 } }),
     st("CEHabitNumber", "CE Habit Number", R(22.5, HEX.ink), { spacing: Object.assign({ after: tw(2) }, line(1)) }),
-    st("CETableHead", "CE Table Head", R(9.5, HEX.ink), { spacing: { before: tw(2), after: tw(2) } }),
-    st("CETableText", "CE Table Text", R(9.5, HEX.ink), { spacing: { before: tw(2), after: tw(2) } }),
-    st("CEPrompt", "CE Prompt", R(9, HEX.ink), {
+    st("CETableHead", "CE Table Head", R(10, HEX.ink), { spacing: { before: tw(2), after: tw(2) } }),
+    st("CETableText", "CE Table Text", R(10, HEX.ink), { spacing: { before: tw(2), after: tw(2) } }),
+    st("CEPrompt", "CE Prompt", R(10, HEX.ink), {
       spacing: { before: tw(2), after: tw(1) }, indent: { left: dxa(3), right: dxa(3) }, shading: shade(HEX.white),
       border: ["top", "left", "bottom", "right"].reduce((o, k) => Object.assign(o, { [k]: Object.assign({}, rule, { space: 6 }) }), {}),
     }),
@@ -152,7 +152,7 @@ const STYLES = {
       tabStops: [{ type: TabStopType.RIGHT, position: dxa(TEXT_W) }],
       border: { bottom: rule, between: rule },
     }),
-    st("CEFrom", "CE Contact Details", R(8.5, HEX.slate), { alignment: AlignmentType.RIGHT, spacing: Object.assign({ after: 0 }, line(1.25)) }),
+    st("CEFrom", "CE Contact Details", R(10, HEX.slate), { alignment: AlignmentType.RIGHT, spacing: Object.assign({ after: 0 }, line(1.25)) }),
     st("CESubject", "CE Subject", R(14, HEX.ink), { spacing: { before: tw(4), after: tw(6) }, keepNext: true }),
     st("Footer", "footer", R(8, HEX.slate), {
       spacing: { after: 0 }, border: { top: Object.assign({}, rule, { space: 6 }) },
@@ -414,7 +414,14 @@ async function fixUp(buf) {
     fld("begin") + '<w:r><w:instrText xml:space="preserve"> TOC \\t "CE Section,1" </w:instrText></w:r>' + fld("separate"))
     .replace(/<w:r>(?:(?!<w:r>)[\s\S])*?§TOCEND§<\/w:t><\/w:r>/, fld("end"));
   if (/§TOC(START|END)§/.test(doc)) throw new Error("contents field markers not replaced");
+  // Every picture needs its own drawing number (docx-js numbers them all 1). Count on through the headers and footers.
+  let drawingNo = 0;
+  const renumber = (xml) => xml.replace(/<wp:docPr id="\d+"/g, () => `<wp:docPr id="${++drawingNo}"`);
+  doc = renumber(doc);
   zip.file(docPath, doc);
+  for (const f of Object.keys(zip.files).filter((f) => /^word\/(header|footer)\d*\.xml$/.test(f))) {
+    zip.file(f, renumber(await zip.file(f).async("string")));
+  }
   // 3. docx-js writes paragraph borders as top, bottom, left, right; the schema order is top, left, bottom, right.
   const stylesPath = "word/styles.xml";
   const order = ["top", "left", "bottom", "right", "between", "bar"];
