@@ -11,6 +11,7 @@
 <style>
 .grounds{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
 .gd{border-radius:var(--radius);padding:var(--s6) var(--s5);display:flex;flex-direction:column;min-height:340px;border:1px solid var(--rule)}
+.gd:last-child:nth-child(odd){grid-column:1/-1}
 .gd h3{font-size:26px;line-height:1.15;margin:var(--s5) 0 var(--s2)}
 .gd p{font-size:16px}
 .gd .acts{display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center;margin-top:auto;padding-top:var(--s4)}
@@ -99,5 +100,6 @@
   <img src="../../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
   <p>Brand kit ·&nbsp;Examples</p>
 </div></footer>
+<script src="../nav.js"></script>
 </body>
 </html>

@@ -11,9 +11,20 @@
 .demo-head{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4);flex-wrap:wrap;margin-bottom:var(--s5)}
 .demo-head p{margin:0}
 .revealset{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.mk{border-top:1px solid var(--ink);padding-top:var(--s4)}
+.mk .label{margin-bottom:var(--s3)}
 .revealset .panel h3{margin-bottom:var(--s2)}
 .revealset .panel p{margin:0;color:var(--slate)}
 .timing td:first-child{white-space:nowrap}
+/* Phones: each row stacks as three short lines, so no column is cut off. */
+@media(max-width:767px){
+  .timing thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .timing,.timing tbody,.timing tr,.timing td{display:block}
+  .timing tr{padding:var(--s3) 0;border-bottom:1px solid var(--rule)}
+  .timing td{border:0;padding:var(--s1) 0}
+  .timing td:first-child{white-space:normal;font-weight:500}
+  .timing td[data-label]::before{content:attr(data-label) ": ";color:var(--slate)}
+}
 .loadrow{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .never{border:2px solid var(--red)}
 .never > .label{color:var(--red)}
@@ -67,7 +78,7 @@
       <p class="figure"><span class="big">4</span><span class="what">steps from first chat to everyday&nbsp;use</span></p>
       <p class="figure"><span class="big">0</span><span class="what">changes made without your&nbsp;yes</span></p>
     </div>
-    <p class="small" style="margin-top:var(--s6)"><span class="sent">Every number must be true and&nbsp;checkable.</span> <span class="sent">Never round up, and never show a number without its&nbsp;words.</span></p>
+    <p class="small" style="margin-top:var(--s6)"><span class="sent">These three are examples to show the style, not promises&nbsp;to a client.</span> <span class="sent">Every number you really show must be true and&nbsp;checkable.</span> <span class="sent">Never round up, and never show a number without its&nbsp;words.</span></p>
   </div>
 </section>
 
@@ -131,7 +142,7 @@
         <h3>An AI setup that fits how you already&nbsp;work</h3>
         <p><span class="sent">We start with your business and your people, not with the&nbsp;tool.</span> <span class="sent">Then we set up the account and check what must stay&nbsp;private.</span></p>
       </div>
-      <figure class="split-media"><div class="frame"><p><span class="sent">The picture goes&nbsp;here.</span> <span class="sent">Pictures follow the image&nbsp;plan.</span></p></div></figure>
+      <figure class="split-media"><div class="frame"><p><span class="sent">A real working moment goes&nbsp;here.</span> <span class="sent">No posed&nbsp;smiles.</span></p></div></figure>
     </div>
   </div>
 </section>
@@ -156,38 +167,26 @@
 <section>
   <div class="wrap">
     <h2>Waiting</h2>
-    <p><span class="sent">When something takes more than a second, such as sending a form, the rays of the mark light up in&nbsp;turn.</span> <span class="sent">Only their brightness changes: the drawing stays exactly the&nbsp;same.</span></p>
+    <p><span class="sent">When something takes more than a second, such as sending a form, the rays of the mark dim one after&nbsp;another.</span> <span class="sent">Only their brightness changes: the drawing stays exactly the&nbsp;same.</span></p>
     <div class="loadrow">
       <div class="panel"><p class="label">Moving</p><div class="rayload" data-rayload="../MASTER_FILES/svg/ce-mark-black.svg" role="status"><span>Sending your answers</span></div></div>
       <div class="panel"><p class="label">With less motion turned&nbsp;on</p><div class="rayload"><img src="../MASTER_FILES/svg/ce-mark-black.svg" width="40" height="41" alt=""><span>Sending your answers</span></div></div>
     </div>
-    <p class="small" style="margin-top:var(--s4)"><span class="sent">This uses the same idea as the animated mark, which is still to be&nbsp;chosen.</span> <span class="sent">It waits for that&nbsp;choice.</span></p>
+    <p class="small" style="margin-top:var(--s4)"><span class="sent">It moves the same way as the animated mark further down this page, at the same&nbsp;speed.</span></p>
   </div>
 </section>
 
 <section class="band-mist" id="animated-mark">
   <div class="wrap">
-    <h2>Animated mark: three options to&nbsp;choose&nbsp;from</h2>
-    <p><span class="sent">For an email signature and social posts, the mark can come to life for a&nbsp;moment.</span> <span class="sent">Only the brightness of the rays changes: the drawing, the centre ring, the small dot and the colours never&nbsp;do.</span> <span class="sent">Each one starts and ends as the exact master mark, so an email app that shows only the first picture still shows the whole&nbsp;logo.</span></p>
-    <div class="grid g3">
-      <div class="panel"><p class="label">1. Sweep</p>
-        <picture><source srcset="../MASTER_FILES/svg/ce-mark-black.svg" media="(prefers-reduced-motion: reduce)"><img src="../MOTION/preview/ce-mark-anim-sweep-240.gif" width="240" height="240" alt="Clarity Engine mark, rays dimming one after another around the circle"></picture>
-        <p><span class="sent">A soft shadow passes once around the rays, starting at the&nbsp;top.</span> <span class="sent">The waiting state already works this&nbsp;way.</span></p>
-        <p class="small"><span class="sent">Signature file: 47&nbsp;KB.</span> <img src="../MOTION/signature/ce-mark-anim-sweep-96.gif" width="48" height="48" alt="" style="vertical-align:middle"></p>
-      </div>
-      <div class="panel"><p class="label">2. Pulse</p>
-        <picture><source srcset="../MASTER_FILES/svg/ce-mark-black.svg" media="(prefers-reduced-motion: reduce)"><img src="../MOTION/preview/ce-mark-anim-pulse-240.gif" width="240" height="240" alt="Clarity Engine mark, all rays dimming and relighting together"></picture>
-        <p><span class="sent">All the rays dim together and relight, like one slow&nbsp;breath.</span> <span class="sent">The calmest of the&nbsp;three.</span></p>
-        <p class="small"><span class="sent">Signature file: 96&nbsp;KB.</span> <img src="../MOTION/signature/ce-mark-anim-pulse-96.gif" width="48" height="48" alt="" style="vertical-align:middle"></p>
-      </div>
-      <div class="panel"><p class="label">3. Burst</p>
-        <picture><source srcset="../MASTER_FILES/svg/ce-mark-black.svg" media="(prefers-reduced-motion: reduce)"><img src="../MOTION/preview/ce-mark-anim-burst-240.gif" width="240" height="240" alt="Clarity Engine mark, rays fading out to leave the centre ring and small dot, then coming back at once"></picture>
-        <p><span class="sent">The rays fade to leave the centre, then all come back at&nbsp;once.</span> <span class="sent">The most eye-catching of the&nbsp;three.</span></p>
-        <p class="small"><span class="sent">Signature file: 67&nbsp;KB.</span> <img src="../MOTION/signature/ce-mark-anim-burst-96.gif" width="48" height="48" alt="" style="vertical-align:middle"></p>
-      </div>
+    <h2>The animated&nbsp;mark</h2>
+    <p><span class="sent">For an email signature and social posts, the mark can come to life for a&nbsp;moment.</span> <span class="sent">Only the brightness of the rays changes: the drawing, the centre ring, the small dot and the colours never&nbsp;do.</span> <span class="sent">It starts and ends as the exact master mark, so an email app that shows only the first picture still shows the whole&nbsp;logo.</span></p>
+    <div class="mk">
+      <picture><source srcset="../MASTER_FILES/svg/ce-mark-black.svg" media="(prefers-reduced-motion: reduce)"><img src="../MOTION/preview/ce-mark-anim-sweep-240.gif" width="240" height="240" alt="Clarity Engine mark, rays dimming one after another around the circle"></picture>
+      <p><span class="sent">A soft shadow passes once around the rays, starting at the&nbsp;top.</span> <span class="sent">The waiting state moves the same way.</span></p>
+      <p class="small"><span class="sent">Signature file: 47&nbsp;KB.</span> <picture><source srcset="../MASTER_FILES/svg/ce-mark-black.svg" media="(prefers-reduced-motion: reduce)"><img src="../MOTION/signature/ce-mark-anim-sweep-96.gif" width="48" height="48" alt="" style="vertical-align:middle"></picture></p>
     </div>
-    <p style="margin-top:var(--s5)"><span class="sent">In the signature it plays three times, with a long rest on the full mark, then&nbsp;stops.</span> <span class="sent">The small mark beside each file size is the real signature&nbsp;size.</span></p>
-    <p class="small"><span class="sent">Social videos, 1080 by 1080: sweep on <a href="../MOTION/social/ce-mark-anim-sweep-1080-white-ground.mp4">white</a> or <a href="../MOTION/social/ce-mark-anim-sweep-1080-ink-ground.mp4">Tidal&nbsp;ink</a>, pulse on <a href="../MOTION/social/ce-mark-anim-pulse-1080-white-ground.mp4">white</a> or <a href="../MOTION/social/ce-mark-anim-pulse-1080-ink-ground.mp4">Tidal&nbsp;ink</a>, burst on <a href="../MOTION/social/ce-mark-anim-burst-1080-white-ground.mp4">white</a> or <a href="../MOTION/social/ce-mark-anim-burst-1080-ink-ground.mp4">Tidal&nbsp;ink</a>.</span></p>
+    <p style="margin-top:var(--s5)"><span class="sent">In the signature it plays three times, with a long rest on the full mark, then&nbsp;stops.</span> <span class="sent">The small mark beside the file size is the real signature&nbsp;size.</span> <span class="sent">The large picture above repeats so you can watch it, which a real post never&nbsp;does.</span></p>
+    <p class="small"><span class="sent">Social video, 1080 by 1080: <a href="../MOTION/social/ce-mark-anim-sweep-1080-white-ground.mp4">on white</a> or <a href="../MOTION/social/ce-mark-anim-sweep-1080-ink-ground.mp4">on Tidal&nbsp;ink</a>.</span></p>
   </div>
 </section>
 
@@ -199,11 +198,11 @@
       <table class="timing">
         <thead><tr><th>What&nbsp;moves</th><th>How</th><th>How&nbsp;long</th></tr></thead>
         <tbody>
-          <tr><td>Buttons and&nbsp;links</td><td>Colour changes on&nbsp;hover</td><td>150&nbsp;ms</td></tr>
-          <tr><td>Blocks coming into&nbsp;view</td><td>Fade in and rise 16&nbsp;px</td><td>400 ms,&nbsp;once</td></tr>
-          <tr><td>Waiting</td><td>Rays brighten in&nbsp;turn</td><td>1.6&nbsp;seconds a&nbsp;round</td></tr>
-          <tr><td>Animated mark (signature and social&nbsp;only)</td><td>Rays dim and&nbsp;relight</td><td>Under 2.2 seconds, then a long&nbsp;rest</td></tr>
-          <tr><td>The logo and the background&nbsp;mark</td><td>Never&nbsp;move</td><td>None</td></tr>
+          <tr><td>Buttons and&nbsp;links</td><td data-label="How">Colour changes on&nbsp;hover</td><td data-label="How&nbsp;long">150&nbsp;ms</td></tr>
+          <tr><td>Blocks coming into&nbsp;view</td><td data-label="How">Fade in and rise 16&nbsp;px</td><td data-label="How&nbsp;long">400 ms,&nbsp;once</td></tr>
+          <tr><td>Waiting</td><td data-label="How">Rays dim one after&nbsp;another</td><td data-label="How&nbsp;long">2.2&nbsp;seconds a&nbsp;round</td></tr>
+          <tr><td>Animated mark (signature and social&nbsp;only)</td><td data-label="How">Rays dim and&nbsp;relight</td><td data-label="How&nbsp;long">2.2&nbsp;seconds, then a long&nbsp;rest</td></tr>
+          <tr><td>The logo and the background&nbsp;mark</td><td data-label="How">Never&nbsp;move</td><td data-label="How&nbsp;long">None</td></tr>
         </tbody>
       </table>
     </div>
@@ -215,6 +214,7 @@
     <h2>Less&nbsp;motion</h2>
     <p><span class="sent">Some people feel sick or lose their place when things&nbsp;move.</span> <span class="sent">Phones and computers have a setting to ask for less motion, and we always follow&nbsp;it.</span></p>
     <p><span class="sent">With it on, blocks simply appear, the rays stay still and colours change at&nbsp;once.</span> <span class="sent">Nothing is lost: every word and button is still&nbsp;there.</span></p>
+    <p><span class="sent">An email picture or a social video cannot read that setting, so keep it short: three plays at most, ending on the whole&nbsp;mark.</span></p>
     <p class="small"><span class="sent">To try it on a Mac: System Settings, Accessibility, Display, Reduce&nbsp;motion.</span> <span class="sent">On an iPhone: Settings, Accessibility, Motion, Reduce&nbsp;Motion.</span></p>
   </div>
 </section>
@@ -253,5 +253,6 @@
 </div></footer>
 <script src="motion.js"></script>
 <script>document.getElementById('replay').addEventListener('click',()=>{if(window.ceReplay)window.ceReplay(document.getElementById('revealset'));});</script>
+<script src="nav.js"></script>
 </body>
 </html>

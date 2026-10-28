@@ -45,8 +45,10 @@ h1,h2,h3,h4,.display{text-wrap:balance}
 /* Kit bar: black lockup 32 px tall (132 x 32), clear space 16 px (0.5 H) above, below and to the left of the nav. */
 .kitbar{background:var(--chalk);border-bottom:1px solid var(--rule)}
 .kitbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);flex-wrap:wrap;padding-top:var(--s4);padding-bottom:var(--s4)}
-.kitbar nav{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);font-size:14px}
-.kitbar nav a{color:var(--slate);text-decoration:none}
+.kitbar nav{display:flex;flex-wrap:wrap;gap:0 var(--s2);font-size:14px}
+.kitbar nav a{color:var(--slate);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s2)}
+/* Phones: one row that scrolls sideways instead of three rows of links; every link keeps a 44 px tap target. */
+@media(max-width:767px){.kitbar .wrap{gap:0;padding-top:var(--s2);padding-bottom:0}.kitbar nav{flex-wrap:nowrap;overflow-x:auto;min-width:0;width:calc(100% + 2 * var(--s5));margin:0 calc(-1 * var(--s5));padding:0 var(--s3);scrollbar-width:thin}.kitbar nav a{white-space:nowrap;flex:none}}
 .kitbar nav a:hover{color:var(--ink);text-decoration:underline}
 .kitbar nav a[aria-current=page]{color:var(--ink);font-weight:500}
 
@@ -176,11 +178,11 @@ footer.kitfoot a{color:var(--chalk)}
 /* Hover and focus: colour changes fade over 150 ms. Nothing grows, bounces or slides. */
 .btn,.kitbar nav a,.textlink{transition:background-color var(--t-quick) linear,color var(--t-quick) linear,border-color var(--t-quick) linear}
 
-/* Ray-sweep loading state (proposal, waits with the animated mark in Part B4). motion.js puts the master mark
+/* Ray-sweep loading state. Same movement and 2.2 seconds as the animated mark, Sweep. motion.js puts the master mark
    inline; only the opacity of each ray changes, the drawing never does. Shown only for waits over 1 second. */
 .rayload{display:inline-flex;align-items:center;gap:var(--s3);color:var(--ink)}
 .rayload svg{width:40px;height:auto;flex:none;overflow:visible}
-.rayload .ray{animation:ray-sweep 1.6s linear infinite;animation-delay:calc(var(--i) * 1.6s / var(--n) - 1.6s)}
+.rayload .ray{animation:ray-sweep 2.2s linear infinite;animation-delay:calc(var(--i) * 2.2s / var(--n) - 2.2s)}
 @keyframes ray-sweep{0%{opacity:1}35%{opacity:.25}100%{opacity:1}}
 
 @media(prefers-reduced-motion:reduce){

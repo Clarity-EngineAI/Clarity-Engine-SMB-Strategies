@@ -21,7 +21,7 @@ In plain words: seven ways to give a page life, each with one job (help people f
 7. **Gentle web motion.**
    - Fade and rise: add `.reveal` to a whole block (section, card, list). 400 ms, rises 16 px, once. Blocks on screen at load show at once. Blocks a jump carries past show too, so nothing is left hidden.
    - Hover and focus: colour only, 150 ms, on `.btn`, nav links and `.textlink`.
-   - Waiting state: `<div class="rayload" data-rayload="(path to ce-mark-black.svg)" role="status"><span>Words</span></div>`. Only for waits over 1 second. The 27 rays brighten in turn, 1.6 seconds a round; the centre ring, the side dot and the drawing never change. Waits for the animated mark choice (Part B4). Fixed 29 October 2026 (S314): it had dimmed the centre ring and measured the turn from the side dot.
+   - Waiting state: `<div class="rayload" data-rayload="(path to ce-mark-black.svg)" role="status"><span>Words</span></div>`. Only for waits over 1 second. The 27 rays dim one after another, 2.2 seconds a round, the same movement and speed as the animated mark, Sweep (D-ANIMMARK-325-9d2c); the centre ring, the side dot and the drawing never change. Fixed 29 October 2026 (S314): it had dimmed the centre ring and measured the turn from the side dot.
 
 ## Timing values (in `kit.css` `:root`)
 
@@ -29,12 +29,12 @@ In plain words: seven ways to give a page life, each with one job (help people f
 
 ## Always
 
-- `prefers-reduced-motion: reduce` turns all of it off: blocks show at once, rays stay still, colours change at once. Both CSS and `motion.js` check it.
+- `prefers-reduced-motion: reduce` turns all of it off on web pages: blocks show at once, rays stay still, colours change at once. Both CSS and `motion.js` check it. An email GIF or a social video cannot read that setting, so it plays at most three times and ends on the whole mark.
 - The logo, the background mark and the navigation never move.
-- No gradients, glows, shadows, bounces or parallax. Nothing loops except the waiting state.
+- No gradients, glows, shadows, bounces or parallax. Nothing loops except the waiting state and the 240 px preview of the animated mark on the kit movement page.
 - Never move text while someone reads it, and never make people wait for a movement.
 
 ## Decisions in this note (Brad decides)
 
 - Every value above, the seven elements and their limits.
-- The waiting state moves parts of the mark. `LOGO_RULES.md` says the logo moves only in the approved animation, so this waits with Part B4 and is not for use until then.
+- The waiting state moves parts of the mark. `LOGO_RULES.md` says the logo moves only in the approved animation, so the waiting state follows the animated mark Brad chose (Sweep) and uses its movement and speed.

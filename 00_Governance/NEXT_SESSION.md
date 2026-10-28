@@ -1,5 +1,17 @@
 # Next session
 
+In plain words: the kit pages, the print fix and setup plan section 2 are fixed (F3a). The slide, Word, email and social template fixes are next (F3b).
+
+**Latest (29 October 2026, S327):** Done: F3a. A4 pages now print on 1, 1, 1 and 5 sheets; the setup plan has section 2 and a real Word contents field; the kit menu shows where you are on a phone; pictured examples show whole with an Enlarge button; build notes are out of reader pages; the movement words match Sweep; a field guide for the Word templates is in `01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/FIELD_GUIDE.md`. Checks: `kit_check` and `wrap_check` pass. Not checked: paper print, a real phone, Windows Word. Saved: see the close-out receipt.
+
+F3b templates fix (slides, Word, email, social): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-327-9d2c_F3B_TEMPLATES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-327-9d2c_F3A_KIT_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: bounded fixes to known build scripts and template files.
+
+## Earlier: S326
+
 In plain words: the brand records are fixed (F2). Every pointer now says the kit in `01_Brand_System/Current/` is the one current brand, and the old v1.0 guide is retired and kept.
 
 **Latest (29 October 2026, S326):** Done: Brad confirmed F1 in chat; F2 done: AGENTS.md, `01_Brand_System/CURRENT_DESIGN_GUIDE.md` and `DESIGN_GUIDE_HISTORY.md` lead to the kit; colour decision written in `01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md` (Direction A, Kōwhai, Approved); `CONFLICTS.md` superseded; `CONSUMERS.md` line on the website corrected (2.2); font fallback line fixed (7.4); licence-hold wording removed from logo and font rules and file comments. Checks: old-brand names only on lines marked retired; 59 links resolve. Not done: website, form and PDFs still in the old brand (F4). Brad reviewed F2 and confirmed it fine in chat on 29 October 2026, and asked for F3 in a new session. Next: Claude runs F3. Decision needed: none to start.

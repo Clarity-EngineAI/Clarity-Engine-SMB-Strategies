@@ -20,7 +20,7 @@
 .toc li span:last-child{margin-left:auto;color:var(--slate)}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(4 * var(--u));margin:calc(4 * var(--u)) 0 calc(6 * var(--u))}
 .facts div{background:var(--mist);padding:calc(4 * var(--u));border-radius:calc(1 * var(--u))}
-.facts .num{font-size:calc(11 * var(--u))}
+.a4 .pg .facts p.num{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-size:calc(16 * var(--u));line-height:1;letter-spacing:-.02em;color:var(--ink);margin:0 0 calc(2 * var(--u))}
 .a4 .pg .facts p{margin:0;font-size:calc(3.2 * var(--u));color:var(--slate)}
 .step{display:grid;grid-template-columns:calc(14 * var(--u)) 1fr;gap:calc(4 * var(--u));padding:calc(4 * var(--u)) 0;border-top:1px solid var(--rule)}
 .a4 .step h3{margin:0 0 calc(1.5 * var(--u))}
@@ -64,7 +64,7 @@
     <h2>In this&nbsp;plan</h2>
     <ol class="toc">
       <li><span>1</span><span>What we heard</span><span>3</span></li>
-      <li><span>2</span><span>What we will set up first</span><span>3</span></li>
+      <li><span>2</span><span>What we will set up first</span><span>4</span></li>
       <li><span>3</span><span>The first six weeks</span><span>4</span></li>
       <li><span>4</span><span>What stays with people</span><span>4</span></li>
       <li><span>5</span><span>Next step</span><span>5</span></li>
@@ -106,14 +106,18 @@
 
   <!-- Page 4: body with numbered steps -->
   <div class="pg">
-    <p class="kicker">3 · The first six&nbsp;weeks</p>
-    <h2>One job at a&nbsp;time</h2>
+    <p class="kicker">2 · What we will set up first</p>
+    <h2>One safe place for your&nbsp;AI</h2>
+    <p><span class="sent">We start with one business account for the&nbsp;team.</span> <span class="sent">We check its privacy settings together, then move your quote and email drafting across from the personal&nbsp;accounts.</span></p>
+    <p class="kicker" style="margin-top:calc(8 * var(--u))">3 · The first six&nbsp;weeks</p>
+    <h3 style="font-size:calc(7 * var(--u))">One job at a&nbsp;time</h3>
     <div class="step"><p class="n">1</p><div><h3>Set up the business&nbsp;account</h3><p><span class="sent">One account for the team, with the privacy settings checked&nbsp;together.</span> <span class="sent">About 60&nbsp;minutes.</span></p></div></div>
     <div class="step"><p class="n">2</p><div><h3>Write your house&nbsp;style</h3><p>A short guide to how Harbour and Hill sounds, tested on five real emails you&nbsp;choose.</p></div></div>
     <div class="step"><p class="n">3</p><div><h3>Quotes,&nbsp;faster</h3><p><span class="sent">A tested way to turn job notes into a first draft&nbsp;quote.</span> <span class="sent">A person always checks the&nbsp;price.</span></p></div></div>
     <div class="step"><p class="n">4</p><div><h3>Check in and&nbsp;adjust</h3><p>We look at what worked, what did not, and what to learn&nbsp;next.</p></div></div>
-    <div class="note mistbox">
-      <p class="lab">What stays with&nbsp;people</p>
+    <p class="kicker" style="margin-top:calc(6 * var(--u))">4 · What stays with&nbsp;people</p>
+    <div class="note mistbox" style="margin-top:0">
+      <p class="lab">People&nbsp;decide</p>
       <p>Prices, promises to customers, anything sent in your name, and any change in Xero or&nbsp;ServiceM8.</p>
     </div>
     <div class="foot"><p>Clarity&nbsp;Engine · Your AI setup&nbsp;plan</p><p>4</p></div>
@@ -123,7 +127,8 @@
   <div class="pg end has-bgmark">
     <img class="bgmark" src="../../MASTER_FILES/svg/ce-mark-black.svg" alt="" aria-hidden="true" style="--bgmark-h:70%;--bgmark-x:40%">
     <img class="logo" src="../../MASTER_FILES/svg/ce-lockup-black.svg" alt="Clarity Engine">
-    <h2>Ready when you&nbsp;are</h2>
+    <p class="kicker" style="margin-top:calc(30 * var(--u))">5 · Next step</p>
+    <h2 style="margin-top:0">Ready when you&nbsp;are</h2>
     <p class="lede"><span class="sent">Reply to say yes, or tell us what to&nbsp;change.</span> <span class="sent">We will book the first session around your busiest&nbsp;days.</span></p>
     <p style="margin-top:calc(10 * var(--u))">{{clarity.email}}<br>{{clarity.phone}}</p>
     <div class="foot"><p>Clarity&nbsp;Engine · Your AI setup&nbsp;plan</p><p>5</p></div>
@@ -138,14 +143,14 @@
 <div class="wrap">
   <h2>Copy&nbsp;this</h2>
   <dl>
-    <dt>File</dt><dd><span class="sent"><a href="../../TEMPLATES/clarity-engine-setup-plan.docx">clarity-engine-setup-plan.docx</a>, a Word template with these styles and the brand colours as the&nbsp;theme.</span> <span class="sent">Replace each {{field}} before&nbsp;sending.</span></dd>
+    <dt>File</dt><dd><span class="sent"><a href="../../TEMPLATES/clarity-engine-setup-plan.docx">clarity-engine-setup-plan.docx</a>, a Word template with these styles and the brand colours as the&nbsp;theme.</span> <span class="sent">Replace each {{field}} before&nbsp;sending.</span> <span class="sent"><a href="../../TEMPLATES/FIELD_GUIDE.md">The field guide</a> says what goes in each&nbsp;one.</span></dd>
     <dt>Page</dt><dd><span class="sent">A4, 210&nbsp;x&nbsp;297&nbsp;mm.</span> <span class="sent">Margins 20&nbsp;mm sides and top, 16&nbsp;mm bottom.</span></dd>
     <dt>Fonts</dt><dd><span class="sent">PP Frama for headings, PP Neue Montreal for reading text.</span> <span class="sent">Title 35&nbsp;pt, section heading 20&nbsp;pt, small heading 13&nbsp;pt, body 10.5&nbsp;pt on 15.5&nbsp;pt, footer 8&nbsp;pt.</span> <span class="sent">Never bold: weight comes from&nbsp;size.</span></dd>
     <dt>Logo</dt><dd><span class="sent">Lockup at top left of the cover and end page, 11&nbsp;mm tall.</span> <span class="sent">White on the Tidal&nbsp;ink cover, black on&nbsp;white.</span> <span class="sent">Not on body pages: the footer names Clarity&nbsp;Engine in&nbsp;text.</span></dd>
     <dt>Background&nbsp;mark</dt><dd><span class="sent">Cover and end page&nbsp;only.</span> <span class="sent">White at 8% on Tidal&nbsp;ink, black at 6% on white, about 70% of the page height, running off the right&nbsp;edge.</span></dd>
     <dt>Colour</dt><dd><span class="sent">One kōwhai moment per page: the cover band, or a Check this&nbsp;notice.</span> <span class="sent">Foam for a summary, Mist for quiet boxes and figures, Tidal&nbsp;ink for the&nbsp;cover.</span></dd>
-    <dt>Notices</dt><dd><span class="sent">A small capital label says what it is: In short, Check this, What stays with&nbsp;people.</span> <span class="sent">Colour is never the only&nbsp;signal.</span></dd>
-    <dt>Line&nbsp;endings</dt><dd><span class="sent">Read the end of every line before&nbsp;sending.</span> <span class="sent">The rule is in&nbsp;SENTENCE_WRAP_RULE.md.</span></dd>
+    <dt>Notices</dt><dd><span class="sent">A small capital label says what it is: In short, Check this, People&nbsp;decide.</span> <span class="sent">Colour is never the only&nbsp;signal.</span></dd>
+    <dt>Line&nbsp;endings</dt><dd><span class="sent">Read the end of every line before&nbsp;sending.</span> <span class="sent">The three rules are on the Type&nbsp;page.</span></dd>
     <dt>To make a&nbsp;PDF</dt><dd>Chrome, Print, Save as PDF, A4, margins None, background graphics&nbsp;on.</dd>
   </dl>
 </div>
@@ -157,5 +162,6 @@
   <img src="../../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
   <p>Brand kit ·&nbsp;Examples</p>
 </div></footer>
+<script src="../nav.js"></script>
 </body>
 </html>

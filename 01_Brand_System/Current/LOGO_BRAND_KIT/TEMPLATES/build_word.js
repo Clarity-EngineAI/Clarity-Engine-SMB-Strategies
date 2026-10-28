@@ -119,6 +119,7 @@ const STYLES = {
     st("Heading1", "heading 1", R(20, HEX.ink, Object.assign({ characterSpacing: -4 }, HF)), { spacing: Object.assign({ before: 0, after: tw(4) }, line(1.15)), keepNext: true, outlineLevel: 0 }),
     st("Heading2", "heading 2", R(13, HEX.ink, HF), { spacing: Object.assign({ before: tw(6), after: tw(2) }, line(1.25)), keepNext: true, outlineLevel: 1 }),
     st("CEKicker", "CE Label", R(8, HEX.slate, { allCaps: true, characterSpacing: 13 }), { spacing: { after: tw(3) }, keepNext: true }),
+    st("CESection", "CE Section", R(8, HEX.slate, { allCaps: true, characterSpacing: 13 }), { spacing: { after: tw(3) }, keepNext: true }),
     st("CELede", "CE Lede", R(14, HEX.slate), { spacing: Object.assign({ after: tw(2.6) }, line(1.4)) }),
     st("CESmall", "CE Small", R(8.5, HEX.slate), { spacing: { after: tw(2.6) } }),
     st("CELogo", "CE Logo", R(10.5, HEX.ink), { spacing: { after: tw(5.5) } }),
@@ -126,7 +127,7 @@ const STYLES = {
     st("CECoverLede", "CE Cover Lede", R(14, HEX.chalk), { spacing: Object.assign({ after: tw(2.6) }, line(1.4)) }, "CELede"),
     st("CECoverSmall", "CE Cover Small", R(8.5, HEX.chalk), { spacing: { before: tw(8), after: 0 } }, "CESmall"),
     st("CEBand", "CE Band", R(12, HEX.ink), { spacing: { after: 0 } }),
-    st("CEEndHeading", "CE End Heading", R(28, HEX.ink, Object.assign({ characterSpacing: -6 }, HF)), { spacing: Object.assign({ before: tw(30), after: tw(4) }, line(1.05)), outlineLevel: 0 }, "Heading1"),
+    st("CEEndHeading", "CE End Heading", R(28, HEX.ink, Object.assign({ characterSpacing: -6 }, HF)), { spacing: Object.assign({ before: 0, after: tw(4) }, line(1.05)), outlineLevel: 0 }, "Heading1"),
     st("CENoteLabel", "CE Notice Label", R(8, HEX.ink, { allCaps: true, characterSpacing: 10 }), { spacing: { after: tw(1) }, keepNext: true }),
     st("CENoteText", "CE Notice Text", R(10.5, HEX.ink), { spacing: { after: 0 } }),
     st("CEFigure", "CE Figure", R(31, HEX.ink, { characterSpacing: -12 }), { spacing: Object.assign({ after: tw(1) }, line(1)) }),
@@ -144,6 +145,11 @@ const STYLES = {
     st("CEContents", "CE Contents", R(12, HEX.ink), {
       spacing: { before: tw(3), after: tw(3) },
       tabStops: [{ type: TabStopType.LEFT, position: dxa(12) }, { type: TabStopType.RIGHT, position: dxa(TEXT_W) }],
+      border: { bottom: rule, between: rule },
+    }),
+    st("TOC1", "toc 1", R(12, HEX.ink), {
+      spacing: { before: tw(3), after: tw(3) },
+      tabStops: [{ type: TabStopType.RIGHT, position: dxa(TEXT_W) }],
       border: { bottom: rule, between: rule },
     }),
     st("CEFrom", "CE Contact Details", R(8.5, HEX.slate), { alignment: AlignmentType.RIGHT, spacing: Object.assign({ after: 0 }, line(1.25)) }),
@@ -261,8 +267,13 @@ function setupPlan() {
     cell(152, [P("CEStepHeading", title), P("CEStepText", text)], Object.assign({ borders: { top: rule, bottom: NONE, left: NONE, right: NONE } }, pad(4, 0, 4, 0))),
   ] });
 
-  const contents = (n, title, pg) => new Paragraph({ style: "CEContents", children: [
-    new TextRun({ text: String(n), style: "CEQuiet" }), new TextRun({ text: "\t" + nb(title) + "\t" }), new TextRun({ text: String(pg), style: "CEQuiet" }),
+  // The contents is a Word TOC field over every "CE Section" paragraph. The entries below are its saved result for the
+  // empty template; in a filled plan, right-click the contents and choose Update Field to refresh the page numbers.
+  // The two marker runs are swapped for the field start and end in fixUp().
+  const contents = (n, title, pg, mark) => new Paragraph({ style: "TOC1", children: [
+    ...(mark === "start" ? [new TextRun({ text: "§TOCSTART§" })] : []),
+    new TextRun({ text: nb(`${n} · ${title}`) + "\t" }), new TextRun({ text: String(pg), style: "CEQuiet" }),
+    ...(mark === "end" ? [new TextRun({ text: "§TOCEND§" })] : []),
   ] });
 
   const body = [
@@ -270,35 +281,42 @@ function setupPlan() {
     P("CEKicker", "Contents"),
     P("Heading1", "In this plan"),
     gap(1),
-    contents(1, "What we heard", 3), contents(2, "What we will set up first", 3), contents(3, "The first six weeks", 4),
-    contents(4, "What stays with people", 4), contents(5, "Next step", 5),
+    contents(1, "What we heard", 3, "start"), contents(2, "What we will set up first", 4), contents(3, "The first six weeks", 4),
+    contents(4, "What stays with people", 4), contents(5, "Next step", 5, "end"),
     gap(5),
     ...notice(HEX.foam, "In short", [P("CENoteText", "{{plan.summary}}")]),
     P("Heading2", "How to read this plan"),
     P("Normal", "Each section starts with what we found, then what we suggest. Anything that needs your yes is marked Check this. You can say no to any part."),
 
     // Page 3: what we heard
-    P("CEKicker", "1 · What we heard", { pageBreakBefore: true }),
+    P("CESection", "1 · What we heard", { pageBreakBefore: true }),
     P("Heading1", "{{heard.heading}}"),
     gap(3), facts, gap(6),
     P("Normal", "{{heard.summary}}"),
     gap(2), tools, gap(3),
     ...notice(HEX.kowhai, "Check this", [P("CENoteText", "{{heard.check_this}}")]),
 
-    // Page 4: the first six weeks
-    P("CEKicker", "3 · The first six weeks", { pageBreakBefore: true }),
-    P("Heading1", "One job at a time"),
+    // Page 4: what we set up first, the first six weeks, what stays with people
+    P("CESection", "2 · What we will set up first", { pageBreakBefore: true }),
+    P("Heading1", "{{setup.heading}}"),
+    P("Normal", "{{setup.summary}}"),
+    gap(4),
+    P("CESection", "3 · The first six weeks"),
+    P("Heading2", "One job at a time"),
     table([18, 152], [
       step(1, "Set up the business account", "One account for the team, with the privacy settings checked together. About 60 minutes."),
       step(2, "Write your house style", "A short guide to how {{business.name}} sounds, tested on five real emails you choose."),
       step(3, "{{first_job.title}}", "{{first_job.detail}} A person always checks the result."),
       step(4, "Check in and adjust", "We look at what worked, what did not, and what to learn next."),
     ]),
-    ...notice(HEX.mist, "What stays with people", [P("CENoteText", "Prices, promises to customers, anything sent in your name, and any change in {{business.systems}}.")]),
+    gap(2),
+    P("CESection", "4 · What stays with people"),
+    ...notice(HEX.mist, "People decide", [P("CENoteText", "Prices, promises to customers, anything sent in your name, and any change in {{business.systems}}.")]),
   ];
 
   const end = [
     new Paragraph({ style: "CELogo", children: [bgmark("black", 0.70, 0.40, 6, 1), lockup("black")] }),
+    P("CESection", "5 · Next step", { spacing: { before: tw(30), after: tw(3) } }),
     P("CEEndHeading", "Ready when you are"),
     P("CELede", "Reply to say yes, or tell us what to change. We will book the first session around your busiest days."),
     lines("Normal", ["{{clarity.email}}", "{{clarity.phone}}"], { spacing: { before: tw(10) } }),
@@ -390,6 +408,12 @@ async function fixUp(buf) {
     marks++;
     return dr.replace(/<a:blip ([^>]*?)\/>/, `<a:blip $1><a:alphaModFix amt="${Number(m[1]) * 1000}"/></a:blip>`);
   });
+  // Contents field: turn the two marker runs into the start and end of a Word TOC field.
+  const fld = (t) => `<w:r><w:fldChar w:fldCharType="${t}"/></w:r>`;
+  doc = doc.replace(/<w:r>(?:(?!<w:r>)[\s\S])*?§TOCSTART§<\/w:t><\/w:r>/,
+    fld("begin") + '<w:r><w:instrText xml:space="preserve"> TOC \\t "CE Section,1" </w:instrText></w:r>' + fld("separate"))
+    .replace(/<w:r>(?:(?!<w:r>)[\s\S])*?§TOCEND§<\/w:t><\/w:r>/, fld("end"));
+  if (/§TOC(START|END)§/.test(doc)) throw new Error("contents field markers not replaced");
   zip.file(docPath, doc);
   // 3. docx-js writes paragraph borders as top, bottom, left, right; the schema order is top, left, bottom, right.
   const stylesPath = "word/styles.xml";

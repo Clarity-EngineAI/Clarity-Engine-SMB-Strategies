@@ -1,4 +1,4 @@
-// Clarity Engine brand kit movement (proposal, Part B3, ../MOVEMENT_RULES.md).
+// Clarity Engine brand kit movement (Part B3, ../MOVEMENT_RULES.md).
 // 1. Fade and rise: blocks marked .reveal move once, the first time they come into view.
 // 2. Ray-sweep loading state: [data-rayload] gets the master mark inline; CSS changes only each ray's opacity.
 // Nothing here runs when the person has asked for less motion. Without JavaScript, everything shows as normal.

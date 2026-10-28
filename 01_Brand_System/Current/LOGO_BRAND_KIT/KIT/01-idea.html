@@ -10,10 +10,12 @@
 <style>
 .pillars h3{margin-bottom:var(--s2)}
 .pillars p{margin:0;color:var(--slate)}
-.rewrite{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.rewrite .panel p{margin:0;font-size:18px}
-.rewrite .before{background:var(--mist);border-color:var(--mist)}
-.rewrite .before p{color:var(--slate)}
+.rewrite{display:grid;gap:0 var(--s5);grid-template-columns:1fr}
+@media(min-width:768px){.rewrite{grid-template-columns:1fr 1fr}}
+.rewrite .say{border-top:1px solid var(--rule);padding:var(--s4) 0 var(--s5)}
+.rewrite .say p{margin:0;font-size:18px}
+.rewrite .say .label{margin-bottom:var(--s2)}
+.rewrite .before p:not(.label){color:var(--slate)}
 .words{display:grid;gap:var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .words ul{margin:0;padding-left:1.1em}.words li{margin-bottom:var(--s1)}
 </style>
@@ -79,10 +81,10 @@
     <h2>The difference, side by&nbsp;side</h2>
     <p>Same message, two&nbsp;voices.</p>
     <div class="rewrite">
-      <div class="panel before"><p class="label">Not&nbsp;us</p><p>Leverage cutting-edge AI solutions to optimise your workflows and unlock transformational&nbsp;productivity.</p></div>
-      <div class="panel"><p class="label">Us</p><p>Get your AI set up properly, then learn to use it on the jobs you already&nbsp;do.</p></div>
-      <div class="panel before"><p class="label">Not&nbsp;us</p><p>Please ensure all requisite configuration parameters are validated prior to&nbsp;deployment.</p></div>
-      <div class="panel"><p class="label">Us</p><p>Before we switch anything on, we check it with&nbsp;you.</p></div>
+      <div class="say before"><p class="label">Not&nbsp;us</p><p>Leverage cutting-edge AI solutions to optimise your workflows and unlock transformational&nbsp;productivity.</p></div>
+      <div class="say"><p class="label">Us</p><p>Get your AI set up properly, then learn to use it on the jobs you already&nbsp;do.</p></div>
+      <div class="say before"><p class="label">Not&nbsp;us</p><p>Please ensure all requisite configuration parameters are validated prior to&nbsp;deployment.</p></div>
+      <div class="say"><p class="label">Us</p><p>Before we switch anything on, we check it with&nbsp;you.</p></div>
     </div>
   </div>
 </section>
@@ -103,5 +105,6 @@
   <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
   <p>Brand kit · 01 Idea and&nbsp;voice</p>
 </div></footer>
+<script src="nav.js"></script>
 </body>
 </html>

@@ -19,7 +19,8 @@
 .f-mont-m{font-family:'PP Neue Montreal',sans-serif;font-weight:500}
 .f-mont-i{font-family:'PP Neue Montreal',sans-serif;font-weight:400;font-style:italic}
 .styles{display:grid;gap:var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
-.styles .panel p.sample{font-size:28px;line-height:1.2;margin:0 0 var(--s3)}
+.styles .st{border-top:1px solid var(--rule);padding-top:var(--s4)}
+.styles .st p.sample{font-size:28px;line-height:1.2;margin:0 0 var(--s3)}
 .ladder > div{display:grid;grid-template-columns:1fr;gap:var(--s1);padding:var(--s4) 0;border-top:1px solid var(--rule)}
 @media(min-width:768px){.ladder > div{grid-template-columns:200px 1fr;align-items:baseline}}
 .ladder .spec{font-size:14px;color:var(--slate)}
@@ -72,11 +73,12 @@ pre.code{background:var(--mist);border-radius:var(--radius);padding:var(--s4);fo
     <h2>The four&nbsp;styles</h2>
     <p><span class="sent">These are the only&nbsp;styles.</span> <span class="sent">A browser asked for anything heavier will fake a bold, which looks heavy and&nbsp;blurry.</span></p>
     <div class="styles">
-      <div class="panel"><p class="sample f-frama">Frama&nbsp;Regular</p><p class="small"><span class="sent">Headings.</span> <span class="sent">400&nbsp;only.</span></p></div>
-      <div class="panel"><p class="sample f-mont">Montreal&nbsp;Regular</p><p class="small">Reading&nbsp;text.</p></div>
-      <div class="panel"><p class="sample f-mont-m">Montreal&nbsp;Medium</p><p class="small">Labels, buttons, a word that needs&nbsp;weight.</p></div>
-      <div class="panel"><p class="sample f-mont-i">Montreal&nbsp;Italic</p><p class="small">Titles of works and terms being&nbsp;defined.</p></div>
+      <div class="st"><p class="sample f-frama">Frama&nbsp;Regular</p><p class="small"><span class="sent">Headings.</span> <span class="sent">400&nbsp;only.</span></p></div>
+      <div class="st"><p class="sample f-mont">Montreal&nbsp;Regular</p><p class="small">Reading&nbsp;text.</p></div>
+      <div class="st"><p class="sample f-mont-m">Montreal&nbsp;Medium</p><p class="small">Labels, buttons, a word that needs&nbsp;weight.</p></div>
+      <div class="st"><p class="sample f-mont-i">Montreal&nbsp;Italic</p><p class="small">Titles of works and terms being&nbsp;defined.</p></div>
     </div>
+    <p class="cap"><span class="sent">Email apps and Google Docs show only fonts on the reader's&nbsp;computer.</span> <span class="sent">Email lists Arial as a hidden backup; Word and PowerPoint name the fonts but do not carry&nbsp;them.</span> <span class="sent">Sentence case for every heading: only the first word and names take a&nbsp;capital.</span></p>
   </div>
 </section>
 
@@ -127,7 +129,7 @@ pre.code{background:var(--mist);border-radius:var(--radius);padding:var(--s4);fo
 <section id="line-endings">
   <div class="wrap">
     <h2>Line&nbsp;endings</h2>
-    <p><span class="sent">Every line ends at a natural&nbsp;place.</span> <span class="sent">Three rules, checked by a script on every web page and by eye everywhere&nbsp;else.</span> <span class="sent">The full rule is in&nbsp;SENTENCE_WRAP_RULE.md.</span></p>
+    <p><span class="sent">Every line ends at a natural&nbsp;place.</span> <span class="sent">Three rules, checked by a script on every web page and by eye everywhere&nbsp;else.</span> <span class="sent">The full rule is in the kit&rsquo;s background&nbsp;notes.</span></p>
     <ol>
       <li>A sentence that does not fit on the rest of a line starts on a new&nbsp;line.</li>
       <li><span class="sent">A number never loses its&nbsp;unit.</span> <span class="sent">The same for Step&nbsp;2, 28&nbsp;October&nbsp;2026 and Kia&nbsp;ora.</span></li>
@@ -135,7 +137,7 @@ pre.code{background:var(--mist);border-radius:var(--radius);padding:var(--s4);fo
     </ol>
     <div class="ends">
       <div class="panel wrong">
-        <p class="head" data-wrapcheck="skip">Wrong: the three Brad found</p>
+        <p class="head" data-wrapcheck="skip">Wrong: three line breaks that spoil a line</p>
         <p data-wrapcheck="skip">Print: <mark>10<br>mm</mark> (print a proof first).</p>
         <p data-wrapcheck="skip">Only these seven backgrounds. <mark>The logo<br>itself</mark> is only ever black or white.</p>
         <p data-wrapcheck="skip">Email: the 2x PNG shown at half size, <mark>48<br>px</mark> tall.</p>
@@ -160,19 +162,12 @@ p,li{text-wrap:pretty}  h1,h2,h3{text-wrap:balance}</pre>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <h2>Where the brand fonts need a backup</h2>
-    <p><span class="sent">Email apps and Google Docs show only fonts on the reader's&nbsp;computer.</span> <span class="sent">Email lists Arial as a hidden backup; Word and PowerPoint name the fonts but do not carry&nbsp;them.</span></p>
-    <p class="cap">Sentence case for every heading: only the first word and names take a&nbsp;capital.</p>
-  </div>
-</section>
-
 <div class="wrap pager"><a href="03-colour.html">Back:&nbsp;Colour</a><a href="05-layout.html">Next: Layout and&nbsp;spacing</a></div>
 </main>
 <footer class="kitfoot"><div class="wrap">
   <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
   <p>Brand kit · 04&nbsp;Type</p>
 </div></footer>
+<script src="nav.js"></script>
 </body>
 </html>
