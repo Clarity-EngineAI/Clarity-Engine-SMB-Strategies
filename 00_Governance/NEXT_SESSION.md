@@ -1,3 +1,57 @@
+# Current task: Brad reviews the home page copy
+
+In plain words: the approved first-screen words are on a copy of the home page, beside today's unchanged page. Brad looks and says yes or what to change.
+
+29 October 2026, S337 (Claude). Copy: `01_Brand_System/Website_v8_2_First_Screen_Copy/index.html`. Note: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_FIRST_SCREEN_COPY_NOTE.md`. State: Review.
+- Picture is a stand-in until Brad picks from the Codex image sets (still open below).
+- Chapter colours unchanged; the palette settings step is separate.
+
+Home first screen review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-337-9d2c_FIRST_SCREEN_REVIEW.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-337-9d2c_FIRST_SCREEN_COPY_BUILT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: small, bounded edits on one page once Brad gives his verdict.
+
+## Preserved: Codex image review (open, runs alongside)
+
+# Current task: review the enlarged hero and manual-work images
+
+29 October 2026. CE-IMAGES-20261029-b7e2. Four images complete, all exactly 2048 × 1152 (16:9): original trades-office hero enlarged; man handwriting with a mobile on the desk and construction site outside; woman handwriting with a laptop and construction site outside; tradesperson handwriting during a phone call in a parked van. [View the set](../01_Brand_System/Review/CE-IMAGES-20261029-b7e2/README.md).
+
+One next action: Brad reviews the four images and names keepers/corrections. State: Review. The previous pixel-size blocker is resolved for these exports. Enlargement interpolates the 1672 × 941 source pixels, not extra fine detail. Website placement remains a separate decision; no website changed. Prior first-screen copy/colour decisions remain recoverable below.
+
+Hero and manual-work image review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_REVIEW.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_COMPLETE.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: review the final scenes against Brad's brief and make only focused image corrections.
+
+## Preserved prior image and website continuation
+
+# Current bounded task: review the image series
+
+29 October 2026. CE-IMAGES-20261029-f4c8. Codex completed the image-generation step Brad directly requested. Five files: trades office, workshop measuring, café stock check, orchard packing and office paperwork. [View images](../01_Brand_System/Review/CE-IMAGES-20261029-f4c8/README.md). State: Review. Native files are 1672 × 941, near 16:9, below the recorded full-width website hero minimum. Website unchanged.
+
+One next action: Brad reviews the images and names keepers/corrections. Recommendation: trades-office image as lead option because it follows the specific brief. Acceptance records an image choice only; website application, larger output and publication remain separate. Claude's existing first-screen copy/colour choice gates are preserved below, not resolved by generation.
+
+Image series review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGES-f4c8_IMAGE_REVIEW.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-f4c8_IMAGES_COMPLETE.md`.
+Checks: `01_Brand_System/Review/CE-IMAGES-20261029-f4c8/CHECKS.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: compare five finished images against the supplied visual brief and record focused corrections.
+
+## Preserved Claude website continuation
+
 # Next session
 
 In plain words: Brad rejected the bold proof. Next is a flow and calls-to-action fix on the current site, keeping his pictures and look; the colour question is separate.

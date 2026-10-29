@@ -1,5 +1,37 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Home first screen on a copy | 29 October 2026
+
+Manifest v4.60. CE-S307-LOGOKIT-20261028-9d2c, S336 and S337 (Claude).
+- S336: Brad approved the home first-screen words (D-FIRSTWORDS-336-9d2c): no button in the first screen, the five AI logos are the one choice ("Which AI does your team use?"), cheat sheets move to a screen near the end, one intro ask last. File: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_FIRST_SCREEN_WORDS.md`. Checkpoint: `Sessions/Checkpoints/2026-10-29-336-9d2c_FIRST_SCREEN_WORDS_APPROVED.md`.
+- S337: words built on a copy, `01_Brand_System/Website_v8_2_First_Screen_Copy/` (Review). Only `index.html`, `README.md` and new `first-screen.css` differ from v8.1. Working copy, other pages and kit unchanged. Note for Brad: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_FIRST_SCREEN_COPY_NOTE.md`.
+- Checks: browser 1440 × 900 and 375 × 812; links resolve; no in-page jump links; impeccable audit one inherited warning. Picture is a stand-in; chapter pale tints unchanged (palette step separate); no visitor testing.
+- Approval needed: Brad reviews the copy. Approval allows moving it into the working copy only.
+- One next action: Brad reviews the copy. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-337-9d2c_FIRST_SCREEN_COPY_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-337-9d2c_FIRST_SCREEN_REVIEW.md`.
+- Codex image review (CE-IMAGES-20261029-b7e2 and -f4c8) stays open in parallel; the picture choice feeds the copy.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: small, bounded edits on one page once Brad gives his verdict.
+
+## Hero and manual-work images complete | 29 October 2026
+
+Manifest v4.59. CE-IMAGES-20261029-b7e2. Four exports COMPLETE, assets Review. Brad requested the same hero enlarged plus two construction-window handwriting scenes and a van handwriting/phone-call scene. Follow-up: laptop on woman's desk, mobile on man's desk, both still writing on pads. All four final PNGs are exactly 2048 × 1152, verified from headers, clearing the 1920-pixel minimum and exact 16:9 request. Hero directly enlarged from previous image, no scene regeneration; new scenes/corrections used built-in image_gen, all sized using macOS sips. Native 1672 × 941 sources are retained; enlargement adds no genuine fine detail. Saved: `01_Brand_System/Review/CE-IMAGES-20261029-b7e2/` (images, prompts/export method, preview, checks, registers). Website unchanged. No current image-size blocker. Approval pending: image selection only; website/publication separate. One next action: Brad reviews the four images and names keepers/corrections. Prior wider Claude website gates retained. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_COMPLETE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_REVIEW.md`. Routine save scope/exclusions: `01_Brand_System/Review/CE-IMAGES-20261029-b7e2/SAVE_RECEIPT.md` after verification.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: review the final scenes against Brad's brief and make only focused image corrections.
+
+
+## Image series ready for Brad's review | 29 October 2026
+
+Manifest v4.58, task CE-IMAGES-20261029-f4c8. Generation COMPLETE; five assets Review, not approved. Brad directly handed Codex the image step: trades-office scene matching supplied heatmap references, plus other workers/tasks. Saved: `01_Brand_System/Review/CE-IMAGES-20261029-f4c8/` (five original PNGs, README preview, full prompts, asset register and checks). Native 1672 × 941, approximately 16:9; below the recorded 1920-pixel full-width hero minimum. Visually checked all five; copied files match generated source bytes. Website and source pictures unchanged. Blocked for hero use: larger file required. Acceptance pending. One next task: Brad reviews the five pictures and selects keepers/corrections. Prior Claude website flow/first-screen gates remain independent. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-f4c8_IMAGES_COMPLETE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGES-f4c8_IMAGE_REVIEW.md`. Save scope/exclusions: `01_Brand_System/Review/CE-IMAGES-20261029-f4c8/SAVE_RECEIPT.md` when complete.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: compare finished images with Brad's visual brief and record focused corrections.
+
+
 
 ## Brand kit review fixes done; Impeccable full audit next
 
