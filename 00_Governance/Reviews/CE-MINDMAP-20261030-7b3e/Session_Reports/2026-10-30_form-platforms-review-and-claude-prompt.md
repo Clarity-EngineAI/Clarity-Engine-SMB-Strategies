@@ -133,3 +133,18 @@ Use plain NZ English and keep your main explanation short. Preserve existing wor
 - Read-back, staged-content, remote commit and restored-content checks: pending at first content save; actual results belong in the one final receipt update below.
 - Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: independently check the current form-to-guide work and distinguish existing source checks from a demonstrated complete flow. Claude remains the lead builder under the existing role decision.
 - Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Save receipt: first content commit verified
+
+- Content commit: `a784c2e49e24925b3f35fb3a916a5f6767e388d8`.
+- Remote branch: `codex/session-sweep-form-platforms-20261030-e2c7` in the existing private `Clarity-EngineAI/Clarity-Engine-SMB-Strategies` repository.
+- Verified at: 2026-10-30T11:54:15.654403+13:00.
+- Included path: `00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/Session_Reports/2026-10-30_form-platforms-review-and-claude-prompt.md` only.
+- First report version SHA-256: `609dd5a5bada03f32499cd637959daccaaef04aace07fcfad52681ce42ec500b`.
+- Restore check: fresh GitHub API download of the exact committed file matched both local report copies byte for byte; restored text was read back successfully.
+- Separate restored copy: `/var/folders/f7/hd173fmx59x8xtmsc_pjnxqw0000gp/T/ce-session-sweep-form-restore-e2c7-w7zy_huk/2026-10-30_form-platforms-review-and-claude-prompt.md`. This is save evidence, not another project deliverable.
+- Staged-path and whitespace checks passed before the content commit. The report's requirements, decisions, quoted prompt and test result were read back before saving. No credential pattern, private client content or unclear-rights asset was found.
+- Excluded: all pre-existing changes, other sessions' reports, source/runtime records, media, licensed assets and shared navigation files. No earlier session-authored disk file was waiting to be saved; this report also preserves the previously chat-only prompt.
+- This receipt is saved by one final record commit. Its own identifier and final remote file verification are reported in chat, avoiding a third receipt commit. At receipt authoring, the only update awaiting that final save is this receipt in the same report file.
+- Own lock remains held for final verification; only the matching `CE-SESSION-SWEEP-FORM-20261030-e2c7` lock may then be removed. No other file or worktree is deleted.
+- This restricted save is not a complete project backup, content approval, merge, release or publication.
