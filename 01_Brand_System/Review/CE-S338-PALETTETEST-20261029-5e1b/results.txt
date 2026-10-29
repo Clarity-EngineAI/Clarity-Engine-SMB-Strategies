@@ -1,0 +1,66 @@
+Palette test CE-S338-PALETTETEST-20261029-5e1b. Contrast by WCAG 2 formula (colourlib.cr).
+Needs: body text 4.5 to 1; large text (heading, 24 px and up) 3 to 1.
+
+Ironsand values (computed from the OKLCH rules above):
+  White                #FFFFFF  oklch 1.000 0.000    90  Print page, inputs, logo buttons
+  Shell                #FBF9F6  oklch 0.983 0.005    78  Web and form page
+  Driftwood            #DCD6D1  oklch 0.879 0.010    63  Lines and dividers (decoration only)
+  Ironsand             #1E1814  oklch 0.215 0.012    56  Text, headings, dark bands, first screen
+  Basalt               #615953  oklch 0.470 0.014    59  Supporting text, text-box borders
+  Pumice               #D6D0C9  oklch 0.860 0.012    72  Supporting text on Ironsand
+  Flax                 #ECDCBD  oklch 0.899 0.045    84  Highlight words on Ironsand only
+  Pōhutukawa           #C1291B  oklch 0.529 0.190    30  The one accent: one button per view
+  Pōhutukawa pressed   #AA0900  oklch 0.466 0.187    30  Button hover and pressed
+  Deep red             #8D1B19  oklch 0.420 0.150    27  Problem: red words plus a 2 px border plus the word Problem
+  Leaf                 #276438  oklch 0.451 0.095   150  Done: green words plus the word Done
+
+== Kōwhai, pictures matched ==
+  Heading, first line                        #FFFFFF on #051C1F  17.61 to 1  needs 3.0  pass
+  Heading, highlight line                    #FFFFFF on #051C1F  17.61 to 1  needs 3.0  pass
+  Line under the heading                     #D0D9DD on #051C1F  12.29 to 1  needs 4.5  pass
+  "Which AI does your team use?"             #FFFFFF on #051C1F  17.61 to 1  needs 4.5  pass
+  "Using more than one..." note              #D0D9DD on #051C1F  12.29 to 1  needs 4.5  pass
+  AI tool names on the logo buttons          #051C1F on #FFFFFF  17.61 to 1  needs 4.5  pass
+  Menu links                                 #445D60 on #FFFFFF   7.05 to 1  needs 4.5  pass
+  "Let's talk" button words                  #051C1F on #FCBB20  10.29 to 1  needs 4.5  pass
+  Picture caption "People lead. AI helps."   #051C1F on #FFFFFF  17.61 to 1  needs 4.5  pass
+  Logo button edge (white tile on first screen) #FFFFFF on #051C1F  17.61 to 1  needs 3.0  pass
+  weakest body pair, protan simulation:  6.80 to 1
+  weakest body pair, deutan simulation:  7.22 to 1
+  weakest body pair, tritan simulation:  7.04 to 1
+  accent against page:  1.71 to 1, hue gap    8, page chroma 0.000
+
+== Bush ==
+  Heading, first line                        #FFFFFF on #004633  10.92 to 1  needs 3.0  pass
+  Heading, highlight line                    #EAE59F on #004633   8.42 to 1  needs 3.0  pass
+  Line under the heading                     #D6EBDC on #004633   8.72 to 1  needs 4.5  pass
+  "Which AI does your team use?"             #FFFFFF on #004633  10.92 to 1  needs 4.5  pass
+  "Using more than one..." note              #D6EBDC on #004633   8.72 to 1  needs 4.5  pass
+  AI tool names on the logo buttons          #031B13 on #FFFFFF  17.95 to 1  needs 4.5  pass
+  Menu links                                 #3C5A4E on #F6F8F2   7.10 to 1  needs 4.5  pass
+  "Let's talk" button words                  #FFFFFF on #004633  10.92 to 1  needs 4.5  pass
+  Picture caption "People lead. AI helps."   #031B13 on #F6F8F2  16.78 to 1  needs 4.5  pass
+  Logo button edge (white tile on first screen) #FFFFFF on #004633  10.92 to 1  needs 3.0  pass
+  weakest body pair, protan simulation:  6.85 to 1
+  weakest body pair, deutan simulation:  7.30 to 1
+  weakest body pair, tritan simulation:  7.13 to 1
+  accent against page: 10.20 to 1, hue gap   46, page chroma 0.008
+
+== Ironsand (new) ==
+  Heading, first line                        #FFFFFF on #1E1814  17.56 to 1  needs 3.0  pass
+  Heading, highlight line                    #ECDCBD on #1E1814  12.99 to 1  needs 3.0  pass
+  Line under the heading                     #D6D0C9 on #1E1814  11.48 to 1  needs 4.5  pass
+  "Which AI does your team use?"             #FFFFFF on #1E1814  17.56 to 1  needs 4.5  pass
+  "Using more than one..." note              #D6D0C9 on #1E1814  11.48 to 1  needs 4.5  pass
+  AI tool names on the logo buttons          #1E1814 on #FFFFFF  17.56 to 1  needs 4.5  pass
+  Menu links                                 #615953 on #FBF9F6   6.53 to 1  needs 4.5  pass
+  "Let's talk" button words                  #FFFFFF on #C1291B   5.83 to 1  needs 4.5  pass
+  Picture caption "People lead. AI helps."   #1E1814 on #FBF9F6  16.71 to 1  needs 4.5  pass
+  Logo button edge (white tile on first screen) #FFFFFF on #1E1814  17.56 to 1  needs 3.0  pass
+  weakest body pair, protan simulation:  6.65 to 1
+  weakest body pair, deutan simulation:  4.92 to 1
+  weakest body pair, tritan simulation:  5.44 to 1
+  accent against page:  5.55 to 1, hue gap   48, page chroma 0.005
+
+Ironsand accent vs Deep red (Problem): distance 11.6 (under about 3 is hard to tell apart side by side), contrast 1.56
+Lowest pair across all options: 5.83 to 1 (ironsand, "Let's talk" button words)

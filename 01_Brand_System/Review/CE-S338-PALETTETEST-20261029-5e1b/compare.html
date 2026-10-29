@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Palette test | Clarity Engine</title>
+<!-- CE-S338-PALETTETEST-20261029-5e1b. Status: Review. Proposals for Brad's choice; nothing approved. Background: REVIEW.md, results.txt. -->
+<style>
+@font-face{font-family:'PP Frama';src:url('/Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPFrama-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('/Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('/Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+:root{--text:#1a1a1a;--soft:#555;--line:#ddd;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.5 'PP Neue Montreal',Arial,sans-serif}
+main{max-width:1320px;margin:auto;padding:48px 16px 80px}
+h1,h2{font-family:'PP Frama','PP Neue Montreal',Arial,sans-serif;font-weight:400;letter-spacing:-.015em;line-height:1.1;margin:0}
+h1{font-size:clamp(36px,5vw,56px)}
+h2{font-size:clamp(26px,3vw,34px)}
+.lead{max-width:680px;margin:16px 0 0;font-size:19px}
+.look{max-width:680px;margin:24px 0 0;padding:0 0 0 20px}
+.look li{margin:4px 0}
+.option{border-top:1px solid var(--line);margin-top:56px;padding-top:28px}
+.option header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:20px}
+.option header a{color:var(--text);text-underline-offset:4px;font-size:15px}
+.swatches{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.swatches span{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--soft)}
+.swatches i{width:18px;height:18px;border-radius:3px;border:1px solid #0002;display:inline-block}
+.shots{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:20px;align-items:start}
+.shots img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:4px}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;margin-top:18px}
+.notes p{margin:0}
+.notes strong{font-weight:500}
+.fine{margin-top:56px;border-top:1px solid var(--line);padding-top:20px;font-size:14px;color:var(--soft);max-width:760px}
+@media(max-width:767px){.shots{grid-template-columns:1fr 1fr}.shots .desk{grid-column:1/-1}.notes{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Three colour options for the first screen</h1>
+<p class="lead">The same home page, the same words and the same picture. Only the colours change. Today's page is first, so you can see what each option fixes.</p>
+<ul class="look">
+<li>Does the page feel like one brand?</li>
+<li>Is the text easy to read?</li>
+<li>Does the picture belong with the colours around it?</li>
+<li>Does it feel like Clarity Engine?</li>
+</ul>
+
+<section class="option" aria-labelledby="o0">
+<header><h2 id="o0">Today</h2><a href="/Website_v8_2_First_Screen_Copy/index.html">Open the live page</a></header>
+<div class="shots"><img class="desk" src="screenshots/0-today-desktop.png" width="1440" height="900" alt="Today's first screen on a laptop"><img src="screenshots/0-today-phone.png" width="390" height="844" alt="Today's first screen on a phone"></div>
+<div class="notes"><p><strong>What you see:</strong> pale mint on "for your business.", a blue-white page, and purple and blue in the people picture.</p><p><strong>Why it feels off:</strong> every light colour is the same cool blue-green, and the picture brings in purple the brand does not have.</p></div>
+</section>
+
+<section class="option" aria-labelledby="o1">
+<header><h2 id="o1">1. Kōwhai, pictures matched</h2><a href="option-1-kowhai.html">Open the live page</a></header>
+<div class="swatches"><span><i style="background:#051C1F"></i>Tidal ink</span><span><i style="background:#FFFFFF"></i>White page</span><span><i style="background:#FCBB20"></i>Kōwhai gold</span><span><i style="background:#D0D9DD"></i>Soft grey text on dark</span></div>
+<div class="shots"><img class="desk" src="screenshots/1-kowhai-desktop.png" width="1440" height="900" alt="Kōwhai option on a laptop"><img src="screenshots/1-kowhai-phone.png" width="390" height="844" alt="Kōwhai option on a phone"></div>
+<div class="notes"><p><strong>What changed:</strong> today's approved colours, with the pale tints taken out. White page, gold on the "Let's talk" button, picture turned to ink and gold.</p><p><strong>Watch for:</strong> the dark is still a blue-green black. The gold glow in the picture is a second gold thing beside the button.</p></div>
+</section>
+
+<section class="option" aria-labelledby="o2">
+<header><h2 id="o2">2. Bush</h2><a href="option-2-bush.html">Open the live page</a></header>
+<div class="swatches"><span><i style="background:#004633"></i>Bush</span><span><i style="background:#F6F8F2"></i>Ivory page</span><span><i style="background:#EAE59F"></i>Butter</span><span><i style="background:#031B13"></i>Night bush text</span></div>
+<div class="shots"><img class="desk" src="screenshots/2-bush-desktop.png" width="1440" height="900" alt="Bush option on a laptop"><img src="screenshots/2-bush-phone.png" width="390" height="844" alt="Bush option on a phone"></div>
+<div class="notes"><p><strong>What changed:</strong> deep green first screen, butter-yellow highlight, green "Let's talk" button, picture turned green and butter.</p><p><strong>Watch for:</strong> deep green is common (coffee, banks, outdoors). The picture goes dim and murky. Biggest change from what you have.</p></div>
+</section>
+
+<section class="option" aria-labelledby="o3">
+<header><h2 id="o3">3. Ironsand (new)</h2><a href="option-3-ironsand.html">Open the live page</a></header>
+<div class="swatches"><span><i style="background:#1E1814"></i>Ironsand</span><span><i style="background:#FBF9F6"></i>Shell page</span><span><i style="background:#ECDCBD"></i>Flax</span><span><i style="background:#C1291B"></i>Pōhutukawa red</span></div>
+<div class="shots"><img class="desk" src="screenshots/3-ironsand-desktop.png" width="1440" height="900" alt="Ironsand option on a laptop"><img src="screenshots/3-ironsand-phone.png" width="390" height="844" alt="Ironsand option on a phone"></div>
+<div class="notes"><p><strong>What changed:</strong> a warm near-black, a warm white page, a sand highlight, one red button, picture turned warm amber. No blue, no purple.</p><p><strong>Watch for:</strong> red can read as "stop" or "error". It is untested and would mean redoing more of the brand.</p></div>
+</section>
+
+<p class="fine">On a phone the "Let's talk" button sits inside the menu, so the phone first screen shows no gold or red button in any option. Pictures are recoloured on screen for this test only; no new picture files were made. Contrast results and what was not checked: REVIEW.md and results.txt in this folder.</p>
+</main>
+</body>
+</html>
