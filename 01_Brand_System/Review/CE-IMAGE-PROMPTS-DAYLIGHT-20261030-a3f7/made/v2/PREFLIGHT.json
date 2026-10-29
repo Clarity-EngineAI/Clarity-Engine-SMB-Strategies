@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-30 Pacific/Auckland",
+  "account": "Clarity-EngineAI",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "pages": false,
+  "workflows": 0,
+  "deployments": 0,
+  "active_hooks": [],
+  "root_branch": "claude/step5-connect-302",
+  "base_branch": "codex/daylight-image-handover-20261030-b2a9",
+  "base_tip": "6688270cd2b11b900ccefc92bcb3f36eef4b7be2",
+  "destination_branch": "codex/daylight-photo-series-v2-20261030-b2a9",
+  "writer": "Codex, current task handed by Brad",
+  "shared_records": "Excluded; task-local pending additions only",
+  "lock": "Exclusive own lock after Claude released theirs"
+}

@@ -1,15 +1,13 @@
-# Clarity Engine: business photo series
+# Clarity Engine business photo series
 
-30 October 2026. CE-DAYLIGHT-MADE-20261030-b2a9. Ten current candidates saved; two scenes not generated. All images are Review. Brad requested a new session before continuing.
+30 October 2026. Twelve v2 natural-colour candidates saved, all Review, none approved.
 
-[Read the full continuation](../../../00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-b2a9_MANUAL_WORK_CONTINUE.md) · [Latest direction](made/_records/LATEST_DIRECTION.md) · [Saved images and sizes](made/MADE_LOG.md) · [Exact handover state](made/_records/HANDOVER_STATE.json).
+[View the twelve photos](made/v2/CONTACT_SHEET.png) · [Compare with Old references](made/v2/CONTACT_SHEET_WITH_OLD.png) · [Saved sizes and log](made/MADE_LOG.md) · [Checks and limitations](made/v2/REVIEW_CHECKS.md).
 
-Next session first revises the production brief and active prompts, then continues the authorised image work. Current prompts and PHOTOGRAPHER_LOCK.txt are stale: they still repeat charcoal clothing, mustard stationery and the rejected guide scene. Do not run them unchanged.
+Current output folder: made/v2/. Every earlier candidate and generation attempt is preserved. Twelve active prompts in prompts/ match DAYLIGHT_IMAGE_PROMPTS_ALL.txt exactly. The unused bar and old guided-walk prompts remain in historical copies; 07 is now bicycle hire.
 
-Requirements carried forward: one natural photographic family; distinct people and varied ages; Māori, Pasifika and mixed-heritage NZ representation; manual business tasks; tourism bookings/hire with travellers at a counter; varied clothing; no repeated yellow books/folders; more credible realism. No heat treatment now. Full wording and known failures are in the continuation.
+Seven square PNGs at 1024 x 1024; five landscape at 1536 x 1024. Natural images contain no palette treatment. Read-only proofs are separate in made/v2/_treatment_test/.
 
-Seven square 1024 × 1024: 01, 04, 05, 06, 07, 08, 12. Five landscape 1536 × 1024: 02, 03, 09, 10, 11. No active portrait. 02, 03 and 10 need wide-crop safe areas. Picture 13 is excluded and retained historically.
+Next: Brad reviews the photos. Pay particular attention to the darker site sky (03) and grey board (10); both reached the three-attempt cap. Crop guidance and other limits are in the checks. Website files are unchanged. Image approval, set acceptance, ramp choice, website use and publication are separate decisions.
 
-Save corrected pictures in a new versioned folder under `made/`, matching each active prompt stem with `.png`; preserve every previous output. Record which folder is current and actual pixels in MADE_LOG.md. Do not save into the live website or its assets. No image is approved for website use or publication.
-
-[Original prompts and collection](v1/) and intermediate prompt/output records in made/_records/ remain available. The current ten still need corrections; saved dimensions are not a visual acceptance. No final gallery, colour-treatment check or website-page check was completed.
+[Photo review prompt](../../../00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_REVIEW.md) · [Latest direction](made/_records/LATEST_DIRECTION.md). Shared governance updates remain pending to preserve concurrent work. Save outcome is recorded in made/v2/SAVE_RECEIPT.md.

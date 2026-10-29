@@ -1,112 +1,136 @@
-CLARITY ENGINE: TWELVE DAYLIGHT IMAGE PROMPTS
-
-Save every generated image to 01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/, named exactly as the prompt file with .png. Never overwrite an existing image or save into the website assets folder. Check actual pixel size and record it in made/MADE_LOG.md. Every image remains Review until Brad approves it. Picture 13 is not used on the website and is omitted here.
-
-=== Tradesperson working from a van on their phone ===
+=== 01-tradesperson-in-van ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, square editorial photo 1:1.
-Primary request: a candid moment of one New Zealand electrician in her late twenties sitting in the open side door of a work van on a suburban street, handwriting a job entry with a pen visibly touching a paper job diary on a clipboard resting on her knees. She compares the entry with a paper job sheet beside her; her phone is put away. Plain charcoal work shirt and trousers, a tool belt hung on the door, a tidy toolbox, a coil of cable and a mustard yellow notebook on the van floor. Behind her, a house with a half-finished extension and native bush on a hill. Natural expression, calm, practical. Medium-close crop focused on writing hands, job diary and face, tightly framed with little empty space.
-Casting: a New Zealand Samoan woman in her late twenties, deep-brown skin, a broad friendly face, black hair in a practical high ponytail, sturdy build; no resemblance to the reference people.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1024 x 1024 pixels (1:1 square), and check the saved dimensions.
-Compose the frame for this shape and keep the main subject clear of the edges.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: van. People are fictional: Samoan electrician, late 20s.
+Clothing: olive work shirt (M), trousers D. Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: writes in a paper job diary on a knee; cable coil, toolbox.
+Camera: three-quarter from outside the open van door, slightly low.
+Output: square, 1024 x 1024 pixels.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
 
-=== Builder at a desk with construction outside the window ===
+=== 02-builder-in-office ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, landscape editorial photo 3:2.
-Primary request: a candid moment of one New Zealand builder in their fifties seated at a plain timber desk in a small site office, reading a printed plan with a pencil while a laptop sits angled away beside them. Charcoal work shirt, a hi-vis vest on the chair, a mug, a mustard yellow notebook on the desk, one small plant on the sill. A large window behind shows a timber-framed house under construction with scaffolding and a digger. Natural expression, calm, practical. Medium-close crop from the side, tightly framed with little empty space.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1536 x 1024 pixels (3:2 landscape), and check the saved dimensions.
-Keep the main subject clear of the edges so it can also be cropped to a wide header.
-Keep faces within the middle 60% of the image height, and keep the bottom-left corner and outer edges calm so the image can be cropped to a wide strip.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: builder office. People are fictional: Pākehā builder, 60s, grey stubble.
+Clothing: slate-blue shirt (M), work jacket on chair (D). Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: reads a printed plan with a pencil; mug.
+Camera: from the side across a timber desk, medium.
+Output: landscape, 1536 x 1024 pixels.
+Composition: faces in the middle 60% of the height, bottom-left corner and outer edges calm; also keep faces within the central 2.8:1 strip.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
 
-=== Consultant meeting a builder on site ===
+=== 03-consultant-and-builder-onsite ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, landscape editorial photo 3:2.
-Primary request: a thoughtful candid moment of two people at a trestle table inside a half-built New Zealand house, comparing printed plans and a handwritten list: a builder in his forties in charcoal work clothes points to a detail on the paper plan, while a consultant, a woman in her thirties in plain charcoal casual clothes, writes notes in a mustard yellow notebook with the pen visibly touching the page. No tablet or active screen. Exposed timber framing, open window frames with trees and a neighbouring street beyond. Natural expressions, approachable, calm. Medium-close crop focused on hands, paper and engaged faces.
-Casting: the builder is a New Zealand Tongan man in his early forties, medium-deep brown skin, broad build, very short straight black hair and a clean-shaven round face; the consultant is an Indian New Zealand woman in her mid thirties, medium-brown skin, long straight black hair in a low braid and a slim build. Two distinct new faces, neither resembling the reference people or the older builder in 02.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1536 x 1024 pixels (3:2 landscape), and check the saved dimensions.
-Keep the main subject clear of the edges so it can also be cropped to a wide header.
-Keep faces within the middle 60% of the image height, and keep the bottom-left corner and outer edges calm so the image can be cropped to a wide strip.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: site. People are fictional: Tongan builder, 40s, and Indian NZ consultant, 30s.
+Clothing: builder stone shirt (L, small), consultant teal cardigan (D). Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: trestle table, printed plans and a handwritten list; pen on the list.
+Camera: wider, slightly raised, half-built frame behind.
+Output: landscape, 1536 x 1024 pixels.
+Composition: faces in the middle 60% of the height, bottom-left corner and outer edges calm; also keep faces within the central 2.8:1 strip.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
+Crop-safe layout: in the 1536 x 1024 canvas, every complete head including hair must fit between y=260 and y=660. Faces centred around y=430, leaving a generous band of ordinary room or site background above heads. View from far enough away; do not enlarge people to fill the height. The entire scene must also work as a central 1536 x 549 strip.
 
-=== Dentist talking through a plan with an adult patient ===
+=== 04-dentist-and-patient ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, square editorial photo 1:1.
-Primary request: a thoughtful candid moment in a bright, plain New Zealand dental surgery: a dentist in charcoal scrubs with her mask pulled down sits on a stool beside an upright adult patient. She explains a printed dental image and a paper treatment summary held between them, pointing naturally to the paper. A paper appointment book and pen sit on a nearby worktop. The patient listens, relaxed, not lying back. A mustard yellow folder on the bench, one small plant, a window with a tree outside. Natural expressions, calm, reassuring. Medium-close crop focused on hands, papers and faces. No tablet or active screen.
-Casting: the dentist is a Pākehā New Zealand woman in her early sixties with short silver pixie-cut hair, pale skin with natural age lines, thin dark reading glasses and a slim build; the adult patient is a Māori man in his late twenties with brown skin, a short black fade haircut, clean-shaven face and an ordinary off-white casual top. Neither resembles the reference people.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1024 x 1024 pixels (1:1 square), and check the saved dimensions.
-Compose the frame for this shape and keep the main subject clear of the edges.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: dentist. People are fictional: Pākehā dentist, 60s, silver hair; Māori patient, 30s.
+Clothing: dentist mid-teal scrubs (M); patient denim shirt (M). Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: dentist writes on a clipboard form beside the chair; patient listens.
+Camera: side-on, medium, room tones mid-grey and timber, no big white surfaces.
+Output: square, 1024 x 1024 pixels.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
 
-=== Mechanic checking a job on a phone in a garage ===
+=== 05-mechanic-at-bench ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, square editorial photo 1:1.
-Primary request: a candid moment of one New Zealand mechanic standing at a workshop bench in a small independent garage, writing a job entry with a pen on a paper job card held on a clipboard. A small untidy stack of other job cards lies on the bench; show ordinary manual job administration, not engine repair. Charcoal overalls. A car on a hoist is softly out of focus behind. Tool trolley, a rag, a mustard yellow notebook on the bench, an open roller door with a gravel forecourt beyond. Natural expression, calm, practical. Medium-close crop focused on writing hands, clipboard and face. No phone held or active screen.
-Casting: a Māori New Zealand woman in her late forties, medium-brown skin, shoulder-length black hair with a little grey tied back, solid build, natural age lines and no glasses. A distinct new face; do not reuse a reference person or any man from another image.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1024 x 1024 pixels (1:1 square), and check the saved dimensions.
-Compose the frame for this shape and keep the main subject clear of the edges.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: mechanic. People are fictional: Māori mechanic, 30s.
+Clothing: work-blue overalls (D). Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: fills in a job card on a clipboard at the bench; car on hoist soft behind.
+Camera: low three-quarter.
+Output: square, 1024 x 1024 pixels.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
 
-=== Tourism operator taking a booking ===
+=== 06-tourism-booking-office ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, square editorial photo 1:1.
-Primary request: a candid moment of one New Zealand tourism operator in her forties, in a charcoal merino top, sitting at a small shop-front desk taking a booking by hand. Her pen visibly touches an open paper booking diary while a paper enquiry slip lies beside it. A rack of blurred brochures, a pot plant and a mustard yellow notebook. Through the shop window, a lake or harbour with hills. Natural expression, friendly, calm. Medium-close crop focused on writing hands, diary and face. No open laptop or active screen.
-Casting: a Chinese New Zealand woman in her mid forties with light-medium warm skin, a chin-length straight black bob, dark rectangular glasses and an average build. A distinct new face unrelated to the reference people.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1024 x 1024 pixels (1:1 square), and check the saved dimensions.
-Compose the frame for this shape and keep the main subject clear of the edges.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: adventure booking. People are fictional: Chinese NZ woman staff, 30s, behind the counter; young travellers, back and side view, one face visible.
+Clothing: staff olive fleece (M); travellers' packs and jackets mixed M and D. Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: writes in a paper booking diary; printed trip list on the counter.
+Camera: over the travellers' shoulders, staff face clear.
+Output: square, 1024 x 1024 pixels.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
 
-=== Tourism guide preparing for a guided walk ===
+=== 07-tourism-bicycle-hire ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, square editorial photo 1:1.
-Primary request: a candid moment of one New Zealand walking guide in his thirties, in a charcoal rain jacket, standing at the start of a bush track beside a small shelter. He writes the day's route notes in a paper pad beside a folded paper map laid on the timber bench; the pen visibly touches the paper. A daypack and a mustard yellow notebook on the bench. Native ferns and tall trees behind, soft daylight through the canopy. Natural expression, calm, capable. Medium-close crop focused on writing hands, map and face. No phone held or active screen.
-Casting: a New Zealander of mixed Māori and Pākehā heritage, a man in his early thirties with medium-brown skin, long straight black hair tied back, a clean-shaven face and a lean outdoors build. He must look clearly different from the curly-haired bearded men already generated and from both reference people.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1024 x 1024 pixels (1:1 square), and check the saved dimensions.
-Compose the frame for this shape and keep the main subject clear of the edges.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: bicycle hire. People are fictional: Fijian Indian NZ man staff, 50s; a family of three, mixed heritage.
+Clothing: staff mid-green polo (M); family M and D. Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: writes on a hire form on a clipboard; bikes lined up behind in shade.
+Camera: front-on, wider than 06, kiosk in open shade.
+Output: square, 1024 x 1024 pixels.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
 
-=== Florist preparing a customer order ===
+=== 08-florist-preparing-order ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, square editorial photo 1:1.
-Primary request: a candid moment of one New Zealand florist in her fifties, in a charcoal apron, wrapping a hand-tied bouquet at a light oak workbench while checking a handwritten paper customer order card resting beside the stems. Buckets of flowers, secateurs, kraft paper, string and a mustard yellow notebook. A shop window with a quiet town street beyond. Natural expression, calm, practical. Medium-close crop focused on hands, flowers, order card and face. No phone showing an order and no active screen.
-Casting: a New Zealand Samoan woman in her mid fifties with deep-brown skin, natural age lines, a fuller build and dark hair streaked with grey tied in a low ponytail. A distinct new face, different from the younger Samoan electrician, the cafe owner and the reference people.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1024 x 1024 pixels (1:1 square), and check the saved dimensions.
-Compose the frame for this shape and keep the main subject clear of the edges.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: florist. People are fictional: Cook Islands Māori florist, 50s.
+Clothing: dusty-green apron (D) over a grey shirt (M). Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: checks a handwritten order card against buckets; string and kraft paper.
+Camera: closer, slightly above the bench, hands visible.
+Output: square, 1024 x 1024 pixels.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
 
-=== Insurance advisor consulting with a married couple ===
+=== 09-insurance-advisor-and-couple ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, landscape editorial photo 3:2.
-Primary request: a thoughtful candid moment in a small, plain New Zealand advisory office: an insurance advisor in her forties in a charcoal shirt sits at a light oak table across from a married couple in their fifties in casual clothes. She explains something on a printed paper summary, one hand resting on it; a small stack of paper forms and a handwritten checklist sit beside it. The couple lean in slightly, the woman holding a pen over a paper form, the man listening with his arms relaxed. A mustard yellow folder on the table, a mug each, one small plant and a window with soft daylight and a tree beyond. Natural expressions, warm, calm, reassuring. Medium-close crop from the side focused on hands, paper and engaged faces, tightly framed with little empty space. No active screen.
-Casting: the advisor is a Māori New Zealand woman in her early forties with brown skin, straight shoulder-length black hair and oval glasses. The married couple are a New Zealand Samoan man in his late fifties with deep-brown skin, a stocky build, very short grey hair and a neat grey beard, and a Pākehā woman in her fifties with a short auburn bob. Three distinct new faces, none resembling the reference subjects or people in the other images.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1536 x 1024 pixels (3:2 landscape), and check the saved dimensions.
-Keep the main subject clear of the edges so it can also be cropped to a wide header.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: insurance. People are fictional: Filipino NZ advisor, 40s; Māori and Pākehā couple, 50s.
+Clothing: advisor slate jacket (M); couple M and D. Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: advisor points at a printed summary; forms and pen on the table.
+Camera: from the table end, three-quarter, all faces visible.
+Output: landscape, 1536 x 1024 pixels.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
 
-=== Casual team meeting with someone explaining at a whiteboard ===
+=== 10-team-whiteboard-session ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, landscape editorial photo 3:2.
-Primary request: a candid moment in a contemporary New Zealand workshop office: five professionals in plain charcoal and off-white casual clothes sit around a light oak table while one man in his thirties stands beside a whiteboard, explaining something with a marker in hand. The whiteboard shows only loose, unreadable boxes and arrows. Two of the people at the table take handwritten notes, one in a mustard yellow notebook and one on loose paper; the others listen and look at the board. A few paper task lists, closed laptops, mugs, one or two plants, a large window with daylight. Natural expressions, engaged, relaxed, practical. Medium-wide crop that keeps the whiteboard, the note-takers and the speaker in frame, still tightly composed with little empty space. This is a manual planning discussion; no active screens.
-Casting: six distinct new people: standing speaker, a New Zealand Samoan man in his thirties with brown skin, a shaved head, glasses and a short goatee; seated colleagues, a Māori woman in her fifties with short curly black-and-grey hair, a Chinese New Zealand man in his sixties with short grey hair and metal glasses, a Pākehā woman in her twenties with a blonde ponytail, a man of mixed Māori and Pākehā heritage in his forties with wavy black hair and no beard, and a New Zealand Tongan woman in her thirties with long black braids. Vary ages, builds and faces. Do not reuse any reference person or cast member from another scene.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1536 x 1024 pixels (3:2 landscape), and check the saved dimensions.
-Keep the main subject clear of the edges so it can also be cropped to a wide header.
-Keep faces within the middle 60% of the image height, and keep the bottom-left corner and outer edges calm so the image can be cropped to a wide strip.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: whiteboard. People are fictional: six people, mixed heritage and ages, 20s to 60s; include Māori, Pasifika, Asian NZ and Pākehā.
+Clothing: varied M and D, a few L. Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: one person stands at the whiteboard drawing loose marker diagrams (no legible words, no sticky notes); others hold paper.
+Camera: standing speaker in the middle band, not high in frame; wide-strip safe.
+Output: landscape, 1536 x 1024 pixels.
+Composition: faces in the middle 60% of the height, bottom-left corner and outer edges calm; also keep faces within the central 2.8:1 strip.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
+Crop-safe layout: in the 1536 x 1024 canvas, every complete head including hair must fit between y=260 and y=660. Faces centred around y=430, leaving a generous band of ordinary room or site background above heads. View from far enough away; do not enlarge people to fill the height. The entire scene must also work as a central 1536 x 549 strip.
 
-=== Cafe owner at the counter ===
+=== 11-cafe-owner-at-counter ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, landscape editorial photo 3:2.
-Primary request: a candid moment of one New Zealand cafe owner in her thirties, in a charcoal apron, standing at the counter of a small neighbourhood cafe, writing customer order notes by hand on a paper order pad while checking a few paper order slips laid beside it. Her pen visibly touches the pad. A coffee machine and a tray of pastries beside her. A mustard yellow notebook by the till, light oak counter, one plant, a window with a quiet street and morning sun. Natural expression, calm, practical. Medium-close crop focused on writing hands, order pad and face, tightly framed with little empty space. No phone held or active screen.
-Casting: a New Zealand Tongan woman in her early thirties with deep-brown skin, short natural black curls, a round face and an average build. A distinct new face, clearly younger than the florist and different from the electrician and reference people.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1536 x 1024 pixels (3:2 landscape), and check the saved dimensions.
-Compose the frame for this shape and keep the main subject clear of the edges.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: cafe. People are fictional: Pākehā woman owner, 40s, curly hair.
+Clothing: teal-grey apron (D) over a stone top (L, small). Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: writes order tickets and slots them on a spike; no screen.
+Camera: across the counter, medium, cafe interior mid-tone.
+Output: landscape, 1536 x 1024 pixels.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.
 
-=== Restaurant owner planning the evening ===
+=== 12-restaurant-owner-planning ===
 Use case: photorealistic-natural
-Asset type: business AI training consultancy website, square editorial photo 1:1.
-Primary request: a candid moment in a small New Zealand restaurant before opening: the owner, a man in his forties in a charcoal shirt, sits at a table set for dinner with the head chef in whites. They compare a handwritten prep list with a paper booking diary and a mustard yellow notebook; one of them makes a short handwritten note with a pen visibly touching the page. A closed laptop sits to one side, unused. Timber tables, folded napkins, glasses, one plant, a window with late-afternoon daylight. Natural expressions, calm, practical. Medium-close crop focused on writing hands, paper lists and engaged faces. No active screen.
-Casting: the owner is a New Zealander of mixed Samoan and European heritage, a man in his mid forties with brown skin, closely cropped dark hair, a clean-shaven square face and a thickset build. The head chef is a Māori New Zealand woman in her early sixties with brown skin, grey-black hair in a low bun and natural age lines, in ordinary chef whites. Two distinct new faces unrelated to any reference subject or other scene.
-Manual-work story: show a normal business person using paper, handwriting or a physical planning tool for the administrative task. Keep their expression capable and calm, with no exaggerated frustration, artificial clutter, before/after graphics or claims of an AI result.
-Photorealistic editorial quality, warm clear daylight, real skin, fabric and paper textures. Warm subdued palette of off-white, charcoal, natural timber and one mustard yellow accent (a notebook or folder). No text or readable screen, no logos, no AI symbols, no robots, no glowing motifs, no graphs or metrics, no staged handshake, no watermark. Fictional generated people, not actual clients. Deliver one downloadable image, 1024 x 1024 pixels (1:1 square), and check the saved dimensions.
-Compose the frame for this shape and keep the main subject clear of the edges.
+Asset type: Clarity Engine business photo series, natural-colour photograph for review.
+Candid documentary photograph, as if one photographer spent a working day in New Zealand taking it. 35 mm lens look, camera at chest to eye height unless the scene says otherwise, ordinary available window or open-shade daylight, true-to-life colour, slightly uneven exposure, moderate depth of field with the background still readable. Real people with natural skin texture, age lines, flyaway hair, creased and lightly worn clothing, ordinary hands holding a pen or tool the way people really do. One clear manual task in progress. Handwriting appears as loose pen lines on ruled or plain paper with no legible words. No logos, no readable screens, no AI symbols, no text overlays. Muted workwear, no black clothing. Faces and key objects sit in the mid-tones; no large white or cream surfaces, no hi-vis orange, no blown highlights, no crushed black shapes.
+Scene: restaurant. People are fictional: Indian NZ owner man, 40s; Samoan head chef woman, 30s.
+Clothing: owner rust-brown shirt (M); chef grey-blue apron (D) over dark-mid shirt. Brightness bands: D dark-mid 0.2 to 0.3, M mid 0.35 to 0.5, L light-mid 0.55 to 0.65 in small areas only.
+Manual task and props: handwritten prep list and booking book on a set table.
+Camera: seated pair, slightly high angle, tables set mid-tone, no white cloths.
+Output: square, 1024 x 1024 pixels.
+Distinct individuals from every other scene and from the two photography references. Ordinary documentary realism, calm capable people. Natural colour only.

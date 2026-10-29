@@ -36,3 +36,21 @@ Evidence from this task: prompts repeatedly copied both reference identities and
 ## SAVING_STATUS.md
 
 30 October 2026: explicit new task pack, original prompt snapshots, sixteen generated candidate/history PNGs, production records, checkpoint and full continuation are eligible for a finite private save. Full mixed shared histories, original reference-image bytes, temporary extracts, Codex-home originals, unrelated dirty work and source website/brand/licensed assets are excluded. Save and restore result belongs in SAVE_RECEIPT.md / REMOTE_VERIFICATION.json. Shared close-out and backlog are not cleared by this bounded save.
+
+## Version 2 production and review additions | 30 October 2026
+
+CE-DAYLIGHT-V2-20261030-b2a9. Brad supplied the v2 continuation and asked Codex to follow it. Twelve natural-colour candidates saved in `01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2`, all Review, none approved. All prior images/prompts preserved. 23 generation/edit calls, three attempts maximum per image; 03/10 reached cap. Twelve active prompts and exact collection revised from the cast/brightness-band plan; old 07 guided-walk maps to bicycle-hire. Early and whole-set read-only treatment proofs complete. Actual sizes, original-image hashes, anatomy/task/cast, both sheets and wide crops checked. Limits retained in REVIEW_CHECKS.md.
+
+For PROJECT_MANIFEST: production/checks complete with limitations; current/approval-needed is Brad image review. Changed files are bounded photo prompt/output/record folder, v2 source continuation, unique checkpoint/full prompt. No website/treatment/publication approval. Checks and source/target/exact prompts in v2. Save evidence separately recorded.
+
+For NEXT_SESSION and NEXT_SESSION_MANIFEST: Manual-work photo review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_SET_REVIEW.md`. Full prompt `00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_REVIEW.md`. Existing pointer now serves Claude's concurrent form/platforms task; do not replace it without safe reconciliation. One photo next action is Brad review.
+
+For PROJECT_SCOPE_SUMMARY: v2 explicitly authorises natural-photo generation and read-only ramp proofs; eventual ramp and natural-versus-treated site choice remain open. Images/set/website/publication require separate decisions.
+
+For FIND_IT: Current manual-work photos: [twelve photos and checks](01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET.png), with [review prompt](00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_REVIEW.md). Update the shared line only after safe reconciliation; this is the current copy, earlier folders stay history.
+
+For CE-136 existing brand-kit/checklist opportunity: numeric brightness shares missed broad gold at intermediate ramp values in 03/10; actual treated-picture inspection required a third attempt. Add one visual background/face/task and real crop check to the existing set checklist. Benefit: catches poor treatment and framing before production continues; unmeasured. Upkeep: retain ramp version and crop position with each set. Existing checklist is enough; no skill build, configuration, helpers or monitor proposed.
+
+For SAVING_STATUS: finite photo-v2 save only; save/restore evidence belongs in v2/SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Other shared records, original references/derived reference sheets, default native sources and unrelated dirty work excluded. Scoped save is not a workspace backup.
+
+Recommended next-session model: gpt-6.1-sol. Reasoning level: medium. Reason: focused visual review and bounded corrections against the fixed scene plan.
