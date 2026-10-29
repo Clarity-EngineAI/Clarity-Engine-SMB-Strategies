@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Clarity Engine first screen picture</title>
+<!-- One-screen picture for Brad (S335, 29 October 2026). Not a build. Page plan and palette fix
+     from 00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_PLAN_AND_PALETTE.md.
+     Add ?ink to see the first screen on Tidal ink instead of white. -->
+<style>
+@font-face{font-family:'PP Frama';src:url('../Website_v8_1_TypeUI_Working_Copy/assets/brand-fonts/PPFrama-Regular.woff2') format('woff2')}
+@font-face{font-family:'PP Neue Montreal';src:url('../Website_v8_1_TypeUI_Working_Copy/assets/brand-fonts/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal';src:url('../Website_v8_1_TypeUI_Working_Copy/assets/brand-fonts/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500}
+:root{--white:#FFFFFF;--ink:#051C1F;--slate:#445D60;--rule:#D0D9DD;--tide:#005860;--kowhai:#FCBB20}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--ink);font:400 18px/1.5 'PP Neue Montreal',Arial,sans-serif}
+h1,h2,p,ul{margin:0}
+a{color:inherit;text-decoration:none}
+.top{background:var(--white)}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 64px;border-bottom:1px solid var(--rule)}
+header img{width:165px;height:auto;display:block}
+nav{display:flex;align-items:center;gap:28px;font-size:16px;color:var(--slate)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:4px;font-weight:500}
+.btn-gold{background:var(--kowhai);color:var(--ink)}
+.btn-line{border:1.5px solid var(--ink);min-height:44px;padding:0 18px;color:var(--ink)}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:56px 64px 64px}
+h1{font-family:'PP Frama',Georgia,serif;font-weight:400;font-size:68px;line-height:1.02;letter-spacing:-.02em}
+.line{font-size:22px;line-height:1.4;margin-top:24px;max-width:30ch;color:var(--slate)}
+.actions{display:flex;align-items:center;gap:28px;margin-top:36px}
+.textlink{font-weight:500;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:4px}
+.how{background:var(--tide);color:var(--white);padding:40px 64px 120px}
+.how h2{font-family:'PP Frama',Georgia,serif;font-weight:400;font-size:40px;line-height:1.1;letter-spacing:-.015em}
+.path{list-style:none;padding:0;margin-top:22px;display:flex;flex-wrap:wrap;gap:12px 0;font-size:22px;font-weight:500}
+.path li{display:flex;align-items:center}
+.path li+li::before{content:'';width:40px;height:1.5px;background:rgba(255,255,255,.5);margin:0 18px}
+/* ?ink: first screen on Tidal ink */
+.ink .top,.ink header{background:var(--ink);color:var(--white);border-color:rgba(208,217,221,.2)}
+.ink nav{color:var(--rule)}
+.ink .btn-line{border-color:var(--white);color:var(--white)}
+.ink .line{color:var(--rule)}
+</style>
+<script>if(/ink/.test(location.search))document.documentElement.classList.add('ink')</script>
+</head>
+<body>
+<div class="top">
+  <header>
+    <img class="logo" src="../Website_v8_1_TypeUI_Working_Copy/assets/brand/ce-lockup-black.svg" width="165" height="40" alt="Clarity Engine">
+    <nav><span>Services</span><span>Pricing</span><span>Free guides</span><span>Blog</span><span>About</span><a class="btn btn-line" href="#">Let’s talk</a></nav>
+  </header>
+  <section class="hero">
+    <div>
+      <h1>AI setup and training for your business.</h1>
+      <p class="line">We check how AI is used now, set it up safely, train your team, then build it into your everyday work.</p>
+      <div class="actions"><a class="btn btn-gold" href="#how">See how it works</a><a class="textlink" href="#">Get a free guide</a></div>
+    </div>
+    <figure><img src="../Website_v8_1_TypeUI_Working_Copy/assets/people-together-830.webp" width="830" height="474" alt="Three abstract, colourful heatmap figures working together around a table."></figure>
+  </section>
+</div>
+<section class="how" id="how">
+  <h2>How it works</h2>
+  <ul class="path"><li>See where you are</li><li>Make it safe and steady</li><li>Train your people</li><li>Then, put it to work</li></ul>
+</section>
+<script>if(/ink/.test(location.search))document.querySelector('.logo').src='../Website_v8_1_TypeUI_Working_Copy/assets/brand/ce-lockup-white.svg'</script>
+</body>
+</html>
