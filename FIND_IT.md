@@ -17,7 +17,9 @@ If a session changes where something lives, it updates this page before it finis
 - [Operations folder](12_Business/Operations/README.md): empty. The AI policy is still to be written.
 
 ## Finance
-- [Finance folder](12_Business/Finance/README.md): empty for now.
+- [Costings and hourly rate summary](12_Business/Finance/COSTINGS_AND_RATES_SUMMARY.md): every rate, price and cost figure in one place.
+- [Quote worksheet, Finance copy](12_Business/Finance/QUOTE_WORKSHEET.html): a copy of the Sales one.
+- [Finance folder](12_Business/Finance/README.md): what belongs here.
 
 ## Brand
 - [Current design guide](01_Brand_System/CURRENT_DESIGN_GUIDE.md): start here for colours, fonts, logo and movement.
