@@ -1,10 +1,13 @@
 Palette step 1, colour record: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-Paste into Claude (a new session), only after Brad has approved the redo list.
+Paste into Claude (a new session). Brad approved the redo list on 29 October 2026.
 
 Model: Claude Sonnet 5.5. Reasoning level: medium. Reason: rewriting known colour roles from an agreed rule, then re-running an existing check.
 
-Manifest: v4.65 or later (check the header). Task ID: CE-S338-PALETTETEST-20261029-5e1b, redo step 1. Status: waiting on Brad's approval of the redo list.
+Manifest: v4.65 or later (check the header). Task ID: CE-S338-PALETTETEST-20261029-5e1b, redo step 1. Status: ready to start.
+
+## First, if the shared records are out of date
+If `00_Governance/NEXT_SESSION.md` still says "write the palette redo list", it is out of date. The list was written and approved while another session held the shared records. Check no other session has unsaved edits in `PROJECT_MANIFEST.md`, `NEXT_SESSION.md` or `NEXT_SESSION_MANIFEST.md`, then add the redo list, D-REDOLIST-338-5e1b and the checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_REDO_LIST_READY.md` to them. Then do step 1.
 
 ## Objective
 Rewrite the Kōwhai colour record so it carries the web rule: white page, no pale tints, gold for buttons only. Nothing else.
@@ -12,13 +15,13 @@ Rewrite the Kōwhai colour record so it carries the web rule: white page, no pal
 ## Sources, in order
 1. `AGENTS.md`, `00_Governance/NEXT_SESSION.md`.
 2. `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md` (step 1 and "The rule every step applies").
-3. Brad's approval of the list, in his words, from chat or the manifest.
+3. Brad's approval of the list, quoted under Approvals below and at the top of `REDO_LIST.md`.
 4. `01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md`, then the other step 1 files named in the list.
 
 ## Approvals and blockers
 - D-PALETTE-338-5e1b: option 1, Kōwhai with pictures matched, is the proposed palette.
 - D-HOMEPLAN-335-9d2c: white page, no pale tints, Tide as whole sections, gold for buttons only.
-- Brad's approval of the redo list, and his answer on whether "no pale tints" covers documents and email too (recommended: yes). If either is missing, stop and ask.
+- D-REDOLIST-338-5e1b, 29 October 2026, Brad in chat: "Approved: the redo list, with no pale tints anywhere (website, documents, email)." So Chalk, Mist and Foam leave every role, not just web roles.
 
 ## Constraints
 - Step 1 files only. No website, template, picture or PDF changes.

@@ -1,10 +1,12 @@
 # Palette redo list: Kōwhai, pictures matched
 
-Task CE-S338-PALETTETEST-20261029-5e1b, follow-on. 29 October 2026. Claude (Opus 5.5). Status: Review. A list only. Nothing was recoloured.
+Task CE-S338-PALETTETEST-20261029-5e1b, follow-on. 29 October 2026. Claude (Opus 5.5). Status: Approved as the plan. Nothing was recoloured.
 
-**Done:** the list of everything that needs recolouring for option 1, in order, one step per session.
-**Next:** Brad approves this list. Then step 1 starts in a new session.
-**Decision needed:** approve the list, with "no pale tints" applying everywhere (website, documents, email), not just the website.
+**Decision D-REDOLIST-338-5e1b, 29 October 2026:** Brad approved in chat: "Approved: the redo list, with no pale tints anywhere (website, documents, email)." This permits step 1 to start. Each step still ends with Brad's review before the next one; the colour record is not locked until step 6.
+
+**Done:** the list of everything that needs recolouring for option 1, in order, one step per session. Approved.
+**Next:** step 1, the colour record, in a new session.
+**Decision needed:** None.
 
 ## The rule every step applies
 
