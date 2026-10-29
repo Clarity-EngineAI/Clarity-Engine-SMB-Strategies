@@ -2,7 +2,7 @@
 
 Task CE-S307-LOGOKIT-20261028-9d2c, S333. 29 October 2026. Claude Opus 5.5, no helpers.
 
-In plain words: the website scored 15 out of 20 (Good). Nothing blocks a visitor. An 11-item fix list waits for Brad's approval. Nothing on the site was changed.
+In plain words: the website scored 15 out of 20 (Good). Nothing blocks a visitor. A 14-item fix list waits for Brad's approval. Nothing on the site was changed.
 
 ## Done
 - TypeUI tools listed: the server is now connected and signed in (0 requests used). Nothing uploaded.
@@ -15,7 +15,7 @@ In plain words: the website scored 15 out of 20 (Good). Nothing blocks a visitor
 - One false alarm noted (home step number contrast).
 
 ## Not done or not checked
-- impeccable's automatic scanner ran in reduced mode only (add-on parts not installed); full mode needs an install and Brad's yes.
+- impeccable scanner: add-on parts installed in the skill folder after Brad approved in chat; full scan run on 22 pages and source; 3 new items, 2 false alarms set aside.
 - Not checked: 200% text size, keyboard walk-through, screen reader, real phone, other browsers, speed scores.
 
 ## Decision needed

@@ -41,6 +41,16 @@ Priority: P1 fix before going live, P2 fix in the next pass, P3 nice to have.
 9. Images below the first screen do not wait to load (1 to 5 per page). Command: `/impeccable optimize`.
 10. Old colour names (`--lime`, `--blue`, `--coral`) now hold kit colours. They work, but are confusing to anyone editing. Rename in one sweep. Command: `/impeccable polish`.
 11. The arrow after "Explore the setup ↗" suggests a new window; it opens on the same site. Command: `/impeccable clarify`.
+12. Long labels in capitals. Some top labels run 31 to 44 letters in capitals (about, privacy, cheat sheets, setup pages), which is slower to read. Keep capitals for short labels only. Command: `/impeccable typeset`.
+13. Blog list titles that run to two lines are packed tight (line spacing 1.08). Give them a little more room. Command: `/impeccable typeset`.
+14. Small capital labels above most headings, plus "01 / 02 / 03" labels on the services page. This is a common, generic web pattern and it repeats a lot. Keep it where it helps people find their way and remove it elsewhere. Command: `/impeccable distill`.
+
+## Full scanner results (added after the install)
+
+Brad approved the scanner's missing parts in chat. They are installed in the impeccable skill folder (`~/.claude/skills/impeccable/node_modules`), not in the project. The full scanner then ran on all 22 pages (desktop and 375 px) and on the source files.
+- Agrees with item 2, and adds more: the home page labels "01 / Discover" to "04 / Use" and the words on the pictured books are also 10 px. The book words are part of a picture, so they are a lower priority than the step labels.
+- New items 12, 13 and 14 above came from the scanner.
+- False alarms, checked and set aside: "text touching the screen edge" (no paragraph on any page sits closer than 16 px to the edge at 375 or 1280 px); "cramped padding" on 6 coloured sections (text sits 20 to 52 px in from the section edge).
 
 ## Already known, not new
 - Contact and guide forms are preview only (`config.js`: `enquiryMode: "preview"`). Sending is a later, separate decision.
@@ -55,12 +65,12 @@ Priority: P1 fix before going live, P2 fix in the next pass, P3 nice to have.
 
 ## How the four commands apply
 - **audit:** this report.
-- **distill:** items 3 and 6 (one menu button, one gold block per screen).
+- **distill:** items 3, 6 and 14 (one menu button, one gold block per screen, fewer small labels).
 - **polish:** items 2, 4, 5 and 10 (sizes and names that drift from the kit).
 - **harden:** item 1 (tap areas), then a check at 200% text size, which this audit did not run.
 
 ## How it was checked, and limits
-- impeccable's automatic scanner ran in its reduced mode (missing add-on parts) and found nothing; its full mode needs an install, which was not done. Instead, a script measured every page in the browser: tap sizes, text size, contrast, gold blocks, headings, labels, images, sideways scroll, fonts loaded. Screenshots taken of home, services, a cheat sheet, a blog post (desktop) and home, a cheat sheet, contact (phone).
+- impeccable's automatic scanner first ran in reduced mode and found nothing; after Brad approved the install it ran in full mode (see above). A script also measured every page in the browser: tap sizes, text size, contrast, gold blocks, headings, labels, images, sideways scroll, fonts loaded. Screenshots taken of home, services, a cheat sheet, a blog post (desktop) and home, a cheat sheet, contact (phone).
 - One false alarm: the script flagged the home step numbers as low contrast. They sit on the dark hero (`#D7F4F3` on `#051C1F`), which is fine; only their size is a problem.
 - Not checked: 200% text size, keyboard-only walk-through, screen reader, real phone, other browsers, page speed scores.
 - TypeUI: connected and signed in this session (0 requests used). Nothing uploaded.
