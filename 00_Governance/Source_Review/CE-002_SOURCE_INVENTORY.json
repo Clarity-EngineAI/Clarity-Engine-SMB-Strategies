@@ -1,0 +1,245 @@
+{
+  "record_id": "CE-002-INVENTORY-001",
+  "version": "0.2 REVIEW",
+  "observed_date_nz": "2026-10-08",
+  "timezone": "Pacific/Auckland",
+  "root": "/Users/admin/Developer/____Clarity Engine Business Setup",
+  "scope": "Preserved source files and non-directory transfer ZIP members; excludes tool state, .git, .DS_Store and generated review outputs. Not a complete prior-chat export.",
+  "files": [
+    {
+      "path": "Clarity_Engine_Conversation_Handover.md",
+      "bytes": 11667,
+      "sha256": "65da00b97d8e5a1306459874414055e49f8a6810d25f94544481437dc1ceea7e",
+      "handling": "preserved unchanged; existing .gitignore excludes this source"
+    },
+    {
+      "path": "Clarity_Engine_Knowledge_Transfer_Report_Business_AI_Setup_and_BOOST_Pilot.md",
+      "bytes": 132358,
+      "sha256": "ce6762bfd2447c223781615a146030922f7e9fc027e6925c8dee95600356e326",
+      "handling": "preserved unchanged; existing .gitignore excludes this source"
+    },
+    {
+      "path": "Clarity_Engine_Knowledge_Transfer_Report_OpenAI_Setup_Systems.md",
+      "bytes": 54362,
+      "sha256": "4f96a9a5df98557ce6fe93925236be08b1bf991e5593254bf369083f64723083",
+      "handling": "preserved unchanged; existing .gitignore excludes this source"
+    },
+    {
+      "path": "Clarity_Engine_Complete_Handover.zip",
+      "bytes": 797369,
+      "sha256": "7d6f96d15c1553bd3b0700f033606ff2d441adb7180fdb86d7660cb986c18126",
+      "handling": "preserved unchanged; existing .gitignore excludes this source"
+    },
+    {
+      "path": "Clarity_Engine_OpenAI_Setup_Transfer.zip",
+      "bytes": 792208,
+      "sha256": "21e5d5203979b2ccec93b189b5a339e602fb0215cf08216eec01b1ea012b7d5c",
+      "handling": "preserved unchanged; existing .gitignore excludes this source"
+    },
+    {
+      "path": "LIve files/PROJECT_MANIFEST.md",
+      "bytes": 10248,
+      "sha256": "4a6e2d5f873f44c5d5d2994dc0271f84d40b0f9d42af05534319711541069b99",
+      "handling": "preserved unchanged; existing .gitignore excludes this source"
+    }
+  ],
+  "archives": [
+    {
+      "path": "Clarity_Engine_Complete_Handover.zip",
+      "members": [
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/a4-landscape.html",
+          "bytes": 107044,
+          "sha256": "d4949de89a8bc1e711079be7f262d8a11e9e0e98d87879fe409a557a06dc02cf"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/a4-portrait.html",
+          "bytes": 107033,
+          "sha256": "154707d078bb2db970e9575a8ba2fb2303a158dcc7464818bfb37bb07172f63e"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/document-template.html",
+          "bytes": 8496,
+          "sha256": "e15b4317a522bdc87e41596b5120ae4b078bf13333f05792c3e8d05e1aaa17dd"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/Logomark_Black_MASTER.png",
+          "bytes": 598811,
+          "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/clarity-engine-style-guide.html",
+          "bytes": 37880,
+          "sha256": "90a1f67607b444b1d1184300620100c90422e9f81666b96f6576666e2f38092b"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/03_Migration_Notes/START_HERE.md",
+          "bytes": 4991,
+          "sha256": "6515c30933e6fdfb55c7690ee071959f57fe400141c37e7debbbe3bda477e226"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/02_Methodology_Reference/Business_Systems_AI_Readiness_Assessment_Approach.docx",
+          "bytes": 32493,
+          "sha256": "790fc54278f7049346b598f6cf5131c413e983d9787192df468c74c32d863b56"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/02_Methodology_Reference/BOOST_Setup_Guide_Source.txt",
+          "bytes": 17212,
+          "sha256": "6c9d4b75686a0b6d3fda8a8e722437ba96fb7e13b1e14a34a974d256d31e1e44"
+        },
+        {
+          "path": "Clarity_Engine_Conversation_Handover.md",
+          "bytes": 11667,
+          "sha256": "65da00b97d8e5a1306459874414055e49f8a6810d25f94544481437dc1ceea7e"
+        }
+      ]
+    },
+    {
+      "path": "Clarity_Engine_OpenAI_Setup_Transfer.zip",
+      "members": [
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/a4-landscape.html",
+          "bytes": 107044,
+          "sha256": "d4949de89a8bc1e711079be7f262d8a11e9e0e98d87879fe409a557a06dc02cf"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/a4-portrait.html",
+          "bytes": 107033,
+          "sha256": "154707d078bb2db970e9575a8ba2fb2303a158dcc7464818bfb37bb07172f63e"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/document-template.html",
+          "bytes": 8496,
+          "sha256": "e15b4317a522bdc87e41596b5120ae4b078bf13333f05792c3e8d05e1aaa17dd"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/Logomark_Black_MASTER.png",
+          "bytes": 598811,
+          "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/01_Brand_Sources/clarity-engine-style-guide.html",
+          "bytes": 37880,
+          "sha256": "90a1f67607b444b1d1184300620100c90422e9f81666b96f6576666e2f38092b"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/03_Migration_Notes/START_HERE.md",
+          "bytes": 4991,
+          "sha256": "6515c30933e6fdfb55c7690ee071959f57fe400141c37e7debbbe3bda477e226"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/02_Methodology_Reference/Business_Systems_AI_Readiness_Assessment_Approach.docx",
+          "bytes": 32493,
+          "sha256": "790fc54278f7049346b598f6cf5131c413e983d9787192df468c74c32d863b56"
+        },
+        {
+          "path": "Clarity_Engine_Transfer/02_Methodology_Reference/BOOST_Setup_Guide_Source.txt",
+          "bytes": 17212,
+          "sha256": "6c9d4b75686a0b6d3fda8a8e722437ba96fb7e13b1e14a34a974d256d31e1e44"
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "eight_common_members_byte_identical": true,
+    "complete_has_nine_files": true,
+    "archived_handover_byte_identical_to_root": true,
+    "appendix_A_matches_playbook_ignoring_terminal_newlines": true,
+    "appendix_C_matches_B_after_business_name_and_owner_phrase_replacements": true,
+    "appendix_B_17_stage_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "appendix_C_17_stage_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "supplied_prompt_vs_appendix_b_body": {
+      "date_nz": "2026-10-08",
+      "source": "Archive/full 17-stage execution prompt.md",
+      "match": "exact decoded text equality; no whitespace normalisation",
+      "characters": 28666,
+      "scope": "execution body only; excludes transfer introduction, writing fence and closing facilitator commentary",
+      "stage_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "limit": "matching copies do not independently establish original conversation history or approval"
+    }
+  },
+  "archive_holding_area_files": [
+    {
+      "source_id": "S15",
+      "path": "Archive/BOOST_Facilitator_Command_Guide.docx",
+      "bytes": 29053,
+      "sha256": "c70e6d54aa064ba9a053daff8a4ee37b52667c9afec2eae687feda1ffc157b1b",
+      "handling": "user-supplied local copy; preserved unchanged; source evidence, not approved master IP"
+    },
+    {
+      "source_id": "S16",
+      "path": "Archive/full 17-stage execution prompt.md",
+      "bytes": 28666,
+      "sha256": "b84dc1c73ee98c815f54146c0cb76364d45cf2d42df476f8311a1abe7cbc85e3",
+      "handling": "user-supplied local copy; preserved unchanged; source evidence, not approved master IP"
+    }
+  ],
+  "missing_independent_sources": [
+    "website-mockup.html",
+    "website-mockup-b.html",
+    "pikle-wordmark-medium.svg"
+  ],
+  "unreadable_instruction_input": "/Users/admin/.codex/attachments/b883d69d-66d8-42be-8879-8b374d8e7774/Pasted text.txt",
+  "review_limit": "DOCX text and HTML text/CSS inspected; no rendered layout approval. Logomark fingerprinted, not visually approved.",
+  "supplied_source_review": {
+    "session": "CE-S006",
+    "facilitator": "full document paragraph/table text read; substantive commands, gate, log and restart rules correspond to S03 section 4.1; generalised transcription is not a byte-identical original",
+    "provenance": "user supplied standalone files; earlier conversation export not supplied",
+    "layout": "not rendered or visually approved",
+    "approval": "CE-002 acceptance and methodology approval not confirmed"
+  }
+}

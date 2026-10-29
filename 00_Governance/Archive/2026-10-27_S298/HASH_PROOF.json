@@ -1,0 +1,51 @@
+{
+  "decision": "D-ARCHIVE-298-dfe8",
+  "date": "2026-10-27",
+  "method": "Each start file was split at its first 'Preserved earlier/scope records' heading. Kept text = bytes up to and including that heading. Moved text = every byte after it, written unchanged to the archive file. A pointer line was then added after the kept text. Check: kept text + archive file = original, byte for byte.",
+  "files": [
+    {
+      "file": "00_Governance/NEXT_SESSION.md",
+      "archive": "00_Governance/Archive/2026-10-27_S298/NEXT_SESSION_before_S297.md",
+      "original_bytes": 584591,
+      "original_sha256": "92cc8d3323f5f654f5d7bc99dd62062712c641f02ed17aa970da33ec23406ab4",
+      "kept_bytes": 2743,
+      "kept_sha256": "005cfaee7bb397af147b7f1fe286ce1b17bdb072164198bcda790fdbdfc3fdeb",
+      "moved_bytes": 581848,
+      "moved_sha256": "c43b928597cca0e6781d70069043c23734f9c6a4b95db64d9c818a4b2f0914a8",
+      "pointer_bytes": 307
+    },
+    {
+      "file": "00_Governance/PROJECT_MANIFEST.md",
+      "archive": "00_Governance/Archive/2026-10-27_S298/PROJECT_MANIFEST_before_S297.md",
+      "original_bytes": 1244821,
+      "original_sha256": "1b07d074b55981d0e9b8eba5a074e6b720b6d316944dd7b926e9455a51dcc453",
+      "kept_bytes": 3595,
+      "kept_sha256": "b5e9d807b4681259c474739b6f3497848b51177f79ced6f0f0292454ef33dfa8",
+      "moved_bytes": 1241226,
+      "moved_sha256": "24454e26ee57ce71d261c7bf77ee4a394ed33dc7e2926b84ea9ffcb26190c8fb",
+      "pointer_bytes": 311
+    },
+    {
+      "file": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "archive": "00_Governance/Archive/2026-10-27_S298/PROJECT_CONTEXT_before_S297.md",
+      "original_bytes": 710596,
+      "original_sha256": "ca65316bfaa86c0172de11b7987a98d53ff1d5cf7080afc6c2c64e3724563036",
+      "kept_bytes": 2761,
+      "kept_sha256": "aec7fd0a3dc6a428f6b26fc9599ce668ffdcbe8facf9211c23a01a63e85392c7",
+      "moved_bytes": 707835,
+      "moved_sha256": "c3b4964c642aef3c3965204f233f26181f7cb4e4fe783420077223038e1f8eca",
+      "pointer_bytes": 310
+    },
+    {
+      "file": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "archive": "00_Governance/Archive/2026-10-27_S298/PROJECT_SCOPE_SUMMARY_before_S297.md",
+      "original_bytes": 65529,
+      "original_sha256": "a98d9dba547c0a43151884be98099d6f0e4e2c68ec71279119a3949ac30341ad",
+      "kept_bytes": 2782,
+      "kept_sha256": "f5f8b7b1324ee751657bc43d9cb658e834f0900940e238d3eb682e18224e9fe3",
+      "moved_bytes": 62747,
+      "moved_sha256": "9d50bdad54432a4083a0f337fac429ee585369a28e4af261051db644de1e8298",
+      "pointer_bytes": 316
+    }
+  ]
+}
