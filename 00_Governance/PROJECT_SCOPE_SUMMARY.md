@@ -1,5 +1,9 @@
 # Clarity Engine | Clean handover and roles scope v0.36
 
+## Offer and pricing framework, and AI policy to-do | 29 October 2026
+
+Brad's pricing inputs (chat, 29 October 2026): about 30 hours to set up a client, $200 an hour, prices without GST and none on the site, 10 new clients a month wanted, staff form a separate per-head fee, a $1,000 a month retainer for 8 hours of training from when training begins, and workflow builds quoted separately after setup. Framework and quote sheet in Review: `Reviews/CE-OFFERPRICING-20261029-4200/OFFER_AND_PRICING_FRAMEWORK.md`. Not approved; no price on the site. Open: the 10 a month goal needs about 806 hours a month once retainers build up. New to-do at Brad's request: an AI policy for each client, coming out of his work with them, not yet designed or priced.
+
 ## Audit decisions D1 to D5 | 29 October 2026 (S325)
 
 D-ONEBRAND-325-9d2c (D1): the kit in `01_Brand_System/Current/` is the one current brand; the v1.0 style guide is retired. Permits F2 to update AGENTS.md, `CURRENT_DESIGN_GUIDE.md` and `DESIGN_GUIDE_HISTORY.md` to match, after Brad reviews F1. D-LOGOLICENCE-325-9d2c (D2): Brad holds and settles the logo licence himself; the logo with the name stays in the templates as designed, and licence matters are not raised again. D-ANIMMARK-325-9d2c (D3): Sweep is the animated mark; Pulse and Burst kept as history. D-FONTLICENCE-325-9d2c (D4): Brad bought the fonts and settles any terms himself; giving clients PDFs is fine; no licence notes go on pages or assets. D-CONTACT-325-9d2c (D5): one public contact, m +64 22 854 9696, e brad@clarityengine.co.nz. Source: Brad in chat, S325; recorded in `PROJECT_MANIFEST.md` (S325 entry) and `00_Governance/Sessions/Checkpoints/2026-10-29-325-9d2c_F1_SAFETY_DONE.md`. Order still follows D-AUDITORDER-324-9d2c: each fix session F2 to F6 waits for Brad's review of the one before.

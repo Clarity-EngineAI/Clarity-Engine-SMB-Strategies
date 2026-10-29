@@ -1,3 +1,160 @@
+# Current task: rework the image prompts
+
+In plain words: Brad approved the wireframes version 2 as a starting point (D-WIREFRAMES-V2-30-c9e5). The 13 picture prompts now need new shapes, and Codex needs to be told where to save the pictures. Nothing is generated. Prompt: `00_Governance/Sessions/Prompts/2026-10-30-IMAGE-PROMPTS_REWORK.md`.
+
+Image prompts rework: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: edits to known prompt files.
+
+## Preserved: previous task (wireframes, approved as a starting point)
+
+# Current task: Brad reviews the website wireframes
+
+In plain words: there is now a layout drawing for each of the 26 website pages, with every picture's size and ratio. Nothing on the site changed. Open `12_Business/Marketing/Website/Wireframes_v2/index.html` in a browser (version 2: Home screens 2 to 4 now landscape, Brad's change of 30 October). Look for: text, buttons and pictures in the wrong place; a page with too much on it; the pictures marked Proposed. Recommendation: start with Home, Services and one tool page. Downside: placeholder text hides how long real copy will run. Question: approve the layouts, or what should change? Approval permits the build plan only.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-30-WIREFRAMES_READY.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-30-WIREFRAMES_BRAD_REVIEW.md`.
+
+Wireframe review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: applying Brad's changes to known layouts.
+
+## Preserved: previous task (slot map approved, D-IMAGESLOTS-30-c9e5)
+
+# Current task: make the pictures (slot map approved, D-IMAGESLOTS-30-c9e5)
+
+Approved 30 October 2026: yes to the proposed additions, no to picture 13. Permits making pictures at the listed sizes only. Open: the Decide later list (Brad's photo, testimonials, hero choice, natural or recoloured).
+
+# Previous: Brad reviews the website picture slot map
+
+In plain words: every place a picture goes on the website is now listed with its shape and size, and the 13 planned pictures are matched to slots. Nothing on the site changed. Open `01_Brand_System/Review/CE-IMAGE-SLOTS-20261030-c9e5/SLOT_MAP.md`. Look for: slots I added that the plan did not ask for (marked Proposed), and the "Decide later" list at the end. Recommendation: say yes to the three small additions (Who we help, Pricing picture, blog pictures) and no to picture 13. Downside: more pictures to make and check. Question: approve the slot map, with those answers? Approval permits making pictures at the listed sizes only.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-30-IMAGE-SLOTS-c9e5_SLOT_MAP_READY.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-30-IMAGE-SLOTS-c9e5_BRAD_REVIEW.md`.
+
+Image slot map review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: applying Brad's answers to a known table.
+
+## Preserved: previous current task (palette step 3, Brad's review still open)
+
+# Current task: Brad reviews palette step 3 pictures, then step 4
+
+In plain words: the five photos and the sun icon are recoloured into real files in a review folder. The live site is unchanged. Look at `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html`. Two heat-map photos look right; the two bright daylight photos become big gold areas. Recommendation: ink and Tide only for those two. Downside: cooler and darker. Question: approve the pictures, with that change? Approval permits step 4 only; step 5 puts them on the site.
+Checkpoint: `Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_STEP3_PICTURES_DONE.md`. Step 4 prompt: `Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP4_CHEAT_SHEET_PDFS.md`.
+
+Palette step 4, cheat sheet PDFs: resume Clarity Engine from 00_Governance/NEXT_SESSION.md (after Brad approves step 3).
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: step 4 rebuilds known PDFs from an existing template.
+
+## Preserved: palette step 3 task (done, in review)
+
+In plain words: Brad approved step 2 (D-KITMAKERS-338-5e1b, 29 October 2026) and allowed one exception: the gold band on the setup plan cover and the gold slide background stay. Step 3 can start. Step 2 detail: The makers, email files and discovery form no longer use the three pale tints, and the four Word and slide templates were rebuilt. Nobody has looked at the templates yet (LibreOffice cannot open them). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_STEP2_KIT_MAKERS_DONE.md`. Step 3 prompt: `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP3_WEBSITE_PICTURES.md`.
+
+Palette step 3, website pictures: resume Clarity Engine from 00_Governance/NEXT_SESSION.md (after Brad approves step 2).
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: step 3 recolours known pictures from an agreed rule.
+
+## Preserved: palette step 2 task (done, in review)
+
+Brad approved the colour record (D-COLOURREC-338-5e1b, 29 October 2026). Step 2 list: `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md`.
+
+## Preserved: palette step 1 (done, approved)
+
+# Palette step 1, colour record (done)
+
+In plain words: Brad approved the palette redo list (D-REDOLIST-338-5e1b): "Approved: the redo list, with no pale tints anywhere (website, documents, email)." Six steps, one per session. Step 1 (rewrite the Kōwhai colour record) is running in its own session. Nothing on the website was changed.
+
+29 October 2026. CE-S338-PALETTETEST-20261029-5e1b. Redo list: `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md`.
+Step 1 prompt: `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP1_COLOUR_RECORD.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_REDO_LIST_READY.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: step 1 rewrites known colour roles from an agreed rule and re-runs an existing check.
+
+## Preserved: earlier current task (redo list now written and approved)
+
+# Current task: write the palette redo list
+
+In plain words: Brad chose option 1, Kōwhai with pictures matched, as the proposed palette (D-PALETTE-338-5e1b). Next, list what needs recolouring, in order. Recolour nothing yet.
+
+29 October 2026. CE-S338-PALETTETEST-20261029-5e1b. Manifest v4.64. Status: Review. Nothing on the website or in the brand kit was changed.
+
+Look at: `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/compare.html` (serve `01_Brand_System` on port 18338; command in `REVIEW.md`, same folder).
+Recommendation: option 1, Kōwhai with the pale tints taken out and the photo matched. Downside: the dark stays a cool blue-green black.
+Decision: D-PALETTE-338-5e1b, Brad in chat 29 October 2026: "Yes, option 1 Kōwhai with pictures matched is the proposed palette."
+
+Palette redo plan: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_REDO_PLAN.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_PALETTE_TEST_READY.md`.
+
+The website strategy review below is still open and separate.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the redo list is planning from known records; recolouring later can also go to Sonnet.
+
+## Also next: offer and pricing framework (website strategy approved)
+
+Brad approved the website strategy with his answers (D-WEBSTRATEGY-20261029-4200). The strategy is no longer "still open". Next for this thread: Offer and pricing framework: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Plan: `00_Governance/Reviews/CE-OFFERPRICING-20261029-4200/OFFER_AND_PRICING_PLAN.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-OFFERPRICING-4200_FRAMEWORK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-WEBSTRATEGY-4200_APPROVED.md`. Also waiting: positioning and About story (Opus 5.5, high); email service shortlist (Sonnet 5.5, medium); testimonials with permission from Brad. Not on GitHub since the first strategy save.
+
+Recommended model for the offer and pricing framework: Claude Opus 5.5, high reasoning (pricing structure is design and judgement).
+
+## Update, 29 October 2026 (later): Brad answered the strategy questions
+
+His answers are in section 11 of `Reviews/CE-WEBSTRATEGY-20261029-4200/WEBSITE_STRATEGY.md`. Strategy is not yet approved. Next in order: Brad approves; offer and pricing framework (Claude Opus 5.5, high); positioning and About story (Opus 5.5, high); email service shortlist (Sonnet 5.5, medium); then the home page. New: testimonials and a 5 out of 5 rating on the home page. These edits are on disk only; the GitHub save (branch `claude/website-strategy-20261029-4200`) holds the version before Brad's answers.
+
+## Done: Brad reviewed and approved the website strategy
+
+
+In plain words: the website strategy and its diagrams are written. Brad reviews them and answers seven questions before any page changes.
+
+29 October 2026. CE-WEBSTRATEGY-20261029-4200. Manifest v4.63. Nothing on the website was changed.
+
+Strategy review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Strategy: `00_Governance/Reviews/CE-WEBSTRATEGY-20261029-4200/WEBSITE_STRATEGY.md`. Diagrams: https://claude.ai/artifact/KvyFW3qRdB2cSSQZmzDnmg (file `WEBSITE_STRATEGY_DIAGRAMS.html`, same folder).
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_REVIEW_AND_NEXT.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-WEBSTRATEGY-4200_STRATEGY_READY.md`.
+
+Not saved to GitHub yet. First job next session if Brad agrees: the routine save.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: editing the strategy from Brad's answers and recording the approval; the home page build after that should use Claude Opus 5.5, high.
+
+## Superseded: write the website strategy (done in CE-WEBSTRATEGY-20261029-4200)
+
+
+In plain words: Brad rejected the home page copy and asked for a full website strategy first, so changes stop being guesses. Build nothing until he approves it.
+
+29 October 2026. CE-WEBSTRATEGY-20261029-4200. The S337 copy (`01_Brand_System/Website_v8_2_First_Screen_Copy/`) is history only. Working copy unchanged.
+
+Website strategy: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_WEBSITE_STRATEGY.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-337-9d2c_COPY_REJECTED_STRATEGY_NEXT.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: marketing strategy and linked journey decisions across the whole site, not a page edit.
+
+## Superseded: home page copy review (S337)
+
+# Codex image prompt pack complete
+
+29 October 2026. CE-IMAGE-PROMPTS-20261029-c6d4. Six full prompts saved for a new session: consultant/builder, dentist, mechanic, tourism booking, guided walk and florist (the stated sixth-scene addition). [Copy the full set](../01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SIX_INDUSTRY_IMAGE_PROMPTS.txt). No new images generated.
+
+One next action for this pack: Brad uploads an existing heatmap reference in a new session and pastes the full prompt he wants to run. Prompt preparation only; generated-image review and any website/publication decision remain separate. The project's home-page review stays preserved below.
+
+Industry image generation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGE-PROMPTS-c6d4_NEW_SESSION.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGE-PROMPTS-c6d4_PROMPTS_READY.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: generate a chosen scene, then check style and actual output dimensions.
+
+## Preserved current Claude home-page review
+
 # Current task: Brad reviews the home page copy
 
 In plain words: the approved first-screen words are on a copy of the home page, beside today's unchanged page. Brad looks and says yes or what to change.

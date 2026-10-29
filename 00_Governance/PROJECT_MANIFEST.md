@@ -1,5 +1,97 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website wireframes | 30 October 2026
+
+Status: Approved as a starting point (D-WIREFRAMES-V2-30-c9e5, Brad in chat, 30 October 2026). Version 2 (Home screens 2 to 4 landscape, Brad confirmed 30 October 2026): 26 wireframes and an index in `12_Business/Marketing/Website/Wireframes_v2/`; version 1 kept in `Wireframes/`; slot map current copy in `12_Business/Marketing/Website/`. Slot map corrected (row S33 added: 33 rows, 112 placements). Live site untouched. Not checked: tablet, dark mode, print; only home page opened in a browser. Open for Brad: review the layouts.
+- Checkpoint: `Sessions/Checkpoints/2026-10-30-WIREFRAMES_READY.md`. Prompt: `Sessions/Prompts/2026-10-30-WIREFRAMES_BRAD_REVIEW.md`. Not saved to GitHub from this record.
+
+## Website picture slot map | 30 October 2026
+
+Status: Approved for picture sizes only (D-IMAGESLOTS-30-c9e5, Brad in chat, 30 October 2026; yes to proposed additions, no to picture 13). `01_Brand_System/Review/CE-IMAGE-SLOTS-20261030-c9e5/` holds SLOT_MAP.md (32 rows, 107 placements), SIZES_SUMMARY.md, README.md and slots.json. Live site, stylesheets, pictures and prompt files untouched. Open for Brad: the Decide later list (Brad's photo, testimonials, Who we help, hero choice, natural or recoloured). Not checked: real browser sizes, tablet, dark mode, print.
+- Checkpoint: `Sessions/Checkpoints/2026-10-30-IMAGE-SLOTS-c9e5_SLOT_MAP_READY.md`. Prompt: `Sessions/Prompts/2026-10-30-IMAGE-SLOTS-c9e5_BRAD_REVIEW.md`. Not saved to GitHub from this record.
+
+## Palette step 3, website pictures | 29 October 2026
+
+Status: Review. Five photos and the sun icon recoloured into real files in `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/`; live site untouched. Purple share 0.0000 on all five. Open for Brad: the two bright photos become large gold areas; recommendation is ink and Tide only for those two.
+- Checkpoint: `Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_STEP3_PICTURES_DONE.md`. Step 4 prompt: `Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP4_CHEAT_SHEET_PDFS.md`. Not tested: the pictures inside a real page. Not saved to GitHub from this record.
+
+## Palette step 2, kit makers, email and discovery form | 29 October 2026
+
+D-KITMAKERS-338-5e1b: Brad in chat, 29 October 2026, approved step 2. He also allowed one exception to "gold is buttons only": the gold band on the setup plan cover (`build_word.js`) and the full gold background on the slide master (`build_slides.js`) stay as they are. The exception covers those two places only. Step 3 may start.
+Status: Approved (step 2). Chalk, Mist and Foam removed from the Word and slide makers, icon checker, newsletter, signature files and the discovery form stylesheet; the four Word and slide templates were rebuilt. Tint search of all of these returned nothing.
+- Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_STEP2_KIT_MAKERS_DONE.md`. Step 3 prompt: `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP3_WEBSITE_PICTURES.md`.
+- Not tested: the templates and the discovery form were not looked at (LibreOffice cannot open even the old files). Open points: a gold band on the setup plan cover and a gold slide background still break "gold is buttons only". Not saved to GitHub from this record.
+
+## Palette step 1, colour record approved | 29 October 2026
+
+D-COLOURREC-338-5e1b: Brad in chat, 29 October 2026, approved the rewritten Kōwhai colour record and accepted both open points (Tide cap to be raised at step 5; logo no longer on a gold ground). Chalk, Mist and Foam are retired; page is White; gold is for buttons only. Not locked until step 6.
+- Five files changed under `01_Brand_System/Current/` (`values.md`, `kit.html`, `03-colour.html`, `kit.css`, `LOGO_RULES.md`); before-copies in `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP1_BEFORE_20261029/`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_STEP1_COLOUR_RECORD_DONE.md`.
+- Not tested: `run_tests.py` still tests the old 12-colour set; kit pages 04 to 10 still use the old names (step 2 removes them). Permits step 2 only (kit makers, email, discovery form). Not saved to GitHub from this record.
+
+## Palette redo list approved | 29 October 2026
+
+D-REDOLIST-338-5e1b: Brad in chat, "Approved: the redo list, with no pale tints anywhere (website, documents, email)." Chalk, Mist and Foam leave every role. Permits step 1 only (colour record); each later step needs its own session and Brad's approval of the step before.
+- Redo list: `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_REDO_LIST_READY.md`. Step 1 prompt: `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP1_COLOUR_RECORD.md`.
+- Status: step 1 started in a separate session. Nothing else changed. Not saved to GitHub from this record.
+
+## Palette chosen: Kōwhai, pictures matched | 29 October 2026
+
+D-PALETTE-338-5e1b: Brad confirmed in chat "Yes, option 1 Kōwhai with pictures matched is the proposed palette." Permits the redo list only (prompt `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_REDO_PLAN.md`). Recolouring, picture files, guides, PDFs, templates and kit changes wait for Brad to approve that list.
+
+Manifest v4.64. CE-S338-PALETTETEST-20261029-5e1b (Claude, Opus 5.5). Status: Review. Three palettes on the home first screen beside today's page: 1 Kōwhai with pale tints removed (D-HOMEPLAN-335-9d2c) and photo matched, 2 Bush, 3 Ironsand (new proposal). Output `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/` (compare.html, option pages, screenshots, palettes.py, results.txt, REVIEW.md). No change to `Website_v8_2_First_Screen_Copy` or `Current/`.
+- Found: the pale blue is Foam, Chalk and Mist; the purple is in the heatmap photo. The old-colour SVGs are not on the home page.
+- Checks: all first-screen text pairs pass, lowest 5.83 to 1; colour-blind weakest 4.92; five logos visible; 390 px no sideways scroll. Not checked: print, email, other pages, other photos, readers.
+- One next action: Brad reviews compare.html and confirms an option (recommended: 1). Approval gate: a yes makes it the proposed palette and permits the redo list only.
+- Changed: new review folder; `.claude/launch.json` gained `palette-test`; this manifest, `NEXT_SESSION.md`, `NEXT_SESSION_MANIFEST.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_PALETTE_TEST_READY.md`; prompt `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_REDO_PLAN.md`.
+- Saving: review folder, checkpoint and prompts saved; shared records local only, because they also carry the unsaved website-strategy edits.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the redo list is planning from known records.
+
+## Website strategy approved; offer and pricing planned | 29 October 2026
+
+Manifest v4.65. CE-WEBSTRATEGY-20261029-4200 and CE-OFFERPRICING-20261029-4200 (Claude). D-WEBSTRATEGY-20261029-4200: Brad approved the website strategy with his answers in section 11 ("Approved: the strategy with my answers in section 11."). Permits page changes one at a time in the R13 order, each shown first. Does not approve prices, an email service, going live, new ideas N1 to N7 or a rating line in the home first screen. Planned next: offer and pricing framework, `Reviews/CE-OFFERPRICING-20261029-4200/OFFER_AND_PRICING_PLAN.md`. Nothing on the website changed. Not on GitHub yet since the first strategy save: Brad's answers, this approval and the plan.
+- One next action for this thread: offer and pricing framework (Brad supplies five inputs). Gate: Brad approves it before any number appears on the site. The palette redo list (S338) runs separately.
+- Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-WEBSTRATEGY-4200_APPROVED.md`; prompt `00_Governance/Sessions/Prompts/2026-10-29-OFFERPRICING-4200_FRAMEWORK.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: pricing structure is design and judgement.
+
+## Website strategy written, waiting for Brad | 29 October 2026
+
+Manifest v4.63. CE-WEBSTRATEGY-20261029-4200 (Claude). Status: Review. The website strategy and its diagrams are written; no website file, kit or picture was changed. Strategy: `00_Governance/Reviews/CE-WEBSTRATEGY-20261029-4200/WEBSITE_STRATEGY.md` (purpose, visitors, angle, ladder of six asks, all 21 live pages, after-the-website steps, 9 approved / 13 recommended / 7 new-idea decisions, 7 open questions). Diagrams: `WEBSITE_STRATEGY_DIAGRAMS.html` in the same folder, private Artifact https://claude.ai/artifact/KvyFW3qRdB2cSSQZmzDnmg. Checked: 21 live pages counted by `find`; NZ email consent rules read from the DIA page; MBIE AI pilot read from the Beehive release; six NZ/AU peer sites read briefly. Not checked: real visitors, peer results, whether the MBIE pilot is open, the penalty figure against the Act, the diagrams at every width. Not saved to GitHub (routine save not run).
+- Later 29 October 2026: Brad answered the seven questions (section 11 of the strategy). New: testimonials with a 5 out of 5 rating on the home page. Not yet approved. Local edits after the GitHub save (`claude/website-strategy-20261029-4200`) are not saved.
+- One next action: Brad reviews the strategy and answers the seven open questions. Approval gate: Brad approves before any page changes; page work then follows one page at a time (R13).
+- Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-WEBSTRATEGY-4200_STRATEGY_READY.md`; prompt `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_REVIEW_AND_NEXT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: editing the strategy from Brad's answers and recording the approval; the later home page build should use Claude Opus 5.5, high.
+
+
+## Six industry image prompts prepared | 29 October 2026
+
+Manifest v4.61. CE-IMAGE-PROMPTS-20261029-c6d4. Prompt preparation COMPLETE; six text assets Review; image generation NOT RUN. Brad requested six full prompts for a new session. Consultant/builder, dentist/patient, mechanic and two distinct tourism scenes supplied five; florist added as Codex's stated sixth-scene assumption. Saved: `01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/`, individual full prompts and a combined copy-ready TXT, use notes and checks. Each repeats the heatmap/reference/photographic rules and asks for actual file verification at exact 2048 × 1152, disclosing any enlargement. Counts, full wording and matching collection checked. No image, website, master-standard or publication change. S337 home-page review and prior image selection remain independent. One next action for this pack: Brad uploads a reference and pastes his chosen prompt into a new session. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGE-PROMPTS-c6d4_PROMPTS_READY.md`; prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGE-PROMPTS-c6d4_NEW_SESSION.md`. Remote scope/exclusions: task SAVE_RECEIPT.md after verification.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: generate a chosen scene, then check style and actual output dimensions.
+
+
+## Website strategy comes first | 29 October 2026
+
+Manifest v4.62 (renumbered from a duplicate v4.61). CE-WEBSTRATEGY-20261029-4200 (Claude). Brad rejected the S337 home page copy (text-only screens, more change than asked) and said there is no website strategy, so changes are guesses. The S337 copy `01_Brand_System/Website_v8_2_First_Screen_Copy/` is history only; do not build from it. Working copy unchanged.
+- One next action: write the website strategy (purpose, drivers, values, marketing angle, page-by-page elements and copy, ladder of asks, sitemap, flow and journey diagrams). Build nothing.
+- Fact for the strategy: guide and contact forms are in preview mode, so no email is collected yet.
+- Approval gate: Brad approves the strategy before any page changes.
+- Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-337-9d2c_COPY_REJECTED_STRATEGY_NEXT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_WEBSITE_STRATEGY.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: marketing strategy and linked journey decisions across the whole site, not a page edit.
+
 ## Home first screen on a copy | 29 October 2026
 
 Manifest v4.60. CE-S307-LOGOKIT-20261028-9d2c, S336 and S337 (Claude).
