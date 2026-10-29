@@ -1,5 +1,16 @@
 # Next session
 
+In plain words: a bold new home page top (the proof) and a visitor journey plan are built; Brad looks at them and confirms the direction.
+
+**Latest (29 October 2026, S335):** Done: journey strategy `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_JOURNEY_STRATEGY.md`; proof `01_Brand_System/Website_Proof_v1/` (ink hero, four steps in the first screen, gold task section, meeting ask moved to the end). Working copy unchanged. Not checked: Safari, Firefox, real phone. Decision needed: Brad confirms the direction and three kit rule changes (colour amounts, one gold moment, slow looping rays).
+
+Website direction after the proof: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-335-9d2c_WEBSITE_DIRECTION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-335-9d2c_WEBSITE_PROOF_BUILT.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: design direction across the whole site and kit rule changes.
+
+## Earlier: S334
 In plain words: the audit fixes are done, but Brad finds the site flat and lifeless and has asked for a design proof and a visitor journey strategy; that is next.
 
 **Latest (29 October 2026, S334):** Done: P1 and P2 audit fixes on the website working copy; notch exception written into the kit and TypeUI package. Record: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_FIX_RECORD.md`. Not done: P3 items 9 to 14 (not approved), copy suggestions, F4b PDFs, TypeUI upload. Brad restored the gold cover, set the new home heading ("AI setup and training for your business") and said "make the proof". P3 items stay on hold. Decision needed: Brad agrees the journey strategy, then picks a direction after seeing older, current and proof side by side.
