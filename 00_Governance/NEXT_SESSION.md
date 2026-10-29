@@ -1,5 +1,16 @@
 # Next session
 
+In plain words: the website audit is done (15 out of 20, Good). Brad approves the fix list, then the fixes are made.
+
+**Latest (29 October 2026, S333):** Done: TypeUI tools listed (connected, signed in, nothing uploaded); impeccable audit over all 22 pages at desktop and phone width. Report: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_AUDIT.md`. Site unchanged. Decision needed: Brad approves the fix list (recommended: all P1 and P2, keep the curved header notch as a written exception).
+
+Website audit fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-333-9d2c_WEBSITE_FIXES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-333-9d2c_WEBSITE_AUDIT_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: bounded fixes from a measured list.
+
+## Earlier: S332
 In plain words: the website's TypeUI guidance now matches the current brand; next is a website audit with impeccable. The cheat sheet PDFs (F4b) are shelved until the website work is done.
 
 **Latest (29 October 2026, S332):** Done: the TypeUI package in `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/` now describes the current kit (13 files). The old v8.1 package is kept. Not done: TypeUI tools not listed and nothing uploaded, because the TypeUI server is still "Pending approval" for this project; upload needs Brad's yes. Brad's rule: no design assessment without impeccable's `/audit`, `/distill`, `/polish` and `/harden`. F4b prompt kept for later: `00_Governance/Sessions/Prompts/2026-10-29-331-9d2c_F4B_PDFS.md`.
