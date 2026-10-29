@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarity Engine quote sheet</title>
+<style>
+@font-face { font-family: "PP Frama"; src: url("../../01_Brand_System/Current/fonts/web/PPFrama-Regular.woff2") format("woff2"); }
+@font-face { font-family: "PP Neue Montreal"; src: url("../../01_Brand_System/Current/fonts/web/PPNeueMontreal-Regular.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "PP Neue Montreal"; src: url("../../01_Brand_System/Current/fonts/web/PPNeueMontreal-Medium.woff2") format("woff2"); font-weight: 500; }
+:root {
+  --chalk: #F8FAFD; --white: #FFFFFF; --mist: #EBF1F4; --rule: #D0D9DD; --foam: #D7F4F3;
+  --ink: #051C1F; --slate: #445D60; --kowhai: #FCBB20; --tide: #005860; --red: #8D1B19; --leaf: #276438;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--chalk); color: var(--ink); font: 16px/1.5 "PP Neue Montreal", system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+h1, h2 { font-family: "PP Frama", Georgia, serif; font-weight: 400; margin: 0; }
+h1 { font-size: 2rem; line-height: 1.15; }
+h2 { font-size: 1.35rem; margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--rule); }
+p { margin: 8px 0; }
+.lede { color: var(--slate); }
+.row { display: grid; grid-template-columns: 1fr 140px; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--mist); }
+.row label { font-weight: 500; }
+.row small { display: block; font-weight: 400; color: var(--slate); }
+.sizes .row { grid-template-columns: 1fr 100px 100px; }
+.sizes .head { font-size: 0.85rem; color: var(--slate); border-bottom: 1px solid var(--rule); }
+.sizes .head span:not(:first-child) { text-align: right; }
+input, select { width: 100%; font: inherit; padding: 8px 10px; border: 1px solid var(--slate); border-radius: 4px; background: var(--white); color: var(--ink); text-align: right; }
+input[type="text"], select { text-align: left; }
+input:focus, select:focus { outline: 3px solid var(--tide); outline-offset: 1px; }
+.tag { display: inline-block; font-size: 0.75rem; font-weight: 500; padding: 0 6px; border-radius: 3px; margin-left: 6px; vertical-align: 1px; }
+.tag.brad { background: var(--foam); color: var(--tide); }
+.tag.test { background: var(--mist); color: var(--slate); }
+.out { display: grid; grid-template-columns: 1fr auto; gap: 12px; padding: 6px 0; }
+.out span:last-child { font-variant-numeric: tabular-nums; text-align: right; }
+.out.sub { border-top: 1px solid var(--rule); margin-top: 6px; padding-top: 10px; }
+.total { background: var(--kowhai); color: var(--ink); padding: 12px 14px; margin-top: 10px; border-radius: 4px; font-weight: 500; }
+.note { color: var(--slate); font-size: 0.9rem; }
+.problem { color: var(--red); border-left: 2px solid var(--red); padding-left: 10px; }
+.done { color: var(--leaf); }
+.months { margin-top: 12px; }
+.m { display: grid; grid-template-columns: 64px 1fr 72px; gap: 8px; align-items: center; font-size: 0.85rem; padding: 2px 0; }
+.bar { height: 12px; background: var(--mist); position: relative; }
+.bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--tide); }
+.bar i.over { background: var(--red); }
+.bar b { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
+.m span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+button { font: inherit; font-weight: 500; padding: 10px 16px; border: 1px solid var(--tide); color: var(--tide); background: var(--white); border-radius: 4px; cursor: pointer; }
+footer { margin-top: 40px; font-size: 0.85rem; color: var(--slate); }
+@media (max-width: 520px) { .row { grid-template-columns: 1fr 110px; } .sizes .row { grid-template-columns: 1fr 76px 76px; } }
+@media print {
+  body { background: var(--white); font-size: 11pt; }
+  main { padding: 0; max-width: none; }
+  .noprint, #settings, #capacity { display: none; }
+  h2 { margin-top: 20px; }
+  input, select { border: none; padding: 0; appearance: none; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Quote sheet</h1>
+<p class="lede">Type in the boxes. Everything else works itself out. Prices are without GST.</p>
+<p class="note"><span class="tag brad">Brad</span> means Brad gave this number. <span class="tag test">Test</span> means a made-up number to try the sheet. Replace test numbers before using the result.</p>
+
+<section id="settings">
+<h2>Your numbers</h2>
+<div class="row"><label for="rate">What an hour earns ($)<span class="tag brad">Brad</span><small>Setup and training both earn this.</small></label><input id="rate" type="number" min="0" value="200"></div>
+<div class="row"><label for="retMonths">Minimum months of training<small>Six, from the Stage One direction.</small></label><input id="retMonths" type="number" min="1" value="6"></div>
+<div class="row"><label for="gst">GST rate (%)</label><input id="gst" type="number" min="0" value="15"></div>
+
+<h2>Hours by business size</h2>
+<p class="lede">Staff forms and staff training are covered by these hours. No charge per person.</p>
+<div class="sizes">
+<div class="row head"><span>Size</span><span>Setup hours</span><span>Training hours a month</span></div>
+<div class="row"><label>Just the owner<span class="tag brad">Brad</span><small>One hour a week</small></label><input id="s0" type="number" min="0" value="30" aria-label="Setup hours, just the owner"><input id="t0" type="number" min="0" step="any" value="4.3333" aria-label="Training hours a month, just the owner"></div>
+<div class="row"><label>2 to 5 people<span class="tag brad">Brad</span><small>Setup 30, training 8</small></label><input id="s1" type="number" min="0" value="30" aria-label="Setup hours, 2 to 5 people"><input id="t1" type="number" min="0" value="8" aria-label="Training hours a month, 2 to 5 people"></div>
+<div class="row"><label>6 to 10 people<span class="tag brad">Brad</span></label><input id="s2" type="number" min="0" value="35" aria-label="Setup hours, 6 to 10 people"><input id="t2" type="number" min="0" value="12" aria-label="Training hours a month, 6 to 10 people"></div>
+<div class="row"><label>11 to 20 people<span class="tag brad">Brad</span></label><input id="s3" type="number" min="0" value="40" aria-label="Setup hours, 11 to 20 people"><input id="t3" type="number" min="0" value="16" aria-label="Training hours a month, 11 to 20 people"></div>
+<div class="row"><label>21 to 30 people<span class="tag brad">Brad</span></label><input id="s4" type="number" min="0" value="45" aria-label="Setup hours, 21 to 30 people"><input id="t4" type="number" min="0" value="20" aria-label="Training hours a month, 21 to 30 people"></div>
+</div>
+<p class="note">4.3333 hours a month is one hour a week (52 weeks over 12 months).</p>
+</section>
+
+<h2>This client</h2>
+<div class="row"><label for="client">Business name</label><input id="client" type="text" placeholder="Business name"></div>
+<div class="row"><label for="size">Size of the business</label>
+<select id="size"><option value="0">Just the owner</option><option value="1" selected>2 to 5 people</option><option value="2">6 to 10 people</option><option value="3">11 to 20 people</option><option value="4">21 to 30 people</option></select></div>
+<div class="row"><label for="extraHours">Extra setup hours<small>More tools, accounts or sensitive information. Say why in the quote.</small></label><input id="extraHours" type="number" min="0" step="0.5" value="0"></div>
+<div class="row"><label for="extraTrain">Extra training hours a month<small>For example, the owner wants staff trained one at a time.</small></label><input id="extraTrain" type="number" min="0" step="0.5" value="0"></div>
+<div class="row"><label for="costs">Costs passed on ($)<small>Travel, tools. Without GST.</small></label><input id="costs" type="number" min="0" value="0"></div>
+
+<div id="quote"></div>
+
+<section id="capacity">
+<h2>Capacity check</h2>
+<p class="lede">How many new clients fit the hours you can work, if every client is the size chosen above. Assumes setup takes one month, then training starts.</p>
+<div class="row"><label for="avail">Hours you can work a month<span class="tag test">Test</span><small>160 is a full-time month. Put your real number.</small></label><input id="avail" type="number" min="0" value="160"></div>
+<div class="row"><label for="calls">Hours a month on free intro calls<small>About 26: 10 calls a week, about 6 hours a week (strategy estimate).</small></label><input id="calls" type="number" min="0" value="26"></div>
+<div class="row"><label for="newClients">New clients a month<span class="tag brad">Brad</span></label><input id="newClients" type="number" min="0" step="0.5" value="10"></div>
+<div class="row"><label for="stay">Months a client stays on training</label><input id="stay" type="number" min="0" value="6"></div>
+<div class="row"><label for="use">Share of training hours used (%)<small>100 means every client uses all their hours.</small></label><input id="use" type="number" min="0" max="100" value="100"></div>
+<div id="cap"></div>
+</section>
+
+<p class="noprint" style="margin-top:32px"><button onclick="window.print()">Print or save this quote as a PDF</button></p>
+
+<footer>Clarity Engine. Brad Friis, brad@clarityengine.co.nz, +64 22 854 9696.<br>Background: OFFER_AND_PRICING_FRAMEWORK.md, task CE-OFFERPRICING-20261029-4200.</footer>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const num = id => { const v = parseFloat($(id).value); return isNaN(v) ? null : v; };
+const money = n => "$" + Math.round(n).toLocaleString("en-NZ");
+const line = (label, value, cls) => `<div class="out ${cls || ""}"><span>${label}</span><span>${value}</span></div>`;
+const sizeNames = ["Just the owner", "2 to 5 people", "6 to 10 people", "11 to 20 people", "21 to 30 people"];
+
+function render() {
+  const rate = num("rate") || 0, retM = num("retMonths") || 0, gst = (num("gst") || 0) / 100;
+  const size = +$("size").value;
+  const setupH = num("s" + size) || 0;
+  const trainH = (num("t" + size) || 0) + (num("extraTrain") || 0);
+  const extra = num("extraHours") || 0, costs = num("costs") || 0;
+
+  const setupFee = setupH * rate, extraFee = extra * rate, monthly = trainH * rate;
+  const sub = setupFee + extraFee + costs;
+  const name = $("client").value.trim() || "This client";
+  const weekly = size === 0 && !num("extraTrain") && Math.abs(trainH - 52 / 12) < 0.01;
+
+  let q = `<h2>Quote: ${name.replace(/</g, "&lt;")}</h2>`;
+  q += `<p class="note">${sizeNames[size]}.</p>`;
+  q += line(`Setup: form, written plan and setup (${setupH} hours)`, money(setupFee));
+  if (extra) q += line(`Extra setup (${extra} hours)`, money(extraFee));
+  if (costs) q += line("Costs passed on", money(costs));
+  q += line("Setup total, without GST", money(sub), "sub");
+  q += line(`GST (${gst * 100}%)`, money(sub * gst));
+  q += `<div class="total">${line("Setup total, with GST", money(sub * (1 + gst)))}</div>`;
+  q += line("First payment, before the form starts", money(setupFee / 2) + " + GST", "sub");
+  q += line("Second payment, when you sign off the plan and setup begins", money(setupFee / 2 + extraFee + costs) + " + GST");
+  q += line(weekly ? "Training: one hour a week, from when setup is finished" : `Training: ${+trainH.toFixed(2)} hours a month, from when setup is finished`, money(monthly) + " a month + GST", "sub");
+  q += line(`Minimum ${retM} months`, money(monthly * retM) + " + GST");
+  q += `<p class="note">Staff are trained in groups unless the owner asks for one at a time, which adds hours. Workflow projects are quoted separately.</p>`;
+  $("quote").innerHTML = q;
+
+  const avail = num("avail") || 0, calls = num("calls") || 0, n = num("newClients") || 0;
+  const stay = num("stay") || 0, use = (num("use") ?? 100) / 100;
+  const perRet = trainH * use;
+  const room = Math.max(avail - calls, 0);
+  const fitFirst = setupH ? room / setupH : 0;
+  const fitSteady = (setupH + perRet * stay) ? room / (setupH + perRet * stay) : 0;
+  const steadyHours = n * setupH + n * stay * perRet + calls;
+
+  let c = "";
+  c += line(`Hours needed once training builds up, at ${n} new a month`, Math.round(steadyHours) + " hours");
+  c += line("Hours you can work", Math.round(avail) + " hours");
+  c += line("New clients that fit in your first month", fitFirst.toFixed(1), "sub");
+  c += line("New clients that fit each month, once training builds up", fitSteady.toFixed(1));
+  c += line("Monthly income at that level, without GST", money(fitSteady * setupH * rate + fitSteady * stay * trainH * rate));
+  c += steadyHours > avail
+    ? `<p class="problem">Problem: ${n} new a month needs ${Math.round(steadyHours)} hours. You have ${Math.round(avail)}.</p>`
+    : `<p class="done">Done: ${n} new a month fits your hours.</p>`;
+
+  const rows = [];
+  let firstOver = 0, max = avail;
+  for (let k = 1; k <= 12; k++) {
+    const h = n * setupH + n * Math.min(k - 1, stay) * perRet + calls;
+    rows.push(h); if (h > max) max = h;
+    if (!firstOver && h > avail) firstOver = k;
+  }
+  c += `<p class="note">Hours needed each month for the first year. The black line is your hours.${firstOver ? ` You go over in month ${firstOver}.` : ""}</p><div class="months">`;
+  rows.forEach((h, i) => {
+    const w = max ? (h / max) * 100 : 0, mark = max ? (avail / max) * 100 : 0;
+    c += `<div class="m"><span>Month ${i + 1}</span><span class="bar"><i class="${h > avail ? "over" : ""}" style="width:${w}%"></i><b style="left:${mark}%"></b></span><span>${Math.round(h)}</span></div>`;
+  });
+  $("cap").innerHTML = c + "</div>";
+}
+document.querySelectorAll("input, select").forEach(el => el.addEventListener("input", render));
+render();
+</script>
+</body>
+</html>
