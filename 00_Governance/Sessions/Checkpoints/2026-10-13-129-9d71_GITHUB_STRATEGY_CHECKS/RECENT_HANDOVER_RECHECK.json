@@ -1,0 +1,222 @@
+{
+  "prior_count": 18,
+  "checks": [
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-112-6d48_BOOST_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-112-6d48_CE-R112-BOOST-IMPLEMENT.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-112-9c27_DISCOVERY_STRATEGY.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-112-9c27_CE-R112-DISCOVERY.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-113-cb79_DISCOVERY_AUDIT.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-113-cb79_CE-R113-DISCOVERY-AUDIT.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-114-72fa_DISCOVERY_RESOLUTION.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-114-72fa_CE-R114-DISCOVERY-RESOLVE.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-115-a6d2_DEPENDENCY_REVIEW.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-115-a6d2_CE-R115-DEPENDENCY-REVIEW.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-116-b7c9_PLANNING_AUTHORITY.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-116-b7c9_CE-R116-PLANNING-AUTHORITY.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-117-f2a8_SOURCE_RECONCILIATION.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-117-f2a8_CE-R117-SOURCE-RECONCILE.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-118-d4e7_FIELD_BLUEPRINT.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-118-d4e7_CE-R118-FIELD-BLUEPRINT.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-119-5b74_QUESTION_ASSESSMENT.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-119-5b74_CE-R119-QUESTION-ASSESSMENT.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-120-90ef_QUESTION_PERMISSION_REVIEW.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-120-90ef_CE-R120-PREACCEPT.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-121-c744_MEANING_PERMISSION_CHOICES.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-121-c744_CE-R121-CHOICES.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-122-e881_DISCOVERY_COMMENT_RECONCILIATION.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-122-e881_CE-R122-COMMENTS.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-123-6b2f_REVIEW_PERMISSION_TREATMENTS.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-123-6b2f_CE-R123-TREATMENTS.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-124-8f31_WORKFLOW_COLLECTION_DESIGN.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-124-8f31_CE-R124-WORKFLOWS.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-125-2a96_LINKED_WORKFLOW_REVIEW.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-125-2a96_CE-R125-LINKED.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-126-4c91_WORKFLOW_CORRECTIONS.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-126-4c91_CE-R126-CORRECTIONS.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-126_GITHUB_WORKFLOW_PLAN.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-126_CE-R126-GITHUB.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "checkpoint",
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-127-8f4c_CONTEXT_MODE_TRIAL.md",
+      "exists": true
+    },
+    {
+      "session": null,
+      "key": "prompt",
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-127-8f4c_CE-R127-CONTEXT.md",
+      "exists": true
+    }
+  ],
+  "scope": "Rechecked registered checkpoint and prompt path existence only; no chat inspection or rerun of original tests."
+}

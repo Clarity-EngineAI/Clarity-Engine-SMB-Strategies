@@ -1,0 +1,144 @@
+{
+  "config": {
+    "core.hooksPath": {
+      "exit": 1,
+      "output": ""
+    },
+    "core.excludesFile": {
+      "exit": 1,
+      "output": ""
+    },
+    "push.default": {
+      "exit": 1,
+      "output": ""
+    },
+    "remote.origin.push": {
+      "exit": 1,
+      "output": ""
+    },
+    "branch.main.remote": {
+      "exit": 0,
+      "output": "file:.git/config\torigin"
+    },
+    "branch.main.merge": {
+      "exit": 0,
+      "output": "file:.git/config\trefs/heads/main"
+    },
+    "branch.codex/the-machine-diagram-20261010.remote": {
+      "exit": 0,
+      "output": "file:.git/config\torigin"
+    },
+    "branch.codex/the-machine-diagram-20261010.merge": {
+      "exit": 0,
+      "output": "file:.git/config\trefs/heads/codex/the-machine-diagram-20261010"
+    },
+    "pull.rebase": {
+      "exit": 1,
+      "output": ""
+    },
+    "pull.ff": {
+      "exit": 1,
+      "output": ""
+    },
+    "core.sshCommand": {
+      "exit": 1,
+      "configured": false
+    }
+  },
+  "hooks": [
+    {
+      "name": "commit-msg.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "pre-rebase.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "sendemail-validate.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "pre-commit.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "applypatch-msg.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "fsmonitor-watchman.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "pre-receive.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "prepare-commit-msg.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "post-update.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "pre-merge-commit.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "pre-applypatch.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "pre-push.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "update.sample",
+      "executable": true,
+      "sample": true
+    },
+    {
+      "name": "push-to-checkout.sample",
+      "executable": true,
+      "sample": true
+    }
+  ],
+  "worktree_status": {
+    "exit": 0,
+    "output": ""
+  },
+  "diagram_commits": {
+    "exit": 0,
+    "output": "9260dbf87e311b4e7dd895938e2340eec7d055f1 Record Machine diagram review handover and isolated GitHub save\n36f427c65efcb99eecf5fa1f1fd0ec5df8a8efd1 Add linked Clarity Engine Machine overview and component diagrams"
+  },
+  "diagram_diff": {
+    "exit": 0,
+    "output": "A\t00_Governance/Sessions/Checkpoints/2026-10-10-090_THE_MACHINE_DIAGRAM.md\nA\t00_Governance/Sessions/Prompts/2026-10-10-090_CE-R090-MACHINE.md\nA\t06_Project_Architecture/The_Machine/.gitattributes\nA\t06_Project_Architecture/The_Machine/Clarity_Engine_The_Machine.pdf\nA\t06_Project_Architecture/The_Machine/README.md\nA\t06_Project_Architecture/The_Machine/Review/GITHUB_SAVE_RECORD.json\nA\t06_Project_Architecture/The_Machine/Review/REVIEW_RECORD.md\nA\t06_Project_Architecture/The_Machine/Review/SOURCE_RECORD.json\nA\t06_Project_Architecture/The_Machine/Review/VERIFICATION.json\nA\t06_Project_Architecture/The_Machine/Review/build_diagram.py\nA\t06_Project_Architecture/The_Machine/Review/clarity-engine-mark.png\nA\t06_Project_Architecture/The_Machine/Review/navigation.json\nA\t06_Project_Architecture/The_Machine/Review/verify_diagram.py\nA\t06_Project_Architecture/The_Machine/overview.png"
+  },
+  "ls_remote": {
+    "exit": 0,
+    "output": "ref: refs/heads/main\tHEAD\na1b8bd4ff2538917c81be8ed92fa6048b312a909\tHEAD\n9260dbf87e311b4e7dd895938e2340eec7d055f1\trefs/heads/codex/the-machine-diagram-20261010\na1b8bd4ff2538917c81be8ed92fa6048b312a909\trefs/heads/main"
+  },
+  "tracked_ignored": {
+    "exit": 0,
+    "output": ""
+  },
+  "integrity": {
+    "exit": 0,
+    "output": "dangling tree 65c05521db5445e1862986de23457531ab9fb508\ndangling tree 84804038fe9ff395fd0d036bfdaa56f43ccf0cf0\ndangling tree 5c82532188c6e4099d1c7e7597e99eb9b7573fc4\ndangling tree f0c2388de7a19ab93543589de2ac4e3e1a86a380\ndangling tree 4543f5de9f5661d4f88a90c783efa76f09822ec5\ndangling tree 9284b200bdd6ceafa6193ab2860f8034537789e4\ndangling tree c1c446fcd8151e255a50ba4badb21c7035f96f68\ndangling tree e8842883856ecb167f612c4b512144aa03bb2d2d\ndangling tree 8d451d03096256698ffdc2aeafbb90f8068ab95a\ndangling tree c505f1d6b7685d49b14a8b7c3cbf681ffe97c2f7\ndangling tree 2c86956b7afbd003962dc6e119b0170054a1ebe6\ndangling tree 0847a64550c9c1d2ba7f9b132091961d181cb912\ndangling tree 468767f5865f2745320afbcf78b1d9a4cffe66d4\ndangling tree 6cc90a972a1ac23e4c9ddd1dddd8dd1005f0da74\ndangling tree 358ae667a064b799371ffda265df4083b6b43c1f\ndangling tree 478c06ddd908405c952edbb47830e9a0f6dbbe33\ndangling tree b64cdfb3ce995fe1e6aa4ec018637e876779f64e\ndangling tree 84507ed6067a3273a2c9514154c053eaf9b0dd13\ndangling tree c0914a04dc36c308ff88060bba127f8929de0277\ndangling tree 2b940eb1e06416bd54b46f1f16b7551b1a74b7a9\ndangling tree 1655eaf58f73b286387a0334edc5d85e53f77309\ndangling tree bf17300495b50be4b310d114d110e737bf5523bd\ndangling tree db17af3ffc7f47776eac0038a413b2b890b4be22\ndangling tree 11d8697f42ea37fe3d98bea34e8b5e9a9c9b6e5b\ndangling tree 29d8a14529070a051a16a2549c56f1735ea0bd53\ndangling blob f358d0305994fa1621da762f0413fbd6d9cf7620\ndangling tree ce1a8fb803db5932d9dd144128cb81da0bceb3d3\ndangling tree 251b1d845782af8948fb7d26d5b136689a8d5109\ndangling tree 295bfab0d6b8e69b28a5e60da2ec31df9c13453a\ndangling tree 681b754588a985a7c3b9b5161eb644d8cbd03b19\ndangling tree e11b2c5d0a982f61886ca72b75c93b368ce09325\ndangling tree 25dc8a5b5d85d3a9a3e02dc7166f54b0d9cbbc9e\ndangling tree 77dc231475f32beccf8c78c68eee4e617bb9b2ec\ndangling tree 971dc6a11b3a3b4d954db4a4e5ec340a6497ad7f\ndangling tree 961e1c5533864d61f415714e4f2511155eacdc3d\ndangling tree b59f2213d4e6a965dc543680ebd4a5f10961ae47\ndangling tree 1da01cfcb27de97923a391c3092deeb93cf08d8d\ndangling tree 62e07e11493d36007a3915e6712df6775a8b85ea\ndangling tree e0e152148d213e42f1657ce8b014bcdd376469f6\ndangling tree 9fa367f768c0cf0d19c04bde1eb064291a324977\ndangling tree dbe3b9bf0aece0f2637e58c57f429769051b311e\ndangling tree 71a509fac4f8293fe434186d982298a0aac82c75\ndangling tree a1a5adf03ac6dd93102ca5291a587bb2387c273f\ndangling tree 9aa6af223370e1ad686976189101d3d693fde97a\ndangling tree a0288217a814c093750aa7de825d978566e67512\ndangling tree fa68a74b91ab3dce66f9e4dd2627313bb5b6446b\ndangling tree 4e6a312005e871abe96663033e099eafa94beeb4\ndangling tree ae2afcc084c5afea1172718004eb2352f8198a4b\ndangling tree 11eb18274473dd4c4e6902196d536e4157ed7e5a\ndangling tree 262b8b47bae37cb5b2b9e702d6752ee4e7916387\ndangling tree 60eb68a361257316cd5d36d792c2362aa8728bf4\ndangling tree 976b613fb5608ee307cb6d30047e949ebcaacf97\ndangling tree 38adbb9bee285af8a32003972904831b9107046f\ndangling blob 3f2d8a0f90b9ff48158e2cb6d347d6a69f9f4afd\ndangling tree cb6d142a581a4630292be102b4a0a45764cb7579\ndangling tree a7afec339ad9d8cf8f0bbf9c07821a93ba766b6b\ndangling blob cd2fcecefb2697174d4a5f2bb84234f7bfad0dc7\ndangling tree 24f2455e82d07a9294cf83aa7b461983b8154035\ndangling blob aaf28f70e143a5d49de0a96024b40ab9cc59f665\ndangling tree ebf27eebae1342ce85a9277ba5a4332d2ac77085\ndangling tree 3eb3250321b2a39a2a54d991c12dbce2afc8f162\ndangling tree a6b3f8ba73edf9377923cdc43e7f119999dce903\ndangling tree fe33762c09f76a2201fc093c15edc48bbd56e1f9\ndangling tree 3874e45c4edd1d79e4416322946e321ddd289faf\ndangling tree c535bec61f3f951eea00a6ee70838259ec076187\ndangling tree 3fb769ec76e2e227bebe0d1adccc429263ec8b3d\ndangling tree 42774136cdb10e8e52b961b6d26cfd9a700324be\ndangling tree 54f7523a92f54d9e0751fc8c3c13d1fda11853a3\ndangling tree 8f77cbfae31dcab7410954fc51abea9bfb5e3d17\ndangling tree de3757262c55dd964104d86f762d973c45c3b197\ndangling tree 9178f3d6edfd3854c676bc66d87c9253180745e2\ndangling tree e078bc1cdfe53921b2323e05fcbf4c3dc5bb8ee2\ndangling tree 49f92dc8d34bb1eac196492b76d3d1e175a1dc76\ndangling tree 6abbb95afbe53ac4788eac5f9cb4965fdafce4d6\ndangling tree a53bcf232ac390103f49c53b7e65022f2a1b91f9\ndangling tree babb9ad937f75f005688bca18d1481d59a4b647d\ndangling tree b1bc5219e31203fca5be078dc5e33eea395c8405\ndangling tree 797de9b75a1ce398f69c21a77f5556780984bf3d"
+  }
+}

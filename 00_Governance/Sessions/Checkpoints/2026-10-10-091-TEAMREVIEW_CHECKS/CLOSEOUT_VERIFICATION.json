@@ -1,0 +1,89 @@
+{
+  "session": "CE-S091-TEAMREVIEW",
+  "date_nz": "2026-10-10",
+  "result": "PASS: outputs read back, paths/versions/gates/preservation checked; concurrent asset changes recorded, not an unchanged-workspace claim",
+  "both_agents_completed": true,
+  "helper_records": "HELPER_RESULTS.json",
+  "manifest_version": "1.90",
+  "context_version": "0.91",
+  "outputs_read_back": {
+    "00_Governance/Sessions/Checkpoints/2026-10-10-091-TEAMREVIEW_CHECKS/REVIEW.md": {
+      "exists": true,
+      "sha256": "0ef83c43055ee8527bb2163fa4aff79db60b05f2de4521c542f421fd72ca62b2",
+      "bytes": 13375
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-091_TWO_AGENT_MATERIAL_REVIEW.md": {
+      "exists": true,
+      "sha256": "3ca621537b4bbbdede8910173001800b5ed6cf5b47101b95e2a5116ad5e27102",
+      "bytes": 2906
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-091_CE-R091-TEAMREVIEW.md": {
+      "exists": true,
+      "sha256": "84a463410101c1fac17cfc91c4a4a714ac30867ade8551beceb81d65e9f2c7bf",
+      "bytes": 3973
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "exists": true,
+      "sha256": "34bc3a9e7d915f7cefd865718841ce693262da24b077a78121f37258a1ee49dc",
+      "bytes": 155144
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "exists": true,
+      "sha256": "a136e4aa63a4591867983b8bdbf738e433244a8462337a91c3770f2e1e7d8508",
+      "bytes": 21804
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "exists": true,
+      "sha256": "f22dcb15149c0bc3f85ac8a67a25cee65c13449ec30acca90b93dd24afe024b7",
+      "bytes": 2456
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "exists": true,
+      "sha256": "65b9c15f50be3eab0951757ea62c38801870f56fdebf7fda1904345fd1c464f1",
+      "bytes": 35275
+    }
+  },
+  "initial_d97_non_governance_matches": 203,
+  "initial_d97_total": 207,
+  "initial_shared_differences": 4,
+  "final_changed_from_initial_baseline": [
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md",
+    "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+    "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+    "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+    "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+    "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+    "02_Discovery/Internal/Full_Discovery/build.mjs",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/Clarity-Engine-Harbour-Garden-Care-Fictional-Draft.zip",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/Clarity-Engine-Kowhai-Library-Fictional-Draft.zip",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/GENERATED_PACK.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/06-background.html",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.txt",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.html",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.txt",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.html",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.html",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/GENERATED_PACK.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/06-background.html",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.txt",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.html",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.txt",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.html",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.txt",
+    "04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_SOURCE_AND_PLACEMENT.md",
+    "04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_EVIDENCE_RECORD.md"
+  ],
+  "final_non_shared_drift_count": 25,
+  "evidence_snapshots": 21,
+  "evidence_drift_since_snapshot": [],
+  "shared_prewrite_snapshots": "pre-write/",
+  "preserved_newer_record": "CE-S091-WORDSCOPE/D99; manifest v1.89/context v0.90; P1 v0.2/W1-S1 gates",
+  "review_assets_written_by_this_task": [],
+  "limits": "Selective local text/source/code inspection. No fresh runtime/browser/visual/PDF/account/product/legal/participant/accessibility/recovery test. No external actions/Git changes/backup claim.",
+  "later_builder_drift": "02_Discovery/Internal/Full_Discovery/build.mjs; final non-shared drift 25, finding snapshots unchanged",
+  "mid_review_non_shared_drift_count": 24
+}

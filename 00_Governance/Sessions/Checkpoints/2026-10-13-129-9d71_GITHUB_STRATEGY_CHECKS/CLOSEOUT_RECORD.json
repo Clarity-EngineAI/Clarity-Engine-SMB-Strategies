@@ -1,0 +1,31 @@
+{
+  "session": "CE-S129-GITHUB-STRATEGY-20261013-9d71",
+  "task": "CE-GITHUB-STRATEGY-129",
+  "manifest_version": "2.31 REVIEW",
+  "context_version": "1.29",
+  "report": "00_Governance/CE-129_GITHUB_SAVING_STRATEGY_REVIEW.md",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_REVIEW.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-129-9d71_CE-R129-GITHUB-STRATEGY.md",
+  "evidence": "00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_CHECKS",
+  "next_task": "Brad reviews CE-129 and records the bounded saving, inclusion and separate recovery decisions before any catch-up upload.",
+  "shared_writes": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ],
+  "original_hashes": {
+    "00_Governance/PROJECT_MANIFEST.md": "6f153772bf88e5f91f4b291c04b173011229ed2a9b49a1ce909aa01b62d7e6bd",
+    "00_Governance/NEXT_SESSION.md": "2eecfd00c9674476935eab9a3ca58c09453bc44b1b001a6dee9bd5110eea7a2a",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "b86b972ee4846ee0be9743cf4f45faba4409b77c8492ba122475388a62fbba08",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "2e1c6e9362c3ab66bf0368643482f80871bc2ab35e5b544706c51a68c2d1cf9c"
+  },
+  "after_hashes": {
+    "00_Governance/PROJECT_MANIFEST.md": "653002665fabd62b7a1b60319026ba9b7829f7c2b614b811b34d16698045de8c",
+    "00_Governance/NEXT_SESSION.md": "034b75a2f92f2d03f49397eee8b66452c79e8f8309c4f75620306e9bac941e01",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "172af149c1fcddc584ac9ff38ed29cced226bf2e6bf816ad727b7bbeb5618a67",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "636cb28f2bb2f60dfe0ea790755b23b09263de3f81c36ca99986a30fe55026b1"
+  },
+  "authority": "Read-only strategy review and local handover; subsequent explicit instruction separately authorised scoped SonarCloud access reduction, completed. No recommendations adopted or Git saves authorised.",
+  "checks": "CHECKS.json"
+}

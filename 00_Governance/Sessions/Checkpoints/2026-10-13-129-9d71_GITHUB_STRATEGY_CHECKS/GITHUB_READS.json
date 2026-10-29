@@ -1,0 +1,2051 @@
+{
+  "branches": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/branches?per_page=100",
+    "verified": true,
+    "items": [
+      {
+        "name": "codex/the-machine-diagram-20261010",
+        "protected": false,
+        "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1"
+      },
+      {
+        "name": "main",
+        "protected": false,
+        "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+      }
+    ]
+  },
+  "hooks": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/hooks?per_page=100",
+    "verified": true,
+    "items": []
+  },
+  "workflows": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/actions/workflows?per_page=100",
+    "verified": true,
+    "total_count": 0,
+    "items": []
+  },
+  "runs": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/actions/runs?per_page=100",
+    "verified": true,
+    "total_count": 0,
+    "items": []
+  },
+  "pages": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pages",
+    "verified": false,
+    "message": "Not Found",
+    "status": "404"
+  },
+  "deployments": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/deployments?per_page=100",
+    "verified": true,
+    "items": []
+  },
+  "environments": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/environments?per_page=100",
+    "verified": true,
+    "total_count": 0,
+    "items": []
+  },
+  "rulesets": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/rulesets?per_page=100",
+    "verified": false,
+    "message": "Upgrade to GitHub Pro or make this repository public to enable this feature.",
+    "status": "403"
+  },
+  "main_protection": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/branches/main/protection",
+    "verified": false,
+    "message": "Upgrade to GitHub Pro or make this repository public to enable this feature.",
+    "status": "403"
+  },
+  "pulls": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pulls?state=all&per_page=100",
+    "verified": true,
+    "items": [
+      {
+        "number": 1,
+        "title": "Map Clarity Engine as a linked beginner-friendly diagram",
+        "state": "open",
+        "draft": true,
+        "merged_at": null,
+        "merge_commit_sha": "83c620813281e581043fd86933860beaab0b419a",
+        "html_url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/1",
+        "mergeable": null,
+        "mergeable_state": null,
+        "head": {
+          "ref": "codex/the-machine-diagram-20261010",
+          "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+        },
+        "user": "Clarity-EngineAI"
+      }
+    ]
+  },
+  "installations": {
+    "endpoint": "user/installations?per_page=100",
+    "verified": false,
+    "message": "You must authenticate with an access token authorized to a GitHub App in order to list installations",
+    "status": "403"
+  },
+  "actions_permissions": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/actions/permissions",
+    "verified": true,
+    "settings": {
+      "enabled": true,
+      "allowed_actions": "all",
+      "sha_pinning_required": false
+    }
+  },
+  "main_checks": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/commits/a1b8bd4ff2538917c81be8ed92fa6048b312a909/check-runs?per_page=100",
+    "verified": true,
+    "total_count": 1,
+    "items": [
+      {
+        "id": 113895188539,
+        "name": "SonarCloud Code Analysis",
+        "status": "completed",
+        "conclusion": "cancelled",
+        "details_url": "https://sonarcloud.io/dashboard?id=Clarity-EngineAI_Clarity-Engine-SMB-Strategies&branch=main",
+        "head_sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+        "app": "sonarqubecloud"
+      }
+    ]
+  },
+  "branch_checks": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/commits/9260dbf/check-runs?per_page=100",
+    "verified": true,
+    "total_count": 1,
+    "items": [
+      {
+        "id": 114145294323,
+        "name": "SonarCloud Code Analysis",
+        "status": "completed",
+        "conclusion": "cancelled",
+        "details_url": "https://sonarcloud.io/dashboard?id=Clarity-EngineAI_Clarity-Engine-SMB-Strategies&pullRequest=1",
+        "head_sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+        "app": "sonarqubecloud"
+      }
+    ]
+  },
+  "main_status": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/commits/a1b8bd4ff2538917c81be8ed92fa6048b312a909/status",
+    "verified": true,
+    "state": "pending",
+    "total_count": 0,
+    "items": []
+  },
+  "branch_status": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/commits/9260dbf/status",
+    "verified": true,
+    "state": "pending",
+    "total_count": 0,
+    "items": []
+  },
+  "main_tree": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/git/trees/a1b8bd4ff2538917c81be8ed92fa6048b312a909?recursive=1",
+    "verified": true,
+    "truncated": false,
+    "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+    "items": [
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7bc94fb3e830432f73e0d661f3e29f48f979a45f",
+        "size": 526
+      },
+      {
+        "path": "00_Governance",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "8d0541b06f00659c7a1c156c478efdad27bc3b0f",
+        "size": null
+      },
+      {
+        "path": "00_Governance/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "00_Governance/PROJECT_MANIFEST.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "70086c8566441dec9e0c45dbdaf1533cff75a477",
+        "size": 11785
+      },
+      {
+        "path": "01_Brand_System",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2a897e78acafa29ac102f29c4a174c2b2e485210",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "01_Brand_System/Review",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "a106e94163badd46addd433cccaf1d90bb32b4ca",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b51ff005d7dc96b9b158e0c48cbdc8b5f7ddbdb2",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/BASELINE.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b5bb3d1036406e889d7345cfe6b6ecc16563a37d",
+        "size": 3922
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/BOOKING_DESTINATION.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1080dd62aeb18706ca31820340ff7b1948bf9dd6",
+        "size": 577
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/BROWSER_CHECKS.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9138ecd6098c4a7f5586c7da0069b979c75b3071",
+        "size": 314
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/CHECKS.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "db440628b7115c6d3cedd463a06229b48275d816",
+        "size": 6521
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/check-website.cjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "970fb488487ed61eaefded60fd8f5f049c0e85e3",
+        "size": 9472
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/contact-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "28ebe0274a48d21a8dc8d1b001373415e62c917a",
+        "size": 174347
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/contact-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9205ace371605e66e67d5d738549226f4286733d",
+        "size": 138765
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/guide-mobile-request.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d4354d85fe530c34d9e0909329e2c1fcbb4fe5e4",
+        "size": 60606
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/guides-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "15518ef9e38562dd29b2bbe0edcea7a6f93c0d6d",
+        "size": 306825
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/guides-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "625f9b1f721d3fa98847e95386763489c20c9f98",
+        "size": 276881
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/home-mobile-examples.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "71d7bf42302f4fad497285863ae50183749435b8",
+        "size": 111873
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/home-mobile-first.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2e8dbcfd1724f6105396fe05e25c6b8c8e6dbb57",
+        "size": 60131
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/index-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dac33f587fdb1e19ae526bb2fd0e4ab8d6a5b4d2",
+        "size": 1018137
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/index-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8e48a32746cd19baf29fedbd9e38bfaa312279e4",
+        "size": 872066
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/pricing-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7e473ea9fe4f9b651bfbb13cff85a4f3b619611e",
+        "size": 327167
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/pricing-mobile-rows.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "25e96e315050abdb9c3399568ee7d1587f8c5f9d",
+        "size": 71618
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/pricing-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "21cc5a715b5bf2930b069ecb9a170364ef8f4869",
+        "size": 287433
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/resources-claude-cheat-sheet-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "72c745cc65e37e3ea783554f3f7a2b634f77993a",
+        "size": 739813
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/resources-claude-cheat-sheet-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b22d0a090b1c3c668c9c573fdfa6571c651db888",
+        "size": 503366
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/services-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a26d7181a69aaedda903c8f3d34c73853a2c7402",
+        "size": 324503
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/services-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "762ad55256e9c27e5b17635d96780c7f719ff1a6",
+        "size": 269533
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/setups-chatgpt-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6a1b70dc14d576cf258fab8b57936c6c6975e8b4",
+        "size": 486285
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/setups-chatgpt-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a908b965bf40ed8ed202ac46512f3d62ba48f033",
+        "size": 402849
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ad7d64c2db8c97a377a06bdb17b2417cc022017d",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/BASELINE.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "67ccb468aa5d58f6527ff8617631e48a10bcce42",
+        "size": 4256
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/BROWSER_CHECKS.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "abcbf97b66229a44036673d9179db5e08f33e1d2",
+        "size": 314
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/CHECKS.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7569e33bbf9bd87de7deb68106a1b66c962df60d",
+        "size": 1874
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/LOGO_AND_MARKETING_AUDIT.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "35927d5550198322059c163b58381771125fb4a2",
+        "size": 5895
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/PDF_AUDIT.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "48f81b2e8c4a407d4f730004cd114aa1b2ccf941",
+        "size": 1209
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/check-website.cjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "114c252e22a208a5fd17a50df8c3eb339629e63d",
+        "size": 11837
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/connections-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "025f40ef8a7c9979a090ed3557aa4cd02f155557",
+        "size": 136759
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/connections-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9422f10d4e0ee80023ef4c239e1c361867954d9f",
+        "size": 70467
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/favicon-16.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d9c19f14e26ccf4676e26ff909c6024d4459976b",
+        "size": 8184
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/favicon-32.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9586f05c9c8f4df841f138102be0e0b41470a0bc",
+        "size": 11159
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/footer-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8254cda88ac00e66114b499b3e34e9752e246d63",
+        "size": 125749
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/footer-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "522e58156b85fb0115693d1f6a66ea25d242ef56",
+        "size": 56031
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/guide-footer-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a9f11be622c62789e468dfa64bc8f03d0580a7da",
+        "size": 145663
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/guide-footer-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bf87d5404eac634ffa084ef1e4851e3f9216d901",
+        "size": 78927
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/hero-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d0295cdb08ef940942f084c075e7e474ac9a08ad",
+        "size": 155481
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/hero-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dcc8a4245b446101f0014375a82f452333e01024",
+        "size": 65765
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/services-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0d2dbabeb69012512c2ea60287f587b2be304a95",
+        "size": 96655
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/services-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fe63681c986f91993a6b84b9397af76312fcca44",
+        "size": 67808
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e24e528044a1e8307300701958663d52b5518feb",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bce1a8899a89196f2961fb7a35cb4da47ab29c27",
+        "size": 6077
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/about.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f9b57b565cb3fc30eb463c80dcfc3c664ce391b4",
+        "size": 4258
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1d56286a0e9e4882ccbfbde28775843c98a4f641",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/PROVENANCE.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1d336493adb5ce070621bf4610e1db8b082d3453",
+        "size": 1325
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/chatgpt.webp",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8eee9847c610f8fde2fb4eb5029d8e885553a192",
+        "size": 2896
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/clarity-engine-logomark.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1e7b8d2ec2b79458a1b1dba09f02dcee19530787",
+        "size": 598811
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/claude.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2ba408abc214f01d82fdb113da2631c70c476d2a",
+        "size": 1198
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/copilot.svg",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "76115f3cbb1dfd468242a50330433ceaf1bc7543",
+        "size": 3436
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/dm-sans.ttf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6c789eadb84764a2d7f75fc989ccb78873ec1540",
+        "size": 48280
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/dmsans-OFL.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4430b85ac62998e2edb914360f9ebdfe43f4deaa",
+        "size": 4482
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/favicon.svg",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3287fa68f862e144cdc38fafdc23623d970ba10a",
+        "size": 798646
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/gemini.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c3991bb70910591066ae68ebf25c23f2d2765f07",
+        "size": 61823
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/google-workspace.svg",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5f77f0e63f725d8f44e9cba22d74ed609608a429",
+        "size": 13215
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/grok.svg",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4ddd6f9a90aa62a4f2d3771874a8a453d7081347",
+        "size": 9758
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/microsoft-365.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "597e8a384d1a20610a502261ebc627b8e9308c98",
+        "size": 13167
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/space-grotesk.ttf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f4f80025b75c29d644acc3a7e06cce169ccb9ac4",
+        "size": 69308
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/spacegrotesk-OFL.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cb512b9af44ff61e75e1aad387b7424cdfab36a3",
+        "size": 4495
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1e2493e25caf33ed87341f63d8f0438f3a70ed19",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog/ai-setup-auckland.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f3503851102df98e94e75f58672fe4a33782f209",
+        "size": 6050
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog/better-ai-business-results.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "98b48c7857b85f3ea5cad04e8cb2d4d1f0a758ef",
+        "size": 5115
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog/index.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7860ae2aa4963860aa3d1cec2d0e12dfb97fe091",
+        "size": 4811
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog/which-ai-for-small-business.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dd3a2cfb9f7028a1b01ad1f5e4704fc08cb09c9a",
+        "size": 5300
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/config.js",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fde464093cfb6f4c68f0b117e696d6c9d4e3d9fd",
+        "size": 207
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/contact.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2d36c85d66e6734bb6d4cf5f1180b7008d915ec6",
+        "size": 4935
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b7b5d19437192fcd9b8cc9426680c77c368832cd",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f6bf3cbeda15f1098bd41d639ee64051b12dc047",
+        "size": 22544
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-claude-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ebd82a21ad4872dc486fa0d98f6e76b05e09841a",
+        "size": 22536
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cd94f7c64dc55784fcd4cbca242ebfb1743a2375",
+        "size": 22446
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "37a1ed5147e540c87a6f521a87c0c95baf3c7bc3",
+        "size": 22406
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-grok-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7cb90d6fa9d49ea611a53ffbd0c34e42ca2feb4b",
+        "size": 22913
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/guides.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ddd91c8a814ba88bafede1e619f5f163d3c33cc9",
+        "size": 7655
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/index.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6e19f73be5cfc15c90cac96a229df5a06897b2ae",
+        "size": 24100
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/pricing.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "faeef9c2f8b4826a5eec7a9fce6f08d71bbbb992",
+        "size": 6263
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/privacy.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aa8f4eab5c4a356cbabb10aa994b027719290eba",
+        "size": 4352
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0c9856d688e3e72040af8bffe7d20f6ff54fde8a",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/chatgpt-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f2ceb885764bec22ac472d9fcc334a07e7f8950d",
+        "size": 10647
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/claude-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b7ee48b32f6e379df975c63d39b551c04e42e01e",
+        "size": 10741
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/copilot-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "57c7b459fdf54db96f665042e2da404968c83f80",
+        "size": 10926
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/gemini-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "061059ae1345a879bb11e9147d633b5f3f863603",
+        "size": 10766
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/grok-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "59e8c19cef161ce9b63a50a3100abe7f9bfdc9c7",
+        "size": 10911
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/resources.css",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "48f33b18fb15df5fc189a963e2ff47fddc02a2bf",
+        "size": 1255
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/robots.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a7826ec226a732109ea29836c9b742b03f222461",
+        "size": 112
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/services.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1a53524870692b43dc5b59e3795de8bee81fa26f",
+        "size": 7818
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "f2eb4253668f29e9856861c51eab4046764d8747",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/chatgpt.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d238aa6c43e27531fdd2907d33d6c4739ba2db31",
+        "size": 9108
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/claude.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c3aeb1b26aa666119701512b4640133ffabb52c",
+        "size": 9131
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/copilot.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "57c9f21c7151b2541429ed94690c6c47692f38b4",
+        "size": 9205
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/gemini.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1283c4885c407da95fc49bca670971d41c4c59ab",
+        "size": 9148
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/grok.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6846359e2e74fc12267cb3c8669a88297a79153d",
+        "size": 9139
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/site.js",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "684990122defc4948137a26a0a551a33fbca9a69",
+        "size": 5215
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/style.css",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1d5c85201165ebd11098b780f3ab1b9f4b366489",
+        "size": 32017
+      },
+      {
+        "path": "01_Brand_System/Website_Strategy",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4e6d4b368923b185b7d9dcf3d68c3b30c4db8b42",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Strategy/CE-WEB-EMAIL-001.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "90e4c16e18fae67d245f8767594ba281c45dfed1",
+        "size": 7243
+      },
+      {
+        "path": "02_Discovery",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "02_Discovery/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "03_Security",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "03_Security/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "04_Memory_and_Knowledge",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "04_Memory_and_Knowledge/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "05_Instruction_Generators",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "05_Instruction_Generators/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "06_Project_Architecture",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "06_Project_Architecture/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "07_Integrations",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "07_Integrations/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "08_Workflows_and_Prompts",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "08_Workflows_and_Prompts/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "09_Document_Templates",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "09_Document_Templates/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "10_Deployment_and_Testing",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "10_Deployment_and_Testing/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "11_Training_and_Adoption",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "11_Training_and_Adoption/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c1e9704bf61d80213c07c6842b6ccd8db115d1b2",
+        "size": 1707
+      }
+    ]
+  },
+  "branch_tree": {
+    "endpoint": "repos/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/git/trees/9260dbf?recursive=1",
+    "verified": true,
+    "truncated": false,
+    "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+    "items": [
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7bc94fb3e830432f73e0d661f3e29f48f979a45f",
+        "size": 526
+      },
+      {
+        "path": "00_Governance",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "38a517b4eb01e867d3594b9658ca4e0ee567f0d7",
+        "size": null
+      },
+      {
+        "path": "00_Governance/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "00_Governance/PROJECT_MANIFEST.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "70086c8566441dec9e0c45dbdaf1533cff75a477",
+        "size": 11785
+      },
+      {
+        "path": "00_Governance/Sessions",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "514980786fd3b267d279ad231ea1afed93f6517c",
+        "size": null
+      },
+      {
+        "path": "00_Governance/Sessions/Checkpoints",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "26c3dfca92651fe078afb56aedce87f584308fc1",
+        "size": null
+      },
+      {
+        "path": "00_Governance/Sessions/Checkpoints/2026-10-10-090_THE_MACHINE_DIAGRAM.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5bc0455555d247f42d005e90b3823b6b7b71361a",
+        "size": 4155
+      },
+      {
+        "path": "00_Governance/Sessions/Prompts",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "84a48e51244e1c4f2543aaea32494f281b6731b8",
+        "size": null
+      },
+      {
+        "path": "00_Governance/Sessions/Prompts/2026-10-10-090_CE-R090-MACHINE.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6edade4553605e41d892700fa3502653bc4008a9",
+        "size": 2877
+      },
+      {
+        "path": "01_Brand_System",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2a897e78acafa29ac102f29c4a174c2b2e485210",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "01_Brand_System/Review",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "a106e94163badd46addd433cccaf1d90bb32b4ca",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b51ff005d7dc96b9b158e0c48cbdc8b5f7ddbdb2",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/BASELINE.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b5bb3d1036406e889d7345cfe6b6ecc16563a37d",
+        "size": 3922
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/BOOKING_DESTINATION.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1080dd62aeb18706ca31820340ff7b1948bf9dd6",
+        "size": 577
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/BROWSER_CHECKS.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9138ecd6098c4a7f5586c7da0069b979c75b3071",
+        "size": 314
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/CHECKS.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "db440628b7115c6d3cedd463a06229b48275d816",
+        "size": 6521
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/check-website.cjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "970fb488487ed61eaefded60fd8f5f049c0e85e3",
+        "size": 9472
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/contact-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "28ebe0274a48d21a8dc8d1b001373415e62c917a",
+        "size": 174347
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/contact-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9205ace371605e66e67d5d738549226f4286733d",
+        "size": 138765
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/guide-mobile-request.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d4354d85fe530c34d9e0909329e2c1fcbb4fe5e4",
+        "size": 60606
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/guides-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "15518ef9e38562dd29b2bbe0edcea7a6f93c0d6d",
+        "size": 306825
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/guides-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "625f9b1f721d3fa98847e95386763489c20c9f98",
+        "size": 276881
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/home-mobile-examples.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "71d7bf42302f4fad497285863ae50183749435b8",
+        "size": 111873
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/home-mobile-first.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2e8dbcfd1724f6105396fe05e25c6b8c8e6dbb57",
+        "size": 60131
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/index-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dac33f587fdb1e19ae526bb2fd0e4ab8d6a5b4d2",
+        "size": 1018137
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/index-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8e48a32746cd19baf29fedbd9e38bfaa312279e4",
+        "size": 872066
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/pricing-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7e473ea9fe4f9b651bfbb13cff85a4f3b619611e",
+        "size": 327167
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/pricing-mobile-rows.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "25e96e315050abdb9c3399568ee7d1587f8c5f9d",
+        "size": 71618
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/pricing-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "21cc5a715b5bf2930b069ecb9a170364ef8f4869",
+        "size": 287433
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/resources-claude-cheat-sheet-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "72c745cc65e37e3ea783554f3f7a2b634f77993a",
+        "size": 739813
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/resources-claude-cheat-sheet-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b22d0a090b1c3c668c9c573fdfa6571c651db888",
+        "size": 503366
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/services-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a26d7181a69aaedda903c8f3d34c73853a2c7402",
+        "size": 324503
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/services-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "762ad55256e9c27e5b17635d96780c7f719ff1a6",
+        "size": 269533
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/setups-chatgpt-desktop.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6a1b70dc14d576cf258fab8b57936c6c6975e8b4",
+        "size": 486285
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S061/setups-chatgpt-mobile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a908b965bf40ed8ed202ac46512f3d62ba48f033",
+        "size": 402849
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ad7d64c2db8c97a377a06bdb17b2417cc022017d",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/BASELINE.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "67ccb468aa5d58f6527ff8617631e48a10bcce42",
+        "size": 4256
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/BROWSER_CHECKS.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "abcbf97b66229a44036673d9179db5e08f33e1d2",
+        "size": 314
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/CHECKS.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7569e33bbf9bd87de7deb68106a1b66c962df60d",
+        "size": 1874
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/LOGO_AND_MARKETING_AUDIT.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "35927d5550198322059c163b58381771125fb4a2",
+        "size": 5895
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/PDF_AUDIT.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "48f81b2e8c4a407d4f730004cd114aa1b2ccf941",
+        "size": 1209
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/check-website.cjs",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "114c252e22a208a5fd17a50df8c3eb339629e63d",
+        "size": 11837
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/connections-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "025f40ef8a7c9979a090ed3557aa4cd02f155557",
+        "size": 136759
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/connections-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9422f10d4e0ee80023ef4c239e1c361867954d9f",
+        "size": 70467
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/favicon-16.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d9c19f14e26ccf4676e26ff909c6024d4459976b",
+        "size": 8184
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/favicon-32.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9586f05c9c8f4df841f138102be0e0b41470a0bc",
+        "size": 11159
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/footer-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8254cda88ac00e66114b499b3e34e9752e246d63",
+        "size": 125749
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/footer-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "522e58156b85fb0115693d1f6a66ea25d242ef56",
+        "size": 56031
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/guide-footer-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a9f11be622c62789e468dfa64bc8f03d0580a7da",
+        "size": 145663
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/guide-footer-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bf87d5404eac634ffa084ef1e4851e3f9216d901",
+        "size": 78927
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/hero-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d0295cdb08ef940942f084c075e7e474ac9a08ad",
+        "size": 155481
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/hero-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dcc8a4245b446101f0014375a82f452333e01024",
+        "size": 65765
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/services-1440.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0d2dbabeb69012512c2ea60287f587b2be304a95",
+        "size": 96655
+      },
+      {
+        "path": "01_Brand_System/Review/CE-S062/services-390.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fe63681c986f91993a6b84b9397af76312fcca44",
+        "size": 67808
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e24e528044a1e8307300701958663d52b5518feb",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bce1a8899a89196f2961fb7a35cb4da47ab29c27",
+        "size": 6077
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/about.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f9b57b565cb3fc30eb463c80dcfc3c664ce391b4",
+        "size": 4258
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1d56286a0e9e4882ccbfbde28775843c98a4f641",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/PROVENANCE.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1d336493adb5ce070621bf4610e1db8b082d3453",
+        "size": 1325
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/chatgpt.webp",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8eee9847c610f8fde2fb4eb5029d8e885553a192",
+        "size": 2896
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/clarity-engine-logomark.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1e7b8d2ec2b79458a1b1dba09f02dcee19530787",
+        "size": 598811
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/claude.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2ba408abc214f01d82fdb113da2631c70c476d2a",
+        "size": 1198
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/copilot.svg",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "76115f3cbb1dfd468242a50330433ceaf1bc7543",
+        "size": 3436
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/dm-sans.ttf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6c789eadb84764a2d7f75fc989ccb78873ec1540",
+        "size": 48280
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/dmsans-OFL.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4430b85ac62998e2edb914360f9ebdfe43f4deaa",
+        "size": 4482
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/favicon.svg",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3287fa68f862e144cdc38fafdc23623d970ba10a",
+        "size": 798646
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/gemini.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c3991bb70910591066ae68ebf25c23f2d2765f07",
+        "size": 61823
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/google-workspace.svg",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5f77f0e63f725d8f44e9cba22d74ed609608a429",
+        "size": 13215
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/grok.svg",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4ddd6f9a90aa62a4f2d3771874a8a453d7081347",
+        "size": 9758
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/microsoft-365.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "597e8a384d1a20610a502261ebc627b8e9308c98",
+        "size": 13167
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/space-grotesk.ttf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f4f80025b75c29d644acc3a7e06cce169ccb9ac4",
+        "size": 69308
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/assets/spacegrotesk-OFL.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cb512b9af44ff61e75e1aad387b7424cdfab36a3",
+        "size": 4495
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1e2493e25caf33ed87341f63d8f0438f3a70ed19",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog/ai-setup-auckland.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f3503851102df98e94e75f58672fe4a33782f209",
+        "size": 6050
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog/better-ai-business-results.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "98b48c7857b85f3ea5cad04e8cb2d4d1f0a758ef",
+        "size": 5115
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog/index.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7860ae2aa4963860aa3d1cec2d0e12dfb97fe091",
+        "size": 4811
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/blog/which-ai-for-small-business.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dd3a2cfb9f7028a1b01ad1f5e4704fc08cb09c9a",
+        "size": 5300
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/config.js",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fde464093cfb6f4c68f0b117e696d6c9d4e3d9fd",
+        "size": 207
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/contact.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2d36c85d66e6734bb6d4cf5f1180b7008d915ec6",
+        "size": 4935
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b7b5d19437192fcd9b8cc9426680c77c368832cd",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f6bf3cbeda15f1098bd41d639ee64051b12dc047",
+        "size": 22544
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-claude-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ebd82a21ad4872dc486fa0d98f6e76b05e09841a",
+        "size": 22536
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cd94f7c64dc55784fcd4cbca242ebfb1743a2375",
+        "size": 22446
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "37a1ed5147e540c87a6f521a87c0c95baf3c7bc3",
+        "size": 22406
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-grok-cheat-sheet.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7cb90d6fa9d49ea611a53ffbd0c34e42ca2feb4b",
+        "size": 22913
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/guides.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ddd91c8a814ba88bafede1e619f5f163d3c33cc9",
+        "size": 7655
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/index.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6e19f73be5cfc15c90cac96a229df5a06897b2ae",
+        "size": 24100
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/pricing.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "faeef9c2f8b4826a5eec7a9fce6f08d71bbbb992",
+        "size": 6263
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/privacy.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aa8f4eab5c4a356cbabb10aa994b027719290eba",
+        "size": 4352
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0c9856d688e3e72040af8bffe7d20f6ff54fde8a",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/chatgpt-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f2ceb885764bec22ac472d9fcc334a07e7f8950d",
+        "size": 10647
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/claude-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b7ee48b32f6e379df975c63d39b551c04e42e01e",
+        "size": 10741
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/copilot-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "57c7b459fdf54db96f665042e2da404968c83f80",
+        "size": 10926
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/gemini-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "061059ae1345a879bb11e9147d633b5f3f863603",
+        "size": 10766
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/grok-cheat-sheet.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "59e8c19cef161ce9b63a50a3100abe7f9bfdc9c7",
+        "size": 10911
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/resources/resources.css",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "48f33b18fb15df5fc189a963e2ff47fddc02a2bf",
+        "size": 1255
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/robots.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a7826ec226a732109ea29836c9b742b03f222461",
+        "size": 112
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/services.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1a53524870692b43dc5b59e3795de8bee81fa26f",
+        "size": 7818
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "f2eb4253668f29e9856861c51eab4046764d8747",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/chatgpt.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d238aa6c43e27531fdd2907d33d6c4739ba2db31",
+        "size": 9108
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/claude.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c3aeb1b26aa666119701512b4640133ffabb52c",
+        "size": 9131
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/copilot.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "57c9f21c7151b2541429ed94690c6c47692f38b4",
+        "size": 9205
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/gemini.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1283c4885c407da95fc49bca670971d41c4c59ab",
+        "size": 9148
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/setups/grok.html",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6846359e2e74fc12267cb3c8669a88297a79153d",
+        "size": 9139
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/site.js",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "684990122defc4948137a26a0a551a33fbca9a69",
+        "size": 5215
+      },
+      {
+        "path": "01_Brand_System/Website_Mockup_v3/style.css",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1d5c85201165ebd11098b780f3ab1b9f4b366489",
+        "size": 32017
+      },
+      {
+        "path": "01_Brand_System/Website_Strategy",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4e6d4b368923b185b7d9dcf3d68c3b30c4db8b42",
+        "size": null
+      },
+      {
+        "path": "01_Brand_System/Website_Strategy/CE-WEB-EMAIL-001.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "90e4c16e18fae67d245f8767594ba281c45dfed1",
+        "size": 7243
+      },
+      {
+        "path": "02_Discovery",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "02_Discovery/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "03_Security",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "03_Security/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "04_Memory_and_Knowledge",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "04_Memory_and_Knowledge/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "05_Instruction_Generators",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "05_Instruction_Generators/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "06_Project_Architecture",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d6d059c88a201080671f16357017bf3410d54d13",
+        "size": null
+      },
+      {
+        "path": "06_Project_Architecture/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "72603c2789dead71148548f88b36083e264233f4",
+        "size": null
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/.gitattributes",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d72fd520b1c12f276273f6d5b6cbc0c7f3bbf884",
+        "size": 13
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Clarity_Engine_The_Machine.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "607843c12251e970d80f5fcbf971c53fa310e3e3",
+        "size": 360874
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5629f382722ceb63c9596fee3405caa30529cfdd",
+        "size": 6977
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Review",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "f406f60ede20308fccefb05ec01d09cce858f265",
+        "size": null
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Review/GITHUB_SAVE_RECORD.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ae8840ed12426ac87504c778c3229f126e94340f",
+        "size": 582
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Review/REVIEW_RECORD.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5b1e3b4b87de7813a714e4b56848d7211b0b93fe",
+        "size": 6017
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Review/SOURCE_RECORD.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d21986d7d6569d8bb28339bdccc7a19062111523",
+        "size": 2479
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Review/VERIFICATION.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "22562b8c63b312c9d6c0d05ce1409d42d1316a7f",
+        "size": 2828
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Review/build_diagram.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e9db2ed6c6998460c677c20ee473a1cb0972960d",
+        "size": 14431
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Review/clarity-engine-mark.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1e7b8d2ec2b79458a1b1dba09f02dcee19530787",
+        "size": 598811
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Review/navigation.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b8ca079f06863f0b7ca9bf094fe10aaca9749732",
+        "size": 3350
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/Review/verify_diagram.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4a3335a847114ea5d67d122481b7314695c4ee02",
+        "size": 3302
+      },
+      {
+        "path": "06_Project_Architecture/The_Machine/overview.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0d3efaa71081928ede36290df37f949cd8fe26e5",
+        "size": 121996
+      },
+      {
+        "path": "07_Integrations",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "07_Integrations/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "08_Workflows_and_Prompts",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "08_Workflows_and_Prompts/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "09_Document_Templates",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "09_Document_Templates/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "10_Deployment_and_Testing",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "10_Deployment_and_Testing/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "11_Training_and_Adoption",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "size": null
+      },
+      {
+        "path": "11_Training_and_Adoption/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0
+      },
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c1e9704bf61d80213c07c6842b6ccd8db115d1b2",
+        "size": 1707
+      }
+    ]
+  },
+  "checked_at": "2026-10-13T13:42:37.019117+13:00"
+}

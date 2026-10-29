@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "date": "2026-10-10",
+  "checks": [
+    "Owner No blocks all export controls and hides answers in direct print.",
+    "Account/workflow conditions, removal/undo, ordering and workflow switching preserve detail. Learning choice and material references retained.",
+    "Draft saved, closed, reopened, edited and saved again. Correction notes survive saving/reopening; originals stay distinct; acknowledgement resets. Markup remains inert.",
+    "v0.1/v0.2/v0.3 imports retain all populated original answers and permissions by source version; require fresh notes/recording choices; imported scripts never execute.",
+    "Staff/full shared terms, draft/reopen/correction and mobile width checks pass; existing questionnaire behaviour preserved."
+  ],
+  "widths": [
+    {
+      "name": "owner",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320
+    },
+    {
+      "name": "owner",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "name": "owner",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768
+    },
+    {
+      "name": "owner",
+      "width": 1280,
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "name": "workflow",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "name": "Staff_Discovery",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320
+    },
+    {
+      "name": "Staff_Discovery",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "name": "Staff_Discovery",
+      "width": 1280,
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "name": "Full_Discovery",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320
+    },
+    {
+      "name": "Full_Discovery",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "name": "Full_Discovery",
+      "width": 1280,
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "name": "BOOST owner",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "name": "BOOST instructions",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390
+    }
+  ],
+  "browserErrors": [],
+  "externalRequests": [],
+  "limits": [
+    "Author/sample-data checks only",
+    "No participant or assistive-technology trial",
+    "Actual Drive controls, return route, disposal and intended client device unverified",
+    "Staff/full manual permissions do not enforce owner export gate"
+  ]
+}

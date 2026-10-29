@@ -1,0 +1,55 @@
+{
+  "testId": "CE-S084-LIVE",
+  "route": "Codex assistant content generation plus existing local pack validation/rendering; no API or importer/server end-to-end generation",
+  "apiCalls": 0,
+  "model": "Exact current chat runtime not independently exposed",
+  "cases": [
+    {
+      "case": "case-a",
+      "selectedSources": 228,
+      "entries": 35,
+      "documents": 5,
+      "backgrounds": 1,
+      "structuralValidation": "pass",
+      "sourceAnchors": "pass",
+      "missingDocumentAndUnknownSourceRejection": "pass",
+      "draftAndRouteLabels": "pass",
+      "bannedEmDash": "absent",
+      "contentSpotChecks": "pass",
+      "renderedFiles": [
+        "case-a/01-business-summary.html",
+        "case-a/02-priority-report.html",
+        "case-a/03-setup-workbook.html",
+        "case-a/04-ai-configuration.html",
+        "case-a/05-quick-guide.html",
+        "case-a/06-background.html"
+      ],
+      "sha256": "0bcce64e354ec58cb5cf3e554f9495b7bef3e29d3305f0317793fbe98375fc02"
+    },
+    {
+      "case": "case-b",
+      "selectedSources": 20,
+      "entries": 28,
+      "documents": 5,
+      "backgrounds": 1,
+      "structuralValidation": "pass",
+      "sourceAnchors": "pass",
+      "missingDocumentAndUnknownSourceRejection": "pass",
+      "draftAndRouteLabels": "pass",
+      "bannedEmDash": "absent",
+      "contentSpotChecks": "pass",
+      "renderedFiles": [
+        "case-b/01-business-summary.html",
+        "case-b/02-priority-report.html",
+        "case-b/03-setup-workbook.html",
+        "case-b/04-ai-configuration.html",
+        "case-b/05-quick-guide.html",
+        "case-b/06-background.html"
+      ],
+      "sha256": "63ce376f3b9ce75c3334a4ee733ac0b279f00333251bb5ed713cb239d1bb7062"
+    }
+  ],
+  "originalAnswerFidelity": "225/225 exact",
+  "repeatAnswersPreserved": 74,
+  "originalsAndToolPreserved": 48
+}

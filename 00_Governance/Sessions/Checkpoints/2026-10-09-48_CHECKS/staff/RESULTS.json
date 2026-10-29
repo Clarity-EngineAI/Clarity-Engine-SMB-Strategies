@@ -1,0 +1,24 @@
+{
+  "staff": {
+    "status": "PASS",
+    "questions": 18,
+    "noteFields": 6,
+    "sections": 3,
+    "multipleProviders": true,
+    "accountTypesDistinct": true,
+    "skipPreservesAnswers": true,
+    "saveReopenImport": true,
+    "incompatibleFormRejected": true,
+    "correctionsReopen": true,
+    "originalAnswersPreserved": true,
+    "acknowledgementResets": true,
+    "markupInert": true,
+    "longAnswerExpands": true,
+    "mobileNoOverflow": true,
+    "keyboardNavigation": true,
+    "allSectionsPrint": true,
+    "externalRequests": [],
+    "browserErrors": []
+  },
+  "limits": "Fictional browser checks and screenshot inspection only. No participant trial, measured completion time, assistive-technology trial, real client information or account changes."
+}

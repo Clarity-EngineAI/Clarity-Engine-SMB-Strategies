@@ -1,0 +1,211 @@
+{
+  "session": "CE-S134-INTEGRATION-20261013-a6d2",
+  "status": "PASS",
+  "content_commit": "fcd3693158591c5674067993eb59628d37140d2c",
+  "record_commit": "b8a15990bc161e6ef46646962f48150375bd3171",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "verified_at": "2026-10-13T16:13:23.118056+13:00",
+  "files": [
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "sha256": "e0f45c0cd3052d5ba51781be609ab4c29283bea80098b73c7e030498ea3e1312",
+      "github_blob": "a7c77b9a3989f37cb55fcfabdf527ada00a5a48e",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md",
+      "sha256": "2123e5ae504ddfeb27923e7bec616f545c8379d999d5a3beb9fd7dd09de45979",
+      "github_blob": "ad7ecd3434cb1000bee7c34ff8c3a0931f619390",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "sha256": "87a5bef03a193b2de3653ebd9bf69c0353092676da759039e7ef57af666b4afc",
+      "github_blob": "d54d8dc769fe38998af10a93ad1846e551d3f284",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/FACILITATOR_NOTES_REVIEW.md",
+      "sha256": "770a617f736b1e957d73131631ce4ea7468951edd44b9a9427c4006f1a1564ad",
+      "github_blob": "33a67c13786ef33470f975737c0275b26b4c00c8",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+      "sha256": "29212116f5d17bd37f57b16a1025c53ddbd75efc65a548181f3d6c7ea71e0683",
+      "github_blob": "538e0ffb332997e5456006f3e02fb6f0a8b5e40d",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+      "sha256": "d67d0329d17e2f2cf8d5cae3819b62ee8a3a20398f11249c910b04c6e6cc2b59",
+      "github_blob": "13eee602bfdb567aba04b1764522688cd4c7611d",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "sha256": "6fc3ec926d4ebe6012e83583ebba795cc0652804daba0c58af9fc1e7a6d00f7b",
+      "github_blob": "67e5f00652d627b6a37952006b0ca30f49019005",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+      "sha256": "cd717a37bb34007e09f0f60f32f3699ec7474cc41623cf10e7d0d8c923e61760",
+      "github_blob": "d96bb33444fb16c137a33a2284fd9ce15d6b95f9",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "sha256": "28fb2e2aa0f27fd55389b7a569de70999c782fc8e24a4d8b5a72fa23d86aec4c",
+      "github_blob": "ad2d6c4c3205877cdd65194903a8eb7952ec95fa",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "sha256": "3c2a78d914e56bee59e5940bddacde122f17fb41eeee3ccba6737abd1f08f295",
+      "github_blob": "b862934283e99f645a6e9a8b1746c6fc32cd6641",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/ADDED_DESIGN_REQUIREMENTS.json",
+      "sha256": "03b4e496018047a7d7761f5389161185603ba9a4f584a2be4cb3500bec01d9ad",
+      "github_blob": "bc63f7b353054e72f79a0cd1d1ad551963b47c69",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CORRECTION_RECORD.json",
+      "sha256": "2d7c713efa755f4cb683ac18b4c525d6f1c6fce5321550f3f501fa3d9aac1559",
+      "github_blob": "43f40a9573d30bdca9c9feecfae4dde5abfcbd72",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CHECKS.json",
+      "sha256": "f9828625c658fd8e692e36704b220aa954882ad1da954c183f7892d13234174b",
+      "github_blob": "8b32d8c32f71d29ae6cc77a266c4c5a65c76f61d",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REQUEST.md",
+      "sha256": "40c70cdab1be2435669b7d19d5669243a3765fd4339c75f655978d28c839a643",
+      "github_blob": "128037d0dad705ed98c88bd8d1cc053e3d196d36",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/INFORMATION_AGREEMENT_REVIEW.md",
+      "sha256": "465c0bcf35f78bfc8a7cc81c1434af566e4f27fe76ee0a6cacaa985e1359075e",
+      "github_blob": "e2776b35cc87824172e15c2ca6ae078acc3d138e",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md",
+      "sha256": "3348c96fa3770cb66e442e9aec22940403bd0d108a9343976223a49ea53a2a01",
+      "github_blob": "cf583d76409d7d072c579908a6a8ab412a9cd265",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/AGREEMENT_PREPARATION.md",
+      "sha256": "eb38121448db5c7f1fe6e565a0aa11e8439b79bf231f3c7c38abcbc8bfa4cbed",
+      "github_blob": "a634286a3a15b65eb2d5f3856fd84bf75e0a5b51",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/ACCEPTANCE_RECORD.json",
+      "sha256": "74b36d3067038f53e643dd4d9bec4cb2597744a56cf4754b2d212a727a69a7f2",
+      "github_blob": "babf8fa9e1aea2589f587a3ed34b8d486bc2e4d4",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/REQUEST.md",
+      "sha256": "c06f77e21caceae8dc136df539103bcbf216f9138e3e3344164b47b2560a887a",
+      "github_blob": "78412ea91b7406c3005371ca646f3e8ec412311a",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/Background/FILE_REGISTER.json",
+      "sha256": "60869f195c1fb0ff8fe3726617f94712dc5852b498db42370574d2261e86d1b6",
+      "github_blob": "e383d6cec71e3cc9123715a9a66954a676287a06",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/Background/REVIEW_RECORD.md",
+      "sha256": "aa5c8818f23cd69f73e53daee61693bc3342f48b34bbcaed8985040e3cc25d13",
+      "github_blob": "7c64b61af7c6f6d47261bd6d227afe17f1f2d90f",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "sha256": "ca2a3bedcbe0ab5105fcc4df51a98dd6194f19929fde00940549270267cfbadc",
+      "github_blob": "af021440e4286fd27929142016ecb845b308c676",
+      "restored_and_readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/INTEGRATION_GAPS_REVIEW.md",
+      "sha256": "f7bb47a28539bc5b3ee6ce838fd717f50e3fef998b041008267922c7ee49d758",
+      "github_blob": "1bb077f9d21b728e74c87f2680e395029ea2deee",
+      "restored_and_readable": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "6ebdd474a4a6784d51fa448d2e8057b40331b5c54809536419a053abcc370fa2",
+      "github_blob": "9699aa54691d15649ef4a35cde6a9619d70bd221",
+      "restored_and_readable": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "77c81d753bb222604debe66c586fb6ee55200b85266ce348d338488cd965446b",
+      "github_blob": "61981a6ad0ee6b6d797a3fb14a40b4bf78c6ed5a",
+      "restored_and_readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_REVIEW.md",
+      "sha256": "b5d372fdb7bec3b60d1a16584ed1742ec22b2b1a6ce5184db87c026a1df4d91e",
+      "github_blob": "eba739ac2e7766d2b0af418e06679ab76ea106e8",
+      "restored_and_readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-134-a6d2_CE-R134-INTEGRATION.md",
+      "sha256": "6c1094e2c71307d937f22b5132fee6c39a5738acfe5757db7d519e1d70cddd35",
+      "github_blob": "68b4d1cbcbfa34fe902f52e461edbd86a1a9935d",
+      "restored_and_readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/PREFLIGHT.json",
+      "sha256": "f660de416af0f34bc3a8e9b9ecaf3df4bd5d2fb3b924ef363957a500b28cfd78",
+      "github_blob": "f134937567c63e593e4bae5b99d30fd91246f518",
+      "restored_and_readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/INCLUSION.json",
+      "sha256": "2e3f465aae105d7f10d845b2f43fb43dbd0e8c9d5acc8e5169dea576d1b930ed",
+      "github_blob": "f196b5c0aedde8c84712115f806a2c17a4c6e63e",
+      "restored_and_readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/CHECKS.json",
+      "sha256": "50247f77890003bb659243ab1b6be4c3869ececf1db11639a3ac1f2441f8dbc5",
+      "github_blob": "35b7a2dcb6ad3cbbce66eab8f82d50ded2d3fbe7",
+      "restored_and_readable": true
+    },
+    {
+      "path": "00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md",
+      "sha256": "4456f631042e39653947c2f68ebea52770efb4100440b0e4db086ad8dd55c069",
+      "github_blob": "2ad4cd0d57bb89a49a120f7425cd7410f9296b1d",
+      "restored_and_readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_CHECKS/RESTORE.json",
+      "sha256": "dd48be37bb18342746c44596df3df803be678c5a6edc2a6ce427d494cd570ea5",
+      "github_blob": "eb995d520f7c70311335b657a70f5c181c5ae3bd",
+      "restored_and_readable": true
+    }
+  ],
+  "distinct_files": 32,
+  "fresh_network_final_clone": "/Users/admin/Documents/Codex/2026-10-13/clarity-integration-save/restore-final-s134",
+  "main_and_pr1_unchanged": true,
+  "pr2_open_draft": true,
+  "root_head_index_and_sources_preserved": true,
+  "repository_private_pages_off": true,
+  "workflows_runs_webhooks_deployments": 0,
+  "finite_sequence": "Two commits complete; no further receipt commit",
+  "limits": "Review package only; baseline code, maps, client records, three histories and mixed backlog remain local. Apps/external consumers incomplete. No runtime/visual/participant/full recovery check."
+}

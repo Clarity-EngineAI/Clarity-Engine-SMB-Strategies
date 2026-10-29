@@ -1,0 +1,223 @@
+{
+  "route": "isolated headless Chrome for saved local HTML files",
+  "pages": [
+    {
+      "case": "case-a",
+      "file": "01-business-summary.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Business summary",
+      "height": 1340,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-a",
+      "file": "01-business-summary.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Business summary",
+      "height": 1950,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-a",
+      "file": "02-priority-report.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Priority report",
+      "height": 1364,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-a",
+      "file": "02-priority-report.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Priority report",
+      "height": 1974,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-a",
+      "file": "03-setup-workbook.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Proposed setup workbook",
+      "height": 1284,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-a",
+      "file": "03-setup-workbook.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Proposed setup workbook",
+      "height": 1870,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-a",
+      "file": "04-ai-configuration.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Draft AI configuration pack",
+      "height": 1404,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-a",
+      "file": "04-ai-configuration.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Draft AI configuration pack",
+      "height": 2081,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-a",
+      "file": "05-quick-guide.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Quick guide",
+      "height": 1396,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-a",
+      "file": "05-quick-guide.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Quick guide",
+      "height": 2078,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-a",
+      "file": "06-background.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Background record",
+      "height": 36955,
+      "linkChecks": 181
+    },
+    {
+      "case": "case-a",
+      "file": "06-background.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Background record",
+      "height": 49711,
+      "linkChecks": 362
+    },
+    {
+      "case": "case-b",
+      "file": "01-business-summary.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Business summary",
+      "height": 1212,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-b",
+      "file": "01-business-summary.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Business summary",
+      "height": 1750,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-b",
+      "file": "02-priority-report.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Priority report",
+      "height": 1124,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-b",
+      "file": "02-priority-report.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Priority report",
+      "height": 1518,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-b",
+      "file": "03-setup-workbook.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Proposed setup workbook",
+      "height": 1196,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-b",
+      "file": "03-setup-workbook.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Proposed setup workbook",
+      "height": 1638,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-b",
+      "file": "04-ai-configuration.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Draft AI configuration pack",
+      "height": 1380,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-b",
+      "file": "04-ai-configuration.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Draft AI configuration pack",
+      "height": 1961,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-b",
+      "file": "05-quick-guide.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Quick guide",
+      "height": 1308,
+      "linkChecks": 1
+    },
+    {
+      "case": "case-b",
+      "file": "05-quick-guide.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Quick guide",
+      "height": 1966,
+      "linkChecks": 2
+    },
+    {
+      "case": "case-b",
+      "file": "06-background.html",
+      "width": 1360,
+      "horizontalOverflow": false,
+      "heading": "Background record",
+      "height": 8623,
+      "linkChecks": 102
+    },
+    {
+      "case": "case-b",
+      "file": "06-background.html",
+      "width": 390,
+      "horizontalOverflow": false,
+      "heading": "Background record",
+      "height": 13426,
+      "linkChecks": 204
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

@@ -1,0 +1,61 @@
+{
+  "task": "CE-S087-PACKSCOPE",
+  "date": "2026-10-10 Pacific/Auckland",
+  "status": "PASS",
+  "checks": {
+    "all_outputs_saved_and_read_back": true,
+    "manifest_version_1_82": true,
+    "context_version_0_83": true,
+    "D95_unique": true,
+    "master_CE006_to_CE018_rows_unchanged": true,
+    "font_D94_task_Q14_unchanged": true,
+    "font_closeout_body_preserved": true,
+    "previous_index_preserved": true,
+    "prompt_checkpoint_pointer_index_match": true,
+    "scope_link_destinations_exist": true,
+    "P1_ready_and_API_blocked": true,
+    "protected_files_unchanged": true,
+    "no_em_dash_in_new_outputs": true,
+    "model_consistent": true
+  },
+  "protected_primary_files": 92,
+  "protected_concurrent_font_files": 117,
+  "changed_protected_files": [],
+  "missing_links": [],
+  "saved_outputs": {
+    "02_Discovery/Internal/CE-005_PACK_SETUP_SCOPE_AND_DEPENDENCIES.md": {
+      "bytes": 16845,
+      "sha256": "460d508baeab099b6841f5f6ec95d612a9e7b9a1a7458404e960d5d81ef1b046"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-087_PACK_SETUP_SCOPE_AND_DEPENDENCIES.md": {
+      "bytes": 5898,
+      "sha256": "3575ddfd4b1c4583573a8580833541e316f53919235e4c113321a3ae82b201f6"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-087_CE-R087-PACKSCOPE.md": {
+      "bytes": 5790,
+      "sha256": "e65f275b9a0a026602ab0055a273ee9ba3fd51b8a0dccdcbdf8e1df918cea097"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 131224,
+      "sha256": "bb0849f1c6ac88605bfbb67457f3ce6edfe5f0462f826dda45df2169cec0b8e7"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 17482,
+      "sha256": "2c4db89663185b1b8a6dbea88508c8a5b31de40bf7b9e9e5de654c3a44825a9a"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 32007,
+      "sha256": "28d27dde64a1ddb6921597b86422bcef105db3554a6ca387e357dde8244e3fed"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 3646,
+      "sha256": "5f1ef34a3ea0a590868241d4096f2cb91c2b53b2af1821d29be4eb5d7a0b239e"
+    }
+  },
+  "limits": [
+    "Planning and prose checks only",
+    "No procedure/pack/generator implementation",
+    "No account observation or participant/recovery/control/API trial",
+    "No Git mutation or remote backup verification"
+  ]
+}

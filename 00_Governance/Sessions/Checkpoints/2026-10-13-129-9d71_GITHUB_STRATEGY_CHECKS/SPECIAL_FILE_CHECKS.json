@@ -1,0 +1,14 @@
+{
+  "configured_filter_monitor_include_keys": [
+    "filter.lfs.clean",
+    "filter.lfs.smudge",
+    "filter.lfs.process",
+    "filter.lfs.required"
+  ],
+  "symlinks": [],
+  "submodules": [],
+  "large_local_files_above_50MiB": [],
+  "lfs_scope": "Global LFS filters configured, but git-lfs executable unavailable. All small reachable-history blobs scanned directly for standard LFS pointer header; no LFS tool installed or run successfully.",
+  "reachable_blobs_checked_for_small_pointers": 4389,
+  "lfs_pointer_hits": []
+}

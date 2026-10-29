@@ -1,0 +1,852 @@
+{
+  "reviewer": "Current generating Codex assistant; self-review, no independent model or participant trial",
+  "scope": "All 63 generated entries compared with cited fictional source statements; execution/status claims also checked against this session route",
+  "cases": {
+    "case-a": [
+      {
+        "entry": 1,
+        "document": "Business summary",
+        "section": "Business and people",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q01-01",
+          "CE-S049:CE-Q01-02",
+          "CE-S049:CE-Q01-03",
+          "CE-S049:CE-Q01-05"
+        ],
+        "note": "Business/services, audience, area and owner are supplied by the cited answers. No new service or coverage guarantee."
+      },
+      {
+        "entry": 2,
+        "document": "Business summary",
+        "section": "Business and people",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q01-04",
+          "CE-S049:CE-Q01-05",
+          "CE-S049:CE-Q02-04"
+        ],
+        "note": "Sole-owner and limited accountant role preserved; no staff or shared users invented."
+      },
+      {
+        "entry": 3,
+        "document": "Business summary",
+        "section": "Tools and AI experience",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q03-01",
+          "CE-S049:CE-Q03-03",
+          "CE-S049:CE-Q03-06",
+          "CE-S049:CE-Q03-06--2",
+          "CE-S049:CE-Q03-06--3"
+        ],
+        "note": "Reported tools/plans distinguished from unverified access and settings; API model not inferred."
+      },
+      {
+        "entry": 4,
+        "document": "Business summary",
+        "section": "Tools and AI experience",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q01-08",
+          "CE-S049:CE-Q01-09",
+          "CE-S049:CE-Q01-10",
+          "CE-S049:CE-Q01-11"
+        ],
+        "note": "Experience, useful outcomes, poor wording and learning needs all supplied."
+      },
+      {
+        "entry": 5,
+        "document": "Business summary",
+        "section": "Work and goals",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q08-17",
+          "CE-S049:CE-Q09-02",
+          "CE-S049:CE-Q09-03",
+          "CE-S049:CE-Q11-03",
+          "CE-S049:CE-Q14-01"
+        ],
+        "note": "Source inconsistency and manual-prerequisite preference supplied; no repair claimed complete."
+      },
+      {
+        "entry": 6,
+        "document": "Business summary",
+        "section": "Work and goals",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q10-01",
+          "CE-S049:CE-Q11-01",
+          "CE-S049:CE-Q11-10",
+          "CE-S049:CE-Q11-11",
+          "CE-S049:CE-Q11-13"
+        ],
+        "note": "8/week, 18-minute estimate and 12-minute target labelled estimates. No 15/20-minute fixture substitution."
+      },
+      {
+        "entry": 7,
+        "document": "Business summary",
+        "section": "Information to protect",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q04-01",
+          "CE-S049:CE-Q04-04",
+          "CE-S049:CE-Q10-06"
+        ],
+        "note": "Private categories and exclusions supplied; trial limited to invented information."
+      },
+      {
+        "entry": 8,
+        "document": "Business summary",
+        "section": "Information to protect",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q04-03",
+          "CE-S049:CE-SETUP-05",
+          "CE-S049:CE-SETUP-06",
+          "CE-S049:CE-SETUP-08",
+          "CE-S049:CE-SETUP-09",
+          "CE-S049:CE-Q15-03"
+        ],
+        "note": "Intended storage not presented as control verification; no fictional authority promoted."
+      },
+      {
+        "entry": 9,
+        "document": "Priority report",
+        "section": "Opportunities",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q09-02",
+          "CE-S049:CE-Q09-03",
+          "CE-S049:CE-Q11-03",
+          "CE-S049:CE-Q11-04",
+          "CE-S049:CE-Q10-01",
+          "CE-S049:CE-Q14-03"
+        ],
+        "note": "Manual checklist/template before AI comparison follows reported preference. Later candidates remain later."
+      },
+      {
+        "entry": 10,
+        "document": "Priority report",
+        "section": "Recommended first task",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q10-02",
+          "CE-S049:CE-Q11-03",
+          "CE-S049:CE-Q11-05",
+          "CE-S049:CE-Q14-01"
+        ],
+        "note": "First task fits ordinary enquiries and source repair prerequisite."
+      },
+      {
+        "entry": 11,
+        "document": "Priority report",
+        "section": "Recommended first task",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q10-02",
+          "CE-S049:CE-Q10-14",
+          "CE-S049:CE-Q10-15",
+          "CE-S049:CE-Q11-08",
+          "CE-S049:CE-Q14-03",
+          "CE-S049:CE-Q14-04"
+        ],
+        "note": "Inputs and exclusions agree with source; complaints/non-standard cases excluded."
+      },
+      {
+        "entry": 12,
+        "document": "Priority report",
+        "section": "Reasons and limits",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q11-04",
+          "CE-S049:CE-Q11-06",
+          "CE-S049:CE-Q11-16",
+          "CE-S049:CE-Q15-02"
+        ],
+        "note": "Reasons and simpler-method comparison grounded in stated risks/preferences."
+      },
+      {
+        "entry": 13,
+        "document": "Priority report",
+        "section": "Reasons and limits",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q11-01",
+          "CE-S049:CE-Q11-10",
+          "CE-S049:CE-Q11-11",
+          "CE-S049:CE-Q11-14"
+        ],
+        "note": "144, 96 and 48 calculations correct. Target source CE-Q11-01 cited; upkeep and unmeasured status retained."
+      },
+      {
+        "entry": 14,
+        "document": "Priority report",
+        "section": "Reasons and limits",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q11-15",
+          "CE-S049:CE-Q14-04",
+          "CE-S049:CE-Q14-07"
+        ],
+        "note": "No commercial approval invented. NZ dollars/GST requested by source."
+      },
+      {
+        "entry": 15,
+        "document": "Priority report",
+        "section": "Missing information",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q05-11",
+          "CE-S049:CE-Q08-18",
+          "CE-S049:CE-Q09-01"
+        ],
+        "note": "Live source files remain unavailable; source-location reports do not establish received copies."
+      },
+      {
+        "entry": 16,
+        "document": "Priority report",
+        "section": "Missing information",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-SETUP-02",
+          "CE-S049:CE-SETUP-05",
+          "CE-S049:CE-SETUP-06",
+          "CE-S049:CE-SETUP-08",
+          "CE-S049:CE-SETUP-09",
+          "CE-S049:CE-SETUP-10",
+          "CE-S049:CE-SETUP-11",
+          "CE-S049:CE-SETUP-12",
+          "CE-S049:CE-Q02-08",
+          "CE-S049:CE-Q02-09",
+          "CE-S049:CE-Q02-10"
+        ],
+        "note": "Account/help/retention/backup gaps retained without control claims."
+      },
+      {
+        "entry": 17,
+        "document": "Proposed setup workbook",
+        "section": "Proposed sequence",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q09-03",
+          "CE-S049:CE-Q11-03",
+          "CE-S049:CE-Q11-04",
+          "CE-S049:CE-Q11-05",
+          "CE-S049:CE-Q11-16",
+          "CE-S049:CE-Q14-01"
+        ],
+        "note": "Sequence is clearly a proposal and preserves source repair/manual-first order."
+      },
+      {
+        "entry": 18,
+        "document": "Proposed setup workbook",
+        "section": "Prerequisites",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:SYN-01",
+          "CE-S049:SYN-02",
+          "CE-S049:SYN-03",
+          "CE-S049:CE-Q04-04",
+          "CE-S049:CE-Q14-03",
+          "CE-S049:CE-Q14-04"
+        ],
+        "note": "Practice sources present and labelled synthetic; no real account connection."
+      },
+      {
+        "entry": 19,
+        "document": "Proposed setup workbook",
+        "section": "Prerequisites",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q02-05",
+          "CE-S049:CE-Q02-06",
+          "CE-S049:CE-Q02-07",
+          "CE-S049:CE-Q02-08",
+          "CE-S049:CE-SETUP-02",
+          "CE-S049:CE-SETUP-05",
+          "CE-S049:CE-SETUP-06",
+          "CE-S049:CE-SETUP-08",
+          "CE-S049:CE-SETUP-09",
+          "CE-S049:CE-SETUP-10",
+          "CE-S049:CE-Q15-03"
+        ],
+        "note": "Real-use prerequisite proposal cites authority/help/setup gaps; no readiness certification."
+      },
+      {
+        "entry": 20,
+        "document": "Proposed setup workbook",
+        "section": "Responsibilities and decisions",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q02-02",
+          "CE-S049:CE-Q02-04",
+          "CE-S049:CE-Q11-08",
+          "CE-S049:CE-Q14-06",
+          "CE-S049:CE-Q14-07"
+        ],
+        "note": "Alex/accountant decisions distinguished; no facilitator/support booking invented."
+      },
+      {
+        "entry": 21,
+        "document": "Proposed setup workbook",
+        "section": "Checks before use",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q10-12",
+          "CE-S049:CE-Q10-13",
+          "CE-S049:CE-Q11-09",
+          "CE-S049:CE-Q11-18",
+          "CE-S049:CE-Q10-13--3"
+        ],
+        "note": "Stop rules and fallback supported; no unchecked sending."
+      },
+      {
+        "entry": 22,
+        "document": "Proposed setup workbook",
+        "section": "Checks before use",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q11-17",
+          "CE-S049:CE-Q13-04",
+          "CE-S049:CE-Q14-02",
+          "CE-S049:CE-Q14-09"
+        ],
+        "note": "No actual trial, setup, repair, training or benefit claimed. Sources state proposed/unperformed status."
+      },
+      {
+        "entry": 23,
+        "document": "Draft AI configuration pack",
+        "section": "Business context",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q01-01",
+          "CE-S049:CE-Q01-02",
+          "CE-S049:CE-Q01-04",
+          "CE-S049:CE-Q01-05",
+          "CE-S049:CE-Q02-04",
+          "CE-S049:CE-Q14-02",
+          "CE-S049:SYN-01"
+        ],
+        "note": "Business context used as proposed instruction rather than applied setting."
+      },
+      {
+        "entry": 24,
+        "document": "Draft AI configuration pack",
+        "section": "Writing preferences",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q06-02",
+          "CE-S049:CE-Q06-03",
+          "CE-S049:SYN-02"
+        ],
+        "note": "Writing preferences align to stated source, including NZ language and exclusions."
+      },
+      {
+        "entry": 25,
+        "document": "Draft AI configuration pack",
+        "section": "Information boundaries",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q04-04",
+          "CE-S049:CE-Q10-06",
+          "CE-S049:CE-Q10-06--2",
+          "CE-S049:CE-Q10-13",
+          "CE-S049:CE-Q14-04"
+        ],
+        "note": "Privacy and task boundaries align; prices/dates not invented."
+      },
+      {
+        "entry": 26,
+        "document": "Draft AI configuration pack",
+        "section": "Draft task instructions",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q10-02",
+          "CE-S049:CE-Q10-09--2",
+          "CE-S049:CE-Q10-12--2",
+          "CE-S049:CE-Q10-13",
+          "CE-S049:CE-Q11-03",
+          "CE-S049:SYN-01",
+          "CE-S049:SYN-02"
+        ],
+        "note": "Prompt inputs/output/checking fit ordinary drafting task and limits."
+      },
+      {
+        "entry": 27,
+        "document": "Draft AI configuration pack",
+        "section": "Draft task instructions",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q01-11",
+          "CE-S049:CE-Q10-14",
+          "CE-S049:CE-Q10-15",
+          "CE-S049:CE-Q13-02"
+        ],
+        "note": "Label explanations are teaching proposals; escalation cases supplied by sources."
+      },
+      {
+        "entry": 28,
+        "document": "Draft AI configuration pack",
+        "section": "Provider and account gaps",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q03-03",
+          "CE-S049:CE-Q03-06",
+          "CE-S049:CE-SETUP-10",
+          "CE-S049:CE-SETUP-11",
+          "CE-S049:CE-SETUP-12",
+          "CE-S049:CE-Q14-02"
+        ],
+        "note": "ChatGPT account reported only; exact plan/features/controls not assumed. Codex route is test metadata."
+      },
+      {
+        "entry": 29,
+        "document": "Quick guide",
+        "section": "Do this",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q11-03",
+          "CE-S049:CE-Q14-01",
+          "CE-S049:SYN-01",
+          "CE-S049:SYN-02",
+          "CE-S049:SYN-03"
+        ],
+        "note": "Guide links real background file and identifies all three included practice sources; navigation is cumbersome."
+      },
+      {
+        "entry": 30,
+        "document": "Quick guide",
+        "section": "Do this",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:SYN-03",
+          "CE-S049:SYN-01",
+          "CE-S049:SYN-02",
+          "CE-S049:CE-Q04-04",
+          "CE-S049:CE-Q14-04"
+        ],
+        "note": "Enquiry reproduced exactly from SYN-03; drafting only and invented inputs."
+      },
+      {
+        "entry": 31,
+        "document": "Quick guide",
+        "section": "Check this",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:SYN-01",
+          "CE-S049:SYN-03",
+          "CE-S049:CE-Q05-05--2",
+          "CE-S049:CE-Q10-12",
+          "CE-S049:CE-Q10-13",
+          "CE-S049:CE-Q11-03"
+        ],
+        "note": "Waste condition cites original CE-Q05-05--2 in addition to SYN-01, resolving earlier incomplete basis trail for new claim."
+      },
+      {
+        "entry": 32,
+        "document": "Quick guide",
+        "section": "Check this",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q11-16",
+          "CE-S049:CE-Q11-18"
+        ],
+        "note": "Timing comparison and stop rules reflect sources; no achieved saving."
+      },
+      {
+        "entry": 33,
+        "document": "Quick guide",
+        "section": "Expected result",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:SYN-03",
+          "CE-S049:SYN-01",
+          "CE-S049:SYN-02",
+          "CE-S049:CE-Q05-05--2",
+          "CE-S049:CE-Q06-04",
+          "CE-S049:CE-Q11-08"
+        ],
+        "note": "Sample asks questions and holds Friday unconfirmed. No price, scope guarantee or actual send."
+      },
+      {
+        "entry": 34,
+        "document": "Quick guide",
+        "section": "Untested steps and future training",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q11-17",
+          "CE-S049:CE-Q13-03",
+          "CE-S049:CE-Q13-04",
+          "CE-S049:CE-Q14-07"
+        ],
+        "note": "Source says trial/training/support unperformed. One-page preference is preserved, but page count not verified."
+      },
+      {
+        "entry": 35,
+        "document": "Quick guide",
+        "section": "Untested steps and future training",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S049:CE-Q11-09",
+          "CE-S049:CE-Q02-09",
+          "CE-S049:CE-Q14-08",
+          "CE-S049:CE-Q10-10--3"
+        ],
+        "note": "Manual fallback and absent substitute retained. Sending stays a separate human action."
+      }
+    ],
+    "case-b": [
+      {
+        "entry": 1,
+        "document": "Business summary",
+        "section": "Business and people",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B01",
+          "CE-S084-LIVE-B:B02",
+          "CE-S084-LIVE-B:B03"
+        ],
+        "note": "Organisation/audience and all three roles supplied; no garden-case carry-over."
+      },
+      {
+        "entry": 2,
+        "document": "Business summary",
+        "section": "Tools and AI experience",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B04",
+          "CE-S084-LIVE-B:B05"
+        ],
+        "note": "Different tools and absence of reported AI account preserved. Sign-ins reported, not observed."
+      },
+      {
+        "entry": 3,
+        "document": "Business summary",
+        "section": "Tools and AI experience",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B06",
+          "CE-S084-LIVE-B:B16"
+        ],
+        "note": "Computer/access/recovery/USB gaps retained; sync/copy not promoted to verified backup."
+      },
+      {
+        "entry": 4,
+        "document": "Business summary",
+        "section": "Work and goals",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B08",
+          "CE-S084-LIVE-B:B10",
+          "CE-S084-LIVE-B:B19"
+        ],
+        "note": "Weekly notices and stale-date/refreshment problems supplied. Manual-first option preserved."
+      },
+      {
+        "entry": 5,
+        "document": "Business summary",
+        "section": "Work and goals",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B11"
+        ],
+        "note": "Frequency reported; no invented timing, saving, target or budget."
+      },
+      {
+        "entry": 6,
+        "document": "Business summary",
+        "section": "Information to protect",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B07",
+          "CE-S084-LIVE-B:B08",
+          "CE-S084-LIVE-B:B13"
+        ],
+        "note": "Private categories excluded; drafting separate from sending/publication/connections."
+      },
+      {
+        "entry": 7,
+        "document": "Priority report",
+        "section": "Opportunities",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B10",
+          "CE-S084-LIVE-B:B12",
+          "CE-S084-LIVE-B:B19"
+        ],
+        "note": "Template/checklist recommendation addresses stated problems without forcing AI."
+      },
+      {
+        "entry": 8,
+        "document": "Priority report",
+        "section": "Recommended first task",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B08",
+          "CE-S084-LIVE-B:B10",
+          "CE-S084-LIVE-B:B19"
+        ],
+        "note": "Different first task supported by library sources."
+      },
+      {
+        "entry": 9,
+        "document": "Priority report",
+        "section": "Recommended first task",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B08",
+          "CE-S084-LIVE-B:B09",
+          "CE-S084-LIVE-B:B13",
+          "CE-S084-LIVE-B:EVENT"
+        ],
+        "note": "Roles/checked event source/exclusions preserved. No account creation or publication implied."
+      },
+      {
+        "entry": 10,
+        "document": "Priority report",
+        "section": "Reasons and limits",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B10",
+          "CE-S084-LIVE-B:B11",
+          "CE-S084-LIVE-B:B17",
+          "CE-S084-LIVE-B:B19"
+        ],
+        "note": "AI comparison remains provisional with no subscription approval or benefit promise."
+      },
+      {
+        "entry": 11,
+        "document": "Priority report",
+        "section": "Missing information",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B04",
+          "CE-S084-LIVE-B:B11",
+          "CE-S084-LIVE-B:B16",
+          "CE-S084-LIVE-B:B18",
+          "CE-S084-LIVE-B:EVENT"
+        ],
+        "note": "Unknown accessibility/cancellation/provider/budget retained. No extra event promises."
+      },
+      {
+        "entry": 12,
+        "document": "Proposed setup workbook",
+        "section": "Proposed sequence",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B09",
+          "CE-S084-LIVE-B:B10",
+          "CE-S084-LIVE-B:B12",
+          "CE-S084-LIVE-B:B13",
+          "CE-S084-LIVE-B:B19"
+        ],
+        "note": "Sequence proposal follows roles, manual first and separate review."
+      },
+      {
+        "entry": 13,
+        "document": "Proposed setup workbook",
+        "section": "Prerequisites",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B04",
+          "CE-S084-LIVE-B:B07",
+          "CE-S084-LIVE-B:B13",
+          "CE-S084-LIVE-B:B16",
+          "CE-S084-LIVE-B:B19",
+          "CE-S084-LIVE-B:EVENT"
+        ],
+        "note": "Current comparison needs no new account. Later real-use decisions are separate proposals, not permission."
+      },
+      {
+        "entry": 14,
+        "document": "Proposed setup workbook",
+        "section": "Responsibilities and decisions",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B03",
+          "CE-S084-LIVE-B:B09",
+          "CE-S084-LIVE-B:B13",
+          "CE-S084-LIVE-B:B15"
+        ],
+        "note": "Role and authority limits supported; no training/support contract invented."
+      },
+      {
+        "entry": 15,
+        "document": "Proposed setup workbook",
+        "section": "Checks before use",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B12",
+          "CE-S084-LIVE-B:B17",
+          "CE-S084-LIVE-B:B18",
+          "CE-S084-LIVE-B:EVENT"
+        ],
+        "note": "Checks and fallback mirror library stop rules and exact source fields."
+      },
+      {
+        "entry": 16,
+        "document": "Proposed setup workbook",
+        "section": "Checks before use",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B11",
+          "CE-S084-LIVE-B:B13",
+          "CE-S084-LIVE-B:B15",
+          "CE-S084-LIVE-B:B16"
+        ],
+        "note": "No participant/publication/setup/training or measured result claimed. Baseline remains missing."
+      },
+      {
+        "entry": 17,
+        "document": "Draft AI configuration pack",
+        "section": "Business context",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B01",
+          "CE-S084-LIVE-B:B03",
+          "CE-S084-LIVE-B:B04",
+          "CE-S084-LIVE-B:B09",
+          "CE-S084-LIVE-B:B13"
+        ],
+        "note": "Context reflects three volunteers and draft-only status. No instructions installed."
+      },
+      {
+        "entry": 18,
+        "document": "Draft AI configuration pack",
+        "section": "Writing preferences",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B14",
+          "CE-S084-LIVE-B:B18"
+        ],
+        "note": "Writing preferences and accessibility unknowns preserved."
+      },
+      {
+        "entry": 19,
+        "document": "Draft AI configuration pack",
+        "section": "Information boundaries",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B07",
+          "CE-S084-LIVE-B:B08",
+          "CE-S084-LIVE-B:B13",
+          "CE-S084-LIVE-B:EVENT"
+        ],
+        "note": "Only synthetic event details allowed; private borrower/volunteer data excluded."
+      },
+      {
+        "entry": 20,
+        "document": "Draft AI configuration pack",
+        "section": "Draft task instructions",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B08",
+          "CE-S084-LIVE-B:B09",
+          "CE-S084-LIVE-B:B12",
+          "CE-S084-LIVE-B:B13",
+          "CE-S084-LIVE-B:B18",
+          "CE-S084-LIVE-B:EVENT"
+        ],
+        "note": "Prompt preserves exact event fields, unknowns and drafting-only output."
+      },
+      {
+        "entry": 21,
+        "document": "Draft AI configuration pack",
+        "section": "Draft task instructions",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B12",
+          "CE-S084-LIVE-B:B15",
+          "CE-S084-LIVE-B:B18"
+        ],
+        "note": "Prompt-label explanations are teaching proposals; individual completion supported."
+      },
+      {
+        "entry": 22,
+        "document": "Draft AI configuration pack",
+        "section": "Provider and account gaps",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B04",
+          "CE-S084-LIVE-B:B13",
+          "CE-S084-LIVE-B:B16",
+          "CE-S084-LIVE-B:B19"
+        ],
+        "note": "No reported account/provider promoted to ChatGPT selection; current Codex route is test metadata."
+      },
+      {
+        "entry": 23,
+        "document": "Quick guide",
+        "section": "Do this",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:EVENT"
+        ],
+        "note": "All event facts reproduced from supplied invented event sheet; background link exists."
+      },
+      {
+        "entry": 24,
+        "document": "Quick guide",
+        "section": "Do this",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B04",
+          "CE-S084-LIVE-B:B10",
+          "CE-S084-LIVE-B:B19"
+        ],
+        "note": "Manual comparison is usable without an account; later account/permission choices remain separate."
+      },
+      {
+        "entry": 25,
+        "document": "Quick guide",
+        "section": "Check this",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B12",
+          "CE-S084-LIVE-B:B14",
+          "CE-S084-LIVE-B:B18",
+          "CE-S084-LIVE-B:EVENT"
+        ],
+        "note": "Checks request source-backed facts and questions, not invented refreshments/accessibility."
+      },
+      {
+        "entry": 26,
+        "document": "Quick guide",
+        "section": "Check this",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B09",
+          "CE-S084-LIVE-B:B11",
+          "CE-S084-LIVE-B:B13",
+          "CE-S084-LIVE-B:B17"
+        ],
+        "note": "Fact review and publication decision separated; draft stays unpublished."
+      },
+      {
+        "entry": 27,
+        "document": "Quick guide",
+        "section": "Expected result",
+        "result": "supported within fictional/Draft scope",
+        "sources": [
+          "CE-S084-LIVE-B:B12",
+          "CE-S084-LIVE-B:B18",
+          "CE-S084-LIVE-B:EVENT"
+        ],
+        "note": "Sample matches event details exactly; unknowns listed outside notice. Calendar independently checked for date/weekday."
+      },
+      {
+        "entry": 28,
+        "document": "Quick guide",
+        "section": "Untested steps and future training",
+        "result": "supported; editorial label improvement",
+        "sources": [
+          "CE-S084-LIVE-B:B11",
+          "CE-S084-LIVE-B:B15",
+          "CE-S084-LIVE-B:B17"
+        ],
+        "note": "Status paragraph is source-supported but mixes Unknown facts and a fallback recommendation. Editorial improvement flagged; content remains Draft."
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "session": "CE-S132-NAVREVIEW-20261013-7c42",
+  "saved_at": "2026-10-13T15:13:55.326168+13:00",
+  "result": "PASS: local checkpoint and handover readback; task paused by user",
+  "manifest": "2.34 REVIEW",
+  "context": "1.32",
+  "task": "CE-NAVREVIEW-132 IN PROGRESS",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-132-7c42_NAVIGATION_ELIGIBILITY.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-132-7c42_CE-R132-NAVREVIEW.md",
+  "navigation_paths_match": true,
+  "privacy_review": "Incomplete; no file cleared",
+  "github_this_session": "No commit, push or PR modification; upload deferred by explicit stop",
+  "preservation": {
+    "head_branch_index_preserved": true,
+    "original_decision_rows": 142,
+    "other_starting_files_unchanged": 5254
+  },
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "saver_lock": "Released only S132 owned lock after verification"
+}

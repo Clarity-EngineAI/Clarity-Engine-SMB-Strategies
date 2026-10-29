@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "manifestVersion": "1.44",
+  "contextVersion": "0.45",
+  "ownerVersion": "0.2",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-09-48_CE-005_ADAPTIVE_OWNER_FORM.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-09-48_CE-R048.md",
+  "originals": 15,
+  "currentChecks": [
+    "RESULTS.json",
+    "staff/RESULTS.json",
+    "full/RESULTS.json"
+  ],
+  "fullLegacyImport": "Prior CE-S047 evidence retained; not repeated this session",
+  "outputsReadBack": [
+    "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+    "02_Discovery/Client-facing/Owner_Discovery/READ_ME_FIRST.md",
+    "02_Discovery/Internal/Full_Discovery/OWNER_FORM_REVISION.md",
+    "02_Discovery/Internal/Full_Discovery/AUDIENCE_FORMS.md",
+    "02_Discovery/Internal/Full_Discovery/README.md",
+    "02_Discovery/Internal/Full_Discovery/owner-ui.mjs",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/Sessions/Prompts/2026-10-09-48_CE-R048.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-09-48_CE-005_ADAPTIVE_OWNER_FORM.md"
+  ]
+}

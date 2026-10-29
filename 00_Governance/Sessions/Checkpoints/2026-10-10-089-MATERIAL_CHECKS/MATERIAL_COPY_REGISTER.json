@@ -1,0 +1,1697 @@
+{
+  "session": "CE-S089-MATERIAL",
+  "authority": "D97; current user request and clarification",
+  "date_nz": "2026-10-10",
+  "changed_count": 207,
+  "categories": {
+    ".md": 14,
+    ".html": 120,
+    ".pdf": 22,
+    ".json": 10,
+    ".mjs": 7,
+    ".txt": 18,
+    ".zip": 2,
+    ".js": 7,
+    ".svg": 6,
+    ".py": 1
+  },
+  "changed_files": [
+    {
+      "path": "AGENTS.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/AGENTS.md",
+      "before_sha256": "1637742a841a75430d631b155e0d1f67a9af1138551ab4269c31c9635e21642d",
+      "after_sha256": "d990b29fb17a4ace5b9a3373bc36a12f6176b0bd047ba410296e1c20d3a6c7a7",
+      "bytes": 9174,
+      "tracking": "Private governance/background record"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/pre-closeout/04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "before_sha256": "162fa1e32aa8f739f1f7d277872e7a5f5ae0e36f44f6a45ed94f74d58d65e3c1",
+      "after_sha256": "43ae58415e070cf3261ae41a9d92929f623315221ddd0252f4a21c5f09b7c4d7",
+      "bytes": 18044,
+      "tracking": "Private governance/background record"
+    },
+    {
+      "path": "01_Brand_System/CE-012_DOCUMENT_STYLE_PREVIEW.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/CE-012_DOCUMENT_STYLE_PREVIEW.html",
+      "before_sha256": "184295e2f5dd6c1e00eb0b1c53c9989f37c9e24103e46b3650743c6ae611f9df",
+      "after_sha256": "d6cf7432f5c74e2a6f82bf2e49cd53932c6c0ec480ec5b7c078468fa41269e03",
+      "bytes": 18665,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "03_Security/CE-005_CLIENT_PRIVACY_DRAFT.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/03_Security/CE-005_CLIENT_PRIVACY_DRAFT.md",
+      "before_sha256": "f24e247c1d99f0c0920316585dbd393f251ac0ee2fab5009dab42163dba51d61",
+      "after_sha256": "009ada1368e7f76d90c0d7b1c589023959907771d8e4c9c618c7b508ab2cdcd6",
+      "bytes": 1161,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md",
+      "before_sha256": "afa897dd5a093995ceedbb32cf2817b3ba1af0c456ed16251dd692e54153e1dc",
+      "after_sha256": "f6dabf627036f73e9c0de7ab3e6e23116150d272c4fddd8a9664f9832c21b855",
+      "bytes": 2949,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/pre-closeout/00_Governance/NEXT_SESSION_MANIFEST.md",
+      "before_sha256": "4105b05306b7beb5706bdc422879835623ca78a5b56ab3e0733dcde699f27617",
+      "after_sha256": "27efd69a743f8ab4233d15307995042b9431385d0da01312475782db33d1c161",
+      "bytes": 33295,
+      "tracking": "Private governance/background record"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/pre-closeout/00_Governance/PROJECT_MANIFEST.md",
+      "before_sha256": "f43b2540b33ac8d0179890e9891a67aa68db3f5cdfb781d69a5311460e6ab814",
+      "after_sha256": "4b55e0256f272c1d8705b93c738f98ed9ef9c2c23e4881538421a8c22ea245e7",
+      "bytes": 136810,
+      "tracking": "Private governance/background record"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/pre-closeout/00_Governance/NEXT_SESSION.md",
+      "before_sha256": "d1a9a43fd6087ca8f4ce56dc7f0041878b0f883c9c22ce6432204489e2049648",
+      "after_sha256": "46fa282cc517e6c8c8cc6cdc0adb02fd790e95da75c3a76d15321deaf9b5fdc2",
+      "bytes": 3236,
+      "tracking": "Private governance/background record"
+    },
+    {
+      "path": "02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md",
+      "before_sha256": "82d7144499ff0ef7501e615d96832a769ccce5a7dd0e2d79975b2365ce83e43f",
+      "after_sha256": "fab23861c23d4295ffdd425a484920c0cbf4e86b6eb0152712c8a59bda381cd9",
+      "bytes": 23058,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/CE-005_FACILITATOR_GUIDE.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/CE-005_FACILITATOR_GUIDE.md",
+      "before_sha256": "898bb77602fe770bfb886476126229f9ca3ea984c25edecb6005b47cf8699095",
+      "after_sha256": "0fb71e9446154edc309157c8b66bb7a0a19b4f8612f34fe654d9502d297685b5",
+      "bytes": 7830,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/CE-005_FICTIONAL_WORKED_EXAMPLE.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/CE-005_FICTIONAL_WORKED_EXAMPLE.md",
+      "before_sha256": "fabba6330a963816c43eb817a2cb149ef6d1775079d268b4c20269607275bebb",
+      "after_sha256": "12a8ada58ffd79a529088b1a83a5314c14cac3533a6c4e5e93452a8c3531c251",
+      "bytes": 9557,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Test files/Clarity-Engine-interview-draft.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Test files/Clarity-Engine-interview-draft.html",
+      "before_sha256": "a52f4132bc9fcabee462a46ead1ccee87efb56e43dc4b0fb6478bdec2ccbdc28",
+      "after_sha256": "9717031e58ec575b95e177ebbbfbb33d8bd29e7f8a4165b3004eb66cf1c5cd64",
+      "bytes": 839926,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Test files/Clarity-Engine-Fictional-interview-review.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Test files/Clarity-Engine-Fictional-interview-review.html",
+      "before_sha256": "b05e5a74ab6bc4e9b898fcc9615d979b24217fb1acad7822f8f5e0ead78ea1be",
+      "after_sha256": "28d6ec71da4d4e2b3cd7dcd7500620deda8e2a3efa94bedbe285b295fa4f5352",
+      "bytes": 817603,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Test files/Clarity-Engine-interview-draft 2.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Test files/Clarity-Engine-interview-draft 2.html",
+      "before_sha256": "d943f15f5211cd56fd5a1a2a02b14e823fe3286dd691b8701e0a574825157412",
+      "after_sha256": "3b00f2187924834471c8f84a5a4f42514e88d88f77bc5177aac0e108aff7065d",
+      "bytes": 838962,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Test files/Clarity Engine · Fictional interview review.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Test files/Clarity Engine · Fictional interview review.pdf",
+      "before_sha256": "0b777022c8368fbb04b56141ea9c225386da3d8192a6cdeff4b312d1a9ef5848",
+      "after_sha256": "5c8af98a58f921993894b2a6ddc0546d07ba62bc34edcfec0387246253ca4ef9",
+      "bytes": 535398,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "before_sha256": "3a44b7977851ec18e2de47128dd9bf22a6f45c8fefbfff6a578651ff8d3f9abe",
+      "after_sha256": "838165bac257096fd53d4ec8590f4211d73a95cc5d3ebff36cc5e1ac45fa0f26",
+      "bytes": 1813330,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Full_Discovery/READ_ME_FIRST.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Full_Discovery/READ_ME_FIRST.md",
+      "before_sha256": "4baf3fc421605c034ba9c04338df8c8fd5793403cab2d9caab82837b545087b1",
+      "after_sha256": "5e9a5bcc507bc3e65182815ab5810eb319f1ca40b7dd84ee0dce7d44f70fb398",
+      "bytes": 1255,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+      "before_sha256": "ad8305d2257905ae8687ec499c7e36388b2374d0c98b1b83b2f54d1cfcf3c8c7",
+      "after_sha256": "0f78acbae4e04f965b7e9e294848053c47280fcc7852490cef19277656fe4cca",
+      "bytes": 1667909,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Staff_Discovery/READ_ME_FIRST.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Staff_Discovery/READ_ME_FIRST.md",
+      "before_sha256": "ba6d3ffd876a3b9242be15b357105c67d1b05f2a4034788a9681f512796b87db",
+      "after_sha256": "80bdfacf38f3a7fcacf880f36f6d8ba5daf34d8a2e26a7ca5c7a42c57b0d00af",
+      "bytes": 1200,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/FICTIONAL_TRANSCRIPT_REVIEW_2026-10-09-29.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Interview_Test/FICTIONAL_TRANSCRIPT_REVIEW_2026-10-09-29.html",
+      "before_sha256": "5e2b1700a19aece7c2aab41359c0d68eaddd84d354972b9c8f48f511773fa52a",
+      "after_sha256": "3e4b63d5963c41dbdbd184f601f49c20861c2e2449429b84e6b0338471ac6a35",
+      "bytes": 815160,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/EXAMPLE_CLIENT_REVIEW.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Interview_Test/EXAMPLE_CLIENT_REVIEW.html",
+      "before_sha256": "23360fb3c07583de8f63743661763650e689f356dbbbb435ae266735f9334ca4",
+      "after_sha256": "25813898463c8a6d7171fd8095c853c319a962feaba2f0849e2a303527647b6d",
+      "bytes": 813674,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/START_HERE.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Interview_Test/START_HERE.html",
+      "before_sha256": "799d15d13a6f0ee050599c524f35bd9c4d46e7bee21c807b9b856d84c0675b11",
+      "after_sha256": "6a017f1c2727d827dfeb979f084c2329793c1e4d013eb827d08d84f504d12acf",
+      "bytes": 836314,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/READ_ME_FIRST.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Interview_Test/READ_ME_FIRST.md",
+      "before_sha256": "fa9205fd7592e9da3557838c79350117d605b2b6cc8757f9e467f187427b3044",
+      "after_sha256": "ccafd5a06625e4a27fbfd7b9155e9582d2982d52bec828b61891a2820e9b50e3",
+      "bytes": 1132,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "before_sha256": "3ecb5e682fbd345a260bb067e7e6663e5ddbedbd2021169db6918235aa44206d",
+      "after_sha256": "a23abcfb9a7bbce53bb0cfaeccbc85c4a76ba87a4a9b8f461ca2fc4b68b7acc9",
+      "bytes": 1967008,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Owner_Discovery/READ_ME_FIRST.md",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Client-facing/Owner_Discovery/READ_ME_FIRST.md",
+      "before_sha256": "24de2343e2f4965b3274335bf3fef75b3b822770bbb333f8a3242cfc71afad0b",
+      "after_sha256": "4c038a756b8ae28f81f3c48d6bd9428d74fa087e869c7dee713e6dfcfc062f19",
+      "bytes": 1645,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/owner-questions.json",
+      "before_sha256": "92b4371f0226504018e2f251c3be172c35d26587e960350d70e5a733501b6210",
+      "after_sha256": "3cee9384ca5db4aa623b02506c615fea806bfbcba410e2f92b926bcfb9635b0a",
+      "bytes": 162023,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+      "before_sha256": "5dad868497cadc7b9b16364807e984592d622510123d1664faa9a7e7054b6ee4",
+      "after_sha256": "714fb652b978dfdc2d214396aef0846140306b840f6d2d1bea907a5d5a98215c",
+      "bytes": 37217,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/build.mjs",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/build.mjs",
+      "before_sha256": "ccefd7a6275ad4b34860a155663fefc1700bf7fc7da73ab3e4a54b6b86f6d9ed",
+      "after_sha256": "19fc823271d15c227eaa75fb07f6a01e7186dd98968a1e5a48a9bc2750bb6c4f",
+      "bytes": 31917,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/owner-ui.mjs",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/owner-ui.mjs",
+      "before_sha256": "1dc3cb23062988b44d36d39704489b3744cc81f964d244980832552427778e63",
+      "after_sha256": "fdea833d8da79f611b973bd680268ee0db8590516489a12c7dd623c37392334d",
+      "bytes": 38185,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/capture.mjs",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Interview_Test/capture.mjs",
+      "before_sha256": "373a3fbaae6af002518a5405460f4ed990cfbbdeec9d81059f806bf6227bdc35",
+      "after_sha256": "0ed7ab5cff1ebf91ec6d619a5ce6f6cdc149a569ce2fee179932a9485b69d480",
+      "bytes": 14884,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/core.mjs",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Interview_Test/core.mjs",
+      "before_sha256": "ae391dd74a66cbcfe5a06c0f0a9f8bb57c4ca4295801a20a55661e75e61456e7",
+      "after_sha256": "0267b93d9a84acbf573dc10017c59449c04539a2e6c551d7041b38229c61743e",
+      "bytes": 17447,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/build.mjs",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Interview_Test/build.mjs",
+      "before_sha256": "d84a3bd690d0ecfd910c9c04c6b1e9071f5193a15e9fc4e7e8e2c463b00c11bd",
+      "after_sha256": "235c42a0f5d1059c14792943e6ed8b5acb29e0de029c9a56fe57f38b2e0987e2",
+      "bytes": 1335,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/Trials/2026-10-09-32/SAVED_REVIEW.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Interview_Test/Trials/2026-10-09-32/SAVED_REVIEW.html",
+      "before_sha256": "b05e5a74ab6bc4e9b898fcc9615d979b24217fb1acad7822f8f5e0ead78ea1be",
+      "after_sha256": "28d6ec71da4d4e2b3cd7dcd7500620deda8e2a3efa94bedbe285b295fa4f5352",
+      "bytes": 817603,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/BUSINESS_BRIEF.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/Trials/CE-S049/BUSINESS_BRIEF.txt",
+      "before_sha256": "ef3dae4e110731766e3b5602e47035b3920a00b73399718ad75281bf0fa21443",
+      "after_sha256": "09f298bf28a128fc337dc1056fe56c98f9205822e2a69812365cc71abd773ddf",
+      "bytes": 1419,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/BUSINESS_TASK_INSTRUCTIONS.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/Trials/CE-S049/BUSINESS_TASK_INSTRUCTIONS.txt",
+      "before_sha256": "5ee94f5c909d76edc8080907c5854d76f7849212dc43e6c30128e0b4133d312f",
+      "after_sha256": "78cab86618019822386b2a2e899ee10c45508e46d68939ec187a9d5e49646c6e",
+      "bytes": 2242,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/REOPENED_SAVED_FORM.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/Trials/CE-S049/REOPENED_SAVED_FORM.html",
+      "before_sha256": "c357e26bc819c5e85f77c0f76f2ec60745b1757f5fec7c14c6c139a6a79c550e",
+      "after_sha256": "10bc2f718f1ae1f827e74c0b092fc2e29372752862c07bdd9fcb352c95f6d646",
+      "bytes": 1829733,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/FOCUS_REPORT.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/Trials/CE-S049/FOCUS_REPORT.txt",
+      "before_sha256": "2a042fe81feb437f5e7a64e70aa7010d1e29d8ce2fa723143c3b8e6eedf8b472",
+      "after_sha256": "f9d3da41df649fcaebed9a0b05c6532f96d361ff3c0ffeac817d09bdaf39c416",
+      "bytes": 4075,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/READ_ME_FIRST.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/Trials/CE-S049/READ_ME_FIRST.txt",
+      "before_sha256": "ffcb554d32d42418683dba38d4f30061ed83eba1b2cab001956e582a6bdca8e1",
+      "after_sha256": "721065b26b4d432100e4aa2f52599624a44bc5c044e6d3932bdf1749cd6dce4f",
+      "bytes": 1323,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/QUICK_GUIDE.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/Trials/CE-S049/QUICK_GUIDE.txt",
+      "before_sha256": "25831d84c34482a145ae1d180ca58d2270616f6d53dac52cec0906c952808756",
+      "after_sha256": "ac84709da71fb9569167e6b3696094be8fbef46036ae9f636ea21a40803bdb27",
+      "bytes": 2034,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/START_HERE.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/Trials/CE-S049/START_HERE.html",
+      "before_sha256": "1689c61c35e088ea34f55eda1511ed86d145adcf2dbcbf6cda2831f4801b9b5a",
+      "after_sha256": "531dcca840421150cf3c18a37bbbf0d20fd2f915158d93ea0a6f35138318c5b4",
+      "bytes": 63367,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/CLIENT_REVIEW.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/Trials/CE-S049/CLIENT_REVIEW.html",
+      "before_sha256": "f4d97555c0825414557cb830bdf4f35c37e72fc9fdfb0aafda1a65f05080bbf1",
+      "after_sha256": "7a1fe1126d1005f56528e398e24f55d288cbc656540536bc4917eff6a1ce4949",
+      "bytes": 938697,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/COMPLETED_FULL_FORM.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/02_Discovery/Internal/Full_Discovery/Trials/CE-S049/COMPLETED_FULL_FORM.html",
+      "before_sha256": "8d9ad4c38e2ed2c123bdcf6773e065aab8034e66bdb70927fa47e87b729978e2",
+      "after_sha256": "fc31522c8576dfe5da74bb80c2e15ecc09bd54fcff3c92095233f72b712e22c0",
+      "bytes": 1826346,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/Clarity-Engine-Harbour-Garden-Care-Fictional-Draft.zip",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/Clarity-Engine-Harbour-Garden-Care-Fictional-Draft.zip",
+      "before_sha256": "064f06ebd528867663a1f81a217198fb7ffb01f73b1b3677ac20357b0f53670b",
+      "after_sha256": "fae33f7723859cb0c8344dd7041a02d72fd61533b362d932a2995ac909e698a7",
+      "bytes": 33298,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/START_HERE.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/START_HERE.html",
+      "before_sha256": "8b9477b72515a45c6f284675dbb426695518f8f707f33753c6f6f01416a1f332",
+      "after_sha256": "bbc3fbbad8282a8385d2f9a0551391421e1aadd21efbf55c143b603fbbc7b92d",
+      "bytes": 3119,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/Clarity-Engine-Kowhai-Library-Fictional-Draft.zip",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/Clarity-Engine-Kowhai-Library-Fictional-Draft.zip",
+      "before_sha256": "43a4a013b2bb36f7437bd06ccc39e99e84707bda552e67ecabc892d18ce7c7f9",
+      "after_sha256": "9ebca171bc61b45b7944c9ae35285e06ad1c3522628c1c41e641999595e5e552",
+      "bytes": 21198,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/01-business-summary.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/01-business-summary.html",
+      "before_sha256": "fd21f0cf84968e0e40f32c9a5d26f1d986e4eaaddb3ca4cc4bcd9dace648fd24",
+      "after_sha256": "28156d7a0e5213f6a613cb8a6a2469cc1e99e7e31142eb6f79dfa7ff0f147b70",
+      "bytes": 3634,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/05-quick-guide.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/05-quick-guide.html",
+      "before_sha256": "5b70430514b2912e3234971f838f4986825570540bd10c7131f9bf9f3387cfe3",
+      "after_sha256": "e5c39e07877025c5bbf6d00b2b333808c1ccfb384ef34201d07d3a5ceb9f8f99",
+      "bytes": 4037,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/GENERATED_PACK.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/GENERATED_PACK.json",
+      "before_sha256": "ccfaf962d2af43c86e70e77aee29cae62d8d4a529fcaa481b33df53dcb18175c",
+      "after_sha256": "4ee47bd351b4a8968213355001d3adea3d5eaab0b9a4fa2e998f9987b3159bd4",
+      "bytes": 16642,
+      "tracking": "Private governance/background record; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/06-background.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/06-background.html",
+      "before_sha256": "72dc3321c38b3ddee9da1cce2b2a91925cc62d7eae0a7f31c47397ec512cbe41",
+      "after_sha256": "b84ef7aa54b9124a227d25af3fa48d0052638e4fae423c15241d3958a05bf365",
+      "bytes": 22734,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.txt",
+      "before_sha256": "6b057fee9ab5db7a17b0bf7e740efa904145f637b796f7b12ec74faf9b775fae",
+      "after_sha256": "3437b93b3445a09528ab9605426e919bd55947207340dfb151ae50c53ccef5f6",
+      "bytes": 1631,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.html",
+      "before_sha256": "d0372005d0d11fdf3b6e0dbecaf03cce4c19c2fd13bdda366f4e499f48f3ba23",
+      "after_sha256": "60e943bc6931e52ea6e8fa8eb57e9d1c3c3e7f2a42f756ee22c9a43300df6749",
+      "bytes": 4046,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/02-priority-report.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/02-priority-report.txt",
+      "before_sha256": "5f77cbd0bef19d2acd603fe2ef239f933f27e42cffaa0fa24bfffc4ecc9bc279",
+      "after_sha256": "606a551c36dc97b1c7a4fdc50a438bf7f54ada4d0c5b6ad2fb3745558f119e35",
+      "bytes": 1355,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.txt",
+      "before_sha256": "2ac09cd46bc961ec79332b0f6670791bf2a7a73288162a14a1527dafb765b59d",
+      "after_sha256": "7394b66d6e963161d823221ccdf5e1acf317d3f03c7937dfe753c0fa7326d286",
+      "bytes": 2029,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/02-priority-report.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/02-priority-report.html",
+      "before_sha256": "d8190d9efada0745e0a429cd1cfc045de1b15aa8528e7b79da1e8ee9821624c7",
+      "after_sha256": "16226a4d9840df76abef1ab4a03d43a0634fa1872dbd5b48728e84762dc1b6ce",
+      "bytes": 3335,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/05-quick-guide.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/05-quick-guide.txt",
+      "before_sha256": "a94347a5413fc8cddd32f5134d2f47b0dc367f8bf45a118e37b61a8b7c53edf6",
+      "after_sha256": "1e32c258d4b7210a72e39f53a7451537613a23ca7976ec39ebfc3c1018a010cc",
+      "bytes": 2056,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/SELECTED_INPUT.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/SELECTED_INPUT.json",
+      "before_sha256": "b8d2e04d48c1a209989bbe32af33f658882e0b8d1a30b4fe5dda551f59895c55",
+      "after_sha256": "119c1f8aca252ff43df51d43e246793b68fba4c0992cd9bd26b77c657a83eef7",
+      "bytes": 6919,
+      "tracking": "Private governance/background record; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/README.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/README.txt",
+      "before_sha256": "76a3ddc477976ef75eab158d70733ff4d113214221867ef14dd42786b1abb2cd",
+      "after_sha256": "47ec6ae771750f01cbf9258bbd27b666a0460b51eb6690d3d682a2f48f787074",
+      "bytes": 188,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.html",
+      "before_sha256": "e3502de0c7c8ad2b953c0eae4c3c357529012f1b51f6211a425a1dafb0530fc8",
+      "after_sha256": "0a9a3ab14417da7df937a0069290bf57873e6f3908b4b58af0e0a7c91b5c1472",
+      "bytes": 3610,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/01-business-summary.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/01-business-summary.txt",
+      "before_sha256": "dd897bccf074af1806aa351ae60513178db15c199352512c90ae7d21d63141cd",
+      "after_sha256": "a14cb32b360bb6594d8630a12252b2040a6df83870e7099dee80458710644b00",
+      "bytes": 1648,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.html",
+      "before_sha256": "c7388105fc93e076dcdba1bb3c8fc7d585904c3fc1d06842dcfb53c06d5ff2f8",
+      "after_sha256": "1f720a6c00cc4d9a6365d76dee462b5429e5afaab849410aeda73366f8020464",
+      "bytes": 3880,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/05-quick-guide.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/05-quick-guide.html",
+      "before_sha256": "6d12349cc32673eee2c1f9e002718bee47dca235d1dfcf516a3da2b36f5bdf2e",
+      "after_sha256": "1a035b38fd44b30c083e2b42b70a7ca707a71b502e399564a890c3a2063f5b6f",
+      "bytes": 4219,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/GENERATED_PACK.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/GENERATED_PACK.json",
+      "before_sha256": "06c5e3555308c133eb1e9affa4c69a1c6a4dba9a6b3b124bd206b5be2804460a",
+      "after_sha256": "04714e8e75620916ce1065da300c41f5818820362aa213fb95e7aea06ec7330c",
+      "bytes": 21796,
+      "tracking": "Private governance/background record; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/06-background.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/06-background.html",
+      "before_sha256": "a1d3394326c6dfdb7e7bcde921942302490fbc17aaad44fb86a49b8ecd279c0b",
+      "after_sha256": "97f4cdae5df0572595b94fc0ac693581cc128d4161d67e40e6f18d0034c56175",
+      "bytes": 74069,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.txt",
+      "before_sha256": "8d7613f747f9a5fbb0af0cf90c607cf59f6af68178682bcdbe7c2ce1445a54e5",
+      "after_sha256": "27f0e32733f45634fc29983f97644a7643f18f2c2e128004992bbae21c98190f",
+      "bytes": 1866,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.html",
+      "before_sha256": "e95dce1673d2d281fc53e5a57cfc3e84df6339013ef44370c0651da09689a47c",
+      "after_sha256": "3ef7946b50830ba2941e3c1154b51a71a59d8d5b7d6272b95e38fdb7a324f7eb",
+      "bytes": 4228,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/02-priority-report.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/02-priority-report.txt",
+      "before_sha256": "d8f41b734526ce95f5fc1045e72e01cb492bd1bc9acce0685cb9ccd8f79c92e0",
+      "after_sha256": "e063a29f67a08d33e004724ef9c227d48b4e338b5811f3db2263fc98cf8c0af3",
+      "bytes": 1998,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.txt",
+      "before_sha256": "4225624c65f188d5ba10054ac5c4613eaeef06f3d9ee792a038f79e164ff6218",
+      "after_sha256": "2aa4c1bce0d4b18fdd0f487b918105b23e2d8613a57ee9b016d10fc3d3e69b5e",
+      "bytes": 2211,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/02-priority-report.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/02-priority-report.html",
+      "before_sha256": "457af76ae7004fcea0acd51e65b7733bb12ead2115c4796ad7a1784a0f538002",
+      "after_sha256": "1703f8f6cb6dd172a7d3b883d0df8c5ba1edad633aacaaf6d62ceff8a775e614",
+      "bytes": 3993,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/05-quick-guide.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/05-quick-guide.txt",
+      "before_sha256": "657d066fb261fa8b64f2ce2d44c33b1ef07e261be46f62a83ce280d72a217c5c",
+      "after_sha256": "bf2eafd87e9769b25b174f54d5619a8697f263d0882e64673ed770b5167f9c8b",
+      "bytes": 2233,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/SELECTED_INPUT.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/SELECTED_INPUT.json",
+      "before_sha256": "c7ae35651d322d709f458301866e3faac27833f2b188df5e087b82de4bb24ddd",
+      "after_sha256": "4d999c2adb3d1f90a88f5c8259b0df926fbc4ef36d6b6a9f1f28d363eb749807",
+      "bytes": 58300,
+      "tracking": "Private governance/background record; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/README.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/README.txt",
+      "before_sha256": "76a3ddc477976ef75eab158d70733ff4d113214221867ef14dd42786b1abb2cd",
+      "after_sha256": "47ec6ae771750f01cbf9258bbd27b666a0460b51eb6690d3d682a2f48f787074",
+      "bytes": 188,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.html",
+      "before_sha256": "2105b0146a6f2f84b1999912b19b38ba1bc52d1394b96c33879ec07025af94e5",
+      "after_sha256": "70dff3779979ce4a3ad610226c00970d7cc7c166af711285cfc32ad2c41b4186",
+      "bytes": 3850,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.txt",
+      "before_sha256": "bad85042791f77e2520d009ab82c392a6fc901a2d0909363455fc6dfb22401ac",
+      "after_sha256": "b3522b36d2c1b97dace959251b8a557764ae88db7be23da3105037e29bb6e7bf",
+      "bytes": 1884,
+      "tracking": "Reader asset or its source; example/development provenance retained internally"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/site.js",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/site.js",
+      "before_sha256": "09b5c50a344b5af20bfe73fea318e6a944816fe28d71fd5e2df55a92bb168fcd",
+      "after_sha256": "dcd0877e4abfb83e3d2143c02ca8d149408a36fec1e8b2433328895fea25f0e1",
+      "bytes": 4824,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/TEMPLATE_CONTRACT.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/08_Workflows_and_Prompts/Discovery_Pack_Tool/TEMPLATE_CONTRACT.json",
+      "before_sha256": "aae5f936e585ad7ebee109dd69f708fb68e925254f58d5da2757833e48826907",
+      "after_sha256": "688d2471309f20d2c5e8a50023c0f784c2c0b6e919cced111c6181d668031833",
+      "bytes": 1349,
+      "tracking": "Private governance/background record"
+    },
+    {
+      "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/08_Workflows_and_Prompts/Discovery_Pack_Tool/public/index.html",
+      "before_sha256": "0b56552a438d6d0684e9b932ff7bd063c7e233e9db99f5ea52b835e0096a1b1a",
+      "after_sha256": "d00935b62e32b84775cb787a2e1a9bf31f1c505c8fad5a2583346f855acab4aa",
+      "bytes": 5111,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/pack.mjs",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/08_Workflows_and_Prompts/Discovery_Pack_Tool/public/pack.mjs",
+      "before_sha256": "d60bdace4cc69dbbec79ffa977ce9dc3e9cef4a7da1a2fe79def24008743868e",
+      "after_sha256": "c2ca348296e5df839a154784b0b8ddd95b7d6de43bb95a95062d0ed8b3530778",
+      "bytes": 8066,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/questions.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/08_Workflows_and_Prompts/Discovery_Pack_Tool/public/questions.json",
+      "before_sha256": "5539dd9864e58b976fca9a82b2a50e2f3cdfd0abf38baa11ed7b263eb016e17c",
+      "after_sha256": "f443b02a50f40432832e6d59669f2cd2cfdabc7259a6a29c3cd3d2ca470a909d",
+      "bytes": 54066,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/app.mjs",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/08_Workflows_and_Prompts/Discovery_Pack_Tool/public/app.mjs",
+      "before_sha256": "2efefe4ee8544fefbfc1709b2cb92b64bae499cd5a81c9871814e5d994067283",
+      "after_sha256": "e9b8c51ecfd4c96ba69e66f5fc9bc7c06cdba209e146e4291151a3dfdd9cb21a",
+      "bytes": 10661,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/index.html",
+      "before_sha256": "a81c7997adf2e51c10533ae4694daf7b968eb2ab9b3b6031fab6a0ef31571280",
+      "after_sha256": "4012132bcc225c36d010c1ff953e3399da49a93b7f8c578c93b17f92991d7e23",
+      "bytes": 11991,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/about.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/about.html",
+      "before_sha256": "21f3ed1809616005470d3b64fa2edcaa275ddaa4efb1121ffeb1c7a909ed7e19",
+      "after_sha256": "1af5984fb51be43fa4cfd903b1d2343eb6ce023d480dcb488fff95575e222bda",
+      "bytes": 4166,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/contact.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/contact.html",
+      "before_sha256": "55b617079035931c11b5f91d1d855d2ed74bbe3b312631a2b9c2f7d6afb25d76",
+      "after_sha256": "6d46c5144f8193fe848526a6fd76f6043ecd494a4a4146410d3fe927e66de360",
+      "bytes": 4869,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/pricing.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/pricing.html",
+      "before_sha256": "0c0ca2f38ae4d26269400657c516741e1e60b824516a2ed6f5fb99104aaebbdf",
+      "after_sha256": "e69e216b2731f7eb6539cf9011d18a924b99ea0ff879b547d22683217ebe6222",
+      "bytes": 6172,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/guides.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/guides.html",
+      "before_sha256": "ef98fb6054807945bebbe0e3e72ed902507f8c823d4b3136783afc8fc82d4dbf",
+      "after_sha256": "8c01322ef0815a334008fcfe74ea794f837ed95c3620ec13b1c775689d871972",
+      "bytes": 7652,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/site.js",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/site.js",
+      "before_sha256": "8c2dbc226eafb7690cf32a6aadd0cf28e470db7961275f91550d5cdb9cae1790",
+      "after_sha256": "c662d4ddb8012e3554a61f8a8c980f3ac741e57abc3ce28316bbe0b4b6313588",
+      "bytes": 4384,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/services.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/services.html",
+      "before_sha256": "b8809d01c7cff30633529f8237edc8ebbe3f6194ca3dbedb0681be3132c8ba60",
+      "after_sha256": "8cf719c75b36ee315dbc8302b0a4a0c30bbeac3cae4c1e86b0775927155c76ac",
+      "bytes": 7726,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/privacy.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/privacy.html",
+      "before_sha256": "ebc53755e16073f439f50e08da584195881f0bcdf204d221909f112fa0abb50b",
+      "after_sha256": "df96571560d2beebead09c6c6cfda3d096b30a8f15b05e794b674e37b5d78de5",
+      "bytes": 4144,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v2/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v2/index.html",
+      "before_sha256": "e22b1855293a6b2f26f5ad640cd3d30c2352830215899ccb6c76801bc181d7e3",
+      "after_sha256": "c53754a4d024a8000a511755f23d487b7f9d1461248c63f8cccd5214e68def85",
+      "bytes": 14006,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v2/site.js",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v2/site.js",
+      "before_sha256": "9dd2526662bb36895aa03a91f01e29b3a710b86cfef952335f4da1d37ec18740",
+      "after_sha256": "2c50a60bdc37b4fb22ec6fb7fd4b3b06f3be7586285028990c087a68c371981d",
+      "bytes": 9590,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/index.html",
+      "before_sha256": "435376ad92e0eb7111412492fe74a241749d2929290020a7d3decffabb2a534e",
+      "after_sha256": "58469c55c2b02f7222d407a2798efca6bac4ccd713d0b88fb29e9c166ddd91e5",
+      "bytes": 24087,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/contact.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/contact.html",
+      "before_sha256": "95b73084b019ab00bd6b8775563932b4469f584b063ef9b42224418f6813764c",
+      "after_sha256": "b0e46ae8bd3f3b2ac4693dfd124c9f5fa42a33cdc8d9e10abc02670f10b732ad",
+      "bytes": 4961,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/pricing.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/pricing.html",
+      "before_sha256": "0593a2d48cde8f650359add72ea01e9beb7b8abbefbc3bce4dd718aded870016",
+      "after_sha256": "0caa72c5452586f314f0b4fdef6eba6953a0ec2b883d37cc843c30962176f0b4",
+      "bytes": 6264,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/guides.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/guides.html",
+      "before_sha256": "2873513a69839ddf1169c5b1d34080ab30b6675280398950554d78d1b99414a4",
+      "after_sha256": "573332f1f6da2f91ebba95d5922a876cbce9c28b79b6f7b3bbdc7812c21301e8",
+      "bytes": 7553,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/site.js",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/site.js",
+      "before_sha256": "d542fcc08684d3dc399211aa247a8c86ec34f075b39757a96ac0ffd1ec76d0a3",
+      "after_sha256": "82484c3b7ce3da93f8b791ec2bdd1bfa6f7755930ec27262cb7adf91d079d63a",
+      "bytes": 5175,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/services.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/services.html",
+      "before_sha256": "15d7baa5d780a2a0a9c4af4f5ffc6f6d9be2f6f1a944e0d0fe7511605bca2893",
+      "after_sha256": "05eb30f13d3cfd59a077a8ddab888891df8b541e69091368b31ceb17a472fa4f",
+      "bytes": 7819,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/privacy.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/privacy.html",
+      "before_sha256": "bb2595aebf5f5b1a39317537aae9f84a5e889b190593481db01dc43e02bea303",
+      "after_sha256": "23b1509df5fd72b0456bdca3b4d7e3f641abbfe0f64d7fa2fcce93f58547576a",
+      "bytes": 4236,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/index.html",
+      "before_sha256": "f24f40138262f79e10e8c81c3c5878fb8c4bfa9990f208140ed87d979a64c05e",
+      "after_sha256": "7f9d9e435ab49ef7527706157bc1af0413203c7a4fd2f8058680cae6f72145d8",
+      "bytes": 15538,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/contact.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/contact.html",
+      "before_sha256": "49f96f75fc4549f74a28e7eb182b12a5e26903eeda22376286e9b38e518879e4",
+      "after_sha256": "5471a7e5a0221e84f2cb73cf757a07e25e1b4d42fcd8b475ecd9838461b04044",
+      "bytes": 5094,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/pricing.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/pricing.html",
+      "before_sha256": "3741dbaa0ae0dee1423e335b818a7bfa690cf25712b8346fc08997604c566a90",
+      "after_sha256": "0e2ccb5d27cbbbe594551a055fc175e86c24f278d9344fae09745645ca8a120b",
+      "bytes": 6369,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/guides.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/guides.html",
+      "before_sha256": "db82cbcf467fe58f611485e07970686e28bc65f6e43a2520d0c1fee249aa7c6a",
+      "after_sha256": "6ba52714e483aa901f94e2e8bdf4c4a524ac8078342591efbeae66ddda1a3f56",
+      "bytes": 7685,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/lime.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/lime.html",
+      "before_sha256": "f4d98cea564b04f4f1582d0edac2a83ea07d60caa5960524e992b8980fab9128",
+      "after_sha256": "73b19e0656f8125a67375e992213c96f3fd8660a055f6b04f0bb756e74ecd693",
+      "bytes": 15524,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/site.js",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/site.js",
+      "before_sha256": "d542fcc08684d3dc399211aa247a8c86ec34f075b39757a96ac0ffd1ec76d0a3",
+      "after_sha256": "82484c3b7ce3da93f8b791ec2bdd1bfa6f7755930ec27262cb7adf91d079d63a",
+      "bytes": 5175,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/services.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/services.html",
+      "before_sha256": "1f7cfb34804eb67a20c518acab9cdaeb2d11a4e84336e33ac297b6bb2eafeb05",
+      "after_sha256": "9db983849fc126e1e4f9abedea64e07f992848fa5ed68be037aee61e499059f7",
+      "bytes": 7951,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/privacy.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/privacy.html",
+      "before_sha256": "da74c27de188e40204f8b10f419f816a56b2515fb09b2468d3fbe8699a44347a",
+      "after_sha256": "032ba9d541467cc6965d419ae4ce25bcd0cfcc8e7c27543a30690e8c1d1f6bfa",
+      "bytes": 4341,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v0.1/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v0.1/index.html",
+      "before_sha256": "b3bfacb382235c5a68e8b21f3afbab64a4431653bb82490481fbc8e4c304dafe",
+      "after_sha256": "2d4355af588736d98737fbffec691ebcacf8d6c1116d088fb47c9b8b3afd7d9a",
+      "bytes": 8075,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Brand_Kit_v3/index.html",
+      "before_sha256": "0d86ab73a73edf167dcb7265137d413ad945689416c7f87b099bbea17c141b12",
+      "after_sha256": "5e094428a2e65f5d7a14d03463a3320e3d48e71940b1321e0ed4b93a3fc573e8",
+      "bytes": 4802,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/clarity-engine-marketing-brand-guide.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Brand_Kit_v3/clarity-engine-marketing-brand-guide.pdf",
+      "before_sha256": "a54557209ea2a8184849e4f89c2b85f70b1da79c9acd14c608ae610ca4dbd127",
+      "after_sha256": "e0feaf0587aa97019a94995abe8918310bdcf60402c57c5e6163a4215c9e4454",
+      "bytes": 33050,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/TECHNICAL_BRIDGE.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Brand_Kit_v3/TECHNICAL_BRIDGE.html",
+      "before_sha256": "ed72a4e1f1242037e7a3905c439de024228ffc0159b11787d3a413c525eb6351",
+      "after_sha256": "bd07f9faeddcdf948f1f6f1cfad8060d62a9ed4333d16c8802a4e50999d5daa8",
+      "bytes": 804335,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/index.html",
+      "before_sha256": "a38d4d7f1409cf1edb21187b5860e12899a56410ecb9182d9f71c03f36f690be",
+      "after_sha256": "7a885371d0914aec310facecb555a3f95a47cbd34a58b6c9475e26ae35922d87",
+      "bytes": 8959,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/about.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/about.html",
+      "before_sha256": "0e861bf410fd58e91b40c13aeeac7e2e45dc48f372712a9dfb30d61698866f90",
+      "after_sha256": "1af5984fb51be43fa4cfd903b1d2343eb6ce023d480dcb488fff95575e222bda",
+      "bytes": 4166,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/contact.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/contact.html",
+      "before_sha256": "d8a342139b296f1ed1f875a35f0d73ea02c201bf0a843847b60b432e7820038e",
+      "after_sha256": "6d46c5144f8193fe848526a6fd76f6043ecd494a4a4146410d3fe927e66de360",
+      "bytes": 4869,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/pricing.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/pricing.html",
+      "before_sha256": "c764d55651cc79c83276bf6fe4e229ed0dd03ce35cb9251e53e291fa7913b9fa",
+      "after_sha256": "e69e216b2731f7eb6539cf9011d18a924b99ea0ff879b547d22683217ebe6222",
+      "bytes": 6172,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/guides.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/guides.html",
+      "before_sha256": "3c2dd97aa8fa4d8b5b9b607dadb16b7edc1cc034c3fad136eefc43593ab75239",
+      "after_sha256": "8c01322ef0815a334008fcfe74ea794f837ed95c3620ec13b1c775689d871972",
+      "bytes": 7652,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/site.js",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/site.js",
+      "before_sha256": "eed470543aabfa1261267e60e75067cd00aba7bc22232a4cf2bc2b241fe09212",
+      "after_sha256": "505037b100ad52a63963ebb6b6656265b0cd38c1b0cdbb35513d25623eaebdce",
+      "bytes": 3880,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/services.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/services.html",
+      "before_sha256": "c7b78b43205ddffef775dbf23ef6d2e3030cc97be998211c3737378123567129",
+      "after_sha256": "f0fbab7e8ab231bcee701f6c27941f9b26c0c9c4e9d297d1e4ae059a3deab2ab",
+      "bytes": 7735,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/privacy.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/privacy.html",
+      "before_sha256": "24759c388e736bfdc7dd47af701745e6b591a3dbcd2d72db59a05eeb01d918bf",
+      "after_sha256": "8a7a332b61411668affdc388636cbd570b7b386b4e2f04fbbf28a24b02c77250",
+      "bytes": 4138,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.txt",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.txt",
+      "before_sha256": "95c8bf826e51ba1af3ad33ea87f3e4610fb84fa123273eb8acc078a722d2052d",
+      "after_sha256": "52e25e7fe0b9c49d0f53b5d14d5ec285007063586ee05d8868522501009944ff",
+      "bytes": 2692,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S086-FONTMOCKUP/satoshi.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Review/CE-S086-FONTMOCKUP/satoshi.html",
+      "before_sha256": "9ea737ae680bcdf058c8a3c045ae0d42567986e16d84272a38a3e0e64454af3b",
+      "after_sha256": "5e1e93de357a4d8d28b5c097d3b897b8188dd4c259a4f07d571eb5f38dbd7801",
+      "bytes": 9081,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S086-FONTMOCKUP/clash-display.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Review/CE-S086-FONTMOCKUP/clash-display.html",
+      "before_sha256": "8ff11aa25d3df0b01680b0adab6e22e8d4b04e3d7007e41816cfa15e81e6fa4a",
+      "after_sha256": "23de19b20da88e56786693bc6afd9bbbe1a62b43b731896049ff409de2c7b920",
+      "bytes": 9087,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S086-FONTMOCKUP/START_HERE.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Review/CE-S086-FONTMOCKUP/START_HERE.html",
+      "before_sha256": "8ff11aa25d3df0b01680b0adab6e22e8d4b04e3d7007e41816cfa15e81e6fa4a",
+      "after_sha256": "23de19b20da88e56786693bc6afd9bbbe1a62b43b731896049ff409de2c7b920",
+      "bytes": 9087,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S086-FONTMOCKUP/cabinet-grotesk.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Review/CE-S086-FONTMOCKUP/cabinet-grotesk.html",
+      "before_sha256": "7396f1731994267150eee1072dfecb4bd4eaf867eca5e5b7d50f02fcd856cf51",
+      "after_sha256": "a7ae2c11efbe661cf8e1ed852fd9fe2f9ac39e25e6e18a6e91195db857dc2ea8",
+      "bytes": 9089,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S083-OUTFIT/SPECIMEN.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Review/CE-S083-OUTFIT/SPECIMEN.html",
+      "before_sha256": "58b79d89bfbe41e21fc554d129b670732cd3fc785e9d332b0a6497cba1f8aaf0",
+      "after_sha256": "4c795260c68f6cf9d718d0c902b1990c7102f22776041298b7504ae9723cacd7",
+      "bytes": 5550,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S084-TYPE500/OUTFIT_MAIN_500.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Review/CE-S084-TYPE500/OUTFIT_MAIN_500.html",
+      "before_sha256": "3f58fb2619dc71feda539a127aa69ba5f2fb88ccc82be015ebe1c9d9cdb45f46",
+      "after_sha256": "bf25fedde98d0899f6f7c773db5973c497ec4e0cc002132702caec9bde523fb5",
+      "bytes": 5598,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/site.js",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/site.js",
+      "before_sha256": "d542fcc08684d3dc399211aa247a8c86ec34f075b39757a96ac0ffd1ec76d0a3",
+      "after_sha256": "82484c3b7ce3da93f8b791ec2bdd1bfa6f7755930ec27262cb7adf91d079d63a",
+      "bytes": 5175,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Brand_Kit_v3/source/provider-sheets.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Review/CE-S062/originals/Brand_Kit_v3/source/provider-sheets.json",
+      "before_sha256": "d4612b1a033a116f8602f1943b4e93f3e0faa2f8febe66957d64943975ab900f",
+      "after_sha256": "0f639e2b5fcb735c55c3d8ee39c9bd9f76e60f9eba988a621940317cc844fa6d",
+      "bytes": 13261,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/resources/chatgpt-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/resources/chatgpt-cheat-sheet.html",
+      "before_sha256": "6e4848bb0d664da892105f89bd3b483d612089f741cb196405903094f526778e",
+      "after_sha256": "5da082b3bb9a56faa6e39c8467726f4e92708ebd5b8048dd8eeb063264471a22",
+      "bytes": 10690,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/resources/grok-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/resources/grok-cheat-sheet.html",
+      "before_sha256": "5cd2d7c8a51f79a8fd54781a7209a553445c93bed18a1d7c13d03f5336862b79",
+      "after_sha256": "667ad14af8416a0eb9e8ad2889af640ee232ca65a66510e43b2d5117669d2fb4",
+      "bytes": 10969,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/resources/claude-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/resources/claude-cheat-sheet.html",
+      "before_sha256": "0d5aad64727997bb603375c02442df9e8c957fe3c2519ff86d1d1c63380f0f60",
+      "after_sha256": "7d544d900ce60738c0eb67b365d7207c918401f4f853804d579545043d3961a1",
+      "bytes": 10786,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/resources/gemini-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/resources/gemini-cheat-sheet.html",
+      "before_sha256": "ca83509d6002c7d1c1b72f219fd9040c0e3b46f4126bfba6ceb7f0d460b5ea98",
+      "after_sha256": "1be8758920a0b7d66e9067ea52618e35b4aef364dcc3092ebe6031b03cb29ad8",
+      "bytes": 10806,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/resources/copilot-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/resources/copilot-cheat-sheet.html",
+      "before_sha256": "b103e3002a26399535d7f2d6ef9fde393e912b12e003fcedb87f5967ca935a75",
+      "after_sha256": "09340c1f21865009a39002160cc3157b4b82fcda25047ce61daeff5ba6a88b8e",
+      "bytes": 10965,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/blog/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/blog/index.html",
+      "before_sha256": "d24eac743f60ce69807a3381d3bb8e3d9cd78e90a319670d80ad76aa1b50199a",
+      "after_sha256": "acf4d3455e66e8687f46821982ef33dd214dcdb4e6bbb10862d6b46bdf766bb6",
+      "bytes": 4719,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/blog/ai-setup-auckland.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/blog/ai-setup-auckland.html",
+      "before_sha256": "a40393b34a0a2778705928afda2bfc2eaad91e263a1e1e27cde8fdefc5c3e7d4",
+      "after_sha256": "c934f8ad1a20ad2ffb297b2c35210607b5319bbeedcac5611c9afb3f6ba02372",
+      "bytes": 5907,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/blog/better-ai-business-results.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/blog/better-ai-business-results.html",
+      "before_sha256": "8615042f0e04b3392f6134c0c3ea28d0462555584dfae0073aa3f5ba1af3bb00",
+      "after_sha256": "448a5c61818036c82a9f3ccf86856cf40e612fe95e9ae58f20d8555e02f50c71",
+      "bytes": 4980,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/blog/which-ai-for-small-business.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/blog/which-ai-for-small-business.html",
+      "before_sha256": "3f762779f7440e148697518f3b244bd200b7f2085bc0fe0ef878cd38c182902c",
+      "after_sha256": "9d2844a690f8559ab9644af35984ff55a58df39b0beae9471dc64043f41d4ba3",
+      "bytes": 5166,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/setups/chatgpt.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/setups/chatgpt.html",
+      "before_sha256": "9e604c42d7c974b943056cd7f227f2f15f270865d67bb3fafd2f2513148ff1a0",
+      "after_sha256": "d9485e3a435c889beadbcf38be789cd68414c2ae30af345f07e18c06b8a4d29d",
+      "bytes": 9161,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/setups/claude.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/setups/claude.html",
+      "before_sha256": "a7c72c0b8e4ccd6cd41d416047e5cd736478b8533197f0a1150023216dae8e75",
+      "after_sha256": "3c6abd9c694f6c7939f771376485713253a13e3708f44827136ead632eb4bc95",
+      "bytes": 9184,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/setups/copilot.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/setups/copilot.html",
+      "before_sha256": "7e2905d7803943c86693ef943a84ab3fd746403b2a9cd70d96c560589b7c678b",
+      "after_sha256": "a2438b46ce9a43af0e2313cf2f8a9c1f31bccb2c996dcac820b7ecbf096d14ce",
+      "bytes": 9258,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/setups/gemini.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/setups/gemini.html",
+      "before_sha256": "38775365627e1e317092cc340fd8e3dea3599cd83468882a8854699719c9e147",
+      "after_sha256": "a815d60629449b89f4a423b3a0dca5cb0f6e5391ca8c64efb0805e3a8fbcc676",
+      "bytes": 9201,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/setups/grok.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/setups/grok.html",
+      "before_sha256": "701907715b5fc27b634ee336a91a79418f6dc5a22d4b8cf08ec589abd414a928",
+      "after_sha256": "e48abb2b121c5c753f173f26e98d378e28969520c96977385f514058487d4c7f",
+      "bytes": 9172,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/launch-pack.svg",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/assets/launch-pack.svg",
+      "before_sha256": "c72840d394a099171fb2489a43a233189b0c9f32f66bfe0053855ddb5e1aea4e",
+      "after_sha256": "53dec7e268932ebc8e2f55d1790f0eff0b20f592ca34f73a4109061dfba2620c",
+      "bytes": 803177,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/hero-collage.svg",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/assets/hero-collage.svg",
+      "before_sha256": "6719b715ddb08192508aeabfaafd41a32624d650b7bf250c38fd14058e60b992",
+      "after_sha256": "ea51e43c9427e4fa18b7b99a2ed466de8b87a29cb28f8b7caad33b494f36f213",
+      "bytes": 201328,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/hero-collage-mobile.svg",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/assets/hero-collage-mobile.svg",
+      "before_sha256": "d3d5e95cbc6b110fa82240cb1cbe14d729c1c3d74a0c73ece8cc1f6bab0d9344",
+      "after_sha256": "2ee31245be8f438f6227404c6247783450b033c31cd468d167def2843b7ce4bf",
+      "bytes": 201908,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/discover-work.svg",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/assets/discover-work.svg",
+      "before_sha256": "ffb4a55ec599eae0958a5f95795a97e17393ea8dd2b750b784ed3475503aac7e",
+      "after_sha256": "d904a2dcd8495ae60e5d671b0955367501c96982fc9c8b6e8135320c4a126743",
+      "bytes": 3877,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/test-together.svg",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/assets/test-together.svg",
+      "before_sha256": "c57173536473997a7d2441692b54aa4e3f30d401bddb343bf205fed8dfaa6947",
+      "after_sha256": "c79d144fbdae9a2d326c5da202ecbec49d4d875d07e63863acb96679149e6543",
+      "bytes": 184669,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/create-brief.svg",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/assets/create-brief.svg",
+      "before_sha256": "576b54837869de4c771517fd8d2845570c611ed6e72bd2f7a760d18f0cbc2604",
+      "after_sha256": "2d60184f365b58d2f392d7af7a9cd3d195c8a97e8cf1c082796abcee941bdc43",
+      "bytes": 202566,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "before_sha256": "5ca8cadfc48b1f00ee35ff8934c8ffca78119a43f69cfc06779489d276f6911d",
+      "after_sha256": "e7275c52df9b1b0cc4017193f5d0aa3cae6669d3737877378df45fc87f61ecad",
+      "bytes": 22403,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "before_sha256": "6fb60ed8b4b779d9a0d08571728c19d858b7c24b24b4280a8243e4a7219747b4",
+      "after_sha256": "82772168870459e9211c7a2852f8ae9298764eafbbc787fb6ef8c14c2cc3329a",
+      "bytes": 22861,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "before_sha256": "fefde877f41b458c060daf2ee681dd4b78ec271a70d063ae84cb8b398d1b23c0",
+      "after_sha256": "d365220044def432a1838d2aa51e9c5c20b5338b76bae3b4eae139ff1380ee1d",
+      "bytes": 22492,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "before_sha256": "505833cf28b89f1271f029ce843e68344f5c300a271a8d9e8ecd291359843707",
+      "after_sha256": "9fab3ff377b6cb1c430a6bfb67eeaea7786e8919f68c480f4d56400df66b9073",
+      "bytes": 22488,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "before_sha256": "cd4cad4bd093b97024f87f75e5909161e67215eca118c05a5642de7a5d44952c",
+      "after_sha256": "9a1dd7388fa6227096c20851ab10ae7e61d5470ee48b24eb11b2a768c08655a1",
+      "bytes": 22348,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/source/build_assets.py",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Brand_Kit_v3/source/build_assets.py",
+      "before_sha256": "80da63e9d647b88f82959d545375f4c3b0828a16be45843e97a51506d6de9b4e",
+      "after_sha256": "38d822ea54b3c4ed06671d79dfe62e182bb8fcdb9cb088229b052879f465eed1",
+      "bytes": 28350,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/source/provider-sheets.json",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Brand_Kit_v3/source/provider-sheets.json",
+      "before_sha256": "d4612b1a033a116f8602f1943b4e93f3e0faa2f8febe66957d64943975ab900f",
+      "after_sha256": "0f639e2b5fcb735c55c3d8ee39c9bd9f76e60f9eba988a621940317cc844fa6d",
+      "bytes": 13261,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/resources/chatgpt-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/resources/chatgpt-cheat-sheet.html",
+      "before_sha256": "853e8b74cea5c189fb2360d1209fc4a6e5dbaef110951f38e84a62398ca672c4",
+      "after_sha256": "8c512b290664518d5feb00f4008c8c05af2cbe15d0d383d08f6fa7d5c604eba4",
+      "bytes": 10738,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/resources/grok-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/resources/grok-cheat-sheet.html",
+      "before_sha256": "5a8d42a52b7ccba25df203caa0cd009f845e2ea4b8d969cc309e74617632f316",
+      "after_sha256": "6147ba3d05c839d7c53e3443ce3f89e0399475c00eeab0dbf2092aede3aac213",
+      "bytes": 11017,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/resources/claude-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/resources/claude-cheat-sheet.html",
+      "before_sha256": "ac2bf9198637512ee11bb1dd3a79aaa400b2da1d600c4677672afa973fd20c32",
+      "after_sha256": "0317c22d310af0fbfe111fa0140648a8f1a9c89f009cf8be46ceaeee012da7e6",
+      "bytes": 10824,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/resources/gemini-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/resources/gemini-cheat-sheet.html",
+      "before_sha256": "0361e14650c10bec4df468bd35f7d29dabd1970dbc52d8b91f493bd38f488708",
+      "after_sha256": "2238601b362514e47091b4a1435dd97629cddb1ccdb06cfbd318a1b325a50aa4",
+      "bytes": 10844,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/resources/copilot-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/resources/copilot-cheat-sheet.html",
+      "before_sha256": "d4f7d96d5beb5f41c1d1329d05da758506070ff99ee31675e35f0b62ced41a2f",
+      "after_sha256": "0a2ade9fca11e7be5b8fefb3b8697889c21085ab369ad15cefc50726bdd8e22b",
+      "bytes": 11013,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/blog/ai-setup-auckland.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/blog/ai-setup-auckland.html",
+      "before_sha256": "8407cf54a0e3ff28446a11e69a6c05b08baaeec77648dead7f1e7d17d3c1e7ad",
+      "after_sha256": "5c48b9ebc51622f37598cf3aaabaf2a2f8e016d532b8bbcc4de370b5b015885f",
+      "bytes": 6135,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/blog/better-ai-business-results.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/blog/better-ai-business-results.html",
+      "before_sha256": "aeeb8750e708f24a295ba29cc37e9c270865313cdbea63414117eefea729aa0d",
+      "after_sha256": "6403902d13c656a90644f7d335915122183abd44d2140b39f56c76f11490074b",
+      "bytes": 5208,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/blog/which-ai-for-small-business.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/blog/which-ai-for-small-business.html",
+      "before_sha256": "c980e6794241d7254c0274d4e76d858f09ad744f7d75be2598c47f6ebe25baca",
+      "after_sha256": "d49cd9d463be5e6d712f7667d32356c734048e39899ebef6349877ad1e7f1f91",
+      "bytes": 5394,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/setups/chatgpt.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/setups/chatgpt.html",
+      "before_sha256": "faecaafb062fc51cd1f902ed0ce8303d331bcc376fbdcbbe19778e22866132c6",
+      "after_sha256": "e2dd36a688c297f3a68cbf7d665fd2f4b258164374a50fc87b772d2dd8cfaf7f",
+      "bytes": 9214,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/setups/claude.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/setups/claude.html",
+      "before_sha256": "b04a58a86c4905d44c8f56090f2453c134c36dcd79301993be36d3709c9b6d37",
+      "after_sha256": "43941aa5cbed6bcdd39b8549de5de7200001dcf4b91f1f8b7dafdf544398d2d7",
+      "bytes": 9237,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/setups/copilot.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/setups/copilot.html",
+      "before_sha256": "43c873f53800fb86c06897882edb71fa9cd9d4da2dc46aa0a50741bec397492b",
+      "after_sha256": "9062acc4803022f10ae3a282b34e1679e4b313aeb2292ce1e4a2bffad11d2c77",
+      "bytes": 9311,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/setups/gemini.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/setups/gemini.html",
+      "before_sha256": "961058ece838d6695077a7675306ac76d0f6c744d5a69cbd4812aa4d5dbdadbf",
+      "after_sha256": "fcd6ab8d34f359b2942a96bb9e6daf9f009a63537e6e29dec9e274aa4686ca99",
+      "bytes": 9254,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/setups/grok.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/setups/grok.html",
+      "before_sha256": "60ae66038d8d813365412a93003106c94c0e6dd970398f0ef849a85046a944c8",
+      "after_sha256": "f36d2a0b52aa3b9353ca03fef47fafe499c92a1ee763716702815f68551b0e76",
+      "bytes": 9225,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "before_sha256": "5ca8cadfc48b1f00ee35ff8934c8ffca78119a43f69cfc06779489d276f6911d",
+      "after_sha256": "e7275c52df9b1b0cc4017193f5d0aa3cae6669d3737877378df45fc87f61ecad",
+      "bytes": 22403,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "before_sha256": "6fb60ed8b4b779d9a0d08571728c19d858b7c24b24b4280a8243e4a7219747b4",
+      "after_sha256": "82772168870459e9211c7a2852f8ae9298764eafbbc787fb6ef8c14c2cc3329a",
+      "bytes": 22861,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "before_sha256": "fefde877f41b458c060daf2ee681dd4b78ec271a70d063ae84cb8b398d1b23c0",
+      "after_sha256": "d365220044def432a1838d2aa51e9c5c20b5338b76bae3b4eae139ff1380ee1d",
+      "bytes": 22492,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "before_sha256": "505833cf28b89f1271f029ce843e68344f5c300a271a8d9e8ecd291359843707",
+      "after_sha256": "9fab3ff377b6cb1c430a6bfb67eeaea7786e8919f68c480f4d56400df66b9073",
+      "bytes": 22488,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "before_sha256": "cd4cad4bd093b97024f87f75e5909161e67215eca118c05a5642de7a5d44952c",
+      "after_sha256": "9a1dd7388fa6227096c20851ab10ae7e61d5470ee48b24eb11b2a768c08655a1",
+      "bytes": 22348,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/resources/chatgpt-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/chatgpt-cheat-sheet.html",
+      "before_sha256": "62c27bbcce8f3b771125a0466ec32b8ba568f08920b4467ab8f0af404bb7fbdd",
+      "after_sha256": "97f4ac908e05ed9d20afe7fd19dc3ea2fcc0dc1567db2b581095ccaa2392d582",
+      "bytes": 10589,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/resources/grok-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/grok-cheat-sheet.html",
+      "before_sha256": "532c1ec522902b654c499d21627f71a6e93c7891d62f1c54478982c0cbf317d4",
+      "after_sha256": "9cb3e196645f3bf96c2e6e3ba9bdde3a20ae158a45c1d5ab3041e3afba7f69a9",
+      "bytes": 10868,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/resources/claude-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/claude-cheat-sheet.html",
+      "before_sha256": "cf6a3d6dad721995302da7461e41839de16175cc519eda28662e0e308dd033ee",
+      "after_sha256": "c7b7a3cce1059ce5412ab824f3670fb436d1242fe286037409e1f276edafd3e8",
+      "bytes": 10685,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/resources/gemini-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/gemini-cheat-sheet.html",
+      "before_sha256": "1652778318c0715d1826eecef3979f6e65cfe9ff3ebc60b7ddc18c71b64dbc0b",
+      "after_sha256": "1708b3e5f1228d343f0192a2e8b3ac52fd26fbbf29af3b1183e9254b27f18ccd",
+      "bytes": 10705,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/resources/copilot-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/copilot-cheat-sheet.html",
+      "before_sha256": "c40839f4cc20fa3ea195af5ff49e9b8bdb5ace2c640a3e374019d48bf9a2e017",
+      "after_sha256": "2e7041235ab944f258a942fe13486bd986134aee6723e9f2aa5da07fcaa53df2",
+      "bytes": 10864,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/blog/ai-setup-auckland.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/blog/ai-setup-auckland.html",
+      "before_sha256": "3afee491546050512d623155d401b161ebf73aba0703e1a04341de115a30e695",
+      "after_sha256": "0fbc5ded2a6f05895eb26e1495dab73021ab3954bb2d4bd0e9653eae1e36ccfa",
+      "bytes": 6019,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/blog/better-ai-business-results.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/blog/better-ai-business-results.html",
+      "before_sha256": "465e1df3ab9781ee6900d4fdde5b14f8f39c6841c306ef2d71e019a222b8008c",
+      "after_sha256": "f1726e542aa8b67d34a46b9562aefe51022bb5504da9c3c23815cce5d7e02d69",
+      "bytes": 5092,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/blog/which-ai-for-small-business.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/blog/which-ai-for-small-business.html",
+      "before_sha256": "9f9aa5a1e4061606dc7cbdcf51cea5ae063e6c2f2812780b0e5c63536e4c228e",
+      "after_sha256": "58b2c40dc8cbd509baff43629fb7c2a87d50ab912a61c4ea849332eb168114e7",
+      "bytes": 5278,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/setups/chatgpt.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/chatgpt.html",
+      "before_sha256": "6de800bb25f567e0c4831ab23284d12e51172f2dad8402435f7c7cd288b45958",
+      "after_sha256": "12cbc2b2a3a8949677c4b5f5ff7f3fbaa863f27e1cb14da03725f1001041bd47",
+      "bytes": 9074,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/setups/claude.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/claude.html",
+      "before_sha256": "24c06a46b2fcdf20dfc65c8d026464d87ea7226061d7e531296fabf50c8fded0",
+      "after_sha256": "22ba1c5df57471938c6cd2d1b9db0b8462c6a9cd151e76510bfe609065d65752",
+      "bytes": 9097,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/setups/copilot.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/copilot.html",
+      "before_sha256": "77a6d035997946ee0d8ec6c7360d3d9877e93367420e67452efe96f3471904a2",
+      "after_sha256": "d01c3192625cccfff267aeb52773364924069acfd0833e1104ccc22ed6bc51d8",
+      "bytes": 9171,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/setups/gemini.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/gemini.html",
+      "before_sha256": "f6dfab20629763e91fa5f5d75fe43ced1dddc0f72202374c9687b4b1f03f9c20",
+      "after_sha256": "5efe3266651b88a88203e6366e6c634cfaebf80d509c73383b9d7c2bc7646a9b",
+      "bytes": 9114,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/setups/grok.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/grok.html",
+      "before_sha256": "81579da34a0789b8aabcb595a6e56332c34640d6469e23f4ebc6b96a606d20ae",
+      "after_sha256": "ebd9344cfc4a84976e7d91dfd108553ac3f6df86b658bcaed5dc97380f34d7cf",
+      "bytes": 9085,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "before_sha256": "5ca8cadfc48b1f00ee35ff8934c8ffca78119a43f69cfc06779489d276f6911d",
+      "after_sha256": "e7275c52df9b1b0cc4017193f5d0aa3cae6669d3737877378df45fc87f61ecad",
+      "bytes": 22403,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "before_sha256": "6fb60ed8b4b779d9a0d08571728c19d858b7c24b24b4280a8243e4a7219747b4",
+      "after_sha256": "82772168870459e9211c7a2852f8ae9298764eafbbc787fb6ef8c14c2cc3329a",
+      "bytes": 22861,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "before_sha256": "fefde877f41b458c060daf2ee681dd4b78ec271a70d063ae84cb8b398d1b23c0",
+      "after_sha256": "d365220044def432a1838d2aa51e9c5c20b5338b76bae3b4eae139ff1380ee1d",
+      "bytes": 22492,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "before_sha256": "505833cf28b89f1271f029ce843e68344f5c300a271a8d9e8ecd291359843707",
+      "after_sha256": "9fab3ff377b6cb1c430a6bfb67eeaea7786e8919f68c480f4d56400df66b9073",
+      "bytes": 22488,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "before_sha256": "cd4cad4bd093b97024f87f75e5909161e67215eca118c05a5642de7a5d44952c",
+      "after_sha256": "9a1dd7388fa6227096c20851ab10ae7e61d5470ee48b24eb11b2a768c08655a1",
+      "bytes": 22348,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/resources/chatgpt-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/resources/chatgpt-cheat-sheet.html",
+      "before_sha256": "6e4848bb0d664da892105f89bd3b483d612089f741cb196405903094f526778e",
+      "after_sha256": "5da082b3bb9a56faa6e39c8467726f4e92708ebd5b8048dd8eeb063264471a22",
+      "bytes": 10690,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/resources/grok-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/resources/grok-cheat-sheet.html",
+      "before_sha256": "5cd2d7c8a51f79a8fd54781a7209a553445c93bed18a1d7c13d03f5336862b79",
+      "after_sha256": "667ad14af8416a0eb9e8ad2889af640ee232ca65a66510e43b2d5117669d2fb4",
+      "bytes": 10969,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/resources/claude-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/resources/claude-cheat-sheet.html",
+      "before_sha256": "0d5aad64727997bb603375c02442df9e8c957fe3c2519ff86d1d1c63380f0f60",
+      "after_sha256": "7d544d900ce60738c0eb67b365d7207c918401f4f853804d579545043d3961a1",
+      "bytes": 10786,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/resources/gemini-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/resources/gemini-cheat-sheet.html",
+      "before_sha256": "ca83509d6002c7d1c1b72f219fd9040c0e3b46f4126bfba6ceb7f0d460b5ea98",
+      "after_sha256": "1be8758920a0b7d66e9067ea52618e35b4aef364dcc3092ebe6031b03cb29ad8",
+      "bytes": 10806,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/resources/copilot-cheat-sheet.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/resources/copilot-cheat-sheet.html",
+      "before_sha256": "b103e3002a26399535d7f2d6ef9fde393e912b12e003fcedb87f5967ca935a75",
+      "after_sha256": "09340c1f21865009a39002160cc3157b4b82fcda25047ce61daeff5ba6a88b8e",
+      "bytes": 10965,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/blog/index.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/blog/index.html",
+      "before_sha256": "35656810c0b87cdb751a62cbb6967ecfd4ea8d7db57c261b647d2e063605999f",
+      "after_sha256": "acf4d3455e66e8687f46821982ef33dd214dcdb4e6bbb10862d6b46bdf766bb6",
+      "bytes": 4719,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/blog/ai-setup-auckland.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/blog/ai-setup-auckland.html",
+      "before_sha256": "d335e242abeeaf7cd3e8b8790a8d50b5e88d64d8d8438b240561b3488ef6d57d",
+      "after_sha256": "c934f8ad1a20ad2ffb297b2c35210607b5319bbeedcac5611c9afb3f6ba02372",
+      "bytes": 5907,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/blog/better-ai-business-results.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/blog/better-ai-business-results.html",
+      "before_sha256": "2d06c0e6b2c2d00f9ca14b5bd947ef1e8b14d91dda4f02f499757ec0384e9d6f",
+      "after_sha256": "448a5c61818036c82a9f3ccf86856cf40e612fe95e9ae58f20d8555e02f50c71",
+      "bytes": 4980,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/blog/which-ai-for-small-business.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/blog/which-ai-for-small-business.html",
+      "before_sha256": "ead356a630d89c4bdaefc1a3c1ab60041216b7d9d098b558b81458f366869995",
+      "after_sha256": "9d2844a690f8559ab9644af35984ff55a58df39b0beae9471dc64043f41d4ba3",
+      "bytes": 5166,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/setups/chatgpt.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/setups/chatgpt.html",
+      "before_sha256": "2eba9f712695250e8579b2f3ac27121a566d3686e32407482288c370148d936e",
+      "after_sha256": "2e5c424944e62ce694b595752c2983edf1ca92b197b9d0e719185cc7acce461a",
+      "bytes": 9152,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/setups/claude.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/setups/claude.html",
+      "before_sha256": "87ee58cf4667b16d03eba1715483e35f4936832af8cbc102e2a3b182568103c3",
+      "after_sha256": "c721ef22558a63f2eb7be66e5e255b53e501aa3c2d3f87ae7f35daee22a80399",
+      "bytes": 9175,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/setups/copilot.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/setups/copilot.html",
+      "before_sha256": "c87041d65213f52c2fa7b2645d7527504925c29d249dc93217fb4c94afd2fccf",
+      "after_sha256": "f72504df79a35c5499759f92c1687f12431bd10fbf4b89fc29daf014e265a7cb",
+      "bytes": 9249,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/setups/gemini.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/setups/gemini.html",
+      "before_sha256": "f8f510dd7eeae4bb915516f3339c1dbe0c91ee87b55ca86e0d00f410d005d2b3",
+      "after_sha256": "cc54884c13882545ce7f3b1384b672acad06f551fa9419378a8d4bd5dee05c9e",
+      "bytes": 9192,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/setups/grok.html",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/setups/grok.html",
+      "before_sha256": "bd3a6b0318a4e66fb5f6f776e3bae292f94fa09b912e47db92e6f8e1cae9020b",
+      "after_sha256": "2b00cc7151604cab73214cd93e465cc00caeddf186c4a4a69479d4327abea903",
+      "bytes": 9163,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "before_sha256": "5ca8cadfc48b1f00ee35ff8934c8ffca78119a43f69cfc06779489d276f6911d",
+      "after_sha256": "e7275c52df9b1b0cc4017193f5d0aa3cae6669d3737877378df45fc87f61ecad",
+      "bytes": 22403,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "before_sha256": "6fb60ed8b4b779d9a0d08571728c19d858b7c24b24b4280a8243e4a7219747b4",
+      "after_sha256": "82772168870459e9211c7a2852f8ae9298764eafbbc787fb6ef8c14c2cc3329a",
+      "bytes": 22861,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "before_sha256": "fefde877f41b458c060daf2ee681dd4b78ec271a70d063ae84cb8b398d1b23c0",
+      "after_sha256": "d365220044def432a1838d2aa51e9c5c20b5338b76bae3b4eae139ff1380ee1d",
+      "bytes": 22492,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "before_sha256": "505833cf28b89f1271f029ce843e68344f5c300a271a8d9e8ecd291359843707",
+      "after_sha256": "9fab3ff377b6cb1c430a6bfb67eeaea7786e8919f68c480f4d56400df66b9073",
+      "bytes": 22488,
+      "tracking": "Reader asset or its source"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "original": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "before_sha256": "cd4cad4bd093b97024f87f75e5909161e67215eca118c05a5642de7a5d44952c",
+      "after_sha256": "9a1dd7388fa6227096c20851ab10ae7e61d5470ee48b24eb11b2a768c08655a1",
+      "bytes": 22348,
+      "tracking": "Reader asset or its source"
+    }
+  ],
+  "created_files": [
+    {
+      "path": "03_Security/Internal/CE-005_PRIVACY_BACKGROUND.md",
+      "sha256": "b8f6120fb5e214f8566fd79f56a2d6461b4622faf652d83354404d21dbb7a5b5"
+    }
+  ],
+  "restored_or_unchanged": [
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/importer.mjs",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/owner-completed.html",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/different-workflow.html",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/owner-corrected.html",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/embedded-instructions.html",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/notes-refused.html",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/long-and-repeated.html",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/owner-review.html",
+    "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/notes-absent.html",
+    "01_Brand_System/Review/CE-S062/microsoft-source.html",
+    "01_Brand_System/Review/CE-S062/google-source.html",
+    "01_Brand_System/Review/CE-S071/home-main.html"
+  ],
+  "note": "Approval states and original provenance remain in private records. Shared-file before hashes use latest P1 pre-closeout snapshots."
+}

@@ -1,0 +1,129 @@
+{
+  "packs": [
+    {
+      "case": "case-a",
+      "validation": "pass",
+      "entryParity": 35
+    },
+    {
+      "case": "case-b",
+      "validation": "pass",
+      "entryParity": 28
+    }
+  ],
+  "browser": [
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.html",
+      "width": 390,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.html",
+      "width": 1360,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.html",
+      "width": 390,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.html",
+      "width": 1360,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.html",
+      "width": 390,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.html",
+      "width": 1360,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.html",
+      "width": 390,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.html",
+      "width": 1360,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.html",
+      "width": 390,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.html",
+      "width": 1360,
+      "panels": 1,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "width": 390,
+      "panels": 4,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "width": 1360,
+      "panels": 4,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+      "width": 390,
+      "panels": 3,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+      "width": 1360,
+      "panels": 3,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "width": 390,
+      "panels": 6,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "file": "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "width": 1360,
+      "panels": 6,
+      "errors": 0,
+      "overflow": false
+    }
+  ],
+  "limits": "No participant, physical-device, account, API or complete accessibility check."
+}

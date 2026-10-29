@@ -1,0 +1,114 @@
+{
+  "session": "CE-S038",
+  "date": "2026-10-09",
+  "result": "PASS for document checks only",
+  "question_counts": {
+    "basic": 12,
+    "intermediate": 12,
+    "general_advanced": 8,
+    "optional_specialist_advanced": 4,
+    "total": 36
+  },
+  "exercise_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "routing_inspection": "Basic skips both higher tiers; intermediate skips advanced; all routes return to protection/work/learning; skipped sections not assessed.",
+  "keys_inspected": [
+    "Prompt six ingredients and draft/source boundaries",
+    "Five source mismatches in exercise 2",
+    "No unnecessary/private input in exercise 3",
+    "Current-event replacements in exercise 4",
+    "Three actions, missing dates and owner preserved in exercise 5",
+    "Workflow ordinary/missing/conflicting/excluded cases in exercise 6",
+    "API call/result flow and paper/build distinction in exercise 7",
+    "MCP trust, tool restriction, malicious note and paper/configuration distinction in exercise 8"
+  ],
+  "local_links_checked": [
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "anchor": "background-authority-sources-and-checks"
+    },
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "00_Governance/Sessions/Prompts/2026-10-09-36_CE-R036.md",
+      "anchor": ""
+    },
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "00_Governance/Sessions/Checkpoints/2026-10-09-36_CE-005_GUIDED_DISCOVERY_HANDOVER.md",
+      "anchor": ""
+    },
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "00_Governance/PROJECT_MANIFEST.md",
+      "anchor": ""
+    },
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md",
+      "anchor": ""
+    },
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "02_Discovery/CE-005_FACILITATOR_GUIDE.md",
+      "anchor": ""
+    },
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "02_Discovery/CE-005_ASSESSMENT_BACKGROUND.md",
+      "anchor": ""
+    },
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "02_Discovery/CE-005_FICTIONAL_WORKED_EXAMPLE.md",
+      "anchor": ""
+    },
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "02_Discovery/CE-004_DISCOVERY_BASELINE.md",
+      "anchor": ""
+    },
+    {
+      "file": "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+      "target": "03_Security/CE-004_SECURITY_BASELINE.md",
+      "anchor": ""
+    }
+  ],
+  "protected_assets_unchanged": 11,
+  "preserved_originals_verified": 5,
+  "saved_files_read_back": [
+    "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-09-38_CE-005_COMPETENCY_EXPANSION.md",
+    "00_Governance/Sessions/Prompts/2026-10-09-38_CE-R038.md"
+  ],
+  "saved_file_hashes": {
+    "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md": "b5cde361d8a3c7c9d10915eb427a7f6f07cb25457b6306e93c5ff3ac5744ccc8",
+    "00_Governance/PROJECT_MANIFEST.md": "1a7454172693bc1c05a4928d9d06e2975563c5aa6bd7429550d3ef39b793810e",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "a3012ee349166b4ba37453498ce7cdf2fdbb71d4d36aa7954d27424432a801b3",
+    "00_Governance/NEXT_SESSION.md": "3d1e2212a87b24fba7ef7a48dc502c8dfec93073ba6c618a4a0f19fd5d731ec0",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "42b0075519ad3a58344e9d9037faa0dd5e24c7759c4ee71b0f483238ddd9c299",
+    "00_Governance/Sessions/Checkpoints/2026-10-09-38_CE-005_COMPETENCY_EXPANSION.md": "aebcf509164a31db3a18a60005396d50d7ea73f52496604f6a52297facae93ee",
+    "00_Governance/Sessions/Prompts/2026-10-09-38_CE-R038.md": "fcf9133599eaba6eca192d1e676618cd174ebf204b3e5b3054240446f749ef2a"
+  },
+  "model_recommendation": "gpt-6.1-sol / high from supplied app catalogue; no switch",
+  "not_run": [
+    "Participant assessment",
+    "Live tool/file/research/calculation observation",
+    "API/MCP implementation",
+    "Browser/PDF/audio checks",
+    "Learning or grade validation",
+    "Remote/ignored coverage verification"
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "checkedAtNZ": "2026-10-13T13:36:32.385849+13:00",
+  "count": 18,
+  "missingBefore": 1,
+  "missingAfter": 0,
+  "records": [
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-112-6d48_BOOST_IMPLEMENTATION.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-12-112-6d48_CE-R112-BOOST-IMPLEMENT.md",
+      "checkpointSha256": "3e042f86cf7f3967e4fe20f64cc58727f6ab10ab30852a93f02940bb1916dbec",
+      "promptSha256": "f2e0c95c0ca61975d31352ac4b2dcd3b3bc7a8c2968d9dd20128f99b600b8db4",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-112-9c27_DISCOVERY_STRATEGY.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-12-112-9c27_CE-R112-DISCOVERY.md",
+      "checkpointSha256": "b949310cad3ebff05c718b5e9405805b49dbbceea690a2b9bdecd4595a2c2a2c",
+      "promptSha256": "ccb0b5c6942042f0f8c084c8fa3af91b5ef6caeb599d6312797d184a03b37f38",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-113-cb79_DISCOVERY_AUDIT.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-12-113-cb79_CE-R113-DISCOVERY-AUDIT.md",
+      "checkpointSha256": "ddb05473323da7f31594110cd81f26bd143b5b039f2be8e4d8ee8160d23728bc",
+      "promptSha256": "a4cbcc29f3e3a1a0235f0d02921afdc80d049d24fc20929a67f42f079b697951",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-114-72fa_DISCOVERY_RESOLUTION.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-12-114-72fa_CE-R114-DISCOVERY-RESOLVE.md",
+      "checkpointSha256": "66b25660b157d67406f4dd08b27bd77a32bcfeb0402ebb4c3b7e13460322228a",
+      "promptSha256": "31d654e5db80d94374b936d2fa7648bc33f6e0c6578d508d1c7c668774bc474b",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-115-a6d2_DEPENDENCY_REVIEW.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-12-115-a6d2_CE-R115-DEPENDENCY-REVIEW.md",
+      "checkpointSha256": "6d447d799c42ddfa48fdff57b836bbdc421bb2abd1b8e6ef58941e63c5084825",
+      "promptSha256": "826d6b71f97b490eb30778e19d474aecf5b59193f88fd7495e16f9faf1d63d34",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-116-b7c9_PLANNING_AUTHORITY.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-12-116-b7c9_CE-R116-PLANNING-AUTHORITY.md",
+      "checkpointSha256": "961a715263f95d5c050348620e16f693a80431bf436bba7670343536c98982a7",
+      "promptSha256": "1509f831a4d2474e6b583f2bc40ef3efa6de81a8fb949742cf92c11eadf23dba",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-117-f2a8_SOURCE_RECONCILIATION.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-12-117-f2a8_CE-R117-SOURCE-RECONCILE.md",
+      "checkpointSha256": "04c861594ae6b6fb0bac2e1b83295b1e06dea3c7c4cc4c63ffce25b0019313e8",
+      "promptSha256": "6cc2e5c5f00fa5aec5004063a81dcbf5a2bd224ba9964721b457d9822524b775",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-118-d4e7_FIELD_BLUEPRINT.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-12-118-d4e7_CE-R118-FIELD-BLUEPRINT.md",
+      "checkpointSha256": "01a015dc8ac8875a670784a535f3e37cb305175fbf4c4e8c6143d49c0e46f639",
+      "promptSha256": "9174cbcacc876fa5ad47ce9d78899d46122bf882b4fa5abbecff569f98b8bb35",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-119-5b74_QUESTION_ASSESSMENT.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-12-119-5b74_CE-R119-QUESTION-ASSESSMENT.md",
+      "checkpointSha256": "bebc7e62e7a1fb21062e3c2569e22ab01810ae1d4fb6ca89bf369ea58882fd70",
+      "promptSha256": "0756602804b7c62eca6221ccf072526ffe8eac4e7b9a720ec52f4971cfd2b9c2",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-120-90ef_QUESTION_PERMISSION_REVIEW.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-13-120-90ef_CE-R120-PREACCEPT.md",
+      "checkpointSha256": "2841541571d2c447b63cf1629e66760a4e13c4db57553b988014083aa9a46b3e",
+      "promptSha256": "047ed600fcc6d37e75aca4df8f6b518aa8067f09ceab57c54b08786679478a74",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-121-c744_MEANING_PERMISSION_CHOICES.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-13-121-c744_CE-R121-CHOICES.md",
+      "checkpointSha256": "c6a207bb44ca5db634fdc1f6fab16a214b3cf2b120ec65438f35bc6a661b20ad",
+      "promptSha256": "9ae98dcd5ed7a5ea87b2edfe71ca058247a9e6408e03b1d7edb88c93c190f7df",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-122-e881_DISCOVERY_COMMENT_RECONCILIATION.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-13-122-e881_CE-R122-COMMENTS.md",
+      "checkpointSha256": "cabdf41cc017be8997e47ec1b339173956df5d7cbb7fe86d0dfa5161fedb6518",
+      "promptSha256": "a4ddae0c2845b5e93f779b1ab85fb07d28e61c566259d08c624135fac2f2897b",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-123-6b2f_REVIEW_PERMISSION_TREATMENTS.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-13-123-6b2f_CE-R123-TREATMENTS.md",
+      "checkpointSha256": "294e71547e176ad91c4de02c72f0de7694fe08bebe3aab4f5a7bcbc2e4ad4f3e",
+      "promptSha256": "315c51d8e77030d9cd11959d459acc61efcfc61d69bb00e47cb47bbf35208925",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-124-8f31_WORKFLOW_COLLECTION_DESIGN.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-13-124-8f31_CE-R124-WORKFLOWS.md",
+      "checkpointSha256": "d94ebacf444eedc1046049325ccc6ed0f7135548cb5e515947f99f575a1f5c55",
+      "promptSha256": "2b523ae7c119a29628dd754a2d5655e5e606f26d3abdd4a90184607bd091aa58",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-125-2a96_LINKED_WORKFLOW_REVIEW.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-13-125-2a96_CE-R125-LINKED.md",
+      "checkpointSha256": "bf0428e1fec42cc7eda1402120a3ff32c3bc36cfe65e85982398c0eee22fc911",
+      "promptSha256": "02e20ebde68168f7974a689cc0e3ce33db4016899aaad0ac50fa1b0166579817",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-126-4c91_WORKFLOW_CORRECTIONS.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-13-126-4c91_CE-R126-CORRECTIONS.md",
+      "checkpointSha256": "fd06c8f9a644790ac5f573950d3574fb524e49e46ee75239bd2b871c2fb72731",
+      "promptSha256": "182e43b829bad368bfe86d11862d8cfdf5a8c3d1b4557692dd829f1a9579ad81",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-126_GITHUB_WORKFLOW_PLAN.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-13-126_CE-R126-GITHUB.md",
+      "checkpointSha256": "39e5c58fd452d49674000beee3953535f25f1354a4a32062fd1f53fb1b9e7ac0",
+      "promptSha256": "87229f0a6376f2687ed0a8b9e110625fa6524ce1db98738d9daab2b9160aa1c9",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": false,
+          "promptLinked": false
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": false,
+          "promptLinked": false
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    },
+    {
+      "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-127-8f4c_CONTEXT_MODE_TRIAL.md",
+      "prompt": "00_Governance/Sessions/Prompts/2026-10-13-127-8f4c_CE-R127-CONTEXT.md",
+      "checkpointSha256": "279ff5f6ce5a3f3b301ab8b1ed417ddc8b6deb7bbd7c34e34181f5e23a0ff722",
+      "promptSha256": "7fbe1c044c485a6e63b75df9380b942ad36c9935e9ca0e7289b62af0067575d7",
+      "checkpointNonempty": true,
+      "promptNonempty": true,
+      "before": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      },
+      "after": {
+        "00_Governance/PROJECT_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "00_Governance/NEXT_SESSION_MANIFEST.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        },
+        "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+          "checkpointLinked": true,
+          "promptLinked": true
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Handover existence and route checks, not reruns of historical tests.",
+    "Thread inspection scoped to requested recent sessions; no full old-chat export."
+  ]
+}

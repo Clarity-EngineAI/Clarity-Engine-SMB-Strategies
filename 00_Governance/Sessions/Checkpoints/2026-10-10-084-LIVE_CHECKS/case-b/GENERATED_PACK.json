@@ -1,0 +1,408 @@
+{
+  "firstTask": {
+    "text": "Compare a weekly event-notice draft with a blank template and facts checklist.",
+    "sourceIds": [
+      "CE-S084-LIVE-B:B08",
+      "CE-S084-LIVE-B:B10",
+      "CE-S084-LIVE-B:B19"
+    ]
+  },
+  "documents": [
+    {
+      "title": "Business summary",
+      "sections": [
+        {
+          "heading": "Business and people",
+          "entries": [
+            {
+              "text": "Kōwhai Community Library is a volunteer-run lending library for local residents and public community events. Moana coordinates and decides publication, Sam checks event details, and Priya writes drafts. There are three volunteers and no paid staff.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B01",
+                "CE-S084-LIVE-B:B02",
+                "CE-S084-LIVE-B:B03"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Tools and AI experience",
+          "entries": [
+            {
+              "text": "The reported tools are a paper event sheet and LibreOffice Writer on a shared computer with individual sign-ins. No AI account or previous AI use is reported. Provider and account choices remain open; the sign-ins have not been observed.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B04",
+                "CE-S084-LIVE-B:B05"
+              ]
+            },
+            {
+              "text": "Folder access, computer protection, recovery and the reported USB copy remain unchecked. This record establishes no verified backup or safe AI setup.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B06",
+                "CE-S084-LIVE-B:B16"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Work and goals",
+          "entries": [
+            {
+              "text": "The repeated task is drafting a short weekly public event notice. Old text can carry an old date or invent refreshments. Try a blank template and facts checklist before deciding whether AI helps.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B08",
+                "CE-S084-LIVE-B:B10",
+                "CE-S084-LIVE-B:B19"
+              ]
+            },
+            {
+              "text": "About one notice a week is reported. Drafting/checking time, a time-saving target and budget are not supplied. No saving can be calculated.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B11"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Information to protect",
+          "entries": [
+            {
+              "text": "Keep borrower and volunteer details, borrowing history, passwords and recovery information out. Only the supplied public event details are needed for this check. Publishing, sending and library-record connections are excluded.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B07",
+                "CE-S084-LIVE-B:B08",
+                "CE-S084-LIVE-B:B13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Priority report",
+      "sections": [
+        {
+          "heading": "Opportunities",
+          "entries": [
+            {
+              "text": "Replace reused notice text with a blank template and a checklist of event name, date, time, place, cost and what to bring. This may solve the main problem without AI.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B10",
+                "CE-S084-LIVE-B:B12",
+                "CE-S084-LIVE-B:B19"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Recommended first task",
+          "entries": [
+            {
+              "text": "Compare a weekly event-notice draft with a blank template and facts checklist.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B08",
+                "CE-S084-LIVE-B:B10",
+                "CE-S084-LIVE-B:B19"
+              ]
+            },
+            {
+              "text": "Draft only from the supplied event sheet. Priya prepares the text, Sam checks it and Moana decides any later use. Do not publish, send, create an account, collect sign-ups or connect library records.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B08",
+                "CE-S084-LIVE-B:B09",
+                "CE-S084-LIVE-B:B13",
+                "CE-S084-LIVE-B:EVENT"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Reasons and limits",
+          "entries": [
+            {
+              "text": "A constrained draft could offer an alternative wording, but AI could change facts or invent promises. Keep the manual template as the first option and compare total drafting and checking effort. No AI subscription is justified by this check alone.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B10",
+                "CE-S084-LIVE-B:B11",
+                "CE-S084-LIVE-B:B17",
+                "CE-S084-LIVE-B:B19"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Missing information",
+          "entries": [
+            {
+              "text": "Ask Sam for accessibility and cancellation details if they are needed. Do not invent refreshments, age restrictions or contact details. No provider, plan, budget, privacy settings or information-use terms are established.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B04",
+                "CE-S084-LIVE-B:B11",
+                "CE-S084-LIVE-B:B16",
+                "CE-S084-LIVE-B:B18",
+                "CE-S084-LIVE-B:EVENT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Setup Workbook",
+      "sections": [
+        {
+          "heading": "Proposed sequence",
+          "entries": [
+            {
+              "text": "1. Sam confirms the event sheet. 2. Priya tries a blank notice template and facts checklist. 3. Compare the supplied AI draft with that manual result. 4. Sam checks all details and records corrections; Moana reviews whether any further investigation is worthwhile.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B09",
+                "CE-S084-LIVE-B:B10",
+                "CE-S084-LIVE-B:B12",
+                "CE-S084-LIVE-B:B13",
+                "CE-S084-LIVE-B:B19"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Prerequisites",
+          "entries": [
+            {
+              "text": "This comparison uses the event sheet saved in the background record. It requires no new account or connection. Before anyone later uses an AI service for real work, Moana must settle account choice, permitted information and spending, with appropriate help on privacy, access, protection and recovery.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B04",
+                "CE-S084-LIVE-B:B07",
+                "CE-S084-LIVE-B:B13",
+                "CE-S084-LIVE-B:B16",
+                "CE-S084-LIVE-B:B19",
+                "CE-S084-LIVE-B:EVENT"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Responsibilities and decisions",
+          "entries": [
+            {
+              "text": "Priya drafts; Sam checks against the event sheet; Moana decides any later publication or account/spending change. No work or support contract has been agreed. ",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B03",
+                "CE-S084-LIVE-B:B09",
+                "CE-S084-LIVE-B:B13",
+                "CE-S084-LIVE-B:B15"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Checks before use",
+          "entries": [
+            {
+              "text": "Use the checklist to compare the event name, date, time, venue, cost and bring-along details exactly. Keep unknowns separate. Stop for altered facts, unsupported promises, private information or more total effort than the manual approach. Return to the Writer template.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B12",
+                "CE-S084-LIVE-B:B17",
+                "CE-S084-LIVE-B:B18",
+                "CE-S084-LIVE-B:EVENT"
+              ]
+            },
+            {
+              "text": "No participant trial, real publication, account setup, training or measured benefit has occurred. Decide what to measure before any later trial; the present time baseline is missing.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B11",
+                "CE-S084-LIVE-B:B13",
+                "CE-S084-LIVE-B:B15",
+                "CE-S084-LIVE-B:B16"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI Configuration Pack",
+      "sections": [
+        {
+          "heading": "Business context",
+          "entries": [
+            {
+              "text": "Kōwhai Community Library is a library with three volunteers. Priya prepares the notice, Sam checks facts and Moana decides use. These instructions have not been saved into any AI account.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B01",
+                "CE-S084-LIVE-B:B03",
+                "CE-S084-LIVE-B:B04",
+                "CE-S084-LIVE-B:B09",
+                "CE-S084-LIVE-B:B13"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Writing preferences",
+          "entries": [
+            {
+              "text": "Use welcoming, simple NZ English with short sentences. Avoid sales claims, emojis and em dashes. Do not claim the venue is accessible when that has not been checked.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B14",
+                "CE-S084-LIVE-B:B18"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Information boundaries",
+          "entries": [
+            {
+              "text": "Use only the supplied public event sheet. Exclude borrower information, borrowing history, volunteer contact details, passwords and recovery details. Drafting never includes sending, publishing, account changes or record connections.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B07",
+                "CE-S084-LIVE-B:B08",
+                "CE-S084-LIVE-B:B13",
+                "CE-S084-LIVE-B:EVENT"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Task instructions",
+          "entries": [
+            {
+              "text": "JOB: Write one short public event notice. CONTEXT: Priya prepares it, Sam checks it and Moana decides later use. SOURCE: Use only the supplied event sheet. RULES: Preserve each event detail. Do not add accessibility, cancellation, refreshments or other promises. OUTPUT: A draft notice, followed by a separate list of questions for Sam. CHECK: Compare every statement with the sheet. Do not publish or send.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B08",
+                "CE-S084-LIVE-B:B09",
+                "CE-S084-LIVE-B:B12",
+                "CE-S084-LIVE-B:B13",
+                "CE-S084-LIVE-B:B18",
+                "CE-S084-LIVE-B:EVENT"
+              ]
+            },
+            {
+              "text": "The prompt labels mean: JOB is the task; CONTEXT is who it is for; SOURCE is the information to use; RULES are the limits; OUTPUT is the result wanted; CHECK is the review. Use the written steps on your own and ask Sam about missing event facts.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B12",
+                "CE-S084-LIVE-B:B15",
+                "CE-S084-LIVE-B:B18"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Provider and account gaps",
+          "entries": [
+            {
+              "text": "No AI account, provider or plan is reported or selected. Do not assume ChatGPT or ask volunteers to create an account for this check. No provider-specific steps or settings have been checked.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B04",
+                "CE-S084-LIVE-B:B13",
+                "CE-S084-LIVE-B:B16",
+                "CE-S084-LIVE-B:B19"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quick guide",
+      "sections": [
+        {
+          "heading": "Do this",
+          "entries": [
+            {
+              "text": "Read the event sheet in 06-background.html, under “Checked answers used”. Keep that file beside this guide. It says: Seed swap and planting chat; Saturday 24 October 2026; 10 am to noon; Library community room, 12 Example Lane; free entry; bring labelled surplus seeds if you have them; no booking needed.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:EVENT"
+              ]
+            },
+            {
+              "text": "Try the blank Writer template and checklist first. Compare the practice draft below with your manual notice. You can do this without an AI account. For any later AI trial, account and information-use decisions must be settled separately.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B04",
+                "CE-S084-LIVE-B:B10",
+                "CE-S084-LIVE-B:B19"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Check this",
+          "entries": [
+            {
+              "text": "Check event name, date, time, place, cost, what to bring and booking wording against the sheet. No refreshments, accessibility promise, cancellation advice, age restriction or contact details may be added without a source. Ask Sam about the unknowns.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B12",
+                "CE-S084-LIVE-B:B14",
+                "CE-S084-LIVE-B:B18",
+                "CE-S084-LIVE-B:EVENT"
+              ]
+            },
+            {
+              "text": "Sam checks facts and Moana decides later use. Keep the notice as a draft. No publishing, sending or personal information. Record errors and total effort before comparing methods.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B09",
+                "CE-S084-LIVE-B:B11",
+                "CE-S084-LIVE-B:B13",
+                "CE-S084-LIVE-B:B17"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Expected result",
+          "entries": [
+            {
+              "text": "Practice draft: “Seed swap and planting chat. Join us on Saturday 24 October 2026, from 10 am to noon, in the Library community room, 12 Example Lane. Entry is free. Bring labelled surplus seeds if you have them. No booking needed.” Questions for Sam: What are the accessibility and cancellation arrangements? Check the notice before publishing.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B12",
+                "CE-S084-LIVE-B:B18",
+                "CE-S084-LIVE-B:EVENT"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Next steps and training",
+          "entries": [
+            {
+              "text": "No training, participant check or provider-interface steps have been checked. No time saving is claimed. Priya wants steps she can follow alone; Sam wants a fact checklist. No support arrangement exists. If a draft changes facts or increases overall effort, return to the paper checklist and Writer template.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S084-LIVE-B:B11",
+                "CE-S084-LIVE-B:B15",
+                "CE-S084-LIVE-B:B17"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

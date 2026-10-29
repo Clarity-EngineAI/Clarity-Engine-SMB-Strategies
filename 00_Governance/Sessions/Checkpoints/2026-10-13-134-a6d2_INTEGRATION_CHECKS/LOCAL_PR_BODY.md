@@ -1,0 +1,7 @@
+Preserve reviewed governance and reusable form requirements as save points in the existing private repository. The branch contains the routine-saving policy, historical saving records, neutral discovery-session support, the corrected S126 workflow design, S123 information choices and a concrete form sign-off route. Content approval states are retained.
+
+The latest S134 sequence saves 30 content files followed by one six-path receipt record, covering 32 distinct files. Its content commit was verified against GitHub blobs and a fresh network clone, with matching fingerprints and readable Markdown/JSON. Exact scope, dependencies and exclusions are in the S134 inclusion register and CE-134_GITHUB_SAVE_RECEIPT.md. Earlier S130/S131/S133 receipts retain their dated verification evidence.
+
+The current baseline form/runtime/build files, detailed field maps and other supporting evidence remain local pending separate eligibility review. This branch is a reviewed design and governance save point, not a self-contained build or complete workspace backup. The three historical navigation files remain local by direct instruction. Client facts/prompts, uncertain licensed assets and unrelated website/trial backlog are excluded.
+
+Next: Brad reviews FORM_SIGN_OFF.md. Wider blueprint acceptance, first local build authority and client use/release remain separate. Main and diagram PR #1 are unchanged. This PR remains a draft; no merge or publication is authorised.

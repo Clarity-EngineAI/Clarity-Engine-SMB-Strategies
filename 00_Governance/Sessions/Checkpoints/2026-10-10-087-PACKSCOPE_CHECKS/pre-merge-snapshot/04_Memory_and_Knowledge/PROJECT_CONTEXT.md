@@ -1,0 +1,122 @@
+# Project context and source map
+
+Version: 0.82. Updated: 10 October 2026. Status: working navigation record.
+
+## Startup routing
+
+### Always read
+
+- `AGENTS.md`: stable operating rules.
+- `00_Governance/NEXT_SESSION.md`: compact current briefing and next single task.
+- `00_Governance/PROJECT_MANIFEST.md`: header and “Read for current task”, then named current-state sections, task rows and approval entries. This remains the authority.
+- This “Startup routing” section. The rest of this file is selective reference material.
+
+### Read for the current task
+
+Current typography route: CE-S087-SATOSHI / D94. Brad selected Satoshi; Medium 500 is the chosen heading treatment from the real-page comparison. Instrument Sans remains confirmed. Read `01_Brand_System/Review/CE-S087-SATOSHI/HEADING_DECISION.md` then `REVISION_SCOPE.md` beside it. Choice recorded before scope. One next task in this chat: Brad reviews/amends bounded local v7 scope v1.0 Review. C01-C11 with CE-S076 corrections, responsive readability and separate C12 review proposed. V6/comparisons unchanged; no implementation, final visual/master/live approval. Prompt: `00_Governance/Sessions/Prompts/2026-10-10-087_CE-R087-SATOSHI.md`; checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-10-087_SATOSHI_DECISION_AND_SCOPE.md`. The separate pack chat retains D91/C01-C08 agreement and blocked API route.
+
+Separate pack chat CE-S086-PACK/D91: pack review confirms missing step-by-step client environment setup. Read manifest header/2.1/D89-D91/CE-005-PACK-001/Q17/7.1q and `02_Discovery/Internal/CE-005_PACK_SETUP_CONTENT_REVIEW.md` v0.1 Review. Ten-step workbook sequence and C01-C08 proposed; agreement STATUS: NOT CONFIRMED. Full prompt: `00_Governance/Sessions/Prompts/2026-10-10-086_CE-R086-PACK.md`. Original pack index remains `00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/START_HERE.html`.
+
+Separate pack chat next task: Brad agrees or amends C01-C08 and bounded drafting scope. Full setup path belongs in workbook, with matching business/project/task instruction blocks, settings/security/source/project checks, testing/recovery and short daily-use guide. Current generator's fixed sections/discovery-only evidence need a later scoped revision with reviewed procedure sources. Garden account unverified; library provider/account unselected. No original pack/tool change or CE-006+ task progression/dependency amendment.
+
+Automatic API/form route remains BLOCKED separately; no key needed for this content review. Official custom/project/API instruction and authentication sources opened, without verifying client settings. No new visual/print/participant/recovery/security-control/API test, real client data, settings/installations, agents, external actions, publication, commit/push or backup claim. Saved readback/path/preservation checks: `00_Governance/Sessions/Checkpoints/2026-10-10-086-PACK_CHECKS/CLOSEOUT_VERIFICATION.json`.
+
+### Historical files
+
+`00_Governance/NEXT_SESSION_MANIFEST.md` indexes preserved prompts/checkpoints. Older session records, the notes below and `LIve files/PROJECT_MANIFEST.md` explain past events; they do not override current manifest state. Search by ID/date/question, then read the matching record.
+
+### Do not load unless specifically required
+
+Root transfer reports, ZIP bundles, extracted transfer folders, `Archive/`, BOOST/client material, brand references, full source inventories and complete session directories. Use only for a named source, provenance, identity, design or historical question. Sanitise client derivatives; no approval to migrate, delete or promote pilot material follows from reading it.
+
+### Source-selection rule
+
+Start with the question and gate. Search headings/IDs; read the smallest complete section that answers them, with its dependencies and limits. Expand to the full source when deriving an asset, checking conflicting evidence or assessing complete approval scope. If the pointer and manifest disagree, stop dependent work and reconcile against current decisions. Do not load every linked file, both transfer reports or both detailed handovers automatically. Detailed prompts/checkpoints remain discoverable audit records, not compulsory startup duplication.
+
+## Selective source reference
+
+| File | Controls | When to read |
+|---|---|---|
+| `AGENTS.md` | How to work in this repository | Every substantive task |
+| `00_Governance/PROJECT_MANIFEST.md` | Build order, current task, decision and approval states | Named sections/rows every substantive task |
+| `00_Governance/NEXT_SESSION.md` | Latest restart prompt and checkpoint | Start or resume |
+| `00_Governance/NEXT_SESSION_MANIFEST.md` | Historical prompt index | Locate a named or older handover |
+| `00_Governance/Source_Review/CE-002_SOURCE_RECONCILIATION.md` | Source review and bounded acceptance, v0.5 Approved as review input under D16 | Source questions and later derivation with retained limits |
+| `00_Governance/CE-003_ARCHITECTURE_ASSESSMENT.md` | Outcomes, stage adaptation, exact dependency amendments, G0-G6 gates and A1-A5, v0.2 Approved within D20 scope | Approved architecture input; D05 detail, client actions and release remain gated |
+| `02_Discovery/CE-004_DISCOVERY_BASELINE.md` | Minimum evidence, shared record, outcome comparison and hand-off, v0.2 Approved for assessment specification only | D05/D23 accepted scope; no client deployment or CE-005 drafting authority |
+| `03_Security/CE-004_SECURITY_BASELINE.md` | Minimum controls, eight conditional triggers, stop/resume and capability record, v0.2 Approved for assessment specification only | D05/D23 accepted with discovery companion; no verified client readiness or measured burden |
+| `03_Security/CE-005_CLIENT_PRIVACY_DRAFT.md` / `CE-005_DISCOVERY_HANDLING_DRAFT.md` | Current v0.3 Review passages, accepted retention/contact directions and actual-control release checks | Current pack review; verify evidence before real use |
+| `02_Discovery/Client-facing/Owner_Discovery/START_HERE.html` | Adaptive owner/IT manager first-meeting form v0.4 Review | Sunday priority; individual completion, AI account/provider inventory |
+| `02_Discovery/Client-facing/Staff_Discovery/START_HERE.html` | Separate shorter staff form v0.2 Review | Individual work, AI experience and support input |
+| `02_Discovery/Internal/Full_Discovery/OWNER_FORM_REVISION.md` | Owner feedback mapping, conditional controls and handling record v0.4 Review | Before reviewing/facilitating the revised owner form |
+| `02_Discovery/Internal/Full_Discovery/AUDIENCE_FORMS.md` | Sources, staged coverage, permissions and remaining checks v0.3 Review | Before facilitating or interpreting short-form answers |
+| `02_Discovery/Client-facing/Full_Discovery/START_HERE.html` | Full six-section follow-up discovery v0.3 Review | Current client form review; expanding answers, saved drafts and correction copies |
+| `02_Discovery/Client-facing/Interview_Test/START_HERE.html` | Six-question expanding typed test v0.1 Review; creates shared client review | Bounded capture trial, not full assessment |
+| `02_Discovery/Internal/Interview_Test/README.md` | Prototype structure, controls, audio dependencies and untested limits | Run/debug/check trial results |
+| `02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md` | Preserved competency proposal v0.8 Review, parked under D52 | Read only when Brad resumes the separate competency task; historical next-review wording is superseded |
+| `02_Discovery/Internal/CE-005_AI_COMPETENCY_BACKLOG.md` | CE-005-COMP-001 BACKLOG; no date | Later skills-test scope and intended initial-discovery inclusion, after completion/approval |
+| `02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md` | Six-section detailed source form v0.7 Review; experience/support without competency testing | Current CE-005 content review; detailed record linked rather than repeated |
+| `02_Discovery/Internal/CE-005_PACK_SETUP_CONTENT_REVIEW.md` | v0.1 Review missing-setup findings, ten-step workbook specification and C01-C08 | Current pack-content agreement; not an executable procedure or master/client approval |
+| `08_Workflows_and_Prompts/Discovery_Pack_Tool/README.md` / `BUILD_REVIEW.md` | CE-005-PACK-001 v0.1 Draft local tool; D89 fictional development; live generation blocked | Two Codex-environment packs assessed under D90; content review next. Automatic API route incomplete; not approved real client use |
+| `02_Discovery/Internal/Full_Discovery/Trials/CE-S049/START_HERE.html` | Full fictional answers plus provisional brief/instructions/report/guide v0.1 Review | Current D56 demo review; assistant-authored outputs, not an automatic generator |
+| `02_Discovery/CE-005_FICTIONAL_WORKED_EXAMPLE.md` | Selected fictional answers in form order, v0.6 Review | Understand the form; no actual client evidence or permission |
+| `02_Discovery/CE-005_FACILITATOR_GUIDE.md` | Discovery-only beginner guidance, v0.7 Review | Ask/check/write/follow-up steps; not the full CE-009 programme |
+| `02_Discovery/CE-005_ASSESSMENT_BACKGROUND.md` | Shared checks/delivery/readiness/learning record, v0.6 Review | Sources, checks, coverage codes, decisions, stops and proposed-only trials |
+| `00_Governance/Source_Review/CE-002_ADVERSARIAL_METHOD_REVIEW.md` | Source-linked method findings, full stage tables, delivery proposals and future test briefs, v0.2 REVIEW | CE-002 review and later architecture inputs; recommendations, not standards |
+| `11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md` | Existing v0.1 Draft guided-step idea | Future delivery design; not an approved procedure or installed wizard |
+| `00_Governance/Source_Review/CE-002_SOURCE_INVENTORY.json` | Observed source paths, sizes and SHA-256 fingerprints | Verify source identity or archive duplicates |
+| `00_Governance/Sessions/Checkpoints/` | Dated task evidence and session history | Detailed continuation or investigate a specific event |
+
+## Stable project facts
+
+- Brad's service direction under D28-D29 is an established setup/alignment offering for Auckland NZ businesses with 1–30 staff, tailored through substantive discovery and staged teaching/use, followed by an intended six-month retainer. D64 now requests website offers for ChatGPT, Claude, Gemini, Grok and Copilot. Marketing scope does not establish provider delivery readiness or actual account features. Exact commercial/support terms remain open; see CE-R020/CE-S020 and CE-R057/CE-S057.
+- Clarity Engine owns reusable business AI setup methods. BOOST is the client pilot, not the master business profile.
+- The client package comprises a Setup Workbook, AI Configuration Pack and Quick Guide, approved in the current build manifest.
+- The local master folder is authoritative. The repository remote is recorded as `Clarity-EngineAI/Clarity-Engine-SMB-Strategies`; that is configuration evidence, not proof of a current remote backup.
+- The 12 numbered library folders are content categories, not 12 separate ChatGPT Projects.
+- CE-001 through CE-018 are tasks for building the reusable library. The historical 12-stage playbook and 17-stage execution draft describe client deployment. These are different levels of planning.
+- Under manifest D13 (8 October 2026), the 12-stage version is retired from active development and retained unchanged as historical evidence. The 17-stage version is the sole candidate method for review and improvement; it is not yet an approved master standard.
+- No completed client deployment or approved final brand system is established by the transfer reports.
+
+## Longer references
+
+All paths below are relative to the master root. They are retained source references, not approved operating instructions.
+
+| Source | Useful sections | Limitations |
+|---|---|---|
+| `Clarity_Engine_Conversation_Handover.md` | §§1-4 purpose, brand proposals and variables; §§8-11 instruction provenance and migration limits | Summary, not a complete chat export |
+| `Clarity_Engine_Knowledge_Transfer_Report_Business_AI_Setup_and_BOOST_Pilot.md` | §§1-2 methods; §4 derived prompts; §5 source claims; §§7-10 gaps and architecture; Appendix A playbook; Appendix B pilot execution prompt; Appendix C generic derivative | Older approval claims do not override the current manifest. Appendix B matches the supplied standalone text; original conversation provenance is unestablished |
+| `Clarity_Engine_Knowledge_Transfer_Report_OpenAI_Setup_Systems.md` | §2 detailed methods; §3 stage index; §4 facilitator commands and reconstructed prompts; §§7,9,12 missing originals and limits | Explicitly says it does not reproduce the original execution prompt verbatim |
+| `Clarity_Engine_Complete_Handover.zip` | Eight common source members plus the conversation handover | Import bundle, not a live library; read members without migrating originals |
+| `Clarity_Engine_OpenAI_Setup_Transfer.zip` | Same eight common members | Keep until migration approval; common members match the complete bundle byte for byte |
+| `LIve files/PROJECT_MANIFEST.md` | Historical version 0.1 only | Stale. Do not resume CE-001 from it |
+
+Within either ZIP, `Clarity_Engine_Transfer/02_Methodology_Reference/` contains the assessment DOCX and earlier setup playbook TXT. `01_Brand_Sources/` contains four HTML references and a logomark. `03_Migration_Notes/START_HERE.md` is an earlier transfer brief. Use the inventory for exact member names.
+
+## Context and privacy rules
+
+Load the smallest source set that can support the current decision. Do not re-read both complete reports on every session. A section reference reduces unnecessary reading but is not a substitute for checking the full scope when deriving a master asset.
+
+Keep original sources unchanged until a migration decision is recorded. Client sources can contain examples and private context; sanitise derivatives before promoting them into reusable assets. Store operational client records outside this master repository.
+
+Brad supplied his full instruction draft directly in chat after attachment access failed. Condensed working instructions are now saved in root AGENTS.md, within 8,000 characters, and require next-session model recommendations. Instruction intake is resolved; attachments remain historical references.
+
+## Historical session notes | CE-S006 to CE-S009
+
+Retained unchanged below. Version and “latest” statements describe their dated sessions, not today's routing. Current state comes from the manifest and NEXT_SESSION.md; CE-R014/CE-S014 now provide the latest audit pair.
+
+### CE-S006 supplied-source update
+
+`Archive/BOOST_Facilitator_Command_Guide.docx` and `Archive/full 17-stage execution prompt.md` are now readable source copies. The prompt body exactly matches S02 Appendix B. Full guide text confirms its general approval gate, decision log and restart controls; no layout approval. Use source reconciliation v0.4 and inventory v0.2 for checks and narrower provenance limits. CE-002 remains REVIEW; source supply is not acceptance. Earlier missing/access statements in historical handovers do not describe current availability.
+
+### CE-S007 review decision
+
+Brad explicitly answered, “Accept CE-002 with those limits; proceed to CE-003 assessment”. D16 accepts source register v0.5, inventory v0.2 and adversarial review v0.2 as architecture inputs, retaining the recorded limits. It does not adopt their remedies or final methodology. Manifest v1.3 now places CE-002 APPROVED within that scope and CE-003 REVIEW. Architecture assessment v0.1 is saved; Brad's architecture decision is next, before CE-004. Eight files and 17 ZIP member entries were reverified unchanged; no tests were run. Current Git status failed again; remote backup remains unverified. Historical pending-review text in CE-S006 and earlier files is superseded for current routing by D16 and CE-R007.
+
+### CE-S008 architecture refinement
+
+Brad requested resolution of architecture gates and dependency tradeoffs before the baseline. D17 authorises assessment refinement; architecture approval remains STATUS: NOT CONFIRMED. Manifest v1.4 leaves CE-003 REVIEW and CE-004 BACKLOG. Assessment v0.2 adds exact task amendments (4.1), named gate contracts (6.1), first-route and specialist ownership (6.2), narrow current public checks (6.3) and a bounded approval package (7.1). Review A1-A5 next. Amendments remain proposed; baseline details and final release rules remain later gates. CE-R008 / CE-S008 are the latest handover. All inventoried sources are unchanged. Git status still fails after escalation; backup is unverified. Earlier v0.1/v1.3 routing above records the historical CE-S007 event, not current state.
+
+### CE-S009 approval-scope review
+
+Brad requested review of architecture approval scope before opening the baseline. D18 authorises that review only. CE-S009 recommends accepting unchanged architecture v0.2 A1-A5 within its limits: A1-A4 adopt architecture and dependencies; A5 separately authorises CE-004 drafting after acceptance is recorded. D05 detail and client actions/release remain later gates. Manifest v1.5 keeps CE-003 REVIEW and CE-004 BACKLOG. No amendments applied or baseline drafted. CE-R009 / CE-S009 are now the latest handover. Source fingerprints and Git state were not rechecked; prior backup and CE-002 limits remain. Earlier CE-S007/CE-S008 routing is historical.

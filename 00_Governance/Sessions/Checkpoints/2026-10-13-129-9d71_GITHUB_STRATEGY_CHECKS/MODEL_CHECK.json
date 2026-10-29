@@ -1,0 +1,9 @@
+{
+  "date": "2026-10-13",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "availability": "Explicitly listed by current host tool schemas; supported reasoning level high. No model switched.",
+  "official_documentation": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+  "documentation_check": "Official model page searched and opened; high reasoning supported.",
+  "reason": "Resolve mixed-file coverage, connection risks and saving authority before a first recoverable save."
+}

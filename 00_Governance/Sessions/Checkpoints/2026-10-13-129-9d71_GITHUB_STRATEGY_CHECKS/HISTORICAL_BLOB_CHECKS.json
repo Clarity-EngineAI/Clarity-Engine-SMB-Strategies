@@ -1,0 +1,1210 @@
+{
+  "scope": "Raw byte identity with local object histories whose branch tips were independently verified live; same bytes at another path do not save current names or full dependency structure. Internal Codex refs excluded.",
+  "matching_nontracked_files": [
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/site.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/site.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/blog/ai-setup-auckland.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/blog/better-ai-business-results.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/blog/which-ai-for-small-business.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/contact.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/guides.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/index.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/pricing.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/privacy.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/chatgpt-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/claude-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/copilot-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/gemini-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/resources/grok-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/services.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/chatgpt.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/claude.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/copilot.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/gemini.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/setups/grok.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v3/site.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v4/site.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v5/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/originals/01_Brand_System/Website_Mockup_v6/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-090_THE_MACHINE_DIAGRAM.md",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/PROVENANCE.json",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/chatgpt.webp",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/claude.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/copilot.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/favicon.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/gemini.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/grok.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/blog/ai-setup-auckland.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/blog/better-ai-business-results.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/blog/index.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/blog/which-ai-for-small-business.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/config.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/index.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/privacy.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/robots.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-74_ORIGINALS/02_Discovery/Client-facing/Interview_Test/brand.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-10-090_CE-R090-MACHINE.md",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/footer-mobile.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/hero-mobile.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Brand_Kit_v3/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Brand_Kit_v3/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Brand_Kit_v3/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Brand_Kit_v3/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/README.md",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/about.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/PROVENANCE.json",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/chatgpt.webp",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/claude.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/copilot.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/favicon.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/gemini.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/grok.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/blog/ai-setup-auckland.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/blog/better-ai-business-results.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/blog/index.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/blog/which-ai-for-small-business.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/config.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/contact.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/downloads/clarity-engine-claude-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/downloads/clarity-engine-copilot-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/downloads/clarity-engine-gemini-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/downloads/clarity-engine-grok-cheat-sheet.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/guides.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/index.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/pricing.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/privacy.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/resources/chatgpt-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/resources/claude-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/resources/copilot-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/resources/gemini-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/resources/grok-cheat-sheet.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/resources/resources.css",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/robots.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/services.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/setups/chatgpt.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/setups/claude.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/setups/copilot.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/setups/gemini.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/setups/grok.html",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/style.css",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S084-TYPE500/review-fonts/SpaceGrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/chatgpt.webp",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/clarity-engine-logomark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/claude.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/copilot.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/favicon.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/gemini.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/google-workspace.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/grok.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/microsoft-365.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/config.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/resources/resources.css",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S099-HIERARCHY/originals/Website_Mockup_v8/robots.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/assets/clarity-engine-mark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/versions/1.0.0/assets/clarity-engine-mark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S109-CATALOGUE-20261012-f19c/assets/clarity-engine-mark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v0.1/assets/logomark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v2/assets/logomark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/PROVENANCE.json",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/chatgpt.webp",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/clarity-engine-logomark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/claude.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/copilot.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/favicon.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/gemini.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/google-workspace.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/grok.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/microsoft-365.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/config.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/resources/resources.css",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/robots.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/style.css",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/chatgpt.webp",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/clarity-engine-logomark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/claude.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/copilot.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/favicon.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/gemini.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/google-workspace.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/grok.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/microsoft-365.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/config.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/resources/resources.css",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/robots.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/chatgpt.webp",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/clarity-engine-logomark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/claude.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/copilot.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/favicon.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/gemini.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/google-workspace.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/grok.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/microsoft-365.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/config.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/resources/resources.css",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/robots.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/chatgpt.webp",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/clarity-engine-logomark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/claude.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/copilot.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/favicon.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/gemini.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/google-workspace.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/grok.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/microsoft-365.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/config.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/resources/resources.css",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v7/robots.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/chatgpt.webp",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/clarity-engine-logomark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/claude.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/copilot.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/dm-sans.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/dmsans-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/favicon.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/gemini.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/google-workspace.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/grok.svg",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/microsoft-365.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/space-grotesk.ttf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/spacegrotesk-OFL.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/config.js",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/resources/resources.css",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/robots.txt",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/brand.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/Source/brand.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/originals/master/08_Workflows_and_Prompts/Discovery_Pack_Tool/public/brand.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/brand.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/brand.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/.gitattributes",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/Clarity_Engine_The_Machine.pdf",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/README.md",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/Review/GITHUB_SAVE_RECORD.json",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/Review/REVIEW_RECORD.md",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/Review/SOURCE_RECORD.json",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/Review/VERIFICATION.json",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/Review/build_diagram.py",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/Review/clarity-engine-mark.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/Review/navigation.json",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/Review/verify_diagram.py",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "06_Project_Architecture/The_Machine/overview.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/brand.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "Clarity_Engine_Transfer 2/01_Brand_Sources/Logomark_Black_MASTER.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    },
+    {
+      "path": "Clarity_Engine_Transfer/01_Brand_Sources/Logomark_Black_MASTER.png",
+      "state": "untracked",
+      "blob_in_saved_branch_history": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+✔ draft extraction and explicit selection (1.4795ms)
+✔ wrong form, version, type, size and malformed structures rejected (7.601292ms)
+✔ correction copies use original DOM text plus separately saved notes (1.397333ms)
+✔ long answers, task history and additional accounts preserved (0.766416ms)
+✔ embedded scripts and instructions remain text; rendered outputs escape them (1.09475ms)
+✔ no configured connection: no provider request (0.515041ms)
+✔ refused/absent processing permission and notes permission blocked (0.350625ms)
+✔ pack structural checks require all five layouts and valid supporting sources (4.40225ms)
+✔ provider failure and safe retry through adapter, mocked transport only (2.722458ms)
+✔ incomplete and refused model outputs blocked (0.626209ms)
+✔ local HTTP route: origin/token/access limits and mocked success (37.984709ms)
+✔ malformed structured workflow rejected (0.870833ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 255.04225

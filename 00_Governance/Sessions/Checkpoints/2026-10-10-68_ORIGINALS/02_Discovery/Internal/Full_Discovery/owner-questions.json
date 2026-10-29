@@ -1,0 +1,1340 @@
+{
+  "asset": "CE-005-DIS-007",
+  "version": "0.2",
+  "sourceVersion": "0.2",
+  "kind": "ce-owner-discovery",
+  "folder": "Owner_Discovery",
+  "label": "Owner discovery",
+  "title": "Your business and AI",
+  "audience": "For business owners and IT managers",
+  "intro": "Tell us about your business, the tools you use and work you’d like to make easier. You can fill this in yourself. “I don’t know yet” is fine.",
+  "sections": [
+    {
+      "title": "Your business and AI",
+      "intro": "Start with your business, then the AI tools used for work.",
+      "questions": [
+        {
+          "id": "CE-OWNER-01",
+          "title": "What does your business do?",
+          "hint": "For example: I repair garden equipment.",
+          "after": "",
+          "sources": [
+            "CE-Q01-01",
+            "CE-Q05-01"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-02",
+          "title": "Who are your customers?",
+          "hint": "For example: local homeowners or building firms.",
+          "after": "",
+          "sources": [
+            "CE-Q01-02"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-03",
+          "title": "What is your role?",
+          "hint": "Owner, IT manager (computer support) or another role.",
+          "after": "",
+          "sources": [
+            "CE-Q02-05"
+          ],
+          "type": "short",
+          "placeholder": "Your role"
+        },
+        {
+          "id": "CE-OWNER-04",
+          "title": "Does anyone else work in the business?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q01-04",
+            "CE-Q01-05"
+          ],
+          "type": "radio",
+          "options": [
+            "Just me",
+            "Yes, other people",
+            "I don’t know yet"
+          ]
+        },
+        {
+          "id": "CE-OWNER-40",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What roles do they have?",
+          "hint": "Roles are enough, such as office administrator or sales staff.",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-04",
+            "values": [
+              "Yes, other people"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-05",
+          "title": "Do you or other people in the business use AI for work?",
+          "hint": "AI means artificial intelligence, such as ChatGPT, Claude, Gemini or Copilot.",
+          "after": "",
+          "sources": [
+            "CE-Q01-06"
+          ],
+          "type": "radio",
+          "options": [
+            "Yes",
+            "No",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-01",
+          "title": "What is the main AI tool you use for your business?",
+          "hint": "For example: ChatGPT, Claude, Gemini or Copilot.",
+          "after": "",
+          "sources": [
+            "CE-Q01-07"
+          ],
+          "type": "short",
+          "placeholder": "Tool name",
+          "repeatTitle": "What other AI tool or separate account do you use?",
+          "when": {
+            "id": "CE-OWNER-05",
+            "values": [
+              "Yes",
+              "I’m not sure"
+            ]
+          }
+        },
+        {
+          "id": "CE-AI-02",
+          "title": "Who controls this account?",
+          "hint": "Who controls its settings and access? A business account may still have only one user.",
+          "after": "",
+          "sources": [
+            "CE-Q03-03"
+          ],
+          "type": "radio",
+          "options": [
+            "Me personally",
+            "The business",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-03",
+          "title": "Is it free or paid?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q03-06"
+          ],
+          "type": "radio",
+          "options": [
+            "Free",
+            "Paid",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-07",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What is the paid plan called?",
+          "hint": "Leave this blank if you don’t know.",
+          "type": "short",
+          "placeholder": "Plan name, if known",
+          "when": {
+            "id": "CE-AI-03",
+            "values": [
+              "Paid"
+            ]
+          }
+        },
+        {
+          "id": "CE-AI-04",
+          "title": "What business work do you use it for?",
+          "hint": "For example: drafting emails, writing quotes, summarising notes or planning social posts.",
+          "after": "",
+          "sources": [
+            "CE-Q01-08"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-AI-05",
+          "title": "Does someone look after this account?",
+          "hint": "This means checking settings, managing who can use it and handling account problems.",
+          "after": "",
+          "sources": [
+            "CE-Q03-04"
+          ],
+          "type": "radio",
+          "options": [
+            "Yes, I do",
+            "Yes, someone else",
+            "No",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-08",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Who looks after it?",
+          "hint": "A role or company name is enough.",
+          "type": "short",
+          "when": {
+            "id": "CE-AI-05",
+            "values": [
+              "Yes, someone else"
+            ]
+          }
+        },
+        {
+          "id": "CE-AI-06",
+          "title": "Can anyone else use this AI account?",
+          "hint": "Include staff or outside helpers who can sign in or use the business’s AI workspace.",
+          "after": "",
+          "sources": [
+            "CE-Q03-05"
+          ],
+          "type": "radio",
+          "options": [
+            "No, just me",
+            "Yes",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-09",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Who else can use it?",
+          "hint": "List roles, such as administrator or two sales staff. You do not need to repeat the account questions.",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-AI-06",
+            "values": [
+              "Yes"
+            ]
+          }
+        },
+        {
+          "id": "CE-AI-10",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "How do those people sign in?",
+          "hint": "This helps us understand who has access.",
+          "type": "radio",
+          "options": [
+            "Their own sign-ins",
+            "The same sign-in as someone else",
+            "Both",
+            "I’m not sure"
+          ],
+          "when": {
+            "id": "CE-AI-06",
+            "values": [
+              "Yes"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-06",
+          "title": "What do you use AI for that is working well?",
+          "hint": "For example: drafting replies that you check before sending.",
+          "after": "",
+          "sources": [
+            "CE-Q01-09"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-07",
+          "title": "What tasks do you find challenging when using AI?",
+          "hint": "For example: getting accurate answers or making writing sound like you.",
+          "after": "",
+          "sources": [
+            "CE-Q01-10"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-41",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Do other people in the business use AI for work?",
+          "hint": "",
+          "type": "radio",
+          "options": [
+            "Yes",
+            "No",
+            "I’m not sure"
+          ],
+          "when": {
+            "id": "CE-OWNER-04",
+            "values": [
+              "Yes, other people"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-42",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What guidance do staff have about sharing business information with AI?",
+          "hint": "Choose all that apply. Having guidance does not mean it is always followed.",
+          "type": "checkbox",
+          "options": [
+            "Written AI rules or policy",
+            "Verbal guidance",
+            "No guidance yet",
+            "I’m not sure"
+          ],
+          "exclusive": [
+            "No guidance yet",
+            "I’m not sure"
+          ],
+          "when": {
+            "team": true
+          }
+        },
+        {
+          "id": "CE-OWNER-43",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "How much do you know about what staff put into AI?",
+          "hint": "",
+          "type": "radio",
+          "options": [
+            "We check what is shared",
+            "I know some of it, but we don’t check regularly",
+            "I trust staff to take care, but don’t check",
+            "I don’t know what has been shared",
+            "I’m not sure"
+          ],
+          "when": {
+            "team": true
+          }
+        }
+      ],
+      "index": 0
+    },
+    {
+      "title": "Your tools and information",
+      "intro": "Tell us where information is kept and who can help.",
+      "questions": [
+        {
+          "id": "CE-OWNER-08",
+          "title": "What other software tools do you use in the business?",
+          "hint": "List each tool’s name. For example: Outlook, Xero, Google Workspace or a booking system.",
+          "after": "",
+          "sources": [
+            "CE-Q03-01",
+            "CE-Q07-01",
+            "CE-Q07-03"
+          ],
+          "type": "text",
+          "rows": 3
+        },
+        {
+          "id": "CE-OWNER-09",
+          "title": "Where do you keep the business information you use day to day?",
+          "hint": "Choose all that apply, such as where you keep prices, job records and templates.",
+          "after": "",
+          "sources": [
+            "CE-Q09-01",
+            "CE-Q08-15"
+          ],
+          "type": "checkbox",
+          "options": [
+            "Laptop or desktop computer",
+            "Google Drive / Google Workspace",
+            "OneDrive",
+            "SharePoint / Microsoft 365",
+            "Dropbox",
+            "Business server or shared drive",
+            "Paper files",
+            "Another place",
+            "I’m not sure"
+          ],
+          "exclusive": [
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-OWNER-44",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What other place do you use?",
+          "hint": "",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-09",
+            "values": [
+              "Another place"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-45",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What do you know about your backups?",
+          "hint": "A backup is an extra copy used if information is lost. Choose all that apply.",
+          "type": "checkbox",
+          "options": [
+            "External hard drive",
+            "Online or offsite backup",
+            "Our IT company manages backups",
+            "Someone in the business manages backups",
+            "No backup that I know of",
+            "I’m not sure"
+          ],
+          "exclusive": [
+            "No backup that I know of",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-OWNER-10",
+          "title": "Are any business records missing, hard to find or out of date?",
+          "hint": "For example: old price lists, missing job notes or different versions of a template. “Nothing comes to mind” is fine.",
+          "after": "",
+          "sources": [
+            "CE-Q09-02"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-11",
+          "title": "What kinds of business information might need to stay private?",
+          "hint": "For example: customer details or pricing, staff contracts, pay, bank details or confidential agreements. List types only. “I’m not sure” is fine.",
+          "after": "",
+          "sources": [
+            "CE-Q04-01",
+            "CE-Q04-04"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-12",
+          "title": "What kinds of business information have you put into an AI tool?",
+          "hint": "Include past use. For example: public website text, customer emails, quotes or job notes. List types only. Write “None” or “I’m not sure” if needed.",
+          "after": "",
+          "sources": [
+            "CE-Q04-05"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-13",
+          "title": "Are you concerned that private business information may have been shared with AI?",
+          "hint": "Think about your own use and anyone else you know about. Leave private contents out.",
+          "after": "",
+          "sources": [
+            "CE-Q04-06"
+          ],
+          "type": "radio",
+          "options": [
+            "Yes",
+            "No",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-OWNER-46",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What is the concern?",
+          "hint": "Name the type of information or concern. Leave the private details out.",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-13",
+            "values": [
+              "Yes"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-14",
+          "title": "Who helps with your AI account and computer issues?",
+          "hint": "You, a staff role, an IT company or “No help arranged”.",
+          "after": "",
+          "sources": [
+            "CE-Q02-03",
+            "CE-Q02-07",
+            "CE-Q02-08"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-47",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Do you receive advice about changes to your business’s AI setup?",
+          "hint": "",
+          "type": "radio",
+          "options": [
+            "Yes",
+            "No",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-OWNER-48",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Who gives that advice?",
+          "hint": "A role or company name is enough.",
+          "type": "short",
+          "when": {
+            "id": "CE-OWNER-47",
+            "values": [
+              "Yes"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-15",
+          "title": "Who can approve changes to the AI tools used for your business?",
+          "hint": "For example: me, the owner or the IT manager. This answer does not approve any changes.",
+          "after": "",
+          "sources": [
+            "CE-Q02-06"
+          ],
+          "type": "short"
+        }
+      ],
+      "index": 1
+    },
+    {
+      "title": "Work you would like to improve",
+      "intro": "List several tasks, then choose one to explore in more detail.",
+      "questions": [
+        {
+          "id": "CE-OWNER-16",
+          "title": "What repeated work tasks take up your time?",
+          "hint": "Add one task per line below. For example: preparing quotes, booking jobs or following up invoices.",
+          "after": "",
+          "sources": [
+            "CE-Q10-01"
+          ],
+          "type": "tasks"
+        },
+        {
+          "id": "CE-OWNER-17",
+          "title": "Which of these tasks would be most useful to make easier?",
+          "hint": "Choose one to explore. You do not need to know whether AI can help.",
+          "after": "",
+          "sources": [
+            "CE-Q10-02"
+          ],
+          "type": "taskChoice"
+        },
+        {
+          "id": "CE-OWNER-49",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What other task would you like to explore?",
+          "hint": "",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-17",
+            "values": [
+              "Another task"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-18",
+          "title": "How do you do this task now?",
+          "hint": "List the main steps from start to finish. If unsure which task to choose, leave these details for the meeting.",
+          "after": "",
+          "sources": [
+            "CE-Q10-04"
+          ],
+          "type": "text",
+          "rows": 3,
+          "when": {
+            "task": true
+          }
+        },
+        {
+          "id": "CE-OWNER-19",
+          "title": "Where does the information for this task come from?",
+          "hint": "For example: customer emails, job notes, a price list or your own experience.",
+          "after": "",
+          "sources": [
+            "CE-Q10-06",
+            "CE-Q08-13"
+          ],
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "task": true
+          }
+        },
+        {
+          "id": "CE-OWNER-20",
+          "title": "What can go wrong with this task or needs extra care?",
+          "hint": "For example: incorrect prices, missing details or an unusual customer request.",
+          "after": "",
+          "sources": [
+            "CE-Q10-13",
+            "CE-Q10-14"
+          ],
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "task": true
+          }
+        },
+        {
+          "id": "CE-OWNER-21",
+          "title": "How often do you do this task?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q11-10"
+          ],
+          "type": "short",
+          "placeholder": "For example: 5 times a week",
+          "when": {
+            "task": true
+          }
+        },
+        {
+          "id": "CE-OWNER-22",
+          "title": "How long does it take each time?",
+          "hint": "An estimate in minutes or hours is fine.",
+          "after": "",
+          "sources": [
+            "CE-Q11-11"
+          ],
+          "type": "short",
+          "placeholder": "For example: about 20 minutes",
+          "when": {
+            "task": true
+          }
+        },
+        {
+          "id": "CE-OWNER-23",
+          "title": "What would you like to improve about this task?",
+          "hint": "For example: less retyping, fewer mistakes or faster replies.",
+          "after": "",
+          "sources": [
+            "CE-Q11-01"
+          ],
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "task": true
+          }
+        },
+        {
+          "id": "CE-OWNER-24",
+          "title": "Do you have any ideas for making this task easier?",
+          "hint": "For example: a reusable template or fewer steps. You can leave this blank.",
+          "after": "",
+          "sources": [
+            "CE-Q11-03",
+            "CE-Q11-04"
+          ],
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "task": true
+          }
+        },
+        {
+          "id": "CE-OWNER-25",
+          "title": "Who does each part of the task, and who checks the finished work?",
+          "hint": "Include the check before it goes to a customer or is used in the business. “I do it all” is fine.",
+          "after": "",
+          "sources": [
+            "CE-Q11-07"
+          ],
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "task": true
+          }
+        },
+        {
+          "id": "CE-OWNER-26",
+          "title": "What needs a person’s approval before this work is used?",
+          "hint": "For example: prices, payments, customer promises or sending a message.",
+          "after": "",
+          "sources": [
+            "CE-Q11-08"
+          ],
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "task": true
+          }
+        }
+      ],
+      "index": 2
+    },
+    {
+      "title": "Help and next steps",
+      "intro": "Tell us what support would suit you.",
+      "questions": [
+        {
+          "id": "CE-OWNER-28",
+          "title": "What would you like help learning about AI?",
+          "hint": "For example: getting started, writing a clear question or checking an answer. “I’m not sure yet” is fine.",
+          "after": "",
+          "sources": [
+            "CE-Q01-11",
+            "CE-Q13-02"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-29",
+          "title": "How do you prefer to learn?",
+          "hint": "Choose all that suit you.",
+          "after": "",
+          "sources": [
+            "CE-Q13-03"
+          ],
+          "type": "checkbox",
+          "options": [
+            "Try it with help",
+            "Written steps",
+            "A demonstration",
+            "Another way",
+            "I’m not sure yet"
+          ],
+          "exclusive": [
+            "I’m not sure yet"
+          ]
+        },
+        {
+          "id": "CE-OWNER-50",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What other way helps you learn?",
+          "hint": "",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-29",
+            "values": [
+              "Another way"
+            ]
+          }
+        }
+      ],
+      "index": 3,
+      "after": "Clarity Engine will review your answers and prepare suitable options for discussion. The plan, costs and any changes will be agreed separately."
+    }
+  ],
+  "agreement": [
+    {
+      "id": "CE-NOTES-01",
+      "title": "Who agrees to this review?",
+      "hint": "Name and role. For staff, also name the business contact who approved the review.",
+      "after": "",
+      "sources": []
+    },
+    {
+      "id": "CE-NOTES-02",
+      "title": "What may be discussed?",
+      "hint": "Record the agreed scope and anything excluded.",
+      "after": "",
+      "sources": []
+    },
+    {
+      "id": "CE-NOTES-03",
+      "title": "May written notes be taken?",
+      "hint": "Yes / no. If no, leave answers unsaved.",
+      "after": "",
+      "sources": []
+    },
+    {
+      "id": "CE-NOTES-04",
+      "title": "Who may read the answers?",
+      "hint": "",
+      "after": "",
+      "sources": []
+    },
+    {
+      "id": "CE-NOTES-05",
+      "title": "Where may the answers be kept?",
+      "hint": "Use the agreed client location, outside the master library.",
+      "after": "",
+      "sources": []
+    },
+    {
+      "id": "CE-NOTES-06",
+      "title": "How long may they be kept?",
+      "hint": "",
+      "after": "",
+      "sources": []
+    }
+  ],
+  "repeatGroups": [
+    {
+      "code": "CE-AI",
+      "title": "AI tool or separate account",
+      "from": 1,
+      "to": 10,
+      "anchor": "CE-AI-10",
+      "help": "Use this only for another AI tool or a separate account. List extra users above; they do not need another account entry."
+    }
+  ],
+  "skip": {
+    "answerId": "CE-OWNER-05",
+    "ids": [
+      "CE-AI-01",
+      "CE-AI-02",
+      "CE-AI-03",
+      "CE-AI-07",
+      "CE-AI-04",
+      "CE-AI-05",
+      "CE-AI-08",
+      "CE-AI-06",
+      "CE-AI-09",
+      "CE-AI-10",
+      "CE-OWNER-06",
+      "CE-OWNER-07"
+    ]
+  },
+  "legacySourceVersion": "0.1",
+  "legacyQuestions": [
+    {
+      "id": "CE-OWNER-01",
+      "title": "What does your business do?",
+      "hint": "For example: I repair garden equipment.",
+      "after": "",
+      "sources": [
+        "CE-Q01-01",
+        "CE-Q05-01"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-02",
+      "title": "Who are your customers?",
+      "hint": "For example: local homeowners or building firms.",
+      "after": "",
+      "sources": [
+        "CE-Q01-02"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-03",
+      "title": "What is your role?",
+      "hint": "Owner, IT manager (computer support) or another role.",
+      "after": "",
+      "sources": [
+        "CE-Q02-05"
+      ],
+      "type": "short",
+      "placeholder": "Your role"
+    },
+    {
+      "id": "CE-OWNER-04",
+      "title": "Does anyone else work in the business?",
+      "hint": "",
+      "after": "",
+      "sources": [
+        "CE-Q01-04",
+        "CE-Q01-05"
+      ],
+      "type": "radio",
+      "options": [
+        "Just me",
+        "Yes, other people",
+        "I don’t know yet"
+      ]
+    },
+    {
+      "id": "CE-OWNER-05",
+      "title": "Do you use AI for business work?",
+      "hint": "AI means artificial intelligence, such as ChatGPT, Claude, Gemini or Copilot.",
+      "after": "",
+      "sources": [
+        "CE-Q01-06"
+      ],
+      "type": "radio",
+      "options": [
+        "Yes",
+        "No",
+        "I’m not sure"
+      ]
+    },
+    {
+      "id": "CE-AI-01",
+      "title": "What is the main AI tool you use for your business?",
+      "hint": "For example: ChatGPT, Claude, Gemini or Copilot.",
+      "after": "",
+      "sources": [
+        "CE-Q01-07"
+      ],
+      "type": "short",
+      "placeholder": "Tool name",
+      "repeatTitle": "What other AI tool or separate account do you use?",
+      "when": {
+        "id": "CE-OWNER-05",
+        "values": [
+          "Yes",
+          "I’m not sure"
+        ]
+      }
+    },
+    {
+      "id": "CE-AI-02",
+      "title": "Who controls this account?",
+      "hint": "Who controls its settings and access? A business account may still have only one user.",
+      "after": "",
+      "sources": [
+        "CE-Q03-03"
+      ],
+      "type": "radio",
+      "options": [
+        "Me personally",
+        "The business",
+        "I’m not sure"
+      ]
+    },
+    {
+      "id": "CE-AI-03",
+      "title": "Is it free or paid?",
+      "hint": "",
+      "after": "",
+      "sources": [
+        "CE-Q03-06"
+      ],
+      "type": "radio",
+      "options": [
+        "Free",
+        "Paid",
+        "I’m not sure"
+      ]
+    },
+    {
+      "id": "CE-AI-04",
+      "title": "What business work do you use it for?",
+      "hint": "For example: drafting emails, writing quotes, summarising notes or planning social posts.",
+      "after": "",
+      "sources": [
+        "CE-Q01-08"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-AI-05",
+      "title": "Does someone look after this account?",
+      "hint": "This means checking settings, managing who can use it and handling account problems.",
+      "after": "",
+      "sources": [
+        "CE-Q03-04"
+      ],
+      "type": "radio",
+      "options": [
+        "Yes, I do",
+        "Yes, someone else",
+        "No",
+        "I’m not sure"
+      ]
+    },
+    {
+      "id": "CE-AI-06",
+      "title": "Can anyone else use this AI account?",
+      "hint": "Include staff or outside helpers who can sign in or use the business’s AI workspace.",
+      "after": "",
+      "sources": [
+        "CE-Q03-05"
+      ],
+      "type": "radio",
+      "options": [
+        "No, just me",
+        "Yes",
+        "I’m not sure"
+      ]
+    },
+    {
+      "id": "CE-OWNER-06",
+      "title": "What do you use AI for that is working well?",
+      "hint": "For example: drafting replies that you check before sending.",
+      "after": "",
+      "sources": [
+        "CE-Q01-09"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-07",
+      "title": "What tasks do you find challenging when using AI?",
+      "hint": "For example: getting accurate answers or making writing sound like you.",
+      "after": "",
+      "sources": [
+        "CE-Q01-10"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-08",
+      "title": "What other software tools do you use in the business?",
+      "hint": "List each tool’s name. For example: Outlook, Xero, Google Workspace or a booking system.",
+      "after": "",
+      "sources": [
+        "CE-Q03-01",
+        "CE-Q07-01",
+        "CE-Q07-03"
+      ],
+      "type": "text",
+      "rows": 3
+    },
+    {
+      "id": "CE-OWNER-09",
+      "title": "Where do you keep the business information you use day to day?",
+      "hint": "Choose all that apply, such as where you keep prices, job records and templates.",
+      "after": "",
+      "sources": [
+        "CE-Q09-01",
+        "CE-Q08-15"
+      ],
+      "type": "checkbox",
+      "options": [
+        "Laptop or desktop computer",
+        "Google Drive / Google Workspace",
+        "OneDrive",
+        "SharePoint / Microsoft 365",
+        "Dropbox",
+        "Business server or shared drive",
+        "Paper files",
+        "Another place",
+        "I’m not sure"
+      ],
+      "exclusive": [
+        "I’m not sure"
+      ]
+    },
+    {
+      "id": "CE-OWNER-10",
+      "title": "Are any business records missing, hard to find or out of date?",
+      "hint": "For example: old price lists, missing job notes or different versions of a template. “Nothing comes to mind” is fine.",
+      "after": "",
+      "sources": [
+        "CE-Q09-02"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-11",
+      "title": "What kinds of business information might need to stay private?",
+      "hint": "For example: customer details or pricing, staff contracts, pay, bank details or confidential agreements. List types only. “I’m not sure” is fine.",
+      "after": "",
+      "sources": [
+        "CE-Q04-01",
+        "CE-Q04-04"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-12",
+      "title": "What kinds of business information have you put into an AI tool?",
+      "hint": "Include past use. For example: public website text, customer emails, quotes or job notes. List types only. Write “None” or “I’m not sure” if needed.",
+      "after": "",
+      "sources": [
+        "CE-Q04-05"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-13",
+      "title": "Are you concerned that private business information may have been shared with AI?",
+      "hint": "Think about your own use and anyone else you know about. Leave private contents out.",
+      "after": "",
+      "sources": [
+        "CE-Q04-06"
+      ],
+      "type": "radio",
+      "options": [
+        "Yes",
+        "No",
+        "I’m not sure"
+      ]
+    },
+    {
+      "id": "CE-OWNER-14",
+      "title": "Who helps with your AI account and computer issues?",
+      "hint": "You, a staff role, an IT company or “No help arranged”.",
+      "after": "",
+      "sources": [
+        "CE-Q02-03",
+        "CE-Q02-07",
+        "CE-Q02-08"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-15",
+      "title": "Who can approve changes to the AI tools used for your business?",
+      "hint": "For example: me, the owner or the IT manager. This answer does not approve any changes.",
+      "after": "",
+      "sources": [
+        "CE-Q02-06"
+      ],
+      "type": "short"
+    },
+    {
+      "id": "CE-OWNER-16",
+      "title": "What repeated work tasks take up your time?",
+      "hint": "Add one task per line below. For example: preparing quotes, booking jobs or following up invoices.",
+      "after": "",
+      "sources": [
+        "CE-Q10-01"
+      ],
+      "type": "tasks"
+    },
+    {
+      "id": "CE-OWNER-17",
+      "title": "Which of these tasks would be most useful to make easier?",
+      "hint": "Choose one to explore. You do not need to know whether AI can help.",
+      "after": "",
+      "sources": [
+        "CE-Q10-02"
+      ],
+      "type": "taskChoice"
+    },
+    {
+      "id": "CE-OWNER-18",
+      "title": "How do you do this task now?",
+      "hint": "List the main steps from start to finish. If unsure which task to choose, leave these details for the meeting.",
+      "after": "",
+      "sources": [
+        "CE-Q10-04"
+      ],
+      "type": "text",
+      "rows": 3
+    },
+    {
+      "id": "CE-OWNER-19",
+      "title": "Where does the information for this task come from?",
+      "hint": "For example: customer emails, job notes, a price list or your own experience.",
+      "after": "",
+      "sources": [
+        "CE-Q10-06",
+        "CE-Q08-13"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-20",
+      "title": "What can go wrong with this task or needs extra care?",
+      "hint": "For example: incorrect prices, missing details or an unusual customer request.",
+      "after": "",
+      "sources": [
+        "CE-Q10-13",
+        "CE-Q10-14"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-21",
+      "title": "How often do you do this task?",
+      "hint": "",
+      "after": "",
+      "sources": [
+        "CE-Q11-10"
+      ],
+      "type": "short",
+      "placeholder": "For example: 5 times a week"
+    },
+    {
+      "id": "CE-OWNER-22",
+      "title": "How long does it take each time?",
+      "hint": "An estimate in minutes or hours is fine.",
+      "after": "",
+      "sources": [
+        "CE-Q11-11"
+      ],
+      "type": "short",
+      "placeholder": "For example: about 20 minutes"
+    },
+    {
+      "id": "CE-OWNER-23",
+      "title": "What would you like to improve about this task?",
+      "hint": "For example: less retyping, fewer mistakes or faster replies.",
+      "after": "",
+      "sources": [
+        "CE-Q11-01"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-24",
+      "title": "Do you have any ideas for making this task easier?",
+      "hint": "For example: a reusable template or fewer steps. You can leave this blank.",
+      "after": "",
+      "sources": [
+        "CE-Q11-03",
+        "CE-Q11-04"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-25",
+      "title": "Who does each part of the task, and who checks the finished work?",
+      "hint": "Include the check before it goes to a customer or is used in the business. “I do it all” is fine.",
+      "after": "",
+      "sources": [
+        "CE-Q11-07"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-26",
+      "title": "What needs a person’s approval before this work is used?",
+      "hint": "For example: prices, payments, customer promises or sending a message.",
+      "after": "",
+      "sources": [
+        "CE-Q11-08"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-27",
+      "title": "How would you do this work without AI?",
+      "hint": "",
+      "after": "",
+      "sources": [
+        "CE-Q11-09"
+      ]
+    },
+    {
+      "id": "CE-OWNER-28",
+      "title": "What would you like help learning about AI?",
+      "hint": "For example: getting started, writing a clear question or checking an answer. “I’m not sure yet” is fine.",
+      "after": "",
+      "sources": [
+        "CE-Q01-11",
+        "CE-Q13-02"
+      ],
+      "type": "text",
+      "rows": 2
+    },
+    {
+      "id": "CE-OWNER-29",
+      "title": "How do you prefer to learn?",
+      "hint": "Choose all that suit you.",
+      "after": "",
+      "sources": [
+        "CE-Q13-03"
+      ],
+      "type": "checkbox",
+      "options": [
+        "Try it with help",
+        "Written steps",
+        "A demonstration",
+        "Another way",
+        "I’m not sure yet"
+      ],
+      "exclusive": [
+        "I’m not sure yet"
+      ]
+    },
+    {
+      "id": "CE-OWNER-30",
+      "title": "What time and budget could you allow for this?",
+      "hint": "Time in hours; budget in NZ dollars. “Not decided” is fine.",
+      "after": "",
+      "sources": [
+        "CE-Q11-12",
+        "CE-Q11-13",
+        "CE-Q11-14",
+        "CE-Q11-15"
+      ]
+    },
+    {
+      "id": "CE-OWNER-31",
+      "title": "What should we leave out for now?",
+      "hint": "",
+      "after": "",
+      "sources": [
+        "CE-Q14-04"
+      ]
+    },
+    {
+      "id": "CE-OWNER-32",
+      "title": "What would you like to happen next?",
+      "hint": "Discuss options / see a made-up example / get a proposal / leave it here.",
+      "after": "",
+      "sources": [
+        "CE-Q15-01"
+      ]
+    }
+  ]
+}

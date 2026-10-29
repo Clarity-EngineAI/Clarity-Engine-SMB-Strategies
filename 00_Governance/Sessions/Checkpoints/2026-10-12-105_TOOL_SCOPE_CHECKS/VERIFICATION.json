@@ -1,0 +1,56 @@
+{
+  "task": "CE-S105-TOOL-SCOPE",
+  "status": "PASS",
+  "date": "2026-10-12",
+  "manifestVersion": "2.04",
+  "contextVersion": "1.05",
+  "decision": "D116",
+  "assessmentWords": 518,
+  "paths": [
+    "06_Project_Architecture/Assessments/CE-TOOL-105_SCOPE_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-TOOL-105_BACKGROUND_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-12-105_REUSABLE_TOOL_SCOPE.md",
+    "00_Governance/Sessions/Prompts/2026-10-12-105_CE-R105-TOOL-SCOPE.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ],
+  "governance": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "before": "5560a52027c3ff54bfd6b1295eb75ff5365c7ffd4901f77c6dbf70bbf105efb6",
+      "after": "aa998360162e13870f310b06ccfca1cfee79d86a7bc873297099bf2502c092c7",
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "before": "eee88fb69fd48b11b1f2aaf4cf317754ae49d454c73da4aa3b620c433b0fb37c",
+      "after": "675768291c80a388e18b0b7a9d5d63c8f7170af72cd7fe4ad9ef23a658656b22",
+      "readback": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "before": "b5b12de7f363874622699f92904bbe16300bfb6aa70ccfdaa32abfcd3331a9ef",
+      "after": "54e6568bcb9bdb0484608a13d4c3dc61d6b21a74c141fe287c88ae88f61bc545",
+      "readback": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "before": "1d4988df79d288bd773ba6ecb2feb9926ea1cb0c30ae8dc3762af076262fb1da",
+      "after": "cbcc693786ce2c8e6c175d65312124b24d4b388f7beaa84563f026c6d76a2f62",
+      "readback": "PASS"
+    }
+  ],
+  "arithmetic": "PASS",
+  "sourceClaimReview": "PASS; limitations in background",
+  "liveTests": "NOT RUN; research only",
+  "pilotApproval": "NOT CONFIRMED",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "conflicts": [],
+  "changes": "Local assessment and governance records only",
+  "lockOwner": "CE-S105-TOOL-SCOPE-97980",
+  "focusedTableCheck": "D116/Q19 appended contiguously to preceding rows",
+  "lockReleased": true
+}

@@ -1,0 +1,58 @@
+{
+  "session": "CE-S133-NAVREVIEW-20261013-c9e4",
+  "checked_at": "2026-10-13T15:21:21.561455+13:00",
+  "repo": {
+    "full_name": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+    "private": true,
+    "has_pages": false,
+    "default_branch": "main",
+    "archived": false
+  },
+  "user": {
+    "login": "Clarity-EngineAI"
+  },
+  "refs": [
+    {
+      "ref": "refs/heads/codex/routine-saving-20261013-3f82",
+      "sha": "3fae89fb166f5c122854332ba06d58166d977d8c"
+    },
+    {
+      "ref": "refs/heads/codex/the-machine-diagram-20261010",
+      "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+    }
+  ],
+  "prs": [
+    {
+      "number": 2,
+      "state": "open",
+      "draft": true,
+      "url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/2",
+      "head": "3fae89fb166f5c122854332ba06d58166d977d8c",
+      "base": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+    },
+    {
+      "number": 1,
+      "state": "open",
+      "draft": true,
+      "url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/1",
+      "head": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+      "base": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+    }
+  ],
+  "workflows": 0,
+  "runs": 0,
+  "webhooks": 0,
+  "deployments": 0,
+  "active_local_hooks": [],
+  "custom_hooks_path": false,
+  "connections": {
+    "checked": false,
+    "limitation": "No current repository-specific Apps UI or complete external OAuth/hosting/subscription inventory.",
+    "api_error": "gh: You must authenticate with an access token authorized to a GitHub App in order to list installations (HTTP 403)"
+  },
+  "eligible_scope": "Project-authored non-sensitive Markdown and JSON only; no executable or deployment changes."
+}

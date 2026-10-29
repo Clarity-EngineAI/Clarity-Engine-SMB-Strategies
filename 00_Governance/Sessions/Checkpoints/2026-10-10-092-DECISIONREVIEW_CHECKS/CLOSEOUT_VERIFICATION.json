@@ -1,0 +1,40 @@
+{
+  "session": "CE-S092-DECISIONREVIEW",
+  "status": "PASS",
+  "manifest": "1.91 Review",
+  "context": "0.92",
+  "baseline_files": 2541,
+  "unchanged_preexisting_files": 2537,
+  "changed_preexisting_files": [
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md"
+  ],
+  "unexpected_changes": [],
+  "local_file_links_checked": 26,
+  "missing_local_file_targets": [],
+  "reviewed_assets_and_prior_session_outputs_unchanged": true,
+  "saved_readback_and_route_checks": "PASS",
+  "verification_repair": "Initial checker incorrectly required model text in the context/index; corrected to the required prompt/pointer/checkpoint/report/manifest locations. No production-file repair needed.",
+  "w1_acceptance": "NOT CONFIRMED",
+  "s1_acceptance": "NOT CONFIRMED",
+  "checks_not_run": [
+    "fresh browser/runtime/visual",
+    "current product documentation or account checks",
+    "participant/device/recovery",
+    "legal or API tests"
+  ],
+  "outputs": {
+    "00_Governance/Sessions/Checkpoints/2026-10-10-092-DECISIONREVIEW_CHECKS/REVIEW.md": "29ab6eabddd22baa7cdbee09b2cdd7d61f1313cbedd338b64786ac7b7cbd8a99",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-092_TWO_DECISIONS_REVIEW.md": "17bea553df0816969ed86a1febc52d7d32e466d199ae45225ad01312cff41543",
+    "00_Governance/Sessions/Prompts/2026-10-10-092_CE-R092-DECISIONREVIEW.md": "34158cce5440d76912d45b2656c8431c16dcfafd8ada653628919e5e8f25bcc7",
+    "00_Governance/PROJECT_MANIFEST.md": "ebab54a7db1316d158ea5c21b4cb84eabfb211a404140c299ff19d50a2fca078",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "2fda6cf6ad565a3d0e2953becf038fa474ee188579f014123584033d5d3382ab",
+    "00_Governance/NEXT_SESSION.md": "329bfd682171247a3d9c0d025b108d90c86b40b3e2d60789b8611b8167d24ab9",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "9e3985ed4fdd34476fa2f95d40013336c507856c5b5f4fbbceb92d5799d17958",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-092-DECISIONREVIEW_CHECKS/BASELINE.json": "8f004d4609038ae62782f4fe4c24581602096639605590bf944861e0b77ac9f6",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-092-DECISIONREVIEW_CHECKS/LINK_CHECKS.json": "2b92c8aac353ac8c0d1c119d65766e0f04d641b6f1bc11b1da2ae8d52dca453b",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-092-DECISIONREVIEW_CHECKS/SHARED_WRITE_RECORD.json": "096f1d6189a044cc60b0efd44addab1282817c1889f6467b21cb536baee2046e"
+  }
+}

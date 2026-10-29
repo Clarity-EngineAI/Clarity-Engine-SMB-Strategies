@@ -1,0 +1,104 @@
+{
+  "session": "CE-S130-SAVING-20261013-3f82",
+  "result": "PASS",
+  "verified_at": "2026-10-13T14:45:20.483298+13:00",
+  "content_commit": "560d23ac758da2645aad2cdddffd87a95c8fa651",
+  "record_commit": "dbae570011b608cc65ed4e2e6db6fb088d3fd1f6",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/2",
+  "draft": true,
+  "private": true,
+  "final_tree_and_remote_restore": [
+    {
+      "path": "00_Governance/CE-126_GITHUB_WORKFLOW_PLAN_REVIEW.md",
+      "sha256": "3aa89fb48cdb8314372806f140bee32052415a54cf09c523d7678440a055a1b7",
+      "github_blob": "9c241425a51a7fb512ddf7e4deae3ed2b95e309f",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/CE-129_GITHUB_SAVING_STRATEGY_REVIEW.md",
+      "sha256": "4c61c14f0b28b0c076cacee751b1a34bba13ec0d0b65172c7de57eaba4896eea",
+      "github_blob": "f2126b8a3cf2330289261e13c50f8487f8708796",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/CE-130_GITHUB_SAVE_RECEIPT.md",
+      "sha256": "cb220226c987754f6aabb4765dfabef5ff6e1ea66c5309372a0ba61432e51455",
+      "github_blob": "7559699153327a2413734c623a62418703cf54b9",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md",
+      "sha256": "087c98483bd80f4bf669c2907f82d47867ffc7ef56ac17cdb014da36d7b8149f",
+      "github_blob": "40601eb53eff222ffa88524db8f0f1ff3a390eb6",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "4a96f0b9eaf93d0f9deed589d8d1ae69a535623da3ad1f9fe3ece33dee0ae238",
+      "github_blob": "6bcfe580ddb3c196561f972f34d550c1d6a914d5",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_ROUTINE_SAVING.md",
+      "sha256": "957888f0bc944f51ab0bba81bef008088272a3e0708685bbe54dc0d3b0ba9844",
+      "github_blob": "bab419e0c028af9e6db78c9aca6700642aaed3b8",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/INCLUSION.json",
+      "sha256": "8819ecefcb8f5c2a4e2c5094eef470ce5a1db80147d0d884d5d15a47033ef9f7",
+      "github_blob": "c2b782275db366fa520825dffc51160667be3329",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/PREFLIGHT.json",
+      "sha256": "3822f4cb311a35559204eafbecea2976a2e0136d5599b143a96a35703021adac",
+      "github_blob": "64e4d829eace59cab39a84411a25246b7f6ce598",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/RESTORE.json",
+      "sha256": "6009ba4a3a2d5c084a2b2e2ef8dbbef009f0beccbb1cd49b98cd05b158f1a362",
+      "github_blob": "928e90002931e2c3bf272b61f641d7e41014b1b3",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-130-3f82_CE-R130-SAVING.md",
+      "sha256": "c8dc634a01f9634ef125100e0290e98259ae7327cfce525dc3c50a3e65d24623",
+      "github_blob": "a147c3daf9e034edb2c8455119dce2a7e7b1fbc3",
+      "final_restore_match": true
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "d66d462932220be2679ee5ea22a0ff333da23d68a38d60439e80a9377b58a11b",
+      "github_blob": "7a8821dda8d83887f93804f729ea7de5d4c0bc86",
+      "final_restore_match": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "e95836a0caf8b6319d1daba98040afca4e6ff05a4601846dbe435de829a82c62",
+      "github_blob": "3e7a7ba6d02e512b7fa839beaa12e3997c28e111",
+      "final_restore_match": true
+    }
+  ],
+  "root_branch_head_index_unchanged": true,
+  "all_original_decision_rows_preserved": 141,
+  "other_preexisting_files_unchanged": 5216,
+  "preexisting_changed_paths": [
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "AGENTS.md",
+    "README.md"
+  ],
+  "coverage_snapshot": {
+    "saving_branch": 88,
+    "diagram_branch_only": 14,
+    "different_or_absent_both": 5135
+  },
+  "local_navigation_version": "manifest 2.32 REVIEW, context 1.30",
+  "next_task": "Review and save the next eligible governance group within standing authority.",
+  "no_whole_workspace_backup_claim": true
+}

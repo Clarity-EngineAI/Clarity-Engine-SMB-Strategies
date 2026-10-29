@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checkedAtNZ": "2026-10-13T13:36:35.992246+13:00",
+  "checks": {
+    "18CheckpointPromptPairsExist": true,
+    "all18LinkedAcrossFourRecords": true,
+    "missingGithubRoutesRepaired": true,
+    "existingApprovalRowsPreserved": 139,
+    "protectedStartingFilesUnchangedOutsideFourSharedRecords": 5178,
+    "protectedMismatch": [],
+    "sharedReadback": true,
+    "newHandoverPathsMatchAcrossFourRecords": true,
+    "gitHeadAndIndexUnchanged": true,
+    "sourceReportsNotReplaced": true,
+    "noMessagesOrAgents": true
+  },
+  "limits": [
+    "No full backlog privacy/licensing/deployment audit or recovery test.",
+    "Historical runtime, participant and security tests were not rerun.",
+    "No standing saving permission or asset approval inferred."
+  ],
+  "newOutputs": {
+    "00_Governance/CE-128_SESSION_RECORD_RECONCILIATION_REVIEW.md": "1aef373c41700e8609715c336db132889952d14da72be8df925192225f29bbbd",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-128-6e2a_SESSION_RECORD_RECONCILIATION.md": "e96b96ea8b46d748b10aacbf6281f460a39b3d12f236ced114efeb604b838d23",
+    "00_Governance/Sessions/Prompts/2026-10-13-128-6e2a_CE-R128-RECORDS.md": "c759908518dbfd56b5565a1344250fe279fc3e395be90216818a4bfd01d33de3"
+  }
+}

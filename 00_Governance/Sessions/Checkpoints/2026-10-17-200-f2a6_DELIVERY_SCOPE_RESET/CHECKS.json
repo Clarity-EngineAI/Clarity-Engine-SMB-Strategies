@@ -1,0 +1,44 @@
+{
+  "session": "CE-S200-DELIVERYRESET-20261017-f2a6",
+  "status": "PASS for planning scope only",
+  "source_review": "selective; initial truncations followed by bounded rereads",
+  "required_table_rows": 6,
+  "core_client_documents": 3,
+  "all_documents_have": [
+    "audience/use",
+    "inputs",
+    "contents",
+    "decision",
+    "client/internal boundary"
+  ],
+  "page_limit": "removed from current recommendation",
+  "current_authorities_preserved": true,
+  "scope_decision": "pending Brad",
+  "production": "paused",
+  "standing_rule_recorded": true,
+  "next_task": "Brad reviews document-set proposal",
+  "readback": true,
+  "versions": [
+    "manifest v3.18 REVIEW",
+    "context v2.15"
+  ],
+  "checks_not_performed": [
+    "rendered specimen",
+    "participant comprehension",
+    "product capability",
+    "implementation",
+    "client acceptance"
+  ],
+  "practical_guide": "not required; no operating change",
+  "source_routes_exist": true,
+  "shared_root_hashes": {
+    "AGENTS.md": "66b5493b575dd2256833de74485e4d4ca12e98995c28737bcae2107245875866",
+    "00_Governance/PROJECT_MANIFEST.md": "d22aea3260a07a168ff236a06a177a10f141c6837a65603fa9715302b529727a",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "e980646bac6016b27b1cdf0288fe4a5e9040a78d7368f5f923713f371f030ce8",
+    "00_Governance/NEXT_SESSION.md": "40b71f2f018e7b6b3324fe3019438ed94dc96350874684411fce783cbcdc757f",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "6af691d984248903e4d29a9f489979a7bdf0eef91fb9eb253d69390a5ef8fcc0",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": "10e4ff82245afe3c5dffa9d1100d9cdd5ab2198877400f3bb9f8b6528cbc10a0",
+    "00_Governance/SAVING_STATUS.md": "89b860ca8ca7ca0d0b4af620403a82b61835f6da61af7390f5aea9ef93da1d8f"
+  },
+  "remote_shared_files": "neutral current deltas on saved base; full historical root files excluded"
+}

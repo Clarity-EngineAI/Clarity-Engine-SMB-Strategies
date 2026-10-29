@@ -1,0 +1,867 @@
+[
+  {
+    "path": "02_Discovery/Test files/Clarity-Engine-interview-draft.html",
+    "before": "a52f4132bc9fcabee462a46ead1ccee87efb56e43dc4b0fb6478bdec2ccbdc28",
+    "after": "dd13665f9e5cdadc6c709a73fa1f46287a2c8eb4a9e5e1765cb9e8732aa164cf"
+  },
+  {
+    "path": "02_Discovery/Test files/Clarity-Engine-Fictional-interview-review.html",
+    "before": "b05e5a74ab6bc4e9b898fcc9615d979b24217fb1acad7822f8f5e0ead78ea1be",
+    "after": "c7fc99e600ca635cbd78c3f2a52a008c549f8dbb05bf64111bedc018771b00bf"
+  },
+  {
+    "path": "02_Discovery/Test files/Clarity-Engine-interview-draft 2.html",
+    "before": "d943f15f5211cd56fd5a1a2a02b14e823fe3286dd691b8701e0a574825157412",
+    "after": "e701a92a430627bf30f62f056460a38f3a704405eaa6f976f38297dde61ea466"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+    "before": "3a44b7977851ec18e2de47128dd9bf22a6f45c8fefbfff6a578651ff8d3f9abe",
+    "after": "0bb36ec1890c9184895bc91bbba1706ef004ae05c697a9645865b722317ba095"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Full_Discovery/READ_ME_FIRST.md",
+    "before": "4baf3fc421605c034ba9c04338df8c8fd5793403cab2d9caab82837b545087b1",
+    "after": "5e9a5bcc507bc3e65182815ab5810eb319f1ca40b7dd84ee0dce7d44f70fb398"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+    "before": "ad8305d2257905ae8687ec499c7e36388b2374d0c98b1b83b2f54d1cfcf3c8c7",
+    "after": "7f30912d7d3f47cce21bed2b64c214256f24903facd26f03e28c4fda5721ce4f"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Staff_Discovery/READ_ME_FIRST.md",
+    "before": "ba6d3ffd876a3b9242be15b357105c67d1b05f2a4034788a9681f512796b87db",
+    "after": "80bdfacf38f3a7fcacf880f36f6d8ba5daf34d8a2e26a7ca5c7a42c57b0d00af"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Interview_Test/FICTIONAL_TRANSCRIPT_REVIEW_2026-10-09-29.html",
+    "before": "5e2b1700a19aece7c2aab41359c0d68eaddd84d354972b9c8f48f511773fa52a",
+    "after": "4a48665f440e17e09b64ea197447ede41cc5c5c06a91b87b12c3fcd720c7452c"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Interview_Test/EXAMPLE_CLIENT_REVIEW.html",
+    "before": "23360fb3c07583de8f63743661763650e689f356dbbbb435ae266735f9334ca4",
+    "after": "73357ddf8cd00b1655db6fa6a6adb95ef8b675d7f12b49a1b7dc96006f8d99ac"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Interview_Test/START_HERE.html",
+    "before": "799d15d13a6f0ee050599c524f35bd9c4d46e7bee21c807b9b856d84c0675b11",
+    "after": "7535d485a794e836272c6e0c5bcbe7e7d120112639d604552e12b67a42d18936"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Interview_Test/READ_ME_FIRST.md",
+    "before": "fa9205fd7592e9da3557838c79350117d605b2b6cc8757f9e467f187427b3044",
+    "after": "2cdea1ab638e49539677b4950531b936213be84789b8251369ebf4a39ec8518d"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+    "before": "3ecb5e682fbd345a260bb067e7e6663e5ddbedbd2021169db6918235aa44206d",
+    "after": "2d1d95ca18a630d5f912eb582ebfde86e9b9be1f8a6980b1391574ab2ffba389"
+  },
+  {
+    "path": "02_Discovery/Client-facing/Owner_Discovery/READ_ME_FIRST.md",
+    "before": "24de2343e2f4965b3274335bf3fef75b3b822770bbb333f8a3242cfc71afad0b",
+    "after": "4c038a756b8ae28f81f3c48d6bd9428d74fa087e869c7dee713e6dfcfc062f19"
+  },
+  {
+    "path": "02_Discovery/Internal/Interview_Test/Trials/2026-10-09-32/SAVED_REVIEW.html",
+    "before": "b05e5a74ab6bc4e9b898fcc9615d979b24217fb1acad7822f8f5e0ead78ea1be",
+    "after": "c7fc99e600ca635cbd78c3f2a52a008c549f8dbb05bf64111bedc018771b00bf"
+  },
+  {
+    "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/BUSINESS_BRIEF.txt",
+    "before": "ef3dae4e110731766e3b5602e47035b3920a00b73399718ad75281bf0fa21443",
+    "after": "09f298bf28a128fc337dc1056fe56c98f9205822e2a69812365cc71abd773ddf"
+  },
+  {
+    "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/BUSINESS_TASK_INSTRUCTIONS.txt",
+    "before": "5ee94f5c909d76edc8080907c5854d76f7849212dc43e6c30128e0b4133d312f",
+    "after": "78cab86618019822386b2a2e899ee10c45508e46d68939ec187a9d5e49646c6e"
+  },
+  {
+    "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/REOPENED_SAVED_FORM.html",
+    "before": "c357e26bc819c5e85f77c0f76f2ec60745b1757f5fec7c14c6c139a6a79c550e",
+    "after": "afc9dcc9414bc48467e20a38dee197e1be46cc312c29593f02798f438a0a5daa"
+  },
+  {
+    "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/FOCUS_REPORT.txt",
+    "before": "2a042fe81feb437f5e7a64e70aa7010d1e29d8ce2fa723143c3b8e6eedf8b472",
+    "after": "f9d3da41df649fcaebed9a0b05c6532f96d361ff3c0ffeac817d09bdaf39c416"
+  },
+  {
+    "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/READ_ME_FIRST.txt",
+    "before": "ffcb554d32d42418683dba38d4f30061ed83eba1b2cab001956e582a6bdca8e1",
+    "after": "ba33fe273da61d23a1ce20d610ada3ea06044068b8aea48de839203a61b25070"
+  },
+  {
+    "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/QUICK_GUIDE.txt",
+    "before": "25831d84c34482a145ae1d180ca58d2270616f6d53dac52cec0906c952808756",
+    "after": "b8cdbea6ab076ddd2eb0d74cce384a3bf041faa236121d64b5784f0d4187e2a8"
+  },
+  {
+    "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/START_HERE.html",
+    "before": "1689c61c35e088ea34f55eda1511ed86d145adcf2dbcbf6cda2831f4801b9b5a",
+    "after": "a2dc6a193df913323c7b5a57fb73590336917ee6bfb0136cfb49b106696666f5"
+  },
+  {
+    "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/CLIENT_REVIEW.html",
+    "before": "f4d97555c0825414557cb830bdf4f35c37e72fc9fdfb0aafda1a65f05080bbf1",
+    "after": "77c71556f745a265b883aa7f461ce92df27eb5ae97a1198d4b492a6ceca76045"
+  },
+  {
+    "path": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/COMPLETED_FULL_FORM.html",
+    "before": "8d9ad4c38e2ed2c123bdcf6773e065aab8034e66bdb70927fa47e87b729978e2",
+    "after": "6145769c7a57fc6326f622cb136514d3f974cde76d91ea9f9e262c3366beca03"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/START_HERE.html",
+    "before": "8b9477b72515a45c6f284675dbb426695518f8f707f33753c6f6f01416a1f332",
+    "after": "1f83ef725e1033c524a1208649c20da988e3198bb42cce68028a60a91ea01409"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/01-business-summary.html",
+    "before": "fd21f0cf84968e0e40f32c9a5d26f1d986e4eaaddb3ca4cc4bcd9dace648fd24",
+    "after": "947be3c3340527920a28607c2fc17eda3d7d99f8106c78f636243b9fa6372bbd"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/05-quick-guide.html",
+    "before": "5b70430514b2912e3234971f838f4986825570540bd10c7131f9bf9f3387cfe3",
+    "after": "9ea74dfb96a6ee9a97825438834e8e480be29ffa07ca9fcbb91734ffe3c1aa2a"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/GENERATED_PACK.json",
+    "before": "ccfaf962d2af43c86e70e77aee29cae62d8d4a529fcaa481b33df53dcb18175c",
+    "after": "7e78a9a3acee4ce6f555c2b90ac3754c7c8cc6bde941885987bbe83e9fa6bac3"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/06-background.html",
+    "before": "72dc3321c38b3ddee9da1cce2b2a91925cc62d7eae0a7f31c47397ec512cbe41",
+    "after": "c65961c16b78ab64482326257b4856bf5205736c2873e326a4993b0800fedb31"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.txt",
+    "before": "6b057fee9ab5db7a17b0bf7e740efa904145f637b796f7b12ec74faf9b775fae",
+    "after": "df8aa360b02c6418f78648f76fecd502241ff14d6636ac0985db51cbdba2264c"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.html",
+    "before": "d0372005d0d11fdf3b6e0dbecaf03cce4c19c2fd13bdda366f4e499f48f3ba23",
+    "after": "a8cf8a9b6f99defb64486c4bfc403088b420ea525d1a75e6a9de4dc0aa52990c"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/02-priority-report.txt",
+    "before": "5f77cbd0bef19d2acd603fe2ef239f933f27e42cffaa0fa24bfffc4ecc9bc279",
+    "after": "f7380f321c76e14af61c07e9d9c6fcdada28af696cd7ae1628ae0a6604db2342"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/04-ai-configuration.txt",
+    "before": "2ac09cd46bc961ec79332b0f6670791bf2a7a73288162a14a1527dafb765b59d",
+    "after": "0152f0a6637eaeacf614eb30f9b69bc75810e11624c9249ff433e230412d3ad9"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/02-priority-report.html",
+    "before": "d8190d9efada0745e0a429cd1cfc045de1b15aa8528e7b79da1e8ee9821624c7",
+    "after": "fe8a1ef982766f5c76b005a015d62a6f4c253a3c5632d3b465feecbcef388568"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/05-quick-guide.txt",
+    "before": "a94347a5413fc8cddd32f5134d2f47b0dc367f8bf45a118e37b61a8b7c53edf6",
+    "after": "44f90da19231cada9dcfa3b22dbc98c961e5df29d32b5224f23a0199f067c1f3"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/README.txt",
+    "before": "76a3ddc477976ef75eab158d70733ff4d113214221867ef14dd42786b1abb2cd",
+    "after": "05cdc6d45a6167031f4b2d983c4e21bcdc4dd5fc4814ad8e9e24dc2a13a1dde9"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/03-setup-workbook.html",
+    "before": "e3502de0c7c8ad2b953c0eae4c3c357529012f1b51f6211a425a1dafb0530fc8",
+    "after": "ebb160b86cc7522e96bed96baa29a77031c98b4f41f4800bdc1edc03f2702bf9"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-b/01-business-summary.txt",
+    "before": "dd897bccf074af1806aa351ae60513178db15c199352512c90ae7d21d63141cd",
+    "after": "a614ca664a72f1866d1eac174325b4bab57c1127470eb0936582b6ea9ec0528e"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.html",
+    "before": "c7388105fc93e076dcdba1bb3c8fc7d585904c3fc1d06842dcfb53c06d5ff2f8",
+    "after": "71acc13d5ce812dcd41a6372d4c9a84846dfc34685f5dd811c7fb03844b6102c"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/05-quick-guide.html",
+    "before": "6d12349cc32673eee2c1f9e002718bee47dca235d1dfcf516a3da2b36f5bdf2e",
+    "after": "e0e42e1ad4b9459f6de3aef046b9777d55430792a63759d210dd632ab3ee8f57"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/GENERATED_PACK.json",
+    "before": "06c5e3555308c133eb1e9affa4c69a1c6a4dba9a6b3b124bd206b5be2804460a",
+    "after": "3be7292c6dc7f142857040252cee3e76de7880bc1228781fda081f1d211839ca"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/06-background.html",
+    "before": "a1d3394326c6dfdb7e7bcde921942302490fbc17aaad44fb86a49b8ecd279c0b",
+    "after": "092e6bfe536414065222bcff0ba9094da2e6cf8b945aa9900f592149e43e7c66"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.txt",
+    "before": "8d7613f747f9a5fbb0af0cf90c607cf59f6af68178682bcdbe7c2ce1445a54e5",
+    "after": "c27a810fdcc5d68b2b8451c844539a04240321aa18bdf8cb400ff607734959be"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.html",
+    "before": "e95dce1673d2d281fc53e5a57cfc3e84df6339013ef44370c0651da09689a47c",
+    "after": "a6d5cf88c668435a70dd161771bb25acdb6c9f0c6cb240dcc3898a0ec4d6d929"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/02-priority-report.txt",
+    "before": "d8f41b734526ce95f5fc1045e72e01cb492bd1bc9acce0685cb9ccd8f79c92e0",
+    "after": "e21c04ec62e2a02a33b49c1b4187333a052c0a68e34b4b2e08369fd9ce0bbf26"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/04-ai-configuration.txt",
+    "before": "4225624c65f188d5ba10054ac5c4613eaeef06f3d9ee792a038f79e164ff6218",
+    "after": "74e3666667446b3ad8cb557a12c4d9ebfe5db2d165607c9e14179d072d6b89c3"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/02-priority-report.html",
+    "before": "457af76ae7004fcea0acd51e65b7733bb12ead2115c4796ad7a1784a0f538002",
+    "after": "333420f7a84a1a488e310eb373d5cfdf1fffb0e8429c3a51e670862f73c1a79f"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/05-quick-guide.txt",
+    "before": "657d066fb261fa8b64f2ce2d44c33b1ef07e261be46f62a83ce280d72a217c5c",
+    "after": "2d73b5396ae1bd492a6fbd776fc3d234eeb6eaa43b649bb00085572b51c09f34"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/README.txt",
+    "before": "76a3ddc477976ef75eab158d70733ff4d113214221867ef14dd42786b1abb2cd",
+    "after": "05cdc6d45a6167031f4b2d983c4e21bcdc4dd5fc4814ad8e9e24dc2a13a1dde9"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/03-setup-workbook.html",
+    "before": "2105b0146a6f2f84b1999912b19b38ba1bc52d1394b96c33879ec07025af94e5",
+    "after": "ccbe20eb0df322560bd46ac1fcd081ff7c168d4206b488c3092ed7c12d42accf"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-084-LIVE_CHECKS/case-a/01-business-summary.txt",
+    "before": "bad85042791f77e2520d009ab82c392a6fc901a2d0909363455fc6dfb22401ac",
+    "after": "ea6f504fe94050ae9fe06ada63b870db28196e4b704024bc6b883aa809a74296"
+  },
+  {
+    "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/site.js",
+    "before": "09b5c50a344b5af20bfe73fea318e6a944816fe28d71fd5e2df55a92bb168fcd",
+    "after": "dcd0877e4abfb83e3d2143c02ca8d149408a36fec1e8b2433328895fea25f0e1"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/index.html",
+    "before": "0b56552a438d6d0684e9b932ff7bd063c7e233e9db99f5ea52b835e0096a1b1a",
+    "after": "f4e18c5223dbe34b805b3e20fdcd2471f6830e1c0b3f5e52afcac6571cbb94c6"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/pack.mjs",
+    "before": "d60bdace4cc69dbbec79ffa977ce9dc3e9cef4a7da1a2fe79def24008743868e",
+    "after": "6a4a4bcb741fe6cfcc40dd7a27e2b7719148f5b10f63adb0842c2fb217e100c4"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/questions.json",
+    "before": "5539dd9864e58b976fca9a82b2a50e2f3cdfd0abf38baa11ed7b263eb016e17c",
+    "after": "f443b02a50f40432832e6d59669f2cd2cfdabc7259a6a29c3cd3d2ca470a909d"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/importer.mjs",
+    "before": "e55efa68075243c415267f9ecc57005774ed1d8ad4528abfd26262276aacd94d",
+    "after": "9489d5be478ca2948e1b3e15cc08fbe51a392fdba9fe3b70dccf6b9ad77ec873"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/app.mjs",
+    "before": "2efefe4ee8544fefbfc1709b2cb92b64bae499cd5a81c9871814e5d994067283",
+    "after": "a8ddb56ab2b35ff3648ae5f3f7cbb3ac70a70dd23923119a6898c36366b51d8f"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/owner-completed.html",
+    "before": "370d9f1272d13d8c3385221ab32979b143a911da8da75faea8a974f2ee619870",
+    "after": "4d0389bbcf922642decdbf7470cc7a45e847fa01ca43033aa7dcd47979a2d376"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/different-workflow.html",
+    "before": "48a916b17513eda11bdd1f6e0f8748e983470fcdce146c01a9e9393d495b7a14",
+    "after": "31731d13c4e6147e5aa935f11b5c06c1c8f6d8d1b6497fb144635f35729e3b28"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/owner-corrected.html",
+    "before": "583f70d6ab6518ffbadca3f72a95af5e970a43332c7777f4bd086e9e112f3446",
+    "after": "e8d0cebece231a108c200f36e72fd55f1f7673c805dc1b9db8adf191ebb6993d"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/embedded-instructions.html",
+    "before": "fee1c0a8b84353d306f4332389b95d8c261610568bcb631de28b7aa92ac67564",
+    "after": "d89268dc2b27f67e00d3042bca47028eab7b66cc5b07230f8ecb43c52b7d26ef"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/notes-refused.html",
+    "before": "0e8287807f62ca805b145b68e82dbeb340f8c24afe7003a61b97f5f8ac4aa363",
+    "after": "183193f1377c067a722da55d238f4e1b42cd8eeeafd5168142cd973229c01bf1"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/long-and-repeated.html",
+    "before": "c6cfbd25dcbd6107a4696bac859b3fc1b83f1b879bf13a5022d91f14b4a553ec",
+    "after": "dd561416e9a848035f2c6b0e01629cb9431655ff4d35c834d53f875f1c0d63c7"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/owner-review.html",
+    "before": "d7221a0c13f1199be829f1e4f964200944dd909c156a5c0df0f51aad05dc5c80",
+    "after": "6306fa1909628aa9b9df056ea52e3640c00aae61b02c0bcc3169e87c1509a488"
+  },
+  {
+    "path": "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/notes-absent.html",
+    "before": "f45adb139bb7ff7a827354e811f5fcc5c413b6e54f321a7f13be6bd05c29c1ad",
+    "after": "2d85c306ab54a2a40808cb5f395095397b10bac1fa178fd501eac351fae45e4b"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/index.html",
+    "before": "a81c7997adf2e51c10533ae4694daf7b968eb2ab9b3b6031fab6a0ef31571280",
+    "after": "32feda3e972291ddb2788447202844d05937dbfd8a506259089cafca73573ae5"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/about.html",
+    "before": "21f3ed1809616005470d3b64fa2edcaa275ddaa4efb1121ffeb1c7a909ed7e19",
+    "after": "1af5984fb51be43fa4cfd903b1d2343eb6ce023d480dcb488fff95575e222bda"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/contact.html",
+    "before": "55b617079035931c11b5f91d1d855d2ed74bbe3b312631a2b9c2f7d6afb25d76",
+    "after": "6d46c5144f8193fe848526a6fd76f6043ecd494a4a4146410d3fe927e66de360"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/pricing.html",
+    "before": "0c0ca2f38ae4d26269400657c516741e1e60b824516a2ed6f5fb99104aaebbdf",
+    "after": "e69e216b2731f7eb6539cf9011d18a924b99ea0ff879b547d22683217ebe6222"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/guides.html",
+    "before": "ef98fb6054807945bebbe0e3e72ed902507f8c823d4b3136783afc8fc82d4dbf",
+    "after": "8c01322ef0815a334008fcfe74ea794f837ed95c3620ec13b1c775689d871972"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/site.js",
+    "before": "8c2dbc226eafb7690cf32a6aadd0cf28e470db7961275f91550d5cdb9cae1790",
+    "after": "c662d4ddb8012e3554a61f8a8c980f3ac741e57abc3ce28316bbe0b4b6313588"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/services.html",
+    "before": "b8809d01c7cff30633529f8237edc8ebbe3f6194ca3dbedb0681be3132c8ba60",
+    "after": "8cf719c75b36ee315dbc8302b0a4a0c30bbeac3cae4c1e86b0775927155c76ac"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/privacy.html",
+    "before": "ebc53755e16073f439f50e08da584195881f0bcdf204d221909f112fa0abb50b",
+    "after": "ef5e62f35575b8a80928a2535cc75c05580a8fd5a0655435f8cbd80ca35dabb7"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v2/index.html",
+    "before": "e22b1855293a6b2f26f5ad640cd3d30c2352830215899ccb6c76801bc181d7e3",
+    "after": "b506b032f45405d723fad1cb09506ef0ca683136f5f5529f3a54d387d0dd0d31"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v2/site.js",
+    "before": "9dd2526662bb36895aa03a91f01e29b3a710b86cfef952335f4da1d37ec18740",
+    "after": "2c50a60bdc37b4fb22ec6fb7fd4b3b06f3be7586285028990c087a68c371981d"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/index.html",
+    "before": "435376ad92e0eb7111412492fe74a241749d2929290020a7d3decffabb2a534e",
+    "after": "673140c46a863ab736d7abaa2262550dad8c149865e34eb6a7f2fc8a9e1b405a"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/contact.html",
+    "before": "95b73084b019ab00bd6b8775563932b4469f584b063ef9b42224418f6813764c",
+    "after": "b0e46ae8bd3f3b2ac4693dfd124c9f5fa42a33cdc8d9e10abc02670f10b732ad"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/pricing.html",
+    "before": "0593a2d48cde8f650359add72ea01e9beb7b8abbefbc3bce4dd718aded870016",
+    "after": "0caa72c5452586f314f0b4fdef6eba6953a0ec2b883d37cc843c30962176f0b4"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/guides.html",
+    "before": "2873513a69839ddf1169c5b1d34080ab30b6675280398950554d78d1b99414a4",
+    "after": "573332f1f6da2f91ebba95d5922a876cbce9c28b79b6f7b3bbdc7812c21301e8"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/site.js",
+    "before": "d542fcc08684d3dc399211aa247a8c86ec34f075b39757a96ac0ffd1ec76d0a3",
+    "after": "82484c3b7ce3da93f8b791ec2bdd1bfa6f7755930ec27262cb7adf91d079d63a"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/services.html",
+    "before": "15d7baa5d780a2a0a9c4af4f5ffc6f6d9be2f6f1a944e0d0fe7511605bca2893",
+    "after": "05eb30f13d3cfd59a077a8ddab888891df8b541e69091368b31ceb17a472fa4f"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/privacy.html",
+    "before": "bb2595aebf5f5b1a39317537aae9f84a5e889b190593481db01dc43e02bea303",
+    "after": "ef98ecb042a62872f9d513231b22ed1a88b9aa1053107d242d8eea0e22531910"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/index.html",
+    "before": "f24f40138262f79e10e8c81c3c5878fb8c4bfa9990f208140ed87d979a64c05e",
+    "after": "10a9730c33c8fdf276adb09974a011cc5693292011f784cec7aa25c252425011"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/contact.html",
+    "before": "49f96f75fc4549f74a28e7eb182b12a5e26903eeda22376286e9b38e518879e4",
+    "after": "5471a7e5a0221e84f2cb73cf757a07e25e1b4d42fcd8b475ecd9838461b04044"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/pricing.html",
+    "before": "3741dbaa0ae0dee1423e335b818a7bfa690cf25712b8346fc08997604c566a90",
+    "after": "0e2ccb5d27cbbbe594551a055fc175e86c24f278d9344fae09745645ca8a120b"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/guides.html",
+    "before": "db82cbcf467fe58f611485e07970686e28bc65f6e43a2520d0c1fee249aa7c6a",
+    "after": "6ba52714e483aa901f94e2e8bdf4c4a524ac8078342591efbeae66ddda1a3f56"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/lime.html",
+    "before": "f4d98cea564b04f4f1582d0edac2a83ea07d60caa5960524e992b8980fab9128",
+    "after": "c6cf0bee695ff6659d5cbfedd0a303af283936978dc59db1f68a52e510045704"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/site.js",
+    "before": "d542fcc08684d3dc399211aa247a8c86ec34f075b39757a96ac0ffd1ec76d0a3",
+    "after": "82484c3b7ce3da93f8b791ec2bdd1bfa6f7755930ec27262cb7adf91d079d63a"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/services.html",
+    "before": "1f7cfb34804eb67a20c518acab9cdaeb2d11a4e84336e33ac297b6bb2eafeb05",
+    "after": "9db983849fc126e1e4f9abedea64e07f992848fa5ed68be037aee61e499059f7"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/privacy.html",
+    "before": "da74c27de188e40204f8b10f419f816a56b2515fb09b2468d3fbe8699a44347a",
+    "after": "676e33a64a4c85d749f058198f2635342abe5ecfe3004624c31e43c63dcd6b6b"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v0.1/index.html",
+    "before": "b3bfacb382235c5a68e8b21f3afbab64a4431653bb82490481fbc8e4c304dafe",
+    "after": "2d4355af588736d98737fbffec691ebcacf8d6c1116d088fb47c9b8b3afd7d9a"
+  },
+  {
+    "path": "01_Brand_System/Brand_Kit_v3/index.html",
+    "before": "0d86ab73a73edf167dcb7265137d413ad945689416c7f87b099bbea17c141b12",
+    "after": "5e094428a2e65f5d7a14d03463a3320e3d48e71940b1321e0ed4b93a3fc573e8"
+  },
+  {
+    "path": "01_Brand_System/Brand_Kit_v3/TECHNICAL_BRIDGE.html",
+    "before": "ed72a4e1f1242037e7a3905c439de024228ffc0159b11787d3a413c525eb6351",
+    "after": "bd07f9faeddcdf948f1f6f1cfad8060d62a9ed4333d16c8802a4e50999d5daa8"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/index.html",
+    "before": "a38d4d7f1409cf1edb21187b5860e12899a56410ecb9182d9f71c03f36f690be",
+    "after": "7a885371d0914aec310facecb555a3f95a47cbd34a58b6c9475e26ae35922d87"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/about.html",
+    "before": "0e861bf410fd58e91b40c13aeeac7e2e45dc48f372712a9dfb30d61698866f90",
+    "after": "1af5984fb51be43fa4cfd903b1d2343eb6ce023d480dcb488fff95575e222bda"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/contact.html",
+    "before": "d8a342139b296f1ed1f875a35f0d73ea02c201bf0a843847b60b432e7820038e",
+    "after": "6d46c5144f8193fe848526a6fd76f6043ecd494a4a4146410d3fe927e66de360"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/pricing.html",
+    "before": "c764d55651cc79c83276bf6fe4e229ed0dd03ce35cb9251e53e291fa7913b9fa",
+    "after": "e69e216b2731f7eb6539cf9011d18a924b99ea0ff879b547d22683217ebe6222"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/guides.html",
+    "before": "3c2dd97aa8fa4d8b5b9b607dadb16b7edc1cc034c3fad136eefc43593ab75239",
+    "after": "8c01322ef0815a334008fcfe74ea794f837ed95c3620ec13b1c775689d871972"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/site.js",
+    "before": "eed470543aabfa1261267e60e75067cd00aba7bc22232a4cf2bc2b241fe09212",
+    "after": "505037b100ad52a63963ebb6b6656265b0cd38c1b0cdbb35513d25623eaebdce"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/services.html",
+    "before": "c7b78b43205ddffef775dbf23ef6d2e3030cc97be998211c3737378123567129",
+    "after": "f0fbab7e8ab231bcee701f6c27941f9b26c0c9c4e9d297d1e4ae059a3deab2ab"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/privacy.html",
+    "before": "24759c388e736bfdc7dd47af701745e6b591a3dbcd2d72db59a05eeb01d918bf",
+    "after": "76ee034f2e26ded690acf7d9a8365f4b6dda3e03e2dd6ac88074c06e96cc768b"
+  },
+  {
+    "path": "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.txt",
+    "before": "95c8bf826e51ba1af3ad33ea87f3e4610fb84fa123273eb8acc078a722d2052d",
+    "after": "8206c84f37e899add84ff3082eabc427bb815a0d9048612c6caeec556b045cd2"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S086-FONTMOCKUP/satoshi.html",
+    "before": "9ea737ae680bcdf058c8a3c045ae0d42567986e16d84272a38a3e0e64454af3b",
+    "after": "34dbecf3079d3d06e32d42f65ac32d082f8d8e0e680fc0afa33888f104cd2929"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S086-FONTMOCKUP/clash-display.html",
+    "before": "8ff11aa25d3df0b01680b0adab6e22e8d4b04e3d7007e41816cfa15e81e6fa4a",
+    "after": "f93a29d6e8f53f06951df367d896121423e3e79fee1d3995a01a63757c4ff60f"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S086-FONTMOCKUP/START_HERE.html",
+    "before": "8ff11aa25d3df0b01680b0adab6e22e8d4b04e3d7007e41816cfa15e81e6fa4a",
+    "after": "f93a29d6e8f53f06951df367d896121423e3e79fee1d3995a01a63757c4ff60f"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S086-FONTMOCKUP/cabinet-grotesk.html",
+    "before": "7396f1731994267150eee1072dfecb4bd4eaf867eca5e5b7d50f02fcd856cf51",
+    "after": "bf8dd6a7d12a64aef4d8518c1ec6f224b0974673dd869cc06e0aec262926660c"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S083-OUTFIT/SPECIMEN.html",
+    "before": "58b79d89bfbe41e21fc554d129b670732cd3fc785e9d332b0a6497cba1f8aaf0",
+    "after": "4c795260c68f6cf9d718d0c902b1990c7102f22776041298b7504ae9723cacd7"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S062/microsoft-source.html",
+    "before": "0ac77b32c48bc2345b4d63e5a07e6af1ca3042393453ddb953a5465b176b2dda",
+    "after": "cb522d2c233ce52b415ec8376fc58a667a52db2aabd029d651537d17de15debb"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S062/google-source.html",
+    "before": "1951d28d6d5a1e104f3b45fcde01734c0739a392a790dba28c378dbfc2c26de9",
+    "after": "8580474c191312fbd204c4f307e1b68fe62defd607bff24fc77a04a4c4c4063a"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S084-TYPE500/OUTFIT_MAIN_500.html",
+    "before": "3f58fb2619dc71feda539a127aa69ba5f2fb88ccc82be015ebe1c9d9cdb45f46",
+    "after": "bf25fedde98d0899f6f7c773db5973c497ec4e0cc002132702caec9bde523fb5"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S071/home-main.html",
+    "before": "2c72e34907f31a4e38cb6718f47502309c1fbf50c435963b68397542065006d2",
+    "after": "a7a4f94d8226d5eca6844b43e49de5c38a3659af44138afe51f31aa514c605af"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/site.js",
+    "before": "d542fcc08684d3dc399211aa247a8c86ec34f075b39757a96ac0ffd1ec76d0a3",
+    "after": "82484c3b7ce3da93f8b791ec2bdd1bfa6f7755930ec27262cb7adf91d079d63a"
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S062/originals/Brand_Kit_v3/source/provider-sheets.json",
+    "before": "d4612b1a033a116f8602f1943b4e93f3e0faa2f8febe66957d64943975ab900f",
+    "after": "0f639e2b5fcb735c55c3d8ee39c9bd9f76e60f9eba988a621940317cc844fa6d"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/resources/chatgpt-cheat-sheet.html",
+    "before": "6e4848bb0d664da892105f89bd3b483d612089f741cb196405903094f526778e",
+    "after": "566084c470c2d6059d8a5a1a2a20532130bcdc33cf5d2349c7e2f06a0947fc71"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/resources/grok-cheat-sheet.html",
+    "before": "5cd2d7c8a51f79a8fd54781a7209a553445c93bed18a1d7c13d03f5336862b79",
+    "after": "a59002a769c9fff3666ec59844ac88c01deb74451e0c6d8f07054fcf4781cf32"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/resources/claude-cheat-sheet.html",
+    "before": "0d5aad64727997bb603375c02442df9e8c957fe3c2519ff86d1d1c63380f0f60",
+    "after": "8e2ae678a14903b8a5e003c9700ba85691f55aa39d988922bbc24e9a71361c35"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/resources/gemini-cheat-sheet.html",
+    "before": "ca83509d6002c7d1c1b72f219fd9040c0e3b46f4126bfba6ceb7f0d460b5ea98",
+    "after": "e754c0571b52ef784a4d23e100815d4a9ed0be8153a6307f2181ccdd8d79443a"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/resources/copilot-cheat-sheet.html",
+    "before": "b103e3002a26399535d7f2d6ef9fde393e912b12e003fcedb87f5967ca935a75",
+    "after": "bcf62490ec2c8d0d0043f1b6452eaaafba1da0827dc04f7a06b8ba120108b520"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/blog/index.html",
+    "before": "d24eac743f60ce69807a3381d3bb8e3d9cd78e90a319670d80ad76aa1b50199a",
+    "after": "acf4d3455e66e8687f46821982ef33dd214dcdb4e6bbb10862d6b46bdf766bb6"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/blog/ai-setup-auckland.html",
+    "before": "a40393b34a0a2778705928afda2bfc2eaad91e263a1e1e27cde8fdefc5c3e7d4",
+    "after": "c934f8ad1a20ad2ffb297b2c35210607b5319bbeedcac5611c9afb3f6ba02372"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/blog/better-ai-business-results.html",
+    "before": "8615042f0e04b3392f6134c0c3ea28d0462555584dfae0073aa3f5ba1af3bb00",
+    "after": "ce88656d6314d3b94ac3f0edd980b443efacb26496b55dfa5ea170a1c167ad8b"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/blog/which-ai-for-small-business.html",
+    "before": "3f762779f7440e148697518f3b244bd200b7f2085bc0fe0ef878cd38c182902c",
+    "after": "863c3307112deb81a77b64d00872ed214035396ef1236da8cca195a7293ffa8e"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/setups/chatgpt.html",
+    "before": "9e604c42d7c974b943056cd7f227f2f15f270865d67bb3fafd2f2513148ff1a0",
+    "after": "d9485e3a435c889beadbcf38be789cd68414c2ae30af345f07e18c06b8a4d29d"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/setups/claude.html",
+    "before": "a7c72c0b8e4ccd6cd41d416047e5cd736478b8533197f0a1150023216dae8e75",
+    "after": "3c6abd9c694f6c7939f771376485713253a13e3708f44827136ead632eb4bc95"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/setups/copilot.html",
+    "before": "7e2905d7803943c86693ef943a84ab3fd746403b2a9cd70d96c560589b7c678b",
+    "after": "a2438b46ce9a43af0e2313cf2f8a9c1f31bccb2c996dcac820b7ecbf096d14ce"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/setups/gemini.html",
+    "before": "38775365627e1e317092cc340fd8e3dea3599cd83468882a8854699719c9e147",
+    "after": "a815d60629449b89f4a423b3a0dca5cb0f6e5391ca8c64efb0805e3a8fbcc676"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/setups/grok.html",
+    "before": "701907715b5fc27b634ee336a91a79418f6dc5a22d4b8cf08ec589abd414a928",
+    "after": "e48abb2b121c5c753f173f26e98d378e28969520c96977385f514058487d4c7f"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/assets/launch-pack.svg",
+    "before": "c72840d394a099171fb2489a43a233189b0c9f32f66bfe0053855ddb5e1aea4e",
+    "after": "53dec7e268932ebc8e2f55d1790f0eff0b20f592ca34f73a4109061dfba2620c"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/assets/hero-collage.svg",
+    "before": "6719b715ddb08192508aeabfaafd41a32624d650b7bf250c38fd14058e60b992",
+    "after": "ff67035022e197087c5b70fbee18276c112451eb0b89e1dbe0705d6236e591ce"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/assets/hero-collage-mobile.svg",
+    "before": "d3d5e95cbc6b110fa82240cb1cbe14d729c1c3d74a0c73ece8cc1f6bab0d9344",
+    "after": "616c2ff14e8ba4e1b4f2fe97bd95b2b9b73b47646c95388f644e49b4c25ebd51"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/assets/discover-work.svg",
+    "before": "ffb4a55ec599eae0958a5f95795a97e17393ea8dd2b750b784ed3475503aac7e",
+    "after": "d904a2dcd8495ae60e5d671b0955367501c96982fc9c8b6e8135320c4a126743"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/assets/test-together.svg",
+    "before": "c57173536473997a7d2441692b54aa4e3f30d401bddb343bf205fed8dfaa6947",
+    "after": "c79d144fbdae9a2d326c5da202ecbec49d4d875d07e63863acb96679149e6543"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v6/assets/create-brief.svg",
+    "before": "576b54837869de4c771517fd8d2845570c611ed6e72bd2f7a760d18f0cbc2604",
+    "after": "2d60184f365b58d2f392d7af7a9cd3d195c8a97e8cf1c082796abcee941bdc43"
+  },
+  {
+    "path": "01_Brand_System/Brand_Kit_v3/source/provider-sheets.json",
+    "before": "d4612b1a033a116f8602f1943b4e93f3e0faa2f8febe66957d64943975ab900f",
+    "after": "0f639e2b5fcb735c55c3d8ee39c9bd9f76e60f9eba988a621940317cc844fa6d"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/resources/chatgpt-cheat-sheet.html",
+    "before": "853e8b74cea5c189fb2360d1209fc4a6e5dbaef110951f38e84a62398ca672c4",
+    "after": "606b1ea937bb49b655cbfc869d977f27ae7777834bbbb6ee836563edbe09ff9d"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/resources/grok-cheat-sheet.html",
+    "before": "5a8d42a52b7ccba25df203caa0cd009f845e2ea4b8d969cc309e74617632f316",
+    "after": "961d2840b6934f880196dbbd7a3a0f4371aedf7d8c84bad24a754ca846c1c29e"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/resources/claude-cheat-sheet.html",
+    "before": "ac2bf9198637512ee11bb1dd3a79aaa400b2da1d600c4677672afa973fd20c32",
+    "after": "fa7c6fe436a0d796c8074f13972fecb586c5bc954d259aa9a03fa1eea5758883"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/resources/gemini-cheat-sheet.html",
+    "before": "0361e14650c10bec4df468bd35f7d29dabd1970dbc52d8b91f493bd38f488708",
+    "after": "427bd4669588686ef215f3facbce5137cac81f89875fbe1519fabdbe041321a3"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/resources/copilot-cheat-sheet.html",
+    "before": "d4f7d96d5beb5f41c1d1329d05da758506070ff99ee31675e35f0b62ced41a2f",
+    "after": "d71794eea53388ea94e7af733570cec97675235cacd73200aa02bd6ae2fb08d7"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/blog/ai-setup-auckland.html",
+    "before": "8407cf54a0e3ff28446a11e69a6c05b08baaeec77648dead7f1e7d17d3c1e7ad",
+    "after": "5c48b9ebc51622f37598cf3aaabaf2a2f8e016d532b8bbcc4de370b5b015885f"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/blog/better-ai-business-results.html",
+    "before": "aeeb8750e708f24a295ba29cc37e9c270865313cdbea63414117eefea729aa0d",
+    "after": "86ecf1abfd46f246439229083a92f09aa7ffe5ba3da33004e47758ffbcd532ce"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/blog/which-ai-for-small-business.html",
+    "before": "c980e6794241d7254c0274d4e76d858f09ad744f7d75be2598c47f6ebe25baca",
+    "after": "f77bafcab8b0bb5d939b30a329e035427f0bb9052b1b1d3307a41271d75a6a08"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/setups/chatgpt.html",
+    "before": "faecaafb062fc51cd1f902ed0ce8303d331bcc376fbdcbbe19778e22866132c6",
+    "after": "e2dd36a688c297f3a68cbf7d665fd2f4b258164374a50fc87b772d2dd8cfaf7f"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/setups/claude.html",
+    "before": "b04a58a86c4905d44c8f56090f2453c134c36dcd79301993be36d3709c9b6d37",
+    "after": "43941aa5cbed6bcdd39b8549de5de7200001dcf4b91f1f8b7dafdf544398d2d7"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/setups/copilot.html",
+    "before": "43c873f53800fb86c06897882edb71fa9cd9d4da2dc46aa0a50741bec397492b",
+    "after": "9062acc4803022f10ae3a282b34e1679e4b313aeb2292ce1e4a2bffad11d2c77"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/setups/gemini.html",
+    "before": "961058ece838d6695077a7675306ac76d0f6c744d5a69cbd4812aa4d5dbdadbf",
+    "after": "fcd6ab8d34f359b2942a96bb9e6daf9f009a63537e6e29dec9e274aa4686ca99"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v4/setups/grok.html",
+    "before": "60ae66038d8d813365412a93003106c94c0e6dd970398f0ef849a85046a944c8",
+    "after": "f36d2a0b52aa3b9353ca03fef47fafe499c92a1ee763716702815f68551b0e76"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/resources/chatgpt-cheat-sheet.html",
+    "before": "62c27bbcce8f3b771125a0466ec32b8ba568f08920b4467ab8f0af404bb7fbdd",
+    "after": "c7651f8143b981510e10b266b3a6f17e0bc482f19f175ddcbfb6bd82829f7dae"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/resources/grok-cheat-sheet.html",
+    "before": "532c1ec522902b654c499d21627f71a6e93c7891d62f1c54478982c0cbf317d4",
+    "after": "f9f0f0dcb780760f832e34950555071c86b30ec5dae06468a8d51b908c0a7b5e"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/resources/claude-cheat-sheet.html",
+    "before": "cf6a3d6dad721995302da7461e41839de16175cc519eda28662e0e308dd033ee",
+    "after": "1c7980ca633a5a758192c90e55d4e2d3d3e95839d402f8a13658625712c89cc0"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/resources/gemini-cheat-sheet.html",
+    "before": "1652778318c0715d1826eecef3979f6e65cfe9ff3ebc60b7ddc18c71b64dbc0b",
+    "after": "a4d68886143cc432e68ef4bde8d610d0852701bf51c9152170ee8abd27036730"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/resources/copilot-cheat-sheet.html",
+    "before": "c40839f4cc20fa3ea195af5ff49e9b8bdb5ace2c640a3e374019d48bf9a2e017",
+    "after": "7ee23ca645feed656097c50e8f65835de3915ba422582fc66585667cbf81c456"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/blog/ai-setup-auckland.html",
+    "before": "3afee491546050512d623155d401b161ebf73aba0703e1a04341de115a30e695",
+    "after": "0fbc5ded2a6f05895eb26e1495dab73021ab3954bb2d4bd0e9653eae1e36ccfa"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/blog/better-ai-business-results.html",
+    "before": "465e1df3ab9781ee6900d4fdde5b14f8f39c6841c306ef2d71e019a222b8008c",
+    "after": "f5dbb244f854259d5cadd27e1bfe210ae86254345bf3bddf4ae562b72a4027c9"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/blog/which-ai-for-small-business.html",
+    "before": "9f9aa5a1e4061606dc7cbdcf51cea5ae063e6c2f2812780b0e5c63536e4c228e",
+    "after": "7792ad612aa28adcb57011d9269f2b0f9ac3c6823f1d6811a4d2e554dd485f71"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/setups/chatgpt.html",
+    "before": "6de800bb25f567e0c4831ab23284d12e51172f2dad8402435f7c7cd288b45958",
+    "after": "12cbc2b2a3a8949677c4b5f5ff7f3fbaa863f27e1cb14da03725f1001041bd47"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/setups/claude.html",
+    "before": "24c06a46b2fcdf20dfc65c8d026464d87ea7226061d7e531296fabf50c8fded0",
+    "after": "22ba1c5df57471938c6cd2d1b9db0b8462c6a9cd151e76510bfe609065d65752"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/setups/copilot.html",
+    "before": "77a6d035997946ee0d8ec6c7360d3d9877e93367420e67452efe96f3471904a2",
+    "after": "d01c3192625cccfff267aeb52773364924069acfd0833e1104ccc22ed6bc51d8"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/setups/gemini.html",
+    "before": "f6dfab20629763e91fa5f5d75fe43ced1dddc0f72202374c9687b4b1f03f9c20",
+    "after": "5efe3266651b88a88203e6366e6c634cfaebf80d509c73383b9d7c2bc7646a9b"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v3/setups/grok.html",
+    "before": "81579da34a0789b8aabcb595a6e56332c34640d6469e23f4ebc6b96a606d20ae",
+    "after": "ebd9344cfc4a84976e7d91dfd108553ac3f6df86b658bcaed5dc97380f34d7cf"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/resources/chatgpt-cheat-sheet.html",
+    "before": "6e4848bb0d664da892105f89bd3b483d612089f741cb196405903094f526778e",
+    "after": "566084c470c2d6059d8a5a1a2a20532130bcdc33cf5d2349c7e2f06a0947fc71"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/resources/grok-cheat-sheet.html",
+    "before": "5cd2d7c8a51f79a8fd54781a7209a553445c93bed18a1d7c13d03f5336862b79",
+    "after": "a59002a769c9fff3666ec59844ac88c01deb74451e0c6d8f07054fcf4781cf32"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/resources/claude-cheat-sheet.html",
+    "before": "0d5aad64727997bb603375c02442df9e8c957fe3c2519ff86d1d1c63380f0f60",
+    "after": "8e2ae678a14903b8a5e003c9700ba85691f55aa39d988922bbc24e9a71361c35"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/resources/gemini-cheat-sheet.html",
+    "before": "ca83509d6002c7d1c1b72f219fd9040c0e3b46f4126bfba6ceb7f0d460b5ea98",
+    "after": "e754c0571b52ef784a4d23e100815d4a9ed0be8153a6307f2181ccdd8d79443a"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/resources/copilot-cheat-sheet.html",
+    "before": "b103e3002a26399535d7f2d6ef9fde393e912b12e003fcedb87f5967ca935a75",
+    "after": "bcf62490ec2c8d0d0043f1b6452eaaafba1da0827dc04f7a06b8ba120108b520"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/blog/index.html",
+    "before": "35656810c0b87cdb751a62cbb6967ecfd4ea8d7db57c261b647d2e063605999f",
+    "after": "acf4d3455e66e8687f46821982ef33dd214dcdb4e6bbb10862d6b46bdf766bb6"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/blog/ai-setup-auckland.html",
+    "before": "d335e242abeeaf7cd3e8b8790a8d50b5e88d64d8d8438b240561b3488ef6d57d",
+    "after": "c934f8ad1a20ad2ffb297b2c35210607b5319bbeedcac5611c9afb3f6ba02372"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/blog/better-ai-business-results.html",
+    "before": "2d06c0e6b2c2d00f9ca14b5bd947ef1e8b14d91dda4f02f499757ec0384e9d6f",
+    "after": "ce88656d6314d3b94ac3f0edd980b443efacb26496b55dfa5ea170a1c167ad8b"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/blog/which-ai-for-small-business.html",
+    "before": "ead356a630d89c4bdaefc1a3c1ab60041216b7d9d098b558b81458f366869995",
+    "after": "863c3307112deb81a77b64d00872ed214035396ef1236da8cca195a7293ffa8e"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/setups/chatgpt.html",
+    "before": "2eba9f712695250e8579b2f3ac27121a566d3686e32407482288c370148d936e",
+    "after": "2e5c424944e62ce694b595752c2983edf1ca92b197b9d0e719185cc7acce461a"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/setups/claude.html",
+    "before": "87ee58cf4667b16d03eba1715483e35f4936832af8cbc102e2a3b182568103c3",
+    "after": "c721ef22558a63f2eb7be66e5e255b53e501aa3c2d3f87ae7f35daee22a80399"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/setups/copilot.html",
+    "before": "c87041d65213f52c2fa7b2645d7527504925c29d249dc93217fb4c94afd2fccf",
+    "after": "f72504df79a35c5499759f92c1687f12431bd10fbf4b89fc29daf014e265a7cb"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/setups/gemini.html",
+    "before": "f8f510dd7eeae4bb915516f3339c1dbe0c91ee87b55ca86e0d00f410d005d2b3",
+    "after": "cc54884c13882545ce7f3b1384b672acad06f551fa9419378a8d4bd5dee05c9e"
+  },
+  {
+    "path": "01_Brand_System/Website_Mockup_v5/setups/grok.html",
+    "before": "bd3a6b0318a4e66fb5f6f776e3bae292f94fa09b912e47db92e6f8e1cae9020b",
+    "after": "2b00cc7151604cab73214cd93e465cc00caeddf186c4a4a69479d4327abea903"
+  }
+]

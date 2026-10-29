@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "manifest": "1.64 REVIEW",
+  "context": "0.65",
+  "uniqueCurrentDecision": "D75",
+  "priorD74AndCE_R067Preserved": true,
+  "pathsMatch": true,
+  "outputsReadBack": true,
+  "masterAndClientBlankAndConsistent": true,
+  "originalsAndFourStaffFullFormsPreserved": true,
+  "fingerprints": {
+    "00_Governance/Sessions/Checkpoints/2026-10-10-68_OWNER_DISCOVERY_REVISION.md": "7d7c04819c4de12de0b72f539a7533a8502a52c70bbfc25b214bca9b5e56dcea",
+    "00_Governance/Sessions/Prompts/2026-10-10-68_CE-R068.md": "16071f63219e9dd3e25f06582a2de3578a401ac7f7e064114e2249fa992e93be",
+    "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html": "81859f2932c1a7de1e78a8871dd7022708f4e5cc47218381b770b1b446b5c387",
+    "03_Security/CE-005_DISCOVERY_HANDLING_DRAFT.md": "6b3067d23ca11164cb40c5e80579cc7f82d6bceec194f29fa89c56a0cac254fe",
+    "02_Discovery/Internal/Full_Discovery/OWNER_FORM_REVISION.md": "660e099d7068d00c06fdf0396bf8f26a2673029445fc6965433e49c4a9e9109b",
+    "02_Discovery/Internal/Full_Discovery/owner-questions.json": "005eb8ca3d373cd8825da8c5ef97240ee21c68559146da80874aa4253c1f977c",
+    "02_Discovery/Internal/Full_Discovery/owner-map.json": "349beae4347f6e99847c36dd0b85ae3316c681ee423cc5bb6270da5ff727ba06",
+    "02_Discovery/Internal/Full_Discovery/owner-ui.mjs": "c3634349415733ca95aa925d6b6354128d5318ff29676d7247d6d8b67af9b1be",
+    "02_Discovery/Internal/Full_Discovery/owner-handling.mjs": "5b739d4430c8900566123b9b1b0d6814a153b14a189046efb5dea4468f16bc03",
+    "02_Discovery/Internal/Full_Discovery/build.mjs": "07be53861deeae4a268f62ce4fadc2076c4163521104507e983ece7abbae24db",
+    "02_Discovery/Client-facing/Owner_Discovery/READ_ME_FIRST.md": "ed14cce31370b8058d58fbc84f3580789a86dab077fb911aa72e79e5eeb0c9c0",
+    "00_Governance/PROJECT_MANIFEST.md": "38f62e666804fda4f2e6453ceea1e1bdd43dde12378b344e6d30f7f872f3be20",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "a9a5d6e687176a02e65d78e8482e502bdadf0ca3703108e0b13919029a7ef7dd",
+    "00_Governance/NEXT_SESSION.md": "016ce1018b705acddbf40b9947eae8aea67b36942b6c31b72f245f867f09b6af",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "de06a8635b40105bdb118e71accaa0e5986aa877ef7beeffe36db96831a340c5"
+  }
+}

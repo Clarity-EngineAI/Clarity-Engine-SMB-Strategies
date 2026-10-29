@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-10-13T14:05:47.522378+13:00",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "installation_id": 164239300,
+  "app": "SonarQubeCloud",
+  "initial_access": "All repositories; read code/metadata; read/write checks, statuses, PRs and security events.",
+  "steering_order": [
+    "Assess value; keep review read-only",
+    "cut it then",
+    "Just ignore it for this particular project.",
+    "Remove access only to Clarity-Engine-SMB-Strategies"
+  ],
+  "final_decision": "Remove installation access only from the named private repository. Retain other current repositories.",
+  "actions": "Saved Only select repositories with the other 31 repositories. Re-read saved page, compared complete retained set, target absent; repository Apps lists only ChatGPT Codex Connector and Claude. Agent-created tabs closed.",
+  "settings_changed": true,
+  "target_removed_verified": true,
+  "retained_current_repositories": 31,
+  "retained_set_matched": true,
+  "future_repositories": "Require explicit selection; no automatic access.",
+  "account_wide_uninstall": false,
+  "service_data_deleted": false,
+  "access_expanded": false,
+  "removal_pending": false,
+  "screenshot": "SONAR_REMOVED.jpg",
+  "limits": "No live push or service-side data-retention check. Historical cancelled check results remain."
+}
