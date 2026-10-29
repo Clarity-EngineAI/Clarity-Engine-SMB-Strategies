@@ -1,0 +1,48 @@
+--- a/04_Memory_and_Knowledge/PROJECT_CONTEXT.md
++++ b/04_Memory_and_Knowledge/PROJECT_CONTEXT.md
+@@ -1,0 +2,4 @@
++
++## Claude brand preparation approved | 28 October 2026
++
++D-BRANDPREP-20261028-d49c: Brad explicitly approved Claude preparing one brand specification and usable-logo list, with Codex checking; use current PDF/site, retain history, leave website changes later. [Full prompt](../00_Governance/Sessions/Prompts/2026-10-28-BRAND-d49c_CLAUDE_SPECIFICATION_AND_LOGOS.md) and [authority/source handover](../00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/AUTHORITY.md). Prompt COMPLETE; actual Claude prep and future Codex check NOT RUN. No new chat/message created. Do not ask again for preparation permission or follow preserved brand-start-pending language. Current v1.0 guide remains active until an exact accepted replacement; finished new standard and logo approvals are separate. Main occupied session files remain unchanged; Claude reconciles its own previous work and prepared additions once writer ownership is clear. Next Brad gives the full prompt to Claude in this project. Prior S303 work/gates retained independently.
+--- a/00_Governance/PROJECT_SCOPE_SUMMARY.md
++++ b/00_Governance/PROJECT_SCOPE_SUMMARY.md
+@@ -1,0 +2,4 @@
++
++## Approved Claude brand specification preparation | 28 October 2026
++
++D-BRANDPREP-20261028-d49c authorises Claude’s specification/usable-logo preparation with independent Codex checking, current PDF/unfinished website references, preserved history and website edits later. [Exact decision](Reviews/CE-BRAND-HANDOFF-20261028-d49c/AUTHORITY.md), [immutable snapshot](Reviews/CE-BRAND-HANDOFF-20261028-d49c/SESSION_SNAPSHOT.md), [full prompt](Sessions/Prompts/2026-10-28-BRAND-d49c_CLAUDE_SPECIFICATION_AND_LOGOS.md). This resolves the earlier pending-start gate for that bounded preparation. Finished new master/logo acceptance, consumer migration and website/client/publication work remain separate. Current guide and tested backup still valid; independent review not yet executed. No auto-message/new thread, skill, agents or configuration change. Prior S303 and other decisions/gates preserved.
+--- a/11_Training_and_Adoption/User_Guide/design-guide.md
++++ b/11_Training_and_Adoption/User_Guide/design-guide.md
+@@ -32,0 +33,12 @@
++
++## Give Claude the approved preparation task
++
++1. Open [the full saved Claude prompt](../../00_Governance/Sessions/Prompts/2026-10-28-BRAND-d49c_CLAUDE_SPECIFICATION_AND_LOGOS.md). Copy the whole file.
++2. In Claude, use the existing Clarity Engine project folder and paste the complete prompt. It includes the current position, exact references and your approval to begin preparation.
++3. Claude prepares the specification, exact logo list and a visual comparison. It leaves the website unchanged and keeps the existing guide and history.
++4. When Claude has saved its review package, give its complete Codex check prompt to Codex. Claude pauses edits to those files during the check.
++5. Bring Codex’s actual findings back to Claude for any corrections. Then review the exact finished version for approval. A passed check does not approve the new standard for you.
++
++**Expected result:** One source-led review package, independently checked, with clear remaining logo choices. You do not need to repeat permission to start this preparation. Website changes and publication remain later decisions.
++
++[Preparation authority](../../00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/AUTHORITY.md) · [Back to main menu](../../USER_GUIDE.md)
+--- a/USER_GUIDE.md
++++ b/USER_GUIDE.md
+@@ -1,0 +2,2 @@
++
++[Give Claude the approved brand specification and logo-list task](11_Training_and_Adoption/User_Guide/design-guide.md#give-claude-the-approved-preparation-task). Full source-led prompt; Codex checks the finished package before Brad approves it.
+--- a/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
++++ b/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
+@@ -1,0 +2,4 @@
++
++## 28 October 2026 handover refinement for CE-OPP-136-01
++
++[Approved Claude preparation prompt](Sessions/Prompts/2026-10-28-BRAND-d49c_CLAUDE_SPECIFICATION_AND_LOGOS.md) explicitly carries the latest human authority, exact source precedence/hashes, stale-pointer explanation and a future independent-review return path. It distinguishes a prepared check prompt from a completed actual check and preserves one-writer ownership. This extends the existing handover/checklist opportunity; no new skill is justified. Benefit: reduce stale permission requests and premature review/approval claims, unmeasured. Upkeep: refresh exact sources/gates and receiving-assistant output paths. Normal check: start within recorded prep authority. Failure check: do not resume the stale form pointer or claim a checker has run merely because its prompt exists. No agent, watcher or skill built.
+--- a/00_Governance/SAVING_STATUS.md
++++ b/00_Governance/SAVING_STATUS.md
+@@ -1,0 +2,4 @@
++
++## Claude brand-preparation prompt saving | 28 October 2026
++
++CE-BRAND-HANDOFF-20261028-d49c. New finite neutral full-prompt/authority/source-index/checkpoint/check/handovers and bounded clean-route diffs only. Actual save/restore outcome in this task’s SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. No PDF, original logo/font/website binaries, prior recovery archive/downloads, private screenshots, full mixed histories or occupied shared session files included. Prior private Drive recovery remains complete for its recorded snapshot, not automatic coverage of this later prompt. Claude execution and future Codex check not run in this prompt-writing task.

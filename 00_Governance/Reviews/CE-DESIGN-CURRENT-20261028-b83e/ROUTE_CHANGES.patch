@@ -1,0 +1,60 @@
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -204,0 +205,2 @@
++Current project design guide: `01_Brand_System/CURRENT_DESIGN_GUIDE.md`, designated by Brad on 28 October 2026 (D-DESIGNCURRENT-20261028-b83e). Follow this pointer for web/print guidance instead of older guide-current language. Preserve its starting-rule qualifications and separate implementation/release gates. `01_Brand_System/DESIGN_GUIDE_HISTORY.md` keeps the progression and rewind procedure; never overwrite retained versions.
++
+--- a/Approved_Library/README.md
++++ b/Approved_Library/README.md
+@@ -3 +3,9 @@
+-Start here for clean accepted versions. This library currently contains one approved design direction:
++## Current web and print design guide
++
++[Open the current guide, version 1.0](Web_and_Print_Style_Guide_v1.0/README.md), designated by Brad on 28 October 2026. Use this for current design work. [See the progression or return to an earlier version](../01_Brand_System/DESIGN_GUIDE_HISTORY.md).
++
++The accepted five-page editorial collection below remains a supporting visual reference. Its earlier backup receipt does not include the new web and print guide.
++
++## Earlier accepted visual reference
++
++Start here for clean accepted versions. The earlier accepted design direction remains available:
+--- a/04_Memory_and_Knowledge/PROJECT_CONTEXT.md
++++ b/04_Memory_and_Knowledge/PROJECT_CONTEXT.md
+@@ -1,0 +2,6 @@
++
++## Current web and print design guide | 28 October 2026
++
++Brad designated the exact nine-page PDF as the current project design guide in D-DESIGNCURRENT-20261028-b83e. Start at [the current guide pointer](../01_Brand_System/CURRENT_DESIGN_GUIDE.md); versioned copy [Web_and_Print_Style_Guide_v1.0](../Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md). [Progression and rewind instructions](../01_Brand_System/DESIGN_GUIDE_HISTORY.md) retain the old proposals and accepted editorial reference without overwriting them. The guide’s starting-rule qualifications and separate implementation/client/publication gates remain. Do not follow old guide-current or choice-pending wording in preserved records. [Exact decision](../00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md).
++
++This is guide-selection and history work only. Existing S303 form-trial next action remains in NEXT_SESSION.md. Main manifest/pointer/index updates are pending because they already contain unsaved Claude work; [bounded pending entry](../00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/SHARED_UPDATES_PENDING.md).
+--- a/00_Governance/PROJECT_SCOPE_SUMMARY.md
++++ b/00_Governance/PROJECT_SCOPE_SUMMARY.md
+@@ -1,0 +2,4 @@
++
++## Current design guide retained with history | 28 October 2026
++
++D-DESIGNCURRENT-20261028-b83e records Brad’s direct designation of the exact current web/print PDF as the project design guide, replacing older current-reference routes while preserving originals. Current version: [web and print v1.0](../Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md). [History and rewind](../01_Brand_System/DESIGN_GUIDE_HISTORY.md). Exact authority and qualifications: [decision](Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md). Immutable task snapshot: Reviews/CE-DESIGN-CURRENT-20261028-b83e/SESSION_SNAPSHOT.md. Implementation, production, client release, publication and any actual rewind remain separate. The guide’s starting measurements are not unconditional production rules. S251 visual direction remains accepted; full S252 template/build specification is not adopted wholesale. Existing form trial remains the single next main task.
+--- a/USER_GUIDE.md
++++ b/USER_GUIDE.md
+@@ -1,0 +2,2 @@
++
++[Find the current web and print design guide, compare versions or restore an earlier one](11_Training_and_Adoption/User_Guide/design-guide.md).
+--- a/11_Training_and_Adoption/User_Guide/resume-project-work.md
++++ b/11_Training_and_Adoption/User_Guide/resume-project-work.md
+@@ -38,0 +39,2 @@
++
++**Current design work:** use [the current web and print guide](design-guide.md). The five-page collection below remains the accepted visual reference. [Compare versions or return to an earlier one](../../01_Brand_System/DESIGN_GUIDE_HISTORY.md).
+--- a/00_Governance/SAVING_STATUS.md
++++ b/00_Governance/SAVING_STATUS.md
+@@ -0,0 +1,6 @@
++# Current design guide and progression | 28 October 2026
++
++CE-DESIGN-CURRENT-20261028-b83e. Eligible original neutral current/history/decision/index/practical-guide/checkpoint/prompt records and bounded clean route changes only. Exact finite save result in 00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/SAVE_RECEIPT.md and REMOTE_VERIFICATION.json. Current PDF, prior visual assets/fonts, original mixed/client/runtime histories and pre-existing dirty main manifest/pointer/index excluded. Current PDF and version are local-only, not added to the earlier Drive recovery copy. Main session-file additions are prepared in SHARED_UPDATES_PENDING.md. Existing historical save outcomes preserved; scoped save is not complete backup.
++
++## Preserved saving records
++
+--- a/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
++++ b/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
+@@ -1,0 +2,4 @@
++
++## 28 October 2026 current-reference refinement for CE-OPP-136-03
++
++Two outdated guide links were corrected during the [current-guide task](Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md). Smallest improvement: one canonical current pointer, an immutable selected version, a dated source-led progression and fingerprint checks before a future rewind. Applied in 01_Brand_System/CURRENT_DESIGN_GUIDE.md and DESIGN_GUIDE_HISTORY.md; assistant/library/source-map/user-guide routes now agree. Benefit: reduce ambiguous “current” selections and preserve reversibility, unmeasured. Upkeep: update pointers and history only after a recorded choice; never overwrite an old version. Normal check: every current route selects the same PDF hash. Failure check: a proposed historical version must not silently become approved or trigger website rollback. Existing files/checklists are enough; no new skill or configuration proposed.

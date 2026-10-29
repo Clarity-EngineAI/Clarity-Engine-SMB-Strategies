@@ -1,0 +1,128 @@
+{
+  "task": "CE-S149-USERGUIDE-20261014-a7d9",
+  "branch": "codex/user-guide-20261014-a7d9",
+  "content_commit": "4f378e6e9f9341c0b24c6c5a8ae9e31e3a940ebb",
+  "remote_tip": "4f378e6e9f9341c0b24c6c5a8ae9e31e3a940ebb",
+  "verified_at": "2026-10-14T11:35:43.787497+13:00",
+  "fresh_clone": "/Users/admin/Documents/Codex/2026-10-14/clarity-user-guide-remote-restore-a7d9",
+  "count": 19,
+  "files": [
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "e4443c2fd39b2f925b28bd03be6ecc2686af42e334b6b557b11e0bb1495e649f",
+      "bytes": 3231,
+      "restored_readable_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "sha256": "a54c64e7a001dd43be6d4dba7904169be256590fc4b1eeef9db06b59bf0fde52",
+      "bytes": 4933,
+      "restored_readable_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/discovery-form.md",
+      "sha256": "649a45db251c7f500dad104668623072815cc779c1cdc54a991036c1718843a0",
+      "bytes": 5223,
+      "restored_readable_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/improvements.md",
+      "sha256": "65596c15d07d47bf977b541d4b7f1e41ac5944e5f60f16a92319e6d45cd2c33d",
+      "bytes": 3975,
+      "restored_readable_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "a239c464eeb86bcccc9c2e72ce81f1c019b100231de8abe6182f0b930512d298",
+      "bytes": 3576,
+      "restored_readable_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/shared-response.md",
+      "sha256": "f67fb2e5e70d6b4955a96ae86980984b79a2da04de324adfcae8184c28036583",
+      "bytes": 4258,
+      "restored_readable_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/training-and-support.md",
+      "sha256": "595150bf87adf1dee54cc409d71c61f23f20b05c56c92efa446f82f2ce70bef5",
+      "bytes": 4655,
+      "restored_readable_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/two-computers.md",
+      "sha256": "021dc5332181fa587f0f5ff1ea015ddda710379fa4050d54582261d3c95c6f62",
+      "bytes": 3617,
+      "restored_readable_match": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "688b98c9933eee6513078a3836a589d181395ae18f9059a1fadeae90af639865",
+      "bytes": 4308,
+      "restored_readable_match": true
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "ef2780d1cd54dbd6178bdc65f6bd57544694a32a633ea76552938d3167cc3ac9",
+      "bytes": 12267,
+      "restored_readable_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "a371a18fcba2d2ca6945bbf2f93f5276d1880cca3206c04567d71e0dd4ca2ee2",
+      "bytes": 85887,
+      "restored_readable_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "9dc53bbc6da407cd9bf721cf9825e77e34f5c925da25f8b3cf50e8606a8d82e1",
+      "bytes": 22068,
+      "restored_readable_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "8c0bd5f63851d0597c9ed0c290edacbbe7e7ed3f3043e6cd92a58ad1e775a989",
+      "bytes": 30506,
+      "restored_readable_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/REVIEW.md",
+      "sha256": "97325e86e16fe365d3bf4e462b06f2af56cb771120a3305efdbaaeca87003b46",
+      "bytes": 7934,
+      "restored_readable_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/CHECKS.json",
+      "sha256": "368f52e4e79cca2e0c055f0aebaf5e115be58d18a46f46ea3850d33d24ccff2f",
+      "bytes": 19271,
+      "restored_readable_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/PREFLIGHT.json",
+      "sha256": "d5fab985bf47d9c270e78838ea23a14f575f97957605a26985724d3b8f7c3e47",
+      "bytes": 3800,
+      "restored_readable_match": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S149-USERGUIDE-20261014-a7d9/INCLUSION.json",
+      "sha256": "ae04e98666bafc1845baa04550f0d74af405b82f21db8ad2f4c65d106928f338",
+      "bytes": 3465,
+      "restored_readable_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-14-149-a7d9_USER_GUIDE.md",
+      "sha256": "f597ec276b47be3c361ea99056edaba9b6086441512af69f1ca9dca0f62f4d09",
+      "bytes": 4010,
+      "restored_readable_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-14-149-a7d9_CE-R149-USER-GUIDE.md",
+      "sha256": "77ee1f738c8177d4d2297222a95b51ed7886161e7aaf9aa31570220eede8e0a8",
+      "bytes": 5067,
+      "restored_readable_match": true
+    }
+  ],
+  "result": "PASS exact remote commit and fresh-clone bytes/readability for all named content paths",
+  "limits": "Nine technical-reference dependencies and other named exclusions remain local; no runtime/client recovery or complete backup",
+  "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/15"
+}

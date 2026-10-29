@@ -1,0 +1,32 @@
+{
+  "task": "CE-BRAND-HANDOFF-20261028-d49c",
+  "date_nz": "2026-10-28",
+  "prompt_sha256": "b40a0c633b21abdb8a66d730569b712c95e711238d77b6be1461400f70b02db2",
+  "prompt_words": 2752,
+  "readback_checks": {
+    "latest_approval_quote": true,
+    "title_first": true,
+    "workspace_explicit": true,
+    "current_pdf_fingerprint": true,
+    "four_logo_hashes": true,
+    "backup_result_exact": true,
+    "website_edits_held": true,
+    "independent_review_not_claimed_done": true,
+    "history_and_source_order": true,
+    "writer_conflict_and_stale_pointer": true,
+    "finished_standard_gate": true,
+    "no_em_dash": true
+  },
+  "source_paths_verified": 39,
+  "rejected_assets_verified": 12,
+  "protected_source_files_unchanged": 104,
+  "claude_not_messaged_or_started": true,
+  "future_codex_check_not_run": true,
+  "main_shared_session_files": "unchanged; prepared additions deferred due pre-existing unsaved Claude work",
+  "website_visual_claim": "source only, prior browser local-URL block preserved; no bypass",
+  "limitations": [
+    "Claude output and later Codex review do not exist yet.",
+    "Exact Claude model availability not verified.",
+    "Shared main handover updates require writer coordination."
+  ]
+}

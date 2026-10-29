@@ -1,0 +1,45 @@
+{
+  "task": "CE-S222-CONTINUATION-20261022-c5d8",
+  "date": "2026-10-22 Pacific/Auckland",
+  "work": "continuation/navigation only",
+  "local_links_and_anchors_checked": 95,
+  "issues": [],
+  "prompt_title_first": true,
+  "versions_paths_and_index_match": true,
+  "full_new_text_readback": true,
+  "current_guide_priority_matches_pointer": true,
+  "templates_unchanged": {
+    "04_Memory_and_Knowledge/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/TOPIC_CONTEXT_PROMPT_v0.1_Review.txt": true,
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": true
+  },
+  "runtime_source_unchanged": {
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/policies.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/collaboration.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/launch.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/full-questions.json": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_privacy.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_opening.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration.py": true,
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_outputs.py": true
+  },
+  "pending_decisions_preserved": [
+    "S221 wording/practice scope",
+    "S220 repair approval",
+    "S219 exact example acceptance",
+    "brand/teaching/task/voice",
+    "real-client handling/recovery",
+    "website paused"
+  ],
+  "no_new_operational_tests": "No software/account changes; no broad regression or product tests needed for handover-only work",
+  "saved_paths_and_approvals": "Preserved prior prompts/checkpoints/body history; no approval inferred",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high"
+}

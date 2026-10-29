@@ -1,0 +1,221 @@
+{
+  "task": "CE-S256-DRIVE-RECOVERY-20261025-a6d8",
+  "date_nz": "2026-10-25",
+  "utc": "2026-10-24T23:50:50.614415+00:00",
+  "status": "PASS: EXACT_ELEVEN_FILE_RECOVERY_VERIFIED",
+  "provenance": "Brad manually downloaded the cloud Approved_Library folder following the pending Drive download request and supplied this exact filename/location. This is not the locally generated S253 source ZIP.",
+  "archive": {
+    "path": "/Users/admin/Downloads/Approved_Library-20261024T234617Z-1-001.zip",
+    "bytes": 3406419,
+    "sha256": "c4c4c6886cf72eb4ffc74b425c8d1d5b9a47b162e6655ff1bc04f5bf764e6917",
+    "crc": "PASS",
+    "safe_paths": "PASS",
+    "duplicates_missing_unexpected_special_encrypted": "NONE",
+    "regular_files": 11
+  },
+  "expected_uncompressed_bytes": 3839436,
+  "restored_to": "/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/continuations/2026-10-25-a6d8-recovery-verified/local-evidence/recovered",
+  "files": [
+    {
+      "path": "Editorial_Design_v1.0/01_Newsletter.png",
+      "bytes": 830767,
+      "sha256": "23f2799bb7969cead60e00439a386c81bca86f4e56365f0ffbcd0564c4b012eb",
+      "expected_bytes": 830767,
+      "expected_sha256": "23f2799bb7969cead60e00439a386c81bca86f4e56365f0ffbcd0564c4b012eb",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "Editorial_Design_v1.0/02_Guide_Quick_Reference.png",
+      "bytes": 225033,
+      "sha256": "026e2abe03aae8728a91bf1cb2215dca894430ce976df5cba55a60fa62197484",
+      "expected_bytes": 225033,
+      "expected_sha256": "026e2abe03aae8728a91bf1cb2215dca894430ce976df5cba55a60fa62197484",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "Editorial_Design_v1.0/03_Guide_Flowchart.png",
+      "bytes": 207883,
+      "sha256": "9c51d68626df085ae08ca66652e6a6b809b55020662c16d8e26abf0a376fe637",
+      "expected_bytes": 207883,
+      "expected_sha256": "9c51d68626df085ae08ca66652e6a6b809b55020662c16d8e26abf0a376fe637",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "Editorial_Design_v1.0/04_Workbook_Worked_Example.png",
+      "bytes": 209448,
+      "sha256": "558ef26f5baad6e4426c86e193d7c6a7f02ab2fa72417dacf228576ee437b6c6",
+      "expected_bytes": 209448,
+      "expected_sha256": "558ef26f5baad6e4426c86e193d7c6a7f02ab2fa72417dacf228576ee437b6c6",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "Editorial_Design_v1.0/05_Workbook_Exercise.png",
+      "bytes": 180941,
+      "sha256": "b3263d50f5b664d28459997e09c4c7f68aac68319d3ccfe60a629dcfbde0779e",
+      "expected_bytes": 180941,
+      "expected_sha256": "b3263d50f5b664d28459997e09c4c7f68aac68319d3ccfe60a629dcfbde0779e",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "Editorial_Design_v1.0/Clarity_Engine_Editorial_Design_Reference_v1.0.pdf",
+      "bytes": 2172308,
+      "sha256": "3ab42cf827cec97e3e0c6335cc99a164a58cc32f814ae63e61d23ee62767690c",
+      "expected_bytes": 2172308,
+      "expected_sha256": "3ab42cf827cec97e3e0c6335cc99a164a58cc32f814ae63e61d23ee62767690c",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "Editorial_Design_v1.0/DESIGN_DIRECTION.md",
+      "bytes": 1614,
+      "sha256": "642ef9a1baff60541d3abbb395b38c93aa574993e0ab9e9340fe0d471cef696d",
+      "expected_bytes": 1614,
+      "expected_sha256": "642ef9a1baff60541d3abbb395b38c93aa574993e0ab9e9340fe0d471cef696d",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "Editorial_Design_v1.0/FILE_MANIFEST.json",
+      "bytes": 2574,
+      "sha256": "3e4a749e893b5ac97d2f4cb939726ae7b63f9d402d8f1a916a3d70ea8dc7dad0",
+      "expected_bytes": 2574,
+      "expected_sha256": "3e4a749e893b5ac97d2f4cb939726ae7b63f9d402d8f1a916a3d70ea8dc7dad0",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "Editorial_Design_v1.0/README.md",
+      "bytes": 1542,
+      "sha256": "c56463dc3b4b7606420a52d1e633b549d383271a220cd28f98c3d933c0d185b2",
+      "expected_bytes": 1542,
+      "expected_sha256": "c56463dc3b4b7606420a52d1e633b549d383271a220cd28f98c3d933c0d185b2",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "Editorial_Design_v1.0/SOURCE_REFERENCES.json",
+      "bytes": 6356,
+      "sha256": "d00d76c931675e254bd0550cb0a74a81563baebf281e16700858d818639b3b8f",
+      "expected_bytes": 6356,
+      "expected_sha256": "d00d76c931675e254bd0550cb0a74a81563baebf281e16700858d818639b3b8f",
+      "archive_source_and_restored_bytes_equal": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 970,
+      "sha256": "c771ae9b1125648fe8236910c6f40253038bcdef13af4a48d6e34d2e82f0f849",
+      "expected_bytes": 970,
+      "expected_sha256": "c771ae9b1125648fe8236910c6f40253038bcdef13af4a48d6e34d2e82f0f849",
+      "archive_source_and_restored_bytes_equal": true
+    }
+  ],
+  "pngs": [
+    {
+      "path": "Editorial_Design_v1.0/02_Guide_Quick_Reference.png",
+      "size": [
+        1588,
+        2246
+      ],
+      "format": "PNG",
+      "decode": "PASS"
+    },
+    {
+      "path": "Editorial_Design_v1.0/04_Workbook_Worked_Example.png",
+      "size": [
+        1588,
+        2246
+      ],
+      "format": "PNG",
+      "decode": "PASS"
+    },
+    {
+      "path": "Editorial_Design_v1.0/05_Workbook_Exercise.png",
+      "size": [
+        1588,
+        2246
+      ],
+      "format": "PNG",
+      "decode": "PASS"
+    },
+    {
+      "path": "Editorial_Design_v1.0/01_Newsletter.png",
+      "size": [
+        1588,
+        2246
+      ],
+      "format": "PNG",
+      "decode": "PASS"
+    },
+    {
+      "path": "Editorial_Design_v1.0/03_Guide_Flowchart.png",
+      "size": [
+        1588,
+        2246
+      ],
+      "format": "PNG",
+      "decode": "PASS"
+    }
+  ],
+  "notes": [
+    {
+      "path": "Editorial_Design_v1.0/DESIGN_DIRECTION.md",
+      "utf8": "PASS",
+      "json_parse": "N/A",
+      "characters": 1614
+    },
+    {
+      "path": "README.md",
+      "utf8": "PASS",
+      "json_parse": "N/A",
+      "characters": 970
+    },
+    {
+      "path": "Editorial_Design_v1.0/README.md",
+      "utf8": "PASS",
+      "json_parse": "N/A",
+      "characters": 1542
+    },
+    {
+      "path": "Editorial_Design_v1.0/SOURCE_REFERENCES.json",
+      "utf8": "PASS",
+      "json_parse": "PASS",
+      "characters": 6356
+    },
+    {
+      "path": "Editorial_Design_v1.0/FILE_MANIFEST.json",
+      "utf8": "PASS",
+      "json_parse": "PASS",
+      "characters": 2574
+    }
+  ],
+  "pdf": {
+    "pages": 5,
+    "bookmarks": 5,
+    "internal_links": [
+      {
+        "page": 1,
+        "subtype": "/Link",
+        "internal": true
+      },
+      {
+        "page": 1,
+        "subtype": "/Link",
+        "internal": true
+      },
+      {
+        "page": 5,
+        "subtype": "/Link",
+        "internal": true
+      }
+    ],
+    "all_page_streams_read": true,
+    "embedded_attachments": 0,
+    "root_open_action_or_javascript_name": false,
+    "rendered_pages": 5,
+    "image_only_visual_reference": true
+  },
+  "unchanged_approved_library": true,
+  "scope_limit": "Exact eleven-file snapshot only. No whole-workspace/account-loss recovery or production-template/accessibility/participant/print certification.",
+  "visual_inspection": {
+    "contact_sheet": "Inspected all five restored PDF pages together",
+    "individual_page_renders": "Inspected all five recovered PDF page renders individually at 80 dpi; headings, body, icons, photo, table, flowchart, writing areas, links and footers appear intact, no visible corruption or clipping",
+    "preview_images": "All five full PNGs decoded at original dimensions; exact bytes match accepted source",
+    "limit": "Recovery integrity check, not a new approval or production accessibility/participant/physical-print assessment."
+  }
+}

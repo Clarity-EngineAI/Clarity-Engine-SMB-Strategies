@@ -1,0 +1,48 @@
+{
+  "task": "CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5",
+  "date": "2026-10-23",
+  "authority": "D-WORDING-232-c9e5; D-COVERAGE-231-f6b2; D-SAVE-130-3f82",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "branch": "codex/client-instruction-templates-20261023-c9e5",
+  "base": "26a2caf1cc71e233ae3e68f5daef324365e8a6cf",
+  "content_paths": [
+    "05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt",
+    "05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/FORM_FIELD_MAP_v0.1_Review.json",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/AUTHORITY.md",
+    "00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/APPROVAL_RECORD.md",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/BACKGROUND_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Sessions/Prompts/2026-10-23-232-c9e5_CLIENT_INSTRUCTION_TEMPLATE_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-23-232-c9e5_INSTRUCTION_TEMPLATES.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/representative/NEUTRAL_INPUT.json",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/representative/OVERALL_INSTRUCTIONS_NEUTRAL.txt",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/representative/PROJECT_INSTRUCTIONS_NEUTRAL.txt",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/COVERAGE_MAP.json",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/CHECKS.json",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/PREFLIGHT.json",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/INCLUSION.json"
+  ],
+  "receipt_paths": [
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/SAVE_RECEIPT.md",
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REMOTE_VERIFICATION.json"
+  ],
+  "review": "Original neutral template candidates, placeholders/binding/coverage maps, synthetic fixture and two synthetic substituted texts, authority/background/checks and handovers. No client data, raw vendor article redistribution, secrets, media or changed runtime source. Bounded current shared changes replayed on verified base; mixed root historical files excluded.",
+  "exclusions": [
+    "full mixed local shared histories",
+    "read-only form/runtime source inspected but not newly saved",
+    "local-evidence before/helpers/staged-diff/restore/final proof",
+    "private/client/memory/runtime/website/assets/fonts/recovery/uncertain-rights/unrelated backlog"
+  ],
+  "sequence": "one content and one receipt-record commit; private draft PR; no merge",
+  "limit": "Scoped save is not full backup"
+}

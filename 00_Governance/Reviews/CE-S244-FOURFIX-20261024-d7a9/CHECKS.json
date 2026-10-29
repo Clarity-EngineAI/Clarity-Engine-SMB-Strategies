@@ -1,0 +1,47 @@
+{
+  "task": "CE-S244-FOURFIX-20261024-d7a9",
+  "python": {
+    "full_suite": 120,
+    "additional_repeated_history": 1,
+    "passed": true,
+    "warning": "Pre-existing test socket ResourceWarnings; no failing checks"
+  },
+  "javascript": {
+    "save_concurrency": 14,
+    "question_retention": 8,
+    "syntax": true
+  },
+  "browser": {
+    "check_count": 21,
+    "viewports_px": [
+      320,
+      390,
+      1440
+    ],
+    "roles": [
+      "managed",
+      "owner",
+      "staff",
+      "shared owner",
+      "shared staff"
+    ],
+    "passed": true
+  },
+  "exports": {
+    "formats": [
+      "text",
+      "svg",
+      "pdf",
+      "png"
+    ],
+    "matching_text": true,
+    "source_revision_preserved": true,
+    "names_present": true,
+    "unreferenced_accounts_absent": true
+  },
+  "baseline_negative_cases": 4,
+  "limits": [
+    "No participant, native clipboard, screen-reader, physical phone, installed-copy, live-account or private-recovery trial.",
+    "Representative export panel and error screenshots inspected, not every exported page or all combinatorial branches."
+  ]
+}

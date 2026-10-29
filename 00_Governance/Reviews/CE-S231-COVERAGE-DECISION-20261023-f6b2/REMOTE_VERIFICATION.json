@@ -1,0 +1,141 @@
+{
+  "task": "CE-S231-COVERAGE-DECISION-20261023-f6b2",
+  "phase": "content",
+  "commit": "bce5b9ecb6aaf49b3412018038276573281d0811",
+  "remote_tip": "bce5b9ecb6aaf49b3412018038276573281d0811",
+  "base": "155a7458038dfc4d8c1a8be704074886a3080e66",
+  "verified_utc": "2026-10-22T21:54:58.827133+00:00",
+  "method": "fresh exact-commit GitHub Contents API retrieval; separate restore; full bytes/SHA-256/Git blob/UTF-8 readback",
+  "files": [
+    {
+      "path": "00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/APPROVAL_RECORD.md",
+      "bytes": 4472,
+      "sha256": "e23bb645a910466174237cc13f6048dc49f1c787a825803954d48efcabbc7932",
+      "git_blob": "d85c7511804a1e20f0a07e6e599c4d268ebdff4f",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/WORDING_STEP_v0.1_Review.md",
+      "bytes": 1073,
+      "sha256": "1050bc15f3dafafcfc6307610505e9b1094b9ddf6b94e112d73353e9d51ef23a",
+      "git_blob": "176540a18f1b9281d75812269b6800b38550b579",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 164743,
+      "sha256": "d15ca82ca7ea63b5b8f834945674d4167526fc695402f7fd053d70e08d2c54ba",
+      "git_blob": "1c1345cd3779257c82937e937c41588211557519",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 150389,
+      "sha256": "c3ddb78f022cc5299d8e8ec0c1f9d3c4477a1c7c1592fbfd65a996f18cb8e8b8",
+      "git_blob": "6a6834b8d0d2f3798b89f341bf27ac2f8fbf70d3",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 445527,
+      "sha256": "5c873611ec6a5ebef83047ca0766fec0800b3d9a40c436adf808b48d9c390f36",
+      "git_blob": "f09e13d046382a75805df18477800fe65c27bdf7",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/REVIEW_STATUS.md",
+      "bytes": 4261,
+      "sha256": "79d38eaf37df70a4ccd66566a7771b480824632e47bc67e8e4a18b04bff638b7",
+      "git_blob": "9718f889836aa348bfe98422db976218073b2688",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-23-231-f6b2_CLIENT_INSTRUCTION_WORDING_STEP.md",
+      "bytes": 4333,
+      "sha256": "65fa62e2a5be4c4f6aeae43306fa27320e3f5076a03d5c878283026e43054664",
+      "git_blob": "910dd3f7b58c550e14d83c657a516c7bc5e3934d",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-23-231-f6b2_COVERAGE_DECISION.md",
+      "bytes": 2209,
+      "sha256": "230670945aefbed08b7e3c1806409afd157d2c6943a90cad23903dfd935fd239",
+      "git_blob": "709431419c4395f124a2e87e94b29dbc9f795f4b",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 26890,
+      "sha256": "309eb4e73a1f2b03111dfdf69b1e16727f5886c1cc689042cee1def22aa7ad7a",
+      "git_blob": "f712980b3672fdd0d4727ceea2b7d5deb54eaf4a",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 179510,
+      "sha256": "e274050eac9256d22dc461b8cbca07cb2af694c0a0fcc6e01c2ca5b610ab2d09",
+      "git_blob": "9288af0bed3343a0531b3f0beebec2a8455b04b1",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes": 21828,
+      "sha256": "5b7f61ab75a61b2b780bcef3dfe38035c7716dbd67c10a4989a98dda8bd01abf",
+      "git_blob": "6352c0dbffc5805916b380b26ed5e9401160558b",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 10433,
+      "sha256": "254267748fc9d6ae30c49b338e4e6c2721b57e8b1724db61bb69236038797577",
+      "git_blob": "242f98f96152eed0448b23ad90ccc74bac4678c4",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 8335,
+      "sha256": "6440e15a315b98fdbfcbc425e46b43f9704d5f6f4f3fd0720aaf70c2163b8a2e",
+      "git_blob": "ce25971e4b16b2a3454466885d78a561d827e7fc",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/CHECKS.json",
+      "bytes": 1361,
+      "sha256": "03003689ab86bae4b3dcddeb5d769848f258344cdd0e706d81fe50e946cd391c",
+      "git_blob": "6366ec080a6b4ccd9e4a13e17a061d2cb4edc0ba",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/PREFLIGHT.json",
+      "bytes": 755,
+      "sha256": "6847bea68cc004169143bd44c74016bedb7133756755152a228cf456d46529f7",
+      "git_blob": "93d83af30f74abce0c8a0991f1ea349f7238c442",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/INCLUSION.json",
+      "bytes": 2320,
+      "sha256": "eef2fe0d39d28a14811c26beb2622704ac6f36e335b725830520ea563f33d7a5",
+      "git_blob": "b4c16eab3898f3fd9b12e7929e7675253a4c1f50",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    }
+  ],
+  "scoped_only": true,
+  "complete_backup": false
+}

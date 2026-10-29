@@ -1,0 +1,132 @@
+{
+  "task": "CE-S228-INSTRUCTION-QA-20261023-a7f3",
+  "phase": "content",
+  "commit": "be8bde98eeedf29947db835df3185add8697f0aa",
+  "remote_tip": "be8bde98eeedf29947db835df3185add8697f0aa",
+  "verified_utc": "2026-10-22T20:09:49.547441+00:00",
+  "method": "fresh exact-commit GitHub Contents API retrieval, restored separately, full bytes/SHA-256/Git blob and text/DOCX readback",
+  "files": [
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-23-228-a7f3_CUSTOM_INSTRUCTIONS_QA.md",
+      "bytes": 14280,
+      "sha256": "ac25c21eca478187bd6773d8274f726aed84e27b3b1b141e6c47850e48e6cd51",
+      "git_blob": "248a05b302bab1b4dd5da9b05d2f8f4626f37553",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-23-228-a7f3_INSTRUCTION_QA_HANDOFF.md",
+      "bytes": 3116,
+      "sha256": "315613c1b94a21330724c3f4fd00f3569adadb5a68ce025b1e94a20f16ae1cc1",
+      "git_blob": "de0422452c0ab4dd2723599dd45d4090323f4550",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/START_NEXT_SESSION.txt",
+      "bytes": 906,
+      "sha256": "11dd4bcaea54eddcee54232808111c1285aa07e0c9c24223e063a85533d17eab",
+      "git_blob": "d7973b9696614f842fe39904e80da9915646b349",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/BACKGROUND_REVIEW.md",
+      "bytes": 4143,
+      "sha256": "681ce4ea8458fbb83a9052ef62ae66da8b73591dc2405fbaee8e743983635ca7",
+      "git_blob": "017e7ec3f2762bf61b98c5d8602a4f4808954641",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/CHECKS.json",
+      "bytes": 3778,
+      "sha256": "0ca2f3e0801e3487df42f0c6d31734e39e34cf871e0fc4c62bbcfc754acccdfa",
+      "git_blob": "527ff507b79d5e19d4f580e4b14fc8c74d93c125",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/BEFORE_HASHES.json",
+      "bytes": 1531,
+      "sha256": "52bec40fa55dbfa8aa9a34016db47f1429dece40f26f644c098767fadc032d6e",
+      "git_blob": "fd4ec751f689853ee16ce53bbb257860bd1d1189",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 139003,
+      "sha256": "6d6dceafc783b236bcb1c651145e2a788a6edf9fdcea5b7d89e44a8a35e5d451",
+      "git_blob": "0a9a4ab81cb42662b83d6354cc8871f8c27856f7",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 25288,
+      "sha256": "fd8e1485771729d5722115f2c1dd4108215d3125f970a2c290cf5096f128e468",
+      "git_blob": "1b4bbc8edc03c4fd2f9f0bc2b5c98d43ce3bb555",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 153279,
+      "sha256": "184eaa5d325bbe8b5cbf8e181f6f27b742d7009aee8f11ca0196176de72fe35d",
+      "git_blob": "1f60b313a6ad471eeef0571b73e794888fa70f73",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 175976,
+      "sha256": "d43abb076688743cba9c75c7dc27d9ef6856e4f76fcd04b7057802fe9ddab7a2",
+      "git_blob": "8373657af883c22ce735534bda8daaff730c6e63",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 434087,
+      "sha256": "0e0afa54ed34bf3aae92afeb28d1e4ed142b73440476a82943201cae2505db78",
+      "git_blob": "b6b5c852fda15ea93ffebb1055febe233da16605",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 9880,
+      "sha256": "1caec16b05c37f485ce52154483235357e4fab6e6fd949935f4e3c1889c74507",
+      "git_blob": "30dd14a0b6af4f191d5ae1e42afaeb41eb791cfd",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes": 22608,
+      "sha256": "3879b719d839464043b75dc2d9e54824537aa57821c3aa302578b08e28b0761d",
+      "git_blob": "942fa8f3497fb6cbba52025f51a872b5b14f975f",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 8347,
+      "sha256": "b0426e158d47a4bb08592ec39dc1efcf1bfcc730d2e563d6fca6d8816b488adb",
+      "git_blob": "57ae438792ebf96e905802a7a35daaccbad5e554",
+      "full_bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S228-INSTRUCTION-QA-20261023-a7f3/INCLUSION.json",
+      "bytes": 2101,
+      "sha256": "84a760eca8f1cad15a7daafc5bc78fd8890dcb0069f9a70bcd000fef4ee89880",
+      "git_blob": "419d325e42fb80ad31ad53f94bf1a09dd25c325e",
+      "full_bytes_match": true,
+      "readback": true
+    }
+  ],
+  "all_match": true,
+  "scope": "named eligible group only; not full backup"
+}

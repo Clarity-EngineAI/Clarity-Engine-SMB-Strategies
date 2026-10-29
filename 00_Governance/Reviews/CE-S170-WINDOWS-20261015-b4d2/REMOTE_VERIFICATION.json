@@ -1,0 +1,115 @@
+{
+  "content_commit": "f4f2048dfb8066c2063fd2879263245f11ddb70b",
+  "verified_time_utc": "2026-10-14T21:59:21.502048+00:00",
+  "branch": "codex/windows-card-review-20261015-b4d2",
+  "remote_tip_matched": true,
+  "fresh_network_clone_matched": true,
+  "files": {
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md": {
+      "sha256": "9d802f1cfecf4d4a9028fe45bda7e146a6e0e5a48155d52007045ad0a0e109e2",
+      "git_blob": "c91c4a309c3907ce622277e59696cce73fdd9108",
+      "bytes": 3046,
+      "restored_match": true,
+      "readback": true
+    },
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/BACKGROUND.md": {
+      "sha256": "4e70fa8bdbad6c0a5e5a09be495181580795795c25eb17114268cccdf02f6084",
+      "git_blob": "c015b6ae5a05c3efea4b711076ea297d8d55034c",
+      "bytes": 4272,
+      "restored_match": true,
+      "readback": true
+    },
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/CHECKS.json": {
+      "sha256": "f03059bafd9fe84c3833e7897024d0a1644e24695d56873a60c7c947c31d7c53",
+      "git_blob": "bda8660d34ce0ad146ca424d0cb0efcd554006d5",
+      "bytes": 1037,
+      "restored_match": true,
+      "readback": true
+    },
+    "00_Governance/Sessions/Prompts/2026-10-15-170-b4d2_CE-R170-WINDOWS.md": {
+      "sha256": "afa1776d595bebc4bf9373a631311301fca210df44ef99d6143d512c98333c1d",
+      "git_blob": "a8b4ef786080e81913895a1dc9c6a52356cb6f13",
+      "bytes": 3179,
+      "restored_match": true,
+      "readback": true
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-15-170-b4d2_WINDOWS_REVIEW.md": {
+      "sha256": "719a00154ab608c8760d73bcf5a87e5665ba4ba38f409b1acd647cddb21e9169",
+      "git_blob": "bda8205cf7fa0b6fd5eb00c8c9fdb8e2f5aa89f9",
+      "bytes": 2291,
+      "restored_match": true,
+      "readback": true
+    },
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/INCLUSION.json": {
+      "sha256": "8380c78281fb84d0eb6eca35582aacf80e716f5ab77f10171ae0c8b0c9e88e90",
+      "git_blob": "8a82f8c25a68a52d00c2a93d960f436d17647379",
+      "bytes": 1847,
+      "restored_match": true,
+      "readback": true
+    },
+    "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/PREFLIGHT.json": {
+      "sha256": "b309563ef953aa9aa0f700ffd274f807f0ef90cb1d9d832348f139c6b86befa2",
+      "git_blob": "e7043011844a3dc8bba872638634e4f664fcfc2e",
+      "bytes": 656,
+      "restored_match": true,
+      "readback": true
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "sha256": "5ee0c3fb558c45dc8c981e0893284f90bf645abc5e38383fa5b3c8e4685369e2",
+      "git_blob": "b6654324182c49b12cfbd9d419514f22e0feaa53",
+      "bytes": 172216,
+      "restored_match": true,
+      "readback": true
+    },
+    "00_Governance/SAVING_STATUS.md": {
+      "sha256": "73e0d00bb4aa8c0a552533118ec0daf129935e49fcf1aac34762cb96ccd890fd",
+      "git_blob": "53616e9c26cf0003cc64536b8f4d70bf955e728c",
+      "bytes": 61042,
+      "restored_match": true,
+      "readback": true
+    },
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": {
+      "sha256": "efa05e537dc3f66f3f48fd1c3e3b2cf5b2a74b8d4f3979fe9f4e5c8019e0f02d",
+      "git_blob": "99c93b4ca4efd257a491d0f552d83f5288ad152b",
+      "bytes": 40484,
+      "restored_match": true,
+      "readback": true
+    },
+    "USER_GUIDE.md": {
+      "sha256": "7740b64028a8500772b1de917165424220e28e00c762cf4a51c827603e246644",
+      "git_blob": "44db6b8867cd4ca121d2ea7beca4bf2b68818420",
+      "bytes": 6192,
+      "restored_match": true,
+      "readback": true
+    },
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md": {
+      "sha256": "db3c3827b0b2df1a4362b0a3cd701bacff4ead0e4991bf4610da65719c910d97",
+      "git_blob": "ee84b57c09a93e0fb5990c59536c2fd59c045b93",
+      "bytes": 11359,
+      "restored_match": true,
+      "readback": true
+    }
+  },
+  "limitations": "Twelve named neutral files only; no private/Windows/card/full backup.",
+  "late_clarification": {
+    "reported_installed_app": "7-Zip 26.04",
+    "paid_trial_app": "WinZip",
+    "evidence_type": "Brad operator report",
+    "winzip_uninstall": "operator intention only; not performed or verified",
+    "final_paths": [
+      "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/SAVE_RECEIPT.md",
+      "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/REMOTE_VERIFICATION.json",
+      "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/BACKGROUND.md",
+      "00_Governance/Sessions/Prompts/2026-10-15-170-b4d2_CE-R170-WINDOWS.md",
+      "00_Governance/Sessions/Checkpoints/2026-10-15-170-b4d2_WINDOWS_REVIEW.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/WINDOWS_TEST_PLAN.md",
+      "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/CHECKS.json",
+      "00_Governance/Reviews/CE-S170-WINDOWS-20261015-b4d2/INCLUSION.json"
+    ],
+    "final_proof": "Protected local-evidence/FINAL_REMOTE_VERIFICATION.json after the one final record commit",
+    "earlier_content_proof_scope": "Earlier twelve-file bytes; revised paths verified separately at final commit"
+  }
+}

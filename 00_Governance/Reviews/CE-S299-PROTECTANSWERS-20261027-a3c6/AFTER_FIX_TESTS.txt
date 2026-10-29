@@ -1,0 +1,46 @@
+== test_app.py
+Ran 25 tests in 12.323s
+OK
+== test_collaboration.py
+Ran 18 tests in 11.629s
+OK
+== test_download_permissions.py
+FAIL: test_reception_does_not_require_permission_to_share_own_answers (test_download_permissions.DownloadPermissions.test_reception_does_not_require_permission_to_share_own_answers)
+AssertionError: 400 != 200 : {'error': 'PNG export is unavailable: the local Pillow converter is missing.'}
+Ran 4 tests in 2.315s
+FAILED (failures=1)
+== test_draft_feedback.py
+Ran 6 tests in 3.290s
+OK
+== test_first_corrections.py
+Ran 4 tests in 2.935s
+OK
+== test_four_corrections.py
+FAIL: test_dependency_names_accounts_and_all_formats (test_four_corrections.FourCorrections.test_dependency_names_accounts_and_all_formats)
+AssertionError: 400 != 200 : ('pdf', {'error': 'The local ReportLab font renderer is unavailable. SVG and text remain available.'})
+Ran 11 tests in 6.708s
+FAILED (failures=1)
+== test_instruction_templates.py
+Ran 7 tests in 4.100s
+OK
+== test_opening.py
+Ran 6 tests in 3.145s
+OK
+== test_outputs.py
+ERROR: test_all_bundle_and_empty_bundle (test_outputs.OutputTests.test_all_bundle_and_empty_bundle)
+ModuleNotFoundError: No module named 'reportlab'
+ERROR: test_png_conversion_and_pdf_all_panels_and_complete_text (test_outputs.OutputTests.test_png_conversion_and_pdf_all_panels_and_complete_text)
+ModuleNotFoundError: No module named 'PIL'
+ERROR: test_unicode_pdf_macrons_and_unsupported_glyph_hold (test_outputs.OutputTests.test_unicode_pdf_macrons_and_unsupported_glyph_hold)
+ModuleNotFoundError: No module named 'pypdf'
+Ran 9 tests in 0.036s
+FAILED (errors=3)
+== test_privacy.py
+Ran 26 tests in 15.390s
+OK
+== test_protect_answers.py
+Ran 12 tests in 0.097s
+OK
+== test_rehearsal.py
+Ran 11 tests in 0.917s
+OK

@@ -1,0 +1,268 @@
+{
+  "date_nz": "2026-10-28",
+  "task": "CE-BRAND-HANDOFF-20261028-d49c",
+  "root": "/Users/admin/Developer/____Clarity Engine Business Setup",
+  "sources_checked": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 20544,
+      "sha256": "c0e9e0c2873276e1f449faa6ffe1b83dfe155075a4fd1f02b577c1968fb2da33"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 28171,
+      "sha256": "68183b8696317f1e810c17af1aa33a0efbb3a60f364637564044a65e598be5a2"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 21103,
+      "sha256": "3b963fbe9a61b4ce837deb7f6509a773cd3b727c8400a58183d859afbf4fc0b0"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 7951,
+      "sha256": "fab652f6488d8414d37a97e3ff0bf937bc574d1fb2cb5dc5385fbac5430c392e"
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 7628,
+      "sha256": "325eecbb0dc1ab9d9706a6783f108dc40694b43a0166d69d369e595e84a922af"
+    },
+    {
+      "path": "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md",
+      "bytes": 5740,
+      "sha256": "c7629c3aee6ecdbf6031e5d81be458920d730f7bd8dd799aa91ab5f31d126a20"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 142607,
+      "sha256": "e418c673dd1f2f189b51a22db241c1bde24fe19dc4b8bd1f1638a55a494e4089"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S298-CLEAN-HANDOVER-20261027-dfe8/ROLE_DECISION.md",
+      "bytes": 2402,
+      "sha256": "9f7d16ac6a94c5b7ab2bad9a623d39a5fd9254db2394dc0acaae867a39443168"
+    },
+    {
+      "path": "01_Brand_System/CURRENT_DESIGN_GUIDE.md",
+      "bytes": 2090,
+      "sha256": "0808877d1e2de3b87dd4a2dfc1c4c9745fe959510a2cc2c525875b19d0e51fba"
+    },
+    {
+      "path": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+      "bytes": 5692,
+      "sha256": "dde8579436256e43236763a5814ed5d4022408ff582eb01c8000b4d52c3447fb"
+    },
+    {
+      "path": "Approved_Library/Web_and_Print_Style_Guide_v1.0/Clarity_Engine_Web_and_Print_Style_Guide_v1.0.pdf",
+      "bytes": 2134086,
+      "sha256": "7eb3057404ae2317b0bd601dfb2398d2526c1ce0f1c8757e2d95e283f8255894"
+    },
+    {
+      "path": "Approved_Library/Web_and_Print_Style_Guide_v1.0/GUIDE_TEXT.md",
+      "bytes": 11255,
+      "sha256": "9c422ded8eb36953176737e41dbb5e5bd5b70d313f57a99ba10fae744e57a1c4"
+    },
+    {
+      "path": "Approved_Library/Web_and_Print_Style_Guide_v1.0/SOURCE_MAP.json",
+      "bytes": 1711,
+      "sha256": "251a18b2a9050df0979c2aabe27cc23ce8d26d817bcd437881c42d398ddaa2ff"
+    },
+    {
+      "path": "Approved_Library/Web_and_Print_Style_Guide_v1.0/FILE_MANIFEST.json",
+      "bytes": 800,
+      "sha256": "4efb260d52113b6b26f17cf3fef9957da410aef77dae4144a54ee04cbe9c6eaa"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/Clarity_Engine_Web_and_Print_Style_Guidelines_2026-10-28_Review.pdf",
+      "bytes": 2134086,
+      "sha256": "7eb3057404ae2317b0bd601dfb2398d2526c1ce0f1c8757e2d95e283f8255894"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/CE_Logomark_Black.svg",
+      "bytes": 76029,
+      "sha256": "cfa30f6f230c1a5a011692e80c589b7f0eb6c8433a48b24dd1ea9e4b891a07c0"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Clarity Engine_Logomark_White copy.png",
+      "bytes": 56761,
+      "sha256": "5902da0525b75e061810fdc05c6630172b121c980d6a8a4d4581cf62099ef6b0"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/tokens.css",
+      "bytes": 219,
+      "sha256": "a9d9754947ec3d2141d154d21a71c754dfbdb6aa62549005917deff183f76420"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/index.html",
+      "bytes": 4802,
+      "sha256": "5e094428a2e65f5d7a14d03463a3320e3d48e71940b1321e0ed4b93a3fc573e8"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/source/build_assets.py",
+      "bytes": 28350,
+      "sha256": "38d822ea54b3c4ed06671d79dfe62e182bb8fcdb9cb088229b052879f465eed1"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html",
+      "bytes": 14646,
+      "sha256": "9ffd94929fc6351c356e8a6dd956229733081380cdd72286f23a936e2020f64b"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/AGENTS.md",
+      "bytes": 2489,
+      "sha256": "e832b050523c23b6589c5464a39cb3fd7f3a4394e341155d591c7ba803fcf3d1"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/style.css",
+      "bytes": 22862,
+      "sha256": "c212fa3e713956b81f8c9209c556afd4fd297600b3ad4a02cb4f9878781565ac"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/home.css",
+      "bytes": 15743,
+      "sha256": "40033480d146ffe2e531ba3bc32448485bdd4d89fe0cc80c676ce0d5a61190d5"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/experience.css",
+      "bytes": 21175,
+      "sha256": "1474d665661c39b0d32545b6b41b97ebb18f69f65d3b1301558f9b054995f822"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/services.css",
+      "bytes": 8350,
+      "sha256": "dcf084ae5bff51b95423567e53a668e43bb38978dbc441cdaaabd2338a193a5a"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+      "bytes": 598811,
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/favicon.svg",
+      "bytes": 798646,
+      "sha256": "9040c3cb71a9f99db2ffd7066ca9c67d8af38f9e45298bb839bdaaaa28dafa82"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/PROVENANCE.json",
+      "bytes": 1788,
+      "sha256": "d3fc5a1c36bd6a9bffa560966016319347bf8b91ac0f41651ee8744cc979c349"
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/SKILL.md",
+      "bytes": 6059,
+      "sha256": "e58bafb31490844e8c3b017bf72b7c5dda5c3eb5ff2205a80a36f8872a27e17a"
+    },
+    {
+      "path": "Approved_Library/Editorial_Design_v1.0/DESIGN_DIRECTION.md",
+      "bytes": 1614,
+      "sha256": "642ef9a1baff60541d3abbb395b38c93aa574993e0ab9e9340fe0d471cef696d"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-S251-EDITORIAL-ACCEPTANCE-20261025-b7e2/APPROVAL_RECORD.md",
+      "bytes": 2169,
+      "sha256": "87d607cf91730f79d3d256790c9c6ba1abe2f96a5f2c071a98fa56c1b9f87486"
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md",
+      "bytes": 9676,
+      "sha256": "905ce98d01d9a4b70f88d66ae49802799216a4e39b7157b0b9c73a41f8e5d0ea"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md",
+      "bytes": 2021,
+      "sha256": "ef8e5fb6af4a86cbc8c24475c1d78ff6b33a26f78b2f18ecabf84905aa9266ec"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md",
+      "bytes": 5602,
+      "sha256": "c275c4c8379c8dc329734ad6892ec8a70d62c8e83e887a95fa8c64de51d99ff9"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md",
+      "bytes": 3387,
+      "sha256": "762e830771975a295762cb17213497f571bfa26a1d865909dc24d5b21a0c99f5"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BACKUP_CHECKS.json",
+      "bytes": 1288,
+      "sha256": "ba220cbd06836eb70ceced2d41895a6860638e6b677ef0e0b8410485235e00c5"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BACKUP_MANIFEST.json",
+      "bytes": 41244,
+      "sha256": "261c62a37ec63ae24484f1c5260a40cacbcdc78d15490ad3d40a5c060e4e2a17"
+    },
+    {
+      "path": "00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/SAVE_RECEIPT.md",
+      "bytes": 1913,
+      "sha256": "0cec49f92bebabeedccf3d22d6515de634856d4516f0b0b2c35e5771ddc2a963"
+    }
+  ],
+  "rejected_logo_files": [
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-lockup-ink.png",
+      "sha256": "ad3601cb1150afa968059534e796310081e3cf018569c9cb5cb663187ee88d6c",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-lockup-ink.svg",
+      "sha256": "adbbc2b03d7a28885fad7dbfe372abcf5caef16890a4d3d0ce72c4f5cc2f52e6",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-lockup-mono.png",
+      "sha256": "0399abdb57bfdb3378bac4ee61bfacbb4a7d668fb6b8b22262b8c9790b7d2fe4",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-lockup-mono.svg",
+      "sha256": "5ec20a8c701b7764de1fddea5a45c0f89854a648e50c8149ade6f1be6fa02fa5",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-lockup-reverse.png",
+      "sha256": "1927b19ca3f1a42b6982b57b25f2e50183ebe5050aced69af3d840f46d1c5fda",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-lockup-reverse.svg",
+      "sha256": "5e3225d771cdf197fd76021fd0221f5c50858f4e831192e478d65f0518de2915",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-roundel-ink.png",
+      "sha256": "0de21fb77968befdff970b46e478cce47df711f9a2f626073994996493ab4ee6",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-roundel-ink.svg",
+      "sha256": "f69821e44bc2d9f652e011e76171f7797cc0c78209e15e631e095d222a00e2e7",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-roundel-mono.png",
+      "sha256": "b920c11e58f7b6e2e58b16036b83deaf6cdbd97af3c9f7554068dca06a976db0",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-roundel-mono.svg",
+      "sha256": "afc3cecb93e9fe9e19246e68c066e48a179763effb6492c3a74697b8616ded49",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-roundel-reverse.png",
+      "sha256": "13c7d04af4ad04a1542699d436ec0554ac67b7dd37c1ff85e1362ffb3988e44c",
+      "status": "rejected for active use"
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/Wrong brand logo/ce-roundel-reverse.svg",
+      "sha256": "21cda5430374b69193cd8a6f6d1e88eeabd4c5f1ed4eed89a51ba1de4c2f04f5",
+      "status": "rejected for active use"
+    }
+  ],
+  "precedence": "Latest direct preparation authority; designated current PDF and approved decisions; named unfinished website as supporting evidence; history for conflicts only.",
+  "website_visual_check": "Earlier browser local-URL inspection blocked; static source only, no bypass.",
+  "hashes_are_read_time_evidence_not_automatic_future_approval": true,
+  "verification_description": "All listed source paths, sizes and fingerprints verified after route updates. Content review used targeted current sections and original evidence; this is not an exhaustive historical audit."
+}

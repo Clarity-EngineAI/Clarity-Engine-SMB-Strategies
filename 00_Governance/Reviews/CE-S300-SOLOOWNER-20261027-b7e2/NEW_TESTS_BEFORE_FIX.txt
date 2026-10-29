@@ -1,0 +1,43 @@
+FFF.F.
+======================================================================
+FAIL: test_getting_started_button_targets_the_blank_form_port (test_solo_owner.SoloOwnerForm.test_getting_started_button_targets_the_blank_form_port)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-502/-Users-admin-Developer-----Clarity-Engine-Business-Setup/34129677-fc66-41ac-82bc-8046af654d4a/scratchpad/before/test_solo_owner.py", line 49, in test_getting_started_button_targets_the_blank_form_port
+    self.assertIn('127.0.0.1:8773/', text)
+AssertionError: '127.0.0.1:8773/' not found in '"use strict";\n// Reuse an existing authenticated local connection. Never run a command or grant access.\nconst reopenButton=document.getElementById(\'reopen-form\');\nreopenButton.addEventListener(\'click\',async()=>{\n  const feedback=document.getElementById(\'opening-feedback\');\n  if(location.protocol===\'file:\'){\n    window.open(\'http://127.0.0.1:8772/\',\'_blank\',\'noopener\');\n    feedback.textContent=\'The form opens in a new tab if its local service is running. If it does not open, use the steps below.\';\n    return;\n  }\n  reopenButton.disabled=true;\n  try{\n    const response=await fetch(\'/api/session\',{credentials:\'same-origin\'});\n    if(response.ok){location.assign(\'/\');return;}\n    feedback.textContent=\'A current access link is needed. Use the latest link from Clarity Engine or follow the steps below.\';\n  }catch{\n    feedback.textContent=\'The local service is not responding. Follow the steps below to start it.\';\n  }finally{reopenButton.disabled=false;}\n});\n'
+
+======================================================================
+FAIL: test_no_question_text_depends_on_a_facilitator (test_solo_owner.SoloOwnerForm.test_no_question_text_depends_on_a_facilitator)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-502/-Users-admin-Developer-----Clarity-Engine-Business-Setup/34129677-fc66-41ac-82bc-8046af654d4a/scratchpad/before/test_solo_owner.py", line 24, in test_no_question_text_depends_on_a_facilitator
+    self.assertEqual(found, [])
+AssertionError: Lists differ: ['“No support arranged” is a valid answer.[2436 chars]w p'] != []
+
+First list contains 30 additional elements.
+First extra element 0:
+'“No support arranged” is a valid answer. The facilitator records help to arrange'
+
+Diff is 2758 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_open_form_launcher_opens_the_blank_record (test_solo_owner.SoloOwnerForm.test_open_form_launcher_opens_the_blank_record)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-502/-Users-admin-Developer-----Clarity-Engine-Business-Setup/34129677-fc66-41ac-82bc-8046af654d4a/scratchpad/before/test_solo_owner.py", line 41, in test_open_form_launcher_opens_the_blank_record
+    self.assertIn('--mode blank', text)
+AssertionError: '--mode blank' not found in '#!/bin/zsh\nset -eu\ncd -- "$(dirname -- "$0")"\nce_python="${CE_PYTHON:-$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3}"\nif [[ ! -x "$ce_python" ]]; then ce_python="$(command -v python3)"; fi\nif ! "$ce_python" launch.py --mode walkthrough; then\n  echo "The form could not open. Email support at support@clarityengine.co.nz."\n  echo "Press Return to close this window."\n  read -r ce_close\n  exit 1\nfi\n'
+
+======================================================================
+FAIL: test_unsure_answers_point_to_a_choice_the_owner_can_make_alone (test_solo_owner.SoloOwnerForm.test_unsure_answers_point_to_a_choice_the_owner_can_make_alone)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-502/-Users-admin-Developer-----Clarity-Engine-Business-Setup/34129677-fc66-41ac-82bc-8046af654d4a/scratchpad/before/test_solo_owner.py", line 29, in test_unsure_answers_point_to_a_choice_the_owner_can_make_alone
+    self.assertEqual(len(unsure), 14)
+AssertionError: 0 != 14
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+FAILED (failures=4)

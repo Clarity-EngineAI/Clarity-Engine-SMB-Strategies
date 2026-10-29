@@ -1,0 +1,39 @@
+{
+  "task": "CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4",
+  "result": "PASS",
+  "date": "27 October 2026 Pacific/Auckland",
+  "prompt_first_line": "Claude guide wiring and gap test: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.",
+  "first_line_valid": true,
+  "scope": "New-session prompt/handover only; testing NOT RUN",
+  "fields": [
+    "manifest/task/status/objective",
+    "exact sources/outputs",
+    "authority/interpretation",
+    "known blockers and retained gates",
+    "test stages/expected/actual/evidence",
+    "required fixes/owners/authority/retests",
+    "constraints",
+    "next action/model",
+    "saving/handover"
+  ],
+  "both_guides_and_embedded_prompts": true,
+  "independent_tests_vs_dependent_full_flow": true,
+  "test_report_not_repair": true,
+  "original_files_unchanged": 46,
+  "shared_updates": 8,
+  "CE-136": "Reviewed, unchanged; no new test execution evidence",
+  "new_skill": "None; canonical Creator remains catalogue-available, not loaded for skill work",
+  "actual_tests": "NOT RUN",
+  "current_saved_paths": [
+    "00_Governance/Sessions/Prompts/2026-10-27-295-e7b4_CLAUDE_PAIR_WIRING_AND_GAP_TEST.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-27-295-e7b4_GUIDE_WIRING_TEST_PROMPT.md",
+    "00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4/AUTHORITY_AND_CONTEXT.md",
+    "00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4/START_HERE.md",
+    "00_Governance/Reviews/CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4/PROJECT_SCOPE_SUMMARY_v0.33_Snapshot.md"
+  ],
+  "existing_explicit_source_paths": 4,
+  "planned_test_output_unused": [
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-27-e7b4-pair-wiring-audit-v0.1"
+  ],
+  "prompt_full_readback": true
+}

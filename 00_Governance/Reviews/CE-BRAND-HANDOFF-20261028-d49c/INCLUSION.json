@@ -1,0 +1,25 @@
+{
+  "task": "CE-BRAND-HANDOFF-20261028-d49c",
+  "eligible_paths": [
+    "00_Governance/Sessions/Prompts/2026-10-28-BRAND-d49c_CLAUDE_SPECIFICATION_AND_LOGOS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-28-BRAND-d49c_CLAUDE_HANDOVER_READY.md",
+    "11_Training_and_Adoption/User_Guide/design-guide.md",
+    "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/AUTHORITY.md",
+    "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/SOURCE_INDEX.json",
+    "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/SESSION_SNAPSHOT.md",
+    "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/SHARED_UPDATES_PENDING.md",
+    "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/ROUTE_CHANGES.patch",
+    "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/CHECKS.json",
+    "00_Governance/Reviews/CE-BRAND-HANDOFF-20261028-d49c/INCLUSION.json"
+  ],
+  "eligibility": "Original neutral full prompt, authority, exact-source ledger, checks, handovers, practical instructions and bounded route additions. No visual/font/website/client data binaries.",
+  "excluded": [
+    "Existing dirty manifest/NEXT_SESSION/index/root README/form/website changes",
+    "Full mixed context/scope/menu/register/saving histories; bounded diffs only",
+    "Source logos, fonts, PDFs, recovery archive/download/restored files and screenshots",
+    "Protected before-copies and other unrelated work"
+  ],
+  "pdf_and_website_unchanged": true,
+  "prompt_preparation_complete": true,
+  "claude_and_future_check_not_run": true
+}

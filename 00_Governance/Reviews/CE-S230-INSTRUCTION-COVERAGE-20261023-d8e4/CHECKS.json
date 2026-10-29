@@ -1,0 +1,124 @@
+{
+  "task": "CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4",
+  "date": "2026-10-23",
+  "manifest_version": "3.48",
+  "context_version": "2.45",
+  "actual_checks": {
+    "source_trace": "six direct continuation answers 14-19 recorded; no final coverage inferred",
+    "category_coverage": "all 24 original headings retained, 19+12 current headings, original heading order unchanged",
+    "reader_counts": {
+      "overall": 19,
+      "project": 12
+    },
+    "summary_and_context_requirements": "confirmed choices replace proposed fields; shared 100-word ordinary budget and exceptions retained",
+    "token_arithmetic": "75% of illustrative 200000 = 150000; no universal total or fixed token threshold",
+    "beginner_readthrough": "clear review purpose/action/question/recommendation/trade-off; independent completion; empty/irrelevant omissions; client-specific setup unknowns left open",
+    "human_control_privacy": "capture confirmation and sensitive permission, account/skill/client gates retained",
+    "states": "coverage, exact wording and master acceptance pending; proposed structure distinct",
+    "readback": "all authored local changes saved and read as UTF-8",
+    "local_links": [
+      {
+        "source": "05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md",
+        "target": "INSTRUCTION_ATTRIBUTES_v0.3_Review.txt",
+        "exists": true
+      },
+      {
+        "source": "05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md",
+        "target": "../../../00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/BACKGROUND_REVIEW.md",
+        "exists": true
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/REVIEW_STATUS.md",
+        "target": "../../../05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md",
+        "exists": true
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/REVIEW_STATUS.md",
+        "target": "../CE-S229-INSTRUCTION-QA-20261023-c6d2/ANSWER_RECORD.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/BACKGROUND_REVIEW.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../00_Governance/Sessions/Prompts/2026-10-23-230-d8e4_CLIENT_INSTRUCTION_COVERAGE.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/START_NEXT_SESSION.txt",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../11_Training_and_Adoption/TRAINING_ELEMENTS.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/internal/REVIEW.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../USER_GUIDE.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+        "target": "../../05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/CLIENT_INSTRUCTION_COVERAGE_v0.3_Review.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+        "target": "../../00_Governance/Reviews/CE-S230-INSTRUCTION-COVERAGE-20261023-d8e4/REVIEW_STATUS.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+        "target": "../../00_Governance/Sessions/Prompts/2026-10-23-230-d8e4_CLIENT_INSTRUCTION_COVERAGE.md",
+        "exists": true
+      },
+      {
+        "source": "USER_GUIDE.md",
+        "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#current-business-build-priority",
+        "exists": true
+      }
+    ],
+    "source_loading_limit": "first combined reads truncated; active tops and task-specific sources then narrowed; no blanket history review claimed"
+  },
+  "original_hashes_unchanged": {
+    "05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt": "d1053ddbff3554ed584336d56f8d32806e19e30021d32962644f5d337c7d0801",
+    "11_Training_and_Adoption/TRAINING_ELEMENTS.md": "33ea814904242bb6439c9e827b85de7d5104887e025f2d278ab20865f19cb94e",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/ATTRIBUTE_LISTS.json": "c6ba7c49eea4242b0288e7007e56f2d4a3f775dcf231544bb49d5197307fbe16",
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": "a11559d007109775349e7b0338d582cfebe619c35fa384c4e0cac48570633bef",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/EQUIPMENT_ENQUIRY_INSTRUCTIONS_v0.1_Review.txt": "869de0bc8c607bee3b98b445e3857cf192016c7627d938104f3a364c61edca2e",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/CLARITY_ENGINE_EQUIPMENT_CARE_ONBOARDING_v0.1_Review.docx": "2704d2fb77ba13e7d7cf302abd6914c00cc46352d57d8ec9aae96a5f507605fd",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/ONBOARDING_GUIDE_v0.1_Review.txt": "ab8b29b114745d98705d836d1dc3ef7f38a597bae5ed9304d323a3d5c7f8af4d",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/GENERAL_INSTRUCTIONS_v0.1_Review.txt": "902b5d1a043887ca06bb5727b89df7477d908b5533a798bd7fd9e3333b6d7853",
+    "05_Instruction_Generators/Review/CE-S229-ATTRIBUTES-20261023-c6d2/INSTRUCTION_ATTRIBUTES_v0.2_Review.txt": "43f554f5a29eb49b48b1739de2bc09febc0289f17dfa70585b2f6b3fbbe074f4"
+  },
+  "unverified": [
+    "participant/reader trial",
+    "screen-reader/mobile/clipboard or rendered-device accessibility",
+    "actual context reading or product limits",
+    "account instruction field fit or precedence",
+    "native shorthand registration",
+    "knowledge retrieval/save, automatic memory control or token savings"
+  ],
+  "review_gate": "Brad coverage review only; no exact wording/master/account acceptance",
+  "prohibited_actions_performed": false
+}

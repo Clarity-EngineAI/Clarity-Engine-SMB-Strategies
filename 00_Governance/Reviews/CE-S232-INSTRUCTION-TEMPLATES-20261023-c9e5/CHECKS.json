@@ -1,0 +1,179 @@
+{
+  "task": "CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5",
+  "date": "2026-10-23",
+  "manifest_version": "3.50",
+  "context_version": "2.47",
+  "authorised": "D-WORDING-232-c9e5; templates with intended master-form placeholders",
+  "actual_checks": {
+    "coverage": {
+      "overall": 19,
+      "project": 12,
+      "all_retained": true
+    },
+    "placeholder_contract": {
+      "total": 21,
+      "direct_existing_fields": 2,
+      "missing_specific_fields": 4,
+      "other_selection_review_or_confirmation": 15,
+      "source_ids_and_workflow_paths_checked": true
+    },
+    "representative_cases": [
+      {
+        "case": "complete proposed reviewed input",
+        "result": "both texts contain exact literal values; all 21 keys resolved; business remains project-specific"
+      },
+      {
+        "case": "unknown value",
+        "result": "placeholder retained; client release held"
+      },
+      {
+        "case": "declined value",
+        "result": "placeholder retained; client release held"
+      },
+      {
+        "case": "deferred value",
+        "result": "placeholder retained; client release held"
+      },
+      {
+        "case": "conflict value",
+        "result": "placeholder retained; client release held"
+      },
+      {
+        "case": "unanswered value",
+        "result": "placeholder retained; client release held"
+      },
+      {
+        "case": "empty",
+        "result": "placeholder retained; no guessed fallback"
+      },
+      {
+        "case": "not reviewed",
+        "result": "placeholder retained; no guessed fallback"
+      },
+      {
+        "case": "non-string",
+        "result": "placeholder retained; no guessed fallback"
+      },
+      {
+        "case": "missing key",
+        "result": "placeholder retained; no guessed fallback"
+      },
+      {
+        "case": "simulated source-use hold",
+        "result": "no substitution; this is not a test of real permission routes"
+      },
+      {
+        "case": "braces inside value",
+        "result": "inserted literally once; no recursive expansion or expression evaluation; remaining brace marker means not ready for client release"
+      }
+    ],
+    "template_metrics": {
+      "overall": {
+        "characters": 3949,
+        "words_approx": 571,
+        "placeholders": 5,
+        "native_field_fit": "unverified; full wording candidate, not installed/account-sized text"
+      },
+      "project": {
+        "characters": 3195,
+        "words_approx": 427,
+        "placeholders": 16,
+        "native_field_fit": "unverified; full wording candidate, not installed/account-sized text"
+      }
+    },
+    "links": [
+      {
+        "source": "00_Governance/Reviews/CE-S231-COVERAGE-DECISION-20261023-f6b2/APPROVAL_RECORD.md",
+        "target": "../CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/AUTHORITY.md",
+        "exists": true
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md",
+        "target": "../../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt",
+        "exists": true
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md",
+        "target": "../../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt",
+        "exists": true
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md",
+        "target": "FORM_FIELD_MAP_v0.1_Review.json",
+        "exists": true
+      },
+      {
+        "source": "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md",
+        "target": "BACKGROUND_REVIEW.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../00_Governance/Sessions/Prompts/2026-10-23-232-c9e5_CLIENT_INSTRUCTION_TEMPLATE_REVIEW.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+        "target": "../../USER_GUIDE.md",
+        "exists": true
+      },
+      {
+        "source": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+        "target": "../../00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/REVIEW.md",
+        "exists": true
+      },
+      {
+        "source": "USER_GUIDE.md",
+        "target": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md#current-business-build-priority",
+        "exists": true
+      }
+    ],
+    "beginner_readthrough": "familiar headings and clear action/limits; review asks about meaning, clarity and realistic checking; placeholders explained; no participant claim",
+    "source_loading_limit": "initial combined reads truncated; narrowed relevant source sections and schema values; no full private-history scan",
+    "readback": "all generated text/JSON saved and read back",
+    "preserved_approvals": "coverage accepted only; exact wording, mapping adoption and live form generation pending"
+  },
+  "source_hashes_unchanged": {
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py": "84ed202fd692f95021080218417819b851af21a9c20a3322cf13fc03d06682f6",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/full-questions.json": "1e4d2fbde47fadb6a220ff9f13f65b6fee9eb1092161eb26d09d3763bb9c2221",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py": "faf9723d8c29158d4bca0637a3acd6cf8245174014364d78b371474e0f2067e2",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py": "8eb938b8735d109ff8c9b6b2018ed6d641f4299bae03fed708cf33aa80371173",
+    "05_Instruction_Generators/Review/CE-S230-ATTRIBUTES-20261023-d8e4/INSTRUCTION_ATTRIBUTES_v0.3_Review.txt": "abe973dea954c67ede8a2352abe4abb7f222f69fa29000ee372c90f368b247dd"
+  },
+  "previous_original_hashes_unchanged": {
+    "05_Instruction_Generators/Review/CE-S227-ATTRIBUTES-20261023-e4b8/INSTRUCTION_ATTRIBUTES_v0.1_Review.txt": "d1053ddbff3554ed584336d56f8d32806e19e30021d32962644f5d337c7d0801",
+    "11_Training_and_Adoption/TRAINING_ELEMENTS.md": "33ea814904242bb6439c9e827b85de7d5104887e025f2d278ab20865f19cb94e",
+    "00_Governance/Reviews/CE-S227-TRAINING-20261023-e4b8/ATTRIBUTE_LISTS.json": "c6ba7c49eea4242b0288e7007e56f2d4a3f775dcf231544bb49d5197307fbe16",
+    "05_Instruction_Generators/Review/CE-S221-CONTEXTTEMPLATES-20261022-b3f6/GENERAL_AI_INSTRUCTIONS_v0.1_Review.txt": "a11559d007109775349e7b0338d582cfebe619c35fa384c4e0cac48570633bef",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/EQUIPMENT_ENQUIRY_INSTRUCTIONS_v0.1_Review.txt": "869de0bc8c607bee3b98b445e3857cf192016c7627d938104f3a364c61edca2e",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/CLARITY_ENGINE_EQUIPMENT_CARE_ONBOARDING_v0.1_Review.docx": "2704d2fb77ba13e7d7cf302abd6914c00cc46352d57d8ec9aae96a5f507605fd",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/ONBOARDING_GUIDE_v0.1_Review.txt": "ab8b29b114745d98705d836d1dc3ef7f38a597bae5ed9304d323a3d5c7f8af4d",
+    "00_Governance/Reviews/CE-S223-INSTRUCTIONFLOW-20261022-a6e9/continuations/2026-10-22-224-f2d7/guide-example/v0.1/GENERAL_INSTRUCTIONS_v0.1_Review.txt": "902b5d1a043887ca06bb5727b89df7477d908b5533a798bd7fd9e3333b6d7853",
+    "05_Instruction_Generators/Review/CE-S229-ATTRIBUTES-20261023-c6d2/INSTRUCTION_ATTRIBUTES_v0.2_Review.txt": "43f554f5a29eb49b48b1739de2bc09febc0289f17dfa70585b2f6b3fbbe074f4"
+  },
+  "unverified": [
+    "participant/client understanding",
+    "screen-reader/mobile/clipboard or rendered account UI",
+    "actual selected-account instruction field fit or precedence",
+    "native shorthand registration/context usage reading",
+    "client source permission handling/live generation integration",
+    "memory consent enforcement or cross-tool synchronisation",
+    "fresh-chat retrieval/save or token savings"
+  ],
+  "runtime_form_account_changes": false
+}

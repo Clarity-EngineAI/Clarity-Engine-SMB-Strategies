@@ -1,0 +1,36 @@
+{
+  "task": "CE-S243-NEXTGROUP-20261024-c6e8",
+  "date": "2026-10-24",
+  "preparation": "COMPLETE",
+  "implementation": "NOT STARTED",
+  "implementation_authority": "NOT CONFIRMED",
+  "source_identity_files": 25,
+  "source_unchanged": true,
+  "new_S242_test_sources_match_revision": true,
+  "neutral_diagnostic_cases": 54,
+  "diagnostic_result": "All assertions match recorded current faults and preserved behaviours; not corrected acceptance",
+  "existing_regressions": {
+    "test_first_corrections": 4,
+    "save_concurrency": 14,
+    "question_retention": 8,
+    "result": "PASS"
+  },
+  "new_evidence": "F04 all four written export companions include an unreferenced nested account marker",
+  "browser_visual_checks": "NOT TESTED this preparation session",
+  "limits": [
+    "No implementation or corrected-result claim",
+    "No new full suite/full audit",
+    "No participant, screen-reader, physical-phone, native clipboard, installed-copy, live-account or private-recovery test",
+    "PDF/PNG pixels not reinspected; companion text checked for four formats",
+    "Shared-response validation entry point source-inspected; new error behaviour requires post-approval acceptance tests"
+  ],
+  "harness_correction": "Initial public-record wrapper KeyError fixed in harness; full 54-case rerun completed",
+  "preservation": {
+    "active_Brad_record": "Not opened/read/written",
+    "existing_services_tabs": "Not reloaded/restarted/navigated",
+    "accepted_wording": "Unchanged by source identity",
+    "earlier_versions_private_recovery": "Not accessed or changed",
+    "test_service": "Stopped in finally, temporary database closed",
+    "raw_evidence": "Protected local-only"
+  }
+}

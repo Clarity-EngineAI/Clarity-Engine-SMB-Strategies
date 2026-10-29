@@ -1,0 +1,84 @@
+{
+  "scope": "Fresh neutral test database only; no private records",
+  "tables": {
+    "revisions": [
+      "rev",
+      "created",
+      "data"
+    ],
+    "acceptances": [
+      "assignment",
+      "rev",
+      "accepted",
+      "version",
+      "terms"
+    ],
+    "settings": [
+      "key",
+      "value"
+    ],
+    "assignments": [
+      "id",
+      "token",
+      "data"
+    ],
+    "returns": [
+      "assignment",
+      "rev",
+      "created",
+      "data"
+    ],
+    "conflicts": [
+      "id",
+      "assignment",
+      "created",
+      "base",
+      "current",
+      "data"
+    ],
+    "collaboration_business": [
+      "singleton",
+      "business"
+    ],
+    "collaboration_responses": [
+      "response",
+      "business"
+    ],
+    "field_versions": [
+      "response",
+      "field",
+      "version"
+    ],
+    "field_locks": [
+      "response",
+      "field",
+      "editor",
+      "principal",
+      "label",
+      "expires"
+    ],
+    "answer_changes": [
+      "id",
+      "response",
+      "revision",
+      "field",
+      "before_value",
+      "after_value",
+      "principal",
+      "label",
+      "created",
+      "restored_from"
+    ],
+    "sqlite_sequence": [
+      "name",
+      "seq"
+    ],
+    "field_operations": [
+      "response",
+      "principal",
+      "operation",
+      "fingerprint",
+      "revision"
+    ]
+  }
+}
