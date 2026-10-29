@@ -18,6 +18,7 @@ If a session changes where something lives, it updates this page before it finis
 
 ## Finance
 - [Costings and hourly rate summary](12_Business/Finance/COSTINGS_AND_RATES_SUMMARY.md): every rate, price and cost figure in one place.
+- [Costings and rates spreadsheet](12_Business/Finance/COSTINGS_AND_RATES.xlsx): the editable version. Change the blue numbers.
 - [Quote worksheet, Finance copy](12_Business/Finance/QUOTE_WORKSHEET.html): a copy of the Sales one.
 - [Finance folder](12_Business/Finance/README.md): what belongs here.
 
