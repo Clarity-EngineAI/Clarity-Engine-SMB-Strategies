@@ -1,0 +1,274 @@
+<title>Website strategy in pictures</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Licensed PP Frama and PP Neue Montreal fonts are not saved to GitHub. The published Artifact and the local file embed them; this copy falls back to the system font. */
+/* Layout: one long reading column of four diagrams. White page, Tidal ink text, Tide for structure, Kowhai only for the main ask and the "might leave" flags. */
+:root{--bg:#FFFFFF;--fg:#051C1F;--muted:#445D60;--line:#D0D9DD;--tide:#005860;--on-tide:#FFFFFF;--gold:#FCBB20;--on-gold:#051C1F;--surface:#FFFFFF;--accent-text:#005860;
+--display:'PP Frama','Helvetica Neue',system-ui,sans-serif;--body:'PP Neue Montreal','Helvetica Neue',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#051C1F;--fg:#F8FAFD;--muted:#B7C8CA;--line:#244447;--tide:#005860;--on-tide:#FFFFFF;--surface:#0A2A2E;--accent-text:#D7F4F3;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#051C1F;--fg:#F8FAFD;--muted:#B7C8CA;--line:#244447;--tide:#005860;--on-tide:#FFFFFF;--surface:#0A2A2E;--accent-text:#D7F4F3;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.5 var(--body);padding-block:32px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:64px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;letter-spacing:-.015em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,6vw,56px)}h2{font-size:clamp(26px,4vw,36px)}h3{font-size:20px}
+p{margin:0}
+.lede{color:var(--muted);max-width:60ch;margin-top:14px;font-size:18px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-text);font-weight:500;margin-bottom:10px}
+.sec-head{display:flex;flex-direction:column;gap:10px;margin-bottom:24px}
+.sec-head p{color:var(--muted);max-width:62ch}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:22px;font-size:14px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.sw{width:22px;height:14px;border-radius:3px;display:inline-block;border:1.5px solid var(--tide)}
+.sw.gold{background:var(--gold);border-color:var(--gold)}.sw.dash{border-style:dashed}
+/* sitemap */
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.group{border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0;background:var(--surface)}
+.group h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.group h3 b{font:500 14px var(--body);color:var(--muted)}
+.group .sub{font-size:14px;color:var(--muted)}
+.pages{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.pages li{border:1.5px solid var(--tide);border-radius:4px;padding:7px 10px;font-size:15px;min-width:0;overflow-wrap:anywhere}
+.pages li.new{border-style:dashed}
+.pages li small{display:block;color:var(--muted);font-size:12.5px}
+.pages li.book{background:var(--tide);color:var(--on-tide);border-color:var(--tide)}
+.pages li.book small{color:var(--on-tide);opacity:.85}
+.menu{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border:1px solid var(--line);border-radius:6px;padding:14px 18px;margin-bottom:16px;font-size:15px;background:var(--surface)}
+.menu b{font-weight:500;margin-right:6px}
+.menu span{border-bottom:1.5px solid var(--tide)}
+.menu em{font-style:normal;background:var(--gold);color:var(--on-gold);border-radius:4px;padding:2px 10px;font-weight:500}
+.paths{margin-top:16px;display:grid;gap:8px;color:var(--muted);font-size:15px}
+.paths p{display:flex;gap:10px;align-items:flex-start}
+.paths svg{flex:none;margin-top:5px}
+.count{margin-top:16px;font-size:15px;color:var(--muted)}
+.count strong{color:var(--fg);font-weight:500}
+/* home flow */
+.spine{list-style:none;margin:0;padding:0;position:relative;display:flex;flex-direction:column;gap:0}
+.spine li{display:grid;grid-template-columns:28px 1fr;gap:16px}
+.rail{display:flex;flex-direction:column;align-items:center}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--tide);margin-top:22px;flex:none}
+.line{width:2px;background:var(--tide);flex:1;opacity:.45}
+.spine li:last-child .line{display:none}
+.screen{border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin-bottom:14px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px 24px;background:var(--surface)}
+.screen h3{font-size:22px}
+.screen .job{color:var(--muted);margin-top:4px}
+.screen .look{font-size:14px;color:var(--muted);margin-top:8px}
+.screen .side{display:flex;flex-direction:column;gap:8px;align-items:flex-start;min-width:0}
+.pill{display:inline-block;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:500;border:1.5px solid var(--tide);color:var(--fg)}
+.pill.ask{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.pill.none{border-style:dashed;color:var(--muted);border-color:var(--line)}
+.tag{font-size:12.5px;letter-spacing:.04em;color:var(--accent-text);text-transform:uppercase;font-weight:500}
+/* ladder */
+.ladder{display:flex;flex-direction:column;align-items:center;gap:6px}
+.rung{border-radius:6px;padding:14px 18px;background:var(--tide);color:var(--on-tide);width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:6px 20px;align-items:start}
+.rung h3{font-size:21px}.rung .who{font-size:13.5px;opacity:.9;margin-top:2px}
+.rung .gets{font-size:14.5px}.rung .gets b{font-weight:500}
+.rung .gets span{display:block}
+.r1{width:100%}.r2{width:94%}.r3{width:88%}.r4{width:82%}.r5{width:76%}.r6{width:70%}
+.rung.main{background:var(--gold);color:var(--on-gold)}
+.chev{color:var(--tide);height:14px;flex:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chev{color:var(--accent-text)}}
+:root[data-theme="dark"] .chev{color:var(--accent-text)}
+.badge{display:inline-block;font-size:12px;border:1px solid currentColor;border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:middle;font-family:var(--body);font-weight:500}
+/* journeys */
+.journey{border-top:2px solid var(--tide);padding-top:18px;margin-bottom:44px}
+.journey:last-child{margin-bottom:0}
+.who-line{color:var(--muted);margin:8px 0 22px;max-width:64ch}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;max-width:640px}
+.flow>li{display:flex;min-width:0}
+.step{border:1.5px solid var(--tide);border-radius:6px;padding:10px 14px;font-size:15px;flex:1;display:flex;flex-direction:column;gap:6px;background:var(--surface);min-width:0}
+.step b{font-weight:500;display:block}
+.step .flag{background:var(--gold);color:var(--on-gold);border-radius:4px;padding:5px 8px;font-size:13.5px;line-height:1.35}
+.step .back{background:var(--tide);color:var(--on-tide);border-radius:4px;padding:5px 8px;font-size:13.5px;line-height:1.35}
+.flow>li.arrow-wrap{height:26px;align-items:center;padding-left:22px;color:var(--tide)}
+.flow .arrow{display:flex}.flow .arrow svg{transform:rotate(90deg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .flow>li.arrow-wrap{color:var(--accent-text)}}
+:root[data-theme="dark"] .flow>li.arrow-wrap{color:var(--accent-text)}
+.end .step{border-width:3px}
+.open ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:70ch}
+.note{color:var(--muted);font-size:14px;max-width:70ch}
+@media (max-width:720px){
+ .wrap{gap:48px}
+ .screen{grid-template-columns:1fr}
+ .rung{grid-template-columns:1fr}
+ .r1,.r2,.r3,.r4,.r5,.r6{width:100%}
+ .spine li{gap:10px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+
+<main class="wrap">
+<header>
+  <p class="eyebrow">Clarity Engine / Website strategy</p>
+  <h1>The plan in four pictures</h1>
+  <p class="lede">Every page, the order of the home page, the steps from stranger to client, and three visitors' routes. The full words are in <strong>WEBSITE_STRATEGY.md</strong>. Nothing here changes the site.</p>
+  <div class="legend" aria-label="Key">
+    <span><i class="sw"></i> A page that exists today</span>
+    <span><i class="sw dash"></i> A new page (not built)</span>
+    <span><i class="sw gold"></i> The main ask on that screen or step</span>
+  </div>
+</header>
+
+<section aria-labelledby="h-map">
+  <div class="sec-head"><p class="eyebrow">Picture 1</p><h2 id="h-map">Sitemap: every page</h2>
+  <p>21 pages exist in the working copy. Up to 5 more are needed before the site can collect emails and go live.</p></div>
+  <div class="menu" role="note"><b>Menu on every page:</b> <span>Services</span> <span>Pricing</span> <span>Free cheat sheets</span> <span>Blog</span> <span>About</span> <em>Let's talk (books a call)</em></div>
+  <div class="groups">
+    <div class="group"><h3>Main pages <b>7</b></h3><p class="sub">The base of the site</p>
+      <ul class="pages">
+        <li>Home<small>The front door</small></li>
+        <li>Services<small>The four steps of the work</small></li>
+        <li>Pricing<small>How a quote is made</small></li>
+        <li>Free guides<small>Choose your AI, get the sheet</small></li>
+        <li>About<small>Who Brad is</small></li>
+        <li>Contact<small>Footer link</small></li>
+        <li>Privacy<small>Footer link</small></li>
+      </ul></div>
+    <div class="group"><h3>Tool pages <b>5</b></h3><p class="sub">Reached from the home logos</p>
+      <ul class="pages"><li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Copilot</li><li>Grok</li></ul></div>
+    <div class="group"><h3>Cheat sheets <b>5</b></h3><p class="sub">One per tool, free to read online</p>
+      <ul class="pages"><li>ChatGPT cheat sheet</li><li>Claude cheat sheet</li><li>Gemini cheat sheet</li><li>Copilot cheat sheet</li><li>Grok cheat sheet</li></ul></div>
+    <div class="group"><h3>Blog <b>4</b></h3><p class="sub">Answers to real questions</p>
+      <ul class="pages"><li>Blog list</li><li>AI setup in Auckland<small>Article</small></li><li>Which AI for a small business<small>Article</small></li><li>A clearer business brief<small>Article</small></li></ul></div>
+    <div class="group"><h3>New pages <b>5</b></h3><p class="sub">Needed for email and launch</p>
+      <ul class="pages"><li class="new">Check your email</li><li class="new">Confirmed</li><li class="new">Unsubscribed</li><li class="new">Page not found</li><li class="new">Safety checklist<small>Second free download</small></li></ul></div>
+    <div class="group"><h3>Off the site <b>1</b></h3><p class="sub">Where every "book" button goes</p>
+      <ul class="pages"><li class="book">Brad's booking page<small>Cal.com: free 15-minute intro</small></li></ul></div>
+  </div>
+  <div class="paths">
+    <p><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 7h15M10 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Home logos lead to the five tool pages. Each tool page leads to its cheat sheet.</span></p>
+    <p><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 7h15M10 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Every blog article ends with the cheat sheet for the tool it talks about.</span></p>
+    <p><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 7h15M10 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Every page ends with the booking button as the second ask, or the first on Services, Pricing, About and Contact.</span></p>
+  </div>
+  <p class="count"><strong>21 pages today</strong> = 7 main + 5 tool + 5 cheat sheet + 4 blog. <strong>26</strong> if all five new pages are built.</p>
+</section>
+
+<section aria-labelledby="h-home">
+  <div class="sec-head"><p class="eyebrow">Picture 2</p><h2 id="h-home">The home page, top to bottom</h2>
+  <p>Each screen has one job. A gold pill is that screen's ask. A dashed pill means no button: the screen just does its job. Every screen has something to look at.</p></div>
+  <ol class="spine">
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>AI setup and training for your business.</h3><p class="job">Is this for me, and can I trust it?</p><p class="look">Look at: the people picture, five AI logos</p></div>
+      <div class="side"><span class="pill ask">Pick the AI your team uses</span><span class="tag">Words approved</span></div></div></li>
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>First safe. Then useful.</h3><p class="job">What happens, in what order?</p><p class="look">Look at: four short lines beside a picture</p></div>
+      <div class="side"><span class="pill none">No button</span><span class="tag">Words approved, picture added</span></div></div></li>
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>See where you are.</h3><p class="job">Will they push tools on me?</p><p class="look">Look at: a sample Setup Workbook page</p></div>
+      <div class="side"><span class="pill none">No button</span><span class="tag">Chapter idea approved</span></div></div></li>
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>Make it safe and steady.</h3><p class="job">Will my accounts and customer details be safe?</p><p class="look">Look at: a sample AI Configuration Pack page</p></div>
+      <div class="side"><span class="pill none">No button</span><span class="tag">Chapter idea approved</span></div></div></li>
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>Train your people.</h3><p class="job">Can my staff use it without getting it wrong?</p><p class="look">Look at: the "Would you send this?" example</p></div>
+      <div class="side"><span class="pill none">No button</span><span class="tag">Chapter idea approved</span></div></div></li>
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>Then, put it to work.</h3><p class="job">What does everyday use look like?</p><p class="look">Look at: customer replies, meeting notes, checklists</p></div>
+      <div class="side"><span class="pill none">No button</span><span class="tag">Chapter idea approved</span></div></div></li>
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>Free cheat sheets.</h3><p class="job">Can I try it before I talk to anyone?</p><p class="look">Look at: five logos, a small picture of the two-page sheet</p></div>
+      <div class="side"><span class="pill ask">Get the sheet for your AI</span><span class="tag">Placement approved</span></div></div></li>
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>Hi, I'm Brad.</h3><p class="job">Who is this person?</p><p class="look">Look at: Brad's photo and three short lines (Brad supplies them)</p></div>
+      <div class="side"><span class="pill">More about Brad</span><span class="tag">New idea</span></div></div></li>
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>Plain answers.</h3><p class="job">Can I read more first?</p><p class="look">Look at: three blog articles. Optional.</p></div>
+      <div class="side"><span class="pill">Read an article</span><span class="tag">Recommended</span></div></div></li>
+    <li><div class="rail"><span class="dot"></span><span class="line"></span></div>
+      <div class="screen"><div><h3>Let's start with your business.</h3><p class="job">Ready to talk?</p><p class="look">Look at: a short line on what the call is, and a how-pricing-works link</p></div>
+      <div class="side"><span class="pill ask">Book a 15-minute intro</span><span class="pill">Or a free cheat sheet</span><span class="tag">Words approved</span></div></div></li>
+  </ol>
+</section>
+
+<section aria-labelledby="h-ladder">
+  <div class="sec-head"><p class="eyebrow">Picture 3</p><h2 id="h-ladder">The ladder: stranger to client</h2>
+  <p>Each step is a small ask. The top is easy and free. The bottom is the work itself. Gold is where most new visitors start.</p></div>
+  <div class="ladder">
+    <div class="rung r1 main"><div><h3>Free cheat sheet <span class="badge">Recommended</span></h3><p class="who">For anyone who uses an AI tool</p></div>
+      <div class="gets"><span><b>They get:</b> two pages for their tool</span><span><b>Brad gets:</b> an email address and permission to write</span><span><b>Where:</b> home logos, tool pages, blog endings</span></div></div>
+    <svg class="chev" width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M2 2l9 9 9-9" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+    <div class="rung r2"><div><h3>Free 15-minute intro <span class="badge">Words approved</span></h3><p class="who">For someone who wants to talk</p></div>
+      <div class="gets"><span><b>They get:</b> a friendly talk, nothing to prepare</span><span><b>Brad gets:</b> a feel for fit</span><span><b>Where:</b> menu, last home screen, every page end</span></div></div>
+    <svg class="chev" width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M2 2l9 9 9-9" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+    <div class="rung r3"><div><h3>Safe-setup session <span class="badge">Recommended</span></h3><p class="who">Price not set. Brad decides.</p></div>
+      <div class="gets"><span><b>They get:</b> accounts, privacy and rules made safe</span><span><b>Brad gets:</b> a smaller first paid job</span><span><b>Where:</b> Services, Pricing, after the intro</span></div></div>
+    <svg class="chev" width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M2 2l9 9 9-9" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+    <div class="rung r4"><div><h3>Setup and training <span class="badge">Approved</span></h3><p class="who">Fixed quote after discovery</p></div>
+      <div class="gets"><span><b>They get:</b> assess, make safe, train, then workflows; three handover documents</span><span><b>Where:</b> Services, Pricing, home chapters</span></div></div>
+    <svg class="chev" width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M2 2l9 9 9-9" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+    <div class="rung r5"><div><h3>Monthly support <span class="badge">Approved</span></h3><p class="who">At least six months</p></div>
+      <div class="gets"><span><b>They get:</b> Brad as their AI support person</span><span><b>Where:</b> Services, Pricing</span></div></div>
+    <svg class="chev" width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M2 2l9 9 9-9" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+    <div class="rung r6"><div><h3>Bigger projects <span class="badge">Approved</span></h3><p class="who">Scoped and quoted one by one</p></div>
+      <div class="gets"><span><b>They get:</b> connections to other tools, custom builds</span><span><b>Where:</b> a mention on Services only</span></div></div>
+  </div>
+</section>
+
+<section aria-labelledby="h-journeys">
+  <div class="sec-head"><p class="eyebrow">Picture 4</p><h2 id="h-journeys">Three visitors, three routes</h2>
+  <p>Example visitors, not real clients. Gold boxes mark where they might leave. Teal boxes show what brings them back.</p></div>
+
+  <article class="journey">
+    <h3>The owner</h3>
+    <p class="who-line">Runs a small trades business. Searches Google, wary of looking foolish with AI.</p>
+    <ul class="flow">
+      <li><div class="step"><b>Searches "AI setup Auckland"</b>Lands on a blog article</div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li><div class="step"><b>Home, first screen</b>Taps the logo for the AI they use</div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li><div class="step"><b>Tool page</b>Reads the worked example<span class="flag">Might leave: no price anywhere</span><span class="back">Back: "How pricing works" and a plain line on cost</span></div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li><div class="step"><b>Asks for the cheat sheet</b>Enters email, confirms<span class="flag">Might leave: never confirms</span><span class="back">Back: "Check your email" page</span></div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li><div class="step"><b>Tips, then an invitation</b>One email about day ten<span class="flag">Might leave: goes quiet</span><span class="back">Back: monthly tip</span></div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li class="end"><div class="step"><b>Books the 15-minute intro</b>Then a safe-setup session or a quote</div></li>
+    </ul>
+  </article>
+
+  <article class="journey">
+    <h3>The IT or office manager</h3>
+    <p class="who-line">Sent the link by the owner. Needs to check it is safe before saying yes.</p>
+    <ul class="flow">
+      <li><div class="step"><b>Opens the owner's link</b>Lands on Services</div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li><div class="step"><b>Reads the four steps</b>Looks for "make it safe", access and who owns accounts</div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li><div class="step"><b>Checks Privacy</b>What is collected, where, how long<span class="flag">Might leave: still a review notice</span><span class="back">Back: a real privacy page</span></div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li><div class="step"><b>Looks at About</b>Who is Brad?<span class="flag">Might leave: no photo or story</span><span class="back">Back: Brad's photo and short account</span></div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li class="end"><div class="step"><b>Tells the owner yes</b>Or books the intro for them. May take the safety checklist.</div></li>
+    </ul>
+  </article>
+
+  <article class="journey">
+    <h3>The staff member</h3>
+    <p class="who-line">A colleague shared a cheat sheet. Wants one useful task today.</p>
+    <ul class="flow">
+      <li><div class="step"><b>Opens a shared cheat sheet</b>Reads it online, free</div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li><div class="step"><b>Tries the first task</b>Checks the answer<span class="flag">Might leave: reads once, never returns</span><span class="back">Back: the PDF by email, and tips</span></div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li><div class="step"><b>Sees "Want this built around your business?"</b>At the end of the sheet<span class="flag">Might leave: not their decision</span><span class="back">Back: forwards the link to the owner</span></div></li>
+      <li class="arrow-wrap"><span class="arrow"><svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h18M12 2l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></li>
+      <li class="end"><div class="step"><b>The owner arrives</b>And follows the owner's route</div></li>
+    </ul>
+  </article>
+</section>
+
+<section class="open" aria-labelledby="h-open">
+  <div class="sec-head"><h2 id="h-open">Waiting on Brad</h2>
+  <p>Seven questions only Brad can answer. Each has a recommended answer in the strategy document.</p></div>
+  <ul>
+    <li>Which email tool to use. Nothing collects an email until this is chosen.</li>
+    <li>Whether the safe-setup session is a separate paid step, and its price.</li>
+    <li>Whether to show any price, even "from".</li>
+    <li>How many free intro calls a week Brad can take.</li>
+    <li>Brad's story and photo for About and the home page.</li>
+    <li>How long to keep email addresses.</li>
+    <li>Whether the printable PDF is sent by email only.</li>
+  </ul>
+  <p class="note" style="margin-top:20px">Not tested with real visitors. The new pictures for the home page are still in the image review, so the layout is not final.</p>
+</section>
+</main>

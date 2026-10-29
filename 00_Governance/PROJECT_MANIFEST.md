@@ -1,5 +1,50 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Palette test ready, waiting for Brad | 29 October 2026
+
+Manifest v4.64. CE-S338-PALETTETEST-20261029-5e1b (Claude, Opus 5.5). Status: Review. Three palettes on the home first screen beside today's page: 1 Kōwhai with pale tints removed (D-HOMEPLAN-335-9d2c) and photo matched, 2 Bush, 3 Ironsand (new proposal). Output `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/` (compare.html, option pages, screenshots, palettes.py, results.txt, REVIEW.md). No change to `Website_v8_2_First_Screen_Copy` or `Current/`.
+- Found: the pale blue is Foam, Chalk and Mist; the purple is in the heatmap photo. The old-colour SVGs are not on the home page.
+- Checks: all first-screen text pairs pass, lowest 5.83 to 1; colour-blind weakest 4.92; five logos visible; 390 px no sideways scroll. Not checked: print, email, other pages, other photos, readers.
+- One next action: Brad reviews compare.html and confirms an option (recommended: 1). Approval gate: a yes makes it the proposed palette and permits the redo list only.
+- Changed: new review folder; `.claude/launch.json` gained `palette-test`; this manifest, `NEXT_SESSION.md`, `NEXT_SESSION_MANIFEST.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_PALETTE_TEST_READY.md`; prompt `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_REDO_PLAN.md`.
+- Saving: review folder, checkpoint and prompts saved; shared records local only, because they also carry the unsaved website-strategy edits.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the redo list is planning from known records.
+
+## Website strategy written, waiting for Brad | 29 October 2026
+
+Manifest v4.63. CE-WEBSTRATEGY-20261029-4200 (Claude). Status: Review. The website strategy and its diagrams are written; no website file, kit or picture was changed. Strategy: `00_Governance/Reviews/CE-WEBSTRATEGY-20261029-4200/WEBSITE_STRATEGY.md` (purpose, visitors, angle, ladder of six asks, all 21 live pages, after-the-website steps, 9 approved / 13 recommended / 7 new-idea decisions, 7 open questions). Diagrams: `WEBSITE_STRATEGY_DIAGRAMS.html` in the same folder, private Artifact https://claude.ai/artifact/KvyFW3qRdB2cSSQZmzDnmg. Checked: 21 live pages counted by `find`; NZ email consent rules read from the DIA page; MBIE AI pilot read from the Beehive release; six NZ/AU peer sites read briefly. Not checked: real visitors, peer results, whether the MBIE pilot is open, the penalty figure against the Act, the diagrams at every width. Not saved to GitHub (routine save not run).
+- One next action: Brad reviews the strategy and answers the seven open questions. Approval gate: Brad approves before any page changes; page work then follows one page at a time (R13).
+- Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-WEBSTRATEGY-4200_STRATEGY_READY.md`; prompt `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_REVIEW_AND_NEXT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: editing the strategy from Brad's answers and recording the approval; the later home page build should use Claude Opus 5.5, high.
+
+
+## Six industry image prompts prepared | 29 October 2026
+
+Manifest v4.61. CE-IMAGE-PROMPTS-20261029-c6d4. Prompt preparation COMPLETE; six text assets Review; image generation NOT RUN. Brad requested six full prompts for a new session. Consultant/builder, dentist/patient, mechanic and two distinct tourism scenes supplied five; florist added as Codex's stated sixth-scene assumption. Saved: `01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/`, individual full prompts and a combined copy-ready TXT, use notes and checks. Each repeats the heatmap/reference/photographic rules and asks for actual file verification at exact 2048 × 1152, disclosing any enlargement. Counts, full wording and matching collection checked. No image, website, master-standard or publication change. S337 home-page review and prior image selection remain independent. One next action for this pack: Brad uploads a reference and pastes his chosen prompt into a new session. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGE-PROMPTS-c6d4_PROMPTS_READY.md`; prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGE-PROMPTS-c6d4_NEW_SESSION.md`. Remote scope/exclusions: task SAVE_RECEIPT.md after verification.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: generate a chosen scene, then check style and actual output dimensions.
+
+
+## Website strategy comes first | 29 October 2026
+
+Manifest v4.62 (renumbered from a duplicate v4.61). CE-WEBSTRATEGY-20261029-4200 (Claude). Brad rejected the S337 home page copy (text-only screens, more change than asked) and said there is no website strategy, so changes are guesses. The S337 copy `01_Brand_System/Website_v8_2_First_Screen_Copy/` is history only; do not build from it. Working copy unchanged.
+- One next action: write the website strategy (purpose, drivers, values, marketing angle, page-by-page elements and copy, ladder of asks, sitemap, flow and journey diagrams). Build nothing.
+- Fact for the strategy: guide and contact forms are in preview mode, so no email is collected yet.
+- Approval gate: Brad approves the strategy before any page changes.
+- Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-337-9d2c_COPY_REJECTED_STRATEGY_NEXT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_WEBSITE_STRATEGY.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: marketing strategy and linked journey decisions across the whole site, not a page edit.
+
 ## Home first screen on a copy | 29 October 2026
 
 Manifest v4.60. CE-S307-LOGOKIT-20261028-9d2c, S336 and S337 (Claude).

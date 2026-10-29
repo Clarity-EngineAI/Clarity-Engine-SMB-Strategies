@@ -2228,3 +2228,14 @@ Four exact 2048 × 1152 PNGs Review at `01_Brand_System/Review/CE-IMAGES-2026102
 
 - CE-S307-LOGOKIT-20261028-9d2c, 29 October 2026, S336: first-screen words approved (D-FIRSTWORDS-336-9d2c). Prompt: `Sessions/Prompts/2026-10-29-336-9d2c_FIRST_SCREEN_COPY.md`. Checkpoint: `Sessions/Checkpoints/2026-10-29-336-9d2c_FIRST_SCREEN_WORDS_APPROVED.md`. Snippet: Home first screen on a copy: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 - CE-S307-LOGOKIT-20261028-9d2c, 29 October 2026, S337: first-screen words built on a copy, `01_Brand_System/Website_v8_2_First_Screen_Copy/`. Prompt: `Sessions/Prompts/2026-10-29-337-9d2c_FIRST_SCREEN_REVIEW.md`. Checkpoint: `Sessions/Checkpoints/2026-10-29-337-9d2c_FIRST_SCREEN_COPY_BUILT.md`. Snippet: Home first screen review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Model: Claude Sonnet 5.5, medium.
+
+
+## 29 October 2026 | CE-IMAGE-PROMPTS-20261029-c6d4 | six full image prompts ready
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGE-PROMPTS-c6d4_NEW_SESSION.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGE-PROMPTS-c6d4_PROMPTS_READY.md`.
+Snippet: Industry image generation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Six prompt assets Review at `01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/`; images not generated. Next: Brad uses a chosen prompt with a heatmap reference in a new session. Existing website/image gates independent. Model gpt-6.1-sol, medium reasoning.
+- CE-WEBSTRATEGY-20261029-4200, 29 October 2026: Brad rejected the S337 copy; website strategy with diagrams comes next, nothing built. Prompt: `Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_WEBSITE_STRATEGY.md`. Checkpoint: `Sessions/Checkpoints/2026-10-29-337-9d2c_COPY_REJECTED_STRATEGY_NEXT.md`. Snippet: Website strategy: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Model: Claude Opus 5.5, high.
+- CE-WEBSTRATEGY-20261029-4200 (strategy written), 29 October 2026: website strategy and diagrams written, nothing built; Brad reviews. Prompt: `Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_REVIEW_AND_NEXT.md`. Checkpoint: `Sessions/Checkpoints/2026-10-29-WEBSTRATEGY-4200_STRATEGY_READY.md`. Snippet: Strategy review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Model: Claude Sonnet 5.5, medium.
+- CE-S338-PALETTETEST-20261029-5e1b, 29 October 2026: palette test built (Kōwhai matched, Bush, Ironsand), nothing changed on the site; Brad picks. Prompt: `Sessions/Prompts/2026-10-29-PALETTE-5e1b_REDO_PLAN.md`. Checkpoint: `Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_PALETTE_TEST_READY.md`. Snippet: Palette redo plan: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Model Claude Sonnet 5.5, medium.

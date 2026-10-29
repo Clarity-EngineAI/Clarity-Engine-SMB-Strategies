@@ -1,3 +1,77 @@
+# Current task: Brad picks a colour option
+
+In plain words: three colour options sit side by side on the home first screen, next to today's page. Brad picks one, or says what to change.
+
+29 October 2026. CE-S338-PALETTETEST-20261029-5e1b. Manifest v4.64. Status: Review. Nothing on the website or in the brand kit was changed.
+
+Look at: `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/compare.html` (serve `01_Brand_System` on port 18338; command in `REVIEW.md`, same folder).
+Recommendation: option 1, Kōwhai with the pale tints taken out and the photo matched. Downside: the dark stays a cool blue-green black.
+Decision needed: Brad confirms option 1, or names option 2 (Bush), option 3 (Ironsand) or a change.
+
+After a yes: Palette redo plan: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_REDO_PLAN.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_PALETTE_TEST_READY.md`.
+
+The website strategy review below is still open and separate.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the redo list is planning from known records; recolouring later can also go to Sonnet.
+
+## Still open: Brad reviews the website strategy
+
+
+In plain words: the website strategy and its diagrams are written. Brad reviews them and answers seven questions before any page changes.
+
+29 October 2026. CE-WEBSTRATEGY-20261029-4200. Manifest v4.63. Nothing on the website was changed.
+
+Strategy review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Strategy: `00_Governance/Reviews/CE-WEBSTRATEGY-20261029-4200/WEBSITE_STRATEGY.md`. Diagrams: https://claude.ai/artifact/KvyFW3qRdB2cSSQZmzDnmg (file `WEBSITE_STRATEGY_DIAGRAMS.html`, same folder).
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_REVIEW_AND_NEXT.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-WEBSTRATEGY-4200_STRATEGY_READY.md`.
+
+Not saved to GitHub yet. First job next session if Brad agrees: the routine save.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: editing the strategy from Brad's answers and recording the approval; the home page build after that should use Claude Opus 5.5, high.
+
+## Superseded: write the website strategy (done in CE-WEBSTRATEGY-20261029-4200)
+
+
+In plain words: Brad rejected the home page copy and asked for a full website strategy first, so changes stop being guesses. Build nothing until he approves it.
+
+29 October 2026. CE-WEBSTRATEGY-20261029-4200. The S337 copy (`01_Brand_System/Website_v8_2_First_Screen_Copy/`) is history only. Working copy unchanged.
+
+Website strategy: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_WEBSITE_STRATEGY.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-337-9d2c_COPY_REJECTED_STRATEGY_NEXT.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: marketing strategy and linked journey decisions across the whole site, not a page edit.
+
+## Superseded: home page copy review (S337)
+
+# Codex image prompt pack complete
+
+29 October 2026. CE-IMAGE-PROMPTS-20261029-c6d4. Six full prompts saved for a new session: consultant/builder, dentist, mechanic, tourism booking, guided walk and florist (the stated sixth-scene addition). [Copy the full set](../01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SIX_INDUSTRY_IMAGE_PROMPTS.txt). No new images generated.
+
+One next action for this pack: Brad uploads an existing heatmap reference in a new session and pastes the full prompt he wants to run. Prompt preparation only; generated-image review and any website/publication decision remain separate. The project's home-page review stays preserved below.
+
+Industry image generation: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGE-PROMPTS-c6d4_NEW_SESSION.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGE-PROMPTS-c6d4_PROMPTS_READY.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: generate a chosen scene, then check style and actual output dimensions.
+
+## Preserved current Claude home-page review
+
 # Current task: Brad reviews the home page copy
 
 In plain words: the approved first-screen words are on a copy of the home page, beside today's unchanged page. Brad looks and says yes or what to change.
