@@ -127,8 +127,9 @@ img,svg{display:block}
 /* Close: the ask, now earned */
 .close{position:relative;overflow:hidden;isolation:isolate;background:var(--tide);color:var(--white);padding:clamp(96px,13vw,180px) var(--gutter)}
 .close .engine{width:min(900px,120vw);left:max(-26vw,-320px);bottom:-40%}
-.close .engine path{fill:rgba(255,255,255,.07)}
-.close .engine .dot{fill:rgba(255,255,255,.07)}
+.close .engine svg{opacity:.07}
+.close .engine path{fill:var(--white)}
+.close .engine .dot{fill:var(--white)}
 .close-copy{margin-left:auto;max-width:660px}
 .close h2{font-size:var(--h2);line-height:1.02;letter-spacing:-.02em}
 .close .lead{margin-top:24px;color:var(--foam)}
