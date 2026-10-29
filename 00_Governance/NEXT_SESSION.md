@@ -1,8 +1,8 @@
 # Next session
 
-In plain words: the website audit is done (15 out of 20, Good). Brad approves the fix list, then the fixes are made.
+In plain words: the website audit is done (15 out of 20, Good) and Brad approved the P1 and P2 fixes; the fixes are next.
 
-**Latest (29 October 2026, S333):** Done: TypeUI tools listed (connected, signed in, nothing uploaded); impeccable audit over all 22 pages at desktop and phone width. Report: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_AUDIT.md`. Site unchanged. Decision needed: Brad approves the fix list (recommended: all P1 and P2, keep the curved header notch as a written exception).
+**Latest (29 October 2026, S333):** Done: TypeUI tools listed (connected, signed in, nothing uploaded); impeccable audit over all 22 pages at desktop and phone width. Report: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_AUDIT.md`. Site unchanged. Brad approved all P1 and P2 fixes and keeping the curved header notch as a written exception (D-AUDITFIX-333-9d2c). Decision needed: none.
 
 Website audit fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-333-9d2c_WEBSITE_FIXES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-333-9d2c_WEBSITE_AUDIT_DONE.md`.
 
