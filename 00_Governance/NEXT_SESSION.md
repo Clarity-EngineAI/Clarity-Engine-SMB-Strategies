@@ -1,5 +1,16 @@
 # Next session
 
+In plain words: the website audit fixes (items 1 to 8) are done and the site scores 17 out of 20; Brad reviews the fixed site next.
+
+**Latest (29 October 2026, S334):** Done: P1 and P2 audit fixes on the website working copy; notch exception written into the kit and TypeUI package. Record: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_FIX_RECORD.md`. Not done: P3 items 9 to 14 (not approved), copy suggestions, F4b PDFs, TypeUI upload. Decision needed: Brad reviews the fixed site (run it at http://localhost:18309), then says whether to do P3 items 9 to 14.
+
+Website review and P3 choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-334-9d2c_WEBSITE_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-334-9d2c_WEBSITE_FIXES_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: Brad's review, then bounded P3 fixes from a measured list.
+
+## Earlier: S333
 In plain words: the website audit is done (15 out of 20, Good) and Brad approved the P1 and P2 fixes; the fixes are next.
 
 **Latest (29 October 2026, S333):** Done: TypeUI tools listed (connected, signed in, nothing uploaded); impeccable audit over all 22 pages at desktop and phone width. Report: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_AUDIT.md`. Site unchanged. Brad approved all P1 and P2 fixes and keeping the curved header notch as a written exception (D-AUDITFIX-333-9d2c). Decision needed: none.

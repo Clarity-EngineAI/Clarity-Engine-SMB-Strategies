@@ -12,7 +12,7 @@ metadata:
   textColorReference: "#051C1F"
   typographyScale: "PP Frama Regular 400 headings; PP Neue Montreal Regular 400 reading text, Medium 500 for buttons and labels. See components/typography.md."
   spacingScale: "Keep the existing page-specific px/vw spacing and breakpoints in components/layout.md; no new grid."
-  radiusScale: "4 px (--r) on everything; 50% circles only. Desktop header notch keeps 24 px lower corners. See components/surfaces.md."
+  radiusScale: "4 px (--r) on everything; 50% circles only. The desktop header notch keeps 24 px lower corners as the one written exception (D-AUDITFIX-333-9d2c). See components/surfaces.md."
 ---
 # Clarity Engine website
 

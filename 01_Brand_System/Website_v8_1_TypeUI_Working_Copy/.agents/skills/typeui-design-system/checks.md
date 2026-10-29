@@ -12,7 +12,7 @@ Use the impeccable skill for every design review: `audit` for technical quality,
 2. One kōwhai moment per view: at desktop and 375 px, scroll the page and count gold buttons, bands and panels in each screen. Never two.
 3. Fonts: PP Frama for headings at 400, PP Neue Montreal for text. The browser reports the brand fonts loaded, not Arial.
 4. Logo: kit SVG lockup, black on light and white on dark, at least 32 px tall, no invert filter.
-5. Corners 4 px; no new shadows, gradients, glass or side bars.
+5. Corners 4 px, with one written exception: the desktop header notch keeps its 24 px curved lower corners (D-AUDITFIX-333-9d2c). No new shadows, gradients, glass or side bars.
 
 ## Page checks
 

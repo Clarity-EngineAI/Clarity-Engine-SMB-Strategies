@@ -4,7 +4,7 @@
 
 One corner size: 4 px, the `--r` token, on buttons, fields, panels, bands, tabs, footer and picture frames. Circles (`50%`) stay for round marks and dots.
 
-Two exceptions in the source today: the desktop header notch keeps 24 px lower corners in `style.css` (it drops to 4 px at the phone breakpoint), and the homepage header uses `calc(1.5 * var(--u))`. Treat these as known and ask before changing them.
+One written exception (D-AUDITFIX-333-9d2c, Brad, 29 October 2026): the desktop header notch keeps 24 px lower corners in `style.css` (it drops to 4 px at the phone breakpoint), and the homepage header uses `calc(1.5 * var(--u))`. Treat these as known and ask before changing them.
 
 ## Lines
 
