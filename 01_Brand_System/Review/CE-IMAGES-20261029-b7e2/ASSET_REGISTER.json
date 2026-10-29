@@ -1,0 +1,83 @@
+{
+  "task": "CE-IMAGES-20261029-b7e2",
+  "state": "Review",
+  "assets": [
+    {
+      "id": "01-trades-office-hero",
+      "source": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/01-trades-office.png",
+      "kind": "Original scene, direct dimension-only enlargement",
+      "source_sha256": "b241911235133cd8afab12eee34c3a2841700338a2ff9fdb0c1f41190d01e4c1",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "resampled_dimensions": [
+        2048,
+        1152
+      ],
+      "file": "assets/01-trades-office-hero-2048x1152.png",
+      "width": 2048,
+      "height": 1152,
+      "bytes": 3193607,
+      "sha256": "01aafaddbebecf6aa2859892a3c7ab0851fe5177480335a58662c1d6567d6266"
+    },
+    {
+      "id": "02-site-office-writing-phone",
+      "source": "/Users/admin/.codex/generated_images/01a185c9-1442-7e70-9a81-45443da42a52/exec-f86bf73a-68dc-4d31-aa91-a701f94d4866.png",
+      "kind": "Built-in image_gen, mobile phone correction applied",
+      "source_sha256": "b85723a510244396f811e344325325ce0454eed1ed2f9db27d26c0b7f8c6acd5",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "resampled_dimensions": [
+        2048,
+        1152
+      ],
+      "file": "assets/02-site-office-writing-phone-2048x1152.png",
+      "width": 2048,
+      "height": 1152,
+      "bytes": 2965303,
+      "sha256": "2bfbdca7374d211bda3ea3e646564930e4f113bba2688963084294404d113267"
+    },
+    {
+      "id": "03-construction-writing-laptop",
+      "source": "/Users/admin/.codex/generated_images/01a185c9-1442-7e70-9a81-45443da42a52/exec-77989ea5-4e9c-4775-b253-c1f1f10bad5e.png",
+      "kind": "Built-in image_gen, laptop correction applied",
+      "source_sha256": "eb1272e0a3cea5f8c8f1bdccf9b1a4727be6648a8f38bfe2c9987dcade7ae837",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "resampled_dimensions": [
+        2048,
+        1152
+      ],
+      "file": "assets/03-construction-writing-laptop-2048x1152.png",
+      "width": 2048,
+      "height": 1152,
+      "bytes": 2995819,
+      "sha256": "48acf542730ef5a156bcf913dca4054f208b9f097d425a1f36267019cec402d0"
+    },
+    {
+      "id": "04-van-phone-and-pad",
+      "source": "/Users/admin/.codex/generated_images/01a185c9-1442-7e70-9a81-45443da42a52/exec-5ee4b492-e81b-4adc-ac25-d70c79f4cf5f.png",
+      "kind": "Built-in image_gen",
+      "source_sha256": "d4c8626dd13b8abca4c0e2216287d133a8ffee95ec2d1aaee4ec720ccd932954",
+      "native_dimensions": [
+        1672,
+        941
+      ],
+      "resampled_dimensions": [
+        2048,
+        1152
+      ],
+      "file": "assets/04-van-phone-and-pad-2048x1152.png",
+      "width": 2048,
+      "height": 1152,
+      "bytes": 3336044,
+      "sha256": "a0cd6d6a73fb7e18c568e21b0fd8885b67da139ce82353eb8ae7d52db10e2cc3"
+    }
+  ],
+  "export": "macOS sips dimension-only enlargement to width 2048. Height rounded to 1152; subsequent exact-size crop command made no change because intermediate size already matched. All exports verified 2048x1152. Interpolated enlargement adds no new scene detail."
+}
