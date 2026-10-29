@@ -1,0 +1,29 @@
+{
+  "id": "07",
+  "prompt": "07-tourism-bicycle-hire.txt",
+  "image": "07-tourism-bicycle-hire.png",
+  "expected": [
+    1024,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 1,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-0c7e1f66-06dc-4dab-984a-a8c779beff1d.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/07-tourism-bicycle-hire.png",
+  "native": [
+    1254,
+    1254
+  ],
+  "saved": [
+    1024,
+    1024
+  ],
+  "resampling": "sips dimension-only resampling; no added detail",
+  "sha256": "7f21d333978f0d730280a06d2616447ed86599ef0ac933d39a1052b2a3a30865",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/07-tourism-bicycle-hire.txt",
+  "saved_utc": "2026-10-29T21:22:36.127835+00:00",
+  "visual_check": "Pending saved-export inspection",
+  "failed_checks": "Large bright background block behind faces in treatment proof",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/07-attempt1/07-tourism-bicycle-hire.png"
+}

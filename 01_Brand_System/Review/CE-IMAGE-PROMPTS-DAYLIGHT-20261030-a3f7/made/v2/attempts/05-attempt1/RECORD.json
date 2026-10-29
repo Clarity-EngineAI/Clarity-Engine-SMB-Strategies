@@ -1,0 +1,30 @@
+{
+  "id": "05",
+  "prompt": "05-mechanic-at-bench.txt",
+  "image": "05-mechanic-at-bench.png",
+  "expected": [
+    1024,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 1,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-3f36bc8a-60bd-4e5f-9802-068e679c27bc.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/05-mechanic-at-bench.png",
+  "native": [
+    1254,
+    1254
+  ],
+  "saved": [
+    1024,
+    1024
+  ],
+  "resampling": "sips dimension-only resampling; no added detail",
+  "sha256": "57c28c9bbdff91948f49e0c9f1702c11ae590e667af8c5f69eb0dbd24724503f",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/05-mechanic-at-bench.txt",
+  "saved_utc": "2026-10-29T21:27:47.358609+00:00",
+  "visual_check": "Pending saved-export inspection",
+  "correction_required": "Regenerate with clearly different face and short hair: first mechanic resembles the electrician.",
+  "failed_checks": "Repeated face and tied-up hair too similar to electrician and site builder",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/05-attempt1/05-mechanic-at-bench.png"
+}

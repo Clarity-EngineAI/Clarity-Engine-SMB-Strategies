@@ -1,0 +1,32 @@
+{
+  "id": "03",
+  "prompt": "03-consultant-and-builder-onsite.txt",
+  "image": "03-consultant-and-builder-onsite.png",
+  "expected": [
+    1536,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 2,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-35edee67-8342-4a4b-bfdd-9cd7872c6178.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/03-consultant-and-builder-onsite.png",
+  "native": [
+    1536,
+    1024
+  ],
+  "saved": [
+    1536,
+    1024
+  ],
+  "resampling": "None",
+  "sha256": "5f7129766278cf6141e2bd95e499e6d28e1f5deb4dee14888a974b20f4f2dbee",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/03-attempt2-edit.txt",
+  "saved_utc": "2026-10-29T21:29:41.115300+00:00",
+  "visual_check": "Pending revised-export inspection",
+  "earlier_attempts": [
+    "attempts/03-attempt1"
+  ],
+  "failed_checks": "Attempt 2 sky still made broad gold area under treatment; final attempt darkens sky only",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/03-attempt2/03-consultant-and-builder-onsite.png"
+}

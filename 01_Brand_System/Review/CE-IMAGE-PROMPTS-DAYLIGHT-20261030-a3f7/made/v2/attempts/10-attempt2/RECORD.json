@@ -1,0 +1,32 @@
+{
+  "id": "10",
+  "prompt": "10-team-whiteboard-session.txt",
+  "image": "10-team-whiteboard-session.png",
+  "expected": [
+    1536,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 2,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-1f2da262-0500-452f-8106-aa967dbd9d4a.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/10-team-whiteboard-session.png",
+  "native": [
+    1536,
+    1024
+  ],
+  "saved": [
+    1536,
+    1024
+  ],
+  "resampling": "None",
+  "sha256": "9eca9a0f222316b8db1b63a94175fd732a67fe0ff4c5b6dc987700292fad2f86",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/10-attempt2-regenerate.txt",
+  "saved_utc": "2026-10-29T21:31:11.553188+00:00",
+  "visual_check": "Pending revised-export inspection",
+  "earlier_attempts": [
+    "attempts/10-attempt1"
+  ],
+  "failed_checks": "Whiteboard still made a large gold block in attempt 2; final attempt changes board exposure only",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/10-attempt2/10-team-whiteboard-session.png"
+}

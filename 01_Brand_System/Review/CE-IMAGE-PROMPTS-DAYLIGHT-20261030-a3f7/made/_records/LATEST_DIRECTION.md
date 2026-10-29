@@ -1,13 +1,9 @@
-# Clarity Engine latest image direction
+# Clarity Engine current photo-series direction
 
-30 October 2026. CE-DAYLIGHT-MADE-20261030-b2a9. Brad requested stopping production and a new-session prompt. No more image calls in this closing session.
+30 October 2026. Twelve v2 candidates and checks complete with recorded limitations. All Review, none approved. Current folder: `01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2`.
 
-Authoritative full continuation: /Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-b2a9_MANUAL_WORK_CONTINUE.md. Earlier CURRENT_BRIEF.md, CONTINUE.md, canonical prompts and PHOTOGRAPHER_LOCK.txt are superseded wherever they conflict with this full continuation. Do not resume only images labelled Pending: the ten existing images also need latest-direction review.
+Production authority: v2 manual-work continuation supplied by Brad. Current review prompt: `00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_REVIEW.md`. [Contact sheet](../v2/CONTACT_SHEET.png), [checks](../v2/REVIEW_CHECKS.md), [log](../MADE_LOG.md).
 
-Apply all together: original untreated Old references and one photographic family; natural visible faces; distinct people/ages/builds/genders; Māori, Pasifika and mixed-heritage NZ people as well as other NZ backgrounds; credible manual business tasks; tourism counters with travellers, not tramping; varied clothing beyond black with useful tonal detail for later treatment; no repeated yellow books/folders or forced mustard accents; stronger natural realism and no synthetic polish. No treatment now.
+One next action: Brad reviews the natural-colour set, especially 03 and 10. No automatic fourth attempt for either. Ramp choice, treatment acceptance, website use and publication remain separate. Shared NEXT_SESSION belongs to a concurrent track; this task-specific review prompt and pending additions preserve photo continuation.
 
-Ten images 01 to 10 exist, all Review, none accepted; 11 and 12 not generated. Six earlier outputs preserved. 06 is an operator alone and needs travellers/counter; 07 is still the rejected bush-track scene. Black clothing and yellow props remain in the current ten. No final gallery, treatment trial or website check was completed. Read the full continuation for exact sizes, source paths, state, checks and next action.
-
-Next: preserve current versions, rewrite contradictory production prompts, make a simple set-wide cast/clothes/manual-task/props plan, then continue in a new session. Preserve existing images and use a new versioned output folder. No additional permission is needed for that bounded image work. Brad reviews corrected images; website/treatment/publication remain separate.
-
-Recommended next-session model: gpt-6.1-sol. Reasoning level: medium. Reason: bounded image production and close visual checks against the complete brief.
+Recommended next-session model: gpt-6.1-sol. Reasoning level: medium. Reason: focused image review against a fixed plan.

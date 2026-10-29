@@ -1,0 +1,30 @@
+{
+  "id": "08",
+  "prompt": "08-florist-preparing-order.txt",
+  "image": "08-florist-preparing-order.png",
+  "expected": [
+    1024,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 1,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-c4807871-7763-44a7-a2f1-5d5e95fbe065.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/08-florist-preparing-order.png",
+  "native": [
+    1254,
+    1254
+  ],
+  "saved": [
+    1024,
+    1024
+  ],
+  "resampling": "sips dimension-only resampling; no added detail",
+  "sha256": "4901745493673b29c480a73a1814268bc422d51009f6d9a32498af5fcdaabedf",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/08-florist-preparing-order.txt",
+  "saved_utc": "2026-10-29T21:27:07.772617+00:00",
+  "visual_check": "Pending saved-export inspection",
+  "correction_required": "Remove unrequested flower in hair and make order-card writing loose abstract pen lines.",
+  "failed_checks": "Unrequested hair ornament and word-like text on order card",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/08-attempt1/08-florist-preparing-order.png"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "09",
+  "prompt": "09-insurance-advisor-and-couple.txt",
+  "image": "09-insurance-advisor-and-couple.png",
+  "expected": [
+    1536,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 1,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-e32d1f83-4ce5-4d0f-9c25-efc7e791144b.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/09-insurance-advisor-and-couple.png",
+  "native": [
+    1536,
+    1024
+  ],
+  "saved": [
+    1536,
+    1024
+  ],
+  "resampling": "None",
+  "sha256": "651bfa07cfbb225dbabd06787fd90ac0f5eba769a50f7a7b11822440da5d5452",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/09-insurance-advisor-and-couple.txt",
+  "saved_utc": "2026-10-29T21:30:18.743580+00:00",
+  "visual_check": "Pending saved-export inspection",
+  "failed_checks": "Pakeha client resembled builder; bright window background",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/09-attempt1/09-insurance-advisor-and-couple.png"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "02",
+  "prompt": "02-builder-in-office.txt",
+  "image": "02-builder-in-office.png",
+  "expected": [
+    1536,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 1,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-a1274173-89b2-458b-b7ac-702882a87c63.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/02-builder-in-office.png",
+  "native": [
+    1536,
+    1024
+  ],
+  "saved": [
+    1536,
+    1024
+  ],
+  "resampling": "None",
+  "sha256": "15b8900a7d7c4af6007b9c54ff8bd0747f94d60a445dc22b775934095bc3bab0",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/02-builder-in-office.txt",
+  "saved_utc": "2026-10-29T21:29:08.661971+00:00",
+  "visual_check": "Pending saved-export inspection",
+  "failed_checks": "First candidate loses head in wide crop",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/02-attempt1/02-builder-in-office.png"
+}
