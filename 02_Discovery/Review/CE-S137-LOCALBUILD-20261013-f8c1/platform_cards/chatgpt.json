@@ -1,0 +1,189 @@
+{
+  "card": "chatgpt",
+  "provider": "ChatGPT (OpenAI)",
+  "version": "1.0",
+  "status": "Review",
+  "checked_on": "2026-10-30",
+  "checked_by": "Claude, desk research on OpenAI's own pages. Not yet checked in a real account.",
+  "recheck_by": "2027-01-28",
+  "research_note": "revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/RESEARCH_CHATGPT.md",
+  "sources": {
+    "O1": {"title": "Plans and pricing", "url": "https://chatgpt.com/pricing"},
+    "O2": {"title": "ChatGPT Custom Instructions", "url": "https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions"},
+    "O3": {"title": "Projects in ChatGPT", "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"},
+    "O4": {"title": "Memory in ChatGPT", "url": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt"},
+    "O5": {"title": "Uploading files and audio to ChatGPT", "url": "https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt"},
+    "O6": {"title": "Using Library to manage files in ChatGPT", "url": "https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt"},
+    "O7": {"title": "Data controls in ChatGPT", "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"},
+    "O8": {"title": "How your data is used to improve model performance", "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"},
+    "O9": {"title": "Sharing conversations and scheduled tasks in ChatGPT", "url": "https://help.openai.com/en/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt"},
+    "O10": {"title": "Managing data, sharing, and privacy in ChatGPT Business", "url": "https://help.openai.com/en/articles/8798634-managing-data-sharing-and-privacy-in-chatgpt-business"},
+    "O11": {"title": "ChatGPT Business overview", "url": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview"},
+    "O12": {"title": "ChatGPT Business release notes", "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"},
+    "O13": {"title": "Downloading the ChatGPT macOS app", "url": "https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app"},
+    "O14": {"title": "Using the ChatGPT Windows app", "url": "https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app"},
+    "O15": {"title": "Business pricing", "url": "https://openai.com/business/pricing"}
+  },
+  "features": {
+    "custom_instructions": {
+      "name": "Account instructions",
+      "plain": "Standing notes ChatGPT reads before every chat, such as who you are and how you like replies.",
+      "steps": [
+        "On the web or desktop app, open Settings, then Personalization.",
+        "Check Enable customization is on.",
+        "Paste the agreed text into the Custom Instructions box and save.",
+        "On a phone, the same box is under Settings, then Customize ChatGPT."
+      ],
+      "sources": ["O2"]
+    },
+    "projects": {
+      "name": "Projects",
+      "plain": "A folder inside ChatGPT that keeps related chats, files and their own instructions together.",
+      "steps": [
+        "Create a new project. The Projects help page shows where the button is.",
+        "Open the project, select the ••• menu, then Project settings.",
+        "Paste the agreed project instructions. They apply only inside this project and replace the account instructions there."
+      ],
+      "sources": ["O3"]
+    },
+    "memory": {
+      "name": "Memory",
+      "plain": "Details ChatGPT carries from one chat to the next. It is context, not a record of the business.",
+      "steps": [
+        "Open Settings, then Personalization, then Memory.",
+        "Look at Reference saved memories and Reference chat history. Write down whether each is on or off.",
+        "Change them only after the owner agrees. A Temporary chat does not create or update memories."
+      ],
+      "sources": ["O4", "O3"]
+    },
+    "files": {
+      "name": "Files",
+      "plain": "Documents, spreadsheets and pictures added to a chat or project.",
+      "steps": [
+        "Add only files the owner has agreed can go into ChatGPT.",
+        "Use the attach button in a chat, or add files in the project.",
+        "Check the file name and one known fact in ChatGPT's answer."
+      ],
+      "sources": ["O5", "O6"]
+    },
+    "data_use": {
+      "name": "Training on your chats",
+      "plain": "Whether OpenAI may use your chats to improve its models.",
+      "steps": [
+        "Open Settings, then Data controls.",
+        "Find Improve the model for everyone. Write down whether it is on.",
+        "Turn it off if the owner agrees. It then applies on the web and phone for that account."
+      ],
+      "sources": ["O7", "O8"]
+    },
+    "sharing": {
+      "name": "Sharing",
+      "plain": "Sending someone a link to a chat, or sharing a whole project.",
+      "steps": [
+        "To share one chat, open it, select Share, then Create link or Copy link.",
+        "Read the chat first. Anyone who can open the link sees what it holds.",
+        "To see or delete links later, open Settings, then Data controls, then Shared links, Manage."
+      ],
+      "sources": ["O9", "O10", "O3"]
+    },
+    "desktop_app": {
+      "name": "Desktop app",
+      "plain": "ChatGPT as an app on a Mac or Windows computer.",
+      "steps": [
+        "Mac: needs macOS 14 or later. Download from OpenAI's help page link.",
+        "Windows: needs Windows 10 version 17763 or later. It comes from the Microsoft Store.",
+        "Sign in with the same account as the web, then check the account instructions show."
+      ],
+      "sources": ["O13", "O14"]
+    },
+    "phone_app": {
+      "name": "Phone app",
+      "plain": "ChatGPT on an iPhone or Android phone.",
+      "steps": [
+        "Install the official ChatGPT app from the phone's app store.",
+        "Sign in with the same account, then open Settings, then Customize ChatGPT, and check the instructions show."
+      ],
+      "sources": ["O2"]
+    }
+  },
+  "plans": {
+    "Free": {
+      "account_types": ["Personal"],
+      "features": {
+        "custom_instructions": {"state": "Available", "note": "Up to 1,500 characters.", "sources": ["O2"]},
+        "projects": {"state": "Available", "note": "Up to 5 files a project.", "sources": ["O1", "O3"]},
+        "memory": {"state": "Available", "note": "Limited on this plan.", "sources": ["O1"]},
+        "files": {"state": "Available", "note": "Only 3 uploads a day. 500 MB of file storage.", "sources": ["O5", "O6"]},
+        "data_use": {"state": "Available", "note": "Training is on until you turn it off.", "sources": ["O7"]},
+        "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
+        "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
+        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]}
+      }
+    },
+    "Go": {
+      "account_types": ["Personal"],
+      "features": {
+        "custom_instructions": {"state": "Available", "note": "Up to 1,500 characters.", "sources": ["O2"]},
+        "projects": {"state": "Available", "note": "Up to 25 files a project.", "sources": ["O1", "O3"]},
+        "memory": {"state": "Available", "note": "", "sources": ["O1"]},
+        "files": {"state": "Available", "note": "Up to 80 files every 3 hours. 4 GB of file storage.", "sources": ["O5", "O6"]},
+        "data_use": {"state": "Not checked", "note": "The pricing page says you can opt out. Whether it starts on was not checked.", "sources": ["O1"]},
+        "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
+        "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
+        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]}
+      }
+    },
+    "Plus": {
+      "account_types": ["Personal"],
+      "features": {
+        "custom_instructions": {"state": "Available", "note": "Up to 5,000 characters.", "sources": ["O2"]},
+        "projects": {"state": "Available", "note": "Up to 25 files a project.", "sources": ["O1", "O3"]},
+        "memory": {"state": "Available", "note": "Expanded memory on this plan.", "sources": ["O1"]},
+        "files": {"state": "Available", "note": "Up to 80 files every 3 hours. 20 GB of file storage.", "sources": ["O5", "O6"]},
+        "data_use": {"state": "Available", "note": "Training is on until you turn it off.", "sources": ["O7"]},
+        "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
+        "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
+        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]}
+      }
+    },
+    "Pro": {
+      "account_types": ["Personal"],
+      "features": {
+        "custom_instructions": {"state": "Available", "note": "Up to 5,000 characters.", "sources": ["O2"]},
+        "projects": {"state": "Available", "note": "Up to 40 files a project.", "sources": ["O1", "O3"]},
+        "memory": {"state": "Available", "note": "Expanded memory on this plan.", "sources": ["O1"]},
+        "files": {"state": "Available", "note": "Up to 80 files every 3 hours. 100 GB of file storage.", "sources": ["O5", "O6"]},
+        "data_use": {"state": "Available", "note": "Training is on until you turn it off.", "sources": ["O7"]},
+        "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
+        "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
+        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]}
+      }
+    },
+    "Business": {
+      "account_types": ["Business", "Managed by work or school"],
+      "features": {
+        "custom_instructions": {"state": "Available", "note": "Up to 5,000 characters. The workspace owner can also set workspace-wide instructions; their limit was not checked.", "sources": ["O2", "O12"]},
+        "projects": {"state": "Available", "note": "Up to 40 files a project. Projects follow the workspace settings.", "sources": ["O11", "O3"]},
+        "memory": {"state": "Available", "note": "The workspace owner may need to turn workspace memory on first.", "sources": ["O3", "O12"]},
+        "files": {"state": "Available", "note": "Up to 80 files every 3 hours. 20 GB of file storage.", "sources": ["O5", "O6"]},
+        "data_use": {"state": "Available", "note": "OpenAI does not train on Business workspace content by default.", "steps": ["There is no switch to change. Write down that the account is a Business workspace and the date you checked."], "sources": ["O8", "O11"]},
+        "sharing": {"state": "Available", "note": "Shared links open only for people in the same workspace.", "sources": ["O10", "O3"]},
+        "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
+        "phone_app": {"state": "Available", "note": "", "sources": ["O15"]}
+      }
+    },
+    "Enterprise": {
+      "account_types": ["Business", "Managed by work or school"],
+      "features": {
+        "custom_instructions": {"state": "Available", "note": "Up to 5,000 characters.", "sources": ["O2"]},
+        "projects": {"state": "Available", "note": "Up to 40 files a project. Projects follow the workspace settings.", "sources": ["O3"]},
+        "memory": {"state": "Available", "note": "Memory must also be turned on in Workspace settings.", "sources": ["O3"]},
+        "files": {"state": "Not checked", "note": "Upload limits apply. File storage size was not checked.", "sources": ["O5"]},
+        "data_use": {"state": "Available", "note": "OpenAI does not train on Enterprise workspace content by default.", "steps": ["There is no switch to change. Write down that the account is an Enterprise workspace and the date you checked."], "sources": ["O8"]},
+        "sharing": {"state": "Not checked", "note": "Enterprise sharing has its own help page, not read.", "sources": ["O9"]},
+        "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
+        "phone_app": {"state": "Available", "note": "", "sources": ["O15"]}
+      }
+    }
+  }
+}
