@@ -1,0 +1,231 @@
+[
+  {
+    "id": "01",
+    "prompt": "01-tradesperson-in-van.txt",
+    "image": "01-tradesperson-in-van.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "scene": "Tradesperson working from a van on their phone",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+    "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-c321e568-b5f8-4f2d-8f33-60fe040afea5.png",
+    "sha256": "ee5a9df6188fc9265c8c74b4d7d539d82b34ecfe4db5ee7ebe7ed308b38d17ba",
+    "saved_utc": "2026-10-29T20:45:52.694993+00:00",
+    "visual_check": "Pending"
+  },
+  {
+    "id": "02",
+    "prompt": "02-builder-in-office.txt",
+    "image": "02-builder-in-office.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Review",
+    "scene": "Builder at a desk with construction outside the window",
+    "native": [
+      1536,
+      1024
+    ],
+    "saved": [
+      1536,
+      1024
+    ],
+    "export_adjustment": "None; native pixels match",
+    "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-9c752a83-cacb-4997-ba8b-705746ac86a6.png",
+    "sha256": "8328d67cfdbc12c69d55ded7315a103a51cc2117c3330eb9e4a46ff7b9b36180",
+    "saved_utc": "2026-10-29T20:46:35.865602+00:00",
+    "visual_check": "Pending"
+  },
+  {
+    "id": "03",
+    "prompt": "03-consultant-and-builder-onsite.txt",
+    "image": "03-consultant-and-builder-onsite.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Review",
+    "scene": "Consultant meeting a builder on site",
+    "native": [
+      1536,
+      1024
+    ],
+    "saved": [
+      1536,
+      1024
+    ],
+    "export_adjustment": "None; native pixels match",
+    "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-42a38f15-1172-40f0-8431-dfd0e57d71bd.png",
+    "sha256": "78fcec75be1b851943be9484cc099dea2b48e3f2e82164505d5f533db1ffe779",
+    "saved_utc": "2026-10-29T20:47:21.551253+00:00",
+    "visual_check": "Pending"
+  },
+  {
+    "id": "04",
+    "prompt": "04-dentist-and-patient.txt",
+    "image": "04-dentist-and-patient.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "scene": "Dentist talking through a plan with an adult patient",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+    "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-167f8291-7f31-4d83-9812-7c69e71312bd.png",
+    "sha256": "baf7917be2d4aab5af2bfb3a2905acc4de22c77f61cbb562e0950138cdb344c8",
+    "saved_utc": "2026-10-29T20:48:11.210852+00:00",
+    "visual_check": "Pending"
+  },
+  {
+    "id": "05",
+    "prompt": "05-mechanic-at-bench.txt",
+    "image": "05-mechanic-at-bench.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "scene": "Mechanic checking a job on a phone in a garage",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+    "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-5727d2f0-17cf-460f-a784-b691f790971f.png",
+    "sha256": "4d35f6a52ffd36d7902bbdb1c83e304d13ffae39517a2f9c3d12e9ac57b2d25c",
+    "saved_utc": "2026-10-29T20:49:08.948339+00:00",
+    "visual_check": "Pending"
+  },
+  {
+    "id": "06",
+    "prompt": "06-tourism-booking-office.txt",
+    "image": "06-tourism-booking-office.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "scene": "Tourism operator taking a booking",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+    "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-ef85ecd0-c6f8-4fca-bd54-93ff3db7a9f4.png",
+    "sha256": "ad7d2173e49c0d98bff729ed79167a0e0a88005c6bebf79e4c6403804c942537",
+    "saved_utc": "2026-10-29T20:49:40.488427+00:00",
+    "visual_check": "Pending"
+  },
+  {
+    "id": "07",
+    "prompt": "07-tourism-guided-walk.txt",
+    "image": "07-tourism-guided-walk.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "scene": "Tourism guide preparing for a guided walk",
+    "casting": "Casting: the guide is a New Zealander of mixed M\u0101ori and P\u0101keh\u0101 heritage, a man in his thirties with medium-brown skin and short wavy black hair. His face must be distinct from the people in the style references. Keep the specified charcoal rain jacket and ordinary walking gear.",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+    "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-29522ea1-5abe-4a0d-8936-9a3a1e447313.png",
+    "sha256": "23176099e837511dd28ffdeb842f5b5cf1825160a45c6e612d8d41d1ff64eec2",
+    "saved_utc": "2026-10-29T20:51:04.185153+00:00",
+    "visual_check": "Pending"
+  },
+  {
+    "id": "08",
+    "prompt": "08-florist-preparing-order.txt",
+    "image": "08-florist-preparing-order.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Pending",
+    "scene": "Florist preparing a customer order",
+    "casting": "Casting: the florist is a New Zealand Samoan woman in her fifties, with deep-brown skin and dark hair with a little grey tied back in a low ponytail. Her face must be distinct from the people in the style references. Keep the specified charcoal apron and everyday shop setting."
+  },
+  {
+    "id": "09",
+    "prompt": "09-insurance-advisor-and-couple.txt",
+    "image": "09-insurance-advisor-and-couple.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Pending",
+    "scene": "Insurance advisor consulting with a married couple",
+    "casting": "Casting: the advisor is a M\u0101ori New Zealand woman in her forties with brown skin and straight shoulder-length black hair. The married couple are a New Zealand Samoan man in his fifties with deep-brown skin and short salt-and-pepper hair, and a P\u0101keh\u0101 woman in her fifties with a light-brown bob. Three distinct faces, different from the people in the style references. Keep the specified clothing and ordinary advisory setting."
+  },
+  {
+    "id": "10",
+    "prompt": "10-team-whiteboard-session.txt",
+    "image": "10-team-whiteboard-session.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Pending",
+    "scene": "Casual team meeting with someone explaining at a whiteboard",
+    "casting": "Casting: the standing speaker is a New Zealand Samoan man in his thirties with brown skin and short black hair. The five seated colleagues are a M\u0101ori woman in her forties, a Chinese New Zealand man in his forties, a P\u0101keh\u0101 woman in her thirties, a man of mixed M\u0101ori and P\u0101keh\u0101 heritage in his forties, and a New Zealand Tongan woman in her fifties. Show six distinct people with varied facial features and skin tones. Do not reuse the people in the style references. Keep the specified charcoal and off-white work clothes and ordinary workshop-office setting."
+  },
+  {
+    "id": "11",
+    "prompt": "11-cafe-owner-at-counter.txt",
+    "image": "11-cafe-owner-at-counter.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Pending",
+    "scene": "Cafe owner at the counter",
+    "casting": "Casting: the cafe owner is a New Zealand Tongan woman in her thirties, with deep-brown skin and short natural black curls. Her face must be distinct from the people in the style references. Keep the specified charcoal apron and ordinary neighbourhood cafe."
+  },
+  {
+    "id": "12",
+    "prompt": "12-restaurant-owner-planning.txt",
+    "image": "12-restaurant-owner-planning.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Pending",
+    "scene": "Restaurant owner planning the evening",
+    "casting": "Casting: the restaurant owner is a New Zealander of mixed Samoan and European heritage, a man in his forties with brown skin, short dark hair and a clean-shaven face. The head chef is a M\u0101ori New Zealand woman in her forties with brown skin and dark hair tied back, wearing the specified chef whites. Two distinct faces, different from the people in the style references. Keep the ordinary restaurant setting."
+  }
+]
