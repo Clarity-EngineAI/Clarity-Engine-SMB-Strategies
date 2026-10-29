@@ -4,6 +4,8 @@ In plain words: Brad rejected the bold proof. Next is a flow and calls-to-action
 
 **Latest (29 October 2026, S335):** Brad's verdict on `01_Brand_System/Website_Proof_v1/`: "I didn't ask you to put a massive sun in the background and make it so orange my eyes hurt. I didn't ask you to get rid of the people and the image... I asked you to tidy up the user flow and bring calls to action and the user flow into alignment." Numbered 1 to 4 steps are "AI slop". He may reopen the palette. The proof stays as history only; do not build from it. Kept: the journey plan `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_JOURNEY_STRATEGY.md` (his step order: assess, make safe, train, then workflows). Decision needed: Brad confirms the flow plan below before anything is built.
 
+**Update (29 October 2026, S335, later):** Home page plan, palette check and "what still holds" written: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_PLAN_AND_PALETTE.md`. Nothing built. Decision needed: Brad confirms the page plan and the palette path (keep the strong kit colours, drop the pale tints on the website, then a one-screen picture before any build).
+
 Flow plan to confirm (current site, a copy first, no new look):
 1. Keep the heading, the line and his people picture; show the whole people in the first screen, not cut at the fold.
 2. Main first-screen button becomes a low-commitment one (see how it works); the 15-minute intro moves to the end.
