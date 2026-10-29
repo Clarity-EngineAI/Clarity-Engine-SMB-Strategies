@@ -1,14 +1,14 @@
 # Next session
 
-In plain words: the website audit fixes (items 1 to 8) are done and the site scores 17 out of 20; Brad reviews the fixed site next.
+In plain words: the audit fixes are done, but Brad finds the site flat and lifeless and has asked for a design proof and a visitor journey strategy; that is next.
 
-**Latest (29 October 2026, S334):** Done: P1 and P2 audit fixes on the website working copy; notch exception written into the kit and TypeUI package. Record: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_FIX_RECORD.md`. Not done: P3 items 9 to 14 (not approved), copy suggestions, F4b PDFs, TypeUI upload. Decision needed: Brad reviews the fixed site (run it at http://localhost:18309), then says whether to do P3 items 9 to 14.
+**Latest (29 October 2026, S334):** Done: P1 and P2 audit fixes on the website working copy; notch exception written into the kit and TypeUI package. Record: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_FIX_RECORD.md`. Not done: P3 items 9 to 14 (not approved), copy suggestions, F4b PDFs, TypeUI upload. Brad restored the gold cover, set the new home heading ("AI setup and training for your business") and said "make the proof". P3 items stay on hold. Decision needed: Brad agrees the journey strategy, then picks a direction after seeing older, current and proof side by side.
 
-Website review and P3 choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-334-9d2c_WEBSITE_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-334-9d2c_WEBSITE_FIXES_DONE.md`.
+Website design proof and visitor journey: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-334-9d2c_WEBSITE_PROOF.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-334-9d2c_WEBSITE_FIXES_DONE.md`.
 
-Recommended next-session model: Claude Sonnet 5.5.
+Recommended next-session model: Claude Opus 5.5.
 Reasoning level: high.
-Reason: Brad's review, then bounded P3 fixes from a measured list.
+Reason: palette, journey and motion design judgement, not bounded fixes.
 
 ## Earlier: S333
 In plain words: the website audit is done (15 out of 20, Good) and Brad approved the P1 and P2 fixes; the fixes are next.
