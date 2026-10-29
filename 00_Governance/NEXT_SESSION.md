@@ -1,5 +1,16 @@
 # Next session
 
+In plain words: the website now wears the current brand, with one menu and a blog. Brad looks at it next; then the cheat sheet PDFs (F4b).
+
+**Latest (29 October 2026, S331):** Done: F4a. Kit colours, fonts, logo and 4 px corners on the whole site; one menu with Blog on all 21 pages; one gold moment per view; blog list rebuilt and an article template added; side bars gone. Copy suggestions are in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_REVIEW.md`, not applied. Checked at desktop and 375 px on four pages; no broken local links. Not done: PDFs, copy picks, privacy, contact form, other pages by eye. Your part: look over the site and pick any copy you like. Decision needed: none to start F4b.
+
+Cheat sheet PDFs (F4b): resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-331-9d2c_F4B_PDFS.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-331-9d2c_F4A_FRAME_DONE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: bounded PDF rebuild from known pages, plus a visual sweep.
+
+## Earlier: S330
 In plain words: the polish sweep (F6) is done. Only the website restyle (F4) is left, and it waits for your website scope.
 
 **Latest (29 October 2026, S330):** Done: F6. Links and buttons now follow one tap size rule (44 and 48 px). The quote bar is gone, small text is 12 px or more, and the one gold rule is worded once and repeated. The favicon has a simpler mark that stays clear at 16 px. The 24 icons have email PNGs. The videos have the right colour and also come in post and story sizes. A video call background PNG exists. Website links and tick boxes are 44 px. Checked in the browser; 151 form tests pass. Not done: 3.12 form wording, website thick bars and blanks (F4), real tab, phone and email-app checks. Your part: send the website scope for F4. Decision needed: none. Brad confirmed on 29 October 2026 that a picture's gold touch plus a gold button are two gold moments (D-GOLDMOMENT-330-9d2c).
