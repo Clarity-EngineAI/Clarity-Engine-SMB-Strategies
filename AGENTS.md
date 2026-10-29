@@ -107,6 +107,7 @@ Library areas:
 09_Document_Templates
 10_Deployment_and_Testing
 11_Training_and_Adoption
+12_Business (Sales, Marketing, Operations, Finance: current working copies)
 
 Name locations; improve before duplicating. AGENTS.md: rules. PROJECT_MANIFEST.md: state. PROJECT_CONTEXT.md: source routes. Short manifest; link detail.
 
@@ -173,7 +174,8 @@ Every substantive task, pause, blockage or approval gate:
 6. Append ID/date/task, prompt/checkpoint paths and snippet to 00_Governance/NEXT_SESSION_MANIFEST.md.
 7. Update 00_Governance/NEXT_SESSION.md: latest paths and next-task model recommendation.
 8. Verify paths match the manifest.
-9. Apply the routine saving policy to reviewed eligible outputs and handovers. Verify the remote commit, save one receipt/record commit, and report all local-only exclusions and failures. An unresolved backlog does not clear itself or cancel authority for separately eligible work.
+9. If the task added, moved or replaced a current file, update `FIND_IT.md` (one plain line and a link to the current copy only). Added 29 October 2026 at Brad's request.
+10. Apply the routine saving policy to reviewed eligible outputs and handovers. Verify the remote commit, save one receipt/record commit, and report all local-only exclusions and failures. An unresolved backlog does not clear itself or cancel authority for separately eligible work.
 
 Start every next-session prompt with the specific work title, then the resume instruction on the same first line. Example: "Card storage test: resume Clarity Engine from 00_Governance/NEXT_SESSION.md." Put metadata and detail after that line. Use the same title-first wording wherever the next prompt is offered for copying. This is Brad's prompt-format instruction from 15 October 2026; do not guarantee the app's automatic chat title.
 

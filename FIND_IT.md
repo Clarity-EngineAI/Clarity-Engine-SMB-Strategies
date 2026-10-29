@@ -1,0 +1,46 @@
+# Find it
+
+In plain words: one page that says where the current copy of each thing lives. Old copies are left out on purpose. Updated 29 October 2026.
+
+If a session changes where something lives, it updates this page before it finishes.
+
+## Sales
+- [Offer and pricing framework](12_Business/Sales/OFFER_AND_PRICING_FRAMEWORK.md): what Clarity Engine offers and how it is priced.
+- [Quote worksheet](12_Business/Sales/QUOTE_WORKSHEET.html): open in a browser to work out a quote.
+- [Pricing plan](12_Business/Sales/OFFER_AND_PRICING_PLAN.md): how the framework was planned.
+
+## Marketing
+- [Website strategy](12_Business/Marketing/WEBSITE_STRATEGY.md): the approved plan for the website, with Brad's answers.
+- [Website strategy in pictures](12_Business/Marketing/WEBSITE_STRATEGY_DIAGRAMS.html): the same plan as diagrams.
+
+## Operations
+- [Operations folder](12_Business/Operations/README.md): empty. The AI policy is still to be written.
+
+## Finance
+- [Finance folder](12_Business/Finance/README.md): empty for now.
+
+## Brand
+- [Current design guide](01_Brand_System/CURRENT_DESIGN_GUIDE.md): start here for colours, fonts, logo and movement.
+- [Brand kit pages](01_Brand_System/Current/LOGO_BRAND_KIT/KIT/index.html): open in a browser.
+- [Word and slide templates](01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/FIELD_GUIDE.md): what goes in each gap.
+- [Logo files](01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/), [email signature](01_Brand_System/Current/LOGO_BRAND_KIT/EMAIL_SIGNATURE/), [animated logo](01_Brand_System/Current/LOGO_BRAND_KIT/MOTION/), [picture prompts](01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/).
+- [Palette redo list](01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md): the six palette steps (in progress).
+
+## Website
+- [Current website](01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html): the working copy.
+- [First-screen words copy](01_Brand_System/Website_v8_2_First_Screen_Copy/README.md): a copy for Brad's review, not yet the current site.
+
+## Client setup (form and guides)
+- [Discovery form, start here](02_Discovery/Client-facing/Full_Discovery/START_HERE.html), with [read me first](02_Discovery/Client-facing/Full_Discovery/READ_ME_FIRST.md).
+- [Practical user guide](USER_GUIDE.md): Brad's step-by-step guides. The topics are in `11_Training_and_Adoption/User_Guide/`.
+- [Project brief for Claude](CLAUDE_HANDOVER.md).
+
+## Project records
+- [What to do next](00_Governance/NEXT_SESSION.md)
+- [Where we are](WHERE-WE-ARE.md) (last updated 27 October; the next-session file is newer)
+- [Project map](PROJECT_MAP.md)
+- [Rules every session follows](AGENTS.md)
+- [Full list of what was built](00_Governance/PROJECT_MANIFEST.md)
+- [Why decisions were made](00_Governance/PROJECT_SCOPE_SUMMARY.md)
+- [Saving policy](00_Governance/CE-130_ROUTINE_SAVING_POLICY.md)
+- [Clean-up list](00_Governance/Reviews/CE-CLEANUP-20261029/CLEANUP_LIST.md): what could be tidied or moved, and what was.
