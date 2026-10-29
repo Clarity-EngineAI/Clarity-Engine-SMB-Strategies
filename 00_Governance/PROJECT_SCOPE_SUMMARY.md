@@ -1,5 +1,9 @@
 # Clarity Engine | Clean handover and roles scope v0.36
 
+## Platform cards and one-button outputs | 30 October 2026
+
+D-PLATFORMCARDS-20261030: one common form, a platform profile per client account, a dated platform card per provider and plan, ChatGPT first. Built in Review (CE-FORM-PLATFORMS-CHATGPT, branch `claude/form-platforms-chatgpt-20261030`). Carried next step, Brad's confirmation relayed by a side-fork session on 30 October 2026: add Mac and Windows differences to each card (only the steps that differ, Not checked where unknown), then plan one-button outputs from a completed form: setup plan, training plan, workflow sequences, per-person focus areas with skill level. One template per output joined with the cards. Building the outputs, release, client use and other providers' cards wait for their own approval. Source: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md`.
+
 ## Offer and pricing framework, and AI policy to-do | 29 October 2026
 
 Brad's pricing inputs (chat, 29 October 2026): about 30 hours to set up a client, $200 an hour, prices without GST and none on the site, 10 new clients a month wanted, staff form a separate per-head fee, a $1,000 a month retainer for 8 hours of training from when training begins, and workflow builds quoted separately after setup. Framework and quote sheet in Review: `Reviews/CE-OFFERPRICING-20261029-4200/OFFER_AND_PRICING_FRAMEWORK.md`. Not approved; no price on the site. Open: the 10 a month goal needs about 806 hours a month once retainers build up. New to-do at Brad's request: an AI policy for each client, coming out of his work with them, not yet designed or priced.

@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## ChatGPT form-to-guide example | 30 October 2026
+
+- Done (Review): ChatGPT platform card v1.0 with OpenAI help links dated 30 October 2026; Claude starting card v0.1 (every plan Not checked); nine platform profile questions in the form; record-plus-card pack builder; sample pack for a made-up client. 161 tests pass, including the platforms review tests 1 to 6. Decision in force: D-PLATFORMCARDS-20261030.
+- Files: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/` `model.py`, `test_first_corrections.py` (changed); `pack.py`, `test_pack.py`, `platform_cards/` (new). Review and sample: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md`. On branch `claude/form-platforms-chatgpt-20261030`, not merged.
+- Not done: test 7 (Brad's own test account); pack does not yet print instruction text or lessons; new questions not seen in the form's browser view. Originals kept locally only (ignored by Git).
+- Next: Mac and Windows card differences and the one-button outputs plan (Brad's relayed confirmation, 30 October 2026). Model: Claude Opus 5.5, high. Approval needed: Brad reviews the ChatGPT card and sample pack.
+
 ## Website wireframes | 30 October 2026
 
 Status: Approved as a starting point (D-WIREFRAMES-V2-30-c9e5, Brad in chat, 30 October 2026). Version 2 (Home screens 2 to 4 landscape, Brad confirmed 30 October 2026): 26 wireframes and an index in `12_Business/Marketing/Website/Wireframes_v2/`; version 1 kept in `Wireframes/`; slot map current copy in `12_Business/Marketing/Website/`. Slot map corrected (row S33 added: 33 rows, 112 placements). Live site untouched. Not checked: tablet, dark mode, print; only home page opened in a browser. Open for Brad: review the layouts.

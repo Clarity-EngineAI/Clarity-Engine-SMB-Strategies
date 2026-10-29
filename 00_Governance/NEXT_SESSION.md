@@ -1,3 +1,17 @@
+# Current task (form and platforms track): Mac and Windows card differences, and the one-button outputs plan
+
+In plain words: the ChatGPT example is built and tested (161 tests pass). Next, add Mac and Windows differences to the platform cards and plan the one-button outputs from a finished form. Brad's review of the ChatGPT card and sample pack is still open.
+
+Carried decision: Brad confirmed this path on 30 October 2026 ("i confirm the path and will action it when the other session finishes"), relayed by a side-fork session. One template per output joined with the cards, not separate provider-by-computer guides.
+
+The ChatGPT work is on branch `claude/form-platforms-chatgpt-20261030`, not yet merged. Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-30-CHATGPT_FORM_TO_GUIDE_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-30-CHATGPT_CARD_BRAD_REVIEW.md`.
+
+Mac and Windows card differences and one-button outputs plan: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md.
+
+Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: designing how one template per output joins with the cards is architecture work.
+
+## Also open: website track (below)
+
 # Current task: rework the image prompts
 
 In plain words: Brad approved the wireframes version 2 as a starting point (D-WIREFRAMES-V2-30-c9e5). The 13 picture prompts now need new shapes, and Codex needs to be told where to save the pictures. Nothing is generated. Prompt: `00_Governance/Sessions/Prompts/2026-10-30-IMAGE-PROMPTS_REWORK.md`.
