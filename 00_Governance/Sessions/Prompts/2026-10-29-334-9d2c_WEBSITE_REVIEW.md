@@ -9,3 +9,5 @@ Model: Claude Sonnet 5.5, reasoning high. Reason: Brad's review, then bounded P3
 - Questions: does Brad accept the fixed site; does he want P3 items 9 to 14, and which.
 - Constraints: site working copy only; no publication; no TypeUI upload without Brad's yes; copy suggestions in `F4_WEBSITE_REVIEW.md` stay suggestions.
 - Next action: Brad reviews. Then, on his yes, P3 items (lazy loading, colour names, capitals, line spacing, label patterns). F4b cheat sheet PDFs stay shelved (`2026-10-29-331-9d2c_F4B_PDFS.md`); the PDFs still say v0.2.
+
+Update (S334, 29 October 2026, Brad in chat): the home page main heading is now "AI setup and training for your business." (`index.html` h1). The page title and meta description were not changed. Brad also reports the site feels flat and empty; the design-led proof (hero and "Start where work gets stuck" with kit icons, background movement, bolder colour) waits for his go-ahead. The gold cover was restored (`33175eb1`).
