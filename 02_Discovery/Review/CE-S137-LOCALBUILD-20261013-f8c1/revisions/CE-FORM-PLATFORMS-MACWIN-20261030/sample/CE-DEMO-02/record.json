@@ -1,0 +1,55 @@
+{
+ "schema": "ce-managed-1",
+ "revision": 0,
+ "answers": {
+  "business.name": {
+   "state": "answered",
+   "value": "Tūī Street Bakery"
+  },
+  "business.work": {
+   "state": "answered",
+   "value": "We bake bread and run a small cafe."
+  },
+  "reply.style": {
+   "state": "answered",
+   "value": "Plain explanation"
+  },
+  "platform.provider": {
+   "state": "answered",
+   "value": "Claude (Anthropic)"
+  },
+  "platform.account_type": {
+   "state": "answered",
+   "value": "Personal"
+  },
+  "platform.devices": {
+   "state": "answered",
+   "value": [
+    "Mac app",
+    "Windows app"
+   ]
+  },
+  "platform.settings_control": {
+   "state": "answered",
+   "value": "The owner"
+  },
+  "platform.seen_date": {
+   "state": "unknown",
+   "value": ""
+  },
+  "platform.plan_claude": {
+   "state": "answered",
+   "value": "Pro"
+  }
+ },
+ "people": [],
+ "tools": [],
+ "materials": [],
+ "workflows": [],
+ "improvements": [],
+ "review": {
+  "corrections": "",
+  "limits": "",
+  "next": ""
+ }
+}

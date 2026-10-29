@@ -1,16 +1,18 @@
 {
   "card": "claude",
   "provider": "Claude (Anthropic)",
-  "version": "0.1",
+  "version": "0.2",
   "status": "Review",
-  "checked_on": "2026-10-26",
-  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. No plan was checked.",
-  "recheck_by": "2027-01-24",
+  "checked_on": "2026-10-30",
+  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. Only the desktop app was checked by plan. Not yet checked in a real account or on a real computer.",
+  "recheck_by": "2027-01-28",
   "research_note": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/Brad_Claude_setup_v0.2_Review.html",
   "sources": {
     "A1": {"title": "Understanding Claude's personalization features", "url": "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features"},
     "A2": {"title": "How can I create and manage projects?", "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"},
-    "A3": {"title": "Claude Cowork and Chat are one Claude", "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude"}
+    "A3": {"title": "Claude Cowork and Chat are one Claude", "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude"},
+    "A4": {"title": "Install Claude Desktop", "url": "https://support.claude.com/en/articles/10065433-installing-claude-desktop"},
+    "A5": {"title": "Use quick entry with Claude Desktop on Mac", "url": "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac"}
   },
   "features": {
     "custom_instructions": {
@@ -60,14 +62,56 @@
     "desktop_app": {
       "name": "Desktop app",
       "plain": "Claude as an app on a Mac or Windows computer.",
-      "steps": [],
-      "sources": ["A3"]
+      "steps": [
+        "Install the app on the computer. The steps for a Mac or a Windows computer follow.",
+        "Sign in with the same account as the web, then check the account instructions show."
+      ],
+      "sources": ["A4", "A3"]
     },
     "phone_app": {
       "name": "Phone app",
       "plain": "Claude on an iPhone or Android phone.",
       "steps": [],
       "sources": []
+    }
+  },
+  "computers": {
+    "Mac app": {
+      "name": "Mac",
+      "features": {
+        "desktop_app": {
+          "steps": [
+            "Check the Mac has macOS 13 (Ventura) or later.",
+            "On Claude's downloads page, find macOS and select Download.",
+            "Open the downloaded file, then open Claude from the Applications folder.",
+            "Quick entry: double-tap the Option key to open Claude from any app. Turn it on or off in Claude's Settings, then General.",
+            "Quick entry asks for Screen recording and Accessibility permission in System Settings, then Privacy & Security. Give them only if the owner agrees."
+          ],
+          "sources": [
+            "A4",
+            "A5"
+          ]
+        }
+      },
+      "not_checked": "Settings menus inside the Mac app were not compared with the web. Follow the web steps and check each menu name matches."
+    },
+    "Windows app": {
+      "name": "Windows computer",
+      "features": {
+        "desktop_app": {
+          "steps": [
+            "Check the computer has Windows 10 or later.",
+            "On Claude's downloads page, find Windows and select Download.",
+            "Open the downloaded file, then open Claude from the Start menu.",
+            "Quick entry, the shortcut that opens Claude from any app, is not on Windows."
+          ],
+          "sources": [
+            "A4",
+            "A5"
+          ]
+        }
+      },
+      "not_checked": "Settings menus inside the Windows app were not compared with the web. Follow the web steps and check each menu name matches."
     }
   },
   "plans": {
@@ -80,7 +124,7 @@
         "files": {"state": "Not checked", "note": "", "sources": []},
         "data_use": {"state": "Not checked", "note": "", "sources": []},
         "sharing": {"state": "Not checked", "note": "", "sources": []},
-        "desktop_app": {"state": "Not checked", "note": "The guide prepared for a Mac but did not see one.", "sources": []},
+        "desktop_app": {"state": "Available", "note": "Anthropic's install page lists chat in the desktop app on this plan.", "sources": ["A4"]},
         "phone_app": {"state": "Not checked", "note": "", "sources": []}
       }
     },
@@ -93,7 +137,7 @@
         "files": {"state": "Not checked", "note": "", "sources": []},
         "data_use": {"state": "Not checked", "note": "", "sources": []},
         "sharing": {"state": "Not checked", "note": "", "sources": []},
-        "desktop_app": {"state": "Not checked", "note": "", "sources": []},
+        "desktop_app": {"state": "Available", "note": "Anthropic's install page lists chat in the desktop app on this plan.", "sources": ["A4"]},
         "phone_app": {"state": "Not checked", "note": "", "sources": []}
       }
     }
