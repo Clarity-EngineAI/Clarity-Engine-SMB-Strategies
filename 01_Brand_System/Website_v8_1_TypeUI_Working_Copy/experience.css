@@ -278,6 +278,5 @@ html:not(.experience-ready) .home-v8 .task-panel[hidden],html:not(.experience-re
 .home-v8 .text-link:before{content:none}
 .home-v8 .text-link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 .home-v8 .step-no,.home-v8 .story-index a>span,.home-v8 .chapter-kicker,.home-v8 .chapter-kicker>span,.home-v8 .mini-label,.home-v8 .book-footer,.home-v8 .book-brand,.home-v8 .sheet-heading,.home-v8 .work-index .step-no{font-size:12px}
-.home-v8 .book-front{background:var(--foam)}
 .home-v8 .story-index a,.home-v8 .chapter-kicker,.home-v8 .chapter-kicker>span,.home-v8 .sheet-heading,.home-v8 .sheet-heading>span,.home-v8 .closing-bottom,.home-v8 .closing-bottom>a,.home-v8 .closing-bottom>span,.home-v8 .book-footer,.home-v8 .book-footer>span,.home-v8 .book-brand,.home-v8 .mini-label{font-size:12px}
 .home-v8 .closing-bottom>a{display:inline-flex;align-items:center;min-height:44px}
