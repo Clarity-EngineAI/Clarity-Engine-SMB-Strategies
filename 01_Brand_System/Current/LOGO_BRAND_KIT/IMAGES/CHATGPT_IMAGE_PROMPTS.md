@@ -118,6 +118,28 @@ Other moments to swap in:
 - a hand hanging a set of keys on a hook by the door (passwords and access)
 - a hand writing on a wall planner covered in real, blurred entries (planning)
 
+## 5. Website hero, heatmap people in a trades office (Brad, 29 October 2026)
+
+Brad likes the full-width heatmap people picture (`Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp`) but wants it less cosmopolitan: a typical New Zealand trades business office, not an apartment-style office. Final crop 16 by 9, full width, at least 1920 pixels wide. Then use the "enlarge" prompt above.
+
+Best first try: upload the current picture to ChatGPT, then paste:
+
+```
+Use the picture I uploaded as the style guide. Keep exactly the same look for the people: three glowing heatmap figures in purple, orange and yellow, with no faces or features visible. Keep the same calm, real photographic look for everything else.
+
+Change the room. Make it the small office of a New Zealand trades business, like a builder, plumber or electrician, in a light industrial area of a regional town. Not an apartment, loft or city office.
+
+The room: plain painted walls, carpet tiles, a laminate desk pushed together into a shared table, office chairs that do not match, a grey filing cabinet, a whiteboard with a blurred job list, a paper wall planner, a hi-vis vest hanging on a chair, a hard hat on the cabinet, a kettle and a few mugs on a bench, window blinds half open. Through the window: a gravel yard with a ute and a trailer, and a roller door to the workshop. Overcast-to-bright morning light.
+
+The people: an owner in a work shirt, an office manager, and a young tradesperson in shorts, boots and a hi-vis vest, gathered around a laptop on the table, relaxed and working something out together.
+
+Light: one warm patch of morning sun across the table. The rest of the room stays cool and natural.
+
+Avoid: concrete walls, floor-to-ceiling glass, harbour or city views, designer furniture, big indoor plants, polished or showroom styling. No readable writing, no logos or brand names anywhere. Wide 16:9.
+```
+
+If ChatGPT changes the people's style too much, reply: "Keep the people exactly as in my uploaded picture. Only change the room."
+
 ## Background
 
 - Why each rule is there: [IMAGE_STYLE_GUIDE.md](IMAGE_STYLE_GUIDE.md).
