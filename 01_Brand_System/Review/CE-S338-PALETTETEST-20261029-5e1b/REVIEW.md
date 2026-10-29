@@ -1,6 +1,8 @@
 # Palette test: review note
 
-Task CE-S338-PALETTETEST-20261029-5e1b. 29 October 2026. Claude (Opus 5.5). Status: Review. Proposals for Brad's choice; nothing approved, nothing in the website or `Current/` changed.
+Task CE-S338-PALETTETEST-20261029-5e1b. 29 October 2026. Claude (Opus 5.5). Status: Review. Option 1 confirmed as the proposed palette (D-PALETTE-338-5e1b); not yet a locked standard, nothing in the website or `Current/` changed.
+
+**Decision D-PALETTE-338-5e1b, 29 October 2026:** Brad confirmed in chat: "Yes, option 1 Kōwhai with pictures matched is the proposed palette." Option 1 is the proposed palette. This permits the redo list only; recolouring waits for Brad to approve that list.
 
 **Done:** three colour options on the home first screen, side by side with today's page, laptop and phone. [compare.html](compare.html).
 **Next:** Brad looks at compare.html and picks one option, or says what to change.

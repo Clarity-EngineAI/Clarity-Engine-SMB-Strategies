@@ -16,7 +16,7 @@ Write the redo list for the palette Brad confirmed. Do not recolour anything.
 4. The 29 October 2026 estimate: website pictures, user guides, cheat sheet PDFs, then check and sign-off; about 4 to 6 sessions if Kowhai, about 8 to 12 if a new palette.
 
 ## Approvals and blockers
-- Needs Brad's confirmed palette first. If none is recorded, stop and ask.
+- Brad confirmed option 1, Kōwhai with pictures matched, on 29 October 2026 (D-PALETTE-338-5e1b). Kōwhai rules, so D-HOMEPLAN-335-9d2c carries over.
 - If Brad picks Kowhai, D-HOMEPLAN-335-9d2c (white page, no pale tints, gold for buttons only) carries over. If he picks Bush or Ironsand, the brand colour record, logo grounds and kit pages also go on the list.
 
 ## Constraints
