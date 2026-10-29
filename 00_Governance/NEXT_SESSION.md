@@ -1,7 +1,23 @@
 # Next session
 
-In plain words: a bold new home page top (the proof) and a visitor journey plan are built; Brad looks at them and confirms the direction.
+In plain words: Brad rejected the bold proof. Next is a flow and calls-to-action fix on the current site, keeping his pictures and look; the colour question is separate.
 
+**Latest (29 October 2026, S335):** Brad's verdict on `01_Brand_System/Website_Proof_v1/`: "I didn't ask you to put a massive sun in the background and make it so orange my eyes hurt. I didn't ask you to get rid of the people and the image... I asked you to tidy up the user flow and bring calls to action and the user flow into alignment." Numbered 1 to 4 steps are "AI slop". He may reopen the palette. The proof stays as history only; do not build from it. Kept: the journey plan `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_JOURNEY_STRATEGY.md` (his step order: assess, make safe, train, then workflows). Decision needed: Brad confirms the flow plan below before anything is built.
+
+Flow plan to confirm (current site, a copy first, no new look):
+1. Keep the heading, the line and his people picture; show the whole people in the first screen, not cut at the fold.
+2. Main first-screen button becomes a low-commitment one (see how it works); the 15-minute intro moves to the end.
+3. Remove the 01 to 04 strip. The page's own sections carry the path, in his order, with plain headings and no numbers.
+4. One clear ask at the end: book a 15-minute intro, free guide as second choice.
+5. Colour: a separate, later look at the kit's Directions A, B and C side by side. Brad picks.
+
+Website flow and calls to action: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-335-9d2c_WEBSITE_DIRECTION.md` (superseded where it disagrees with this block). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-335-9d2c_WEBSITE_PROOF_BUILT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: bounded flow and wording changes to an existing page, once Brad confirms the plan.
+
+## Earlier: S335 proof (rejected)
 **Latest (29 October 2026, S335):** Done: journey strategy `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_JOURNEY_STRATEGY.md`; proof `01_Brand_System/Website_Proof_v1/` (ink hero, four steps in the first screen, gold task section, meeting ask moved to the end). Working copy unchanged. Not checked: Safari, Firefox, real phone. Decision needed: Brad confirms the direction and three kit rule changes (colour amounts, one gold moment, slow looping rays).
 
 Website direction after the proof: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-335-9d2c_WEBSITE_DIRECTION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-335-9d2c_WEBSITE_PROOF_BUILT.md`.

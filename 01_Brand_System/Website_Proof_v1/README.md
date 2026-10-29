@@ -1,6 +1,6 @@
 # Website proof v1
 
-Status: Review. Built 29 October 2026 (S335) by Claude after Brad said "make the proof" and "get it right". Not the live website; `Website_v8_1_TypeUI_Working_Copy/` is unchanged.
+Status: Rejected by Brad, 29 October 2026 (giant mark, too much orange, his picture removed, numbered steps). History only; do not build from it. Built 29 October 2026 (S335) by Claude after Brad said "make the proof" and "get it right". Not the live website; `Website_v8_1_TypeUI_Working_Copy/` is unchanged.
 
 In plain words: a new home page top, built only from the brand kit's colours, fonts, logo and icons, but used at full strength. It shows the promise, then the four steps, then a real task, and only then asks for the 15-minute intro.
 

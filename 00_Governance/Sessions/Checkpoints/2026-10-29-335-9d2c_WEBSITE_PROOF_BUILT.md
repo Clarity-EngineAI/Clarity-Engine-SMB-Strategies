@@ -11,3 +11,6 @@ In plain words: a bold new home page top is built as a separate proof, with a pl
 - Not checked: Safari, Firefox, real phone, no-script view by eye, page speed.
 - Decision needed: Brad confirms the direction and the kit rule changes it needs.
 - Model for next: Claude Opus 5.5, high.
+
+## Update: rejected
+Brad rejected the proof the same day. See the top of `00_Governance/NEXT_SESSION.md` for his words and the flow plan to confirm.
