@@ -1,0 +1,114 @@
+{
+  "date_nz": "2026-10-10",
+  "session": "CE-S087-SATOSHI",
+  "manifest_version": "1.81",
+  "context_version": "0.82",
+  "checks": {
+    "manifest_v1.81": true,
+    "context_v0.82": true,
+    "decision_D94_recorded": true,
+    "current_heading_resolved": true,
+    "scope_review_not_implemented": true,
+    "pack_D91_preserved": true,
+    "BOOST_D87_preserved": true,
+    "index_matches": true,
+    "pointer_matches": true,
+    "manifest_matches": true,
+    "new_files_exist": true,
+    "linked_inputs_exist": true,
+    "protected_files_unchanged": true,
+    "satoshi_sha256_matches": true,
+    "no_website_v7_created": true,
+    "decision_precedes_scope_mtime": true,
+    "active_context_route_first": true,
+    "separate_pack_closeout_route_correct": true
+  },
+  "protected_count": 266,
+  "drift": [],
+  "source_font": {
+    "family": "Satoshi",
+    "weight": 500,
+    "css_url": "https://api.fontshare.com/v2/css?f[]=satoshi@500&display=swap",
+    "font_url": "https://cdn.fontshare.com/wf/P2LQKHE6KA6ZP4AAGN72KDWMHH6ZH3TA/ZC32TK2P7FPS5GFTL46EU6KQJA24ZYDB/7AHDUZ4A7LFLVFUIFSARGIWCRQJHISQP.woff2",
+    "local_path": "01_Brand_System/Review/CE-S086-FONTMOCKUP/review-fonts/satoshi-500.woff2",
+    "bytes": 25596,
+    "sha256": "af02a72246f53ad49c44a591921edbd39ec8258a03d8cc2e0532aa1e497e85b4"
+  },
+  "outputs": {
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "exists": true,
+      "bytes": 127537,
+      "sha256": "c8f4ad8656098d4ea89c75c6d1a9354512c78f415f56503a07db87da4bb4f346"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "exists": true,
+      "bytes": 3161,
+      "sha256": "b277bbe2d13900f1493b7b3f1f8e83e84c17fd854e32f98cd6afa95cbc0d6ed5"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "exists": true,
+      "bytes": 31566,
+      "sha256": "ae78a2dcc014d0ba52a2bfafc38ce1a823085565648a8ee1fcfa6efd91e79938"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "exists": true,
+      "bytes": 17338,
+      "sha256": "a5487d67784fee6468f2c97e8018c52d046e5e5deb5e000196f612ef9a515bea"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-087_SATOSHI_DECISION_AND_SCOPE.md": {
+      "exists": true,
+      "bytes": 4259,
+      "sha256": "64f8a14585a86c37b6fc742df7ca3353c3923993755597d91c17001a839bf09c"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-087_CE-R087-SATOSHI.md": {
+      "exists": true,
+      "bytes": 4182,
+      "sha256": "e3cdf6f948ae34fff88bbefd323c3dc60a2fe94ae499e8d5e6c7366f8ccaf471"
+    },
+    "01_Brand_System/Review/CE-S087-SATOSHI/HEADING_DECISION.md": {
+      "exists": true,
+      "bytes": 1857,
+      "sha256": "32622106a9e66a870078c15426c41e04d7eab7638f36f95abbd2124971252605"
+    },
+    "01_Brand_System/Review/CE-S087-SATOSHI/REVISION_SCOPE.md": {
+      "exists": true,
+      "bytes": 8238,
+      "sha256": "cf58d13a4647ac2692f507d1c9d5d3dd4141152bc300b13538be517853bf967c"
+    }
+  },
+  "route_checks": {
+    "00_Governance/Sessions/Checkpoints/2026-10-10-087_SATOSHI_DECISION_AND_SCOPE.md": true,
+    "00_Governance/Sessions/Prompts/2026-10-10-087_CE-R087-SATOSHI.md": true,
+    "01_Brand_System/Review/CE-S086-FONTMOCKUP/review-fonts/satoshi-500.woff2": true,
+    "01_Brand_System/Review/CE-S086-FONTMOCKUP/satoshi.html": true,
+    "02_Discovery/Internal/CE-005_PACK_SETUP_CONTENT_REVIEW.md": true
+  },
+  "markdown_links": [
+    {
+      "from": "01_Brand_System/Review/CE-S087-SATOSHI/REVISION_SCOPE.md",
+      "target": "HEADING_DECISION.md",
+      "exists": true
+    },
+    {
+      "from": "01_Brand_System/Review/CE-S087-SATOSHI/REVISION_SCOPE.md",
+      "target": "../CE-S075/PRECISE_CORRECTIONS.md",
+      "exists": true
+    },
+    {
+      "from": "01_Brand_System/Review/CE-S087-SATOSHI/REVISION_SCOPE.md",
+      "target": "../CE-S076/FONT_ROUTE_AND_CORRECTION_REVIEW.md",
+      "exists": true
+    },
+    {
+      "from": "01_Brand_System/Review/CE-S087-SATOSHI/REVISION_SCOPE.md",
+      "target": "../CE-S079/COMPANION_PERMISSION_AND_HIERARCHY.md",
+      "exists": true
+    }
+  ],
+  "limits": [
+    "Documentation only; no fresh rendered or browser check.",
+    "Prior browser/font/permission observations used as dated source evidence.",
+    "No public font redistribution or independent binary-axis check.",
+    "No commit/push or backup coverage claim."
+  ]
+}

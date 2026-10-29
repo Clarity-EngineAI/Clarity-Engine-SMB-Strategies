@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "Mobile menu opens",
+      "pass": true
+    },
+    {
+      "name": "Escape closes menu",
+      "pass": true
+    },
+    {
+      "name": "Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "Empty form blocked",
+      "pass": true
+    },
+    {
+      "name": "Enquiry says not sent or saved",
+      "pass": true
+    },
+    {
+      "name": "No entered HTML injected",
+      "pass": true
+    },
+    {
+      "name": "Form stays on local route",
+      "pass": true
+    },
+    {
+      "name": "chatgpt guide carries selection",
+      "pass": true
+    },
+    {
+      "name": "chatgpt newsletter unchecked",
+      "pass": true
+    },
+    {
+      "name": "chatgpt guide stays local",
+      "pass": true
+    },
+    {
+      "name": "claude guide carries selection",
+      "pass": true
+    },
+    {
+      "name": "claude newsletter unchecked",
+      "pass": true
+    },
+    {
+      "name": "claude guide stays local",
+      "pass": true
+    },
+    {
+      "name": "gemini guide carries selection",
+      "pass": true
+    },
+    {
+      "name": "gemini newsletter unchecked",
+      "pass": true
+    },
+    {
+      "name": "gemini guide stays local",
+      "pass": true
+    },
+    {
+      "name": "grok guide carries selection",
+      "pass": true
+    },
+    {
+      "name": "grok newsletter unchecked",
+      "pass": true
+    },
+    {
+      "name": "grok guide stays local",
+      "pass": true
+    },
+    {
+      "name": "copilot guide carries selection",
+      "pass": true
+    },
+    {
+      "name": "copilot newsletter unchecked",
+      "pass": true
+    },
+    {
+      "name": "copilot guide stays local",
+      "pass": true
+    },
+    {
+      "name": "Keyboard reaches skip link",
+      "pass": true
+    },
+    {
+      "name": "Skip link focuses main",
+      "pass": true
+    },
+    {
+      "name": "Navigation hides while scrolling down",
+      "pass": true
+    },
+    {
+      "name": "Navigation returns on upward scroll",
+      "pass": true
+    }
+  ]
+}

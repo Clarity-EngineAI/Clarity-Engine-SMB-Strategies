@@ -1,0 +1,10 @@
+const {chromium}=require('/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');const fs=require('fs');const path=require('path');const sharp=require('/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp');
+(async()=>{const b=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});const output=path.join(__dirname,'artwork');fs.mkdirSync(output,{recursive:true});const checks=[];
+for(const slug of ['hero-collage','hero-collage-mobile','discover-work','create-brief','test-together','launch-pack']){
+ const p=await b.newPage({viewport:{width:900,height:900}});await p.goto('http://127.0.0.1:8767/assets/'+slug+'.svg');await p.evaluate(()=>Promise.all([...document.images].map(i=>i.decode())));
+ checks.push(await p.evaluate(slug=>{const svg=document.documentElement,v=svg.viewBox.baseVal;return{slug,viewBox:{x:v.x,y:v.y,width:v.width,height:v.height},texts:[...document.querySelectorAll('text')].map(e=>{let c=getComputedStyle(e),r=e.getBBox();return{text:e.textContent,font:c.fontFamily,size:c.fontSize,x:r.x,y:r.y,width:r.width,height:r.height,outsideViewBox:r.x<0||r.y<0||r.x+r.width>v.width||r.y+r.height>v.height}})}},slug));
+ await p.locator('svg').screenshot({path:path.join(output,slug+'.png')});await p.close();
+}
+const tiles=[];for(let i=0;i<checks.length;i++){let slug=checks[i].slug;let buffer=await sharp(path.join(output,slug+'.png')).resize({width:600,height:620,fit:'contain',background:'#f9f6f0'}).png().toBuffer();tiles.push({input:buffer,left:(i%2)*620,top:Math.floor(i/2)*640});}
+await sharp({create:{width:1240,height:1920,channels:3,background:'#f9f6f0'}}).composite(tiles).png().toFile(path.join(output,'all-six.png'));
+fs.writeFileSync(path.join(__dirname,'ARTWORK_CHECKS.json'),JSON.stringify(checks,null,2)+'\n');console.log(JSON.stringify({artworks:checks.length,clipped:checks.flatMap(c=>c.texts.filter(t=>t.outsideViewBox).map(t=>({slug:c.slug,text:t.text})))}));await b.close()})().catch(e=>{console.error(e);process.exitCode=1});

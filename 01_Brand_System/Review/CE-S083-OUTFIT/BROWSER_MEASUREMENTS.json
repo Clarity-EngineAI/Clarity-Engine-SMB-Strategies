@@ -1,0 +1,135 @@
+{
+  "id": "CE-S083-OUTFIT",
+  "purpose": "Font specimen only, not website acceptance",
+  "measurements": [
+    {
+      "copy": {
+        "family": "\"Instrument Sans\", Arial, sans-serif",
+        "stretch": "100%",
+        "weight": "400"
+      },
+      "heading": {
+        "family": "Outfit, Arial, sans-serif",
+        "height": 342.125,
+        "lineHeight": "85.536px",
+        "size": "71.28px",
+        "weight": "400"
+      },
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "heading": {
+        "family": "Outfit, Arial, sans-serif",
+        "height": 336,
+        "lineHeight": "48px",
+        "size": "40px",
+        "weight": "400"
+      },
+      "scrollWidth": 375,
+      "width": 390
+    },
+    {
+      "heading": {
+        "family": "Outfit, Arial, sans-serif",
+        "height": 383.984375,
+        "lineHeight": "76.8px",
+        "size": "64px",
+        "weight": "400"
+      },
+      "scrollWidth": 753,
+      "width": 768
+    }
+  ],
+  "observedAssets": {
+    "assets": [
+      {
+        "id": "64cdfd5497e46ba0",
+        "kind": "stylesheet",
+        "name": "css2",
+        "sources": [
+          {
+            "kind": "resource",
+            "property": "link"
+          },
+          {
+            "kind": "attribute",
+            "nodeId": 11,
+            "property": "href"
+          }
+        ],
+        "url": "https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@100,400;100,500&family=Outfit:wght@400&display=swap"
+      },
+      {
+        "id": "f18744648a77fd02",
+        "kind": "image",
+        "name": "favicon.ico",
+        "sources": [
+          {
+            "kind": "resource",
+            "property": "other"
+          }
+        ],
+        "url": "http://127.0.0.1:64486/favicon.ico"
+      }
+    ],
+    "id": "03fb68c6-b061-4d36-9bc0-05f9c46a4b3a",
+    "inlineSvgs": [],
+    "pageUrl": "http://127.0.0.1:64486/SPECIMEN.html",
+    "summary": {
+      "byKind": {
+        "font": 0,
+        "image": 1,
+        "other": 0,
+        "script": 0,
+        "stylesheet": 1,
+        "video": 0
+      },
+      "inlineSvgCount": 0,
+      "totalCount": 2
+    }
+  },
+  "localFontAssets": {
+    "assets": [
+      {
+        "id": "d31f50610ad4f990",
+        "kind": "font",
+        "name": "InstrumentSans-variable.ttf",
+        "sources": [
+          {
+            "kind": "resource",
+            "property": "css"
+          }
+        ],
+        "url": "http://127.0.0.1:64486/review-fonts/InstrumentSans-variable.ttf"
+      },
+      {
+        "id": "27d7f2f22da2d257",
+        "kind": "font",
+        "name": "Outfit-variable.ttf",
+        "sources": [
+          {
+            "kind": "resource",
+            "property": "css"
+          }
+        ],
+        "url": "http://127.0.0.1:64486/review-fonts/Outfit-variable.ttf"
+      }
+    ],
+    "id": "fcee8337-df4a-4e37-a893-722995e30ba7",
+    "inlineSvgs": [],
+    "pageUrl": "http://127.0.0.1:64486/SPECIMEN.html",
+    "summary": {
+      "byKind": {
+        "font": 2,
+        "image": 0,
+        "other": 0,
+        "script": 0,
+        "stylesheet": 0,
+        "video": 0
+      },
+      "inlineSvgCount": 0,
+      "totalCount": 2
+    }
+  }
+}

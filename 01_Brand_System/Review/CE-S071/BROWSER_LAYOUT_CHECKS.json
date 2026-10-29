@@ -1,0 +1,1591 @@
+{
+  "date": "2026-10-10",
+  "pages": 21,
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "runs": 105,
+  "passed": true,
+  "checks": [
+    {
+      "route": "about.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "blog/ai-setup-auckland.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "blog/better-ai-business-results.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "blog/index.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "blog/which-ai-for-small-business.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "contact.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "guides.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "index.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "pricing.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "privacy.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "resources/chatgpt-cheat-sheet.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "resources/claude-cheat-sheet.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "resources/copilot-cheat-sheet.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "resources/gemini-cheat-sheet.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "resources/grok-cheat-sheet.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "services.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 320,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        320,
+        1000
+      ]
+    },
+    {
+      "route": "about.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "blog/ai-setup-auckland.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "blog/better-ai-business-results.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "blog/index.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "blog/which-ai-for-small-business.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "contact.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "guides.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "index.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "pricing.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "privacy.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "resources/chatgpt-cheat-sheet.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "resources/claude-cheat-sheet.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "resources/copilot-cheat-sheet.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "resources/gemini-cheat-sheet.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "resources/grok-cheat-sheet.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "services.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 390,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "route": "about.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "blog/ai-setup-auckland.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "blog/better-ai-business-results.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "blog/index.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "blog/which-ai-for-small-business.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "contact.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "guides.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "index.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "pricing.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "privacy.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "resources/chatgpt-cheat-sheet.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "resources/claude-cheat-sheet.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "resources/copilot-cheat-sheet.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "resources/gemini-cheat-sheet.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "resources/grok-cheat-sheet.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "services.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 768,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        768,
+        1000
+      ]
+    },
+    {
+      "route": "about.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "blog/ai-setup-auckland.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "blog/better-ai-business-results.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "blog/index.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "blog/which-ai-for-small-business.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "contact.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "guides.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "index.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "pricing.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "privacy.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "resources/chatgpt-cheat-sheet.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "resources/claude-cheat-sheet.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "resources/copilot-cheat-sheet.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "resources/gemini-cheat-sheet.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "resources/grok-cheat-sheet.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "services.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 1024,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1024,
+        1000
+      ]
+    },
+    {
+      "route": "about.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "blog/ai-setup-auckland.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "blog/better-ai-business-results.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "blog/index.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "blog/which-ai-for-small-business.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "contact.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "guides.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "index.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "pricing.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "privacy.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "resources/chatgpt-cheat-sheet.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "resources/claude-cheat-sheet.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "resources/copilot-cheat-sheet.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "resources/gemini-cheat-sheet.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "resources/grok-cheat-sheet.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "services.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 1440,
+      "booking": true,
+      "clipped": [],
+      "font": "\"DM Sans\", Arial, sans-serif",
+      "h1": 1,
+      "images": true,
+      "nav": 7,
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  ],
+  "failures": []
+}

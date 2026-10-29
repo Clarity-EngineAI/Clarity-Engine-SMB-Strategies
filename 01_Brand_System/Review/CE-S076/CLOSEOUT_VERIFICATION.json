@@ -1,0 +1,54 @@
+{
+  "id": "CE-S076-CLOSEOUT",
+  "date": "2026-10-10",
+  "status": "PASS",
+  "protected_files_checked": 171,
+  "protected_files_changed": [],
+  "saved_output_readback": {
+    "01_Brand_System/Review/CE-S076/FONT_ROUTE_AND_CORRECTION_REVIEW.md": {
+      "bytes": 11367,
+      "sha256": "7e5574052ae1cfea7d01d06c592d1fd18fdc7cc3a04b66c3c46a07fd623e3a2b"
+    },
+    "01_Brand_System/Review/CE-S076/FOCUSED_MEASUREMENTS.json": {
+      "bytes": 3769,
+      "sha256": "a28b2d822501bfc12e1786d7b60561ca18ed39fb91f49a2d3a5de0aa9c24fc4d"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 101411,
+      "sha256": "c7bdd20fd2bbe2d16fdec8ab232a520beba0b7934a141af0df85ec384ce41766"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 16555,
+      "sha256": "da84fca25d005e20cbc16afae3729adea97064a2efa72952a4fba1a8ec797ee5"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 2718,
+      "sha256": "0321964b7754a648481d2951222312947ff81188c51fc5faf37e5c0ea20084a5"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 26505,
+      "sha256": "ea53f96968d55a1818fdc98c528314a33d75dd3d5ea415edbbeb2f9b95fed6a1"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-76_FONT_ROUTE_CORRECTION_REVIEW.md": {
+      "bytes": 5159,
+      "sha256": "cc196f81a9da10158f5097250fe7f25f9f3d2cd7ac3510484b18b227510c99a7"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-76_CE-R076.md": {
+      "bytes": 5624,
+      "sha256": "ac5ce0a2cdc5aa90f9f7a6121f42293b4b7cef93e4303b13b78e9770cdc89b27"
+    }
+  },
+  "checks": [
+    "All 12 correction items reviewed; focused JSON parses and C06/C07/C08 targets match observations.",
+    "Local review links resolve. Manifest, pointer and index reference matching existing prompt/checkpoint; prompt/checkpoint reference each other.",
+    "Manifest v1.72/context v0.73, D84/CE-R076 uniqueness and retained prior close-out verified.",
+    "No em dashes in changed prose. Model recommendation matches available gpt-6.1-sol/high metadata."
+  ],
+  "verification_note": "Initial verification incorrectly required handover files to link to themselves. Corrected the verifier to check cross-links and authoritative pointers; no content change was needed.",
+  "limits": [
+    "No website implementation or new local render; tests of unchanged implementation not repeated.",
+    "PP Frama entitlement/assets and route adoption remain unconfirmed.",
+    "No font acquisition, glyph identity certification or full-site retest.",
+    "No remote/ignored-coverage backup verification."
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "session": "CE-S071",
+  "passed": true,
+  "checks": [
+    {
+      "name": "D78 preserved",
+      "pass": true
+    },
+    {
+      "name": "CE-005-PRIVACY-001 preserved",
+      "pass": true
+    },
+    {
+      "name": "CE-005 preserved",
+      "pass": true
+    },
+    {
+      "name": "Q16 preserved",
+      "pass": true
+    },
+    {
+      "name": "Concurrent privacy close-out preserved",
+      "pass": true
+    },
+    {
+      "name": "00_Governance/NEXT_SESSION.md current prompt",
+      "pass": true
+    },
+    {
+      "name": "00_Governance/NEXT_SESSION.md current checkpoint",
+      "pass": true
+    },
+    {
+      "name": "00_Governance/NEXT_SESSION_MANIFEST.md current prompt",
+      "pass": true
+    },
+    {
+      "name": "00_Governance/NEXT_SESSION_MANIFEST.md current checkpoint",
+      "pass": true
+    },
+    {
+      "name": "00_Governance/PROJECT_MANIFEST.md current prompt",
+      "pass": true
+    },
+    {
+      "name": "00_Governance/PROJECT_MANIFEST.md current checkpoint",
+      "pass": true
+    },
+    {
+      "name": "00_Governance/Sessions/Prompts/2026-10-10-71_CE-R071.md read back",
+      "pass": true
+    },
+    {
+      "name": "00_Governance/Sessions/Checkpoints/2026-10-10-71_CLARVOS_ASSESSMENT_WEBSITE_V5.md read back",
+      "pass": true
+    },
+    {
+      "name": "Manifest version/readback",
+      "pass": true
+    },
+    {
+      "name": "Context version/readback",
+      "pass": true
+    },
+    {
+      "name": "Website evidence ID current",
+      "pass": true
+    },
+    {
+      "name": "Earlier website prompt retained",
+      "pass": true
+    },
+    {
+      "name": "REFERENCE_AND_DESIGN.md saved",
+      "pass": true
+    },
+    {
+      "name": "CHECKS_AND_LIMITS.md saved",
+      "pass": true
+    },
+    {
+      "name": "desktop-comparison.png saved",
+      "pass": true
+    },
+    {
+      "name": "mobile-comparison.png saved",
+      "pass": true
+    },
+    {
+      "name": "hero-320.png saved",
+      "pass": true
+    },
+    {
+      "name": "hero-390.png saved",
+      "pass": true
+    },
+    {
+      "name": "hero-768.png saved",
+      "pass": true
+    },
+    {
+      "name": "hero-1024.png saved",
+      "pass": true
+    },
+    {
+      "name": "hero-1440.png saved",
+      "pass": true
+    },
+    {
+      "name": "ASSET_PROVENANCE.json saved",
+      "pass": true
+    },
+    {
+      "name": "BROWSER_LAYOUT_CHECKS.json passed",
+      "pass": true
+    },
+    {
+      "name": "INTERACTION_CHECKS.json passed",
+      "pass": true
+    },
+    {
+      "name": "CONTRAST_CHECKS.json passed",
+      "pass": true
+    },
+    {
+      "name": "STATIC_CHECKS.json passed",
+      "pass": true
+    },
+    {
+      "name": "105 browser combinations",
+      "pass": true
+    },
+    {
+      "name": "26 interactions",
+      "pass": true
+    },
+    {
+      "name": "1113 scoped contrast",
+      "pass": true
+    },
+    {
+      "name": "615 static checks",
+      "pass": true
+    },
+    {
+      "name": "Concurrent privacy files saved",
+      "pass": true
+    }
+  ],
+  "count": 36,
+  "notes": "Saved files read back; concurrent privacy decision/task/question/close-out preserved; protected source fingerprints separately verified. No commit/push or backup claim."
+}

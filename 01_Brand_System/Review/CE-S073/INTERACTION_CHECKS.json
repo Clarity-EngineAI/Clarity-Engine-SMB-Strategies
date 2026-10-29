@@ -1,0 +1,102 @@
+[
+  {
+    "label": "Skip link focuses main",
+    "passed": true
+  },
+  {
+    "label": "Menu opens",
+    "passed": true
+  },
+  {
+    "label": "Tab enters first menu link",
+    "passed": true
+  },
+  {
+    "label": "Keyboard focus is visible",
+    "passed": true
+  },
+  {
+    "label": "Escape closes menu",
+    "passed": true
+  },
+  {
+    "label": "Escape returns focus",
+    "passed": true
+  },
+  {
+    "label": "Keyboard menu link reaches Services",
+    "passed": true
+  },
+  {
+    "label": "Empty enquiry blocked",
+    "passed": true
+  },
+  {
+    "label": "Enquiry says not sent",
+    "passed": true
+  },
+  {
+    "label": "Enquiry stays local",
+    "passed": true
+  },
+  {
+    "label": "chatgpt provider selected",
+    "passed": true
+  },
+  {
+    "label": "chatgpt newsletter starts unchecked",
+    "passed": true
+  },
+  {
+    "label": "chatgpt guide remains preview",
+    "passed": true
+  },
+  {
+    "label": "claude provider selected",
+    "passed": true
+  },
+  {
+    "label": "claude newsletter starts unchecked",
+    "passed": true
+  },
+  {
+    "label": "claude guide remains preview",
+    "passed": true
+  },
+  {
+    "label": "gemini provider selected",
+    "passed": true
+  },
+  {
+    "label": "gemini newsletter starts unchecked",
+    "passed": true
+  },
+  {
+    "label": "gemini guide remains preview",
+    "passed": true
+  },
+  {
+    "label": "grok provider selected",
+    "passed": true
+  },
+  {
+    "label": "grok newsletter starts unchecked",
+    "passed": true
+  },
+  {
+    "label": "grok guide remains preview",
+    "passed": true
+  },
+  {
+    "label": "copilot provider selected",
+    "passed": true
+  },
+  {
+    "label": "copilot newsletter starts unchecked",
+    "passed": true
+  },
+  {
+    "label": "copilot guide remains preview",
+    "passed": true
+  }
+]

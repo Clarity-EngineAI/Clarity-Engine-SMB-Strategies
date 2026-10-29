@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-10 Pacific/Auckland",
+  "status": "pass",
+  "saved_readback_files": [
+    "01_Brand_System/Website_Strategy/CE-WEB-STRATEGY-001.md",
+    "01_Brand_System/Website_Strategy/CE-WEB-STRATEGY-SOURCES.md",
+    "01_Brand_System/Website_Strategy/CE-PRICING-001.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/Sessions/Prompts/2026-10-10-60_CE-R060.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-60_WEBSITE_MARKETING_AND_PRICING_STRATEGY.md"
+  ],
+  "strategy_local_links_checked": 6,
+  "missing_local_links": [],
+  "preserved_existing_asset_hashes": 65,
+  "existing_assets_changed": [],
+  "pricing_calculations": [
+    {
+      "setup": 2400,
+      "monthly": 450,
+      "six_month_total": 5100,
+      "including_GST": 5865,
+      "setup_cost": 1100,
+      "monthly_cost": 215,
+      "setup_floor": 2200.0,
+      "monthly_floor": 430.0,
+      "higher_cost_setup_floor": 2700.0,
+      "higher_cost_monthly_floor": 530.0
+    },
+    {
+      "setup": 4800,
+      "monthly": 890,
+      "six_month_total": 10140,
+      "including_GST": 11661,
+      "setup_cost": 2200,
+      "monthly_cost": 425,
+      "setup_floor": 4400.0,
+      "monthly_floor": 850.0,
+      "higher_cost_setup_floor": 5400.0,
+      "higher_cost_monthly_floor": 1050.0
+    },
+    {
+      "setup": 8400,
+      "monthly": 1690,
+      "six_month_total": 18540,
+      "including_GST": 21321,
+      "setup_cost": 3920,
+      "monthly_cost": 840,
+      "setup_floor": 7840.0,
+      "monthly_floor": 1680.0,
+      "higher_cost_setup_floor": 9640.0,
+      "higher_cost_monthly_floor": 2080.0
+    }
+  ],
+  "capacity_example": {
+    "revenue": 10960,
+    "delivery_hours": 48,
+    "cost": 5175,
+    "contribution": 5785
+  },
+  "governance_versions_and_handover_paths": "pass",
+  "style_no_em_dashes": "pass",
+  "limits": [
+    "Proposed prices/cost/capacity, not approved or observed",
+    "No new UI or PDF render needed: existing assets unchanged",
+    "No provider-account or participant trial",
+    "No live newsletter/enquiry delivery or full accessibility test",
+    "No publication, sending, installation, agents, commit/push or backup claim"
+  ]
+}

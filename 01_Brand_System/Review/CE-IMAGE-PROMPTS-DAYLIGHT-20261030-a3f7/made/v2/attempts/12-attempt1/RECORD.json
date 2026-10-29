@@ -1,0 +1,30 @@
+{
+  "id": "12",
+  "prompt": "12-restaurant-owner-planning.txt",
+  "image": "12-restaurant-owner-planning.png",
+  "expected": [
+    1024,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 1,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-1d287efb-ae44-49be-901c-8ecb956550e1.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/12-restaurant-owner-planning.png",
+  "native": [
+    1254,
+    1254
+  ],
+  "saved": [
+    1024,
+    1024
+  ],
+  "resampling": "sips dimension-only resampling; no added detail",
+  "sha256": "cc3734f420405d803132c73c01d330aca372fa18c2e35baf0b7d2d5a847c9725",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/12-restaurant-owner-planning.txt",
+  "saved_utc": "2026-10-29T21:25:50.256460+00:00",
+  "visual_check": "Pending saved-export inspection",
+  "correction_required": "Chef shirt too close to black; lighten to dark-mid grey-blue. Mid-tone wall behind chef to avoid gold block.",
+  "failed_checks": "Near-black chef shirt and pale partition became gold block behind head",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/12-attempt1/12-restaurant-owner-planning.png"
+}

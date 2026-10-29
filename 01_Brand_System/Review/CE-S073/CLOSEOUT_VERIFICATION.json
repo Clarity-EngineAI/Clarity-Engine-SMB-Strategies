@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-10 Pacific/Auckland",
+  "manifest": "1.69 Review",
+  "context": "0.70",
+  "missing": [],
+  "protected_changed": [],
+  "protected_files": 155,
+  "D80_retained_exactly": true,
+  "versions_match": true,
+  "handover_paths_match": true,
+  "paths_read_back": [
+    "00_Governance/Sessions/Checkpoints/2026-10-10-73_WEBSITE_V6_REFERENCE_REBUILD.md",
+    "00_Governance/Sessions/Prompts/2026-10-10-73_CE-R073.md",
+    "01_Brand_System/Website_Mockup_v6/index.html",
+    "01_Brand_System/Website_Mockup_v6/home.css",
+    "01_Brand_System/Website_Mockup_v6/README.md",
+    "01_Brand_System/Review/CE-S073/REFERENCE_BOUNDARY_AND_COMPARISON.md",
+    "01_Brand_System/Review/CE-S073/CHECKS_AND_LIMITS.md",
+    "01_Brand_System/Review/CE-S073/ASSET_PROVENANCE.json",
+    "01_Brand_System/Review/CE-S073/SOURCE_FACTS.json"
+  ],
+  "screenshots_saved": 54,
+  "route_width_combinations": 105,
+  "interactions": 25,
+  "contrast_checks": 1182,
+  "static_checks": 804,
+  "all_check_results_pass": true,
+  "one_next_task": "Brad reviews the rendered v6",
+  "status": "Review"
+}

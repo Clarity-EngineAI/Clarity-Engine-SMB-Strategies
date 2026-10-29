@@ -1,0 +1,20 @@
+{
+  "manifest_version": "1.93",
+  "context_version": "0.94",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-11-094_V7_HOMEPAGE_REVISION.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-11-094_CE-R094-V7.md",
+  "verification": "01_Brand_System/Review/CE-S094-V7/CLOSEOUT_VERIFICATION.json",
+  "shared_before": {
+    "00_Governance/PROJECT_MANIFEST.md": "18d5b6c5d1783e81afa31ed62914f708c13d145b4ac40ebbd8683c25fe1dce8d",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "e3d6158f664d58d86789328d5ef028ab01846a19305c6a38b162e7747747ac0e",
+    "00_Governance/NEXT_SESSION.md": "edf8e014b4610ed4786cb85f308253e372fa3d6a8989cab99abd9280a4b972d5",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "6878d8d7425424784fb5d23e1ae55f18e8c4ad6f26ccde5313e2136bbd5fa4ab"
+  },
+  "shared_after": {
+    "00_Governance/PROJECT_MANIFEST.md": "9b0e6eeaa3600c531ce4942342ca8e95b5db5ceee07204968eba220ce04993cb",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "c103a2ce246d158ff5e220d4f6ca912ac5ec39e19701cf039337efb5f17208b5",
+    "00_Governance/NEXT_SESSION.md": "e6a0c268dbc7431a5cc00d23d4e6bca76ee2086f332046610d61fedc2e052736",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "d37f4ed768c2b4f187fef1dfadd9b70dd4df147ee37e7237d611705d8c2de1b3"
+  },
+  "authority": "D103; D104 completion record only"
+}

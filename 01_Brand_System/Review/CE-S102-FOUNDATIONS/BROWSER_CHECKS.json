@@ -1,0 +1,651 @@
+{
+  "records": [
+    {
+      "width": 320,
+      "overflow": false,
+      "textOutside": [],
+      "fonts": [
+        {
+          "family": "CE Frama",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "500",
+          "status": "loaded"
+        }
+      ],
+      "images": [],
+      "buttons": [
+        {
+          "name": "Edit",
+          "width": 95,
+          "height": 48
+        },
+        {
+          "name": "Withhold",
+          "width": 131,
+          "height": 48
+        },
+        {
+          "name": "Approve and send",
+          "width": 238,
+          "height": 48
+        }
+      ],
+      "animations": 0,
+      "actualFonts": {
+        "h1": [
+          {
+            "familyName": "PP Frama",
+            "postScriptName": "PPFrama-Regular",
+            "isCustomFont": true,
+            "glyphCount": 43
+          }
+        ],
+        ".message": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 29
+          },
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        ".label": [
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 20
+          }
+        ],
+        "p[lang=\"mi\"]": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 31
+          }
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "textOutside": [],
+      "fonts": [
+        {
+          "family": "CE Frama",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "500",
+          "status": "loaded"
+        }
+      ],
+      "images": [],
+      "buttons": [
+        {
+          "name": "Edit",
+          "width": 130,
+          "height": 48
+        },
+        {
+          "name": "Withhold",
+          "width": 166,
+          "height": 48
+        },
+        {
+          "name": "Approve and send",
+          "width": 308,
+          "height": 48
+        }
+      ],
+      "animations": 0,
+      "actualFonts": {
+        "h1": [
+          {
+            "familyName": "PP Frama",
+            "postScriptName": "PPFrama-Regular",
+            "isCustomFont": true,
+            "glyphCount": 44
+          }
+        ],
+        ".message": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 30
+          },
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        ".label": [
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 20
+          }
+        ],
+        "p[lang=\"mi\"]": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 31
+          }
+        ]
+      }
+    },
+    {
+      "width": 600,
+      "overflow": false,
+      "textOutside": [],
+      "fonts": [
+        {
+          "family": "CE Frama",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "500",
+          "status": "loaded"
+        }
+      ],
+      "images": [],
+      "buttons": [
+        {
+          "name": "Edit",
+          "width": 120,
+          "height": 48
+        },
+        {
+          "name": "Withhold",
+          "width": 155,
+          "height": 48
+        },
+        {
+          "name": "Approve and send",
+          "width": 219,
+          "height": 48
+        }
+      ],
+      "animations": 0,
+      "actualFonts": {
+        "h1": [
+          {
+            "familyName": "PP Frama",
+            "postScriptName": "PPFrama-Regular",
+            "isCustomFont": true,
+            "glyphCount": 44
+          }
+        ],
+        ".message": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 30
+          },
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        ".label": [
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 20
+          }
+        ],
+        "p[lang=\"mi\"]": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 31
+          }
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "textOutside": [],
+      "fonts": [
+        {
+          "family": "CE Frama",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "500",
+          "status": "loaded"
+        }
+      ],
+      "images": [],
+      "buttons": [
+        {
+          "name": "Edit",
+          "width": 61,
+          "height": 48
+        },
+        {
+          "name": "Withhold",
+          "width": 96,
+          "height": 48
+        },
+        {
+          "name": "Approve and send",
+          "width": 161,
+          "height": 48
+        }
+      ],
+      "animations": 0,
+      "actualFonts": {
+        "h1": [
+          {
+            "familyName": "PP Frama",
+            "postScriptName": "PPFrama-Regular",
+            "isCustomFont": true,
+            "glyphCount": 44
+          }
+        ],
+        ".message": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 30
+          },
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        ".label": [
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 20
+          }
+        ],
+        "p[lang=\"mi\"]": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 31
+          }
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "textOutside": [],
+      "fonts": [
+        {
+          "family": "CE Frama",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "500",
+          "status": "loaded"
+        }
+      ],
+      "images": [],
+      "buttons": [
+        {
+          "name": "Edit",
+          "width": 61,
+          "height": 48
+        },
+        {
+          "name": "Withhold",
+          "width": 96,
+          "height": 48
+        },
+        {
+          "name": "Approve and send",
+          "width": 161,
+          "height": 48
+        }
+      ],
+      "animations": 0,
+      "actualFonts": {
+        "h1": [
+          {
+            "familyName": "PP Frama",
+            "postScriptName": "PPFrama-Regular",
+            "isCustomFont": true,
+            "glyphCount": 44
+          }
+        ],
+        ".message": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 30
+          },
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        ".label": [
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 20
+          }
+        ],
+        "p[lang=\"mi\"]": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 31
+          }
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "textOutside": [],
+      "fonts": [
+        {
+          "family": "CE Frama",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "500",
+          "status": "loaded"
+        }
+      ],
+      "images": [],
+      "buttons": [
+        {
+          "name": "Edit",
+          "width": 61,
+          "height": 48
+        },
+        {
+          "name": "Withhold",
+          "width": 96,
+          "height": 48
+        },
+        {
+          "name": "Approve and send",
+          "width": 161,
+          "height": 48
+        }
+      ],
+      "animations": 0,
+      "actualFonts": {
+        "h1": [
+          {
+            "familyName": "PP Frama",
+            "postScriptName": "PPFrama-Regular",
+            "isCustomFont": true,
+            "glyphCount": 44
+          }
+        ],
+        ".message": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 30
+          },
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        ".label": [
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 20
+          }
+        ],
+        "p[lang=\"mi\"]": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 31
+          }
+        ]
+      }
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "textOutside": [],
+      "fonts": [
+        {
+          "family": "CE Frama",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Montreal",
+          "weight": "500",
+          "status": "loaded"
+        }
+      ],
+      "images": [],
+      "buttons": [
+        {
+          "name": "Edit",
+          "width": 61,
+          "height": 48
+        },
+        {
+          "name": "Withhold",
+          "width": 96,
+          "height": 48
+        },
+        {
+          "name": "Approve and send",
+          "width": 161,
+          "height": 48
+        }
+      ],
+      "animations": 0,
+      "actualFonts": {
+        "h1": [
+          {
+            "familyName": "PP Frama",
+            "postScriptName": "PPFrama-Regular",
+            "isCustomFont": true,
+            "glyphCount": 44
+          }
+        ],
+        ".message": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 30
+          },
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 15
+          }
+        ],
+        ".label": [
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 20
+          }
+        ],
+        "p[lang=\"mi\"]": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 31
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "keyboard": [
+    {
+      "text": "Skip to content",
+      "outline": "solid",
+      "width": "3px"
+    },
+    {
+      "text": "See the workflow details",
+      "outline": "solid",
+      "width": "3px"
+    },
+    {
+      "text": "Edit",
+      "outline": "solid",
+      "width": "3px"
+    },
+    {
+      "text": "Withhold",
+      "outline": "solid",
+      "width": "3px"
+    },
+    {
+      "text": "Approve and send",
+      "outline": "solid",
+      "width": "3px"
+    }
+  ],
+  "keyboardApprove": "In the workflow, this requests sending after the final check. This illustration has no sending service. Nothing was sent.",
+  "actions": {
+    "edit": "In the workflow, this opens the invitation for editing, then requires approval of the revised version. This illustration changes no details and sends nothing.",
+    "hold": "In the workflow, this keeps the invitation unsent. This illustration saves no decision and sends nothing.",
+    "approve": "In the workflow, this requests sending after the final check. This illustration has no sending service. Nothing was sent."
+  },
+  "humanControl": {
+    "states": [
+      "Prepared",
+      "Time selected",
+      "Awaiting human approval",
+      "Editing",
+      "Withheld",
+      "Approved",
+      "Sending",
+      "Sent",
+      "Failed"
+    ],
+    "recipient": "To Alex Morganalex.morgan@example.com",
+    "fullMessage": "Message to AlexHi Alex,Here are the details for our meeting:Thursday 22 October 20262–2.30 pm NZDT30 minutesPlease let me know if anything needs to change.Thanks,Sam",
+    "currentState": "Awaiting human approval",
+    "choices": [
+      "Edit",
+      "Withhold",
+      "Approve and send"
+    ],
+    "invitationUnchangedByButtons": true
+  },
+  "reduced": {
+    "matches": true,
+    "animations": 0,
+    "enter": "0ms"
+  },
+  "fallback": {
+    "overflow": false,
+    "fonts": [
+      {
+        "family": "CE Frama",
+        "status": "error"
+      },
+      {
+        "family": "CE Montreal",
+        "status": "error"
+      },
+      {
+        "family": "CE Montreal",
+        "status": "error"
+      }
+    ],
+    "textOutside": []
+  }
+}

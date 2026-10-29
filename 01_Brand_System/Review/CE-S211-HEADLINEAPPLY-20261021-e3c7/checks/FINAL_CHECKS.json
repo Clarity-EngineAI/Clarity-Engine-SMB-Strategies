@@ -1,0 +1,36 @@
+{
+  "task": "CE-S211-HEADLINEAPPLY-20261021-e3c7",
+  "date_nz": "2026-10-21",
+  "exact_source_change": "Only hero h1 inner contents replaced with approved two existing headline-line spans; all other bytes preserved",
+  "source_before_sha256": "e63fa793c89d98922c55d1602c210991869364a2912dff8b8cd34f42a8745162",
+  "source_after_sha256": "fc5201494ccdb8d553523b7a275d6380bb8b07c4cc588a3aa9381b8b598d7d2f",
+  "matches_approved_preview_without_preview_base_reference": true,
+  "file_deltas": {
+    "01_Brand_System/Website_Mockup_v8": [],
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy": [
+      "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html"
+    ]
+  },
+  "original_unchanged": 71,
+  "copied_unchanged": 94,
+  "copied_changed": 1,
+  "no_added_or_removed_site_files": true,
+  "widths": [
+    1440,
+    390,
+    320,
+    768
+  ],
+  "all_240_nonheadline_elements_styles_dimensions_and_expected_vertical_flow_preserved": true,
+  "outside_headline_text_identical": true,
+  "button_text_destination_dimensions_fill_border_hover_actual_Tab_focus_preserved": true,
+  "visual_inspection": [
+    "desktop opening",
+    "phone opening"
+  ],
+  "limits": [
+    "Chrome emulation; no physical device or cross-browser testing",
+    "No full accessibility/screen-reader/forced-colours/participant trial",
+    "No booking transaction or publication"
+  ]
+}

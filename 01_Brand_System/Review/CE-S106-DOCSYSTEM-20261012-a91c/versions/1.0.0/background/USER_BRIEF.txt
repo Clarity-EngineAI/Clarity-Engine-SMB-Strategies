@@ -1,0 +1,190 @@
+Build the complete Clarity Engine document design system and reusable templates, ready for my review.
+
+Workspace:
+/Users/admin/Developer/____Clarity Engine Business Setup
+
+This prompt is the active task. Other tasks and outstanding decisions remain separate. Complete the local design, implementation and testing before returning the outputs.
+
+The previous document revision is tidy but too plain. It omits much of the original template’s component range and does not give Clarity Engine enough identity. I want a distinctive, polished document system with the real Clarity Engine logo and strategically placed colour drawn from the current website palette.
+
+This authorises complete local candidate templates and supporting standards for Review, including work previously deferred pending document-design approval. It does not approve adoption, replacement of approved masters, publication or client distribution.
+
+1. Read the instructions and inspect the sources
+
+Read current AGENTS.md, NEXT_SESSION.md, manifest and relevant PROJECT_CONTEXT routes first. Do not mistake another session’s next-task pointer for this task.
+
+Inspect and render the original templates, current document guide, website direction and recent revisions. Start with:
+
+/Users/admin/Developer/____Clarity Engine Business Setup/Clarity_Engine_Transfer/01_Brand_Sources/document-template.html
+/Users/admin/Developer/____Clarity Engine Business Setup/Clarity_Engine_Transfer/01_Brand_Sources/a4-portrait.html
+/Users/admin/Developer/____Clarity Engine Business Setup/Clarity_Engine_Transfer/01_Brand_Sources/a4-landscape.html
+/Users/admin/Developer/____Clarity Engine Business Setup/Clarity_Engine_Transfer/01_Brand_Sources/clarity-engine-style-guide.html
+/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/CE-012_DOCUMENT_STYLE_GUIDE.md
+/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/CE-012_DOCUMENT_STYLE_PREVIEW.html
+/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-S102-FOUNDATIONS/APPROVAL_RECORD.md
+/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-S102-FOUNDATIONS/FOUNDATIONS.md
+/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/REVIEW.md
+/Users/admin/Developer/____Clarity Engine Business Setup/08_Workflows_and_Prompts/Discovery_Pack_Tool
+
+Find any newer authoritative sources before choosing the final direction.
+
+Create a background inventory mapping every original and requested component to its revised implementation and specimen page. Distinguish original features from new requested additions. Do not silently omit a component.
+
+2. Establish a recognisable document identity
+
+Use the website’s current direction, adapted to reading and printing. The result should feel confident, approachable and recognisably Clarity Engine, with purposeful typography, composition and colour.
+
+Include the actual existing Clarity Engine logo. Verify the authoritative asset and current logo decision. Preserve its proportions and artwork. Do not invent a replacement, recolour it or create an unapproved reversal. If dark-background use is unresolved, use a suitable light placement and record the limitation.
+
+Define exact document colour roles using the checked website palette:
+- Main text, secondary text, paper and rules.
+- Cover and section-opening accents.
+- Eyebrows, selected emphasis and key findings.
+- Table headers, diagram nodes and connectors.
+- Speech bubbles, quotes and supporting callouts.
+- Links and genuine digital actions.
+
+Give each role an exact colour value, permitted pairings and examples. Define when colour helps and when to leave space plain. Adapt screen colours for print and greyscale. Explain any print conversion limits.
+
+Remove lime green. Avoid decorative gradients, excessive cards, glass effects and unnecessary icons. Do not make every page neutral or every component a coloured box. Do not copy website display sizes or navigation into documents.
+
+3. Produce a full component library
+
+Define and demonstrate all of these:
+
+- Cover page, compact first page, section opener and landscape page.
+- Logo placement, document title, subtitle, eyebrow and introductory text.
+- Complete heading hierarchy, paragraphs, emphasis, lists and checklists.
+- Headers, footers, running titles, dates and page numbering.
+- Contents page, PDF bookmarks and internal navigation.
+- Alphabetical index, with rules for when it is useful.
+- References, citations, footnotes, glossary and appendices.
+- Descriptive internal/external links and digital action buttons.
+- Speech bubble, quotation, tip, caution, decision and next-action callouts.
+- Accessible tooltip/help treatment for digital documents, with visible equivalent information in PDF and print.
+- Relationship diagrams, branching flowcharts, responsibility maps and timelines.
+- Charts with source data and written explanations.
+- Tables, including long tables, numeric comparisons and repeated headers.
+- Photographs, illustrations, screenshots, annotations, captions and image credits.
+- Worked examples, training steps, answer spaces and appropriate document form fields.
+
+For each component specify:
+- Purpose and when to use it.
+- When to choose a simpler alternative.
+- Exact typography, spacing, dimensions, alignment, colours and borders.
+- Short and long content behaviour.
+- Page-break and overflow rules.
+- Accessibility requirements.
+- Screen, PDF, print and relevant editable-format behaviour.
+- Editable source and a working example.
+
+Buttons must perform real digital actions. PDF/print versions must provide a useful link or written instruction. Essential information must never depend on hover, colour or interactivity.
+
+Keep diagrams editable. Define their shapes, labels, arrows, decision branches and text equivalents. Do not use decorative diagrams without useful meaning.
+
+A full library does not mean every document must contain every component.
+
+4. Define the standard precisely
+
+Produce one versioned specification and shared implementation that future templates can inherit.
+
+Specify:
+- A4 portrait and landscape dimensions, margins and content grids.
+- Typography in print units and screen equivalents.
+- Line lengths, line spacing and spacing scale.
+- Logo size, clearspace and approved placements.
+- Cover, header, footer and numbering rules.
+- Tables, figures, references and navigation conventions.
+- Widows/orphans, heading placement and page-break rules.
+- Image resolution and export requirements.
+- Rules for different document families and permitted exceptions.
+
+Avoid vague directions such as “use tasteful spacing”. Translate design choices into measurable rules and examples.
+
+Use shared styles and reusable components rather than separately styling each sample. Explain how future documents will use them and how deviations will be detected. Include practical validation where reliable, and identify what still needs human visual inspection.
+
+Prepare an adoption and change-control process: version, approval record, exception handling and future amendments. Keep the whole candidate Review until I explicitly accept it. Do not claim the standard is already locked or enforced across unconverted documents.
+
+5. Verify typography and portability
+
+Recheck the latest typography decision and purchased font evidence.
+
+Recorded pairing to verify:
+- PP Frama Regular for headings.
+- PP Neue Montreal Regular for body text.
+- PP Neue Montreal Medium for emphasis.
+- Genuine italic where appropriate.
+
+Verify exact files, weights, versions, Māori characters and applicable licence rights. Do not revive an older font choice silently.
+
+If purchase-specific embedding or distribution rights remain unresolved, continue the independent design and template work. Hold only affected font copying, embedding or distribution.
+
+Show permitted local font proofing where available and a clearly identified portable fallback version. Test the fallback independently. Record which fonts actually rendered in each output. Do not present fallback typography as final branded typography.
+
+6. Build representative outputs
+
+Deliver:
+- The complete specification and component catalogue.
+- Reusable editable template sources.
+- A substantial report demonstrating cover, contents, sections, figures, tables, references, index and footer.
+- A practical workbook/training guide.
+- A concise quick guide.
+- A landscape comparison or process example.
+- PDF exports of the samples.
+
+Use the project’s actual production route. At minimum provide working HTML sources and PDFs. If Word or another editable format is an intended delivery format, build and test it or state the exact unsupported scope. Do not promise cross-format consistency without evidence.
+
+Use established placeholders:
+{{business.name}}
+{{business.owner_name}}
+{{business.systems}}
+{{project.name}}
+
+Keep BOOST facts and confidential client material out of reusable assets. Use neutral sample content, with provenance and Review status in filenames and internal records, following current reader-facing presentation rules.
+
+7. Test and inspect the final outputs
+
+Render and visually inspect every page of every final sample.
+
+Check:
+- Logo visibility and proportions.
+- Hierarchy, personality, colour placement and spacing.
+- Long titles, long paragraphs, Māori text and punctuation.
+- Tables spanning pages and long references.
+- Diagrams, captions, image quality and text wrapping.
+- Contents, index, page numbers and cross-references.
+- Working links, bookmarks, buttons and help behaviour.
+- Headers, footers, blank pages, clipping and overlaps.
+- Colour contrast, greyscale and printing with backgrounds disabled.
+- Font embedding where permitted and behaviour without purchased fonts.
+- Offline use, missing assets and moved-file behaviour.
+- Keyboard use and small-screen reading for digital versions.
+
+Check rebuilt exports, not only source files. Fix defects and rerender. Report the actual browsers, renderers and formats tested. State physical-print, accessibility and participant-testing limits honestly.
+
+8. Protect concurrent work
+
+Use a uniquely named isolated review area. Inspect current changes and session records without messaging other chats.
+
+Preserve originals and record starting fingerprints. Do not overwrite shared templates, builders, style guides or another session’s work. Compare current shared files before any integration and report conflicts.
+
+Use the established bounded write-lock process for necessary governance updates, with final readback. Never remove another session’s active lock. If shared close-out is unsafe, save an isolated handover and identify pending updates.
+
+Do not reuse prior one-off helper-agent authority. Work as a single coordinating agent unless fresh applicable authority explicitly permits delegation.
+
+9. Return the completed review package
+
+Provide direct links to:
+- A clear review index.
+- The complete visual component catalogue.
+- Representative PDFs and editable templates.
+
+Briefly explain the design, logo treatment, colour roles, exact fonts, test results and remaining limitations. Keep source mapping, detailed specifications and evidence in background files.
+
+Complete project close-out without overwriting concurrent records. Set one next task: Brad reviews the complete document system and records acceptance or specific corrections.
+
+Recommended model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: This task combines design judgement, reusable implementation, conflicting source decisions and detailed export testing.
+
+Proceed through implementation and testing. Return a concrete review package, not only an audit or proposal. Ask only about genuinely blocking information; continue independent work while any affected element waits.

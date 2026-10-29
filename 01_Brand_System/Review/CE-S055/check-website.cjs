@@ -1,0 +1,31 @@
+const {chromium}=require('/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const fs=require('fs');const path=require('path');
+(async()=>{
+const out=path.resolve('01_Brand_System/Review/CE-S055');
+const browser=await chromium.launch({channel:'chrome',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:1000}});
+const errors=[],external=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:8765/'))external.push(r.url())});
+await page.goto('http://127.0.0.1:8765/');
+const geometry=()=>page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,images:[...document.images].every(x=>x.complete&&x.naturalWidth>0)}));
+const results={desktop:await geometry()};
+await page.screenshot({path:path.join(out,'desktop.png'),fullPage:true});
+await page.screenshot({path:path.join(out,'desktop-first-screen.png')});
+await page.keyboard.press('Tab');results.skipFocus=await page.locator('.skip').evaluate(x=>x===document.activeElement);
+await page.locator('[data-example="document"]').click();results.documentExample=await page.locator('#example-title').textContent()==='From a blank page to a first draft.';
+await page.locator('[data-example="knowledge"]').click();results.knowledgeExample=await page.locator('#example-title').textContent()==='From a question to a starting answer.';
+results.onePressed=await page.locator('[data-example][aria-pressed="true"]').count()===1;
+await page.locator('[data-example="email"]').click();
+await page.locator('[data-contact]').first().click();results.dialogOpens=await page.locator('dialog').evaluate(x=>x.open);
+await page.keyboard.press('Escape');results.escapeCloses=await page.locator('dialog').evaluate(x=>!x.open);
+results.focusReturns=await page.locator('[data-contact]').first().evaluate(x=>x===document.activeElement);
+await page.locator('[data-contact]').nth(1).click();await page.locator('dialog .button.close').click();results.buttonCloses=await page.locator('dialog').evaluate(x=>!x.open);
+await page.locator('summary').first().click();results.faqOpens=await page.locator('details').first().evaluate(x=>x.open);await page.locator('summary').first().click();
+results.fragments=await page.locator('a[href^="#"]').evaluateAll(as=>as.map(a=>a.hash).filter(h=>h&&!document.getElementById(h.slice(1))));
+results.responsive={};for(const width of [320,390,550,768,1024]){await page.setViewportSize({width,height:844});results.responsive[width]=await geometry();}
+await page.setViewportSize({width:390,height:844});await page.evaluate(()=>scrollTo(0,0));await page.screenshot({path:path.join(out,'mobile.png'),fullPage:true});await page.screenshot({path:path.join(out,'mobile-first-screen.png')});
+await page.locator('[data-contact]').first().click();results.mobileDialog=await page.locator('dialog').evaluate(x=>x.open);await page.keyboard.press('Escape');
+results.errors=errors;results.externalRequests=external;results.forms=await page.locator('form').count();
+results.limits=['System fallback font; final Inter Tight geometry unverified','No screen-reader or participant trial','No live booking, form submission or hosting'];
+fs.writeFileSync(path.join(out,'BROWSER_CHECKS.json'),JSON.stringify(results,null,2));console.log(JSON.stringify(results,null,2));await browser.close();
+if(errors.length||external.length||results.fragments.length||Object.values(results.responsive).some(x=>x.overflow||!x.images)||!results.dialogOpens||!results.escapeCloses||!results.focusReturns||!results.buttonCloses||!results.faqOpens||!results.documentExample||!results.knowledgeExample||!results.onePressed||!results.mobileDialog||!results.skipFocus)process.exit(1);
+})().catch(e=>{console.error(e);process.exit(1)});

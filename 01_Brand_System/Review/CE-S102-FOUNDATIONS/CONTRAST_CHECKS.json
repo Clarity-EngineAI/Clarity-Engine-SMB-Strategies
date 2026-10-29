@@ -1,0 +1,141 @@
+{
+  "method": "sRGB relative luminance ratio; text threshold 4.5, control boundary threshold 3. Decorative separators excluded.",
+  "checks": [
+    {
+      "name": "Body on paper",
+      "foreground": "#1c1b1f",
+      "background": "#f8f7f3",
+      "ratio": 15.979,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Body on white",
+      "foreground": "#1c1b1f",
+      "background": "#ffffff",
+      "ratio": 17.13,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Muted on paper",
+      "foreground": "#555057",
+      "background": "#f8f7f3",
+      "ratio": 7.333,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Muted on white",
+      "foreground": "#555057",
+      "background": "#ffffff",
+      "ratio": 7.861,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Muted on neutral",
+      "foreground": "#555057",
+      "background": "#eeece7",
+      "ratio": 6.659,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Heading on dark",
+      "foreground": "#f8f7f3",
+      "background": "#1c1b1f",
+      "ratio": 15.979,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Muted on dark",
+      "foreground": "#d1ced5",
+      "background": "#1c1b1f",
+      "ratio": 11.012,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Primary action",
+      "foreground": "#1c1b1f",
+      "background": "#ffd64e",
+      "ratio": 12.22,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Customer message",
+      "foreground": "#1c1b1f",
+      "background": "#bbcbf4",
+      "ratio": 10.573,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Ready state",
+      "foreground": "#1c1b1f",
+      "background": "#bfecc7",
+      "ratio": 13.082,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Pending state",
+      "foreground": "#1c1b1f",
+      "background": "#fff0ac",
+      "ratio": 14.937,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Neutral state",
+      "foreground": "#1c1b1f",
+      "background": "#eeece7",
+      "ratio": 14.509,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "name": "Control boundary on white",
+      "foreground": "#77717b",
+      "background": "#ffffff",
+      "ratio": 4.738,
+      "threshold": 3,
+      "passes": true
+    },
+    {
+      "name": "Control boundary on neutral",
+      "foreground": "#77717b",
+      "background": "#eeece7",
+      "ratio": 4.013,
+      "threshold": 3,
+      "passes": true
+    },
+    {
+      "name": "Selected boundary",
+      "foreground": "#4c5c8b",
+      "background": "#bbcbf4",
+      "ratio": 4.037,
+      "threshold": 3,
+      "passes": true
+    },
+    {
+      "name": "Ready boundary",
+      "foreground": "#48704e",
+      "background": "#bfecc7",
+      "ratio": 4.331,
+      "threshold": 3,
+      "passes": true
+    },
+    {
+      "name": "Pending boundary",
+      "foreground": "#8e7a32",
+      "background": "#fff0ac",
+      "ratio": 3.677,
+      "threshold": 3,
+      "passes": true
+    }
+  ]
+}

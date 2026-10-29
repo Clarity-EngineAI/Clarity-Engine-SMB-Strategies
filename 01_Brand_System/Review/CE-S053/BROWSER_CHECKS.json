@@ -1,0 +1,47 @@
+{
+  "pages": 3,
+  "desktop": {
+    "overflow": false,
+    "images": true,
+    "brokenLocalLinks": []
+  },
+  "keyboardSkipLink": true,
+  "mobile": {
+    "overflow": false,
+    "bodySize": "16px"
+  },
+  "narrowViewportForZoomReflow": {
+    "overflow": false
+  },
+  "print": [
+    {
+      "height": 1122.515625,
+      "mainScroll": 909,
+      "mainHeight": 909,
+      "overlap": false,
+      "overflow": false
+    },
+    {
+      "height": 1122.515625,
+      "mainScroll": 909,
+      "mainHeight": 909,
+      "overlap": false,
+      "overflow": false
+    },
+    {
+      "height": 1122.515625,
+      "mainScroll": 909,
+      "mainHeight": 909,
+      "overlap": false,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "limits": [
+    "System font only; Inter Tight geometry unverified",
+    "550px reflow proxy, not an actual 200% browser zoom trial",
+    "No participant, screen-reader or physical print trial",
+    "Print media geometry inspected; no PDF export or reading-order test"
+  ]
+}

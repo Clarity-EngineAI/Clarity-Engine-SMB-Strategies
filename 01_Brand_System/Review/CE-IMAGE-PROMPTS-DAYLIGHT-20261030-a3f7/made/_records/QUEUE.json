@@ -1,0 +1,367 @@
+[
+  {
+    "id": "01",
+    "prompt": "01-tradesperson-in-van.txt",
+    "image": "01-tradesperson-in-van.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 1,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-f6ad8c98-e766-432a-a8c4-13679a56d967.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/01-tradesperson-in-van.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "resampling": "sips dimension-only resampling; no added detail",
+    "sha256": "23b7de8941c180d29a03245f130ec0b68fc832fa058c44c7c02c82603b438191",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/01-tradesperson-in-van.txt",
+    "saved_utc": "2026-10-29T21:26:18.768601+00:00",
+    "visual_check": "Pass: diary on knee, pen contact, tools, distinct young electrician.",
+    "treatment_visual_check": "White van edges become gold; face and hands readable; dark areas are van interior/trousers, not flat face."
+  },
+  {
+    "id": "02",
+    "prompt": "02-builder-in-office.txt",
+    "image": "02-builder-in-office.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 2,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-4af57462-1612-4ec7-a66c-0d9f4bc2040a.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/02-builder-in-office.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "saved": [
+      1536,
+      1024
+    ],
+    "resampling": "None",
+    "sha256": "cc8b632e8e2e78f9ad7de07438bfef30ed2d72f94491db3926e9d967172bf44c",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/02-attempt2-edit.txt",
+    "saved_utc": "2026-10-29T21:34:45.466947+00:00",
+    "visual_check": "Pass with crop setting: printed plan and pencil; full head and hands fit at 68% vertical crop position.",
+    "earlier_attempts": [
+      "attempts/02-attempt1"
+    ],
+    "treatment_visual_check": "Window at left and paper turn gold; no solid gold immediately behind builder face. Default centre crop trims the pencil task."
+  },
+  {
+    "id": "03",
+    "prompt": "03-consultant-and-builder-onsite.txt",
+    "image": "03-consultant-and-builder-onsite.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 3,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-845d6572-631a-4934-a591-82cc030a4628.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/03-consultant-and-builder-onsite.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "saved": [
+      1536,
+      1024
+    ],
+    "resampling": "None",
+    "sha256": "d2f9d5db256d45525a14398afe3e1004013ba53b177ff5d54a69d81b75b2dd56",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/03-attempt3-edit.txt",
+    "saved_utc": "2026-10-29T21:40:52.271964+00:00",
+    "visual_check": "Review limitation: crop works at 45%; dark storm sky is a stronger weather change than other scenes. Consultant undershirt remains very dark. Three-attempt cap reached.",
+    "earlier_attempts": [
+      "attempts/03-attempt1",
+      "attempts/03-attempt2"
+    ],
+    "treatment_visual_check": "Sky corrected; faces and hands readable. Large plan/foreground still gold. Further treatment preference belongs to Brad, not another automatic attempt."
+  },
+  {
+    "id": "04",
+    "prompt": "04-dentist-and-patient.txt",
+    "image": "04-dentist-and-patient.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 1,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-6de6a29f-66d4-4eaa-90a8-1d88247cec61.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/04-dentist-and-patient.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "resampling": "sips dimension-only resampling; no added detail",
+    "sha256": "7734272e9be37a818c1fd56f7914a0529bfb626980f13112aeeb54af1d7bf4fd",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/04-dentist-and-patient.txt",
+    "saved_utc": "2026-10-29T21:28:32.999897+00:00",
+    "visual_check": "Pass: dentist writes on clipboard while patient listens; distinct older face, timber/grey room.",
+    "treatment_visual_check": "Faces and writing hand readable; narrow bright window at far edge and dental tray highlights, no broad block behind faces."
+  },
+  {
+    "id": "05",
+    "prompt": "05-mechanic-at-bench.txt",
+    "image": "05-mechanic-at-bench.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 2,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-6beec5e1-ea6f-478e-bba8-1850f3659ed4.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/05-mechanic-at-bench.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "resampling": "sips dimension-only resampling; no added detail",
+    "sha256": "492f0e1f8364dd687aab14efae2e844e6ecf86bdf443d093de680736583b72e6",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/05-attempt2-regenerate.txt",
+    "saved_utc": "2026-10-29T21:32:03.859346+00:00",
+    "visual_check": "Pass after recast: close-cropped hair, glasses, clean-shaven face distinct from electrician; job card and car hoist.",
+    "earlier_attempts": [
+      "attempts/05-attempt1"
+    ],
+    "treatment_visual_check": "High dark share is car, workwear and workshop; face and hands retain detail. No broad gold background behind face."
+  },
+  {
+    "id": "06",
+    "prompt": "06-tourism-booking-office.txt",
+    "image": "06-tourism-booking-office.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 2,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-1d084a8d-bebc-4bc1-b193-b095df786755.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/06-tourism-booking-office.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "resampling": "sips dimension-only resampling; no added detail",
+    "sha256": "ec1c7b8324404f5ca44381cccd548e5aa353efc5dca313d6057b33cca3f0fa5c",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/06-attempt2-edit.txt",
+    "saved_utc": "2026-10-29T21:24:11.576917+00:00",
+    "visual_check": "Pass after edit: staff and travellers at adventure booking counter; pen on diary; brochure rack removed.",
+    "earlier_attempts": [
+      "attempts/06-attempt1"
+    ],
+    "treatment_visual_check": "Faces and hands readable; small sky accent high/right, no broad gold block behind staff face."
+  },
+  {
+    "id": "07",
+    "prompt": "07-tourism-bicycle-hire.txt",
+    "image": "07-tourism-bicycle-hire.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 2,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-7ad86b41-4eb9-4b05-9dd3-be2dfbd8f67e.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/07-tourism-bicycle-hire.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "resampling": "sips dimension-only resampling; no added detail",
+    "sha256": "d0b82f4d8414483a3c9c2abdd951a1d4d959afde87f5333830376a727b464733",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/07-attempt2-edit.txt",
+    "saved_utc": "2026-10-29T21:24:52.628795+00:00",
+    "visual_check": "Pass with minor camera deviation: staff and family of three at bicycle-hire counter; three-quarter angle rather than strictly front-on.",
+    "earlier_attempts": [
+      "attempts/07-attempt1"
+    ],
+    "treatment_visual_check": "Background subdued after edit; all face profiles and writing hand readable; small gold at top edge, no broad block behind faces."
+  },
+  {
+    "id": "08",
+    "prompt": "08-florist-preparing-order.txt",
+    "image": "08-florist-preparing-order.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 2,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-bdf58757-a77d-495d-bb28-5f7c32c877da.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/08-florist-preparing-order.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "resampling": "sips dimension-only resampling; no added detail",
+    "sha256": "fd32677f87f4e6e97254595a2f7a80f71309ade3f776fc5264543c41f4c6550c",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/08-attempt2-edit.txt",
+    "saved_utc": "2026-10-29T21:32:50.855458+00:00",
+    "visual_check": "Pass after edit: florist checks order card against flowers; hands credible; hair ornament removed and card marks abstract.",
+    "earlier_attempts": [
+      "attempts/08-attempt1"
+    ],
+    "treatment_visual_check": "Face and hands readable; textured flower/paper highlights, no broad gold block behind face."
+  },
+  {
+    "id": "09",
+    "prompt": "09-insurance-advisor-and-couple.txt",
+    "image": "09-insurance-advisor-and-couple.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 2,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-c1d43ee2-2a39-4304-9021-f5198ab0204b.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/09-insurance-advisor-and-couple.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "saved": [
+      1536,
+      1024
+    ],
+    "resampling": "None",
+    "sha256": "b8b4044bbc4753af5b29b1d67ab144a59ea0c749de56c3ab2e78b13284657f2f",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/09-attempt2-edit.txt",
+    "saved_utc": "2026-10-29T21:37:22.361885+00:00",
+    "visual_check": "Pass after recast: bald client distinct from older builder/dentist; adviser and couple with paper summary and pen.",
+    "earlier_attempts": [
+      "attempts/09-attempt1"
+    ],
+    "treatment_visual_check": "Faces and hands readable; textured hillside/window still maps partly gold behind left pair, less solid than Old reference backgrounds. Retain as review caution."
+  },
+  {
+    "id": "10",
+    "prompt": "10-team-whiteboard-session.txt",
+    "image": "10-team-whiteboard-session.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 3,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-ba5b577d-3167-4e67-a70d-6fc4cf8a3b32.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/10-team-whiteboard-session.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "saved": [
+      1536,
+      1024
+    ],
+    "resampling": "None",
+    "sha256": "f1222881d4a876f116172b826b6689946fec5f28aedaae0938082a2426c228c0",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/10-attempt3-edit.txt",
+    "saved_utc": "2026-10-29T21:42:00.357654+00:00",
+    "visual_check": "Pass with visual limitation: six distinct people; speaker and heads fit central 2.8:1 crop. Board now reads grey under shadow, which Brad should assess. Three-attempt cap reached.",
+    "earlier_attempts": [
+      "attempts/10-attempt1",
+      "attempts/10-attempt2"
+    ],
+    "treatment_visual_check": "Large gold board removed; faces and drawing hand readable. Small residual warm/gold wall area upper right and table highlights remain."
+  },
+  {
+    "id": "11",
+    "prompt": "11-cafe-owner-at-counter.txt",
+    "image": "11-cafe-owner-at-counter.png",
+    "expected": [
+      1536,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 1,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-54570f5b-ecad-4562-9232-4a755b866f6a.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/11-cafe-owner-at-counter.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "saved": [
+      1536,
+      1024
+    ],
+    "resampling": "None",
+    "sha256": "b16da0245381155b1fe6c5002120269d11ac61b727780fb472f837b0c060019a",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/11-cafe-owner-at-counter.txt",
+    "saved_utc": "2026-10-29T21:23:06.233788+00:00",
+    "visual_check": "Pass: curly-haired owner writing tickets beside spike; light stone top is larger than ideal small accent.",
+    "treatment_visual_check": "Face and hands readable; bright window far left and small upper-right wall area do not sit behind owner face."
+  },
+  {
+    "id": "12",
+    "prompt": "12-restaurant-owner-planning.txt",
+    "image": "12-restaurant-owner-planning.png",
+    "expected": [
+      1024,
+      1024
+    ],
+    "status": "Review",
+    "attempts": 2,
+    "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+    "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-2b5ba153-2ca2-431c-8aec-e402e2344cdc.png",
+    "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/12-restaurant-owner-planning.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "resampling": "sips dimension-only resampling; no added detail",
+    "sha256": "03c69baa9ba4ecd053ec754c2e25818dc4913de1c8652783570c0068621815de",
+    "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/12-attempt2-edit.txt",
+    "saved_utc": "2026-10-29T21:33:39.428235+00:00",
+    "visual_check": "Pass after edit: owner and head chef planning with booking book and prep list; chef shirt and partition corrected.",
+    "earlier_attempts": [
+      "attempts/12-attempt1"
+    ],
+    "treatment_visual_check": "Faces and hands readable; paper and glass highlights gold, no solid gold partition behind chef head."
+  }
+]

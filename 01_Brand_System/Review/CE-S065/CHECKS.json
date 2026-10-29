@@ -1,0 +1,67 @@
+{
+  "asset": "CE-MONTHLY-001",
+  "status": "Review",
+  "date": "2026-10-10 Pacific/Auckland",
+  "checks": {
+    "one_a4_page": true,
+    "exact_footer": true,
+    "all_complete_prompts_copyable": true,
+    "shortcut_definitions_copyable": true,
+    "no_em_dash_or_emoji": true,
+    "explicit_custom_label_scope": true,
+    "three_signup_link_annotations": true,
+    "official_source_links": true,
+    "plain_text_companion": true,
+    "embedded_local_fonts": true,
+    "all_characters_within_page": true,
+    "builder_parses": true,
+    "existing_site_and_kit_unchanged": true,
+    "rendered_qr_payload_correct": true,
+    "no_extra_pdf_pages": true,
+    "saved_outputs_read_back": true,
+    "handover_paths_and_versions_match": true,
+    "existing_assets_unchanged_at_close": true
+  },
+  "page_count": 1,
+  "links": [
+    "https://www.ClarityEngine.co.nz/monthly",
+    "https://www.ClarityEngine.co.nz/monthly",
+    "https://www.ClarityEngine.co.nz/monthly",
+    "https://learn.chatgpt.com/docs/prompting",
+    "https://learn.chatgpt.com/docs/image-inputs"
+  ],
+  "embedded_font_count": 2,
+  "smallest_metadata_font_pt": 7.100000000000001,
+  "body_font_pt": "9.5-10.5; compact notes 7.8-9.2",
+  "word_count": 454,
+  "visual_inspection": "final rendered page inspected; no clipping, overlaps or missing glyphs",
+  "qr_scan": "PASS: Apple Vision decoded the QR in the final PNG as https://www.ClarityEngine.co.nz/monthly",
+  "limits": [
+    "No live ChatGPT prompt execution",
+    "No participant or physical print test",
+    "No tagged PDF accessibility certification",
+    "Proposed /monthly route not activated or delivery-tested",
+    "No publication, account changes, installation, sending, commit or push"
+  ],
+  "reference": {
+    "path": "/Users/admin/Developer/___AI_SETUP_SERVICE/References/Claude for Dummies Guide.jpeg",
+    "sha256": "222f6da1fc254a8847d1508407c4e49948b807538378961ff89f2619efa8b647",
+    "use": "visual layout reference only; its product claims and instructions were not adopted"
+  },
+  "output_fingerprints": {
+    "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.pdf": "9b5541dd6299d611af3025c3ba1388eaa3648ba12f5ef0ce23774f1070f83fe9",
+    "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.txt": "9a6b2cbe6d6c927fe95c8f3a7ce5911f316c1bd9eb88a17c1a34e9e6d55e85b9",
+    "01_Brand_System/Monthly_Series/preview.png": "97a2ff659bd094a97aee72439a76cdba27e25e820cd027c374a97fa9f9e4664d",
+    "01_Brand_System/Monthly_Series/source/issue-01-chatgpt.json": "a0538ce02409b98a72d95b673b403018200f86d8fccb138964829161f6dc7cad",
+    "01_Brand_System/Monthly_Series/source/build_monthly.py": "fee353f8f7547044ea290618310487c06765cc022fa28e78bb80a57d98dc5c75",
+    "01_Brand_System/Monthly_Series/README.md": "46bde1b86e632375d617415e94dcadfb45c2d7755319f9e876f37062743502e0",
+    "01_Brand_System/Monthly_Series/SIGNUP_AND_EDITORIAL_NOTES.md": "b13773542c50cf0b2b93dfa1fbccf2074c59a6e18d658f8fa763ce015e3c6891",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-65_CHATGPT_MONTHLY_PDF.md": "122683414d15a471f25230308a057ac4c9f94bdb170771a0f2921528c1096de3",
+    "00_Governance/Sessions/Prompts/2026-10-10-65_CE-R065.md": "d94bc77fafeaeb01619e51e21ea592f7f83d4653971d8d7b8b08af48e8299f30",
+    "00_Governance/NEXT_SESSION.md": "d8522b9c1bbb5dd0ac5f3ac7b67db13bdc6b302ac02ae1a22460f11770e58b7d",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "41e128fc956eb33b6bc9ed83ae55fb90a8d7fe1e06be4f4493afd21af4fbcf4f",
+    "00_Governance/PROJECT_MANIFEST.md": "a37b90ae8d576f03983362dd6ba309f309eceddb20cf51e2c169f6b6ad878da7",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "0a3f00719e09c17b7ff5636eceb9859c830c906fb7d9dad6f8c4621948303a4e",
+    "01_Brand_System/Website_Strategy/CE-PDF-GIFT-001.md": "6a69fe8c2283dd071cfaec3ee52293d2c9522c4a4d66a716ab8bea5133c62e56"
+  }
+}

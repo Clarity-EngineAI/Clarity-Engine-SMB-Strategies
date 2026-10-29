@@ -1,0 +1,490 @@
+{
+  "date": "2026-10-12",
+  "engine": "Installed Chrome, headless, Playwright",
+  "layouts": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 24,
+        "y": 152,
+        "w": 272,
+        "h": 302.3125,
+        "right": 296
+      },
+      "scene": {
+        "x": 12,
+        "y": 773.484375,
+        "w": 296,
+        "h": 255.171875,
+        "right": 308
+      },
+      "book": {
+        "x": 34,
+        "y": 5397.953125,
+        "w": 252,
+        "h": 440,
+        "right": 286
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 360,
+      "scrollWidth": 360,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 28,
+        "y": 152,
+        "w": 304,
+        "h": 336,
+        "right": 332
+      },
+      "scene": {
+        "x": 16,
+        "y": 782.375,
+        "w": 328,
+        "h": 282.75,
+        "right": 344
+      },
+      "book": {
+        "x": 24,
+        "y": 5284.828125,
+        "w": 312,
+        "h": 440,
+        "right": 336
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 28,
+        "y": 152,
+        "w": 334,
+        "h": 336,
+        "right": 362
+      },
+      "scene": {
+        "x": 16,
+        "y": 782.375,
+        "w": 358,
+        "h": 308.609375,
+        "right": 374
+      },
+      "book": {
+        "x": 24,
+        "y": 5207.015625,
+        "w": 342,
+        "h": 440,
+        "right": 366
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 480,
+      "scrollWidth": 480,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 28,
+        "y": 152,
+        "w": 424,
+        "h": 288,
+        "right": 452
+      },
+      "scene": {
+        "x": 16,
+        "y": 709.578125,
+        "w": 448,
+        "h": 386.203125,
+        "right": 464
+      },
+      "book": {
+        "x": 24,
+        "y": 5048.25,
+        "w": 432,
+        "h": 440,
+        "right": 456
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 600,
+      "scrollWidth": 600,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 28,
+        "y": 152,
+        "w": 544,
+        "h": 210.75,
+        "right": 572
+      },
+      "scene": {
+        "x": 16,
+        "y": 607.53125,
+        "w": 568,
+        "h": 489.640625,
+        "right": 584
+      },
+      "book": {
+        "x": 24,
+        "y": 4951.171875,
+        "w": 552,
+        "h": 440,
+        "right": 576
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 601,
+      "scrollWidth": 601,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 32,
+        "y": 160,
+        "w": 537,
+        "h": 263.59375,
+        "right": 569
+      },
+      "scene": {
+        "x": 32,
+        "y": 691.78125,
+        "w": 537,
+        "h": 306.84375,
+        "right": 569
+      },
+      "book": {
+        "x": 91.0625,
+        "y": 4834.015625,
+        "w": 418.859375,
+        "h": 540,
+        "right": 509.921875
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 24,
+        "y": 224,
+        "w": 720,
+        "h": 237.0625,
+        "right": 744
+      },
+      "scene": {
+        "x": 24,
+        "y": 702.25,
+        "w": 720,
+        "h": 411.421875,
+        "right": 744
+      },
+      "book": {
+        "x": 109.4375,
+        "y": 4832.796875,
+        "w": 549.109375,
+        "h": 540,
+        "right": 658.546875
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 991,
+      "scrollWidth": 991,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 24,
+        "y": 224,
+        "w": 943,
+        "h": 271.9375,
+        "right": 967
+      },
+      "scene": {
+        "x": 24,
+        "y": 737.125,
+        "w": 943,
+        "h": 538.84375,
+        "right": 967
+      },
+      "book": {
+        "x": 185.5,
+        "y": 4909.125,
+        "w": 620,
+        "h": 540,
+        "right": 805.5
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 992,
+      "scrollWidth": 992,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 35.703125,
+        "y": 124.984375,
+        "w": 920.59375,
+        "h": 272.0625,
+        "right": 956.296875
+      },
+      "scene": {
+        "x": 409.1875,
+        "y": 451.046875,
+        "w": 547.109375,
+        "h": 312.625,
+        "right": 956.296875
+      },
+      "book": {
+        "x": 448.15625,
+        "y": 3707.359375,
+        "w": 452.84375,
+        "h": 530,
+        "right": 901
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 36.859375,
+        "y": 129.015625,
+        "w": 950.28125,
+        "h": 277,
+        "right": 987.140625
+      },
+      "scene": {
+        "x": 422.390625,
+        "y": 460.015625,
+        "w": 564.75,
+        "h": 322.703125,
+        "right": 987.140625
+      },
+      "book": {
+        "x": 462.484375,
+        "y": 3697.015625,
+        "w": 470.515625,
+        "h": 530,
+        "right": 933
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 1200,
+      "scrollWidth": 1200,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 43.1875,
+        "y": 151.1875,
+        "w": 1113.625,
+        "h": 228.421875,
+        "right": 1156.8125
+      },
+      "scene": {
+        "x": 451.5,
+        "y": 433.609375,
+        "w": 705.3125,
+        "h": 403.03125,
+        "right": 1156.8125
+      },
+      "book": {
+        "x": 543,
+        "y": 3767.09375,
+        "w": 569,
+        "h": 530,
+        "right": 1112
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 51.828125,
+        "y": 181.4375,
+        "w": 1336.34375,
+        "h": 256.59375,
+        "right": 1388.171875
+      },
+      "scene": {
+        "x": 541.8125,
+        "y": 492.03125,
+        "w": 846.34375,
+        "h": 483.625,
+        "right": 1388.15625
+      },
+      "book": {
+        "x": 650.515625,
+        "y": 3891.78125,
+        "w": 701.484375,
+        "h": 530,
+        "right": 1352
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 1600,
+      "scrollWidth": 1600,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 57.59375,
+        "y": 201.59375,
+        "w": 1484.8125,
+        "h": 275.390625,
+        "right": 1542.40625
+      },
+      "scene": {
+        "x": 602.015625,
+        "y": 530.984375,
+        "w": 940.375,
+        "h": 537.34375,
+        "right": 1542.390625
+      },
+      "book": {
+        "x": 730.3125,
+        "y": 4002.328125,
+        "w": 703.6875,
+        "h": 530,
+        "right": 1434
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "images": [],
+      "overflow": [],
+      "h1": {
+        "x": 217.59375,
+        "y": 201.59375,
+        "w": 1484.8125,
+        "h": 285.09375,
+        "right": 1702.40625
+      },
+      "scene": {
+        "x": 762.015625,
+        "y": 540.6875,
+        "w": 940.375,
+        "h": 537.34375,
+        "right": 1702.390625
+      },
+      "book": {
+        "x": 890.3125,
+        "y": 4012.03125,
+        "w": 703.6875,
+        "h": 530,
+        "right": 1594
+      },
+      "headingFont": "\"CE Satoshi\", Arial, sans-serif",
+      "bodyFont": "\"CE Instrument\", Arial, sans-serif"
+    }
+  ],
+  "interactions": [
+    {
+      "task": "reply",
+      "selected": "true",
+      "panelVisible": true,
+      "visiblePanels": 1
+    },
+    {
+      "task": "notes",
+      "selected": "true",
+      "panelVisible": true,
+      "visiblePanels": 1
+    },
+    {
+      "task": "steps",
+      "selected": "true",
+      "panelVisible": true,
+      "visiblePanels": 1
+    },
+    {
+      "keyboardWrap": true,
+      "selected": "true"
+    },
+    {
+      "keyboardEnd": true
+    },
+    {
+      "keyboardHome": true
+    },
+    {
+      "reviewExpanded": "true",
+      "findingVisible": true,
+      "highlight": true
+    },
+    {
+      "reviewClosed": true
+    },
+    {
+      "cover": "cover-workbook",
+      "pressed": "true",
+      "raised": true
+    },
+    {
+      "cover": "cover-configuration",
+      "pressed": "true",
+      "raised": true
+    },
+    {
+      "cover": "cover-guide",
+      "pressed": "true",
+      "raised": true
+    },
+    {
+      "menuOpen": "true"
+    },
+    {
+      "menuClosed": "false",
+      "focusReturned": true
+    }
+  ],
+  "nojs": {
+    "width": 390,
+    "scrollWidth": 390,
+    "visiblePanels": 3,
+    "findingVisible": true,
+    "navVisible": true
+  },
+  "reducedMotion": {
+    "scrollBehavior": "auto",
+    "animation": "none"
+  },
+  "directFile": {
+    "panelVisible": true,
+    "loadedImages": true
+  },
+  "errors": [],
+  "failed": [],
+  "external": []
+}

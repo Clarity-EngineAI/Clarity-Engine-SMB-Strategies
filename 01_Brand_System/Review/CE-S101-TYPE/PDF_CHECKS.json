@@ -1,0 +1,35 @@
+[
+  {
+    "pair": "a",
+    "pages": 1,
+    "missing": [],
+    "fonts": {
+      "head": "a-head",
+      "body": "a-body",
+      "strong": "a-strong",
+      "italic": "a-italic"
+    }
+  },
+  {
+    "pair": "b",
+    "pages": 1,
+    "missing": [],
+    "fonts": {
+      "head": "b-head",
+      "body": "b-body",
+      "strong": "b-strong",
+      "italic": "b-italic"
+    }
+  },
+  {
+    "pair": "c",
+    "pages": 1,
+    "missing": [],
+    "fonts": {
+      "head": "c-head",
+      "body": "c-body",
+      "strong": "c-strong",
+      "italic": "c-italic"
+    }
+  }
+]

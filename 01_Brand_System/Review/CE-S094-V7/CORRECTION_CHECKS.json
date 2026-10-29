@@ -1,0 +1,2397 @@
+{
+  "checks": 552,
+  "failures": [],
+  "results": [
+    {
+      "label": "1440 card 1 heading size",
+      "actual": 19.44,
+      "expected": 19.44,
+      "passed": true
+    },
+    {
+      "label": "1440 card 1 heading line height",
+      "actual": 25.272,
+      "expected": 25.272,
+      "passed": true
+    },
+    {
+      "label": "1440 card 1 body size",
+      "actual": 16.2,
+      "expected": 16.2,
+      "passed": true
+    },
+    {
+      "label": "1440 card 1 body line height",
+      "actual": 22.68,
+      "expected": 22.68,
+      "passed": true
+    },
+    {
+      "label": "1440 card 1 pill height",
+      "actual": 64.78125,
+      "expected": 64.8,
+      "passed": true
+    },
+    {
+      "label": "1440 card 2 heading size",
+      "actual": 19.44,
+      "expected": 19.44,
+      "passed": true
+    },
+    {
+      "label": "1440 card 2 heading line height",
+      "actual": 25.272,
+      "expected": 25.272,
+      "passed": true
+    },
+    {
+      "label": "1440 card 2 body size",
+      "actual": 16.2,
+      "expected": 16.2,
+      "passed": true
+    },
+    {
+      "label": "1440 card 2 body line height",
+      "actual": 22.68,
+      "expected": 22.68,
+      "passed": true
+    },
+    {
+      "label": "1440 card 2 pill height",
+      "actual": 64.78125,
+      "expected": 64.8,
+      "passed": true
+    },
+    {
+      "label": "1440 card 3 heading size",
+      "actual": 19.44,
+      "expected": 19.44,
+      "passed": true
+    },
+    {
+      "label": "1440 card 3 heading line height",
+      "actual": 25.272,
+      "expected": 25.272,
+      "passed": true
+    },
+    {
+      "label": "1440 card 3 body size",
+      "actual": 16.2,
+      "expected": 16.2,
+      "passed": true
+    },
+    {
+      "label": "1440 card 3 body line height",
+      "actual": 22.68,
+      "expected": 22.68,
+      "passed": true
+    },
+    {
+      "label": "1440 card 3 pill height",
+      "actual": 64.78125,
+      "expected": 64.8,
+      "passed": true
+    },
+    {
+      "label": "1440 card 4 heading size",
+      "actual": 19.44,
+      "expected": 19.44,
+      "passed": true
+    },
+    {
+      "label": "1440 card 4 heading line height",
+      "actual": 25.272,
+      "expected": 25.272,
+      "passed": true
+    },
+    {
+      "label": "1440 card 4 body size",
+      "actual": 16.2,
+      "expected": 16.2,
+      "passed": true
+    },
+    {
+      "label": "1440 card 4 body line height",
+      "actual": 22.68,
+      "expected": 22.68,
+      "passed": true
+    },
+    {
+      "label": "1440 card 4 pill height",
+      "actual": 64.78125,
+      "expected": 64.8,
+      "passed": true
+    },
+    {
+      "label": "1440 button size",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "label": "1440 button line height",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "label": "1440 button padding 0",
+      "actual": 19.44,
+      "expected": 19.44,
+      "passed": true
+    },
+    {
+      "label": "1440 button padding 1",
+      "actual": 25.92,
+      "expected": 25.92,
+      "passed": true
+    },
+    {
+      "label": "1440 button padding 2",
+      "actual": 19.44,
+      "expected": 19.44,
+      "passed": true
+    },
+    {
+      "label": "1440 button padding 3",
+      "actual": 25.92,
+      "expected": 25.92,
+      "passed": true
+    },
+    {
+      "label": "1440 prompt size",
+      "actual": 25.92,
+      "expected": 25.92,
+      "passed": true
+    },
+    {
+      "label": "1440 prompt line height",
+      "actual": 36.288,
+      "expected": 36.288,
+      "passed": true
+    },
+    {
+      "label": "1440 overview copy size",
+      "actual": 19.44,
+      "expected": 19.44,
+      "passed": true
+    },
+    {
+      "label": "1440 overview copy line height",
+      "actual": 27.216,
+      "expected": 27.216,
+      "passed": true
+    },
+    {
+      "label": "768 card 1 heading size",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "label": "768 card 1 heading line height",
+      "actual": 26,
+      "expected": 26,
+      "passed": true
+    },
+    {
+      "label": "768 card 1 body size",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "label": "768 card 1 body line height",
+      "actual": 28,
+      "expected": 28,
+      "passed": true
+    },
+    {
+      "label": "768 card 1 pill height",
+      "actual": 80,
+      "expected": 80,
+      "passed": true
+    },
+    {
+      "label": "768 card 2 heading size",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "label": "768 card 2 heading line height",
+      "actual": 26,
+      "expected": 26,
+      "passed": true
+    },
+    {
+      "label": "768 card 2 body size",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "label": "768 card 2 body line height",
+      "actual": 28,
+      "expected": 28,
+      "passed": true
+    },
+    {
+      "label": "768 card 2 pill height",
+      "actual": 80,
+      "expected": 80,
+      "passed": true
+    },
+    {
+      "label": "768 card 3 heading size",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "label": "768 card 3 heading line height",
+      "actual": 26,
+      "expected": 26,
+      "passed": true
+    },
+    {
+      "label": "768 card 3 body size",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "label": "768 card 3 body line height",
+      "actual": 28,
+      "expected": 28,
+      "passed": true
+    },
+    {
+      "label": "768 card 3 pill height",
+      "actual": 80,
+      "expected": 80,
+      "passed": true
+    },
+    {
+      "label": "768 card 4 heading size",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "label": "768 card 4 heading line height",
+      "actual": 26,
+      "expected": 26,
+      "passed": true
+    },
+    {
+      "label": "768 card 4 body size",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "label": "768 card 4 body line height",
+      "actual": 28,
+      "expected": 28,
+      "passed": true
+    },
+    {
+      "label": "768 card 4 pill height",
+      "actual": 80,
+      "expected": 80,
+      "passed": true
+    },
+    {
+      "label": "768 button size",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "label": "768 button line height",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "label": "768 button padding 0",
+      "actual": 24.0,
+      "expected": 24,
+      "passed": true
+    },
+    {
+      "label": "768 button padding 1",
+      "actual": 32.0,
+      "expected": 32,
+      "passed": true
+    },
+    {
+      "label": "768 button padding 2",
+      "actual": 24.0,
+      "expected": 24,
+      "passed": true
+    },
+    {
+      "label": "768 button padding 3",
+      "actual": 32.0,
+      "expected": 32,
+      "passed": true
+    },
+    {
+      "label": "768 prompt size",
+      "actual": 28,
+      "expected": 28,
+      "passed": true
+    },
+    {
+      "label": "768 prompt line height",
+      "actual": 39.2,
+      "expected": 39.2,
+      "passed": true
+    },
+    {
+      "label": "768 overview copy size",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "label": "768 overview copy line height",
+      "actual": 22.4,
+      "expected": 22.4,
+      "passed": true
+    },
+    {
+      "label": "390 card 1 heading size",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "label": "390 card 1 heading line height",
+      "actual": 24.3,
+      "expected": 24.3,
+      "passed": true
+    },
+    {
+      "label": "390 card 1 body size",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "label": "390 card 1 body line height",
+      "actual": 25.2,
+      "expected": 25.2,
+      "passed": true
+    },
+    {
+      "label": "390 card 1 pill height",
+      "actual": 64,
+      "expected": 64,
+      "passed": true
+    },
+    {
+      "label": "390 card 2 heading size",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "label": "390 card 2 heading line height",
+      "actual": 24.3,
+      "expected": 24.3,
+      "passed": true
+    },
+    {
+      "label": "390 card 2 body size",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "label": "390 card 2 body line height",
+      "actual": 25.2,
+      "expected": 25.2,
+      "passed": true
+    },
+    {
+      "label": "390 card 2 pill height",
+      "actual": 64,
+      "expected": 64,
+      "passed": true
+    },
+    {
+      "label": "390 card 3 heading size",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "label": "390 card 3 heading line height",
+      "actual": 24.3,
+      "expected": 24.3,
+      "passed": true
+    },
+    {
+      "label": "390 card 3 body size",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "label": "390 card 3 body line height",
+      "actual": 25.2,
+      "expected": 25.2,
+      "passed": true
+    },
+    {
+      "label": "390 card 3 pill height",
+      "actual": 64,
+      "expected": 64,
+      "passed": true
+    },
+    {
+      "label": "390 card 4 heading size",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "label": "390 card 4 heading line height",
+      "actual": 24.3,
+      "expected": 24.3,
+      "passed": true
+    },
+    {
+      "label": "390 card 4 body size",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "label": "390 card 4 body line height",
+      "actual": 25.2,
+      "expected": 25.2,
+      "passed": true
+    },
+    {
+      "label": "390 card 4 pill height",
+      "actual": 64,
+      "expected": 64,
+      "passed": true
+    },
+    {
+      "label": "390 button size",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "label": "390 button line height",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "label": "390 button padding 0",
+      "actual": 22.4,
+      "expected": 22.4,
+      "passed": true
+    },
+    {
+      "label": "390 button padding 1",
+      "actual": 25.6,
+      "expected": 25.6,
+      "passed": true
+    },
+    {
+      "label": "390 button padding 2",
+      "actual": 22.4,
+      "expected": 22.4,
+      "passed": true
+    },
+    {
+      "label": "390 button padding 3",
+      "actual": 25.6,
+      "expected": 25.6,
+      "passed": true
+    },
+    {
+      "label": "390 prompt size",
+      "actual": 24,
+      "expected": 24,
+      "passed": true
+    },
+    {
+      "label": "390 prompt line height",
+      "actual": 28.8,
+      "expected": 28.8,
+      "passed": true
+    },
+    {
+      "label": "390 overview copy size",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "label": "390 overview copy line height",
+      "actual": 22.4,
+      "expected": 22.4,
+      "passed": true
+    },
+    {
+      "label": "320 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "320 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "320 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "360 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "360 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "390 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "390 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "479 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "479 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "480 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "480 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "481 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "481 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "720 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "720 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "767 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "767 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "768 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "768 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "769 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "769 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "991 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "991 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "992 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "992 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "993 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "993 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1024 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1024 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1200 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1200 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1440 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1440 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 #hero-heading native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 #hero-heading normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .v6-hero-copy>p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .v6-hero-copy>p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .v6-hero-copy .button native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .v6-hero-copy .button normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .v6-overview h2 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .v6-overview h2 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .overview-copy native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .overview-copy normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .how-label native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .how-label normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .process-card h3 native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .process-card h3 normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .process-card p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .process-card p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .number-disc native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .number-disc normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .process-tag native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .process-tag normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .process-description p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .process-description p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .brand native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 #main-nav a native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 #main-nav a normal spacing",
+      "passed": true
+    },
+    {
+      "label": "1600 .v6-footer p native width and variation",
+      "passed": true
+    },
+    {
+      "label": "1600 .v6-footer p normal spacing",
+      "passed": true
+    },
+    {
+      "label": "Hero size continuity 479/480",
+      "difference": 0.0,
+      "passed": true
+    },
+    {
+      "label": "Hero size continuity 767/768",
+      "difference": 0.03260000000000218,
+      "passed": true
+    },
+    {
+      "label": "Hero size continuity 991/992",
+      "difference": 0.03259999999999508,
+      "passed": true
+    }
+  ]
+}

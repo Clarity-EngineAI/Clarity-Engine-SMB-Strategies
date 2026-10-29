@@ -1,0 +1,41 @@
+{
+  "date_nz": "2026-10-28",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "branch": "codex/web-print-pdf-20261028-7c41",
+  "content_commit": "c0545d8df309a8240b2c80d0b56ef5b422ca16d1",
+  "exact_remote_match": true,
+  "restored_and_read_back": [
+    {
+      "path": "01_Brand_System/Review/CE-WEBPRINT-PDF-20261028-7c41/build_pdf.py",
+      "sha256": "be9cd16facb93d0a8701702e93804e1a3f05d98e623ac9f34e522ef8233d9cd4",
+      "remote_restored_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBPRINT-PDF-20261028-7c41/BACKGROUND.md",
+      "sha256": "d0df6e5323456031c7f731e9598f3b92d5bacaf7b21cbfccba8c7ff0421c4032",
+      "remote_restored_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBPRINT-PDF-20261028-7c41/SOURCE_MAP.json",
+      "sha256": "251a18b2a9050df0979c2aabe27cc23ce8d26d817bcd437881c42d398ddaa2ff",
+      "remote_restored_match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBPRINT-PDF-20261028-7c41/CHECKS.json",
+      "sha256": "c870d1b8759d596166a24d26925a7658b6f2eedb83717b44d274c4497f448d3e",
+      "remote_restored_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-28-WEBPRINT-7c41_CURRENT_GUIDELINES_PDF.md",
+      "sha256": "e00ba816f2e354eb5f8b5243d958b2a18e2247a15f1a93aed19cc27eba4487e3",
+      "remote_restored_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-28-WEBPRINT-7c41_PDF_FEEDBACK.md",
+      "sha256": "483719255aad9be9135512bae97345a8eaabf4e64b0fd2889e6901424b628260",
+      "remote_restored_match": true
+    }
+  ],
+  "scope": "Six neutral task records/source only; PDF and visuals local-only"
+}

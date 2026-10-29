@@ -1,0 +1,98 @@
+{
+  "date": "2026-10-12",
+  "status": "PASS",
+  "manifestVersion": "1.96 REVIEW",
+  "contextVersion": "0.97",
+  "nextTask": "Brad visually reviews v8 and records acceptance or specific corrections",
+  "approval": "Finished visual, master brand and publication acceptance NOT CONFIRMED",
+  "records": [
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/index.html",
+      "bytes": 15962,
+      "sha256": "7bb405fd587f4ecbe64df3097b7452fbd73055be0b166a8ae24750cface59511"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/experience.css",
+      "bytes": 28837,
+      "sha256": "931a9b78b8f783bd0d7c61dae7b4db7107323b939afd9668c031456a48fb07ac"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/experience.js",
+      "bytes": 2821,
+      "sha256": "0ad79550cb6e27c4f0b4775a7c274a99f8c73810ef978f936d24869c05004220"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/README.md",
+      "bytes": 1049,
+      "sha256": "9165249a3898b12087cd9231d7303f06be36f09e309bfc037f6a0ca3fd38121a"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/people-together.webp",
+      "bytes": 120332,
+      "sha256": "b9d8d6783e44d58613fb83068e2b0350f5215923f3380d4f349e01eec12520cc"
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v8/assets/people-checking.webp",
+      "bytes": 137894,
+      "sha256": "dc8e240bf57c581ccb32ef35e47a03293df6c98343ff620c48afa742bd9bd607"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S097-HEATMAP/DESIGN_STRATEGY.md",
+      "bytes": 6390,
+      "sha256": "1dd42b5eeccb0124e786be2a537813d02a2a696cbc79c6dd8a9743788ab898e0"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S097-HEATMAP/BUILD_REVIEW.md",
+      "bytes": 5973,
+      "sha256": "7e9bb3eab76597aa16b363651bbd3d53fc8e2ba6a4b8e671cef399242d2895cd"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S097-HEATMAP/IMAGE_PROMPTS.json",
+      "bytes": 3868,
+      "sha256": "b269518e3d7686b03b2ecff56a82724f026bc5f53cdc643caaf79f3168225a5b"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 184344,
+      "sha256": "b50fc611f08fe80ae97813c4ef4c89821b83cc883e1b08994d93253e91f3516f"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 25841,
+      "sha256": "17814bde5fbeb1da115ef1de5cd38b57da04434cf7056bd6348dbd514e4da64d"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 2496,
+      "sha256": "dd46d71abd2a30e4f28f50070b72a0e4d7541a4a0f6a02931b36eb310e2baecf"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 39657,
+      "sha256": "c5beaa157dd45cf77484e9bb62e7844254fed068623013dc57743866a063dd88"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-12-097_HOMEPAGE_VISUAL_STORY.md",
+      "bytes": 4609,
+      "sha256": "9f2931236d299003152d6eb9d7a446b384a05ed65fbc836ee69d44f85e6fbd64"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-12-097_CE-R097-HEATMAP.md",
+      "bytes": 4541,
+      "sha256": "0dfd52d5c576c59d400d14e3e01e4d30f7240c688be716e9750fc371587293c4"
+    }
+  ],
+  "pointerPathsMatch": true,
+  "v7PreservedFiles": 65,
+  "browserWidths": 14,
+  "selectedCoverChecks": 15,
+  "sampledContrastPairs": 7,
+  "server": "Stopped after final checks",
+  "appOpen": "Direct-file browser opening requested; returned queued, visibility unconfirmed",
+  "concurrentGovernance": "CE-S096 v1.95/context0.96 preserved before updates",
+  "externalActions": false,
+  "agentsUsed": false,
+  "gitMutation": false,
+  "backupClaim": false,
+  "limitations": "Installed Chrome only; selected visuals and sampled contrast; no full accessibility, cross-browser/device, participant, speed or award validation"
+}

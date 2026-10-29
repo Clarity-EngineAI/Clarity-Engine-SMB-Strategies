@@ -1,0 +1,42 @@
+{
+  "id": "neutral-harbour",
+  "permission": {
+    "allow_export": true
+  },
+  "answers": {
+    "business.name": {
+      "state": "answered",
+      "value": "Harbour Office Services"
+    },
+    "business.work": {
+      "state": "answered",
+      "value": "We help small businesses with office administration, job records and customer paperwork."
+    }
+  },
+  "team": "Four people",
+  "experience": "We have tried AI, but want clearer guidance.",
+  "tools": [
+    "Microsoft 365",
+    "ChatGPT"
+  ],
+  "protected": "Customer details, staff information and account access.",
+  "task": "Turn rough meeting notes into a clear checklist.",
+  "notes": "Check the office supplies. Confirm the meeting room booking. Ask the owner before placing an order.",
+  "setup_questions": [
+    {
+      "label": "Who approves changes?",
+      "state": "unknown",
+      "value": "To confirm"
+    },
+    {
+      "label": "Which tools do we use?",
+      "state": "answered",
+      "value": "Microsoft 365 and ChatGPT"
+    },
+    {
+      "label": "What needs protection?",
+      "state": "answered",
+      "value": "Customer details, staff information and account access."
+    }
+  ]
+}

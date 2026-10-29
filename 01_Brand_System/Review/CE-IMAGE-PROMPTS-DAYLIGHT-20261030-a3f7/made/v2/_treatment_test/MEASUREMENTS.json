@@ -1,0 +1,114 @@
+[
+  {
+    "image": "_references/business-work-old.webp",
+    "treated": "_treatment_test/business-work-old.png",
+    "above_067": 0.2541077931722005,
+    "below_017": 0.2288494110107422,
+    "faces_hands": "Readable in inspected proof",
+    "gold_block": "Broad gold window/wall backgrounds in baseline reference."
+  },
+  {
+    "image": "_references/team-learning-old.webp",
+    "treated": "_treatment_test/team-learning-old.png",
+    "above_067": 0.2940254211425781,
+    "below_017": 0.1962261199951172,
+    "faces_hands": "Readable in inspected proof",
+    "gold_block": "Broad gold window/wall backgrounds in baseline reference."
+  },
+  {
+    "image": "01-tradesperson-in-van.png",
+    "treated": "_treatment_test/01-tradesperson-in-van.png",
+    "above_067": 0.16498088836669922,
+    "below_017": 0.2892627716064453,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "White van edges become gold; face and hands readable; dark areas are van interior/trousers, not flat face."
+  },
+  {
+    "image": "02-builder-in-office.png",
+    "treated": "_treatment_test/02-builder-in-office.png",
+    "above_067": 0.18239148457845053,
+    "below_017": 0.12498982747395833,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Window at left and paper turn gold; no solid gold immediately behind builder face. Default centre crop trims the pencil task."
+  },
+  {
+    "image": "03-consultant-and-builder-onsite.png",
+    "treated": "_treatment_test/03-consultant-and-builder-onsite.png",
+    "above_067": 0.10719108581542969,
+    "below_017": 0.08469581604003906,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Sky corrected; faces and hands readable. Large plan/foreground still gold. Further treatment preference belongs to Brad, not another automatic attempt."
+  },
+  {
+    "image": "04-dentist-and-patient.png",
+    "treated": "_treatment_test/04-dentist-and-patient.png",
+    "above_067": 0.08317375183105469,
+    "below_017": 0.2014789581298828,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Faces and writing hand readable; narrow bright window at far edge and dental tray highlights, no broad block behind faces."
+  },
+  {
+    "image": "05-mechanic-at-bench.png",
+    "treated": "_treatment_test/05-mechanic-at-bench.png",
+    "above_067": 0.03742790222167969,
+    "below_017": 0.32193756103515625,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "High dark share is car, workwear and workshop; face and hands retain detail. No broad gold background behind face."
+  },
+  {
+    "image": "06-tourism-booking-office.png",
+    "treated": "_treatment_test/06-tourism-booking-office.png",
+    "above_067": 0.042090415954589844,
+    "below_017": 0.2589073181152344,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Faces and hands readable; small sky accent high/right, no broad gold block behind staff face."
+  },
+  {
+    "image": "07-tourism-bicycle-hire.png",
+    "treated": "_treatment_test/07-tourism-bicycle-hire.png",
+    "above_067": 0.022748947143554688,
+    "below_017": 0.2127056121826172,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Background subdued after edit; all face profiles and writing hand readable; small gold at top edge, no broad block behind faces."
+  },
+  {
+    "image": "08-florist-preparing-order.png",
+    "treated": "_treatment_test/08-florist-preparing-order.png",
+    "above_067": 0.044791221618652344,
+    "below_017": 0.2746601104736328,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Face and hands readable; textured flower/paper highlights, no broad gold block behind face."
+  },
+  {
+    "image": "09-insurance-advisor-and-couple.png",
+    "treated": "_treatment_test/09-insurance-advisor-and-couple.png",
+    "above_067": 0.12563133239746094,
+    "below_017": 0.16867955525716147,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Faces and hands readable; textured hillside/window still maps partly gold behind left pair, less solid than Old reference backgrounds. Retain as review caution."
+  },
+  {
+    "image": "10-team-whiteboard-session.png",
+    "treated": "_treatment_test/10-team-whiteboard-session.png",
+    "above_067": 0.033557891845703125,
+    "below_017": 0.14406331380208334,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Large gold board removed; faces and drawing hand readable. Small residual warm/gold wall area upper right and table highlights remain."
+  },
+  {
+    "image": "11-cafe-owner-at-counter.png",
+    "treated": "_treatment_test/11-cafe-owner-at-counter.png",
+    "above_067": 0.11165682474772136,
+    "below_017": 0.21575419108072916,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Face and hands readable; bright window far left and small upper-right wall area do not sit behind owner face."
+  },
+  {
+    "image": "12-restaurant-owner-planning.png",
+    "treated": "_treatment_test/12-restaurant-owner-planning.png",
+    "above_067": 0.09826278686523438,
+    "below_017": 0.22829914093017578,
+    "faces_hands": "Readable in inspected saved-export proof",
+    "gold_block": "Faces and hands readable; paper and glass highlights gold, no solid gold partition behind chef head."
+  }
+]

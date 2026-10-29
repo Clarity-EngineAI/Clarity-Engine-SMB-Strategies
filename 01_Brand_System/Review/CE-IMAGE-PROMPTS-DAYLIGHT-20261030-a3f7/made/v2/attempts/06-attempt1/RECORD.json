@@ -1,0 +1,29 @@
+{
+  "id": "06",
+  "prompt": "06-tourism-booking-office.txt",
+  "image": "06-tourism-booking-office.png",
+  "expected": [
+    1024,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 1,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-d3158fb3-5634-4aa3-b0dc-68ec239f0126.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/06-tourism-booking-office.png",
+  "native": [
+    1254,
+    1254
+  ],
+  "saved": [
+    1024,
+    1024
+  ],
+  "resampling": "sips dimension-only resampling; no added detail",
+  "sha256": "89eff73fa5c32083fb2c8b80fad5ed5ed175187665aaf9cd5b4c007d15639848",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/06-tourism-booking-office.txt",
+  "saved_utc": "2026-10-29T21:21:50.035415+00:00",
+  "visual_check": "Pending saved-export inspection",
+  "failed_checks": "Brochure rack and bright window block in treatment proof",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/06-attempt1/06-tourism-booking-office.png"
+}

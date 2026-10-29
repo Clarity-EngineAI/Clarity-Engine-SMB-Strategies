@@ -1,0 +1,100 @@
+[
+  {
+    "path": "01_Brand_System/Review/CE-S083-OUTFIT/review-fonts/Outfit-variable.ttf",
+    "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/Outfit%5Bwght%5D.ttf",
+    "sha256": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade",
+    "bytes": 110884,
+    "date_nz": "2026-10-10",
+    "purpose": "Isolated review only; no system installation or production integration.",
+    "binary_axes": [
+      {
+        "tag": "wght",
+        "min": 100.0,
+        "default": 100.0,
+        "max": 900.0
+      }
+    ],
+    "binary_names": [
+      {
+        "id": 1,
+        "value": "Outfit Thin"
+      },
+      {
+        "id": 2,
+        "value": "Regular"
+      },
+      {
+        "id": 4,
+        "value": "Outfit Thin"
+      },
+      {
+        "id": 6,
+        "value": "Outfit-Thin"
+      },
+      {
+        "id": 16,
+        "value": "Outfit"
+      },
+      {
+        "id": 17,
+        "value": "Thin"
+      }
+    ]
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S083-OUTFIT/review-fonts/InstrumentSans-variable.ttf",
+    "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans%5Bwdth,wght%5D.ttf",
+    "sha256": "b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1",
+    "bytes": 194336,
+    "date_nz": "2026-10-10",
+    "purpose": "Isolated review only; no system installation or production integration.",
+    "binary_axes": [
+      {
+        "tag": "wdth",
+        "min": 75.0,
+        "default": 100.0,
+        "max": 100.0
+      },
+      {
+        "tag": "wght",
+        "min": 400.0,
+        "default": 400.0,
+        "max": 700.0
+      }
+    ],
+    "binary_names": [
+      {
+        "id": 1,
+        "value": "Instrument Sans"
+      },
+      {
+        "id": 2,
+        "value": "Regular"
+      },
+      {
+        "id": 4,
+        "value": "Instrument Sans Regular"
+      },
+      {
+        "id": 6,
+        "value": "InstrumentSans-Regular"
+      }
+    ]
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S083-OUTFIT/review-fonts/Outfit-OFL.txt",
+    "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/OFL.txt",
+    "sha256": "c676351bf8576b9aba743cd5eaa8c0e7ee0d51f805d720447b4df4ddb6a2e416",
+    "bytes": 4389,
+    "date_nz": "2026-10-10",
+    "purpose": "Isolated review only; no system installation or production integration."
+  },
+  {
+    "path": "01_Brand_System/Review/CE-S083-OUTFIT/review-fonts/InstrumentSans-OFL.txt",
+    "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/OFL.txt",
+    "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966",
+    "bytes": 4403,
+    "date_nz": "2026-10-10",
+    "purpose": "Isolated review only; no system installation or production integration."
+  }
+]

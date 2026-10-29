@@ -1,0 +1,62 @@
+{
+  "session": "CE-S088-SCOPEREVIEW",
+  "date_nz": "2026-10-10",
+  "manifest_version": "1.83",
+  "context_version": "0.84",
+  "checks": {
+    "protected_unchanged": true,
+    "satoshi_hash_matches": true,
+    "no_v7_created": true,
+    "manifest_version": true,
+    "context_version": true,
+    "review_links_exist": true,
+    "D95_preserved": true,
+    "D96_recorded": true,
+    "scope_still_review": true,
+    "handover_paths_match": true,
+    "readback_nonempty": true
+  },
+  "protected_count": 219,
+  "drift": [],
+  "review_links": [
+    {
+      "target": "../CE-S087-SATOSHI/REVISION_SCOPE.md",
+      "exists": true
+    }
+  ],
+  "outputs": {
+    "01_Brand_System/Review/CE-S088-SCOPEREVIEW/REVIEW.md": {
+      "bytes": 4675,
+      "sha256": "9aa23cbd7d2e9b767de70d345b83086d98c8c4fed4b0228393756b1301bb57f9"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 134587,
+      "sha256": "cc408392e63e546e999d5215427781ce7e504007b7d1641950ea0351e16cb636"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 18035,
+      "sha256": "60c3a0a37d4b3b768fb1a3992fcbf6485d76612fad01ede45f16a1e1159820eb"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 2531,
+      "sha256": "4cd1af12ee8db333392b8ba2ad39a58c0764ae52eb27f06c2dfe01855d250a6c"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 32410,
+      "sha256": "904d1c1bce4f4ab74f04166854bda1d191bed85d81d836d3d9b8dd8bf11a075b"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-088_BOUNDED_WEBSITE_SCOPE_REVIEW.md": {
+      "bytes": 1824,
+      "sha256": "d8613f76a746369f9e115a8d1b7cb7b26c9bf8c53b25620aaa8b1b76af5570a9"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-088_CE-R088-SCOPEREVIEW.md": {
+      "bytes": 2939,
+      "sha256": "644e1b9747a053172b2c312ca87cc3489b18f3c964a6ec1f50250b90364d3527"
+    }
+  },
+  "limits": [
+    "Source/scope review only; no fresh rendered or browser checks.",
+    "Existing font evidence used; no independent binary-axis or redistribution-rights verification.",
+    "No Git mutation or backup claim."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "task": "CE-PHOTOSTYLE-20261030-f6c1",
+  "content_commit": "77943365702a8e711043bb6efe0eb557fb549c47",
+  "remote_branch": "codex/photo-style-test-20261030-f6c1",
+  "verified_utc": "2026-10-29T19:26:30.642037+00:00",
+  "restore": "fresh private network clone",
+  "files": [
+    {
+      "path": "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/PROMPT.txt",
+      "sha256": "802dafcd5b8e9b54aad28e09e4702205012747bf653b5c4ffa36cb273f363db3",
+      "bytes": 3049,
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/REVIEW.md",
+      "sha256": "13b77fe720927f2d384d36005f8452a347941c40ee6cb834bd36645c37805bee",
+      "bytes": 2241,
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/SHARED_UPDATES_PENDING.md",
+      "sha256": "8cde8b534e71516d83ae1deb3f7a803cfd6a744bf562665c3592a4b7a32822a7",
+      "bytes": 2529,
+      "restored_equal": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-30-PHOTOSTYLE-f6c1_ONE_IMAGE.md",
+      "sha256": "b32baed7b4caebb69831ee5f956ff6cd80855be7903040b5cfcb3fdbdc1d00a3",
+      "bytes": 1312,
+      "restored_equal": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-30-PHOTOSTYLE-f6c1_REVIEW.md",
+      "sha256": "5e399afb085f3a963ca99139a86846b7c229bf611f3d67463b4a9d96b7ae1ea1",
+      "bytes": 1924,
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/consultant-builder-natural-v1.png",
+      "sha256": "87c92df3e974c597c69eae96ee2614d692d0534291f185688c5eff8abc76c9f9",
+      "bytes": 2032885,
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/INCLUSION.json",
+      "sha256": "e3074a048208317833b3bebeae171c8b0033e18cd8b4beb18906fc36b93c1bde",
+      "bytes": 1204,
+      "restored_equal": true
+    }
+  ],
+  "result": "PASS"
+}

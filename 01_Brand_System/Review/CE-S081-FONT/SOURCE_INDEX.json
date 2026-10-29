@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-10",
+  "sources": [
+    {
+      "path": "01_Brand_System/Review/CE-S081-FONT/sources/OUTFIT_README.md",
+      "url": "https://raw.githubusercontent.com/Outfitio/Outfit-Fonts/main/README.md",
+      "sha256": "532140546d5572a1b641884967f1263cf347fbb0ac03b0c3c113f87559870ca4"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S081-FONT/sources/OUTFIT_METADATA.pb",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/METADATA.pb",
+      "sha256": "4cd9d2154f15495ca97de561060d535eaba9f7007be4a87e40f3b58ea8111cf2"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S081-FONT/sources/OUTFIT_OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/OFL.txt",
+      "sha256": "c676351bf8576b9aba743cd5eaa8c0e7ee0d51f805d720447b4df4ddb6a2e416"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S081-FONT/sources/INSTRUMENT_METADATA.pb",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/METADATA.pb",
+      "sha256": "111191daf841919d5d09b88ca7a17fb691c4b835c61ca81c958f334c40c11535"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S081-FONT/sources/INSTRUMENT_OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/OFL.txt",
+      "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966"
+    }
+  ],
+  "specimen": "https://fonts.google.com/specimen/Outfit?preview.script=Latn",
+  "specimen_check": "Browser specimen visibly identifies Regular 400; letter shapes inspected. No custom specimen, paired local render or site revision."
+}

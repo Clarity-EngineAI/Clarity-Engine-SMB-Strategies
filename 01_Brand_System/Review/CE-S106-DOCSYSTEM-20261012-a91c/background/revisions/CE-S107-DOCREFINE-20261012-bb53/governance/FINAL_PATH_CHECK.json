@@ -1,0 +1,234 @@
+{
+  "task": "CE-S107-DOCREFINE-20261012-bb53",
+  "status": "PASS",
+  "manifestVersion": "2.7",
+  "contextVersion": "1.07",
+  "decision": "D118",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-107-bb53_DOCUMENT_CATALOGUE_CORRECTIONS.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-12-107-bb53_CE-R107-DOCREFINE.md",
+  "checks": [
+    {
+      "check": "Final governance readback: 00_Governance/PROJECT_MANIFEST.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Final governance readback: 00_Governance/NEXT_SESSION.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Final governance readback: 00_Governance/NEXT_SESSION_MANIFEST.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Final governance readback: 04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Saved checkpoint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "checkpoint route in 00_Governance/PROJECT_MANIFEST.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "checkpoint route in 00_Governance/NEXT_SESSION.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "checkpoint route in 00_Governance/NEXT_SESSION_MANIFEST.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "checkpoint route in 04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Saved prompt",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "prompt route in 00_Governance/PROJECT_MANIFEST.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "prompt route in 00_Governance/NEXT_SESSION.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "prompt route in 00_Governance/NEXT_SESSION_MANIFEST.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "prompt route in 04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Manifest version:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Task ID/status:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Objective:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Sources:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Approvals:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Questions/blockers:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Constraints:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Output/location:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Checks:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Next action:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Approval gate:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Recommended next-session model:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Reasoning level:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Full prompt field Reason:",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Review input outputs exist",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Review relative output paths resolve",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Current version metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "184 package checks pass",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Nine focused checks pass",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Only PDF pages 13 and 16 changed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "14 of 16 local proof pages unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Source protection remains current",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "258 archived authored/evidence files unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Current output inventory unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Logo exact authoritative bytes",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Bounded governance lock released",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "outputs": [
+    {
+      "path": "01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/pdf/component-catalogue-REVIEW.pdf",
+      "sha256": "b5618b85060f8f100eb43eade08b364ff03796800a76ebf7e00c58df565dd5d6"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/pdf/landscape-REVIEW.pdf",
+      "sha256": "0bb2d73bc5e39f932620807ab2da098cb85376f44610784467760aa8956198af"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/pdf/quick-guide-REVIEW.pdf",
+      "sha256": "e33570402b4c32394f99855a267548793df4d0d420069ce13ee59702161cb4da"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/pdf/report-REVIEW.pdf",
+      "sha256": "6d938e24865525c4b566eb9c58c5a55261c3edba7a21d02b491181634e5ec76a"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/pdf/workbook-REVIEW.pdf",
+      "sha256": "7103467b47a58844758c0b5cf8a357ed2fafb6995f7a261ab7d3a7f1e9d2a780"
+    }
+  ],
+  "previewRequest": "queued; actual panel visibility unconfirmed"
+}

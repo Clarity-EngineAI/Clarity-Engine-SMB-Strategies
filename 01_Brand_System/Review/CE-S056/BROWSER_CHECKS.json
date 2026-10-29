@@ -1,0 +1,86 @@
+{
+  "httpStatus": 200,
+  "interactions": {
+    "skip": true,
+    "part": [
+      "Less explaining. More relevant drafts.",
+      "A clearer way to ask for useful work.",
+      "People who can use it, check it and improve it.",
+      "Build on the work that proves useful."
+    ],
+    "task": [
+      "A reply that sounds like your business.",
+      "Get past the blank page.",
+      "A starting answer, with a source to check."
+    ],
+    "start": [
+      "You don’t need to know what to ask for.",
+      "Bring more consistency to the work.",
+      "Choose the next step for a reason."
+    ],
+    "step": [
+      "Start with the work, people and information.",
+      "Give AI a useful business starting point.",
+      "Learn by doing the work you recognise.",
+      "Keep what helps. Improve what gets in the way."
+    ],
+    "nextCycle": true,
+    "keyboardSelection": true,
+    "dialogAllTriggersEscapeCloseFocus": true,
+    "dialogFocusContained": true,
+    "allFaq": true,
+    "mobileDialog": true
+  },
+  "responsive": {
+    "320": {
+      "overflow": false,
+      "images": true,
+      "clippedText": []
+    },
+    "390": {
+      "overflow": false,
+      "images": true,
+      "clippedText": []
+    },
+    "550": {
+      "overflow": false,
+      "images": true,
+      "clippedText": []
+    },
+    "768": {
+      "overflow": false,
+      "images": true,
+      "clippedText": []
+    },
+    "850": {
+      "overflow": false,
+      "images": true,
+      "clippedText": []
+    },
+    "1024": {
+      "overflow": false,
+      "images": true,
+      "clippedText": []
+    },
+    "1440": {
+      "overflow": false,
+      "images": true,
+      "clippedText": []
+    }
+  },
+  "brokenFragments": [],
+  "reducedMotion": true,
+  "forms": 0,
+  "storage": {
+    "local": 0,
+    "session": 0
+  },
+  "errors": [],
+  "externalRequests": [],
+  "noJsReadable": true,
+  "limits": [
+    "System font fallback; final brand typography unapproved",
+    "No screen-reader, actual browser zoom, real-device or participant trial",
+    "No live AI, contact collection, sending, storage or publishing"
+  ]
+}

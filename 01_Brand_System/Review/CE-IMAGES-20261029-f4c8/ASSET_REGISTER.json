@@ -1,0 +1,54 @@
+{
+  "task": "CE-IMAGES-20261029-f4c8",
+  "status": "Review",
+  "date": "2026-10-29",
+  "mode": "built-in image_gen",
+  "website_applied": false,
+  "assets": [
+    {
+      "id": "01-trades-office",
+      "source": "/Users/admin/.codex/generated_images/01a185c9-1442-7e70-9a81-45443da42a52/exec-2f94fa7d-1c60-478c-b4ec-11680a7ef0b2.png",
+      "file": "assets/01-trades-office.png",
+      "sha256": "b241911235133cd8afab12eee34c3a2841700338a2ff9fdb0c1f41190d01e4c1",
+      "bytes": 2270615,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "id": "02-workshop-measuring",
+      "source": "/Users/admin/.codex/generated_images/01a185c9-1442-7e70-9a81-45443da42a52/exec-763dd273-abd4-40a1-9bb9-45427f8e1799.png",
+      "file": "assets/02-workshop-measuring.png",
+      "sha256": "3e15246d6eae2f5d68e1a15c346706b418607e44ecb174336a82e97b24847285",
+      "bytes": 2172135,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "id": "03-cafe-stock-check",
+      "source": "/Users/admin/.codex/generated_images/01a185c9-1442-7e70-9a81-45443da42a52/exec-b4162d37-bf4e-4c9e-b248-4241d2f9f117.png",
+      "file": "assets/03-cafe-stock-check.png",
+      "sha256": "d7b9d69308ac6cd1290733d3c365c22a81bb93fa56c49fb1940a13cbf78cdd42",
+      "bytes": 2071669,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "id": "04-orchard-packing",
+      "source": "/Users/admin/.codex/generated_images/01a185c9-1442-7e70-9a81-45443da42a52/exec-f1bc8100-8bf9-4b79-924b-5ec09e6a99c7.png",
+      "file": "assets/04-orchard-packing.png",
+      "sha256": "e2b9267f5d0dbae076a6262e142b3b99cba4bfecd78bf4a027dbf516bb3c2101",
+      "bytes": 2427629,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "id": "05-office-paperwork",
+      "source": "/Users/admin/.codex/generated_images/01a185c9-1442-7e70-9a81-45443da42a52/exec-1c72132e-6fb0-4058-8004-66e606df6c9f.png",
+      "file": "assets/05-office-paperwork.png",
+      "sha256": "52d5fef68ba42bf2f0cbc6d3887004b97cbb07ced39bd790091620f359b4eb00",
+      "bytes": 1920195,
+      "width": 1672,
+      "height": 941
+    }
+  ]
+}

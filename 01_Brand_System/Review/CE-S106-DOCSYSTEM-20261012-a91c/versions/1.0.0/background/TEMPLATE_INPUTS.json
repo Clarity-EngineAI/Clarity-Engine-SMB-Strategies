@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "status": "Review",
+  "required": [
+    "business.name",
+    "business.owner_name",
+    "business.systems",
+    "project.name",
+    "document.date"
+  ],
+  "rules": [
+    "Use checked business answers only.",
+    "Resolve all placeholders before delivery.",
+    "Replace neutral sample content with supported content; retain only relevant components.",
+    "No template use grants sending, spending, connection or distribution authority."
+  ]
+}

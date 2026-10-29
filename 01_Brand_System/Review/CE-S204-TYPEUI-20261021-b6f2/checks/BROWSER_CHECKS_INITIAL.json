@@ -1,0 +1,4437 @@
+{
+  "date_nz": "2026-10-21",
+  "browser": "Chromium",
+  "comparisons": [
+    {
+      "page": "index.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": false,
+      "sha256": [
+        "ac06e301e7381ed3feb5201adb3e46c766bd5acf23860b8790772f056a043a6a",
+        "f9f46f112d2b98d919959700461bb01211fdfb2a5c33d9239144fda43d5ad00f"
+      ]
+    },
+    {
+      "page": "services.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": true,
+      "sha256": [
+        "3df1f90dd268a9d0e3b1fb08263ac596e9316745789d4c582fabf4d1d02f609d",
+        "3df1f90dd268a9d0e3b1fb08263ac596e9316745789d4c582fabf4d1d02f609d"
+      ]
+    },
+    {
+      "page": "about.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": true,
+      "sha256": [
+        "5b551ba14f679884135cc99b518cf07940e1d53c2c49318df53f0a054ffb3909",
+        "5b551ba14f679884135cc99b518cf07940e1d53c2c49318df53f0a054ffb3909"
+      ]
+    },
+    {
+      "page": "pricing.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": true,
+      "sha256": [
+        "7c2ec74474bbaec54863f9e2e23cc52ce52c8c356174a3282bd94c72141cf1a2",
+        "7c2ec74474bbaec54863f9e2e23cc52ce52c8c356174a3282bd94c72141cf1a2"
+      ]
+    },
+    {
+      "page": "contact.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": true,
+      "sha256": [
+        "f712cdeb31efa3a85870fb30e27b320fe6e4050ea3bcdb4d0a02de58b29b5d11",
+        "f712cdeb31efa3a85870fb30e27b320fe6e4050ea3bcdb4d0a02de58b29b5d11"
+      ]
+    },
+    {
+      "page": "guides.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": true,
+      "sha256": [
+        "4a2a2af42c2e8bf33c067f7080f8b1faf6f49bdaa37856d09b67a464746f3609",
+        "4a2a2af42c2e8bf33c067f7080f8b1faf6f49bdaa37856d09b67a464746f3609"
+      ]
+    },
+    {
+      "page": "setups/chatgpt.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": true,
+      "sha256": [
+        "6f6a090ec48d8acdadc1d9d9edf04ba022fd63171b9fa07e4a9cba3f1feff432",
+        "6f6a090ec48d8acdadc1d9d9edf04ba022fd63171b9fa07e4a9cba3f1feff432"
+      ]
+    },
+    {
+      "page": "resources/chatgpt-cheat-sheet.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": true,
+      "sha256": [
+        "db49605841ce63cbb5d0f7b25a33097d647c61ae7456d2138c906d13c2295caa",
+        "db49605841ce63cbb5d0f7b25a33097d647c61ae7456d2138c906d13c2295caa"
+      ]
+    },
+    {
+      "page": "blog/ai-setup-auckland.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": true,
+      "sha256": [
+        "e185b6e8e16cafb2ca5e90f8dfa8ec68c2e5c8527d467bf7f2d76a284984f7ee",
+        "e185b6e8e16cafb2ca5e90f8dfa8ec68c2e5c8527d467bf7f2d76a284984f7ee"
+      ]
+    },
+    {
+      "page": "privacy.html",
+      "size": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "identical_png": true,
+      "sha256": [
+        "eb2922762cb6f24f3df8d708ae98f6593ee5bdcdc25ff6cd2aab1ec82c23e5fb",
+        "eb2922762cb6f24f3df8d708ae98f6593ee5bdcdc25ff6cd2aab1ec82c23e5fb"
+      ]
+    },
+    {
+      "page": "index.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "7ec02a44d1a569d31a3406f2e1ec3a8f9c1f0d0856cd6e38111eadebc05b8dac",
+        "7ec02a44d1a569d31a3406f2e1ec3a8f9c1f0d0856cd6e38111eadebc05b8dac"
+      ]
+    },
+    {
+      "page": "services.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "5795738e3a5a04bae8f5da7c7fa50d04062af9db54e8a37acb92014727c5a6f4",
+        "5795738e3a5a04bae8f5da7c7fa50d04062af9db54e8a37acb92014727c5a6f4"
+      ]
+    },
+    {
+      "page": "about.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "3adb7e7aa3ccff1b12f9cdd45bdc0c92cbe07ed3410b8ffa5bb1e96726db7931",
+        "3adb7e7aa3ccff1b12f9cdd45bdc0c92cbe07ed3410b8ffa5bb1e96726db7931"
+      ]
+    },
+    {
+      "page": "pricing.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "38e791efc2617fbb104058d930fd625c80411c9f9701799b262159bec4e4e807",
+        "38e791efc2617fbb104058d930fd625c80411c9f9701799b262159bec4e4e807"
+      ]
+    },
+    {
+      "page": "contact.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "1560850f141f34e7e33c66643cf63ee572aa539ecb181041b1441a8645fc7b7a",
+        "1560850f141f34e7e33c66643cf63ee572aa539ecb181041b1441a8645fc7b7a"
+      ]
+    },
+    {
+      "page": "guides.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "97361cf27f569cd0273e90e1cd673f7320b0e2f7dd2415e3df6a9495089d8803",
+        "97361cf27f569cd0273e90e1cd673f7320b0e2f7dd2415e3df6a9495089d8803"
+      ]
+    },
+    {
+      "page": "setups/chatgpt.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "755ff4384c5bb74fde54865c4fc2bde9a7487d280284dd148b842a1a6854f463",
+        "755ff4384c5bb74fde54865c4fc2bde9a7487d280284dd148b842a1a6854f463"
+      ]
+    },
+    {
+      "page": "resources/chatgpt-cheat-sheet.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "f320a6f141005a32661b6232fa864859bbf5488ac972f9f3cb3ecd502ee97716",
+        "f320a6f141005a32661b6232fa864859bbf5488ac972f9f3cb3ecd502ee97716"
+      ]
+    },
+    {
+      "page": "blog/ai-setup-auckland.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "9a8cb55d95d6d77c08b5973af7c2101d8402e67af55b71eb4cde9d436fbd93b5",
+        "9a8cb55d95d6d77c08b5973af7c2101d8402e67af55b71eb4cde9d436fbd93b5"
+      ]
+    },
+    {
+      "page": "privacy.html",
+      "size": "mobile",
+      "width": 390,
+      "height": 844,
+      "identical_png": true,
+      "sha256": [
+        "dd5d68d8b9aff5f889ee935fca1f396bc7c4301a2c3737e71398c3b1adf54211",
+        "dd5d68d8b9aff5f889ee935fca1f396bc7c4301a2c3737e71398c3b1adf54211"
+      ]
+    }
+  ],
+  "all_pages": [
+    {
+      "page": "about.html",
+      "size": "desktop",
+      "title": "About Brad Friis and Clarity Engine | Clarity Engine",
+      "h1": [
+        "Business first.AI with a purpose."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Business first.\nAI with a purpose.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "You know the business.\nYour AI should know it too.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Start with familiar work",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Agree before changing anything",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Keep people responsible",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Talk business with Brad.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "blog/ai-setup-auckland.html",
+      "size": "desktop",
+      "title": "AI setup in Auckland: what should your business actually get? | Clarity Engine",
+      "h1": [
+        "AI setup in Auckland: what should your business actually get?"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "AI setup in Auckland: what should your business actually get?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "A login is not a business setup",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Start with the business",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Choose work with a clear standard",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make it sound and work like your business",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Connect the tools you already use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Ask for something the team can keep",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make the first conversation useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "What a small setup could look like",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Put it into practice.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "blog/better-ai-business-results.html",
+      "size": "desktop",
+      "title": "Better AI results start with a clearer business brief. | Clarity Engine",
+      "h1": [
+        "Better AI results start with a clearer business brief."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Better AI results start with a clearer business brief.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "Tell it what the work needs to achieve",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Name the reader",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Provide the facts it can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Show what good looks like",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Keep a person responsible",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try a complete brief",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Put it into practice.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "blog/index.html",
+      "size": "desktop",
+      "title": "Business AI Blog | Clarity Engine Field Notes",
+      "h1": [
+        "Less noise.More clarity."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Less noise.\nMore clarity.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H3",
+          "text": "AI setup in Auckland: what should your business actually get?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "ChatGPT, Claude, Gemini, Grok or Copilot? Start with your business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Better AI results start with a clearer business brief.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "blog/which-ai-for-small-business.html",
+      "size": "desktop",
+      "title": "ChatGPT, Claude, Gemini, Grok or Copilot? Start with your business. | Clarity Engine",
+      "h1": [
+        "ChatGPT, Claude, Gemini, Grok or Copilot? Start with your business."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "ChatGPT, Claude, Gemini, Grok or Copilot? Start with your business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "There is no universal winner",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Look at what you already use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Compare the same job",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Check the account as well as the tool",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Choose a starting point, then improve it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make the choice about one job",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Put it into practice.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "contact.html",
+      "size": "desktop",
+      "title": "Contact Brad Friis | Clarity Engine",
+      "h1": [
+        "Find your nextuseful step."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Find your next\nuseful step.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "Let’s talk\nabout your business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Prefer to send a note?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "guides.html",
+      "size": "desktop",
+      "title": "Free business AI guides | Clarity Engine",
+      "h1": [
+        "One useful task.A better starting point."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "One useful task.\nA better starting point.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "ChatGPT",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Claude",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Gemini",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Grok",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Copilot",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your guide.\nYour choice about tips.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "Want this built around your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "index.html",
+      "size": "desktop",
+      "title": "Business AI Setup & Training Auckland | Clarity Engine",
+      "h1": [
+        "Equip Your Team To Use AI.Make AI Work Your Way.Start With AI Set Up For Your Business."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "CE Satoshi",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Instrument",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Equip Your Team To Use AI.\nMake AI Work Your Way.\nStart With AI Set Up For Your Business.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "71.28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Start where\nwork gets stuck.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "57.6px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your business. In the brief.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "57.6px"
+        },
+        {
+          "tag": "H2",
+          "text": "Looks right.\nBut is it?",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "57.6px"
+        },
+        {
+          "tag": "H2",
+          "text": "Ready for\neveryday work.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "57.6px"
+        },
+        {
+          "tag": "H3",
+          "text": "Setup\nWorkbook",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "32px"
+        },
+        {
+          "tag": "H3",
+          "text": "AI Configuration\nPack",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "32px"
+        },
+        {
+          "tag": "H3",
+          "text": "Quick\nGuide",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "32px"
+        },
+        {
+          "tag": "H2",
+          "text": "Let’s start with\nyour business.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "74.88px"
+        }
+      ],
+      "styles": [
+        "./style.css",
+        "home.css",
+        "experience.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js",
+        "experience.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "pricing.html",
+      "size": "desktop",
+      "title": "AI setup and support pricing | Clarity Engine",
+      "h1": [
+        "A clear scope.A quote you can understand."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "A clear scope.\nA quote you can understand.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "The right starting point\nfor your team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "Build the foundation.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "Keep using it well.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "No hidden assumptions.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "People matter.\nComplexity does too.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Who needs to use it?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Which work comes first?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "What needs to be in place?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Know what\nyou’re agreeing to.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "Talk about the right setup.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "privacy.html",
+      "size": "desktop",
+      "title": "Privacy | Clarity Engine Website Review",
+      "h1": [
+        "Your informationdeserves care."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Your information\ndeserves care.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "The enquiry form",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Bookings",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Guide email and newsletter preview",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "No tracking added",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Before this goes live",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/chatgpt-cheat-sheet.html",
+      "size": "desktop",
+      "title": "ChatGPT cheat sheet | Clarity Engine",
+      "h1": [
+        "ChatGPTcheat sheet."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "ChatGPT\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "64px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: draft a customer reply.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "A customer reply",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "An approved business reference set",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "Reusable reply and proposal instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/claude-cheat-sheet.html",
+      "size": "desktop",
+      "title": "Claude cheat sheet | Clarity Engine",
+      "h1": [
+        "Claudecheat sheet."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Claude\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "64px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: find decisions and actions.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Example: meeting notes",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Project references with named owners and dates",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "A repeatable document review",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/copilot-cheat-sheet.html",
+      "size": "desktop",
+      "title": "Copilot cheat sheet | Clarity Engine",
+      "h1": [
+        "Copilotcheat sheet."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Copilot\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "64px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: draft a project update.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Example: a project update",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "A routine using permitted Microsoft work sources",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "Reusable document and update instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/gemini-cheat-sheet.html",
+      "size": "desktop",
+      "title": "Gemini cheat sheet | Clarity Engine",
+      "h1": [
+        "Geminicheat sheet."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Gemini\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "64px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: make a staff checklist.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Example: a staff checklist",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Instructions for one recurring job",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "A routine using permitted Workspace sources",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/grok-cheat-sheet.html",
+      "size": "desktop",
+      "title": "Grok cheat sheet | Clarity Engine",
+      "h1": [
+        "Grokcheat sheet."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Grok\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "64px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: compare a business idea.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Example: checking an idea",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "A reusable research brief",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "A checked research-to-business-note routine",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "services.html",
+      "size": "desktop",
+      "title": "Business AI setup, training and support | Clarity Engine",
+      "h1": [
+        "Your business,built into your AI."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "CE Satoshi",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Instrument",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Your business,\nbuilt into your AI.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "82px"
+        },
+        {
+          "tag": "H2",
+          "text": "Understand first.\nAgree the work. Then build.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "40px"
+        },
+        {
+          "tag": "H2",
+          "text": "Less re-explaining.\nA better starting point.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "56px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your tools.\nA more useful starting point.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "56px"
+        },
+        {
+          "tag": "H3",
+          "text": "Prepare with context.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H3",
+          "text": "Use what you know.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H3",
+          "text": "Start with what is possible.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Practise the work.\nKnow what to check.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "56px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H3",
+          "text": "Setup\nWorkbook",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "32px"
+        },
+        {
+          "tag": "H3",
+          "text": "AI Configuration\nPack",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "32px"
+        },
+        {
+          "tag": "H3",
+          "text": "Your\nQuick Guide",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "32px"
+        },
+        {
+          "tag": "H2",
+          "text": "A clear scope.\nA clear next step.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "56px"
+        },
+        {
+          "tag": "H2",
+          "text": "Start with your business.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "56px"
+        }
+      ],
+      "styles": [
+        "./style.css",
+        "./services.css"
+      ],
+      "scripts": [
+        "./services.js",
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/chatgpt.html",
+      "size": "desktop",
+      "title": "ChatGPT Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "ChatGPT,with your businessbuilt in."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "ChatGPT,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "A stronger all-rounder.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give ChatGPT\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Sales that sound like you",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "A consistent business voice",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Knowledge people can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Draft a customer reply.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your ChatGPT\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/claude.html",
+      "size": "desktop",
+      "title": "Claude Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "Claude,with your businessbuilt in."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Claude,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give good thinking a business brief.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give Claude\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Writing with a point of view",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "More useful document reviews",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Sharper business thinking",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Find decisions and actions.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your Claude\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/copilot.html",
+      "size": "desktop",
+      "title": "Copilot Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "Copilot,with your businessbuilt in."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Copilot,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make Microsoft work harder for you.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give Copilot\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Documents with a consistent standard",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Communication with context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "The right scope for your account",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Draft a project update.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your Copilot\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/gemini.html",
+      "size": "desktop",
+      "title": "Gemini Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "Gemini,with your businessbuilt in."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Gemini,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "Put your Google world to work.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give Gemini\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "A shared standard for team writing",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Better prepared conversations",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "A purposeful Google setup",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make a staff checklist.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your Gemini\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/grok.html",
+      "size": "desktop",
+      "title": "Grok Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "Grok,with your businessbuilt in."
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Grok,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "76px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give exploration a commercial purpose.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give Grok\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Research with a real question",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Content with a business purpose",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "A repeatable checking habit",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Compare a business idea.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your Grok\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "51.84px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "about.html",
+      "size": "mobile",
+      "title": "About Brad Friis and Clarity Engine | Clarity Engine",
+      "h1": [
+        "Business first.AI with a purpose."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Business first.\nAI with a purpose.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "You know the business.\nYour AI should know it too.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Start with familiar work",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Agree before changing anything",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Keep people responsible",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Talk business with Brad.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "blog/ai-setup-auckland.html",
+      "size": "mobile",
+      "title": "AI setup in Auckland: what should your business actually get? | Clarity Engine",
+      "h1": [
+        "AI setup in Auckland: what should your business actually get?"
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "AI setup in Auckland: what should your business actually get?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "A login is not a business setup",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Start with the business",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Choose work with a clear standard",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make it sound and work like your business",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Connect the tools you already use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Ask for something the team can keep",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make the first conversation useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "What a small setup could look like",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Put it into practice.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "blog/better-ai-business-results.html",
+      "size": "mobile",
+      "title": "Better AI results start with a clearer business brief. | Clarity Engine",
+      "h1": [
+        "Better AI results start with a clearer business brief."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Better AI results start with a clearer business brief.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "Tell it what the work needs to achieve",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Name the reader",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Provide the facts it can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Show what good looks like",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Keep a person responsible",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try a complete brief",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Put it into practice.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "blog/index.html",
+      "size": "mobile",
+      "title": "Business AI Blog | Clarity Engine Field Notes",
+      "h1": [
+        "Less noise.More clarity."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Less noise.\nMore clarity.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H3",
+          "text": "AI setup in Auckland: what should your business actually get?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "ChatGPT, Claude, Gemini, Grok or Copilot? Start with your business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Better AI results start with a clearer business brief.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "blog/which-ai-for-small-business.html",
+      "size": "mobile",
+      "title": "ChatGPT, Claude, Gemini, Grok or Copilot? Start with your business. | Clarity Engine",
+      "h1": [
+        "ChatGPT, Claude, Gemini, Grok or Copilot? Start with your business."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "ChatGPT, Claude, Gemini, Grok or Copilot? Start with your business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "There is no universal winner",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Look at what you already use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Compare the same job",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Check the account as well as the tool",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Choose a starting point, then improve it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make the choice about one job",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Put it into practice.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "contact.html",
+      "size": "mobile",
+      "title": "Contact Brad Friis | Clarity Engine",
+      "h1": [
+        "Find your nextuseful step."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Find your next\nuseful step.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "Let’s talk\nabout your business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Prefer to send a note?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "guides.html",
+      "size": "mobile",
+      "title": "Free business AI guides | Clarity Engine",
+      "h1": [
+        "One useful task.A better starting point."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "One useful task.\nA better starting point.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "ChatGPT",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Claude",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Gemini",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Grok",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Copilot",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your guide.\nYour choice about tips.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Want this built around your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "index.html",
+      "size": "mobile",
+      "title": "Business AI Setup & Training Auckland | Clarity Engine",
+      "h1": [
+        "Equip Your Team To Use AI.Make AI Work Your Way.Start With AI Set Up For Your Business."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "CE Satoshi",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Instrument",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Equip Your Team To Use AI.\nMake AI Work Your Way.\nStart With AI Set Up For Your Business.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "40px"
+        },
+        {
+          "tag": "H2",
+          "text": "Start where\nwork gets stuck.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "40px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your business. In the brief.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "40px"
+        },
+        {
+          "tag": "H2",
+          "text": "Looks right.\nBut is it?",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "40px"
+        },
+        {
+          "tag": "H2",
+          "text": "Ready for\neveryday work.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "40px"
+        },
+        {
+          "tag": "H3",
+          "text": "Setup\nWorkbook",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "26px"
+        },
+        {
+          "tag": "H3",
+          "text": "AI Configuration\nPack",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "26px"
+        },
+        {
+          "tag": "H3",
+          "text": "Quick\nGuide",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "26px"
+        },
+        {
+          "tag": "H2",
+          "text": "Let’s start with\nyour business.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "42px"
+        }
+      ],
+      "styles": [
+        "./style.css",
+        "home.css",
+        "experience.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js",
+        "experience.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "pricing.html",
+      "size": "mobile",
+      "title": "AI setup and support pricing | Clarity Engine",
+      "h1": [
+        "A clear scope.A quote you can understand."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "A clear scope.\nA quote you can understand.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "The right starting point\nfor your team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Build the foundation.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Keep using it well.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "No hidden assumptions.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "People matter.\nComplexity does too.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Who needs to use it?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Which work comes first?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "What needs to be in place?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Know what\nyou’re agreeing to.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Talk about the right setup.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "privacy.html",
+      "size": "mobile",
+      "title": "Privacy | Clarity Engine Website Review",
+      "h1": [
+        "Your informationdeserves care."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Your information\ndeserves care.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "The enquiry form",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Bookings",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Guide email and newsletter preview",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "No tracking added",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H2",
+          "text": "Before this goes live",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30px"
+        }
+      ],
+      "styles": [
+        "./style.css"
+      ],
+      "scripts": [
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/chatgpt-cheat-sheet.html",
+      "size": "mobile",
+      "title": "ChatGPT cheat sheet | Clarity Engine",
+      "h1": [
+        "ChatGPTcheat sheet."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "ChatGPT\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: draft a customer reply.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "A customer reply",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "An approved business reference set",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "Reusable reply and proposal instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/claude-cheat-sheet.html",
+      "size": "mobile",
+      "title": "Claude cheat sheet | Clarity Engine",
+      "h1": [
+        "Claudecheat sheet."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Claude\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: find decisions and actions.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Example: meeting notes",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Project references with named owners and dates",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "A repeatable document review",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/copilot-cheat-sheet.html",
+      "size": "mobile",
+      "title": "Copilot cheat sheet | Clarity Engine",
+      "h1": [
+        "Copilotcheat sheet."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Copilot\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: draft a project update.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Example: a project update",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "A routine using permitted Microsoft work sources",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "Reusable document and update instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/gemini-cheat-sheet.html",
+      "size": "mobile",
+      "title": "Gemini cheat sheet | Clarity Engine",
+      "h1": [
+        "Geminicheat sheet."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Gemini\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: make a staff checklist.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Example: a staff checklist",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Instructions for one recurring job",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "A routine using permitted Workspace sources",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "resources/grok-cheat-sheet.html",
+      "size": "mobile",
+      "title": "Grok cheat sheet | Clarity Engine",
+      "h1": [
+        "Grokcheat sheet."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Grok\ncheat sheet.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H2",
+          "text": "Try this first: compare a business idea.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "1. Copy this source and instruction",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "2. Check the result",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "3. Add a little business context later",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "02 / Use the controls in your app",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "03 / Give it a clear task",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Example: checking an idea",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "04 / Keep the context useful",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Before you stop, type this",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "05 / Check it before you use it",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "Official help",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H2",
+          "text": "Short labels for repeat instructions",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H2",
+          "text": "Two ways to take it further",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "30.4px"
+        },
+        {
+          "tag": "H3",
+          "text": "A reusable research brief",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        },
+        {
+          "tag": "H3",
+          "text": "A checked research-to-business-note routine",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "20.8px"
+        }
+      ],
+      "styles": [
+        "../style.css",
+        "resources.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "services.html",
+      "size": "mobile",
+      "title": "Business AI setup, training and support | Clarity Engine",
+      "h1": [
+        "Your business,built into your AI."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "CE Satoshi",
+          "status": "loaded"
+        },
+        {
+          "family": "CE Instrument",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Your business,\nbuilt into your AI.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "46px"
+        },
+        {
+          "tag": "H2",
+          "text": "Understand first.\nAgree the work. Then build.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H2",
+          "text": "Less re-explaining.\nA better starting point.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your tools.\nA more useful starting point.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H3",
+          "text": "Prepare with context.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Use what you know.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Start with what is possible.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Practise the work.\nKnow what to check.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "30px"
+        },
+        {
+          "tag": "H3",
+          "text": "Setup\nWorkbook",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "32px"
+        },
+        {
+          "tag": "H3",
+          "text": "AI Configuration\nPack",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "32px"
+        },
+        {
+          "tag": "H3",
+          "text": "Your\nQuick Guide",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "32px"
+        },
+        {
+          "tag": "H2",
+          "text": "A clear scope.\nA clear next step.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "38px"
+        },
+        {
+          "tag": "H2",
+          "text": "Start with your business.",
+          "font": "\"CE Satoshi\", Arial, sans-serif",
+          "size": "38px"
+        }
+      ],
+      "styles": [
+        "./style.css",
+        "./services.css"
+      ],
+      "scripts": [
+        "./services.js",
+        "./config.js",
+        "./site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/chatgpt.html",
+      "size": "mobile",
+      "title": "ChatGPT Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "ChatGPT,with your businessbuilt in."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "ChatGPT,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "A stronger all-rounder.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give ChatGPT\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Sales that sound like you",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "A consistent business voice",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Knowledge people can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Draft a customer reply.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your ChatGPT\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/claude.html",
+      "size": "mobile",
+      "title": "Claude Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "Claude,with your businessbuilt in."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Claude,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give good thinking a business brief.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give Claude\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Writing with a point of view",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "More useful document reviews",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Sharper business thinking",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Find decisions and actions.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your Claude\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/copilot.html",
+      "size": "mobile",
+      "title": "Copilot Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "Copilot,with your businessbuilt in."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Copilot,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make Microsoft work harder for you.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give Copilot\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Documents with a consistent standard",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Communication with context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "The right scope for your account",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Draft a project update.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your Copilot\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/gemini.html",
+      "size": "mobile",
+      "title": "Gemini Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "Gemini,with your businessbuilt in."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Gemini,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "Put your Google world to work.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give Gemini\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "A shared standard for team writing",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Better prepared conversations",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "A purposeful Google setup",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Make a staff checklist.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your Gemini\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    },
+    {
+      "page": "setups/grok.html",
+      "size": "mobile",
+      "title": "Grok Business Setup Auckland | Clarity Engine",
+      "h1": [
+        "Grok,with your businessbuilt in."
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "missingAlt": [],
+      "fonts": [
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Grok,\nwith your business\nbuilt in.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "42px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give exploration a commercial purpose.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "Give Grok\na place in the business.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Research with a real question",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "Content with a business purpose",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H3",
+          "text": "A repeatable checking habit",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "28px"
+        },
+        {
+          "tag": "H2",
+          "text": "Compare a business idea.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "A useful setup.\nA capable team.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business context",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Repeatable task briefs",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Business tool connections",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "Practical team training",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H3",
+          "text": "A handover you can use",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "25px"
+        },
+        {
+          "tag": "H2",
+          "text": "Your Grok\nstarting guide.",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        },
+        {
+          "tag": "H2",
+          "text": "What should your AI\ndo for your business?",
+          "font": "\"DM Sans\", Arial, sans-serif",
+          "size": "34px"
+        }
+      ],
+      "styles": [
+        "../style.css"
+      ],
+      "scripts": [
+        "../config.js",
+        "../site.js"
+      ],
+      "errors": []
+    }
+  ],
+  "interactions": [
+    {
+      "size": "desktop",
+      "name": "homepage tabs click and End",
+      "pass": true
+    },
+    {
+      "size": "desktop",
+      "name": "review reveal",
+      "pass": true
+    },
+    {
+      "size": "desktop",
+      "name": "cover picker",
+      "pass": true
+    },
+    {
+      "size": "desktop",
+      "name": "services tabs click and End",
+      "pass": true
+    },
+    {
+      "size": "desktop",
+      "name": "enquiry stays local",
+      "pass": true
+    },
+    {
+      "size": "desktop",
+      "name": "guide choice",
+      "pass": true
+    },
+    {
+      "size": "mobile",
+      "name": "homepage tabs click and End",
+      "pass": true
+    },
+    {
+      "size": "mobile",
+      "name": "review reveal",
+      "pass": true
+    },
+    {
+      "size": "mobile",
+      "name": "cover picker",
+      "pass": true
+    },
+    {
+      "size": "mobile",
+      "name": "menu and Escape",
+      "pass": true
+    },
+    {
+      "size": "mobile",
+      "name": "services tabs click and End",
+      "pass": true
+    },
+    {
+      "size": "mobile",
+      "name": "enquiry stays local",
+      "pass": true
+    },
+    {
+      "size": "mobile",
+      "name": "guide choice",
+      "pass": true
+    },
+    {
+      "size": "mobile no JavaScript",
+      "name": "index.html examples readable",
+      "pass": true
+    },
+    {
+      "size": "mobile no JavaScript",
+      "name": "services.html examples readable",
+      "pass": true
+    }
+  ]
+}

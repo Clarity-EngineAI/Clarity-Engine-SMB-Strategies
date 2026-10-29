@@ -1,0 +1,54 @@
+{
+  "id": "CE-S077-CLOSEOUT",
+  "date": "2026-10-10",
+  "status": "PASS",
+  "protected_files_checked": 179,
+  "protected_files_changed": [],
+  "saved_output_readback": {
+    "01_Brand_System/Review/CE-S077/FONT_DECISION_AND_ASSETS.md": {
+      "bytes": 11257,
+      "sha256": "4553195186725e8e528ac08b15f995f2c91c1b538527ec8fc24be4415ef16174"
+    },
+    "01_Brand_System/Review/CE-S077/ASSET_EVIDENCE.json": {
+      "bytes": 8696,
+      "sha256": "75956a0424b7ea2cd8635ee58f4fdeb6e5e7bbbf598f5ef6a548d703f4a71bc7"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 104057,
+      "sha256": "d8aaff914619ce3d12c2624dfdf7d78142245db4520e38c825597c2b08450bde"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 16738,
+      "sha256": "ed915bbf5454463f810746889d0f8730cd2c6a200d0211248e5fd41f6af4cc01"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 2673,
+      "sha256": "bb9f5c2f365a827b12822e92b03d615ea3bbae4e5b879ec2e5ff9ede892161fe"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 26908,
+      "sha256": "d5ead6c6118fe9195f4fdca1d139edd26da6b0532f9caa6ca253457f1857b8ff"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-77_FONT_DECISION_AND_ASSETS.md": {
+      "bytes": 3424,
+      "sha256": "9a5f349556e70a2cf4ebf3620aedcec5f820ea08580e63dcd389ed05f3958ce5"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-77_CE-R077.md": {
+      "bytes": 4252,
+      "sha256": "f509591b281b5cfd3176052c625fd0864ad292e7f6f95e3c6840c83af92405ec"
+    }
+  },
+  "checks": [
+    "PP Frama Regular choice recorded separately from companion proposal and entitlement.",
+    "D85/D86 unique, manifest/context versions and latest/prior handovers retained.",
+    "Matching prompt/checkpoint/pointer/index paths resolve; saved files read back and JSON parses.",
+    "179 protected files unchanged, including all prior 171 protected files and CE-S075/076.",
+    "Review local links resolve; changed current prose has no em dash.",
+    "Model recommendation matches available metadata."
+  ],
+  "limits": [
+    "No font acquisition, installation, implementation or paired render.",
+    "PP Frama permission/files and companion choice pending.",
+    "No full-site, glyph-equivalence, third-party-mark public-release or remote-backup verification."
+  ]
+}

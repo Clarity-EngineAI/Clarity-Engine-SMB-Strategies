@@ -1,0 +1,2144 @@
+{
+  "date_nz": "2026-10-22",
+  "method": "Separate exact before/after preview files, same existing assets; existing Chrome, default security, local HTTP only. Actual Tab and task ArrowDown/Home. Original and working runtime unchanged. Every non-heading element compared for styles, own dimensions and recorded vertical flow.",
+  "checks": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "introHeightDelta": 0,
+      "unchangedOtherElementCount": 243,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "verticalChanges": [],
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "intro": {
+          "text": "Your business. In the brief.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "57.6px",
+            "fontWeight": "500",
+            "lineHeight": "64.512px",
+            "letterSpacing": "-2.016px",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(28, 27, 31)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 66,
+            "y": 2392.0625,
+            "width": 1308,
+            "height": 64.5
+          },
+          "lineCount": 1
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "19.44px 25.92px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 51.828125,
+            "y": 438.5,
+            "width": 219.3125,
+            "height": 56.875
+          }
+        },
+        "height": 5911,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "intro": {
+          "text": "Help AI understand your business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "57.6px",
+            "fontWeight": "500",
+            "lineHeight": "64.512px",
+            "letterSpacing": "-2.016px",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(28, 27, 31)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 66,
+            "y": 2392.0625,
+            "width": 1308,
+            "height": 64.5
+          },
+          "lineCount": 1
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "19.44px 25.92px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 51.828125,
+            "y": 438.5,
+            "width": 219.3125,
+            "height": 56.875
+          }
+        },
+        "height": 5911,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "introHeightDelta": 0,
+      "unchangedOtherElementCount": 243,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "verticalChanges": [],
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "intro": {
+          "text": "Your business. In the brief.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "500",
+            "lineHeight": "44.8px",
+            "letterSpacing": "-1.4px",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(28, 27, 31)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 32,
+            "y": 2026.90625,
+            "width": 326,
+            "height": 89.59375
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 28,
+            "y": 351.1875,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5820,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "intro": {
+          "text": "Help AI understand your business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "40px",
+            "fontWeight": "500",
+            "lineHeight": "44.8px",
+            "letterSpacing": "-1.4px",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(28, 27, 31)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 32,
+            "y": 2026.90625,
+            "width": 326,
+            "height": 89.59375
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 28,
+            "y": 351.1875,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5820,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "narrow",
+      "width": 320,
+      "height": 900,
+      "introHeightDelta": 40.3125,
+      "unchangedOtherElementCount": 243,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "verticalChanges": [
+        {
+          "tag": "MAIN",
+          "class": "",
+          "dy": 0,
+          "dh": 40.3125
+        },
+        {
+          "tag": "SECTION",
+          "class": "chapter create-chapter",
+          "dy": 0,
+          "dh": 40.3125
+        },
+        {
+          "tag": "DIV",
+          "class": "create-layout",
+          "dy": 0,
+          "dh": 40.3125
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-machine",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-input input-knowledge",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "input-dot",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SMALL",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-input input-voice",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "input-dot",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SMALL",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-input input-rules",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "input-dot",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SMALL",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-core",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "IMG",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-output",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "mini-label",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "output-line",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "output-line short",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "create-copy",
+          "dy": 0,
+          "dh": 40.3125
+        },
+        {
+          "tag": "P",
+          "class": "section-intro",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "connection-note",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SECTION",
+          "class": "chapter check-chapter",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "chapter-top",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "chapter-kicker",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "check-intro",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "section-intro",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "check-stage",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review-scene",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "IMG",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "review-work",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "review-top",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "mini-label",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "review-question",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BUTTON",
+          "class": "review-reveal",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "review-bottom",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SECTION",
+          "class": "chapter use-chapter",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "chapter-top",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "chapter-kicker",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "use-layout",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "use-copy",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "section-intro",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "text-link",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "handover-showcase",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "handover-desk",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "book book-back",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-brand",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-footer",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "book book-mid",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-brand",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-footer",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "book book-front",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-brand",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "guide-sun",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "IMG",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-footer",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "handover-picker",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BUTTON",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BUTTON",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BUTTON",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SECTION",
+          "class": "closing-chapter",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "mini-label",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "button dark",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "closing-bottom",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "FOOTER",
+          "class": "v6-footer",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "brand",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "IMG",
+          "class": "brand-mark",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "NAV",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "dy": 40.3125,
+          "dh": 0
+        }
+      ],
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "intro": {
+          "text": "Your business. In the brief.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "36px",
+            "fontWeight": "500",
+            "lineHeight": "40.32px",
+            "letterSpacing": "-1.26px",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(28, 27, 31)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 40,
+            "y": 2078.15625,
+            "width": 240,
+            "height": 80.625
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 384.75,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 6139,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "intro": {
+          "text": "Help AI understand your business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "36px",
+            "fontWeight": "500",
+            "lineHeight": "40.32px",
+            "letterSpacing": "-1.26px",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(28, 27, 31)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 40,
+            "y": 2078.15625,
+            "width": 240,
+            "height": 120.9375
+          },
+          "lineCount": 3
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 384.75,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 6180,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "introHeightDelta": 53.75,
+      "unchangedOtherElementCount": 243,
+      "allOtherStylesAndDimensionsUnchanged": true,
+      "verticalChanges": [
+        {
+          "tag": "MAIN",
+          "class": "",
+          "dy": 0,
+          "dh": 53.75
+        },
+        {
+          "tag": "SECTION",
+          "class": "chapter create-chapter",
+          "dy": 0,
+          "dh": 53.75
+        },
+        {
+          "tag": "DIV",
+          "class": "create-layout",
+          "dy": 0,
+          "dh": 53.75
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-machine",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-input input-knowledge",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "input-dot",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SMALL",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-input input-voice",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "input-dot",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SMALL",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-input input-rules",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "input-dot",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SMALL",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-core",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "IMG",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "brief-output",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "mini-label",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "output-line",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "output-line short",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "create-copy",
+          "dy": 0,
+          "dh": 53.75
+        },
+        {
+          "tag": "P",
+          "class": "section-intro",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "connection-note",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SECTION",
+          "class": "chapter check-chapter",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "chapter-top",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "chapter-kicker",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "check-intro",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "section-intro",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "check-stage",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review-scene",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "IMG",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "review-work",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "review-top",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "mini-label",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "review-question",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BUTTON",
+          "class": "review-reveal",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "review-bottom",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SECTION",
+          "class": "chapter use-chapter",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "chapter-top",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "chapter-kicker",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "use-layout",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "use-copy",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "section-intro",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "text-link",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "handover-showcase",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "handover-desk",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "book book-back",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-brand",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-footer",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "book book-mid",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-brand",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-footer",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "book book-front",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-brand",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "guide-sun",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "IMG",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "book-footer",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "handover-picker",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BUTTON",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BUTTON",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BUTTON",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SECTION",
+          "class": "closing-chapter",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "mini-label",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "BR",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "button dark",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "DIV",
+          "class": "closing-bottom",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "FOOTER",
+          "class": "v6-footer",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "brand",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "IMG",
+          "class": "brand-mark",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "NAV",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "dy": 53.75,
+          "dh": 0
+        }
+      ],
+      "keyboardTabReachLeave": true,
+      "errors": [],
+      "before": {
+        "intro": {
+          "text": "Your business. In the brief.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "48px",
+            "fontWeight": "500",
+            "lineHeight": "53.76px",
+            "letterSpacing": "-1.68px",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(28, 27, 31)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 48,
+            "y": 2146.71875,
+            "width": 672,
+            "height": 53.75
+          },
+          "lineCount": 1
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 421.53125,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5470,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        }
+      },
+      "after": {
+        "intro": {
+          "text": "Help AI understand your business.",
+          "style": {
+            "fontFamily": "\"CE Satoshi\", Arial, sans-serif",
+            "fontSize": "48px",
+            "fontWeight": "500",
+            "lineHeight": "53.76px",
+            "letterSpacing": "-1.68px",
+            "padding": "0px",
+            "margin": "0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "borderColor": "rgb(28, 27, 31)",
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "display": "block",
+            "gap": "normal",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 48,
+            "y": 2146.71875,
+            "width": 672,
+            "height": 107.5
+          },
+          "lineCount": 2
+        },
+        "button": {
+          "text": "Book a 15-minute intro",
+          "href": "https://cal.com/brad-friis/ai-for-business",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "style": {
+            "fontFamily": "\"CE Instrument\", Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "padding": "18px 25px",
+            "margin": "24px 0px 0px",
+            "color": "rgb(28, 27, 31)",
+            "backgroundColor": "rgb(255, 214, 78)",
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "borderWidth": "1px",
+            "borderRadius": "99px",
+            "display": "inline-flex",
+            "gap": "28px",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+          },
+          "box": {
+            "x": 24,
+            "y": 421.53125,
+            "width": 217.5,
+            "height": 54
+          }
+        },
+        "height": 5524,
+        "hover": {
+          "fill": "rgb(234, 193, 60)",
+          "color": "rgb(28, 27, 31)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "focus": {
+          "visible": true,
+          "outline": "rgb(255, 214, 78) solid 3px",
+          "offset": "5px"
+        },
+        "overflow": false,
+        "brokenImages": [],
+        "fonts": [
+          true,
+          true
+        ]
+      }
+    }
+  ]
+}

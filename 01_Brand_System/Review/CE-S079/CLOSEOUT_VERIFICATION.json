@@ -1,0 +1,111 @@
+{
+  "id": "CE-S079-CLOSEOUT",
+  "date": "2026-10-10",
+  "status": "PASS",
+  "protected_files_checked": 194,
+  "protected_files_changed": [],
+  "saved_output_readback": {
+    "01_Brand_System/Review/CE-S079/PRESERVED_BEFORE.json": {
+      "bytes": 25995,
+      "sha256": "7773d903e5a6f3d59fb64aaf4e12f65769e4b52a43b9b779fe803398a9e2981a"
+    },
+    "01_Brand_System/Review/CE-S079/HIERARCHY_EVIDENCE.json": {
+      "bytes": 11455,
+      "sha256": "94ce23e773b127b8ec193602a19fc6706d1b1938a39db0a9e3e1e223663fca95"
+    },
+    "01_Brand_System/Review/CE-S079/COMPANION_PERMISSION_AND_HIERARCHY.md": {
+      "bytes": 11883,
+      "sha256": "f39ccff6d5839e49ce600c37452e8d903146126ccc4f70201482587b3a10af88"
+    },
+    "01_Brand_System/Review/CE-S079/PRIOR_CHECKPOINT_DRIFT.json": {
+      "bytes": 736,
+      "sha256": "b7157b0c84966203988525c994ea0f5d4933548c40a381ad4c3e731940ef9583"
+    },
+    "01_Brand_System/Review/CE-S079/SESSION_ID_RECONCILIATION.json": {
+      "bytes": 354,
+      "sha256": "37d4988f72f067621920d272a744eab79de8e3d33c063c14286ddbe03c260586"
+    },
+    "01_Brand_System/Review/CE-S079/sources/INSTRUMENT_CONFIG.yaml": {
+      "bytes": 1490,
+      "sha256": "c714873b3496cfb91be78be6e7ad6dbf5dd70ccd5213398f5b37b2d49a0bcfe9"
+    },
+    "01_Brand_System/Review/CE-S079/sources/INSTRUMENT_METADATA.pb": {
+      "bytes": 1449,
+      "sha256": "111191daf841919d5d09b88ca7a17fb691c4b835c61ca81c958f334c40c11535"
+    },
+    "01_Brand_System/Review/CE-S079/sources/INSTRUMENT_OFL.txt": {
+      "bytes": 4403,
+      "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966"
+    },
+    "01_Brand_System/Review/CE-S079/originals/04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 15665,
+      "sha256": "e56de5e3a0f186b8eb22fd7d8b8f95f1de3f4ec432da4c40409d31947905be81"
+    },
+    "01_Brand_System/Review/CE-S079/originals/00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 27252,
+      "sha256": "855c6f60f17c9e122ef369cae7a49786f3d625ed89ed5ed66b15ddf7305b6269"
+    },
+    "01_Brand_System/Review/CE-S079/originals/00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 105363,
+      "sha256": "acd6f94e1120fb244c88934f0e6b45c034690e2f063a44be49c0314cce4224a2"
+    },
+    "01_Brand_System/Review/CE-S079/originals/00_Governance/NEXT_SESSION.md": {
+      "bytes": 2117,
+      "sha256": "ad52388780d9658332d3d1b26029c3e5460c14b079bc1c492ee9a45fa9e1e44d"
+    },
+    "01_Brand_System/Review/CE-S079/originals/PRE_CLOSEOUT_v1.74/04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 15665,
+      "sha256": "e56de5e3a0f186b8eb22fd7d8b8f95f1de3f4ec432da4c40409d31947905be81"
+    },
+    "01_Brand_System/Review/CE-S079/originals/PRE_CLOSEOUT_v1.74/00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 27252,
+      "sha256": "855c6f60f17c9e122ef369cae7a49786f3d625ed89ed5ed66b15ddf7305b6269"
+    },
+    "01_Brand_System/Review/CE-S079/originals/PRE_CLOSEOUT_v1.74/00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 105363,
+      "sha256": "acd6f94e1120fb244c88934f0e6b45c034690e2f063a44be49c0314cce4224a2"
+    },
+    "01_Brand_System/Review/CE-S079/originals/PRE_CLOSEOUT_v1.74/00_Governance/NEXT_SESSION.md": {
+      "bytes": 2117,
+      "sha256": "ad52388780d9658332d3d1b26029c3e5460c14b079bc1c492ee9a45fa9e1e44d"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 108791,
+      "sha256": "6e50836fa316064bb9359d54f0444f847c492eb4f317e441318a7fba40715d77"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 16090,
+      "sha256": "16a2bfc459ad3beae0b8f3fc9074a345dd87db0161136ece9448fa616c80d789"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 3064,
+      "sha256": "d8ca5705fe2b6841060a4a41571d607f2474a9953c5fba81e43b2de88329409d"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 27657,
+      "sha256": "3b3b707f4ae41b4be5635aff24e5ba8ef35b12f8e4631dfde5e38b23b00b11b4"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-79_COMPANION_PERMISSION_AND_HIERARCHY.md": {
+      "bytes": 4634,
+      "sha256": "02d85ae28cb75392e29d6ce97afd69e54ba572aa28276cf292b206303ddb9e4c"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-79_CE-R079.md": {
+      "bytes": 5123,
+      "sha256": "ddd2e8db0c5e18f02039ed263d9b9bbac63d7fd161a38a013a7827a388e213bc"
+    }
+  },
+  "checks": [
+    "194 current protected files unchanged, including V6, old typography evidence, current security files and concurrent CE-S078 BOOST approval/checks.",
+    "All existing decision rows retained exactly; D87, Q16 and BOOST task row unchanged. D88 unique.",
+    "Ten hierarchy roles and three source viewports validated; visible button label 16/16 override retained.",
+    "JSON parses; local report links and checkpoint/prompt/pointer/index paths resolve; current manifest/context versions 1.75/0.76.",
+    "New prose has no em dash. Saved outputs read back."
+  ],
+  "limits": [
+    "Companion choice and PP Frama files/entitlement pending; no revision scope or implementation.",
+    "No font binary acquired/installed, new paired render, supplied-file glyph/axis verification or full-site retest.",
+    "Prior CE-S077 baseline matched 177/179; pre-existing separate security changes recorded.",
+    "Current governance incorporates separately completed CE-S078/D87; task-owned preliminary ID corrected to CE-S079.",
+    "No remote backup verification, publication, agents or settings change."
+  ]
+}

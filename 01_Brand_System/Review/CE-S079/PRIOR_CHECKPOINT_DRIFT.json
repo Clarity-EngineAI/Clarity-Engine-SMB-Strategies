@@ -1,0 +1,17 @@
+{
+  "prior_checked": 179,
+  "matched": 177,
+  "pre_existing_differences": [
+    {
+      "path": "03_Security/CE-005_CLIENT_PRIVACY_DRAFT.md",
+      "previous_sha256": "67a288a3089121ac6684c79160c28809eddd8b92694e56c79e1087085beac292",
+      "current_sha256": "f24e247c1d99f0c0920316585dbd393f251ac0ee2fab5009dab42163dba51d61"
+    },
+    {
+      "path": "03_Security/CE-005_DISCOVERY_HANDLING_DRAFT.md",
+      "previous_sha256": "2b7f1b519cca7aa54c50f826f80b078c38b53227ad8170b7624df4530cbb5395",
+      "current_sha256": "29b07973a9de7d5900ff42bf79fda0052ee3788704a8c13e8af3dac48495b5cf"
+    }
+  ],
+  "action": "Preserve current files. Separate security work is outside this typography task; no source-content reconciliation or edit."
+}

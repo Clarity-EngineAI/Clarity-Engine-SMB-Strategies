@@ -1,0 +1,140 @@
+{
+  "task": "CE-S207-HOMEPAGE-20261021-f2b9",
+  "verified_at_utc": "2026-10-21T06:47:28.150953+00:00",
+  "content_commit": "3d7a3b9433f326f0004b023c80ca729f25c75210",
+  "branch": "codex/homepage-yellow-button-20261021-f2b9",
+  "github_ref_api_match": true,
+  "network_tip_match": true,
+  "fresh_network_clone_head_match": true,
+  "exact_file_count": 18,
+  "full_bytes_sha256_git_blob_and_utf8_readback": "pass",
+  "files": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 76741,
+      "sha256": "fe8b4c714d5e4e0c400c0245e7ec5c2631acddfb1a171cc8c1927b3f21b0b9a5",
+      "git_blob": "76c1364bdcab4641804b9125bc792b359af98f6b",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 63011,
+      "sha256": "1deb8f84576222667441ca5aff4cfd91c9f31375cb2764521b82698f04f23640",
+      "git_blob": "c4f7a1032085cb0bf5a82c039bd5ba1b10f3b01f",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 11690,
+      "sha256": "6ac5092c74eb71ab4604452070bde1a80503e9f104563c7ad26683da0b681fa3",
+      "git_blob": "8b904670695910025bfa4e47e35d2dce7559d085",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 153898,
+      "sha256": "2da7fc237df9add5604faf54a94717d97040bb525f0ecdb8953a3aa62771c54b",
+      "git_blob": "c1df69082e835723ec0c8550f82784b0c9fd3cf2",
+      "exact_restore": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 357717,
+      "sha256": "e82c772a54682211b10900be74fe74683b6d9e8e6c1c288d743c674c4e3e4407",
+      "git_blob": "4d1c9aabf8efd2798835c2ae08fd0533bac64c01",
+      "exact_restore": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/website-typeui.md",
+      "bytes": 4115,
+      "sha256": "76e8c1342512ed9cc54fffda88bd9d151927d6b11795092c60cb13665c0b9a70",
+      "git_blob": "cba68cbc1a018bf13f774413f73cc52a60833696",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-21-207-f2b9_HOMEPAGE_YELLOW_BUTTON.md",
+      "bytes": 3414,
+      "sha256": "2f056979ef58f5a7f21fd1d5db7fc47b1acfbc75b5967779e8f4ef33b249c4e9",
+      "git_blob": "09c02d65ff3367bcffece94ab14ff9451294b70b",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-21-207-f2b9_NEXT_WEBSITE_REVIEW.md",
+      "bytes": 2189,
+      "sha256": "afb95faa310f5df3b4669a10da8a057f8f7986e9e1c57d75f1cd3dc4b2b26829",
+      "git_blob": "249385a4a05275db7284fcfa09c8d4733906cc77",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/SKILL.md",
+      "bytes": 6059,
+      "sha256": "e58bafb31490844e8c3b017bf72b7c5dda5c3eb5ff2205a80a36f8872a27e17a",
+      "git_blob": "f765dffebb9042a5564ff27ff0ffa80eaa86da9b",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/components/button.md",
+      "bytes": 1786,
+      "sha256": "ab117a9bad6642d5727364f34f130a4becef47f5fb5fc312fe1f583a612af11b",
+      "git_blob": "c5b950b9101e6a94296dbb7e6475fb3a08af164f",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/components/layout.md",
+      "bytes": 3647,
+      "sha256": "0733c1856ffb98bfd7be09bc537720f990c6d08a4eb618ee91c23bd7addfd598",
+      "git_blob": "4aadb1d6e073427800f46c3dca2c4fff10f92767",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/RESULT.md",
+      "bytes": 640,
+      "sha256": "c9693c98c766da4da839f00528682cbbf927df04578b0a69271ba66b256c245a",
+      "git_blob": "8cdd3c0a45ae265ee4b7b629f5efa496d67a9822",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/BACKGROUND_REVIEW.md",
+      "bytes": 4478,
+      "sha256": "3b9084e4f2afc98f94b94d737a313990e63ddbef161e203431eb063260911d29",
+      "git_blob": "bbf7bac5b2070ea5e584be3e03d4db4277fb3a55",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/checks/BASELINE.json",
+      "bytes": 17765,
+      "sha256": "b64e52c994e8d67c04f65409db11e4ae5c14b3d581648907ceb73bb306d88227",
+      "git_blob": "424f6f59fdffc1dfe18e9638e117a23f83da9025",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/checks/FINAL_CHECKS.json",
+      "bytes": 1108,
+      "sha256": "82f6b64ac0a0fed8ff56987c94b3f41f6c04e9caa66e72ec22617c16b0c1e3be",
+      "git_blob": "ff484362d4f8754557be641ec782b40338c1757a",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/checks/BROWSER_CHECKS.json",
+      "bytes": 6972,
+      "sha256": "e0bd30c91ac701df9535df1b07d296281e434a1c236dd3d9aa17cde9951dc861",
+      "git_blob": "40e6e19eca236e7e221cd3a8b88e4f4625f3ca24",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/INCLUSION.json",
+      "bytes": 2097,
+      "sha256": "15708f7760df6d690b0cfb46a9ec39023ef35110016ac0bd9538ab8b5c601bc9",
+      "git_blob": "8060043826bd667b96a783bdc1224ca04981a97c",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/PREFLIGHT.json",
+      "bytes": 818,
+      "sha256": "e449747b124212d706d9edaa3f14d04ae708c27f0e8616787de6bbd0e9433fe0",
+      "git_blob": "c5e1e9b24ebf0652afd1d01eecb8b7ec778461a2",
+      "exact_restore": true
+    }
+  ],
+  "scope_limit": "Named neutral records/guidance/current deltas only; edited homepage source, all runtime/assets/screenshots/raw/history/private/unrelated exclusions remain local; not full backup."
+}

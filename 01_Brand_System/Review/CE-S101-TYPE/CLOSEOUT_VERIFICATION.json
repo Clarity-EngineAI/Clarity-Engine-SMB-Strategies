@@ -1,0 +1,103 @@
+{
+  "session": "CE-S101-TYPE",
+  "manifestVersion": "2.00",
+  "contextVersion": "1.01",
+  "date": "2026-10-12",
+  "status": "REVIEW",
+  "nextTask": "Brad chooses typography A/B/C or requests precise correction",
+  "approval": "NOT CONFIRMED",
+  "protectedFiles": 214,
+  "protectedChanges": [],
+  "handoverPaths": [
+    "00_Governance/Sessions/Checkpoints/2026-10-12-101_TYPOGRAPHY_COMPARISONS.md",
+    "00_Governance/Sessions/Prompts/2026-10-12-101_CE-R101-TYPE.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "pathsConsistent": true,
+  "browserRecords": 24,
+  "pdfChecks": [
+    {
+      "pair": "a",
+      "pages": 1,
+      "missing": [],
+      "fonts": {
+        "head": "a-head",
+        "body": "a-body",
+        "strong": "a-strong",
+        "italic": "a-italic"
+      }
+    },
+    {
+      "pair": "b",
+      "pages": 1,
+      "missing": [],
+      "fonts": {
+        "head": "b-head",
+        "body": "b-body",
+        "strong": "b-strong",
+        "italic": "b-italic"
+      }
+    },
+    {
+      "pair": "c",
+      "pages": 1,
+      "missing": [],
+      "fonts": {
+        "head": "c-head",
+        "body": "c-body",
+        "strong": "c-strong",
+        "italic": "c-italic"
+      }
+    }
+  ],
+  "previewOpen": "Three native image preview requests queued; actual visibility unconfirmed. Browser file URL opening blocked; no workaround.",
+  "outputs": {
+    "01_Brand_System/Review/CE-S101-TYPE/document-comparison.png": "65d23c345691ffa50142b3908787569e700802a23b79b003397484fbd363742c",
+    "01_Brand_System/Review/CE-S101-TYPE/CALENDAR_CHECKS.json": "4abeb0f4a379872493d8d07fb45597ce4d4da4a26f33b8a0cec441081859c220",
+    "01_Brand_System/Review/CE-S101-TYPE/document-c-render.png": "4e9a918c10dbfa9b1c33fa50ef5fb5f42bd0af54d6cc4c36ab7cd598f763373a",
+    "01_Brand_System/Review/CE-S101-TYPE/website-a-390.png": "722e2eabce088068674c7079eb8ea1cf34225b8726b4cb9f3a65e3c468807cae",
+    "01_Brand_System/Review/CE-S101-TYPE/finish-evidence.py": "340975c7c9f0b8b1828840614b10bacbeac18676f906a62a41fd5fb3d0845267",
+    "01_Brand_System/Review/CE-S101-TYPE/index.html": "e41b53123b0b08c32fdcf8c11644e2ef438415d0b414fb6557d5d179639678be",
+    "01_Brand_System/Review/CE-S101-TYPE/document-b.pdf": "bc3018b3f5470114ec75dcba9afd77a058a1708e20094332ac94ee0c31f09403",
+    "01_Brand_System/Review/CE-S101-TYPE/document-c.pdf": "f932b71fa5e379694c36445a1f39ca17e3afdc181b4f8ae232e494b4bdbb5245",
+    "01_Brand_System/Review/CE-S101-TYPE/document-a.png": "afd83724ab12a82d46c56ea39d2d920c491500aa90f20e111ed3b5ef53aa4893",
+    "01_Brand_System/Review/CE-S101-TYPE/comparison.css": "b95bef00f809018971c5d8004899054c8eea53c27037610e3af7ade2cff746ec",
+    "01_Brand_System/Review/CE-S101-TYPE/document-c.png": "ac1bd92bf0a03f5e8f08a6cde1d2e2356f1703d6cf000372a422ddfcca26b03c",
+    "01_Brand_System/Review/CE-S101-TYPE/document-a.pdf": "5cc63f2c4759aafbab50aa63a9a3f04d96a99bd13e56144143737c5714864cd5",
+    "01_Brand_System/Review/CE-S101-TYPE/mobile-comparison.png": "eca01b1f5e878db0ffb0d5710c9729c4ac09d8f1e27e6d698cb00be96734577a",
+    "01_Brand_System/Review/CE-S101-TYPE/document-b.png": "548b04efeb212c073acd13a48720f385286a54dd48f5936c823329cccdd7438c",
+    "01_Brand_System/Review/CE-S101-TYPE/website-a-1440.png": "06c6fd6fc0f2759eb32faf9c64bc189301fe73682532becef59d01b27a03b856",
+    "01_Brand_System/Review/CE-S101-TYPE/website-b-390.png": "014ffb43deb391e9541c904a7a89c203675488405b56fc809c6b031dc904924f",
+    "01_Brand_System/Review/CE-S101-TYPE/document-a-render.png": "528a8821bb37b508e4fd0dfd9381c6f9d63e90315f885e9687a70aded135d9b8",
+    "01_Brand_System/Review/CE-S101-TYPE/build-comparison.py": "8ba6842c937c81e61a83e0736cdead3201076505fbcae73b829ee79956e6b1f4",
+    "01_Brand_System/Review/CE-S101-TYPE/hero-c-1440.png": "f8cc397371c1b61f1574a9d68185bf4427c43e5a3251cfb90d583ac1cc4f016c",
+    "01_Brand_System/Review/CE-S101-TYPE/hero-b-1440.png": "2fe34378fde3a709e4307fa86390b4c0a4c75f088a8afb791dfd6589ee12c2b4",
+    "01_Brand_System/Review/CE-S101-TYPE/PDF_CHECKS.json": "007d11c045fcdf7fde474c70765b7ee3aa16310202f689bc39e3e89e1ae52d2f",
+    "01_Brand_System/Review/CE-S101-TYPE/reference-supplied.png": "c85bd6f3f4647ef79e2a7199ad2934216e5b874540b85ea79dfe55dd0a58f19b",
+    "01_Brand_System/Review/CE-S101-TYPE/document.html": "27fee80f42efae3406e32be42f9570f56de29d376ea2b7b448ca8b00a512495e",
+    "01_Brand_System/Review/CE-S101-TYPE/website-c-390.png": "f4381dd3e09c3333a1052b6ec20ec25638330b30bd44a597e8ce489a374a0053",
+    "01_Brand_System/Review/CE-S101-TYPE/hero-a-390.png": "08585bac7803e0e90a3a63072131452882402cce5947745cbbc3b1c7734964f8",
+    "01_Brand_System/Review/CE-S101-TYPE/build-documents.py": "4e9886fd190e08ac5b3723ff08e2cbc05cd385344954e0380cd1d1b17b24320a",
+    "01_Brand_System/Review/CE-S101-TYPE/website-comparison.png": "a17cd6ec7f6337e448aff027185b5ac8db5e3fb30c0a42249f2355a6449ac0a7",
+    "01_Brand_System/Review/CE-S101-TYPE/check-comparison.cjs": "4d897b6d8305b72695b6c7634cf83a4e0292e94ccc57fa45c7531ce039cbe9b1",
+    "01_Brand_System/Review/CE-S101-TYPE/BASELINE.json": "7867a2398d180de5fe4691206db1d7d0e86045f8c01eebd2074d3d56f492879c",
+    "01_Brand_System/Review/CE-S101-TYPE/CONTRAST_CHECKS.json": "cae74389381dea9fb8dfeaef6474db3a69e6644421082b9885230b79787beb62",
+    "01_Brand_System/Review/CE-S101-TYPE/FONT_AUDIT.json": "7ef6bfc76241538dedc6cc6f0b9d5802a1aaba32c2ea93a8963b3767d1731b06",
+    "01_Brand_System/Review/CE-S101-TYPE/audit-fonts.py": "15aaf171e33af0c8a395076bd098e28349efff232496d7d21fccec6611e2411d",
+    "01_Brand_System/Review/CE-S101-TYPE/closeout.py": "e9524c84b07332d8ff4a5bf9d6bb38e89b36f53dac811552fc8611ae62c530c9",
+    "01_Brand_System/Review/CE-S101-TYPE/document-b-render.png": "f202875f5ad99ae884ce3ef935133637de8c6976a33ad5374336513b2e9a033a",
+    "01_Brand_System/Review/CE-S101-TYPE/REQUIRED_FILES.json": "ebb20e995d1067bababde3a6c287a4fe1acfd585d4bcb393bcc285b0aacf3123",
+    "01_Brand_System/Review/CE-S101-TYPE/hero-a-1440.png": "69a18dcf19f2fed9f788dcdfaaca36dc5c99b5f78e587193a7d3e52ac5c2beb8",
+    "01_Brand_System/Review/CE-S101-TYPE/REVIEW.md": "7aed3a2bb9a3d08eaf21ca1fc34f1e5d68d02b25fc1abf0df14dcabdc66fb1d6",
+    "01_Brand_System/Review/CE-S101-TYPE/comparison.js": "240b3bca3e2f8c561bbaecfd4e3486fb59cd03002e6e017872faff118e78c6b3",
+    "01_Brand_System/Review/CE-S101-TYPE/hero-b-390.png": "4d826ec623ccd1a3a8e8cab8618ae7f42486863848454d1c05d164b54d626cdf",
+    "01_Brand_System/Review/CE-S101-TYPE/hero-c-390.png": "46f5783ccadc04a353be4cbd6ec2db2dde82fc243d2300b8116e98bf03c92ce5",
+    "01_Brand_System/Review/CE-S101-TYPE/website-c-1440.png": "e72d3ce0b9debaf76eae0e9e4ce1a597c6d3b1ca25df1d3931624350bc24d7ee",
+    "01_Brand_System/Review/CE-S101-TYPE/website-b-1440.png": "cc8eee270bd83f7b1a8b589144df76c28b8937064e19a2c46db147444086ddf0",
+    "01_Brand_System/Review/CE-S101-TYPE/PDF_FONTS.json": "35e227f32e4c150fd9fcc0d8e71c16f9dd59ebfb6753fcb07da5c6b25abeb068",
+    "01_Brand_System/Review/CE-S101-TYPE/BROWSER_CHECKS.json": "bbef4ed7c532bd38fffb267e047176295919bc66bad1f664fc6da49d2c3cbc08"
+  }
+}

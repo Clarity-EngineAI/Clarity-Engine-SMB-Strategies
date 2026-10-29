@@ -1,0 +1,480 @@
+{
+  "browser": "155.0.8059.39",
+  "records": [
+    {
+      "test": "mobile-diagram-labels",
+      "name": "report",
+      "labels": [
+        {
+          "text": "Prepared summary",
+          "font": 16
+        },
+        {
+          "text": "Check the source",
+          "font": 16
+        },
+        {
+          "text": "Facts",
+          "font": 16
+        },
+        {
+          "text": "complete?",
+          "font": 16
+        },
+        {
+          "text": "Yes",
+          "font": 15
+        },
+        {
+          "text": "No / unknown",
+          "font": 15
+        },
+        {
+          "text": "Human review",
+          "font": 16
+        },
+        {
+          "text": "Ask and wait",
+          "font": 16
+        },
+        {
+          "text": "Return after correction",
+          "font": 15
+        },
+        {
+          "text": "Checked business profile",
+          "font": 16
+        },
+        {
+          "text": "provides context to",
+          "font": 15
+        },
+        {
+          "text": "Workbook",
+          "font": 16
+        },
+        {
+          "text": "Working brief",
+          "font": 16
+        },
+        {
+          "text": "Quick guide",
+          "font": 16
+        }
+      ],
+      "documentOverflow": false
+    },
+    {
+      "test": "mobile-diagram-labels",
+      "name": "workbook",
+      "labels": [],
+      "documentOverflow": false
+    },
+    {
+      "test": "mobile-diagram-labels",
+      "name": "quick-guide",
+      "labels": [],
+      "documentOverflow": false
+    },
+    {
+      "test": "mobile-diagram-labels",
+      "name": "landscape",
+      "labels": [],
+      "documentOverflow": false
+    },
+    {
+      "test": "mobile-diagram-labels",
+      "name": "component-catalogue",
+      "labels": [
+        {
+          "text": "Checked business profile",
+          "font": 16
+        },
+        {
+          "text": "provides context to",
+          "font": 15
+        },
+        {
+          "text": "Workbook",
+          "font": 16
+        },
+        {
+          "text": "Working brief",
+          "font": 16
+        },
+        {
+          "text": "Quick guide",
+          "font": 16
+        },
+        {
+          "text": "Prepared summary",
+          "font": 16
+        },
+        {
+          "text": "Check the source",
+          "font": 16
+        },
+        {
+          "text": "Facts",
+          "font": 16
+        },
+        {
+          "text": "complete?",
+          "font": 16
+        },
+        {
+          "text": "Yes",
+          "font": 15
+        },
+        {
+          "text": "No / unknown",
+          "font": 15
+        },
+        {
+          "text": "Human review",
+          "font": 16
+        },
+        {
+          "text": "Ask and wait",
+          "font": 16
+        },
+        {
+          "text": "Return after correction",
+          "font": 15
+        }
+      ],
+      "documentOverflow": false
+    },
+    {
+      "test": "moved-offline",
+      "name": "report",
+      "loaded": "A clearer path from enquiry to answer | Clarity Engine",
+      "assets": true,
+      "sharedCSS": "rgb(28, 27, 31)",
+      "brokenInternal": []
+    },
+    {
+      "test": "moved-offline",
+      "name": "workbook",
+      "loaded": "Business setup workbook | Clarity Engine",
+      "assets": true,
+      "sharedCSS": "rgb(28, 27, 31)",
+      "brokenInternal": []
+    },
+    {
+      "test": "moved-offline",
+      "name": "quick-guide",
+      "loaded": "Enquiry summary quick guide | Clarity Engine",
+      "assets": true,
+      "sharedCSS": "rgb(28, 27, 31)",
+      "brokenInternal": []
+    },
+    {
+      "test": "moved-offline",
+      "name": "landscape",
+      "loaded": "Comparison and process guide | Clarity Engine",
+      "assets": true,
+      "sharedCSS": "rgb(28, 27, 31)",
+      "brokenInternal": []
+    },
+    {
+      "test": "moved-offline",
+      "name": "component-catalogue",
+      "loaded": "Clarity Engine visual component catalogue | Clarity Engine",
+      "assets": true,
+      "sharedCSS": "rgb(28, 27, 31)",
+      "brokenInternal": []
+    },
+    {
+      "test": "purchased-font-unavailable",
+      "overflow": false,
+      "faces": [
+        {
+          "family": "CE Frama Proof",
+          "status": "error"
+        },
+        {
+          "family": "CE Montreal Proof",
+          "status": "error"
+        },
+        {
+          "family": "CE Montreal Proof",
+          "status": "error"
+        },
+        {
+          "family": "CE Montreal Proof",
+          "status": "error"
+        }
+      ]
+    },
+    {
+      "test": "no-javascript",
+      "visibleHelp": true,
+      "openHelp": true,
+      "overflow": false
+    },
+    {
+      "test": "Arial-forced",
+      "pages": [
+        {
+          "page": 1,
+          "overflow": false
+        },
+        {
+          "page": 2,
+          "overflow": false
+        },
+        {
+          "page": 3,
+          "overflow": false
+        },
+        {
+          "page": 4,
+          "overflow": false
+        },
+        {
+          "page": 5,
+          "overflow": false
+        },
+        {
+          "page": 6,
+          "overflow": false
+        },
+        {
+          "page": 7,
+          "overflow": false
+        },
+        {
+          "page": 8,
+          "overflow": false
+        },
+        {
+          "page": 9,
+          "overflow": false
+        },
+        {
+          "page": 10,
+          "overflow": false
+        },
+        {
+          "page": 11,
+          "overflow": false
+        },
+        {
+          "page": 12,
+          "overflow": false
+        },
+        {
+          "page": 13,
+          "overflow": false
+        },
+        {
+          "page": 14,
+          "overflow": false
+        },
+        {
+          "page": 15,
+          "overflow": false
+        },
+        {
+          "page": 16,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "test": "template-layout",
+      "name": "report",
+      "pages": [
+        {
+          "page": 1,
+          "overflow": false
+        },
+        {
+          "page": 2,
+          "overflow": false
+        },
+        {
+          "page": 3,
+          "overflow": false
+        },
+        {
+          "page": 4,
+          "overflow": false
+        },
+        {
+          "page": 5,
+          "overflow": false
+        },
+        {
+          "page": 6,
+          "overflow": false
+        },
+        {
+          "page": 7,
+          "overflow": false
+        },
+        {
+          "page": 8,
+          "overflow": false
+        },
+        {
+          "page": 9,
+          "overflow": false
+        },
+        {
+          "page": 10,
+          "overflow": false
+        },
+        {
+          "page": 11,
+          "overflow": false
+        }
+      ],
+      "placeholders": [
+        {
+          "t": "{{business.name}}",
+          "present": true
+        },
+        {
+          "t": "{{business.owner_name}}",
+          "present": true
+        },
+        {
+          "t": "{{business.systems}}",
+          "present": true
+        },
+        {
+          "t": "{{project.name}}",
+          "present": true
+        }
+      ]
+    },
+    {
+      "test": "template-layout",
+      "name": "workbook",
+      "pages": [
+        {
+          "page": 1,
+          "overflow": false
+        },
+        {
+          "page": 2,
+          "overflow": false
+        },
+        {
+          "page": 3,
+          "overflow": false
+        },
+        {
+          "page": 4,
+          "overflow": false
+        }
+      ],
+      "placeholders": [
+        {
+          "t": "{{business.name}}",
+          "present": true
+        },
+        {
+          "t": "{{business.owner_name}}",
+          "present": true
+        },
+        {
+          "t": "{{business.systems}}",
+          "present": true
+        },
+        {
+          "t": "{{project.name}}",
+          "present": true
+        }
+      ]
+    },
+    {
+      "test": "template-layout",
+      "name": "quick-guide",
+      "pages": [
+        {
+          "page": 1,
+          "overflow": false
+        }
+      ],
+      "placeholders": [
+        {
+          "t": "{{business.name}}",
+          "present": true
+        },
+        {
+          "t": "{{business.owner_name}}",
+          "present": true
+        },
+        {
+          "t": "{{business.systems}}",
+          "present": true
+        },
+        {
+          "t": "{{project.name}}",
+          "present": true
+        }
+      ]
+    },
+    {
+      "test": "template-layout",
+      "name": "landscape",
+      "pages": [
+        {
+          "page": 1,
+          "overflow": false
+        },
+        {
+          "page": 2,
+          "overflow": false
+        }
+      ],
+      "placeholders": [
+        {
+          "t": "{{business.name}}",
+          "present": true
+        },
+        {
+          "t": "{{business.owner_name}}",
+          "present": true
+        },
+        {
+          "t": "{{business.systems}}",
+          "present": true
+        },
+        {
+          "t": "{{project.name}}",
+          "present": true
+        }
+      ]
+    },
+    {
+      "test": "long-cover-title",
+      "lines": 3.992587601078167,
+      "overflow": false
+    },
+    {
+      "test": "excess-content-detected",
+      "overflow": true,
+      "notHidden": true
+    },
+    {
+      "test": "closed-help-print",
+      "open": true
+    },
+    {
+      "test": "keyboard-focus",
+      "outline": "solid",
+      "width": "3px"
+    },
+    {
+      "test": "review-index-mobile",
+      "overflow": false
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "movedLocation": "Temporary folder outside workspace; removed after checks."
+}

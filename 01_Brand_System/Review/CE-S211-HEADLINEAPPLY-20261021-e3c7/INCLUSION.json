@@ -1,0 +1,28 @@
+{
+  "task": "CE-S211-HEADLINEAPPLY-20261021-e3c7",
+  "date_nz": "2026-10-21",
+  "authority": "D-SAVE-130-3f82",
+  "base": "8efce987107a063d0224e065d66aa0db2ed90ad7",
+  "paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-21-211-e3c7_HEADLINE_APPLIED.md",
+    "00_Governance/Sessions/Prompts/2026-10-21-211-e3c7_NEXT_HOMEPAGE_REVIEW.md",
+    "01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/RESULT.md",
+    "01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/BACKGROUND_REVIEW.md",
+    "01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/checks/BASELINE.json",
+    "01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/checks/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/checks/FINAL_CHECKS.json",
+    "01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/INCLUSION.json",
+    "01_Brand_System/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/PREFLIGHT.json"
+  ],
+  "review": "Original neutral result/checks/source hashes; no client data, secrets, fonts/artwork or full website code. Shared current additions only over prior saved base.",
+  "exclusions": [
+    "Edited homepage and all website/fonts/artwork/assets",
+    "Screenshots/helpers/before/restore and full local history",
+    "Private/client/uncertain-rights/unrelated remainder"
+  ]
+}

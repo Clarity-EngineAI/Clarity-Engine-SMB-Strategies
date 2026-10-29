@@ -1,0 +1,127 @@
+{
+  "id": "CE-WEB-TYPE-076-EVIDENCE",
+  "date": "2026-10-10",
+  "timezone": "Pacific/Auckland",
+  "method": "Manual structured transcription of focused read-only browser computed styles. Reference only; earlier v6 pairs remain in CE-S075. Fonts reported loaded; this does not independently establish glyph identity. Each requested viewport height was 1000 CSS pixels. Temporary viewport overrides reset and temporary tabs closed.",
+  "reference": "https://www.clarvos.com/",
+  "selectors": {
+    "button": ".main-hero_comp a",
+    "buttonLabel": ".main-hero_comp a .text-size-regular",
+    "overviewPill": ".mais-cards_pill-wrap",
+    "numberedTextWrappers": ".feature_card h2.text-size-huge parent elements"
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "content_width": 1425,
+      "root_font_size": 16,
+      "button_parent_size": 12.96,
+      "button_parent_line_height": 12.96,
+      "button_label_size": 16,
+      "button_label_line_height": 16,
+      "button_padding": "19.44px 25.92px",
+      "button_height": 56.875,
+      "overview_pill_padding": "12.96px 12.96px 12.96px 19.44px",
+      "overview_pill_height": 64.78125,
+      "overview_pill_gap": 16.2,
+      "numbered_wrapper_widths": [
+        422.515625,
+        406.265625,
+        406.265625,
+        406.265625
+      ],
+      "numbered_wrapper_max_widths": [
+        "422.516px",
+        "406.266px",
+        "406.266px",
+        "406.266px"
+      ],
+      "wrapper_font_size": 12.96
+    },
+    {
+      "width": 768,
+      "content_width": 753,
+      "root_font_size": 16,
+      "button_parent_size": 16,
+      "button_parent_line_height": 16,
+      "button_label_size": 16,
+      "button_label_line_height": 16,
+      "button_padding": "24px 32px",
+      "button_height": 66,
+      "overview_pill_padding": "16px 16px 16px 24px",
+      "overview_pill_height": 80,
+      "overview_pill_gap": 20,
+      "numbered_wrapper_widths": [
+        521.625,
+        625,
+        689,
+        625
+      ],
+      "numbered_wrapper_max_widths": [
+        "521.625px",
+        "none",
+        "none",
+        "none"
+      ],
+      "wrapper_font_size": 16,
+      "numbered_pill_height": 80,
+      "numbered_pill_icon_size": 48,
+      "numbered_pill_gap": 20,
+      "numbered_pill_padding": "16px 12.8px 16px 32px"
+    },
+    {
+      "width": 390,
+      "content_width": 375,
+      "root_font_size": 16,
+      "button_parent_size": 16,
+      "button_parent_line_height": 16,
+      "button_label_size": 16,
+      "button_label_line_height": 16,
+      "button_padding": "22.4px 25.6px",
+      "button_height": 62.78125,
+      "overview_pill_padding": "8px 8px 8px 24px",
+      "overview_pill_height": 64,
+      "overview_pill_gap": 20,
+      "numbered_wrapper_widths": [
+        343,
+        295,
+        343,
+        295
+      ],
+      "numbered_wrapper_max_widths": [
+        "521.625px",
+        "none",
+        "none",
+        "none"
+      ],
+      "wrapper_font_size": 16
+    }
+  ],
+  "font_declarations_in_saved_reference_css": [
+    {
+      "family": "Ppframa",
+      "asset_filename": "PPFrama-Regular.woff2",
+      "weight": 400,
+      "style": "normal"
+    },
+    {
+      "family": "Inter 18 Pt",
+      "asset_filename": "Inter_18pt-Regular.ttf",
+      "weight": 400,
+      "style": "normal"
+    },
+    {
+      "family": "Inter 18 Pt",
+      "asset_filename": "Inter_18pt-Medium.woff2",
+      "weight": 500,
+      "style": "normal"
+    }
+  ],
+  "limits": [
+    "No font asset downloaded, installed or licensed.",
+    "Reference font URLs are identity evidence, not permission to reuse.",
+    "Browser FontFace enumeration returned no entries; no glyph identity claim is made.",
+    "Live CTA text/width is not a fixed acceptance target.",
+    "No revised implementation, render or acceptance."
+  ]
+}

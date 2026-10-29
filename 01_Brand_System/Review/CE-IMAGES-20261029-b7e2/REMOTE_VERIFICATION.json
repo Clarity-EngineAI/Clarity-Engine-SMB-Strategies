@@ -1,0 +1,87 @@
+{
+  "commit": "c24bb08508ae5d6c97eaf6593dbbcd03bf958d44",
+  "verified_utc": "2026-10-29T04:16:09.838186+00:00",
+  "method": "fresh network clone at exact content commit, selected Git blobs restored separately, full-byte and SHA-256 comparison and text readback",
+  "files": [
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/assets/01-trades-office-hero-2048x1152.png",
+      "bytes": 3193607,
+      "sha256": "01aafaddbebecf6aa2859892a3c7ab0851fe5177480335a58662c1d6567d6266",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/assets/02-site-office-writing-phone-2048x1152.png",
+      "bytes": 2965303,
+      "sha256": "2bfbdca7374d211bda3ea3e646564930e4f113bba2688963084294404d113267",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/assets/03-construction-writing-laptop-2048x1152.png",
+      "bytes": 2995819,
+      "sha256": "48acf542730ef5a156bcf913dca4054f208b9f097d425a1f36267019cec402d0",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/assets/04-van-phone-and-pad-2048x1152.png",
+      "bytes": 3336044,
+      "sha256": "a0cd6d6a73fb7e18c568e21b0fd8885b67da139ce82353eb8ae7d52db10e2cc3",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/README.md",
+      "bytes": 2127,
+      "sha256": "7a4a1276a1d3bcdf0703ea5165569841e8aa7b22ff3da2f5a9e5372ca814ebe8",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/CHECKS.md",
+      "bytes": 2816,
+      "sha256": "6b81cf9a592d45471cf83ff4c37737ff9d5ea46c4ea95936f01b77b877cce01b",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/PROMPTS.md",
+      "bytes": 10930,
+      "sha256": "706fab4131cd992be2788f6e10d1ef4ca91df26dac2f9a0c8ecef9ce688abd07",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_COMPLETE.md",
+      "bytes": 2312,
+      "sha256": "05ac314c8b6fe7823c2a752a529b318064ab1810f70a121af4ed578b28e624b7",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_REVIEW.md",
+      "bytes": 2489,
+      "sha256": "fdf401b593c424dc73c149df074f06d1c6467997fed81665c85e924405d94662",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/GENERATION_SOURCES.json",
+      "bytes": 977,
+      "sha256": "6eab0bfd786b75ec295cbfb8f61c64664066aaa5f10158b33411f41904571a22",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/ASSET_REGISTER.json",
+      "bytes": 3112,
+      "sha256": "f35d9043a2710552ab88df7b5f656ab519849ba68a9940e35202f84dd1876a7e",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/SHARED_UPDATES.json",
+      "bytes": 3596,
+      "sha256": "572d652dd7e6511e41f7e61ca18b3d00463d36c3588faac516f16092562d72e3",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/INCLUSION.json",
+      "bytes": 3104,
+      "sha256": "5fb41c83701920b8c74c24325cb2476e3cd06051a587b0c424b10bc0a79901fe",
+      "matches": true
+    }
+  ],
+  "result": "PASS",
+  "scope": "13 explicit new content paths only; previous set remains separate, not complete backup"
+}

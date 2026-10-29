@@ -1,0 +1,36 @@
+{
+  "task": "CE-S209-BORDERAPPLY-20261021-b8d4",
+  "date_nz": "2026-10-21",
+  "exact_source_change": "One scoped border-colour rule appended in copied index.html head; all previous bytes preserved",
+  "source_before_sha256": "8b0c4718553b0544953640592f058833b9a1001d5f445e2179e48843c189d333",
+  "source_after_sha256": "e63fa793c89d98922c55d1602c210991869364a2912dff8b8cd34f42a8745162",
+  "file_deltas": {
+    "01_Brand_System/Website_Mockup_v8": [],
+    "01_Brand_System/Website_v8_1_TypeUI_Working_Copy": [
+      "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html"
+    ]
+  },
+  "original_unchanged": 71,
+  "copied_unchanged": 94,
+  "copied_changed": 1,
+  "no_added_or_removed_site_files": true,
+  "widths": [
+    1440,
+    390,
+    320
+  ],
+  "all_full_page_pixel_differences_inside_button": true,
+  "all_elements_geometry_and_core_styles_match": true,
+  "text_link_geometry_fill_hover_focus_preserved": true,
+  "actual_Tab_reach_and_leave": true,
+  "visual_inspection": [
+    "desktop and phone opening",
+    "desktop and phone hover",
+    "desktop and phone keyboard focus"
+  ],
+  "limits": [
+    "Existing Chrome emulation only; no physical phone or cross-browser test",
+    "No screen-reader/forced-colours/full accessibility/participant trial",
+    "No booking activation, publication or conversion claim"
+  ]
+}

@@ -1,0 +1,1425 @@
+{
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "branch": "codex/daylight-photo-series-v2-20261030-b2a9",
+  "content_commit": "d54257bf36cbd1698c1a1087be6d3c8d0f8e5353",
+  "remote_exact_match": true,
+  "fresh_network_clone": "/tmp/ce-daylight-v2-restore-20261030-b2a9",
+  "verified_utc": "2026-10-29T21:49:41.699491+00:00",
+  "files_verified": 234,
+  "all_equal": true,
+  "files": [
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_SET_REVIEW.md",
+      "bytes": 2127,
+      "sha256": "176342009dbd62491220dac884a44288a73fcfd3be4117ebd2719123d9ef4d94",
+      "restored_equal": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_REVIEW.md",
+      "bytes": 3217,
+      "sha256": "6b972febef7c351c33d0249493ec2afc9ca515ab5d8e34af1278c044221420f9",
+      "restored_equal": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-b2a9_MANUAL_WORK_CONTINUE_v2.md",
+      "bytes": 13960,
+      "sha256": "a148a92cd3ef789427d8517552897bef13584f963a892524415a68c28197bf7d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/DAYLIGHT_IMAGE_PROMPTS_ALL.txt",
+      "bytes": 20582,
+      "sha256": "7ae3a6f65b4445ec009f875e78a186103788cd8821c9626ed647ef194de7cfab",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/README.md",
+      "bytes": 1395,
+      "sha256": "dfb93cc3377b9779edf314f226a3348aebf53f4af2f793ac008292dd17f142ef",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/01-tradesperson-in-van.png",
+      "bytes": 1561662,
+      "sha256": "d6df3deca664c87e83f544ff34af773e0425d59de41064c76a9d16c354101e13",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/02-builder-in-office.png",
+      "bytes": 1993161,
+      "sha256": "8328d67cfdbc12c69d55ded7315a103a51cc2117c3330eb9e4a46ff7b9b36180",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/03-consultant-and-builder-onsite.png",
+      "bytes": 2228404,
+      "sha256": "758797ff748df5af2201a648f4f00a68f7f8d897fde14cf927ee9f3cde5b5035",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/04-dentist-and-patient.png",
+      "bytes": 1485501,
+      "sha256": "0b64fde28c2d79782ee8b426fabf5c5ac9f3911539a746aedbb9456c647c2baa",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/05-mechanic-at-bench.png",
+      "bytes": 1536603,
+      "sha256": "5f9593189556ab5d2d08f1369dc079f9d92ee03759666994d21566ba23425efe",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/06-tourism-booking-office.png",
+      "bytes": 1486326,
+      "sha256": "f2a67ae152c86b991613c0370640ea0ebd5dfa575f37f68c8c764b10313559ff",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/07-tourism-guided-walk.png",
+      "bytes": 1641982,
+      "sha256": "b8b4396cf29cc83eed2b9fe690a8d59818052c9a27ad3daa4e148af4007a949d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/08-florist-preparing-order.png",
+      "bytes": 1696480,
+      "sha256": "f0f1ee91698ed6470d7d32a839bcd3bea9c05f50259bd8b5e2ce243aa76347c2",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/09-insurance-advisor-and-couple.png",
+      "bytes": 2322283,
+      "sha256": "5f62dc869c25edee9953d54148034fa78852ec6d1ad8d7b70aeb3cad4218dcda",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/10-team-whiteboard-session.png",
+      "bytes": 2172161,
+      "sha256": "4276ea6a1c05dd1f3d32515cc62bd2bcb8db5eadfaaf59d1f4501f466d06f279",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/MADE_LOG.md",
+      "bytes": 3847,
+      "sha256": "aa632c455e95f773233a6e2c8fe5b398a90ce38b2cc8afa2167bf6c349a29eaa",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/07-tourism-guided-walk-retired.txt",
+      "bytes": 1828,
+      "sha256": "f85f076d8f0ccc23eab493c80bfbe63fb662fbcbc92b881ad625b5842929116d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/13-funky-bar-at-night-retained.txt",
+      "bytes": 1514,
+      "sha256": "f2ea7452ef02083b769d07eb1fb18c207b806ab5abcfc8f83aec85c027106f8a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/DAYLIGHT_IMAGE_PROMPTS_ALL.txt",
+      "bytes": 24263,
+      "sha256": "d8f38a713ab027c5d626c2b4afc18134fe7ceac1ab619f5bbe0cfd1f11b2bc74",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/HANDOVER_STATE.json",
+      "bytes": 16004,
+      "sha256": "a725662eb9d83af369bc21500afdede167e3b4b122738ae53ecf305a92b6c94b",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/MADE_LOG.md",
+      "bytes": 2995,
+      "sha256": "6a16dd70c7d9f2bcb37c4bb3d202fbd4aee91e78351e454868d3d0686f4059c6",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/PHOTOGRAPHER_LOCK.txt",
+      "bytes": 1564,
+      "sha256": "972ea4df2f6d00a70030b3215ad8da5bb0e8a7e2227e37dd12c9eef439f28590",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/QUEUE.json",
+      "bytes": 13839,
+      "sha256": "56f1e982a16498447f601d66cca4440c4910fe982a5e253e96a84034893c5792",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/01-tradesperson-in-van.txt",
+      "bytes": 1860,
+      "sha256": "7dfd38c34936186c13b7893252c1fe8e27166570f4876e096eb2a4a14178bd3a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/02-builder-in-office.txt",
+      "bytes": 1397,
+      "sha256": "d51ed25b397111ab2e3d02f4a8913886c4f78644cced82793a7e0464065a67fe",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/03-consultant-and-builder-onsite.txt",
+      "bytes": 2159,
+      "sha256": "a03ea46afb80f9c5e483f6c3ed56be87480ca80e77eaabc61dffbd757fb94353",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/04-dentist-and-patient.txt",
+      "bytes": 1964,
+      "sha256": "141c65f84662c56c33454b56fd1967a962b6f7e4f2400eb36b3783bd7217080f",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/05-mechanic-at-bench.txt",
+      "bytes": 1848,
+      "sha256": "82fd018a98eeecbb543d9124358f1e8c0e60f0c8ab7ccb20ce3f483a8cc286ca",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/06-tourism-booking-office.txt",
+      "bytes": 1703,
+      "sha256": "7ea97d736cc473b766872aaa7aa633f2941898cfbae62a555f2f6c62570b57bf",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/07-tourism-guided-walk.txt",
+      "bytes": 1828,
+      "sha256": "f85f076d8f0ccc23eab493c80bfbe63fb662fbcbc92b881ad625b5842929116d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/08-florist-preparing-order.txt",
+      "bytes": 1748,
+      "sha256": "fb82b703948e861fc1ab6dd730e5c12b19497ea09ab7ced3527df65fa8173993",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/09-insurance-advisor-and-couple.txt",
+      "bytes": 2214,
+      "sha256": "b33a62d628f05f9ca28f24358b720874620f82239f7df8b59344a111604833ec",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/10-team-whiteboard-session.txt",
+      "bytes": 2592,
+      "sha256": "10cbb2a30eb27cc8d53633ecc17537f005304f44b4b5266644be0357d1809533",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/11-cafe-owner-at-counter.txt",
+      "bytes": 1860,
+      "sha256": "d0ffce740be17509d3057d531d5bc9cad73ee02d81528f0f71143e037f19dd98",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/12-restaurant-owner-planning.txt",
+      "bytes": 2023,
+      "sha256": "1e8074bf3ff3bb1d693251449f3f013f786293832133909c050ed5571d9d2b34",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/prompts/13-funky-bar-at-night.txt",
+      "bytes": 1514,
+      "sha256": "f2ea7452ef02083b769d07eb1fb18c207b806ab5abcfc8f83aec85c027106f8a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/01-tradesperson-in-van.txt",
+      "bytes": 3875,
+      "sha256": "bc3f3c8ed82afa2ed8dbecf4dc8cb88c58ce7a4cebb3bdb0561f8a8ee961241a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/02-builder-in-office.txt",
+      "bytes": 2961,
+      "sha256": "ddb620236519748fba6abf0f3ddef1fb0e4ae66be0b493b63835ec216d067975",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/03-consultant-and-builder-onsite.txt",
+      "bytes": 4593,
+      "sha256": "417ff478cf4b5aff1c472677a69356fea2484d8338a014236f0e47a688b7b7f4",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/04-dentist-and-patient.txt",
+      "bytes": 4168,
+      "sha256": "8de9996ce9e7d27e8a7fc6843552bd2a5da89666958704358e411932d6137c17",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/05-mechanic-at-bench.txt",
+      "bytes": 3934,
+      "sha256": "d4e63190aec9c2b8460ca16021db1c424af4fe36fa9e22ad56cd0a382b2559e5",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/06-tourism-booking-office.txt",
+      "bytes": 3746,
+      "sha256": "a1c22656c63dca39e7e9bede5f469dc3e567e9f4884e50efdc8c6a7ecf83cd07",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/07-tourism-guided-walk.txt",
+      "bytes": 3964,
+      "sha256": "606b4bb82414e83e6cbe8e640d4cfc3ac2e8194d5f13166d1e968d1e9c466dd0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/08-florist-preparing-order.txt",
+      "bytes": 3845,
+      "sha256": "a6815eb1404a255b37c8446566ad0fc38ac0854afe1003ae68c1da8e115e4977",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/09-insurance-advisor-and-couple.txt",
+      "bytes": 4486,
+      "sha256": "5019f8dad36f55854f1b004dc54187c8fe0adb55d68071e9561b484b20dc9d30",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/2026-10-30-v2-before/used-prompts/10-team-whiteboard-session.txt",
+      "bytes": 5444,
+      "sha256": "4872685dcd771af99f74e1b1c26aa386a31d0a91ae90df7cf3e2d50c69c27ebf",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/CASTING_UPDATE.md",
+      "bytes": 881,
+      "sha256": "61bed3e224b606896020025380698be1aa36b55d4514dedbc7c3a8d31abd090f",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/CONTINUE.md",
+      "bytes": 2854,
+      "sha256": "479c4c7c13d58d3998b460f77c3276f962da5f574e04c313434dd8cc0795fc35",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/CONTINUE_INITIAL.md",
+      "bytes": 2652,
+      "sha256": "bb6bc325a16594b65a7fcda01ca2e86334d6138ac64da4e8696063a3689d991a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/CURRENT_BRIEF.md",
+      "bytes": 3541,
+      "sha256": "f6e96610c7e03984751b481bf3baa3bd9fb4e51ec8dbf269e198e8e3e19111a1",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/CURRENT_BRIEF_INITIAL.md",
+      "bytes": 3339,
+      "sha256": "dca979a683ff805cd4d74380b871979f0d637b25c22ea98336a69c3317793dd2",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/EARLIER_GENERATIONS.json",
+      "bytes": 6833,
+      "sha256": "f59410836213a449ca3d8c6ff3edf248caaf454501619453381346a45e97fcef",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/HANDOVER_STATE.json",
+      "bytes": 1665,
+      "sha256": "6ba832a64bdc946a155aa8988447290f5a90e3097b1b462cb7ad9a2304a3ab6e",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/INCLUSION.json",
+      "bytes": 14089,
+      "sha256": "9851ae39b436035e8378dc0e28979003a793e8e9a04ed1fba16b1c250b7c2742",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/LATEST_DIRECTION.md",
+      "bytes": 974,
+      "sha256": "b0af694915015378460f0c003a36421b9c9ea0d10b400a7ecdce7cfa6619c595",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/MANUAL_AND_CASTING_DIRECTION.md",
+      "bytes": 1424,
+      "sha256": "c46161cb539bc6986e77c418789e2cdd85d2122f83a79782660faaf3965fc994",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/PHOTOGRAPHER_LOCK.txt",
+      "bytes": 861,
+      "sha256": "53ccee8cdde62a1e4b1f18b87d8b128ec2e06a5799c5f6f45c77bdc4dbcacbe9",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/QUEUE.json",
+      "bytes": 17697,
+      "sha256": "c04d2f0cdbd1c28b7ed3083cc0d969f603c7a5443af81b947caf2ac5913ee3a6",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/README_BEFORE_CLOSEOUT.md",
+      "bytes": 2593,
+      "sha256": "647ee8f3940e6f74959887112d0c563db61c5cf934ba36c888cc23822b091f3a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/REMOTE_VERIFICATION.json",
+      "bytes": 31186,
+      "sha256": "45f9fadbabc7ba7e61554ed93fbc18ed47ed3b05072b38f52168c43d73940528",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/SAVE_RECEIPT.md",
+      "bytes": 2643,
+      "sha256": "b0de347816db21059f46f57d7ef68a6b8f8d1d2f07fe5d8ae89e3ec4005eb742",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/SHARED_UPDATES_PENDING.md",
+      "bytes": 8433,
+      "sha256": "8ef7ca815707cc7eb0feea2daf64491fc7f53a675857ba4b8717f9c93cbce053",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/SOURCE_FINGERPRINTS.json",
+      "bytes": 2572,
+      "sha256": "c27271232f0c9aa1f121e04c08f3691cbaad2f89c8dec4305e355aec11bde7b9",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/01-tradesperson-in-van.txt",
+      "bytes": 1227,
+      "sha256": "32bc3ec850df5f8b4043c9eac3cda08ad4b1c4a5efabf49a61dc511262ec0cf0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/02-builder-in-office.txt",
+      "bytes": 1397,
+      "sha256": "d51ed25b397111ab2e3d02f4a8913886c4f78644cced82793a7e0464065a67fe",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/03-consultant-and-builder-onsite.txt",
+      "bytes": 1350,
+      "sha256": "84d13b937e087d84520c35414a2eed29ce12616f65098b8413c99fa0acd777f3",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/04-dentist-and-patient.txt",
+      "bytes": 1168,
+      "sha256": "4a6689ed62769a110ca7dcc014f5ed24cb5895c8c9b3ff9d498f4e2f2b1aac93",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/05-mechanic-at-bench.txt",
+      "bytes": 1180,
+      "sha256": "f9d3007311717feac3b55d3dfdaa4ded7f88d0928739a73177d9af37d698e9f7",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/06-tourism-booking-office.txt",
+      "bytes": 1114,
+      "sha256": "72f1827ee956e918725d91f32baef4a4615308293351e6a74a9909ab1d869a1a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/07-tourism-guided-walk.txt",
+      "bytes": 1127,
+      "sha256": "68748e3a634549fd4e6beb8f9ff02959092599e83337ffe4aab31b04bfe88a61",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/08-florist-preparing-order.txt",
+      "bytes": 1110,
+      "sha256": "a618d08dfeaebc17e10674ed359e7e0ffc582343ed475a1d837b26e55d157788",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/09-insurance-advisor-and-couple.txt",
+      "bytes": 1377,
+      "sha256": "f7a36b3ed926f31934b4f0fd27f06d465b959bf4089e524a66ade41652bf1a88",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/10-team-whiteboard-session.txt",
+      "bytes": 1600,
+      "sha256": "11e9721aab4068f0223bd4cb1ee298b2d5be4cd43eb7525b168f3651d2417c60",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/11-cafe-owner-at-counter.txt",
+      "bytes": 1186,
+      "sha256": "7f3683a534143b5d4742b2f1e23771ead7996eea830724afc026c9b4319a17dc",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/12-restaurant-owner-planning.txt",
+      "bytes": 1169,
+      "sha256": "a34abac0b64f5b2ad882f30baeec14a27c2ee98f214e257d8b23561c8dca1efb",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/13-funky-bar-at-night.txt",
+      "bytes": 1514,
+      "sha256": "f2ea7452ef02083b769d07eb1fb18c207b806ab5abcfc8f83aec85c027106f8a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/DAYLIGHT_IMAGE_PROMPTS_ALL.txt",
+      "bytes": 16072,
+      "sha256": "cbf3dbc0521ff0722455de9e76598d1cca8d0382c49e07823993ccd426e09cc3",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-casting-update/README.md",
+      "bytes": 2105,
+      "sha256": "15a2dfb36cf1dd352f42144ec957f0f0523413ddea286563bc2431b5dc7f1baf",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/01-tradesperson-in-van.txt",
+      "bytes": 1227,
+      "sha256": "32bc3ec850df5f8b4043c9eac3cda08ad4b1c4a5efabf49a61dc511262ec0cf0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/02-builder-in-office.txt",
+      "bytes": 1397,
+      "sha256": "d51ed25b397111ab2e3d02f4a8913886c4f78644cced82793a7e0464065a67fe",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/03-consultant-and-builder-onsite.txt",
+      "bytes": 1350,
+      "sha256": "84d13b937e087d84520c35414a2eed29ce12616f65098b8413c99fa0acd777f3",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/04-dentist-and-patient.txt",
+      "bytes": 1168,
+      "sha256": "4a6689ed62769a110ca7dcc014f5ed24cb5895c8c9b3ff9d498f4e2f2b1aac93",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/05-mechanic-at-bench.txt",
+      "bytes": 1180,
+      "sha256": "f9d3007311717feac3b55d3dfdaa4ded7f88d0928739a73177d9af37d698e9f7",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/06-tourism-booking-office.txt",
+      "bytes": 1114,
+      "sha256": "72f1827ee956e918725d91f32baef4a4615308293351e6a74a9909ab1d869a1a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/07-tourism-guided-walk.txt",
+      "bytes": 1410,
+      "sha256": "3a3f4e081f673333369a99e6613219d275d1f12e213387c4cea2f81962edcb1c",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/08-florist-preparing-order.txt",
+      "bytes": 1388,
+      "sha256": "46c2b914f3e62a5551c8934d916465c13e684b8f596a32aa3eeaec8a4877157d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/09-insurance-advisor-and-couple.txt",
+      "bytes": 1808,
+      "sha256": "56d6c9da9f3e9fedd22f4a7183fa09636a19d7a87095b3be015bf631c58c02ae",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/10-team-whiteboard-session.txt",
+      "bytes": 2168,
+      "sha256": "48e00d89779542a0cb6adbcfcb52cee897e840cc7aaf7ab051e97f4d212de6a3",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/11-cafe-owner-at-counter.txt",
+      "bytes": 1443,
+      "sha256": "81d69b6331c141e24e93cb536fc000463e0a6c2ad3891661a2d24201aa142720",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/12-restaurant-owner-planning.txt",
+      "bytes": 1580,
+      "sha256": "1e3bc239af0bf2c5323c06b112d2bd23455fa2fc52e5b5013719bbe8a0f63413",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/13-funky-bar-at-night.txt",
+      "bytes": 1514,
+      "sha256": "f2ea7452ef02083b769d07eb1fb18c207b806ab5abcfc8f83aec85c027106f8a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/DAYLIGHT_IMAGE_PROMPTS_ALL.txt",
+      "bytes": 18300,
+      "sha256": "d27af871a56823368846644f30fc9e1eda7fe7c75b6be990be0d23f608132706",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/QUEUE.json",
+      "bytes": 8723,
+      "sha256": "bbdfbce191459860cb430b89195394bb7291ee9d021d3c6280e8ce4a7cf73358",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/before-manual-and-distinct-cast/README.md",
+      "bytes": 2326,
+      "sha256": "69a1db53c4b1db635e465164651491bbbeecd7936713a47a6bc770bdded34943",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-device-led/01-tradesperson-in-van.png",
+      "bytes": 1629978,
+      "sha256": "ee5a9df6188fc9265c8c74b4d7d539d82b34ecfe4db5ee7ebe7ed308b38d17ba",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-device-led/03-consultant-and-builder-onsite.png",
+      "bytes": 2169435,
+      "sha256": "78fcec75be1b851943be9484cc099dea2b48e3f2e82164505d5f533db1ffe779",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-device-led/04-dentist-and-patient.png",
+      "bytes": 1521958,
+      "sha256": "baf7917be2d4aab5af2bfb3a2905acc4de22c77f61cbb562e0950138cdb344c8",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-device-led/05-mechanic-at-bench.png",
+      "bytes": 1484843,
+      "sha256": "4d35f6a52ffd36d7902bbdb1c83e304d13ffae39517a2f9c3d12e9ac57b2d25c",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-device-led/06-tourism-booking-office.png",
+      "bytes": 1532872,
+      "sha256": "ad7d2173e49c0d98bff729ed79167a0e0a88005c6bebf79e4c6403804c942537",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-device-led/07-tourism-guided-walk.png",
+      "bytes": 1623749,
+      "sha256": "23176099e837511dd28ffdeb842f5b5cf1825160a45c6e612d8d41d1ff64eec2",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-used-prompts/01-tradesperson-in-van.txt",
+      "bytes": 2791,
+      "sha256": "7ddcc0b7503b49f69b87d46f15cadf06849a326a7f9776a98915b039a550e0e2",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-used-prompts/03-consultant-and-builder-onsite.txt",
+      "bytes": 3122,
+      "sha256": "612d31f9c9a231024566e11f9350a7dce5a6b2a31394863bbc3ecb4d71810607",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-used-prompts/04-dentist-and-patient.txt",
+      "bytes": 2732,
+      "sha256": "597e3b7ceec7b5f4c86a01e4f4158329428ddd827faec7f56d50aba3f3b9fbab",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-used-prompts/05-mechanic-at-bench.txt",
+      "bytes": 2744,
+      "sha256": "f0b6f2f48662cb0bae77ed99dde25fd0a56c71eb6563ac04a9a44408bdad7272",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-used-prompts/06-tourism-booking-office.txt",
+      "bytes": 2678,
+      "sha256": "06b8a06cc06a7fe5339c6a6fb96d0b55e7b9443819803a2f92393b8e01fd0e85",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/earlier-used-prompts/07-tourism-guided-walk.txt",
+      "bytes": 3126,
+      "sha256": "83a9d5edfcca1133b6c74075f4a0cc3c00bb0e95b19af60e3a7567a78070ca94",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/save_generation.py",
+      "bytes": 3105,
+      "sha256": "80ff66a2e2b5281662a91f8016069c8ccebefb553bb30bce0072d9c9d4d94fc9",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/01-tradesperson-in-van.txt",
+      "bytes": 3875,
+      "sha256": "bc3f3c8ed82afa2ed8dbecf4dc8cb88c58ce7a4cebb3bdb0561f8a8ee961241a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/02-builder-in-office.txt",
+      "bytes": 2961,
+      "sha256": "ddb620236519748fba6abf0f3ddef1fb0e4ae66be0b493b63835ec216d067975",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/03-consultant-and-builder-onsite.txt",
+      "bytes": 4593,
+      "sha256": "417ff478cf4b5aff1c472677a69356fea2484d8338a014236f0e47a688b7b7f4",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/04-dentist-and-patient.txt",
+      "bytes": 4168,
+      "sha256": "8de9996ce9e7d27e8a7fc6843552bd2a5da89666958704358e411932d6137c17",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/05-mechanic-at-bench.txt",
+      "bytes": 3934,
+      "sha256": "d4e63190aec9c2b8460ca16021db1c424af4fe36fa9e22ad56cd0a382b2559e5",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/06-tourism-booking-office.txt",
+      "bytes": 3746,
+      "sha256": "a1c22656c63dca39e7e9bede5f469dc3e567e9f4884e50efdc8c6a7ecf83cd07",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/07-tourism-guided-walk.txt",
+      "bytes": 3964,
+      "sha256": "606b4bb82414e83e6cbe8e640d4cfc3ac2e8194d5f13166d1e968d1e9c466dd0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/08-florist-preparing-order.txt",
+      "bytes": 3845,
+      "sha256": "a6815eb1404a255b37c8446566ad0fc38ac0854afe1003ae68c1da8e115e4977",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/09-insurance-advisor-and-couple.txt",
+      "bytes": 4486,
+      "sha256": "5019f8dad36f55854f1b004dc54187c8fe0adb55d68071e9561b484b20dc9d30",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/used-prompts/10-team-whiteboard-session.txt",
+      "bytes": 5444,
+      "sha256": "4872685dcd771af99f74e1b1c26aa386a31d0a91ae90df7cf3e2d50c69c27ebf",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/01-tradesperson-in-van.png",
+      "bytes": 1599286,
+      "sha256": "23b7de8941c180d29a03245f130ec0b68fc832fa058c44c7c02c82603b438191",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/02-builder-in-office.png",
+      "bytes": 2021434,
+      "sha256": "cc8b632e8e2e78f9ad7de07438bfef30ed2d72f94491db3926e9d967172bf44c",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/03-consultant-and-builder-onsite.png",
+      "bytes": 2227701,
+      "sha256": "d2f9d5db256d45525a14398afe3e1004013ba53b177ff5d54a69d81b75b2dd56",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/04-dentist-and-patient.png",
+      "bytes": 1530531,
+      "sha256": "7734272e9be37a818c1fd56f7914a0529bfb626980f13112aeeb54af1d7bf4fd",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/05-mechanic-at-bench.png",
+      "bytes": 1534012,
+      "sha256": "492f0e1f8364dd687aab14efae2e844e6ecf86bdf443d093de680736583b72e6",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/06-tourism-booking-office.png",
+      "bytes": 1455149,
+      "sha256": "ec1c7b8324404f5ca44381cccd548e5aa353efc5dca313d6057b33cca3f0fa5c",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/07-tourism-bicycle-hire.png",
+      "bytes": 1623515,
+      "sha256": "d0b82f4d8414483a3c9c2abdd951a1d4d959afde87f5333830376a727b464733",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/08-florist-preparing-order.png",
+      "bytes": 1746072,
+      "sha256": "fd32677f87f4e6e97254595a2f7a80f71309ade3f776fc5264543c41f4c6550c",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/09-insurance-advisor-and-couple.png",
+      "bytes": 2289113,
+      "sha256": "b8b4044bbc4753af5b29b1d67ab144a59ea0c749de56c3ab2e78b13284657f2f",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/10-team-whiteboard-session.png",
+      "bytes": 1958370,
+      "sha256": "f1222881d4a876f116172b826b6689946fec5f28aedaae0938082a2426c228c0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/11-cafe-owner-at-counter.png",
+      "bytes": 2308876,
+      "sha256": "b16da0245381155b1fe6c5002120269d11ac61b727780fb472f837b0c060019a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/12-restaurant-owner-planning.png",
+      "bytes": 1613867,
+      "sha256": "03c69baa9ba4ecd053ec754c2e25818dc4913de1c8652783570c0068621815de",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CHECKS.json",
+      "bytes": 1316,
+      "sha256": "750c0700ef25a2455a73e4a90582eaf7cff9af02ca3b94ea3b183bbdd41af64d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET.png",
+      "bytes": 1975025,
+      "sha256": "6bde90d91a077278f41b15a291c76af6b9fedb591f2329cee0f686050cb0f8de",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/EARLY_TREATMENT_GATE.md",
+      "bytes": 1347,
+      "sha256": "c27da3b2b4e3736581b92556751680b0ff1aee662b8c53fdb45afe0ffeffeedd",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/INCLUSION.json",
+      "bytes": 29456,
+      "sha256": "755927f3dda049c3ffe9e2db4a9a3bd30b69360d83db0713adedb7f92a780346",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/PLAN.md",
+      "bytes": 4387,
+      "sha256": "bc1fc50a6b8b66fddd5899af2fc18356023fd22fe7f3faf5f19cfdc0c51b53cb",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/PREFLIGHT.json",
+      "bytes": 657,
+      "sha256": "7918ca5d5a4db29793b5a4f5181a2c3e1955e06d043befee06d02e20cf7590fa",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/QUEUE.json",
+      "bytes": 17697,
+      "sha256": "c04d2f0cdbd1c28b7ed3083cc0d969f603c7a5443af81b947caf2ac5913ee3a6",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/REVIEW_CHECKS.md",
+      "bytes": 4846,
+      "sha256": "2ac245bbe46adc71ff14b8d38532325ecd1126076cef0290e9e50b9a9c6e3b97",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_crop_checks/02-builder-in-office-central.png",
+      "bytes": 1077772,
+      "sha256": "1a6b27b2dd9d407a3ce51008b5c646afc0fd1aa6df4f1648d10cc6160c2a8428",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_crop_checks/02-builder-in-office.png",
+      "bytes": 1124487,
+      "sha256": "6e1175240227101d97b0ed2e8d6c3dcf861c4c97a98ca921eb659f984e7827a1",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_crop_checks/03-consultant-and-builder-onsite-central.png",
+      "bytes": 1184747,
+      "sha256": "acad39bd833db605289031711deb9084b567ac0b88a96f3a4c8774d36e67144a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_crop_checks/03-consultant-and-builder-onsite.png",
+      "bytes": 1175595,
+      "sha256": "780ab530f40891e5b9e72d183c4db18dfacf3d0ae69215ce70764694f285c8b0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_crop_checks/10-team-whiteboard-session-central.png",
+      "bytes": 1075338,
+      "sha256": "55ca27e2fb1f60533aa55d3c69938c7bcdb1f820558fb394e1bcdf0251019ae0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_crop_checks/10-team-whiteboard-session.png",
+      "bytes": 1075933,
+      "sha256": "7c6f023b3eee56a9c349b1c7c333e1e22f8a2cd9c882c8c8f848392ce2800196",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_existing-contact-sheet.jpg",
+      "bytes": 135045,
+      "sha256": "6a5c68f29baeabbb22e22d12686d55bbc53a8951a4fb5face64dc0fbf2b90e56",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/01-tradesperson-in-van.png",
+      "bytes": 1140024,
+      "sha256": "4b2ca64cbabfa9df25078d2ff2de748a6b1c4ad30ad6a8a6c506583e226c1ad5",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/02-builder-in-office.png",
+      "bytes": 1631245,
+      "sha256": "f89c0055ee913f34177e7dac95b4829dd2583500491b5ef8f401558305745a74",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/03-consultant-and-builder-onsite.png",
+      "bytes": 1885071,
+      "sha256": "2fb4b304e34fc2bbec17ffb8417c1e584aca42f9d220f50477fd36ffe35a8b8d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/04-dentist-and-patient.png",
+      "bytes": 1143708,
+      "sha256": "34403e153ecd749477bd4451343e761ed2a73c5e9bce558129f30f359d7565de",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/05-mechanic-at-bench.png",
+      "bytes": 1043544,
+      "sha256": "fae3ae71cd51e11ba4559df70a7943f59ae631c109da4abb6c41a66f5cf08103",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/06-tourism-booking-office.png",
+      "bytes": 982231,
+      "sha256": "9a2a08fec89e6e41ae216470fcc3e53bb71cfb000eca606f35de471fb756557d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/07-tourism-bicycle-hire.png",
+      "bytes": 1215918,
+      "sha256": "7fc2ce73f8124cf06ef4e907b5da4e5234de586cca5b99ba30474de009a293aa",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/08-florist-preparing-order.png",
+      "bytes": 1235149,
+      "sha256": "2f0a3319fe832f3a135e4f8619dcbe9b8621e7122c77a6b0c6b7aa523099f7c3",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/09-insurance-advisor-and-couple.png",
+      "bytes": 1757349,
+      "sha256": "e96eec0d2e00a11348c91ed61bfb111e4c8f901898cabd84f46d38c4bafc302a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/10-team-whiteboard-session.png",
+      "bytes": 1468932,
+      "sha256": "ee11d9abf389338a671b40e4255061f3d11b7130c63b072d2c70ddb1679cb73b",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/11-cafe-owner-at-counter.png",
+      "bytes": 1845337,
+      "sha256": "12b06cbbbbddfbc7badac99ac262098f9d5eedf91f0f43e8cb03e1712ff74a11",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/12-restaurant-owner-planning.png",
+      "bytes": 1196804,
+      "sha256": "b53dc50cf88cc9e836cfb11522cf667f149ce665747a018322515bc570da18c2",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/EARLY_MEASUREMENTS.json",
+      "bytes": 1432,
+      "sha256": "736be8145f00ca2c534f85005e83eb2af48e4d0072eafe2b1a943e5a7a11c319",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/MEASUREMENTS.json",
+      "bytes": 5417,
+      "sha256": "de3e7e7aa2b1ad619063f91aaee2344efb1627e3a6903ddee271af4252925c35",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/02-attempt1/02-builder-in-office.png",
+      "bytes": 2167279,
+      "sha256": "15b8900a7d7c4af6007b9c54ff8bd0747f94d60a445dc22b775934095bc3bab0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/02-attempt1/RECORD.json",
+      "bytes": 1350,
+      "sha256": "a3fa1dc55fed3f58d321e185a782b463027561d7301e2d8ef67809bc0a3bc096",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/03-attempt1/03-consultant-and-builder-onsite.png",
+      "bytes": 2219458,
+      "sha256": "3f046f540dd9595d65a1c6b76daba09c4567cdb2ee9fb01412649b079743d302",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/03-attempt1/RECORD.json",
+      "bytes": 1420,
+      "sha256": "9f5cf791ac42e82ddaf4151f7dac39d26a305aae49cc75fc2f266eaf62e92c95",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/03-attempt2/03-consultant-and-builder-onsite.png",
+      "bytes": 2280972,
+      "sha256": "5f7129766278cf6141e2bd95e499e6d28e1f5deb4dee14888a974b20f4f2dbee",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/03-attempt2/RECORD.json",
+      "bytes": 1501,
+      "sha256": "5c08c717bfab6ec9de58cd1013d8f53045a25663c4815a22c7949f082f3df4ef",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/05-attempt1/05-mechanic-at-bench.png",
+      "bytes": 1547824,
+      "sha256": "57c28c9bbdff91948f49e0c9f1702c11ae590e667af8c5f69eb0dbd24724503f",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/05-attempt1/RECORD.json",
+      "bytes": 1553,
+      "sha256": "8ed4b836628fc62a3b2c50d3bd084413437441ce725ca4bb583cf3d9d32afa7d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/06-attempt1/06-tourism-booking-office.png",
+      "bytes": 1523444,
+      "sha256": "89eff73fa5c32083fb2c8b80fad5ed5ed175187665aaf9cd5b4c007d15639848",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/06-attempt1/RECORD.json",
+      "bytes": 1435,
+      "sha256": "dcc6e244beca32432774263f18b580807c6b673de74432a3069cb4f3e4f8d661",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/07-attempt1/07-tourism-bicycle-hire.png",
+      "bytes": 1697890,
+      "sha256": "7f21d333978f0d730280a06d2616447ed86599ef0ac933d39a1052b2a3a30865",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/07-attempt1/RECORD.json",
+      "bytes": 1430,
+      "sha256": "1ec5ef7e673c8ac11059c81caa43ae49cb6f034826df4801bb526241ca18cbf0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/08-attempt1/08-florist-preparing-order.png",
+      "bytes": 1798979,
+      "sha256": "4901745493673b29c480a73a1814268bc422d51009f6d9a32498af5fcdaabedf",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/08-attempt1/RECORD.json",
+      "bytes": 1558,
+      "sha256": "358f1691981b8d3255defb15e5ed71b22152cb8e0e596aacb14788108c8ab3df",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/09-attempt1/09-insurance-advisor-and-couple.png",
+      "bytes": 2382724,
+      "sha256": "651bfa07cfbb225dbabd06787fd90ac0f5eba769a50f7a7b11822440da5d5452",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/09-attempt1/RECORD.json",
+      "bytes": 1423,
+      "sha256": "8194257466f7ab2a578ce4eb799f39723d2b80f9b3e14e0f5a9d370acfd570e5",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/10-attempt1/10-team-whiteboard-session.png",
+      "bytes": 2161369,
+      "sha256": "29d12c03ba179cdabd6a61d2ec154d9840b9e685783bbfc1f5483f6815aa6376",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/10-attempt1/RECORD.json",
+      "bytes": 1413,
+      "sha256": "fee355d8370bc77754b411caf1ec329639ca637b7ac7234864e8083f0ecff387",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/10-attempt2/10-team-whiteboard-session.png",
+      "bytes": 2036291,
+      "sha256": "9eca9a0f222316b8db1b63a94175fd732a67fe0ff4c5b6dc987700292fad2f86",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/10-attempt2/RECORD.json",
+      "bytes": 1491,
+      "sha256": "03b954f36ec3a48451fdbad8aba0430703865b335f3fd78eeff30d2c6a177c0d",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/12-attempt1/12-restaurant-owner-planning.png",
+      "bytes": 1663799,
+      "sha256": "cc3734f420405d803132c73c01d330aca372fa18c2e35baf0b7d2d5a847c9725",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/12-attempt1/RECORD.json",
+      "bytes": 1601,
+      "sha256": "dad8eeb6db42bf956101ecd2cd5a92793022e974208f14dee9c44ea5f65e7524",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/make_contact_sheets.py",
+      "bytes": 1053,
+      "sha256": "d1fba49f67eaaeea01e4e228f87428309080f990deacf03e11ea0ae063405f7c",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/save_image.py",
+      "bytes": 1258,
+      "sha256": "b06e875e297480af8a72be96331c0a34aa6c7218a43ab2711b586cf29378d422",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/save_revision.py",
+      "bytes": 1300,
+      "sha256": "bb689403e1e4630d0c3f87f7356e43a6cb1788c79cf6cb5326e1b096ce69873f",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/treatment_test.py",
+      "bytes": 1642,
+      "sha256": "1f022155ba3458a0bb251db3419aaf2e3a1e61222b506f7a163ef9a84d7be3bf",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/01-tradesperson-in-van.txt",
+      "bytes": 1540,
+      "sha256": "e72bfeac0fa658973895fb74a80c07e48ff334cfe2c5cfe8dc4b0138d38e54d8",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/02-attempt2-edit.txt",
+      "bytes": 1726,
+      "sha256": "acbb3779a5012d113c70408fbcc01066c6363d4426aa62f87f4d0f27202cbe60",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/02-builder-in-office.txt",
+      "bytes": 1681,
+      "sha256": "554f1bde72ee2f9e9e33bdbb5b3b1521b78e0ba5af053ac9be48dc2ca0654db8",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/03-attempt2-edit.txt",
+      "bytes": 1739,
+      "sha256": "2244f45c6c63af3054377643ca997d7f4175d69823143f52248efffbfeee8ea1",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/03-attempt3-edit.txt",
+      "bytes": 1631,
+      "sha256": "aff5b7ca57261f8d27c2703954566730bdff4759cbe047f0a13d33d73ec29121",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/03-consultant-and-builder-onsite.txt",
+      "bytes": 2081,
+      "sha256": "fee9981a818ceea05f059650dd1ef11e80f394f4a66aea14bd0fcbe6d5ef1411",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/04-dentist-and-patient.txt",
+      "bytes": 1613,
+      "sha256": "e66be4357a0b22381c29e2b9b7000b54c965b4890f516a906fc70f92d3d3793f",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/05-attempt2-regenerate.txt",
+      "bytes": 2205,
+      "sha256": "926d9e336f2aeb49a3de54307eaa0fda68fc2934b208b60ee475a53196bb1807",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/05-mechanic-at-bench.txt",
+      "bytes": 1501,
+      "sha256": "7595ee6c1491249e5f70214768da515e8b72391cb101afe85d5f18464a0ce975",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/06-attempt2-edit.txt",
+      "bytes": 10,
+      "sha256": "770c2d18aa4ec3159f46da461ef452972949942ff4f6a9771044485faa146398",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/06-tourism-booking-office.txt",
+      "bytes": 1661,
+      "sha256": "f7545bc247f865d828341941c9165bb2ef0bf09fa17a09e07e46902eec82438e",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/07-attempt2-edit.txt",
+      "bytes": 744,
+      "sha256": "1feb723207a5cd86bef4c2430cf58c7896732cc0b064d98685d3802bbf731c6c",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/07-tourism-bicycle-hire.txt",
+      "bytes": 1591,
+      "sha256": "9588e5e3ff59dae706af7e8a2dfcd413ee497107b8d7f23f2f55f7f2b0282534",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/08-attempt2-edit.txt",
+      "bytes": 636,
+      "sha256": "d38a0a879cad35f142b3ef6d25d2320f9e6d03072556c24334938e162c857c78",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/08-florist-preparing-order.txt",
+      "bytes": 1561,
+      "sha256": "334dada460621f895b7f731fc2b617d9f2eb457f1e45d77f82acea31e5aa3955",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/09-attempt2-edit.txt",
+      "bytes": 1670,
+      "sha256": "fb700453003a492bc1cb55dee5bcd5c590449b9b8a74d5b1c798bd82f66772ad",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/09-insurance-advisor-and-couple.txt",
+      "bytes": 1585,
+      "sha256": "3fcd1141b4e3dac2e0c9e663cec562a3bec01e8302c78d4717c80607a9099a78",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/10-attempt2-regenerate.txt",
+      "bytes": 3728,
+      "sha256": "9fc58e27afb1937b5bbe0a9cfef36f2bf36b232565595302f28eace2e7685a8f",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/10-attempt3-edit.txt",
+      "bytes": 1720,
+      "sha256": "b1aebda63c0792fa7cbe01bbe25dc689cddaf685e72d08d61f2aac2cf8a05b56",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/10-team-whiteboard-session.txt",
+      "bytes": 2172,
+      "sha256": "4a50801ed3ed84514870ac25e525636459f9b11699f9b771857a3704c11218a0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/11-cafe-owner-at-counter.txt",
+      "bytes": 1559,
+      "sha256": "df9d7ac2633ff78890c4850ba13472dda0736e32bb7010f084d36209bc9503b9",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/12-attempt2-edit.txt",
+      "bytes": 787,
+      "sha256": "f5e0c19b2557dd03cc391c2b582492b0818a5480257fcd7e9d0458526ed2dee9",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/12-restaurant-owner-planning.txt",
+      "bytes": 1619,
+      "sha256": "77df6de3d1ee46f829d5dbae69a990e06b41308b7c420e8e6e1c12310ca90a9b",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/01-tradesperson-in-van.txt",
+      "bytes": 1540,
+      "sha256": "e72bfeac0fa658973895fb74a80c07e48ff334cfe2c5cfe8dc4b0138d38e54d8",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/02-builder-in-office.txt",
+      "bytes": 1681,
+      "sha256": "554f1bde72ee2f9e9e33bdbb5b3b1521b78e0ba5af053ac9be48dc2ca0654db8",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/03-consultant-and-builder-onsite.txt",
+      "bytes": 2081,
+      "sha256": "fee9981a818ceea05f059650dd1ef11e80f394f4a66aea14bd0fcbe6d5ef1411",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/04-dentist-and-patient.txt",
+      "bytes": 1613,
+      "sha256": "e66be4357a0b22381c29e2b9b7000b54c965b4890f516a906fc70f92d3d3793f",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/05-mechanic-at-bench.txt",
+      "bytes": 1501,
+      "sha256": "7595ee6c1491249e5f70214768da515e8b72391cb101afe85d5f18464a0ce975",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/06-tourism-booking-office.txt",
+      "bytes": 1661,
+      "sha256": "f7545bc247f865d828341941c9165bb2ef0bf09fa17a09e07e46902eec82438e",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/07-tourism-bicycle-hire.txt",
+      "bytes": 1591,
+      "sha256": "9588e5e3ff59dae706af7e8a2dfcd413ee497107b8d7f23f2f55f7f2b0282534",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/08-florist-preparing-order.txt",
+      "bytes": 1561,
+      "sha256": "334dada460621f895b7f731fc2b617d9f2eb457f1e45d77f82acea31e5aa3955",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/09-insurance-advisor-and-couple.txt",
+      "bytes": 1585,
+      "sha256": "3fcd1141b4e3dac2e0c9e663cec562a3bec01e8302c78d4717c80607a9099a78",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/10-team-whiteboard-session.txt",
+      "bytes": 2172,
+      "sha256": "4a50801ed3ed84514870ac25e525636459f9b11699f9b771857a3704c11218a0",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/11-cafe-owner-at-counter.txt",
+      "bytes": 1559,
+      "sha256": "df9d7ac2633ff78890c4850ba13472dda0736e32bb7010f084d36209bc9503b9",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/prompts/12-restaurant-owner-planning.txt",
+      "bytes": 1619,
+      "sha256": "77df6de3d1ee46f829d5dbae69a990e06b41308b7c420e8e6e1c12310ca90a9b",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/01-tradesperson-in-van.txt",
+      "bytes": 1231,
+      "sha256": "e4d5cff0e580f72a9a3c21c843b2150f8fab8b56ed64b972ef1c266a5bd8d3c1",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/02-builder-in-office.txt",
+      "bytes": 1245,
+      "sha256": "fe3c4627c4c5cf2cfdeb3a3adc3021f7951ffccf03c6b996d00247fd6fc33e88",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/03-consultant-and-builder-onsite.txt",
+      "bytes": 1198,
+      "sha256": "c24954dfc86a0504c1ee75cc1069ef50559bb16a35f81781ec92ef4aa1466140",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/04-dentist-and-patient.txt",
+      "bytes": 1180,
+      "sha256": "295cd09fc5289bb962a4a22e8a3bc8da9c31fdde14675b80ae5fe2c2ebf5adb7",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/05-mechanic-at-bench.txt",
+      "bytes": 1180,
+      "sha256": "f9d3007311717feac3b55d3dfdaa4ded7f88d0928739a73177d9af37d698e9f7",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/06-tourism-booking-office.txt",
+      "bytes": 1114,
+      "sha256": "72f1827ee956e918725d91f32baef4a4615308293351e6a74a9909ab1d869a1a",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/07-tourism-guided-walk.txt",
+      "bytes": 1131,
+      "sha256": "f6adc2f26a2e1d88e713ec6f69328ec86b9b9e08ca65d7da2b66d485012259b4",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/08-florist-preparing-order.txt",
+      "bytes": 1114,
+      "sha256": "e770daedd87d216f216467c0169530161b43d6656cf10e84458acb3a56bdd795",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/09-insurance-advisor-and-couple.txt",
+      "bytes": 1377,
+      "sha256": "f7a36b3ed926f31934b4f0fd27f06d465b959bf4089e524a66ade41652bf1a88",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/10-team-whiteboard-session.txt",
+      "bytes": 1448,
+      "sha256": "fd65ab08406ed64053a87501e53571353160b8ed03fd6f32311900b4861fbe2c",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/11-cafe-owner-at-counter.txt",
+      "bytes": 1184,
+      "sha256": "f3bdd570be45de73733e164c52d6060b7f84a43ea235d97fe1910987bebf833e",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/12-restaurant-owner-planning.txt",
+      "bytes": 1169,
+      "sha256": "a34abac0b64f5b2ad882f30baeec14a27c2ee98f214e257d8b23561c8dca1efb",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/13-funky-bar-at-night.txt",
+      "bytes": 1412,
+      "sha256": "e86cfed99aa630eb78aa86519707a12e9316ee200953b5e1fc55c534a4de4878",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/DAYLIGHT_IMAGE_PROMPTS_ALL.txt",
+      "bytes": 16656,
+      "sha256": "aabf44366dea3f69efaa411b97b7473c68dbd8efb958ab728fe06b29f2b71c97",
+      "restored_equal": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/v1/README.md",
+      "bytes": 1935,
+      "sha256": "d76587770531525eb0b47065e93e81c14194846c151cb8048604a6fb195ab8fb",
+      "restored_equal": true
+    }
+  ],
+  "local_only": [
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET_WITH_OLD.png",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_references/business-work-old.webp",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_references/team-learning-old.webp",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/business-work-old.png",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/comparison.jpg",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/team-learning-old.png",
+    "Mixed shared governance/navigation files, all unrelated dirty work, default native generation files, live website/brand files, OS/temp extracts"
+  ]
+}

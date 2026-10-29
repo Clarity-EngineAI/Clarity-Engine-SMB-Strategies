@@ -1,0 +1,28 @@
+{
+  "title": "Clarity Engine v5 asset provenance",
+  "version": "0.1",
+  "status": "Review",
+  "date": "2026-10-10",
+  "mode": "Built-in image generation; no API or CLI fallback",
+  "generated": [
+    {
+      "asset": "01_Brand_System/Website_Mockup_v5/assets/business-work.webp",
+      "original": "/Users/admin/.codex/generated_images/01a12300-cddc-7291-8f28-682fb3a707e0/exec-618e518d-82c2-4c1b-9e77-1c5ca033add5.png",
+      "prompt": "Use case: photorealistic-natural\nAsset type: premium business consultancy website editorial photo, landscape 3:2.\nPrimary request: a candid small New Zealand business workspace, one owner in their early forties seated at a timber table working thoughtfully with a laptop and a colleague's handwritten notes. A practical, modern Auckland studio office with a large window, muted charcoal clothing, natural oak, a restrained mustard yellow notebook, subtle indoor greenery. Photographic realism, warm clear daylight, sophisticated honest editorial photography, real skin texture. Composition: a medium close view from the side, owner at the right, laptop angled away with no readable interface, papers and yellow notebook in foreground, tightly framed with little empty space. No text, no logos, no metrics, no glowing AI motifs, no robots, no fake dashboard, no watermark. This is illustrative generated imagery, not a real client.",
+      "size": "1536 x 1024",
+      "conversion": "WebP quality 88, bundled Pillow; no scene edits",
+      "sha256": "619b0e7be607c80697176d54efb11d38ddb6b31613a5b588fb4e6eccc3a096a9",
+      "representation": "Fictional illustrative people; no client or performance claim"
+    },
+    {
+      "asset": "01_Brand_System/Website_Mockup_v5/assets/team-learning.webp",
+      "original": "/Users/admin/.codex/generated_images/01a12300-cddc-7291-8f28-682fb3a707e0/exec-12e6d00a-a6fc-472c-94db-3a9837b207fe.png",
+      "prompt": "Use case: photorealistic-natural\nAsset type: business AI training consultancy website, landscape editorial photo 3:2.\nPrimary request: a thoughtful candid moment of two small-business colleagues learning together at a light oak table in a contemporary New Zealand workshop office. One woman in her forties explains something on a laptop to a man in his thirties who takes notes in a mustard yellow notebook, both in plain charcoal casual work clothes. Natural expressions, approachable, calm, practical. Window daylight and subtle greenery. Medium-close crop focused on hands, notebook and engaged faces. Warm subdued palette of off-white, charcoal, timber and a yellow accent. Photorealistic editorial quality, real skin and paper textures. No text or readable screen, no logos, no AI symbols, no staged handshake, no graphs or metrics. Fictional generated people, not actual clients.",
+      "size": "1536 x 1024",
+      "conversion": "WebP quality 88, bundled Pillow; no scene edits",
+      "sha256": "50bb0e0b0c24ef90031c07a244e29784e97c75b59437895be3bc5daa16a5b986",
+      "representation": "Fictional illustrative people; no client or performance claim"
+    }
+  ],
+  "existing": "Original logomark, provider artwork, DM Sans and its SIL Open Font Licence copied from v3. See website assets/PROVENANCE.json. Reference proprietary fonts and images were not copied into the website."
+}

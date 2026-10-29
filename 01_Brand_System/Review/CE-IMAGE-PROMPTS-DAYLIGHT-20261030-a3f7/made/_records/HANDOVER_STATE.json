@@ -1,0 +1,44 @@
+{
+  "task": "CE-DAYLIGHT-V2-20261030-b2a9",
+  "date": "2026-10-30 Pacific/Auckland",
+  "status": "Review",
+  "approved": 0,
+  "saved": 12,
+  "generation_calls": 23,
+  "attempt_cap": 3,
+  "all_sizes_correct": true,
+  "active_prompts": 12,
+  "collection_exact_match": true,
+  "original_ten_hashes_unchanged": [
+    "01-tradesperson-in-van.png",
+    "02-builder-in-office.png",
+    "03-consultant-and-builder-onsite.png",
+    "04-dentist-and-patient.png",
+    "05-mechanic-at-bench.png",
+    "06-tourism-booking-office.png",
+    "07-tourism-guided-walk.png",
+    "08-florist-preparing-order.png",
+    "09-insurance-advisor-and-couple.png",
+    "10-team-whiteboard-session.png"
+  ],
+  "references_measured_first": true,
+  "early_gate": "EARLY_TREATMENT_GATE.md",
+  "all_bright_shares_below_both_references": true,
+  "crop_positions": {
+    "02": 0.68,
+    "03": 0.45,
+    "10": 0.5
+  },
+  "limits": [
+    "03 darker storm sky, very dark undershirt, gold plan/foreground; attempt cap reached",
+    "10 grey board under shadow, small upper-right wall gold; attempt cap reached",
+    "07 three-quarter camera instead of strictly front-on",
+    "11 light top larger than small accent",
+    "No website page application or real-page crop trial",
+    "Shared governance/navigation reconciliation pending by instruction"
+  ],
+  "next_action": "Brad reviews natural-colour photo set",
+  "full_prompt": "00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_REVIEW.md",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_SET_REVIEW.md",
+  "current_folder": "01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2"
+}

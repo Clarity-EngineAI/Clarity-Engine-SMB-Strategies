@@ -1,0 +1,10 @@
+{
+  "baselineEntries": 259,
+  "preservedFilesChecked": 258,
+  "pass": true,
+  "changed": [],
+  "excludedTransientPythonCaches": [
+    "governance/__pycache__/close-out.cpython-312.pyc"
+  ],
+  "reason": "Reproducible interpreter cache, excluded from the preserved authored package."
+}

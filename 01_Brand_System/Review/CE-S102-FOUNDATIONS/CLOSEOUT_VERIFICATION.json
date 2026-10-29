@@ -1,0 +1,102 @@
+{
+  "session": "CE-S102-FOUNDATIONS",
+  "manifest_version": "2.01 REVIEW",
+  "context_version": "1.02",
+  "protected_paths": 266,
+  "protected_changes": [],
+  "required_paths": [
+    "00_Governance/Sessions/Checkpoints/2026-10-12-102_FOUNDATIONS_AND_TYPE_APPROVAL.md",
+    "00_Governance/Sessions/Prompts/2026-10-12-102_CE-R102-FOUNDATIONS.md",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/FOUNDATIONS.md",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/APPROVAL_RECORD.md",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/index.html",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/foundations.css",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/specimen.js",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/FONT_SOURCES.json",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/CONTRAST_CHECKS.json",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/CALENDAR_CHECKS.json",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/workflow-1440.png",
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/workflow-390.png",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ],
+  "pointer_matches": true,
+  "outputs_read_back": true,
+  "approval": "D112 option A only; D113 constraints; foundations Review",
+  "next_task": "Brad reviews Stage 2 foundations for Stage 3",
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "files": {
+    "00_Governance/Sessions/Checkpoints/2026-10-12-102_FOUNDATIONS_AND_TYPE_APPROVAL.md": {
+      "bytes": 4625,
+      "sha256": "37a54b75183a471d7ee6b0e17d815538120aca0da4639ef27cad7055573acddc"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-12-102_CE-R102-FOUNDATIONS.md": {
+      "bytes": 3816,
+      "sha256": "b3e23d6c5e501b7799fdba69859ddbfef023578562b679ea2ab952ae015455b5"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/FOUNDATIONS.md": {
+      "bytes": 11973,
+      "sha256": "43392f21caf64121a380381c6994546104f79c5dc48dc8e21e6401a4921de38c"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/APPROVAL_RECORD.md": {
+      "bytes": 1676,
+      "sha256": "54572ee3dfab93f6fb49789ee5caf7179b7971402304f86c77ec097d22bc2a3b"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/index.html": {
+      "bytes": 8106,
+      "sha256": "c606a70a421f8f238187e1cbe3f7942a2f821486486ac68f5cca790896f451f8"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/foundations.css": {
+      "bytes": 9371,
+      "sha256": "e071abf04d3d56a607dc28b5426c8f09700db957c991f769569e90c0154770b1"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/specimen.js": {
+      "bytes": 754,
+      "sha256": "4ad2d4244702313c24d450fe21b64c0fd2c5cc4e2375988f56d662bb60006820"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/BROWSER_CHECKS.json": {
+      "bytes": 15550,
+      "sha256": "c880fc4292306f2de927971b307acf065ddc7f0b80a9246cbfb09eb3b0504752"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/FONT_SOURCES.json": {
+      "bytes": 5262,
+      "sha256": "a607a1d9987deaa799fef5d0a94cdfe6b84d1ef9d8d20d6a3ef2d03f6ad13a3b"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/CONTRAST_CHECKS.json": {
+      "bytes": 3130,
+      "sha256": "75c0692157bd105002ed411af8cee5d668d5128c2679d2ac00ac8a36ba8303ce"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/CALENDAR_CHECKS.json": {
+      "bytes": 158,
+      "sha256": "ae0cacf2b1a00bad7f8113298a5bf59a5a4da48f4939f4f9afb3f301796eeceb"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/workflow-1440.png": {
+      "bytes": 134192,
+      "sha256": "3f7006f357ceb0be3d3f49979f1406be601a2ccc251a57c2a2e7165422b75005"
+    },
+    "01_Brand_System/Review/CE-S102-FOUNDATIONS/workflow-390.png": {
+      "bytes": 120829,
+      "sha256": "d49c973a78a654f0069421add6a70c74a4a3dbc7a6382630a34c996a6c7fa102"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 3774,
+      "sha256": "fbb2deb56e1faa53e15b19021921edb4ad87dd82960fe5cc88aef4ca8d437ac3"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 42897,
+      "sha256": "34e163b28db706cddda2a44de44f8375a89ea1dda79c23f82edd57d135210bb2"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 217418,
+      "sha256": "30d53a2f37391af4bea6367ed516d37d164a9a2c6010d32fffef1c5c89db843d"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 29214,
+      "sha256": "77ecbb75cb66a620bf805b27d7e075b8c8b81095733182ea9c7c9c976f78cddf"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "commit": "c9a91a08299d2ace71511b5d7a8bc3e80cd74ba1",
+  "verified_utc": "2026-10-29T05:16:04.661160+00:00",
+  "method": "fresh network clone, all twelve explicit text paths separately restored, read back and full-byte/SHA-256 matched",
+  "files": [
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SIX_INDUSTRY_IMAGE_PROMPTS.txt",
+      "bytes": 13580,
+      "sha256": "2f202f06c3b773fedd90b75869a716c8148fd8ed162fe32f5ecb51f38b76be91",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/01-consultant-and-builder.txt",
+      "bytes": 2086,
+      "sha256": "b5f2c0837e6fb2d6ce0621c19c134e0de87d4500746de815bda195e217cb0504",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/02-dentist-and-patient.txt",
+      "bytes": 2214,
+      "sha256": "b8f91b570330a5af055536660ed587a42b0699866a29fadf0402d16cf211292c",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/03-mechanic-working-on-car.txt",
+      "bytes": 2103,
+      "sha256": "d692fcf17565e80d2a9f77d0a49dde86451081e7f64ef8d1343d54be77bd1398",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/04-tourism-booking-office.txt",
+      "bytes": 2138,
+      "sha256": "974735ff011f97c8e3c29d2bb83bfcd4e1789ef21862e1de81afe461256dd43c",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/05-tourism-guided-walk.txt",
+      "bytes": 2175,
+      "sha256": "bb21e4d9aa3611251a0f7a1965d8888a2c2805be39ce4f7e2c35ff8c4fa28c53",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/06-florist-preparing-order.txt",
+      "bytes": 2185,
+      "sha256": "d1923721896b75830fdbcf77afc59a0647bdb418fb808f6a2be78518f397532e",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/README.md",
+      "bytes": 2836,
+      "sha256": "1a01724c94fccc8d7b85f267df792bb3b8b84800b35ab6a5118eb6bc10f5e36c",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-29-IMAGE-PROMPTS-c6d4_PROMPTS_READY.md",
+      "bytes": 2253,
+      "sha256": "80035aa76fce5af8c8dc122070baf7f221d51c0cddcc7329764dcba6421f91d6",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-29-IMAGE-PROMPTS-c6d4_NEW_SESSION.md",
+      "bytes": 2833,
+      "sha256": "6cf221d31c8e852e8d775a05446ed412b55dbd5ccbbf04a81ca68ce9c7734fd6",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SHARED_UPDATES.json",
+      "bytes": 3219,
+      "sha256": "28ed928ae0ff772fc4a682689e457b5cd2c3accd85db0a4771ec701d9e75829a",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/INCLUSION.json",
+      "bytes": 2700,
+      "sha256": "501dff58ffb6438f198b1d46e2f54c541c9dd7599704e24170f3cb44b44d1aab",
+      "matches": true
+    }
+  ],
+  "result": "PASS",
+  "scope": "this text-only prompt pack; not all project or image files"
+}

@@ -1,0 +1,81 @@
+{
+  "task": "CE-S107-DOCREFINE-20261012-bb53",
+  "versionBefore": "1.0.0",
+  "versionAfter": "1.0.1",
+  "status": "Review",
+  "authority": "Current user request; REQUEST.md and USER_REFERENCE.png",
+  "approvalAuthority": "Brad Friis",
+  "acceptance": "STATUS: NOT CONFIRMED",
+  "authoredChanges": [
+    {
+      "file": "build.py",
+      "before": "abf0fd7325495f349a0c09c40da1d68047fd852107698a0cfe62fe39df7203ef",
+      "after": "bd206fd05ef813fe2d39869d418bc6d485ebf6d1d482ac290be90f89bc98a21a"
+    },
+    {
+      "file": "write-background.py",
+      "before": "cc1688b819e032f35aa752635e0f76e60c66e6360bd6dcde3eed62c1b1f69220",
+      "after": "c3b1ce1355f438321fef74c362ab153e96a5d86c81f48e3da80a8120cdfe7706"
+    },
+    {
+      "file": "shared/document.css",
+      "before": "ffc42c9632581c3e9e10bcb4bb874b7e5b584ad0dbbe265496f35882650d39c0",
+      "after": "7a43711cc2a9c1165f2bb2963f6fbbf9f1af1ab51671129a450735cf0b20acb3"
+    },
+    {
+      "file": "shared/document.js",
+      "before": "a24c8a24297a56272c5fef36be9b0d6665d960fa59940976ac2aff9303f4aa39",
+      "after": "611adb6a8271b54f0032141518cd58c4cba53aa86305fd5d29ce22434b3786cd"
+    },
+    {
+      "file": "assets/checked-summary.svg",
+      "before": null,
+      "after": "e9f3d27a371ff1241bb7cdf2c1ed0d17e64424c259252c1299b6b4114e0c2061"
+    },
+    {
+      "file": "README.md",
+      "before": "577bc79fd6441e7b9b591f0b00b66ce709f69bd52a3baf0257312973a23681a1",
+      "after": "e5dba805c01fa0ada2cf12bfa71cbd3e89730d1a8c0e23a12d37566c0ea98a44"
+    },
+    {
+      "file": "REVIEW_INDEX.html",
+      "before": "9b01cb7a8b4ac76782d7324089fc9ccab19b99d92bf5b29e7775efc23c9a32ff",
+      "after": "8b2460702d8bca1a1565be3a5c3cb6881bce6ac01a5f90f7c51f85191f398ad7"
+    },
+    {
+      "file": "checks/validate-package.py",
+      "before": "a8a6c6a25c861750366476f1811bde317830bde36dd137bea44f830a3266fcd9",
+      "after": "6ac42307eebcbe0a58a67d616def4f785f8696ae027a2cbe026bd8ffb4808431"
+    },
+    {
+      "file": "checks/finalise-pdfs.py",
+      "before": "184370a49f1c8156578c0ff7b9b374a1920e53f048f5226cacbe0a2db5f1a93e",
+      "after": "c8844208fe2a1f040ab823b35810d67e8f61d1cb65536fe0de39d0b82e3ec9bf"
+    },
+    {
+      "file": "checks/revision-checks.mjs",
+      "before": null,
+      "after": "b9d9426e543bf85065e861c04bc30ff12c463d92a2bc0966b1f20d81701decdc"
+    },
+    {
+      "file": "checks/TEST_REPORT.md",
+      "before": "9cf210731b62782f4839c33ab01dd9f13bf25ada0331a06be162f7e93dcbc351",
+      "after": "8fb542cb86b58f54e375f369651d6d5c7618a49d7e25351fa201c5ab5ec47a1f"
+    },
+    {
+      "file": "checks/VISUAL_REVIEW.md",
+      "before": "1f5d5ea9a16df3df36967757856b0a2a9b00c4a4d26f780ef62f8e7a85cd05c8",
+      "after": "719a6e494414bb9aeda22d39dfe05d8165e04914a0210db87c17734357da85c1"
+    }
+  ],
+  "regenerated": [
+    "samples/*.html",
+    "templates/*.html",
+    "pdf/*.pdf",
+    "background specification/component/source-map/proof records",
+    "checks render/results/print evidence"
+  ],
+  "preserved": "versions/1.0.0; ARCHIVE_VERIFICATION.json",
+  "checks": "184 package checks plus nine focused checks; full results are separate",
+  "nextTask": "Brad reviews complete v1.0.1 and records acceptance or specific corrections"
+}

@@ -1,0 +1,35 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lighter, brighter treatments</title>
+<style>body{margin:0;font:14px/1.4 system-ui,sans-serif;background:#fff;color:#051C1F;padding:20px}h1{font-size:20px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px}p{max-width:900px;margin:4px 0 12px}
+.g{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}figure{margin:0}canvas{width:100%;height:auto;display:block}figcaption{font-size:11.5px;margin-top:4px}figcaption b{font-size:13px}.sw{display:flex;height:14px;margin-top:4px}.sw i{flex:1}</style></head><body>
+<h1>Lighter, brighter treatments</h1>
+<p>Round two. Changes from the first range: the darkest shadow is a mid-dark colour, not Tidal ink; the photo is lifted so it reads light; colours are clean and bright instead of earthy; every one ends in white. Colours are proposals except Kōwhai gold #FCBB20 (in the style guide). Nothing here is approved.</p>
+<div id="out"></div>
+<script>
+const hex=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
+const lerp=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
+const ramp=st=>y=>{const t=Math.min(Math.max(y,0),1)*(st.length-1),i=Math.min(Math.floor(t),st.length-2);return lerp(st[i],st[i+1],t-i)};
+const V=[
+ {n:'A. Natural',d:'As taken.',st:null},
+ {n:'1. Natural, lifted and brighter',d:'Real colour, lighter and a little more saturated.',st:null,lift:true},
+ {n:'2. Sunshine',d:'Slate-teal shadows, Kōwhai gold midtones, white.',st:['#25414B','#FCBB20','#FFFFFF']},
+ {n:'3. Sky',d:'Bright blue shadows to light sky to white.',st:['#1E4FA0','#4FB0F0','#FFFFFF']},
+ {n:'4. Coral',d:'Warm raspberry shadows to bright coral to white.',st:['#9C2A3B','#FF6B5E','#FFFFFF']},
+ {n:'5. Aqua',d:'Tide lifted: clear aqua, fresh not heavy.',st:['#00707A','#27C6C0','#FFFFFF']},
+ {n:'6. Tangerine',d:'Bright orange, light and warm.',st:['#B2401A','#FF9A3C','#FFFFFF']},
+ {n:'7. Aqua and sun',d:'Aqua shadows, gold highlights.',st:['#0B6E7B','#36C5C0','#FFD34D','#FFFFFF']},
+ {n:'8. Sky and sun',d:'Blue shadows, sky midtones, gold highlights.',st:['#1E4FA0','#4FB0F0','#FFD34D','#FFFFFF']}
+];
+const A='../../Website_v8_1_TypeUI_Working_Copy/assets/';
+const FILES=[['team-learning.webp','Two people at a desk'],['business-work.webp','One person at work']];
+const out=document.getElementById('out');
+FILES.forEach(([f,t])=>{const sec=document.createElement('div');sec.innerHTML=`<h2>${t}</h2>`;const g=document.createElement('div');g.className='g';sec.appendChild(g);out.appendChild(sec);
+ const im=new Image();im.onload=()=>{const w=Math.min(im.width,480),h=Math.round(im.height*w/im.width);
+  const b=document.createElement('canvas');b.width=w;b.height=h;const bx=b.getContext('2d');bx.drawImage(im,0,0,w,h);const src=bx.getImageData(0,0,w,h).data;
+  V.forEach(v=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');const d=x.createImageData(w,h);const r=v.st?ramp(v.st.map(hex)):null;
+   for(let i=0;i<src.length;i+=4){let rr=src[i],gg=src[i+1],bb=src[i+2];const y=(.2126*rr+.7152*gg+.0722*bb)/255;let o;
+    if(r){o=r(Math.pow(y,.75))}else if(v.lift){const L=y*255;const s=1.3;o=[L+(rr-L)*s,L+(gg-L)*s,L+(bb-L)*s].map(k=>Math.min(255,Math.pow(k/255,.8)*255*1.04))}else o=[rr,gg,bb];
+    d.data[i]=o[0];d.data[i+1]=o[1];d.data[i+2]=o[2];d.data[i+3]=255}
+   x.putImageData(d,0,0);const fg=document.createElement('figure');fg.appendChild(c);
+   fg.insertAdjacentHTML('beforeend',`<figcaption><b>${v.n}</b><br>${v.d}</figcaption>`+(v.st?`<div class="sw">${v.st.map(k=>`<i style="background:${k}"></i>`).join('')}</div>`:''));g.appendChild(fg)});
+ };im.src=A+f});
+</script></body></html>

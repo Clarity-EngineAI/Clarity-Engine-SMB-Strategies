@@ -1,0 +1,37 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Colour treatment variations</title>
+<style>body{margin:0;font:14px/1.4 system-ui,sans-serif;background:#fff;color:#051C1F;padding:20px}h1{font-size:20px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px}p{max-width:860px;margin:4px 0 12px}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}figure{margin:0}canvas{width:100%;height:auto;display:block}figcaption{font-size:12px;margin-top:4px}figcaption b{font-size:13px}
+.sw{display:flex;height:12px;margin-top:4px}.sw i{flex:1}</style></head><body>
+<h1>Colour treatment variations</h1>
+<p>Nine ways to treat the same photos using only colours from the Clarity Engine palette (ink, Tide, Slate, Rule grey, white, and Kōwhai in small doses). Some keep natural skin and clothing colour; some map brightness to a palette ramp. The strip under each picture shows the colours it draws from. Examples only: nothing here is approved or used on the site.</p>
+<div id="out"></div>
+<script>
+const hex=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
+const INK=hex('#051C1F'),TIDE=hex('#005860'),SLATE=hex('#445D60'),RULE=hex('#D0D9DD'),WHITE=[255,255,255],GOLD=hex('#FCBB20'),GOLDP=hex('#E5A700');
+const lerp=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
+const ramp=st=>y=>{const t=Math.min(Math.max(y,0),1)*(st.length-1),i=Math.min(Math.floor(t),st.length-2);return lerp(st[i],st[i+1],t-i)};
+const R_FULL=ramp([INK,INK,TIDE,SLATE,GOLDP,GOLD,WHITE]),R_COOL=ramp([INK,TIDE,SLATE,RULE,WHITE]),R_MIST=ramp([INK,SLATE,RULE,WHITE]),R_WASH=ramp([INK,TIDE,WHITE]),R_DUO=ramp([INK,TIDE]);
+const V=[
+ {n:'A. Natural',d:'The photo as taken.',cols:[],f:(c,y)=>c},
+ {n:'B. Natural, palette-nudged',d:'Real colour kept; 35% pulled toward ink, Tide and white.',cols:[INK,TIDE,SLATE,RULE,WHITE],f:(c,y)=>lerp(c,R_COOL(y),.35)},
+ {n:'C. Muted natural',d:'Colour toned down; shadows deepen toward ink.',cols:[INK,SLATE,RULE],f:(c,y)=>{const m=lerp([y*255,y*255,y*255],c,.45);return lerp(m,INK,Math.pow(1-y,3)*.55)}},
+ {n:'D. Cool ramp',d:'Brightness to ink, Tide, Slate, Rule grey, white. No gold.',cols:[INK,TIDE,SLATE,RULE,WHITE],f:(c,y)=>R_COOL(y)},
+ {n:'E. Mist mono',d:'Near black and white with a sea-green cast: ink, Slate, Rule grey, white.',cols:[INK,SLATE,RULE,WHITE],f:(c,y)=>R_MIST(y)},
+ {n:'F. Tide wash',d:'Ink and Tide shadows lifting to white. Airy and teal.',cols:[INK,TIDE,WHITE],f:(c,y)=>R_WASH(y)},
+ {n:'G. Ink and Tide only',d:'Two colours. Dark and consistent.',cols:[INK,TIDE],f:(c,y)=>R_DUO(y),stretch:true},
+ {n:'H. Split tone, a touch of Kōwhai',d:'Natural colour; shadows lean Tide, only the brightest highlights warm to gold (25%).',cols:[TIDE,GOLD],f:(c,y)=>{let o=lerp(c,TIDE,Math.pow(1-y,2)*.45);return lerp(o,GOLD,Math.max(0,y-.7)/.3*.25)}},
+ {n:'I. Full Kōwhai ramp',d:'The first test: ink, Tide, Slate, gold, white. Gold areas are large.',cols:[INK,TIDE,SLATE,GOLDP,GOLD,WHITE],f:(c,y)=>R_FULL(y)}
+];
+const A='../../Website_v8_1_TypeUI_Working_Copy/assets/';
+const FILES=[['team-learning.webp','Two people at a desk'],['business-work.webp','One person at work']];
+const out=document.getElementById('out');
+FILES.forEach(([f,t])=>{const sec=document.createElement('div');sec.innerHTML=`<h2>${t}</h2>`;const g=document.createElement('div');g.className='g';sec.appendChild(g);out.appendChild(sec);
+ const im=new Image();im.onload=()=>{const w=Math.min(im.width,560),h=Math.round(im.height*w/im.width);
+  const base=document.createElement('canvas');base.width=w;base.height=h;const bx=base.getContext('2d');bx.drawImage(im,0,0,w,h);const src=bx.getImageData(0,0,w,h).data;
+  const ys=[];for(let i=0;i<src.length;i+=16)ys.push((.2126*src[i]+.7152*src[i+1]+.0722*src[i+2])/255);ys.sort((a,b)=>a-b);const lo=ys[Math.floor(ys.length*.02)],hi=ys[Math.floor(ys.length*.98)];
+  V.forEach(v=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');const d=x.createImageData(w,h);
+   for(let i=0;i<src.length;i+=4){let y=(.2126*src[i]+.7152*src[i+1]+.0722*src[i+2])/255;const yy=v.stretch?(y-lo)/(hi-lo):y;const o=v.f([src[i],src[i+1],src[i+2]],Math.min(Math.max(yy,0),1));d.data[i]=o[0];d.data[i+1]=o[1];d.data[i+2]=o[2];d.data[i+3]=255}
+   x.putImageData(d,0,0);const fg=document.createElement('figure');fg.appendChild(c);
+   fg.insertAdjacentHTML('beforeend',`<figcaption><b>${v.n}</b><br>${v.d}</figcaption>`+(v.cols.length?`<div class="sw">${v.cols.map(k=>`<i style="background:rgb(${k})"></i>`).join('')}</div>`:''));g.appendChild(fg)});
+ };im.src=A+f});
+</script></body></html>

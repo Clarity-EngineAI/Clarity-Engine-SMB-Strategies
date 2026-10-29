@@ -1,0 +1,24 @@
+{
+  "task": "CE-PHOTOSTYLE-20261030-f6c1",
+  "date": "2026-10-30",
+  "status": "Review",
+  "files": [
+    "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/PROMPT.txt",
+    "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/REVIEW.md",
+    "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/SHARED_UPDATES_PENDING.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-30-PHOTOSTYLE-f6c1_ONE_IMAGE.md",
+    "00_Governance/Sessions/Prompts/2026-10-30-PHOTOSTYLE-f6c1_REVIEW.md",
+    "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/consultant-builder-natural-v1.png",
+    "01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/INCLUSION.json"
+  ],
+  "scope": "One generated natural photograph, prompt, review, pending shared additions and unique handovers",
+  "privacy": "New generated adults and generic site; no supplied private client data, secrets or original reference binaries included",
+  "authority": "Brad directly handed Codex the one-image test; CE-130 routine scoped saving",
+  "exclusions": [
+    "all pre-existing dirty work",
+    "shared histories and navigation files",
+    "original reference images and temporary extracts",
+    "Codex-home original",
+    "website and brand kit"
+  ]
+}

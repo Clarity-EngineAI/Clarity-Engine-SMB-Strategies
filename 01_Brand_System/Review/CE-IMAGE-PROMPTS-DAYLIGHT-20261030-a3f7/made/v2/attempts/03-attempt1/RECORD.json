@@ -1,0 +1,29 @@
+{
+  "id": "03",
+  "prompt": "03-consultant-and-builder-onsite.txt",
+  "image": "03-consultant-and-builder-onsite.png",
+  "expected": [
+    1536,
+    1024
+  ],
+  "status": "Review",
+  "attempts": 1,
+  "old_image_decision": "Regenerate: existing cast, clothing and/or manual scene does not match v2 row; all originals preserved.",
+  "source": "/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/exec-6303318a-9843-4cbd-a651-ccbe5202e0bb.png",
+  "target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/03-consultant-and-builder-onsite.png",
+  "native": [
+    1536,
+    1024
+  ],
+  "saved": [
+    1536,
+    1024
+  ],
+  "resampling": "None",
+  "sha256": "3f046f540dd9595d65a1c6b76daba09c4567cdb2ee9fb01412649b079743d302",
+  "exact_submitted_prompt": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/used-prompts/03-consultant-and-builder-onsite.txt",
+  "saved_utc": "2026-10-29T21:29:41.115300+00:00",
+  "visual_check": "Pending saved-export inspection",
+  "failed_checks": "Sky and site too bright under full-ramp treatment",
+  "preserved_target": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts/03-attempt1/03-consultant-and-builder-onsite.png"
+}

@@ -1,0 +1,123 @@
+{
+  "content": 1425,
+  "features": [
+    {
+      "children": [
+        {
+          "class": "feature-card_component",
+          "height": 217.03125,
+          "width": 544.3125,
+          "x": 77.734375
+        },
+        {
+          "class": "feature-card_component is-sand",
+          "height": 544.3125,
+          "width": 544.3125,
+          "x": 854.78125
+        }
+      ],
+      "columns": "660.672px 660.688px",
+      "height": 596.125,
+      "padding": "25.92px 0px 25.92px 51.84px",
+      "top": 1858.46875
+    },
+    {
+      "children": [
+        {
+          "class": "feature-card_component is-auto",
+          "height": 544.3125,
+          "width": 544.3125,
+          "x": 77.734375
+        },
+        {
+          "class": "feature-card_component is-left_padding",
+          "height": 191.765625,
+          "width": 544.3125,
+          "x": 802.953125
+        }
+      ],
+      "columns": "634.766px 634.766px",
+      "height": 647.96875,
+      "padding": "51.84px",
+      "top": 2480.5
+    },
+    {
+      "children": [
+        {
+          "class": "feature-card_component",
+          "height": 242.296875,
+          "width": 544.3125,
+          "x": 77.734375
+        },
+        {
+          "class": "feature-card_component is-sand",
+          "height": 544.3125,
+          "width": 544.3125,
+          "x": 854.78125
+        }
+      ],
+      "columns": "660.672px 660.688px",
+      "height": 596.125,
+      "padding": "25.92px 0px 25.92px 51.84px",
+      "top": 3154.375
+    },
+    {
+      "children": [
+        {
+          "class": "feature-card_component",
+          "height": 544.3125,
+          "width": 544.3125,
+          "x": 77.734375
+        },
+        {
+          "class": "feature-card_component is-left_padding",
+          "height": 217.03125,
+          "width": 544.3125,
+          "x": 802.953125
+        }
+      ],
+      "columns": "634.766px 634.766px",
+      "height": 647.96875,
+      "padding": "51.84px",
+      "top": 3776.40625
+    }
+  ],
+  "sections": [
+    {
+      "class": "section_main-hero is-hero",
+      "height": 983.125,
+      "top": 0
+    },
+    {
+      "class": "section_secondary-hero is-cta",
+      "height": 682.296875,
+      "top": 4712
+    },
+    {
+      "class": "section_secondary-hero is-cta",
+      "height": 682.296875,
+      "top": 4712
+    },
+    {
+      "class": "section_main-cards",
+      "height": 875.34375,
+      "top": 983.125
+    },
+    {
+      "class": "section_main-cards",
+      "height": 2565.90625,
+      "top": 1858.46875
+    },
+    {
+      "class": "section_main-cards",
+      "height": 809.921875,
+      "top": 4424.375
+    },
+    {
+      "class": "section_secondary-hero is-cta",
+      "height": 682.296875,
+      "top": 4712
+    }
+  ],
+  "width": 1440
+}

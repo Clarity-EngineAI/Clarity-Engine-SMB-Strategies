@@ -1,0 +1,130 @@
+{
+  "version": "1.0.1",
+  "browser": "155.0.8059.39",
+  "pass": true,
+  "checks": [
+    {
+      "name": "Page 7 yellow pointer hover",
+      "pass": true
+    },
+    {
+      "name": "Page 7 yellow keyboard focus with visible outline",
+      "pass": true
+    },
+    {
+      "name": "Report Appendix target preserved",
+      "pass": true
+    },
+    {
+      "name": "Page 16 no logo box/padding",
+      "pass": true
+    },
+    {
+      "name": "Logo retains source proportions",
+      "pass": true
+    },
+    {
+      "name": "Page 13 three aligned readable specimen rows",
+      "pass": true
+    },
+    {
+      "name": "Page 13 mobile reflows without horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Mobile illustration retains 15 px labels and a keyboard-scrollable region",
+      "pass": true
+    },
+    {
+      "name": "Hover colour is screen-only; print link remains visible",
+      "pass": true
+    }
+  ],
+  "hover": {
+    "background": "rgb(255, 214, 78)",
+    "color": "rgb(28, 27, 31)",
+    "decoration": "underline",
+    "href": "report-REVIEW.html#appendix"
+  },
+  "focus": {
+    "background": "rgb(255, 214, 78)",
+    "outline": "solid",
+    "width": "3px"
+  },
+  "logo": {
+    "background": "rgba(0, 0, 0, 0)",
+    "padding": "0px",
+    "pageBackground": "rgb(255, 214, 78)",
+    "markWidth": 37.78125,
+    "markHeight": 38.9375
+  },
+  "figures": [
+    {
+      "label": "Give context",
+      "columns": "188.969px 438.422px",
+      "image": {
+        "x": 490.390625,
+        "y": -3059.671875,
+        "width": 438.421875,
+        "height": 188.96875,
+        "top": -3059.671875,
+        "right": 928.8125,
+        "bottom": -2870.703125,
+        "left": 490.390625
+      },
+      "loaded": true,
+      "captionBeforeImage": true
+    },
+    {
+      "label": "Show the action",
+      "columns": "188.969px 438.422px",
+      "image": {
+        "x": 491.390625,
+        "y": -2827.140625,
+        "width": 436.421875,
+        "height": 212.75,
+        "top": -2827.140625,
+        "right": 927.8125,
+        "bottom": -2614.390625,
+        "left": 491.390625
+      },
+      "loaded": true,
+      "captionBeforeImage": true
+    },
+    {
+      "label": "Explain the idea",
+      "columns": "188.969px 438.422px",
+      "image": {
+        "x": 490.390625,
+        "y": -2546.453125,
+        "width": 438.421875,
+        "height": 123.296875,
+        "top": -2546.453125,
+        "right": 928.8125,
+        "bottom": -2423.15625,
+        "left": 490.390625
+      },
+      "loaded": true,
+      "captionBeforeImage": true
+    }
+  ],
+  "mobile": {
+    "overflow": false,
+    "columns": [
+      "280px",
+      "280px",
+      "280px"
+    ],
+    "labels": [
+      "22px",
+      "22px",
+      "22px"
+    ],
+    "illustrationLabelPx": 15,
+    "illustrationScrollFocusable": true
+  },
+  "print": {
+    "background": "rgba(0, 0, 0, 0)",
+    "visible": true
+  }
+}

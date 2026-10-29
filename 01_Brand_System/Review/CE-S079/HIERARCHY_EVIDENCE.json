@@ -1,0 +1,338 @@
+{
+  "id": "CE-WEB-TYPE-079",
+  "status": "Review",
+  "date": "2026-10-10",
+  "basis": "CE-S075 measurements with CE-S076 C06 label override; no new render",
+  "roles": [
+    {
+      "role": "hero",
+      "label": "Hero heading",
+      "v6_selector": "#hero-heading",
+      "reference": {
+        "1440": {
+          "family": "Ppframa",
+          "size": 71.28,
+          "line_height": 85.536,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Ppframa",
+          "size": 80,
+          "line_height": 96,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Ppframa",
+          "size": 40,
+          "line_height": 48,
+          "weight": 400,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "PP Frama Regular",
+      "proposed_width": "Native static width; file identity pending",
+      "proposed_weight": 400,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    },
+    {
+      "role": "heroCopy",
+      "label": "Hero paragraph",
+      "v6_selector": ".v6-hero-copy p",
+      "reference": {
+        "1440": {
+          "family": "Inter 18 Pt",
+          "size": 19.44,
+          "line_height": 27.216,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Inter 18 Pt",
+          "size": 16,
+          "line_height": 22.4,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Inter 18 Pt",
+          "size": 16,
+          "line_height": 22.4,
+          "weight": 400,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "Instrument Sans",
+      "proposed_width": 100,
+      "proposed_weight": 400,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    },
+    {
+      "role": "heroButton",
+      "label": "Hero button label",
+      "v6_selector": ".v6-hero-copy a",
+      "reference": {
+        "1440": {
+          "family": "Inter 18 Pt",
+          "size": 16,
+          "line_height": 16,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Inter 18 Pt",
+          "size": 16,
+          "line_height": 16,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Inter 18 Pt",
+          "size": 16,
+          "line_height": 16,
+          "weight": 400,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "Instrument Sans",
+      "proposed_width": 100,
+      "proposed_weight": 500,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    },
+    {
+      "role": "overviewTitle",
+      "label": "Overview heading",
+      "v6_selector": "#overview-heading",
+      "reference": {
+        "1440": {
+          "family": "Ppframa",
+          "size": 45.36,
+          "line_height": 54.432,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Ppframa",
+          "size": 48,
+          "line_height": 57.6,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Ppframa",
+          "size": 32,
+          "line_height": 38.4,
+          "weight": 400,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "PP Frama Regular",
+      "proposed_width": "Native static width; file identity pending",
+      "proposed_weight": 400,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    },
+    {
+      "role": "overviewCopy",
+      "label": "Overview paragraph",
+      "v6_selector": ".overview-copy",
+      "reference": {
+        "1440": {
+          "family": "Inter 18 Pt",
+          "size": 19.44,
+          "line_height": 27.216,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Inter 18 Pt",
+          "size": 16,
+          "line_height": 22.4,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Inter 18 Pt",
+          "size": 16,
+          "line_height": 22.4,
+          "weight": 400,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "Instrument Sans",
+      "proposed_width": 100,
+      "proposed_weight": 400,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    },
+    {
+      "role": "how",
+      "label": "Section prompt",
+      "v6_selector": ".how-label",
+      "reference": {
+        "1440": {
+          "family": "Inter 18 Pt",
+          "size": 25.92,
+          "line_height": 36.288,
+          "weight": 500,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Inter 18 Pt",
+          "size": 28,
+          "line_height": 39.2,
+          "weight": 500,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Inter 18 Pt",
+          "size": 24,
+          "line_height": 28.8,
+          "weight": 500,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "Instrument Sans",
+      "proposed_width": 100,
+      "proposed_weight": 500,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    },
+    {
+      "role": "cardTitle",
+      "label": "Overview card label",
+      "v6_selector": ".process-card h3",
+      "reference": {
+        "1440": {
+          "family": "Ppframa",
+          "size": 19.44,
+          "line_height": 25.272,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Ppframa",
+          "size": 20,
+          "line_height": 26,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Ppframa",
+          "size": 18,
+          "line_height": 24.3,
+          "weight": 400,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "PP Frama Regular",
+      "proposed_width": "Native static width; file identity pending",
+      "proposed_weight": 400,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    },
+    {
+      "role": "cardBody",
+      "label": "Overview card description",
+      "v6_selector": ".process-card p",
+      "reference": {
+        "1440": {
+          "family": "Inter 18 Pt",
+          "size": 16.2,
+          "line_height": 22.68,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Inter 18 Pt",
+          "size": 20,
+          "line_height": 28,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Inter 18 Pt",
+          "size": 18,
+          "line_height": 25.2,
+          "weight": 400,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "Instrument Sans",
+      "proposed_width": 100,
+      "proposed_weight": 400,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    },
+    {
+      "role": "featureTag",
+      "label": "Numbered section label",
+      "v6_selector": ".process-tag",
+      "reference": {
+        "1440": {
+          "family": "Ppframa",
+          "size": 19.44,
+          "line_height": 25.272,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Ppframa",
+          "size": 20,
+          "line_height": 26,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Ppframa",
+          "size": 18,
+          "line_height": 24.3,
+          "weight": 400,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "PP Frama Regular",
+      "proposed_width": "Native static width; file identity pending",
+      "proposed_weight": 400,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    },
+    {
+      "role": "featureBody",
+      "label": "Numbered section description",
+      "v6_selector": ".process-copy>p",
+      "reference": {
+        "1440": {
+          "family": "Ppframa",
+          "size": 19.44,
+          "line_height": 25.272,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "768": {
+          "family": "Ppframa",
+          "size": 20,
+          "line_height": 26,
+          "weight": 400,
+          "letter_spacing": "normal"
+        },
+        "390": {
+          "family": "Ppframa",
+          "size": 18,
+          "line_height": 24.3,
+          "weight": 400,
+          "letter_spacing": "normal"
+        }
+      },
+      "reference_width": "Natural static font width; no stretch/variation declaration found in saved CSS",
+      "proposed_family": "PP Frama Regular",
+      "proposed_width": "Native static width; file identity pending",
+      "proposed_weight": 400,
+      "status": "Reference evidence; companion assignments and control 500 are recommendations pending selection, files and render. PP Frama CSS 400 applies only to verified static-face alias, not a variable-font axis."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "routes": [
+    {
+      "route": "setups/chatgpt.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/chatgpt-cheat-sheet.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/chatgpt-cheat-sheet.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/chatgpt-cheat-sheet.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/claude-cheat-sheet.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/claude-cheat-sheet.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/claude-cheat-sheet.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/gemini-cheat-sheet.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/gemini-cheat-sheet.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/gemini-cheat-sheet.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/grok-cheat-sheet.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/grok-cheat-sheet.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/grok-cheat-sheet.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/copilot-cheat-sheet.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/copilot-cheat-sheet.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "resources/copilot-cheat-sheet.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    }
+  ],
+  "downloads": [
+    {
+      "slug": "chatgpt",
+      "keyboard": true,
+      "filename": "clarity-engine-chatgpt-cheat-sheet.pdf",
+      "bytes": 22544,
+      "sha256": "fefde877f41b458c060daf2ee681dd4b78ec271a70d063ae84cb8b398d1b23c0"
+    },
+    {
+      "slug": "claude",
+      "keyboard": true,
+      "filename": "clarity-engine-claude-cheat-sheet.pdf",
+      "bytes": 22536,
+      "sha256": "505833cf28b89f1271f029ce843e68344f5c300a271a8d9e8ecd291359843707"
+    },
+    {
+      "slug": "gemini",
+      "keyboard": true,
+      "filename": "clarity-engine-gemini-cheat-sheet.pdf",
+      "bytes": 22406,
+      "sha256": "cd4cad4bd093b97024f87f75e5909161e67215eca118c05a5642de7a5d44952c"
+    },
+    {
+      "slug": "grok",
+      "keyboard": true,
+      "filename": "clarity-engine-grok-cheat-sheet.pdf",
+      "bytes": 22913,
+      "sha256": "6fb60ed8b4b779d9a0d08571728c19d858b7c24b24b4280a8243e4a7219747b4"
+    },
+    {
+      "slug": "copilot",
+      "keyboard": true,
+      "filename": "clarity-engine-copilot-cheat-sheet.pdf",
+      "bytes": 22446,
+      "sha256": "5ca8cadfc48b1f00ee35ff8934c8ffca78119a43f69cfc06779489d276f6911d"
+    }
+  ],
+  "noJS": [
+    "chatgpt",
+    "claude",
+    "gemini",
+    "grok",
+    "copilot"
+  ],
+  "kit": [
+    {
+      "route": "index.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "index.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "index.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "TECHNICAL_BRIDGE.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "TECHNICAL_BRIDGE.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "TECHNICAL_BRIDGE.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "external": []
+}

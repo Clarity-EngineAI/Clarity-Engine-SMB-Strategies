@@ -1,0 +1,27 @@
+{
+  "date_nz": "2026-10-10",
+  "method": "Web search followed by rendered official browser specimens and licence text",
+  "sources": [
+    {
+      "url": "https://www.fontshare.com/fonts/clash-display",
+      "checked": "Hero specimen, designer story, Medium style; official describes large-size use and narrow apertures"
+    },
+    {
+      "url": "https://www.fontshare.com/fonts/cabinet-grotesk",
+      "checked": "Hero specimen, designer story, Medium style; stroke contrast and pinched joins"
+    },
+    {
+      "url": "https://www.fontshare.com/fonts/satoshi",
+      "checked": "Hero specimen, designer story, Medium style; modernist/geometric influences"
+    },
+    {
+      "url": "https://www.fontshare.com/licenses/itf-ffl",
+      "checked": "Rendered full terms, version 2.0, 17 Aug 2026; sections 01-05 and distribution restrictions"
+    }
+  ],
+  "limits": [
+    "Text-only web opens initially returned JavaScript shells; browser-rendered pages used to resolve them",
+    "No downloaded font files or paired local comparison",
+    "Design recommendations are subjective"
+  ]
+}

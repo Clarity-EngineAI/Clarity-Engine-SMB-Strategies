@@ -1,0 +1,339 @@
+{
+  "task": "CE-DAYLIGHT-MADE-20261030-b2a9",
+  "date": "2026-10-30 Pacific/Auckland",
+  "generation_stopped_for_new_session": true,
+  "current_saved": 10,
+  "earlier_preserved": 6,
+  "not_generated": [
+    "11",
+    "12"
+  ],
+  "approved": 0,
+  "current_prompt_set_needs_revision": true,
+  "full_prompt": "00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-b2a9_MANUAL_WORK_CONTINUE.md",
+  "requirements": [
+    "same photographer as untreated business-work old and team-learning old",
+    "natural faces, no heatmap or treatment now",
+    "distinct individuals, ages, genders, builds and hairstyles",
+    "NZ Polynesian, Maori, Pasifika and mixed-heritage people across roles",
+    "manual business tasks with paper, handwriting and physical planning",
+    "tourism counter with staff and travellers booking or hiring, no tramping",
+    "varied appropriate clothing, not mostly black, useful tonal detail for later palette treatment",
+    "remove repeated yellow books/folders and forced mustard accents",
+    "more realistic unretouched documentary finish, anatomy and scene checks",
+    "exact square/landscape sizes and required crop safety",
+    "preserve all existing images; new versioned current output folder"
+  ],
+  "known_gaps": [
+    "06 lacks travellers at a counter",
+    "07 remains rejected bush-track scene",
+    "current ten repeat black clothing and yellow props",
+    "10 standing face high in frame; wide crops unverified",
+    "saved exports dimensions checked; final exported visual review and whole-set realism check not completed",
+    "no final gallery, treatment or website trial"
+  ],
+  "queue": [
+    {
+      "id": "01",
+      "prompt": "01-tradesperson-in-van.txt",
+      "image": "01-tradesperson-in-van.png",
+      "expected": [
+        1024,
+        1024
+      ],
+      "status": "Review",
+      "casting": "a New Zealand Samoan woman in her late twenties, deep-brown skin, a broad friendly face, black hair in a practical high ponytail, sturdy build; no resemblance to the reference people",
+      "manual_story": "Paper or handwriting in the main action",
+      "native": [
+        1254,
+        1254
+      ],
+      "saved": [
+        1024,
+        1024
+      ],
+      "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-94c9a2f7-1f38-4abc-b79f-962d971f0d21.png",
+      "sha256": "d6df3deca664c87e83f544ff34af773e0425d59de41064c76a9d16c354101e13",
+      "saved_utc": "2026-10-29T20:54:04.536868+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "02",
+      "prompt": "02-builder-in-office.txt",
+      "image": "02-builder-in-office.png",
+      "expected": [
+        1536,
+        1024
+      ],
+      "status": "Review",
+      "scene": "Builder at a desk with construction outside the window",
+      "native": [
+        1536,
+        1024
+      ],
+      "saved": [
+        1536,
+        1024
+      ],
+      "export_adjustment": "None; native pixels match",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-9c752a83-cacb-4997-ba8b-705746ac86a6.png",
+      "sha256": "8328d67cfdbc12c69d55ded7315a103a51cc2117c3330eb9e4a46ff7b9b36180",
+      "saved_utc": "2026-10-29T20:46:35.865602+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "03",
+      "prompt": "03-consultant-and-builder-onsite.txt",
+      "image": "03-consultant-and-builder-onsite.png",
+      "expected": [
+        1536,
+        1024
+      ],
+      "status": "Review",
+      "casting": "the builder is a New Zealand Tongan man in his early forties, medium-deep brown skin, broad build, very short straight black hair and a clean-shaven round face; the consultant is an Indian New Zealand woman in her mid thirties, medium-brown skin, long straight black hair in a low braid and a slim build. Two distinct new faces, neither resembling the reference people or the older builder in 02",
+      "manual_story": "Paper or handwriting in the main action",
+      "native": [
+        1536,
+        1024
+      ],
+      "saved": [
+        1536,
+        1024
+      ],
+      "export_adjustment": "None; native pixels match",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-553810c1-71dc-44f7-a61c-1e88f3e06453.png",
+      "sha256": "758797ff748df5af2201a648f4f00a68f7f8d897fde14cf927ee9f3cde5b5035",
+      "saved_utc": "2026-10-29T20:55:28.517028+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "04",
+      "prompt": "04-dentist-and-patient.txt",
+      "image": "04-dentist-and-patient.png",
+      "expected": [
+        1024,
+        1024
+      ],
+      "status": "Review",
+      "casting": "the dentist is a Pākehā New Zealand woman in her early sixties with short silver pixie-cut hair, pale skin with natural age lines, thin dark reading glasses and a slim build; the adult patient is a Māori man in his late twenties with brown skin, a short black fade haircut, clean-shaven face and an ordinary off-white casual top. Neither resembles the reference people",
+      "manual_story": "Paper or handwriting in the main action",
+      "native": [
+        1254,
+        1254
+      ],
+      "saved": [
+        1024,
+        1024
+      ],
+      "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-c6fd3c67-81d6-4006-9721-37702ca2e9ea.png",
+      "sha256": "0b64fde28c2d79782ee8b426fabf5c5ac9f3911539a746aedbb9456c647c2baa",
+      "saved_utc": "2026-10-29T20:56:20.864567+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "05",
+      "prompt": "05-mechanic-at-bench.txt",
+      "image": "05-mechanic-at-bench.png",
+      "expected": [
+        1024,
+        1024
+      ],
+      "status": "Review",
+      "casting": "a Māori New Zealand woman in her late forties, medium-brown skin, shoulder-length black hair with a little grey tied back, solid build, natural age lines and no glasses. A distinct new face; do not reuse a reference person or any man from another image",
+      "manual_story": "Paper or handwriting in the main action",
+      "native": [
+        1254,
+        1254
+      ],
+      "saved": [
+        1024,
+        1024
+      ],
+      "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-9c0474a2-7328-40f0-bacd-5ad013fa6ffa.png",
+      "sha256": "5f9593189556ab5d2d08f1369dc079f9d92ee03759666994d21566ba23425efe",
+      "saved_utc": "2026-10-29T20:57:28.979200+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "06",
+      "prompt": "06-tourism-booking-office.txt",
+      "image": "06-tourism-booking-office.png",
+      "expected": [
+        1024,
+        1024
+      ],
+      "status": "Review",
+      "casting": "a Chinese New Zealand woman in her mid forties with light-medium warm skin, a chin-length straight black bob, dark rectangular glasses and an average build. A distinct new face unrelated to the reference people",
+      "manual_story": "Paper or handwriting in the main action",
+      "native": [
+        1254,
+        1254
+      ],
+      "saved": [
+        1024,
+        1024
+      ],
+      "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-0c143c79-beec-40b2-8700-d5d1b63d1b8e.png",
+      "sha256": "f2a67ae152c86b991613c0370640ea0ebd5dfa575f37f68c8c764b10313559ff",
+      "saved_utc": "2026-10-29T20:58:28.565883+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "07",
+      "prompt": "07-tourism-guided-walk.txt",
+      "image": "07-tourism-guided-walk.png",
+      "expected": [
+        1024,
+        1024
+      ],
+      "status": "Review",
+      "casting": "a New Zealander of mixed Māori and Pākehā heritage, a man in his early thirties with medium-brown skin, long straight black hair tied back, a clean-shaven face and a lean outdoors build. He must look clearly different from the curly-haired bearded men already generated and from both reference people",
+      "manual_story": "Paper or handwriting in the main action",
+      "native": [
+        1254,
+        1254
+      ],
+      "saved": [
+        1024,
+        1024
+      ],
+      "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-e49fb20a-3994-4165-bc38-7e213fdd812f.png",
+      "sha256": "b8b4396cf29cc83eed2b9fe690a8d59818052c9a27ad3daa4e148af4007a949d",
+      "saved_utc": "2026-10-29T20:59:07.762254+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "08",
+      "prompt": "08-florist-preparing-order.txt",
+      "image": "08-florist-preparing-order.png",
+      "expected": [
+        1024,
+        1024
+      ],
+      "status": "Review",
+      "scene": "Florist preparing a customer order",
+      "casting": "a New Zealand Samoan woman in her mid fifties with deep-brown skin, natural age lines, a fuller build and dark hair streaked with grey tied in a low ponytail. A distinct new face, different from the younger Samoan electrician, the cafe owner and the reference people",
+      "manual_story": "Paper, handwriting or physical planning; no active screen as the main action",
+      "native": [
+        1254,
+        1254
+      ],
+      "saved": [
+        1024,
+        1024
+      ],
+      "export_adjustment": "Dimension-only resampling from [1254, 1254]; no extra source detail",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-d79ee287-355f-4723-8423-e6d9798af5b1.png",
+      "sha256": "f0f1ee91698ed6470d7d32a839bcd3bea9c05f50259bd8b5e2ce243aa76347c2",
+      "saved_utc": "2026-10-29T21:00:00.613291+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "09",
+      "prompt": "09-insurance-advisor-and-couple.txt",
+      "image": "09-insurance-advisor-and-couple.png",
+      "expected": [
+        1536,
+        1024
+      ],
+      "status": "Review",
+      "scene": "Insurance advisor consulting with a married couple",
+      "casting": "the advisor is a Māori New Zealand woman in her early forties with brown skin, straight shoulder-length black hair and oval glasses. The married couple are a New Zealand Samoan man in his late fifties with deep-brown skin, a stocky build, very short grey hair and a neat grey beard, and a Pākehā woman in her fifties with a short auburn bob. Three distinct new faces, none resembling the reference subjects or people in the other images",
+      "manual_story": "Paper, handwriting or physical planning; no active screen as the main action",
+      "native": [
+        1536,
+        1024
+      ],
+      "saved": [
+        1536,
+        1024
+      ],
+      "export_adjustment": "None; native pixels match",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-610fbfef-8b72-41ce-8001-2e5c8b58fcba.png",
+      "sha256": "5f62dc869c25edee9953d54148034fa78852ec6d1ad8d7b70aeb3cad4218dcda",
+      "saved_utc": "2026-10-29T21:00:56.333495+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "10",
+      "prompt": "10-team-whiteboard-session.txt",
+      "image": "10-team-whiteboard-session.png",
+      "expected": [
+        1536,
+        1024
+      ],
+      "status": "Review",
+      "scene": "Casual team meeting with someone explaining at a whiteboard",
+      "casting": "six distinct new people: standing speaker, a New Zealand Samoan man in his thirties with brown skin, a shaved head, glasses and a short goatee; seated colleagues, a Māori woman in her fifties with short curly black-and-grey hair, a Chinese New Zealand man in his sixties with short grey hair and metal glasses, a Pākehā woman in her twenties with a blonde ponytail, a man of mixed Māori and Pākehā heritage in his forties with wavy black hair and no beard, and a New Zealand Tongan woman in her thirties with long black braids. Vary ages, builds and faces. Do not reuse any reference person or cast member from another scene",
+      "manual_story": "Paper, handwriting or physical planning; no active screen as the main action",
+      "native": [
+        1536,
+        1024
+      ],
+      "saved": [
+        1536,
+        1024
+      ],
+      "export_adjustment": "None; native pixels match",
+      "source": "/Users/admin/.codex/generated_images/01a1891b-c648-79b1-9c06-fef17749e981/exec-05380e3f-a41a-4c77-b2e3-a08ba887ddca.png",
+      "sha256": "4276ea6a1c05dd1f3d32515cc62bd2bcb8db5eadfaaf59d1f4501f466d06f279",
+      "saved_utc": "2026-10-29T21:01:41.199939+00:00",
+      "visual_check": "Pending",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt and assess/edit or regenerate against latest full handover"
+    },
+    {
+      "id": "11",
+      "prompt": "11-cafe-owner-at-counter.txt",
+      "image": "11-cafe-owner-at-counter.png",
+      "expected": [
+        1536,
+        1024
+      ],
+      "status": "Pending",
+      "scene": "Cafe owner at the counter",
+      "casting": "a New Zealand Tongan woman in her early thirties with deep-brown skin, short natural black curls, a round face and an average build. A distinct new face, clearly younger than the florist and different from the electrician and reference people",
+      "manual_story": "Paper, handwriting or physical planning; no active screen as the main action",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt against latest full handover, then generate"
+    },
+    {
+      "id": "12",
+      "prompt": "12-restaurant-owner-planning.txt",
+      "image": "12-restaurant-owner-planning.png",
+      "expected": [
+        1024,
+        1024
+      ],
+      "status": "Pending",
+      "scene": "Restaurant owner planning the evening",
+      "casting": "the owner is a New Zealander of mixed Samoan and European heritage, a man in his mid forties with brown skin, closely cropped dark hair, a clean-shaven square face and a thickset build. The head chef is a Māori New Zealand woman in her early sixties with brown skin, grey-black hair in a low bun and natural age lines, in ordinary chef whites. Two distinct new faces unrelated to any reference subject or other scene",
+      "manual_story": "Paper, handwriting or physical planning; no active screen as the main action",
+      "latest_brief_review_required": true,
+      "next_action": "Revise prompt against latest full handover, then generate"
+    }
+  ]
+}

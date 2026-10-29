@@ -1,0 +1,133 @@
+{
+  "task": "CE-S206-HOMEPAGE-20261021-d4e7",
+  "verified_at_utc": "2026-10-21T04:39:39.183504+00:00",
+  "content_commit": "bc78f4cdabc4611549bd768b841b21e3d7b7d6b8",
+  "branch": "codex/homepage-button-proposal-20261021-d4e7",
+  "github_ref_api_match": true,
+  "network_tip_match": true,
+  "fresh_network_clone_head_match": true,
+  "exact_file_count": 17,
+  "full_bytes_sha256_git_blob_and_utf8_readback": "pass",
+  "files": [
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "035492b16abce98011da6ce54283a2556f341d2f8184fd9b8edc6a0bedb9bc49",
+      "bytes": 59662,
+      "git_blob": "e67e6262976c14bd98c509f52ba2779cd3d813f1",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "d652d9cb49566f06e280cfc593f0b03c198690c4521e537dd8df2ad038f085c6",
+      "bytes": 11311,
+      "git_blob": "0592d36f608cc6f238f2c7da522e56928488a04a",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "5d8685d037e4433b167d71530095e74633f119e986ed53c6bda281302f1e6701",
+      "bytes": 73366,
+      "git_blob": "9bd0bf5678af16aa2cd2af8452e6d264a8541f1b",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "b58588d0ab026111fa778c80ab5bb9cd0c9e013376dec4a5c2188b443317bda6",
+      "bytes": 152470,
+      "git_blob": "65e0950aa3bcbd5b65e1cd27cca9a50d1659ba47",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-21-206-d4e7_HOMEPAGE_BUTTON_PROPOSAL.md",
+      "sha256": "23903de921cfed3a5e6f341c31b3293ffe475d09678ccd0d32b0a0205771cefc",
+      "bytes": 4687,
+      "git_blob": "1e8811133454c5c89573156ff36382935c0dab25",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-21-206-d4e7_HOMEPAGE_BUTTON_DECISION.md",
+      "sha256": "2c156fd5748b5c9478d335944f60d201b23905c77b0dc276ecb143ea7231de6b",
+      "bytes": 2976,
+      "git_blob": "8a3658e6eb1c50e52bef1f07eed64416ba115d54",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/BACKGROUND_REVIEW.md",
+      "sha256": "4b228e60aab573f1c672767175d0ecd3765b9e53c83d561d55cbdf78ad3b4e49",
+      "bytes": 6314,
+      "git_blob": "0ff5f0ca7c52a5fad49add9e6da20304dd0431e7",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/HOMEPAGE_SUGGESTION.html",
+      "sha256": "097f22370f8d724da2fca7ebfea4b058c95a032b154ee404af1c5d1068073b76",
+      "bytes": 3657,
+      "git_blob": "beb2bf9c23285fe3e711fbdd9633f37885fb6d06",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/INCLUSION.json",
+      "sha256": "84c6390b67e93a9da27f035c2f6f1c891459106eaf2166b3b345646d647151cd",
+      "bytes": 2152,
+      "git_blob": "370c6dba31296051c323ed14f9d5845943733e09",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/PREFLIGHT.json",
+      "sha256": "c93bbcbe4350433825e6aa1cf1b2db26a06859cb07e14dace7860289fa6d3e29",
+      "bytes": 824,
+      "git_blob": "23223c181c3ab48abfda55ccfca904d3a2006ed8",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/RECOMMENDATION.md",
+      "sha256": "d7ab40dabc9c6e8f59faa0d69cf832f93455e55dc0850dce96b1e13ad53d8337",
+      "bytes": 840,
+      "git_blob": "e424d22e54f519beb7f3357902764ae9ba543183",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/checks/BASELINE.json",
+      "sha256": "b3d1275cc16c63e93a8dee26526f7c767ce5d6a6ae91bae82841df102f29128d",
+      "bytes": 25357,
+      "git_blob": "614cff9c75da5928e7ab90302dbe2daff362abb0",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/checks/FINAL_CHECKS.json",
+      "sha256": "7a3a351c4359182236d1d479ce2c4c2ecac8e6cc4f6147f22f9a529473526f3c",
+      "bytes": 742,
+      "git_blob": "c57231b2f10751989bdd39faa19ce584db958105",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/checks/PREVIEW_CHECKS.json",
+      "sha256": "7f9094dcb8ab1b9ec19bf1902a55e20a7a8cb2796086e3c934235c61fb0809e3",
+      "bytes": 4890,
+      "git_blob": "decd13b5890e041d512bb1c69383e174bef10cbe",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S206-HOMEPAGE-20261021-d4e7/checks/REVIEW_PAGE.json",
+      "sha256": "b2162a4ac784193bfdd6f1406711443361ce261973a96a75cd160e37b7542084",
+      "bytes": 306,
+      "git_blob": "20f729ccd09b7981a98152c96638661ef0d822b1",
+      "exact_restore": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "69e70778661a233a10b15a44304eba237d974c43b9a63dc24b3f3e18e8386776",
+      "bytes": 354350,
+      "git_blob": "dbc9647a3475a014ddbe770440beccfc71cda740",
+      "exact_restore": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/website-typeui.md",
+      "sha256": "956265fa702c7651adaf8ed58c631a33a492a2b885f33436f0dd633694d7d798",
+      "bytes": 3761,
+      "git_blob": "81bb4badf3ee87950d23900019af645450d7cb2e",
+      "exact_restore": true
+    }
+  ],
+  "scope_limit": "Named text/checks/shared current deltas only. Preview image/font dependencies are local-only and not restored. Not a full website/visual/workspace backup."
+}

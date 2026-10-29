@@ -1,0 +1,179 @@
+{
+  "covers": [
+    {
+      "width": 320,
+      "id": "cover-workbook",
+      "scrollWidth": 320,
+      "left": 74.31965637207031,
+      "right": 248.13760375976562,
+      "withinPage": true
+    },
+    {
+      "width": 320,
+      "id": "cover-configuration",
+      "scrollWidth": 320,
+      "left": 74.31965637207031,
+      "right": 248.13760375976562,
+      "withinPage": true
+    },
+    {
+      "width": 320,
+      "id": "cover-guide",
+      "scrollWidth": 320,
+      "left": 74.31965637207031,
+      "right": 248.13760375976562,
+      "withinPage": true
+    },
+    {
+      "width": 390,
+      "id": "cover-workbook",
+      "scrollWidth": 390,
+      "left": 82.33747863769531,
+      "right": 314.6197814941406,
+      "withinPage": true
+    },
+    {
+      "width": 390,
+      "id": "cover-configuration",
+      "scrollWidth": 390,
+      "left": 82.33747863769531,
+      "right": 314.6197814941406,
+      "withinPage": true
+    },
+    {
+      "width": 390,
+      "id": "cover-guide",
+      "scrollWidth": 390,
+      "left": 82.33747863769531,
+      "right": 314.6197814941406,
+      "withinPage": true
+    },
+    {
+      "width": 768,
+      "id": "cover-workbook",
+      "scrollWidth": 768,
+      "left": 206.44088745117188,
+      "right": 559.5838012695312,
+      "withinPage": true
+    },
+    {
+      "width": 768,
+      "id": "cover-configuration",
+      "scrollWidth": 768,
+      "left": 206.44088745117188,
+      "right": 559.5838012695312,
+      "withinPage": true
+    },
+    {
+      "width": 768,
+      "id": "cover-guide",
+      "scrollWidth": 768,
+      "left": 206.44088745117188,
+      "right": 559.5838012695312,
+      "withinPage": true
+    },
+    {
+      "width": 1024,
+      "id": "cover-workbook",
+      "scrollWidth": 1024,
+      "left": 543.7484130859375,
+      "right": 829.3856201171875,
+      "withinPage": true
+    },
+    {
+      "width": 1024,
+      "id": "cover-configuration",
+      "scrollWidth": 1024,
+      "left": 543.7484130859375,
+      "right": 829.3856201171875,
+      "withinPage": true
+    },
+    {
+      "width": 1024,
+      "id": "cover-guide",
+      "scrollWidth": 1024,
+      "left": 543.7484130859375,
+      "right": 829.3856201171875,
+      "withinPage": true
+    },
+    {
+      "width": 1440,
+      "id": "cover-workbook",
+      "scrollWidth": 1440,
+      "left": 778.0364379882812,
+      "right": 1239.61328125,
+      "withinPage": true
+    },
+    {
+      "width": 1440,
+      "id": "cover-configuration",
+      "scrollWidth": 1440,
+      "left": 778.0364379882812,
+      "right": 1239.61328125,
+      "withinPage": true
+    },
+    {
+      "width": 1440,
+      "id": "cover-guide",
+      "scrollWidth": 1440,
+      "left": 778.0364379882812,
+      "right": 1239.61328125,
+      "withinPage": true
+    }
+  ],
+  "contrast": [
+    {
+      "selector": ".v6-hero-copy p",
+      "font": "20.16px",
+      "color": "rgb(222, 219, 223)",
+      "background": "rgb(28, 27, 31)",
+      "contrast": 12.48
+    },
+    {
+      "selector": ".chapter-kicker",
+      "font": "13px",
+      "color": "rgb(103, 99, 103)",
+      "background": "rgb(249, 246, 240)",
+      "contrast": 5.47
+    },
+    {
+      "selector": ".task-footnote",
+      "font": "14px",
+      "color": "rgb(103, 99, 103)",
+      "background": "rgb(249, 246, 240)",
+      "contrast": 5.47
+    },
+    {
+      "selector": ".connection-note p",
+      "font": "14px",
+      "color": "rgb(28, 27, 31)",
+      "background": "rgb(255, 214, 78)",
+      "contrast": 12.22
+    },
+    {
+      "selector": ".review-bottom",
+      "font": "12px",
+      "color": "rgb(196, 190, 202)",
+      "background": "rgb(28, 27, 31)",
+      "contrast": 9.43
+    },
+    {
+      "selector": ".working-rule strong",
+      "font": "15px",
+      "color": "rgb(28, 27, 31)",
+      "background": "rgb(197, 229, 203)",
+      "contrast": 12.6
+    },
+    {
+      "selector": ".handover-picker button",
+      "font": "12px",
+      "color": "rgb(28, 27, 31)",
+      "background": "rgb(249, 246, 240)",
+      "contrast": 15.88
+    }
+  ],
+  "mobileTab": {
+    "selected": "true",
+    "focused": true
+  }
+}

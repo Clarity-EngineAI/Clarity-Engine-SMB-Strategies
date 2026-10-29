@@ -1,0 +1,95 @@
+{
+  "content_commit": "a8f73024554702d54903170e081008251ea86f7d",
+  "branch": "codex/photo-treatments-20261030-f7d2",
+  "remote_commit_match": true,
+  "fresh_network_restore": "PASS",
+  "restored_files": [
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/02-paper-stage.png",
+      "sha256": "1166ef38f75fdecc28960410be51181ccc1fc68e5a74318a2c99d7868822948d",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/08-arch-emerald-coral.png",
+      "sha256": "894dae187ef6d09028f7ecb016546c3b7303e12068c1bdf1cc2cf4028df452b8",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/06-shared-work.png",
+      "sha256": "8713967b41c0f6f18497dd4104ce1b3af5f0fa8e206ca680ddd6b8956d211027",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/05-colour-echo.png",
+      "sha256": "5c2827670df9002e0e0d75e3a5d26bf815bfb9089c77019a72c619b05bde0a6e",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/01-open-arch.png",
+      "sha256": "f29255594fd9912bab4458579182fee77ae85ea7aacb90ac512c07cc8f82746c",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/03-ink-impression.png",
+      "sha256": "9b8262cd6a6be39c0339e63cd43a0a975a8e8f9446d301ea6178c1aa2293912c",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/09-arch-teal-raspberry.png",
+      "sha256": "3e22ad0b80df367c88abc65aefa241b319a716d95e14ee8878658c1e72083a4c",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/07-arch-cobalt-gold.png",
+      "sha256": "bff3da1515e7312b8b1f7f088f7df7d68f08ceb28d84013db10a79205b2ca7aa",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/04-painted-daylight.png",
+      "sha256": "f231e5554abf88dde81d287f3cc478f4bd2841f1693eb44f76a761ceef54170a",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+      "sha256": "22d65852749cf04fc2a3116b0dc686387900ee0e7b591cd02ba5fb0bbb345e2f",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/BACKGROUND.md",
+      "sha256": "03ab068e59bdb27df345d3221ea6f49c0d34c057f79c0d6445df463762a195e2",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/PROMPTS.json",
+      "sha256": "2090d6f175fe69f81795dfb496a670de15e2b5109a078df25283783075fe82f8",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/CHECKS.json",
+      "sha256": "76da22f94f95db9eebc43f6383f378f45dd9d01b41798a2e1c02e60afac30560",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/SHARED_ADDITIONS.json",
+      "sha256": "8128bbe57b2b47ff03258fe4cc29b03e0daf2e70ea857a48c5b14501cd7de3f0",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-TREATMENTS-f7d2_COMPLETE.md",
+      "sha256": "2a4ee6b0eed57b5985ab8aff7fe4853f44b7e1f61b2062c38fb244f3174dddba",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-30-PHOTO-TREATMENTS-f7d2_REVIEW.md",
+      "sha256": "708a0e37fedec547fba92b55af92c08c48810df11fde3158637ccbb1b95202bd",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/INCLUSION.json",
+      "sha256": "210efeccea25d36e3ebb20286adcae536089ec3b3d80ec7020099c41fad3be47",
+      "matches": true
+    }
+  ],
+  "restore_directory": "/Users/admin/Developer/clarity-photo-treatments-restore-20261030-f7d2",
+  "scope": "17 explicit files only; not whole workspace backup"
+}

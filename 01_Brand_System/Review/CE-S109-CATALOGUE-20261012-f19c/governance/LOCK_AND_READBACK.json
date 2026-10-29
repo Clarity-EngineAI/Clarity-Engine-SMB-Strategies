@@ -1,0 +1,43 @@
+{
+  "lock": {
+    "owner": "CE-S109-CATALOGUE-20261012-f19c-82551",
+    "createdUTC": "2026-10-12T03:26:36.233749+00:00",
+    "expiresUTC": "2026-10-12T03:28:36.233749+00:00",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ]
+  },
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSHA256": "cc97e10f065db344e423311581bb42424a5fc83e534dafd0814d5d65d91cab4b",
+      "afterSHA256": "d6ee04fc83a989f5db63e84121a31af34a8ad79845320f44be1e6264a056e473",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSHA256": "add64084edc88098cee55c72cbcfdb2abbab07709edd67b430e68c7cb68c2558",
+      "afterSHA256": "634ede481ce64d3fca0ae4d45fc601f2ce5712e1a6764d5e60f503ba67e70601",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSHA256": "8329f8b28e24ff3bead8b8f1dbb090c5a1a1520546724209f3c3a02c2b681a2c",
+      "afterSHA256": "22b63df984f8610c62e985dc9846c78564a453c2813765cce76d7bb0f3e79a8e",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSHA256": "789fbd4845cf1be82d7ebca857fef90296a442680276097f6760e7d6ec7da925",
+      "afterSHA256": "bad0986222e2927a71de585e9309dbea432ea27c6dc564d042dd6ff91aeb23a4",
+      "readback": true
+    }
+  ],
+  "status": "COMPLETE",
+  "manifestVersion": "2.9",
+  "decision": "D120",
+  "pathsVerified": true
+}

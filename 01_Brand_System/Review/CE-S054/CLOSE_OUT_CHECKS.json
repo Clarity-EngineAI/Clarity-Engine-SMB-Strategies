@@ -1,0 +1,64 @@
+{
+  "originalSourcesUnchanged": {
+    "Clarity_Engine_Transfer/01_Brand_Sources/document-template.html": true,
+    "Clarity_Engine_Transfer/01_Brand_Sources/a4-portrait.html": true,
+    "Clarity_Engine_Transfer/01_Brand_Sources/a4-landscape.html": true,
+    "Clarity_Engine_Transfer/01_Brand_Sources/Logomark_Black_MASTER.png": true,
+    "Clarity_Engine_Transfer/01_Brand_Sources/clarity-engine-style-guide.html": true,
+    "Clarity_Engine_Transfer 2/01_Brand_Sources/document-template.html": true,
+    "Clarity_Engine_Transfer 2/01_Brand_Sources/a4-portrait.html": true,
+    "Clarity_Engine_Transfer 2/01_Brand_Sources/a4-landscape.html": true,
+    "Clarity_Engine_Transfer 2/01_Brand_Sources/Logomark_Black_MASTER.png": true,
+    "Clarity_Engine_Transfer 2/01_Brand_Sources/clarity-engine-style-guide.html": true
+  },
+  "localTargets": {
+    "CE-012_DOCUMENT_STYLE_GUIDE.md": true,
+    "../Clarity_Engine_Transfer/01_Brand_Sources/Logomark_Black_MASTER.png": true
+  },
+  "readback": {
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "exists": true,
+      "bytes": 59427
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "exists": true,
+      "bytes": 15427
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "exists": true,
+      "bytes": 1792
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "exists": true,
+      "bytes": 18140
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-54_INFORMATION_FORMAT_GUIDES.md": {
+      "exists": true,
+      "bytes": 4781
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-54_CE-R054.md": {
+      "exists": true,
+      "bytes": 3754
+    },
+    "01_Brand_System/CE-012_DOCUMENT_STYLE_GUIDE.md": {
+      "exists": true,
+      "bytes": 21788
+    },
+    "01_Brand_System/CE-012_DOCUMENT_STYLE_PREVIEW.html": {
+      "exists": true,
+      "bytes": 19027
+    }
+  },
+  "handoverPathsMatch": {
+    "00_Governance/PROJECT_MANIFEST.md": true,
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": true,
+    "00_Governance/NEXT_SESSION.md": true,
+    "00_Governance/Sessions/Checkpoints/2026-10-10-54_INFORMATION_FORMAT_GUIDES.md": true,
+    "00_Governance/Sessions/Prompts/2026-10-10-54_CE-R054.md": true
+  },
+  "archivedGuideV01": true,
+  "browserPassed": true,
+  "sixFooterCounts": true,
+  "guideCoverage": true,
+  "pass": true
+}

@@ -1,0 +1,37 @@
+{
+  "task": "CE-IMAGE-PROMPTS-20261029-c6d4",
+  "date": "2026-10-29",
+  "authority": "Brad's direct request for six complete image prompts; routine saving under CE-130 v1.1.",
+  "state": "Review",
+  "generation": "NOT RUN",
+  "branch": "codex/nz-worker-images-20261029-f4c8",
+  "prior_tip": "ee053af9a62129848550e796b62f8b2bcaa51545",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "included": [
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SIX_INDUSTRY_IMAGE_PROMPTS.txt",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/01-consultant-and-builder.txt",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/02-dentist-and-patient.txt",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/03-mechanic-working-on-car.txt",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/04-tourism-booking-office.txt",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/05-tourism-guided-walk.txt",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/prompts/06-florist-preparing-order.txt",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/README.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-29-IMAGE-PROMPTS-c6d4_PROMPTS_READY.md",
+    "00_Governance/Sessions/Prompts/2026-10-29-IMAGE-PROMPTS-c6d4_NEW_SESSION.md",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SHARED_UPDATES.json",
+    "01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/INCLUSION.json"
+  ],
+  "checks": {
+    "content": "Six independent prompts plus matching collection. Complete heatmap style, photographic NZ settings, no readable text/logos, exact final size inspection. Five explicitly listed scenarios plus stated florist assumption.",
+    "privacy": "Original generic creative briefs, no client data, real business identities or third-party images/text included.",
+    "rights": "User-requested original prose; no licensed binaries or external text.",
+    "preflight": "Private destination, authenticated Clarity-EngineAI, existing draft PR180 OPEN at expected tip; no active local hooks, remote webhooks or Actions workflows."
+  },
+  "excluded": [
+    "Full historical navigation records: updated locally, exact additions mirrored in SHARED_UPDATES.json",
+    "Existing SAVING_STATUS.md, unrelated dirty work, website and client/private/runtime/licensed/uncertain history",
+    "All image assets and reference images (none generated for this prompt pack)",
+    "local-evidence and network restore files"
+  ],
+  "limits": "Prompts not image outputs or approved master standards. No generation, new skill, publication, merge or website change. Scoped save is not complete backup."
+}

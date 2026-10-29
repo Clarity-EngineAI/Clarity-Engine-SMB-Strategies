@@ -1,0 +1,79 @@
+{
+  "task": "CE-PHOTO-TREATMENTS-20261030-f7d2",
+  "status": "Review",
+  "files": [
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/01-open-arch.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f29255594fd9912bab4458579182fee77ae85ea7aacb90ac512c07cc8f82746c",
+      "bytes": 1688717
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/02-paper-stage.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "1166ef38f75fdecc28960410be51181ccc1fc68e5a74318a2c99d7868822948d",
+      "bytes": 1997679
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/03-ink-impression.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9b8262cd6a6be39c0339e63cd43a0a975a8e8f9446d301ea6178c1aa2293912c",
+      "bytes": 2333309
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/04-painted-daylight.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f231e5554abf88dde81d287f3cc478f4bd2841f1693eb44f76a761ceef54170a",
+      "bytes": 2131758
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/05-colour-echo.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "5c2827670df9002e0e0d75e3a5d26bf815bfb9089c77019a72c619b05bde0a6e",
+      "bytes": 1605545
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/06-shared-work.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "8713967b41c0f6f18497dd4104ce1b3af5f0fa8e206ca680ddd6b8956d211027",
+      "bytes": 1795325
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/07-arch-cobalt-gold.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "bff3da1515e7312b8b1f7f088f7df7d68f08ceb28d84013db10a79205b2ca7aa",
+      "bytes": 1828617
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/08-arch-emerald-coral.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "894dae187ef6d09028f7ecb016546c3b7303e12068c1bdf1cc2cf4028df452b8",
+      "bytes": 1767945
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/09-arch-teal-raspberry.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "3e22ad0b80df367c88abc65aefa241b319a716d95e14ee8878658c1e72083a4c",
+      "bytes": 1808738
+    }
+  ],
+  "visual_inspection": "all outputs inspected through image generation tool",
+  "limits": [
+    "generation may redraw photo details",
+    "hex codes are recipe targets, not measured exact fills",
+    "no site/mobile/user/12-photo trial"
+  ],
+  "source_sha256": {
+    "01_Brand_System/Review/CE-PHOTO-TREATMENT-CHATGPT-20261030/photos/business-work.jpg": "78fa0a9244c9cca48d3853aec218ffe0a1b982c5d0f64b27601f61ec0cae5086",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENT-CHATGPT-20261030/photos/team-learning.jpg": "82d15520b3c1da6b8a597d738bbdb1a361cf5116bfbeb2e4ed998e3c38dd5f4a"
+  }
+}

@@ -1,0 +1,1182 @@
+{
+  "browser": "155.0.8059.39",
+  "renderer": "Chromium via installed Google Chrome / Playwright",
+  "records": [
+    {
+      "name": "report",
+      "layout": [
+        {
+          "page": 1,
+          "id": "report-cover",
+          "height": 1122.515625,
+          "bodyScroll": 877,
+          "bodyHeight": 877,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 2,
+          "id": "contents",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 3,
+          "id": "recommendation",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 4,
+          "id": "understand",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 5,
+          "id": "process",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 6,
+          "id": "effort",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 7,
+          "id": "records",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 8,
+          "id": "checks",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 9,
+          "id": "references",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 10,
+          "id": "appendix",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 11,
+          "id": "index",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "h1",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 36
+            }
+          ]
+        },
+        {
+          "selector": ".lede",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 86
+            }
+          ]
+        },
+        {
+          "selector": "strong",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue-Medium",
+              "isCustomFont": false,
+              "glyphCount": 12
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to document",
+          "href": "#main",
+          "valid": true
+        },
+        {
+          "text": "Review index",
+          "href": "../REVIEW_INDEX.html",
+          "valid": true
+        },
+        {
+          "text": "The recommendation03",
+          "href": "#recommendation",
+          "valid": true
+        },
+        {
+          "text": "Understand the work04",
+          "href": "#understand",
+          "valid": true
+        },
+        {
+          "text": "A process people can follow05",
+          "href": "#process",
+          "valid": true
+        },
+        {
+          "text": "Compare the effort06",
+          "href": "#effort",
+          "valid": true
+        },
+        {
+          "text": "Keep the right record07",
+          "href": "#records",
+          "valid": true
+        },
+        {
+          "text": "Checks to complete08",
+          "href": "#checks",
+          "valid": true
+        },
+        {
+          "text": "References and useful words09",
+          "href": "#references",
+          "valid": true
+        },
+        {
+          "text": "Appendix A: planning inputs10",
+          "href": "#appendix",
+          "valid": true
+        },
+        {
+          "text": "Alphabetical index11",
+          "href": "#index",
+          "valid": true
+        },
+        {
+          "text": "1",
+          "href": "#fn1",
+          "valid": true
+        },
+        {
+          "text": "Return to the sentence",
+          "href": "#fnref1",
+          "valid": true
+        },
+        {
+          "text": "Planning inputs, Appendix A",
+          "href": "#appendix",
+          "valid": true
+        },
+        {
+          "text": "Trial checks",
+          "href": "#checks",
+          "valid": true
+        },
+        {
+          "text": "Business setup workbook",
+          "href": "workbook-REVIEW.html",
+          "valid": true
+        },
+        {
+          "text": "4",
+          "href": "#understand",
+          "valid": true
+        },
+        {
+          "text": "3",
+          "href": "#recommendation",
+          "valid": true
+        },
+        {
+          "text": "6",
+          "href": "#effort",
+          "valid": true
+        },
+        {
+          "text": "7",
+          "href": "#records",
+          "valid": true
+        },
+        {
+          "text": "5",
+          "href": "#process",
+          "valid": true
+        },
+        {
+          "text": "9",
+          "href": "#references",
+          "valid": true
+        },
+        {
+          "text": "4",
+          "href": "#understand",
+          "valid": true
+        },
+        {
+          "text": "5",
+          "href": "#process",
+          "valid": true
+        },
+        {
+          "text": "4",
+          "href": "#understand",
+          "valid": true
+        },
+        {
+          "text": "10",
+          "href": "#appendix",
+          "valid": true
+        },
+        {
+          "text": "8",
+          "href": "#checks",
+          "valid": true
+        },
+        {
+          "text": "10",
+          "href": "#appendix",
+          "valid": true
+        },
+        {
+          "text": "7",
+          "href": "#records",
+          "valid": true
+        },
+        {
+          "text": "8",
+          "href": "#checks",
+          "valid": true
+        }
+      ],
+      "missingAssets": []
+    },
+    {
+      "name": "report",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "report",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "report",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "report",
+      "width": 1200,
+      "viewport": 1200,
+      "scroll": 1200,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "workbook",
+      "layout": [
+        {
+          "page": 1,
+          "id": "wb-start",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 2,
+          "id": "wb-tools",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 3,
+          "id": "wb-task",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 4,
+          "id": "wb-finish",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "h1",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 25
+            }
+          ]
+        },
+        {
+          "selector": ".lede",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 110
+            }
+          ]
+        },
+        {
+          "selector": "strong",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue-Medium",
+              "isCustomFont": false,
+              "glyphCount": 16
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to document",
+          "href": "#main",
+          "valid": true
+        },
+        {
+          "text": "Review index",
+          "href": "../REVIEW_INDEX.html",
+          "valid": true
+        }
+      ],
+      "missingAssets": []
+    },
+    {
+      "name": "workbook",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "workbook",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "workbook",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "workbook",
+      "width": 1200,
+      "viewport": 1200,
+      "scroll": 1200,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "quick-guide",
+      "layout": [
+        {
+          "page": 1,
+          "id": "quick-start",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "h1",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 23
+            }
+          ]
+        },
+        {
+          "selector": ".lede",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 57
+            }
+          ]
+        },
+        {
+          "selector": "strong",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue-Medium",
+              "isCustomFont": false,
+              "glyphCount": 8
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to document",
+          "href": "#main",
+          "valid": true
+        },
+        {
+          "text": "Review index",
+          "href": "../REVIEW_INDEX.html",
+          "valid": true
+        },
+        {
+          "text": "Use the business setup workbook",
+          "href": "workbook-REVIEW.html",
+          "valid": true
+        }
+      ],
+      "missingAssets": []
+    },
+    {
+      "name": "quick-guide",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "quick-guide",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "quick-guide",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "quick-guide",
+      "width": 1200,
+      "viewport": 1200,
+      "scroll": 1200,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "landscape",
+      "layout": [
+        {
+          "page": 1,
+          "id": "matrix",
+          "height": 793.6875,
+          "bodyScroll": 547,
+          "bodyHeight": 547,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 2,
+          "id": "handoff",
+          "height": 793.6875,
+          "bodyScroll": 547,
+          "bodyHeight": 547,
+          "overflow": [],
+          "images": true
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "h1",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 34
+            }
+          ]
+        },
+        {
+          "selector": ".lede",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 86
+            }
+          ]
+        },
+        {
+          "selector": "strong",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue-Medium",
+              "isCustomFont": false,
+              "glyphCount": 10
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to document",
+          "href": "#main",
+          "valid": true
+        },
+        {
+          "text": "Review index",
+          "href": "../REVIEW_INDEX.html",
+          "valid": true
+        }
+      ],
+      "missingAssets": []
+    },
+    {
+      "name": "landscape",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "landscape",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "landscape",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "landscape",
+      "width": 1200,
+      "viewport": 1200,
+      "scroll": 1200,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "component-catalogue",
+      "layout": [
+        {
+          "page": 1,
+          "id": "cat-cover",
+          "height": 1122.515625,
+          "bodyScroll": 877,
+          "bodyHeight": 877,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 2,
+          "id": "cat-pages",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 3,
+          "id": "cat-type",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 4,
+          "id": "cat-colour",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 5,
+          "id": "cat-compact",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 6,
+          "id": "cat-callouts",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 7,
+          "id": "cat-navigation",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 8,
+          "id": "cat-table",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 9,
+          "id": "cat-table-continued",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 10,
+          "id": "cat-relationship",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 11,
+          "id": "cat-flow",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 12,
+          "id": "cat-chart",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 13,
+          "id": "cat-images",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 14,
+          "id": "cat-training",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 15,
+          "id": "cat-digital",
+          "height": 1122.515625,
+          "bodyScroll": 876,
+          "bodyHeight": 876,
+          "overflow": [],
+          "images": true
+        },
+        {
+          "page": 16,
+          "id": "cat-opener",
+          "height": 1122.515625,
+          "bodyScroll": 853,
+          "bodyHeight": 853,
+          "overflow": [],
+          "images": true
+        }
+      ],
+      "fonts": [
+        {
+          "selector": "h1",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 45
+            }
+          ]
+        },
+        {
+          "selector": ".lede",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue",
+              "isCustomFont": false,
+              "glyphCount": 95
+            }
+          ]
+        },
+        {
+          "selector": "strong",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue-Medium",
+              "isCustomFont": false,
+              "glyphCount": 12
+            }
+          ]
+        },
+        {
+          "selector": "em",
+          "fonts": [
+            {
+              "familyName": "Helvetica Neue",
+              "postScriptName": "HelveticaNeue-Italic",
+              "isCustomFont": false,
+              "glyphCount": 35
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to document",
+          "href": "#main",
+          "valid": true
+        },
+        {
+          "text": "Review index",
+          "href": "../REVIEW_INDEX.html",
+          "valid": true
+        },
+        {
+          "text": "Type with a clear job3",
+          "href": "#cat-type",
+          "valid": true
+        },
+        {
+          "text": "Colour with purpose4",
+          "href": "#cat-colour",
+          "valid": true
+        },
+        {
+          "text": "The compact first page5",
+          "href": "#cat-compact",
+          "valid": true
+        },
+        {
+          "text": "A voice for each message6",
+          "href": "#cat-callouts",
+          "valid": true
+        },
+        {
+          "text": "Navigation and sources7",
+          "href": "#cat-navigation",
+          "valid": true
+        },
+        {
+          "text": "Tables that keep reading8",
+          "href": "#cat-table",
+          "valid": true
+        },
+        {
+          "text": "Long tables and numbers9",
+          "href": "#cat-table-continued",
+          "valid": true
+        },
+        {
+          "text": "Relationships and roles10",
+          "href": "#cat-relationship",
+          "valid": true
+        },
+        {
+          "text": "Choices and sequence11",
+          "href": "#cat-flow",
+          "valid": true
+        },
+        {
+          "text": "Charts with evidence12",
+          "href": "#cat-chart",
+          "valid": true
+        },
+        {
+          "text": "Images and annotations13",
+          "href": "#cat-images",
+          "valid": true
+        },
+        {
+          "text": "Practice and answer space14",
+          "href": "#cat-training",
+          "valid": true
+        },
+        {
+          "text": "Useful digital actions15",
+          "href": "#cat-digital",
+          "valid": true
+        },
+        {
+          "text": "A section with presence16",
+          "href": "#cat-opener",
+          "valid": true
+        },
+        {
+          "text": "Tables8",
+          "href": "#cat-table",
+          "valid": true
+        },
+        {
+          "text": "Choices and sequence11",
+          "href": "#cat-flow",
+          "valid": true
+        },
+        {
+          "text": "Annotations, 13",
+          "href": "#cat-images",
+          "valid": true
+        },
+        {
+          "text": "Charts, 12",
+          "href": "#cat-chart",
+          "valid": true
+        },
+        {
+          "text": "Tables, 8",
+          "href": "#cat-table",
+          "valid": true
+        },
+        {
+          "text": "1",
+          "href": "#cat-fn",
+          "valid": true
+        },
+        {
+          "text": "chart and data table on page 12",
+          "href": "#cat-chart",
+          "valid": true
+        },
+        {
+          "text": "Report, Appendix A, page 10",
+          "href": "report-REVIEW.html#appendix",
+          "valid": true
+        },
+        {
+          "text": "Return to the sentence",
+          "href": "#cat-fnref",
+          "valid": true
+        },
+        {
+          "text": "Open the workbook",
+          "href": "workbook-REVIEW.html",
+          "valid": true
+        },
+        {
+          "text": "Pangram Pangram font licence terms",
+          "href": "https://pangrampangram.com/pages/eula",
+          "valid": true
+        }
+      ],
+      "missingAssets": []
+    },
+    {
+      "name": "component-catalogue",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "component-catalogue",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "component-catalogue",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "name": "component-catalogue",
+      "width": 1200,
+      "viewport": 1200,
+      "scroll": 1200,
+      "horizontalOverflow": false
+    }
+  ],
+  "errors": [],
+  "localProof": {
+    "faces": [
+      {
+        "family": "CE Frama Proof",
+        "weight": "400",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "CE Montreal Proof",
+        "weight": "400",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "CE Montreal Proof",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "CE Montreal Proof",
+        "weight": "400",
+        "style": "italic",
+        "status": "loaded"
+      }
+    ],
+    "fonts": [
+      {
+        "selector": "h1",
+        "fonts": [
+          {
+            "familyName": "PP Frama",
+            "postScriptName": "PPFrama-Regular",
+            "isCustomFont": true,
+            "glyphCount": 45
+          }
+        ]
+      },
+      {
+        "selector": ".lede",
+        "fonts": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Regular",
+            "isCustomFont": true,
+            "glyphCount": 95
+          }
+        ]
+      },
+      {
+        "selector": "strong",
+        "fonts": [
+          {
+            "familyName": "PP Neue Montreal Medium",
+            "postScriptName": "PPNeueMontreal-Medium",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ]
+      },
+      {
+        "selector": "em",
+        "fonts": [
+          {
+            "familyName": "PP Neue Montreal",
+            "postScriptName": "PPNeueMontreal-Italic",
+            "isCustomFont": true,
+            "glyphCount": 35
+          }
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "page": 1,
+        "overflow": false,
+        "bodyBottom": 1085.8125,
+        "footerTop": 1112.265625
+      },
+      {
+        "page": 2,
+        "overflow": false,
+        "bodyBottom": 2232.328125,
+        "footerTop": 2258.78125
+      },
+      {
+        "page": 3,
+        "overflow": false,
+        "bodyBottom": 3378.84375,
+        "footerTop": 3405.296875
+      },
+      {
+        "page": 4,
+        "overflow": false,
+        "bodyBottom": 4525.359375,
+        "footerTop": 4551.8125
+      },
+      {
+        "page": 5,
+        "overflow": false,
+        "bodyBottom": 5671.875,
+        "footerTop": 5698.328125
+      },
+      {
+        "page": 6,
+        "overflow": false,
+        "bodyBottom": 6818.390625,
+        "footerTop": 6844.84375
+      },
+      {
+        "page": 7,
+        "overflow": false,
+        "bodyBottom": 7964.90625,
+        "footerTop": 7991.359375
+      },
+      {
+        "page": 8,
+        "overflow": false,
+        "bodyBottom": 9111.421875,
+        "footerTop": 9137.875
+      },
+      {
+        "page": 9,
+        "overflow": false,
+        "bodyBottom": 10257.9375,
+        "footerTop": 10284.390625
+      },
+      {
+        "page": 10,
+        "overflow": false,
+        "bodyBottom": 11404.453125,
+        "footerTop": 11430.90625
+      },
+      {
+        "page": 11,
+        "overflow": false,
+        "bodyBottom": 12550.96875,
+        "footerTop": 12577.421875
+      },
+      {
+        "page": 12,
+        "overflow": false,
+        "bodyBottom": 13697.484375,
+        "footerTop": 13723.9375
+      },
+      {
+        "page": 13,
+        "overflow": false,
+        "bodyBottom": 14844,
+        "footerTop": 14870.453125
+      },
+      {
+        "page": 14,
+        "overflow": false,
+        "bodyBottom": 15990.515625,
+        "footerTop": 16016.96875
+      },
+      {
+        "page": 15,
+        "overflow": false,
+        "bodyBottom": 17137.03125,
+        "footerTop": 17163.484375
+      },
+      {
+        "page": 16,
+        "overflow": false,
+        "bodyBottom": 18283.546875,
+        "footerTop": 18310
+      }
+    ],
+    "export": "HTML and local review screenshots only; no font binaries copied or embedded in PDF."
+  },
+  "tooltipFocused": true,
+  "tooltipEscape": true,
+  "visibleHelp": true,
+  "printAction": true,
+  "download": {
+    "name": "Clarity_Engine_Workbook_Answers.txt",
+    "containsAnswer": true,
+    "containsCheck": true
+  },
+  "externalRequests": []
+}

@@ -1,0 +1,47 @@
+{
+  "desktop": {
+    "overflow": false,
+    "images": true
+  },
+  "skipFocus": true,
+  "documentExample": true,
+  "knowledgeExample": true,
+  "onePressed": true,
+  "dialogOpens": true,
+  "escapeCloses": true,
+  "focusReturns": true,
+  "buttonCloses": true,
+  "faqOpens": true,
+  "fragments": [],
+  "responsive": {
+    "320": {
+      "overflow": false,
+      "images": true
+    },
+    "390": {
+      "overflow": false,
+      "images": true
+    },
+    "550": {
+      "overflow": false,
+      "images": true
+    },
+    "768": {
+      "overflow": false,
+      "images": true
+    },
+    "1024": {
+      "overflow": false,
+      "images": true
+    }
+  },
+  "mobileDialog": true,
+  "errors": [],
+  "externalRequests": [],
+  "forms": 0,
+  "limits": [
+    "System fallback font; final Inter Tight geometry unverified",
+    "No screen-reader or participant trial",
+    "No live booking, form submission or hosting"
+  ]
+}

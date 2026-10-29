@@ -1,0 +1,138 @@
+{
+  "checks": 637,
+  "htmlRoutes": 21,
+  "protectedFiles": 189,
+  "protectedDrift": [],
+  "v7ChangedCopies": [
+    "index.html",
+    "home.css",
+    "README.md"
+  ],
+  "v7IdenticalCopies": [
+    "about.html",
+    "contact.html",
+    "pricing.html",
+    "config.js",
+    "guides.html",
+    "style.css",
+    "site.js",
+    "services.html",
+    "robots.txt",
+    "privacy.html",
+    "resources/chatgpt-cheat-sheet.html",
+    "resources/grok-cheat-sheet.html",
+    "resources/claude-cheat-sheet.html",
+    "resources/gemini-cheat-sheet.html",
+    "resources/copilot-cheat-sheet.html",
+    "resources/resources.css",
+    "blog/index.html",
+    "blog/ai-setup-auckland.html",
+    "blog/better-ai-business-results.html",
+    "blog/which-ai-for-small-business.html",
+    "setups/chatgpt.html",
+    "setups/claude.html",
+    "setups/copilot.html",
+    "setups/gemini.html",
+    "setups/grok.html",
+    "assets/spacegrotesk-OFL.txt",
+    "assets/icon-sun.svg",
+    "assets/launch-pack.svg",
+    "assets/chatgpt.webp",
+    "assets/dm-sans.ttf",
+    "assets/hero-collage.svg",
+    "assets/google-workspace.svg",
+    "assets/PROVENANCE.json",
+    "assets/microsoft-365.png",
+    "assets/copilot.svg",
+    "assets/clarity-engine-logomark.png",
+    "assets/space-grotesk.ttf",
+    "assets/dmsans-OFL.txt",
+    "assets/hero-collage-mobile.svg",
+    "assets/icon-create.svg",
+    "assets/gemini.png",
+    "assets/claude.png",
+    "assets/icon-discover.svg",
+    "assets/discover-work.svg",
+    "assets/icon-test.svg",
+    "assets/grok.svg",
+    "assets/test-together.svg",
+    "assets/business-work.webp",
+    "assets/create-brief.svg",
+    "assets/icon-launch.svg",
+    "assets/team-learning.webp",
+    "assets/favicon.svg",
+    "downloads/clarity-engine-copilot-cheat-sheet.pdf",
+    "downloads/clarity-engine-grok-cheat-sheet.pdf",
+    "downloads/clarity-engine-chatgpt-cheat-sheet.pdf",
+    "downloads/clarity-engine-claude-cheat-sheet.pdf",
+    "downloads/clarity-engine-gemini-cheat-sheet.pdf"
+  ],
+  "pdfFilesPreserved": 5,
+  "contrast": [
+    {
+      "role": "body",
+      "foreground": "#1c1b1f",
+      "background": "#f9f6f0",
+      "ratio": 15.88,
+      "threshold": 4.5
+    },
+    {
+      "role": "nav",
+      "foreground": "#666267",
+      "background": "#f9f6f0",
+      "ratio": 5.55,
+      "threshold": 4.5
+    },
+    {
+      "role": "hero copy",
+      "foreground": "#dedbdf",
+      "background": "#1c1b1f",
+      "ratio": 12.48,
+      "threshold": 4.5
+    },
+    {
+      "role": "white headings and controls",
+      "foreground": "#ffffff",
+      "background": "#1c1b1f",
+      "ratio": 17.13,
+      "threshold": 4.5
+    },
+    {
+      "role": "highlight",
+      "foreground": "#ffd64e",
+      "background": "#1c1b1f",
+      "ratio": 12.22,
+      "threshold": 4.5
+    },
+    {
+      "role": "yellow sections",
+      "foreground": "#1c1b1f",
+      "background": "#ffd64e",
+      "ratio": 12.22,
+      "threshold": 4.5
+    },
+    {
+      "role": "focus on paper",
+      "foreground": "#916600",
+      "background": "#f9f6f0",
+      "ratio": 4.74,
+      "threshold": 3
+    },
+    {
+      "role": "focus on yellow",
+      "foreground": "#916600",
+      "background": "#ffd64e",
+      "ratio": 3.65,
+      "threshold": 3
+    },
+    {
+      "role": "hero focus",
+      "foreground": "#ffd64e",
+      "background": "#1c1b1f",
+      "ratio": 12.22,
+      "threshold": 3
+    }
+  ],
+  "failures": [],
+  "passed": true
+}

@@ -1,0 +1,43 @@
+{
+  "id": "CE-S084-TYPE500",
+  "status": "Review",
+  "date_nz": "2026-10-10",
+  "protected_files": 90,
+  "changed_protected": [],
+  "browser_checks": "BROWSER_CHECKS.json",
+  "readback": [
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-10-84_CE-R084-TYPE500.md",
+      "bytes": 3540,
+      "sha256": "d4afdc06f045353d55efcf09210a612db58566b7095eed7e470ad754430dbf0f"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-84_TYPE500_COMPARISON.md",
+      "bytes": 2338,
+      "sha256": "049d9962a3adeaadb4c2f621c36db7871a59224ccc973fcd119b709d20d7638f"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S084-TYPE500/REVIEW.md",
+      "bytes": 4076,
+      "sha256": "76f8f2ce96d8f38765dc83cef2494be90973537ffe00e4a4170530c04e21f166"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S084-TYPE500/MANIFEST_UPDATE_PENDING.md",
+      "bytes": 2449,
+      "sha256": "154a56e8a114fde5d0148107d4f583cc0d77ab3b052c0464fec1d341be9e1a0d"
+    },
+    {
+      "path": "/Users/admin/.codex/visualizations/2026/10/10/01a12402-1e19-72c3-a474-e3627dbc4273/heading-font-comparison.html",
+      "bytes": 501170,
+      "sha256": "de7725712b6b47a2936519674af82ba4cb1b4aa40c79fdad92652e12ff84b022"
+    }
+  ],
+  "shared_governance": "Not written; pending concurrent-save reconciliation",
+  "git": "No mutations",
+  "limits": [
+    "Font review only",
+    "No family selection or website implementation",
+    "No final brand approval",
+    "No participant or full-site acceptance"
+  ]
+}

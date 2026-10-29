@@ -1,0 +1,56 @@
+{
+  "id": "CE-S075-CLOSEOUT",
+  "date": "2026-10-10",
+  "status": "PASS",
+  "correction_count": 12,
+  "paired_typography_rows": 30,
+  "protected_files_checked": 161,
+  "protected_files_changed": [],
+  "saved_output_readback": {
+    "01_Brand_System/Review/CE-S075/PRECISE_CORRECTIONS.md": {
+      "bytes": 10732,
+      "sha256": "b14e60a462b75868be5578fd5c2ffa76d91b464224ae316b004d68779676847a"
+    },
+    "01_Brand_System/Review/CE-S075/MEASUREMENTS.json": {
+      "bytes": 17573,
+      "sha256": "9fd8126f64af26e26440332569443d950a90c162321e2d5bc4e352ffc38bd55c"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 97775,
+      "sha256": "8c3b1c77fae90df1048d4085157cd766840b2e5b1cdcf136a12a199b10ac273d"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 16372,
+      "sha256": "f2f3e888a21a96f8d6fb0559d4d043711e1b65edf2468f399d019045b5a9ec2d"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 2314,
+      "sha256": "0bd6027a7a6464c919e079575fbeb4e47f621b348993a9486d55e7f8ba0344fa"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 26113,
+      "sha256": "e0eda7fa70413c3ea4542197f2886b0c7438302c59b73abe350d68a63ae61c33"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-75_WEBSITE_TYPE_SPACING_REVIEW.md": {
+      "bytes": 4822,
+      "sha256": "8e8588d78b7942fb1750c46443e8fe05474632af8774a108eda25622ce1663dd"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-75_CE-R075.md": {
+      "bytes": 3804,
+      "sha256": "0d2e568d6e9624b8292bcd5d7a8fed379d5196ad9fc96fddc7dd02dd09758189"
+    }
+  },
+  "checks": [
+    "All new report links resolve.",
+    "All current handover/checkpoint/prompt paths match manifest and index.",
+    "Manifest v1.71 and context v0.72 verified.",
+    "D83/CE-R075 unique; prior CE-S074 close-out preserved.",
+    "No em dashes in saved output/governance prose.",
+    "Recommendation matches gpt-6.1-sol/high available tool metadata."
+  ],
+  "limits": [
+    "No implementation or new render.",
+    "No tests repeated for unchanged website.",
+    "No current Git remote backup verification."
+  ]
+}

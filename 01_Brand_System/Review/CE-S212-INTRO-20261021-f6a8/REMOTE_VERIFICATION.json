@@ -1,0 +1,102 @@
+{
+  "task": "CE-S212-INTRO-20261021-f6a8",
+  "verified_at_utc": "2026-10-21T08:09:32.666078+00:00",
+  "content_commit": "94f5b6190287f53451f3bf450561df9058d3ff0f",
+  "branch": "codex/homepage-intro-preview-20261021-f6a8",
+  "github_ref_api_and_network_tip_match": true,
+  "fresh_network_clone_head_match": true,
+  "full_bytes_sha256_git_blob_utf8_readback": "pass",
+  "files": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "24546f69db015e2d4aa50d886a89a60f61a9c1288830ddcbb91ea55bd53bd13c",
+      "git_blob": "b9dbb8b1ea09e79e37ed2d9e1b626b30dd7ac478",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "a452d1f0319fba8e971225330c298a3410f2409c8507a414dbac86f0f4757fba",
+      "git_blob": "2ea12e400d5b4eb5517dbf44b163aa0680843797",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "ed1d6bc29e25c88370cb4a6e8db398c03bdde755febd2dcdb408bfc11e502d7c",
+      "git_blob": "b19e274d2b1d790b9bd1938e1ae8c1159f0c77b3",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "c625b78c201357b9e9a87bda1de7b83e10bb1cd6846af24a47d961f2a4105d0d",
+      "git_blob": "21458e77c36b6f9a9be04590f74b8db4f7b3be30",
+      "exact_restore": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "229262932fa0cd31005d3865340e88124ab465937ae585e88d17852a9ad6127d",
+      "git_blob": "b305d580c3861ca274de42d5f18652c37b258d97",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-21-212-f6a8_OPENING_PARAGRAPH_PREVIEW.md",
+      "sha256": "aef32a36f273dd11da44b62f5d58aa48ba126565d4ceba1e0cbd2f08ad013f34",
+      "git_blob": "8a1788e748c8d2c4b9d3c9f7bf0ce127d398768f",
+      "exact_restore": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-21-212-f6a8_OPENING_PARAGRAPH_DECISION.md",
+      "sha256": "2380fe81b99f0c51fd2a9891c17a56e28a601b7647b0dafc0c0aca12025c32e9",
+      "git_blob": "73012b009b23896891933d189ddd559f90ebabc9",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/RECOMMENDATION.md",
+      "sha256": "a0ade190da8231518afcd8229250b0257c81e853f1a6a23ef517a5a83dd56cf3",
+      "git_blob": "88957c6fe0ce16ec6c231caba7f09c56e40af327",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/BACKGROUND_REVIEW.md",
+      "sha256": "0586e2de29ded7cc3e010d7441eb6b2ed681c21a00ca370f7a209331e26b5eb6",
+      "git_blob": "14f264a01e5544e18e332bdffb01f3f917f576ce",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/checks/BASELINE.json",
+      "sha256": "fd6cd3e865cdd839287b96ee4e54e4b39f3bfff56aed3588fbb4000b2cd046ea",
+      "git_blob": "38058430bd89e6b6fce19d9a3cb544aa7d04b7e7",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/checks/PROPOSAL.json",
+      "sha256": "acf50a0c67615f7a4075af983a59db063ab84af1ed21f693bb367ab99f1697f6",
+      "git_blob": "4db8bea66f133335f295e892bcc17c48e53405e5",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/checks/BROWSER_CHECKS.json",
+      "sha256": "29c4f09d7f8c7605d06534505ba86d0146d49577616d96644d340a90171e8c8a",
+      "git_blob": "855ecf611c8651807a7c4f288fd9041f334ecfe3",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/checks/FINAL_CHECKS.json",
+      "sha256": "ab35ffadae718ae53977484a12f1f694c7f2a0532e232a108fc143ba4341b7fd",
+      "git_blob": "ac8fa09590e6fed125abe133a91a7da1dbda508d",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/INCLUSION.json",
+      "sha256": "bfabee3b5e5345771b9b1781f680f52fef870b33dd1704ef097efc16c41fc000",
+      "git_blob": "ba376cc720d466ca21a5c732e4f498305d9c85a1",
+      "exact_restore": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S212-INTRO-20261021-f6a8/PREFLIGHT.json",
+      "sha256": "051b9416ad725bd108e6399d15261c8d9aad81e472765f09382162c0d2bc8f7f",
+      "git_blob": "19016cede823c848b7b1bc703100f974bbefcec4",
+      "exact_restore": true
+    }
+  ],
+  "limit": "Only named neutral records/current additions saved; HTML previews/screenshots/website/assets/history/helpers/private/unrelated remainder local. Not full backup."
+}

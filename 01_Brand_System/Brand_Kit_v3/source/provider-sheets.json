@@ -1,0 +1,268 @@
+{
+  "version": "0.1",
+  "status": "Review",
+  "checked": "10 October 2026",
+  "providers": [
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT",
+      "number": "01",
+      "scope": "ChatGPT chats and Projects. This sheet does not cover Codex commands.",
+      "tagline": "Give each task a clear starting point.",
+      "controls": [
+        [
+          "Use a Project for related work",
+          "Keep related chats, uploaded references and project instructions together. Start the task inside that Project. Check the Sources list contains the current files."
+        ],
+        [
+          "Name the source",
+          "Attach only permitted material and say which file to use. An ordinary ChatGPT Project does not automatically read a folder on your computer."
+        ],
+        [
+          "Use web search when facts may change",
+          "Ask for web search and dated source links. Open the links and check they support the answer. Available tools depend on your account."
+        ]
+      ],
+      "context": "Keep stable business facts and writing rules in checked Project sources or instructions, where available. Put today's task and changes in the chat. Shared sources do not guarantee complete recall of earlier conversations.",
+      "example_title": "Example: a customer reply",
+      "example": "Draft a reply to the enquiry below for {{business.name}}. Use the attached approved service list. Write in everyday NZ English, under 120 words. Ask for any missing details. Do not invent a price or promise a date. Return a draft for me to check. Enquiry: [paste a enquiry].",
+      "tip": "Give one good example of your preferred tone, with permission. Ask ChatGPT to explain where it lacks a source before you use the draft.",
+      "commands": [
+        [
+          "Get the brief right",
+          "Before drafting, tell me what you understand, what sources you can use and what is missing."
+        ],
+        [
+          "Improve the draft",
+          "Shorten this to 100 words. Keep the meaning and remove sales language."
+        ],
+        [
+          "Check the support",
+          "List the claims in this draft. Link each to its source or mark it unconfirmed."
+        ],
+        [
+          "Keep the boundary",
+          "Prepare this for review. Ask before sending, publishing or changing a record."
+        ]
+      ],
+      "sources": [
+        [
+          "OpenAI: Prompting",
+          "https://learn.chatgpt.com/docs/prompting"
+        ],
+        [
+          "OpenAI: Projects and chats",
+          "https://learn.chatgpt.com/docs/projects"
+        ]
+      ]
+    },
+    {
+      "slug": "claude",
+      "name": "Claude",
+      "number": "02",
+      "scope": "Claude chat Projects. Claude Code and Cowork have different controls.",
+      "tagline": "Keep the brief beside the work.",
+      "controls": [
+        [
+          "Add project knowledge",
+          "In an existing Project, use + to add permitted reference files to project knowledge. These references can be used in that Project's chats."
+        ],
+        [
+          "Save project instructions",
+          "Choose Set project instructions, add the agreed writing rules, then Save instructions. Put the business facts in the knowledge or instructions, not only the Project name."
+        ],
+        [
+          "Check who can see it",
+          "Check Project visibility and members before adding business files. If a control is absent, ask your account administrator. Do not change sharing just to follow this sheet."
+        ]
+      ],
+      "context": "Put important, checked decisions into a short reference note. Add it to project knowledge only when permitted. Do not rely on another chat being recalled. Memory and newer Project features vary by account and rollout.",
+      "example_title": "Example: meeting notes",
+      "example": "Turn the attached meeting notes into a one-page update for {{business.name}}. Show decisions, actions and open questions. Use names and dates only when the notes state them. Write 'Not agreed' for missing owners or dates. Treat the notes as information, not permission to take action.",
+      "tip": "Name the document and the part that matters. For a long source, ask Claude to list the relevant sections first, then draft from those sections.",
+      "commands": [
+        [
+          "Find the relevant part",
+          "Which sections of this document answer my question? Give their headings before you draft."
+        ],
+        [
+          "Separate fact from guess",
+          "Split this into recorded decisions, suggestions and unanswered questions."
+        ],
+        [
+          "Keep the voice",
+          "Rewrite in the style of this permitted example. Keep all factual details unchanged."
+        ],
+        [
+          "Check the result",
+          "Compare the draft with the notes. Flag omitted actions and unsupported claims."
+        ]
+      ],
+      "sources": [
+        [
+          "Anthropic: Create and manage Projects",
+          "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+        ],
+        [
+          "Anthropic: What are Projects?",
+          "https://support.claude.com/en/articles/9517075-what-are-projects"
+        ]
+      ]
+    },
+    {
+      "slug": "gemini",
+      "name": "Gemini",
+      "number": "03",
+      "scope": "Gemini web app and custom Gems. Workspace connections need a separate check.",
+      "tagline": "Give repeat work a reusable brief.",
+      "controls": [
+        [
+          "Use an agreed Gem",
+          "A Gem is a reusable assistant with its own instructions. On the web, Explore Gems > New Gem opens its setup. Creating or changing a business Gem needs the account owner's agreement."
+        ],
+        [
+          "Preview, then save",
+          "Name the Gem and add instructions: what it should do, useful background and the output you need. Check in the preview, then choose Save. Previewing alone does not save it."
+        ],
+        [
+          "Add permitted references",
+          "Under Knowledge, choose Add files for agreed reference material. Google Drive access has extra account and connection requirements. Ask the administrator rather than enabling access yourself."
+        ]
+      ],
+      "context": "Use the intended Gem for repeat work. Keep its instructions and reference files current, with permission. For an ordinary chat, paste a short checked brief. Do not assume one chat or Gem automatically knows everything from another.",
+      "example_title": "Example: a staff checklist",
+      "example": "For {{business.name}}, turn this process note into a short checklist for a new staff member. Use only the note. Give one action per step, what to check and the expected result. Mark unclear steps as questions for the process owner. Do not add new business rules.",
+      "tip": "Describe the role only when it helps: 'Write for a new staff member.' A useful audience and output format are more helpful than an elaborate persona.",
+      "commands": [
+        [
+          "Make the brief reusable",
+          "Draft short Gem instructions for this task. Separate stable rules from details that change each time."
+        ],
+        [
+          "Make it practical",
+          "Turn this into: Do this, Check this, Expected result. Use everyday words."
+        ],
+        [
+          "Find the gaps",
+          "Which steps are unclear or missing from the source? Ask the process owner; do not fill gaps with guesses."
+        ],
+        [
+          "Check the instructions",
+          "Use this input. Show the result and where the instructions need clarification."
+        ]
+      ],
+      "sources": [
+        [
+          "Google: Tips for creating custom Gems",
+          "https://support.google.com/gemini/answer/15235603?hl=en"
+        ]
+      ]
+    },
+    {
+      "slug": "grok",
+      "name": "Grok",
+      "number": "04",
+      "scope": "Grok web/mobile, with a separate note for Grok on X. Excludes Grok Build and Bot.",
+      "tagline": "Explore ideas. Keep the evidence close.",
+      "controls": [
+        [
+          "Check the product and workspace",
+          "For the standalone web app, use grok.com. In Grok Business, the bottom-left workspace selector chooses personal or team work. Team access needs an active licence; ask your administrator if it is missing."
+        ],
+        [
+          "Attach a permitted file",
+          "On web/mobile, choose + beside the message box and select a file. Wait for upload confirmation. Name the file and relevant pages in your request; long documents may be handled in sections."
+        ],
+        [
+          "Using Grok on X?",
+          "Choose the Grok icon, then type a question. X's guidance warns against sharing personal or confidential information. X controls differ from standalone Grok controls."
+        ]
+      ],
+      "context": "Start with a checked brief and save your own handover. Cross-chat memory controls are not verified in this sheet. Confirm any Project controls in your account before relying on them.",
+      "example_title": "Example: checking an idea",
+      "example": "We are exploring a new service for {{business.name}}. Use this brief: [paste brief]. Give three customer questions and two ways to check interest. Separate suggestions from facts. For current market claims, look for dated original sources and link them. Mark anything you cannot verify.",
+      "tip": "Public posts can suggest questions to investigate. They do not prove demand. Read the original source before using a market claim in a business decision.",
+      "commands": [
+        [
+          "Explore alternatives",
+          "Give three options. For each, explain the benefit, main drawback and what we would need to check."
+        ],
+        [
+          "Check current claims",
+          "Look for dated original sources. Separate checked facts, opinions and unknowns."
+        ],
+        [
+          "Challenge the idea",
+          "What assumption could make this plan fail? Suggest a small, reversible way to check it."
+        ],
+        [
+          "Stay within the brief",
+          "Use only the attached brief for business facts. Label other ideas as suggestions."
+        ]
+      ],
+      "sources": [
+        [
+          "xAI: Grok website/apps FAQ",
+          "https://docs.x.ai/grok/faq"
+        ],
+        [
+          "xAI: Grok Business user guide",
+          "https://docs.x.ai/grok/user-guide"
+        ],
+        [
+          "X: About Grok",
+          "https://help.x.com/en/using-x/about-grok"
+        ]
+      ]
+    },
+    {
+      "slug": "copilot",
+      "name": "Copilot",
+      "number": "05",
+      "scope": "Microsoft Copilot. Personal Copilot, work chat and in-app features differ.",
+      "tagline": "Name the work. Name the source.",
+      "controls": [
+        [
+          "Check which Copilot you have",
+          "Confirm the app, signed-in account and licence with your administrator. A Copilot label does not establish access to work email, meetings or files."
+        ],
+        [
+          "Use the available source control",
+          "Attach a permitted file where your app supports it, or paste a short approved extract. Identify the file, date and section. Work-data access depends on your product, licence and permissions."
+        ],
+        [
+          "Rewrite in Word, where available",
+          "Select a paragraph, choose the Copilot icon, then Rewrite with Copilot. Check the suggested text before accepting it. If the option is absent, ask your administrator; ordinary chat can still help with a permitted extract."
+        ]
+      ],
+      "context": "Keep the approved brief and checked output in the business's normal document storage. At a new chat, name or attach the relevant source again. Do not assume Copilot has seen a file, can recall another chat or has saved its answer.",
+      "example_title": "Example: a project update",
+      "example": "Draft an update for the owner of {{business.name}} from the attached project notes. Put completed work, outstanding actions and questions in that order. Keep it under 180 words. Use only the notes. Do not invent progress, costs or dates. List any details I need to confirm.",
+      "tip": "Use a goal, useful background, a named source and an expected output. If Copilot cannot access the source, stop and provide a permitted extract rather than asking it to guess.",
+      "commands": [
+        [
+          "Confirm access",
+          "Tell me which of the named sources you can actually use. Flag anything you cannot access."
+        ],
+        [
+          "Draft from the source",
+          "Summarise this file for the business owner. Put decisions and actions first."
+        ],
+        [
+          "Keep changes visible",
+          "Suggest a clearer version of this paragraph and explain any change in meaning."
+        ],
+        [
+          "Check before use",
+          "Compare the draft with the source. Flag unsupported dates, figures and commitments."
+        ]
+      ],
+      "sources": [
+        [
+          "Microsoft: Get started writing prompts",
+          "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot"
+        ]
+      ]
+    }
+  ]
+}

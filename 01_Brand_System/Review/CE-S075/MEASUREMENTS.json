@@ -1,0 +1,812 @@
+{
+  "id": "CE-WEB-TYPE-075-EVIDENCE",
+  "date": "2026-10-10",
+  "timezone": "Pacific/Auckland",
+  "method": "Manual structured transcription of read-only browser getComputedStyle observations in this session. Both sources measured through the same preview tab at identical requested viewports. FontFaceSet status loaded. Initial reference read at 1912px excluded. Numeric values are CSS pixels, not image pixels.",
+  "reference": "https://www.clarvos.com/",
+  "implementation": "http://127.0.0.1:8896/index.html",
+  "selectors": {
+    "hero": [
+      ".main-hero_heading h1",
+      "#hero-heading"
+    ],
+    "heroCopy": [
+      ".main-hero_paragraph-wrap p",
+      ".v6-hero-copy p"
+    ],
+    "heroButton": [
+      ".main-hero_comp a",
+      ".v6-hero-copy a"
+    ],
+    "overviewTitle": [
+      ".main-cards_heading-wrap h3",
+      "#overview-heading"
+    ],
+    "overviewCopy": [
+      ".main-cards_paragrap-wrap p",
+      ".overview-copy"
+    ],
+    "how": [
+      ".main-cards_label p",
+      ".how-label"
+    ],
+    "cardTitle": [
+      ".mais-cards_pill-wrap h3",
+      ".process-card h3"
+    ],
+    "cardBody": [
+      ".main-cards_grid-wrap p",
+      ".process-card p"
+    ],
+    "featureTag": [
+      ".feature_tag_content .text-size-huge",
+      ".process-tag"
+    ],
+    "featureBody": [
+      ".feature-card_component h2",
+      ".process-copy>p"
+    ]
+  },
+  "typography": [
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "hero",
+      "reference": {
+        "family": "Ppframa",
+        "size": 71.28,
+        "line_height": 85.536,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 71.28,
+        "line_height": 85.536,
+        "weight": 400,
+        "letter_spacing_px": -3.2076
+      }
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "heroCopy",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 19.44,
+        "line_height": 27.216,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 19.44,
+        "line_height": 27.216,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "heroButton",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 12.96,
+        "line_height": 12.96,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 19.44,
+        "line_height": 27.216,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "overviewTitle",
+      "reference": {
+        "family": "Ppframa",
+        "size": 45.36,
+        "line_height": 54.432,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 45.36,
+        "line_height": 54.432,
+        "weight": 400,
+        "letter_spacing_px": -1.134
+      }
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "overviewCopy",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 19.44,
+        "line_height": 27.216,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 19.44,
+        "line_height": 27.216,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "how",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 25.92,
+        "line_height": 36.288,
+        "weight": 500,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 25.92,
+        "line_height": 36.288,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "cardTitle",
+      "reference": {
+        "family": "Ppframa",
+        "size": 19.44,
+        "line_height": 25.272,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 19.44,
+        "line_height": 25.272,
+        "weight": 400,
+        "letter_spacing_px": -0.2916
+      }
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "cardBody",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 16.2,
+        "line_height": 22.68,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 14.58,
+        "line_height": 21.87,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "featureTag",
+      "reference": {
+        "family": "Ppframa",
+        "size": 19.44,
+        "line_height": 25.272,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 19.44,
+        "line_height": 25.272,
+        "weight": 400,
+        "letter_spacing_px": -0.2916
+      }
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        1000
+      ],
+      "content_width_css_px": 1425,
+      "role": "featureBody",
+      "reference": {
+        "family": "Ppframa",
+        "size": 19.44,
+        "line_height": 25.272,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 19.44,
+        "line_height": 25.272,
+        "weight": 400,
+        "letter_spacing_px": -0.2916
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "hero",
+      "reference": {
+        "family": "Ppframa",
+        "size": 80,
+        "line_height": 96,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 80,
+        "line_height": 96,
+        "weight": 400,
+        "letter_spacing_px": -3.6
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "heroCopy",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 16,
+        "line_height": 22.4,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 16,
+        "line_height": 22.4,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "heroButton",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 16,
+        "line_height": 16,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 18,
+        "line_height": 25.2,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "overviewTitle",
+      "reference": {
+        "family": "Ppframa",
+        "size": 48,
+        "line_height": 57.6,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 48,
+        "line_height": 57.6,
+        "weight": 400,
+        "letter_spacing_px": -2.4
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "overviewCopy",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 16,
+        "line_height": 22.4,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 20,
+        "line_height": 28,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "how",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 28,
+        "line_height": 39.2,
+        "weight": 500,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 24,
+        "line_height": 33.6,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "cardTitle",
+      "reference": {
+        "family": "Ppframa",
+        "size": 20,
+        "line_height": 26,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 20,
+        "line_height": 26,
+        "weight": 400,
+        "letter_spacing_px": -0.3
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "cardBody",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 20,
+        "line_height": 28,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 18,
+        "line_height": 26.1,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "featureTag",
+      "reference": {
+        "family": "Ppframa",
+        "size": 20,
+        "line_height": 26,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 20,
+        "line_height": 27,
+        "weight": 400,
+        "letter_spacing_px": -0.3
+      }
+    },
+    {
+      "viewport_css_px": [
+        768,
+        1000
+      ],
+      "content_width_css_px": 753,
+      "role": "featureBody",
+      "reference": {
+        "family": "Ppframa",
+        "size": 20,
+        "line_height": 26,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 20,
+        "line_height": 26,
+        "weight": 400,
+        "letter_spacing_px": -0.6
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "hero",
+      "reference": {
+        "family": "Ppframa",
+        "size": 40,
+        "line_height": 48,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 40,
+        "line_height": 48,
+        "weight": 400,
+        "letter_spacing_px": -2
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "heroCopy",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 16,
+        "line_height": 22.4,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 16,
+        "line_height": 22.4,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "heroButton",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 16,
+        "line_height": 16,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 18,
+        "line_height": 25.2,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "overviewTitle",
+      "reference": {
+        "family": "Ppframa",
+        "size": 32,
+        "line_height": 38.4,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 32,
+        "line_height": 38.4,
+        "weight": 400,
+        "letter_spacing_px": -1.6
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "overviewCopy",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 16,
+        "line_height": 22.4,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 16,
+        "line_height": 22.4,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "how",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 24,
+        "line_height": 28.8,
+        "weight": 500,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 24,
+        "line_height": 33.6,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "cardTitle",
+      "reference": {
+        "family": "Ppframa",
+        "size": 18,
+        "line_height": 24.3,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 20,
+        "line_height": 26,
+        "weight": 400,
+        "letter_spacing_px": -0.3
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "cardBody",
+      "reference": {
+        "family": "Inter 18 Pt",
+        "size": 18,
+        "line_height": 25.2,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 16,
+        "line_height": 23.2,
+        "weight": 400,
+        "letter_spacing_px": 0
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "featureTag",
+      "reference": {
+        "family": "Ppframa",
+        "size": 18,
+        "line_height": 24.3,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 18,
+        "line_height": 24.3,
+        "weight": 400,
+        "letter_spacing_px": -0.27
+      }
+    },
+    {
+      "viewport_css_px": [
+        390,
+        1000
+      ],
+      "content_width_css_px": 375,
+      "role": "featureBody",
+      "reference": {
+        "family": "Ppframa",
+        "size": 18,
+        "line_height": 24.3,
+        "weight": 400,
+        "letter_spacing": "normal"
+      },
+      "v6": {
+        "family": "DM Sans",
+        "size": 18,
+        "line_height": 24.3,
+        "weight": 400,
+        "letter_spacing_px": -0.54
+      }
+    }
+  ],
+  "geometry": {
+    "desktop_1440": {
+      "hero_copy_width": [
+        487.52,
+        479.52
+      ],
+      "overview_copy_width": [
+        812.53,
+        842.39
+      ],
+      "card_padding": [
+        "32.4px 37.26px",
+        "32.4px 23.328px"
+      ],
+      "card_height_first": [
+        194.34,
+        187.53
+      ],
+      "hero_button_padding": [
+        "19.44px 25.92px",
+        "18.144px 28.512px"
+      ],
+      "card_body_width": [
+        210.8,
+        151.59
+      ]
+    },
+    "tablet_768": {
+      "first_feature_copy_width": [
+        521.63,
+        689
+      ],
+      "card_gap": [
+        20.8,
+        24
+      ],
+      "hero_button_padding": [
+        "24px 32px",
+        "16px 24px"
+      ],
+      "card_body_width": [
+        256,
+        187.16
+      ]
+    },
+    "phone_390": {
+      "hero_copy_padding_top": [
+        40,
+        32
+      ],
+      "overview_card_icon_size": [
+        48,
+        40
+      ],
+      "overview_card_pill_gap": [
+        20,
+        14
+      ],
+      "overview_card_pill_padding": [
+        "8px 8px 8px 24px",
+        "8px 10px 8px 24px"
+      ],
+      "overview_card_pill_height": [
+        64,
+        56
+      ],
+      "first_card_height": [
+        178.38,
+        172
+      ],
+      "feature_tag_gap": [
+        20,
+        18
+      ],
+      "feature_tag_icon_size": [
+        48,
+        40
+      ],
+      "sun_size": [
+        44.8,
+        44
+      ],
+      "hero_button_padding": [
+        "22.4px 25.6px",
+        "16px 24px"
+      ],
+      "card_body_width": [
+        208,
+        166.36
+      ]
+    }
+  },
+  "geometry_order": "Each pair is [reference, v6]. First matching element measured.",
+  "limits": [
+    "Computed families are CSS declarations; no independent glyph raster identity test.",
+    "Live reference uses animated split text and a changed CTA experiment. Do not use live child coordinates, animated heights or exact button widths as saved-reference acceptance targets.",
+    "Reference card text and v6 h3 include different wrapper structures. Font size/line-height comparisons use text elements; pill dimensions use wrapper elements separately.",
+    "Viewport overrides reset; local preview URL restored.",
+    "No font downloaded, licensed, installed or changed."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "Instrument Sans": {
+    "file": "01_Brand_System/Website_Mockup_v7/assets/fonts/instrument-sans.ttf",
+    "names": {
+      "1": "Instrument Sans",
+      "2": "Regular",
+      "5": "Version 1.000;gftools[0.9.28]",
+      "6": "InstrumentSans-Regular"
+    },
+    "axes": [
+      {
+        "tag": "wdth",
+        "min": 75.0,
+        "default": 100.0,
+        "max": 100.0
+      },
+      {
+        "tag": "wght",
+        "min": 400.0,
+        "default": 400.0,
+        "max": 700.0
+      }
+    ]
+  },
+  "Satoshi": {
+    "file": "01_Brand_System/Website_Mockup_v7/assets/fonts/satoshi-500.woff2",
+    "sha256": "af02a72246f53ad49c44a591921edbd39ec8258a03d8cc2e0532aa1e497e85b4",
+    "declaration": "Static 500, same bytes as official CE-S086 record; actual browser face recorded in BROWSER_CHECKS.json",
+    "woff2_tables": [
+      "FFTM",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "gasp",
+      "glyf",
+      "loca",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "static_confirmed": "No fvar variation table in WOFF2 directory; supplied 500 face and actual loaded family confirmed separately."
+  },
+  "inspection": "Built-in TTF table reader; fontTools unavailable in bundled and system Python. No package installed."
+}

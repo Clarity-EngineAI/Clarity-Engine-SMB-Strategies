@@ -1,0 +1,295 @@
+{
+  "http": 200,
+  "responsive": {
+    "320": {
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    "390": {
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    "640": {
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    "768": {
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    "880": {
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    "1024": {
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    "1440": {
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    }
+  },
+  "routes": [
+    {
+      "route": "index.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "index.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "index.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "privacy.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "privacy.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "privacy.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/index.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/index.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/index.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/chatgpt.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/claude.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/gemini.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/grok.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "setups/copilot.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/ai-setup-auckland.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/ai-setup-auckland.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/ai-setup-auckland.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/which-ai-for-small-business.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/which-ai-for-small-business.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/which-ai-for-small-business.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/better-ai-business-results.html",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/better-ai-business-results.html",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    },
+    {
+      "route": "blog/better-ai-business-results.html",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "clipped": []
+    }
+  ],
+  "interactions": {
+    "skip": true,
+    "sales": "More consistent sales follow-through.",
+    "operations": "More consistent work across the team.",
+    "knowledge": "Better access to the knowledge you already have.",
+    "bookingPreviewAndFocusLoop": true,
+    "formValidationAndHonestStatus": true,
+    "faq": true,
+    "mobileMenu": true,
+    "reducedMotion": true,
+    "bookingConfiguration": true,
+    "noJavascriptReadable": true
+  },
+  "errors": [],
+  "failed": [],
+  "external": [],
+  "storage": {
+    "local": 0,
+    "session": 0,
+    "cookies": ""
+  },
+  "linksChecked": 26
+}

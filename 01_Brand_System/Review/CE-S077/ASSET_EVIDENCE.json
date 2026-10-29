@@ -1,0 +1,236 @@
+{
+  "id": "CE-WEB-ASSET-077",
+  "version": "1.0",
+  "status": "Review",
+  "date": "2026-10-10",
+  "timezone": "Pacific/Auckland",
+  "scope": "Filesystem inventory under the authoritative root; no external account, user-wide font search or archive extraction. Permissions are recorded evidence, not publication clearance.",
+  "font_files": [
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/dm-sans.ttf",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "bytes": 48280
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-58_ORIGINALS/01_Brand_System/Website_Mockup_v3/assets/space-grotesk.ttf",
+      "sha256": "3e756954468ff1cb302dae0414262e72f76a67d87bef3fa1f3226cd0fb9b2d85",
+      "bytes": 69308
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/dm-sans.ttf",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "bytes": 48280
+    },
+    {
+      "path": "01_Brand_System/Brand_Kit_v3/assets/space-grotesk.ttf",
+      "sha256": "3e756954468ff1cb302dae0414262e72f76a67d87bef3fa1f3226cd0fb9b2d85",
+      "bytes": 69308
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Brand_Kit_v3/assets/dm-sans.ttf",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "bytes": 48280
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Brand_Kit_v3/assets/space-grotesk.ttf",
+      "sha256": "3e756954468ff1cb302dae0414262e72f76a67d87bef3fa1f3226cd0fb9b2d85",
+      "bytes": 69308
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/dm-sans.ttf",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "bytes": 48280
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S062/originals/Website_Mockup_v3/assets/space-grotesk.ttf",
+      "sha256": "3e756954468ff1cb302dae0414262e72f76a67d87bef3fa1f3226cd0fb9b2d85",
+      "bytes": 69308
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/assets/dm-sans.ttf",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "bytes": 48280
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v3/assets/space-grotesk.ttf",
+      "sha256": "3e756954468ff1cb302dae0414262e72f76a67d87bef3fa1f3226cd0fb9b2d85",
+      "bytes": 69308
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/baskervville-italic.ttf",
+      "sha256": "279ff53ed5c733efabb206345af87face1c137b8ab2667298d6cf228ebffbf01",
+      "bytes": 114676
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/baskervville.ttf",
+      "sha256": "a08bcf988383b344aacfd34365a8cd408a4a9665caaf19dc0d716a93833a0fa7",
+      "bytes": 140076
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/commissioner.ttf",
+      "sha256": "db01279a6eb8676ee62675a4d7e5edbfe5f08fbc109358e2f49760b70c0447d3",
+      "bytes": 742232
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/dm-sans.ttf",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "bytes": 48280
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v4/assets/space-grotesk.ttf",
+      "sha256": "3e756954468ff1cb302dae0414262e72f76a67d87bef3fa1f3226cd0fb9b2d85",
+      "bytes": 69308
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/dm-sans.ttf",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "bytes": 48280
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v5/assets/space-grotesk.ttf",
+      "sha256": "3e756954468ff1cb302dae0414262e72f76a67d87bef3fa1f3226cd0fb9b2d85",
+      "bytes": 69308
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/dm-sans.ttf",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "bytes": 48280
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/space-grotesk.ttf",
+      "sha256": "3e756954468ff1cb302dae0414262e72f76a67d87bef3fa1f3226cd0fb9b2d85",
+      "bytes": 69308
+    }
+  ],
+  "v6_font_identity": [
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/dm-sans.ttf",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "name_table": {
+        "1": [
+          "DM Sans"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 4.004;gftools[0.9.30]"
+        ],
+        "6": [
+          "DMSans-Regular"
+        ]
+      },
+      "variable_fvar_table": false
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/space-grotesk.ttf",
+      "sha256": "3e756954468ff1cb302dae0414262e72f76a67d87bef3fa1f3226cd0fb9b2d85",
+      "name_table": {
+        "1": [
+          "Space Grotesk"
+        ],
+        "2": [
+          "Bold"
+        ],
+        "5": [
+          "Version 2.000"
+        ],
+        "6": [
+          "SpaceGrotesk-Bold"
+        ]
+      },
+      "variable_fvar_table": false
+    }
+  ],
+  "v6_notices": [
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "ofl_1_1": true
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/spacegrotesk-OFL.txt",
+      "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72",
+      "ofl_1_1": true
+    }
+  ],
+  "logo_source_byte_match": true,
+  "provenance_matches_s073": true,
+  "svg_text": [
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/hero-collage.svg",
+      "sha256": "6719b715ddb08192508aeabfaafd41a32624d650b7bf250c38fd14058e60b992",
+      "font_families": [
+        "Arial,sans-serif"
+      ],
+      "external_http_image_hrefs": []
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/hero-collage-mobile.svg",
+      "sha256": "d3d5e95cbc6b110fa82240cb1cbe14d729c1c3d74a0c73ece8cc1f6bab0d9344",
+      "font_families": [
+        "Arial,sans-serif"
+      ],
+      "external_http_image_hrefs": []
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/discover-work.svg",
+      "sha256": "ffb4a55ec599eae0958a5f95795a97e17393ea8dd2b750b784ed3475503aac7e",
+      "font_families": [
+        "Arial,sans-serif"
+      ],
+      "external_http_image_hrefs": []
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/create-brief.svg",
+      "sha256": "576b54837869de4c771517fd8d2845570c611ed6e72bd2f7a760d18f0cbc2604",
+      "font_families": [
+        "Arial,sans-serif"
+      ],
+      "external_http_image_hrefs": []
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/test-together.svg",
+      "sha256": "c57173536473997a7d2441692b54aa4e3f30d401bddb343bf205fed8dfaa6947",
+      "font_families": [
+        "Arial,sans-serif"
+      ],
+      "external_http_image_hrefs": []
+    },
+    {
+      "path": "01_Brand_System/Website_Mockup_v6/assets/launch-pack.svg",
+      "sha256": "c72840d394a099171fb2489a43a233189b0c9f32f66bfe0053855ddb5e1aea4e",
+      "font_families": [
+        "Arial,sans-serif"
+      ],
+      "external_http_image_hrefs": []
+    }
+  ],
+  "route_adoption": "PP Frama Regular selected by Brad; companion pending",
+  "pp_frama_entitlement": "STATUS: NOT CONFIRMED",
+  "inter_assets_supplied": false,
+  "s076_baseline_differences_before_work": [],
+  "protected_files": 179,
+  "limits": [
+    "SFNT name metadata is not an independent glyph comparison.",
+    "No font acquired or installed; no font substitution or website revision.",
+    "Source URLs and filenames do not establish proprietary entitlement.",
+    "Third-party marks preserved; publication rights not audited."
+  ],
+  "heading_choice_evidence": "Current user reply: PP framer regular. Recorded as PP Frama Regular from the named route under review.",
+  "companion_recommendation": "Instrument Sans Regular/Medium; proposal only",
+  "companion_alternative": "Manrope; proposal only",
+  "primary_sources_checked": [
+    "https://pangrampangram.com/pages/eula",
+    "https://pangrampangram.com/pages/faq",
+    "https://raw.githubusercontent.com/rsms/inter/master/LICENSE.txt",
+    "https://rsms.me/inter/",
+    "https://github.com/Instrument/instrument-sans",
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/OFL.txt",
+    "https://github.com/google/fonts/blob/main/ofl/manrope/FONTLOG.txt"
+  ],
+  "access_limits": [
+    "Fontshare Satoshi family/licence pages required JavaScript; licence not established.",
+    "https://github.com/sharanda/manrope returned 404; official Google Fonts record readable."
+  ]
+}

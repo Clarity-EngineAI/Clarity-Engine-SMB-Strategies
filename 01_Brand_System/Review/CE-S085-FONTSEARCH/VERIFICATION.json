@@ -1,0 +1,45 @@
+{
+  "id": "CE-S085-FONTSEARCH",
+  "status": "Review",
+  "date_nz": "2026-10-10",
+  "protected_files": 129,
+  "changed_protected": [],
+  "readback": [
+    {
+      "path": "01_Brand_System/Review/CE-S085-FONTSEARCH/REVIEW.md",
+      "bytes": 3925,
+      "sha256": "81d863de2993d4195e35bbf725c5c3314488c43a5aa7eb09018fa273292576b7"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S085-FONTSEARCH/SOURCE_CHECKS.json",
+      "bytes": 1087,
+      "sha256": "ebc682016326fd2bbb5d1f4e3cf1eac89dc1e2d48e44c26fbdaa0a1df89c32a2"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S085-FONTSEARCH/MANIFEST_UPDATE_PENDING.md",
+      "bytes": 1693,
+      "sha256": "d35eeecfbd9fb0df463e17a4a34ff2bc9147fb3db4d4dac6df413ac166f676bc"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S085-FONTSEARCH/PRESERVATION_BASELINE.json",
+      "bytes": 21492,
+      "sha256": "ce6c7fec95b80bdbbea23e38b2f2b510ab085f46b1fb095ae7d345ba8cf22da4"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-85_FONTSEARCH.md",
+      "bytes": 1991,
+      "sha256": "7c5abfd06b0322c4cfaa54552b58b07a7d7e668f2bfb7b741a756963e7c2dfe6"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-10-85_CE-R085-FONTSEARCH.md",
+      "bytes": 3404,
+      "sha256": "4d0ae4f026113237a2f4874ca6a37e047d1127ef0f57ffb33adee3d4ab6bfe2c"
+    }
+  ],
+  "shared_closeout": "Pending; concurrent-save conflict avoidance",
+  "limitations": [
+    "Official specimens only; no paired local 500 render",
+    "No heading approval or website scope",
+    "Shared handover indexing incomplete"
+  ]
+}

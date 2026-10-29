@@ -1,0 +1,271 @@
+{
+  "layouts": [
+    {
+      "route": "index.html",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "index.html",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "index.html",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "index.html",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "index.html",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "index.html",
+      "width": 991,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "index.html",
+      "width": 992,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "index.html",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "index.html",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "index.html",
+      "width": 1920,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 991,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 992,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    },
+    {
+      "route": "services.html",
+      "width": 1920,
+      "overflow": false,
+      "broken": [],
+      "outside": []
+    }
+  ],
+  "interaction": [
+    {
+      "task": "task-reply",
+      "visible": true
+    },
+    {
+      "task": "task-notes",
+      "visible": true
+    },
+    {
+      "task": "task-steps",
+      "visible": true
+    },
+    {
+      "taskKeyboardEnd": "true"
+    },
+    {
+      "finding": true
+    },
+    {
+      "cover": "cover-workbook",
+      "width": 320,
+      "inside": true
+    },
+    {
+      "cover": "cover-configuration",
+      "width": 320,
+      "inside": true
+    },
+    {
+      "cover": "cover-guide",
+      "width": 320,
+      "inside": true
+    },
+    {
+      "cover": "cover-workbook",
+      "width": 390,
+      "inside": true
+    },
+    {
+      "cover": "cover-configuration",
+      "width": 390,
+      "inside": true
+    },
+    {
+      "cover": "cover-guide",
+      "width": 390,
+      "inside": true
+    },
+    {
+      "cover": "cover-workbook",
+      "width": 768,
+      "inside": true
+    },
+    {
+      "cover": "cover-configuration",
+      "width": 768,
+      "inside": true
+    },
+    {
+      "cover": "cover-guide",
+      "width": 768,
+      "inside": true
+    },
+    {
+      "cover": "cover-workbook",
+      "width": 1024,
+      "inside": true
+    },
+    {
+      "cover": "cover-configuration",
+      "width": 1024,
+      "inside": true
+    },
+    {
+      "cover": "cover-guide",
+      "width": 1024,
+      "inside": true
+    },
+    {
+      "cover": "cover-workbook",
+      "width": 1440,
+      "inside": true
+    },
+    {
+      "cover": "cover-configuration",
+      "width": 1440,
+      "inside": true
+    },
+    {
+      "cover": "cover-guide",
+      "width": 1440,
+      "inside": true
+    },
+    {
+      "route": "index.html",
+      "fallbackVisible": true
+    },
+    {
+      "route": "index.html",
+      "directFileReady": true
+    },
+    {
+      "tool": "tool-microsoft",
+      "visible": true
+    },
+    {
+      "tool": "tool-google",
+      "visible": true
+    },
+    {
+      "tool": "tool-other",
+      "visible": true
+    },
+    {
+      "toolKeyboardEnd": "true"
+    },
+    {
+      "route": "services.html",
+      "fallbackVisible": true
+    },
+    {
+      "route": "services.html",
+      "directFileReady": true
+    }
+  ],
+  "errors": []
+}

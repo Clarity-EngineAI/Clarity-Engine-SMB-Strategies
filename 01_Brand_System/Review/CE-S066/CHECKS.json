@@ -1,0 +1,74 @@
+{
+  "asset": "CE-MONTHLY-001",
+  "version": "0.2",
+  "status": "Review",
+  "date": "2026-10-10 Pacific/Auckland",
+  "checks": {
+    "one_a4_page": true,
+    "exact_footer": true,
+    "editorial_content_unchanged": true,
+    "complete_prompts_selectable": true,
+    "custom_labels_and_definitions_selectable": true,
+    "all_characters_within_page": true,
+    "embedded_used_fonts": true,
+    "three_signup_links": true,
+    "official_source_links": true,
+    "no_purple_blue_pixels": true,
+    "lime_confined_to_closing_strip": true,
+    "existing_website_and_kit_unchanged": true,
+    "builder_parses": true,
+    "saved_outputs_read_back": true,
+    "handover_paths_versions_match": true,
+    "previous_version_preserved": true,
+    "existing_assets_unchanged_at_close": true
+  },
+  "links": [
+    "https://www.ClarityEngine.co.nz/monthly",
+    "https://www.ClarityEngine.co.nz/monthly",
+    "https://www.ClarityEngine.co.nz/monthly",
+    "https://learn.chatgpt.com/docs/prompting",
+    "https://learn.chatgpt.com/docs/image-inputs"
+  ],
+  "embedded_used_fonts": [
+    "/AAAAAA+SpaceGrotesk-Bold",
+    "/AAAAAA+DMSans-Regular"
+  ],
+  "page_count": 1,
+  "character_colour_counts": {
+    "(0.090196, 0.098039, 0.105882)": 2109,
+    "(0.34902, 0.356863, 0.337255)": 385
+  },
+  "purple_blue_pixel_count": 0,
+  "lime_pixels_outside_closing_strip": 0,
+  "existing_asset_count": 74,
+  "render_size": [
+    1273,
+    1800
+  ],
+  "visual_inspection": "Final full-page render inspected: aligned rules and column edges, consistent headings, readable complete prompts, no overlap or clipping. One neutral commands band; lime reserved for subscription strip.",
+  "qr_scan": "PASS: Apple Vision decoded final preview as https://www.ClarityEngine.co.nz/monthly (separate Swift check).",
+  "limits": [
+    "No participant or physical print trial",
+    "No live ChatGPT prompt execution or new product-claim verification; editorial copy unchanged",
+    "Not a verified tagged accessible PDF",
+    "/monthly proposed; no live subscription, inbox or unsubscribe test",
+    "No publication, sending, account changes, installation, subagents, commit or push"
+  ],
+  "output_fingerprints": {
+    "01_Brand_System/Monthly_Series/preview.png": "7ceae87f58b0bc24e3041baab435d3d60c9cc1a1c1d17d4ef0bd902bbc1f4e7d",
+    "01_Brand_System/Monthly_Series/README.md": "90458f760f14af491a44ff06777d7d97195d06cd65fba05f4545d9441f7a2615",
+    "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.pdf": "b573a60ac43e3f90f63f95da6bb909574751d18e05ed22f66d68c6b87caa65c5",
+    "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.layout.json": "22b804aa8ba426c7321703afe934b792611175358b1f2910f8915baa993ffb15",
+    "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.txt": "0e0f0fe2d2aac8f97b33751c0839da4210501648f5f809ca692b7d13cb90dd11",
+    "01_Brand_System/Monthly_Series/SIGNUP_AND_EDITORIAL_NOTES.md": "d2848031614bd92005fdab46fa6e9cccf0221068ff1f800fc5abc04b83ecc630",
+    "01_Brand_System/Monthly_Series/source/issue-01-chatgpt.json": "fe6b41e3e5aefb1334b524df63884a7f4e56941d5568c90d1c6a2d65b14774d1",
+    "01_Brand_System/Monthly_Series/source/build_monthly.py": "35198083f695acff78328b5ec03b7e292b16cdb19e3e68a7dccbdd895244b054",
+    "00_Governance/PROJECT_MANIFEST.md": "a7f4a40e6125bd17a9a1b6fc64dd64355f7b0b9c220e01a7d21f929b85afe88d",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "eb8aa58afcae17953be10fd7abe94392bff3703ba71be8b3b55296fe93920c54",
+    "00_Governance/NEXT_SESSION.md": "91feac1d468fe24e9a81fa62faa590160e16fd5437cd24184f2374e5716133d6",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "10328972af72f1c5f1eefce05c5b05933a07988d8ae34e84e8b0b62929e520af",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-66_MONTHLY_PDF_DESIGN.md": "c298d05d48b8f5def66540d289ec07fe44a2a22a870c40d41980f69c0f89fb4a",
+    "00_Governance/Sessions/Prompts/2026-10-10-66_CE-R066.md": "cc4279e585c8b2b02a05990d1b61ac2b3a94b615aaf463b9bdad48d5c7f74dea",
+    "01_Brand_System/Review/CE-S066/DESIGN_REVIEW.md": "5d40c3e9df5b34c89b120252c5fbafb12b12ea1ffd1caa1757afdca1b79d17ce"
+  }
+}

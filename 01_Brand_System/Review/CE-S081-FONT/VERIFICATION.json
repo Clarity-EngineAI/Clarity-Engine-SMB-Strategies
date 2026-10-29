@@ -1,0 +1,62 @@
+{
+  "id": "CE-S081-FONT",
+  "date": "2026-10-10",
+  "status": "PASS",
+  "protected_files_checked": 211,
+  "protected_changes": [],
+  "shared_governance_changes_observed": [],
+  "shared_governance_written_by_this_task": false,
+  "text_source_checks": "Five source hashes match. Outfit metadata has only weight 100-900; licence notice present.",
+  "saved_outputs": {
+    "01_Brand_System/Review/CE-S081-FONT/PRESERVATION_BASELINE.json": {
+      "sha256": "10ca06818ec0528744351ea11f850cea0678afefa138978c1bff8d42f9eba914",
+      "bytes": 29387
+    },
+    "01_Brand_System/Review/CE-S081-FONT/MANIFEST_UPDATE_PENDING.md": {
+      "sha256": "034603db6d55a1e465a2a2778a240da33d01da8ff263fd6932ed405b3fb4bfff",
+      "bytes": 2785
+    },
+    "01_Brand_System/Review/CE-S081-FONT/FREE_FONT_RECOMMENDATION.md": {
+      "sha256": "0067a600544ab46083a800b166fa70e131904f0f0ec8a331459257412275e80a",
+      "bytes": 5557
+    },
+    "01_Brand_System/Review/CE-S081-FONT/SOURCE_INDEX.json": {
+      "sha256": "dc150554f789c668fdac8f477f8657eb9a57c82bf4c4dc6fb5ae4ce0033f2a6d",
+      "bytes": 1616
+    },
+    "01_Brand_System/Review/CE-S081-FONT/sources/OUTFIT_METADATA.pb": {
+      "sha256": "4cd9d2154f15495ca97de561060d535eaba9f7007be4a87e40f3b58ea8111cf2",
+      "bytes": 835
+    },
+    "01_Brand_System/Review/CE-S081-FONT/sources/OUTFIT_README.md": {
+      "sha256": "532140546d5572a1b641884967f1263cf347fbb0ac03b0c3c113f87559870ca4",
+      "bytes": 2558
+    },
+    "01_Brand_System/Review/CE-S081-FONT/sources/INSTRUMENT_METADATA.pb": {
+      "sha256": "111191daf841919d5d09b88ca7a17fb691c4b835c61ca81c958f334c40c11535",
+      "bytes": 1449
+    },
+    "01_Brand_System/Review/CE-S081-FONT/sources/OUTFIT_OFL.txt": {
+      "sha256": "c676351bf8576b9aba743cd5eaa8c0e7ee0d51f805d720447b4df4ddb6a2e416",
+      "bytes": 4389
+    },
+    "01_Brand_System/Review/CE-S081-FONT/sources/INSTRUMENT_OFL.txt": {
+      "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966",
+      "bytes": 4403
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-81_FONT_ALTERNATIVE.md": {
+      "sha256": "1dd1b6e3165170708a13161040b114ebbfb2f2a4ef4444c6b3c4ecb94ec3904c",
+      "bytes": 3190
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-81_CE-R081-FONT.md": {
+      "sha256": "ab5b7f475871bc394da137915ff3aeb35ec0654a5d873839407ca9d0ec3588c1",
+      "bytes": 4154
+    }
+  },
+  "remaining": [
+    "Outfit recommendation awaits Brad choice.",
+    "No project font binary or controlled paired site render.",
+    "Shared manifest/index/pointer/context update deferred to avoid active form-build saves; saved merge note supplied."
+  ],
+  "git_mutations": false
+}

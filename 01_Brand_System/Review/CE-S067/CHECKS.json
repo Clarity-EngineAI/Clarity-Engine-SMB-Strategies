@@ -1,0 +1,80 @@
+{
+  "asset": "CE-MONTHLY-001",
+  "version": "0.3",
+  "status": "Review",
+  "date": "2026-10-10 Pacific/Auckland",
+  "checks": {
+    "one_a4_page": true,
+    "exact_footer": true,
+    "editorial_content_unchanged": true,
+    "complete_prompts_selectable": true,
+    "custom_labels_and_definitions_selectable": true,
+    "all_characters_within_page": true,
+    "embedded_used_fonts": true,
+    "three_signup_links": true,
+    "official_source_links": true,
+    "no_purple_blue_pixels": true,
+    "lime_confined_to_closing_strip": true,
+    "existing_website_and_kit_unchanged": true,
+    "builder_parses": true,
+    "no_text_block_or_icon_overlap": true,
+    "full_feature_clears_bulb_by_12pt": true,
+    "matching_lesson_column_edges": true,
+    "command_labels_share_baseline": true,
+    "footer_bottom_inset_above_28pt": true,
+    "previous_version_preserved": true,
+    "text_companion_unchanged_except_version": true,
+    "saved_outputs_read_back": true,
+    "handover_paths_versions_match": true,
+    "existing_assets_unchanged_at_close": true
+  },
+  "links": [
+    "https://www.ClarityEngine.co.nz/monthly",
+    "https://www.ClarityEngine.co.nz/monthly",
+    "https://www.ClarityEngine.co.nz/monthly",
+    "https://learn.chatgpt.com/docs/image-inputs",
+    "https://learn.chatgpt.com/docs/prompting"
+  ],
+  "embedded_used_fonts": [
+    "/AAAAAA+SpaceGrotesk-Bold",
+    "/AAAAAA+DMSans-Regular"
+  ],
+  "page_count": 1,
+  "character_colour_counts": {
+    "(0.090196, 0.098039, 0.105882)": 2109,
+    "(0.32549, 0.337255, 0.309804)": 385
+  },
+  "purple_blue_pixel_count": 0,
+  "lime_pixels_outside_closing_strip": 0,
+  "existing_asset_count": 74,
+  "render_size": [
+    1415,
+    2000
+  ],
+  "visual_inspection": "Final full-page and detailed lower-page proof inspected: bounded vector bulb clears all feature copy; matched columns, stronger hierarchy, measured source-row alignment, contained white QR quiet zone and clear bottom margin. No clipping or overlap.",
+  "qr_scan": "PASS: Apple Vision decoded the final 2000 px Poppler preview as https://www.ClarityEngine.co.nz/monthly using CE-S065/check-qr.swift this session.",
+  "limits": [
+    "No participant or physical print trial",
+    "No live ChatGPT prompt execution or new product-claim verification; editorial copy unchanged",
+    "Not a verified tagged accessible PDF",
+    "/monthly proposed; no live subscription, inbox or unsubscribe test",
+    "No publication, sending, account changes, installation, subagents, commit or push"
+  ],
+  "output_fingerprints": {
+    "01_Brand_System/Monthly_Series/preview.png": "401d2cfa35a67dcd2618d56933b397a65a84b026dd89465eb8c0e7f16ca33c9e",
+    "01_Brand_System/Monthly_Series/README.md": "52c3b8d3ced1abb61ce213ed83f90a0074ffa07b11d6110eea93a297ba8a88b9",
+    "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.pdf": "b301b73f68a6f9a51b45cf9e884eaa17513622fa60b2a5f55fba31c35383d5e7",
+    "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.layout.json": "9a3bdd70dba70dc27ea1f2f476f75872ed1c3f2b203ebf31888a0d50de8c35e2",
+    "01_Brand_System/Monthly_Series/clarity-engine-monthly-01-chatgpt.txt": "95c8bf826e51ba1af3ad33ea87f3e4610fb84fa123273eb8acc078a722d2052d",
+    "01_Brand_System/Monthly_Series/SIGNUP_AND_EDITORIAL_NOTES.md": "f8af8d269dc3ca6916be16d1fbfab5afb02f344210a24f71de5fd0269137568b",
+    "01_Brand_System/Monthly_Series/source/issue-01-chatgpt.json": "5b952b967b3151986e1039333e7de952a5a8f7c42fc6107a3899cbdb2c87a527",
+    "01_Brand_System/Monthly_Series/source/build_monthly.py": "ba2beb4ed74cef24fad2aec7d1c93f5ee84a9688525f1bceaabbb370894b2b1a",
+    "00_Governance/PROJECT_MANIFEST.md": "55b5a8940a49c3ee0314772b07b8c30665971ab96d64670fb2c856836ab05b60",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "3ddd2d5c17ca34a5f744d8684a21f285392194f6c78ea84f66cb7ff99f08ef64",
+    "00_Governance/NEXT_SESSION.md": "7d36344f55ed83fdddb1c529eec9e97086a3c89400eda3cbcc1ae3fbb7e566ea",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "538c4774471fb26d30d55d42eb716c5709ebbc48448e99f532e05741162c0339",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-67_MONTHLY_TEMPLATE_REFINEMENT.md": "55ed3b17319cb6b1e0ac82e79f9d7a8f7f09f8863cdb597b4f864e856caebf89",
+    "00_Governance/Sessions/Prompts/2026-10-10-67_CE-R067.md": "b1eeea82d5cd7c937f67bdbff431ce7e67a09556f0bef011933d0b650fe9df87",
+    "01_Brand_System/Review/CE-S067/DESIGN_REVIEW.md": "ac49ec7473316f875a1feb050a061af362bd1d341f5822364b50d9f36d2d0aa6"
+  }
+}

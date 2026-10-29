@@ -1,0 +1,1103 @@
+{
+  "asset": "CE-DOC-106",
+  "version": "1.0.1",
+  "status": "Review",
+  "checkedUTC": "2026-10-12T01:46:56.585163+00:00",
+  "pass": true,
+  "checks": [
+    {
+      "check": "HTML version and unique IDs: REVIEW_INDEX.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HTML version and unique IDs: component-catalogue-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Shared styles only: component-catalogue-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HTML version and unique IDs: landscape-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Shared styles only: landscape-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HTML version and unique IDs: quick-guide-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Shared styles only: quick-guide-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HTML version and unique IDs: report-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Shared styles only: report-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HTML version and unique IDs: workbook-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Shared styles only: workbook-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HTML version and unique IDs: landscape-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Shared styles only: landscape-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HTML version and unique IDs: quick-guide-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Shared styles only: quick-guide-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HTML version and unique IDs: report-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Shared styles only: report-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HTML version and unique IDs: workbook-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Shared styles only: workbook-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "All portable links and assets resolve",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "No network resources in portable documents",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "Required editable inputs: quick-guide-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Required editable inputs: landscape-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Required editable inputs: report-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Required editable inputs: workbook-TEMPLATE-REVIEW.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "48 complete component profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C13",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C14",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C15",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C16",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C17",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C18",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C19",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C21",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C22",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C23",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C24",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C25",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C26",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C27",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C28",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C29",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C30",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C31",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C32",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C33",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C34",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C35",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C36",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C37",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C38",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C39",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C40",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C41",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C42",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C43",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C44",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C45",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C46",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C47",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Component working specimen C48",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "116 original source classes mapped explicitly",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Every original HTML class accounted for",
+      "pass": true,
+      "detail": 116
+    },
+    {
+      "check": "Four selected fonts retain exact files and Māori glyphs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "No purchased font binaries in package",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Actual logo byte-identical",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Protected source fingerprints",
+      "pass": true,
+      "detail": {
+        "checked": 688,
+        "changed": []
+      }
+    },
+    {
+      "check": "Browser errors and network requests absent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "34 exported editorial pages fit",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Four viewport widths fit all five documents",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "All browser links and assets pass",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "All 16 local brand-proof pages fit",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Four purchased faces actually render locally",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Tooltip, print action and downloaded answer pass",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: mobile-diagram-labels report",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: mobile-diagram-labels workbook",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: mobile-diagram-labels quick-guide",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: mobile-diagram-labels landscape",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: mobile-diagram-labels component-catalogue",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: moved-offline report",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: moved-offline workbook",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: moved-offline quick-guide",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: moved-offline landscape",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: moved-offline component-catalogue",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: purchased-font-unavailable ",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: no-javascript ",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: Arial-forced ",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: template-layout report",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: template-layout workbook",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: template-layout quick-guide",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: template-layout landscape",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: long-cover-title ",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: excess-content-detected ",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: closed-help-print ",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: keyboard-focus ",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Extended: review-index-mobile ",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF page count/size/text/fonts: report",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF links: report",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF bookmark targets: report",
+      "pass": true,
+      "detail": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "check": "A4 geometry: report page 1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 7",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 9",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: report page 11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF footer page sequence: report",
+      "pass": true,
+      "detail": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "check": "No-background text retained: report",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF page count/size/text/fonts: workbook",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF links: workbook",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF bookmark targets: workbook",
+      "pass": true,
+      "detail": [
+        0,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "check": "A4 geometry: workbook page 1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: workbook page 2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: workbook page 3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: workbook page 4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF footer page sequence: workbook",
+      "pass": true,
+      "detail": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "check": "No-background text retained: workbook",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF page count/size/text/fonts: quick-guide",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF links: quick-guide",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF bookmark targets: quick-guide",
+      "pass": true,
+      "detail": [
+        0,
+        0
+      ]
+    },
+    {
+      "check": "A4 geometry: quick-guide page 1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF footer page sequence: quick-guide",
+      "pass": true,
+      "detail": [
+        true
+      ]
+    },
+    {
+      "check": "No-background text retained: quick-guide",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF page count/size/text/fonts: landscape",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF links: landscape",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF bookmark targets: landscape",
+      "pass": true,
+      "detail": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "check": "A4 geometry: landscape page 1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: landscape page 2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF footer page sequence: landscape",
+      "pass": true,
+      "detail": [
+        true,
+        true
+      ]
+    },
+    {
+      "check": "No-background text retained: landscape",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF page count/size/text/fonts: component-catalogue",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF links: component-catalogue",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF bookmark targets: component-catalogue",
+      "pass": true,
+      "detail": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 7",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 9",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 13",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 14",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 15",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "A4 geometry: component-catalogue page 16",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PDF footer page sequence: component-catalogue",
+      "pass": true,
+      "detail": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "check": "No-background text retained: component-catalogue",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "60-row long table repeats header on all five pages",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Rebuilt portable PDF retains macrons/punctuation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #1c1b1f on #ffffff",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #1c1b1f on #f9f6f0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #1c1b1f on #ffd64e",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #1c1b1f on #bbcbf4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #1c1b1f on #f9daf3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #1c1b1f on #eae7e1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #555057 on #ffffff",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #555057 on #f9f6f0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #ffffff on #1c1b1f",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #ffffff on #555057",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #f9f6f0 on #1c1b1f",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #77717b on #ffffff",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Contrast #77717b on #f9f6f0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Planning arithmetic",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "contrast": [
+    {
+      "foreground": "#1c1b1f",
+      "background": "#ffffff",
+      "ratio": 17.13,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#1c1b1f",
+      "background": "#f9f6f0",
+      "ratio": 15.88,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#1c1b1f",
+      "background": "#ffd64e",
+      "ratio": 12.22,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#1c1b1f",
+      "background": "#bbcbf4",
+      "ratio": 10.57,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#1c1b1f",
+      "background": "#f9daf3",
+      "ratio": 13.34,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#1c1b1f",
+      "background": "#eae7e1",
+      "ratio": 13.88,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#555057",
+      "background": "#ffffff",
+      "ratio": 7.86,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#555057",
+      "background": "#f9f6f0",
+      "ratio": 7.29,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#ffffff",
+      "background": "#1c1b1f",
+      "ratio": 17.13,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#ffffff",
+      "background": "#555057",
+      "ratio": 7.86,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#f9f6f0",
+      "background": "#1c1b1f",
+      "ratio": 15.88,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#77717b",
+      "background": "#ffffff",
+      "ratio": 4.74,
+      "minimum": 3
+    },
+    {
+      "foreground": "#77717b",
+      "background": "#f9f6f0",
+      "ratio": 4.39,
+      "minimum": 3
+    }
+  ],
+  "protectedChanges": [],
+  "limits": [
+    "Chrome on this Mac only; no Safari/Firefox or physical device/print.",
+    "No participant/screen-reader/full accessibility/PDF-UA trial.",
+    "Relative PDF links and page fragments depend on viewer support.",
+    "No Word/Google Docs/fillable PDF implementation.",
+    "Purchased font distribution held; local proof only."
+  ]
+}

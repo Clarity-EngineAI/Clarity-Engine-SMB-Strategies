@@ -1,0 +1,48 @@
+{
+  "readback": {
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 59213,
+      "sha256": "a199c0ccb650213039314778db6d865fac0cd0c9338e910e735d9d097106fe44"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 15450,
+      "sha256": "d5dd6daa4846fd811aed4ed9f87a485b8153fa301499098bd693cb84873b1f35"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 1872,
+      "sha256": "4ceedef55094f8577929d70b8435ecac5f93fe80f75dd1a2eff29904487b6c6e"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 17797,
+      "sha256": "755d7989db509a131b83b2ea7fd0a02a0f904693f5113b0492a486beb001d90e"
+    },
+    "00_Governance/CE_REMAINING_PROJECT_PLAN.md": {
+      "bytes": 6531,
+      "sha256": "2d2dfa8ceb0348b744b4afed9cba3761dc532eee0d247c5f753f4d64e772a8ea"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-53_DOCUMENT_STYLE_GUIDE.md": {
+      "bytes": 5780,
+      "sha256": "f21eca35ff2873dd5c2eb896b7ba42b087d03a11dadda165f7f709f9e655b545"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-53_CE-R053.md": {
+      "bytes": 4272,
+      "sha256": "c088e42d178c7079883c19df28ad1a614d76907d23f6e426c63b81667923c9ed"
+    },
+    "01_Brand_System/CE-012_DOCUMENT_STYLE_GUIDE.md": {
+      "bytes": 12108,
+      "sha256": "32bc7b9b8b2011701f8a1ba6826e775a266b5743b01df5620939c745fe0478dd"
+    },
+    "01_Brand_System/CE-012_DOCUMENT_STYLE_PREVIEW.html": {
+      "bytes": 10988,
+      "sha256": "ec34a6a6766a653b9acdf0c004312b510c210bee8e6a24bd8b400cf754b7bb1a"
+    }
+  },
+  "manifestVersion": "1.49",
+  "contextVersion": "0.50",
+  "pointerPromptCheckpointIndexMatch": true,
+  "reviewStatusRetained": true,
+  "sourceHashesUnchanged": true,
+  "browserChecksPass": true,
+  "visualInspection": "Three desktop pages, mobile overview and print-media page two inspected; final font/physical print unrun",
+  "limits": "No actual 200% zoom, PDF export, screen-reader or participant check. No backup coverage claim."
+}
