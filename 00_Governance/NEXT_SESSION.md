@@ -1,6 +1,16 @@
 # Next session
 
-In plain words: the website now wears the current brand, with one menu and a blog. Brad looks at it next; then the cheat sheet PDFs (F4b).
+In plain words: the website's TypeUI guidance now matches the current brand; next is a website audit with impeccable. The cheat sheet PDFs (F4b) are shelved until the website work is done.
+
+**Latest (29 October 2026, S332):** Done: the TypeUI package in `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/` now describes the current kit (13 files). The old v8.1 package is kept. Not done: TypeUI tools not listed and nothing uploaded, because the TypeUI server is still "Pending approval" for this project; upload needs Brad's yes. Brad's rule: no design assessment without impeccable's `/audit`, `/distill`, `/polish` and `/harden`. F4b prompt kept for later: `00_Governance/Sessions/Prompts/2026-10-29-331-9d2c_F4B_PDFS.md`.
+
+Website audit with impeccable: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-332-9d2c_WEBSITE_AUDIT.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-332-9d2c_TYPEUI_PACKAGE_DONE.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: whole-site design review with judgement calls.
+
+**Earlier the same day (S331):** the website now wears the current brand, with one menu and a blog.
 
 **Latest (29 October 2026, S331):** Done: F4a. Kit colours, fonts, logo and 4 px corners on the whole site; one menu with Blog on all 21 pages; one gold moment per view; blog list rebuilt and an article template added; side bars gone. Copy suggestions are in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_REVIEW.md`, not applied. Checked at desktop and 375 px on four pages; no broken local links. Not done: PDFs, copy picks, privacy, contact form, other pages by eye. Your part: look over the site and pick any copy you like. Decision needed: none to start F4b.
 

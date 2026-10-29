@@ -1,9 +1,21 @@
 # Clarity Engine surfaces and motion
 
-Keep the different corner styles: shared dark panels/footer/final call-to-action 24 px; homepage coloured chapters and services bands 8 px; task/tool panels and tabs 4 px; thermal scene frames 5 px; pills 50 or 99 px; shared fields 7 px. Historical source also has 12, 16 and 18 px component corners. Do not standardise them.
+## Corners
 
-Rules and borders are mostly 1 px; the task example has a 4 px lilac left edge, the services business brief a 5 px lilac edge, and the checking note a 3 px green edge. Use the existing light neutral rules.
+One corner size: 4 px, the `--r` token, on buttons, fields, panels, bands, tabs, footer and picture frames. Circles (`50%`) stay for round marks and dots.
 
-Shadows belong to the illustrated documents and the header shoulders. Homepage business-brief output uses `0 10px 24px #533b0710`; overlapping covers use `2px 14px 24px #2d27331a`. Keep these restrained and local. Do not add shadows to every section.
+Two exceptions in the source today: the desktop header notch keeps 24 px lower corners in `style.css` (it drops to 4 px at the phone breakpoint), and the homepage header uses `calc(1.5 * var(--u))`. Treat these as known and ask before changing them.
 
-The checking photo has an existing dark gradient overlay behind its caption. Preserve it for legibility. It is part of the current design. Keep reduced-motion and print rules in the source; proposed changes are recorded separately.
+## Lines
+
+Lines are 1 px Rule (`--line`), for decoration only. Field borders are 1 px Slate. A Problem state adds a 2 px Deep red border with the word Problem. Thick coloured side bars are gone (S331, audit 2.15); only the book spines on cover pictures keep one. Do not add quote bars or side bars.
+
+## Shadows
+
+Only the illustrated documents and covers carry a soft shadow. No shadows on sections, cards or buttons. No gradients and no glass effects.
+
+The checking photo keeps its dark overlay behind the caption, for legibility.
+
+## Motion
+
+Kit movement rules: `01_Brand_System/Current/LOGO_BRAND_KIT/MOVEMENT_RULES.md`. The animated mark is Sweep. On the website, homepage task and reveal panels fade in over 0.25 s, covers move over 0.4 s and buttons change colour over 0.15 s. Every movement respects reduced motion. No autoplay, carousel or continuous animation. Keep the print rules.

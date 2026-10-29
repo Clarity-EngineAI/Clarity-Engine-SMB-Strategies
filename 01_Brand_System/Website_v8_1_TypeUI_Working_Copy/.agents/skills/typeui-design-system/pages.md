@@ -14,6 +14,13 @@ Paths below are relative to the complete working website. Retain every route. Sh
 - Scripts, in order: `../config.js`, `../site.js`
 - Heading order: H1: AI setup in Auckland: what should your business actually get? / H2: A login is not a business setup / H2: Start with the business / H2: Choose work with a clear standard / H2: Make it sound and work like your business / H2: Connect the tools you already use / H2: Ask for something the team can keep / H2: Make the first conversation useful / H2: What a small setup could look like / H2: Put it into practice.
 
+## blog/_article-template.html
+
+- Starting point for new articles. Copy it; do not link to it.
+- Styles, in order: `../style.css`
+- Scripts, in order: `../config.js`, `../site.js`
+- Heading order: one H1, then H2 sections.
+
 ## blog/better-ai-business-results.html
 
 - Styles, in order: `../style.css`

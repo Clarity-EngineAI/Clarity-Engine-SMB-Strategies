@@ -1,11 +1,22 @@
 # Clarity Engine buttons and links
 
-Shared `.button` is an inline flex pill: 99 px radius, 1 px transparent border, 28 px gap, 15 px 25 px padding, 16 px/1.3 text at 500, minimum height 50 px. Yellow default has ink text; hover is #eac13c. `.dark` has ink background, white text and #363636 hover. `.outline` has transparent background, white text, #afafaf border and white/ink hover. `.small` uses 14 px text, minimum 46 px height and 12 px 23 px padding. Retain selector-specific navigation overrides.
+Kit rules: `01_Brand_System/Current/LOGO_BRAND_KIT/KIT/06-buttons.html`. Each view has one gold button: the thing we hope the person does next. Everything else is quieter.
 
-The homepage hero booking link uses the existing yellow default after Brad approved that single variant change on 21 October 2026. Its wording, dimensions, position and destination remain as before. Other outline buttons retain their existing style.
+## Kinds
 
-Homepage inherited buttons use Instrument 400, 16 px/1 text and viewport-derived padding on desktop. At 991 px and below the homepage button uses 24 px 32 px padding; below 480 px 22.4 px 25.6 px. More specific experience rules set hero and closing padding. Do not force all buttons to shared dimensions.
+- **Main** (`.button`): Kōwhai `--yellow` with ink words, PP Neue Montreal Medium 500, 16 px, 4 px corners (`--r`), 1 px transparent border, padding 13 px 23 px, minimum height 50 px. Hover and pressed `--kowhai-pressed`. One per view.
+- **Main on gold or in the menu** (`.button.dark`): Tidal ink with white words; hover Slate. Use it on a kōwhai band so the band stays the only gold thing. The header's "Let's talk" button is ink.
+- **Second choice on dark** (`.button.outline`): no fill, white words, 1 px `--on-dark` border. Hover white fill, ink words.
+- **Second choice on light** (kit): outline in Slate, no fill. Use beside a main button.
+- **Text link**: Tide, underlined. For back, skip, read more and everything else.
+- **Small** (`.button.small`): 14 px words, 12 px 23 px padding, minimum height 46 px.
 
-Task and tool choices are 4 px rectangles with a 1 px border and selected lilac state. Homepage task minimum height is 50 px on desktop and 58 px at 600 px and below. Tool tabs keep a 50 px minimum, with smaller phone padding. Cover selectors are bordered pills, minimum 44 px, with ink/white selected state.
+## Rules for every control
 
-Preserve underlined text links and their underline offset. Booking anchors retain the existing cal.com URL, open a new tab and use `noopener noreferrer`. Do not click bookings as part of automated tests or invent a new booking service. Preserve focus-visible outlines, accessible names, selected/pressed/expanded attributes and visible feedback. Concerns belong in background review before corrections are scoped.
+- Buttons and fields at least 48 px tall. A link that stands on its own at least 44 px tall. A link inside a sentence is exempt. Note: `.button.small` is 46 px today, 2 px under the kit rule.
+- A 3 px focus ring: Tide on light, Kōwhai on Tidal ink.
+- Say what happens on the button: "Book a chat", "Let's talk".
+- A button that does not work yet looks unavailable and says why nearby.
+- Booking links keep the existing cal.com address, open a new tab and use `noopener noreferrer`. Never click a booking in automated tests.
+
+Task and tool choices are 4 px rectangles with a 1 px border; minimum 50 px tall on desktop, 58 px at 600 px and below. Cover selectors are bordered, at least 44 px, with an ink and white selected state. Keep selected, pressed and expanded attributes and visible feedback.

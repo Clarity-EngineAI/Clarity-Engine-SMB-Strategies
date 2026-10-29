@@ -18,4 +18,6 @@ For example: "Read this copied website's AGENTS.md and TypeUI guidance. Make onl
 
 The importer added generic colours/font/spacing metadata that conflicted with v8.1. Those references were corrected locally before use. Pulling the online package again could restore them, so compare before refreshing. The online package was not edited or published during setup.
 
+Update, 29 October 2026 (S332): the local package now describes the current brand kit (Kōwhai colours, PP Frama and PP Neue Montreal, 4 px corners, one menu). The v8.1 package is kept in `01_Brand_System/TypeUI_v8_1_Design_Package_Review/`. The online TypeUI copy still holds the v8.1 text until Brad approves an upload. Do not pull the online copy over the local one.
+
 The 71 original website files were left intact. Guidance does not alter the rendered page by itself. It also does not approve a redesign, a master brand guide or future publication. Detailed check results are kept in the parent workspace under 01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/.

@@ -5,7 +5,7 @@
 `experience.js` adds `experience-ready` after attaching controls. Preserve the progressive enhancement: readable content exists in HTML; JavaScript adds interaction.
 
 - Three task tabs: Customer replies, Meeting notes and Simple instructions. Clicking changes the visible panel. Left/Up and Right/Down wrap through the tabs; Home and End choose first/last. Keep `aria-selected`, roving `tabindex`, `aria-controls` and panel IDs. The script changes orientation to horizontal.
-- Human-check reveal: toggles `aria-expanded`, hidden finding, plus/minus indicator and button label. The revealed state highlights the promise line and shows the yellow explanation. Keep the human-check wording and do not present illustrative output as a live AI result.
+- Human-check reveal: toggles `aria-expanded`, hidden finding, plus/minus indicator and button label. The revealed state highlights the promise line and shows the Kōwhai explanation (this panel is that view's one gold moment). Keep the human-check wording and do not present illustrative output as a live AI result.
 - Guide covers: Setup Workbook, AI Configuration Pack and Quick Guide overlap and rotate. Selection changes `aria-pressed`, dims other covers and brings the selected one forward. Keep source positions, opacity, stacking and mobile sizes. These are HTML examples, not downloadable documents.
 - Without JavaScript, task controls/reveal/cover picker are hidden and all task panels and checking explanation remain readable.
 

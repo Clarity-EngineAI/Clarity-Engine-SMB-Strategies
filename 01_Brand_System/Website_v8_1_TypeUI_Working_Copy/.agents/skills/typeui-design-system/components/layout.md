@@ -10,11 +10,11 @@ Do not flatten the cascade or apply homepage styling across the other pages. Pre
 
 ## Desktop composition
 
-Homepage: dark full-width hero inside the cream fixed frame; three headline lines, introduction, yellow primary action, wide thermal scene, four process anchors. Then Discover introduction and task tabs above one example; yellow Create section and business-brief diagram; dark Check section with image beside checking example; cream Use section and layered cover selector; yellow closing section; light inline footer. The content introduces each example before the example appears.
+Homepage: Tidal ink full-width hero inside the Chalk frame; three headline lines with Foam accent words, introduction, primary action, wide thermal scene, four process anchors. Then Discover introduction and task tabs above one example; Mist Create section and business-brief diagram; dark Check section with image beside checking example; Chalk Use section and layered cover selector; Kōwhai closing section with an ink button; light inline footer. Each view keeps to one kōwhai moment. The content introduces each example before the example appears.
 
-Homepage `--u` is 0.9 vw, capped at 14.4 px from 1600 px; below 992 px it becomes 16 px. This variable affects the retained header, hero and type rules. Standard chapters have width `calc(100% - 104px)`, maximum 1340 px, vertical padding 88 px. Yellow/dark chapters have width `calc(100% - 32px)`, maximum 1500 px, padding 64 px 50 px and 8 px corners. Preserve the wider coloured bands.
+Homepage `--u` is 0.9 vw, capped at 14.4 px from 1600 px; below 992 px it becomes 16 px. This variable affects the retained header, hero and type rules. Standard chapters have width `calc(100% - 104px)`, maximum 1340 px, vertical padding 88 px. Coloured chapters (Mist, ink, Kōwhai) have width `calc(100% - 32px)`, maximum 1500 px, padding 64 px 50 px and 4 px corners. Keep the wider coloured bands.
 
-Services: maximum content width 1200 px within `calc(100% - 104px)`. Hero padding 170 px 0 64 px; stage padding 80 px vertically. Yellow starting band, cream business brief, dark tools band, wide training image, three handover covers, sand scope band, closing action and dark footer.
+Services: maximum content width 1200 px within `calc(100% - 104px)`. Hero padding 170 px 0 64 px; stage padding 80 px vertically. Starting band, Chalk business brief, dark tools band, wide training image, three handover covers, Mist scope band, closing action and Tidal ink footer. Check the one-kōwhai-moment rule in each view before adding gold.
 
 Supporting pages use `.wrap`: maximum 1280 px inside `calc(100% - 80px)`. Shared sections use 100 px vertical padding. Articles use a centred maximum 760 px body. These are distinct existing page families.
 

@@ -1,21 +1,33 @@
-# Clarity Engine observed colours
+# Clarity Engine colours
 
-These are website values, not newly approved master brand tokens. Keep the source variable names.
+Direction A, Kōwhai. Approved current brand colours. Source: `01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md`. The older yellow #ffd64e, charcoal #1c1b1f, warm white #f9f6f0, pale purple #cec8f4 and the lilac, green and pink accents are retired.
 
-| Source token | Value | Observed role |
-| --- | --- | --- |
-| `--ink` | `#1c1b1f` | Main text, hero, dark panels, dark actions |
-| `--paper` | `#f9f6f0` | Canvas, notched navigation, light text/surfaces |
-| `--yellow` | `#ffd64e` | Highlighted hero words, major sections, primary actions |
-| `--sand` | `#eae7e1` | Supporting bands and examples |
-| `--line` | `#d4d0c8` | Shared rules and borders |
-| `--muted` | `#676367` | Supporting text |
-| `--lime` | Alias of `--yellow` | Legacy supporting-page reference |
-| `--blue` | `#bbcbf4` | Supporting article artwork |
-| `--coral` | `#f9daf3` | Supporting article artwork |
-| Homepage `--purple` | `#cec8f4` | Selected task, workbook cover, business brief accent |
-| Homepage `--green` | `#c5e5cb` | Configuration cover |
-| Homepage `--pink` | `#f3d2e7` | Defined in source; do not invent a new use |
-| Homepage `--rule` | `#d1cdc7` | Chapter/component rules |
+## Website tokens
 
-Other observed states: task input header `#f0edf9`, human-check note `#e4f0e6` with `#75a27d` edge, review work surface `#252229`, dark secondary text `#c4beca`, button hover `#eac13c`, dark-button hover `#363636`, base focus outline `#916600`, dark-section focus `--yellow`. Use source alpha colours and overlays as written. Preserve context-specific foreground/background pairs rather than applying a colour globally.
+Set once in `style.css` `:root`. Old names are kept and hold kit values.
+
+| Token | Value | Kit name | Role |
+| --- | --- | --- | --- |
+| `--ink` | `#051C1F` | Tidal ink | Text, headings, dark panels, footer |
+| `--paper` | `#F8FAFD` | Chalk | Page, header notch, fields |
+| `--yellow` | `#FCBB20` | Kōwhai | The one gold moment per view |
+| `--kowhai-pressed` | `#E5A700` | Kōwhai pressed | Gold button hover and pressed |
+| `--sand` | `#EBF1F4` | Mist | Quiet fill, hover, supporting bands |
+| `--line` | `#D0D9DD` | Rule | Lines and dividers only, never a background |
+| `--muted` | `#445D60` | Slate | Supporting text, field borders, dark-button hover |
+| `--foam` | `#D7F4F3` | Foam | Quiet notice panel, hero accent words |
+| `--tide` | `#005860` | Tide | Links, secondary actions, focus ring on light |
+| `--leaf` | `#276438` | Leaf | Done state, with the word Done |
+| `--on-dark` | `#D0D9DD` | Rule | Outline-button border on dark |
+| `--lime`, `--blue`, `--coral` | aliases | | Legacy names: point at `--yellow` and `--foam` |
+
+Kit colours with no website token yet: White `#FFFFFF` (used as `#fff` for text on dark) and Deep red `#8D1B19` (Problem state: red words, a 2 px red border and the word Problem).
+
+See-through shadows and overlays use Tidal ink with alpha, such as `#051c1f12` to `#051c1fcf`. Two older shadow values remain in `experience.css` (`#2d27331a`, `#533b0710`) on the illustrated documents.
+
+## Proportion and pairing
+
+- Upper limits by area: Chalk and white 78 percent, Tidal ink 12 percent, Kōwhai 7 percent, Tide, Foam and states 3 percent.
+- Kōwhai on white is only 1.7 to 1. Always pair gold with ink text. Never a thin gold line on its own.
+- Amber means warning to most people, so warnings have no colour of their own. The words "Check this" carry it.
+- Focus ring: Tide on light, Kōwhai on Tidal ink.
