@@ -1,0 +1,48 @@
+{
+  "date": "15 October 2026, Pacific/Auckland",
+  "task": "CE-S167-CARD-20261015-e4b7",
+  "asset": "CE-CARD-167 v1.0 Review",
+  "status": "read-only identification complete; installation/trial awaiting authority",
+  "authority": "D-STORAGEREVIEW-166-c2d8 continuation; D-CARDREVIEW-167-e4b7 review only; D-SAVE-130-3f82 neutral saving",
+  "operator_requirement": "Mac and Windows",
+  "card": {
+    "type": "SDXC Class 10",
+    "device_bytes": 63864569856,
+    "partition_bytes": 63847792640,
+    "free_space_approx_gb": 63.8,
+    "filesystem": "ExFAT",
+    "partition_map": "MBR",
+    "reader_classification": "internal and removable",
+    "writable_reported": true,
+    "write_test": false,
+    "ordinary_files_seen": 0,
+    "top_level_housekeeping_folders": 2,
+    "protected_housekeeping_access": "denied; not bypassed",
+    "complete_contents_health_capacity_authenticity": "unverified",
+    "encryption": "not established"
+  },
+  "software": {
+    "common_7zip_commands_on_path": false,
+    "keka_in_applications": false,
+    "windows_checked": false
+  },
+  "not_performed": [
+    "installation",
+    "assistant card write",
+    "private-file access or transfer",
+    "format/erase/repair",
+    "permission/settings change",
+    "new restore",
+    "Drive upload",
+    "Windows test",
+    "app changes"
+  ],
+  "handover": "v2.69/v1.66; next task review of bounded harmless trial",
+  "source_limits": [
+    "early combined reads truncated; operative sections narrowed",
+    "protected Spotlight folder inaccessible",
+    "SMART reports inconsistent; no health verdict",
+    "software inventory bounded"
+  ],
+  "remote_save": "actual result in SAVE_RECEIPT.md and REMOTE_VERIFICATION.json"
+}

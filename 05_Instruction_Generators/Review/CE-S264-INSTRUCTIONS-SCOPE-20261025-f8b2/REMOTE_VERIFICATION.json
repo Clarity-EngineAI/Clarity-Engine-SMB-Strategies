@@ -1,0 +1,191 @@
+{
+  "task": "CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2",
+  "content_commit": "c36d0e04b087c1ea55765203887cb3cb25b5f1bf",
+  "remote_branch": "codex/instructions-scope-skills-20261025-f8b2",
+  "verified_at_utc": "2026-10-25T03:37:23.583658+00:00",
+  "method": "fresh network clone, exact remote commit, full bytes/SHA-256/Git blob and text/JSON readback for every included path",
+  "status": "PASS",
+  "file_count": 22,
+  "files": [
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 8301,
+      "sha256": "c0dc80718d8d1f8bd0342f695ae8121a3436cbc7a13c5fded5326cd722088418",
+      "git_blob": "b7409225de7fa1e0c31226f333643357836817f8",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-264-f8b2_INSTRUCTIONS_SCOPE_SKILLS.md",
+      "bytes": 4990,
+      "sha256": "773486f2fe46e97105b915bf89e924bdedbbb42c9b4033d22b94a8c78a52c95e",
+      "git_blob": "c772a5a8ef4ce3d8fffbfa10a15529d5d5ac8275",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-264-f8b2_COMBINED_INSTRUCTIONS_REVIEW.md",
+      "bytes": 3560,
+      "sha256": "fb72ecabc18446d1cd737bb4c6c101ff83eeac1fbb025b47cbf7ea38be422ac9",
+      "git_blob": "767cd20ff36d792f2596c6fc05eea29c4fc28121",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/APPROVAL_RECORD.md",
+      "bytes": 3302,
+      "sha256": "93c648c3ea80fadbab3970372467cc9c4da5f730466da73043cf70b14046f6f9",
+      "git_blob": "ad078449677039128962cecfa0069e645a01f75d",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/BACKGROUND_REVIEW.md",
+      "bytes": 5854,
+      "sha256": "08e0e20b92edba2e129fe152a0a40d4d6c7b67ebd63afeee079b9f686b9bae35",
+      "git_blob": "e033c7b9ae0ec25506c1add140cdd6e58e7c0913",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/BUSINESS_SKILLS_EXPLORATION_PROMPT_v0.1_Review.md",
+      "bytes": 4491,
+      "sha256": "8e8eebae3144cf8d183eb9b0d50b30f58e720ebd8ade12ebd51a164677a89835",
+      "git_blob": "8497d557a124d9b73d32f0f22ee8941f6b688b3a",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/CHECKS.json",
+      "bytes": 2957,
+      "sha256": "44852c890056bc339be845b13c0edbe1659425da2eabcb8f51a14758f0b4db89",
+      "git_blob": "d44e27d4e727ba4d041c35b0eb801e19f3e2573c",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/CUSTOM_INSTRUCTIONS_v0.1_Review.txt",
+      "bytes": 4339,
+      "sha256": "6f5a26df395763afb343dcdd8f59c0b1f4ea41185a721d199e0ed1b25999ea77",
+      "git_blob": "8efd09a1f714bc3cedca5edd76520c32b1576f4c",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/HOW_THE_INSTRUCTIONS_FIT_v0.1_Review.md",
+      "bytes": 3298,
+      "sha256": "7504f73de212b63c221bef9a0f1724596d481c57b847d447985d1cf41520c908",
+      "git_blob": "ca47f82fc98181a92d407a1c45a4a43332300b13",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/INCLUSION.json",
+      "bytes": 2480,
+      "sha256": "89c11a588d198d736881ba6b7849afdb6038641fc503c4d0de813773f9eeebfb",
+      "git_blob": "d3d9893de17748bbe5b7c22c1fddf8c85fa44eee",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/PREFLIGHT.json",
+      "bytes": 1441,
+      "sha256": "9b3a33d4132801cc6d8f7c6bae40002bf5c7366d8ee0eabb1a3f8a8544e45160",
+      "git_blob": "a88da5041e1531baef92eaad8b2a9b44d5a882ca",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/PROJECT_SCOPE_SUMMARY_v0.1_Snapshot.md",
+      "bytes": 7536,
+      "sha256": "35c348bbf44e51555caa9322b8d1be99ec4d1236184a9ed3a4e4ef21618443a4",
+      "git_blob": "19d1a7c36b53af53a5f9ae910b100d3f0c6d245d",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 303200,
+      "sha256": "b1960e737463379b2b67f43c5ad95be94c886c3e3e26b35c12c01a0d2c7d382f",
+      "git_blob": "313695b22ca11a2a25c40ec1e05aa7d3ed4f30c7",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 583728,
+      "sha256": "23810077f1e9395d3f3a0c469edc404dda2b4cc92c6c7a6cf83ef1c9f13491d6",
+      "git_blob": "d4437ac27951a0beadad30c173b119b275c58059",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 287014,
+      "sha256": "fbd4edfa195973889c2b813019861a6c888b652ff3e2a76a07583013a7fd1603",
+      "git_blob": "71accc0db7d27aa3caf62eb5dd261a57e6beed27",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 53307,
+      "sha256": "0f473d544c4e9c2ecfc08d8b79fb49fd2ea7886ac05d8d5c83c0683025e9101c",
+      "git_blob": "1f44546a11b8cc379b564d31c60840a162b006be",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 220593,
+      "sha256": "3084ae45b2f4737384b78453215471f21b8bd5d538ba5f3f1d455bcb63881883",
+      "git_blob": "87f6842219caf566731bded388f4d1e6245a135b",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 19416,
+      "sha256": "9f95e549ff67900fc9b5f1c104341faf2de0d42f7bbe12660211d28af6aef381",
+      "git_blob": "fca3632ccba538b2a0c2dff82e4ecd3dc3dcc587",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 112162,
+      "sha256": "154517d544113274f652d6d2aa5dd300d7aa8b85d6ea587f1e86a743fbcc4351",
+      "git_blob": "36b83f2aed6bdd8f841871a2178c2c8ded19ea23",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 10857,
+      "sha256": "f8166206c87f805460fc0a18c9a2fae06669142266d3174d641a77796a93d85f",
+      "git_blob": "bcb5f934a767ea545491c704d57d7ff6aa88b89b",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/response-styles-and-commands.md",
+      "bytes": 4268,
+      "sha256": "894a45684a8f633870f273f635f3e53d37665ec17590385b56ca5aee9cece367",
+      "git_blob": "a3159400e0756e79e0db0d6fd78f1fed1130a085",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/improvements.md",
+      "bytes": 5721,
+      "sha256": "4f86286ddb1ad3ddbc898cdf1db2960266ac96a8c4d3adecad18a7c567c3da84",
+      "git_blob": "c6bb35e99cc8f0385cc7a35e0a69bf3d4e23fea4",
+      "full_bytes_match": true,
+      "utf8_readback": true
+    }
+  ],
+  "shared_paths": "Bounded reviewed operations on eligible remote baseline; full mixed root histories not copied",
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/143",
+  "scope": "Named original neutral group only, including stable scope and immutable snapshot. No whole-workspace/private/client/asset backup claim.",
+  "final_local_link_check": "PASS including the two real receipt/proof targets"
+}

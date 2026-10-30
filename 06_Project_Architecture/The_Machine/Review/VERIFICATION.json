@@ -1,0 +1,185 @@
+{
+  "asset": "CE-MACHINE-090",
+  "version": "0.1",
+  "status": "Review",
+  "date": "2026-10-10",
+  "pdf_pages": 8,
+  "pdf_internal_links": 39,
+  "pdf_bookmarks": 8,
+  "all_pdf_link_targets_resolved": true,
+  "all_detail_pages_return_to_overview": true,
+  "all_twelve_library_areas_present": true,
+  "essential_text_minimum_pt": 11,
+  "readme_anchors_and_files_resolved": true,
+  "selectable_text_extracted_from_all_pages": true,
+  "visual_review": "All eight rendered pages inspected; revised pages 1, 3 and 4 rechecked.",
+  "font_warning": "Poppler reported missing default Fontconfig config; all eight PNG renders completed and were inspected.",
+  "limits": [
+    "No participant trial",
+    "No physical print",
+    "No physical-device check",
+    "No full accessibility or PDF reading-order assessment",
+    "PDF is not tagged; structured text alternative supplied",
+    "No product/account/operational test"
+  ],
+  "pdf_sha256": "0898738520869a2ba7bccb0f01449196587ada5ac208e6aee2a112c0356da026",
+  "readme_sha256": "544f2a51541798eb38ab055465b4f31e6bf0214adb7d32f64a9be969e5457ddd",
+  "navigation": [
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 1
+    },
+    {
+      "from": 2,
+      "to": 1
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 1
+    },
+    {
+      "from": 3,
+      "to": 2
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 1
+    },
+    {
+      "from": 4,
+      "to": 3
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 3
+    },
+    {
+      "from": 5,
+      "to": 1
+    },
+    {
+      "from": 5,
+      "to": 4
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 1
+    },
+    {
+      "from": 6,
+      "to": 5
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 2
+    },
+    {
+      "from": 7,
+      "to": 6
+    },
+    {
+      "from": 7,
+      "to": 1
+    },
+    {
+      "from": 7,
+      "to": 6
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 1
+    },
+    {
+      "from": 8,
+      "to": 1
+    },
+    {
+      "from": 8,
+      "to": 7
+    }
+  ]
+}

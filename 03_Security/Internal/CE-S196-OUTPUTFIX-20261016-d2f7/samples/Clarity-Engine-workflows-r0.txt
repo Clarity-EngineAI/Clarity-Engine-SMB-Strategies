@@ -1,0 +1,1160 @@
+Clarity Engine | Workflow export
+Source revision: 0
+
+Clarity Engine | General service request
+Source revision: 0
+How the work happens
+Purpose: Understand current work
+Starts when: New request received
+Intended finish: Work checked and closed
+Business areas: Operations, jobs and service delivery
+Who normally carries out the work: More than one person
+Tasks and subtasks
+Tasks are listed for reference. Their connections below show the recorded sequence.
+References in square brackets match the diagram and background record.
+Task: Receive request [T1]
+  Information or materials needed: General request
+  What this produces: Recorded work
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    Coordinator [R9]; Shared work tracker [R11]; mixed contribution [R1]
+      Work they do: Record request
+      Who continues: Reviewer checks it
+    Reviewer [R10]; Software name not recorded; human contribution [R2]
+      Work they do: Confirm required information
+      Who continues: Not recorded
+    No person recorded; Shared work tracker [R11]; software contribution [R3]
+      Work they do: Show current status
+      Who continues: Not recorded
+    No person recorded; Software name not recorded; unknown contribution [R4]
+      Work they do: I don't know yet
+      Who continues: Not recorded
+  Templates and documents used, created or updated:
+    Job checklist [R12]; uses
+      Purpose here: Check fields
+      Version used here: 3
+    Job checklist [R12]; updates
+      Purpose here: Record progress
+      Version used here: 3
+    Job checklist [R12]; creates
+      Purpose here: New work copy
+      Version used here: 3
+  How the result is checked:
+    Who checks: R10
+    Methods: Read source, Something else
+    Other checking method: Confirm with coordinator
+    What is checked: Required details
+    When: Before acceptance
+    What could happen if it is wrong: Return to coordinator
+  Approval before the next action:
+    Who must approve: Responsible manager
+    Action needing approval: Agree scope
+    What must wait: Before commitment
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+  Handover R8 recipient: Reviewer [R10]
+    What they receive: Recorded request
+    What they do next: Review required fields
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+Task: Prepare work [T2]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: All subtasks
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+Subtask: Prepare checklist [T3]
+  Subtask of: Prepare work [T2]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+Subtask: Prepare materials [T4]
+  Subtask of: Prepare work [T2]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+Task: Choose suitable route [T5]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Any one
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+Subtask: Route A [T6]
+  Subtask of: Choose suitable route [T5]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+Subtask: Route B [T7]
+  Subtask of: Choose suitable route [T5]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+Task: Combine checks [T8]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: A particular combination
+  Particular combination needed: Check one and check two
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+Subtask: Check one [T9]
+  Subtask of: Combine checks [T8]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+Subtask: Check two [T10]
+  Subtask of: Combine checks [T8]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+Task: Clarify completion [T11]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: I don't know yet
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+Subtask: Known subtask [T12]
+  Subtask of: Clarify completion [T11]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+  No onward connection recorded. This does not mean the workflow is finished.
+Task: Review combined work [T13]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Not confirmed
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Prepare work [T2], Choose suitable route [T5]
+    Rule for continuing: Both paths recorded ready
+Task: Close work [T14]
+  Information or materials needed: Not recorded
+  What this produces: Not recorded
+  What must finish before this task is complete: Not recorded
+  Particular combination needed: Not recorded
+  Task finished: Confirmed by the saved answer
+  Who contributes:
+    No contributions recorded
+  Templates and documents used, created or updated:
+    No linked materials recorded
+  How the result is checked:
+    Who checks: Not recorded
+    Methods: Not recorded
+    Other checking method: Not recorded
+    What is checked: Not recorded
+    When: Not recorded
+    What could happen if it is wrong: Not recorded
+  Approval before the next action:
+    Who must approve: Not recorded
+    Action needing approval: Not recorded
+    What must wait: Not recorded
+    Evidence of approval: Not recorded
+    Recording a required approval does not show that it was obtained.
+  Handovers:
+    No handovers recorded
+  Where paths meet:
+    Work that must finish: Not recorded
+    Rule for continuing: Not recorded
+Connections, branches and returns
+Key: rectangles are tasks; diamonds mark tasks with conditional paths; rounded boxes are recorded finishes; dashed boxes are gaps. Arrows show recorded connections only. Task-panel order does not mean sequence. Connection labels identify the matching text. Shortened labels are written in full there.
+C1 [C1]: Receive request [T1] -> Prepare work [T2]; Next task
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C2 [C2]: Prepare work [T2] -> Choose suitable route [T5]; Parallel work
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C3 [C3]: Prepare work [T2] -> Combine checks [T8]; Parallel work
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C4 [C4]: Choose suitable route [T5] -> Review combined work [T13]; Conditional path
+  Applies when: Selected route is checked
+  Work required before continuing: Choose suitable route [T5]
+C5 [C5]: Receive request [T1] -> Unresolved reference U1; workflow: Unresolved reference U2; Existing task / workflow link
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C6 [C6]: Review combined work [T13] -> Receive request [T1]; Correction return
+  Applies when: Required details missing
+  Work required before continuing: Not recorded
+C7 [C7]: Close work [T14] -> Workflow finished (recorded connection); Workflow finished
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+C8 [C8]: Clarify completion [T11] -> Next work unknown (recorded gap); Next work unknown
+  Applies when: Not recorded
+  Work required before continuing: Not recorded
+Shared people, tools and materials used here
+People
+  Id: R10
+  Name: Reviewer
+  Role: Checks records
+  Id: R9
+  Name: Coordinator
+  Role: Coordinates work
+Tools
+  Id: R11
+  Name: Shared work tracker
+  Business use: Record progress
+  Website: https://example.com
+  Help link: https://example.com/help
+  Limitations: Not recorded
+  Account use: Not recorded
+  Controller: Not recorded
+  Settings: Not recorded
+  Users: Not recorded
+  Connected ai: I don't know yet
+  Connected ai detail: Not recorded
+  Automatic ai: No
+  Automatic ai detail: Not recorded
+  Incoming ai: Yes
+  Incoming ai detail: Externally prepared general summaries
+  Accounts:
+    No entries recorded
+Materials
+  Id: R12
+  Name: Job checklist
+  Kind: Checklist
+  Version: 3
+  Location: Shared work folder
+Workflow review
+Confirm with the responsible team
+Does this show how the work happens? What is missing or wrong?
+Task finished is the recorded confirmation only. It does not prove checks, approvals or missing facts.
+
+Short references
+W1: workflow-main
+T1: task-intake
+R1: contrib-intake-human
+R2: contrib-intake-review
+R3: contrib-intake-soft
+R4: contrib-intake-unknown
+R5: mat-use
+R6: mat-update
+R7: mat-create
+R8: handover-review
+T2: task-all
+T3: task-all-child-a
+T4: task-all-child-b
+T5: task-any
+T6: task-any-child-a
+T7: task-any-child-b
+T8: task-combination
+T9: task-comb-child-a
+T10: task-comb-child-b
+T11: task-unknown
+T12: task-unknown-child
+T13: task-join
+T14: task-close
+C1: connection-next
+C2: connection-parallel-a
+C3: connection-parallel-b
+C4: connection-condition
+C5: connection-related
+C6: connection-return
+C7: connection-finish
+C8: connection-unknown
+R9: person-coordinator
+R10: person-reviewer
+R11: tool-tracker
+R12: material-job
+U1: task-partial
+U2: workflow-partial
+
+Background record and references
+The permitted saved details and full labels follow. Short references match the reading copy.
+Schema: ce-managed-1
+Revision: 0
+Workflows:
+  Entry 1:
+    Id: workflow-main
+    Name: General service request
+    Purpose: Understand current work
+    Start: New request received
+    Finish: Work checked and closed
+    Performer mode: More than one person
+    Review: Confirm with the responsible team
+    Areas:
+      Entry 1:
+        Operations, jobs and service delivery
+    Tasks:
+      Entry 1:
+        Id: task-intake
+        Name: Receive request
+        Parent: Not recorded
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: General request
+        Outputs: Recorded work
+        Join rule: Not recorded
+        Contributions:
+          Entry 1:
+            Id: contrib-intake-human
+            Person: person-coordinator
+            Tool: tool-tracker
+            Kind: mixed
+            Work: Record request
+            Continues: Reviewer checks it
+          Entry 2:
+            Id: contrib-intake-review
+            Person: person-reviewer
+            Tool: Not recorded
+            Kind: human
+            Work: Confirm required information
+            Continues: Not recorded
+          Entry 3:
+            Id: contrib-intake-soft
+            Person: Not recorded
+            Tool: tool-tracker
+            Kind: software
+            Work: Show current status
+            Continues: Not recorded
+          Entry 4:
+            Id: contrib-intake-unknown
+            Person: Not recorded
+            Tool: Not recorded
+            Kind: unknown
+            Work: I don't know yet
+            Continues: Not recorded
+        Material links:
+          Entry 1:
+            Id: mat-use
+            Material: material-job
+            Action: uses
+            Purpose: Check fields
+            Version: 3
+          Entry 2:
+            Id: mat-update
+            Material: material-job
+            Action: updates
+            Purpose: Record progress
+            Version: 3
+          Entry 3:
+            Id: mat-create
+            Material: material-job
+            Action: creates
+            Purpose: New work copy
+            Version: 3
+        Handovers:
+          Entry 1:
+            Id: handover-review
+            Recipient: person-reviewer
+            Receives: Recorded request
+            Next: Review required fields
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: person-reviewer
+          Other: Confirm with coordinator
+          What: Required details
+          When: Before acceptance
+          Wrong: Return to coordinator
+          Methods:
+            Entry 1:
+              Read source
+            Entry 2:
+              Something else
+        Approval:
+          Who: Responsible manager
+          Action: Agree scope
+          Wait: Before commitment
+          Evidence: Not recorded
+      Entry 2:
+        Id: task-all
+        Name: Prepare work
+        Parent: Not recorded
+        Completion rule: All subtasks
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 3:
+        Id: task-all-child-a
+        Name: Prepare checklist
+        Parent: task-all
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 4:
+        Id: task-all-child-b
+        Name: Prepare materials
+        Parent: task-all
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 5:
+        Id: task-any
+        Name: Choose suitable route
+        Parent: Not recorded
+        Completion rule: Any one
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 6:
+        Id: task-any-child-a
+        Name: Route A
+        Parent: task-any
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 7:
+        Id: task-any-child-b
+        Name: Route B
+        Parent: task-any
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 8:
+        Id: task-combination
+        Name: Combine checks
+        Parent: Not recorded
+        Completion rule: A particular combination
+        Combination: Check one and check two
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 9:
+        Id: task-comb-child-a
+        Name: Check one
+        Parent: task-combination
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 10:
+        Id: task-comb-child-b
+        Name: Check two
+        Parent: task-combination
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 11:
+        Id: task-unknown
+        Name: Clarify completion
+        Parent: Not recorded
+        Completion rule: I don't know yet
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 12:
+        Id: task-unknown-child
+        Name: Known subtask
+        Parent: task-unknown
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 13:
+        Id: task-join
+        Name: Review combined work
+        Parent: Not recorded
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Both paths recorded ready
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          Entry 1:
+            task-all
+          Entry 2:
+            task-any
+        Finished: No
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+      Entry 14:
+        Id: task-close
+        Name: Close work
+        Parent: Not recorded
+        Completion rule: Not recorded
+        Combination: Not recorded
+        Inputs: Not recorded
+        Outputs: Not recorded
+        Join rule: Not recorded
+        Contributions:
+          No entries recorded
+        Material links:
+          No entries recorded
+        Handovers:
+          No entries recorded
+        Join required:
+          No entries recorded
+        Finished: Yes
+        Checks:
+          Who: Not recorded
+          Other: Not recorded
+          What: Not recorded
+          When: Not recorded
+          Wrong: Not recorded
+          Methods:
+            No entries recorded
+        Approval:
+          Who: Not recorded
+          Action: Not recorded
+          Wait: Not recorded
+          Evidence: Not recorded
+    Connections:
+      Entry 1:
+        Id: connection-next
+        From: task-intake
+        To: task-all
+        Workflow: Not recorded
+        Kind: next
+        Condition: Not recorded
+        Required:
+          No entries recorded
+      Entry 2:
+        Id: connection-parallel-a
+        From: task-all
+        To: task-any
+        Workflow: Not recorded
+        Kind: parallel
+        Condition: Not recorded
+        Required:
+          No entries recorded
+      Entry 3:
+        Id: connection-parallel-b
+        From: task-all
+        To: task-combination
+        Workflow: Not recorded
+        Kind: parallel
+        Condition: Not recorded
+        Required:
+          No entries recorded
+      Entry 4:
+        Id: connection-condition
+        From: task-any
+        To: task-join
+        Workflow: Not recorded
+        Kind: conditional
+        Condition: Selected route is checked
+        Required:
+          Entry 1:
+            task-any
+      Entry 5:
+        Id: connection-related
+        From: task-intake
+        To: task-partial
+        Workflow: workflow-partial
+        Kind: related
+        Condition: Not recorded
+        Required:
+          No entries recorded
+      Entry 6:
+        Id: connection-return
+        From: task-join
+        To: task-intake
+        Workflow: Not recorded
+        Kind: return
+        Condition: Required details missing
+        Required:
+          No entries recorded
+      Entry 7:
+        Id: connection-finish
+        From: task-close
+        To: Not recorded
+        Workflow: Not recorded
+        Kind: finished
+        Condition: Not recorded
+        Required:
+          No entries recorded
+      Entry 8:
+        Id: connection-unknown
+        From: task-unknown
+        To: Not recorded
+        Workflow: Not recorded
+        Kind: unknown
+        Condition: Not recorded
+        Required:
+          No entries recorded
+People:
+  Entry 1:
+    Id: person-coordinator
+    Name: Coordinator
+    Role: Coordinates work
+  Entry 2:
+    Id: person-reviewer
+    Name: Reviewer
+    Role: Checks records
+Tools:
+  Entry 1:
+    Id: tool-tracker
+    Name: Shared work tracker
+    Business use: Record progress
+    Website: https://example.com
+    Help link: https://example.com/help
+    Limitations: Not recorded
+    Account use: Not recorded
+    Controller: Not recorded
+    Settings: Not recorded
+    Users: Not recorded
+    Connected ai: I don't know yet
+    Connected ai detail: Not recorded
+    Automatic ai: No
+    Automatic ai detail: Not recorded
+    Incoming ai: Yes
+    Incoming ai detail: Externally prepared general summaries
+    Accounts:
+      No entries recorded
+Materials:
+  Entry 1:
+    Id: material-job
+    Name: Job checklist
+    Kind: Checklist
+    Version: 3
+    Location: Shared work folder

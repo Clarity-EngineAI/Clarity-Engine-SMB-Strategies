@@ -1,0 +1,33 @@
+{
+  "session": "CE-S141-HOSTED-SCOPE-20261013-6e8a",
+  "authority": "D-SAVE-130-3f82",
+  "asset_status": "Review",
+  "branch": "codex/hosted-discovery-scope-20261013-6e8a",
+  "base": "codex/getting-started-20261013-b9d4",
+  "base_commit": "86e9c6942684b2fd89a7eac06ad37d59dd7d9850",
+  "included": [
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/RECOMMENDATION_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/HOSTED_DISCOVERY_SCOPE_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/SOURCES_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/BACKGROUND_REVIEW.md",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/CHECKS.json",
+    "06_Project_Architecture/Assessments/CE-S141-HOSTED-SCOPE-20261013-6e8a/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-141-6e8a_HOSTED_DISCOVERY_SCOPE.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-141-6e8a_CE-R141-HOSTED-SCOPE.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "eligibility": "Original neutral prose/JSON and session records; existing shared text was previously cleared and only scoped additions made. No copied third-party full text/binaries, client records, credentials or uncertain redistribution. Reader/source approvals remain separate.",
+  "excluded": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "local-evidence including original supplied request, preflight and before snapshots",
+    "all runtime databases, access keys and logs",
+    "logo/font/image binaries",
+    "unrelated client/pilot/brand/website/trial/mixed backlog"
+  ],
+  "verification": "Fresh network clone and per-file SHA-256/readback after content commit; one final receipt/record commit only.",
+  "preflight_limit": "Full GitHub App installation inventory inaccessible (403); repo private, no Pages/workflows/runs/hooks/deployments or active local hooks observed. No changes to connections."
+}

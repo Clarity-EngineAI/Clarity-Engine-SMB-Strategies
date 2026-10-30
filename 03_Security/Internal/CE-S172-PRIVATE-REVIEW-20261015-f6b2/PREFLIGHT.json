@@ -1,0 +1,34 @@
+{
+  "hooks": {
+    "available": true,
+    "count": 0
+  },
+  "workflows": {
+    "available": true,
+    "count": 0
+  },
+  "deployments": {
+    "available": true,
+    "count": 0
+  },
+  "open_prs": {
+    "available": true,
+    "count": 37
+  },
+  "installations": {
+    "available": false,
+    "reason": "HTTP 403"
+  },
+  "owner": "CE-S172-PRIVATE-REVIEW-20261015-f6b2",
+  "account": "Clarity-EngineAI",
+  "private_destination_verified": true,
+  "has_pages": false,
+  "root_branch": "main",
+  "root_main": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "base": "7ff1ff0a056e0462507fb713e1937c729a289522",
+  "base_branch": "codex/windows-trial-20261015-e8c4",
+  "live_remote_base_verified": true,
+  "hooks_path": "unset; no active local hooks",
+  "lock": "exclusive owned lock",
+  "limits": "No settings/access expansion; installation inventory may be unavailable; whole-workspace eligibility not inferred."
+}

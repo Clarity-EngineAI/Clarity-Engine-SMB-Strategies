@@ -1,0 +1,1080 @@
+{
+  "task": "CE-S188-NEUTRAL-QUALITY-20261015-f2c6",
+  "continuation": "2026-10-15-a9d7",
+  "asset": "CE-NEUTRALQUALITY-188 v1.1 Review",
+  "status": "IN PROGRESS: direct SVG visual evidence pending",
+  "legend": {
+    "opening": "Pass means the named parsing/decoding/rendering method succeeded. It does not claim native app opening unless stated.",
+    "content_fidelity": "Pass covers export parity against supplied JSON/report/matching text, not factual correctness against the original database. PDF comparison ignores whitespace and removes exactly known footers only.",
+    "visual_quality": "Diagram layout and narrative readability are separate. Data/index/licence files have no designed page layout and use Not checked.",
+    "reader_facing_simplicity": "Fail where internal tracking IDs remain prominent; this is separate from a technically readable diagram."
+  },
+  "rows": [
+    {
+      "item": "Clarity-Engine-discovery-r0.html",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Opening/formatting from Brad and saved screenshot; exact HTML/JSON comparison retained. Independent browser rendering Not checked: local-file policy blocked it.",
+      "opening_method": "operator browser report",
+      "independent_rendering": "Not checked"
+    },
+    {
+      "item": "Clarity-Engine-discovery-r0.json",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Parsed source report, prior exact HTML/text/background/SVG parity; data file has no page layout.",
+      "opening_method": "JSON parser"
+    },
+    {
+      "item": "Clarity-Engine-discovery-r0.pdf",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "34 pages decoded/rendered. Narrative equals JSON text after removing only footer/page prefix and whitespace; diagram page text equals SVG nodes. Narrative readability remains Fail.",
+      "opening_method": "pypdf and Poppler",
+      "scope": "Report narrative plus diagrams. Separate HTML/JSON background record is absent by exporter design; full background coverage is not equivalent."
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-pdf.zip",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "ZIP integrity, safe names, index coverage, revision, workflow identity and matching text checked. Visual result concerns diagram layout, with narrative assessed separately.",
+      "opening_method": "read-only ZIP parser into new protected inspection copies",
+      "native_target_archive_utility": "Not checked",
+      "reader_facing_simplicity": "Fail"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-pdf.zip :: workflow-main-09a9ffd3/workflow.pdf",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "25 pages: all eight diagram pages layout Pass; all 17 narrative pages inspected as complete-page sheets and flat hierarchy Fail. Text parity Pass.",
+      "reader_facing_simplicity": "Fail",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-pdf.zip :: workflow-main-09a9ffd3/matching-text.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-pdf.zip :: index.json",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-pdf.zip :: READ-ME.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-pdf.zip :: font-licence.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "ZIP integrity, safe names, index coverage, revision, workflow identity and matching text checked. Visual result concerns diagram layout, with narrative assessed separately.",
+      "opening_method": "read-only ZIP parser into new protected inspection copies",
+      "native_target_archive_utility": "Not checked",
+      "reader_facing_simplicity": "Fail"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: workflow-main-09a9ffd3/panel-01.png",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Decoded 2240 by 1440 pixels and inspected at full-panel view; readable macrons/labels/grouping/arrows, no clipping/overlap. Internal task and connection IDs remain visible.",
+      "reader_facing_simplicity": "Fail",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: workflow-main-09a9ffd3/panel-02.png",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Decoded 2240 by 1440 pixels and inspected at full-panel view; readable macrons/labels/grouping/arrows, no clipping/overlap. Internal task and connection IDs remain visible.",
+      "reader_facing_simplicity": "Fail",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: workflow-main-09a9ffd3/panel-03.png",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Decoded 2240 by 1440 pixels and inspected at full-panel view; readable macrons/labels/grouping/arrows, no clipping/overlap. Internal task and connection IDs remain visible.",
+      "reader_facing_simplicity": "Fail",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: workflow-main-09a9ffd3/panel-04.png",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Decoded 2240 by 1440 pixels and inspected at full-panel view; readable macrons/labels/grouping/arrows, no clipping/overlap. Internal task and connection IDs remain visible.",
+      "reader_facing_simplicity": "Fail",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: workflow-main-09a9ffd3/panel-05.png",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Decoded 2240 by 1440 pixels and inspected at full-panel view; readable macrons/labels/grouping/arrows, no clipping/overlap. Internal task and connection IDs remain visible.",
+      "reader_facing_simplicity": "Fail",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: workflow-main-09a9ffd3/panel-06.png",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Decoded 2240 by 1440 pixels and inspected at full-panel view; readable macrons/labels/grouping/arrows, no clipping/overlap. Internal task and connection IDs remain visible.",
+      "reader_facing_simplicity": "Fail",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: workflow-main-09a9ffd3/panel-07.png",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Decoded 2240 by 1440 pixels and inspected at full-panel view; readable macrons/labels/grouping/arrows, no clipping/overlap. Internal task and connection IDs remain visible.",
+      "reader_facing_simplicity": "Fail",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: workflow-main-09a9ffd3/panel-08.png",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Decoded 2240 by 1440 pixels and inspected at full-panel view; readable macrons/labels/grouping/arrows, no clipping/overlap. Internal task and connection IDs remain visible.",
+      "reader_facing_simplicity": "Fail",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: workflow-main-09a9ffd3/matching-text.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: index.json",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: READ-ME.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-png.zip :: font-licence.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "ZIP integrity, safe names, index coverage, revision, workflow identity and matching text checked. Visual result concerns diagram layout, with narrative assessed separately.",
+      "opening_method": "read-only ZIP parser into new protected inspection copies",
+      "native_target_archive_utility": "Not checked",
+      "reader_facing_simplicity": "Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: workflow-main-09a9ffd3/panel-01.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: workflow-main-09a9ffd3/panel-02.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: workflow-main-09a9ffd3/panel-03.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: workflow-main-09a9ffd3/panel-04.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: workflow-main-09a9ffd3/panel-05.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: workflow-main-09a9ffd3/panel-06.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: workflow-main-09a9ffd3/panel-07.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: workflow-main-09a9ffd3/panel-08.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: workflow-main-09a9ffd3/matching-text.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: index.json",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: READ-ME.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: SVG panel 01",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: SVG panel 02",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: SVG panel 03",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: SVG panel 04",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: SVG panel 05",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: SVG panel 06",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: SVG panel 07",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-svg.zip :: SVG panel 08",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-text.zip",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "ZIP integrity, safe names, index coverage, revision, workflow identity and matching text checked. Visual result concerns diagram layout, with narrative assessed separately.",
+      "opening_method": "read-only ZIP parser into new protected inspection copies",
+      "native_target_archive_utility": "Not checked",
+      "reader_facing_simplicity": "Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-text.zip :: workflow-main-09a9ffd3/matching-text.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-text.zip :: index.json",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-text.zip :: READ-ME.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "ZIP integrity, safe names, index coverage, revision, workflow identity and matching text checked. Visual result concerns diagram layout, with narrative assessed separately.",
+      "opening_method": "read-only ZIP parser into new protected inspection copies",
+      "native_target_archive_utility": "Not checked",
+      "reader_facing_simplicity": "Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: workflow-main-09a9ffd3/panel-01.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: workflow-main-09a9ffd3/panel-02.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: workflow-main-09a9ffd3/panel-03.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: workflow-main-09a9ffd3/panel-04.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: workflow-main-09a9ffd3/panel-05.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: workflow-main-09a9ffd3/panel-06.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: workflow-main-09a9ffd3/panel-07.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: workflow-main-09a9ffd3/panel-08.svg",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "XML parsed; exact JSON panel bytes and SVG alias bytes; no external links. Direct browser opening/rendering Not checked due existing local-file policy.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: workflow-main-09a9ffd3/matching-text.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: index.json",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: READ-ME.txt",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Metadata/text decoded and compared; no page layout required.",
+      "reader_facing_simplicity": "Not checked",
+      "opening_method": "file decode/text read"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: SVG panel 01",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: SVG panel 02",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: SVG panel 03",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: SVG panel 04",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: SVG panel 05",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: SVG panel 06",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: SVG panel 07",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Clarity-Engine-workflows-r0-zip.zip :: SVG panel 08",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Not checked",
+      "reason": "Exact source/SVG alias bytes; XML parsed. No direct rendered SVG inspection; PDF/PNG visual passes are not substituted.",
+      "opening_method": "XML parser; native browser Not checked"
+    },
+    {
+      "item": "Discovery PDF :: page 01",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Discovery PDF :: page 02",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Discovery PDF :: page 03",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Discovery PDF :: page 04",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Discovery PDF :: page 05",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Discovery PDF :: page 06",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Discovery PDF :: page 07",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Discovery PDF :: page 08",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Discovery PDF :: page 09",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 10",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 11",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 12",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 13",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 14",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 15",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 16",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 17",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 18",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 19",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 20",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 21",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 22",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 23",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 24",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 25",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 26",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 27",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 28",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 29",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 30",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 31",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 32",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 33",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Discovery PDF :: page 34",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Brad inspected every discovery page; no additional clipping/overlap fault reported. Weak narrative hierarchy remains Fail; full text independently compared.",
+      "visual_evidence": "operator all-page report retained"
+    },
+    {
+      "item": "Workflow PDF :: page 01",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Workflow PDF :: page 02",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Workflow PDF :: page 03",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Workflow PDF :: page 04",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Workflow PDF :: page 05",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Workflow PDF :: page 06",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Workflow PDF :: page 07",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Workflow PDF :: page 08",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Pass",
+      "reason": "Diagram text matches SVG nodes; paired discovery/workflow page renders byte-identical; labels/macrons/arrows/layout inspected.",
+      "visual_evidence": "independent diagram render"
+    },
+    {
+      "item": "Workflow PDF :: page 09",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 10",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 11",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 12",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 13",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 14",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 15",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 16",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 17",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 18",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 19",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 20",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 21",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 22",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 23",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 24",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    },
+    {
+      "item": "Workflow PDF :: page 25",
+      "opening": "Pass",
+      "content_fidelity": "Pass",
+      "visual_quality": "Fail",
+      "reason": "Complete-page sheet inspected; weak hierarchy, lost indentation and task headings split from details. No additional clipping/overlap found.",
+      "visual_evidence": "independent complete-page sheet"
+    }
+  ],
+  "format_scope_differences": [
+    "PDF diagrams precede narrative; HTML diagrams follow narrative.",
+    "PDFs omit the separate HTML/JSON background record. Expected from frozen outputs.py; no unexplained report text loss found.",
+    "The zip-format alias contains SVG only. Its eight panels equal the svg bundle bytes; indexes differ in format value only.",
+    "Text bundle has zero panels by design. PNG/PDF bundles include matching font notices; SVG/text/zip contain no embedded fonts and no font-licence.txt is expected."
+  ],
+  "not_checked": [
+    "Direct rendered SVG/native browser opening for all eight panels and byte-identical zip alias",
+    "Independent whole HTML rendering; browser local-file policy respected",
+    "Target Archive Utility extraction/native Preview opening; local parser/Poppler methods do not prove target app behaviour",
+    "Original database/source-answer correctness, participant trial, timed recovery, whole-device security, private recovery"
+  ]
+}

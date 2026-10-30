@@ -1,0 +1,94 @@
+{
+  "verified_at_utc": "2026-10-14T19:18:29.587503+00:00",
+  "content_commit": "2e7874f5a39d445449bdfee110f43d13aba0b5b7",
+  "remote_tip": "2e7874f5a39d445449bdfee110f43d13aba0b5b7",
+  "branch": "codex/backup-review-20261015-b7c4",
+  "restore": "fresh separate GitHub network clone; twelve named files match original bytes, SHA-256 and Git blob; UTF-8/JSON readback passed",
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKUP_PLAN_REVIEW.md",
+      "sha256": "9b0d6831d299d837eee8a5156a00cc9dca8872e683e85fc039ea5c5ecd65afc7",
+      "git_blob": "595d3b51e9ab7e22ce8610be99d30094538a140b",
+      "bytes": 7234,
+      "readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/BACKGROUND_REVIEW.md",
+      "sha256": "97f9c5c4640a51c56037417285784830790f9c9b9cb2ab7c588319f79bf737be",
+      "git_blob": "4c5a6cc6de9f604d37ee946303da39340ca16e72",
+      "bytes": 8432,
+      "readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/CHECKS.json",
+      "sha256": "a7a2fa757d47bdc4d758e3c1bebd13217db8e6ce7876f20868c0703e39c0a4b0",
+      "git_blob": "e07f44e37720efecb8e71fbce6233f0dbbbc3962",
+      "bytes": 2142,
+      "readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/INCLUSION.json",
+      "sha256": "374771a626de256e46ef7ad8385e04c294ab4ff1ba596666fa16e0e2373e8c4c",
+      "git_blob": "361f5f54c64d33ce5e23f701b4e795dade908b13",
+      "bytes": 2058,
+      "readback": "pass"
+    },
+    {
+      "path": "03_Security/Internal/CE-S165-BACKUP-20261015-b7c4/PREFLIGHT.json",
+      "sha256": "a2a5c078f898f6d8e49286b8a6d32352d899ca3299b3f4b8b1ebc6469063dfb4",
+      "git_blob": "56b9475168a2c88f3bc5891ded3c9e17a7dacf8d",
+      "bytes": 900,
+      "readback": "pass"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "f562126e0413f9a9d36a2f6987b33389b6493174af8ec86d7c3d4e8f0909d439",
+      "git_blob": "bf4ebaa3c73255cefadccba8a0104c9388d5615b",
+      "bytes": 157196,
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "26d32ed6052ee1644fa861b99fa1af4651375501858237f2e9687b387a59f08f",
+      "git_blob": "65357ee7eeaeb66c46e38e088d35956c088f9921",
+      "bytes": 55968,
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "37c0877f51fc6c48ae40b068bc6272e9027032a75fa69cf643bb9ff2ce69fdd7",
+      "git_blob": "11a3a92b6d65a7f634ef403521099fa07102aade",
+      "bytes": 36428,
+      "readback": "pass"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "cd5c5d3595a9c29d1c012eb31dd0715e02daf32744ad6ba7afed20e7b945486b",
+      "git_blob": "258c2bf7c57981d8f69b74931694682ff661c4fd",
+      "bytes": 5776,
+      "readback": "pass"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "sha256": "20d742891424f31bdeb019ee5caa20e2e19348f1fcacc33729e74f0baa219c4c",
+      "git_blob": "9b527431f737357285b8c61eb048bd60e6b962c5",
+      "bytes": 8039,
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-165-b7c4_BACKUP_REVIEW.md",
+      "sha256": "251977660c547ac85bd2ca1c89c0bc7d1a8f43aecf8c6cfca3c6b2ef744bff8f",
+      "git_blob": "f8a6ae8517e755c114ce1aa2e1470670c7a05572",
+      "bytes": 3354,
+      "readback": "pass"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-165-b7c4_CE-R165-BACKUP.md",
+      "sha256": "a3da7ce13d675c4963f66c6dce05eecbf62ffcdf851d7346dbe77abda3d3e431",
+      "git_blob": "e8e15fc80d8994de6248fcd176a51449abe9f8a2",
+      "bytes": 3337,
+      "readback": "pass"
+    }
+  ],
+  "limit": "neutral project records only; not private records, complete backup or app/device recovery"
+}

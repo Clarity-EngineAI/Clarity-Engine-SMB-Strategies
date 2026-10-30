@@ -1,0 +1,201 @@
+{
+  "content_commit": "035f7499948d70d4204ccc026208e9940f0ce7e7",
+  "verified_at_utc": "2026-10-15T04:27:13.546792+00:00",
+  "branch": "codex/recovery-python315-20261015-b3f6",
+  "private_repository": true,
+  "pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/51",
+  "restore": "Fresh GitHub network clone; all explicit files restored and byte/SHA-256/Git-blob/readback compared",
+  "source_zip": "Whole fingerprint, CRC, twenty entries and nineteen payload hashes freshly restored and matched",
+  "download_file_views": {
+    "source_zip": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/blob/035f7499948d70d4204ccc026208e9940f0ce7e7/03_Security/Internal/CE-S185-PY315-20261015-b3f6/ClarityEngine-recovery-source-185-py315-r4.zip",
+    "helper": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/blob/035f7499948d70d4204ccc026208e9940f0ce7e7/03_Security/Internal/CE-S185-PY315-20261015-b3f6/ClarityEngine-prepare-neutral-185.py",
+    "scope": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/blob/035f7499948d70d4204ccc026208e9940f0ce7e7/03_Security/Internal/CE-S185-PY315-20261015-b3f6/PREPARATION_SCOPE.md"
+  },
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/DEPENDENCIES_REVIEW.md",
+      "size": 3171,
+      "sha256": "f65989523c9f1712a59ee8dbfef329d6cc026dd9552ce1bfb8cb88a4dd09b05a",
+      "git_blob": "201619c62d1e855267238ea76d626e47f4b80d6e",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/PREPARATION_SCOPE.md",
+      "size": 4745,
+      "sha256": "991b012f12a2c9e6b54da72e47341f26e10ba7fe5bbcd8934e666cbb3544a75e",
+      "git_blob": "a7fb7fd1df61f1ff7da19d13ad6005a35e612c2d",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/BACKGROUND.md",
+      "size": 9459,
+      "sha256": "0bb3f8fcc29ee730cc15a29affaf8c842349eac35cd099ae3d24bc46e43b5545",
+      "git_blob": "fab8c1a9a35512287cfcabfa62d3fef672260eca",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/requirements-macos-arm64-py315.txt",
+      "size": 295,
+      "sha256": "bb5ff7d15ccb166ce5e1de972f543d9e1ee95250e76080c7f44e8d4c6251eb5f",
+      "git_blob": "82ca5d70c8df531200139c98259b61289ca964c1",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/SOFTWARE_SOURCES.json",
+      "size": 6309,
+      "sha256": "dbf671734935f38907d3e6c611721da32f2a75f776d8bedbdcb2bd8fa176835e",
+      "git_blob": "103da0e11c6d228db689a33bd59d34a122496cd6",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/PACKAGE.json",
+      "size": 2288,
+      "sha256": "0379ad33ff8145739afba499289021db80988b539a0d6b7d39667cb68de35609",
+      "git_blob": "6f88808dc1ec2da945e09842184d13c6d8e0e8ef",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/CHECKS.json",
+      "size": 3064,
+      "sha256": "0cd046fb033793d2e43d1b5b3bab395bb91200fdae86f2d66a936aa8eef2961e",
+      "git_blob": "851774a3f3f910225166b76e4533db2ae4a34aa3",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/LOCAL_NEUTRAL_CHECKS.json",
+      "size": 1567,
+      "sha256": "5740995916198aceb0196833d4efba146aec1d33a34302485ae37128bdf547b5",
+      "git_blob": "4f5a497c07dd4631da292741508a7bd7ada8ea6d",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/check_target.py",
+      "size": 3095,
+      "sha256": "434562a39bc7c284b919f1d91c5a647389ccf6e0e79cd5485ef1a05bd3ce7853",
+      "git_blob": "ad84f3af33f0db934a5a50b76dfd307dd88a6b2a",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/neutral_check.py",
+      "size": 8970,
+      "sha256": "b4318f79e978810c7662c09159698c4d967d33f83fe3cad646e31588b27df265",
+      "git_blob": "7873eaa5d6b1fcc79ec751d60fbea5f5f4f0efd8",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/neutral-record.json",
+      "size": 19433,
+      "sha256": "1a32f916c1af9c0e6732750f97dd50d0b799c7f11bb2436adbe73b82688161b9",
+      "git_blob": "7c40cf6b57b178d50584195892e767aa1ed406b7",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/build_package.py",
+      "size": 2674,
+      "sha256": "b5b433a91c15b1f7538027a11ddda4c6acec5060d2e5ef710375039e1f8ae41d",
+      "git_blob": "57d74e7fea10cf6a0aa63854243acb4029eb8175",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/ClarityEngine-prepare-neutral-185.py",
+      "size": 4961,
+      "sha256": "2bd249a1fdd274110c02dc4919aff24da89893c70d12a5b17336677b73d22520",
+      "git_blob": "ec5d70434c8b41c387f18bb4b05dc3421b05d438",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/ClarityEngine-recovery-source-185-py315-r4.zip",
+      "size": 515012,
+      "sha256": "8c74a0e8e7f5fbc6d86327efe8ff702d91c2ea8f8a8ff244085cb89b84f8a59f",
+      "git_blob": "e9c12b258d126b014aea4886bfff5a275de62b25",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/PREFLIGHT.json",
+      "size": 874,
+      "sha256": "b8ef12c97c769bc037bbf390ddaf52af7d283b7136f403f8147a9b8364e235a9",
+      "git_blob": "cd76b906acee207492c38478621002eace2905bc",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S185-PY315-20261015-b3f6/INCLUSION.json",
+      "size": 3214,
+      "sha256": "e2276cbfb253b13f326bc74e260d0a57d4d23b30a93767a43ea739243a3a6081",
+      "git_blob": "a304a7b11663a332e843de075474aa9344197c87",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-15-185-b3f6_PY315_PREPARATION.md",
+      "size": 2541,
+      "sha256": "55319913cb589d27c6ea75d06774879d76f222851028d44d61eb28592f4aa5f2",
+      "git_blob": "c59359fd6228137652cbc78832b3921a6640b340",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-15-185-b3f6_CE-R185-NEUTRAL-PREPARATION.md",
+      "size": 4371,
+      "sha256": "ac079d8abbc4331dbee4af763baf34b729f4bd31d7c373216bc047f2a0451b3f",
+      "git_blob": "7b2e8b9c9b494598f02fa33271c3f1032345414e",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "size": 237743,
+      "sha256": "51f277a23e8ba9fd2a0562dd9748a921781c6c91c8d5f5d1000e50d2f0887bd1",
+      "git_blob": "559ff252eeb8a3121a00a07aecb13f8a99c4234c",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "size": 91436,
+      "sha256": "5f5d985ee27942dc73aa001423825a2b9982a2df2f0445a855d1c80b8fd61942",
+      "git_blob": "167703c5ab5009f2dc307ce23a0836049bc3efa6",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "size": 53380,
+      "sha256": "fa4fdfda2435c0b7c68b58ced73d484d7a9a25e79a0a36436ae516ceefa22f41",
+      "git_blob": "acc6899019a1b838d736213b99845770589f928e",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "size": 7352,
+      "sha256": "baac51bc30111ce4ed1235245d96445693e51f6016576e91dbb321fe64ada656",
+      "git_blob": "281dc80867d747c4481e9ee61bc3c80a2c6d57aa",
+      "bytes_match": true,
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "size": 19866,
+      "sha256": "bcd2759bf4417315a34fc00f304952a926de6746dbf66648a746a0d0c332bbea",
+      "git_blob": "1a756560dcb79cde70e07381a70d9f19512fbf56",
+      "bytes_match": true,
+      "readback": true
+    }
+  ],
+  "limits": "Only named eligible source/review group. No target package installation or private recovery pass; no complete backup."
+}

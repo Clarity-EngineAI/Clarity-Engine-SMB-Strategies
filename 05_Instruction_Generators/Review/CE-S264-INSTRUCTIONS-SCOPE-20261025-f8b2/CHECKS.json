@@ -1,0 +1,41 @@
+{
+  "task": "CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2",
+  "date_nz": "2026-10-25",
+  "status": "PASS for preparation/readback; receipt links await real save completion",
+  "issues": [],
+  "files_readback_sha256": {
+    "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/PROJECT_SCOPE_SUMMARY_v0.1_Snapshot.md": "35c348bbf44e51555caa9322b8d1be99ec4d1236184a9ed3a4e4ef21618443a4",
+    "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/BACKGROUND_REVIEW.md": "08e0e20b92edba2e129fe152a0a40d4d6c7b67ebd63afeee079b9f686b9bae35",
+    "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/CUSTOM_INSTRUCTIONS_v0.1_Review.txt": "6f5a26df395763afb343dcdd8f59c0b1f4ea41185a721d199e0ed1b25999ea77",
+    "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/APPROVAL_RECORD.md": "93c648c3ea80fadbab3970372467cc9c4da5f730466da73043cf70b14046f6f9",
+    "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/BUSINESS_SKILLS_EXPLORATION_PROMPT_v0.1_Review.md": "8e8eebae3144cf8d183eb9b0d50b30f58e720ebd8ade12ebd51a164677a89835",
+    "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/HOW_THE_INSTRUCTIONS_FIT_v0.1_Review.md": "7504f73de212b63c221bef9a0f1724596d481c57b847d447985d1cf41520c908",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md": "c0dc80718d8d1f8bd0342f695ae8121a3436cbc7a13c5fded5326cd722088418",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-264-f8b2_INSTRUCTIONS_SCOPE_SKILLS.md": "773486f2fe46e97105b915bf89e924bdedbbb42c9b4033d22b94a8c78a52c95e",
+    "00_Governance/Sessions/Prompts/2026-10-25-264-f8b2_COMBINED_INSTRUCTIONS_REVIEW.md": "fb72ecabc18446d1cd737bb4c6c101ff83eeac1fbb025b47cbf7ea38be422ac9"
+  },
+  "reserved_final_receipt_links_to_recheck": [
+    "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/REMOTE_VERIFICATION.json",
+    "05_Instruction_Generators/Review/CE-S264-INSTRUCTIONS-SCOPE-20261025-f8b2/SAVE_RECEIPT.md"
+  ],
+  "written_review": {
+    "one_default_four_styles_and_six_commands_plus_help": true,
+    "command_result_then_return_to_default": true,
+    "neutral_comparison_despite_decision_default": true,
+    "honest_log_status_and_current_authority": true,
+    "full_requested_outputs_and_length_exceptions": true,
+    "skill_discovery_load_and_background_states_distinct": true,
+    "common_business_needs_not_mandatory_installed_pack": true,
+    "source_linked_scope_and_immutable_snapshot": true,
+    "original_S262_S263_assets_unchanged": true,
+    "matching_scope_handover_routes": true
+  },
+  "not_run": [
+    "independent LLM trials",
+    "selected app instruction capacity and fresh-chat behaviour",
+    "actual log persistence",
+    "intended reader trial",
+    "render/native screen reader/physical print"
+  ],
+  "note": "Written expectations are not behavioural proof. Final remote receipt verifies byte recovery; it does not validate LLM behaviour."
+}

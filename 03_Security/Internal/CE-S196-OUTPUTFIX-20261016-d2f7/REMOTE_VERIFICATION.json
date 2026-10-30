@@ -1,0 +1,331 @@
+{
+  "task": "CE-S196-OUTPUTFIX-20261016-d2f7",
+  "content_commit": "893a92f1d07adb3f38d8ceb90912b3c1c3c28a41",
+  "branch": "codex/local-output-correction-20261016-d2f7",
+  "verified_utc": "2026-10-16T05:29:11.941998+00:00",
+  "exact_remote_branch": true,
+  "github_commit_api": true,
+  "fresh_network_clone": true,
+  "files": [
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/AUTHORITY.md",
+      "bytes": 1806,
+      "sha256": "d22de5b9027470cd5993ebe559be0c1472d256459f329ec0e4bc1300c19ffc41",
+      "git_blob": "db45f593068e0ef2a53b4950e15bc5c95de9d78e",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/RESULTS.md",
+      "bytes": 2387,
+      "sha256": "81c23f7d4aee3fab87e4e4283ff075d5473f09c90e93e9e2af205e382ba8ce23",
+      "git_blob": "6f31ec9f1f689db43438f350ededb02a882a90c8",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/BACKGROUND.md",
+      "bytes": 7112,
+      "sha256": "fc3320e3c7d928ec9081017420f49afff37acb135a7e645ca5e5efe13e1a3780",
+      "git_blob": "5455cb4bd3eaa71540d3b5812ee6eea5348cbf6b",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/SOURCE_COMPARISON.json",
+      "bytes": 3290,
+      "sha256": "88f51e8bf8203dee42c9e595de554ac63a801ac69b423023596a4d9ae0cfcfa8",
+      "git_blob": "d8f3f5276b3b0d23e74b2446081635e4bf0fe371",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/CHECKS.json",
+      "bytes": 7030,
+      "sha256": "f7fe2c0aad16bcfc823306806ad2483f638b286754b0f5a6f574e36b924bf18b",
+      "git_blob": "ef98b846da6dbde44c9f770e91f2df6192d803ce",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/INCLUSION.json",
+      "bytes": 5360,
+      "sha256": "e73ad5d3afe805c02c1331b967569eb756760c8a06a7173dc0896eb3728a067d",
+      "git_blob": "b261c3cb475ae4edd115864a13b2e3b17e769356",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/PREFLIGHT.json",
+      "bytes": 878,
+      "sha256": "1f07120fedb619ae925a807a53b7964a41a8bf597fc2a8616a36c4524c8bec93",
+      "git_blob": "7d9cf3de6d5864a4d56aec36a2b4be9cbc5ab6f0",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/OUTPUT_INVENTORY.json",
+      "bytes": 4634,
+      "sha256": "ccc4a031fa755336c4f50ef7a6681799d7b2aa8304bc1b83070fb1640e16fa40",
+      "git_blob": "3c5f46f1e3ce387f470673980a4c52d3c7b68c5f",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S196-OUTPUTFIX-20261016-d2f7/ClarityEngineRecovery/outputs.py",
+      "bytes": 63074,
+      "sha256": "17037bd7d46f68e0ce5ba6c45c2e315730d0914b15e65c95614b8a593f61d9e1",
+      "git_blob": "65d35e90590c8079ce0687718e7881bc0bccda7b",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S196-OUTPUTFIX-20261016-d2f7/test_outputs.py",
+      "bytes": 13683,
+      "sha256": "48c7b732ed03306f657ea668183bd488322e73533b9a7d731d496fa237d4506d",
+      "git_blob": "4ba6590578607dfea4225f48870f4517a3b199f6",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S196-OUTPUTFIX-20261016-d2f7/test_output_correction.py",
+      "bytes": 9495,
+      "sha256": "5587d45f9b8125c8399e4444b807f3542b309154a13af91e85f9f602a132e018",
+      "git_blob": "6dccf9ebdb9e21896a2156e9c96679c25f8ca562",
+      "readback": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S196-OUTPUTFIX-20261016-d2f7/README.md",
+      "bytes": 816,
+      "sha256": "b14a5b9d9e227141233984b3a4addc790379e89edcc26fcdb8589cadf1de9716",
+      "git_blob": "ec445430521a20b7277b9ece88d4fc5577a70c14",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-discovery-r0.html",
+      "bytes": 105692,
+      "sha256": "8423dd5d61e3c30c1b03958e06aa0296bc5ccfab3913ad24c73ff0164a6292ea",
+      "git_blob": "a7554d0415e0502c15d7f89f5b039d537e1d2341",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-discovery-r0.json",
+      "bytes": 316460,
+      "sha256": "c1b247ba3dd013e3441b4b28e705227ab1e7348b1383fe9992eb11e14973f7ee",
+      "git_blob": "463e927dfa44c2048cbe12df9a233dea0fae7898",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-discovery-r0.pdf",
+      "bytes": 125947,
+      "sha256": "8208cd1baa662656c16984096e30c61ea6f3050884e88af41d635c5927606695",
+      "git_blob": "24fc16ba337495651a4ff4fa4ab88630e9173e00",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-workflows-r0-png.zip",
+      "bytes": 492180,
+      "sha256": "399ddf9517ad5e7400faa815c9aba3e6c4267506b6d80749e166b4c0f60b82e4",
+      "git_blob": "18d6d8618a26215578b49ead71696b9157161280",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-workflows-r0-svg.zip",
+      "bytes": 14139,
+      "sha256": "0156f04157d25f55135720e0933196a5be9fa29fc56480fb25d90c0b7e868a42",
+      "git_blob": "8c3a0846ecccd750c4936685003b2075d80802bb",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-workflows-r0-zip.zip",
+      "bytes": 14141,
+      "sha256": "76f2f0de0aa90433e55931200dbca85b79c1351a4894107fc15463f4c75d520c",
+      "git_blob": "1fcfec0266bb070acd27766afb35ae7c249d0409",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-workflows-r0.pdf",
+      "bytes": 104718,
+      "sha256": "39c2ef356608a47090ef1c2791a887852c06344fbe366c4fd877e1663f13dd1c",
+      "git_blob": "45730bd3471d8d44ca2aa4c7a134a2a615469ac9",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/Clarity-Engine-workflows-r0.txt",
+      "bytes": 36719,
+      "sha256": "488a041c172d982f9919ff24c8dc88dfbc3314af977a76fa4666a66bac6ec5e8",
+      "git_blob": "db67f85f238dbd5fa394721fd418cd8c22b3bcdd",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/README.md",
+      "bytes": 1324,
+      "sha256": "4b95149877678235ca8c1558d3a4586c3078aee91e4b467a67590db82fc8424f",
+      "git_blob": "446d15319e56790a2184eca442544afa8d04169c",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-01.png",
+      "bytes": 81166,
+      "sha256": "c08fc1fc3e2ccc122011b523e3b90e813091f78b86d16ebbbe9eab292323bc60",
+      "git_blob": "3d3b3f43cb6761227cabc57c93bda2c47e8eb9cb",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-01.svg",
+      "bytes": 5260,
+      "sha256": "da7297f0fc8f0ecc0da856597dd4bf8dd5ac64cc5f692c48122402ee94348cae",
+      "git_blob": "042492c43612842ad72249ee3d577365f9b11381",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-02.png",
+      "bytes": 68180,
+      "sha256": "b254be8ed7a89170d897a43c1e535d5318310903956fa5b54014f4f066837ec4",
+      "git_blob": "1f861e103c7b078758aef640c70dc64ab24bd482",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-02.svg",
+      "bytes": 3065,
+      "sha256": "3a9175adc14ff8690c7ad36497df4bb0dc5912ce000d16c828efb963786de39a",
+      "git_blob": "098a8870bbbf61f451d992ad595c8ba024429e55",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-03.png",
+      "bytes": 67592,
+      "sha256": "c919ad1c277ff3184df1ca1e3525e0a6fa30f7a58b856d28389fbd6f6546e866",
+      "git_blob": "d9f236979e29407d1655137df91e48a1999b4ca8",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-03.svg",
+      "bytes": 3058,
+      "sha256": "dfbe76fcb7a08b0b732188fae7ac765ba563142555b49dfd3f438e1c772f419a",
+      "git_blob": "e2dd2b2bdfc1ebfbce722ba74278fc01ae5617b2",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-04.png",
+      "bytes": 68624,
+      "sha256": "ac303b1fbc66fddf11d52e61c46088f51f9b1ad716311580bebb17f6e45ace40",
+      "git_blob": "132b4284edaa4c0ac7649253daeb953d179b15f9",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-04.svg",
+      "bytes": 3066,
+      "sha256": "a5e445dfb20c5f656a39418cfaf13128e9c194c4ad08dc577b59d901af556945",
+      "git_blob": "bf774f2e2f8890ea7ff7225f9522540e7d74bb1b",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-05.png",
+      "bytes": 69074,
+      "sha256": "73c0978636edc213e28b18851bf757fe36d94423fad7dbede2e912a62d38e036",
+      "git_blob": "ab599f3bd6352f12aca0e329de739069d5af6c35",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-05.svg",
+      "bytes": 2543,
+      "sha256": "4b3120339010eec37b2526555cb285273aea47fe21d78a2da114f84677bf42ba",
+      "git_blob": "8c7a9467b20eb51c4e624ed913369e3533b19f6a",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-06.png",
+      "bytes": 77765,
+      "sha256": "8d87e8c9c4946fa729932bd89d4ccd71f1587bf6a462118f6b882f356a7e7c83",
+      "git_blob": "59784f276e153d1e3871037d81d0faab901e28b2",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-06.svg",
+      "bytes": 4561,
+      "sha256": "a5964fa5fb013dd774f6bfe87b283a0093e32243fd437e8525576352529457c7",
+      "git_blob": "0f52c830e15276e384b67d3c43a90a04fb3c2f94",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-07.png",
+      "bytes": 95945,
+      "sha256": "1baadaf455a2d39d356d419fb4f58cb407e3e0d8711b306e59ca791caeaf17e5",
+      "git_blob": "539955cfe34df15bedf73f0e1413376b036c62d9",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-07.svg",
+      "bytes": 4943,
+      "sha256": "7037de2a12ec6972d2fdc128a70ea47b43c0fd3e67f25ab9a15093454b215a1a",
+      "git_blob": "2f437856788233d9b97b1b05708c20a6c785b50a",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-08.png",
+      "bytes": 75568,
+      "sha256": "1e87dc66d3a9775065ba1574c56218b0c331386bba10f28e960106bc1990efe4",
+      "git_blob": "8d9fbfec7b4504232a7724b048313092adad90b7",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/panels/panel-08.svg",
+      "bytes": 3646,
+      "sha256": "02aeb14650907b3a0909a227d10f311c668860a29411494ab497527aff2e7084",
+      "git_blob": "d53222b7f4eac41fdd77d67ba8122bb233cbd036",
+      "readback": true
+    },
+    {
+      "path": "03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/samples/permitted-neutral-input.json",
+      "bytes": 22790,
+      "sha256": "4effc50ee3a3248fad00f7af6e13d0a26f5d284d418358c7a602e5630927ad9e",
+      "git_blob": "39d10b7f241c70e4e4e9d80f7b8ad33a5dedddbb",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-16-196-d2f7_LOCAL_OUTPUT_CORRECTION.md",
+      "bytes": 3756,
+      "sha256": "8787be4ca708d6960d3b21c58ab0380055e72708655bfda810447a8d23c7ae94",
+      "git_blob": "2b519382f697419d6630e97abdbd7c25e16669af",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-196-d2f7_CE-R196-OUTPUT-VISUAL-REVIEW.md",
+      "bytes": 2899,
+      "sha256": "9b1427ed640aa28afef54209561c76a85876075dbaa943ab52c2e38b33abaa76",
+      "git_blob": "49cd9ef734b0893ca84ff402a297ad83fae130ad",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 282838,
+      "sha256": "c2334eb0d1e56b4ee8dfc2ea0b7d4f7abd92dd8f9b6ee21b1b76b112ad71a860",
+      "git_blob": "01b66c22311c93c16b7d5f1ab4e3765e338ab2b9",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 121063,
+      "sha256": "76b2561680279a76a9a9fddf428982a7d4ce049cf03bab009945b34f753aea76",
+      "git_blob": "1e28b42740b8cbba9f955c0c4730c2d78f66bcf0",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 63372,
+      "sha256": "164615abaac156c564ec643ab1d9d8cd731aef0dbb3a07f3744dbbb2b9fbfcac",
+      "git_blob": "31a030c82e17ae0103f641747d208d901f231af0",
+      "readback": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 7518,
+      "sha256": "79fa6ea871a498b72096919954f168255338cbf72bd76e70e3cc8827bcbfb709",
+      "git_blob": "7f8ce2856d146374dfbf7837ee432cf71dabf2cf",
+      "readback": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+      "bytes": 20310,
+      "sha256": "fd9253fc70a30e26bc650ee34fd78a584892e36f63468f20b0c7825860c31bb6",
+      "git_blob": "de20d73fbac36d0d19fc44ee30101008aa709a71",
+      "readback": true
+    }
+  ],
+  "limitations": [
+    "Only named included paths verified",
+    "No runtime rebuild or target/private recovery proof",
+    "Full historical navigation/raw/baseline dependencies/private/client/uncertain-rights/mixed exclusions local"
+  ]
+}

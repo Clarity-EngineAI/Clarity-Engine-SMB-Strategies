@@ -1,0 +1,35 @@
+{
+  "owner": "CE-S172-PRIVATE-REVIEW-20261015-f6b2",
+  "authority": "D-SAVE-130-3f82",
+  "branch": "codex/private-copy-review-20261015-f6b2",
+  "base": "7ff1ff0a056e0462507fb713e1937c729a289522",
+  "included_paths": [
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/PRIVATE_COPY_REVIEW.md",
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/BACKGROUND.md",
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/INCLUSION.json",
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/PREFLIGHT.json",
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-15-172-f6b2_PRIVATE_COPY_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-15-172-f6b2_CE-R172-BITWARDEN-REVIEW.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "USER_GUIDE.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md"
+  ],
+  "final_record_paths": [
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/SAVE_RECEIPT.md",
+    "03_Security/Internal/CE-S172-PRIVATE-REVIEW-20261015-f6b2/REMOTE_VERIFICATION.json"
+  ],
+  "local_changed_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "rights_privacy": "Project-authored neutral review and planning choices, public-source links/paraphrases and handover. Five shared before files exactly equal reviewed S171 final; only scoped additions. No secrets/private client content or precise private/custody routes. Review status preserved. Full new-file readback and staged review required.",
+  "exclusions": [
+    "full historical manifest/pointer/index",
+    "all local-evidence/before/raw/private/password/trial/client/practice/key/ZIP/runtime/vendor/uncertain-rights/unrelated website/mixed backlog"
+  ],
+  "sequence": "one content plus one final receipt commit; no merge"
+}

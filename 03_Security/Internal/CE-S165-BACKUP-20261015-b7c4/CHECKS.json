@@ -1,0 +1,53 @@
+{
+  "date": "15 October 2026, Pacific/Auckland",
+  "task": "CE-S165-BACKUP-20261015-b7c4",
+  "review": "complete",
+  "time_machine": {
+    "configured_destinations": 0,
+    "running": false,
+    "filevault": "On",
+    "checked_project_and_client_parent": "Included; descendant contents and completed backups not verified",
+    "external_physical_disks_reported": 0
+  },
+  "operator_statements": {
+    "existing_drive": "contains files",
+    "cost_constraint": "no paid SharePoint or managed IT",
+    "loss_goal": "avoid all lost work; numeric tolerance not agreed"
+  },
+  "source_findings": [
+    "Current launcher writes records, keys and logs beneath app folder",
+    "Launcher depends on cached or available Python",
+    "Future Documents delivery must route active records into separate protected local storage"
+  ],
+  "authority": {
+    "future_delivery_requirements": "recorded instruction, not implementation approval",
+    "review": "authorised",
+    "backup_setup": "not authorised by this review",
+    "save": "D-SAVE-130-3f82"
+  },
+  "performed": [
+    "read-only device/path checks",
+    "current vendor documentation and source review",
+    "practical guide and handover update",
+    "beginner read-through"
+  ],
+  "not_performed": [
+    "drive suitability check",
+    "backup setup or new backup",
+    "new restore",
+    "Documents relocation",
+    "iCloud account/sharing inspection",
+    "participant trial",
+    "independent laptop-loss or account recovery"
+  ],
+  "source_limits": [
+    "initial aggregated reads truncated; operative sections reread",
+    "guessed fingerprint filename unavailable; actual source located and checked",
+    "no full historical/account/device audit"
+  ],
+  "guide_links": "pass: 75 existing local link targets across included Markdown",
+  "remote_save": "pending exact verification",
+  "handover_paths": "matching manifest/context/pointer/checkpoint/prompt IDs and versions",
+  "privacy_review": "new/changed prose checked against exact private route/account/link/credential patterns; manual scope review completed",
+  "source_basis": "five shared originals match S164 remotely saved bytes"
+}
