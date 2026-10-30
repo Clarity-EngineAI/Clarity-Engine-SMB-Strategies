@@ -1,0 +1,317 @@
+{
+  "method": "Deterministic pointwise sRGB chroma adjustment; unchanged weighted sRGB luma before 8-bit rounding. No spatial operations on exports.",
+  "sources": {
+    "02-builder-in-office.png": {
+      "sha256_before": "cc8b632e8e2e78f9ad7de07438bfef30ed2d72f94491db3926e9d967172bf44c",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_after": "cc8b632e8e2e78f9ad7de07438bfef30ed2d72f94491db3926e9d967172bf44c"
+    },
+    "08-florist-preparing-order.png": {
+      "sha256_before": "fd32677f87f4e6e97254595a2f7a80f71309ade3f776fc5264543c41f4c6550c",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_after": "fd32677f87f4e6e97254595a2f7a80f71309ade3f776fc5264543c41f4c6550c"
+    },
+    "09-insurance-advisor-and-couple.png": {
+      "sha256_before": "b8b4044bbc4753af5b29b1d67ab144a59ea0c749de56c3ab2e78b13284657f2f",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_after": "b8b4044bbc4753af5b29b1d67ab144a59ea0c749de56c3ab2e78b13284657f2f"
+    }
+  },
+  "exports": [
+    {
+      "path": "01-slate/02-builder-in-office.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "c913a6283d45f3e8163ebbf509e95792b8db45e7d815ac600fe016469e368543",
+      "luma_error_max_8bit": 0.4973999559879303,
+      "zero_or_255_channel_fraction": 0.000728395250108507,
+      "source_zero_or_255_fraction": 0.0007339053683810764
+    },
+    {
+      "path": "02-marine/02-builder-in-office.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "03e69b51b575f765f24ca6b0690ff0a27d71288b609889393fb123c6aa365a98",
+      "luma_error_max_8bit": 0.491200715303421,
+      "zero_or_255_channel_fraction": 0.0006646050347222222,
+      "source_zero_or_255_fraction": 0.0007339053683810764
+    },
+    {
+      "path": "03-forest/02-builder-in-office.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "7064d8e91857490ea94633e71bbb784c69e23741ae6d7d8d6809abb9cc853ace",
+      "luma_error_max_8bit": 0.493800550699234,
+      "zero_or_255_channel_fraction": 0.0007332695855034722,
+      "source_zero_or_255_fraction": 0.0007339053683810764
+    },
+    {
+      "path": "04-indigo-rose/02-builder-in-office.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "0b5d1b2a8ea37eef9b0043c85e9ef866254012471af1255209d6a4303479a40c",
+      "luma_error_max_8bit": 0.4938019812107086,
+      "zero_or_255_channel_fraction": 0.0006648169623480903,
+      "source_zero_or_255_fraction": 0.0007339053683810764
+    },
+    {
+      "path": "05-berry/02-builder-in-office.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "15b1de7d8a64872abbd0cc82603b053a2f22e724d6ba7797f2067bc9c9c5edbc",
+      "luma_error_max_8bit": 0.49619999527931213,
+      "zero_or_255_channel_fraction": 0.0007222493489583334,
+      "source_zero_or_255_fraction": 0.0007339053683810764
+    },
+    {
+      "path": "06-copper/02-builder-in-office.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "9fb19a1ce99928013e4eda225bc111059585222b311f44745c3f0f1bdd419512",
+      "luma_error_max_8bit": 0.4973999559879303,
+      "zero_or_255_channel_fraction": 0.0007281833224826389,
+      "source_zero_or_255_fraction": 0.0007339053683810764
+    },
+    {
+      "path": "07-petrol/02-builder-in-office.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "190caf239309d974d1cae4240a661c2a95a5c1286ffc041d67e84145a42b4c83",
+      "luma_error_max_8bit": 0.4907999634742737,
+      "zero_or_255_channel_fraction": 0.0006857977973090278,
+      "source_zero_or_255_fraction": 0.0007339053683810764
+    },
+    {
+      "path": "08-natural/02-builder-in-office.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "821afd42a7c487946ba04ad5c3d6c8738b6d24771be83302b8fc1c589ab39376",
+      "luma_error_max_8bit": 0.35300078988075256,
+      "zero_or_255_channel_fraction": 0.0007339053683810764,
+      "source_zero_or_255_fraction": 0.0007339053683810764
+    },
+    {
+      "path": "01-slate/08-florist-preparing-order.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "c1242e60ca540df4b9afc2c4973d500199568fd5d5c5ebd1a1fe8aeecf4ca35e",
+      "luma_error_max_8bit": 0.4973999559879303,
+      "zero_or_255_channel_fraction": 0.0037361780802408853,
+      "source_zero_or_255_fraction": 0.014542579650878906
+    },
+    {
+      "path": "02-marine/08-florist-preparing-order.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "138070f65e3ef1c360bf5443017382bfa3cfc5f7de51229a8a53afe6cfd6b3b2",
+      "luma_error_max_8bit": 0.49679887294769287,
+      "zero_or_255_channel_fraction": 0.0028829574584960938,
+      "source_zero_or_255_fraction": 0.014542579650878906
+    },
+    {
+      "path": "03-forest/08-florist-preparing-order.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "ab025078953533f715de8b889542ea8aeaac665fa160f546aa6df41f2da38b8f",
+      "luma_error_max_8bit": 0.49459993839263916,
+      "zero_or_255_channel_fraction": 0.004935264587402344,
+      "source_zero_or_255_fraction": 0.014542579650878906
+    },
+    {
+      "path": "04-indigo-rose/08-florist-preparing-order.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "cbc1c7a5438584f643cc6d0256627f645054a559035cd36b80806fa0868e1009",
+      "luma_error_max_8bit": 0.49700015783309937,
+      "zero_or_255_channel_fraction": 0.002936681111653646,
+      "source_zero_or_255_fraction": 0.014542579650878906
+    },
+    {
+      "path": "05-berry/08-florist-preparing-order.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "6fd4596b3de0dc906fb12d9320f2eed64744d563dc7f9862db43e215fd485ed2",
+      "luma_error_max_8bit": 0.4965999722480774,
+      "zero_or_255_channel_fraction": 0.0033884048461914062,
+      "source_zero_or_255_fraction": 0.014542579650878906
+    },
+    {
+      "path": "06-copper/08-florist-preparing-order.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "8854697ed72aa97d304c5816d5435299db6bcd3856ccc415a4a037b261aed50d",
+      "luma_error_max_8bit": 0.4973999559879303,
+      "zero_or_255_channel_fraction": 0.0037577946980794272,
+      "source_zero_or_255_fraction": 0.014542579650878906
+    },
+    {
+      "path": "07-petrol/08-florist-preparing-order.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "813443579be37bb0d08744289775cb671d73069eefbd0522ffb66c93b95aa504",
+      "luma_error_max_8bit": 0.49479687213897705,
+      "zero_or_255_channel_fraction": 0.0030698776245117188,
+      "source_zero_or_255_fraction": 0.014542579650878906
+    },
+    {
+      "path": "08-natural/08-florist-preparing-order.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "4621f6612278b78e874b754c36d64d93bc572b33776a038d4c43a7478423bc90",
+      "luma_error_max_8bit": 0.43039998412132263,
+      "zero_or_255_channel_fraction": 0.007636070251464844,
+      "source_zero_or_255_fraction": 0.014542579650878906
+    },
+    {
+      "path": "01-slate/09-insurance-advisor-and-couple.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "41ea31c634a3d63287b6af42e0d64da1113c4dcea1e60ec51495c407d37d1a9b",
+      "luma_error_max_8bit": 0.4973999559879303,
+      "zero_or_255_channel_fraction": 2.0133124457465277e-05,
+      "source_zero_or_255_fraction": 2.2676255967881945e-05
+    },
+    {
+      "path": "02-marine/09-insurance-advisor-and-couple.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "1b4955986c2219286ac8447ef0e3bfe0ccd5cb634415ae74c74c0d21f6923cfe",
+      "luma_error_max_8bit": 0.49520012736320496,
+      "zero_or_255_channel_fraction": 1.9285413953993055e-05,
+      "source_zero_or_255_fraction": 2.2676255967881945e-05
+    },
+    {
+      "path": "03-forest/09-insurance-advisor-and-couple.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "7ffee45b87310885ad2598a65547edd73aa24fe5b75a8d4addf86bcc47839c20",
+      "luma_error_max_8bit": 0.4949999749660492,
+      "zero_or_255_channel_fraction": 2.09808349609375e-05,
+      "source_zero_or_255_fraction": 2.2676255967881945e-05
+    },
+    {
+      "path": "04-indigo-rose/09-insurance-advisor-and-couple.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "59caa8364d73a5570bc7b9244831e14795d871636a84bdadb900eb4518ca1938",
+      "luma_error_max_8bit": 0.49900022149086,
+      "zero_or_255_channel_fraction": 1.9285413953993055e-05,
+      "source_zero_or_255_fraction": 2.2676255967881945e-05
+    },
+    {
+      "path": "05-berry/09-insurance-advisor-and-couple.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "e0361d864eed152d4ad661c5b9794f9c08365fe9a4e69993da2f97c088fbc1ee",
+      "luma_error_max_8bit": 0.49619999527931213,
+      "zero_or_255_channel_fraction": 2.0133124457465277e-05,
+      "source_zero_or_255_fraction": 2.2676255967881945e-05
+    },
+    {
+      "path": "06-copper/09-insurance-advisor-and-couple.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "9c19d2ddd17597aff9f3c5209cf2e278a1b23e2e5f9edf5f2f4cb8c357cca74d",
+      "luma_error_max_8bit": 0.4973999559879303,
+      "zero_or_255_channel_fraction": 2.0133124457465277e-05,
+      "source_zero_or_255_fraction": 2.2676255967881945e-05
+    },
+    {
+      "path": "07-petrol/09-insurance-advisor-and-couple.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "07c9a815684fa8afae70fc4fea1fcb07380de17f05432c1c937c912e9ce4c980",
+      "luma_error_max_8bit": 0.4912004768848419,
+      "zero_or_255_channel_fraction": 2.0133124457465277e-05,
+      "source_zero_or_255_fraction": 2.2676255967881945e-05
+    },
+    {
+      "path": "08-natural/09-insurance-advisor-and-couple.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "197a52879462b1eb3778e461c382877a3f19b7ee2e61c95c3bd5864575967b67",
+      "luma_error_max_8bit": 0.35300078988075256,
+      "zero_or_255_channel_fraction": 2.09808349609375e-05,
+      "source_zero_or_255_fraction": 2.2676255967881945e-05
+    }
+  ],
+  "visual_review": {
+    "all_comparisons_opened": [
+      "02-comparison.jpg",
+      "08-comparison.jpg",
+      "09-comparison.jpg"
+    ],
+    "full_size_spot_checks": [
+      "02-marine/08-florist-preparing-order.png",
+      "05-berry/09-insurance-advisor-and-couple.png",
+      "03-forest/02-builder-in-office.png"
+    ],
+    "observations": "Faces, hands, pencil/pen contact, fine paper marks, hair, apron and dark clothing remain recognisable. No flat yellow fields or newly black faces. Stronger blue/rose/cyan options visibly tint skin and white paper; limits recorded per option. Slate and Natural retain especially natural skin. Forest offers stronger colour but mutes foliage separation.",
+    "limits": "Every sheet inspected; not every export individually opened at 100%. No calibrated monitor, print, website placement, mobile, reader or client acceptance test."
+  },
+  "repeatability": {
+    "variant_hash_matches": 24,
+    "comparison_hash_matches": 3,
+    "method": "Delivered script run in separate /tmp folder; all export bytes match."
+  }
+}

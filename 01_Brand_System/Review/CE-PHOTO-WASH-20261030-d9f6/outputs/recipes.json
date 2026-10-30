@@ -1,0 +1,90 @@
+[
+  {
+    "id": "01-slate",
+    "name": "Slate and warmth",
+    "shadow": "#385572",
+    "highlight": "#C9AA94",
+    "strength": 0.28,
+    "saturation": 0.78,
+    "protect": 0.85,
+    "feel": "Quiet, clear and restrained.",
+    "limit": "Warm wood is protected along with skin, so it remains warmer than the rest."
+  },
+  {
+    "id": "02-marine",
+    "name": "Marine blue",
+    "shadow": "#163A70",
+    "highlight": "#84B6DC",
+    "strength": 0.53,
+    "saturation": 0.64,
+    "protect": 0.35,
+    "feel": "Cooler, calm and distinctly blue.",
+    "limit": "Faces and white paper are noticeably cooler; less suitable when natural colour matters."
+  },
+  {
+    "id": "03-forest",
+    "name": "Forest and open light",
+    "shadow": "#285C41",
+    "highlight": "#B9C2AF",
+    "strength": 0.46,
+    "saturation": 0.73,
+    "protect": 0.65,
+    "feel": "Grounded green with soft, open highlights.",
+    "limit": "Foliage and the apron move closer together; skin keeps warmth but is less lively."
+  },
+  {
+    "id": "04-indigo-rose",
+    "name": "Indigo and rose",
+    "shadow": "#403978",
+    "highlight": "#CB929F",
+    "strength": 0.47,
+    "saturation": 0.69,
+    "protect": 0.45,
+    "feel": "Soft violet shadows and a muted rose warmth.",
+    "limit": "Paper carries a faint rose cast and cooler clothing becomes purple."
+  },
+  {
+    "id": "05-berry",
+    "name": "Muted berry",
+    "shadow": "#465B73",
+    "highlight": "#A84E70",
+    "strength": 0.48,
+    "saturation": 0.68,
+    "protect": 0.4,
+    "feel": "A warmer berry wash against blue-grey shadows.",
+    "limit": "Skin takes on more pink; coloured flowers become less varied."
+  },
+  {
+    "id": "06-copper",
+    "name": "Copper and ink",
+    "shadow": "#173C43",
+    "highlight": "#C67755",
+    "strength": 0.48,
+    "saturation": 0.77,
+    "protect": 0.6,
+    "feel": "Warm copper with cool, deep shadows.",
+    "limit": "Timber and brown paper become stronger; the warm areas can compete with a gold button."
+  },
+  {
+    "id": "07-petrol",
+    "name": "Petrol and cyan",
+    "shadow": "#145969",
+    "highlight": "#73B8BF",
+    "strength": 0.5,
+    "saturation": 0.66,
+    "protect": 0.45,
+    "feel": "A clear blue-green wash, close to Tide.",
+    "limit": "Skin and paper are cooler; foliage and dark clothing lose some colour separation."
+  },
+  {
+    "id": "08-natural",
+    "name": "Natural balance",
+    "shadow": "#57778A",
+    "highlight": "#C6AE9B",
+    "strength": 0.13,
+    "saturation": 0.98,
+    "protect": 0.95,
+    "feel": "Natural faces with gently cooler surroundings.",
+    "limit": "The least visible treatment; differences are subtle beside the original."
+  }
+]
