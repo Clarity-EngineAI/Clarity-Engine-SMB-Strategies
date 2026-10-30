@@ -29,6 +29,7 @@ def record(name, provider, plan, account='Personal'):
 def stand_in(provider, plan, folder):
     card = json.loads(CHATGPT.read_text(encoding='utf-8'))
     card.update(card='standin-' + provider.split()[0].lower(), provider=provider, version='0.0', sources={})
+    card.pop('computers')
     for f in card['features'].values():
         f.update(steps=[], sources=[], plain='Not described yet.')
     card['plans'] = {plan: dict(account_types=[], features={f: dict(state='Not checked', note='', sources=[]) for f in pack.FEATURES})}
@@ -155,6 +156,55 @@ class PackTests(unittest.TestCase):
     def test_business_plan_on_personal_account_warns(self):
         _, warnings = pack.build(self.client('CE-TEST-15', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business', 'Personal')), CHATGPT, TODAY)
         self.assertTrue(any('Check the account' in w for w in warnings))
+
+    def desktop(self, code, provider, plan, devices):
+        rec = record('Moa Joinery', provider, plan)
+        if devices is not None:
+            rec['answers']['platform.devices'] = answer(devices)
+        out, _ = pack.build(self.client(code, rec), None, TODAY)
+        return self.text(out).split('<h3>Desktop app</h3>')[1].split('</section>')[0]
+
+    def test_7_mac_record_gets_mac_steps_only(self):
+        for code, provider, plan, mac, windows in [('CE-TEST-16', 'ChatGPT (OpenAI)', 'Plus', 'macOS 14', 'Microsoft Store'),
+                                                   ('CE-TEST-17', 'Claude (Anthropic)', 'Pro', 'macOS 13', 'Start menu')]:
+            block = self.desktop(code, provider, plan, ['Web browser', 'Mac app'])
+            self.assertIn('On a Mac', block)
+            self.assertIn(mac, block)
+            self.assertNotIn('On a Windows', block)
+            self.assertNotIn(windows, block)
+
+    def test_8_windows_record_gets_windows_steps_only(self):
+        block = self.desktop('CE-TEST-18', 'Claude (Anthropic)', 'Max', ['Windows app'])
+        self.assertIn('On a Windows', block)
+        self.assertIn('not on Windows', block)
+        self.assertNotIn('On a Mac', block)
+        self.assertNotIn('Option key', block)
+
+    def test_9_unknown_or_unanswered_computers_get_both(self):
+        for code, devices in [('CE-TEST-19', [model.UNKNOWN]), ('CE-TEST-20', None)]:
+            block = self.desktop(code, 'ChatGPT (OpenAI)', 'Plus', devices)
+            self.assertIn('On a Mac', block)
+            self.assertIn('On a Windows', block)
+
+    def test_10_web_and_phone_only_get_neither_and_no_menu_warning(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
+        rec['answers']['platform.devices'] = answer(['Web browser', 'Android app'])
+        text = self.text(pack.build(self.client('CE-TEST-21', rec), None, TODAY)[0])
+        self.assertNotIn('On a Mac', text)
+        self.assertNotIn('On a Windows', text)
+        self.assertNotIn('were not compared with the web', text)
+
+    def test_11_computer_steps_need_listed_sources_and_known_names(self):
+        card = json.loads(CHATGPT.read_text(encoding='utf-8'))
+        bad_source = copy.deepcopy(card)
+        bad_source['computers']['Mac app']['features']['desktop_app']['sources'] = ['O99']
+        bad_name = copy.deepcopy(card)
+        bad_name['computers']['Linux app'] = bad_name['computers']['Mac app']
+        for i, broken in enumerate([bad_source, bad_name]):
+            path = self.root / f'broken-{i}.json'
+            path.write_text(json.dumps(broken), encoding='utf-8')
+            with self.assertRaises(pack.PackRefused):
+                pack.load_card(path)
 
 
 if __name__ == '__main__':

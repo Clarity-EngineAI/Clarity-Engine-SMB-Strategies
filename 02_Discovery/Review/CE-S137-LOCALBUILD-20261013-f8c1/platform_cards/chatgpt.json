@@ -1,10 +1,10 @@
 {
   "card": "chatgpt",
   "provider": "ChatGPT (OpenAI)",
-  "version": "1.0",
+  "version": "1.1",
   "status": "Review",
   "checked_on": "2026-10-30",
-  "checked_by": "Claude, desk research on OpenAI's own pages. Not yet checked in a real account.",
+  "checked_by": "Claude, desk research on OpenAI's own pages. Mac and Windows differences added the same day. Not yet checked in a real account or on a real computer.",
   "recheck_by": "2027-01-28",
   "research_note": "revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/RESEARCH_CHATGPT.md",
   "sources": {
@@ -22,7 +22,9 @@
     "O12": {"title": "ChatGPT Business release notes", "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"},
     "O13": {"title": "Downloading the ChatGPT macOS app", "url": "https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app"},
     "O14": {"title": "Using the ChatGPT Windows app", "url": "https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app"},
-    "O15": {"title": "Business pricing", "url": "https://openai.com/business/pricing"}
+    "O15": {"title": "Business pricing", "url": "https://openai.com/business/pricing"},
+    "O16": {"title": "Moving to the new ChatGPT desktop app", "url": "https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app"},
+    "O17": {"title": "ChatGPT desktop app for Windows", "url": "https://learn.chatgpt.com/docs/windows/windows-app"}
   },
   "features": {
     "custom_instructions": {
@@ -90,11 +92,10 @@
       "name": "Desktop app",
       "plain": "ChatGPT as an app on a Mac or Windows computer.",
       "steps": [
-        "Mac: needs macOS 14 or later. Download from OpenAI's help page link.",
-        "Windows: needs Windows 10 version 17763 or later. It comes from the Microsoft Store.",
+        "Install the app on the computer. The steps for a Mac or a Windows computer follow.",
         "Sign in with the same account as the web, then check the account instructions show."
       ],
-      "sources": ["O13", "O14"]
+      "sources": ["O13", "O14", "O16"]
     },
     "phone_app": {
       "name": "Phone app",
@@ -104,6 +105,45 @@
         "Sign in with the same account, then open Settings, then Customize ChatGPT, and check the instructions show."
       ],
       "sources": ["O2"]
+    }
+  },
+  "computers": {
+    "Mac app": {
+      "name": "Mac",
+      "features": {
+        "desktop_app": {
+          "steps": [
+            "Check the Mac has macOS 14 or later. Apple silicon and Intel Macs both work.",
+            "Download ChatGPT from OpenAI's download page. It gives the right installer for the Mac.",
+            "If two apps show, ChatGPT and ChatGPT Classic, use ChatGPT. Classic is the older app and still works.",
+            "OpenAI's Mac page says Option and Space together opens a quick chat bar. Try it before showing the owner."
+          ],
+          "sources": [
+            "O13",
+            "O16"
+          ]
+        }
+      },
+      "not_checked": "Settings menus inside the Mac app were not compared with the web. Follow the web steps and check each menu name matches."
+    },
+    "Windows app": {
+      "name": "Windows computer",
+      "features": {
+        "desktop_app": {
+          "steps": [
+            "Download ChatGPT from OpenAI's download page or the Microsoft Store.",
+            "OpenAI's older Windows page says Windows 10 version 17763 or later. The new app's minimum was not checked, so make sure Windows is up to date first.",
+            "On a work computer, the IT manager may control what can be installed. Ask them before installing.",
+            "If two apps show, ChatGPT and ChatGPT Classic, use ChatGPT."
+          ],
+          "sources": [
+            "O14",
+            "O16",
+            "O17"
+          ]
+        }
+      },
+      "not_checked": "Settings menus inside the Windows app were not compared with the web. Follow the web steps and check each menu name matches."
     }
   },
   "plans": {

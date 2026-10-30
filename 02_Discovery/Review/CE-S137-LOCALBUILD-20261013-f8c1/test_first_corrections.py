@@ -48,7 +48,7 @@ class FirstCorrections(unittest.TestCase):
             w=f['when'];parent=next(x for x in model.FIELDS if x['id']==w['id'])
             active=w['values'][0];other=next(x for x in parent['options'] if x not in w['values'] and x!='The whole business')
             for value,state,allowed in [(active,'answered',True),(other,'answered',False),(active,'unknown',False),(active,'declined',False),(active,'deferred',False),(active,'conflict',False),(active,'unanswered',False)]:
-                r=self.admin.record();r['answers'][w['id']]=h.answer([value] if parent['type']=='multi' else value,state);r['answers'][f['id']]=h.answer('Retained source '+f['id']);self.assertEqual(self.admin.save(r)[0],200)
+                r=self.admin.record();r['answers'][w['id']]=h.answer([value] if parent['type']=='multi' else value,state);r['answers'][f['id']]=h.answer(f['options'][0] if f['type']=='select' else 'Retained source '+f['id']);self.assertEqual(self.admin.save(r)[0],200)
                 before=self.http.app.store.db.execute('SELECT count(*) FROM assignments').fetchone()[0]
                 code,response,_=self.admin.request('/api/assign',dict(name='Neutral conditional probe',role='staff',fields=['staff.work'],shared_fields=[f['id']],sharing='Yes',terms=h.TERMS))
                 if allowed:
@@ -56,7 +56,7 @@ class FirstCorrections(unittest.TestCase):
                 else:
                     self.assertEqual(code,400,response);self.assertNotIn('Retained source',response['error']);self.assertEqual(self.http.app.store.db.execute('SELECT count(*) FROM assignments').fetchone()[0],before)
                 self.assertEqual(self.admin.record()['answers'][f['id']],r['answers'][f['id']]);count+=1
-        self.assertEqual(count,84)
+        self.assertEqual(count,112) # 84 before the four platform follow-ups (CE-FORM-PLATFORMS-CHATGPT)
         r=self.admin.record();r['answers']['business.areas']=h.answer(['The whole business']);r['answers']['work.people']=h.answer('General training');self.assertEqual(self.admin.save(r)[0],200)
         _,staff,_=self.assign('staff',shared=['work.people']);self.assertEqual(staff.record()['context']['work.people'],h.answer('General training'))
 

@@ -17,6 +17,7 @@ STATES = ['Available', 'Not on this plan', 'Not checked']
 CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
 PLAN_FIELDS = {'ChatGPT (OpenAI)': 'platform.plan_chatgpt', 'Claude (Anthropic)': 'platform.plan_claude'}
 PROFILE_FIELDS = ['platform.provider', 'platform.account_type', 'platform.devices', 'platform.settings_control', 'platform.seen_date']
+COMPUTERS = ['Mac app', 'Windows app']
 
 
 class PackRefused(Exception):
@@ -41,6 +42,15 @@ def load_card(path):
             for code in item.get('sources', []) + card['features'][name].get('sources', []):
                 if code not in card['sources']:
                     raise PackRefused(f'{card["card"]} {plan}: source {code} is not listed.')
+    for computer, entry in card.get('computers', {}).items():
+        if computer not in COMPUTERS:
+            raise PackRefused(f'{card["card"]}: "{computer}" is not one of {", ".join(COMPUTERS)}.')
+        for name, item in entry['features'].items():
+            if name not in FEATURES:
+                raise PackRefused(f'{card["card"]} {computer}: {name} is not a feature.')
+            for code in item.get('sources', []):
+                if code not in card['sources']:
+                    raise PackRefused(f'{card["card"]} {computer}: source {code} is not listed.')
     return card
 
 
@@ -89,9 +99,18 @@ def _links(card, codes):
     return ', '.join(f'<a href="{_e(card["sources"][c]["url"])}">{_e(card["sources"][c]["title"])}</a>' for c in codes)
 
 
-def _feature_block(card, plan, name):
+def computers_for(prof, card):
+    """The card's Mac and Windows entries this client needs. Every entry when nobody knows yet which computers are used."""
+    devices = prof['devices'] or []
+    if not devices or model.UNKNOWN in devices:
+        return list(card.get('computers', {}))
+    return [c for c in card.get('computers', {}) if c in devices]
+
+
+def _feature_block(card, plan, name, computers=()):
     feature, item = card['features'][name], card['plans'][plan]['features'][name]
-    codes = list(dict.fromkeys(item.get('sources', []) + feature.get('sources', [])))
+    extra = [card['computers'][c] for c in computers if name in card['computers'][c]['features']]
+    codes = list(dict.fromkeys(item.get('sources', []) + feature.get('sources', []) + [s for e in extra for s in e['features'][name].get('sources', [])]))
     parts = [f'<h3>{_e(feature["name"])}</h3>', f'<p>{_e(feature["plain"])}</p>']
     note = f' {_e(item["note"])}' if item.get('note') else ''
     if item['state'] == 'Not on this plan':
@@ -103,6 +122,8 @@ def _feature_block(card, plan, name):
         parts.append(f'<p class="state on"><strong>Available on this plan.</strong>{note}</p>')
         parts.append('<p class="label">Ask this</p><p>Does the owner agree to set this up now? Who may change it later?</p>')
         parts.append('<p class="label">Do this</p><ol>' + ''.join(f'<li>{_e(s)}</li>' for s in steps) + '</ol>')
+        for e in extra:
+            parts.append(f'<p class="label">On a {_e(e["name"])}</p><ol>' + ''.join(f'<li>{_e(s)}</li>' for s in e['features'][name]['steps']) + '</ol>')
         parts.append('<p class="label">Write down this</p><p>What it was before, what it is now, who agreed and the date. Use the change record at the end.</p>')
     if codes:
         parts.append(f'<p class="source">Help: {_links(card, codes)}</p>')
@@ -156,7 +177,9 @@ def render(code, record, card, today, out_dir):
         profile_body += '<p class="label">Still to find out</p><ul>' + ''.join(f'<li>{_e(g)}</li>' for g in prof['gaps']) + '</ul>'
 
     guide = '<p>Work through each part with the owner. Setting something up needs the owner\'s agreement first. Reviewing this pack does not give permission to change the account.</p>'
-    guide += ''.join(_feature_block(card, plan, f) for f in FEATURES)
+    computers = computers_for(prof, card)
+    guide += ''.join(f'<p class="state check"><strong>{_e(card["computers"][c]["name"])}.</strong> {_e(card["computers"][c]["not_checked"])}</p>' for c in computers)
+    guide += ''.join(_feature_block(card, plan, f, computers) for f in FEATURES)
 
     ci = entry['features']['custom_instructions']
     style = _value(record, 'reply.style')
