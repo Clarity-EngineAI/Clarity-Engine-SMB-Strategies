@@ -1,0 +1,39 @@
+{
+  "task": "CE-PHOTO-INDEX-20261030-c8e4",
+  "authority": "Brad direct photo-index request; routine private saving D-SAVE-130-3f82",
+  "review": "Full contents reviewed; generated-preview source treatments already saved privately in their own review scope. No new photos, clients, fonts or licensed binaries included.",
+  "privacy": "Neutral project index, paths, source generation prompts and fictional generated-image preview only",
+  "preflight": {
+    "account": "Clarity-EngineAI",
+    "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+    "visibility": "PRIVATE",
+    "remote": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies.git",
+    "base_commit": "c756920cf384f54e030757e3d35a9badad5d8ecd",
+    "active_local_hooks": 0,
+    "repository_hooks": 0,
+    "actions_workflows": 0,
+    "pages": "404; no site returned"
+  },
+  "paths": [
+    "01_Brand_System/PHOTO_INDEX.md",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/BACKGROUND.md",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/CHECKS.json",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_FILES.json",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_HISTORY.md",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/SHARED_UPDATES_PENDING.md",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/SOURCE_BASELINE.json",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/THREAD_IMAGE_SOURCES.json",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/build_index.py",
+    "00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-INDEX-c8e4_COMPLETE.md",
+    "00_Governance/Sessions/Prompts/2026-10-30-PHOTO-INDEX-c8e4_REVIEW.md"
+  ],
+  "exclusions": [
+    "All 168 existing indexed image files; this is an index save, not image backup",
+    "All mixed dirty shared navigation/governance and website/current brand files",
+    "Previous failed sweep report/PDF and its isolated staged worktree",
+    "Other unrelated project, client or licensed material"
+  ],
+  "pending": "Shared navigation additions queued rather than overwriting other unsaved work",
+  "checks": "CHECKS.json: 168 source fingerprints unchanged, 248 local links resolve, dimensions/decode valid; preview and comparison inspected"
+}
