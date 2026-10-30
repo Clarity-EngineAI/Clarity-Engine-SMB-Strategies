@@ -1,5 +1,9 @@
 # Photo library index: evidence and limits
 
+## Correction, 30 October 2026
+
+Brad rejected all nine graphic treatments. They must not be offered for selection again. Current task: colour washes and colour-only effects over intact photographs, with more variety than gold/teal. [Exact correction](../CE-PHOTO-WASH-20261030-d9f6/DECISION.md). [New-session prompt](../../../00_Governance/Sessions/Prompts/2026-10-30-PHOTO-WASH-d9f6_COLOUR_ONLY.md). Prompt preparation complete; editing not started. The following evidence records the earlier index compilation, not current acceptance of those treatments. Earlier index files are preserved in the correction folder’s before/ copies and the prior private save.
+
 30 October 2026, Pacific/Auckland. CE-PHOTO-INDEX-20261030-c8e4. Index v1.0, compiled by Codex at Brad's direct request. Index compilation is complete; linked assets retain their own approval states.
 
 ## Purpose and authority
@@ -42,7 +46,7 @@ The previous session sweep's separate PDF save failed its text-whitespace check 
 
 ## Next action
 
-Brad opens the photo library and reviews the latest photos and the colour/treatment alternatives. Record a precise image/version choice before changing its stage. No new website work follows automatically.
+Brad starts the new colour-only session from the corrected prompt. Do not ask him to select a rejected graphic treatment. Record precise future image/version choices before changing stages. No website work follows automatically.
 
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: medium.

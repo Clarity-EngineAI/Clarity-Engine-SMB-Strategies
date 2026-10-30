@@ -44,15 +44,15 @@ Dates come from session or project records. A copy date is identified as such. F
 
 | File | Developed / saved | Pixels | Stage |
 |---|---|---|---|
-| [Open Arch (01-open-arch.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/01-open-arch.png>) | 30 October 2026 | 1536 × 1024 | Review |
-| [Paper Stage (02-paper-stage.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/02-paper-stage.png>) | 30 October 2026 | 1536 × 1024 | Review |
-| [Ink Impression (03-ink-impression.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/03-ink-impression.png>) | 30 October 2026 | 1536 × 1024 | Review |
-| [Painted Daylight (04-painted-daylight.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/04-painted-daylight.png>) | 30 October 2026 | 1536 × 1024 | Review |
-| [Colour Echo (05-colour-echo.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/05-colour-echo.png>) | 30 October 2026 | 1536 × 1024 | Review |
-| [Shared Work (06-shared-work.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/06-shared-work.png>) | 30 October 2026 | 1536 × 1024 | Review |
-| [Open Arch: Cobalt and Gold (07-arch-cobalt-gold.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/07-arch-cobalt-gold.png>) | 30 October 2026 | 1536 × 1024 | Review |
-| [Open Arch: Emerald and Coral (08-arch-emerald-coral.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/08-arch-emerald-coral.png>) | 30 October 2026 | 1536 × 1024 | Review |
-| [Open Arch: Teal and Raspberry (09-arch-teal-raspberry.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/09-arch-teal-raspberry.png>) | 30 October 2026 | 1536 × 1024 | Review |
+| [Open Arch (01-open-arch.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/01-open-arch.png>) | 30 October 2026 | 1536 × 1024 | Rejected by Brad, 30 October 2026 |
+| [Paper Stage (02-paper-stage.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/02-paper-stage.png>) | 30 October 2026 | 1536 × 1024 | Rejected by Brad, 30 October 2026 |
+| [Ink Impression (03-ink-impression.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/03-ink-impression.png>) | 30 October 2026 | 1536 × 1024 | Rejected by Brad, 30 October 2026 |
+| [Painted Daylight (04-painted-daylight.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/04-painted-daylight.png>) | 30 October 2026 | 1536 × 1024 | Rejected by Brad, 30 October 2026 |
+| [Colour Echo (05-colour-echo.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/05-colour-echo.png>) | 30 October 2026 | 1536 × 1024 | Rejected by Brad, 30 October 2026 |
+| [Shared Work (06-shared-work.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/06-shared-work.png>) | 30 October 2026 | 1536 × 1024 | Rejected by Brad, 30 October 2026 |
+| [Open Arch: Cobalt and Gold (07-arch-cobalt-gold.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/07-arch-cobalt-gold.png>) | 30 October 2026 | 1536 × 1024 | Rejected by Brad, 30 October 2026 |
+| [Open Arch: Emerald and Coral (08-arch-emerald-coral.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/08-arch-emerald-coral.png>) | 30 October 2026 | 1536 × 1024 | Rejected by Brad, 30 October 2026 |
+| [Open Arch: Teal and Raspberry (09-arch-teal-raspberry.png)](<../CE-PHOTO-TREATMENTS-20261030-f7d2/images/09-arch-teal-raspberry.png>) | 30 October 2026 | 1536 × 1024 | Rejected by Brad, 30 October 2026 |
 
 ## Palette step 3 recolours
 

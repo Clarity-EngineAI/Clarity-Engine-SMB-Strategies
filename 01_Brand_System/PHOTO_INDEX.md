@@ -2,9 +2,9 @@
 
 One place to find the photos and colour treatments. Checked 30 October 2026.
 
-**Start here:** [See the nine finished treatment choices](<Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg>) · [See the latest twelve natural photos](<Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET.png>).
+**Start here:** [New session: colour washes only](<../00_Governance/Sessions/Prompts/2026-10-30-PHOTO-WASH-d9f6_COLOUR_ONLY.md>) · [See the latest twelve natural photos](<Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET.png>).
 
-The colour treatments do exist. There are two different approaches: recolouring the whole photograph, and keeping people in natural colour with coloured shapes around them. The latest twelve natural photos also have separate recoloured test copies. No treatment has been accepted for use across the set.
+Current direction, corrected by Brad on 30 October: adjust the colours of the photographs themselves, using a wider range of colour washes than gold and teal. Keep the photographs intact. All nine graphic treatments below are rejected. The latest twelve natural photos have separate gold/teal test copies, but the wider colour-only comparison has not started.
 
 ## Latest photos: twelve natural-colour candidates
 
@@ -29,9 +29,9 @@ Developed **30 October 2026**. Stage: **Review, none approved**. These are the l
 
 Seven photos are 1024 × 1024 pixels; five are 1536 × 1024. These tests turn brightness into ink, teal and gold. They are separate files: the natural photos remain untouched. They do not show the arch, paper or painted treatments below applied to all twelve photos.
 
-## Finished designs and different colours
+## Rejected graphic treatments: history only
 
-Developed **30 October 2026**. Stage: **Review, awaiting a choice**. Nine finished flat images at 1536 × 1024 pixels, made from the older business-work and team-learning photographs.
+Developed **30 October 2026**. Stage: **Rejected by Brad, 30 October 2026**. These nine images add shapes, borders or textures. They were the wrong interpretation. Preserve them as history; do not choose from them or use them as creative references for the colour-only task.
 
 ![Nine photo treatments](Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg)
 
@@ -49,7 +49,7 @@ Developed **30 October 2026**. Stage: **Review, awaiting a choice**. Nine finish
 
 [Full-size images, colour codes and repeatable recipes](<Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md>).
 
-The extra colours are proposals, not additions to the approved brand palette. Generation can change faces and small details. These files have no editable layers; exact preservation needs the shapes built around the untouched photo.
+These rejected images do not define the new colour direction or approved brand colours. The new brief requires non-generative colour adjustments to the original photographs, preserving their form and detail.
 
 ## Earlier sets and preserved versions
 
@@ -86,7 +86,7 @@ The extra colours are proposals, not additions to the approved brand palette. Ge
 ## What is finished, and what still waits
 
 - **Finished files:** latest twelve natural photos, their twelve colour proofs, nine designed treatment choices, earlier recolours and historical versions linked here.
-- **Still waiting:** Brad’s photo selections and choice of a consistent colour/treatment approach. The nine designed treatments have not been applied across the latest twelve-photo set.
+- **Next photo-treatment task:** start the linked colour-only session to make a wider comparison. All nine graphic treatments are rejected. No new colour-only variants have been made yet. Photo selections and full-set rollout remain separate.
 - **Website:** this index does not change the site. Treatment choice, website application and publication remain separate.
 - **Finding files:** originals stay in their existing folders. This is the common entry point; it does not duplicate or replace the images.
 - **Coverage:** checked the project photo folders, the five relevant recent Codex image chats and their generation folders, plus the two older source photos traced through website provenance. Other website copies are not new photos. Screenshots, logos, icons and document renders are excluded. Chat-only work outside these checked sources is not claimed complete.

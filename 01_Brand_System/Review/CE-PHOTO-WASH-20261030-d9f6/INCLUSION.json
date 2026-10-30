@@ -1,0 +1,32 @@
+{
+  "authority": "Brad direct correction and request for a new-session prompt; routine save D-SAVE-130-3f82",
+  "review": "Prompt, correction and own index changes read and checked; historical own index copies preserved. No new source-photo edits.",
+  "paths": [
+    "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/CHECKS.json",
+    "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/DECISION.md",
+    "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/SHARED_UPDATES_PENDING.md",
+    "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/BACKGROUND.md",
+    "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/PHOTO_FILES.json",
+    "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/PHOTO_HISTORY.md",
+    "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/PHOTO_INDEX.md",
+    "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/TREATMENT_OVERVIEW.jpg",
+    "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/build_index.py",
+    "00_Governance/Sessions/Prompts/2026-10-30-PHOTO-WASH-d9f6_COLOUR_ONLY.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-WASH-d9f6_PROMPT_READY.md",
+    "01_Brand_System/PHOTO_INDEX.md",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/build_index.py",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/BACKGROUND.md",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_HISTORY.md",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_FILES.json",
+    "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg"
+  ],
+  "privacy_rights": "Neutral project documents and same previously saved generated-treatment preview only; no clients, credentials, new fonts or external assets",
+  "exclusions": [
+    "all 168 existing image source files",
+    "mixed unfinished shared governance/navigation",
+    "current website and brand rules",
+    "previous sweep work and other unfinished tasks"
+  ],
+  "checks": "three source paths exist; all 168 image hashes unchanged; nine treatment statuses rejected; local document links valid",
+  "shared_closeout": "bounded additions pending; mixed shared files untouched"
+}
