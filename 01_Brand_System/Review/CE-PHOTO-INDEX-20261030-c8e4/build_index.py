@@ -59,7 +59,7 @@ treat_names = ['Open Arch', 'Paper Stage', 'Ink Impression', 'Painted Daylight',
                'Shared Work', 'Open Arch: Cobalt and Gold', 'Open Arch: Emerald and Coral',
                'Open Arch: Teal and Raspberry']
 for p, name in zip(images(TREAT/'images'), treat_names):
-    add(p, 'Finished treatment alternatives', '30 October 2026', 'Review', 'Designed treatment', name)
+    add(p, 'Finished treatment alternatives', '30 October 2026', 'Rejected by Brad, 30 October 2026', 'Designed treatment', name)
 assert len(images(TREAT/'images')) == 9
 
 for p in images(PAL/'new'):
@@ -154,7 +154,7 @@ small = ImageFont.truetype(font_path, 18)
 sheet = Image.new('RGB', (1320, 1050), 'white')
 draw = ImageDraw.Draw(sheet)
 draw.text((24, 15), 'Clarity Engine | Photo treatment choices', fill='#051C1F', font=font)
-draw.text((24, 48), 'Made 30 October 2026 | Awaiting review', fill='#445D60', font=small)
+draw.text((24, 48), 'Made 30 October 2026 | Rejected by Brad', fill='#445D60', font=small)
 for n, p in enumerate(images(TREAT/'images')):
     x = 20 + (n % 3)*440
     y = 88 + (n//3)*320
@@ -165,8 +165,8 @@ for n, p in enumerate(images(TREAT/'images')):
 sheet.save(OUT/'TREATMENT_OVERVIEW.jpg', quality=93)
 
 main = ['# Clarity Engine photo library', '', 'One place to find the photos and colour treatments. Checked 30 October 2026.', '',
-        '**Start here:** '+link('See the nine finished treatment choices', OUT/'TREATMENT_OVERVIEW.jpg')+' · '+link('See the latest twelve natural photos', DAY/'v2/CONTACT_SHEET.png')+'.', '',
-        'The colour treatments do exist. There are two different approaches: recolouring the whole photograph, and keeping people in natural colour with coloured shapes around them. The latest twelve natural photos also have separate recoloured test copies. No treatment has been accepted for use across the set.', '',
+        '**Start here:** '+link('New session: colour washes only', ROOT/'00_Governance/Sessions/Prompts/2026-10-30-PHOTO-WASH-d9f6_COLOUR_ONLY.md')+' · '+link('See the latest twelve natural photos', DAY/'v2/CONTACT_SHEET.png')+'.', '',
+        'Current direction, corrected by Brad on 30 October: adjust the colours of the photographs themselves, using a wider range of colour washes than gold and teal. Keep the photographs intact. All nine graphic treatments below are rejected. The latest twelve natural photos have separate gold/teal test copies, but the wider colour-only comparison has not started.', '',
         '## Latest photos: twelve natural-colour candidates', '',
         'Developed **30 October 2026**. Stage: **Review, none approved**. These are the latest candidates, not the older files directly inside `made/`. Each row opens the original natural-colour export or its separate colour test.', '',
         '| Photo | Natural colour | Recoloured test | Review note |', '|---|---|---|---|']
@@ -181,8 +181,8 @@ for row in queue:
     main.append(f'| {i}. {title} | '+link('Open photo', DAY/'v2'/name)+' | '+link('Open colour test', DAY/'v2/_treatment_test'/name)+' | '+notes.get(i,'Awaiting Brad’s review.')+' |')
 main += ['', link('Natural photos and treatment tests together', DAY/'v2/_treatment_test/comparison.jpg')+' · '+link('Checks and remaining limits', DAY/'v2/REVIEW_CHECKS.md')+'.', '',
          'Seven photos are 1024 × 1024 pixels; five are 1536 × 1024. These tests turn brightness into ink, teal and gold. They are separate files: the natural photos remain untouched. They do not show the arch, paper or painted treatments below applied to all twelve photos.', '',
-         '## Finished designs and different colours', '',
-         'Developed **30 October 2026**. Stage: **Review, awaiting a choice**. Nine finished flat images at 1536 × 1024 pixels, made from the older business-work and team-learning photographs.', '',
+         '## Rejected graphic treatments: history only', '',
+         'Developed **30 October 2026**. Stage: **Rejected by Brad, 30 October 2026**. These nine images add shapes, borders or textures. They were the wrong interpretation. Preserve them as history; do not choose from them or use them as creative references for the colour-only task.', '',
          '!['+'Nine photo treatments'+']('+os.path.relpath(OUT/'TREATMENT_OVERVIEW.jpg',DOC.parent)+')', '',
          '| Design | Colours and treatment |', '|---|---|']
 descriptions = ['Teal arch and gold accent around a natural-colour photo.', 'Cobalt and coral paper behind the photo, with a torn lower edge.',
@@ -192,7 +192,7 @@ descriptions = ['Teal arch and gold accent around a natural-colour photo.', 'Cob
 for n,p in enumerate(images(TREAT/'images')):
     main.append('| '+link(f'{n+1}. {treat_names[n]}',p)+' | '+descriptions[n]+' |')
 main += ['', link('Full-size images, colour codes and repeatable recipes', TREAT/'README.md')+'.', '',
-         'The extra colours are proposals, not additions to the approved brand palette. Generation can change faces and small details. These files have no editable layers; exact preservation needs the shapes built around the untouched photo.', '',
+         'These rejected images do not define the new colour direction or approved brand colours. The new brief requires non-generative colour adjustments to the original photographs, preserving their form and detail.', '',
          '## Earlier sets and preserved versions', '',
          '| Developed | Set | Stage and what is there |', '|---|---|---|']
 collections = [
@@ -217,7 +217,7 @@ main += ['', link('Original side-by-side comparison',PAL/'compare.html')+'. The 
          '**30 October: browser experiments.** '+link('Earlier colour-ramp and design tests', ROOT/'01_Brand_System/Review/CE-RAMP-EXAMPLES-20261030')+' contain five comparison pages and a home-page mock-up. These draw effects in the browser, rather than supplying a saved photo for every variation. They were not accepted as the treatment. Individual pages are linked in the history list; the source brief says they need a local web server.', '',
          '## What is finished, and what still waits', '',
          '- **Finished files:** latest twelve natural photos, their twelve colour proofs, nine designed treatment choices, earlier recolours and historical versions linked here.',
-         '- **Still waiting:** Brad’s photo selections and choice of a consistent colour/treatment approach. The nine designed treatments have not been applied across the latest twelve-photo set.',
+         '- **Next photo-treatment task:** start the linked colour-only session to make a wider comparison. All nine graphic treatments are rejected. No new colour-only variants have been made yet. Photo selections and full-set rollout remain separate.',
          '- **Website:** this index does not change the site. Treatment choice, website application and publication remain separate.',
          '- **Finding files:** originals stay in their existing folders. This is the common entry point; it does not duplicate or replace the images.',
          '- **Coverage:** checked the project photo folders, the five relevant recent Codex image chats and their generation folders, plus the two older source photos traced through website provenance. Other website copies are not new photos. Screenshots, logos, icons and document renders are excluded. Chat-only work outside these checked sources is not claimed complete.',
