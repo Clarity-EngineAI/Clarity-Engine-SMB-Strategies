@@ -1,0 +1,73 @@
+{
+  "task": "CE-COLOUR-RAMPS-20261030-a6e9",
+  "date": "2026-10-30",
+  "review": "new authored neutral source/code/records only; no confidential client information; no licence/rights inferred for source photos",
+  "files": [
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/index.html",
+      "sha256": "bdf35b6a92d03fbcd2091dca5eb4036386dd6dd74ee24b4cd9b922787fb228b9"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/review.css",
+      "sha256": "7f63a2bd66c09d89010b31e76af9b6f851bc39b11c1bd010d0304d509442e60d"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/ramps.js",
+      "sha256": "909415ebc04b029c8a124d75d60d75389514011f165153b634b185865e6bef6a"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/RENDER_RECIPE.js",
+      "sha256": "c49ea90db958702b345ec9c406177199b2e3b308bddcc0f62cb9b0d7e1eb2002"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/BACKGROUND.md",
+      "sha256": "e0023af5a9bc3d502387fdc54def492dd7c739a4e5fd70ca6d09188a84643a5b"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/WHAT_NOT_TO_DO.md",
+      "sha256": "25e53d7ad83f7020ffb6d06f28f14e82c632eb1149918442ba4daf5f494296ea"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/VISUAL_REVIEW.md",
+      "sha256": "6dbf232accb7863d94ef64a8728fe0f4bf236503c3170c1c93d4413712edb58e"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/SHARED_UPDATES_PENDING.md",
+      "sha256": "70530bdea723a7a455bfde249279891b21d053d7ff032bc7434d0a581dfa93ee"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/EXPORT_CHECKS.json",
+      "sha256": "62ce5801f4c365c833f9f6ae822e3fad34db385de59ad0a7a43e2cfcae1025ba"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/PREFLIGHT.json",
+      "sha256": "b94e9703b4ee821d397826165a6d330861e6eaab8590b86c868afd3199226ac9"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-COLOUR-RAMPS-20261030-a6e9/inspection/report.json",
+      "sha256": "f87c0e1081fe918308c9aa08a49ebf16c389a48a144f84921b51ac9bfd34ee3b"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-30-COLOUR-RAMPS-a6e9_COMPLETE.md",
+      "sha256": "78162cf15d50f362576694842398c8f60d35c64e7215ca2d8922cb9ede9a2019"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-30-COLOUR-RAMPS-a6e9_REVIEW.md",
+      "sha256": "071ebdfbc9e924354a4bdab051cf7d516199557fb9bf7f653ca2e594cdcfd3ba"
+    }
+  ],
+  "excluded": [
+    "exports/ all raster images",
+    "inspection/ screenshots",
+    "BASELINES.json local working evidence",
+    "source photographs",
+    "licensed fonts",
+    "website context screenshot",
+    "website files",
+    "current brand files",
+    "rejected photo-treatment folder",
+    "dirty shared files and full histories",
+    "all unrelated work"
+  ],
+  "restore_scope": "only listed neutral text/code subset, not a self-contained visual package"
+}
