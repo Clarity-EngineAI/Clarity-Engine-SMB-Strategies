@@ -1,5 +1,18 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Mind map, roadmap and save-and-join | 30 October 2026 | CE-MINDMAP-20261030-7b3e
+
+- Done (Review): whole-product mind map and roadmap at `00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/index.html`; five Codex session reports folded in (`CONSOLIDATION_2026-10-30.md`); earlier map kept as `index_v1_before-session-reports.html`.
+- Saved: about 7,000 files in eight commits plus three branch joins (IP plan, Codex daylight photo v2, form and platforms) on `claude/save-and-join-20261030`. Nothing is in main (main is 81 commits behind).
+- Mac and Windows work: Mac and Windows card differences and the one-button outputs plan are the next form-and-platforms task (`Sessions/Prompts/2026-10-30-MACWIN_OUTPUTS_PLAN_BRAD_REVIEW.md`).
+- Not done: joins of `claude/overnight-organise-prep-20261029` and `claude/website-strategy-20261029-4200` (each needs Brad's yes); save lock not read (a permission rule blocks `.git`); held-back items listed in `Sessions/Prompts/2026-10-30-SAVE_AND_JOIN_UP.md`.
+
+
+## Photo treatments | 30 October 2026 | CE-PHOTO-TREATMENTS-20261030-f7d2
+
+Done, Review v1.0: six distinct finished treatments and three Open Arch colourways, all 1536 × 1024; recipes, colour rationale, source/prompt and checks in `01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md`. Source photos and website unchanged. Built-in image generation can redraw photographic details; exact preservation/editable repeatability needs original photo layers. Site/mobile/user/12-photo checks not run. Next: Brad chooses a treatment and colourway or asks for a focused correction. Recommendation: Open Arch, Cobalt and Gold for brighter colour; Colour Echo second. Choice does not approve brand standards, rollout or website use. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-TREATMENTS-f7d2_COMPLETE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-30-PHOTO-TREATMENTS-f7d2_REVIEW.md`. Save: review folder SAVE_RECEIPT.md; unrelated history excluded. Model: gpt-6.1-sol, medium, for focused review/correction.
+
+
 ## ChatGPT form-to-guide example | 30 October 2026
 
 - Done (Review): ChatGPT platform card v1.0 with OpenAI help links dated 30 October 2026; Claude starting card v0.1 (every plan Not checked); nine platform profile questions in the form; record-plus-card pack builder; sample pack for a made-up client. 161 tests pass, including the platforms review tests 1 to 6. Decision in force: D-PLATFORMCARDS-20261030.

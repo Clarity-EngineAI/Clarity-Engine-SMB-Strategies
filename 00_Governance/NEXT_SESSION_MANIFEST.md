@@ -2250,3 +2250,13 @@ Six prompt assets Review at `01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6
 - CE-WIREFRAMES-20261030, 30 October 2026: website wireframes (26 pages) done, Review, waiting for Brad. Prompt: `Sessions/Prompts/2026-10-30-WIREFRAMES_BRAD_REVIEW.md`. Checkpoint: `Sessions/Checkpoints/2026-10-30-WIREFRAMES_READY.md`. Snippet: Wireframe review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Model Claude Sonnet 5.5, medium.
 - CE-IMAGE-PROMPTS-REWORK, 30 October 2026: wireframes v2 approved as a starting point (D-WIREFRAMES-V2-30-c9e5); image prompts rework not started. Prompt: `Sessions/Prompts/2026-10-30-IMAGE-PROMPTS_REWORK.md`. Snippet: Image prompts rework: resume Clarity Engine from 00_Governance/NEXT_SESSION.md. Model Claude Sonnet 5.5, medium.
 - CE-FORM-PLATFORMS-CHATGPT, 30 October 2026: ChatGPT card, starting Claude card, platform questions and pack builder done, Review, waiting for Brad; 161 tests pass; on branch `claude/form-platforms-chatgpt-20261030`. Prompt: `Sessions/Prompts/2026-10-30-CHATGPT_CARD_BRAD_REVIEW.md`. Checkpoint: `Sessions/Checkpoints/2026-10-30-CHATGPT_FORM_TO_GUIDE_BUILT.md`. Snippet: Mac and Windows card differences and one-button outputs plan: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md. Model Claude Opus 5.5, high.
+
+
+## 30 October 2026 | CE-PHOTO-TREATMENTS-20261030-f7d2 | Review
+
+Photo treatment review. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-TREATMENTS-f7d2_COMPLETE.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-30-PHOTO-TREATMENTS-f7d2_REVIEW.md`. Snippet: "Photo treatment review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md." Six designs plus three colourways complete; Brad chooses a direction; no site or brand implementation approval. Model gpt-6.1-sol, medium. Exact save result in `01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/SAVE_RECEIPT.md`.
+
+
+## 30 October 2026 | CE-SAVE-JOIN-20261030 | Part 2
+
+Save and join up, part 2: shared records updated with the mind map, roadmap and Mac/Windows work on `claude/save-and-join-20261030`. Prompt: `Sessions/Prompts/2026-10-30-SAVE_AND_JOIN_UP.md`. Two branch joins wait for Brad's yes; main waits for a separate yes.

@@ -53,3 +53,8 @@ If a session changes where something lives, it updates this page before it finis
 - [Why decisions were made](00_Governance/PROJECT_SCOPE_SUMMARY.md)
 - [Saving policy](00_Governance/CE-130_ROUTINE_SAVING_POLICY.md)
 - [Clean-up list](00_Governance/Reviews/CE-CLEANUP-20261029/CLEANUP_LIST.md): what could be tidied or moved, and what was.
+
+- [Photo treatment choices](01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md): six finished designs, three colourways and the recipes for repeating them.
+
+- [Mind map and roadmap](00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/index.html): every part of the product, its state, and the step-by-step roadmap.
+- [Mac and Windows outputs plan prompt](00_Governance/Sessions/Prompts/2026-10-30-MACWIN_OUTPUTS_PLAN_BRAD_REVIEW.md): next form-and-platforms task.

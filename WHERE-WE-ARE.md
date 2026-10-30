@@ -1,6 +1,6 @@
 # Where we are
 
-Updated 27 October 2026, after fixing release blockers B1 and B2.
+Updated 30 October 2026. The whole product, its state and the roadmap are on the mind map: `00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/index.html`. The notes below are the 27 October release-check position; the mind map is newer.
 
 ## What this project is
 
@@ -49,6 +49,8 @@ Brad decided (D-DELIVERY-303-f1a3): the form runs on his Mac first, bugs get fix
 3. Brad reviews the IP protection plan.
 
 ## Where to start reading
+
+Lost a file? [FIND_IT.md](FIND_IT.md) lists the current copy of everything.
 
 1. This file.
 2. `00_Governance/NEXT_SESSION.md`.
