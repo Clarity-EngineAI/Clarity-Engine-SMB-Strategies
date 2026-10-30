@@ -1,0 +1,77 @@
+{
+  "content_commit": "94d070f5809052419ce07c197227ffb1804eb6b0",
+  "branch": "codex/photo-library-index-20261030-c8e4",
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/184",
+  "verified_utc": "2026-10-30T00:46:28.569175+00:00",
+  "exact_remote_commit": true,
+  "fresh_network_restore": "PASS",
+  "restore_directory": "/Users/admin/Developer/clarity-photo-index-restore-20261030-c8e4",
+  "files": [
+    {
+      "path": "01_Brand_System/PHOTO_INDEX.md",
+      "sha256": "aed01a41a3a85ec38c256e847f70b914166ca77f54c097469cf31d9fcd1552d7",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/BACKGROUND.md",
+      "sha256": "0487a003a408791dd8c44a2d4c29c3d767ada8b6dfdebc703d8eeece193a9fde",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/CHECKS.json",
+      "sha256": "97ad29eedc9afa98222ac0541afc5d1b000d3bd0c48776cfd3424de20a50b81d",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_FILES.json",
+      "sha256": "ed6d79c41ad21034ad4222d16873f7da36f8b53a004548c13d1d5da0bdb02a4a",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_HISTORY.md",
+      "sha256": "ca17d7416b835c5f949da75ac1cc7c4da955275c87e0c3ebaf7c3d899d215ad4",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/SHARED_UPDATES_PENDING.md",
+      "sha256": "d79844bcde1371f372ae6228c288608b977aff491b0fdaca626dccd5a77fe9cc",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/SOURCE_BASELINE.json",
+      "sha256": "d576ed815c6ff86af896a72f1ba417e5498eb0e998523860f696354aafe89e24",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/THREAD_IMAGE_SOURCES.json",
+      "sha256": "93d0403d6ceb5e49673e0f892c441d1977b608e96f3f5030b1da9cdec5c01748",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg",
+      "sha256": "e836a760b8e01a612c29dd56bac12514c823145955a5b254fcb9dd3302794976",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/build_index.py",
+      "sha256": "b349fc504d80a4f514fc6e88d4e28e3f2897de708dd5a2e982a163f568b3c05e",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-INDEX-c8e4_COMPLETE.md",
+      "sha256": "9a81fb99225475f36668d4c51719479f31f46cb841a09f9d14cd6266219eeb02",
+      "match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-30-PHOTO-INDEX-c8e4_REVIEW.md",
+      "sha256": "15838eb6e87b0c14d21b367b1440b912da27cde12305612afb20213587dd8e2e",
+      "match": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/INCLUSION.json",
+      "sha256": "a414757b8560214dc89fb61e6be7a3c9c49fc16245f1a88c02a0fbd00fc244ca",
+      "match": true
+    }
+  ],
+  "scope": "13 explicit new index/preview/evidence/handovers only; existing photos not backed up"
+}
