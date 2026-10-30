@@ -1,0 +1,101 @@
+{
+  "content_commit": "afb29d61553546edf54da602048457952de5d15d",
+  "branch": "codex/photo-wash-prompt-20261030-d9f6",
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/185",
+  "verified_utc": "2026-10-30T00:57:46.053099+00:00",
+  "restore_directory": "/Users/admin/Developer/clarity-photo-wash-prompt-restore-20261030-d9f6",
+  "exact_remote_match": true,
+  "fresh_restore": "PASS",
+  "files": [
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/CHECKS.json",
+      "sha256": "9a3cdee0b560bc746d31375cd2195c03e00dd50c90cef14ed6954ec8be6049bd",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/DECISION.md",
+      "sha256": "a453e1e0615c9fe837fd509fa108506d9a6e0f42a9409f5175246654ce81966b",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/SHARED_UPDATES_PENDING.md",
+      "sha256": "362e6beea159d9cba765f4fc15226585d9a198972d9ab1b19fd690a16e5c3e5e",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/BACKGROUND.md",
+      "sha256": "0487a003a408791dd8c44a2d4c29c3d767ada8b6dfdebc703d8eeece193a9fde",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/PHOTO_FILES.json",
+      "sha256": "ed6d79c41ad21034ad4222d16873f7da36f8b53a004548c13d1d5da0bdb02a4a",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/PHOTO_HISTORY.md",
+      "sha256": "ca17d7416b835c5f949da75ac1cc7c4da955275c87e0c3ebaf7c3d899d215ad4",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/PHOTO_INDEX.md",
+      "sha256": "aed01a41a3a85ec38c256e847f70b914166ca77f54c097469cf31d9fcd1552d7",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/TREATMENT_OVERVIEW.jpg",
+      "sha256": "e836a760b8e01a612c29dd56bac12514c823145955a5b254fcb9dd3302794976",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/before/build_index.py",
+      "sha256": "b349fc504d80a4f514fc6e88d4e28e3f2897de708dd5a2e982a163f568b3c05e",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-30-PHOTO-WASH-d9f6_COLOUR_ONLY.md",
+      "sha256": "e26cf20ce2d09034b4e8afe0b1aaac53d6e5ab636a6280478b72514b786d2be1",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-WASH-d9f6_PROMPT_READY.md",
+      "sha256": "c691e198634f0671e7e1bc02b0a5d189d47b0137bb75c1e1834230c4f6313b37",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/PHOTO_INDEX.md",
+      "sha256": "7702227335d618b0bd207403032a455fcb20fb5568b2efd76a1d3c6431d67b67",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/build_index.py",
+      "sha256": "d3f7c638f6d69218be12842ad231cafe52f16321fb8f334aa8533436d108f749",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/BACKGROUND.md",
+      "sha256": "ba02abf544cb6de6d9a6e47bb8643c3240cb6e925ba020158066805f2a316fdc",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_HISTORY.md",
+      "sha256": "8c4deef7c96e97110d0a192ecb104eda7039d0581510e2f4c5b6cf86a2a7b0c7",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_FILES.json",
+      "sha256": "e4dfc02dff3d7889a43d3b7296b6d8156fc6c685f486d56e503eed91e390182a",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg",
+      "sha256": "9f0017270aa1e8dcc7a6dadfaf658df8904392fed23feffd79be65f36c212882",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-PHOTO-WASH-20261030-d9f6/INCLUSION.json",
+      "sha256": "0e5d3a1c59d4ec182b3ffdc10e91b6d7899a4113055266cd49e22dfeda72b9f6",
+      "matches": true
+    }
+  ]
+}
