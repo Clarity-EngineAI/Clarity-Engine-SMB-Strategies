@@ -1,0 +1,14 @@
+{
+  "session": "CE-S120-PREACCEPT-20261013-90ef",
+  "restart": "CE-R120-PREACCEPT-90ef",
+  "task": "CE-DISCOVERY-PREACCEPT-120",
+  "rel": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S120-PREACCEPT-20261013-90ef",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-120-90ef_QUESTION_PERMISSION_REVIEW.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-120-90ef_CE-R120-PREACCEPT.md",
+  "shared": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ]
+}

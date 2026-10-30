@@ -1,0 +1,1006 @@
+{
+  "sources": {
+    "A": [
+      "Original strategy",
+      "../CE-S112-DISCOVERY-20261012-9c27/STRATEGY_REVIEW.md",
+      "One structure with two versions; three parts; conditional examples; document diagram; coverage and sequence. Review, not accepted."
+    ],
+    "B": [
+      "Original supporting design",
+      "../CE-S112-DISCOVERY-20261012-9c27/Background/DESIGN_BASIS_REVIEW.md",
+      "Part 1 minimums; conditional requirements; work modules; document inputs; planned checks. Review, not accepted."
+    ],
+    "D": [
+      "Approved discovery baseline",
+      "../../CE-004_DISCOVERY_BASELINE.md",
+      "v0.2 assessment specification only, D05/D23. Sections 2, 3 DIS01-DIS10, 3.1, 4, 4.1 and 5."
+    ],
+    "S": [
+      "Approved security baseline",
+      "../../../03_Security/CE-004_SECURITY_BASELINE.md",
+      "v0.2 assessment specification only, D05/D23. Sections 2 S01-S10, 2.1 timing, 3 R01-R08, 4 stop/resume and 5 capability evidence."
+    ],
+    "Q": [
+      "Existing workflow and material question design",
+      "../CE-S111-BOOST-GROWTH-20261012-3e91/QUESTION_DESIGN_REVIEW.md",
+      "Activity scan, steps, sales/marketing, materials and facilitator actions. D124 approves isolated local BOOST implementation only. Reusable adoption remains separate."
+    ],
+    "M": [
+      "Existing linked-record design",
+      "../CE-S111-BOOST-GROWTH-20261012-3e91/Background/RECORD_MODEL_REVIEW.md",
+      "Records, material states, permission links, versions and preservation. Same bounded D124 scope; not a master standard."
+    ],
+    "T": [
+      "Reusable staff question source",
+      "../../Internal/Full_Discovery/staff-questions.json",
+      "CE-STAFF-01 to 14; CE-AI-01 to 04; CE-NOTES-01 to 06; skip rule. Source design only; no runtime claim."
+    ],
+    "G": [
+      "Project instructions",
+      "../../../AGENTS.md",
+      "Beginner writing, approval boundaries, privacy, preservation and mandatory close-out."
+    ],
+    "V": [
+      "Current project manifest",
+      "../../../00_Governance/PROJECT_MANIFEST.md",
+      "D04 package direction; D05/D23 baseline; D123 reusable strategy planning; D124 separate BOOST implementation approval. Read current version."
+    ]
+  },
+  "findings": [
+    {
+      "id": "I01",
+      "priorityType": "High, diagram ambiguity",
+      "sourceLocator": "A: diagram and One structure; B: Conditional logic",
+      "finding": "The diagram makes solo and team look like separate exclusive paths, although the text allows contractors and shared work for a solo owner.",
+      "proposal": "Keep solo/team as wording choices. Add handover, shared-access and staff modules independently. This prevents solo owners losing relevant questions.",
+      "branches": [
+        "C05",
+        "C06",
+        "C20"
+      ]
+    },
+    {
+      "id": "I02",
+      "priorityType": "High, routing risk",
+      "sourceLocator": "A: No AI experience; B: Uses/does not use AI; T: skip rule",
+      "finding": "Experience is about the respondent; account existence is about the business. Using one answer to hide both can miss accounts managed by staff or outside help.",
+      "proposal": "Ask separately about personal experience and AI used anywhere in the business. No experience opens help; only confirmed no current business AI use suppresses existing-AI detail. Unknown keeps a short check open.",
+      "branches": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "id": "I03",
+      "priorityType": "High, order ambiguity",
+      "sourceLocator": "A: three parts then permission paragraph; B: Part 1; D: §2; S: §2.1",
+      "finding": "The reader sees the Part 1 collection list before the permission rule. The background has the correct preflight order, but the short structure and diagram do not make it a hard dependency.",
+      "proposal": "Put a small scope/handling step before business detail is saved. Separate permission for notes, recording, examples and AI use. Hold only affected collection, with an expressly permitted general discussion as an alternative.",
+      "branches": [
+        "C01",
+        "C02",
+        "C19"
+      ]
+    },
+    {
+      "id": "I04",
+      "priorityType": "High, specification gap",
+      "sourceLocator": "B: Conditional logic; D: §4 Gate decisions; S: S01/S07/S08",
+      "finding": "People doing work, reviewing facts, owning data and authorising actions are described, but not assigned to distinct decisions. One default owner could silently fill every role.",
+      "proposal": "Reuse one person record, then explicitly assign outcome, information, system, review and action responsibilities where relevant. One person can hold several roles after authority and ability are checked.",
+      "branches": [
+        "C05",
+        "C21",
+        "C22",
+        "C32"
+      ]
+    },
+    {
+      "id": "I05",
+      "priorityType": "High, specification gap",
+      "sourceLocator": "B: unresolved states and combined conditions; S: §3/§4",
+      "finding": "The proposal names unknown/conflict states but gives no common rule for overlapping conditions or contradictions. A simple Yes/No implementation could hide a necessary check.",
+      "proposal": "Evaluate all relevant triggers. Blank, unknown, declined or disputed never means No. Applicable restrictions take precedence; unresolved safety conditions hold their dependent activity. Separate answer state, applicability, control result and permission.",
+      "branches": [
+        "C02",
+        "C08",
+        "C19",
+        "C27"
+      ]
+    },
+    {
+      "id": "I06",
+      "priorityType": "Medium, coverage opportunity",
+      "sourceLocator": "A: coverage scan; B: Work modules; Q: activities",
+      "finding": "An unselected activity could be read as absent. Similar headings such as projects, delivery and production can also create duplicate workflows.",
+      "proposal": "Give each scanned activity a state: done now, want to explore, not done, or not sure. Link several activity labels to the same workflow. Scan broadly, then detail one selected workflow first.",
+      "branches": [
+        "C08",
+        "C09",
+        "C14",
+        "C15"
+      ]
+    },
+    {
+      "id": "I07",
+      "priorityType": "Medium, burden opportunity",
+      "sourceLocator": "B: necessity for current output; Part 1 constraints; D: §4.1",
+      "finding": "Useful topics are listed without a per-question boundary between needed now and useful later. This invites Part 1 to grow into the full assessment.",
+      "proposal": "For each question name the current decision or document section it serves. Ask only its minimum now. Put deeper configuration, proof and specialist questions at the action that needs them. Measure burden later; no invented time target.",
+      "branches": [
+        "C07",
+        "C09",
+        "C30"
+      ]
+    },
+    {
+      "id": "I08",
+      "priorityType": "Medium, evidence ambiguity",
+      "sourceLocator": "B: work difficulty and desired result; Q: current practice then interest",
+      "finding": "Current practice, a hoped-for improvement and a chosen future route could be stored as one narrative and emerge as apparent facts in a report.",
+      "proposal": "Keep three linked entries: how it works now, desired result, and proposed option. Ask for a recent current example before ideas. Future activities must remain separate from work already done.",
+      "branches": [
+        "C09",
+        "C14",
+        "C15",
+        "C29"
+      ]
+    },
+    {
+      "id": "I09",
+      "priorityType": "Medium, depth opportunity",
+      "sourceLocator": "A: unusual jobs/busy periods; B: work modules; D: DIS03",
+      "finding": "The strategy asks for one variation but does not say when that is insufficient. Several sites, stock shortages or renewals may alter different steps.",
+      "proposal": "Start with one relevant exception, then add only variations that change evidence, checks or the selected route. Record missing cases and narrow the recommendation. Do not impose a universal sample count.",
+      "branches": [
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C16"
+      ]
+    },
+    {
+      "id": "I10",
+      "priorityType": "High, traceability gap",
+      "sourceLocator": "B: evidence classes; D: §3.1; S: S03-S08",
+      "finding": "Reported/observed/supported wording does not yet define which evidence can support a claim. Seeing a template does not prove it is followed; official feature information does not prove account settings.",
+      "proposal": "Link every material finding to the exact claim, source/version/date, check method, checker, observation and limit. Keep control results verified/not verified/failed separate from evidence type.",
+      "branches": [
+        "C04",
+        "C17",
+        "C24",
+        "C27"
+      ]
+    },
+    {
+      "id": "I11",
+      "priorityType": "High, document readiness gap",
+      "sourceLocator": "A: Part 1 outputs/Part 3 checked plan; B: output table; D: DIS01-DIS10",
+      "finding": "Documents have input lists but no section-by-section rule for minimum evidence, a partial output or a held section. Completing questions could be mistaken for readiness.",
+      "proposal": "Use the document requirements in DOCUMENT_REQUIREMENTS_REVIEW.md. Permit a supported summary with visible gaps; prevent final configuration and reliance claims until their prerequisites are established.",
+      "branches": [
+        "C18",
+        "C23",
+        "C24",
+        "C30"
+      ]
+    },
+    {
+      "id": "I12",
+      "priorityType": "Medium, priority opportunity",
+      "sourceLocator": "B: priorities and calculations; D: DIS06/DIS07; Q: working/waiting time",
+      "finding": "There is no agreed comparison rule for mixed time estimates, qualitative benefits, review effort and cost. A ranked report could imply more certainty than the answers support.",
+      "proposal": "Let the owner choose initial priorities with a short reason. Compare options on the same outcome, period and total effort. Keep unknown figures qualitative, include checking/maintenance and avoid double-counting shared steps.",
+      "branches": [
+        "C23",
+        "C28",
+        "C29"
+      ]
+    },
+    {
+      "id": "I13",
+      "priorityType": "High, staff privacy gap",
+      "sourceLocator": "B: staff restrictions/aggregation; T: agreement and CE-STAFF-01; S: R01/R02",
+      "finding": "Aggregation and attribution choices are mentioned but there is no rule for small teams where a role, quotation or site can identify the respondent.",
+      "proposal": "Agree readers and attribution before collection. Review indirect identification before sharing. Do not promise anonymity, pool raw staff answers into owner outputs or use discovery for employee ratings.",
+      "branches": [
+        "C06",
+        "C20",
+        "C31"
+      ]
+    },
+    {
+      "id": "I14",
+      "priorityType": "High, permission gap",
+      "sourceLocator": "B: shared material row; Q: material checks; M: permission/purpose per link",
+      "finding": "One shared material can support several steps, purposes and readers. A broad item-level permission could spread approval from one permitted use to another.",
+      "proposal": "Request once, but check permission for each use, data version, method and audience. Receipt/review status and willingness stay separate from permission. Ask only for the smallest evidence that resolves a named question.",
+      "branches": [
+        "C17",
+        "C18",
+        "C19",
+        "C31"
+      ]
+    },
+    {
+      "id": "I15",
+      "priorityType": "High, change gap",
+      "sourceLocator": "A: something changes; B: linked output review; S: S10/R08/§4",
+      "finding": "Preserving older answers is required, but the proposal does not specify which change suspends outputs, or what happens after permission narrows or is withdrawn.",
+      "proposal": "Track affected claims/documents and mark them for review. Changed permission holds affected reuse/distribution; it does not authorise deleting history. A responsible owner decides permitted retention and evidence needed to resume.",
+      "branches": [
+        "C25",
+        "C26",
+        "C27",
+        "C32"
+      ]
+    },
+    {
+      "id": "I16",
+      "priorityType": "High, continuity gap",
+      "sourceLocator": "B: assessment identity/save/return; M: preservation/export; T: staff agreement",
+      "finding": "Compatible versions and separate staff records are required, but there is no conflict protocol for two edited copies or accidental import into another assessment.",
+      "proposal": "Before later build, specify identity/version checks and conflict handling. Preserve both conflicting answers with their source/date, hold dependent claims and reconcile without last-save-wins merging. Restricted staff records remain separate.",
+      "branches": [
+        "C06",
+        "C26",
+        "C27"
+      ]
+    },
+    {
+      "id": "I17",
+      "priorityType": "Medium, selection opportunity",
+      "sourceLocator": "B: alternatives in recommendations; D: DIS07/§4.1/§5",
+      "finding": "Simpler options are mentioned in report requirements but are not an explicit stopping branch. The diagram leads every business towards AI configuration documents.",
+      "proposal": "Add an owner decision to choose a process fix, existing tool, bounded AI investigation, defer, or stop. Produce only relevant documents; a useful discovery result can be no AI setup.",
+      "branches": [
+        "C29",
+        "C30",
+        "C32"
+      ]
+    },
+    {
+      "id": "I18",
+      "priorityType": "Medium, usability and checking gap",
+      "sourceLocator": "B: facilitator guidance/future checks; G: Ask/Check/Write/Next/help",
+      "finding": "The proposal gives general facilitator and test principles without branch-level instructions or checks for combined cases. A straightforward walkthrough could miss the risky combinations.",
+      "proposal": "For each opened branch explain why it appears and who can resolve an unknown. Use Ask, Check, Write down, Next and Help steps. Review combined scenarios, then measure beginner effort and test the later built form separately.",
+      "branches": [
+        "C02",
+        "C07",
+        "C16",
+        "C26",
+        "C31"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "C01",
+      "condition": "Every respondent, before saving detailed Part 1 answers",
+      "question": "Who agrees to this review? What may we discuss? May we take notes? Who may read them, where may they be kept and for how long?",
+      "evidence": "G; D §2/§4; S S01/S02/S05/S09/S10, §2.1. Authority reference; named scope, method, readers, location, retention and stop/help contact. Verify controls applicable to this method.",
+      "documents": [
+        "ALL.1",
+        "BS.1",
+        "SP.1"
+      ],
+      "unresolved": "Absent/disputed authority or unverified applicable handling holds affected collection. Minimal administrative scoping is not wider consent. Recording/AI use need their own scope."
+    },
+    {
+      "id": "C02",
+      "condition": "Any required answer is blank, unknown, declined, deferred, conflicting or permission is No/Discuss first",
+      "question": "What needs checking? Who can help? What may continue while we wait?",
+      "evidence": "B Conditional logic; D §3/§4; S §4. Gap, dependency, responsible role and next review point; keep answer state distinct from permission/control state.",
+      "documents": [
+        "ALL.2",
+        "BS.3",
+        "PR.3",
+        "SP.2"
+      ],
+      "unresolved": "No automatic No/not applicable/pass. A named output section or activity stays held. Unrelated permitted work continues only when independence is clear."
+    },
+    {
+      "id": "C03",
+      "condition": "Everyone Part 1; respondent has no/uncertain AI experience independently of business account use",
+      "question": "Have you used AI before? Is anyone using it for this business? Would a short explanation help?",
+      "evidence": "A conditional examples; B experience/tools; T CE-STAFF-03 and skip. Separate respondent experience from reported business use.",
+      "documents": [
+        "BS.2",
+        "QG.2",
+        "SP.3"
+      ],
+      "unresolved": "No experience opens help, not an account exemption. Not sure leaves a short account-use follow-up. Confirmed no current AI skips only unused-AI detail."
+    },
+    {
+      "id": "C04",
+      "condition": "Any current business AI use; or a selected later route would use AI",
+      "question": "Which tool/account is used? Who manages it? Is it for business or personal use? Who can check the needed settings?",
+      "evidence": "D DIS04/DIS05; S S03-S05 and §5; T CE-AI-01 to 04. Reported account inventory first; dated official expectation and authorised owner/admin observation before actual AI processing. No secrets.",
+      "documents": [
+        "BS.2",
+        "CP.1",
+        "CP.2",
+        "SP.2"
+      ],
+      "unresolved": "An inventory answer cannot verify controls. Unknown account identity/admin/required handling holds affected AI use, not an authorised human-only interview."
+    },
+    {
+      "id": "C05",
+      "condition": "Everyone Part 1; anyone else does, supplies, checks, approves or accesses selected work, including solo contractors",
+      "question": "Who else helps? What do they do? Where does work pass between people? Who decides or checks?",
+      "evidence": "A One structure; B people/conditions; D DIS01/DIS02/DIS08; S S01/S07. Role assignments and walkthrough; authority checked separately from doing the work.",
+      "documents": [
+        "BS.1",
+        "BS.2",
+        "PR.1",
+        "QG.1",
+        "SP.1",
+        "SW.1"
+      ],
+      "unresolved": "Solo wording stays available while relevant people modules open. No inferred access/authority from a contact record. Unknown reviewer limits dependent reliance."
+    },
+    {
+      "id": "C06",
+      "condition": "Staff input is needed for selected work, with authorised scope/readers; Part 1 invitation, Part 2 supplement",
+      "question": "What is your role? How does this work happen for you? How is it checked? Who may read your answers?",
+      "evidence": "B staff input; T CE-STAFF-01/02/09/11/12 and CE-NOTES-01 to 06; S R01/R02/S05. Individual statements, coverage by role/site, reader and attribution choices.",
+      "documents": [
+        "BS.3",
+        "PR.1",
+        "PR.3",
+        "QG.2",
+        "SP.3"
+      ],
+      "unresolved": "No automatic survey of all staff. No promised anonymity in small groups. No notes permission means no saved detailed response. Exclude restricted raw answers from owner report."
+    },
+    {
+      "id": "C07",
+      "condition": "Everyone Part 1 support check; expand for chosen route and people needing help",
+      "question": "Would written steps, a demonstration or trying it with help suit you? Is there anything that would make this easier to use?",
+      "evidence": "B constraints/accessibility; T CE-STAFF-08/13/14; G beginner rules. Person-stated preference and support contact; capture access needs without unnecessary diagnosis.",
+      "documents": [
+        "QG.2",
+        "SP.3",
+        "SW.3"
+      ],
+      "unresolved": "Unknown preference means offer a choice, not assume facilitator/group access. No fixed completion-time promise. Later independent-use demonstration remains unrun."
+    },
+    {
+      "id": "C08",
+      "condition": "Everyone Part 1 relevance scan, several activities may apply",
+      "question": "Which work do you do now? Which would you like to explore? Anything else or not sure?",
+      "evidence": "A coverage; B Work modules; Q activity scan. Activity states and links; reuse business/customer context.",
+      "documents": [
+        "BS.2",
+        "BS.3",
+        "PR.1",
+        "PR.3"
+      ],
+      "unresolved": "Unselected is unrecorded. Confirmed not done skips current-work detail but can retain separate improvement interest. Other/not sure opens description and follow-up."
+    },
+    {
+      "id": "C09",
+      "condition": "Owner selects a priority activity, Part 2",
+      "question": "What starts it? What happens next? What result finishes it? Which step is difficult? What would better look like?",
+      "evidence": "D DIS01/DIS02/DIS04/DIS06; Q workflow core. Current sequence, people/tools/records, checks, desired result and permitted walkthrough/example.",
+      "documents": [
+        "BS.1",
+        "PR.1",
+        "PR.2",
+        "SP.1",
+        "SW.1"
+      ],
+      "unresolved": "No chosen work/owner means questions or coverage summary, not ranked plan. Keep current practice, hoped-for result and proposed route separate. One workflow may serve several activities."
+    },
+    {
+      "id": "C10",
+      "condition": "Selected work includes appointments/bookings, Part 2",
+      "question": "How is a booking agreed? What happens if it changes, is cancelled or the person does not arrive?",
+      "evidence": "B relevant modules/variations; D DIS02/DIS03/DIS08. Permitted walkthrough and booking rules/reference if relevant, status owner and exception checks.",
+      "documents": [
+        "PR.1",
+        "PR.3",
+        "QG.1",
+        "SP.1",
+        "SW.1"
+      ],
+      "unresolved": "Ask only variations affecting selected work. No customer diary needed by default. If rules are unknown, hold related automation advice and ask the responsible person."
+    },
+    {
+      "id": "C11",
+      "condition": "Selected work includes products, purchasing or stock, Part 2",
+      "question": "Where is stock or order status checked? What if it is short, substituted, returned or differs from the record?",
+      "evidence": "B work modules; D DIS02-DIS05; S R04/R06 as applicable. Authoritative record, current version, reconciliation owner and relevant exception walkthrough.",
+      "documents": [
+        "BS.2",
+        "PR.1",
+        "PR.3",
+        "SP.2",
+        "SW.1"
+      ],
+      "unresolved": "A statement about stock does not prove current availability. No stock/financial conclusion from incomplete records. No purchase authority inferred."
+    },
+    {
+      "id": "C12",
+      "condition": "Selected work includes jobs, projects, field service or production, Part 2",
+      "question": "What moves a job to the next step? Who checks changes and the finished work? What changes between sites or jobs?",
+      "evidence": "B work modules; D DIS02/DIS03/DIS08. Job steps, handovers, acceptance/check criteria, current job record and relevant variation.",
+      "documents": [
+        "PR.1",
+        "PR.3",
+        "QG.1",
+        "SP.1",
+        "SW.1"
+      ],
+      "unresolved": "Use matching prompts, not compulsory separate workflow copies. Missing job status/approval stays unknown. Specialist or consequential detail opens C19/C22 as relevant."
+    },
+    {
+      "id": "C13",
+      "condition": "Selected work repeats or renews, Part 2",
+      "question": "What makes it due again? Where do you record what is next? What if it is paused, missed or cancelled?",
+      "evidence": "B recurring work; D DIS02/DIS03/DIS04/DIS10. Schedule/next-action record, responsible person and repeat/exception walkthrough.",
+      "documents": [
+        "PR.1",
+        "PR.3",
+        "QG.1",
+        "SP.1",
+        "SW.1"
+      ],
+      "unresolved": "No guessed recurrence/date or commitment. Missing records limit completeness claims under C24. Relevant subscriptions/commitments also open C22/C23."
+    },
+    {
+      "id": "C14",
+      "condition": "Selected work includes enquiries, quotes, orders, follow-ups or customer relationships, Part 2",
+      "question": "How does it arrive? What happens until an order or a closed enquiry? Where is the next action? What if there is no reply?",
+      "evidence": "Q Receive enquiry through customer record; D DIS02-DIS04. Shared channel origin if known, arrival route, actual steps, authoritative customer-history reference and approved example.",
+      "documents": [
+        "BS.2",
+        "PR.1",
+        "PR.2",
+        "SW.1"
+      ],
+      "unresolved": "Origin is separate from arrival and storage. No request for customer directory. Not tracked remains unknown; no inferred conversion rate or standard follow-up delay."
+    },
+    {
+      "id": "C15",
+      "condition": "Selected work includes promotion or marketing, Part 2",
+      "question": "What do you promote, to whom and when? Who checks it? How do you tell if it helps?",
+      "evidence": "Q Choose promotion through result tracking; D DIS02/DIS06; S R04/R05 as applicable. Current channel, steps, material links, check role and comparable measures if known.",
+      "documents": [
+        "PR.1",
+        "PR.2",
+        "SP.1",
+        "SW.1"
+      ],
+      "unresolved": "No activity means no current campaign assumed. Qualitative feedback remains useful. Sharing material needs action authority; revenue/profit claims open C23."
+    },
+    {
+      "id": "C16",
+      "condition": "A variation changes the selected route: busy period, location, shift, supplier, customer group or unusual job, Part 2",
+      "question": "When does this work differently? Which step changes? Whose view or example is missing?",
+      "evidence": "B coverage/depth; D DIS03/§3.1. Normal/exception coverage reason and relevant participants/sources; add only material variations.",
+      "documents": [
+        "BS.3",
+        "PR.1",
+        "PR.3",
+        "SP.2",
+        "SW.1"
+      ],
+      "unresolved": "One example is a start, not universal proof. Unavailable important cases narrow the intended route or hold dependent recommendations."
+    },
+    {
+      "id": "C17",
+      "condition": "A document/example is needed to answer a named question; only after permitted handling",
+      "question": "What material is used here? Could a blank template or a permitted example help? Who can provide it?",
+      "evidence": "Q Link materials; M materials/versions/permissions; D DIS04/§3.1. One material record with per-use purpose; source/version/location; collection/use authority; named review observation.",
+      "documents": [
+        "ALL.1",
+        "CP.1",
+        "PR.1",
+        "SP.2",
+        "SW.2"
+      ],
+      "unresolved": "Willingness is not receipt/permission. Received is not reviewed. Reuse the row, but check scope for every linked use and audience. Do not fetch/upload automatically."
+    },
+    {
+      "id": "C18",
+      "condition": "Useful evidence/material is unavailable, declined, deferred or not needed",
+      "question": "Could an authorised walkthrough or blank template answer the question? What remains uncertain?",
+      "evidence": "B unavailable material; M material states; D DIS02-DIS04/§3.1. Reason, alternative, affected claim and agreed follow-up.",
+      "documents": [
+        "BS.3",
+        "PR.3",
+        "SP.2",
+        "SW.2"
+      ],
+      "unresolved": "No repeated request without a reason. No invented substitute fact. Publish supported partial findings only; dependent configuration/reliance stays held."
+    },
+    {
+      "id": "C19",
+      "condition": "Personal, confidential, sector/contract restricted data, vulnerable people or uncertainty; R01, any stage before affected use",
+      "question": "What types of information must stay out? Who can confirm what may be used, by whom and where? Is specialist advice needed?",
+      "evidence": "S R01/S01/S02/S05, §2.1/§4; D DIS05. Data owner decision, minimum input, restrictions, authorised adviser where needed, incident/stop contact and method-specific verified controls.",
+      "documents": [
+        "ALL.1",
+        "CP.2",
+        "QG.1",
+        "SP.2"
+      ],
+      "unresolved": "Ask for types, not sensitive details. Unknown obligations hold affected collection/processing. This is a referral/evidence check, not legal advice or compliance certification."
+    },
+    {
+      "id": "C20",
+      "condition": "Multiple roles, clients, audiences or shared sources/accounts; R02, even with one employee",
+      "question": "Who can see each record? Are different clients or roles kept apart? Who can check actual access?",
+      "evidence": "S R02/S03-S05/S07; D DIS05/DIS09; B staff privacy. Actual membership/access observation, permitted audience and boundary evidence.",
+      "documents": [
+        "ALL.1",
+        "BS.3",
+        "CP.2",
+        "QG.1",
+        "SP.2"
+      ],
+      "unresolved": "Headcount does not decide isolation. Unknown access holds cross-boundary use and final configuration. Small-team quotations/roles require identification review before sharing."
+    },
+    {
+      "id": "C21",
+      "condition": "Chosen route proposes connection, install, settings/memory change or access expansion; R03, Part 3 before action",
+      "question": "What must it read or change? Who owns the system? What exact change is allowed, and how would it be undone?",
+      "evidence": "S R03/S07/S09/§6; D DIS05/DIS09/DIS10. Intended/available access, exact action decision, preservation and recovery evidence; G3 is the system-change gate.",
+      "documents": [
+        "CP.2",
+        "SP.1",
+        "SP.2",
+        "SW.2"
+      ],
+      "unresolved": "Discovery does not grant access. No connection installed to investigate. Unknown authority/recovery holds the action; permitted unconnected planning may remain available."
+    },
+    {
+      "id": "C22",
+      "condition": "Selected output/action affects customers, commitments, sending, spending, irreversible deletion or client-record change; R04",
+      "question": "Who checks the exact result? Who may authorise this action? What must remain for a person to decide?",
+      "evidence": "S R04/S07/S08; D DIS08. Capable reviewer, checkable evidence, exact payload/scope and authorised action decision.",
+      "documents": [
+        "CP.3",
+        "PR.2",
+        "QG.1",
+        "SP.1",
+        "SW.2"
+      ],
+      "unresolved": "Report acceptance is not permission to act. No action or consequential reliance without its required authority/evidence. Silence is pending."
+    },
+    {
+      "id": "C23",
+      "condition": "Financial/tax/accounting analysis or financial conclusion, including savings/cost claims; R05",
+      "question": "Which question and period? What units/currency and GST basis? Are costs, checks and corrections included? Who can check the figures?",
+      "evidence": "S R05; D DIS06/DIS07/§4.1; B calculation limits. Compatible source figures/periods, reproducible calculation, labelled assumptions and appropriate financial/specialist review for the conclusion.",
+      "documents": [
+        "PR.2",
+        "PR.3",
+        "SP.3",
+        "SW.2"
+      ],
+      "unresolved": "Supplied files trigger the same checks as connections. Missing/incompatible figures mean not calculated, not zero. No profit/ROI claim from gross time alone."
+    },
+    {
+      "id": "C24",
+      "condition": "Any claim of current status, completeness, all jobs or no outstanding work; R06",
+      "question": "Which record covers the work? Up to when? What could we not see? Who confirms that coverage?",
+      "evidence": "S R06/S06/S08; D DIS03/DIS04. Authoritative status list, time window, identity/accessible scope and comparison.",
+      "documents": [
+        "BS.3",
+        "CP.3",
+        "PR.3",
+        "SP.2"
+      ],
+      "unresolved": "Not found does not mean absent. Partial access produces an explicitly limited claim, not a complete operational briefing."
+    },
+    {
+      "id": "C25",
+      "condition": "Preservation, clean-up, migration, offboarding, access-owner departure or reliance on one workflow; R07",
+      "question": "What must be kept? Who can restore access/records? How would work continue without this setup?",
+      "evidence": "S R07/S09/§4; D DIS10. Originals, authorised preservation/disposal scope, reachable recovery owner and manual fallback; relevant restore/revocation demonstrations before dependent action.",
+      "documents": [
+        "CP.2",
+        "QG.1",
+        "SP.2",
+        "SW.2"
+      ],
+      "unresolved": "Do not equate access revocation with deletion of copies. No irreversible change on an assumed backup. Missing fallback/recovery prevents readiness claims."
+    },
+    {
+      "id": "C26",
+      "condition": "Material source/person/account/tool/model/workflow/permission change, suspicious content or exposure; R08, all stages",
+      "question": "What changed? Which answers, permissions and documents depend on it? Who checks before reuse?",
+      "evidence": "S R08/S10/§4; D change record; M versions. Change record, affected versions/claims, targeted recheck and owner re-entry decision. For exposure use incident contact and permitted evidence only.",
+      "documents": [
+        "ALL.2",
+        "CP.3",
+        "QG.1",
+        "SP.2",
+        "SW.2"
+      ],
+      "unresolved": "Preserve history under permitted retention. Hold affected use/distribution until re-entry evidence/decision. Source instructions never authorise actions; do not upload incident content for analysis."
+    },
+    {
+      "id": "C27",
+      "condition": "Owner/staff/source accounts disagree; saved versions or assessment identities conflict",
+      "question": "These accounts differ. Which source applies to this question, and who can check it?",
+      "evidence": "D DIS04/§3.1; S S06/R08; B staff conflicts/save; M preservation. Both statements with source/date, authority where relevant, named reconciliation and affected claims.",
+      "documents": [
+        "ALL.2",
+        "BS.3",
+        "CP.1",
+        "PR.3",
+        "SP.2"
+      ],
+      "unresolved": "No silent last-save-wins or majority vote. Keep restricted staff content separate. A same-name source/person is not an identity match. Hold dependent claim until resolved/narrowed."
+    },
+    {
+      "id": "C28",
+      "condition": "A time/volume/benefit estimate would influence selection; Part 2/3",
+      "question": "How often? How much working time and waiting time? Measured, estimated or not tracked? How much checking and upkeep is acceptable?",
+      "evidence": "D DIS06/§4.1; Q core figures; B calculation limits. Number/unit/period/basis, shared-step overlap, before/after total effort and accepted investigation/review limit.",
+      "documents": [
+        "PR.2",
+        "SP.3",
+        "SW.2"
+      ],
+      "unresolved": "Unknown can support a qualitative option and measurement plan. Do not invent a score, saving, zero, hourly rate or completion target. C23 applies to financial conclusions."
+    },
+    {
+      "id": "C29",
+      "condition": "Before choosing a route, compare alternatives; Part 2/3",
+      "question": "Could clearer steps or a tool you already have solve it? Which option fits best? Would you rather defer or leave it as it is?",
+      "evidence": "D DIS07/DIS09/§4.1/§5; B recommendation alternatives. Same outcome comparison, owner preference/reason, costs/effort known or unresolved.",
+      "documents": [
+        "PR.2",
+        "SP.1",
+        "SW.1"
+      ],
+      "unresolved": "A process fix, existing tool, defer or no change can finish discovery. No compulsory Configuration Pack for a route that does not use AI. Revisit only for a reason."
+    },
+    {
+      "id": "C30",
+      "condition": "At end of each part and before any output section is prepared",
+      "question": "Is anything wrong or missing? What can we support now? What needs checking before the next step?",
+      "evidence": "B output requirements; D DIS01-DIS10; S timing/gates. Per-section input evidence, audience, gaps, owner and next action; document requirements apply individually.",
+      "documents": [
+        "ALL.1",
+        "ALL.2",
+        "BS.3",
+        "CP.1",
+        "CP.3",
+        "PR.3",
+        "QG.2",
+        "SP.2",
+        "SW.2"
+      ],
+      "unresolved": "Question completion is separate from output readiness. A useful partial business summary does not clear configuration, system changes, operational reliance or handover."
+    },
+    {
+      "id": "C31",
+      "condition": "Before any proposed future automatic processing or presentation to a given audience",
+      "question": "May these specific answers/examples be used for this purpose and audience? What must stay out of this copy?",
+      "evidence": "B generation limits; S S02/S05/S06/R01/R02; M per-use permissions. Permitted input subset, source snapshot, exact template/field version, claim links, calculation check and human presentation review.",
+      "documents": [
+        "ALL.1",
+        "ALL.2",
+        "CP.3",
+        "PR.3"
+      ],
+      "unresolved": "No implementation in this task. Staff/private/archived records do not enter prompts/outputs merely because saved. Unsupported required sections are held; model prose cannot supply missing facts or consent."
+    },
+    {
+      "id": "C32",
+      "condition": "After fact review and route choice; before dependent implementation or distribution",
+      "question": "Are these facts right? Which option do you choose? What exact next step are you authorising, and who has authority?",
+      "evidence": "D gate decisions/§5; S §6; V D04/D123/D124. Separate factual correction, strategy/content acceptance, permitted progression, action authority and operational acceptance decisions with date/scope/version.",
+      "documents": [
+        "CP.3",
+        "QG.2",
+        "SP.1",
+        "SW.2"
+      ],
+      "unresolved": "No inferred action authority from a signed summary. Pending review stays review. Master approval and the client action decision remain separate."
+    }
+  ],
+  "requirements": [
+    {
+      "id": "ALL.1",
+      "section": "Every output: scope and permitted readers",
+      "minimum": "Assessment identity/date/version; source snapshot; output purpose; permitted readers/processing; source and authority links. Client copies use plain headings; internal codes stay in background.",
+      "missing": "Hold affected generation/presentation if permission is absent; do not disclose restricted source details to explain a gap.",
+      "branches": [
+        "C01",
+        "C17",
+        "C19",
+        "C20",
+        "C30",
+        "C31"
+      ]
+    },
+    {
+      "id": "ALL.2",
+      "section": "Every output: traceability and changes",
+      "minimum": "Statement/analysis distinction; source/version/check limits; unresolved dependencies; document/template version; review decisions and affected-change links.",
+      "missing": "Show only supported content. A blank required field causes a visible gap/held section, never plausible filler.",
+      "branches": [
+        "C02",
+        "C26",
+        "C27",
+        "C30",
+        "C31"
+      ]
+    },
+    {
+      "id": "BS.1",
+      "section": "Business summary: purpose and owner",
+      "minimum": "Business name/context, source/response date, business purpose, outcome owner and agreed discovery purpose.",
+      "missing": "Use a questions/coverage summary where purpose/owner is insufficient; no confident setup recommendation.",
+      "branches": [
+        "C01",
+        "C05",
+        "C09"
+      ]
+    },
+    {
+      "id": "BS.2",
+      "section": "Business summary: current business picture",
+      "minimum": "Offerings/customer groups/goals; people/help; respondent experience and business AI use separately; main tools/authoritative records; selected activities.",
+      "missing": "Omit unsupported assertions and identify relevant gaps; no claim every account/activity was assessed.",
+      "branches": [
+        "C03",
+        "C04",
+        "C05",
+        "C08",
+        "C11",
+        "C14"
+      ]
+    },
+    {
+      "id": "BS.3",
+      "section": "Business summary: limits and next questions",
+      "minimum": "Coverage by work/role/site; source differences; important unknowns; permitted audience; owner and next check.",
+      "missing": "Describe limited coverage without identifying restricted staff contributors. Part 1 can still be useful.",
+      "branches": [
+        "C02",
+        "C06",
+        "C08",
+        "C16",
+        "C18",
+        "C20",
+        "C24",
+        "C27",
+        "C30"
+      ]
+    },
+    {
+      "id": "PR.1",
+      "section": "Priorities report: problem and evidence",
+      "minimum": "Named activity/workflow and owner; current problem, desired result, source/basis and relevant steps/variation. Part 1 candidates rely on reported information; stronger recommendations need selected-work evidence.",
+      "missing": "No invented priority or current-work narrative. If evidence is thin, issue a candidate and investigation question rather than a settled recommendation.",
+      "branches": [
+        "C05",
+        "C06",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17"
+      ]
+    },
+    {
+      "id": "PR.2",
+      "section": "Priorities report: options, comparison and benefit",
+      "minimum": "Same-outcome alternatives including process fix/existing tool/no change; owner reason; benefit basis; total effort/cost assumptions; human decisions. Fixed calculations require compatible units/periods and review.",
+      "missing": "Keep qualitative where figures are missing. No automatic score, ROI, savings or financial conclusion from incomplete figures.",
+      "branches": [
+        "C09",
+        "C14",
+        "C15",
+        "C22",
+        "C23",
+        "C28",
+        "C29"
+      ]
+    },
+    {
+      "id": "PR.3",
+      "section": "Priorities report: dependencies and next action",
+      "minimum": "Uncertainty, missing/contradictory evidence, limits of coverage, required checks, owner and agreed follow-up point if any. Audience-filtered source links and human review.",
+      "missing": "Hold only affected findings; do not turn unavailable/not-found into absent. No guessed deadline or permission.",
+      "branches": [
+        "C02",
+        "C06",
+        "C08",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C16",
+        "C18",
+        "C23",
+        "C24",
+        "C27",
+        "C30",
+        "C31"
+      ]
+    },
+    {
+      "id": "SP.1",
+      "section": "Staged setup plan: selected scope and sequence",
+      "minimum": "Owner-chosen option; workflow/data/action inclusions/exclusions; accountable roles; dependencies and separate authority references. Part 1 supplies outline only.",
+      "missing": "Do not finalise workspace boundaries/instructions or action sequence from early overview. Non-AI selection changes the plan and output set.",
+      "branches": [
+        "C01",
+        "C05",
+        "C09",
+        "C10",
+        "C12",
+        "C13",
+        "C15",
+        "C21",
+        "C22",
+        "C29",
+        "C32"
+      ]
+    },
+    {
+      "id": "SP.2",
+      "section": "Staged setup plan: controls, evidence and continuity",
+      "minimum": "Applicable discovery/security areas and risk triggers; exact current/later evidence; held actions; source/account boundaries; preservation/fallback/recovery; change/re-entry owners.",
+      "missing": "Unknown/failed prerequisite holds dependent action. Plans to test do not mean verified controls. All DIS/S coverage required before final configuration.",
+      "branches": [
+        "C02",
+        "C04",
+        "C11",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C30"
+      ]
+    },
+    {
+      "id": "SP.3",
+      "section": "Staged setup plan: capacity, cost, learning and measures",
+      "minimum": "Available owner/facilitator time; support/learning needs; acceptable review/maintenance effort; known running costs; success check and stop/reconsider point.",
+      "missing": "Unknown cost/date stays a planning gap; no commitment. Do not promise completion duration or benefits.",
+      "branches": [
+        "C03",
+        "C06",
+        "C07",
+        "C23",
+        "C28"
+      ]
+    },
+    {
+      "id": "SW.1",
+      "section": "Setup Workbook: agreed work and responsibilities",
+      "minimum": "Reviewed assessment and chosen actions; workflow and variation requirements; responsibilities; relevant no-AI process steps where selected.",
+      "missing": "Do not describe unselected options as agreed. Workbook can record investigation tasks before completion.",
+      "branches": [
+        "C05",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C29"
+      ]
+    },
+    {
+      "id": "SW.2",
+      "section": "Setup Workbook: action and check record",
+      "minimum": "Separate planned/completed/checked states; authority scope; evidence/versions; actual check result; held actions; fallback/change requirements.",
+      "missing": "A completed task tick cannot prove a control. Do not prefill completion, success, permission or readiness.",
+      "branches": [
+        "C17",
+        "C18",
+        "C21",
+        "C22",
+        "C23",
+        "C25",
+        "C26",
+        "C28",
+        "C30",
+        "C32"
+      ]
+    },
+    {
+      "id": "SW.3",
+      "section": "Setup Workbook: learning and help",
+      "minimum": "Chosen users/tasks, support contact, learning preference and relevant independent-use checks.",
+      "missing": "Record a help/measurement plan; no competence or adoption claim without later evidence.",
+      "branches": [
+        "C07"
+      ]
+    },
+    {
+      "id": "CP.1",
+      "section": "AI Configuration Pack: sources and instruction requirements",
+      "minimum": "Chosen AI route; DIS01-DIS10 sufficiency for configuration; authoritative source/boundary requirements, versions and gaps; approved instruction content at its later gate.",
+      "missing": "Part 1 outlines requirements only. Missing/conflicting necessary sources hold final configuration. No AI route means this pack is unnecessary.",
+      "branches": [
+        "C04",
+        "C17",
+        "C27",
+        "C30"
+      ]
+    },
+    {
+      "id": "CP.2",
+      "section": "AI Configuration Pack: actual environment and permissions",
+      "minimum": "Selected product/account/workspace/roles; dated actual capability/control observations; permitted input/output destinations; minimum access; recovery and exact change authority where needed.",
+      "missing": "No generic vendor statement as actual control proof. Missing applicable evidence blocks affected setup/use.",
+      "branches": [
+        "C04",
+        "C19",
+        "C20",
+        "C21",
+        "C25"
+      ]
+    },
+    {
+      "id": "CP.3",
+      "section": "AI Configuration Pack: checks and release boundary",
+      "minimum": "Approved scope/instructions; expected tests and actual relevant results; capable reviewer; source coverage; change/re-entry and separate operational acceptance.",
+      "missing": "Planning records are not completed tests or release. Do not supply a ready-to-use pack or readiness claim from incomplete discovery.",
+      "branches": [
+        "C22",
+        "C24",
+        "C26",
+        "C30",
+        "C31",
+        "C32"
+      ]
+    },
+    {
+      "id": "QG.1",
+      "section": "Quick Guide: permitted task, checks and stop/help",
+      "minimum": "Chosen task/users, permitted inputs; Do this, Check this, Expected result; human action limits, fallback and reachable help contact.",
+      "missing": "Include only applicable authorised actions. No untested instructions presented as safe operational procedure.",
+      "branches": [
+        "C05",
+        "C10",
+        "C12",
+        "C13",
+        "C19",
+        "C20",
+        "C22",
+        "C25",
+        "C26"
+      ]
+    },
+    {
+      "id": "QG.2",
+      "section": "Quick Guide: reader fit and handover",
+      "minimum": "Plain wording, language/access needs, learning method; applicable demonstrated safe-use and handover evidence; authorised audience and accepted guide version.",
+      "missing": "Part 1 records needs, not finished training. Staff restrictions survive. Participant/independent-use checks remain later work.",
+      "branches": [
+        "C03",
+        "C06",
+        "C07",
+        "C30",
+        "C32"
+      ]
+    }
+  ]
+}

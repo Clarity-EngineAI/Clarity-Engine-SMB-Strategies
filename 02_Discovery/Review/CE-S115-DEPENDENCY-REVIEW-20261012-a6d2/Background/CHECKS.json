@@ -1,0 +1,187 @@
+{
+  "asset": "CE-DEPENDENCY-REVIEW-115",
+  "version": "1.0",
+  "status": "PASS",
+  "checkType": "Read-only S114 structure/trace validation; S115 saved links/readback and scoped preservation",
+  "findings": 18,
+  "rules": 32,
+  "requirements": 19,
+  "evidenceGroups": 12,
+  "baselineHeadings": 28,
+  "reciprocalRuleSectionLinks": 142,
+  "deskCasesPresent": 20,
+  "acyclicDiagramEdges": 11,
+  "localLinksChecked": 40,
+  "protectedFiles": 1211,
+  "protectedChanges": [],
+  "savedReadback": true,
+  "links": [
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REQUEST.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/RULES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SCENARIO_CHECKS.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/CE-004_DISCOVERY_BASELINE.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "03_Security/CE-004_SECURITY_BASELINE.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S112-DISCOVERY-20261012-9c27/STRATEGY_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md",
+      "target": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Background/IMPLEMENTATION_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/RULES_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/CONDITIONAL_EVIDENCE_MAP_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/RULES_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/TRACEABILITY.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/RULES_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/RULES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/DOCUMENT_REQUIREMENTS_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SCENARIO_CHECKS.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/ASSET_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/RULES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SCENARIO_CHECKS.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "AGENTS.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "00_Governance/PROJECT_MANIFEST.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S112-DISCOVERY-20261012-9c27/STRATEGY_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S112-DISCOVERY-20261012-9c27/Background/DESIGN_BASIS_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/CONDITIONAL_EVIDENCE_MAP_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/DOCUMENT_REQUIREMENTS_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/SCENARIO_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/Background/SOURCE_REGISTER.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/CE-004_DISCOVERY_BASELINE.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "03_Security/CE-004_SECURITY_BASELINE.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/Background/RECORD_MODEL_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/QUESTION_DESIGN_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Internal/Full_Discovery/staff-questions.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+      "target": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SCENARIO_CHECKS.md",
+      "target": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/SCENARIO_REVIEW.md"
+    }
+  ],
+  "semanticReview": "Reviewer read all 20 written cases; conclusions in REVIEW_RECORD.md are not runtime test results",
+  "limits": [
+    "No complete original-field mapping/migration audit",
+    "No form/generation/runtime or rendered-output check",
+    "No participant/burden trial or actual client/account/control/financial test",
+    "No candidate acceptance, blueprint/build authority, master adoption or client release"
+  ]
+}

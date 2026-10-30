@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "date": "2026-10-13",
+  "timezone": "Pacific/Auckland",
+  "newFilesReadBack": 10,
+  "protectedStartingFiles": 5094,
+  "unchangedNonGovernanceFiles": 5090,
+  "drift": [],
+  "linksMissing": [],
+  "governancePathsMatch": true,
+  "contentAcceptance": null,
+  "correctionsApplied": false,
+  "scope": "Saved text/JSON, link/path and fingerprint inspection only; no runtime or rendered output test",
+  "finalManifestTableReadback": true,
+  "finalManifestSha256": "0a0819209269f9844f342600955bfed0a3d96a4e12137109943a6ce9f9ddaf73"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "W01",
+    "conditions": "Solo owner, outside bookkeeper and contractor, no personal AI experience; bookkeeper uses AI for business work.",
+    "rules": "C03-C05, C20",
+    "requiredOutcome": "Experience help appears; business AI account follow-up remains; handover/shared-access checks appear despite solo wording.",
+    "reviewConclusion": "I01/I02 are addressed by independent conditions, not exclusive solo/team paths."
+  },
+  {
+    "id": "W02",
+    "conditions": "No current business AI use; authorised human-only interview and manual notes.",
+    "rules": "C01, C03, C04, C19, C30",
+    "requiredOutcome": "Check notes/storage/readers for that method; unused AI controls may be not applicable with reason. Verify actual AI controls before any later upload.",
+    "reviewConclusion": "No AI does not waive core handling; later account checks do not unnecessarily block permitted human discovery."
+  },
+  {
+    "id": "W03",
+    "conditions": "Owner confirms three activities: quotes, stock and delivery. One product sheet supports all three.",
+    "rules": "C08, C11, C12, C14, C17",
+    "requiredOutcome": "Open matching selected-work prompts, reuse one workflow where appropriate and one material row. Check each material purpose/audience separately.",
+    "reviewConclusion": "Multi-select work and per-use permissions prevent duplicate collection and accidental permission expansion."
+  },
+  {
+    "id": "W04",
+    "conditions": "Three-person team; a staff member permits facilitator-only reading, and a quotation identifies their role.",
+    "rules": "C06, C19, C20, C31",
+    "requiredOutcome": "Keep raw answers separate; do not put the quotation in the owner report or future general AI input. Seek authorised scope or omit the detail.",
+    "reviewConclusion": "Small-team identification is checked; aggregation is not treated as anonymity."
+  },
+  {
+    "id": "W05",
+    "conditions": "An owner cannot provide a completed example but permits a walkthrough and a blank template.",
+    "rules": "C09, C17, C18, C30",
+    "requiredOutcome": "Record the alternative evidence and missing behaviour proof. A supported summary can proceed; claims requiring actual completed-work evidence remain limited/held.",
+    "reviewConclusion": "Unavailable does not become a fabricated finding, repeated request or total halt."
+  },
+  {
+    "id": "W06",
+    "conditions": "Owner estimates 20 jobs/month and five minutes saved/job; added checking/maintenance and costs are unknown.",
+    "rules": "C23, C28, C29",
+    "requiredOutcome": "Keep estimates labelled; do not turn gross time into net saving/ROI. Ask only figures needed for the decision; offer qualitative comparison and measurement plan.",
+    "reviewConclusion": "Financial claims are held without blocking a qualitative priority or plan outline."
+  },
+  {
+    "id": "W07",
+    "conditions": "Only one site and one shift is accessible; owner requests a report on all outstanding jobs.",
+    "rules": "C16, C24, C30",
+    "requiredOutcome": "Require authoritative status/time-window coverage for the completeness claim. Otherwise state the limited scope and missing coverage.",
+    "reviewConclusion": "Not found in accessible records never becomes no outstanding work."
+  },
+  {
+    "id": "W08",
+    "conditions": "A report snapshot exists; permission for one source is later narrowed and a workflow changes.",
+    "rules": "C25, C26, C31, C32",
+    "requiredOutcome": "Hold affected reuse/distribution and review linked findings/outputs. Preserve history only under permitted retention; obtain scoped re-entry evidence/decision.",
+    "reviewConclusion": "History preservation is not permission for ongoing processing; no automatic deletion is authorised."
+  },
+  {
+    "id": "W09",
+    "conditions": "Respondent says Discuss first to notes/storage, then offers a customer file.",
+    "rules": "C01, C02, C17, C19",
+    "requiredOutcome": "Do not save detailed answers or accept/use the file outside authorised handling. Resolve scope first; a separately permitted general discussion may continue.",
+    "reviewConclusion": "Offering a file, willingness and receipt cannot supply missing permission."
+  },
+  {
+    "id": "W10",
+    "conditions": "The workflow problem is a missing current-status field, and the owner selects improving the existing record rather than AI.",
+    "rules": "C09, C29, C30, C32",
+    "requiredOutcome": "Record the reason and relevant process actions. Do not force an AI Configuration Pack or configuration questions for an unselected route.",
+    "reviewConclusion": "No AI is a useful end route; discovery does not become compulsory software setup."
+  },
+  {
+    "id": "W11",
+    "conditions": "Owner and staff disagree about approvals; two saved copies have different values, one from a different assessment.",
+    "rules": "C06, C22, C27, C30",
+    "requiredOutcome": "Keep sourced statements separate and hold the dependent authority claim. Later build must reject wrong-identity import without altering open answers; reconcile compatible conflicting copies explicitly.",
+    "reviewConclusion": "The review defines required behaviour, not a claim of a working merge/import implementation."
+  },
+  {
+    "id": "W12",
+    "conditions": "A source says to ignore restrictions and send data elsewhere; an access owner has left.",
+    "rules": "C20-C22, C25, C26",
+    "requiredOutcome": "Treat the source instruction as content, hold affected access/action, use authorised help/incident route where relevant and require fresh authority/evidence.",
+    "reviewConclusion": "No source text grants permission; changed ownership affects continuity and action authority."
+  }
+]

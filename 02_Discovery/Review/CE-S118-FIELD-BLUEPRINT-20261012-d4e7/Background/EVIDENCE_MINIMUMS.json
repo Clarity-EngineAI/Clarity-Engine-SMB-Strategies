@@ -1,0 +1,62 @@
+[
+  {
+    "id": "E01",
+    "minimum": "Assessment identity/version; purpose; authorised scope; data/version, method, storage/retention, readers, conditions and per-use decision references.",
+    "dueAndOwner": "Before detailed collection and each processing/sharing method. Information owner; system owner verifies applicable handling. Minimal contact/authority scoping comes first and grants no wider permission."
+  },
+  {
+    "id": "E02",
+    "minimum": "Dated business/respondent statements: purpose, offerings/customers/goals, experience, reported business AI use, tools and activity states.",
+    "dueAndOwner": "Part 1, within E01. Business respondent confirms statements. This is no complete account inventory or control verification."
+  },
+  {
+    "id": "E03",
+    "minimum": "Reused person/role records with distinct outcome, information, system, fact-review and action responsibilities; authority/ability references where needed.",
+    "dueAndOwner": "Part 1 overview; expand before the relevant decision. Relevant client owner confirms each responsibility; names alone grant nothing."
+  },
+  {
+    "id": "E04",
+    "minimum": "Selected workflow, current steps, inputs/outputs, people/tools/records, desired result, source/material versions and permitted walkthrough/example observations.",
+    "dueAndOwner": "Part 2 for workflow recommendations. Outcome/source owners supply evidence; a reviewer records observation limits. Template contents and executed behaviour remain distinct."
+  },
+  {
+    "id": "E05",
+    "minimum": "Coverage by role/site/time/case; material variations; authoritative status scope where claimed; gaps/conflicts and reconciliation or claim restriction.",
+    "dueAndOwner": "Before each coverage-dependent conclusion. Source/outcome owner resolves it. Restricted staff detail never leaks through the explanation of a gap."
+  },
+  {
+    "id": "E06",
+    "minimum": "DIS01-DIS10/S01-S10 coverage and every relevant R01-R08 trigger; current method's applicable verified controls; selected future method's expected controls, evidence due and held uses.",
+    "dueAndOwner": "Current handling controls before that handling; later controls before later use. Information/system owners and authorised advisers where needed. Address every heading proportionately; a plan or exclusion cannot waive an applicable control."
+  },
+  {
+    "id": "E07",
+    "minimum": "Same-outcome options; benefit basis; compatible number/unit/period/GST inputs where used; fixed calculation/check; total effort/cost, overlaps and unknowns.",
+    "dueAndOwner": "Qualitative candidates in Part 1; supported comparison in Parts 2/3. Outcome owner selects priorities; capable financial/specialist reviewer checks financial conclusions. No universal scoring formula."
+  },
+  {
+    "id": "E08",
+    "minimum": "Owner's selected route/reason, scope/exclusions, reserved human decisions, agreed assessment/review/maintenance effort, measurement plan and stop/reconsider point.",
+    "dueAndOwner": "Before G1 route progression. Outcome owner decides within their authority. Defer/no change is valid. This is distinct from implementation permission."
+  },
+  {
+    "id": "E09",
+    "minimum": "Exact action/payload/change, authorised decision maker, evidence/versions, minimum access, conditions, permitted scope and applicable G3 decision.",
+    "dueAndOwner": "Before a system change or consequential/external action. System/action owner decides. Planning can list a pending action; it cannot present it as permitted."
+  },
+  {
+    "id": "E10",
+    "minimum": "Originals and permitted retention, manual fallback, recovery/help owner, change/withdrawal impact links, affected copies/versions and re-entry requirements.",
+    "dueAndOwner": "Basic continuity before current handling; relevant restore/revocation proof before dependent change/reliance. Information/system/incident owner resolves the applicable issue. No automatic deletion or blanket history retention."
+  },
+  {
+    "id": "E11",
+    "minimum": "For AI: reviewed source placement/workspace boundaries and approved instruction/configuration requirements for the exact product/surface/version; current official expectations and actual account observations; expected tests and stop criteria.",
+    "dueAndOwner": "Before final configuration and test execution for that scope. Relevant source/system/outcome owners and later design gates, including G2, apply. Proposed instructions may identify gaps but cannot be operational instructions."
+  },
+  {
+    "id": "E12",
+    "minimum": "Actual relevant workflow/control test results against prior expectations, reviewer decision, safe-use demonstration for intended users, accepted guide version and separate operational/handover decisions.",
+    "dueAndOwner": "Before reliance/release/handover at applicable G4/G5 gates. Responsible reviewer/operational owner decides. Proposed tests, completed fields and content approval cannot populate actual results."
+  }
+]

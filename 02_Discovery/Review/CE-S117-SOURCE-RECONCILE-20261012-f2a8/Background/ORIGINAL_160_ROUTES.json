@@ -1,0 +1,2510 @@
+[
+  {
+    "route": "business.owner",
+    "originalLabel": "Your name and role",
+    "originalKey": "B108::/sections/0/questions/0",
+    "S111Treatment": "Keep; name and role once.",
+    "S112Key": "B112::/sections/0/questions/0",
+    "S112Label": "Your name and role",
+    "preservation": "same-definition",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "business.business",
+    "originalLabel": "Business name",
+    "originalKey": "B108::/sections/0/questions/1",
+    "S111Treatment": "Keep; business name once.",
+    "S112Key": "B112::/sections/0/questions/1",
+    "S112Label": "Business name",
+    "preservation": "same-definition",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "business.businessWork",
+    "originalLabel": "What does the business sell and who buys it?",
+    "originalKey": "B108::/sections/0/questions/2",
+    "S111Treatment": "Keep wording; customer/product groups are recorded once and reused in enquiry and marketing planning steps. No uncertainty shortcut.",
+    "S112Key": "B112::/sections/0/questions/2",
+    "S112Label": "What does the business sell and who buys it?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "business.outsideHelp",
+    "originalLabel": "What outside help do you use?",
+    "originalKey": "B108::/sections/0/questions/3",
+    "S111Treatment": "Replace with consultant/contractor Yes/No and services list. Contacts once; access only where relevant.",
+    "S112Key": "B112::/retired/questions/6",
+    "S112Label": "What outside help do you use?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "business.goals",
+    "originalLabel": "What would make the biggest difference to your working week?",
+    "originalKey": "B108::/sections/0/questions/4",
+    "S111Treatment": "Move to priorities after workflows; reuse the desired result.",
+    "S112Key": "B112::/sections/7/questions/3",
+    "S112Label": "What would make the biggest difference to your working week?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "business.aiExperience",
+    "originalLabel": "Have you used AI tools such as ChatGPT?",
+    "originalKey": "B108::/sections/0/questions/5",
+    "S111Treatment": "Keep Yes/A little/No; remove uncertainty option.",
+    "S112Key": "B112::/sections/0/questions/3",
+    "S112Label": "Have you used AI tools such as ChatGPT?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "options": {
+        "before": [
+          "Yes",
+          "A little",
+          "No",
+          "I don't know yet"
+        ],
+        "after": [
+          "Yes",
+          "A little",
+          "No"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "business.aiUse",
+    "originalLabel": "What have you tried and what worked or caused trouble?",
+    "originalKey": "B108::/sections/0/questions/6",
+    "S111Treatment": "Use requested AI experience wording; show only when AI has been tried.",
+    "S112Key": "B112::/sections/0/questions/4",
+    "S112Label": "What have you tried using AI tools? What worked and what didn't?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "label": {
+        "before": "What have you tried and what worked or caused trouble?",
+        "after": "What have you tried using AI tools? What worked and what didn't?"
+      },
+      "showWhen": {
+        "before": null,
+        "after": {
+          "aiExperience": [
+            "Yes",
+            "A little"
+          ]
+        }
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "business.aiAccounts",
+    "originalLabel": "Which AI tools and plans do you use?",
+    "originalKey": "B108::/sections/0/questions/7",
+    "S111Treatment": "Replace with tool checkboxes, account records and plan dropdowns. Keep selected values visible.",
+    "S112Key": "B112::/retired/questions/7",
+    "S112Label": "Which AI tools and plans do you use?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "business.devices",
+    "originalLabel": "Which computers, phones or other equipment do you work on?",
+    "originalKey": "B108::/sections/0/questions/8",
+    "S111Treatment": "Replace with device rows: make, model, operating system, shared/away use.",
+    "S112Key": "B112::/retired/questions/8",
+    "S112Label": "Which computers, phones or other equipment do you work on?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.emailApp",
+    "originalLabel": "Which app do you use for email?",
+    "originalKey": "B108::/sections/1/questions/0",
+    "S111Treatment": "Replace with business-email management wording; store in email software record.",
+    "S112Key": "B112::/retired/questions/9",
+    "S112Label": "Which app do you use for email?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.emailHost",
+    "originalLabel": "Who provides the mailbox behind that app?",
+    "originalKey": "B108::/sections/1/questions/1",
+    "S111Treatment": "Optional provider follow-up with Apple Mail/Microsoft 365 example.",
+    "S112Key": "B112::/retired/questions/10",
+    "S112Label": "Who provides the mailbox behind that app?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.emailLocal",
+    "originalLabel": "Is any important mail stored only on a computer?",
+    "originalKey": "B108::/sections/1/questions/2",
+    "S111Treatment": "Optional email storage check, attached to email record.",
+    "S112Key": "B112::/sections/1/questions/0",
+    "S112Label": "Is any important mail stored only on a computer?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.emailVolume",
+    "originalLabel": "Roughly how many years of email and how many mailboxes are there?",
+    "originalKey": "B108::/sections/1/questions/3",
+    "S111Treatment": "Optional email inventory estimate only if email is a priority.",
+    "S112Key": "B112::/sections/1/questions/1",
+    "S112Label": "Roughly how many years of email and how many mailboxes are there?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.emailHabits",
+    "originalLabel": "How do you find customer or supplier conversations and know what needs a reply?",
+    "originalKey": "B108::/sections/1/questions/4",
+    "S111Treatment": "Use enquiry, quote-follow-up and customer-relationship steps; reuse current record/next action and material references, not a second process narrative.",
+    "S112Key": "B112::/retired/questions/11",
+    "S112Label": "How do you find customer or supplier conversations and know what needs a reply?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.websiteEntry",
+    "originalLabel": "How do website enquiries or orders reach you?",
+    "originalKey": "B108::/sections/1/questions/5",
+    "S111Treatment": "Use receive-enquiry step arrival route; link known origin channel separately. Reuse website software record; no assumed BOOST channel.",
+    "S112Key": "B112::/retired/questions/12",
+    "S112Label": "How do website enquiries or orders reach you?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.recordTruth",
+    "originalLabel": "If two places show different details, which one do you trust?",
+    "originalKey": "B108::/sections/1/questions/6",
+    "S111Treatment": "Store one authoritative-record reference for each relevant information type; reuse customer history/preferences/next actions and quote versions.",
+    "S112Key": "B112::/sections/1/questions/2",
+    "S112Label": "If two places show different details, which one do you trust?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.protect",
+    "originalLabel": "What information needs protection or permission before it can be shared?",
+    "originalKey": "B108::/sections/1/questions/7",
+    "S111Treatment": "Keep brief private-information guidance once; link item-specific removal/permission notes from the material list. No blanket processing consent.",
+    "S112Key": "B112::/sections/1/questions/3",
+    "S112Label": "What information needs protection or permission before it can be shared?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.access",
+    "originalLabel": "Who can see or change business information now?",
+    "originalKey": "B108::/sections/1/questions/8",
+    "S111Treatment": "Merge into per-account/software access details; reuse outside-help contacts.",
+    "S112Key": "B112::/retired/questions/13",
+    "S112Label": "Who can see or change business information now?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.setupChecks",
+    "originalLabel": "What account protections are already in place?",
+    "originalKey": "B108::/sections/1/questions/9",
+    "S111Treatment": "Replace with separate business-account and device-protection checks.",
+    "S112Key": "B112::/retired/questions/14",
+    "S112Label": "What account protections are already in place?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.backup",
+    "originalLabel": "What is backed up, where, and how often?",
+    "originalKey": "B108::/sections/1/questions/10",
+    "S111Treatment": "Use requested backup-management wording; one coverage record linked to software.",
+    "S112Key": "B112::/retired/questions/15",
+    "S112Label": "What is backed up, where, and how often?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.recovery",
+    "originalLabel": "Has someone restored a file or record from a backup?",
+    "originalKey": "B108::/sections/1/questions/11",
+    "S111Treatment": "Use requested personal restoration question; Yes/No.",
+    "S112Key": "B112::/retired/questions/76",
+    "S112Label": "Has someone restored a file or record from a backup?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "systems.recoveryDetails",
+    "originalLabel": "What was restored, when, and what is still unchecked?",
+    "originalKey": "B108::/sections/1/questions/12",
+    "S111Treatment": "Remove current question; optional Did you recover what you needed? after Yes. Technical recovery testing goes to support follow-up.",
+    "S112Key": "B112::/retired/questions/16",
+    "S112Label": "What was restored, when, and what is still unchecked?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiSetup.aiProjectsUse",
+    "originalLabel": "Do you use Projects or similar spaces to organise AI work?",
+    "originalKey": "B108::/sections/2/questions/0",
+    "S111Treatment": "Replace with named AI Project/workspace question and plain explanation.",
+    "S112Key": "B112::/retired/questions/17",
+    "S112Label": "Do you use Projects or similar spaces to organise AI work?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiSetup.aiProjectsDetails",
+    "originalLabel": "If yes, what is each space for and who can use it?",
+    "originalKey": "B108::/sections/2/questions/1",
+    "S111Treatment": "Conditional repeatable Project records; select AI account, purpose and sharing. No None instruction.",
+    "S112Key": "B112::/retired/questions/18",
+    "S112Label": "If yes, what is each space for and who can use it?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiSetup.aiSavedGuidance",
+    "originalLabel": "Have you saved instructions, preferences or a custom assistant for repeated work?",
+    "originalKey": "B108::/sections/2/questions/2",
+    "S111Treatment": "Replace with Yes/No and conditional saved-instruction/assistant records; give a simple example.",
+    "S112Key": "B112::/retired/questions/19",
+    "S112Label": "Have you saved instructions, preferences or a custom assistant for repeated work?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiSetup.aiSecurityApplied",
+    "originalLabel": "Have you put any security or privacy measures in place for AI use?",
+    "originalKey": "B108::/sections/2/questions/3",
+    "S111Treatment": "Merge into one optional AI-account protection checklist; remove broad duplicate question.",
+    "S112Key": "B112::/retired/questions/20",
+    "S112Label": "Have you put any security or privacy measures in place for AI use?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiSetup.aiSecurityDetails",
+    "originalLabel": "What measures are in place, and which AI accounts do they cover?",
+    "originalKey": "B108::/sections/2/questions/4",
+    "S111Treatment": "Use per-account checks; describe code/phone approval and sharing in familiar words.",
+    "S112Key": "B112::/retired/questions/21",
+    "S112Label": "What measures are in place, and which AI accounts do they cover?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiSetup.aiSecurityCheck",
+    "originalLabel": "What has been checked, when, and what is still unknown?",
+    "originalKey": "B108::/sections/2/questions/5",
+    "S111Treatment": "Replace with specific settings checked/account/date/support follow-up; no broad assumptions question.",
+    "S112Key": "B112::/retired/questions/22",
+    "S112Label": "What has been checked, when, and what is still unknown?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiWritingInterest",
+    "originalLabel": "Would you like AI to write more like you?",
+    "originalKey": "B108::/sections/3/questions/0",
+    "S111Treatment": "Use Would you like us to set up AI to write more like you? Yes/Maybe/No.",
+    "S112Key": "B112::/retired/questions/23",
+    "S112Label": "Would you like AI to write more like you?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiWritingStyle",
+    "originalLabel": "What should it sound like, and what should it avoid?",
+    "originalKey": "B108::/sections/3/questions/1",
+    "S111Treatment": "Keep S110 style choices/comments. Select existing writing material references or add to the shared request list; do not request samples twice.",
+    "S112Key": "B112::/retired/questions/24",
+    "S112Label": "What should it sound like, and what should it avoid?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiLinksCurrent",
+    "originalLabel": "Is AI already connected to email, a calendar, files or other business tools?",
+    "originalKey": "B108::/sections/3/questions/2",
+    "S111Treatment": "Yes/No/Not sure, then selected AI account and service records with example.",
+    "S112Key": "B112::/retired/questions/25",
+    "S112Label": "Is AI already connected to email, a calendar, files or other business tools?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiLinksAccess",
+    "originalLabel": "What can each existing connection see or change, and who allowed it?",
+    "originalKey": "B108::/sections/3/questions/3",
+    "S111Treatment": "Optional per-connection allowed actions, manager and permission evidence; reuse known authority.",
+    "S112Key": "B112::/retired/questions/26",
+    "S112Label": "What can each existing connection see or change, and who allowed it?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiEmailInterest",
+    "originalLabel": "Would you like to explore connecting your email to AI?",
+    "originalKey": "B108::/sections/3/questions/4",
+    "S111Treatment": "Move after workflow priorities; reuse existing permission; confirm access/actions before connection.",
+    "S112Key": "B112::/sections/8/questions/0",
+    "S112Label": "Would you like to explore connecting your email to AI?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": false
+      },
+      "options": {
+        "before": [
+          "Yes, discuss options",
+          "Maybe",
+          "No",
+          "I don't know yet"
+        ],
+        "after": [
+          "Yes",
+          "Maybe",
+          "No"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiCalendarInterest",
+    "originalLabel": "Would you like to explore connecting your calendar to AI?",
+    "originalKey": "B108::/sections/3/questions/5",
+    "S111Treatment": "Move after priorities; show only where calendar use could help a recorded workflow.",
+    "S112Key": "B112::/sections/8/questions/1",
+    "S112Label": "Would you like to explore connecting your calendar to AI?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "Yes, discuss options",
+          "Maybe",
+          "No",
+          "I don't know yet"
+        ],
+        "after": [
+          "Yes",
+          "Maybe",
+          "No"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiDriveInterest",
+    "originalLabel": "Would you like to explore connecting business files to AI?",
+    "originalKey": "B108::/sections/3/questions/6",
+    "S111Treatment": "Move after priorities; show only where files are relevant to a recorded workflow.",
+    "S112Key": "B112::/sections/8/questions/2",
+    "S112Label": "Would you like to explore connecting business files to AI?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "Yes, discuss options",
+          "Maybe",
+          "No",
+          "I don't know yet"
+        ],
+        "after": [
+          "Yes",
+          "Maybe",
+          "No"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiMcp",
+    "originalLabel": "Do you use MCP connections?",
+    "originalKey": "B108::/sections/3/questions/7",
+    "S111Treatment": "Remove from core questions; preserve technical detail in optional support record.",
+    "S112Key": "B112::/retired/questions/27",
+    "S112Label": "Do you use MCP connections?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiHooks",
+    "originalLabel": "Do you use hooks?",
+    "originalKey": "B108::/sections/3/questions/8",
+    "S111Treatment": "Remove from core questions; merge into optional automatic-steps question.",
+    "S112Key": "B112::/retired/questions/28",
+    "S112Label": "Do you use hooks?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiCommands",
+    "originalLabel": "Do you use saved commands or shortcuts?",
+    "originalKey": "B108::/sections/3/questions/9",
+    "S111Treatment": "Merge with saved instructions/shortcuts; do not require slash-command knowledge.",
+    "S112Key": "B112::/retired/questions/29",
+    "S112Label": "Do you use saved commands or shortcuts?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiAutomations",
+    "originalLabel": "Do you use automations or scheduled AI tasks?",
+    "originalKey": "B108::/sections/3/questions/10",
+    "S111Treatment": "Merge into optional automatic-steps question with concrete example.",
+    "S112Key": "B112::/retired/questions/30",
+    "S112Label": "Do you use automations or scheduled AI tasks?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiApi",
+    "originalLabel": "Do you use API connections?",
+    "originalKey": "B108::/sections/3/questions/11",
+    "S111Treatment": "Remove from core questions; preserve technical connection details in support record.",
+    "S112Key": "B112::/retired/questions/31",
+    "S112Label": "Do you use API connections?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiOtherSetup",
+    "originalLabel": "Do you use any other AI add-ons, connections or shortcuts, or want to explore any?",
+    "originalKey": "B108::/sections/3/questions/12",
+    "S111Treatment": "Merge into optional connections/automatic-steps list; keep current use separate from future ideas.",
+    "S112Key": "B112::/retired/questions/32",
+    "S112Label": "Do you use any other AI add-ons, connections or shortcuts, or want to explore any?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "aiConnections.aiConnectionChecks",
+    "originalLabel": "What must you check or approve before a connected tool acts?",
+    "originalKey": "B108::/sections/3/questions/13",
+    "S111Treatment": "Remove broad duplicate; record approval at relevant workflow step and summarise.",
+    "S112Key": "B112::/retired/questions/33",
+    "S112Label": "What must you check or approve before a connected tool acts?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "workflows.workflowList",
+    "originalLabel": "Which repeated tasks take time or cause frustration?",
+    "originalKey": "B108::/sections/4/questions/0",
+    "S111Treatment": "Ask after current sequences; select affected sales, marketing, relationship or delivery steps, None or Other. Reuse frequency and desired result.",
+    "S112Key": "B112::/retired/questions/34",
+    "S112Label": "Which repeated tasks take time or cause frustration?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "workflows.workflowGaps",
+    "originalLabel": "Which workflows still need a walkthrough?",
+    "originalKey": "B108::/sections/4/questions/1",
+    "S111Treatment": "Compile activity/workflow coverage and missing walkthroughs once; Come back to this remains visible. Not currently done differs from unanswered.",
+    "S112Key": "B112::/retired/questions/35",
+    "S112Label": "Which workflows still need a walkthrough?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.xebraUse",
+    "originalLabel": "What do you use Xebra for today?",
+    "originalKey": "B108::/sections/5/questions/0",
+    "S111Treatment": "Merge into Xebra software purpose record once.",
+    "S112Key": "B112::/retired/questions/36",
+    "S112Label": "What do you use Xebra for today?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.quoteStart",
+    "originalLabel": "Where do you start a quote?",
+    "originalKey": "B108::/sections/5/questions/1",
+    "S111Treatment": "Use linked enquiry/conversation-to-quote workflow start; reuse recorded arrival, fit decision and quote inputs.",
+    "S112Key": "B112::/retired/questions/37",
+    "S112Label": "Where do you start a quote?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.quoteContents",
+    "originalLabel": "What must a quote contain?",
+    "originalKey": "B108::/sections/5/questions/2",
+    "S111Treatment": "Use quote step completion checks plus relevant blank/completed material references; inspect source quality before tool selection.",
+    "S112Key": "B112::/retired/questions/38",
+    "S112Label": "What must a quote contain?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.xebraTrigger",
+    "originalLabel": "When and why do you enter the quote into Xebra?",
+    "originalKey": "B108::/sections/5/questions/3",
+    "S111Treatment": "Use the relevant quote-to-Xebra step and what starts it.",
+    "S112Key": "B112::/retired/questions/39",
+    "S112Label": "When and why do you enter the quote into Xebra?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.xebraMatch",
+    "originalLabel": "How do you find or create the customer and job in Xebra?",
+    "originalKey": "B108::/sections/5/questions/4",
+    "S111Treatment": "Conditional details of find/create-customer step; only if it applies.",
+    "S112Key": "B112::/retired/questions/40",
+    "S112Label": "How do you find or create the customer and job in Xebra?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.xebraRepeats",
+    "originalLabel": "What changes when a quote has several products or versions?",
+    "originalKey": "B108::/sections/5/questions/5",
+    "S111Treatment": "Split into easy multi-product and changed-quote follow-ups with example.",
+    "S112Key": "B112::/retired/questions/41",
+    "S112Label": "What changes when a quote has several products or versions?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.xebraBurden",
+    "originalLabel": "How often do you do this, and how long does it take?",
+    "originalKey": "B108::/sections/5/questions/6",
+    "S111Treatment": "Reuse workflow frequency/working/waiting time and Measured/Estimate/Not tracked basis; no repeated estimate.",
+    "S112Key": "B112::/retired/questions/42",
+    "S112Label": "How often do you do this, and how long does it take?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.xebraErrors",
+    "originalLabel": "Where does copying go wrong and how do you catch it?",
+    "originalKey": "B108::/sections/5/questions/7",
+    "S111Treatment": "Remove standalone hypothetical errors list; optional actual difficulty and completion check at copying step.",
+    "S112Key": "B112::/retired/questions/43",
+    "S112Label": "Where does copying go wrong and how do you catch it?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.xebraOptions",
+    "originalLabel": "Have you seen a way to import, export or connect Xebra to another tool?",
+    "originalKey": "B108::/sections/5/questions/8",
+    "S111Treatment": "Move import/export/connection capability to optional Xebra support follow-up.",
+    "S112Key": "B112::/retired/questions/44",
+    "S112Label": "Have you seen a way to import, export or connect Xebra to another tool?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.xebraSupport",
+    "originalLabel": "Who can confirm Xebra options, limits, support and costs?",
+    "originalKey": "B108::/sections/5/questions/9",
+    "S111Treatment": "Replace with Xebra website link and optional support contact in software record.",
+    "S112Key": "B112::/retired/questions/45",
+    "S112Label": "Who can confirm Xebra options, limits, support and costs?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "xebra.quoteFollowup",
+    "originalLabel": "How do you track sent quotes, follow-ups and the total value awaiting a reply?",
+    "originalKey": "B108::/sections/5/questions/10",
+    "S111Treatment": "Use sent-quote step and linked follow-up branches; record current next-action method, latest quote version and result once. No rate forecast.",
+    "S112Key": "B112::/retired/questions/46",
+    "S112Label": "How do you track sent quotes, follow-ups and the total value awaiting a reply?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandGoal",
+    "originalLabel": "What is the finished image used for?",
+    "originalKey": "B108::/sections/6/questions/0",
+    "S111Treatment": "Replace with linked artwork/proof sequence; final-purpose detail only within a relevant step.",
+    "S112Key": "B112::/retired/questions/47",
+    "S112Label": "What is the finished image used for?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandInputs",
+    "originalLabel": "What do you start with and where do the files come from?",
+    "originalKey": "B108::/sections/6/questions/1",
+    "S111Treatment": "Use artwork step material/input links; reuse logos/product images and request only the necessary reference/example, not a folder.",
+    "S112Key": "B112::/retired/questions/48",
+    "S112Label": "What do you start with and where do the files come from?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandRights",
+    "originalLabel": "Who may use the logo and product image, and where may they be shared?",
+    "originalKey": "B108::/sections/6/questions/2",
+    "S111Treatment": "Delete question as requested. Keep general privacy guidance and customer proof sign-off elsewhere. Preserve older answers.",
+    "S112Key": "B112::/retired/questions/49",
+    "S112Label": "Who may use the logo and product image, and where may they be shared?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandTool",
+    "originalLabel": "Which ChatGPT tool or other software do you use, and on which plan?",
+    "originalKey": "B108::/sections/6/questions/3",
+    "S111Treatment": "Select software/account in artwork step; reuse plan instead of asking again.",
+    "S112Key": "B112::/retired/questions/50",
+    "S112Label": "Which ChatGPT tool or other software do you use, and on which plan?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandKyleExample",
+    "originalLabel": "Which product image did you put a design onto, and what worked well?",
+    "originalKey": "B108::/sections/6/questions/4",
+    "S111Treatment": "Link one permitted artwork/job material version; no second narrative or inferred external AI permission.",
+    "S112Key": "B112::/retired/questions/51",
+    "S112Label": "Which product image did you put a design onto, and what worked well?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandKylePrompt",
+    "originalLabel": "What exact instructions did you use for that result?",
+    "originalKey": "B108::/sections/6/questions/5",
+    "S111Treatment": "Optional material reference to the relevant prompt at the artwork step, only when necessary and permitted.",
+    "S112Key": "B112::/retired/questions/52",
+    "S112Label": "What exact instructions did you use for that result?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandKeep",
+    "originalLabel": "What must stay exact and what may change?",
+    "originalKey": "B108::/sections/6/questions/6",
+    "S111Treatment": "Conditional artwork checkboxes: lettering, colours, proportions, placement, Other.",
+    "S112Key": "B112::/retired/questions/53",
+    "S112Label": "What must stay exact and what may change?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandChecks",
+    "originalLabel": "How do you check the image and get any required approval?",
+    "originalKey": "B108::/sections/6/questions/7",
+    "S111Treatment": "Use artwork checking and customer-approval steps.",
+    "S112Key": "B112::/retired/questions/54",
+    "S112Label": "How do you check the image and get any required approval?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandFailures",
+    "originalLabel": "What fails or needs repeated attempts?",
+    "originalKey": "B108::/sections/6/questions/8",
+    "S111Treatment": "Optional actual difficulty/variation at the affected step.",
+    "S112Key": "B112::/retired/questions/55",
+    "S112Label": "What fails or needs repeated attempts?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandCostMeaning",
+    "originalLabel": "When you say it costs a lot of tokens, what do you see?",
+    "originalKey": "B108::/sections/6/questions/9",
+    "S111Treatment": "Conditional usage follow-up: limit/credits/charge/time/Other; avoid unexplained tokens.",
+    "S112Key": "B112::/retired/questions/56",
+    "S112Label": "When you say it costs a lot of tokens, what do you see?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandUsage",
+    "originalLabel": "What does one usable result take?",
+    "originalKey": "B108::/sections/6/questions/10",
+    "S111Treatment": "Reuse workflow time/volume; optional attempts/charges only if investigating image cost.",
+    "S112Key": "B112::/retired/questions/57",
+    "S112Label": "What does one usable result take?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandReuse",
+    "originalLabel": "What stays the same between jobs and what changes?",
+    "originalKey": "B108::/sections/6/questions/11",
+    "S111Treatment": "Use repeat-job variation and reusable inputs within artwork workflow.",
+    "S112Key": "B112::/retired/questions/58",
+    "S112Label": "What stays the same between jobs and what changes?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "branding.brandDemo",
+    "originalLabel": "Could you show a short example later?",
+    "originalKey": "B108::/sections/6/questions/12",
+    "S111Treatment": "Offer a walkthrough only if needed; Come back to this and a linked follow-up. No recording/upload promise.",
+    "S112Key": "B112::/retired/questions/59",
+    "S112Label": "Could you show a short example later?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.customerHistory",
+    "originalLabel": "How do new customers reach you and how do you recognise returning customers?",
+    "originalKey": "B108::/sections/7/questions/0",
+    "S111Treatment": "Split prior broad answer into preserved source text and new linked origin/arrival and customer-record fields for confirmation. Current history/preferences/next actions recorded once at relevant step.",
+    "S112Key": "B112::/retired/questions/60",
+    "S112Label": "How do new customers reach you and how do you recognise returning customers?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.supplierKnowledge",
+    "originalLabel": "How do you find products, specifications, current supplier prices and reliable suppliers?",
+    "originalKey": "B108::/sections/7/questions/1",
+    "S111Treatment": "Use sourcing/product step and shared supplier/material references; current version review before relying on claims/prices.",
+    "S112Key": "B112::/retired/questions/61",
+    "S112Label": "How do you find products, specifications, current supplier prices and reliable suppliers?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.orderStart",
+    "originalLabel": "How does an accepted quote become an order?",
+    "originalKey": "B108::/sections/7/questions/2",
+    "S111Treatment": "Link accepted quote step to order workflow and acceptance material; reuse the quote/version/approval description.",
+    "S112Key": "B112::/retired/questions/62",
+    "S112Label": "How does an accepted quote become an order?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.orderTracking",
+    "originalLabel": "How do you track artwork approval, production and delivery dates?",
+    "originalKey": "B108::/sections/7/questions/3",
+    "S111Treatment": "Use approval/production/delivery steps and tracking fields.",
+    "S112Key": "B112::/retired/questions/63",
+    "S112Label": "How do you track artwork approval, production and delivery dates?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.financeFlow",
+    "originalLabel": "How are freight, customer invoices, payments and supplier bills handled?",
+    "originalKey": "B108::/sections/7/questions/4",
+    "S111Treatment": "Use invoice/payment/supplier-bill workflows, linked to shared software.",
+    "S112Key": "B112::/retired/questions/64",
+    "S112Label": "How are freight, customer invoices, payments and supplier bills handled?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.taxRecords",
+    "originalLabel": "Where are accounting and tax records kept, and who checks them?",
+    "originalKey": "B108::/sections/7/questions/5",
+    "S111Treatment": "Keep accounting-record location and accountant link in software/support details; no tax advice.",
+    "S112Key": "B112::/retired/questions/65",
+    "S112Label": "Where are accounting and tax records kept, and who checks them?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.reorders",
+    "originalLabel": "How do you follow up after delivery and recognise a reorder opportunity?",
+    "originalKey": "B108::/sections/7/questions/6",
+    "S111Treatment": "Use new/existing customer relationship and repeat/referral steps; current actions/timing/materials first, improvement interest later.",
+    "S112Key": "B112::/retired/questions/66",
+    "S112Label": "How do you follow up after delivery and recognise a reorder opportunity?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.ownerMemory",
+    "originalLabel": "What do you have to remember for the business to work?",
+    "originalKey": "B108::/sections/7/questions/7",
+    "S111Treatment": "Keep optional single Anything you rely on remembering? after workflows.",
+    "S112Key": "B112::/sections/6/questions/0",
+    "S112Label": "What do you have to remember for the business to work?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.continuity",
+    "originalLabel": "If you were away, what would someone struggle to find or finish?",
+    "originalKey": "B108::/sections/7/questions/8",
+    "S111Treatment": "Optional after workflows: What would someone need to carry on if you were away?",
+    "S112Key": "B112::/sections/6/questions/1",
+    "S112Label": "If you were away, what would someone struggle to find or finish?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.visibility",
+    "originalLabel": "What would you like to see at a glance each day?",
+    "originalKey": "B108::/sections/7/questions/9",
+    "S111Treatment": "Keep dashboard preference after workflows; tick recorded statuses plus Other.",
+    "S112Key": "B112::/sections/6/questions/2",
+    "S112Label": "What would you like to see at a glance each day?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "cases.caseGaps",
+    "originalLabel": "Which types of jobs still need checking?",
+    "originalKey": "B108::/sections/7/questions/10",
+    "S111Treatment": "Compile workflow/example/material evidence gaps once; preserve unavailable items with effect/alternative, no repeated request.",
+    "S112Key": "B112::/retired/questions/67",
+    "S112Label": "Which types of jobs still need checking?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill1",
+    "originalLabel": "Choose a useful task for AI",
+    "originalKey": "B108::/sections/8/questions/0",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/0",
+    "S112Label": "Choose a useful task for AI",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill2",
+    "originalLabel": "Give clear instructions",
+    "originalKey": "B108::/sections/8/questions/1",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/1",
+    "S112Label": "Give clear instructions",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill3",
+    "originalLabel": "Give useful background and source material",
+    "originalKey": "B108::/sections/8/questions/2",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/2",
+    "S112Label": "Give useful background and source material",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill4",
+    "originalLabel": "Ask AI to use a format or example",
+    "originalKey": "B108::/sections/8/questions/3",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/3",
+    "S112Label": "Ask AI to use a format or example",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill5",
+    "originalLabel": "Improve an answer that misses the point",
+    "originalKey": "B108::/sections/8/questions/4",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/4",
+    "S112Label": "Improve an answer that misses the point",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill6",
+    "originalLabel": "Check facts, prices, calculations and invented details",
+    "originalKey": "B108::/sections/8/questions/5",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/5",
+    "S112Label": "Check facts, prices, calculations and invented details",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill7",
+    "originalLabel": "Protect customer and business information",
+    "originalKey": "B108::/sections/8/questions/6",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/6",
+    "S112Label": "Protect customer and business information",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill8",
+    "originalLabel": "Handle files and customer artwork",
+    "originalKey": "B108::/sections/8/questions/7",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/7",
+    "S112Label": "Handle files and customer artwork",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill9",
+    "originalLabel": "Reuse instructions that worked",
+    "originalKey": "B108::/sections/8/questions/8",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/8",
+    "S112Label": "Reuse instructions that worked",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill10",
+    "originalLabel": "Manage long conversations and repeated attempts",
+    "originalKey": "B108::/sections/8/questions/9",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/9",
+    "S112Label": "Manage long conversations and repeated attempts",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill11",
+    "originalLabel": "Understand usage limits and costs",
+    "originalKey": "B108::/sections/8/questions/10",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/10",
+    "S112Label": "Understand usage limits and costs",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.skill12",
+    "originalLabel": "Keep business records and human approvals in place",
+    "originalKey": "B108::/sections/8/questions/11",
+    "S111Treatment": "Optional detailed skill check after priority selection; use Not tried / help beside me / written steps / on my own / Help me decide.",
+    "S112Key": "B112::/sections/9/questions/11",
+    "S112Label": "Keep business records and human approvals in place",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      },
+      "options": {
+        "before": [
+          "I have not tried this",
+          "I need someone beside me",
+          "I can do it with written steps",
+          "I can do it on my own",
+          "I don't know yet"
+        ],
+        "after": [
+          "Not tried",
+          "With help beside me",
+          "With written steps",
+          "On my own",
+          "Help me decide"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.practicePrompt",
+    "originalLabel": "What would you ask AI to do with a made-up customer enquiry?",
+    "originalKey": "B108::/sections/8/questions/12",
+    "S111Treatment": "Optional guided practice on chosen workflow; provide an example before asking.",
+    "S112Key": "B112::/sections/9/questions/12",
+    "S112Label": "What would you ask AI to do with a made-up customer enquiry?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.practiceCheck",
+    "originalLabel": "If AI gives you a price or delivery promise, how would you check it?",
+    "originalKey": "B108::/sections/8/questions/13",
+    "S111Treatment": "Optional practice check with support; use Help me decide, not an uncertainty shortcut.",
+    "S112Key": "B112::/sections/9/questions/13",
+    "S112Label": "If AI gives you a price or delivery promise, how would you check it?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.practicePrivacy",
+    "originalLabel": "What would you remove or ask permission for before adding a customer email or logo?",
+    "originalKey": "B108::/sections/8/questions/14",
+    "S111Treatment": "Optional guided privacy practice; use examples and Help me decide.",
+    "S112Key": "B112::/sections/9/questions/14",
+    "S112Label": "What would you remove or ask permission for before adding a customer email or logo?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.trainingFirst",
+    "originalLabel": "What would you most like to learn first?",
+    "originalKey": "B108::/sections/8/questions/15",
+    "S111Treatment": "Short learning choices plus Other; link to priority workflow.",
+    "S112Key": "B112::/retired/questions/73",
+    "S112Label": "What would you most like to learn first?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.learningStyle",
+    "originalLabel": "How do you prefer to learn?",
+    "originalKey": "B108::/sections/8/questions/16",
+    "S111Treatment": "Tick learning preferences plus Other; no uncertainty shortcut.",
+    "S112Key": "B112::/retired/questions/74",
+    "S112Label": "How do you prefer to learn?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "training.learningTime",
+    "originalLabel": "What time and support can you allow for practice?",
+    "originalKey": "B108::/sections/8/questions/17",
+    "S111Treatment": "Keep short time/support preference after choosing training.",
+    "S112Key": "B112::/sections/9/questions/15",
+    "S112Label": "What time and support can you allow for practice?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "next.priority",
+    "originalLabel": "Which workflow should we investigate first, and why?",
+    "originalKey": "B108::/sections/9/questions/0",
+    "S111Treatment": "Select an existing workflow/step and brief reason after current-state capture. Keep client priority separate from Clarity Engine opportunity priority.",
+    "S112Key": "B112::/retired/questions/68",
+    "S112Label": "Which workflow should we investigate first, and why?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "next.success",
+    "originalLabel": "What would a useful improvement look like?",
+    "originalKey": "B108::/sections/9/questions/1",
+    "S111Treatment": "Reuse desired result beside affected step; expected benefit is a hypothesis unless measured. No invented savings or conversion figures.",
+    "S112Key": "B112::/retired/questions/69",
+    "S112Label": "What would a useful improvement look like?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "next.constraints",
+    "originalLabel": "What must a proposed change fit around?",
+    "originalKey": "B108::/sections/9/questions/2",
+    "S111Treatment": "Keep budget/time/tools constraints once; NZD and familiar wording.",
+    "S112Key": "B112::/sections/7/questions/0",
+    "S112Label": "What must a proposed change fit around?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "next.humanChecks",
+    "originalLabel": "Which decisions and actions must wait for your approval?",
+    "originalKey": "B108::/sections/9/questions/3",
+    "S111Treatment": "Compile existing workflow approval/decision checks and confirm only gaps; report retains human customer/commercial/security decisions.",
+    "S112Key": "B112::/retired/questions/70",
+    "S112Label": "Which decisions and actions must wait for your approval?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "next.authority",
+    "originalLabel": "Who can approve a plan, spending, access and changes?",
+    "originalKey": "B108::/sections/9/questions/4",
+    "S111Treatment": "Keep authority record once, with unresolved authority treated as pending.",
+    "S112Key": "B112::/sections/7/questions/1",
+    "S112Label": "Who can approve a plan, spending, access and changes?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "next.evidenceNext",
+    "originalLabel": "What should be checked next?",
+    "originalKey": "B108::/sections/9/questions/5",
+    "S111Treatment": "Compile one shared material request list and follow-up list, then client confirms corrections and next evidence. Reference is not upload or AI permission.",
+    "S112Key": "B112::/retired/questions/71",
+    "S112Label": "What should be checked next?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "next.nextSession",
+    "originalLabel": "Where should we resume next time?",
+    "originalKey": "B108::/sections/9/questions/6",
+    "S111Treatment": "Generate unfinished-workflow list; client chooses where to resume.",
+    "S112Key": "B112::/retired/questions/72",
+    "S112Label": "Where should we resume next time?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "next.returnMethod",
+    "originalLabel": "Who may read the saved answers and how will you return the file?",
+    "originalKey": "B108::/sections/9/questions/7",
+    "S111Treatment": "Keep agreed readers/storage/return method once. Materials supplied separately only through confirmed permitted method; no automatic collection.",
+    "S112Key": "B112::/sections/7/questions/2",
+    "S112Label": "Who may read the saved answers and how will you return the file?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.name",
+    "originalLabel": "Tool or system name",
+    "originalKey": "B108::/repeaters/systems/fields/0",
+    "S111Treatment": "Name once in shared software/records list.",
+    "S112Key": "B112::/repeaters/systems/fields/0",
+    "S112Label": "Tool or system name",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.purpose",
+    "originalLabel": "What do you use it for?",
+    "originalKey": "B108::/repeaters/systems/fields/1",
+    "S111Treatment": "Short purpose once; includes Xebra use.",
+    "S112Key": "B112::/repeaters/systems/fields/1",
+    "S112Label": "What do you use it for?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.where",
+    "originalLabel": "Where does it run and where is its information kept?",
+    "originalKey": "B108::/repeaters/systems/fields/2",
+    "S111Treatment": "Separate visible use (browser/app/paper) from optional technical storage check.",
+    "S112Key": "B112::/repeaters/systems/fields/2",
+    "S112Label": "Where does it run and where is its information kept?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.records",
+    "originalLabel": "Which information belongs here?",
+    "originalKey": "B108::/repeaters/systems/fields/3",
+    "S111Treatment": "Optional record types in software detail; select existing categories.",
+    "S112Key": "B112::/repeaters/systems/fields/3",
+    "S112Label": "Which information belongs here?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.entry",
+    "originalLabel": "How does information get into and out of it?",
+    "originalKey": "B108::/repeaters/systems/fields/4",
+    "S111Treatment": "Move exact transfers into workflow step; capability in support follow-up.",
+    "S112Key": "B112::/retired/repeaters/systems/0",
+    "S112Label": "How does information get into and out of it?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.source",
+    "originalLabel": "Is this the record you trust?",
+    "originalKey": "B108::/repeaters/systems/fields/5",
+    "S111Treatment": "Optional current-record detail, linked to relevant information.",
+    "S112Key": "B112::/repeaters/systems/fields/4",
+    "S112Label": "Is this the record you trust?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.owner",
+    "originalLabel": "Who owns or manages it and who can access it?",
+    "originalKey": "B108::/repeaters/systems/fields/6",
+    "S111Treatment": "Per-account access record; split known people from unconfirmed permissions.",
+    "S112Key": "B112::/repeaters/systems/fields/5",
+    "S112Label": "Who owns or manages it and who can access it?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.plan",
+    "originalLabel": "Version, plan, support contact and cost if known",
+    "originalKey": "B108::/repeaters/systems/fields/7",
+    "S111Treatment": "Split plan, version, support link and optional cost; reuse AI account list.",
+    "S112Key": "B112::/retired/repeaters/systems/1",
+    "S112Label": "Version, plan, support contact and cost if known",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.volume",
+    "originalLabel": "Roughly how much information is there and how old is it?",
+    "originalKey": "B108::/repeaters/systems/fields/8",
+    "S111Treatment": "Optional inventory estimate for selected priority only.",
+    "S112Key": "B112::/repeaters/systems/fields/6",
+    "S112Label": "Roughly how much information is there and how old is it?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.find",
+    "originalLabel": "How do you find the right record or file?",
+    "originalKey": "B108::/repeaters/systems/fields/9",
+    "S111Treatment": "Move to relevant finding/search step.",
+    "S112Key": "B112::/retired/repeaters/systems/2",
+    "S112Label": "How do you find the right record or file?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.limits",
+    "originalLabel": "What is awkward, missing or repeated?",
+    "originalKey": "B108::/repeaters/systems/fields/10",
+    "S111Treatment": "Move to actual workflow pain/limitations.",
+    "S112Key": "B112::/retired/repeaters/systems/3",
+    "S112Label": "What is awkward, missing or repeated?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.backup",
+    "originalLabel": "How is it backed up and has recovery been checked?",
+    "originalKey": "B108::/repeaters/systems/fields/11",
+    "S111Treatment": "Reuse single backup coverage record; no repeated backup answer.",
+    "S112Key": "B112::/retired/repeaters/systems/4",
+    "S112Label": "How is it backed up and has recovery been checked?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.systems.links",
+    "originalLabel": "What can be imported, exported or connected?",
+    "originalKey": "B108::/repeaters/systems/fields/12",
+    "S111Treatment": "Optional technical capability follow-up; confirmed/needs checking.",
+    "S112Key": "B112::/repeaters/systems/fields/7",
+    "S112Label": "What can be imported, exported or connected?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.workflows.name",
+    "originalLabel": "Workflow name",
+    "originalKey": "B108::/repeaters/workflows/fields/0",
+    "S111Treatment": "Keep familiar workflow name; choose from starter list or enter own.",
+    "S112Key": "B112::/repeaters/workflows/fields/0",
+    "S112Label": "Workflow name",
+    "preservation": "same-definition",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.workflows.otherInvolvement",
+    "originalLabel": "Does anyone else take part in this workflow?",
+    "originalKey": "B108::/repeaters/workflows/fields/1",
+    "S111Treatment": "Derive from handover/approval steps; ask only for missing involvement.",
+    "S112Key": "B112::/retired/repeaters/workflows/1",
+    "S112Label": "Does anyone else take part in this workflow?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.workflows.frequency",
+    "originalLabel": "How often, how many, and how long does it take?",
+    "originalKey": "B108::/repeaters/workflows/fields/2",
+    "S111Treatment": "Separate frequency, working time and waiting time; estimates allowed.",
+    "S112Key": "B112::/retired/repeaters/workflows/2",
+    "S112Label": "How often, how many, and how long does it take?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.workflows.trigger",
+    "originalLabel": "What starts it?",
+    "originalKey": "B108::/repeaters/workflows/fields/3",
+    "S111Treatment": "Keep what starts the workflow.",
+    "S112Key": "B112::/repeaters/workflows/fields/1",
+    "S112Label": "What starts it?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.workflows.finished",
+    "originalLabel": "What shows it is finished?",
+    "originalKey": "B108::/repeaters/workflows/fields/4",
+    "S111Treatment": "Keep what shows it is complete.",
+    "S112Key": "B112::/repeaters/workflows/fields/2",
+    "S112Label": "What shows it is finished?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.workflows.stages",
+    "originalLabel": "Which parts of a job does this cover?",
+    "originalKey": "B108::/repeaters/workflows/fields/5",
+    "S111Treatment": "Link workflow to activity/business stage; several activities can share one workflow. Do not copy the same sequence.",
+    "S112Key": "B112::/retired/repeaters/workflows/3",
+    "S112Label": "Which parts of a job does this cover?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.workflows.example",
+    "originalLabel": "Example job reference and how this was checked",
+    "originalKey": "B108::/repeaters/workflows/fields/6",
+    "S111Treatment": "Attach permitted job/material version references and described/observed status; normal/variation coverage remains bounded.",
+    "S112Key": "B112::/repeaters/workflows/fields/3",
+    "S112Label": "Example job reference and how this was checked",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.workflows.pain",
+    "originalLabel": "Where is the most time lost or where do mistakes happen?",
+    "originalKey": "B108::/repeaters/workflows/fields/7",
+    "S111Treatment": "Ask after sequence; select affected steps.",
+    "S112Key": "B112::/retired/repeaters/workflows/4",
+    "S112Label": "Where is the most time lost or where do mistakes happen?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.workflows.exceptions",
+    "originalLabel": "What changes for urgent, repeat, complex or cancelled jobs?",
+    "originalKey": "B108::/repeaters/workflows/fields/8",
+    "S111Treatment": "Show one relevant variation linked to affected step; avoid demanding every scenario.",
+    "S112Key": "B112::/retired/repeaters/workflows/5",
+    "S112Label": "What changes for urgent, repeat, complex or cancelled jobs?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.name",
+    "originalLabel": "What happens at this step?",
+    "originalKey": "B108::/repeaters/steps/fields/0",
+    "S111Treatment": "Core short action description.",
+    "S112Key": "B112::/repeaters/steps/fields/0",
+    "S112Label": "What happens at this step?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.tool",
+    "originalLabel": "Which software, file or other tool is used?",
+    "originalKey": "B108::/repeaters/steps/fields/1",
+    "S111Treatment": "Select existing software/records; link documents/messages/assets separately through material references. Reuse software, not its name typed again.",
+    "S112Key": "B112::/retired/repeaters/steps/1",
+    "S112Label": "Which software, file or other tool is used?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.input",
+    "originalLabel": "What information starts this step, and where does it come from?",
+    "originalKey": "B108::/repeaters/steps/fields/2",
+    "S111Treatment": "Optional incoming information/source plus relevant material/version links; one item may support many steps.",
+    "S112Key": "B112::/repeaters/steps/fields/6",
+    "S112Label": "What information starts this step, and where does it come from?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.action",
+    "originalLabel": "Exactly what do you do?",
+    "originalKey": "B108::/repeaters/steps/fields/3",
+    "S111Treatment": "Merge basic action into step name; expand exact clicks only for selected investigation.",
+    "S112Key": "B112::/repeaters/steps/fields/7",
+    "S112Label": "Exactly what do you do?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.output",
+    "originalLabel": "What is produced and where is it saved or entered?",
+    "originalKey": "B108::/repeaters/steps/fields/4",
+    "S111Treatment": "Core result and optional saved location/material link. Separate blank template from completed output where useful.",
+    "S112Key": "B112::/repeaters/steps/fields/2",
+    "S112Label": "What is produced and where is it saved or entered?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.transfer",
+    "originalLabel": "What is copied or re-entered?",
+    "originalKey": "B108::/repeaters/steps/fields/5",
+    "S111Treatment": "Optional copied-information table for selected transfer step.",
+    "S112Key": "B112::/repeaters/steps/fields/8",
+    "S112Label": "What is copied or re-entered?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.time",
+    "originalLabel": "How much time does this step take?",
+    "originalKey": "B108::/repeaters/steps/fields/6",
+    "S111Treatment": "Optional working/waiting estimates on selected slow steps.",
+    "S112Key": "B112::/retired/repeaters/steps/2",
+    "S112Label": "How much time does this step take?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.check",
+    "originalLabel": "What is checked and who approves it?",
+    "originalKey": "B108::/repeaters/steps/fields/7",
+    "S111Treatment": "Conditional approval/decision: person, result, next step if approved/changes needed.",
+    "S112Key": "B112::/repeaters/steps/fields/9",
+    "S112Label": "What do you check before this is finished?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "label": {
+        "before": "What is checked and who approves it?",
+        "after": "What do you check before this is finished?"
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.deadline",
+    "originalLabel": "How is the next action or deadline tracked?",
+    "originalKey": "B108::/repeaters/steps/fields/8",
+    "S111Treatment": "Reuse existing next-action/deadline field for sales and relationships, including where recorded and no-reply branch; no duplicate marketing field.",
+    "S112Key": "B112::/repeaters/steps/fields/10",
+    "S112Label": "How is the next action or deadline tracked?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "optionalDetail": {
+        "before": null,
+        "after": true
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.failure",
+    "originalLabel": "What can go wrong, and what do you do then?",
+    "originalKey": "B108::/repeaters/steps/fields/9",
+    "S111Treatment": "Optional actual trouble or variation, not universal hypothetical checklist.",
+    "S112Key": "B112::/retired/repeaters/steps/3",
+    "S112Label": "What can go wrong, and what do you do then?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.steps.unknown",
+    "originalLabel": "What still needs checking?",
+    "originalKey": "B108::/repeaters/steps/fields/10",
+    "S111Treatment": "Replace with Add a follow-up note; no uncertainty insertion button.",
+    "S112Key": "B112::/retired/repeaters/steps/4",
+    "S112Label": "What still needs checking?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.mappings.name",
+    "originalLabel": "What information is copied?",
+    "originalKey": "B108::/repeaters/mappings/fields/0",
+    "S111Treatment": "Conditional copied-information table, attached to the affected step.",
+    "S112Key": "B112::/repeaters/mappings/fields/0",
+    "S112Label": "What information is copied?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.mappings.source",
+    "originalLabel": "Where does it come from?",
+    "originalKey": "B108::/repeaters/mappings/fields/1",
+    "S111Treatment": "Source column, selected software/file and field.",
+    "S112Key": "B112::/repeaters/mappings/fields/1",
+    "S112Label": "Where does it come from?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.mappings.destination",
+    "originalLabel": "Where does it go in Xebra?",
+    "originalKey": "B108::/repeaters/mappings/fields/2",
+    "S111Treatment": "Destination column, selected software/screen/field.",
+    "S112Key": "B112::/repeaters/mappings/fields/2",
+    "S112Label": "Where does it go in Xebra?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.mappings.method",
+    "originalLabel": "How is it entered or changed?",
+    "originalKey": "B108::/repeaters/mappings/fields/3",
+    "S111Treatment": "Method column: copy/type/select/calculate/Other.",
+    "S112Key": "B112::/repeaters/mappings/fields/3",
+    "S112Label": "How is it entered or changed?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.mappings.repeat",
+    "originalLabel": "How often is this repeated?",
+    "originalKey": "B108::/repeaters/mappings/fields/4",
+    "S111Treatment": "Select per quote/product/size/revision/Other.",
+    "S112Key": "B112::/repeaters/mappings/fields/4",
+    "S112Label": "How often is this repeated?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.mappings.validation",
+    "originalLabel": "How is it checked and what causes errors?",
+    "originalKey": "B108::/repeaters/mappings/fields/5",
+    "S111Treatment": "Optional completion check for the selected copied information.",
+    "S112Key": "B112::/repeaters/mappings/fields/5",
+    "S112Label": "How is it checked and what causes errors?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.mappings.example",
+    "originalLabel": "Optional made-up example or reference",
+    "originalKey": "B108::/repeaters/mappings/fields/6",
+    "S111Treatment": "Optional permitted or invented value; keep private values out.",
+    "S112Key": "B112::/repeaters/mappings/fields/6",
+    "S112Label": "Optional made-up example or reference",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.cases.name",
+    "originalLabel": "Job reference",
+    "originalKey": "B108::/repeaters/cases/fields/0",
+    "S111Treatment": "Anonymous reference linked to workflow.",
+    "S112Key": "B112::/repeaters/cases/fields/0",
+    "S112Label": "Job reference",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.cases.type",
+    "originalLabel": "What kind of example is it?",
+    "originalKey": "B108::/repeaters/cases/fields/1",
+    "S111Treatment": "Job type selection; remove uncertainty choice.",
+    "S112Key": "B112::/repeaters/cases/fields/1",
+    "S112Label": "What kind of example is it?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      },
+      "options": {
+        "before": [
+          "Recent completed job",
+          "Current job",
+          "Difficult or problem job",
+          "Repeat customer",
+          "Lost quote or enquiry",
+          "Other",
+          "I don't know yet"
+        ],
+        "after": [
+          "Recent completed job",
+          "Current job",
+          "Difficult or problem job",
+          "Repeat customer",
+          "Lost quote or enquiry",
+          "Other"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.cases.workflow",
+    "originalLabel": "Which workflow does this check?",
+    "originalKey": "B108::/repeaters/cases/fields/2",
+    "S111Treatment": "Select existing workflow rather than retype it.",
+    "S112Key": "B112::/retired/repeaters/cases/0",
+    "S112Label": "Which workflow does this check?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.cases.trace",
+    "originalLabel": "Where can each part be found?",
+    "originalKey": "B108::/repeaters/cases/fields/3",
+    "S111Treatment": "Use step/material version references, not a second file inventory or repeated narrative.",
+    "S112Key": "B112::/retired/repeaters/cases/1",
+    "S112Label": "Where can each part be found?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.cases.difference",
+    "originalLabel": "What differed from the usual workflow?",
+    "originalKey": "B108::/repeaters/cases/fields/4",
+    "S111Treatment": "Variation linked to step.",
+    "S112Key": "B112::/repeaters/cases/fields/2",
+    "S112Label": "What differed from the usual workflow?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.cases.knowledge",
+    "originalLabel": "What did you know that was not recorded?",
+    "originalKey": "B108::/repeaters/cases/fields/5",
+    "S111Treatment": "Optional unwritten information linked to step or record.",
+    "S112Key": "B112::/repeaters/cases/fields/3",
+    "S112Label": "What did you know that was not recorded?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.cases.evidence",
+    "originalLabel": "What was shown or checked, and with whose permission?",
+    "originalKey": "B108::/repeaters/cases/fields/6",
+    "S111Treatment": "Record evidence/permission reference, observed/described basis, version/date/reviewer and limits in background. Receipt/review do not grant AI use.",
+    "S112Key": "B112::/repeaters/cases/fields/4",
+    "S112Label": "What was shown or checked, and with whose permission?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "allowUnknown": {
+        "before": null,
+        "after": false
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "repeat.cases.followup",
+    "originalLabel": "What needs checking next?",
+    "originalKey": "B108::/repeaters/cases/fields/7",
+    "S111Treatment": "One linked unresolved question/material/action record with owner and review date if agreed; no duplicate request per workflow.",
+    "S112Key": "B112::/retired/repeaters/cases/2",
+    "S112Label": "What needs checking next?",
+    "preservation": "retired-original",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "control.permissionPerson",
+    "originalLabel": "Who is giving these permissions?",
+    "originalKey": "B108H::const PERMISSIONS/0",
+    "S111Treatment": "Keep named authority; no uncertainty shortcut.",
+    "S112Key": "B112H::const PERMISSIONS/0",
+    "S112Label": "Who is giving these permissions?",
+    "preservation": "same-definition",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "control.permissionScope",
+    "originalLabel": "What have we agreed to discuss and assess?",
+    "originalKey": "B108H::const PERMISSIONS/1",
+    "S111Treatment": "Keep existing authority/scope record. Link exact material/method/purpose decisions where needed; pending permission holds affected use. Discovery and notes permission do not grant external processing.",
+    "S112Key": "B112H::const PERMISSIONS/1",
+    "S112Label": "What have we agreed to discuss and assess?",
+    "preservation": "same-definition",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "control.permissionDate",
+    "originalLabel": "When were these permissions agreed?",
+    "originalKey": "B108H::const PERMISSIONS/2",
+    "S111Treatment": "Keep agreement date/reference; missing date is a follow-up, not an inserted answer.",
+    "S112Key": "B112H::const PERMISSIONS/2",
+    "S112Label": "When were these permissions agreed?",
+    "preservation": "same-definition",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "control.notesPermission",
+    "originalLabel": "May written notes and saved answers be kept for this agreed work?",
+    "originalKey": "B108H::const PERMISSIONS/3",
+    "S111Treatment": "Yes / No / Discuss first; Discuss first is pending permission, never Yes.",
+    "S112Key": "B112H::const PERMISSIONS/3",
+    "S112Label": "May written notes and saved answers be kept for this agreed work?",
+    "preservation": "changed-definition",
+    "definitionChanges": {
+      "options": {
+        "before": [
+          "Yes",
+          "No",
+          "I don't know yet"
+        ],
+        "after": [
+          "Yes",
+          "No",
+          "Discuss first"
+        ]
+      }
+    },
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "control.recordPermission",
+    "originalLabel": "May this conversation be recorded?",
+    "originalKey": "B108H::const PERMISSIONS/4",
+    "S111Treatment": "Keep Yes / No / Discuss first; no permission inferred; form does not record.",
+    "S112Key": "B112H::const PERMISSIONS/4",
+    "S112Label": "May this conversation be recorded?",
+    "preservation": "same-definition",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "control.reviewer",
+    "originalLabel": "Your name",
+    "originalKey": "B108H::runtime/render/review-extra-fields/reviewer",
+    "S111Treatment": "Keep name; no uncertainty shortcut.",
+    "S112Key": "B112H::runtime/render/review-extra-fields/reviewer",
+    "S112Label": "Your name",
+    "preservation": "same-definition",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  },
+  {
+    "route": "control.reviewNotes",
+    "originalLabel": "Corrections and follow-up",
+    "originalKey": "B108H::runtime/render/review-extra-fields/reviewNotes",
+    "S111Treatment": "Optional notes; no uncertainty shortcut.",
+    "S112Key": "B112H::runtime/render/review-extra-fields/reviewNotes",
+    "S112Label": "Corrections and follow-up",
+    "preservation": "same-definition",
+    "definitionChanges": {},
+    "planningTreatment": "Keep the source-version value and label; do not infer new structured fields, controls, permissions or verification. Apply semantic reconciliation rows before reuse."
+  }
+]

@@ -1,0 +1,251 @@
+# Next session
+
+Updated: 12 October 2026, Pacific/Auckland. CE-S111-BOOST-GROWTH-20261012-3e91 / CE-R111-BOOST-GROWTH-3e91. Manifest v2.11; context v1.10.
+
+**Completed, CE-S111-BOOST-GROWTH-20261012-3e91 / D122:** Extended BOOST discovery/reporting design saved in isolation. Integrates sales, marketing and customer relationships with workflows; adds relevant material references, one shared request list and reviewed export followed by separate assessment. Includes question controls/conditions, two worked workflows, ten material rows and five sample report opportunities with separately recorded synthetic assumptions. All 160 earlier source-field routes and labels retained; 36 treatments revised and 31 proposed design entries indexed. All assets Review.
+
+**Current/next:** One next task: Brad reviews `02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/PROPOSAL_REVIEW.md` and linked questions/examples/report, then records acceptance or specific corrections and the exact implementation scope, if any. No blocker to review. Form rebuild waits for the requested design decision; acceptance is not silently treated as rebuild authority. Earlier specific wording directions and independent gates are preserved.
+
+**Checks/limits:** Exact active-source ID/label coverage, local links, material statuses and required report fields checked; all 1,034 scoped protected files unchanged and four S110 original copies match. Beginner editorial read-through completed, not participant testing. No actual BOOST material or result is established by the sample. No form rebuild or new browser/save/import/print/accessibility/participant test. No accounts, external processing, publication, client distribution, master adoption or Git mutation.
+
+Review: `02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/PROPOSAL_REVIEW.md`. Audit: `02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/FIELD_AUDIT_REVIEW.md`. Questions: `02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/QUESTION_DESIGN_REVIEW.md`. Examples/list: `02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/WORKED_EXAMPLES_REVIEW.md`. Report: `02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/IMPROVEMENT_REPORT_SAMPLE_REVIEW.md`. Sources/assumptions/limits/checks: `02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/Background/`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-111-3e91_BOOST_DISCOVERY_REPORT_PROPOSAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-111-3e91_CE-R111-BOOST-GROWTH.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the linked workflow, evidence and reporting design before deciding the scope of an isolated form revision.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent session pointers
+
+S110 remains the earlier proposal candidate. This extended design is the current review route, without accepting or rebuilding either proposal. Other session decisions/gates stay independent.
+
+# Next session
+
+Updated: 12 October 2026, Pacific/Auckland. CE-S110-BOOST-FLOW-20261012-c6d2 / CE-R110-BOOST-FLOW-c6d2. Manifest v2.10; context v1.09.
+
+**Completed, CE-S110-BOOST-FLOW-20261012-c6d2 / D121:** Entire active BOOST form audited and a concrete workflow capture proposal saved. Covers 105 section questions, 48 repeated fields and seven permission/review fields, plus introductions and toolbar. Requested corrections recorded; workflow-first structure, conditional detail, linked software/contacts, multiple AI selections and planning summary proposed. All new assets Review.
+
+**Current/next:** One next task: Brad reviews `02_Discovery/Review/CE-S110-BOOST-FLOW-20261012-c6d2/PROPOSAL_REVIEW.md`, especially workflow structure and artwork example, and records acceptance or specific changes. No blocker to review. Larger redesign implementation waits for this requested proposal review; specific wording directions are retained without a repeated scope question. Earlier catalogue/document/platform/master/distribution gates remain independent.
+
+**Checks/limits:** Source coverage and 160 unique field routes verified; proposal/audit read back and links checked. Both screenshots inspected and toolbar cause identified in source. Scoped S108/startup hashes unchanged before close-out. No revised form was built; no new browser, save/import, print, accessibility or participant checks. Current form and previous candidates preserved. Provider dropdown suggestions checked against official pages with regional/tier limits recorded.
+
+Review: `02_Discovery/Review/CE-S110-BOOST-FLOW-20261012-c6d2/PROPOSAL_REVIEW.md`. Full audit: `02_Discovery/Review/CE-S110-BOOST-FLOW-20261012-c6d2/FIELD_AUDIT_REVIEW.md`. Background/checks: `02_Discovery/Review/CE-S110-BOOST-FLOW-20261012-c6d2/Background/`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-110-c6d2_BOOST_WORKFLOW_PROPOSAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-110-c6d2_CE-R110-BOOST-FLOW.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the workflow structure, conditional questions and answer-preservation requirements before implementation.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent session pointers
+
+Earlier routes retain their own decisions and review tasks. This proposal does not continue their dependent work.
+
+# Next session
+
+Updated: 12 October 2026, Pacific/Auckland. CE-S109-CATALOGUE-20261012-f19c / CE-R109-CATALOGUE-f19c. Manifest v2.9.
+
+**Completed, CE-S109-CATALOGUE-20261012-f19c / D120:** Isolated CE-DOC-109 v1.0.2 catalogue correction complete, Review. Page 10 has clearer levels and spacing; connector labels are smaller than node text. Page 11 has an explicit three-stage figure. Page 13 has screenshot padding and centred numbers in a reserved gutter.
+
+**Current/next for this chat:** Brad reviews `01_Brand_System/Review/CE-S109-CATALOGUE-20261012-f19c/pdf/component-catalogue-REVIEW.pdf`, especially pages 10/11/13, and records acceptance or specific corrections. No blocker to review. Master adoption, source integration, publication and client distribution remain separate gates. The BOOST chat retains its own completed outputs and next review.
+
+**Checks/limits:** All 16 PDF pages checked for layout; 13 unchanged pages pixel-identical at 85 dpi. Changed pages inspected individually in colour and together in greyscale/no-background variants; page 13 mobile inspected. Four screen widths pass; no script errors. All 898 protected hashes match. No participant, physical-print, other-browser or full accessibility trial. Portable typography retained; purchased-font release unchanged.
+
+**Preserved work:** CE-S106 document package, its S107 correction, and CE-S108 BOOST package unchanged. No agents, account/settings/connections/automation/spending/publication/client distribution/Git action. Shared governance changes use an exclusive bounded lock, compare-before-write and readback; this is collision detection, not an absolute concurrency guarantee.
+
+Review notes: `01_Brand_System/Review/CE-S109-CATALOGUE-20261012-f19c/REVIEW.md`. Checks: `01_Brand_System/Review/CE-S109-CATALOGUE-20261012-f19c/checks/FINAL.json`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-109-f19c_CATALOGUE_LAYOUT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-109-f19c_CE-R109-CATALOGUE.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review three focused layout corrections and their evidence before deciding acceptance.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved independent session pointers
+
+Earlier routes retain their own decisions; this chat does not continue their dependent work.
+
+# Next session
+
+Updated: 12 October 2026, Pacific/Auckland. CE-S108-BOOST-20261012-e42a / CE-R108-BOOST-e42a. Manifest v2.8; context v1.08.
+
+**Completed, CE-S108-BOOST-20261012-e42a / D119:** Current-source BOOST and reusable form/document revision complete in isolation. Preserves S104 single-operator/archive work and S106 name corrections. Asks what the reported CSM role means. Latest CE-DOC-106 v1.0.1 rules adapted to forms and flowing documents; 48 px controls, readable help, print brand/page metadata. All assets Review.
+
+**Current/next:** One next task: Brad reviews `02_Discovery/Review/CE-S108-BOOST-20261012-e42a/REVIEW.md` and the completed outputs, then records acceptance or specific corrections. No blocker to review. Shared integration/adoption/distribution remain separate gates.
+
+**Checks/limits:** Chrome 155.0.8059.39 final ten regression groups pass; six dedicated browser PIDs confirmed exited. All-section style audit has zero findings at four widths; three reusable correction exports pass. 13 PDFs / 120 pages pass A4/body margins; all pages inspected in overviews, selected full-size checks and greyscale/no-background/table checks recorded. No participant, confirmed Kyle browser, other-browser, physical print/device, Office or full accessibility/PDF-UA trial. Saving downloads a new standalone HTML file; no automatic save.
+
+**Font/authority limit:** D112 selects PP Frama Regular 400 v1.000 and PP Neue Montreal Regular 400 / Medium 500 v2.700; genuine Italic 400 available. Purchase-specific embedding/offline redistribution rights unconfirmed. Portable Helvetica Neue/Arial checked; no purchased binary copied/installed/embedded. Latest document system remains Review; older guide conflicts recorded, no standard rewritten/adopted.
+
+**Concurrency/boundaries:** All 422 starting protected fingerprints matched before close-out. Three authorised helpers used disjoint folders; coordinator built outputs. External BOOST pack, shared forms/builders, style guides and prior candidates unchanged. Governance uses bounded lock, comparison and readback; this does not prevent all possible clashes. Earlier independent decisions/gates preserved; no publication, client distribution, account/settings change, automation, spending or Git mutation/backup claim.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the completed form, samples and limits before deciding acceptance.
+
+Review: `02_Discovery/Review/CE-S108-BOOST-20261012-e42a/REVIEW.md`.
+Form: `02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-108-e42a_BOOST_CURRENT_STYLE_REVIEW.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-108-e42a_CE-R108-BOOST-REVIEW.md`.
+Readback: `02_Discovery/Review/CE-S108-BOOST-20261012-e42a/governance/LOCK_AND_READBACK.json`.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier independent session pointers
+
+The following records retain their own pending decisions. They do not replace this chat's next action.
+
+# Next session
+
+Updated: 12 October 2026, Pacific/Auckland. CE-S107-DOCREFINE-20261012-bb53 / CE-R107-DOCREFINE-bb53. Manifest v2.7; context v1.07.
+
+**Completed, CE-S107-DOCREFINE-20261012-bb53 / D118:** CE-DOC-107 catalogue corrections complete; current CE-DOC-106 candidate v1.0.1 remains Review. Page 13 uses three aligned image rows; page 16's unchanged black logo sits directly on yellow; page 7's appendix link highlights yellow on hover and keyboard focus. All four template families and five PDFs rebuilt. v1.0.0 preserved.
+
+**Current/next:** One next task: Brad reviews the complete v1.0.1 system at `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/REVIEW_INDEX.html` and records acceptance or specific corrections. No blocker to review. Adoption, master replacement, builder integration, publication and client distribution remain separate gates.
+
+**Checks/limits:** 184 package checks and nine focused checks pass. All 34 PDF pages compared with v1.0.0: 32 pixel-identical; changed catalogue pages 13/16 inspected again in colour, greyscale and without print backgrounds. Local font proof: 14 identical pages, changed 13/16 inspected again. Actual HTML hover/focus and page 13 mobile inspected. All 688 protected source hashes and 258 archived authored/evidence files match. Detailed checks/limits: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/background/revisions/CE-S107-DOCREFINE-20261012-bb53/REVIEW.md`. Portable fallback retained; purchase-specific font release held. No physical print, participant, screen-reader/PDF-UA or other-browser trial.
+
+**Separate gates:** This request authorises only these local corrections. Earlier independent name-field, tool/platform/foundation, P2-P7/API and site/master/publication decisions are preserved. No agents, account/settings change, external action, Git mutation or backup claim.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the complete revised document system and its evidence before deciding adoption.
+
+Review: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/REVIEW_INDEX.html`.
+Catalogue: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/samples/component-catalogue-REVIEW.html`.
+Correction evidence: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/background/revisions/CE-S107-DOCREFINE-20261012-bb53/REVIEW.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-107-bb53_DOCUMENT_CATALOGUE_CORRECTIONS.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-107-bb53_CE-R107-DOCREFINE.md`.
+Readback: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/background/revisions/CE-S107-DOCREFINE-20261012-bb53/governance/LOCK_AND_READBACK.json`.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier independent session pointers
+
+The following records retain their own evidence and gates. The latest catalogue correction supersedes only the v1.0.0 document-system review candidate.
+
+# Next session
+
+Updated: 12 October 2026, Pacific/Auckland. CE-S106-DOCSYSTEM-20261012-a91c / CE-R106-DOCSYSTEM-a91c. Manifest v2.6; context v1.06.
+
+**Completed, CE-S106-DOCSYSTEM-20261012-a91c / D117:** CE-DOC-106 v1.0.0 complete for Review: shared specification/implementation, 48 component profiles, 116 source mappings, four editable HTML template families and five PDFs (34 pages). Actual black logo unchanged on light placement; website charcoal/paper/yellow/lilac adapted to reading. Originals preserved.
+
+**Current/next:** Brad reviews `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/REVIEW_INDEX.html` and records acceptance or specific corrections. All assets Review; no master adoption, builder replacement, publication or client distribution.
+
+**Checks/limits:** 184 checks pass; all 34 PDF pages and 16 local font-proof pages individually inspected. Chrome 155, four screen widths, templates, links/bookmarks, keyboard/help/download, offline/moved/fallback, long-table and greyscale/no-background checks completed. All 688 protected hashes match. Selected PP Frama/PP Neue Montreal verified locally; portable PDFs use Helvetica Neue fallback. Purchase-specific font release waits. No Office/fillable PDF, physical-print, participant, screen-reader or PDF-UA certification. Detailed evidence/limits in `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/checks/TEST_REPORT.md` and background/.
+
+**Separate gates:** D117 grants local CE-012/CE-013 preparation previously deferred, without adoption. Independent discovery name-field correction, tool/platform/foundation and other earlier decisions remain separate. No source integration, account/setting change, agents, Git mutation or backup claim.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review the complete reusable standard, rendered evidence and font limits before deciding adoption.
+
+Review: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/REVIEW_INDEX.html`.
+Visual catalogue: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/samples/component-catalogue-REVIEW.html`.
+Templates/editing guide: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/README.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-106-a91c_DOCUMENT_SYSTEM_REVIEW.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-106-a91c_CE-R106-DOCSYSTEM.md`.
+Final verification: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/checks/FINAL_VERIFICATION.json`.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier independent session pointers
+
+The following records retain their separate gates. They do not replace this document-system review task.
+
+# Next session
+
+Updated: 12 October 2026, Pacific/Auckland. CE-S105-TOOL-SCOPE / CE-R105-TOOL-SCOPE. Manifest v2.04; context v1.05.
+
+**Completed, CE-S105-TOOL-SCOPE / D116:** Reusable small NZ business tool research and cost assessment complete. CE-TOOL-105 v1.0 Review. Recommend one hosted MCP Apps core inside the existing client AI platform, debtor-reminder/enquiry modules and separate client configuration; pilot one host/mail route before further development. Concise assessment: 518 words. Pilot and commercial acceptance NOT CONFIRMED.
+
+**Current/next:** One next task: Brad reviews CE-TOOL-105 scope, assumptions, costs and proposed pilot conditions. Review acceptance and authority to run any tests are separate decisions. No blocker to review; native tool coordination, account/mailbox actions, provider terms and custom Gmail verification costs remain pre-implementation uncertainties.
+
+**Checks/limits:** Current official product and pricing support checked; cached Xero/Microsoft prices distinguished from canonical current prices. NZD conversions are stated planning assumptions. Labour hours/rates and recurring/scenario arithmetic checked. Sources, word count, beginner language, local readback/paths checked. No live client account, connector, interface, participant, isolation, revocation or saved-draft test; tests are proposals. No software built or installed, no connections/settings changed, no external action/publication, no agents, no Git mutation or backup claim.
+
+**Preserved gates:** Earlier CE-UI-103 pilot review, D112/D113/foundation/Stage 3, BOOST Review, P2-P7/API BLOCKED, portal, master/client/site/publication gates stay separate. This task refines actual-mailbox-draft feasibility and costs without approving any dependent work.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Review capability and cost assumptions before authorising any connected pilot.
+
+Assessment: `06_Project_Architecture/Assessments/CE-TOOL-105_SCOPE_REVIEW.md`. Background evidence, scope and scenario arithmetic: `06_Project_Architecture/Assessments/CE-TOOL-105_BACKGROUND_REVIEW.md`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-105_REUSABLE_TOOL_SCOPE.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-105_CE-R105-TOOL-SCOPE.md`.
+Verification: `00_Governance/Sessions/Checkpoints/2026-10-12-105_TOOL_SCOPE_CHECKS/VERIFICATION.json`.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier independent session pointers
+
+Earlier tasks retain their own pending gates; do not continue dependent work from these historical pointers without current authority.
+
+# Next session
+
+Updated: 12 October 2026, Pacific/Auckland. CE-S104-BOOST-20261012-7f3a / CE-R104-BOOST-7f3a. Manifest v2.03; context v1.04.
+
+**Completed, CE-S104-BOOST-20261012-7f3a / D115:** Isolated BOOST discovery v1.2 and relevant form/document visual revisions complete for Review. Kyle default once; outside help once; original retired question labels/answers retained in drafts and exports. Account ownership, customer/supplier approvals and specialist support remain. Detailed systems, steps, Xebra, branding/retries/costs and AI learning retained. Three helpers used only under this task's bounded authority; coordinator built final outputs.
+
+**Current/next:** One next task: Brad reviews the completed isolated outputs in `02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/REVIEW.md` and accepts them or gives specific corrections. All revised assets remain Review. No shared asset replacement, publication or client distribution.
+
+**Checks/limits:** Chrome 155.0.8059.39 final 10 regression groups pass, including full browser-process restart, moved file, resave, all repeated records/steps, v1.0/v1.1/v0.4 migration, eleven malformed/unsupported imports, removal/undo/reorder, notes/recording boundaries and correction-copy persistence. 48 layout/font records, three rebuilt master correction exports, eight contrast pairs and all 114 PDF pages reviewed with stated overview/detail limits. No Safari/Firefox, confirmed Kyle browser, physical device/print, participant, office-app or full accessibility/PDF-tagging trial. Saving downloads a new standalone HTML file; no automatic save or service.
+
+**Held font implementation:** D112 pairing verified: PP Frama Regular 400 v1.000; PP Neue Montreal Regular 400/Medium 500 v2.700, optional Italic 400. Exact purchase-specific rights for copying/embedding/offline editable-file redistribution remain unconfirmed. No purchased font copied/installed/embedded. Portable Helvetica Neue/Arial fallback checked. Content/function/design review is ready; only affected font implementation waits for evidence.
+
+**Preserved gates/concurrency:** External BOOST pack, reusable forms/builders, style guides and previous design assets remain unchanged. Shared governance uses a bounded exclusive lock and compare-before-write/readback; scoped fingerprints detect changes but do not prevent all session clashes. D112/D113, foundation acceptance, platform feasibility/pilot, P2-P7, API BLOCKED, portal, site/master/publication decisions remain separate. No Git commit/push or backup claim.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: Review the finished form, template samples and recorded limits before deciding acceptance.
+
+Review: `02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/REVIEW.md`.
+Form: `02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/Forms/Owner_Discovery.html`.
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-104-7f3a_BOOST_FORM_REVIEW.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-104-7f3a_CE-R104-BOOST-REVIEW.md`.
+Final verification: `02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/Background/FINAL_VERIFICATION.json`.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved other-session pointer
+
+The preceding separate task and its pending decisions remain recorded here. Do not continue its dependent work solely because this form task was completed.
+
+# Next session
+
+Updated: 12 October 2026, Pacific/Auckland. CE-S103-FEASIBILITY / CE-R103-FEASIBILITY. Manifest v2.02; context v1.03.
+
+**Completed, CE-S103-FEASIBILITY / D114:** Research-only assessment of existing-platform interfaces versus a separate application complete. CE-UI-103 v1.0 REVIEW. Official evidence distinguishes Intelligent UI Chat rollout, separate Visualizations preview, plugins/MCP UI, Claude artifacts/connectors/plugins, Claude Code mods and Sites public beta. Recommendation: bounded preparation-only pilot first; defer separate application development. Recommendation and pilot acceptance NOT CONFIRMED.
+
+**Current/next:** One next task: Brad reviews the assessment and accepts or corrects the proposed preparation-only pilot scope. No pilot is running. Missing account tests limit delivery claims; they do not block assessment review. Research authority does not release earlier Stage 3 design, connections, settings, installation, spend, sending or publication.
+
+**Checks/limits:** Official passages and current plan/surface limits checked; stale/conflicting documentation and inaccessible direct mods reference recorded. No client account, participant, persistence, live connector, rendering or end-to-end transaction test. No commercial licence or service-level commitment established. Current concept remains static evidence only. Existing design files preserved; source/path/hash checks recorded in CE-S103 verification.
+
+**Preserved gates:** D112 typography A approval and D113 human-control requirements retained. CE-FOUNDATION-102 remains Review, with separate foundation acceptance before Stage 3. Prior P2-P7/API/BOOST/portal/master/site/publication gates unchanged. No Git commit/push or backup claim.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Resolve the delivery choice and approval boundaries against conflicting product documentation before any pilot.
+Exact model and supported level from current host metadata; recommendation only, no model switch claimed.
+
+Assessment: `06_Project_Architecture/Assessments/CE-UI-103_PLATFORM_ASSESSMENT_REVIEW.md`. Background evidence: `06_Project_Architecture/Assessments/CE-UI-103_BACKGROUND_REVIEW.md`.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-103_PLATFORM_INTERFACE_FEASIBILITY.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-103_CE-R103-FEASIBILITY.md`. Verification: `00_Governance/Sessions/Checkpoints/2026-10-12-103_FEASIBILITY_CHECKS/VERIFICATION.json`.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+
+
+## Independent side-conversation correction | CE-S106-NAME-OPTIONS-20261012-c84d
+
+12 October 2026, Pacific/Auckland. Manifest v2.5 Review. This route records a separate correction and does not replace the main-thread current/next task above.
+
+Completed: corrected standard/BOOST name-field shortcuts and matching staff self-identification fields, with old answers retained. Outputs remain Review. One next task for this correction: Brad reviews `02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/REVIEW.md`. Shared forms, builders and earlier review outputs are unchanged; source integration pending. Chrome focused persistence/layout checks and selected visual/keyboard checks pass; other browsers/participant trial unverified.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-106-c84d_DISCOVERY_NAME_OPTIONS.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-106-c84d_CE-R106-NAME-OPTIONS.md`.
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: low.
+Reason: Review a small wording and control correction before any shared integration.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+

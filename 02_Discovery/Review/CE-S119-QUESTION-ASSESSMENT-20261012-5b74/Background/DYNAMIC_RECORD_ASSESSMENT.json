@@ -1,0 +1,1372 @@
+[
+  {
+    "id": "DYN-common-kind",
+    "sourceContract": {
+      "id": "DYN-common-kind",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /kind",
+      "meaning": "Form/record family",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Form/record family remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-common-version",
+    "sourceContract": {
+      "id": "DYN-common-version",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /version",
+      "meaning": "Saved record format version",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Saved record format version remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-common-sourceVersion",
+    "sourceContract": {
+      "id": "DYN-common-sourceVersion",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /sourceVersion",
+      "meaning": "Question/data source version, distinct from asset version",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Question/data source version, distinct from asset version remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-common-business",
+    "sourceContract": {
+      "id": "DYN-common-business",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /business",
+      "meaning": "Business label",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Business label remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-common-date",
+    "sourceContract": {
+      "id": "DYN-common-date",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /date",
+      "meaning": "Interview date; not permission date or verified current date",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Interview date; not permission date or verified current date remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-common-section",
+    "sourceContract": {
+      "id": "DYN-common-section",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /section",
+      "meaning": "Navigation position only",
+      "target": "N-save-return",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Navigation position only remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-common-skipExperience",
+    "sourceContract": {
+      "id": "DYN-common-skipExperience",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /skipExperience",
+      "meaning": "Derived visibility flag; not business-use fact",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Derived visibility flag; not business-use fact remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-common-repeats.code",
+    "sourceContract": {
+      "id": "DYN-common-repeats.code",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /repeats.code",
+      "meaning": "Repeat-group family",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Repeat-group family remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-common-repeats.number",
+    "sourceContract": {
+      "id": "DYN-common-repeats.number",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /repeats.number",
+      "meaning": "Repeat occurrence identity within original source",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Repeat occurrence identity within original source remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-common-answers[key]",
+    "sourceContract": {
+      "id": "DYN-common-answers[key]",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "valid(input); ce-data /answers[key]",
+      "meaning": "Exact answer keyed by source/question/repeat identity",
+      "target": "N-states",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Exact answer keyed by source/question/repeat identity remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyAnswers",
+    "sourceContract": {
+      "id": "DYN-owner-legacyAnswers",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime.valid /legacyAnswers",
+      "meaning": "Earlier answer key/value archive",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Earlier answer key/value archive remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyEntries.id",
+    "sourceContract": {
+      "id": "DYN-owner-legacyEntries.id",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime.valid /legacyEntries.id",
+      "meaning": "Earlier question/repeat ID",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Earlier question/repeat ID remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyEntries.title",
+    "sourceContract": {
+      "id": "DYN-owner-legacyEntries.title",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime.valid /legacyEntries.title",
+      "meaning": "Earlier original label",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Earlier original label remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyEntries.value",
+    "sourceContract": {
+      "id": "DYN-owner-legacyEntries.value",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime.valid /legacyEntries.value",
+      "meaning": "Earlier literal answer",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Earlier literal answer remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyEntries.sourceVersion",
+    "sourceContract": {
+      "id": "DYN-owner-legacyEntries.sourceVersion",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime.valid /legacyEntries.sourceVersion",
+      "meaning": "Earlier source version",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Earlier source version remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-owner-taskDrafts[name][id]",
+    "sourceContract": {
+      "id": "DYN-owner-taskDrafts[name][id]",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime.valid /taskDrafts[name][id]",
+      "meaning": "Workflow-specific answers keyed by old display name; preserve old association, confirm stable ID",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Workflow-specific answers keyed by old display name; preserve old association, confirm stable ID remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-owner-step-name",
+    "sourceContract": {
+      "id": "DYN-owner-step-name",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/name",
+      "meaning": "What happens?",
+      "target": "N-step-identity",
+      "module": "M08",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "Check the quote quantities.",
+    "decision": "Use the linked step question only if this detail is still missing. No duplicate question.",
+    "note": "Show the parent task and step number; chosen title needs an actual value.",
+    "state": "Review",
+    "question": "What do you do at this step?",
+    "purpose": "Name one action."
+  },
+  {
+    "id": "DYN-owner-step-owner",
+    "sourceContract": {
+      "id": "DYN-owner-step-owner",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/owner",
+      "meaning": "Who is responsible?",
+      "target": "N-step-identity",
+      "module": "M08",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "The office administrator.",
+    "decision": "Use the linked step question only if this detail is still missing. No duplicate question.",
+    "note": "Role or linked contact; no new authority inferred.",
+    "state": "Review",
+    "question": "Who does this step?",
+    "purpose": "Identify the worker."
+  },
+  {
+    "id": "DYN-owner-step-starts",
+    "sourceContract": {
+      "id": "DYN-owner-step-starts",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/starts",
+      "meaning": "What starts this step?",
+      "target": "N-step-identity",
+      "module": "M08",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "A customer asks for a quote.",
+    "decision": "Use the linked step question only if this detail is still missing. No duplicate question.",
+    "note": "",
+    "state": "Review",
+    "question": "What starts this task?",
+    "purpose": "Identify the start point."
+  },
+  {
+    "id": "DYN-owner-step-complete",
+    "sourceContract": {
+      "id": "DYN-owner-step-complete",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/complete",
+      "meaning": "What shows it is complete?",
+      "target": "N-step-identity",
+      "module": "M08",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "The checked quote has been sent and the follow-up recorded.",
+    "decision": "Use the linked step question only if this detail is still missing. No duplicate question.",
+    "note": "Describe current practice, not an automatic action.",
+    "state": "Review",
+    "question": "How do you know this task is finished?",
+    "purpose": "Define the end point."
+  },
+  {
+    "id": "DYN-owner-step-tools",
+    "sourceContract": {
+      "id": "DYN-owner-step-tools",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/tools",
+      "meaning": "Which tools are used?",
+      "target": "N-step-identity",
+      "module": "M08",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "The quote screen in our job system.",
+    "decision": "Use the linked step question only if this detail is still missing. No duplicate question.",
+    "note": "Reuse a listed tool. If more than one, explain each use briefly.",
+    "state": "Review",
+    "question": "Which tool or record do you use at this step?",
+    "purpose": "Identify relevant tools."
+  },
+  {
+    "id": "DYN-owner-step-saved",
+    "sourceContract": {
+      "id": "DYN-owner-step-saved",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/saved",
+      "meaning": "Where is information saved?",
+      "target": "N-step-identity",
+      "module": "M08",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "In the quote record in the job system.",
+    "decision": "Use the linked step question only if this detail is still missing. No duplicate question.",
+    "note": "",
+    "state": "Review",
+    "question": "Where is the result saved or recorded?",
+    "purpose": "Find the output location."
+  },
+  {
+    "id": "DYN-owner-step-output",
+    "sourceContract": {
+      "id": "DYN-owner-step-output",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/output",
+      "meaning": "What is produced or communicated?",
+      "target": "N-step-identity",
+      "module": "M08",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "A checked quote in the job system, linked by job number.",
+    "decision": "Use the linked step question only if this detail is still missing. No duplicate question.",
+    "note": "Split result and location if needed.",
+    "state": "Review",
+    "question": "What is ready afterwards? Where is it saved or recorded?",
+    "purpose": "Understand the result and destination."
+  },
+  {
+    "id": "DYN-owner-step-requirements",
+    "sourceContract": {
+      "id": "DYN-owner-step-requirements",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/requirements",
+      "meaning": "Requirements, deadlines, checks or reported obligations",
+      "target": "N-step-identity",
+      "module": "M08",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "The customer must confirm the quantity before we finish the quote.",
+    "decision": "Use the linked step question only if this detail is still missing. No duplicate question.",
+    "note": "Separate current requirements, proposed dates, checks and authority. No obligation is invented or agreed by example.",
+    "state": "Review",
+    "question": "What requirements, dates or checks apply at this step?",
+    "purpose": "Record reported obligations."
+  },
+  {
+    "id": "DYN-owner-step-confirm",
+    "sourceContract": {
+      "id": "DYN-owner-step-confirm",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+      ],
+      "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/confirm",
+      "meaning": "Who can confirm anything missing?",
+      "target": "N-step-identity",
+      "module": "M08",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "The administrator or the software provider.",
+    "decision": "Use the linked step question only if this detail is still missing. No duplicate question.",
+    "note": "Reuse contacts; no commitment or new access.",
+    "state": "Review",
+    "question": "Who can help confirm what is missing?",
+    "purpose": "Find a relevant fact source."
+  },
+  {
+    "id": "DYN-original-review-notes[key]",
+    "sourceContract": {
+      "id": "DYN-original-review-notes[key]",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "makeReview/reviewRuntime /notes[key]",
+      "meaning": "Correction linked to original question/answer version",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "The booking steps are right, but the support contact needs changing.",
+    "decision": "Use one separate correction example; never create a correction automatically.",
+    "note": "Link the correction to the exact question/answer snapshot. A correction or acknowledgement does not authorise actions.",
+    "state": "Review",
+    "question": "What needs correcting in these answers?",
+    "purpose": "Record a correction for the exact version."
+  },
+  {
+    "id": "DYN-original-review-reviewer",
+    "sourceContract": {
+      "id": "DYN-original-review-reviewer",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "makeReview/reviewRuntime /reviewer",
+      "meaning": "Reviewer identity",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": null,
+    "decision": "A familiar own-identity field needs no example answer.",
+    "note": "Keep empty until the actual reviewer supplies identity. No unknown shortcut, sample name or implied acknowledgement.",
+    "state": "Review",
+    "question": "Who is reviewing these answers?",
+    "purpose": "Identify the actual reviewer."
+  },
+  {
+    "id": "DYN-original-review-acknowledgedAt",
+    "sourceContract": {
+      "id": "DYN-original-review-acknowledgedAt",
+      "sourcePaths": [
+        "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+        "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+      ],
+      "sourceLocator": "makeReview/reviewRuntime /acknowledgedAt",
+      "meaning": "Acknowledgement time for exact review snapshot; no action authority",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Acknowledgement time for exact review snapshot; no action authority remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-kind",
+    "sourceContract": {
+      "id": "DYN-pilot-kind",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /kind",
+      "meaning": "Pilot saved-record family",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Pilot saved-record family remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-version",
+    "sourceContract": {
+      "id": "DYN-pilot-version",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /version",
+      "meaning": "Record format version",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Record format version remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-sourceVersion",
+    "sourceContract": {
+      "id": "DYN-pilot-sourceVersion",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /sourceVersion",
+      "meaning": "Pilot data source version",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Pilot data source version remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-section",
+    "sourceContract": {
+      "id": "DYN-pilot-section",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /section",
+      "meaning": "Navigation position",
+      "target": "N-save-return",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Navigation position remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-date",
+    "sourceContract": {
+      "id": "DYN-pilot-date",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /date",
+      "meaning": "Assessment date",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Assessment date remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-savedAt",
+    "sourceContract": {
+      "id": "DYN-pilot-savedAt",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /savedAt",
+      "meaning": "Reported serialisation timestamp, not proof of successful reopen",
+      "target": "N-save-return",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Reported serialisation timestamp, not proof of successful reopen remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-progress[section]",
+    "sourceContract": {
+      "id": "DYN-pilot-progress[section]",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /progress[section]",
+      "meaning": "Self-reported progress, not evidential sufficiency",
+      "target": "N-section-state",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Self-reported progress, not evidential sufficiency remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-answers[id]",
+    "sourceContract": {
+      "id": "DYN-pilot-answers[id]",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /answers[id]",
+      "meaning": "Core and permission answers, retained labels and retired values",
+      "target": "N-states",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Core and permission answers, retained labels and retired values remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-systems[*].id",
+    "sourceContract": {
+      "id": "DYN-pilot-systems[*].id",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /systems[*].id",
+      "meaning": "System identity independent of name",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "System identity independent of name remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-workflows[*].id",
+    "sourceContract": {
+      "id": "DYN-pilot-workflows[*].id",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /workflows[*].id",
+      "meaning": "Workflow identity independent of name",
+      "target": "N-step-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Workflow identity independent of name remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-workflows[*].steps[*].id",
+    "sourceContract": {
+      "id": "DYN-pilot-workflows[*].steps[*].id",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /workflows[*].steps[*].id",
+      "meaning": "Step identity independent of order/name",
+      "target": "N-step-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Step identity independent of order/name remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-mappings[*].id",
+    "sourceContract": {
+      "id": "DYN-pilot-mappings[*].id",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /mappings[*].id",
+      "meaning": "Copying mapping identity",
+      "target": "N-step-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Copying mapping identity remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-cases[*].id",
+    "sourceContract": {
+      "id": "DYN-pilot-cases[*].id",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /cases[*].id",
+      "meaning": "Case identity",
+      "target": "N-work-variation",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Case identity remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-repeat[*].values[id]",
+    "sourceContract": {
+      "id": "DYN-pilot-repeat[*].values[id]",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /repeat[*].values[id]",
+      "meaning": "Per-record field values, not global shared ID answers",
+      "target": "N-states",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Per-record field values, not global shared ID answers remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-legacy",
+    "sourceContract": {
+      "id": "DYN-pilot-legacy",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "blank/valid/newItem /legacy",
+      "meaning": "Old pilot record and original field IDs",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Old pilot record and original field IDs remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.version",
+    "sourceContract": {
+      "id": "DYN-linked-linked.version",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.version",
+      "meaning": "Linked data version",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Linked data version remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.assessmentId",
+    "sourceContract": {
+      "id": "DYN-linked-linked.assessmentId",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.assessmentId",
+      "meaning": "Assessment boundary",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Assessment boundary remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.lists[key][*].id",
+    "sourceContract": {
+      "id": "DYN-linked-linked.lists[key][*].id",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.lists[key][*].id",
+      "meaning": "Stable linked record ID",
+      "target": "N-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Stable linked record ID remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.lists[key][*].values[id]",
+    "sourceContract": {
+      "id": "DYN-linked-linked.lists[key][*].values[id]",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.lists[key][*].values[id]",
+      "meaning": "Linked source fields, scoped to this record",
+      "target": "N-states",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Linked source fields, scoped to this record remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.lists[key][*].archived",
+    "sourceContract": {
+      "id": "DYN-linked-linked.lists[key][*].archived",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.lists[key][*].archived",
+      "meaning": "Archived state, independent of permission",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Archived state, independent of permission remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.removed[*].type",
+    "sourceContract": {
+      "id": "DYN-linked-linked.removed[*].type",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.removed[*].type",
+      "meaning": "Archived record family",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Archived record family remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.removed[*].workflowId",
+    "sourceContract": {
+      "id": "DYN-linked-linked.removed[*].workflowId",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.removed[*].workflowId",
+      "meaning": "Parent workflow for archived step",
+      "target": "N-step-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Parent workflow for archived step remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.removed[*].index",
+    "sourceContract": {
+      "id": "DYN-linked-linked.removed[*].index",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.removed[*].index",
+      "meaning": "Original order for proposed restore; no current evidence activation",
+      "target": "N-step-identity",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Original order for proposed restore; no current evidence activation remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.removed[*].item",
+    "sourceContract": {
+      "id": "DYN-linked-linked.removed[*].item",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.removed[*].item",
+      "meaning": "Whole archived record including child steps and links",
+      "target": "N-current-use",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Whole archived record including child steps and links remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].at",
+    "sourceContract": {
+      "id": "DYN-linked-linked.history[*].at",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].at",
+      "meaning": "Change timestamp",
+      "target": "N-change-impact",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Change timestamp remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].subject",
+    "sourceContract": {
+      "id": "DYN-linked-linked.history[*].subject",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].subject",
+      "meaning": "Changed record identity",
+      "target": "N-change-impact",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Changed record identity remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].before",
+    "sourceContract": {
+      "id": "DYN-linked-linked.history[*].before",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].before",
+      "meaning": "Earlier literal status/value",
+      "target": "N-change-impact",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Earlier literal status/value remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].after",
+    "sourceContract": {
+      "id": "DYN-linked-linked.history[*].after",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].after",
+      "meaning": "Later literal status/value",
+      "target": "N-change-impact",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Later literal status/value remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].note",
+    "sourceContract": {
+      "id": "DYN-linked-linked.history[*].note",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].note",
+      "meaning": "Reason or explanation of change",
+      "target": "N-change-impact",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "The old template is no longer used.",
+    "decision": "A short separate example helps explain the change note.",
+    "note": "Record an actual reason only; current-use and retention decisions remain separate.",
+    "state": "Review",
+    "question": "Why was this answer or status changed?",
+    "purpose": "Record the actual reason for a change."
+  },
+  {
+    "id": "DYN-reviewer",
+    "sourceContract": {
+      "id": "DYN-reviewer",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "render/review-extra-fields /answers/reviewer",
+      "meaning": "Reviewer name, no automatic unknown shortcut",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": null,
+    "decision": "A familiar own-identity field needs no example answer.",
+    "note": "Keep empty until the actual reviewer supplies identity. No unknown shortcut, sample name or implied acknowledgement.",
+    "state": "Review",
+    "question": "Who is reviewing these answers?",
+    "purpose": "Identify the actual reviewer."
+  },
+  {
+    "id": "DYN-reviewNotes",
+    "sourceContract": {
+      "id": "DYN-reviewNotes",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "render/review-extra-fields /answers/reviewNotes",
+      "meaning": "Corrections and follow-up notes",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "The booking steps are right, but the support contact needs changing.",
+    "decision": "Use one separate correction example; never create a correction automatically.",
+    "note": "Link the correction to the exact question/answer snapshot. A correction or acknowledgement does not authorise actions.",
+    "state": "Review",
+    "question": "What needs correcting in these answers?",
+    "purpose": "Record a correction for the exact version."
+  },
+  {
+    "id": "DYN-pilot-review-kind",
+    "sourceContract": {
+      "id": "DYN-pilot-review-kind",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "reviewRuntime /review-data/kind",
+      "meaning": "Pilot answer-review family",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Pilot answer-review family remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-review-version",
+    "sourceContract": {
+      "id": "DYN-pilot-review-version",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "reviewRuntime /review-data/version",
+      "meaning": "Review format version",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Review format version remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  },
+  {
+    "id": "DYN-pilot-review-notes",
+    "sourceContract": {
+      "id": "DYN-pilot-review-notes",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "reviewRuntime /review-data/notes",
+      "meaning": "Correction text",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": "The booking steps are right, but the support contact needs changing.",
+    "decision": "Use one separate correction example; never create a correction automatically.",
+    "note": "Link the correction to the exact question/answer snapshot. A correction or acknowledgement does not authorise actions.",
+    "state": "Review",
+    "question": "What needs correcting in these answers?",
+    "purpose": "Record a correction for the exact version."
+  },
+  {
+    "id": "DYN-pilot-review-reviewer",
+    "sourceContract": {
+      "id": "DYN-pilot-review-reviewer",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "reviewRuntime /review-data/reviewer",
+      "meaning": "Reviewing person",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": true,
+    "example": null,
+    "decision": "A familiar own-identity field needs no example answer.",
+    "note": "Keep empty until the actual reviewer supplies identity. No unknown shortcut, sample name or implied acknowledgement.",
+    "state": "Review",
+    "question": "Who is reviewing these answers?",
+    "purpose": "Identify the actual reviewer."
+  },
+  {
+    "id": "DYN-pilot-review-pending",
+    "sourceContract": {
+      "id": "DYN-pilot-review-pending",
+      "sourcePaths": [
+        "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+      ],
+      "sourceLocator": "reviewRuntime /review-data/pending",
+      "meaning": "Transient on-page copy-request flag; no persisted reopen or acceptance decision",
+      "target": "N-review-decision",
+      "module": "M17",
+      "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+      "status": "Review"
+    },
+    "clientQuestion": false,
+    "example": null,
+    "decision": "Internal metadata or preserved state, not an extra client question.",
+    "note": "Transient on-page copy-request flag; no persisted reopen or acceptance decision remains scoped and historical; no permission, verification, successful return or current-evidence activation is inferred.",
+    "state": "Review"
+  }
+]

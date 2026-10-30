@@ -1,0 +1,74 @@
+# Clarity Engine resolved discovery rules
+
+Use these rules with the [original conditional map](../CE-S113-DISCOVERY-AUDIT-20261012-cb79/CONDITIONAL_EVIDENCE_MAP_REVIEW.md). Original short question examples and source links remain inputs. The refinements below take precedence for this review candidate wherever the earlier wording is ambiguous. They define design behaviour; no form has been rebuilt.
+
+## States and precedence
+
+Keep four separate records. A person's answer cannot stand in for any of the other three.
+
+| Record | Allowed distinctions | Meaning |
+| --- | --- | --- |
+| Answer | Answered, unanswered, unknown, declined, deferred, conflict | An explicit No is an answered value. A blank optional note stays blank. |
+| Applicability | Selected, not applicable, deferred | Record the reason and authorised scope. A deferred applicable check remains open. |
+| Control evidence | Verified, not verified, failed | Tie the result to one expected condition, observation, method, checker, date and scope. |
+| Authority | Explicit scoped Yes, No, Discuss first, pending, disputed, narrowed/withdrawn | Store who decided, their authority reference, version, date, purpose, people, method, data/actions, conditions and exclusions. Only matching explicit authority permits the activity. |
+
+Run all relevant conditions. A restriction holds its dependent collection, claim, processing, sharing or action even when another condition is satisfied. If the affected boundary cannot be established, hold the whole candidate route until it is defined. Continue unrelated work only when its independence and authority are established.
+
+Hiding a question preserves its answer and history under permitted retention. The answer becomes inactive for current conclusions until relevance, currency and permission are checked. Re-showing it does not automatically reactivate old evidence.
+
+Use unknown choices for genuine missing knowledge. Do not add an automatic unknown shortcut to a person's own name/role, the person giving permission, a reviewer name or a workflow title they choose. Preserve earlier values and the separate name-field correction for later field reconciliation. An unresolved required identity/authority still holds the dependent activity; removing a shortcut cannot make it valid.
+
+## Scope and business rules
+
+| Rule | Resolved behaviour and minimum record |
+| --- | --- |
+| C01 | Before detail, establish contact/role, authority reference, purpose and proposed method. Then check applicable handling and record scope, participants, data types, readers, storage, retention, fallback and stop/help contact. Add an incident contact before restricted information. The small administrative exchange cannot authorise itself or wider collection. Ask notes, recording, material use and AI processing separately when proposed. |
+| C02 | For each necessary gap, record affected activity/claim/section, last permitted scope, responsible role, question and next review point if agreed. A missing deadline stays unagreed. Unknown authority or a required failed/unverified control holds the affected activity. Declining optional recording leaves separately permitted notes available. |
+| C03 | Ask “Have you used AI before?” separately from “Is anyone using AI for this business?” Explain AI as a computer tool that can help write or work with information and can make mistakes. No experience opens help. Confirmed no business use skips current AI-account detail only. Unknown keeps the business-use check open. |
+| C04 | Record reported business AI tools/accounts, manager, personal/business control and purpose. Capture a later proposed AI environment separately. Before use, obtain current official capability expectations and authorised observations of the actual required account/handling controls. An interview answer, paid plan or vendor statement is not proof. Collect no credentials. |
+| C05 | Ask once who does, supplies, receives, checks or approves relevant work. Reuse person/role records and assign outcome, information, system, fact-review and exact-action responsibilities separately. Solo wording never disables these modules. A person may fill several roles only with suitable authority and ability. |
+| C06 | Invite selected staff input only within agreed purpose/readers/attribution. Establish business review authority and the individual's applicable choices before collection. Keep raw answers separate. If staff input is unavailable, name the missing role/site view and narrow conclusions; do not infer agreement or survey everyone automatically. |
+| C07 | Ask what makes completion easier and whether written steps, a demonstration or trying with help suits the person. Offer “I don't know yet”. Record relevant access/language/support needs without unnecessary medical detail. Independent-use proof belongs before operational handover, not Part 1. |
+| C08 | For each relevant activity distinguish done now, want to explore, not done and not sure. An untouched activity is unrecorded. Current activity and improvement interest can coexist; “not done” conflicts only with “done now” for the same scope. Confirm contradictions before changing visibility; preserve earlier values. Several activity labels may share one workflow. |
+| C09 | The owner chooses one workflow to describe first. Capture trigger, finish, current steps, roles, tools/authoritative records, inputs/outputs and checks. Keep current practice, difficulty, desired result and proposed option distinct. No priority selection produces a coverage/question summary rather than an invented ranked plan. |
+| C10 | Open booking detail only for selected relevant work. Link the status record, booking/change/cancellation/no-show rules and check owner. Add exceptions that change the route. Missing rules limit advice that depends on them; a customer diary is not the default evidence request. |
+| C11 | Open product/purchasing/stock detail only where relevant. Identify the authoritative status record, version, responsible checker and material shortage/substitution/return/reconciliation variations. Reported stock is not verified availability; no purchase or financial authority follows. |
+| C12 | Open job/project/service/production detail at the relevant steps. Record handovers, change approval, acceptance checks and material location/job differences. Reuse shared workflows. Unknown status remains unknown; consequential or specialist effects open the relevant protection branch. |
+| C13 | For recurring work, record due trigger, next-action record, owner and relevant pause/missed/cancelled paths. No inferred date or renewed commitment. If recurrence/status records are incomplete, limit coverage claims and hold dependent actions. |
+| C14 | For customer work, distinguish how customers hear about the business, how an enquiry arrives and where history/next action is recorded. Describe actual current steps through quote/order/closure and no reply. Future outreach remains an option. Do not request customer identities to describe the process. |
+| C15 | For promotion, record current offer/audience/timing, steps, materials, reviewer and result basis. Reuse business context and workflow records. Untracked results can remain qualitative. Desired campaigns cannot become current facts, and permission to review copy cannot authorise sharing it. |
+| C16 | Explain why the normal case and selected exceptions cover the intended route. Add variation only when it changes evidence, checking or scope. Record inaccessible roles/sites/cases and narrow or hold affected recommendations. No universal example count or “all work” inference. |
+
+## Evidence and decision rules
+
+| Rule | Resolved behaviour and minimum record |
+| --- | --- |
+| C17 | Request the smallest material needed for a named question, after matching collection/handling authority. Keep one material, separately identified versions and one request record; link uses to steps/claims. Record willingness, requested/received/reviewed state and permission separately. Each use checks data/version, purpose, method, readers and action. Review needs a named observation and limit. No automatic fetching. |
+| C18 | For unavailable/declined/deferred/not-needed material, record reason if known, affected claim, alternative and follow-up. A walkthrough can support described practice; a blank template supports its content. Neither proves executed work or controls. Re-request only for a reason. Produce supported partial sections where permitted. |
+| C19 | Ask for protected information types and exclusions before details. Data owner and authorised adviser resolve applicable restrictions; method-specific controls precede use. Sanitise only within permitted handling. Unknown obligations hold affected collection/processing, including the original used to make a derivative. This is an evidence/referral route, not compliance certification. |
+| C20 | Check actual access boundaries when shared sources/accounts/readers are involved, regardless of headcount. Staff-reader and attribution restrictions carry into every derivative. Review quotes, roles and sites for indirect identification. If safe disclosure cannot be supported, omit the claim and use only an authorised neutral gap description. |
+| C21 | Before any proposed connection, install, settings/memory change or access expansion, record exact reads/writes/change, system authority, minimum access, preservation, undo/recovery and required checks. G3, the system-change decision, precedes the action. Discovery cannot authorise a connection just to inspect it. |
+| C22 | For consequential reliance or external action, name a capable reviewer, checkable evidence, reserved human decision and exact payload/action authority. Report approval, workflow ownership and a contact name do not authorise sending, spending, commitments, deletion or client-record changes. |
+| C23 | Before a financial conclusion, fix question, period, units/currency, GST basis, compatible inputs, calculation and appropriate review. Include costs, checking, corrections and upkeep. Incomplete figures mean not calculated. Keep financial interpretation at its specialist gate; file delivery does not bypass it. |
+| C24 | Before a current-status/completeness claim, establish authoritative record, identities, time window, accessible scope, comparison and confirmation. Otherwise describe only the supported scope. No match in one source cannot prove no outstanding work. |
+| C25 | Record originals, allowed retention/disposal, recovery owner, manual fallback and relevant access-removal/copy handling. Actual restoration/revocation proof is due before the activity that relies on it. No assumed backup, automatic deletion or indefinite retention; unresolved retention goes to the responsible information owner. |
+| C26 | On source/person/account/tool/model/workflow/permission change or suspected exposure, record affected versions, claims, sections, copies and activities. Hold affected reuse/reliance/sharing; seek targeted evidence and an explicit re-entry decision. If impact cannot be bounded, hold the candidate route. Preserve only permitted history. Use the incident contact without uploading incident content or improvising notifications. |
+| C27 | Retain conflicting statements with source/date and restrictions. Distinguish wrong assessment, incompatible version and conflicting compatible copies. No silent merge, majority vote or last-save-wins. A qualified source/owner resolves or narrows the claim; restricted staff evidence cannot be disclosed to explain the disagreement. Runtime import/merge proof is later work. |
+| C28 | If estimates affect selection, record number/unit/period, measured/estimated/not tracked basis, working versus waiting time, shared-step overlap, checking/corrections/admin and upkeep. Agree assessment/review/maintenance effort and stop/reconsider point before progressing through G1, the route-selection decision. Unknowns support qualitative comparison or a measurement plan, never invented net savings. |
+| C29 | Compare the same outcome across current method, process fix, existing tool and bounded AI help; allow defer/stop. Record owner choice/reason and known/unresolved effort/cost. A rejected AI option is not a missing form section. Choosing a route does not authorise implementation. |
+| C30 | Before preparing each section, check required evidence, authority, audience and dependency state in the document table. Record supported/partial/held with a reason, owner and next check. These describe output preparation, not master approval or client release. Required gaps are shown plainly where permitted; restricted details stay out. |
+| C31 | Before any proposed processing, select only permitted current inputs for the exact purpose/method/audience. This includes manual synthesis and any AI retrieval/search context, not only the final visible text. Exclude restricted, obsolete and pending-permission records before processing. Use exact source/template versions, claim links, checked calculations and human presentation review. Export/share is a separate permitted use. |
+| C32 | Record factual correction, content acceptance, chosen route, planning progression, exact action authority and operational acceptance as distinct dated decisions with versions/scope/authority. Reuse a matching existing decision; ask only changed or missing scope. Silence is pending. Brad approves master design; the client's authorised owners approve client use/actions. |
+
+## Facilitator instructions
+
+For each opened branch, use these five steps. The later blueprint must place the same help where a person completing the form alone can find it.
+
+1. **Ask this:** the relevant short question from the original map, refined by the rule above. Say what decision it helps. Accept “I don't know yet”.
+2. **Check this:** whether a current permitted answer already covers it, whether this person can answer/authorise it, and whether evidence supports the exact claim.
+3. **Write down this:** the person's words, source/date, evidence limit and separate authority/control result. Reuse the existing record.
+4. **Do this next:** name the held activity or limited claim and agree who checks what, with a review point only if agreed. Do not repeat irrelevant questions.
+5. **Get help here:** information owner for permitted use, system owner/support for account/access facts, outcome owner for priorities, capable reviewer for output checks, authorised adviser for specialist matters, Brad for master design. If no authorised person is available, hold the dependent step.
+
+Source reasons, exact section links and baseline coverage remain in the original map and [trace record](Background/TRACEABILITY.json). [Document dependencies](DOCUMENT_DEPENDENCIES_REVIEW.md) define what these rules permit each section to support.

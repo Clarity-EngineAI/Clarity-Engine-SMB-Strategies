@@ -1,0 +1,101 @@
+{
+  "card": "claude",
+  "provider": "Claude (Anthropic)",
+  "version": "0.1",
+  "status": "Review",
+  "checked_on": "2026-10-26",
+  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. No plan was checked.",
+  "recheck_by": "2027-01-24",
+  "research_note": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/Brad_Claude_setup_v0.2_Review.html",
+  "sources": {
+    "A1": {"title": "Understanding Claude's personalization features", "url": "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features"},
+    "A2": {"title": "How can I create and manage projects?", "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"},
+    "A3": {"title": "Claude Cowork and Chat are one Claude", "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude"}
+  },
+  "features": {
+    "custom_instructions": {
+      "name": "Account instructions",
+      "plain": "Standing notes Claude reads before every chat, such as who you are and how you like replies.",
+      "steps": [
+        "Select your initials, then Settings, then Your Claude, then Instructions.",
+        "On an older layout it is Settings, then Account, then Instructions for Claude.",
+        "Paste the agreed text, save, then reopen the box and compare the whole text."
+      ],
+      "sources": ["A1"]
+    },
+    "projects": {
+      "name": "Projects",
+      "plain": "A space inside Claude for one piece of work, with its own conversations, files and instructions.",
+      "steps": [
+        "Open Projects, then + New Project.",
+        "In the project, use Set project instructions and paste only that project's agreed text.",
+        "Reopen and compare the whole text."
+      ],
+      "sources": ["A2"]
+    },
+    "memory": {
+      "name": "Memory",
+      "plain": "Details Claude carries between conversations. It is context, not a record of the business.",
+      "steps": [],
+      "sources": []
+    },
+    "files": {
+      "name": "Files",
+      "plain": "Documents added to a chat or a project.",
+      "steps": [],
+      "sources": []
+    },
+    "data_use": {
+      "name": "Training on your chats",
+      "plain": "Whether Anthropic may use your chats to improve its models.",
+      "steps": [],
+      "sources": []
+    },
+    "sharing": {
+      "name": "Sharing",
+      "plain": "Letting other people see a chat or project.",
+      "steps": [],
+      "sources": []
+    },
+    "desktop_app": {
+      "name": "Desktop app",
+      "plain": "Claude as an app on a Mac or Windows computer.",
+      "steps": [],
+      "sources": ["A3"]
+    },
+    "phone_app": {
+      "name": "Phone app",
+      "plain": "Claude on an iPhone or Android phone.",
+      "steps": [],
+      "sources": []
+    }
+  },
+  "plans": {
+    "Pro": {
+      "account_types": [],
+      "features": {
+        "custom_instructions": {"state": "Not checked", "note": "The route comes from Claude's help page. Whether this plan has it was not checked.", "sources": ["A1"]},
+        "projects": {"state": "Not checked", "note": "The route comes from Claude's help page. Whether this plan has it was not checked.", "sources": ["A2"]},
+        "memory": {"state": "Not checked", "note": "", "sources": []},
+        "files": {"state": "Not checked", "note": "", "sources": []},
+        "data_use": {"state": "Not checked", "note": "", "sources": []},
+        "sharing": {"state": "Not checked", "note": "", "sources": []},
+        "desktop_app": {"state": "Not checked", "note": "The guide prepared for a Mac but did not see one.", "sources": []},
+        "phone_app": {"state": "Not checked", "note": "", "sources": []}
+      }
+    },
+    "Max": {
+      "account_types": [],
+      "features": {
+        "custom_instructions": {"state": "Not checked", "note": "", "sources": ["A1"]},
+        "projects": {"state": "Not checked", "note": "", "sources": ["A2"]},
+        "memory": {"state": "Not checked", "note": "", "sources": []},
+        "files": {"state": "Not checked", "note": "", "sources": []},
+        "data_use": {"state": "Not checked", "note": "", "sources": []},
+        "sharing": {"state": "Not checked", "note": "", "sources": []},
+        "desktop_app": {"state": "Not checked", "note": "", "sources": []},
+        "phone_app": {"state": "Not checked", "note": "", "sources": []}
+      }
+    }
+  }
+}

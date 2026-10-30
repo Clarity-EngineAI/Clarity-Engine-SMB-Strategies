@@ -1,0 +1,853 @@
+[
+  {
+    "id": "N-identity",
+    "module": "M00",
+    "purpose": "Keep the assessment and people distinct",
+    "requiredContents": "Assessment ID/version, {{business.name}}, {{project.name}}, respondent ID/role, facilitator if any, date, source/package/data versions and fingerprints",
+    "control": "Short identity references; no automatic unknown shortcut for own name",
+    "relevance": {
+      "isTrue": "administrative_scoping"
+    },
+    "evidence": [
+      "E01",
+      "E03"
+    ],
+    "sections": [
+      "ALL.1",
+      "BS.1"
+    ],
+    "owner": "Business contact",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-purpose",
+    "module": "M00",
+    "purpose": "Agree what the conversation covers",
+    "requiredContents": "Purpose, proposed handling method, participants, authority reference and administrative scope",
+    "control": "Short scope and explicit scope decision",
+    "relevance": {
+      "isTrue": "administrative_scoping"
+    },
+    "evidence": [
+      "E01"
+    ],
+    "sections": [
+      "ALL.1",
+      "BS.1"
+    ],
+    "owner": "Information owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-authority",
+    "module": "M00",
+    "purpose": "Record permission for one exact use",
+    "requiredContents": "Decision ID/type/version, decision maker and authority evidence, date, assessment, data/material/copy versions, purpose, participants, method/service/surface/account, readers, storage/retention/destinations, actions, conditions, exclusions, prior decision and change effect",
+    "control": "Explicit scoped Yes / No / Discuss first / pending / disputed / narrowed / withdrawn; exact scope checked separately",
+    "relevance": {
+      "isTrue": "use_proposed"
+    },
+    "evidence": [
+      "E01",
+      "E03",
+      "E09",
+      "E10"
+    ],
+    "sections": [
+      "ALL.1",
+      "ALL.2",
+      "SW.2",
+      "CP.2"
+    ],
+    "owner": "Relevant information/system/action owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-attribution",
+    "module": "M02",
+    "purpose": "Protect staff choices",
+    "requiredContents": "Business review scope, individual collection choice, readers, attribution, quote/role/site indirect identification limits and derivative uses",
+    "control": "Separate business and individual decisions; neutral gap permission",
+    "relevance": {
+      "isTrue": "staff_input_proposed"
+    },
+    "evidence": [
+      "E01",
+      "E03",
+      "E05"
+    ],
+    "sections": [
+      "ALL.1",
+      "BS.3",
+      "PR.3"
+    ],
+    "owner": "Business information owner and staff respondent within their respective authority",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-states",
+    "module": "M17",
+    "purpose": "Keep an answer separate from a check and permission",
+    "requiredContents": "Answer: answered/unanswered/unknown/declined/deferred/conflict; applicability: selected/not applicable/deferred with reason; control: verified/not verified/failed; authority references separate; explicit No stays an answered value",
+    "control": "Four linked records, never one completion flag",
+    "relevance": {
+      "isTrue": "record_exists"
+    },
+    "evidence": [
+      "E01",
+      "E05",
+      "E06",
+      "E09"
+    ],
+    "sections": [
+      "ALL.1",
+      "ALL.2"
+    ],
+    "owner": "Record owner; relevant decision/check owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-current-use",
+    "module": "M17",
+    "purpose": "Decide whether an old answer can support this use",
+    "requiredContents": "Semantic/person/assessment/workflow/step/account/copy identity match, source/version/date, relevance, currency, permitted retention, exact purpose/method/readers/action match, conflict/change holds and explicit re-entry when required",
+    "control": "Per-use active/inactive with reason; no activation from visibility",
+    "relevance": {
+      "isTrue": "reuse_proposed"
+    },
+    "evidence": [
+      "E01",
+      "E05",
+      "E10"
+    ],
+    "sections": [
+      "ALL.2"
+    ],
+    "owner": "Source and information owners",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  },
+  {
+    "id": "N-experience",
+    "module": "M03",
+    "purpose": "Keep personal experience separate",
+    "requiredContents": "Respondent experience, explanation/help needed, own use and successes/difficulties",
+    "control": "Yes / A little / No / I do not know yet; decline/defer in answer state",
+    "relevance": {
+      "isTrue": "respondent_experience_selected"
+    },
+    "evidence": [
+      "E02"
+    ],
+    "sections": [
+      "BS.2",
+      "SP.3"
+    ],
+    "owner": "Respondent",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-business-use",
+    "module": "M04",
+    "purpose": "Check whether anyone uses AI for this business",
+    "requiredContents": "Reported current business use, respondent use, other-person/helper use, known scope/unknown check; proposed future use separate",
+    "control": "Yes / No / I do not know yet with scope/date; No requires the business-wide question",
+    "relevance": {
+      "isTrue": "business_use_scoping_selected"
+    },
+    "evidence": [
+      "E02",
+      "E03",
+      "E06"
+    ],
+    "sections": [
+      "BS.2",
+      "CP.2"
+    ],
+    "owner": "Business respondent; relevant system owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-roles",
+    "module": "M02",
+    "purpose": "Find the right person for each decision",
+    "requiredContents": "Person IDs with separate outcome, information, system, factual review, exact-action and operational responsibilities; authority/ability evidence; substitute/help route",
+    "control": "Repeat role assignments; same person may hold several confirmed roles",
+    "relevance": {
+      "isTrue": "decision_owner_needed"
+    },
+    "evidence": [
+      "E03",
+      "E09"
+    ],
+    "sections": [
+      "BS.1",
+      "SW.1",
+      "SW.2"
+    ],
+    "owner": "Relevant client owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  },
+  {
+    "id": "N-activity",
+    "module": "M07",
+    "purpose": "Separate current work from future interest",
+    "requiredContents": "Activity ID, current state done now/not done/not sure/unrecorded, future interest interested/not interested/unknown, links to shared workflow, coverage state and contradiction record",
+    "control": "Two selections plus linked workflow; no exclusive group joining current/future",
+    "relevance": {
+      "isTrue": "work_overview_selected"
+    },
+    "evidence": [
+      "E02",
+      "E04",
+      "E05"
+    ],
+    "sections": [
+      "BS.2",
+      "PR.1",
+      "SP.1"
+    ],
+    "owner": "Outcome owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-workflow-choice",
+    "module": "M07",
+    "purpose": "Choose one workflow to describe first",
+    "requiredContents": "Stable workflow ID, choice/reason, no-choice state, desired result separate from forecast benefit",
+    "control": "Workflow reference plus reason; no choice gives questions/coverage only",
+    "relevance": {
+      "isTrue": "work_overview_selected"
+    },
+    "evidence": [
+      "E02",
+      "E03",
+      "E08"
+    ],
+    "sections": [
+      "PR.1",
+      "SP.1"
+    ],
+    "owner": "Outcome owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  },
+  {
+    "id": "N-step-identity",
+    "module": "M08",
+    "purpose": "Keep steps linked when names or order change",
+    "requiredContents": "Assessment/workflow/step IDs, sequence and sequence basis, current task version, source/history, archived state and impact links",
+    "control": "Stable IDs and explicit order; name is not an ID",
+    "relevance": {
+      "isTrue": "workflow_selected"
+    },
+    "evidence": [
+      "E04",
+      "E05",
+      "E10"
+    ],
+    "sections": [
+      "PR.1",
+      "SW.2",
+      "ALL.2"
+    ],
+    "owner": "Workflow owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  },
+  {
+    "id": "N-work-variation",
+    "module": "M11",
+    "purpose": "Explain what the evidence covers",
+    "requiredContents": "Normal path, relevant exception/role/site/time/material variations, inaccessible cases, rationale and restricted conclusions",
+    "control": "Coverage links and reason; no default example count",
+    "relevance": {
+      "isTrue": "coverage_claim_proposed"
+    },
+    "evidence": [
+      "E04",
+      "E05"
+    ],
+    "sections": [
+      "BS.3",
+      "PR.1",
+      "PR.3"
+    ],
+    "owner": "Source/outcome owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  },
+  {
+    "id": "N-status-proof",
+    "module": "M11",
+    "purpose": "Support a current or complete status claim",
+    "requiredContents": "Authoritative record/version/owner, identities, time window, accessible scope, comparison method/observation/checker/date, confirmation and gaps",
+    "control": "Observed evidence plus conclusion limit",
+    "relevance": {
+      "isTrue": "coverage_claim_proposed"
+    },
+    "evidence": [
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "sections": [
+      "BS.3",
+      "PR.3"
+    ],
+    "owner": "Authoritative source/outcome owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-material-request",
+    "module": "M10",
+    "purpose": "Ask for the smallest material needed",
+    "requiredContents": "Named evidence question/claim/step, material ID, version/kind needed and reason, blank/completed/both justification, availability, willingness, provider, request progress and alternative",
+    "control": "Separate request record; no default receipt or automatic fetch",
+    "relevance": {
+      "isTrue": "named_evidence_question"
+    },
+    "evidence": [
+      "E01",
+      "E04",
+      "E05"
+    ],
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.2"
+    ],
+    "owner": "Information/material owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  },
+  {
+    "id": "N-copy-review",
+    "module": "M10",
+    "purpose": "Record what a particular copy supports",
+    "requiredContents": "Material/copy/version/kind, permitted location and receipt, handling decision at review, reviewer/date/method/observation/limits, linked claim/step, current per-use decision",
+    "control": "Separate copy observation; Reviewed is not permission or control verification",
+    "relevance": {
+      "isTrue": "copy_review_proposed"
+    },
+    "evidence": [
+      "E01",
+      "E04",
+      "E05",
+      "E10"
+    ],
+    "sections": [
+      "PR.1",
+      "SW.2",
+      "CP.1"
+    ],
+    "owner": "Material reviewer and information owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred. Actual limits remain empty; exact instruction retained; no sample observation."
+  },
+  {
+    "id": "N-control",
+    "module": "M06",
+    "purpose": "Check a required protection for the exact method",
+    "requiredContents": "Control/expected condition fixed before check, authorised observation, account/device/data/method/scope, checker/date/source, actual result verified/not verified/failed, limit, affected use and next check",
+    "control": "Expected and actual evidence separate; reported Yes cannot prefill result",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "current_handling_control_needed"
+        },
+        {
+          "isTrue": "future_method_control_needed"
+        }
+      ]
+    },
+    "evidence": [
+      "E06",
+      "E10",
+      "E11",
+      "E12"
+    ],
+    "sections": [
+      "ALL.1",
+      "SP.2",
+      "CP.2",
+      "CP.3"
+    ],
+    "owner": "System/information owner; capable checker",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-trigger",
+    "module": "M06",
+    "purpose": "Apply every relevant risk condition",
+    "requiredContents": "R01-R08 selected/not applicable/deferred with reason/scope, affected activity, evidence due and responsible owner; unknown stays unresolved",
+    "control": "Independent trigger records; several may apply",
+    "relevance": {
+      "isTrue": "use_proposed"
+    },
+    "evidence": [
+      "E06",
+      "E09",
+      "E10"
+    ],
+    "sections": [
+      "ALL.1",
+      "SP.2",
+      "SW.2"
+    ],
+    "owner": "Relevant information/system/outcome owner; adviser when needed",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-value-basis",
+    "module": "M12",
+    "purpose": "Compare the same outcome fairly",
+    "requiredContents": "Question/outcome, number/unit/period, measured/estimated/not tracked basis, working/waiting, step overlap, corrections/checking/admin/upkeep, tool/running costs, currency/GST and calculation/reviewer where used",
+    "control": "Raw values retained; compatible numeric inputs required for calculation; unknown is not zero",
+    "relevance": {
+      "isTrue": "options_comparison_selected"
+    },
+    "evidence": [
+      "E07"
+    ],
+    "sections": [
+      "PR.2",
+      "SP.3"
+    ],
+    "owner": "Outcome owner; appropriate financial reviewer",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-option",
+    "module": "M12",
+    "purpose": "Consider a simpler solution",
+    "requiredContents": "Current method, process fix, existing tool, bounded AI, defer/stop/no change, same outcome, known benefits/limits and unknown cost/effort",
+    "control": "Comparable option records with no universal score",
+    "relevance": {
+      "isTrue": "options_comparison_selected"
+    },
+    "evidence": [
+      "E07",
+      "E08"
+    ],
+    "sections": [
+      "PR.2",
+      "SP.1"
+    ],
+    "owner": "Outcome owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-effort",
+    "module": "M13",
+    "purpose": "Agree limits before route progression",
+    "requiredContents": "Assessment/review/maintenance effort, running-cost limit, measurement question/owner/period, stop/reconsider point; dates and commitments only if explicitly agreed",
+    "control": "Separate agreements; qualitative measurement plan allowed; unknown figures do not become zero",
+    "relevance": {
+      "isTrue": "route_decision_proposed"
+    },
+    "evidence": [
+      "E07",
+      "E08"
+    ],
+    "sections": [
+      "SP.3",
+      "SW.1"
+    ],
+    "owner": "Outcome owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-route",
+    "module": "M13",
+    "purpose": "Record the selected option",
+    "requiredContents": "Selected route/reason, evidence, scope/modules/data/actions/exclusions, human decisions, effort/measurement agreement and G1 decision",
+    "control": "Process fix / existing tool / AI investigation / defer / no change; explicit progression decision separate",
+    "relevance": {
+      "isTrue": "route_decision_proposed"
+    },
+    "evidence": [
+      "E08"
+    ],
+    "sections": [
+      "SP.1",
+      "SW.1",
+      "CP.1"
+    ],
+    "owner": "Outcome owner within authority",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-exact-action",
+    "module": "M13",
+    "purpose": "Authorise one change or consequential action",
+    "requiredContents": "Exact reads/writes/payload/change, system/account, minimum access, authority evidence, applicable controls, preservation/undo/recovery, expected checks, exclusions, G3 and exact-action decision",
+    "control": "Pending until matching explicit authority and prerequisites; review acceptance cannot fill it",
+    "relevance": {
+      "isTrue": "action_decision_needed"
+    },
+    "evidence": [
+      "E09",
+      "E06",
+      "E10"
+    ],
+    "sections": [
+      "SW.2",
+      "CP.2",
+      "QG.1"
+    ],
+    "owner": "System/action owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-continuity",
+    "module": "M14",
+    "purpose": "Keep work recoverable and help reachable",
+    "requiredContents": "Originals/system of record, permitted retention/disposal, manual fallback, recovery and access-removal owners, stop/help and incident route, relevant restore/revocation/copy evidence due before reliance",
+    "control": "Basic continuity now; actual restoration/revocation proof at dependent gate",
+    "relevance": {
+      "isTrue": "basic_continuity_needed"
+    },
+    "evidence": [
+      "E06",
+      "E10"
+    ],
+    "sections": [
+      "SP.2",
+      "CP.2",
+      "QG.1"
+    ],
+    "owner": "Information/system/incident owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-change-impact",
+    "module": "M14",
+    "purpose": "Hold affected use when something changes",
+    "requiredContents": "Changed source/person/account/tool/model/workflow/permission, affected claims/sections/copies/activities, bounded scope, retained history permission, evidence and explicit re-entry decision",
+    "control": "If impact unbounded, hold whole candidate route; no automatic deletion",
+    "relevance": {
+      "isTrue": "change_or_exposure_present"
+    },
+    "evidence": [
+      "E05",
+      "E10"
+    ],
+    "sections": [
+      "ALL.2",
+      "SP.2",
+      "CP.2"
+    ],
+    "owner": "Relevant source/system/information/incident owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-ai-requirements",
+    "module": "M16",
+    "purpose": "Separate future AI design from current setup",
+    "requiredContents": "Chosen AI route, current official capability expectations for exact product/surface/version, actual authorised account observations, source placement/workspace boundaries, approved instruction requirements and expected tests/stop criteria",
+    "control": "Requirement/check records; proposed configuration never operational",
+    "relevance": {
+      "isTrue": "ai_route_selected"
+    },
+    "evidence": [
+      "E06",
+      "E08",
+      "E09",
+      "E10",
+      "E11"
+    ],
+    "sections": [
+      "CP.1",
+      "CP.2",
+      "CP.3"
+    ],
+    "owner": "Source/system/outcome owners",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-actual-test",
+    "module": "M16",
+    "purpose": "Record a real test only after it happens",
+    "requiredContents": "Prior expectation and authorised test scope, input/source/asset versions, method/checker/date, actual observation, result/limits, required retest and reviewer decision",
+    "control": "Expected results and actual results separate; actual remains empty until observed",
+    "relevance": {
+      "isTrue": "authorised_test_executed"
+    },
+    "evidence": [
+      "E12"
+    ],
+    "sections": [
+      "SW.2",
+      "CP.3",
+      "QG.1",
+      "QG.2"
+    ],
+    "owner": "Test reviewer/operational owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-learning-proof",
+    "module": "M15",
+    "purpose": "Check support and later safe independent use",
+    "requiredContents": "Reader/support/access/language preference, selected task/user/help, learning plan; later demonstration evidence and separate operational/handover decision/version",
+    "control": "Preference is not competence; read-through is not participant evidence",
+    "relevance": {
+      "isTrue": "learning_support_relevant"
+    },
+    "evidence": [
+      "E02",
+      "E03",
+      "E08",
+      "E12"
+    ],
+    "sections": [
+      "SP.3",
+      "SW.3",
+      "QG.2"
+    ],
+    "owner": "Intended user/help owner; operational reviewer",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Retain",
+    "reviewTreatment": "Existing separate scope, evidence, authority and preservation contract retained."
+  },
+  {
+    "id": "N-section-state",
+    "module": "M17",
+    "purpose": "Show what each section can support",
+    "requiredContents": "Section/use/version/purpose/method/readers, exact permitted claim/input refs, evidence/decision refs, supported/partial/held, reason, held activity, gap owner, next check and review point if agreed",
+    "control": "Per-section preparation state; no whole-document approval inferred",
+    "relevance": {
+      "isTrue": "section_preparation_proposed"
+    },
+    "evidence": [
+      "E01",
+      "E05",
+      "E06",
+      "E10"
+    ],
+    "sections": [
+      "ALL.1",
+      "ALL.2"
+    ],
+    "owner": "Output reviewer and relevant information/outcome owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  },
+  {
+    "id": "N-review-decision",
+    "module": "M17",
+    "purpose": "Separate correction from permission",
+    "requiredContents": "Review target/version/snapshot, reviewer/authority/date, corrections and their links, acknowledgement, decision type content acceptance/route/progression/exact action/operational acceptance",
+    "control": "Acknowledgement invalidated for revised content; prior review retained as history",
+    "relevance": {
+      "isTrue": "answer_review_proposed"
+    },
+    "evidence": [
+      "E05",
+      "E09",
+      "E10",
+      "E12"
+    ],
+    "sections": [
+      "ALL.2",
+      "SW.2",
+      "QG.2"
+    ],
+    "owner": "Relevant fact/decision reviewer",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  },
+  {
+    "id": "N-save-return",
+    "module": "M17",
+    "purpose": "Agree where saved copies may go",
+    "requiredContents": "Authorised storage/retention, copy/version/assessment/respondent identity, intended readers/return method, export action decision, outstanding changes, permitted preserved history and recovery owner",
+    "control": "Save receipt/reopen proof kept separate from permission; format/support versions open for build scope",
+    "relevance": {
+      "isTrue": "save_return_proposed"
+    },
+    "evidence": [
+      "E01",
+      "E10"
+    ],
+    "sections": [
+      "ALL.1",
+      "ALL.2"
+    ],
+    "owner": "Information owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  },
+  {
+    "id": "N-gap",
+    "module": "M17",
+    "purpose": "Keep the next check clear",
+    "requiredContents": "Affected claim/section/activity, last permitted scope, safe gap wording, responsible role, question/alternative, agreed review point or unagreed date, restricted detail excluded",
+    "control": "Gap record with independent next action; no fabricated deadline",
+    "relevance": {
+      "isTrue": "gap_or_conflict_present"
+    },
+    "evidence": [
+      "E03",
+      "E05",
+      "E10"
+    ],
+    "sections": [
+      "BS.3",
+      "PR.3",
+      "ALL.2"
+    ],
+    "owner": "Relevant owner",
+    "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+    "reuse": "Link one matching current record; ask only missing scope",
+    "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+    "status": "Review",
+    "action": "Reuse",
+    "reviewTreatment": "Link the matching workflow/task/person/software/asset/version and relevant outputs. Ask only missing scope. No merge, new request or authority inferred."
+  }
+]

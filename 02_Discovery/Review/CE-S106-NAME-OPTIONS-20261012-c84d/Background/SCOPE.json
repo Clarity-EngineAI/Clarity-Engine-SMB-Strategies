@@ -1,0 +1,26 @@
+{
+  "id": "CE-S106-NAME-OPTIONS-20261012-c84d",
+  "status": "Review",
+  "authority": "Direct side-conversation request, 12 October 2026",
+  "base": "CE-S104 isolated visual/content review candidates",
+  "changed": {
+    "standard": [
+      "CE-PERM-PERSON",
+      "CE-OWNER-03"
+    ],
+    "boost": [
+      "business",
+      "owner",
+      "permissionPerson",
+      "workflows.name",
+      "reviewer"
+    ],
+    "staff": [
+      "CE-STAFF-01",
+      "CE-NOTES-01"
+    ]
+  },
+  "fullDiscovery": "Checked; no matching identity or self-role field, unchanged",
+  "savedData": "No answer IDs, saved-state shape, versions, permission choices or values changed. Historical answers remain readable and editable.",
+  "integration": "Separate review copies only. Shared masters, earlier review outputs and builders unchanged."
+}

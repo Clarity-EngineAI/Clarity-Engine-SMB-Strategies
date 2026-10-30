@@ -1,0 +1,129 @@
+{
+  "result": "PASS",
+  "date": "2026-10-13",
+  "timezone": "Pacific/Auckland",
+  "checkCount": 17,
+  "checks": [
+    {
+      "name": "Exact registered field and occurrence coverage",
+      "pass": true,
+      "evidence": {
+        "screenedVariants": 722,
+        "occurrences": 2447,
+        "directCollectionVariants": 382,
+        "crossModuleVariants": 41,
+        "outsideRevisionVariants": 299,
+        "actions": {
+          "Retain": 563,
+          "Reuse": 89,
+          "Replace": 70
+        },
+        "dynamicPaths": 64,
+        "sharedRecords": 32,
+        "activityFields": 39
+      }
+    },
+    {
+      "name": "Original definitions and source identities retained",
+      "pass": true,
+      "evidence": "All 2,447 occurrences compared to S118 map, including original context."
+    },
+    {
+      "name": "Each field has explicit treatment and destination",
+      "pass": true,
+      "evidence": "423 targeted variants; 299 explicitly outside revision."
+    },
+    {
+      "name": "Excluded competency remains excluded",
+      "pass": true,
+      "evidence": "No new reusable competency assessment."
+    },
+    {
+      "name": "DYNAMIC_FIELD_TREATMENTS.json coverage",
+      "pass": true,
+      "evidence": 64
+    },
+    {
+      "name": "SHARED_RECORD_TREATMENTS.json coverage",
+      "pass": true,
+      "evidence": 32
+    },
+    {
+      "name": "ACTIVITY_FIELD_TREATMENTS.json coverage",
+      "pass": true,
+      "evidence": 39
+    },
+    {
+      "name": "Source/supporting fingerprints current",
+      "pass": true,
+      "evidence": "17 source records + 15 supporting records."
+    },
+    {
+      "name": "Unrelated current question wording preserved",
+      "pass": true,
+      "evidence": "Workflow section replaced; checking context terminology adjusted; other wording identical after link normalisation."
+    },
+    {
+      "name": "Accepted empty actual-limit treatment",
+      "pass": true,
+      "evidence": "No actual limit or sample observation supplied; blank is not a pass."
+    },
+    {
+      "name": "Separate permission presentation retained",
+      "pass": true,
+      "evidence": "S123 agreement and acceptance reused; no actual use decision added."
+    },
+    {
+      "name": "No populated actual acceptance/handling",
+      "pass": true,
+      "evidence": "Design scope only."
+    },
+    {
+      "name": "Saved local document links resolve",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "Reader-facing copy style",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "25 written cases documented",
+      "pass": true,
+      "evidence": "Written review findings only; no functioning-form, diagram, export or participant result."
+    },
+    {
+      "name": "Skill integration and conflicts recorded",
+      "pass": true,
+      "evidence": "Skill requirements applied to specification, not generation/setup."
+    },
+    {
+      "name": "Protected prior files unchanged",
+      "pass": true,
+      "evidence": {
+        "protectedCount": 2933,
+        "nonGovernanceCount": 2929,
+        "drift": []
+      }
+    }
+  ],
+  "writtenDesignCases": 25,
+  "editorialReadthrough": "Purpose/action/answer space/uncertainty/individual completion/helper steps checked in saved text. Editorial judgement only.",
+  "actualReviewLimits": "These package checks cover saved design and registered source mappings. Older source runtime behaviour and unrelated semantic questions were not reassessed.",
+  "notPerformed": [
+    "Software implementation or schema conversion",
+    "Functioning-form/runtime/model rerun",
+    "Generated or rendered diagram",
+    "SVG/PDF/PNG export or file-opening/print test",
+    "Mobile/keyboard/screen-reader/participant test",
+    "Save/reopen/import/migration",
+    "Actual client/account/permissions/protective controls",
+    "Skill setup/profile/font/runtime changes"
+  ],
+  "limitations": [
+    "Wholly automatic workflow has no explicit No person choice in requested performer menu; retain explanatory gap.",
+    "Diagram defaults are not approved brand styling; resolve before authorised generation.",
+    "Exact location/checking wording and wider question-design/blueprint acceptance pending."
+  ]
+}

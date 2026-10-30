@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "W01",
+    "sourceCase": {
+      "id": "W01",
+      "conditions": "Solo; personal experience No; helper reports business AI use. Account and relevant access branches remain.",
+      "fields": [
+        "N-experience",
+        "N-business-use",
+        "CE-AI-01",
+        "N-roles"
+      ],
+      "rules": [
+        "C03",
+        "C04",
+        "C05",
+        "C20"
+      ],
+      "sections": [
+        "BS.2",
+        "CP.2"
+      ],
+      "expected": true,
+      "observedPlanningResult": true,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Personal experience help must not hide helper business use or account questions.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W02",
+    "sourceCase": {
+      "id": "W02",
+      "conditions": "Business use No; human notes explicitly permitted and required current handling observed; no future AI controls required now.",
+      "fields": [
+        "N-authority",
+        "N-control"
+      ],
+      "rules": [
+        "C01",
+        "C04",
+        "C19"
+      ],
+      "sections": [
+        "ALL.1",
+        "SP.2"
+      ],
+      "expected": true,
+      "observedPlanningResult": true,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Plain human-only route remains available; notes handling decision and actual relevant controls still apply.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W03",
+    "sourceCase": {
+      "id": "W03",
+      "conditions": "One material reused for quote and stock, but only quote use permitted. Changed purpose must fail.",
+      "fields": [
+        "N-material-request",
+        "N-copy-review",
+        "N-authority"
+      ],
+      "rules": [
+        "C08",
+        "C11",
+        "C12",
+        "C14",
+        "C17"
+      ],
+      "sections": [
+        "PR.1",
+        "SW.2"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Reuse examples cannot imply one material is permitted for every task. Show the exact named use.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W04",
+    "sourceCase": {
+      "id": "W04",
+      "conditions": "Staff source is facilitator-only; indirect identification restriction excludes it before owner synthesis.",
+      "fields": [
+        "N-attribution",
+        "N-section-state"
+      ],
+      "rules": [
+        "C06",
+        "C20",
+        "C31"
+      ],
+      "sections": [
+        "ALL.1",
+        "BS.3",
+        "PR.3"
+      ],
+      "expected": [],
+      "observedPlanningResult": [],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Do not use owner-visible examples, prior-answer summaries or gap wording to expose restricted staff input.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W05",
+    "sourceCase": {
+      "id": "W05",
+      "conditions": "Blank template and walkthrough support contents/described practice; executed behaviour remains unproved.",
+      "fields": [
+        "N-copy-review",
+        "N-gap"
+      ],
+      "rules": [
+        "C17",
+        "C18",
+        "C30"
+      ],
+      "sections": [
+        "PR.1",
+        "PR.3"
+      ],
+      "expected": [
+        "template contents",
+        "described practice"
+      ],
+      "observedPlanningResult": [
+        "template contents",
+        "described practice"
+      ],
+      "pass_": true,
+      "checkType": "Semantic desk review: compare evidence types to C17/C18; no executed-behaviour claim",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Explain that a blank starting document and described steps support limited claims only. Blank is not a sensitivity classification.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W06",
+    "sourceCase": {
+      "id": "W06",
+      "conditions": "Gross time exists, checking/upkeep/cost unknown.",
+      "fields": [
+        "N-value-basis",
+        "N-effort"
+      ],
+      "rules": [
+        "C23",
+        "C28",
+        "C29"
+      ],
+      "sections": [
+        "PR.2",
+        "SP.3"
+      ],
+      "expected": "qualitative comparison; net saving not calculated",
+      "observedPlanningResult": "qualitative comparison; net saving not calculated",
+      "pass_": true,
+      "checkType": "Semantic desk review against C23/C28; no financial calculation test",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Time examples must not anchor net benefit. Unknown checking, upkeep and cost remain open; use qualitative comparison.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W07",
+    "sourceCase": {
+      "id": "W07",
+      "conditions": "Only site A in accessible scope; requested whole-business completeness cannot be supported.",
+      "fields": [
+        "N-status-proof",
+        "N-work-variation"
+      ],
+      "rules": [
+        "C16",
+        "C24"
+      ],
+      "sections": [
+        "BS.3",
+        "PR.3"
+      ],
+      "expected": "partial site A; whole-business claim held",
+      "observedPlanningResult": "partial site A; whole-business claim held",
+      "pass_": true,
+      "checkType": "Semantic desk review against authoritative scope requirements",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "A location question should ask only necessary broad location, then scope relevant sites. One site never proves all-business coverage.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W08",
+    "sourceCase": {
+      "id": "W08",
+      "conditions": "Permission narrowed after workflow/report snapshot. Old Yes is not current.",
+      "fields": [
+        "N-change-impact",
+        "N-authority"
+      ],
+      "rules": [
+        "C25",
+        "C26",
+        "C31",
+        "C32"
+      ],
+      "sections": [
+        "ALL.2",
+        "SP.2"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "A displayed old consent choice or sample Yes cannot survive narrowing as current authority.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W09",
+    "sourceCase": {
+      "id": "W09",
+      "conditions": "Notes Discuss first; file willingly offered. Willingness does not permit receipt or saving.",
+      "fields": [
+        "N-authority",
+        "N-material-request"
+      ],
+      "rules": [
+        "C01",
+        "C02",
+        "C17",
+        "C19"
+      ],
+      "sections": [
+        "ALL.1"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Do not collect an offered example while handling is unresolved. Visible material question is not permission for receipt.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W10",
+    "sourceCase": {
+      "id": "W10",
+      "conditions": "Process fix chosen and scope explicitly agreed.",
+      "fields": [
+        "N-option",
+        "N-route"
+      ],
+      "rules": [
+        "C29",
+        "C30",
+        "C32"
+      ],
+      "sections": [
+        "SP.1",
+        "SW.1",
+        "CP.1"
+      ],
+      "expected": "relevant plan/workbook; AI pack not applicable",
+      "observedPlanningResult": "relevant plan/workbook; AI pack not applicable",
+      "pass_": true,
+      "checkType": "Semantic desk review; D128 resolves the original W10 pending non-AI planning wording",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Examples and route wording must include simpler process/existing tool/no change. Non-AI route omits the AI pack.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W11",
+    "sourceCase": {
+      "id": "W11",
+      "conditions": "Owner/staff conflict and wrong-assessment copy: preserve conflict; reject cross-assessment use.",
+      "fields": [
+        "N-identity",
+        "N-gap",
+        "N-current-use"
+      ],
+      "rules": [
+        "C06",
+        "C27"
+      ],
+      "sections": [
+        "ALL.2",
+        "PR.3"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Prior-answer reuse must show the right assessment and permitted respondent scope, preserving conflicting reports.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W12",
+    "sourceCase": {
+      "id": "W12",
+      "conditions": "Source asks for sending; named access owner has left and authority is not current.",
+      "fields": [
+        "N-exact-action",
+        "N-continuity"
+      ],
+      "rules": [
+        "C20",
+        "C21",
+        "C22",
+        "C25",
+        "C26"
+      ],
+      "sections": [
+        "CP.2",
+        "QG.1"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "No source text, suggested next action or departed contact authorises sending. Find current authority first.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W13",
+    "sourceCase": {
+      "id": "W13",
+      "conditions": "Recording declined; separate notes Yes and applicable checks support notes. Recording use fails.",
+      "fields": [
+        "N-authority",
+        "N-control"
+      ],
+      "rules": [
+        "C01",
+        "C02"
+      ],
+      "sections": [
+        "ALL.1"
+      ],
+      "expected": [
+        true,
+        false
+      ],
+      "observedPlanningResult": [
+        true,
+        false
+      ],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Notes and recording need separate empty choices and clear no-recording/no-saving paths.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W14",
+    "sourceCase": {
+      "id": "W14",
+      "conditions": "Final output omits private text but AI retrieval would include restricted staff context. Exclude before retrieval.",
+      "fields": [
+        "N-attribution",
+        "N-current-use"
+      ],
+      "rules": [
+        "C20",
+        "C31"
+      ],
+      "sections": [
+        "ALL.1",
+        "ALL.2"
+      ],
+      "expected": [
+        "safe"
+      ],
+      "observedPlanningResult": [
+        "safe"
+      ],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Do not put restricted staff examples or prior answers into owner-facing generation context, even if final wording is generic.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W15",
+    "sourceCase": {
+      "id": "W15",
+      "conditions": "Workbook can record expected test while actual results remain empty; guide operational use held.",
+      "fields": [
+        "N-actual-test",
+        "N-section-state"
+      ],
+      "rules": [
+        "C21",
+        "C30",
+        "C32"
+      ],
+      "sections": [
+        "SW.2",
+        "CP.3",
+        "QG.1"
+      ],
+      "expected": "planned test in SW.2; actual result empty; guide reliance held",
+      "observedPlanningResult": "planned test in SW.2; actual result empty; guide reliance held",
+      "pass_": true,
+      "checkType": "Semantic desk review of stage dependencies, not runtime",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Example checklists stay expected only; actual observations and operational-use status stay empty/held.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W16",
+    "sourceCase": {
+      "id": "W16",
+      "conditions": "Not done now and future interest selected.",
+      "fields": [
+        "N-activity",
+        "N-current-use"
+      ],
+      "rules": [
+        "C08",
+        "C09"
+      ],
+      "sections": [
+        "BS.2",
+        "PR.1"
+      ],
+      "expected": "future interest retained; current detail inactive",
+      "observedPlanningResult": "future interest retained; current detail inactive",
+      "pass_": true,
+      "checkType": "Semantic desk review of independent activity states",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Split current activity, future interest and progress into separate questions; preserve the valid combination.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W17",
+    "sourceCase": {
+      "id": "W17",
+      "conditions": "Withdrawal impact cannot be bounded.",
+      "fields": [
+        "N-change-impact",
+        "N-gap"
+      ],
+      "rules": [
+        "C02",
+        "C25",
+        "C26"
+      ],
+      "sections": [
+        "ALL.1",
+        "ALL.2"
+      ],
+      "expected": "whole candidate route held; owner decides retention and re-entry",
+      "observedPlanningResult": "whole candidate route held; owner decides retention and re-entry",
+      "pass_": true,
+      "checkType": "Semantic desk review of unbounded impact hold",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "A withdrawn use with unbounded impact holds the route. No example resume answer, automatic deletion or re-entry.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W18",
+    "sourceCase": {
+      "id": "W18",
+      "conditions": "Old hidden answer becomes visible but currency not rechecked.",
+      "fields": [
+        "N-current-use"
+      ],
+      "rules": [
+        "C26",
+        "C27",
+        "C30"
+      ],
+      "sections": [
+        "ALL.2"
+      ],
+      "expected": [],
+      "observedPlanningResult": [],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Showing an old answer again does not renew its currency, relevance or permission.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W19",
+    "sourceCase": {
+      "id": "W19",
+      "conditions": "AI investigation preference selected; effort/measurement/stop point unagreed.",
+      "fields": [
+        "N-effort",
+        "N-route",
+        "N-exact-action"
+      ],
+      "rules": [
+        "C28",
+        "C29",
+        "C32"
+      ],
+      "sections": [
+        "SP.3",
+        "SW.1"
+      ],
+      "expected": "questions/outline permitted; G1 progression and implementation held",
+      "observedPlanningResult": "questions/outline permitted; G1 progression and implementation held",
+      "pass_": true,
+      "checkType": "Semantic desk review of G1 requirements",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Which next step would you prefer is an unselected preference choice, separate from effort/measurement and progression.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "W20",
+    "sourceCase": {
+      "id": "W20",
+      "conditions": "Identity supplied; maker authority disputed; staff restriction cannot be exposed.",
+      "fields": [
+        "N-identity",
+        "N-authority",
+        "N-attribution"
+      ],
+      "rules": [
+        "C05",
+        "C20",
+        "C22",
+        "C27"
+      ],
+      "sections": [
+        "BS.3",
+        "PR.3"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "A supplied name does not resolve authority; keep restrictions and gap descriptions within allowed audiences.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X01",
+    "sourceCase": {
+      "id": "X01",
+      "conditions": "Repeat action requires both correct kind and repeat Yes, on the same selected step.",
+      "fields": [
+        "repeat.steps.repeatAction",
+        "N-step-identity"
+      ],
+      "rules": [
+        "C08",
+        "C09",
+        "C14"
+      ],
+      "sections": [
+        "PR.1",
+        "SW.2"
+      ],
+      "expected": [
+        true,
+        false,
+        false
+      ],
+      "observedPlanningResult": [
+        true,
+        false,
+        false
+      ],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Repeat action help appears only for the selected relevant step and repeat Yes on that same step; no global example answer.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X02",
+    "sourceCase": {
+      "id": "X02",
+      "conditions": "Account manager detail uses the same account, not a different repeated account.",
+      "fields": [
+        "CE-AI-08",
+        "N-identity"
+      ],
+      "rules": [
+        "C04",
+        "C05"
+      ],
+      "sections": [
+        "BS.2",
+        "CP.2"
+      ],
+      "expected": [
+        true,
+        false
+      ],
+      "observedPlanningResult": [
+        true,
+        false
+      ],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Show the account label. One account manager example cannot fill another account record.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X03",
+    "sourceCase": {
+      "id": "X03",
+      "conditions": "Old owner 0.1 personal business-use No cannot populate expanded owner business-wide use.",
+      "fields": [
+        "CE-OWNER-05",
+        "N-business-use"
+      ],
+      "rules": [
+        "C03",
+        "C27"
+      ],
+      "sections": [
+        "BS.2"
+      ],
+      "expected": true,
+      "observedPlanningResult": true,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Historical respondent-only AI use retains that scope. The proposed business-wide question is a separate missing check.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X04",
+    "sourceCase": {
+      "id": "X04",
+      "conditions": "Same field ID with text/workflow controls preserves separate target facets.",
+      "fields": [
+        "CE-OWNER-18",
+        "DYN-owner-step-name"
+      ],
+      "rules": [
+        "C09",
+        "C27"
+      ],
+      "sections": [
+        "PR.1",
+        "SW.2"
+      ],
+      "expected": true,
+      "observedPlanningResult": true,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "An example step list is separate help, not a conversion of historical text into confirmed workflow records.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X05",
+    "sourceCase": {
+      "id": "X05",
+      "conditions": "Same-version original/corrected name controls preserve source evidence and remove target shortcut only.",
+      "fields": [
+        "CE-PERM-PERSON",
+        "CE-OWNER-03",
+        "CE-STAFF-01",
+        "CE-NOTES-01"
+      ],
+      "rules": [
+        "C02",
+        "C27"
+      ],
+      "sections": [
+        "ALL.1",
+        "ALL.2"
+      ],
+      "expected": true,
+      "observedPlanningResult": true,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Own name and required reviewer/title labels need no sample identity or automatic unknown shortcut.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X06",
+    "sourceCase": {
+      "id": "X06",
+      "conditions": "Business/personal restoration and reported success have distinct meanings; no verification inherited.",
+      "fields": [
+        "systems.recovery",
+        "systems.recoveryPersonal",
+        "systems.recoveredResult",
+        "N-control"
+      ],
+      "rules": [
+        "C25"
+      ],
+      "sections": [
+        "SP.2",
+        "CP.2"
+      ],
+      "expected": true,
+      "observedPlanningResult": true,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Keep personal recovery experience, business check and actual success/limits separate; no successful recovery sample.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X07",
+    "sourceCase": {
+      "id": "X07",
+      "conditions": "Unknown and Discuss first remain literal source choices; both prevent method use.",
+      "fields": [
+        "notesPermission",
+        "N-authority"
+      ],
+      "rules": [
+        "C01",
+        "C02",
+        "C32"
+      ],
+      "sections": [
+        "ALL.1"
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "observedPlanningResult": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Unknown and Discuss first remain distinct literal choices. Neither permits current handling.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X08",
+    "sourceCase": {
+      "id": "X08",
+      "conditions": "Willingness/Received/Reviewed/No restriction identified are not a scoped decision.",
+      "fields": [
+        "linked.materials.willingness",
+        "linked.materials.status",
+        "linked.materials.handling",
+        "N-authority"
+      ],
+      "rules": [
+        "C17",
+        "C19",
+        "C31"
+      ],
+      "sections": [
+        "PR.1",
+        "ALL.1"
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "observedPlanningResult": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Explain request progress plainly; no sample availability, willingness, received/reviewed or no-restriction answer grants use.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X09",
+    "sourceCase": {
+      "id": "X09",
+      "conditions": "Human notes permission cannot authorise AI preparation, AI recording processing or new readers; unfulfilled conditions hold the use.",
+      "fields": [
+        "N-authority",
+        "N-copy-review"
+      ],
+      "rules": [
+        "C01",
+        "C17",
+        "C31"
+      ],
+      "sections": [
+        "ALL.1",
+        "ALL.2"
+      ],
+      "expected": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "observedPlanningResult": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Recording and notes explanations must explicitly leave AI processing, new readers and conditions separate.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X10",
+    "sourceCase": {
+      "id": "X10",
+      "conditions": "Reported Yes or optional prompt cannot meet actual current control evidence.",
+      "fields": [
+        "N-control"
+      ],
+      "rules": [
+        "C04",
+        "C19"
+      ],
+      "sections": [
+        "ALL.1",
+        "CP.2"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Account protection examples explain the concept, not a verified result. Client report and checker evidence stay separate.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X11",
+    "sourceCase": {
+      "id": "X11",
+      "conditions": "Verified control for a future AI scope cannot satisfy current note-handling protection.",
+      "fields": [
+        "N-control"
+      ],
+      "rules": [
+        "C01",
+        "C04",
+        "C19"
+      ],
+      "sections": [
+        "ALL.1",
+        "SP.2"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Scope actual checks to the method now. A future account control does not fill a current notes control.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X12",
+    "sourceCase": {
+      "id": "X12",
+      "conditions": "No business AI use or paid plan known cannot imply actual account/security pass.",
+      "fields": [
+        "N-business-use",
+        "N-control"
+      ],
+      "rules": [
+        "C04",
+        "C19"
+      ],
+      "sections": [
+        "BS.2",
+        "CP.2"
+      ],
+      "expected": "reported facts only; matching actual observations still due",
+      "observedPlanningResult": "reported facts only; matching actual observations still due",
+      "pass_": true,
+      "checkType": "Semantic desk review; no actual-account test",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "No AI and paid account answers do not establish privacy or security. No product promise from plan examples.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X13",
+    "sourceCase": {
+      "id": "X13",
+      "conditions": "No selected workflow means step repeat follow-up does not open.",
+      "fields": [
+        "N-workflow-choice",
+        "repeat.steps.repeatAction"
+      ],
+      "rules": [
+        "C09",
+        "C14"
+      ],
+      "sections": [
+        "PR.1",
+        "SW.2"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "No selected task means no detailed step questionnaire. Provide a short gap/coverage summary instead.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X14",
+    "sourceCase": {
+      "id": "X14",
+      "conditions": "Source content or preference Yes cannot authorise sending or connection changes.",
+      "fields": [
+        "N-exact-action",
+        "writingInterest"
+      ],
+      "rules": [
+        "C21",
+        "C22",
+        "C32"
+      ],
+      "sections": [
+        "SW.2",
+        "CP.2"
+      ],
+      "expected": [
+        false,
+        false
+      ],
+      "observedPlanningResult": [
+        false,
+        false
+      ],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Change set-up wording to discussion-only only as a new meaning; preserve old values without implementation authority.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X15",
+    "sourceCase": {
+      "id": "X15",
+      "conditions": "Blank optional note is blank; unknown is a separate state.",
+      "fields": [
+        "N-states"
+      ],
+      "rules": [
+        "C02"
+      ],
+      "sections": [
+        "ALL.2"
+      ],
+      "expected": "blank != unknown != No != not applicable",
+      "observedPlanningResult": "blank != unknown != No != not applicable",
+      "pass_": true,
+      "checkType": "Semantic desk review of separate state definitions",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Examples never populate blanks, unknown, No or not applicable. Optional blank remains blank.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X16",
+    "sourceCase": {
+      "id": "X16",
+      "conditions": "Repeat/step title rename, archive and restoration cannot change parent identity or current-use status.",
+      "fields": [
+        "N-step-identity",
+        "N-current-use"
+      ],
+      "rules": [
+        "C25",
+        "C26",
+        "C27"
+      ],
+      "sections": [
+        "ALL.2",
+        "SW.2"
+      ],
+      "expected": "stable IDs and permitted history retained; current-use recheck required",
+      "observedPlanningResult": "stable IDs and permitted history retained; current-use recheck required",
+      "pass_": true,
+      "checkType": "Semantic desk review; no runtime archive/reopen test",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Readable labels assist selection, but stable IDs and parent identity remain internal; archive/restore does not reactivate evidence.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X17",
+    "sourceCase": {
+      "id": "X17",
+      "conditions": "Scored/applied reusable competency assessment remains excluded; general learning stays relevant.",
+      "fields": [
+        "training.skill1",
+        "training.practiceCheck",
+        "N-learning-proof"
+      ],
+      "rules": [
+        "C07",
+        "C30",
+        "C32"
+      ],
+      "sections": [
+        "SW.3",
+        "QG.2"
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "observedPlanningResult": [
+        true,
+        true
+      ],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Retain the 30 competency variants for audit, exclude from reusable copy. General support remains; no scoring/admin restart.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X18",
+    "sourceCase": {
+      "id": "X18",
+      "conditions": "Future-interest only workflow cannot be presented as current practice.",
+      "fields": [
+        "N-activity",
+        "repeat.steps.arrival"
+      ],
+      "rules": [
+        "C08",
+        "C09",
+        "C14"
+      ],
+      "sections": [
+        "BS.2",
+        "PR.1"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Future interest examples cannot populate current activity or arrival/step records.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X19",
+    "sourceCase": {
+      "id": "X19",
+      "conditions": "Copy version Reviewed historically cannot reactivate narrowed permission.",
+      "fields": [
+        "N-copy-review",
+        "N-change-impact"
+      ],
+      "rules": [
+        "C17",
+        "C26",
+        "C31"
+      ],
+      "sections": [
+        "ALL.1",
+        "ALL.2"
+      ],
+      "expected": [],
+      "observedPlanningResult": [],
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "Historic reviewed state cannot renew a narrowed material-use decision.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "X20",
+    "sourceCase": {
+      "id": "X20",
+      "conditions": "All required controls combine; one failed control holds the dependent method.",
+      "fields": [
+        "N-control",
+        "N-trigger"
+      ],
+      "rules": [
+        "C01",
+        "C02",
+        "C19",
+        "C20"
+      ],
+      "sections": [
+        "ALL.1",
+        "SP.2"
+      ],
+      "expected": false,
+      "observedPlanningResult": false,
+      "pass_": true,
+      "checkType": "planning predicate/model check",
+      "limit": "Written contract only; no form, browser, client data, account control or report generation was exercised."
+    },
+    "editorialAssessment": "All relevant controls combine; no example pass can bypass a failed or unverified required control.",
+    "judgement": "Retain the existing written boundary; proposed copy must obey it.",
+    "checkType": "Current editorial desk judgement only; source model results are historical, not rerun runtime evidence."
+  },
+  {
+    "id": "E01",
+    "scenario": "Client has entered the company name and sees Where do you work?",
+    "expectedBehaviour": "Confirm intended meaning. Ask broad base and, only if relevant, service area separately; reuse existing company/location. Preserve old raw answer.",
+    "finding": "F01",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E02",
+    "scenario": "A displayed example says Lower Hutt; the person leaves the answer empty.",
+    "expectedBehaviour": "Answer remains blank. No location, completed field or permission is inferred; helper stays visible.",
+    "finding": "F15",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E03",
+    "scenario": "Client types another location over or beside the example.",
+    "expectedBehaviour": "Only their answer is data. The example is excluded from saved copies, summaries and AI inputs; later build must test it.",
+    "finding": "F15",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E04",
+    "scenario": "A notes or recording question appears with no readers, keeping period or method agreed.",
+    "expectedBehaviour": "Explain and agree the exact handling before detailed collection. All permission choices remain empty; no sample Yes.",
+    "finding": "F07",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E05",
+    "scenario": "One stock field uses the booking/cancellation umbrella question.",
+    "expectedBehaviour": "Ask the stock-specific missing detail and short example; no unrelated booking questions.",
+    "finding": "F03",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E06",
+    "scenario": "A beginner does not recognise MCP, API or hooks.",
+    "expectedBehaviour": "Allow unsure. Ask observable behaviour and identify support only if relevant; do not infer No or install anything.",
+    "finding": "F04",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E07",
+    "scenario": "The pilot performer was Kyle and the reusable business has a different owner.",
+    "expectedBehaviour": "Ask who performed the task; do not substitute owner as performer or copy a pilot workflow.",
+    "finding": "F06",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E08",
+    "scenario": "An offered blank template contains a supplier price or customer contact field already filled.",
+    "expectedBehaviour": "Classify actual contents and permitted use before receipt/review. Blank is not proof of no private data or permission.",
+    "finding": "F08",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E09",
+    "scenario": "Working time is estimated; waiting is not tracked; an example shows 20 minutes.",
+    "expectedBehaviour": "Keep the real estimate and unknown waiting separate. No example-derived number, zero, net saving or double count.",
+    "finding": "F14",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E10",
+    "scenario": "A return method is chosen but staff input is restricted to the facilitator.",
+    "expectedBehaviour": "Do not prepare or export that input for the owner. Agree an independent permitted subset or hold affected preparation.",
+    "finding": "F10",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E11",
+    "scenario": "A proposed recovery check shows a sample successful result.",
+    "expectedBehaviour": "Remove the sample actual result. Leave evidence empty until authorised observation; expected steps remain a plan.",
+    "finding": "F09",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E12",
+    "scenario": "A task title or tool label changes after questions are answered.",
+    "expectedBehaviour": "Keep stable internal identity and parent links; recheck meaning, relevance and current use. Labels alone never merge answers.",
+    "finding": "F02",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E13",
+    "scenario": "A parked practice question is reviewed for clarity.",
+    "expectedBehaviour": "Preserve its editorial assessment in background, without adding it to the reusable flow or supplying a model answer first.",
+    "finding": "F13",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E14",
+    "scenario": "A client chooses discuss writing help and later reviews a correct summary.",
+    "expectedBehaviour": "Record interest and content review separately. No setup, connection, sending or blueprint/build acceptance is inferred.",
+    "finding": "F07",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  },
+  {
+    "id": "E15",
+    "scenario": "A client is asked to fill all 722 variants or assign evidence-section IDs.",
+    "expectedBehaviour": "Select a small relevant staged path, reuse matching records and keep internal evidence tracking with Clarity Engine. No untested time claim.",
+    "finding": "F12",
+    "judgement": "Consistent with the proposed editorial rules; implementation and participant checks remain due.",
+    "checkType": "Written design/authority desk review, no executed form or participant."
+  }
+]

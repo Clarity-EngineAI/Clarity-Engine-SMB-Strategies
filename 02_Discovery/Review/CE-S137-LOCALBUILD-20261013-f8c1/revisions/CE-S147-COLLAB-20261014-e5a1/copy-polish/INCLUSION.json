@@ -1,0 +1,22 @@
+{
+  "session": "CE-S147-COPY-20261014-f2c7",
+  "authority": "D-SAVE-130-3f82",
+  "paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration_browser.cjs",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/copy-polish/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S147-COLLAB-20261014-e5a1/copy-polish/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-147-f2c7_COLLABORATION_COPY_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-147-f2c7_CE-R147-COLLAB-COPY.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "eligibility": "Own-authored presentation correction, invented checks and neutral governance. No backend, credential, runtime, binary or client data inclusion. Full paths/content reviewed.",
+  "parent_commit": "e64d28fb7476c4f14659c90e8efaeae83547d8f1",
+  "excluded": "Three historical navigation files; runtime/keys/client/raw/before/screenshots/binaries/unrelated mixed backlog. No complete-backup claim.",
+  "finite_sequence": "This meaningful source correction has a separate content commit and one final record commit. First sequence remains complete; no amendment or third receipt."
+}

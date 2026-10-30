@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "lock": {
+    "owner": "CE-S125-LINKED-REVIEW-20261013-2a96-12279",
+    "task": "CE-DISCOVERY-LINKED-125",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ],
+    "createdUTC": "2026-10-12T23:55:24.988639+00:00",
+    "expiresUTC": "2026-10-12T23:57:24.988639+00:00"
+  },
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "29942541053dbdacb1b5f1fdb2b5be66beaf3d27c581b5191233d89f1c1d2534",
+      "afterSha256": "cda17999ce10f87032b44f0001bb62280360329481aff6dc0c3b8e41ca99d42a",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "cf4fdc4941f984694b1f287fce4ce7d510d6e33b44d1874a21070dd0c1b10ce1",
+      "afterSha256": "e044cb56f53d4a8793121e80278867800abafc8b546ed57b10b5d2124e6a9483",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "c09b5ac6fc7d2c39517db90454380000fd9ec0c9997e125d31faaf0508a48dc4",
+      "afterSha256": "e6cc8383bf7997928fd2008b7822991ea77ea2262792a98e0c3c5669b5ea579a",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "a0d784787f7e64d3f77d3137417cc949b12a423ea1a9ad6472abb99400081e1f",
+      "afterSha256": "3053f96116836d0f1fcd77fc6bc4b74addb61ce716821d9d63d1033fc34f90cb",
+      "readback": true
+    }
+  ],
+  "manifestVersion": "2.26",
+  "contextVersion": "1.25",
+  "decision": "D137",
+  "task": "CE-DISCOVERY-LINKED-125",
+  "taskStatus": "REVIEW",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-125-2a96_LINKED_WORKFLOW_REVIEW.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-125-2a96_CE-R125-LINKED.md",
+  "review": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S125-LINKED-REVIEW-20261013-2a96/REVIEW.md",
+  "nextTask": "Brad reviews F01/F02 proposed corrections and records requested changes or scoped decisions. Apply any requested correction in a preserved Review revision before exact-version content acceptance; wider question-design/blueprint acceptance stays separate.",
+  "originalDecisionRowsPreserved": true,
+  "unchangedNonGovernanceFiles": 5090,
+  "contentAcceptance": null,
+  "correctionsApplied": false,
+  "implementationAuthorised": false,
+  "clientHandlingAuthorised": false,
+  "finalManifestFormattingWrite": {
+    "lock": {
+      "owner": "CE-S125-FINAL-12770",
+      "scope": [
+        "00_Governance/PROJECT_MANIFEST.md"
+      ],
+      "createdUTC": "2026-10-12T23:56:27.618895+00:00",
+      "expiresUTC": "2026-10-12T23:58:27.618895+00:00"
+    },
+    "beforeSha256": "cda17999ce10f87032b44f0001bb62280360329481aff6dc0c3b8e41ca99d42a",
+    "afterSha256": "0a0819209269f9844f342600955bfed0a3d96a4e12137109943a6ce9f9ddaf73",
+    "readback": true,
+    "reason": "Keep new question row inside existing table; align active related routes"
+  }
+}

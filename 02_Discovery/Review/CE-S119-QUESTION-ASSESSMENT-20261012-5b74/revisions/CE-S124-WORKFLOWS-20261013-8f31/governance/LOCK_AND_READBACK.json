@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "lock": {
+    "owner": "CE-S124-WORKFLOWS-20261013-8f31-7992",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ],
+    "createdUTC": "2026-10-12T23:46:49.350448+00:00",
+    "expiresUTC": "2026-10-12T23:48:49.350448+00:00"
+  },
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "83de71366dbb227151ea0319ff1c6b194244f7cfe8aa6f4af5c7ed4bdd4d4868",
+      "afterSha256": "29942541053dbdacb1b5f1fdb2b5be66beaf3d27c581b5191233d89f1c1d2534",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "5e284c08446a03044c21fa6fe808e4a1340fca240ef3cd4e211e8aac12314ed8",
+      "afterSha256": "cf4fdc4941f984694b1f287fce4ce7d510d6e33b44d1874a21070dd0c1b10ce1",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "6466c5d50feb9bb3d948b103b68bf3657655fb57753b76d5be237f1f4e65f5c9",
+      "afterSha256": "c09b5ac6fc7d2c39517db90454380000fd9ec0c9997e125d31faaf0508a48dc4",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "50a3d15c933c051f3b4587f15bd846b3a3a6d4879ff1866ac4f174570ffbfbde",
+      "afterSha256": "a0d784787f7e64d3f77d3137417cc949b12a423ea1a9ad6472abb99400081e1f",
+      "readback": true
+    }
+  ],
+  "manifestVersion": "2.25",
+  "contextVersion": "1.24",
+  "decision": "D136",
+  "task": "CE-DISCOVERY-WORKFLOW-124",
+  "taskStatus": "REVIEW",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-124-8f31_WORKFLOW_COLLECTION_DESIGN.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-124-8f31_CE-R124-WORKFLOWS.md",
+  "review": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S124-WORKFLOWS-20261013-8f31/REVIEW.md",
+  "nextTask": "Brad reviews S124 v1.0 wording, affected-field treatments, linked structure and report/diagram-export requirements, then records corrections or scoped content acceptance. Keep wider question-design and blueprint acceptance separate.",
+  "originalDecisionRowsPreserved": true,
+  "unchangedNonGovernanceFiles": 2929,
+  "implementationAuthorised": false,
+  "clientHandlingAuthorised": false,
+  "contentAcceptance": null
+}

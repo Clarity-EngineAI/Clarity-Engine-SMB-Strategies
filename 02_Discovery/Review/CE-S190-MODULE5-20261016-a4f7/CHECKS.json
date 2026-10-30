@@ -1,0 +1,56 @@
+{
+  "task": "CE-S190-MODULE5-20261016-a4f7",
+  "comparison": "COMPLETE",
+  "asset_status": "Review",
+  "adoption": "NOT CONFIRMED",
+  "source_bodies_tables_headers_footers": "Both complete; recovered bounded reads after truncated outputs",
+  "source_originals_unchanged": true,
+  "render": {
+    "v1_pages": 12,
+    "v2_pages": 12,
+    "overview": "All 24 pages",
+    "full_size_pages": {
+      "v1": [
+        3,
+        8
+      ],
+      "v2": [
+        2,
+        9,
+        10
+      ]
+    },
+    "publication_accessibility_full_page_QA": "Not completed"
+  },
+  "arithmetic": {
+    "v1_NPV": [
+      6406.611570247933,
+      6167.167543200598,
+      -7078.888054094668
+    ],
+    "B_minus_A": -239.444027047335,
+    "v2_hours_month": 4.8,
+    "v2_first_year_net_cash": -1350,
+    "result": "Supplied arithmetic agrees; assumptions not validated"
+  },
+  "conflict_treatments": 19,
+  "workflow_requirements_retained": 9,
+  "external_sources": "Targeted primary sources checked; exact scope/fetch failures in BACKGROUND_REVIEW.md",
+  "upstream_modules": "Targeted dependency passages only; no whole-module audit/adoption",
+  "not_performed": [
+    "source rewrite",
+    "app/schema/configuration change",
+    "client access",
+    "product setup",
+    "participant trial",
+    "AI capability test",
+    "export rerun",
+    "recovery exercise",
+    "other-chat access",
+    "publication"
+  ],
+  "retained_failures": "S188 Panel 7 and HTML/PDF readability; other prior evidence retained with limits",
+  "next_task": "Assess Module 6 when Brad supplies source next session; confirm Module 5 adoption state first",
+  "paths_and_links": "Pass: explicit output/handover/source links exist; current routes/versions agree; originals match SHA-256",
+  "credential_scan": "No credential-pattern matches in named save scope; manual content/privacy review also completed"
+}

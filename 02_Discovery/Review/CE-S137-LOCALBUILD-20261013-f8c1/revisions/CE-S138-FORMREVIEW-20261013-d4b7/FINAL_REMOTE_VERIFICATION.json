@@ -1,0 +1,191 @@
+{
+  "task": "CE-S138-FORMREVIEW-20261013-d4b7",
+  "verified": "2026-10-13T19:51:27.384682+13:00",
+  "content_commit": "0dd3cba5ebe9c00b2b3abc093b3c66a85b6f34e1",
+  "record_commit": "1683a2dcfb9925a473069e94e6e42cc2cfa821f4",
+  "sequence_complete": true,
+  "path_count": 27,
+  "paths": [
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "32628aa3b786584eb06c354ef5cb8af037a3e9b0ea9051e5c39d6bf79596bca3",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "26eb0d8a2587a489b55ce2675da52198b5f337b87d51f187520317ca61c86900",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-138-d4b7_FORM_DESIGN_REVIEW.md",
+      "sha256": "1acc3cc9c149252ad6caeafde8e3a32af91fb529a3ac0b20042f93b5f2e82fd7",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-138-d4b7_CE-R138-FORM_REVIEW.md",
+      "sha256": "99329c79a8e54764e0fd413ef9dcae37109254f0f0a18512d237488e1a6d6506",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/.gitignore",
+      "sha256": "e05d891901d24cb8a412405f6afa0a00cb0b29e4df2041571101b0b0329cdab1",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command",
+      "sha256": "625e7d4afb4f054ea8c509f4a8ce55302285fdaa6409c2507c881e0cd564e7f6",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md",
+      "sha256": "9c596403ec55331bddc067b8663416de0706328ab0e6422faadc24af64eeaebf",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md",
+      "sha256": "08fa406fba38c91945a1ce3a510e473e2642fd251c21bff3fab7736cf11538dd",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_HERE.html",
+      "sha256": "fee0040e66938cd890323c629a2815000f705cb5fc95b19cd3efc371bc7cb425",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_LOCAL.command",
+      "sha256": "13402f5f79927d0c372d9f05f49c9fd44092bef7e9d43171d38924267859fb18",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_WALKTHROUGH.command",
+      "sha256": "625e7d4afb4f054ea8c509f4a8ce55302285fdaa6409c2507c881e0cd564e7f6",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/launch.py",
+      "sha256": "d8ac2cfcc22431d6950845384c9936aae0059de8ba140a25074d2a0a8498dc99",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md",
+      "sha256": "409fc9305815a6205c744750cf2894e22815922a185b8d433d1d60a2ba163dc5",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/INCLUSION.json",
+      "sha256": "0a5d3715ee2493b7ce50c007bb72e0e9940424c6f8a589a0032973012f82e84a",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/ORIGINAL_HASHES.json",
+      "sha256": "6fd20181c5c4d2a65b12553a55b638ded7c1becd1b77a87d967d5b1ab037f5c8",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REMOTE_CONTENT_VERIFICATION.json",
+      "sha256": "0409b4c7cdbe8d9e1a0a0de3dd1bc5bd156d9f4bfcc3cf95291a662d189d3e43",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md",
+      "sha256": "cbf15670534f1f5e167107a4118e906f5de6afd801cf6649105b163a6677c275",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_PREFLIGHT.json",
+      "sha256": "f5b49f645b1f80a84b8ce45581eaacbaf6a92b9d246aacacfe16ce7b184445d9",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_RECEIPT.md",
+      "sha256": "9922f997054db7573fa19ace6db6146702a35294941589550af6d12ff96b00d9",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/RESULTS.json",
+      "sha256": "d91219a499275c4e088b0830b7d0c18dc76937f245cc320e3f0f282d7cf54832",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/automated.txt",
+      "sha256": "543b86bbf3d71e5624a37213f6bb0cc22f424789b28b7e459597b58b83e81ac7",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+      "sha256": "017342911548766ae41fbbf5b316b0a73fb7bd4898c481c66cb6f30aba4a79ed",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_opening.py",
+      "sha256": "b4ee1db13c15a062b8fcd7b401dee44201fb1d41ec5523037327170219b776d6",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
+      "sha256": "547dc59f9484f18aaf5b04662b26bfc1ab61c3df6dd102ccc3ead7e60c4be1cf",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html",
+      "sha256": "dc66719a60e4c2b37ba0a620c49a8456e30bf6037e9dc0c663363ac3367ea718",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
+      "sha256": "aad36352cb5b80faacd7bbd866d2040b2bad72b9014a4f3168de8c40e7473f04",
+      "match": true,
+      "readable": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "409eeeb90e3da17180dc0cd11bd28a50d610268687ac04b002606b069809e71f",
+      "match": true,
+      "readable": true
+    }
+  ],
+  "fresh_final_clone": "/Users/admin/Documents/Codex/2026-10-13/clarity-form-design-restore-final",
+  "remote_exact": true,
+  "other_refs_unchanged": true,
+  "root_staged_paths_unchanged": true,
+  "pr": {
+    "baseRefName": "codex/local-form-20261013-f8c1",
+    "headRefName": "codex/form-design-20261013-d4b7",
+    "isDraft": true,
+    "state": "OPEN",
+    "url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/4"
+  },
+  "local_form_ready": true,
+  "limits": [
+    "web/assets/clarity-engine-logo.png and image-bearing screenshots: unresolved exact redistribution rights",
+    "All .local databases, keys, logs and recovery",
+    "This revision originals/ snapshots including the three historical navigation files",
+    "00_Governance/PROJECT_MANIFEST.md, NEXT_SESSION.md, NEXT_SESSION_MANIFEST.md held local by prior direct instruction",
+    "Unrelated website/brand/client/trial/history/mixed backlog and external configuration"
+  ]
+}

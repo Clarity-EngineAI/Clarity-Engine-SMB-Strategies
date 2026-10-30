@@ -1,0 +1,40 @@
+[
+  {
+    "id": "SYN-01",
+    "title": "Synthetic service sheet",
+    "version": "0.1 Review",
+    "owner": "Fictional Alex",
+    "text": "Routine garden care and one-off garden tidy-ups for households in central/west Auckland within about 15 km of the home base, subject to Alex checking the area. No large-tree work, structural landscaping, electrical work or chemical spraying. Green-waste removal is included only when Alex confirms it in the quote. No prices, live availability, guarantees, insurance or qualifications supplied.",
+    "basis": [
+      "CE-Q05-01",
+      "CE-Q05-05",
+      "CE-Q05-11",
+      "CE-Q01-03"
+    ],
+    "status": "Invented trial reference, not a received or approved client file"
+  },
+  {
+    "id": "SYN-02",
+    "title": "Synthetic writing guide",
+    "version": "0.1 Review",
+    "owner": "Fictional Alex",
+    "text": "Friendly, practical, brief NZ English. Explain next step. No sales claims, emojis or em dashes.",
+    "basis": [
+      "CE-Q06-02",
+      "CE-Q06-03"
+    ],
+    "status": "Invented trial reference"
+  },
+  {
+    "id": "SYN-03",
+    "title": "Made-up enquiry",
+    "version": "0.1",
+    "owner": "Trial author",
+    "text": "I have a small garden in west Auckland that needs tidying. Could you come on Friday? I have not said what work is needed or whether I want waste removed.",
+    "basis": [
+      "CE-Q10-02",
+      "CE-Q10-13"
+    ],
+    "status": "Additional invented test input, not a form answer or real enquiry"
+  }
+]

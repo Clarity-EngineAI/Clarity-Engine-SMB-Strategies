@@ -1,0 +1,1490 @@
+{
+  "input": {
+    "schema": "ce-managed-1",
+    "revision": 0,
+    "answers": {
+      "consent.notes": {
+        "state": "answered",
+        "value": "Yes"
+      },
+      "consent.sharing": {
+        "state": "answered",
+        "value": "Yes"
+      },
+      "business.name": {
+        "state": "answered",
+        "value": "Te Kāinga Workshop"
+      },
+      "business.work": {
+        "state": "answered",
+        "value": "Receive and repair general equipment"
+      },
+      "business.areas": {
+        "state": "answered",
+        "value": [
+          "Sales and customer relationships",
+          "Operations, jobs and service delivery"
+        ]
+      },
+      "ai.personal": {
+        "state": "answered",
+        "value": "No"
+      },
+      "ai.business": {
+        "state": "answered",
+        "value": "Yes"
+      },
+      "ai.business.detail": {
+        "state": "answered",
+        "value": "A support colleague summarises general instructions"
+      },
+      "people.roles": {
+        "state": "answered",
+        "value": "Coordinator and service team"
+      },
+      "protection.information": {
+        "state": "answered",
+        "value": "Contact and payment information types only"
+      },
+      "summary.limits": {
+        "state": "answered",
+        "value": "Statements only; backups and recovery not demonstrated"
+      },
+      "tools.overview": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "consent.terms": {
+        "state": "answered",
+        "value": "Yes"
+      },
+      "business.arrangements": {
+        "state": "unanswered",
+        "value": []
+      },
+      "business.locations": {
+        "state": "unanswered",
+        "value": []
+      },
+      "business.base": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "business.service_areas": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "ai.help": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "people.outside": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "protection.backup_help": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "protection.signin_help": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "protection.setup": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "work.ordinary": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "work.sales": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "work.sales_gaps": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "exceptions.case": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "frustrations.work": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "frustrations.frequency": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "summary.review": {
+        "state": "unanswered",
+        "value": ""
+      },
+      "summary.next": {
+        "state": "unanswered",
+        "value": ""
+      }
+    },
+    "people": [
+      {
+        "id": "person-coordinator",
+        "name": "Coordinator",
+        "role": "Coordinates work"
+      },
+      {
+        "id": "person-reviewer",
+        "name": "Reviewer",
+        "role": "Checks records"
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-tracker",
+        "name": "Shared work tracker",
+        "business_use": "Record progress",
+        "website": "https://example.com",
+        "help_link": "https://example.com/help",
+        "limitations": "",
+        "account_use": "",
+        "controller": "",
+        "settings": "",
+        "users": "",
+        "connected_ai": "I don't know yet",
+        "connected_ai_detail": "",
+        "automatic_ai": "No",
+        "automatic_ai_detail": "",
+        "incoming_ai": "Yes",
+        "incoming_ai_detail": "Externally prepared general summaries",
+        "accounts": []
+      }
+    ],
+    "materials": [
+      {
+        "id": "material-job",
+        "name": "Job checklist",
+        "kind": "Checklist",
+        "version": "3",
+        "location": "Shared work folder"
+      }
+    ],
+    "workflows": [
+      {
+        "id": "workflow-main",
+        "name": "General service request",
+        "purpose": "Understand current work",
+        "start": "New request received",
+        "finish": "Work checked and closed",
+        "performer_mode": "More than one person",
+        "review": "Confirm with the responsible team",
+        "areas": [
+          "Operations, jobs and service delivery"
+        ],
+        "tasks": [
+          {
+            "id": "task-intake",
+            "name": "Receive request",
+            "parent": "",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "General request",
+            "outputs": "Recorded work",
+            "join_rule": "",
+            "contributions": [
+              {
+                "id": "contrib-intake-human",
+                "person": "person-coordinator",
+                "tool": "tool-tracker",
+                "kind": "mixed",
+                "work": "Record request",
+                "continues": "Reviewer checks it"
+              },
+              {
+                "id": "contrib-intake-review",
+                "person": "person-reviewer",
+                "tool": "",
+                "kind": "human",
+                "work": "Confirm required information",
+                "continues": ""
+              },
+              {
+                "id": "contrib-intake-soft",
+                "person": "",
+                "tool": "tool-tracker",
+                "kind": "software",
+                "work": "Show current status",
+                "continues": ""
+              },
+              {
+                "id": "contrib-intake-unknown",
+                "person": "",
+                "tool": "",
+                "kind": "unknown",
+                "work": "I don't know yet",
+                "continues": ""
+              }
+            ],
+            "material_links": [
+              {
+                "id": "mat-use",
+                "material": "material-job",
+                "action": "uses",
+                "purpose": "Check fields",
+                "version": "3"
+              },
+              {
+                "id": "mat-update",
+                "material": "material-job",
+                "action": "updates",
+                "purpose": "Record progress",
+                "version": "3"
+              },
+              {
+                "id": "mat-create",
+                "material": "material-job",
+                "action": "creates",
+                "purpose": "New work copy",
+                "version": "3"
+              }
+            ],
+            "handovers": [
+              {
+                "id": "handover-review",
+                "recipient": "person-reviewer",
+                "receives": "Recorded request",
+                "next": "Review required fields"
+              }
+            ],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "person-reviewer",
+              "other": "Confirm with coordinator",
+              "what": "Required details",
+              "when": "Before acceptance",
+              "wrong": "Return to coordinator",
+              "methods": [
+                "Read source",
+                "Something else"
+              ]
+            },
+            "approval": {
+              "who": "Responsible manager",
+              "action": "Agree scope",
+              "wait": "Before commitment",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-all",
+            "name": "Prepare work",
+            "parent": "",
+            "completion_rule": "All subtasks",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-all-child-a",
+            "name": "Prepare checklist",
+            "parent": "task-all",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-all-child-b",
+            "name": "Prepare materials",
+            "parent": "task-all",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-any",
+            "name": "Choose suitable route",
+            "parent": "",
+            "completion_rule": "Any one",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-any-child-a",
+            "name": "Route A",
+            "parent": "task-any",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-any-child-b",
+            "name": "Route B",
+            "parent": "task-any",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-combination",
+            "name": "Combine checks",
+            "parent": "",
+            "completion_rule": "A particular combination",
+            "combination": "Check one and check two",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-comb-child-a",
+            "name": "Check one",
+            "parent": "task-combination",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-comb-child-b",
+            "name": "Check two",
+            "parent": "task-combination",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-unknown",
+            "name": "Clarify completion",
+            "parent": "",
+            "completion_rule": "I don't know yet",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-unknown-child",
+            "name": "Known subtask",
+            "parent": "task-unknown",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-join",
+            "name": "Review combined work",
+            "parent": "",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "Both paths recorded ready",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [
+              "task-all",
+              "task-any"
+            ],
+            "finished": false,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          },
+          {
+            "id": "task-close",
+            "name": "Close work",
+            "parent": "",
+            "completion_rule": "",
+            "combination": "",
+            "inputs": "",
+            "outputs": "",
+            "join_rule": "",
+            "contributions": [],
+            "material_links": [],
+            "handovers": [],
+            "join_required": [],
+            "finished": true,
+            "checks": {
+              "who": "",
+              "other": "",
+              "what": "",
+              "when": "",
+              "wrong": "",
+              "methods": []
+            },
+            "approval": {
+              "who": "",
+              "action": "",
+              "wait": "",
+              "evidence": ""
+            }
+          }
+        ],
+        "connections": [
+          {
+            "id": "connection-next",
+            "from": "task-intake",
+            "to": "task-all",
+            "workflow": "",
+            "kind": "next",
+            "condition": "",
+            "required": []
+          },
+          {
+            "id": "connection-parallel-a",
+            "from": "task-all",
+            "to": "task-any",
+            "workflow": "",
+            "kind": "parallel",
+            "condition": "",
+            "required": []
+          },
+          {
+            "id": "connection-parallel-b",
+            "from": "task-all",
+            "to": "task-combination",
+            "workflow": "",
+            "kind": "parallel",
+            "condition": "",
+            "required": []
+          },
+          {
+            "id": "connection-condition",
+            "from": "task-any",
+            "to": "task-join",
+            "workflow": "",
+            "kind": "conditional",
+            "condition": "Selected route is checked",
+            "required": [
+              "task-any"
+            ]
+          },
+          {
+            "id": "connection-related",
+            "from": "task-intake",
+            "to": "task-partial",
+            "workflow": "workflow-partial",
+            "kind": "related",
+            "condition": "",
+            "required": []
+          },
+          {
+            "id": "connection-return",
+            "from": "task-join",
+            "to": "task-intake",
+            "workflow": "",
+            "kind": "return",
+            "condition": "Required details missing",
+            "required": []
+          },
+          {
+            "id": "connection-finish",
+            "from": "task-close",
+            "to": "",
+            "workflow": "",
+            "kind": "finished",
+            "condition": "",
+            "required": []
+          },
+          {
+            "id": "connection-unknown",
+            "from": "task-unknown",
+            "to": "",
+            "workflow": "",
+            "kind": "unknown",
+            "condition": "",
+            "required": []
+          }
+        ]
+      }
+    ],
+    "improvements": [
+      {
+        "id": "improvement-checklist",
+        "title": "Review the existing checklist",
+        "workflow": "workflow-main",
+        "task": "task-intake",
+        "type": "process",
+        "dependency": "Confirm the recorded workflow first",
+        "effort": "Estimate: one review",
+        "complexity": "I don't know yet",
+        "value": "Possible clearer handover; not measured",
+        "uncertainty": "Statement only",
+        "risk": "Incomplete information",
+        "exposure": "",
+        "access": "",
+        "incorrect": "",
+        "external": "",
+        "cost": "",
+        "failure": "",
+        "safeguards": "",
+        "human_checks": "Responsible reviewer checks proposed changes",
+        "fallback": "",
+        "approvals": "",
+        "included": "",
+        "excluded": "",
+        "state": "proposed"
+      }
+    ],
+    "review": {
+      "corrections": "No participant trial performed",
+      "limits": "Neutral local checks only",
+      "next": "Owner reviews missing details before any implementation"
+    },
+    "field_labels": {
+      "consent.terms": "Accept the privacy and security terms",
+      "consent.terms_version": "Accepted handling version",
+      "consent.notes": "Notes and saved answers",
+      "consent.recording": "Recording",
+      "consent.ai": "AI processing",
+      "consent.sharing": "Sharing",
+      "consent.restrictions": "Are there any limits on these uses?",
+      "business.name": "What is the business called?",
+      "business.work": "What does the business do?",
+      "business.areas": "Which parts of the business should we understand?",
+      "business.other_area": "Which other part?",
+      "business.arrangements": "How is work arranged?",
+      "business.locations": "Where does the work happen?",
+      "business.location_other": "Where else?",
+      "business.location_relevant": "Earlier location choice",
+      "business.base": "Where is the business based?",
+      "business.service_areas": "Which towns, regions or countries do you serve?",
+      "ai.personal": "Have you used AI before?",
+      "ai.tried": "What have you tried?",
+      "ai.business": "Does anyone use AI for this business?",
+      "ai.business.detail": "What do staff or outside helpers use it for?",
+      "ai.help": "What would you like help understanding?",
+      "people.roles": "Who does the work?",
+      "people.outside": "Who helps from outside the business?",
+      "tools.overview": "Which accounts and tools do you already use?",
+      "protection.information": "What information needs protecting?",
+      "protection.backup_help": "Who checks your backups or can help confirm how files would be recovered?",
+      "protection.signin_help": "Who can help with signing in?",
+      "protection.setup": "What setup checks are still needed?",
+      "work.ordinary": "Follow one ordinary piece of work. What happens?",
+      "work.sales": "How do you record and follow up a new enquiry?",
+      "work.sales_gaps": "Where do enquiries or follow-ups get missed, delayed or repeated?",
+      "work.marketing": "What do you do now to promote the business?",
+      "work.marketing_checks": "How is that work planned, checked and approved?",
+      "work.marketing_results": "How do you tell whether it helped?",
+      "work.people": "Which work involving people should we understand?",
+      "work.people_privacy": "Which parts need to stay private, and who may use them?",
+      "exceptions.case": "What changes when the usual steps do not work?",
+      "frustrations.work": "What work feels slow, repeated or frustrating?",
+      "frustrations.frequency": "How often does it happen, and how long does it take?",
+      "summary.review": "Does this show how the work happens? What is missing or wrong?",
+      "summary.limits": "What was not checked or could not be seen?",
+      "summary.next": "What is the next step, and who will follow it up?",
+      "staff.role": "What is your role?",
+      "staff.work": "What work do you usually do?",
+      "staff.tools": "Which tools or AI do you use for this work?",
+      "staff.frustrations": "What feels slow, repeated or frustrating?",
+      "staff.checks": "How do you check the result?",
+      "staff.handovers": "Who do you pass work to, what do they receive and what do they do next?",
+      "staff.support": "What support or training would help?"
+    }
+  },
+  "original_findings": [
+    {
+      "reference": "tools.overview",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "business.arrangements",
+      "state": "unanswered",
+      "detail": "[]"
+    },
+    {
+      "reference": "business.locations",
+      "state": "unanswered",
+      "detail": "[]"
+    },
+    {
+      "reference": "business.base",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "business.service_areas",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "ai.help",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "people.outside",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "protection.backup_help",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "protection.signin_help",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "protection.setup",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "work.ordinary",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "work.sales",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "work.sales_gaps",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "exceptions.case",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "frustrations.work",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "frustrations.frequency",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "summary.review",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "summary.next",
+      "state": "unanswered",
+      "detail": "Not recorded"
+    },
+    {
+      "reference": "task-intake",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-intake",
+      "state": "unverified",
+      "detail": "Required approval is recorded; evidence of approval is missing"
+    },
+    {
+      "reference": "task-all",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-all",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-all",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-all",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-all",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-all",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-all",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-all",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-all-child-a",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-all-child-a",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-all-child-a",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-all-child-a",
+      "state": "unanswered",
+      "detail": "Onward work is not recorded; workflow finish must not be inferred"
+    },
+    {
+      "reference": "task-all-child-a",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-all-child-a",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-all-child-a",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-all-child-a",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-all-child-a",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-all-child-b",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-all-child-b",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-all-child-b",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-all-child-b",
+      "state": "unanswered",
+      "detail": "Onward work is not recorded; workflow finish must not be inferred"
+    },
+    {
+      "reference": "task-all-child-b",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-all-child-b",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-all-child-b",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-all-child-b",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-all-child-b",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-any",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-any",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-any",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-any",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-any",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-any",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-any",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-any",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-any-child-a",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-any-child-a",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-any-child-a",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-any-child-a",
+      "state": "unanswered",
+      "detail": "Onward work is not recorded; workflow finish must not be inferred"
+    },
+    {
+      "reference": "task-any-child-a",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-any-child-a",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-any-child-a",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-any-child-a",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-any-child-a",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-any-child-b",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-any-child-b",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-any-child-b",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-any-child-b",
+      "state": "unanswered",
+      "detail": "Onward work is not recorded; workflow finish must not be inferred"
+    },
+    {
+      "reference": "task-any-child-b",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-any-child-b",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-any-child-b",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-any-child-b",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-any-child-b",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-combination",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-combination",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-combination",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-combination",
+      "state": "unanswered",
+      "detail": "Onward work is not recorded; workflow finish must not be inferred"
+    },
+    {
+      "reference": "task-combination",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-combination",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-combination",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-combination",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-combination",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-comb-child-a",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-comb-child-a",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-comb-child-a",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-comb-child-a",
+      "state": "unanswered",
+      "detail": "Onward work is not recorded; workflow finish must not be inferred"
+    },
+    {
+      "reference": "task-comb-child-a",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-comb-child-a",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-comb-child-a",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-comb-child-a",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-comb-child-a",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-comb-child-b",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-comb-child-b",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-comb-child-b",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-comb-child-b",
+      "state": "unanswered",
+      "detail": "Onward work is not recorded; workflow finish must not be inferred"
+    },
+    {
+      "reference": "task-comb-child-b",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-comb-child-b",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-comb-child-b",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-comb-child-b",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-comb-child-b",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-unknown",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-unknown",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-unknown",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-unknown",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-unknown",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-unknown",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-unknown",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-unknown",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-unknown-child",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-unknown-child",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-unknown-child",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-unknown-child",
+      "state": "unanswered",
+      "detail": "Onward work is not recorded; workflow finish must not be inferred"
+    },
+    {
+      "reference": "task-unknown-child",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-unknown-child",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-unknown-child",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-unknown-child",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-unknown-child",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-join",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-join",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-join",
+      "state": "unfinished",
+      "detail": "Task finished has not been confirmed"
+    },
+    {
+      "reference": "task-join",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-join",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-join",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-join",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-join",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "task-close",
+      "state": "unanswered",
+      "detail": "Inputs not recorded"
+    },
+    {
+      "reference": "task-close",
+      "state": "unanswered",
+      "detail": "Outputs not recorded"
+    },
+    {
+      "reference": "task-close",
+      "state": "unanswered",
+      "detail": "Checking: Who not recorded"
+    },
+    {
+      "reference": "task-close",
+      "state": "unanswered",
+      "detail": "Checking: Methods not recorded"
+    },
+    {
+      "reference": "task-close",
+      "state": "unanswered",
+      "detail": "Checking: What not recorded"
+    },
+    {
+      "reference": "task-close",
+      "state": "unanswered",
+      "detail": "Checking: When not recorded"
+    },
+    {
+      "reference": "task-close",
+      "state": "unanswered",
+      "detail": "Checking: Wrong not recorded"
+    },
+    {
+      "reference": "connection-unknown",
+      "state": "unknown",
+      "detail": "Next work unknown"
+    }
+  ],
+  "source_hashes": {
+    "permitted-neutral-input.json": "4effc50ee3a3248fad00f7af6e13d0a26f5d284d418358c7a602e5630927ad9e",
+    "Clarity-Engine-discovery-r0.json": "c1b247ba3dd013e3441b4b28e705227ab1e7348b1383fe9992eb11e14973f7ee"
+  }
+}

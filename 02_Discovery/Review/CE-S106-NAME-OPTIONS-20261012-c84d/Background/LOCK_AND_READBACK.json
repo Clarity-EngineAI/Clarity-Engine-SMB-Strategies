@@ -1,0 +1,26 @@
+{
+  "owner": "CE-S106-NAME-OPTIONS-20261012-c84d",
+  "startingManifestVersion": "**Version:** 2.04",
+  "manifestVersion": "2.5",
+  "lockBoundsSeconds": 120,
+  "status": "PASS",
+  "files": {
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "before": "aa998360162e13870f310b06ccfca1cfee79d86a7bc873297099bf2502c092c7",
+      "after": "306b0f5ed8db1cf9699ec934753eda3e19b933017eae2b826c93d9fb433cb173",
+      "readback": "PASS"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "before": "675768291c80a388e18b0b7a9d5d63c8f7170af72cd7fe4ad9ef23a658656b22",
+      "after": "8321432f73b06454efc7e3716290096f6efc3895ddd61021aa7a9981d8100fba",
+      "readback": "PASS"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "before": "54e6568bcb9bdb0484608a13d4c3dc61d6b21a74c141fe287c88ae88f61bc545",
+      "after": "37b299f21432f9b5a266a0cdb81343ccfac57257646d98a41843f7a5738fa1cf",
+      "readback": "PASS"
+    }
+  },
+  "mainThreadPointerPrefixPreserved": true,
+  "ownLockReleased": true
+}

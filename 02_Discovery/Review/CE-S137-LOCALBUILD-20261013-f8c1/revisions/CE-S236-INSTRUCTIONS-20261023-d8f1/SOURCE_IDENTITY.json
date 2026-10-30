@@ -1,0 +1,129 @@
+{
+  "task": "CE-S236-LOCALBUILD-20261023-d8f1",
+  "status": "Review; bounded local candidate only",
+  "source_files": {
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py": {
+      "before_sha256": "8eb938b8735d109ff8c9b6b2018ed6d641f4299bae03fed708cf33aa80371173",
+      "after_sha256": "66d4f71734022d95f6ec0995493eae0cfead86ceacc7f5ea0e61edb37a5012b1",
+      "bytes": 37033
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py": {
+      "before_sha256": "84ed202fd692f95021080218417819b851af21a9c20a3322cf13fc03d06682f6",
+      "after_sha256": "87020d7c333398afee425ad8bfab475742c8b2390a01572d31e38d7e37dc2838",
+      "bytes": 21255
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js": {
+      "before_sha256": "9bb70083b63a0705a976240000b4ed79966b5933a225b29e7375ab76639ec9fa",
+      "after_sha256": "bcdaac5ffa3b3438b6e0d2fbef03c70adcc4cbc3ae04f7a9d89e54f384af2476",
+      "bytes": 92556
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css": {
+      "before_sha256": "d961be5d6db4e2763acf77cf7841eceb6cb585f2c9a25d8c3eb47b2c075b245f",
+      "after_sha256": "7c42a0f06bbae19d6f14213c4a58bc87028a3932cfa6ccb7647c341d5c6dce65",
+      "bytes": 23129
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py": {
+      "before_sha256": "2c0c1e205981844e5089fed281a6590dcc5f42a4d2b8858226c4dd83f20d52c3",
+      "after_sha256": "e197b83e66a349ce10e33d596efe72358dd8bab3a716c3477f84ede4a58d25ce",
+      "bytes": 55131
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/instruction_templates.py": {
+      "before_sha256": null,
+      "after_sha256": "72051653c6a686a74129eb96702031944e61aafac2aceae91cb13b8f448b04bf",
+      "bytes": 11203
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_download_permissions.py": {
+      "before_sha256": null,
+      "after_sha256": "f1937c9bf3b9633fc775f3ba0dca21bb81ffd1e76cd206c3b55be3964b59420b",
+      "bytes": 4013
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_instruction_templates.py": {
+      "before_sha256": null,
+      "after_sha256": "0e1eed25b147c7896b528e4703266c5d36bae54fd7cdc328f27876b330f3837e",
+      "bytes": 12152
+    }
+  },
+  "baseline": "The named preserved local S235 fingerprints. Unchanged baseline source, binaries and operational records are outside this patch save.",
+  "verified_starting_sources": {
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py": {
+      "sha256": "8eb938b8735d109ff8c9b6b2018ed6d641f4299bae03fed708cf33aa80371173",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py": {
+      "sha256": "84ed202fd692f95021080218417819b851af21a9c20a3322cf13fc03d06682f6",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py": {
+      "sha256": "faf9723d8c29158d4bca0637a3acd6cf8245174014364d78b371474e0f2067e2",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/policies.py": {
+      "sha256": "ceae94fd4cc04786f368de1995519244623182ec88673685a7ae9bd395e61d99",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js": {
+      "sha256": "9bb70083b63a0705a976240000b4ed79966b5933a225b29e7375ab76639ec9fa",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html": {
+      "sha256": "68e19aa2b0a20da9f97b58147b9f82f58a4c66e2cd3ebdf651ee527684d8d846",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css": {
+      "sha256": "d961be5d6db4e2763acf77cf7841eceb6cb585f2c9a25d8c3eb47b2c075b245f",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py": {
+      "sha256": "2c0c1e205981844e5089fed281a6590dcc5f42a4d2b8858226c4dd83f20d52c3",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_privacy.py": {
+      "sha256": "33ba4ddff9836971c37299e341fedc412114dc60b1c9c361889327ea0dc88ac2",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_outputs.py": {
+      "sha256": "e68d75fa45c19977c9bb7f36a08f7319843dc27fdf693856ee0d0193fb61e324",
+      "matches": true
+    },
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_collaboration.py": {
+      "sha256": "cc34ced0277cdc97f87b484a6772306f2291535648b6b2e1fb8f9dbb56aaa3ae",
+      "matches": true
+    },
+    "00_Governance/Reviews/CE-S232-INSTRUCTION-TEMPLATES-20261023-c9e5/FORM_FIELD_MAP_v0.1_Review.json": {
+      "sha256": "dde213d8b9362597d89e52a0785f591d2d4f5e7c7d22aeecf8988804a377cd69",
+      "matches": true
+    },
+    "00_Governance/Reviews/CE-S220-FORMDELIVERY-20261022-e7b2/CORRECTION_SCOPE.md": {
+      "sha256": "d699831b6a6645caea0dca480c8ad845a69aaa826d618d60cd7d56b30b3da455",
+      "matches": true
+    },
+    "00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/FORM_FILLING_APPROACH.md": {
+      "sha256": "d5292af66342d93ef416374b978e25750ffa92ec4be76f9c368b451b633ce510",
+      "matches": true
+    },
+    "00_Governance/Reviews/CE-S233-WORDING-ACCEPTANCE-20261023-e4a8/APPROVAL_RECORD.md": {
+      "sha256": "bbb04bd75f931620815407cfdd37f7ff5d06a07fb47368c952ff2c144a53c8b3",
+      "matches": true
+    },
+    "11_Training_and_Adoption/TRAINING_ELEMENTS.md": {
+      "sha256": "33ea814904242bb6439c9e827b85de7d5104887e025f2d278ab20865f19cb94e",
+      "matches": true
+    },
+    "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/LOCAL_BUILD_SCOPE.md": {
+      "sha256": "75e82a3e798070b36191db176f64a3c9836e02b74783ac02e85a20ef79f0b3cd",
+      "matches": true
+    },
+    "00_Governance/Reviews/CE-S234-FORM-SCOPE-20261023-b6d2/IMPLEMENTATION_BACKGROUND.md": {
+      "sha256": "666e5b604a6ef3669458f5f23016d97deacbdb2d8982f62988fce0b33e79ffbb",
+      "matches": true
+    },
+    "05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/OVERALL_INSTRUCTIONS_v0.1_Review.txt": {
+      "sha256": "120f4f48b14a0f9227c563f56cbd2b9545f7658fa861efc93b3da3b5b44e3899",
+      "matches": true
+    },
+    "05_Instruction_Generators/Review/CE-S232-TEMPLATES-20261023-c9e5/PROJECT_INSTRUCTIONS_v0.1_Review.txt": {
+      "sha256": "b0dfe35cdc659d1312b491f46b289e8ac36103b0b204b368775f7b21dbd83287",
+      "matches": true
+    }
+  }
+}

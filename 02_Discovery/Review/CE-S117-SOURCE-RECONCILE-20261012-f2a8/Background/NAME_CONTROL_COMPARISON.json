@@ -1,0 +1,66 @@
+[
+  {
+    "from": "OH",
+    "to": "N106O",
+    "id": "CE-PERM-PERSON",
+    "staticButtons": {
+      "data-unknown": {
+        "before": true,
+        "after": false
+      },
+      "data-na": {
+        "before": false,
+        "after": false
+      }
+    },
+    "meaning": "No change to question meaning or earlier answers; shortcut availability differs."
+  },
+  {
+    "from": "OH",
+    "to": "N106O",
+    "id": "CE-OWNER-03",
+    "staticButtons": {
+      "data-unknown": {
+        "before": true,
+        "after": false
+      },
+      "data-na": {
+        "before": false,
+        "after": false
+      }
+    },
+    "meaning": "No change to question meaning or earlier answers; shortcut availability differs."
+  },
+  {
+    "from": "TH",
+    "to": "N106T",
+    "id": "CE-STAFF-01",
+    "staticButtons": {
+      "data-unknown": {
+        "before": true,
+        "after": false
+      },
+      "data-na": {
+        "before": true,
+        "after": false
+      }
+    },
+    "meaning": "No change to question meaning or earlier answers; shortcut availability differs."
+  },
+  {
+    "from": "TH",
+    "to": "N106T",
+    "id": "CE-NOTES-01",
+    "staticButtons": {
+      "data-unknown": {
+        "before": true,
+        "after": false
+      },
+      "data-na": {
+        "before": true,
+        "after": false
+      }
+    },
+    "meaning": "No change to question meaning or earlier answers; shortcut availability differs."
+  }
+]

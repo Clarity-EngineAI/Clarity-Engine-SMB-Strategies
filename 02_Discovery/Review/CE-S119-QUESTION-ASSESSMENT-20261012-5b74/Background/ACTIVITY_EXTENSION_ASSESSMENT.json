@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "X-booking-statusRecord",
+    "sourceContract": {
+      "id": "X-booking-statusRecord",
+      "module": "M09",
+      "branch": "booking",
+      "meaning": "statusRecord",
+      "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "booking_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+      "rule": "C10",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C10",
+      "status": "Review"
+    },
+    "question": "Where do you check the current booking?",
+    "purpose": "Find the authoritative booking record.",
+    "example": "The booking diary in our job system.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-booking-bookingRules",
+    "sourceContract": {
+      "id": "X-booking-bookingRules",
+      "module": "M09",
+      "branch": "booking",
+      "meaning": "bookingRules",
+      "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "booking_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+      "rule": "C10",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C10",
+      "status": "Review"
+    },
+    "question": "What must be agreed before a booking is confirmed?",
+    "purpose": "Understand booking rules.",
+    "example": "The date, work needed and who will attend.",
+    "note": "Reported practice; no booking made.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-booking-changeRules",
+    "sourceContract": {
+      "id": "X-booking-changeRules",
+      "module": "M09",
+      "branch": "booking",
+      "meaning": "changeRules",
+      "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "booking_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+      "rule": "C10",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C10",
+      "status": "Review"
+    },
+    "question": "What happens when a booking changes?",
+    "purpose": "Understand changes.",
+    "example": "We update the diary and confirm the new time with the customer.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-booking-cancellationRules",
+    "sourceContract": {
+      "id": "X-booking-cancellationRules",
+      "module": "M09",
+      "branch": "booking",
+      "meaning": "cancellationRules",
+      "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "booking_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+      "rule": "C10",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C10",
+      "status": "Review"
+    },
+    "question": "What happens when a booking is cancelled?",
+    "purpose": "Understand cancellation handling.",
+    "example": "We mark it cancelled and review any agreed charge.",
+    "note": "No cancellation or financial conclusion authorised.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-booking-noShowRules",
+    "sourceContract": {
+      "id": "X-booking-noShowRules",
+      "module": "M09",
+      "branch": "booking",
+      "meaning": "noShowRules",
+      "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "booking_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+      "rule": "C10",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C10",
+      "status": "Review"
+    },
+    "question": "What happens if someone does not arrive?",
+    "purpose": "Understand missed appointments.",
+    "example": "We try to contact them and record the outcome.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-booking-exceptionPath",
+    "sourceContract": {
+      "id": "X-booking-exceptionPath",
+      "module": "M09",
+      "branch": "booking",
+      "meaning": "exceptionPath",
+      "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "booking_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+      "rule": "C10",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C10",
+      "status": "Review"
+    },
+    "question": "What changes for an unusual or urgent booking?",
+    "purpose": "Find the exception route.",
+    "example": "The owner checks availability before an urgent booking is promised.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-booking-checkOwner",
+    "sourceContract": {
+      "id": "X-booking-checkOwner",
+      "module": "M09",
+      "branch": "booking",
+      "meaning": "checkOwner",
+      "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "booking_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+      "rule": "C10",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C10",
+      "status": "Review"
+    },
+    "question": "Who checks a booking or resolves uncertainty?",
+    "purpose": "Identify the responsible role.",
+    "example": "The office administrator.",
+    "note": "Reuse contact; actual authority remains separate.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-stock-statusRecord",
+    "sourceContract": {
+      "id": "X-stock-statusRecord",
+      "module": "M09",
+      "branch": "stock",
+      "meaning": "statusRecord",
+      "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "stock_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+      "rule": "C11",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C11",
+      "status": "Review"
+    },
+    "question": "Where do you check current stock or supplier availability?",
+    "purpose": "Find the authoritative stock source.",
+    "example": "Our stock system, with supplier availability checked separately.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-stock-sourceVersion",
+    "sourceContract": {
+      "id": "X-stock-sourceVersion",
+      "module": "M09",
+      "branch": "stock",
+      "meaning": "sourceVersion",
+      "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "stock_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+      "rule": "C11",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C11",
+      "status": "Review"
+    },
+    "question": "How do you know that stock or supplier information is current?",
+    "purpose": "Identify currency.",
+    "example": "The supplier list has a date. Availability still needs confirming.",
+    "note": "A date alone is not complete stock evidence.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-stock-stockChecker",
+    "sourceContract": {
+      "id": "X-stock-stockChecker",
+      "module": "M09",
+      "branch": "stock",
+      "meaning": "stockChecker",
+      "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "stock_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+      "rule": "C11",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C11",
+      "status": "Review"
+    },
+    "question": "Who checks stock and supplier details?",
+    "purpose": "Find the checker.",
+    "example": "The purchasing person.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-stock-shortage",
+    "sourceContract": {
+      "id": "X-stock-shortage",
+      "module": "M09",
+      "branch": "stock",
+      "meaning": "shortage",
+      "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "stock_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+      "rule": "C11",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C11",
+      "status": "Review"
+    },
+    "question": "What happens if the item is unavailable?",
+    "purpose": "Understand shortages.",
+    "example": "We check another supplier and ask before changing the order.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-stock-substitution",
+    "sourceContract": {
+      "id": "X-stock-substitution",
+      "module": "M09",
+      "branch": "stock",
+      "meaning": "substitution",
+      "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "stock_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+      "rule": "C11",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C11",
+      "status": "Review"
+    },
+    "question": "Who agrees a replacement item, and how is it recorded?",
+    "purpose": "Understand substitution authority.",
+    "example": "The customer agrees the alternative and we record it against the order.",
+    "note": "Described practice is not permission for a specific substitution.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-stock-returnPath",
+    "sourceContract": {
+      "id": "X-stock-returnPath",
+      "module": "M09",
+      "branch": "stock",
+      "meaning": "returnPath",
+      "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "stock_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+      "rule": "C11",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C11",
+      "status": "Review"
+    },
+    "question": "What happens if stock or a supplied item must be returned?",
+    "purpose": "Understand return handling.",
+    "example": "We record the issue and follow the supplier's return process.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-stock-reconciliation",
+    "sourceContract": {
+      "id": "X-stock-reconciliation",
+      "module": "M09",
+      "branch": "stock",
+      "meaning": "reconciliation",
+      "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "stock_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+      "rule": "C11",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C11",
+      "status": "Review"
+    },
+    "question": "How do you check the stock record against what is actually there?",
+    "purpose": "Explain reconciliation in plain words.",
+    "example": "Count the items and compare them with the stock list.",
+    "note": "A described method does not prove it was done or that records are complete.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-job-handover",
+    "sourceContract": {
+      "id": "X-job-handover",
+      "module": "M09",
+      "branch": "job",
+      "meaning": "handover",
+      "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "job_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+      "rule": "C12",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C12",
+      "status": "Review"
+    },
+    "question": "Who takes over at the next stage, and what do they need?",
+    "purpose": "Understand handover.",
+    "example": "The workshop receives the checked job sheet and required parts.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-job-changeApprover",
+    "sourceContract": {
+      "id": "X-job-changeApprover",
+      "module": "M09",
+      "branch": "job",
+      "meaning": "changeApprover",
+      "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "job_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+      "rule": "C12",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C12",
+      "status": "Review"
+    },
+    "question": "Who may agree a change to this job?",
+    "purpose": "Identify change authority.",
+    "example": null,
+    "note": "Name the person and exact limits; do not preload an approval or assume the owner controls customer decisions.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-job-acceptanceCheck",
+    "sourceContract": {
+      "id": "X-job-acceptanceCheck",
+      "module": "M09",
+      "branch": "job",
+      "meaning": "acceptanceCheck",
+      "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "job_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+      "rule": "C12",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C12",
+      "status": "Review"
+    },
+    "question": "How is the finished work checked and accepted?",
+    "purpose": "Understand completion evidence.",
+    "example": "The supervisor checks the job sheet, then the customer confirms collection.",
+    "note": "Separate fact checking from acceptance; actual evidence required before a completed claim.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-job-locationVariation",
+    "sourceContract": {
+      "id": "X-job-locationVariation",
+      "module": "M09",
+      "branch": "job",
+      "meaning": "locationVariation",
+      "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "job_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+      "rule": "C12",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C12",
+      "status": "Review"
+    },
+    "question": "Does this work change at different locations?",
+    "purpose": "Find site variation.",
+    "example": "Work at a customer's site needs a separate access arrangement.",
+    "note": "Only relevant location types or broad areas; no private address by default.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-job-jobVariation",
+    "sourceContract": {
+      "id": "X-job-jobVariation",
+      "module": "M09",
+      "branch": "job",
+      "meaning": "jobVariation",
+      "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "job_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+      "rule": "C12",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C12",
+      "status": "Review"
+    },
+    "question": "What changes for different kinds of jobs?",
+    "purpose": "Find task variation.",
+    "example": "Urgent repairs need an availability check first.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-job-statusRecord",
+    "sourceContract": {
+      "id": "X-job-statusRecord",
+      "module": "M09",
+      "branch": "job",
+      "meaning": "statusRecord",
+      "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "job_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+      "rule": "C12",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C12",
+      "status": "Review"
+    },
+    "question": "Where do you check the current job status?",
+    "purpose": "Find the authoritative status record.",
+    "example": "The job record in our system.",
+    "note": "Complete-status claims need identity, time and coverage checks.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-recurring-dueTrigger",
+    "sourceContract": {
+      "id": "X-recurring-dueTrigger",
+      "module": "M09",
+      "branch": "recurring",
+      "meaning": "dueTrigger",
+      "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "recurring_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+      "rule": "C13",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C13",
+      "status": "Review"
+    },
+    "question": "What makes this repeated work due?",
+    "purpose": "Identify the trigger.",
+    "example": "A service is due after the agreed interval.",
+    "note": "Do not invent an interval.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-recurring-nextActionRecord",
+    "sourceContract": {
+      "id": "X-recurring-nextActionRecord",
+      "module": "M09",
+      "branch": "recurring",
+      "meaning": "nextActionRecord",
+      "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "recurring_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+      "rule": "C13",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C13",
+      "status": "Review"
+    },
+    "question": "Where is the next action and due date recorded?",
+    "purpose": "Find the next-action record.",
+    "example": "In the service diary.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-recurring-owner",
+    "sourceContract": {
+      "id": "X-recurring-owner",
+      "module": "M09",
+      "branch": "recurring",
+      "meaning": "owner",
+      "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "recurring_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+      "rule": "C13",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C13",
+      "status": "Review"
+    },
+    "question": "Who is responsible for this repeated work?",
+    "purpose": "Identify the owner.",
+    "example": "The service administrator.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-recurring-pausePath",
+    "sourceContract": {
+      "id": "X-recurring-pausePath",
+      "module": "M09",
+      "branch": "recurring",
+      "meaning": "pausePath",
+      "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "recurring_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+      "rule": "C13",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C13",
+      "status": "Review"
+    },
+    "question": "What happens if the work is put on hold?",
+    "purpose": "Understand pauses.",
+    "example": "We mark it on hold and record why and when to review it.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-recurring-missedPath",
+    "sourceContract": {
+      "id": "X-recurring-missedPath",
+      "module": "M09",
+      "branch": "recurring",
+      "meaning": "missedPath",
+      "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "recurring_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+      "rule": "C13",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C13",
+      "status": "Review"
+    },
+    "question": "What happens if the work is missed or overdue?",
+    "purpose": "Understand missed work.",
+    "example": "The administrator checks the reason and agrees the next step.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-recurring-cancellationPath",
+    "sourceContract": {
+      "id": "X-recurring-cancellationPath",
+      "module": "M09",
+      "branch": "recurring",
+      "meaning": "cancellationPath",
+      "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "recurring_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+      "rule": "C13",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C13",
+      "status": "Review"
+    },
+    "question": "What happens if the repeated work is cancelled?",
+    "purpose": "Understand closure.",
+    "example": "We record the cancellation and check any remaining obligations.",
+    "note": "No cancellation or customer action authorised.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-customer-origin",
+    "sourceContract": {
+      "id": "X-customer-origin",
+      "module": "M09",
+      "branch": "customer",
+      "meaning": "origin",
+      "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "customer_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+      "rule": "C14",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C14",
+      "status": "Review"
+    },
+    "question": "How did the customer hear about the business, if known?",
+    "purpose": "Separate origin from delivery channel.",
+    "example": "Another customer recommended us.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-customer-arrival",
+    "sourceContract": {
+      "id": "X-customer-arrival",
+      "module": "M09",
+      "branch": "customer",
+      "meaning": "arrival",
+      "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "customer_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+      "rule": "C14",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C14",
+      "status": "Review"
+    },
+    "question": "How does the enquiry reach you?",
+    "purpose": "Understand the arrival route.",
+    "example": "By phone, then we record it in the job system.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-customer-customerHistory",
+    "sourceContract": {
+      "id": "X-customer-customerHistory",
+      "module": "M09",
+      "branch": "customer",
+      "meaning": "customerHistory",
+      "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "customer_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+      "rule": "C14",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C14",
+      "status": "Review"
+    },
+    "question": "Where do you keep the customer's history and preferences?",
+    "purpose": "Find current customer context.",
+    "example": "In the customer record in our job system.",
+    "note": "References only, no private contents.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-customer-nextAction",
+    "sourceContract": {
+      "id": "X-customer-nextAction",
+      "module": "M09",
+      "branch": "customer",
+      "meaning": "nextAction",
+      "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "customer_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+      "rule": "C14",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C14",
+      "status": "Review"
+    },
+    "question": "Where do you record the next customer action and when it is due?",
+    "purpose": "Find follow-up tracking.",
+    "example": "In the job record with a follow-up date.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-customer-quoteOrderClosure",
+    "sourceContract": {
+      "id": "X-customer-quoteOrderClosure",
+      "module": "M09",
+      "branch": "customer",
+      "meaning": "quoteOrderClosure",
+      "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "customer_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+      "rule": "C14",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C14",
+      "status": "Review"
+    },
+    "question": "How do you record that a quote or order is finished, cancelled or no longer active?",
+    "purpose": "Understand closure states.",
+    "example": "We mark the quote as declined or accepted and link any resulting order.",
+    "note": "Different states remain separate; no complete-ledger conclusion.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-customer-noReplyPath",
+    "sourceContract": {
+      "id": "X-customer-noReplyPath",
+      "module": "M09",
+      "branch": "customer",
+      "meaning": "noReplyPath",
+      "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "customer_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+      "rule": "C14",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C14",
+      "status": "Review"
+    },
+    "question": "What happens if the customer does not reply?",
+    "purpose": "Understand the stopping rule.",
+    "example": "We review the unanswered quote after our normal follow-up.",
+    "note": "No invented deadline or authority to contact.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-promotion-currentOffer",
+    "sourceContract": {
+      "id": "X-promotion-currentOffer",
+      "module": "M09",
+      "branch": "promotion",
+      "meaning": "currentOffer",
+      "prompt": "What do you promote now, who is it for, and how do you check the result?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "promotion_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+      "rule": "C15",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C15",
+      "status": "Review"
+    },
+    "question": "What do you promote now?",
+    "purpose": "Identify current promotional work.",
+    "example": "Seasonal servicing.",
+    "note": "Separate current work and future interest.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-promotion-audience",
+    "sourceContract": {
+      "id": "X-promotion-audience",
+      "module": "M09",
+      "branch": "promotion",
+      "meaning": "audience",
+      "prompt": "What do you promote now, who is it for, and how do you check the result?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "promotion_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+      "rule": "C15",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C15",
+      "status": "Review"
+    },
+    "question": "Who is that promotion for?",
+    "purpose": "Identify the intended group.",
+    "example": "Local households with garden equipment.",
+    "note": "Groups only; no contact list requested.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-promotion-timing",
+    "sourceContract": {
+      "id": "X-promotion-timing",
+      "module": "M09",
+      "branch": "promotion",
+      "meaning": "timing",
+      "prompt": "What do you promote now, who is it for, and how do you check the result?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "promotion_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+      "rule": "C15",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C15",
+      "status": "Review"
+    },
+    "question": "When do you promote it, and why then?",
+    "purpose": "Find timing.",
+    "example": "Before the busy spring period.",
+    "note": "No campaign scheduled.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-promotion-materials",
+    "sourceContract": {
+      "id": "X-promotion-materials",
+      "module": "M09",
+      "branch": "promotion",
+      "meaning": "materials",
+      "prompt": "What do you promote now, who is it for, and how do you check the result?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "promotion_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+      "rule": "C15",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C15",
+      "status": "Review"
+    },
+    "question": "Which materials do you use for this promotion?",
+    "purpose": "Identify references.",
+    "example": "A public service page and an email template.",
+    "note": "No automatic collection; exact use needs permission.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-promotion-reviewer",
+    "sourceContract": {
+      "id": "X-promotion-reviewer",
+      "module": "M09",
+      "branch": "promotion",
+      "meaning": "reviewer",
+      "prompt": "What do you promote now, who is it for, and how do you check the result?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "promotion_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+      "rule": "C15",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C15",
+      "status": "Review"
+    },
+    "question": "Who checks and approves the promotion before it is used?",
+    "purpose": "Find reviewers and approval roles.",
+    "example": "The owner checks the details before agreeing the wording.",
+    "note": "Split checking and authority; no publication permission.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-promotion-resultBasis",
+    "sourceContract": {
+      "id": "X-promotion-resultBasis",
+      "module": "M09",
+      "branch": "promotion",
+      "meaning": "resultBasis",
+      "prompt": "What do you promote now, who is it for, and how do you check the result?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "promotion_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+      "rule": "C15",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C15",
+      "status": "Review"
+    },
+    "question": "How do you tell whether the promotion helps?",
+    "purpose": "Find a scoped measure.",
+    "example": "We note enquiries where customers mention the promotion.",
+    "note": "Impression differs from measured effect; no causal or financial claim without evidence.",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  },
+  {
+    "id": "X-promotion-relevantVariation",
+    "sourceContract": {
+      "id": "X-promotion-relevantVariation",
+      "module": "M09",
+      "branch": "promotion",
+      "meaning": "relevantVariation",
+      "prompt": "What do you promote now, who is it for, and how do you check the result?",
+      "relevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "isTrue": "promotion_branch_relevant"
+          }
+        ]
+      },
+      "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+      "collectionGuard": "G0_MATCH",
+      "evidenceGroups": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+      "rule": "C15",
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.1",
+        "SW.2"
+      ],
+      "gapOwner": "Relevant workflow/source owner",
+      "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+      "source": "S114 C15",
+      "status": "Review"
+    },
+    "question": "What changes for another promotion or customer group?",
+    "purpose": "Understand relevant variation.",
+    "example": "Existing customers need different information from new customers.",
+    "note": "",
+    "presentation": "Ask only the missing detail for the relevant selected task/step. Replace the repeated umbrella prompt with this specific question; reuse a matching existing answer only after scope/meaning/authority checks.",
+    "state": "Review"
+  }
+]

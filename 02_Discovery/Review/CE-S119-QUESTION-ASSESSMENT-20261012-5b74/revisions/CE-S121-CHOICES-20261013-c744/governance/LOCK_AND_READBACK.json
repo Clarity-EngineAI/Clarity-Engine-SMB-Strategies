@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "lock": {
+    "owner": "CE-S121-CHOICES-20261013-c744-96113",
+    "task": "CE-DISCOVERY-CHOICES-121",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ],
+    "createdUTC": "2026-10-12T19:27:54.024273+00:00",
+    "expiresUTC": "2026-10-12T19:29:54.024885+00:00"
+  },
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "3493c857c2ffd4358cedb4578879b8fd2535856e54f574c97ca345863db8ae36",
+      "afterSha256": "1475754768fd3eb5467ea5f987d588530db4ab283058696c33af576e81e2fb89",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "0415d748a7ff0f6a29a3a586d6c0cbd32c2e77f8a4239c6322c7af3dc622782c",
+      "afterSha256": "4dad33f5a51c719c425873ec47096593dacc0a499a1252d08abca54d18a11595",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "47a919f44d724525c6374374e9f09a8b8c966df87007bb4aeb9ac0b5950778ec",
+      "afterSha256": "37d7d7f54fb4f2b053dc0961a8f93778ec14448137a2652da84ee721492db635",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "81f96ee3a2fe38cd5318250c20c7d1ea0f2caa555743a5f29d49de4565b61f6d",
+      "afterSha256": "2e22f5ff2c9bf52cc8271e47535a11cfa17fff3fa5f71947065840ed94f91327",
+      "readback": true
+    }
+  ],
+  "manifestVersion": "2.22",
+  "contextVersion": "1.21",
+  "decision": "D133",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-121-c744_MEANING_PERMISSION_CHOICES.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-121-c744_CE-R121-CHOICES.md",
+  "nextTask": "Brad answers the location-meaning and permission-design questions in DECISION_REVIEW.md; record each answer before preparing the agreed revision for acceptance review.",
+  "acceptanceConfirmed": false,
+  "choicesPending": true
+}

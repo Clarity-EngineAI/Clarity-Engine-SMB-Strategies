@@ -1,0 +1,40 @@
+--- S124/EXAMPLES_AND_CHECKS_REVIEW.md
++++ S126/EXAMPLES_AND_CHECKS_REVIEW.md
+@@ -34,11 +34,15 @@
+ 
+ Naming the tool does not connect it, change its settings, approve sending or prove that the reminder is actually sent. A proposed change to the reminder stays in the improvements record.
+ 
++## Software carries out the whole workflow
++
++In “Copy daily totals”, software reads the recorded totals and updates a summary. The respondent chooses Software only. No human performer is invented. An Office manager can separately check the summary. If the software name is unknown, keep the automatic answer and a software gap. If a person also prepares part of the work, clarify the human performer choice and retain the automatic contributions. None of these answers grants permission to connect tools or change the process.
++
+ ## A task with useful subtasks
+ 
+ In “Prepare a monthly update”, the task “Prepare the figures” contains “Collect totals” and “Compare totals with the source”. Record these inside the parent, with their own performers, inputs and checks where needed. Do not add another level below them.
+ 
+-The parent connects to “Write the update”. If the respondent says both subtasks must be finished first, record that readiness rule. If unknown, keep the parent completion gap. A source spreadsheet is used by both subtasks through one asset entry. Version 3 and version 4 remain separate versions where the respondent says they matter. A blank report template remains distinct from the completed monthly update.
++The parent connects to “Write the update”. After adding the subtasks, ask “What must be finished before this task is complete?” unless a matching rule is already recorded. Offer All subtasks / Any one / A particular combination / I don't know yet. If the respondent chooses All subtasks, link both to that parent completion rule. For a combination, name the required subtasks or results. If unknown, keep the parent completion gap. This question still applies to a single subtask or a simple sequence with no join. The answer does not create the connection to “Write the update” or confirm that the figures were checked. A source spreadsheet is used by both subtasks through one asset entry. Version 3 and version 4 remain separate versions where the respondent says they matter. A blank report template remains distinct from the completed monthly update.
+ 
+ ## Partial work and different accounts
+ 
+@@ -58,10 +62,10 @@
+ | C02 One person throughout | Record once; offer later; use task connections without a forced handover. | Covered; example above. |
+ | C03 One performer and outside checker | Keep preparation, checking and required approval distinct. | Covered; clarify count only if outside person actually performs part of the work. |
+ | C04 Several contributors in one task | Link each contribution; ask exactly who continues next. | Covered; no wholesale copy of contributors. |
+-| C05 Manual, mixed and automatic work | Several tool choices; no-software/unknown distinct; automatic contribution can have no person. | Covered; wholly automatic workflow keeps the fixed people question unresolved with an explanatory gap. |
++| C05 Manual, mixed and automatic work | Several tool choices; no-software/unknown distinct; automatic contribution can have no person. | Covered by Software only for known automatic workflows; an unknown tool stays a tool gap. Mixed work keeps human performers and automatic contributions, with checking separate. |
+ | C06 Shared tools and separate accounts | One software identity, many local uses; account records remain separate. | Covered; no inferred access. |
+ | C07 Shared assets and versions | Reuse asset, track uses/creates/updates and relevant version. | Covered; blank and completed records distinct. |
+-| C08 Useful subtasks | One parent, one smaller level, explicit internal connections and readiness rule. | Covered; no inherited universal checks. |
++| C08 Useful subtasks | One parent, one smaller level, explicit internal connections and readiness rule. | Covered by the conditional parent completion question, including one subtask or no join; reuse matching answers and keep unknown readiness open. No inherited universal checks or onward connection. |
+ | C09 Parallel work and join | Record start dependency, receiving task and all/any/combination/unknown rule. | Covered; no join inferred from display order. |
+ | C10 Conditional route | Ask the cause only when a route is added; several outgoing paths allowed. | Covered; known paths can coexist with an unknown one. |
+ | C11 Correction return | Link earlier task once, label cause, record what happens after correction. | Covered; cycles do not expand forever. |
+@@ -84,6 +88,6 @@
+ 
+ No functioning form, diagram generation, export, save/reopen, import/migration, participant or actual client/control test was performed. No rendered interface or generated diagram was visually checked. Later tests must cover the cases above, output consistency and the format/readability/accessibility requirements before those features are relied on.
+ 
+-A beginner read-through found a clear purpose, short main questions, answer space, uncertainty choices, independent completion and specific optional helper actions. This is an editorial judgement, not evidence from a participant trial. The fixed workflow performer choices do not directly include “No person”; the design preserves that gap for wholly automatic work rather than changing the requested choices or inventing a performer.
++A beginner read-through found a clear purpose, short main questions, answer space, uncertainty choices, independent completion and specific optional helper actions. This is an editorial judgement, not evidence from a participant trial. The Software only choice separates known automatic performance from unknown people. The conditional completion question makes the existing parent rule answerable without asking it twice. Fresh correction cases are recorded in the [background review](Background/REVIEW_RECORD.md).
+ 
+ [Questions](WORKFLOW_QUESTIONS_REVIEW.md). [Structure](LINKED_STRUCTURE_REVIEW.md). [Outputs](REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md). [Background checks](Background/CHECKS.json).

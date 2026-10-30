@@ -1,0 +1,109 @@
+{
+  "sourceCount": 17,
+  "sourceDefinitionOccurrences": 2447,
+  "originalFieldSets": {
+    "full": 151,
+    "ownerCurrent": 102,
+    "staffCurrent": 24,
+    "BOOST108Active": 153,
+    "BOOST112Active": 136,
+    "BOOST112Linked": 88
+  },
+  "comparisonCounts": [
+    {
+      "from": "O",
+      "to": "OH",
+      "before": 102,
+      "after": 102,
+      "unchanged": 102,
+      "differences": 0
+    },
+    {
+      "from": "T",
+      "to": "TH",
+      "before": 24,
+      "after": 24,
+      "unchanged": 24,
+      "differences": 0
+    },
+    {
+      "from": "O",
+      "to": "N106O",
+      "before": 102,
+      "after": 102,
+      "unchanged": 102,
+      "differences": 0
+    },
+    {
+      "from": "T",
+      "to": "N106T",
+      "before": 24,
+      "after": 24,
+      "unchanged": 24,
+      "differences": 0
+    },
+    {
+      "from": "B108",
+      "to": "N106B",
+      "before": 153,
+      "after": 153,
+      "unchanged": 152,
+      "differences": 1
+    },
+    {
+      "from": "B108",
+      "to": "B108H",
+      "before": 153,
+      "after": 153,
+      "unchanged": 153,
+      "differences": 0
+    },
+    {
+      "from": "B112",
+      "to": "B112H",
+      "before": 136,
+      "after": 136,
+      "unchanged": 136,
+      "differences": 0
+    },
+    {
+      "from": "L112",
+      "to": "B112H",
+      "before": 88,
+      "after": 88,
+      "unchanged": 88,
+      "differences": 0
+    },
+    {
+      "from": "N106P",
+      "to": "B108H",
+      "before": 5,
+      "after": 5,
+      "unchanged": 5,
+      "differences": 0
+    },
+    {
+      "from": "N106P",
+      "to": "B112H",
+      "before": 5,
+      "after": 5,
+      "unchanged": 4,
+      "differences": 1
+    },
+    {
+      "from": "B108",
+      "to": "B112",
+      "before": 153,
+      "after": 136,
+      "unchanged": 3,
+      "differences": 221
+    }
+  ],
+  "original160PreservationCounts": {
+    "same-definition": 9,
+    "changed-definition": 64,
+    "retired-original": 87
+  },
+  "ownerHistoricalDifferences": 53,
+  "nameControlComparisons": 4
+}

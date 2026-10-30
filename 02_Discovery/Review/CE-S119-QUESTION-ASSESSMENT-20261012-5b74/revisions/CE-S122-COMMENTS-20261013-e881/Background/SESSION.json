@@ -1,0 +1,41 @@
+{
+  "session": "CE-S122-COMMENTS-20261013-e881",
+  "restart": "CE-R122-COMMENTS-e881",
+  "task": "CE-DISCOVERY-COMMENTS-122",
+  "rel": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S122-COMMENTS-20261013-e881",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-122-e881_DISCOVERY_COMMENT_RECONCILIATION.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-122-e881_CE-R122-COMMENTS.md",
+  "shared": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ],
+  "startManifestVersion": "2.22",
+  "newManifestVersion": "2.23",
+  "newContextVersion": "1.22",
+  "decision": "D134",
+  "questionDesignAcceptance": false,
+  "blueprintAcceptance": false,
+  "clientHandlingAuthorised": false,
+  "taskStatus": "Review",
+  "reconciliationComplete": true,
+  "pendingQuestions": [
+    "R07",
+    "R08"
+  ],
+  "scopedAgreements": [
+    "R02 backup/recovery help",
+    "R04 account use/settings/access distinction",
+    "R06 behaviour before technical inference"
+  ],
+  "directionsApplied": [
+    "R03 stage/contribution/recipient map",
+    "R05 context/multiple methods with options pending",
+    "R06 software names and public reference prompts"
+  ],
+  "pendingCopy": [
+    "R01 location questions",
+    "R05 refined checking options"
+  ]
+}

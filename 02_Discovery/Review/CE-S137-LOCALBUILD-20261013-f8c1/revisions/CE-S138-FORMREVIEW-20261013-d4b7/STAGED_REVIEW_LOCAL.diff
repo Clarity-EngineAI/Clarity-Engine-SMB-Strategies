@@ -1,0 +1,1027 @@
+diff --git a/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md b/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
+index 4fb9227..3fdbf15 100644
+--- a/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
++++ b/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
+@@ -66,6 +66,18 @@ Before recommending a build, name the trigger, expected result, evidence, existi
+ 
+ **Next decision:** Try existing guidance on the next authorised discovery review before deciding whether another skill is needed.
+ 
++### CE-OPP-136-03: Opening and help checks before handover
++
++**State:** Review lead. First recorded: 13 October 2026. Build authority: NOT CONFIRMED.
++
++**Observed:** S137 recorded broad browser checks, but Brad’s next request reported a missing logo, inability to open the page and help without contact details. [S138 review](../02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md) found omitted artwork, a launch/key ordering problem and navigation issues. The screenshot was unavailable; direct inspection supports these specific findings, not the precise cause of Brad’s earlier opening failure.
++
++**Proposal/existing alternative:** Add a short opening/handover check to the existing form review template: actual logo loaded, form opened through its intended route, repeated start safe, direct-file/no-JavaScript/invalid-link help usable, actual contact displayed, and a narrow viewport inspected. Use the current checklist before considering a new skill.
++
++**Benefit:** Catch failures that leave an otherwise tested form inaccessible. Unmeasured. **Maintenance cost:** Keep launch instructions, contact and browser checks aligned with the app; avoid duplicating security tests.
++
++**Trigger/result:** A local form is ready for human inspection; report exactly which opening routes and help states were tested. **Review check:** Test a neutral record with a missing asset and occupied port, preserve existing keys/answers, and name any native opening route not checked. **Next decision:** Review this checklist addition after Brad inspects S138; no skill build is authorised.
++
+ ## Keeping this list useful
+ 
+ For a new entry record: ID/date, state, observed problem or successful method, source, proposed improvement, existing alternative, benefit, maintenance cost, trigger/result, review check and next decision. Link any agreed build scope and later results. Use Draft, Review, Approved or Superseded for assets; rejected or deferred proposals keep their Review history with a clear outcome. Do not repeatedly raise a deferred idea without new evidence or a request.
+diff --git a/00_Governance/SAVING_STATUS.md b/00_Governance/SAVING_STATUS.md
+index 1324f21..0153bc1 100644
+--- a/00_Governance/SAVING_STATUS.md
++++ b/00_Governance/SAVING_STATUS.md
+@@ -61,3 +61,10 @@ Baseline content `bd2953285975730138811f2ea4b51412456297fb`, record `3fafd285ca6
+ Dated remainder: .local runtime databases/access keys and runtime recovery, legacy image-bearing forms/two PNG sources with unconfirmed exact redistribution evidence, three navigation histories, earlier source maps/client evidence and unrelated mixed backlog remain local. No complete backup or off-device runtime recovery established. Exclusion does not cancel authority for the separate eligible source/candidate group. No failed upload so far. Source baseline two-commit sequence complete; build gets one content plus one record commit only. One next task: Brad reviews the built candidate.
+ 
+ S137 content save verified `a7ca3db4a3f1fab42b8d5e238ad54f114f2a3759` (71 named files), fresh remote clone PASS at 2026-10-13T18:31:08.215138+13:00. One final record commit follows; candidate remains Review and the dated exclusions above stay local.
++
++
++## 13 October 2026 | S138 form design/opening correction
++
++Source-only reviewed correction group prepares on codex/form-design-20261013-d4b7 under D-SAVE-130-3f82. Receipt `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_RECEIPT.md` records actual results. Prior S137 final record 04cea64640304f50f56bac8bdd7854e36b9ffc01 remains preserved.
++
++Dated remainder: new unchanged-logo binary and image-bearing visual evidence/originals; all runtime records/keys including design-review/design-blank; three historical navigation files; earlier mixed client/brand/website/trial/backlog; excluded-file off-device recovery. All stay local. No complete backup or self-contained branded restore claim. No upload failure at preparation. Next single task: Brad inspects the open form.
+diff --git a/00_Governance/Sessions/Checkpoints/2026-10-13-138-d4b7_FORM_DESIGN_REVIEW.md b/00_Governance/Sessions/Checkpoints/2026-10-13-138-d4b7_FORM_DESIGN_REVIEW.md
+new file mode 100644
+index 0000000..c44e410
+--- /dev/null
++++ b/00_Governance/Sessions/Checkpoints/2026-10-13-138-d4b7_FORM_DESIGN_REVIEW.md
+@@ -0,0 +1,23 @@
++# Clarity Engine form design checkpoint
++
++Manifest v2.39 REVIEW. Context v1.36.
++
++Completed CE-S138-FORMREVIEW-20261013-d4b7: CE-FORM-137 v1.1 REVIEW. D-REVIEW-138-d4b7 records Brad’s current instruction to review/correct the whole local form through opening and inspection. Original S137 files are preserved in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/originals/`. No client/master/publication approval inferred.
++
++Current/next: Brad inspects the revised form already opened in the Codex browser at http://127.0.0.1:8770/ and records corrections or scoped acceptance. Reopen `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command`; `START_LOCAL.command` opens the separate empty record. No blocker to local review. The service remains running for this requested inspection; no unattended schedule or external hosting.
++
++Changes: original unchanged logo; clearer layout, shorter name fields and mobile section selector; visible brad@clarityengine.co.nz contact in normal, failed-opening and offline help; Continue saves changed answers before moving; navigation starts at the top; repeated launch reuses the correct service; occupied-port failures preserve existing keys. New neutral design runtime is separate from S137 records.
++
++Checks: 32 automated API/model/export/opening checks PASS. Actual Codex browser desktop 1440 × 1000/mobile 390 × 844, logo, no overflow, keyboard, save/Continue/reload, report with nine panels and invalid-link help checked. UI console warnings/errors empty. Review `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md`; evidence `checks/RESULTS.json`. No participant, native Finder double-click/default-browser, other-browser, physical-device, full accessibility, independent security or complete backup check.
++
++Saving: reviewed source-only paths are being saved on `codex/form-design-20261013-d4b7` under D-SAVE-130-3f82; exact result belongs in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_RECEIPT.md`. Logo image, image-bearing screenshots/originals, runtime keys/records, three navigation histories and mixed backlog remain local. Separate runtime recovery and logo redistribution remain unresolved. Content stays Review. No merge/publication/settings/installations/agents.
++
++Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-138-d4b7_FORM_DESIGN_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-138-d4b7_CE-R138-FORM_REVIEW.md`.
++
++Recommended next-session model: gpt-6.1-sol.
++Reasoning level: high.
++Reason: Review the working form and information/access wording together before deciding use.
++
++Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
++
++Authority, exact findings, paths and limitations: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md and REVIEW.md. One writer/saver, root; original shared bytes snapshotted before changes. Existing root staged index empty and preserved. No agents used.
+diff --git a/00_Governance/Sessions/Prompts/2026-10-13-138-d4b7_CE-R138-FORM_REVIEW.md b/00_Governance/Sessions/Prompts/2026-10-13-138-d4b7_CE-R138-FORM_REVIEW.md
+new file mode 100644
+index 0000000..947247a
+--- /dev/null
++++ b/00_Governance/Sessions/Prompts/2026-10-13-138-d4b7_CE-R138-FORM_REVIEW.md
+@@ -0,0 +1,17 @@
++# Clarity Engine next form inspection
++
++Manifest version: 2.39 REVIEW. Task ID/status: CE-S138-FORMREVIEW-20261013-d4b7, local corrections COMPLETE, CE-FORM-137 v1.1 REVIEW.
++Objective: Brad inspects the working form and records specific corrections or scoped acceptance.
++Sources: 00_Governance/NEXT_SESSION.md, PROJECT_MANIFEST.md current header/CE-FORMREVIEW-138; 04_Memory_and_Knowledge/PROJECT_CONTEXT.md startup routes; 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md, REVIEW.md, checks/RESULTS.json, SAVE_RECEIPT.md when verified; 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md, Background/APPROVALS.md, API_CONTRACT.md and earlier S137 review preserved in originals. Check relevant CE-136 opportunities only.
++Approvals: D-REVIEW-138-d4b7 authorises these local corrections/opening; earlier D-BUILD-137-f8c1 scoped implementation; D-SAVE-130-3f82 routine saving. Candidate remains Review. No agents/new skill authority.
++Questions/blockers: none blocks local inspection. The requested attachment was unavailable, so direct live-page inspection was used. Logo remote rights and private runtime recovery remain unresolved; neither blocks local review. Client/master/remote/publication gates remain separate.
++Constraints: preserve all versions, runtime/client records and original logo proportions. No external connections/actions, live client use, installations/settings, merge/publication or implicit master approval. One writer/saver with exclusive lock; compare shared fingerprints. Keep keys/databases/binaries/image-bearing evidence and three navigation histories out of the save.
++Output/location: 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1; current correction 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7. Local form http://127.0.0.1:8770/ after OPEN_FORM.command opens current access; separate empty form START_LOCAL.command at 8771.
++Checks: 32 automated API/model/export/opening checks; in-app desktop/mobile/keyboard/save/Continue/reload/logo/no-overflow/nine-panel report/invalid-link help. Native Finder/default-browser and full participant/accessibility/recovery trials not completed. No wider claim.
++Next action: review the already open Your business section, then Before we begin and any relevant workflow/report section. Record exact corrections; do not repeat permission requests for this already authorised review scope.
++Approval gate: Brad review before client use/master adoption/remote delivery; reading a recommendation does not authorise implementation or external action.
++Recommended next-session model: gpt-6.1-sol.
++Reasoning level: high.
++Reason: Review the working form and information/access wording together before deciding use.
++
++Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/.gitignore b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/.gitignore
+index 4364cc1..55cc8cb 100644
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/.gitignore
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/.gitignore
+@@ -2,3 +2,8 @@
+ __pycache__/
+ *.pyc
+ Tests/private-runtime/
++
++# Local brand artwork and image-bearing review evidence: rights pending.
++web/assets/
++revisions/*/originals/
++revisions/*/visual/
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command
+new file mode 100755
+index 0000000..0457e0c
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command
+@@ -0,0 +1,11 @@
++#!/bin/zsh
++set -eu
++cd -- "$(dirname -- "$0")"
++ce_python="${CE_PYTHON:-$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3}"
++if [[ ! -x "$ce_python" ]]; then ce_python="$(command -v python3)"; fi
++if ! "$ce_python" launch.py --mode walkthrough; then
++  echo "The form could not open. Email Brad at brad@clarityengine.co.nz."
++  echo "Press Return to close this window."
++  read -r ce_close
++  exit 1
++fi
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md
+index 641f9b6..0d70b6d 100644
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md
+@@ -1,23 +1,18 @@
+ # Clarity Engine business discovery
+ 
+-Open `START_WALKTHROUGH.command` to inspect the completed neutral walkthrough. Open `START_LOCAL.command` for the separate blank managed record. These run only on this computer. If a record is already running, use its open browser tab; stop its terminal before starting a second copy on the same address.
++Double-click OPEN_FORM.command in Finder to open the form. It starts the form on this computer and opens the current access link. Double-click it again to return to saved answers. Once the form has opened, the launcher window can close. If it will not open, read START_HERE.html or email Brad at brad@clarityengine.co.nz. Say what you opened and what appeared; leave out passwords, access links and private answers.
+ 
+-1. Start with information choices. Fill the actual terms before asking someone to choose. Recording and AI are shown only if proposed. They do not run in this application.
+-2. Use the short route first. Open full follow-up only when useful. The original questionnaire is preserved; the updated location question and eight exact answer routes reuse the modern questions.
+-3. Add people, software and materials once. Keep separate accounts under their software. Reopen the same workflow wherever it applies to another business area.
+-4. Record tasks and one level of subtasks. Add connections explicitly. Display order does not create a connection. Keep checks, required approvals, Task finished and onward work separate.
+-5. Save answers. Then show the report and diagrams from that saved version. Correct underlying answers and save again. Earlier previews are marked as needing updates.
+-6. Clarity Engine can create assigned views. Staff receive only assigned questions and explicitly shared current context. An owner can receive a selected workflow copy, including its linked people, software/accounts and materials. Their corrections remain a separate returned statement. Review them before making a specific master correction.
+-7. Diagram downloads are off for assigned views. Clarity Engine can enable selected workflows for a particular owner/client view. SVG and PNG downloads include every panel, an index and matching written information in a ZIP file. Selected PDF includes the text; all-workflow PDF downloads are packaged together.
++START_WALKTHROUGH.command opens the same separate populated record. START_LOCAL.command opens a separate empty form. These revised launchers preserve all earlier S137 walkthrough and blank records.
+ 
+-Use a different browser or profile to test an assigned view. Opening its link changes that browser's sign-in. Access links work only on this computer. Treat links like keys; do not send them or put them in project files. Browser saving and screenshots cannot be prevented.
++1. Read the information-use details and make each choice separately. The empty managed form needs its actual terms set first with Save proposed terms. Permission to review is separate from permission to change tools or business records.
++2. Start with the business, experience, people and existing tools. Answer what you know; leave unknown answers for later.
++3. Use the section list, or the section selector on a narrow screen. Continue saves changed answers before moving. Use Save answers before closing the tab.
++4. Add shared people, tools and materials once. Reuse them in each relevant workflow. Record actual tasks, checks, approvals and handovers; display order does not create a connection.
++5. Prepare reports and diagrams from a saved version. After changing answers, regenerate outputs before relying on them. Earlier versions are kept.
++6. Assigned views contain only the specifically assigned questions/workflows/context. Reopen their latest assigned access link in a separate browser/profile. Returns remain separate until reviewed; downloads start off. The managed launcher is for the local Clarity Engine reviewer.
+ 
+-Saving is explicit and local, using a managed SQLite record with earlier versions. Staff and assigned-owner returns have separate versions. Conflicting saves are kept for review. Recovery copies support only this candidate's `ce-managed-1` JSON format. Restoring creates a new version and resets current permission choices. Historical HTML forms are preserved; they are not automatically imported or converted.
++Nothing is sent automatically. This computer must be running; links cannot be opened from another device. Recovery copies and access links need a protected location. Runtime files/keys stay in .local/ and are excluded from GitHub. Local bearer links are not identity verification or a remote client service. Previously downloaded files/screenshots cannot be recalled.
+ 
+-Runtime records and keys stay in `.local/`, excluded from Git saving. Agree a protected destination and retention before real use. This candidate provides no remote access, identity-verified client authentication, cloud sync, AI processing, recording, sending or system automation. No live client use is authorised.
++The existing Python runtime is used; no installation is automatic. PDF/PNG require the existing bundled rendering tools and licensed Liberation Sans font. The local logo retains its original bytes and proportions; its binary is excluded from Git saving while exact redistribution rights remain unresolved. A source-only restore needs that local artwork for the logo.
+ 
+-Any free-text restriction holds output or shared-copy preparation until a precise permitted subset is reviewed. Use “None” in the terms only if it has been checked. Staff sharing choices remain separate from owner/business authority. Output permissions are checked before combining records.
+-
+-The application uses existing Python and browser tools. PDF and PNG need the already bundled ReportLab/Pillow and licensed Liberation Sans font. The launchers use the available Codex runtime, with a Python fallback. Missing converters or unsupported font characters produce a clear error; SVG/text remain available. Nothing is installed automatically.
+-
+-[Internal review and checks](REVIEW.md). [Scope and authority](Background/APPROVALS.md).
++[Internal review and checks](REVIEW.md). [Original implementation scope](Background/APPROVALS.md). [Current correction scope](revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md). Client use, adoption, remote hosting and publication remain separate decisions.
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md
+index a380093..f7511b6 100644
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md
+@@ -1,40 +1,11 @@
+-# Clarity Engine local form build review
++# Clarity Engine current form review
+ 
+-Asset CE-FORM-137 v1.0. Status REVIEW. Session CE-S137-LOCALBUILD-20261013-f8c1. Date 13 October 2026, Pacific/Auckland. Approval authority Brad Friis. Build authority D-BUILD-137-f8c1, from the current pasted request; exact scope in Background/REQUEST.txt. This candidate does not adopt the whole S118 blueprint or unseen historical variants.
++CE-FORM-137 v1.1 REVIEW. Updated 13 October 2026, Pacific/Auckland. Approval authority Brad Friis.
+ 
+-The working local candidate is built. Inspect the separate walkthrough using START_WALKTHROUGH.command, or use START_LOCAL.command for the blank managed record. Both use the same reusable form and code. The existing forms, client records and historical versions were preserved.
++Current design/opening review: [S138 review](revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md). Open OPEN_FORM.command for the separate populated record, or START_LOCAL.command for an empty record. Current form is available on this computer at http://127.0.0.1:8770/ after opening its access link.
+ 
+-## What works
++Original S137 v1.0 review and source are preserved in revisions/CE-S138-FORMREVIEW-20261013-d4b7/originals/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/. Earlier implementation authority D-BUILD-137-f8c1 stays scoped. D-REVIEW-138-d4b7 authorises the current corrections, not adoption/client use/publication.
+ 
+-- Business-first short route and preserved full follow-up. Personal AI experience remains separate from business-wide use. Relevant sales, marketing and people-process additions follow the coverage review.
+-- Initially empty per-use choices and actual terms before collection; unknown, unanswered, explicit No, declined, deferred and conflicting answers stay distinct. Actual review limits start empty, without a sample observation.
+-- Shared people, software, separate accounts, materials and workflow identities. Each task records contributions, local material use/version, checks, required approvals and actual approval evidence separately.
+-- One subtask level; all/any/combination/unknown completion rule; Task finished as a separate confirmation. Explicit next, parallel, conditional, related, return, finished and unknown paths; join rules and several handovers.
+-- Local managed saving, earlier versions, separate staff/owner returns, conflicting-save preservation and supported-format recovery. Restoration resets permission choices. Eight exact full-follow-up routes reopen current answers; location wording uses the current approved distinction. Original wording remains in full-questions.json and the untouched baseline.
+-- Server-enforced assigned questions, private owner data absent from staff responses/history/exports, separate staff confidentiality choices, revocation and downloads off by default. Explicit owner workflow assignments are filtered copies, including only selected workflows and their linked records. Off-scope links become a labelled scope gap in the assigned copy; originals remain unchanged. Returns never silently replace the master.
+-- Reports, findings, proposed plan/scope/risk review and diagrams from one permitted answer version. Current practice and proposals stay separate. Shared usage and unlinked entries are shown. No savings, approval or implementation is invented.
+-- Selected/all/report diagram actions in SVG, PNG and PDF, including all required panels, keys, text and source versions. Large workflows split into task, parent/subtask and explicit-connection panels. Preview failures retain the last preview with a needs-updating label. Unsupported rendering characters fail clearly instead of disappearing.
+-
+-## Checks and evidence
+-
+-- 18 API/model checks: Tests/API_RESULTS.json and final-api-run.txt. Covers canary privacy, assigned boundaries, workflow-copy corrections, consent, revocation, downloads, malformed input, version/conflict/recovery, stable links and conservative legacy support.
+-- Nine export checks: final-output-run.txt and test_outputs.py. Covers selected/all/empty packages, source parity, escaped hostile text, every recorded panel/key/text, partial workflows, proposed risk fields, PNG/PDF and Māori macrons. Unsupported glyphs are held.
+-- Browser checks: Tests/browser-final/RESULTS.json. Chrome desktop 1440 × 1000 and emulated mobile 390 × 844; empty review limits, nine permitted diagram panels, keyboard field/scroll access, no page errors or external requests, no horizontal overflow and eight actual downloads. An additional actual-browser check edited an explicitly assigned owner workflow, returned its separate version and confirmed the master stayed unchanged. Earlier bounded helper smoke checks exercised two accounts, subtasks, separate staff saving and stale previews.
+-- All pages of representative 21-page workflow and 29-page report PDFs rendered and inspected in contact sheets; text bounds pass in Tests/PDF_LAYOUT_CHECKS.json. Diagram detail and interface desktop/mobile inspected. The all-workflow packages were opened and checked for complete index/panels/text; browser output parity is recorded in FINAL_CHECKS.json.
+-- All 17 protected baseline paths match their starting hashes: Background/SOURCE_PRESERVATION.json. Root Git index and unrelated work are preserved. Source baseline was saved before implementation, with a fresh remote restore.
+-
+-## Limits and next review
+-
+-Only this computer is supported. Assigned links are revocable bearer access for the local review, not identity verification or a remote client service. Use separate browser profiles for independent roles. `.local/` contains runtime records and keys and is excluded from Git. The walkthrough uses neutral facts and simulated choices only; no participant permission or live client data is established by it.
+-
+-No participant, physical mobile device, Safari/Firefox, screen-reader, full accessibility/PDF-UA, physical print, independent penetration or real account/control trial. Backup testing is limited to scoped Git restore and local SQLite reopen, not complete off-device runtime recovery. Earlier HTML families are not imported automatically. Free-text restrictions hold the affected preparation; precise rule-based subset processing needs its own reviewed design. Previously downloaded copies/screenshots cannot be recalled. Earlier preview persistence is within the open browser session; exported files carry their own source versions.
+-
+-The generated plan organises recorded proposals and prerequisites for review. It does not establish measured benefit, a delivery estimate or commercial scope. No actual AI, recording, external action, connection, deployment, publication or merge was enabled. New wording, styling and implementation remain Review.
+-
+-One next task: Brad inspects the working candidate and records corrections or scoped acceptance. Do not repeat the decisions already authorised in Background/REQUEST.txt. Client use, master adoption, remote delivery and implementation of recommendations remain separate gates.
+-
+-Recommended next-session model: gpt-6.1-sol.
+-Reasoning level: high.
+-Reason: Review confidentiality, workflow meaning and matching exports together before deciding use.
++Next: Brad reviews the working form. Model: gpt-6.1-sol, high, to assess the form and information/access wording together.
+ 
+ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_HERE.html b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_HERE.html
+new file mode 100644
+index 0000000..d6bb019
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_HERE.html
+@@ -0,0 +1,8 @@
++<!doctype html>
++<html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open business discovery | Clarity Engine</title><link rel="stylesheet" href="web/style.css"></head>
++<body><header class="masthead"><a class="brand" href="START_HERE.html"><img src="web/assets/clarity-engine-logo.png" width="1987" height="2048" alt=""><span>Clarity Engine</span></a><span class="masthead-label">Business discovery</span></header>
++<main class="welcome"><p class="eyebrow">Get started</p><h1>Let’s look at how your business works.</h1><p class="lead">Start with your business, your people and the tools you already use. Then look at the work you would like to improve.</p>
++<ol class="opening-steps"><li><strong>Open the form folder in Finder.</strong><br>Use the folder that contains this page.</li><li><strong>Double-click OPEN_FORM.command.</strong><br>It starts the form on this computer and opens it in your browser. You can close the small terminal window once the form has opened.</li><li><strong>Work through the sections at your own pace.</strong><br>Save answers before closing. Double-click OPEN_FORM.command again whenever you want to return.</li></ol>
++<p>For a separate empty form, open START_LOCAL.command.</p>
++<div class="offline-help"><h2>Having trouble opening it?</h2><p>Email Brad at <a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a>. Say what you opened and what appeared. Leave out passwords, access links and private answers.</p><p class="small">This form runs only on this computer. It cannot be opened from a different device. If you were given an assigned form, use the latest access link from Clarity Engine.</p></div></main>
++<footer><span>Clarity Engine · Business discovery</span><a href="mailto:brad@clarityengine.co.nz">Help: brad@clarityengine.co.nz</a></footer></body></html>
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_LOCAL.command b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_LOCAL.command
+index b05a391..b0104a1 100755
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_LOCAL.command
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_LOCAL.command
+@@ -3,4 +3,9 @@ set -eu
+ cd -- "$(dirname -- "$0")"
+ ce_python="${CE_PYTHON:-$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3}"
+ if [[ ! -x "$ce_python" ]]; then ce_python="$(command -v python3)"; fi
+-exec "$ce_python" server.py --open
++if ! "$ce_python" launch.py --mode blank; then
++  echo "The form could not open. Email Brad at brad@clarityengine.co.nz."
++  echo "Press Return to close this window."
++  read -r ce_close
++  exit 1
++fi
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_WALKTHROUGH.command b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_WALKTHROUGH.command
+index 486365d..0457e0c 100755
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_WALKTHROUGH.command
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_WALKTHROUGH.command
+@@ -3,4 +3,9 @@ set -eu
+ cd -- "$(dirname -- "$0")"
+ ce_python="${CE_PYTHON:-$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3}"
+ if [[ ! -x "$ce_python" ]]; then ce_python="$(command -v python3)"; fi
+-exec "$ce_python" walkthrough.py
++if ! "$ce_python" launch.py --mode walkthrough; then
++  echo "The form could not open. Email Brad at brad@clarityengine.co.nz."
++  echo "Press Return to close this window."
++  read -r ce_close
++  exit 1
++fi
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/launch.py b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/launch.py
+new file mode 100644
+index 0000000..9868f91
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/launch.py
+@@ -0,0 +1,114 @@
++"""Start or reopen the isolated design review, without logging access keys."""
++import argparse
++import fcntl
++import hashlib
++import json
++import os
++from pathlib import Path
++import subprocess
++import sys
++import time
++import urllib.error
++import urllib.request
++import webbrowser
++
++ROOT = Path(__file__).resolve().parent
++CONTACT = 'brad@clarityengine.co.nz'
++
++
++def record_path(mode):
++    return ROOT / '.local' / ('design-review.sqlite3' if mode == 'walkthrough' else 'design-blank.sqlite3')
++
++
++def health(port, data):
++    # Ignore proxy configuration: local access and its key must stay on loopback.
++    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
++    try:
++        with opener.open(f'http://127.0.0.1:{port}/health', timeout=1) as response:
++            status = json.load(response)
++        return status == {'application': 'clarity-discovery', 'version': '1.1',
++                          'record_id': hashlib.sha256(str(data.resolve()).encode()).hexdigest()}
++    except (OSError, ValueError, urllib.error.URLError):
++        return False
++
++
++def seed(store):
++    """Populate a separate neutral record once; never replace existing answers."""
++    if store.record()['revision'] != 0 or store.record()['answers']:
++        return
++    import model
++    record = json.loads((ROOT / 'Tests/neutral-record.json').read_text())
++    record['answers']['business.name'] = {'state': 'answered', 'value': 'Harbour Workshop'}
++    record['answers'].pop('ai.tried', None)
++    record['answers']['summary.limits'] = {'state': 'unanswered', 'value': ''}
++    record['review']['limits'] = ''
++    store.set('terms', dict(information='general business and workflow descriptions',
++        purpose='reviewing the discovery record, findings and diagrams', readers='Clarity Engine local reviewer',
++        storage='This computer in the separate walkthrough record',
++        retention='Until this local review is complete; agree retention before real use', restrictions='None',
++        help=f'Brad Friis · {CONTACT}', alternatives='Discuss a question with Brad before answering',
++        proposed=['notes', 'sharing']))
++    store.save(model.validate(record), 0)
++
++
++def serve(mode, port):
++    from server import make_server
++    server = make_server(record_path(mode), port)
++    if mode == 'walkthrough':
++        seed(server.app.store)
++    print(f'Clarity Engine is ready at http://127.0.0.1:{port}/', flush=True)
++    try:
++        server.serve_forever()
++    finally:
++        server.server_close()
++
++
++def launch(mode, port, open_browser=True):
++    data = record_path(mode)
++    data.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
++    with (data.parent / f'{mode}.launch-lock').open('a') as lock:
++        os.chmod(lock.name, 0o600)
++        # Serialise simultaneous double-clicks before checking or starting a service.
++        fcntl.flock(lock, fcntl.LOCK_EX)
++        if not health(port, data):
++            log_path = data.parent / f'{mode}.launch.log'
++            with log_path.open('ab') as log:
++                os.chmod(log_path, 0o600)
++                child = subprocess.Popen([sys.executable, str(Path(__file__).resolve()),
++                    '--serve', '--mode', mode, '--port', str(port)], cwd=ROOT,
++                    stdin=subprocess.DEVNULL, stdout=log, stderr=log, start_new_session=True)
++            for _ in range(40):
++                if health(port, data):
++                    break
++                if child.poll() is not None:
++                    raise RuntimeError(f'The form could not start. Another service may be using address {port}. '
++                        f'Your saved answers were kept. Email {CONTACT} for help.')
++                time.sleep(.1)
++            else:
++                raise RuntimeError(f'The form did not become ready. Keep your files and email {CONTACT}.')
++        key = data.with_suffix('.admin-key').read_text().strip()
++        if open_browser:
++            webbrowser.open(f'http://127.0.0.1:{port}/access?key={key}')
++    print(f'Clarity Engine form ready: http://127.0.0.1:{port}/')
++    print('Reopen OPEN_FORM.command to return. Your saved answers are kept.')
++    return port
++
++
++if __name__ == '__main__':
++    os.umask(0o077)
++    parser = argparse.ArgumentParser(description='Open Clarity Engine business discovery')
++    parser.add_argument('--mode', choices=['walkthrough', 'blank'], default='walkthrough')
++    parser.add_argument('--port', type=int)
++    parser.add_argument('--serve', action='store_true')
++    parser.add_argument('--no-open', action='store_true')
++    args = parser.parse_args()
++    port = args.port if args.port is not None else (8770 if args.mode == 'walkthrough' else 8771)
++    try:
++        if args.serve:
++            serve(args.mode, port)
++        else:
++            launch(args.mode, port, not args.no_open)
++    except (OSError, RuntimeError) as error:
++        print(f'Clarity Engine: {error}', file=sys.stderr)
++        print(f'Help: Brad Friis · {CONTACT}', file=sys.stderr)
++        sys.exit(1)
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md
+new file mode 100644
+index 0000000..38acfda
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md
+@@ -0,0 +1,11 @@
++# Clarity Engine form correction scope
++
++Session CE-S138-FORMREVIEW-20261013-d4b7. Asset CE-FORM-137 v1.1 REVIEW. Date 13 October 2026, Pacific/Auckland. Brad Friis is approval authority.
++
++D-REVIEW-138-d4b7: current direct request authorises local design review and corrections through opening and inspecting the working form, including missing logo and concrete help contact details. Preserve original source/version and records. No client release, master adoption, publication, merge, installation, settings change or parallel agents. Earlier D-BUILD-137-f8c1 and D-SAVE-130-3f82 remain scoped authorities.
++
++Recommendation: restrained existing charcoal/paper/lime palette, original unchanged logo, readable section layout, visible saving/help, a section selector on small screens and practical opening/reopening. Trade-off: local runtime still must be running; this does not provide remote hosting.
++
++Source routes: S137 REVIEW.md, README.md, Background/APPROVALS.md, API_CONTRACT.md and RENDERING_AND_RIGHTS.md; manifest D82 confirms corrected contact brad@clarityengine.co.nz; S106 background/SPECIFICATION.md names original logomark. User screenshot was not available in this turn; current page was inspected directly. No participant trial claimed.
++
++One writer/saver: root. Original byte copies and hashes preserved here. Runtime records/keys and logo-bearing binaries/screenshots remain local while redistribution rights are unresolved. Source-only eligible saving remains authorised separately.
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/INCLUSION.json b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/INCLUSION.json
+new file mode 100644
+index 0000000..f760f82
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/INCLUSION.json
+@@ -0,0 +1,45 @@
++{
++  "task": "CE-S138-FORMREVIEW-20261013-d4b7",
++  "status": "REVIEW",
++  "authority": "D-SAVE-130-3f82",
++  "branch": "codex/form-design-20261013-d4b7",
++  "baseline": "04cea64640304f50f56bac8bdd7854e36b9ffc01",
++  "paths": [
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/launch.py",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_LOCAL.command",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_WALKTHROUGH.command",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_HERE.html",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/.gitignore",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_opening.py",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/AUTHORITY.md",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/ORIGINAL_HASHES.json",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/automated.txt",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/RESULTS.json",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_PREFLIGHT.json",
++    "00_Governance/Sessions/Checkpoints/2026-10-13-138-d4b7_FORM_DESIGN_REVIEW.md",
++    "00_Governance/Sessions/Prompts/2026-10-13-138-d4b7_CE-R138-FORM_REVIEW.md",
++    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
++    "00_Governance/SAVING_STATUS.md",
++    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
++    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/INCLUSION.json"
++  ],
++  "rights_privacy": "Project-authored reusable source, neutral test evidence and reviewed handovers. Existing routing content retains prior clearance; new passages contain no client answers. Logo payload and image-bearing evidence excluded. No credentials, private runtime, purchased font or external configuration.",
++  "exclusions": [
++    "web/assets/clarity-engine-logo.png and image-bearing screenshots: unresolved exact redistribution rights",
++    "All .local databases, keys, logs and recovery",
++    "This revision originals/ snapshots including the three historical navigation files",
++    "00_Governance/PROJECT_MANIFEST.md, NEXT_SESSION.md, NEXT_SESSION_MANIFEST.md held local by prior direct instruction",
++    "Unrelated website/brand/client/trial/history/mixed backlog and external configuration"
++  ],
++  "restore_limit": "Exact source-only remote restore does not recover local logo artwork, runtime answers/keys or full background evidence. Not a full backup.",
++  "checks": "32 automated local checks; actual in-app desktop/mobile/save/reopen/nine-panel/invalid-link help. Native opening route and full accessibility/participant/security/backup not trialled.",
++  "sequence": "One content commit, verify each path and fresh remote restore; one final receipt-record commit; stop after two. No merge/publication/settings/agents."
++}
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/ORIGINAL_HASHES.json b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/ORIGINAL_HASHES.json
+new file mode 100644
+index 0000000..9d5ebdf
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/ORIGINAL_HASHES.json
+@@ -0,0 +1,18 @@
++{
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html": "3efe066c99f0ca4b296489a06f47ff23498241fb4d687cd23dde4d033bdd30a4",
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css": "f2e335992962fd9768d02e02bdf904766a7f52c9eb430571df92cd1bf9310bc2",
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js": "adc386f33fa75f690b38a9bf5ee17fc8223c2c95a4ab861ca1e70868ca20cd95",
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py": "f98767b297f42c03334288225c0eb16e1c2a8389be6fe41792037a0864a43f4c",
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/walkthrough.py": "d79f38534a3c5dff0d2fd4c91b591e81cbe12aabc44ba3014f79bb2165cdfa98",
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_LOCAL.command": "c548a80c541570a505b4f55599840d4f8544705a657d20749d0ea3754e4d6839",
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/START_WALKTHROUGH.command": "326d3350744c1dbcbaafb3b18bb4949703f2ac44d7aae89d1b5021caa752fed1",
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md": "e0c9f4d65822c40836cafbb2c3b0c35a693cf7b8a6117ec23d9cccf2b3150b43",
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md": "ec938d46f418d97855a01f16cef8eaa1f30c66dc5198d0c510493c325b1e4fa7",
++  "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/.gitignore": "3f41958e750085e0e785bb24b956e3a86781ded9633e0a45b8b0ff99a8ddbf48",
++  "00_Governance/PROJECT_MANIFEST.md": "f9f3d8723574ab34c522090740c3278b085d2f8417d71b5fd4c7b0a6cb7e70b1",
++  "00_Governance/NEXT_SESSION.md": "bffff3b793bf742065b718d10610ab4cdc05cd9c187df85839b0622668a6b37c",
++  "00_Governance/NEXT_SESSION_MANIFEST.md": "1602d61ec282c660861a88b99ff2feb1ffba0d727e19fded6cb2812464be285b",
++  "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "8849752fab6ffa1fbccc35c319cb35a5a0775392fa7032a00cd98aeb4b48d29a",
++  "00_Governance/SAVING_STATUS.md": "b18ee5025a3de9ec5bd5bbfff21466e42888b88f2e11e6dfb2cbc30907a18eec",
++  "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": "2c3005b066b37a8bcc8f7f9231ee5b5feb13ad57a5f526d08f3305aa4398d1af"
++}
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md
+new file mode 100644
+index 0000000..97028ee
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md
+@@ -0,0 +1,39 @@
++# Clarity Engine form design and opening review
++
++Asset CE-FORM-137 v1.1. Status REVIEW. Session CE-S138-FORMREVIEW-20261013-d4b7. Date 13 October 2026, Pacific/Auckland. Authority Brad Friis; local correction scope D-REVIEW-138-d4b7. Original source and earlier decisions are preserved. This is a local correction, not master adoption or client release.
++
++## Outcome
++
++The form is open in the Codex browser, showing Your business. Use OPEN_FORM.command to reopen it. The new loopback service stays running independently of the launcher window. It can be restarted the same way after a computer restart. OPEN_FORM.command and START_WALKTHROUGH.command use the separate neutral design record on port 8770; START_LOCAL.command uses a separate empty design record on 8771. Earlier walkthrough/blank runtime files and the earlier service remain unchanged. Assigned views retain their existing role/permission boundaries; use the latest assigned link, not the managed launcher.
++
++## Findings and corrections
++
++| Finding | Correction and reason |
++| --- | --- |
++| Header used typed lettering without the actual logo. | Original Logomark_Black_MASTER.png copied byte-for-byte, displayed with the Clarity Engine name on light paper; no recolour or replacement. Local logo serving is explicitly allowlisted. |
++| Opening depended on a running terminal and its original browser session. A second start failed; make_server replaced the key before discovering an occupied port. | Reopen checks the exact local record/service, starts a detached loopback process when needed and opens a fresh access link. The socket now binds before any key/record creation. Duplicate start cannot invalidate the first service. |
++| Help said to contact Clarity Engine without details, including when the form could not open. | Confirmed D82 contact brad@clarityengine.co.nz is visible in navigation/footer, errors, invalid-link page, no-JavaScript message, local-file opening help, launcher failures and offline START_HERE.html. No phone number was invented. |
++| Narrow layout used a long horizontal list with hidden sections. | A labelled section selector shows every available section. Desktop keeps readable vertical navigation and a clear active section. |
++| Setup, instructions and questions competed visually. | Restrained paper/white/charcoal layout, clear section count and heading, quieter setup disclosure, readable information summary, consistent form spacing and visible Save answers. Existing palette is adapted for this candidate only. |
++| A business name occupied a large paragraph box. | Short identity/location answers use single-line fields. Existing multiline values keep a textarea so line breaks are preserved. |
++| Continue could move away with answers still unsaved, and navigation could retain a previous section’s scroll position. | Continue saves changed answers and only moves after success. Failed saves retain the current section. Section navigation returns to the top. Header saving and before-close warnings remain. |
++
++Recommendation: use this restrained form direction for Brad’s next inspection. Main trade-off: the local runtime is still required; the form is not available on another device. Existing browser fonts avoid a new font dependency; this does not approve unfinished master styling.
++
++## Checks and boundaries
++
++32 automated tests pass: existing 18 API/model and nine export checks plus five opening/security regression checks. Actual in-app browser checks cover desktop/mobile, unchanged logo, no horizontal overflow, keyboard order, Continue save/reload, restoration of the neutral answer after testing, report regeneration with nine panels and readable invalid-link help. Five screenshot files are held locally in visual/. Native Finder double-click and default-browser dispatch were not trialled. Launcher start/reopen were exercised without browser dispatch; the form itself was opened and checked through Codex.
++
++The requested attachment was not available in this turn. Assessment used source and direct live-page inspection. No participant/full accessibility/physical device/independent security or complete off-device recovery trial. Existing setup terms still require their separate Save proposed terms action. No AI processing, recording, connection, sending, client record change, installation, publication or merge.
++
++Logo redistribution evidence is still unresolved, so the binary and image-bearing screenshots stay local. Source-only Git saving is not a self-contained branded restore or full backup. Runtime records/access keys, original snapshots, three historical navigation files and mixed backlog remain local. Source code and neutral check records are separately eligible for routine saving.
++
++## Next action
++
++Brad inspects the working form and records corrections or scoped acceptance. Review before client use/master adoption/remote delivery remains the gate. Reopening the form does not accept proposals or authorise external changes.
++
++Recommended next-session model: gpt-6.1-sol.
++Reasoning level: high.
++Reason: Review the working form and information/access wording together before deciding use.
++
++Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_PREFLIGHT.json b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_PREFLIGHT.json
+new file mode 100644
+index 0000000..071195d
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/SAVE_PREFLIGHT.json
+@@ -0,0 +1,19 @@
++{
++  "time": "2026-10-13T19:36:24.382986+13:00",
++  "account": "Clarity-EngineAI",
++  "private": true,
++  "pages": false,
++  "workflows": 0,
++  "runs": 0,
++  "webhooks": 0,
++  "deployments": 0,
++  "connections": "Complete external App inventory unavailable; no configuration changes. Prior SonarCloud exclusion is dated evidence.",
++  "refs": {
++    "refs/heads/codex/local-form-20261013-f8c1": "04cea64640304f50f56bac8bdd7854e36b9ffc01",
++    "refs/heads/codex/routine-saving-20261013-3f82": "b8a15990bc161e6ef46646962f48150375bd3171",
++    "refs/heads/codex/the-machine-diagram-20261010": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
++    "refs/heads/main": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
++  },
++  "root_staged_paths": [],
++  "local_hooks": []
++}
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/RESULTS.json b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/RESULTS.json
+new file mode 100644
+index 0000000..e9b6cb0
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/RESULTS.json
+@@ -0,0 +1,34 @@
++{
++  "task": "CE-S138-FORMREVIEW-20261013-d4b7",
++  "time": "2026-10-13T19:43:07.302349+13:00",
++  "automated": {
++    "passed": 32,
++    "log": "checks/automated.txt"
++  },
++  "browser": {
++    "surface": "Codex in-app browser",
++    "desktop": [
++      1440,
++      1000
++    ],
++    "mobile": [
++      390,
++      844
++    ],
++    "logo_loaded": true,
++    "horizontal_overflow": false,
++    "keyboard": "business-name input -> answer-status select",
++    "save_continue_reopen": "changed neutral answer saved at version 2, reopened, original restored at version 3",
++    "report_panels": 9,
++    "invalid_link_help": "HTML with email and opening instructions",
++    "console_errors_warnings": [],
++    "section_scroll": 0
++  },
++  "launch": "Repeated --no-open launches reuse same service. Service restarted once with same SQLite record during this task. Native Finder/default-browser dispatch untested.",
++  "limits": [
++    "No requested screenshot attachment available",
++    "No participant/full accessibility/physical device/other browser/security audit",
++    "No full backup or excluded runtime restore",
++    "Logo and screenshots local-only rights pending"
++  ]
++}
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/automated.txt b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/automated.txt
+new file mode 100644
+index 0000000..7f9daf1
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/checks/automated.txt
+@@ -0,0 +1,11 @@
++.../Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py:354: ResourceWarning: unclosed <socket.socket [closed] fd=6, family=2, type=1, proto=6>
++  obj, end = self.scan_once(s, idx)
++ResourceWarning: Enable tracemalloc to get the object allocation traceback
++..................../Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py:346: ResourceWarning: unclosed <socket.socket [closed] fd=6, family=2, type=1, proto=6>
++  prerequisites = [{"reference": g["reference"], "reason": g["detail"], "state": g["state"],
++ResourceWarning: Enable tracemalloc to get the object allocation traceback
++.........
++----------------------------------------------------------------------
++Ran 32 tests in 11.126s
++
++OK
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py
+index 388df1b..416120c 100644
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py
+@@ -1,5 +1,5 @@
+ """Clarity Engine isolated loopback application. Run with Python 3, no installs."""
+-import argparse, copy, hashlib, hmac, http.cookies, json, os, secrets, sqlite3, threading, time, webbrowser
++import argparse, copy, hashlib, html, hmac, http.cookies, json, os, secrets, sqlite3, threading, time, webbrowser
+ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
+ from pathlib import Path
+ from urllib.parse import parse_qs, urlparse
+@@ -114,6 +114,9 @@ class App:
+         filtered['answers']={};filtered['improvements']=[];filtered['review']=dict(corrections='',limits='',next='')
+         return filtered
+ 
++def opening_help(message):
++    return '<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open your form | Clarity Engine</title><link rel="stylesheet" href="/style.css"></head><body><header class="masthead"><a class="brand" href="/"><img src="/assets/clarity-engine-logo.png" width="1987" height="2048" alt=""><span>Clarity Engine</span></a></header><main class="welcome"><p class="eyebrow">Business discovery</p><h1>Let’s get your form open.</h1><p>' + html.escape(message) + '</p><p>If this is your managed form on this computer, reopen OPEN_FORM.command in the form folder. If you were given assigned questions, ask Brad for your latest access link.</p><p>Email <a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a>. Say what you clicked and what appeared. Leave out passwords, access links and private answers.</p><p class="small">Brad Friis · Clarity Engine</p></main></body></html>'
++
+ class Handler(BaseHTTPRequestHandler):
+     server_version='ClarityEngineLocal/1'
+     def log_message(self,*args):pass # Never write answer or access-link data to logs.
+@@ -127,7 +130,7 @@ class Handler(BaseHTTPRequestHandler):
+         if not s or s['expires']<time.time():raise PermissionError('Open your current Clarity Engine access link to continue.')
+         if s['id']:
+             a=self.server.app.store.assignment(s['id'])
+-            if not a or not a['active']:raise PermissionError('This access link has been withdrawn. Ask Clarity Engine for help.')
++            if not a or not a['active']:raise PermissionError('This access link has been withdrawn. Email brad@clarityengine.co.nz for help.')
+         else:a=None
+         return s,a
+     def body(self):
+@@ -145,8 +148,14 @@ class Handler(BaseHTTPRequestHandler):
+         if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{app.port}']:raise PermissionError('This request came from another website.')
+         if path=='/access' and not write:
+             sid=app.login(q.get('key',[''])[0])
+-            if not sid:raise PermissionError('This access link is invalid or withdrawn.')
++            if not sid:return self.send(403,opening_help('This access link is invalid or has been withdrawn.'),'text/html; charset=utf-8')
+             return self.send(303,b'','text/plain',{'Location':'/','Set-Cookie':f'ce_session_{app.port}={sid}; HttpOnly; SameSite=Strict; Path=/'})
++        if path=='/health' and not write:
++            return self.send(200,{'application':'clarity-discovery','version':'1.1','record_id':tokenhash(str(store.path.resolve()))})
++        if path=='/assets/clarity-engine-logo.png' and not write:
++            logo=ROOT/'web/assets/clarity-engine-logo.png'
++            if not logo.is_file():return self.send(404,{'error':'Logo unavailable. Email brad@clarityengine.co.nz.'})
++            return self.send(200,logo.read_bytes(),'image/png')
+         if path in ['/','/app.js','/style.css'] and not write:
+             name={'/':'index.html','/app.js':'app.js','/style.css':'style.css'}[path];mime={'/':'text/html; charset=utf-8','/app.js':'text/javascript; charset=utf-8','/style.css':'text/css; charset=utf-8'}[path]
+             return self.send(200,(ROOT/'web'/name).read_bytes(),mime)
+@@ -249,12 +258,16 @@ class Handler(BaseHTTPRequestHandler):
+         except Conflict as e:self.send(409,{'error':str(e)})
+         except (ValueError,TypeError,KeyError,OverflowError) as e:self.send(400,{'error':str(e) if isinstance(e,ValueError) else 'The submitted record is incomplete or invalid. The previous save remains available.'})
+         except (ImportError,RuntimeError) as e:self.send(503,{'error':'This output is unavailable: '+str(e)+'. Previous saved answers are unchanged.'})
+-        except Exception:self.send(500,{'error':'This action could not finish. Saved answers remain available. Ask Clarity Engine for help.'})
++        except Exception:self.send(500,{'error':'This action could not finish. Saved answers remain available. Email brad@clarityengine.co.nz for help.'})
+     def do_GET(self):self.run_dispatch()
+     def do_POST(self):self.run_dispatch(True)
+ 
+ def make_server(path,port):
+-    app=App(path,port);server=ThreadingHTTPServer(('127.0.0.1',port),Handler);app.port=server.server_port;server.app=app;return server
++    server=ThreadingHTTPServer(('127.0.0.1',port),Handler)
++    try:server.app=App(path,server.server_port)
++    except Exception:
++        server.server_close();raise
++    return server
+ if __name__=='__main__':
+     os.umask(0o077);parser=argparse.ArgumentParser(description='Clarity Engine local managed discovery');parser.add_argument('--port',type=int,default=8765);parser.add_argument('--data',type=Path,default=ROOT/'.local/record.sqlite3');parser.add_argument('--open',action='store_true');args=parser.parse_args();server=make_server(args.data,args.port)
+     if args.open:webbrowser.open(f'http://127.0.0.1:{server.server_port}/access?key={server.app.admin_key}')
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_opening.py b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_opening.py
+new file mode 100644
+index 0000000..2b08e99
+--- /dev/null
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_opening.py
+@@ -0,0 +1,85 @@
++"""Opening and recovery checks using isolated neutral records."""
++from pathlib import Path
++import tempfile
++import threading
++import unittest
++import urllib.error
++import urllib.request
++
++import launch
++import server
++
++
++class OpeningTests(unittest.TestCase):
++    def setUp(self):
++        self.temp = tempfile.TemporaryDirectory()
++        self.data = Path(self.temp.name) / 'record.sqlite3'
++        self.http = server.make_server(self.data, 0)
++        self.thread = threading.Thread(target=self.http.serve_forever, daemon=True)
++        self.thread.start()
++        self.port = self.http.server_port
++        self.opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
++
++    def tearDown(self):
++        self.http.shutdown()
++        self.thread.join()
++        self.http.server_close()
++        self.http.app.store.db.close()
++        self.temp.cleanup()
++
++    def request(self, path):
++        return self.opener.open(f'http://127.0.0.1:{self.port}{path}')
++
++    def test_reopen_health_has_no_keys_or_answers_and_checks_record(self):
++        self.assertTrue(launch.health(self.port, self.data))
++        self.assertFalse(launch.health(self.port, self.data.with_name('other.sqlite3')))
++        with self.request('/health') as response:
++            body = response.read().decode()
++        self.assertNotIn(self.http.app.admin_key, body)
++        self.assertNotIn(str(self.data), body)
++        self.assertNotIn('answers', body)
++        with self.assertRaises(urllib.error.HTTPError) as blocked:
++            self.request('/api/record')
++        self.assertEqual(blocked.exception.code, 403)
++        blocked.exception.close()
++
++    def test_duplicate_start_preserves_existing_key_and_record(self):
++        before = self.data.with_suffix('.admin-key').read_bytes()
++        with self.assertRaises(OSError):
++            server.make_server(self.data, self.port)
++        self.assertEqual(before, self.data.with_suffix('.admin-key').read_bytes())
++        self.assertEqual(self.http.app.store.record()['revision'], 0)
++
++    def test_invalid_link_shows_readable_help_without_authenticating(self):
++        with self.assertRaises(urllib.error.HTTPError) as blocked:
++            self.request('/access?key=invalid-neutral-value')
++        error = blocked.exception
++        try:
++            self.assertEqual(error.code, 403)
++            self.assertIn('text/html', error.headers['Content-Type'])
++            text = error.read().decode()
++            self.assertIn('brad@clarityengine.co.nz', text)
++            self.assertIn('OPEN_FORM.command', text)
++            self.assertNotIn('Set-Cookie', error.headers)
++            self.assertEqual(len(self.http.app.sessions), 0)
++        finally:
++            error.close()
++
++    def test_logo_exact_bytes_and_static_allowlist(self):
++        with self.request('/assets/clarity-engine-logo.png') as response:
++            self.assertEqual(response.headers['Content-Type'], 'image/png')
++            self.assertEqual(response.read(), (server.ROOT / 'web/assets/clarity-engine-logo.png').read_bytes())
++        for path in ['/.local/record.sqlite3', '/assets/../server.py']:
++            with self.assertRaises(urllib.error.HTTPError) as blocked:
++                self.request(path)
++            self.assertEqual(blocked.exception.code, 403)
++            blocked.exception.close()
++
++    def test_help_escapes_untrusted_text(self):
++        html = server.opening_help('<script>bad</script>')
++        self.assertNotIn('<script>', html)
++        self.assertIn('&lt;script&gt;', html)
++
++
++if __name__ == '__main__':
++    unittest.main()
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js
+index 8b81373..97a8fa0 100644
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js
+@@ -2,7 +2,7 @@
+ (() => {
+   const $ = id => document.getElementById(id);
+   const sections = [
+-    ['agreement','Information choices','Agree how information may be used before recording answers.'],
++    ['agreement','Before we begin','Choose how your information may be used. Then we’ll start with your business.'],
+     ['business','Your business','Start with the business and the people it serves.'],
+     ['ai','Experience with AI','Tell us what you and the business have tried. AI is software that can help with work such as writing. It can make mistakes.'],
+     ['people','People and responsibilities','Record people or teams once. A role is enough unless a name is needed.'],
+@@ -26,13 +26,13 @@
+   const E = (tag, text, cls) => { const e=document.createElement(tag); if(text!==undefined)e.textContent=text; if(cls)e.className=cls; return e; };
+   const textInput = (value,onChange,kind='text') => { const e=E(kind==='textarea'?'textarea':'input'); if(kind!=='textarea')e.type=kind; e.value=value??''; e.addEventListener('input',()=>onChange(e.value)); return e; };
+   const action = (text,fn,secondary=true) => {const b=E('button',text,secondary?'secondary':''); b.type='button'; b.addEventListener('click',fn);return b;};
+-  function announce(message,error=false){const n=$('notice');n.textContent=message;n.classList.toggle('error',error);n.hidden=false;}
++  function announce(message,error=false){const n=$('notice');n.replaceChildren(E('span',message));if(error){n.append(E('span',' Need help? Email '),helpLink());}n.classList.toggle('error',error);n.hidden=false;}
+   function markDirty(){dirty=true; $('save-state').textContent='Unsaved changes'; $('save').disabled=false;const output=document.querySelector('.output');if(output&&lastReport)paintReport(output);}
+   function admin(){return session?.role==='admin';}
+   function answer(id){return record.answers[id]??{state:'unanswered',value:''};}
+   function condition(f){if(!f.when)return true;const a=record.answers[f.when.id]||record.context?.[f.when.id];if(!a)return !admin();const v=Array.isArray(a.value)?a.value:[a.value];return a.state==='answered'&&f.when.values.some(x=>v.includes(x));}
+   function readyTerms(terms){return ['information','purpose','readers','storage','retention','restrictions','help','alternatives'].every(k=>typeof terms?.[k]==='string'&&terms[k].trim());}
+-  async function api(path,body){const options=body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)};const response=await fetch(path,options);let data;try{data=await response.json();}catch{throw new Error('The response could not be read. Your answers remain on this screen.');}if(!response.ok){const message=data.error||data.message||'This action could not be completed.';const error=new Error(response.status===409?'Another saved version exists. Your changes have been kept for review. Reload only after preserving the work shown here. '+message:message);error.status=response.status;throw error;}return data;}
++  async function api(path,body){const options=body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)};let response;try{response=await fetch(path,options);}catch{throw new Error('The local form stopped responding. Keep this tab open and reopen OPEN_FORM.command. Unsaved answers are still shown here.');}let data;try{data=await response.json();}catch{throw new Error('The response could not be read. Your answers remain on this screen.');}if(!response.ok){const message=data.error||data.message||'This action could not be completed.';const error=new Error(response.status===409?'Another saved version exists. Your changes have been kept for review. Reload only after preserving the work shown here. '+message:message);error.status=response.status;throw error;}return data;}
+   function select(value,options,onChange){const e=E('select');for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const opt=E('option',t);opt.value=v;e.append(opt);}e.value=value??'';if(e.selectedIndex<0){const old=E('option','Recorded value: '+value);old.value=value;e.prepend(old);e.value=value;}e.addEventListener('change',()=>onChange(e.value));return e;}
+   function multi(value,options,onChange){const wrap=E('div',undefined,'choices');const selected=Array.isArray(value)?value:[];for(const o of options){const [v,t]=Array.isArray(o)?o:[o,o];const l=E('label',undefined,'choice');const c=E('input');c.type='checkbox';c.checked=selected.includes(v);c.addEventListener('change',()=>{const next=[...wrap.querySelectorAll('input:checked')].map(x=>x.value);onChange(next);});c.value=v;l.append(c,E('span',t));wrap.append(l);}return wrap;}
+   function fieldBox(label,control,hint='',stableId=''){const isMulti=control.classList.contains('choices');const box=E(isMulti?'fieldset':'div',undefined,'field');const id=stableId||'input-'+uid();control.id=id;const lab=E(isMulti?'legend':'label',label);if(!isMulti)lab.htmlFor=id;box.append(lab);if(hint){const h=E('p',hint,'hint');h.id=id+'-hint';control.setAttribute('aria-describedby',h.id);box.append(h);}box.append(control);return box;}
+@@ -40,23 +40,23 @@
+     const update=value=>{if(Array.isArray(value)&&value.includes("I don't know yet")&&value.length>1)value=a.value?.includes("I don't know yet")?value.filter(v=>v!=="I don't know yet"):["I don't know yet"];record.answers[f.id]={state:value===''||(Array.isArray(value)&&!value.length)?'unanswered':'answered',value};markDirty();if(f.type==='select'||f.type==='multi')render();};
+     if(f.type==='select')control=select(a.value,[['','Choose an answer'],...(f.options||[])],update);
+     else if(f.type==='multi')control=multi(a.value,f.options||[],update);
+-    else control=textInput(a.value,update,'textarea');
++    else control=textInput(a.value,update,['business.name','business.base','business.other_area','business.location_other'].includes(f.id)&&!String(a.value||'').includes('\n')?'text':'textarea');
+     if(f.type==='multi'){const fs=E('fieldset');const lg=E('legend',f.label);fs.append(lg);if(f.hint)fs.append(E('p',f.hint,'hint'));fs.append(control);box.append(fs);}else{const lab=E('label',f.label);lab.htmlFor=id;control.id=id;box.append(lab);if(f.hint){const hint=E('p',f.hint,'hint');hint.id=id+'-hint';control.setAttribute('aria-describedby',hint.id);box.append(hint);}box.append(control);}
+     const st=E('div',undefined,'state-control'),sl=E('label','Answer status');const ss=select(a.state,states,value=>{record.answers[f.id]={state:value,value:f.id.startsWith('consent.')&&f.id!=='consent.restrictions'&&value!=='answered'?'':a.value};markDirty();render();});ss.id=id+'-state';sl.htmlFor=ss.id;st.append(sl,ss);box.append(st);return box;
+   }
+   function availableSections(){return sections.filter(([id])=>id==='agreement'||(session.editable_workflows&&['people','tools','work'].includes(id))||(id==='downloads'&&session.role==='owner'&&session.assignment?.downloads)||(admin()&&['work','people','tools','frustrations','summary','access'].includes(id))||session.fields.some(f=>f.section===id));}
+-  function navigation(){const nav=$('navigation');nav.replaceChildren();availableSections().forEach(([id,title],index)=>{const b=action('',()=>go(id));b.append(E('span',String(index+1).padStart(2,'0'),'number'),E('span',title));b.className='';if(current===id)b.setAttribute('aria-current','step');nav.append(b);});}
+-  function go(id){if(dirty&&current==='summary'&&id!=='summary')announce('You have unsaved corrections. Save answers when you are ready.');current=id;render();$('content').focus();}
+-  function render(){if(!record)return;const focus=document.activeElement;const focusKey=focus?.dataset.focusKey;const focusId=focus?.id;document.querySelectorAll('[data-object-id]').forEach(d=>{if(d.open)openObjects.add(d.dataset.objectId);else openObjects.delete(d.dataset.objectId);});navigation();const main=$('content');main.replaceChildren();const selected=sections.find(x=>x[0]===current)||sections[0];const header=E('div',undefined,'section-top');header.append(E('p',admin()?'Managed by Clarity Engine':'Your assigned questions','eyebrow'),E('h1',selected[1]),E('p',selected[2],'lead'));main.append(header);
++  function navigation(){const nav=$('navigation');nav.replaceChildren();const chooser=$('section-select');chooser.replaceChildren();availableSections().forEach(([id,title],index)=>{const option=E('option',String(index+1).padStart(2,'0')+' · '+title);option.value=id;option.selected=current===id;chooser.append(option);const b=action('',()=>go(id));b.append(E('span',String(index+1).padStart(2,'0'),'number'),E('span',title));b.className='';if(current===id)b.setAttribute('aria-current','step');nav.append(b);});}
++  function go(id){if(dirty&&current==='summary'&&id!=='summary')announce('You have unsaved corrections. Save answers when you are ready.');current=id;render();$('content').focus({preventScroll:true});window.scrollTo(0,0);}
++  function render(){if(!record)return;const focus=document.activeElement;const focusKey=focus?.dataset.focusKey;const focusId=focus?.id;document.querySelectorAll('[data-object-id]').forEach(d=>{if(d.open)openObjects.add(d.dataset.objectId);else openObjects.delete(d.dataset.objectId);});navigation();const main=$('content');main.replaceChildren();const selected=sections.find(x=>x[0]===current)||sections[0];const header=E('div',undefined,'section-top');header.append(E('p','Section '+String(availableSections().findIndex(x=>x[0]===current)+1).padStart(2,'0')+' of '+availableSections().length+(admin()?' · Business discovery':' · Your assigned questions'),'eyebrow'),E('h1',selected[1]),E('p',selected[2],'lead'));main.append(header);
+     if(current==='agreement'){renderAgreement(main);}else if(!permittedCollection){main.append(E('div','First complete the information choices and save them. Questions wait until the proposed handling is clear and notes and saved answers have a Yes.','inline-note'),action('Go to information choices',()=>go('agreement')));return;}
+     else if(current==='access'&&admin()){renderAccess(main);}else{if(!admin()&&record.context&&Object.keys(record.context).length){const context=E('details',undefined,'terms');context.append(E('summary','Information shared for your assigned questions'));context.append(E('p','Approved source version '+record.source_revision+'. This context is separate from your answers.','small'));for(const [id,a] of Object.entries(record.context)){const label=session.context_labels?.[id]||session.fields.find(f=>f.id===id)?.label||session.context_labels?.[id]||({'business.name':'Business name','business.work':'What the business does','business.areas':'Relevant business areas','people.roles':'People and roles','work.ordinary':'Ordinary work','tools.overview':'Existing tools'})[id]||'Shared background';context.append(E('h3',label),E('p',Array.isArray(a.value)?a.value.join(', '):a.value||'No answer provided','readonly'));}main.append(context);}const fields=session.fields.filter(f=>f.section===current&&condition(f));const visible=route==='short'?fields.filter(f=>!f.followup):fields;const form=E('div',undefined,'form-fields');visible.forEach(f=>form.append(question(f)));main.append(form);if(route==='short'&&fields.some(f=>f.followup)){const d=E('details',undefined,'full-followup');d.dataset.objectId='followup-'+current;d.append(E('summary','More detail when useful'));fields.filter(f=>f.followup).forEach(f=>d.append(question(f)));main.append(d);}
+       if(current==='downloads'&&!admin()){const row=E('div',undefined,'actions');for(const format of ['pdf','png','svg'])row.append(action('Download '+format.toUpperCase(),()=>download('/api/diagram?workflow=all&format='+format)));main.append(row,E('p','Only explicitly permitted workflows are included, with matching written information.','small'));}if(admin()||session.editable_workflows){if(current==='people')renderPeople(main);if(current==='tools')renderTools(main);if(current==='work')renderWorkflows(main);}if(admin()){if(current==='frustrations')renderImprovements(main);if(current==='summary')renderSummary(main);}
+     }
+-    const list=availableSections(),index=list.findIndex(x=>x[0]===current);const tail=E('div',undefined,'section-actions');if(index>0)tail.append(action('Previous',()=>go(list[index-1][0])));else tail.append(E('span'));if(index<list.length-1)tail.append(action('Continue',()=>go(list[index+1][0]),false));main.append(tail);document.querySelectorAll('[data-object-id]').forEach(d=>d.open=openObjects.has(d.dataset.objectId));if(focusKey)document.querySelector('[data-focus-key="'+CSS.escape(focusKey)+'"]')?.focus();else if(focusId)document.getElementById(focusId)?.focus();
++    const list=availableSections(),index=list.findIndex(x=>x[0]===current);const tail=E('div',undefined,'section-actions');if(index>0)tail.append(action('Previous',()=>go(list[index-1][0])));else tail.append(E('span'));if(index<list.length-1)tail.append(action('Continue',async()=>{if(dirty){await save();if(dirty)return;}go(list[index+1][0]);},false));main.append(tail);document.querySelectorAll('[data-object-id]').forEach(d=>d.open=openObjects.has(d.dataset.objectId));if(focusKey)document.querySelector('[data-focus-key="'+CSS.escape(focusKey)+'"]')?.focus();else if(focusId)document.getElementById(focusId)?.focus();
+   }
+-  function renderAgreement(main){const terms=admin()?session.terms:session.assignment?.terms||session.terms;const intro=E('div',undefined,'consent-copy');intro.append(E('p',`Clarity Engine proposes to use ${terms?.information||'[information]'} for ${terms?.purpose||'[purpose]'}.`),E('p','We will explain who may use or read it, how it will be used, where it will be kept and for how long.'),E('p','Choose Yes, No or Discuss first for each proposed use. A blank answer or Discuss first means that use waits. No means we will not use it that way.'));main.append(intro);
+-    if(admin()){const d=E('details',undefined,'terms');d.open=!readyTerms(terms);d.append(E('summary','Set the proposed information use'));const copy={...(terms||{})};for(const [key,label] of [['information','Information proposed'],['purpose','Purpose'],['readers','Who may use or read it'],['storage','Where it will be kept'],['retention','For how long'],['restrictions','Restrictions and excluded uses'],['help','Help contact'],['alternatives','Available alternatives']])d.append(fieldBox(label,textInput(copy[key],v=>{copy[key]=v;},'textarea'),key==='restrictions'?'Use None only if checked. Additional restrictions hold output preparation until Clarity Engine reviews the permitted scope.':''));d.append(fieldBox('Proposed uses',multi(copy.proposed||['notes','sharing'],[['notes','Notes and saved answers'],['recording','Recording'],['ai','AI processing'],['sharing','Sharing']],v=>{copy.proposed=v;})));d.append(action('Save proposed terms',async()=>{if(dirty){announce('Save your current answers before changing the proposed terms.',true);return;}try{await api('/api/terms',{terms:copy});session=await api('/api/session');record=session.record;reportFailed=true;permittedCollection=readyTerms(session.terms)&&answer('consent.notes').value==='Yes'&&answer('consent.notes').state==='answered';dirty=false;updateSaveState();render();announce('Proposed terms saved. Ask for each relevant choice separately.');}catch(e){announce(e.message,true);}},false));main.append(d);}
+-    if(readyTerms(terms)){const d=E('div',undefined,'terms');d.append(E('h2','How your information will be handled'));const dl=E('dl');for(const [key,label] of [['readers','Readers'],['storage','Kept at'],['retention','Keeping period'],['restrictions','Restrictions'],['help','Help contact'],['alternatives','Alternatives']]){dl.append(E('dt',label),E('dd',terms[key]||'Not agreed yet'));}d.append(dl);main.append(d);session.fields.filter(f=>f.section==='agreement'&&condition(f)).forEach(f=>main.append(question(f)));}else main.append(E('p','The proposed information, readers, storage, keeping period, restrictions, help contact and alternatives must be filled in before permission is requested.','inline-note'));
++  function renderAgreement(main){const terms=admin()?session.terms:session.assignment?.terms||session.terms;const start=E('div',undefined,'start-note');start.append(E('p','Tell us about your business, the tools you use and how work gets done.'),E('p','Continue saves your changes. Use Save answers before closing.'));main.append(start);const intro=E('div',undefined,'consent-copy');intro.append(E('p',readyTerms(terms)?`Clarity Engine proposes to use ${terms.information} for ${terms.purpose}.`:'Clarity Engine must first explain what information is needed, who can see it and how long it will be kept.'),E('p','For each use, choose Yes, No or Discuss first. An empty answer or Discuss first means that use waits. No means it will not happen.'));main.append(intro);
++    if(admin()){const d=E('details',undefined,'terms');d.open=!readyTerms(terms);d.append(E('summary','Clarity Engine setup: information use'));const copy={...(terms||{})};for(const [key,label] of [['information','Information proposed'],['purpose','Purpose'],['readers','Who may use or read it'],['storage','Where it will be kept'],['retention','For how long'],['restrictions','Restrictions and excluded uses'],['help','Help contact'],['alternatives','Available alternatives']])d.append(fieldBox(label,textInput(copy[key],v=>{copy[key]=v;},'textarea'),key==='restrictions'?'Use None only if checked. Additional restrictions hold output preparation until Clarity Engine reviews the permitted scope.':''));d.append(fieldBox('Proposed uses',multi(copy.proposed||['notes','sharing'],[['notes','Notes and saved answers'],['recording','Recording'],['ai','AI processing'],['sharing','Sharing']],v=>{copy.proposed=v;})));d.append(action('Save proposed terms',async()=>{if(dirty){announce('Save your current answers before changing the proposed terms.',true);return;}try{await api('/api/terms',{terms:copy});session=await api('/api/session');record=session.record;reportFailed=true;permittedCollection=readyTerms(session.terms)&&answer('consent.notes').value==='Yes'&&answer('consent.notes').state==='answered';dirty=false;updateSaveState();render();announce('Proposed terms saved. Ask for each relevant choice separately.');}catch(e){announce(e.message,true);}},false));main.append(d);}
++    if(readyTerms(terms)){const d=E('div',undefined,'terms');d.append(E('h2','How your information will be handled'));const dl=E('dl');for(const [key,label] of [['readers','Readers'],['storage','Kept at'],['retention','Keeping period'],['restrictions','Restrictions'],['help','Help contact'],['alternatives','Alternatives']]){dl.append(E('dt',label),E('dd',key==='help'&&terms[key]==='Clarity Engine'?'Brad Friis · brad@clarityengine.co.nz':terms[key]||'Not agreed yet'));}d.append(dl);main.append(d);session.fields.filter(f=>f.section==='agreement'&&condition(f)).forEach(f=>main.append(question(f)));}else main.append(E('p','The proposed information, readers, storage, keeping period, restrictions, help contact and alternatives must be filled in before permission is requested.','inline-note'));
+     main.append(E('p','Owner answers stay private by default. Staff receive only explicitly approved sections. A name recorded in a workflow gives no access. This local record is maintained by Clarity Engine.','small'));}
+   function updateSaveState(){ $('save-state').textContent=dirty?'Unsaved changes':'Saved version '+record.revision;$('save').disabled=saving||!dirty;$('record-info').textContent='Version '+record.revision+' · '+(admin()?'Clarity Engine managed record':'Assigned record');}
+   function objectFields(parent,obj,specs){const grid=E('div',undefined,'grid-fields');for(const s of specs){if(s.when&&!s.when(obj))continue;const changed=v=>{obj[s.key]=v;if(s.change)s.change(v,obj);markDirty();if(s.refresh)render();};let c;if(s.type==='select')c=select(obj[s.key],[['',s.empty||'Choose or leave unknown'],...(typeof s.options==='function'?s.options():s.options)],changed);else if(s.type==='multi')c=multi(obj[s.key],typeof s.options==='function'?s.options():s.options,changed);else if(s.type==='check'){c=E('input');c.type='checkbox';c.checked=!!obj[s.key];c.addEventListener('change',()=>changed(c.checked));}else c=textInput(obj[s.key],changed,s.type||'textarea');c.dataset.focusKey=uiId(obj)+'-'+s.key;const box=fieldBox(s.label,c,s.hint,'edit-'+uiId(obj)+'-'+s.key);if(s.type==='multi')c.querySelectorAll('input').forEach((input,index)=>input.dataset.focusKey=uiId(obj)+'-'+s.key+'-'+index);if(s.wide||s.type==='multi')box.classList.add('wide');grid.append(box);}parent.append(grid);}
+@@ -85,7 +85,7 @@
+     nested.append(E('h3','Required approval'));objectFields(nested,t.approval,[{key:'who',label:'Who must approve the next action?'},{key:'action',label:'What requires approval?'},{key:'wait',label:'What must wait?'},{key:'evidence',label:'Has approval actually been obtained? Record the evidence, date and scope.',hint:'A required approval does not mean it has been obtained.'}]);
+     collection(nested,'Handovers',t.handovers,()=>({recipient:'',receives:'',next:''}),(hp,h)=>objectFields(hp,h,[{key:'recipient',label:'Who receives the work?',type:'select',options:people},{key:'receives',label:'What does this recipient receive?'},{key:'next',label:'What do they do next?'}]),'Add a handover only when work changes hands. Add each recipient separately.');}
+   function renderImprovements(main){collection(main,'Proposed improvements',record.improvements,()=>({title:'',workflow:'',task:'',type:'',dependency:'',effort:'',complexity:'',value:'',uncertainty:'',risk:'',exposure:'',access:'',incorrect:'',external:'',cost:'',failure:'',safeguards:'',human_checks:'',fallback:'',approvals:'',included:'',excluded:'',state:'proposed'}),(p,o)=>{objectFields(p,o,[{key:'title',label:'Possible improvement',type:'text'},{key:'workflow',label:'Related workflow',type:'select',options:workflows,refresh:true},{key:'task',label:'Related task',type:'select',options:()=>tasks(record.workflows.find(w=>w.id===o.workflow)||{tasks:[]})},{key:'type',label:'Possible approach',type:'select',options:['process','existing tool','AI','automation'],refresh:true},{key:'dependency',label:'Setup tasks and prerequisites first'},{key:'effort',label:'Estimated effort',hint:'Label estimates and measurements. Do not invent savings.'},{key:'complexity',label:'Complexity'},{key:'value',label:'Expected value and basis'},{key:'uncertainty',label:'What is uncertain?'},{key:'risk',label:'Risk and consequences'},{key:'included',label:'Included work'},{key:'excluded',label:'Excluded work'}]);if(['AI','automation'].includes(o.type)){p.append(E('h3','Review before enabling'));objectFields(p,o,[{key:'exposure',label:'What information could be exposed?'},{key:'access',label:'What access would be needed?'},{key:'incorrect',label:'What if the output is wrong?'},{key:'external',label:'What external actions could occur?'},{key:'cost',label:'Cost and limits'},{key:'failure',label:'What could fail?'},{key:'safeguards',label:'Safeguards'},{key:'human_checks',label:'Human checks'},{key:'fallback',label:'Fallback arrangements'},{key:'approvals',label:'Required approvals and matters awaiting agreement'}]);}p.append(E('p','This is a recommendation. It does not authorise implementation, spending or external actions.','small'));},'Discovery → findings → recommended project plan → proposed implementation scope and risk review. Process and existing-tool improvements may be the best fit.');}
+-  function renderSummary(main){record.review??={corrections:'',limits:'',next:''};if(!session.fields.some(f=>f.section==='summary'))objectFields(main,record.review,[{key:'corrections',label:'Does this show how the work happens? What is missing or wrong?',wide:true,hint:'Correct the underlying answers in the relevant section. Keep conflicting statements for clarification.'},{key:'limits',label:'What was not checked or could not be seen?',wide:true,hint:'Record what you could not check and how that limits the result.'},{key:'next',label:'Next step and who will follow it up',wide:true}]);const buttons=E('div',undefined,'actions');const output=E('div',undefined,'output');paintReport(output);buttons.append(action('Show permitted report and diagrams',async()=>{if(dirty){announce('Save your answers before preparing outputs. This keeps the report, plan and diagrams on the same answer version.',true);return;}try{const result=await api('/api/report');lastReport=result;reportFailed=false;paintReport(output);}catch(e){reportFailed=true;paintReport(output);announce(e.message+' The last successful preview, if any, remains below and needs updating.',true);}},false));main.append(buttons,output);const exports=E('div',undefined,'collection');exports.append(E('h2','Clarity Engine output actions'),E('p','Exports use permitted saved answers. Client downloads are off unless enabled for a particular client and workflow. Browser saving and screenshots cannot be prevented.','hint'));const wSelect=select('all',[['all','All permitted workflows'],...workflows()],()=>{});exports.append(fieldBox('Workflow diagrams',wSelect));const row=E('div',undefined,'actions');for(const format of ['pdf','png','svg'])row.append(action('Download '+format.toUpperCase(),()=>download('/api/diagram?workflow='+encodeURIComponent(wSelect.value)+'&format='+format)));row.append(action('Matching written information',()=>download('/api/diagram?workflow='+encodeURIComponent(wSelect.value)+'&format=text')));exports.append(row);const reports=E('div',undefined,'actions');reports.append(action('Report PDF',()=>download('/api/report?format=pdf')),action('Report HTML',()=>download('/api/report?format=html')));exports.append(reports);main.append(exports);const recovery=E('section',undefined,'collection');recovery.append(E('h2','Clarity Engine recovery copy'),E('p','Keep a recovery copy in the agreed protected location. Only this candidate’s ce-managed-1 format can be reopened here. Older HTML forms remain unchanged.','hint'));recovery.append(action('Save managed recovery copy',()=>download('/api/backup')));const file=E('input');file.type='file';file.accept='.json,application/json';recovery.append(fieldBox('Reopen a managed recovery copy',file));recovery.append(action('Check and restore selected file',async()=>{if(dirty){announce('Save the current work before restoring a file.',true);return;}const source=file.files[0];if(!source){announce('Choose the recovery file first.',true);return;}if(source.size>8*1024*1024){announce('This file is too large. Keep it and ask Clarity Engine for help.',true);return;}try{const incoming=JSON.parse(await source.text());if(incoming.schema!=='ce-managed-1')throw Error('This file format is not supported. Keep the original and ask Clarity Engine for help.');const restored=await api('/api/import',{revision:record.revision,record:incoming});record=restored.record;dirty=false;permittedCollection=false;current='agreement';updateSaveState();render();announce(restored.message||'Restored as a new version. Agree current information choices again.');}catch(e){announce(e.message,true);}}));main.append(recovery);const history=E('section',undefined,'collection');history.append(E('h2','Earlier saved answers'));history.append(action('Show saved versions',async()=>{try{const data=await api('/api/history');const list=Array.isArray(data)?data:(data.history||data.revisions||[]);const host=E('div');for(const h of list){const revision=typeof h==='number'?h:h.revision;const line=E('div',undefined,'assignment');line.append(E('p','Version '+revision+(h.created?' · '+h.created:'')),action('Restore as a new version',async()=>{if(dirty){announce('Save the current work before restoring an earlier version.',true);return;}try{const response=await api('/api/restore',{revision:record.revision,target:revision});record=response.record;dirty=false;permittedCollection=answer('consent.notes').value==='Yes';updateSaveState();render();announce('Earlier answers restored as a new version. Review permissions again before any further use.');}catch(e){announce(e.message,true);}}));host.append(line);}history.append(host);}catch(e){announce(e.message,true);}}));main.append(history);}
++  function renderSummary(main){record.review??={corrections:'',limits:'',next:''};if(!session.fields.some(f=>f.section==='summary'))objectFields(main,record.review,[{key:'corrections',label:'Does this show how the work happens? What is missing or wrong?',wide:true,hint:'Correct the underlying answers in the relevant section. Keep conflicting statements for clarification.'},{key:'limits',label:'What was not checked or could not be seen?',wide:true,hint:'Record what you could not check and how that limits the result.'},{key:'next',label:'Next step and who will follow it up',wide:true}]);const buttons=E('div',undefined,'actions');const output=E('div',undefined,'output');paintReport(output);buttons.append(action('Show permitted report and diagrams',async()=>{if(dirty){announce('Save your answers before preparing outputs. This keeps the report, plan and diagrams on the same answer version.',true);return;}try{const result=await api('/api/report');lastReport=result;reportFailed=false;paintReport(output);}catch(e){reportFailed=true;paintReport(output);announce(e.message+' The last successful preview, if any, remains below and needs updating.',true);}},false));main.append(buttons,output);const exports=E('div',undefined,'collection');exports.append(E('h2','Clarity Engine output actions'),E('p','Exports use permitted saved answers. Client downloads are off unless enabled for a particular client and workflow. Browser saving and screenshots cannot be prevented.','hint'));const wSelect=select('all',[['all','All permitted workflows'],...workflows()],()=>{});exports.append(fieldBox('Workflow diagrams',wSelect));const row=E('div',undefined,'actions');for(const format of ['pdf','png','svg'])row.append(action('Download '+format.toUpperCase(),()=>download('/api/diagram?workflow='+encodeURIComponent(wSelect.value)+'&format='+format)));row.append(action('Matching written information',()=>download('/api/diagram?workflow='+encodeURIComponent(wSelect.value)+'&format=text')));exports.append(row);const reports=E('div',undefined,'actions');reports.append(action('Report PDF',()=>download('/api/report?format=pdf')),action('Report HTML',()=>download('/api/report?format=html')));exports.append(reports);main.append(exports);const recovery=E('section',undefined,'collection');recovery.append(E('h2','Clarity Engine recovery copy'),E('p','Keep a recovery copy in the agreed protected location. Only managed recovery copies from this form can be reopened here. Keep older forms in their original files.','hint'));recovery.append(action('Save managed recovery copy',()=>download('/api/backup')));const file=E('input');file.type='file';file.accept='.json,application/json';recovery.append(fieldBox('Reopen a managed recovery copy',file));recovery.append(action('Check and restore selected file',async()=>{if(dirty){announce('Save the current work before restoring a file.',true);return;}const source=file.files[0];if(!source){announce('Choose the recovery file first.',true);return;}if(source.size>8*1024*1024){announce('This file is too large. Keep it and ask Clarity Engine for help.',true);return;}try{const incoming=JSON.parse(await source.text());if(incoming.schema!=='ce-managed-1')throw Error('This file format is not supported. Keep the original and ask Clarity Engine for help.');const restored=await api('/api/import',{revision:record.revision,record:incoming});record=restored.record;dirty=false;permittedCollection=false;current='agreement';updateSaveState();render();announce(restored.message||'Restored as a new version. Agree current information choices again.');}catch(e){announce(e.message,true);}}));main.append(recovery);const history=E('section',undefined,'collection');history.append(E('h2','Earlier saved answers'));history.append(action('Show saved versions',async()=>{try{const data=await api('/api/history');const list=Array.isArray(data)?data:(data.history||data.revisions||[]);const host=E('div');for(const h of list){const revision=typeof h==='number'?h:h.revision;const line=E('div',undefined,'assignment');line.append(E('p','Version '+revision+(h.created?' · '+h.created:'')),action('Restore as a new version',async()=>{if(dirty){announce('Save the current work before restoring an earlier version.',true);return;}try{const response=await api('/api/restore',{revision:record.revision,target:revision});record=response.record;dirty=false;permittedCollection=answer('consent.notes').value==='Yes';updateSaveState();render();announce('Earlier answers restored as a new version. Review permissions again before any further use.');}catch(e){announce(e.message,true);}}));host.append(line);}history.append(host);}catch(e){announce(e.message,true);}}));main.append(history);}
+   function paintReport(output){if(!lastReport)return;const outdated=dirty||lastReport.revision!==record.revision||reportFailed;output.replaceChildren(E('p',outdated?'Needs updating: source answer version '+lastReport.revision+'; current '+record.revision+(dirty?' with unsaved changes':''):'Source answer version '+lastReport.revision,'tag'));if(outdated)output.append(E('p','Earlier preview only. Check current permissions and regenerate before relying on it or sharing it.','small'));const written=E('details',undefined,'terms');written.append(E('summary','Discovery report, findings and project plan'),E('pre',lastReport.text||'No report text available.'));output.append(written);for(const [index,d] of (lastReport.diagrams||[]).entries()){const workflow=E('details',undefined,'terms');workflow.open=index===0;workflow.append(E('summary',d.name||'Workflow'));for(const panel of d.panels||[]){const drawing=E('div',undefined,'diagram-scroll');drawing.tabIndex=0;drawing.setAttribute('aria-label','Workflow diagram, scroll to see the full panel');drawing.append(safeSvg(panel));workflow.append(drawing);}if(d.text){const text=E('details');text.append(E('summary','Matching written information'),E('pre',d.text));workflow.append(text);}output.append(workflow);}}
+ 
+   function safeSvg(source){const doc=new DOMParser().parseFromString(source,'image/svg+xml');const svg=doc.documentElement;if(svg.nodeName.toLowerCase()!=='svg')return E('p','This diagram could not be displayed. Use its written information.','error-text');svg.querySelectorAll('script,foreignObject,iframe,image,use,a').forEach(e=>e.remove());[svg,...svg.querySelectorAll('*')].forEach(e=>{for(const a of [...e.attributes])if(/^on/i.test(a.name)||/href$/i.test(a.name)||/url\s*\(/i.test(a.value))e.removeAttribute(a.name);});return document.importNode(svg,true);}
+@@ -93,7 +93,7 @@
+   function renderAccess(main){
+     const form=E('div');const draft={name:'',role:'staff',fields:[],shared_fields:[],terms:{information:'',purpose:'',readers:'',storage:'',retention:'',restrictions:'',help:'',alternatives:'',proposed:['notes','sharing']},sharing:'',downloads:false,workflow_ids:[]};
+     const descriptors=session.assignment_fields||session.fields;
+-    form.append(fieldBox('Recipient label',textInput('',v=>draft.name=v),'Use a neutral label for this local candidate.'));
++    form.append(fieldBox('Recipient label',textInput('',v=>draft.name=v),'Use a role or team name unless a person’s name is needed.'));
+     const choicesHost=E('div');const paintAssigned=()=>{const allowed=descriptors.filter(f=>!f.id.startsWith('consent.')&&(draft.role==='staff'?f.id.startsWith('staff.'):!f.id.startsWith('staff.')));choicesHost.replaceChildren(fieldBox('Questions this person may answer',multi(draft.fields,allowed.map(f=>[f.id,f.label]),v=>draft.fields=v)));};
+     form.append(fieldBox('Assigned view',select('staff',[['staff','Short staff version'],['owner','Assigned owner sections']],v=>{draft.role=v;draft.fields=[];paintAssigned();})),choicesHost);paintAssigned();
+     form.append(fieldBox('Owner answer sections explicitly approved for this recipient',multi([],session.fields.filter(f=>!f.id.startsWith('consent.')).map(f=>[f.id,f.label]),v=>draft.shared_fields=v),'Initially none. Only these exact current answers are copied. History and the master workflow are excluded.'));
+@@ -105,7 +105,9 @@
+   }
+   async function loadAssignments(main){let host=main.querySelector('#assignment-list');if(!host){host=E('section',undefined,'collection');host.id='assignment-list';main.append(host);}try{const data=await api('/api/assignments');assignments=Array.isArray(data)?data:(data.assignments||[]);host.replaceChildren(E('h2','Existing assigned views'));if(!assignments.length)host.append(E('p','No assigned views yet.','empty'));for(const a of assignments){const row=E('div',undefined,'assignment');row.append(E('h3',a.name||'Assigned view'),E('p',(a.role==='owner'?'Owner':'Staff')+' · '+(a.active?'Active':'Access revoked')+' · version '+a.revision,'small'));if(a.active){row.append(action('Review permitted returned answers',async()=>{try{const returned=await api('/api/returns?id='+encodeURIComponent(a.id));const d=E('details',undefined,'terms');d.open=true;d.append(E('summary','Separate respondent answers'),E('p','Respondent version '+returned.record.revision+'. These do not replace owner answers.','small'));for(const [id,answer] of Object.entries(returned.record.answers||{})){if(id.startsWith('consent.'))continue;const label=(session.assignment_fields||session.fields).find(f=>f.id===id)?.label||id;d.append(E('h3',label),E('p',(Array.isArray(answer.value)?answer.value.join(', '):answer.value)||states.find(x=>x[0]===answer.state)?.[1]||'Unanswered','readonly'));}row.append(d);}catch(e){announce(e.message,true);}}));row.append(action('Revoke access',async()=>{try{await api('/api/revoke',{id:a.id});announce('Access revoked. Copies already saved or screenshots cannot be recalled.');loadAssignments(main);}catch(e){announce(e.message,true);}}));if(a.role==='owner'){const selected=[];row.append(fieldBox('Explicitly permitted diagram downloads',multi(selected,workflows(),v=>selected.splice(0,selected.length,...v))));row.append(action('Enable selected workflow downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:true,workflows:selected});announce('Downloads enabled only for the selected permitted workflows.');}catch(e){announce(e.message,true);}}),action('Disable downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:false,workflows:[]});announce('Downloads disabled.');}catch(e){announce(e.message,true);}}));}}host.append(row);}}catch(e){host.replaceChildren(E('p',e.message,'error-text'));}}
+   async function save(){if(saving||!dirty)return;saving=true;updateSaveState();try{const payload=Object.fromEntries(['schema','revision','answers','people','tools','materials','workflows','improvements','review'].filter(k=>k in record).map(k=>[k,record[k]]));const result=await api('/api/save',{revision:record.revision,record:payload});record=result.record;dirty=false;permittedCollection=readyTerms(admin()?session.terms:session.assignment?.terms||session.terms)&&answer('consent.notes').state==='answered'&&answer('consent.notes').value==='Yes';announce(result.message||'Answers saved. Reports, diagrams and plans now need this version.');render();}catch(e){announce(e.message,true);}finally{saving=false;updateSaveState();}}
+-  async function start(){try{session=await api('/api/session');record=session.record;record.answers??={};if(admin()){for(const k of ['people','tools','materials','workflows','improvements'])record[k]??=[];record.review??={};}session.fields??=[];permittedCollection=readyTerms(admin()?session.terms:session.assignment?.terms||session.terms)&&answer('consent.notes').state==='answered'&&answer('consent.notes').value==='Yes';$('save').addEventListener('click',save);$('route').addEventListener('change',e=>{route=e.target.value;render();});updateSaveState();render();}catch(e){$('content').replaceChildren(E('h1','This record could not be opened'),E('p',e.message),E('p','Keep this window open and contact Clarity Engine for help.'));announce(e.message,true);}}
++  function helpLink(){const link=E('a','brad@clarityengine.co.nz','help-link');link.href='mailto:brad@clarityengine.co.nz';return link;}
++  function showOpeningHelp(error){$('save-state').textContent='Form not open';const help=E('section',undefined,'error-view');help.append(E('p','Business discovery','eyebrow'),E('h1','Let’s get your form open'),E('p',error.message));const steps=E('ol');steps.append(E('li','On this computer, open OPEN_FORM.command in the form folder. It starts the form and opens your current access link.'),E('li','If you were given an assigned form, reopen the latest access link from Clarity Engine instead. Only your assigned questions will open.'),E('li','If it still will not open, email Brad below. Say what you clicked and what appeared. Leave out passwords, access links and private answers.'));help.append(steps,helpLink(),E('p','Brad Friis · Clarity Engine','small'));$('content').replaceChildren(help);$('navigation').replaceChildren();$('section-select').disabled=true;}
++  async function start(){try{session=await api('/api/session');record=session.record;record.answers??={};if(admin()){for(const k of ['people','tools','materials','workflows','improvements'])record[k]??=[];record.review??={};}session.fields??=[];permittedCollection=readyTerms(admin()?session.terms:session.assignment?.terms||session.terms)&&answer('consent.notes').state==='answered'&&answer('consent.notes').value==='Yes';$('save').addEventListener('click',save);$('section-select').addEventListener('change',e=>go(e.target.value));$('route').addEventListener('change',e=>{route=e.target.value;render();});updateSaveState();render();}catch(e){showOpeningHelp(e);}}
+   window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+-  start();
++  if(location.protocol==='file:'){showOpeningHelp(new Error('This page needs its local service. Opening the HTML file on its own will not load saved answers.'));}else start();
+ })();
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html
+index c7aa85c..7586815 100644
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/index.html
+@@ -3,29 +3,34 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <meta name="theme-color" content="#242424">
+-  <title>Discovery | Clarity Engine</title>
+-  <link rel="stylesheet" href="/style.css">
+-  <script src="/app.js" defer></script>
++  <meta name="theme-color" content="#f8f7f3">
++  <title>Business discovery | Clarity Engine</title>
++  <link rel="stylesheet" href="style.css">
++  <script src="app.js" defer></script>
+ </head>
+ <body>
+   <a class="skip-link" href="#content">Skip to questions</a>
+   <header class="masthead">
+-    <a class="wordmark" href="/" aria-label="Clarity Engine discovery">CLARITY<span>ENGINE</span></a>
++    <a class="brand" href="/" aria-label="Clarity Engine discovery">
++      <img src="assets/clarity-engine-logo.png" width="1987" height="2048" alt="">
++      <span>Clarity Engine</span>
++    </a>
+     <span class="masthead-label">Business discovery</span>
+-    <div class="save-area"><span id="save-state" role="status">Opening record…</span><button id="save" disabled>Save answers</button></div>
++    <div class="save-area"><span id="save-state" role="status">Opening your form…</span><button id="save" disabled>Save answers</button></div>
+   </header>
+   <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+   <div class="layout">
+-    <aside class="sidebar">
+-      <p class="eyebrow">Understand the work</p>
++    <aside class="sidebar" aria-label="Form navigation">
++      <p class="eyebrow">Your discovery</p>
++      <label class="mobile-section" for="section-select">Go to section<select id="section-select" aria-label="Go to section"></select></label>
+       <nav id="navigation" aria-label="Discovery sections"></nav>
+-      <div class="route-control"><label for="route">Question route</label><select id="route"><option value="short">Short route</option><option value="full">Full follow-up</option></select><p class="small">Start with what you know. Return to the details when they are useful.</p></div>
++      <div class="route-control"><label for="route">How much detail?</label><select id="route"><option value="short">Start with the essentials</option><option value="full">Include all follow-up</option></select><p class="small">Answer what you know. You can come back to the rest.</p></div>
+       <p id="record-info" class="small"></p>
++      <div class="sidebar-help"><p>Need a hand?</p><a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a><span>Brad Friis · Clarity Engine</span></div>
+     </aside>
+-    <main id="content" tabindex="-1"><p>Opening your discovery record…</p></main>
++    <main id="content" tabindex="-1"><p>Opening your business discovery form…</p><p>If this does not change, reopen it using <strong>OPEN_FORM.command</strong> in the form folder. For help, email <a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a>.</p></main>
+   </div>
+-  <footer>Clarity Engine <span>Clearer work. Considered next steps.</span></footer>
+-  <noscript><p class="notice">This form needs JavaScript. Ask your Clarity Engine contact for another way to complete it.</p></noscript>
++  <footer><span>Clarity Engine · Business discovery</span><a href="mailto:brad@clarityengine.co.nz">Help: brad@clarityengine.co.nz</a></footer>
++  <noscript><div class="notice error"><strong>This form needs JavaScript.</strong> Enable it for this local page or email Brad at <a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a> for another way to answer.</div></noscript>
+ </body>
+ </html>
+diff --git a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css
+index 1013909..3da39bc 100644
+--- a/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css
++++ b/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/style.css
+@@ -4,3 +4,114 @@
+ @media print{.masthead,.sidebar,.save-area,.actions,.section-actions,footer,.state-control,.skip-link,#notice{display:none}.layout{display:block}main{padding:0}body{background:white}.object>summary{list-style:none}details{display:block}details::details-content{content-visibility:visible!important;height:auto!important}.output svg{break-inside:avoid}textarea{min-height:0}h1{font-size:26pt}.field{break-inside:avoid}}
+ 
+ .diagram-scroll{overflow:auto;max-width:100%;margin:20px 0;border:1px solid #999}.diagram-scroll svg{min-width:880px;display:block}.diagram-scroll:focus-visible{outline:3px solid #242424;outline-offset:3px}
++
++/* CE-FORM-137 v1.1: restrained form layout using the existing palette. */
++:root { --paper:#f8f7f3; --line:#deddd7; --muted:#5b5b55; font-size:16px; }
++body { overflow-wrap:break-word; }
++.masthead { position:sticky; top:0; z-index:5; background:var(--paper); padding:18px 36px; min-height:88px; gap:28px; border-bottom:1px solid var(--line); }
++.brand { display:flex; align-items:center; gap:13px; text-decoration:none; flex-shrink:0; }
++.brand img { width:39px; height:auto; display:block; }
++.brand span { font-size:21px; font-weight:650; letter-spacing:-.8px; }
++.masthead-label { border-left:1px solid #cbc9c0; padding-left:28px; font-size:13px; }
++.save-area { gap:16px; }
++.save-area button { padding:11px 19px; border:1px solid #cad62c; border-radius:5px; }
++.save-area button:disabled { opacity:1; color:#62654a; background:#eceecf; border-color:#dde0b8; cursor:default; }
++.save-area span { font-size:12px; }
++.layout { max-width:1440px; grid-template-columns:270px minmax(0,1fr); }
++.sidebar { padding:36px 25px 32px 35px; background:#f1f0eb; }
++.sidebar>.eyebrow { color:var(--muted); margin-bottom:17px; }
++#navigation { gap:3px; }
++#navigation button { padding:10px 12px; margin:0; border-radius:4px; font-size:13px; line-height:1.4; }
++#navigation button[aria-current=step] { background:#e5e3da; box-shadow:inset 3px 0 var(--ink); }
++#navigation button:hover { background:#e9e7df; }
++#navigation .number { font-size:11px; min-width:19px; }
++.route-control { margin-top:29px; padding-top:22px; }
++.route-control select { background:var(--paper); }
++.route-control p { font-size:12px; margin:12px 0 0; }
++#record-info { font-size:11px; margin:22px 0 0; }
++.sidebar-help { border-top:1px solid var(--line); margin-top:25px; padding-top:20px; font-size:12px; }
++.sidebar-help p { font-weight:600; margin-bottom:6px; }
++.sidebar-help a { font-size:12px; overflow-wrap:anywhere; }
++.sidebar-help span { display:block; color:var(--muted); margin-top:6px; font-size:11px; }
++.mobile-section { display:none; }
++main { padding:42px clamp(28px,5vw,78px) 64px; background:#fff; }
++.section-top { margin-bottom:28px; padding-bottom:5px; border-bottom:1px solid var(--line); }
++.section-top .eyebrow { color:var(--muted); font-size:11px; letter-spacing:1px; margin-bottom:13px; }
++h1 { font-size:clamp(29px,3.2vw,43px); line-height:1.1; letter-spacing:-1.4px; font-weight:550; margin-bottom:16px; }
++h2 { font-size:24px; line-height:1.25; letter-spacing:-.7px; }
++h3 { font-size:17px; }
++.lead { font-size:16px; color:#565650; max-width:630px; }
++.section-top .lead { margin-bottom:23px; }
++.consent-copy { max-width:720px; }
++.consent-copy p { margin-bottom:13px; }
++.start-note { border-left:3px solid #c8d22c; padding:3px 0 3px 18px; margin:0 0 25px; }
++.start-note p { margin:0 0 7px; font-size:14px; }
++.start-note p:last-child { margin:0; color:var(--muted); }
++.terms { background:#f5f4ef; padding:22px 24px; margin:24px 0; border:1px solid #e3e1d9; border-radius:5px; }
++.terms h2 { font-size:20px; margin-bottom:18px; }
++.terms dl { grid-template-columns:112px minmax(0,1fr); font-size:14px; line-height:1.5; gap:10px 20px; margin-bottom:0; }
++.terms dt { font-weight:550; color:#65635a; }
++.terms dd { max-width:620px; }
++.terms>summary { cursor:pointer; font-size:14px; font-weight:550; }
++.terms[open]>summary { margin-bottom:20px; }
++.terms .field { padding:16px 0; }
++.field { padding:25px 0; max-width:800px; }
++.field>label,.field legend { font-size:16px; font-weight:550; line-height:1.45; }
++.field .hint { font-size:13px; line-height:1.5; }
++input,textarea,select { border-color:#aaa89e; border-radius:5px; padding:11px 13px; }
++textarea { min-height:98px; }
++input:hover,textarea:hover,select:hover { border-color:#6c6a61; }
++input:focus,textarea:focus,select:focus { border-color:#544074; }
++.field>select { max-width:450px; }
++.state-control { margin-top:10px; justify-content:flex-end; flex-wrap:wrap; }
++.state-control label { font-size:11px; }
++.state-control select { border-color:#e2e0d8; background:#fafaf7; font-size:11px; padding:5px 7px; min-width:145px; }
++.section-actions { border-top:1px solid var(--line); padding-top:24px; margin-top:32px; }
++.section-actions button { min-width:110px; }
++.section-actions button:not(.secondary) { background:var(--ink); color:white; }
++.notice { position:relative; z-index:4; padding:14px 36px; font-size:14px; }
++.notice a { font-weight:600; }
++footer { padding:24px 36px; font-size:12px; border-top-color:var(--line); }
++footer a { font-size:12px; font-weight:400; }
++.collection { border-top-color:#b4b2a8; }
++.object { background:#fafaf7; }
++.object>summary { padding:17px 14px; }
++.object-body { padding:4px 20px 24px; }
++.error-view { max-width:650px; padding:20px 0; }
++.error-view ol { padding-left:22px; }
++.error-view li { margin:12px 0; }
++.error-view .help-link { display:inline-block; font-size:18px; font-weight:550; margin:10px 0; overflow-wrap:anywhere; }
++.welcome { max-width:800px; margin:60px auto; padding:0 30px; }
++.welcome h1 { max-width:560px; }
++.welcome .opening-steps { margin:32px 0; padding-left:24px; }
++.welcome li { padding-left:8px; margin:20px 0; }
++.welcome .offline-help { padding-top:24px; border-top:1px solid var(--line); }
++@media(min-width:1000px) { .sidebar { top:88px; max-height:calc(100vh - 88px); overflow-y:auto; min-height:0; } }
++@media(max-width:1000px) and (min-width:801px) { .layout { grid-template-columns:235px minmax(0,1fr); } .sidebar { padding-left:24px; padding-right:18px; } .masthead { padding-left:24px; padding-right:24px; } .masthead-label { display:none; } }
++@media(max-width:800px) {
++  .masthead { padding:15px 20px; min-height:78px; gap:15px; flex-wrap:nowrap; }
++  .brand { gap:10px; } .brand img { width:32px; } .brand span { font-size:18px; }
++  .masthead-label { display:none; } .save-area span { display:none; }
++  .save-area button { font-size:12px; padding:9px 12px; white-space:nowrap; }
++  .layout { display:block; }
++  .sidebar { padding:18px 20px; background:#f1f0eb; }
++  .sidebar>.eyebrow,#navigation,.sidebar-help,.route-control,#record-info { display:none; }
++  .mobile-section { display:flex; align-items:center; gap:15px; font-size:12px; color:var(--muted); }
++  .mobile-section select { flex:1; width:0; font-size:13px; padding:10px; background:var(--paper); }
++  main { padding:30px 22px 45px; }
++  h1 { font-size:32px; letter-spacing:-1px; }
++  .section-top .lead { font-size:15px; margin-bottom:20px; }
++  .terms { padding:18px; }
++  .terms dl { grid-template-columns:1fr; gap:3px; }
++  .terms dd { margin-bottom:10px; }
++  .terms dt { font-size:12px; }
++  .grid-fields { grid-template-columns:1fr; }
++  .state-control { justify-content:flex-start; }
++  .object-body { padding:4px 12px 20px; }
++  .notice { padding:14px 20px; }
++  footer { padding:22px; display:block; } footer span { display:block; max-width:none; text-align:left; margin-bottom:8px; }
++  .welcome { margin:35px auto; padding:0 22px; }
++}
++@media(max-width:370px) { .brand span { font-size:15px; } .brand img { width:28px; } .masthead { padding:14px; } }
++@media(prefers-reduced-motion:reduce) { * { scroll-behavior:auto!important; } }
++@media print { .sidebar-help,.mobile-section,.start-note,.brand { display:none; } .masthead { position:static; } }
+diff --git a/04_Memory_and_Knowledge/PROJECT_CONTEXT.md b/04_Memory_and_Knowledge/PROJECT_CONTEXT.md
+index 27c37a9..3f31f6d 100644
+--- a/04_Memory_and_Knowledge/PROJECT_CONTEXT.md
++++ b/04_Memory_and_Knowledge/PROJECT_CONTEXT.md
+@@ -1,10 +1,12 @@
+ # Project context and source map
+ 
+-Version: 1.35. Updated: 13 October 2026. Status: working navigation record.
++Version: 1.36. Updated: 13 October 2026. Status: working navigation record.
+ 
+ 
+ Current local build route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/Background/APPROVALS.md` and `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/REVIEW.md`. D-BUILD-137-f8c1 authorises neutral local implementation, candidate Review; no client release. Workflow awareness is now active under CE-AWARENESS-136: check relevant open entries in `00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md` during active work. No skill build, installation or unattended monitoring authority.
+ 
++Current correction route: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S138-FORMREVIEW-20261013-d4b7/REVIEW.md`. CE-FORM-137 v1.1 REVIEW, D-REVIEW-138-d4b7. Open `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/OPEN_FORM.command`; current neutral record port 8770, separate empty record 8771. Prior runtime/originals preserved; no client/publication/master acceptance. Next: Brad inspects the open form.
++
+ ## Startup routing
+ 
+ ### Always read

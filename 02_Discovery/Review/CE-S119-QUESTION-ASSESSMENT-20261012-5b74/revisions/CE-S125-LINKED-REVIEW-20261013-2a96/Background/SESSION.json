@@ -1,0 +1,22 @@
+{
+  "asset": "CE-DISCOVERY-LINKED-125",
+  "version": "1.0",
+  "status": "Review",
+  "session": "CE-S125-LINKED-REVIEW-20261013-2a96",
+  "restart": "CE-R125-LINKED-2a96",
+  "task": "CE-DISCOVERY-LINKED-125",
+  "date": "2026-10-13",
+  "timezone": "Pacific/Auckland",
+  "manifestVersion": "2.26",
+  "contextVersion": "1.25",
+  "decision": "D137",
+  "authority": "Current direct written joint-review request; D128/D134/D135 retained",
+  "contentAcceptance": null,
+  "correctionsApplied": false,
+  "implementationAuthorised": false,
+  "clientHandlingAuthorised": false,
+  "delegationAuthorised": false,
+  "nextTask": "Brad reviews F01/F02 proposed corrections and records requested changes or scoped decisions. Apply any requested correction in a preserved Review revision before exact-version content acceptance; wider question-design/blueprint acceptance stays separate.",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-125-2a96_LINKED_WORKFLOW_REVIEW.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-125-2a96_CE-R125-LINKED.md"
+}

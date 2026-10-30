@@ -1,0 +1,6 @@
+import {chromium} from '/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import {mkdir} from 'node:fs/promises';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+const out=path.resolve('00_Governance/Sessions/Checkpoints/2026-10-10-68_CHECKS');await mkdir(out,{recursive:true});
+const b=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});const p=await b.newPage({viewport:{width:1280,height:1000}});p.on('pageerror',e=>console.log('ERROR',e.message));await p.goto(pathToFileURL(path.resolve('02_Discovery/Client-facing/Owner_Discovery/START_HERE.html')).href);await p.screenshot({path:out+'/initial-desktop.png',fullPage:true});await p.locator('.note-agreement > summary').click();await p.locator('[data-section="2"]').click();await p.locator('#workflow-example').selectOption('Customer job');await p.screenshot({path:out+'/workflow-desktop.png',fullPage:true});await p.setViewportSize({width:390,height:844});await p.screenshot({path:out+'/workflow-mobile.png',fullPage:true});console.log('overflow',await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth));await b.close();

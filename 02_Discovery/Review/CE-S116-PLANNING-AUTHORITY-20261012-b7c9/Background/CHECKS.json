@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "decision": "D128",
+  "authorityEvidence": "Exact approved response to explicitly presented planning scope; interpretation separate from quotation",
+  "fourConditionsRetained": true,
+  "planningBasis": "ACCEPTED FOR PLANNING",
+  "blueprintPlanning": "AUTHORISED UNDER ALL FOUR CONDITIONS",
+  "blueprintPerformed": false,
+  "nextTask": "CE-DISCOVERY-BLUEPRINT-117 READY",
+  "protectedFiles": 1223,
+  "protectedChanges": [],
+  "historicalDecisionRowsUnchanged": true,
+  "localLinksChecked": 12,
+  "localLinks": [
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/REVIEW.md",
+      "target": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/REQUEST.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/Background/REVIEW_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/RULES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SCENARIO_CHECKS.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/CE-004_DISCOVERY_BASELINE.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Background/IMPLEMENTATION_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+      "target": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/CHECKS.json"
+    }
+  ],
+  "governanceVersionAndPathChecks": true,
+  "savedReadback": {
+    "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/REVIEW.md": "d0c997d129e3d01a455d19bdac9d85d320de183f395c46f0acdf70694f5216b1",
+    "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/REQUEST.md": "b4c818a5d03e242125e4aebdb84ef86556eb7bfcb63a4a8535ae29b4a10e9272",
+    "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/CHECK_ATTEMPTS.md": "6403a2ab2f2d5f596ee8950a7318a63085b44c5998e4a09fae580922efef6add",
+    "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/PROTECTED_START.json": "39d79a42651f544c5889583ac8ec5c481e787f416c4f9b3742a2d2e51b363066",
+    "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md": "a99603f36897f5e791edbf2536fa55cccad781a893027423240e706bf48f8ca5",
+    "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/governance/SHARED_START.json": "324c28749b6f41b0c24ad0a73b07df3ece1664433360b78db6070bc1fc03578f",
+    "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/governance/LOCK_AND_READBACK.json": "7a8ca8685611b2ce1f65471882ac9d80afc2f30cf85f604f2cb1002b89bc7d8e",
+    "00_Governance/Sessions/Checkpoints/2026-10-12-116-b7c9_PLANNING_AUTHORITY.md": "961a715263f95d5c050348620e16f693a80431bf436bba7670343536c98982a7",
+    "00_Governance/Sessions/Prompts/2026-10-12-116-b7c9_CE-R116-PLANNING-AUTHORITY.md": "1509f831a4d2474e6b583f2bc40ef3efa6de81a8fb949742cf92c11eadf23dba"
+  },
+  "checksReadback": "JSON parsed and compared with intended result; no self-referential hash",
+  "editorialReview": {
+    "clarity": "PASS: short purpose, explained blueprint, concrete conditions",
+    "reuse": "PASS: solo/team and non-AI, no client answers in outputs",
+    "maintainability": "PASS: isolated record and existing governance routes",
+    "evidence": "PASS within written-design review; completeness and runtime untested",
+    "privacy": "PASS within local reusable planning scope; no client collection",
+    "humanControl": "PASS: exact scoped approval, later decisions separate",
+    "minimumAccess": "PASS: local reads/writes only",
+    "intendedUse": "PASS: planning authority record only"
+  },
+  "limits": [
+    "No complete original-field audit or blueprint produced",
+    "No runtime/generation/browser/rendered-output/participant/burden test",
+    "No actual client/account/control/financial test",
+    "No master adoption/build/client-use/release authority in D128",
+    "Scoped source preservation and cooperative lock are not a full backup or concurrency guarantee"
+  ]
+}

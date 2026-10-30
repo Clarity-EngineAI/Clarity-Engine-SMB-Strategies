@@ -1,0 +1,2462 @@
+[
+  {
+    "from": "O",
+    "to": "OH",
+    "scope": "all active definitions",
+    "beforeCount": 102,
+    "afterCount": 102,
+    "unchanged": 102,
+    "differences": []
+  },
+  {
+    "from": "T",
+    "to": "TH",
+    "scope": "all active definitions",
+    "beforeCount": 24,
+    "afterCount": 24,
+    "unchanged": 24,
+    "differences": []
+  },
+  {
+    "from": "O",
+    "to": "N106O",
+    "scope": "all active definitions",
+    "beforeCount": 102,
+    "afterCount": 102,
+    "unchanged": 102,
+    "differences": []
+  },
+  {
+    "from": "T",
+    "to": "N106T",
+    "scope": "all active definitions",
+    "beforeCount": 24,
+    "afterCount": 24,
+    "unchanged": 24,
+    "differences": []
+  },
+  {
+    "from": "B108",
+    "to": "N106B",
+    "scope": "all active definitions",
+    "beforeCount": 153,
+    "afterCount": 153,
+    "unchanged": 152,
+    "differences": [
+      {
+        "qualifiedId": "business.outsideHelp",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/0/questions/3",
+        "afterKey": "N106B::/sections/0/questions/3",
+        "changes": {
+          "hint": {
+            "before": "You mentioned Upwork help with website products and an overseas website consultant called a CSM. What does each do, when do you hand work over and how do you contact them? Explain what CSM means here. Add other support here. Record only confirmed access and approval limits, or write 'I don’t know yet'. Refer back here later.",
+            "after": "You have mentioned Upwork help with website products and an overseas website consultant described as a CSM. Confirm what each does, when you hand work over and how you contact them. Add any other support here. Record only known access or authority, or write 'I don’t know yet'. Refer back to this answer later."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "from": "B108",
+    "to": "B108H",
+    "scope": [
+      "aiConnections",
+      "aiSetup",
+      "branding",
+      "business",
+      "cases",
+      "next",
+      "repeat.cases",
+      "repeat.mappings",
+      "repeat.steps",
+      "repeat.systems",
+      "repeat.workflows",
+      "systems",
+      "training",
+      "workflows",
+      "xebra"
+    ],
+    "beforeCount": 153,
+    "afterCount": 153,
+    "unchanged": 153,
+    "differences": []
+  },
+  {
+    "from": "B112",
+    "to": "B112H",
+    "scope": [
+      "aiConnections",
+      "aiSetup",
+      "branding",
+      "business",
+      "cases",
+      "next",
+      "repeat.cases",
+      "repeat.mappings",
+      "repeat.steps",
+      "repeat.systems",
+      "repeat.workflows",
+      "systems",
+      "training"
+    ],
+    "beforeCount": 136,
+    "afterCount": 136,
+    "unchanged": 136,
+    "differences": []
+  },
+  {
+    "from": "L112",
+    "to": "B112H",
+    "scope": [
+      "linked.accounts",
+      "linked.activities",
+      "linked.backups",
+      "linked.channels",
+      "linked.checks",
+      "linked.connections",
+      "linked.contacts",
+      "linked.devices",
+      "linked.followups",
+      "linked.instructions",
+      "linked.materials",
+      "linked.permissions",
+      "linked.spaces",
+      "linked.versions"
+    ],
+    "beforeCount": 88,
+    "afterCount": 88,
+    "unchanged": 88,
+    "differences": []
+  },
+  {
+    "from": "N106P",
+    "to": "B108H",
+    "scope": [
+      "permission"
+    ],
+    "beforeCount": 5,
+    "afterCount": 5,
+    "unchanged": 5,
+    "differences": []
+  },
+  {
+    "from": "N106P",
+    "to": "B112H",
+    "scope": [
+      "permission"
+    ],
+    "beforeCount": 5,
+    "afterCount": 5,
+    "unchanged": 4,
+    "differences": [
+      {
+        "qualifiedId": "permission.notesPermission",
+        "kind": "changed",
+        "beforeKey": "N106P::/3",
+        "afterKey": "B112H::const PERMISSIONS/3",
+        "changes": {
+          "options": {
+            "before": [
+              "Yes",
+              "No",
+              "I don't know yet"
+            ],
+            "after": [
+              "Yes",
+              "No",
+              "Discuss first"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "from": "B108",
+    "to": "B112",
+    "scope": "all active definitions",
+    "beforeCount": 153,
+    "afterCount": 136,
+    "unchanged": 3,
+    "differences": [
+      {
+        "qualifiedId": "aiConnections.aiApi",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/11",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiAutomations",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/10",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiCalendarInterest",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/3/questions/5",
+        "afterKey": "B112::/sections/8/questions/1",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "Yes, discuss options",
+              "Maybe",
+              "No",
+              "I don't know yet"
+            ],
+            "after": [
+              "Yes",
+              "Maybe",
+              "No"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "aiConnections.aiCommands",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/9",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiConnectionChecks",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/13",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiDriveInterest",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/3/questions/6",
+        "afterKey": "B112::/sections/8/questions/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "Yes, discuss options",
+              "Maybe",
+              "No",
+              "I don't know yet"
+            ],
+            "after": [
+              "Yes",
+              "Maybe",
+              "No"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "aiConnections.aiEmailInterest",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/3/questions/4",
+        "afterKey": "B112::/sections/8/questions/0",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": false
+          },
+          "options": {
+            "before": [
+              "Yes, discuss options",
+              "Maybe",
+              "No",
+              "I don't know yet"
+            ],
+            "after": [
+              "Yes",
+              "Maybe",
+              "No"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "aiConnections.aiHooks",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/8",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiLinksAccess",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/3",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiLinksCurrent",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/2",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiMcp",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/7",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiOtherSetup",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/12",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiWritingInterest",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/0",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.aiWritingStyle",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/3/questions/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.automaticWork",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/8/questions/7",
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.linksCurrent",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/8/questions/6",
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.writingComment",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/8/questions/5",
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.writingInterest",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/8/questions/3",
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiConnections.writingStyle",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/8/questions/4",
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiSetup.aiProjectsDetails",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/2/questions/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiSetup.aiProjectsUse",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/2/questions/0",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiSetup.aiSavedGuidance",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/2/questions/2",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiSetup.aiSecurityApplied",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/2/questions/3",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiSetup.aiSecurityCheck",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/2/questions/5",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiSetup.aiSecurityDetails",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/2/questions/4",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiSetup.projectsUse",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/2/questions/0",
+        "changes": null
+      },
+      {
+        "qualifiedId": "aiSetup.savedUse",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/2/questions/1",
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.artAttempts",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/5/questions/3",
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.artCost",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/5/questions/2",
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.artExact",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/5/questions/1",
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.artStep",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/5/questions/0",
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandChecks",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/7",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandCostMeaning",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/9",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandDemo",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/12",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandFailures",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/8",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandGoal",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/0",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandInputs",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandKeep",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/6",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandKyleExample",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/4",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandKylePrompt",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/5",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandReuse",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/11",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandRights",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/2",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandTool",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/3",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "branding.brandUsage",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/6/questions/10",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "business.aiAccounts",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/0/questions/7",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "business.aiExperience",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/0/questions/5",
+        "afterKey": "B112::/sections/0/questions/3",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "options": {
+            "before": [
+              "Yes",
+              "A little",
+              "No",
+              "I don't know yet"
+            ],
+            "after": [
+              "Yes",
+              "A little",
+              "No"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "business.aiTools",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/0/questions/6",
+        "changes": null
+      },
+      {
+        "qualifiedId": "business.aiUse",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/0/questions/6",
+        "afterKey": "B112::/sections/0/questions/4",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "label": {
+            "before": "What have you tried and what worked or caused trouble?",
+            "after": "What have you tried using AI tools? What worked and what didn't?"
+          },
+          "showWhen": {
+            "before": null,
+            "after": {
+              "aiExperience": [
+                "Yes",
+                "A little"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "qualifiedId": "business.businessWork",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/0/questions/2",
+        "afterKey": "B112::/sections/0/questions/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "business.devices",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/0/questions/8",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "business.goals",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/0/questions/4",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "business.hasHelp",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/0/questions/5",
+        "changes": null
+      },
+      {
+        "qualifiedId": "business.outsideHelp",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/0/questions/3",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "cases.caseGaps",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/7/questions/10",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "cases.continuity",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/7/questions/8",
+        "afterKey": "B112::/sections/6/questions/1",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "cases.customerHistory",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/7/questions/0",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "cases.financeFlow",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/7/questions/4",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "cases.orderStart",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/7/questions/2",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "cases.orderTracking",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/7/questions/3",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "cases.ownerMemory",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/7/questions/7",
+        "afterKey": "B112::/sections/6/questions/0",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "cases.reorders",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/7/questions/6",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "cases.supplierKnowledge",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/7/questions/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "cases.taxRecords",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/7/questions/5",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "cases.visibility",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/7/questions/9",
+        "afterKey": "B112::/sections/6/questions/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "next.authority",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/9/questions/4",
+        "afterKey": "B112::/sections/7/questions/1",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "next.constraints",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/9/questions/2",
+        "afterKey": "B112::/sections/7/questions/0",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "next.evidenceNext",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/9/questions/5",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "next.goals",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/7/questions/3",
+        "changes": null
+      },
+      {
+        "qualifiedId": "next.humanChecks",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/9/questions/3",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "next.nextSession",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/9/questions/6",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "next.priority",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/9/questions/0",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "next.priorityReason",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/7/questions/5",
+        "changes": null
+      },
+      {
+        "qualifiedId": "next.prioritySteps",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/7/questions/7",
+        "changes": null
+      },
+      {
+        "qualifiedId": "next.priorityWorkflow",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/7/questions/4",
+        "changes": null
+      },
+      {
+        "qualifiedId": "next.returnMethod",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/9/questions/7",
+        "afterKey": "B112::/sections/7/questions/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "next.success",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/9/questions/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "next.usefulResult",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/7/questions/6",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.cases.difference",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/cases/fields/4",
+        "afterKey": "B112::/repeaters/cases/fields/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.cases.evidence",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/cases/fields/6",
+        "afterKey": "B112::/repeaters/cases/fields/4",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.cases.followup",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/cases/fields/7",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.cases.knowledge",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/cases/fields/5",
+        "afterKey": "B112::/repeaters/cases/fields/3",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.cases.materialRefs",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/cases/fields/7",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.cases.name",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/cases/fields/0",
+        "afterKey": "B112::/repeaters/cases/fields/0",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.cases.stepRef",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/cases/fields/6",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.cases.trace",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/cases/fields/3",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.cases.type",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/cases/fields/1",
+        "afterKey": "B112::/repeaters/cases/fields/1",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "options": {
+            "before": [
+              "Recent completed job",
+              "Current job",
+              "Difficult or problem job",
+              "Repeat customer",
+              "Lost quote or enquiry",
+              "Other",
+              "I don't know yet"
+            ],
+            "after": [
+              "Recent completed job",
+              "Current job",
+              "Difficult or problem job",
+              "Repeat customer",
+              "Lost quote or enquiry",
+              "Other"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.cases.workflow",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/cases/fields/2",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.cases.workflowRef",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/cases/fields/5",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.mappings.destination",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/mappings/fields/2",
+        "afterKey": "B112::/repeaters/mappings/fields/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.mappings.example",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/mappings/fields/6",
+        "afterKey": "B112::/repeaters/mappings/fields/6",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.mappings.method",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/mappings/fields/3",
+        "afterKey": "B112::/repeaters/mappings/fields/3",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.mappings.name",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/mappings/fields/0",
+        "afterKey": "B112::/repeaters/mappings/fields/0",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.mappings.repeat",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/mappings/fields/4",
+        "afterKey": "B112::/repeaters/mappings/fields/4",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.mappings.source",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/mappings/fields/1",
+        "afterKey": "B112::/repeaters/mappings/fields/1",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.mappings.stepRef",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/mappings/fields/8",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.mappings.validation",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/mappings/fields/5",
+        "afterKey": "B112::/repeaters/mappings/fields/5",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.mappings.workflowRef",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/mappings/fields/7",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.action",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/steps/fields/3",
+        "afterKey": "B112::/repeaters/steps/fields/7",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.steps.approval",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/5",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.approvedNext",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/24",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.arrival",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/11",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.audience",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/22",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.check",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/steps/fields/7",
+        "afterKey": "B112::/repeaters/steps/fields/9",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "label": {
+            "before": "What is checked and who approves it?",
+            "after": "What do you check before this is finished?"
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.steps.customerRecord",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/20",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.deadline",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/steps/fields/8",
+        "afterKey": "B112::/repeaters/steps/fields/10",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.steps.difficulty",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/28",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.estimateBasis",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/31",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.failure",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/steps/fields/9",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.fit",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/13",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.followup",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/15",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.input",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/steps/fields/2",
+        "afterKey": "B112::/repeaters/steps/fields/6",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.steps.kind",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/4",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.materials",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/3",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.name",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/steps/fields/0",
+        "afterKey": "B112::/repeaters/steps/fields/0",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.steps.nextWorkflow",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/25",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.noReply",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/16",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.notFit",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/14",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.offer",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/21",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.origin",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/12",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.output",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/steps/fields/4",
+        "afterKey": "B112::/repeaters/steps/fields/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.steps.products",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/26",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.quoteChange",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/27",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.relationship",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/17",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.repeat",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/18",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.repeatAction",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/19",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.software",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/1",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.time",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/steps/fields/6",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.timing",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/23",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.tool",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/steps/fields/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.transfer",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/steps/fields/5",
+        "afterKey": "B112::/repeaters/steps/fields/8",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.steps.unknown",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/steps/fields/10",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.waitMinutes",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/30",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.steps.workMinutes",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/steps/fields/29",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.backup",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/systems/fields/11",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.capability",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/systems/fields/11",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.cost",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/systems/fields/10",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.entry",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/systems/fields/4",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.find",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/systems/fields/9",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.limits",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/systems/fields/10",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.links",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/systems/fields/12",
+        "afterKey": "B112::/repeaters/systems/fields/7",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.systems.name",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/systems/fields/0",
+        "afterKey": "B112::/repeaters/systems/fields/0",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.systems.owner",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/systems/fields/6",
+        "afterKey": "B112::/repeaters/systems/fields/5",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.systems.plan",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/systems/fields/7",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.purpose",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/systems/fields/1",
+        "afterKey": "B112::/repeaters/systems/fields/1",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.systems.records",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/systems/fields/3",
+        "afterKey": "B112::/repeaters/systems/fields/3",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.systems.source",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/systems/fields/5",
+        "afterKey": "B112::/repeaters/systems/fields/4",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.systems.support",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/systems/fields/9",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.version",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/systems/fields/8",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.systems.volume",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/systems/fields/8",
+        "afterKey": "B112::/repeaters/systems/fields/6",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.systems.where",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/systems/fields/2",
+        "afterKey": "B112::/repeaters/systems/fields/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.workflows.coverage",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/10",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.example",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/workflows/fields/6",
+        "afterKey": "B112::/repeaters/workflows/fields/3",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.workflows.exceptions",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/workflows/fields/8",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.finished",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/workflows/fields/4",
+        "afterKey": "B112::/repeaters/workflows/fields/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.workflows.frequency",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/workflows/fields/2",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.frequencyBasis",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/6",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.frequencyPeriod",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/5",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.frequencyValue",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/4",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.otherInvolvement",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/workflows/fields/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.pain",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/workflows/fields/7",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.resultMethod",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/11",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.resultPlace",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/12",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.resultValue",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/13",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.roughList",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/15",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.sequenceBasis",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/16",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.stages",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/repeaters/workflows/fields/5",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.timeBasis",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/9",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.trigger",
+        "kind": "changed",
+        "beforeKey": "B108::/repeaters/workflows/fields/3",
+        "afterKey": "B112::/repeaters/workflows/fields/1",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "repeat.workflows.variation",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/14",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.waiting",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/8",
+        "changes": null
+      },
+      {
+        "qualifiedId": "repeat.workflows.working",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/repeaters/workflows/fields/7",
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.access",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/1/questions/8",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.backup",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/1/questions/10",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.emailApp",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/1/questions/0",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.emailHabits",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/1/questions/4",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.emailHost",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/1/questions/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.emailLocal",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/1/questions/2",
+        "afterKey": "B112::/sections/1/questions/0",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "systems.emailManage",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/1/questions/4",
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.emailProvider",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/1/questions/5",
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.emailVolume",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/1/questions/3",
+        "afterKey": "B112::/sections/1/questions/1",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "systems.protect",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/1/questions/7",
+        "afterKey": "B112::/sections/1/questions/3",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "systems.recordTruth",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/1/questions/6",
+        "afterKey": "B112::/sections/1/questions/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "systems.recoveredResult",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/1/questions/7",
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.recovery",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/1/questions/11",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.recoveryDetails",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/1/questions/12",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.recoveryPersonal",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/1/questions/6",
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.setupChecks",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/1/questions/9",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "systems.websiteEntry",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/1/questions/5",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "training.learningStyle",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/8/questions/16",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "training.learningTime",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/17",
+        "afterKey": "B112::/sections/9/questions/15",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.learningTopics",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/9/questions/16",
+        "changes": null
+      },
+      {
+        "qualifiedId": "training.learningWays",
+        "kind": "added",
+        "beforeKey": null,
+        "afterKey": "B112::/sections/9/questions/17",
+        "changes": null
+      },
+      {
+        "qualifiedId": "training.practiceCheck",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/13",
+        "afterKey": "B112::/sections/9/questions/13",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.practicePrivacy",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/14",
+        "afterKey": "B112::/sections/9/questions/14",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.practicePrompt",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/12",
+        "afterKey": "B112::/sections/9/questions/12",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill1",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/0",
+        "afterKey": "B112::/sections/9/questions/0",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill10",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/9",
+        "afterKey": "B112::/sections/9/questions/9",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill11",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/10",
+        "afterKey": "B112::/sections/9/questions/10",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill12",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/11",
+        "afterKey": "B112::/sections/9/questions/11",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill2",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/1",
+        "afterKey": "B112::/sections/9/questions/1",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill3",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/2",
+        "afterKey": "B112::/sections/9/questions/2",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill4",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/3",
+        "afterKey": "B112::/sections/9/questions/3",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill5",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/4",
+        "afterKey": "B112::/sections/9/questions/4",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill6",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/5",
+        "afterKey": "B112::/sections/9/questions/5",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill7",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/6",
+        "afterKey": "B112::/sections/9/questions/6",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill8",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/7",
+        "afterKey": "B112::/sections/9/questions/7",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.skill9",
+        "kind": "changed",
+        "beforeKey": "B108::/sections/8/questions/8",
+        "afterKey": "B112::/sections/9/questions/8",
+        "changes": {
+          "allowUnknown": {
+            "before": null,
+            "after": false
+          },
+          "optionalDetail": {
+            "before": null,
+            "after": true
+          },
+          "options": {
+            "before": [
+              "I have not tried this",
+              "I need someone beside me",
+              "I can do it with written steps",
+              "I can do it on my own",
+              "I don't know yet"
+            ],
+            "after": [
+              "Not tried",
+              "With help beside me",
+              "With written steps",
+              "On my own",
+              "Help me decide"
+            ]
+          }
+        }
+      },
+      {
+        "qualifiedId": "training.trainingFirst",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/8/questions/15",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "workflows.workflowGaps",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/4/questions/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "workflows.workflowList",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/4/questions/0",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.quoteContents",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/2",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.quoteFollowup",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/10",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.quoteStart",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/1",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.xebraBurden",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/6",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.xebraErrors",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/7",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.xebraMatch",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/4",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.xebraOptions",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/8",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.xebraRepeats",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/5",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.xebraSupport",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/9",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.xebraTrigger",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/3",
+        "afterKey": null,
+        "changes": null
+      },
+      {
+        "qualifiedId": "xebra.xebraUse",
+        "kind": "removed-or-moved",
+        "beforeKey": "B108::/sections/5/questions/0",
+        "afterKey": null,
+        "changes": null
+      }
+    ]
+  }
+]

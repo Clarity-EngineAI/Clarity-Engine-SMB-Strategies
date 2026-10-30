@@ -1,0 +1,134 @@
+{
+  "result": "PASS",
+  "date": "2026-10-12 Pacific/Auckland",
+  "checks": [
+    {
+      "check": "722 exact facet IDs",
+      "pass_": true,
+      "detail": "No unassessed or extra original variant."
+    },
+    {
+      "check": "2447 source occurrences",
+      "pass_": true,
+      "detail": "Every registered original occurrence has an assessment."
+    },
+    {
+      "check": "Original definitions and conditions retained",
+      "pass_": true,
+      "detail": "Editorial guidance does not replace controls, literal values or exclusion treatment."
+    },
+    {
+      "check": "Explicit purpose and example decision for every facet",
+      "pass_": true,
+      "detail": "No unmatched-question fallback. Full explicit editorial treatment source is retained."
+    },
+    {
+      "check": "SHARED_RECORD_ASSESSMENT.json coverage and exact contracts",
+      "pass_": true,
+      "detail": "All original contract contents/conditions retained with individual treatment."
+    },
+    {
+      "check": "ACTIVITY_EXTENSION_ASSESSMENT.json coverage and exact contracts",
+      "pass_": true,
+      "detail": "All original contract contents/conditions retained with individual treatment."
+    },
+    {
+      "check": "DYNAMIC_RECORD_ASSESSMENT.json coverage and exact contracts",
+      "pass_": true,
+      "detail": "All original contract contents/conditions retained with individual treatment."
+    },
+    {
+      "check": "39 specific extension questions",
+      "pass_": true,
+      "detail": "Six repeated umbrella prompts replaced by 39 meaning-specific proposals, conditional and reuse-aware."
+    },
+    {
+      "check": "Parked competency stays excluded",
+      "pass_": true,
+      "detail": "All 30 preservation-only variants assessed in background, no administration or restart."
+    },
+    {
+      "check": "No model answers for decisions or practice",
+      "pass_": true,
+      "detail": "Permission, event dates, identity and practice responses remain empty."
+    },
+    {
+      "check": "No model observation in actual-result fields",
+      "pass_": true,
+      "detail": "No sample passed control, review result or receipt."
+    },
+    {
+      "check": "40 source cases and 15 editorial cases",
+      "pass_": true,
+      "detail": "Desk judgements; no runtime/model rerun or participant results claimed."
+    },
+    {
+      "check": "32 current registered identities",
+      "pass_": true,
+      "detail": "Hash identity against blueprint; not independent truth or control effectiveness."
+    },
+    {
+      "check": "Existing scoped files preserved",
+      "pass_": true,
+      "detail": {
+        "protectedStartingFiles": 2824,
+        "intentionalGovernanceExceptions": [
+          "00_Governance/PROJECT_MANIFEST.md",
+          "00_Governance/NEXT_SESSION.md",
+          "00_Governance/NEXT_SESSION_MANIFEST.md",
+          "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+        ],
+        "unexpectedChanges": []
+      }
+    },
+    {
+      "check": "Saved local links",
+      "pass_": true,
+      "detail": {
+        "linksChecked": 42,
+        "broken": []
+      }
+    },
+    {
+      "check": "NZ copy and no em dashes",
+      "pass_": true,
+      "detail": "Original exact evidence may retain source punctuation; proposed reader copy follows project style."
+    }
+  ],
+  "checkCount": 16,
+  "outputReadback": {
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/EXAMPLE_RULES.md": "de4063e74760d87aac639f43eb3e2113d63ad99a782d40d75baf214e49b2b3bf",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/QUESTION_WORDING.md": "2fe1504edf6ffa3e1547071b23bd770aab37a2239e01516baa2984168d3e6971",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/REVIEW.md": "b3422b2ed3ada8defd277188383e74878597e504438fca8a19386ebda64ff78b",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/FINDINGS_AND_AUTHORITY.md": "608136fab8b84e5c715d86df6d1671c3564c54017b65bb24d34c2b9d2791c7af",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_REVIEW_F.md": "c601c173024003ca9328f46e4274ee257b2445c8eb64db2d362ccbc87f73e7a4",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/DYNAMIC_RECORD_ASSESSMENT.json": "685297bf63f3f9e0b6c43e78dccdb7a96d5ae53458b7e2c20f43009f0e149df6",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_REVIEW_B.md": "14bc92881f5ace75d2060ee74c1742ccb3e51a144ccea5d6fa54f52ee84a1ba0",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SOURCE_READBACK.json": "fe5f4a1a60fb3302e24d0be6ff311706ab3328e387de85298ab0ab42a43dc8fb",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/CASE_ASSESSMENT.md": "987171ec243b91b1c9a55ca6e4a6a4c83791e002474c32cf387e69b98cc74959",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_ASSESSMENT.json": "7a0c81b564727989a50dae08cc85323c51f553d393909ff423f69a4f2a586818",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_REVIEW_T.md": "8fb976a7bb59208461cfc7e37205b099d7d5d6c1004e39e07c0966fdbd30889f",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/ACTIVITY_EXTENSION_ASSESSMENT.json": "658ff9ea1ffa9d56a822dc173d9420e7bb49a374d6cb31833dd47bf5368d4e6b",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/CASE_ASSESSMENT.json": "ad44e32fd54f4f6303d88d7cd60f76037acf27ce7fe5d5ee1a06a55216c721ba",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/editorial_content.py": "c9ad2cfb2298504e9afd49dd6ca3d6148ae050bb69aca43ae5378dc64f1edba4",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/assess_cases.py": "c34c32645b610b56c7c1da862e2f50c1f29cd8fc1cfbbf31b04c71823d72a413",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/ADDITIONAL_QUESTION_REVIEW.md": "5485cf06b36d85c92122d5b5675ee7247e54f2d08b25e90720defa2e92569af2",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/INDEX.md": "2c8d659960b4481f1dc1a522309a83661e251459bbed987a00b2ed7d0ab2231f",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/COPY_CATALOGUE_INDEX.json": "10349ca914e0f6fe9cb1c41794d8898a4bd5665cdce33f298e10cebb00febc8a",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/QUESTION_REVIEW_O.md": "36feed706cac29551fbd7725b2e8c24b95790dda898e5b027134d064b649c11d",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/COVERAGE.json": "3f37619a6cf365c2e1f9dfdc32abc61e9ba4e1a8411a0050d5b26e81b569012f",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/ASSET_RECORD.md": "6ba7189b55899639dcba589eff5fc2f12031a090d5e91e80836838b64545c320",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/SHARED_RECORD_ASSESSMENT.json": "030be48f41fe251b50f30929d14a5f4402322ddd524c2b3e8b2a21abac908b8f",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/build_assessment.py": "6745773c41fe32901c01a626432918ccdf046378386d95f302e21553084d1ec9",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/CHECK_ATTEMPTS.md": "dfffaf3ed79323a665aa98ee1736e9aaac0c99ef9c8ed7013e85c0411a57ada4",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/Background/verify_assessment.py": "d6ac82b23c536cf237b026864a4feb361de2b2aa805a8c56dd9cfa6569cbe8d0",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/governance/close_out.py": "b80cee51885542c854926ca0792c93a8c6dee1ce86fd987333b0660bd645e86b"
+  },
+  "limits": [
+    "Editorial judgement and structural coverage only; no participant/comprehension/burden trial.",
+    "No rendered interface or live form/runtime/save/reopen/import/export/migration test.",
+    "No actual client/account/control/recovery/financial/operational evidence.",
+    "Source hashes and scoped preservation do not prove semantic equivalence, all-workspace coverage or backup.",
+    "Existing source model results are historical; current fifty-five case entries are desk assessments."
+  ]
+}

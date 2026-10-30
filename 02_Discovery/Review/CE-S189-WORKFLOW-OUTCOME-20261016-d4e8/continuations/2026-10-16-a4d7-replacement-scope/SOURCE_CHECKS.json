@@ -1,0 +1,72 @@
+{
+  "task": "CE-S199-REPLACEMENTSCOPE-20261016-a4d7",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "0d57d77411521b2ec2f29ffae23a1e9df41f2d697c6a51087dea9c9ac1a9d070",
+      "bytes": 12705
+    },
+    {
+      "path": "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md",
+      "sha256": "087c98483bd80f4bf669c2907f82d47867ffc7ef56ac17cdb014da36d7b8149f",
+      "bytes": 5315
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "7dab992a670e5b8078e5a0aa93a7900ead2f4b1afaa05e63648572893e93ea9c",
+      "bytes": 68862
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "c2bd40332bb0ef0bd64afe9b3933733482b320672170572e91e4b741750ad762",
+      "bytes": 845319
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "36ddc31374258cb22027a816464f48860c6dc83dbd87aaae0f39fbe8ccefd1e2",
+      "bytes": 314529
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "1dff2fb0ede2e11cb116845db3bdee92d75e22e02309643b6aa4ea884d5e0945",
+      "bytes": 192961
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "16e60c683105853ccf3c92fe220a280f5d78022e75ff83635530fb17047c48d3",
+      "bytes": 168786
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "b74516b5b533aea5d2828cbd9655b6dbed65c4c7cdb5c0614878fa30bf8dc358",
+      "bytes": 138417
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-16-199-e8a1_REALISTIC_REPORT_SCOPE.md",
+      "sha256": "80c489f75712795d7d1f10143a228c751be1bef2e55afeb90138c9e41b3a0169",
+      "bytes": 3764
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/REPLACEMENT_BRIEF_REVIEW.md",
+      "sha256": "b48395f59fd1a55bb50c5019d66a07942e4164a24e5117f44deaca228f44f25d",
+      "bytes": 6460
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e8a1-content-review/BACKGROUND.md",
+      "sha256": "6396c1f4de628eae8a046fea304b9f15fed3afad4e0c710b96108328fe1adda2",
+      "bytes": 5690
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-c6f2-authority-check/AUTHORITY.md",
+      "sha256": "0a113ef1fad18dc52a75e83f8d1a0352a910c54bf89f8fa18707486f8f1aa8f0",
+      "bytes": 2882
+    },
+    {
+      "path": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-b3c9-visual-plan/AUTHORING_SCOPE_REVIEW.md",
+      "sha256": "41fb6f95e236bf896d5ec004d0027a300d723cd0b50ccca00f5a3b4cda7c4cdc",
+      "bytes": 8171
+    }
+  ],
+  "read_scope": "Current headers/routes, complete named brief/background/authority/scope and relevant opportunity entries. No full historical audit.",
+  "preserve_originals": true
+}

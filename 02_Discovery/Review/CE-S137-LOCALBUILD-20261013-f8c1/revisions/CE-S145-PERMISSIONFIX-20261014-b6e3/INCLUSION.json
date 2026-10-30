@@ -1,0 +1,34 @@
+{
+  "session": "CE-S145-PERMISSIONFIX-20261014-b6e3",
+  "authority": "D-SAVE-130-3f82; bounded code D-FIX-145-b6e3",
+  "content_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/DECISION.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-145-b6e3_LOCAL_PERMISSION_FIXES.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-145-b6e3_CE-R145-PERMISSIONFIX.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/INCLUSION.json"
+  ],
+  "record_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/REMOTE_CONTENT_VERIFICATION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-145-b6e3_LOCAL_PERMISSION_FIXES.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md"
+  ],
+  "privacy_rights_review": "Own-authored reusable source, invented test fixtures and neutral project records; no private client answers, runtime access keys or licensed binary inclusion. Full source/context/opportunity/saving records reviewed; inherited dependencies remain on saved base. Review state preserved.",
+  "exclusions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/local-evidence",
+    "All runtime/client/key/binary/font/image/uncertain-rights/mixed backlog material"
+  ],
+  "restore_limit": "Code/document bytes only; existing excluded brand artwork/runtime/private files are not covered; no complete backup claim"
+}

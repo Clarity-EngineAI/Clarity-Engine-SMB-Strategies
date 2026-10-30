@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "browser": "155.0.8059.39",
+  "date": "2026-10-12",
+  "passed": [
+    "Standard: identity shortcuts absent, genuine uncertainty retained, earlier answers imported unchanged, edited names persist after download and browser restart; correction reviewer has no shortcut.",
+    "BOOST: business/person/permission/reviewer and workflow-title shortcuts absent; systems account ownership remains unknown-capable; earlier answers preserve exactly through import/save, and corrected names and workflow persist after fresh browser process.",
+    "Staff: own-role and agreeing-person unknown/not-applicable shortcuts absent; uncertainty retained for plan details. Desktop/390px/320px checks and screenshots captured for all three revised forms."
+  ],
+  "errors": [],
+  "requests": [],
+  "limits": [
+    "Focused correction regression, not a repeat of the full parent questionnaire test",
+    "Chrome only; Safari/Firefox and participant trial unverified",
+    "Shared source versions remain unchanged"
+  ],
+  "visualInspection": {
+    "status": "PASS for inspected screenshots",
+    "screenshots": [
+      "standard-390.png",
+      "boost-390.png",
+      "staff-1280.png",
+      "CE-PERM-PERSON-detail.png",
+      "CE-OWNER-03-detail.png",
+      "boost-reviewer-detail.png"
+    ],
+    "scope": "Readable labels and fields, identity shortcuts absent, spacing retained. Selected screens only."
+  },
+  "keyboard": "BOOST reviewer tabs directly to corrections after the shortcut is removed"
+}

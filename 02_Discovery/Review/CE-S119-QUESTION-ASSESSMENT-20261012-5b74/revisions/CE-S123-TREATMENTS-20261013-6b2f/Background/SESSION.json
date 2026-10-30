@@ -1,0 +1,33 @@
+{
+  "session": "CE-S123-TREATMENTS-20261013-6b2f",
+  "restart": "CE-R123-TREATMENTS-6b2f",
+  "task": "CE-DISCOVERY-TREATMENTS-123",
+  "rel": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-123-6b2f_REVIEW_PERMISSION_TREATMENTS.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-123-6b2f_CE-R123-TREATMENTS.md",
+  "shared": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ],
+  "startManifestVersion": "2.23",
+  "newManifestVersion": "2.24",
+  "newContextVersion": "1.23",
+  "decision": "D135",
+  "taskStatus": "Review",
+  "treatmentsApplied": true,
+  "acceptedTreatments": [
+    "R07",
+    "R08"
+  ],
+  "questionDesignAcceptance": false,
+  "blueprintAcceptance": false,
+  "implementationAuthorised": false,
+  "clientHandlingAuthorised": false,
+  "nextTask": "Brad reviews the S123 revised wording, agreement and linked map, and records exact-version corrections or content acceptance; location and checking copy remain pending. Keep final question-design and blueprint acceptance separate.",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "modelEvidence": "Current host create_thread/send_message_to_thread tool metadata lists gpt-6.1-sol and high. Recommendation only; no model switch.",
+  "protectedInventoryScope": "Prior S122 starting inventory, all S122 revision files, root instructions and S122 checkpoint/prompt, rehashed now. Not a whole-disk inventory or backup."
+}

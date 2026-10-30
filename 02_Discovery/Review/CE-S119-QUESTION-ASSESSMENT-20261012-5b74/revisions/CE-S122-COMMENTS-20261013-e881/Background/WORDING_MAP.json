@@ -1,0 +1,234 @@
+{
+  "asset": "CE-DISCOVERY-COMMENTS-122",
+  "version": "1.0",
+  "status": "Review",
+  "basis": [
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S120-PREACCEPT-20261013-90ef",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S121-CHOICES-20261013-c744"
+  ],
+  "application": "Local review addendum only; original question/source/form records unchanged.",
+  "entries": [
+    {
+      "commentId": "R01",
+      "sourceQuestionIds": [
+        "Q-c7c3ec2c9bf4"
+      ],
+      "sharedRecordIds": [
+        "N-identity",
+        "N-roles"
+      ],
+      "destination": "REVISED_QUESTIONS.md#work-arrangements",
+      "treatment": "Brad clarifies his intended topic as work arrangements, without accepting wording. Proposed separate arrangement/place questions remain pending. Base and service area remain distinct optional questions.",
+      "scopeAgreement": "Proposal or explanation pending",
+      "finalCopyAccepted": false,
+      "historicalAnswerConversion": false,
+      "localReviewFields": [
+        "workArrangement.description",
+        "workArrangement.places[]",
+        "workArrangement.personTeamTaskScope",
+        "business.base",
+        "business.serviceArea"
+      ]
+    },
+    {
+      "commentId": "R02",
+      "sourceQuestionIds": [
+        "Q-24314bd1cce6"
+      ],
+      "sharedRecordIds": [
+        "N-control"
+      ],
+      "destination": "REVISED_QUESTIONS.md#backup-help",
+      "treatment": "Scoped agreement recorded and the restored question carried into this review revision. Naming a helper does not authorise access or a recovery test.",
+      "scopeAgreement": "Clear local review direction applied",
+      "finalCopyAccepted": false,
+      "historicalAnswerConversion": false,
+      "localReviewFields": [
+        "backup.supportPersonOrProvider"
+      ]
+    },
+    {
+      "commentId": "R03",
+      "sourceQuestionIds": [
+        "Q-0b9af8c81adf",
+        "Q-3400effb793f",
+        "Q-8e92bb6f55d3",
+        "Q-917e475bc59d",
+        "Q-b1dee64ce698",
+        "Q-797ac73a96ad",
+        "Q-d0b293a0f869",
+        "Q-da5a83efce97",
+        "Q-ec664d229ef8",
+        "Q-b8db73c5beea",
+        "Q-79821d9dd997",
+        "Q-3c18a0623297",
+        "Q-43f59b1ffcdd",
+        "Q-37abbb3e6f80"
+      ],
+      "sharedRecordIds": [
+        "N-roles",
+        "N-step-identity"
+      ],
+      "destination": "WORKFLOW_MAP.md",
+      "treatment": "Applied a local workflow-map addendum linking multiple people/teams, contributions, result, next recipients/steps and exceptions; separate responsibility/check/approval references. No forced department structure or default owner.",
+      "scopeAgreement": "Clear local review direction applied",
+      "finalCopyAccepted": false,
+      "historicalAnswerConversion": false,
+      "localReviewFields": [
+        "step.participants[].personOrTeam",
+        "step.participants[].contribution",
+        "step.output",
+        "step.handoffs[].recipient",
+        "step.handoffs[].nextStepOrWorkflow",
+        "step.handoffs[].condition",
+        "step.responsibilityRef",
+        "step.checkingPracticeRef",
+        "step.requiredApprovalRef"
+      ]
+    },
+    {
+      "commentId": "R04",
+      "sourceQuestionIds": [
+        "Q-3f22ad453b58",
+        "Q-48fc2c6e55bf",
+        "Q-e20693dd20ef",
+        "Q-e43896749fbf"
+      ],
+      "sharedRecordIds": [
+        "N-roles",
+        "N-authority"
+      ],
+      "destination": "REVISED_QUESTIONS.md#account-use-and-settings",
+      "treatment": "Scoped agreement applied to this review: use, controller, settings manager, users and authority stay distinct. Staff personal/business-managed question describes control, not automatically use.",
+      "scopeAgreement": "Clear local review direction applied",
+      "finalCopyAccepted": false,
+      "historicalAnswerConversion": false,
+      "localReviewFields": [
+        "account.useClassification",
+        "account.controller",
+        "account.settingsManager",
+        "account.currentUsers",
+        "account.sharingAuthorityRef"
+      ]
+    },
+    {
+      "commentId": "R05",
+      "sourceQuestionIds": [
+        "Q-e29759a53c0e",
+        "Q-70364a0772ba",
+        "Q-ea3f6ba77fd6",
+        "Q-8ba876797ad8",
+        "Q-7a1ffe835b7b",
+        "Q-85664de5fa7d"
+      ],
+      "sharedRecordIds": [
+        "N-control",
+        "N-review-decision"
+      ],
+      "destination": "REVISED_QUESTIONS.md#checking-a-particular-result",
+      "treatment": "Context, multiple checking methods and separate sufficiency review added to the local specification. Suggested option wording is refined for Review, not accepted as a final list. Non-AI work remains supported.",
+      "scopeAgreement": "Requirements applied; candidate wording pending",
+      "finalCopyAccepted": false,
+      "historicalAnswerConversion": false,
+      "localReviewFields": [
+        "checkPractice.taskStepResultUse",
+        "checkPractice.methods[]",
+        "checkPractice.methodDetail",
+        "checkPractice.checkerTiming",
+        "checkPractice.uncheckedCaseScope",
+        "checkPractice.unknownPart",
+        "checkRequirement.consequences",
+        "checkRequirement.requiredChecks",
+        "checkReview.sufficiencyEvidenceResultLimits",
+        "checkReview.actionAuthorityRef"
+      ]
+    },
+    {
+      "commentId": "R06",
+      "sourceQuestionIds": [
+        "Q-013f77014c84",
+        "Q-b92ca5cef888",
+        "Q-a94daeecd008",
+        "Q-0da251ceb6e0",
+        "Q-b28745996daa",
+        "Q-b06d2a8676f9",
+        "Q-5dd22f6e93eb",
+        "Q-09361a14141e"
+      ],
+      "sharedRecordIds": [
+        "N-ai-requirements",
+        "N-option"
+      ],
+      "destination": "REVISED_QUESTIONS.md#software-and-connected-tools",
+      "treatment": "Behaviour-first agreement retained; software name, optional official website and optional official technical-help link added with unknown states. Public reference, capability evidence, account observation and authority remain separate.",
+      "scopeAgreement": "Clear local review direction applied",
+      "finalCopyAccepted": false,
+      "historicalAnswerConversion": false,
+      "localReviewFields": [
+        "tool.name",
+        "tool.currentUse",
+        "tool.officialWebsiteReference",
+        "tool.officialTechnicalDocumentationReference",
+        "tool.referenceSuppliedOrUnknown",
+        "tool.referenceVerificationState",
+        "step.toolRefs",
+        "tool.reportedBehaviour",
+        "tool.technicalMechanismEvidence"
+      ]
+    },
+    {
+      "commentId": "R07",
+      "sourceQuestionIds": [
+        "Q-1dccf7f66495"
+      ],
+      "sharedRecordIds": [
+        "N-copy-review",
+        "N-control"
+      ],
+      "destination": "REVIEW_LIMITS_AND_PERMISSION.md#what-the-review-limit-field-records",
+      "treatment": "Exact field, original/S119/S120 wording and steering risk explained. Recommended no-observation example remains pending; existing S120 proposal preserved.",
+      "scopeAgreement": "Proposal or explanation pending",
+      "finalCopyAccepted": false,
+      "historicalAnswerConversion": false,
+      "localReviewFields": [
+        "copyReview.actualLimits",
+        "copyReview.scopeVersionRef"
+      ]
+    },
+    {
+      "commentId": "R08",
+      "sourceQuestionIds": [
+        "Q-1aced507f464",
+        "Q-2df9de66f166",
+        "Q-813b8db30607",
+        "Q-706cb62ebb30",
+        "Q-435e98e73e94",
+        "Q-ca2f264ee327",
+        "Q-d90300f5b7f7"
+      ],
+      "sharedRecordIds": [
+        "N-authority",
+        "N-purpose",
+        "N-current-use",
+        "N-review-decision",
+        "N-save-return",
+        "N-attribution"
+      ],
+      "destination": "REVIEW_LIMITS_AND_PERMISSION.md#what-permission-covers",
+      "treatment": "Short explanation and concrete readability/changed-use comparison saved. Brad is asked only whether to prepare the separate-choice presentation for review. Actual client terms/permission and final wording stay unset.",
+      "scopeAgreement": "Proposal or explanation pending",
+      "finalCopyAccepted": false,
+      "historicalAnswerConversion": false,
+      "localReviewFields": [
+        "permission.proposedUseSummary",
+        "permission.useType",
+        "permission.explicitChoice",
+        "permission.scopeMatch",
+        "permission.decisionMakerAuthority",
+        "permission.originalDecisionHistory"
+      ]
+    }
+  ],
+  "fieldMeaning": "Descriptive planning fields only, not a runtime schema, import mapping or permission record containing actual consent."
+}

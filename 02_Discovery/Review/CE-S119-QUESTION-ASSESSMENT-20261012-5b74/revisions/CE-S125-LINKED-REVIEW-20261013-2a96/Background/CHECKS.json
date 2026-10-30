@@ -1,0 +1,139 @@
+{
+  "result": "PASS",
+  "date": "2026-10-13",
+  "timezone": "Pacific/Auckland",
+  "asset": "CE-DISCOVERY-LINKED-125",
+  "status": "Review",
+  "checkCount": 13,
+  "checks": [
+    {
+      "name": "SOURCE_VERIFICATION.json",
+      "pass": true,
+      "evidence": {
+        "count": 32,
+        "drift": []
+      }
+    },
+    {
+      "name": "SKILL_SOURCES.json",
+      "pass": true,
+      "evidence": {
+        "count": 9,
+        "drift": []
+      }
+    },
+    {
+      "name": "S118 definitions and occurrences",
+      "pass": true,
+      "evidence": {
+        "variants": 722,
+        "occurrences": 2447,
+        "mismatch": []
+      }
+    },
+    {
+      "name": "Coverage totals",
+      "pass": true,
+      "evidence": {
+        "actions": {
+          "Retain": 563,
+          "Reuse": 89,
+          "Replace": 70
+        },
+        "scope": {
+          "screenedVariants": 722,
+          "occurrences": 2447,
+          "directCollectionVariants": 382,
+          "crossModuleVariants": 41,
+          "outsideRevisionVariants": 299,
+          "actions": {
+            "Retain": 563,
+            "Reuse": 89,
+            "Replace": 70
+          },
+          "dynamicPaths": 64,
+          "sharedRecords": 32,
+          "activityFields": 39
+        }
+      }
+    },
+    {
+      "name": "DYNAMIC_FIELD_TREATMENTS.json",
+      "pass": true,
+      "evidence": {
+        "count": 64,
+        "scope": "Structural coverage, with targeted semantic review only"
+      }
+    },
+    {
+      "name": "SHARED_RECORD_TREATMENTS.json",
+      "pass": true,
+      "evidence": {
+        "count": 32,
+        "scope": "Structural coverage, with targeted semantic review only"
+      }
+    },
+    {
+      "name": "ACTIVITY_FIELD_TREATMENTS.json",
+      "pass": true,
+      "evidence": {
+        "count": 39,
+        "scope": "Structural coverage, with targeted semantic review only"
+      }
+    },
+    {
+      "name": "ADDED_DESIGN_REQUIREMENTS.json",
+      "pass": true,
+      "evidence": {
+        "count": 13,
+        "scope": "Structural coverage, with targeted semantic review only"
+      }
+    },
+    {
+      "name": "D135 scope",
+      "pass": true,
+      "evidence": [
+        "D135-R07",
+        "D135-R08"
+      ]
+    },
+    {
+      "name": "No root diagram profile",
+      "pass": true,
+      "evidence": "Default style tokens/web source read; no setup"
+    },
+    {
+      "name": "Saved review links",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "Plain copy",
+      "pass": true,
+      "evidence": "No em dashes"
+    },
+    {
+      "name": "Starting files before governance",
+      "pass": true,
+      "evidence": {
+        "count": 5094,
+        "drift": []
+      }
+    }
+  ],
+  "writtenCases": 11,
+  "findings": [
+    "F01",
+    "F02"
+  ],
+  "contentAcceptance": null,
+  "correctionsApplied": false,
+  "implementationAuthorised": false,
+  "clientHandlingAuthorised": false,
+  "limits": [
+    "Targeted joint semantic review, not reassessment of every original question",
+    "Written cases only; no runtime/model/participant result",
+    "No rendered diagram, export/file-opening, interface/accessibility/print, migration or actual client/control test"
+  ],
+  "sourceAccess": "Operative local sources accessible; clipped broad output followed by narrower reads and structured extraction"
+}

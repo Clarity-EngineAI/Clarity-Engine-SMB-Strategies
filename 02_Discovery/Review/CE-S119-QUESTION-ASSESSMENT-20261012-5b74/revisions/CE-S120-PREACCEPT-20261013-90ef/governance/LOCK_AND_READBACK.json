@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "lock": {
+    "owner": "CE-S120-PREACCEPT-20261013-90ef-78945",
+    "task": "CE-DISCOVERY-PREACCEPT-120",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ],
+    "createdUTC": "2026-10-12T18:47:53.606113+00:00",
+    "expiresUTC": "2026-10-12T18:49:53.606113+00:00"
+  },
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "0c57adc6ca8bd58df6a8fe4d8e349aa514a8fe997813095396a1d03d9e45bd2b",
+      "afterSha256": "3493c857c2ffd4358cedb4578879b8fd2535856e54f574c97ca345863db8ae36",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "f7ad305516309d2c03d780e79ff9c78df9a20a94613033cf7bfc7d9685a64024",
+      "afterSha256": "0415d748a7ff0f6a29a3a586d6c0cbd32c2e77f8a4239c6322c7af3dc622782c",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "62c98afee2076a21d29db7dc9fa2aa49ad6b7b7830a545c30ee70a3774acb886",
+      "afterSha256": "47a919f44d724525c6374374e9f09a8b8c966df87007bb4aeb9ac0b5950778ec",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "953310fad3e2e5b5fd2565533fca27fa5ed63ae64370f59526dd25537f628fe0",
+      "afterSha256": "81f96ee3a2fe38cd5318250c20c7d1ea0f2caa555743a5f29d49de4565b61f6d",
+      "readback": true
+    }
+  ],
+  "manifestVersion": "2.21",
+  "contextVersion": "1.20",
+  "decision": "D132",
+  "unchangedNonGovernanceFiles": 2852,
+  "protectedStartingFiles": 2856,
+  "originalDecisionRowsUnchanged": true,
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-120-90ef_QUESTION_PERMISSION_REVIEW.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-120-90ef_CE-R120-PREACCEPT.md",
+  "nextTask": "Brad resolves location and records acceptance/corrections to C01-C08",
+  "taskStatus": "REVIEW",
+  "acceptanceConfirmed": false,
+  "locationAnswerReceived": false,
+  "noBuild": true
+}

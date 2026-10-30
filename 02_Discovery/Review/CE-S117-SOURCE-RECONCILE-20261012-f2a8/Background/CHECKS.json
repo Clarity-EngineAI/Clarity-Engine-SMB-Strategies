@@ -1,0 +1,272 @@
+{
+  "status": "PASS",
+  "scope": "Source reconciliation and static definitions only; full blueprint IN PROGRESS",
+  "questionControlSources": 17,
+  "supportingRoutes": 15,
+  "definitionOccurrences": 2447,
+  "pairedComparisons": 11,
+  "original160": {
+    "same-definition": 9,
+    "changed-definition": 64,
+    "retired-original": 87
+  },
+  "ownerHistoryDifferences": 53,
+  "semanticReconciliations": 29,
+  "fullStaticLabels": 151,
+  "nameControlChecks": 4,
+  "protectedFiles": 1261,
+  "protectedChanges": [],
+  "localLinksChecked": 55,
+  "localLinks": [
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/REVIEW.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/MEANING_AND_PERMISSION_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/REVIEW.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/REVIEW.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_DEFINITIONS.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Internal/Full_Discovery/QUESTIONS.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Internal/Full_Discovery/owner-questions.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Internal/Full_Discovery/staff-questions.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/Background/FIELD_AUDIT.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/linked-model.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-permission.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Background/QUESTION_AUDIT.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Client-facing/Full_Discovery/START_HERE.html"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Staff/START_HERE.html"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/RULES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SCENARIO_CHECKS.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/QUESTION_DESIGN_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/Background/RECORD_MODEL_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Background/IMPLEMENTATION_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/BUILDER_CORRECTIONS.patch"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/CE-004_DISCOVERY_BASELINE.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "03_Security/CE-004_SECURITY_BASELINE.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S112-DISCOVERY-20261012-9c27/STRATEGY_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/Background/SOURCE_REGISTER.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/COMPARISON_SUMMARY.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/MEANING_AND_PERMISSION_REVIEW.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/MEANING_AND_PERMISSION_REVIEW.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/FIELD_DIFFERENCES.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/MEANING_AND_PERMISSION_REVIEW.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/OWNER_HISTORY_DIFFERENCES.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/MEANING_AND_PERMISSION_REVIEW.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/NAME_CONTROL_COMPARISON.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/MEANING_AND_PERMISSION_REVIEW.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ORIGINAL_160_ROUTES.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_REGISTER.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/MEANING_AND_PERMISSION_REVIEW.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/FIELD_INVENTORY.md"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/SOURCE_DEFINITIONS.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/FIELD_DIFFERENCES.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/OWNER_HISTORY_DIFFERENCES.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ORIGINAL_160_ROUTES.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/NAME_CONTROL_COMPARISON.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/FULL_STATIC_LABEL_CHECK.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/COMPARISON_SUMMARY.json"
+    },
+    {
+      "from": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/ASSET_RECORD.md",
+      "to": "02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/Background/CHECKS.json"
+    }
+  ],
+  "issues": [],
+  "notPerformed": [
+    "complete reusable field map",
+    "DIS/S/R field-to-output coverage audit",
+    "20 written cases translated to exact fields",
+    "runtime/import/save/reopen/generation",
+    "rendered interface",
+    "participant/burden",
+    "actual client/account/handling controls",
+    "financial test"
+  ],
+  "readbackHashes": {
+    "Background/ASSET_RECORD.md": "3d33b4d2961b45888554017c2f8edf3b725bdf1bb3cf3903b910a8db0f2a3f9a",
+    "Background/COMPARISON_SUMMARY.json": "6f3b9e09b687bcef04355c7d6a78d8863eb5f673d3aa1036fc28d19570e22b27",
+    "Background/FIELD_DIFFERENCES.json": "a7bf591e3e867061514b1caed8b374a5f99ec5c41748876322b61593fa3601e2",
+    "Background/FIELD_INVENTORY.md": "3187f0dbc982a05d48e192d667b991c57236256fe1acc6d72c9975dabdbda465",
+    "Background/FULL_STATIC_LABEL_CHECK.json": "a02c506f0efaca9160be3c50a2a5af40ee2e1305c77742cd3bc05ff7a72f9ee8",
+    "Background/GOVERNANCE_START.json": "6ae88fbb7d842fd0abd7b991f80328e8a28127bdcbaa9413204c99dab6db21ba",
+    "Background/MEANING_AND_PERMISSION_REVIEW.md": "e3cb0f6b2f1ec576ba05b66ee2fdc16385199b17f6cf2218d545b4e615437281",
+    "Background/NAME_CONTROL_COMPARISON.json": "75e49d29d8a8a0033d1225704b0d59998fd16bce9a771c00c26d4d336767efa2",
+    "Background/ORIGINAL_160_ROUTES.json": "683985a2d95bdbca6298af043b61b0274d834b4e9ce103280837b30a8438f637",
+    "Background/OWNER_HISTORY_DIFFERENCES.json": "a398acfad4bbbd966cb2f5a091cf004b4d0080a38fc6cbcf43bca2139f5eb2be",
+    "Background/PROTECTED_START.json": "ce51226623400e0ab3c0eed4e4aa52bddb725c6e34d82457f4557de6db26e056",
+    "Background/SOURCE_DEFINITIONS.json": "ac6af199811ec48cd246a57f6a4fd8617f35c188a26b1d5f443e10b5d6533e76",
+    "Background/SOURCE_REGISTER.md": "10c88be4a5c29eebf3a6532401467b6cfa5433e20f79f182c9c2fc5e8b74c9e9",
+    "Background/SUPPORTING_SOURCE_HASHES.json": "b68f73dfa595eecdf3acdb64b9668bb8cf43bf09404f3d6a9faeb45c4e207849",
+    "Background/compare_sources.py": "bc5996ff5fa2aaec87d9cb01c861a998ff920034ab5476587319731da1c6faf9",
+    "Background/verify_sources.py": "cefc4e21b0df133d94b6db1a3d6846e67d380d8c878500e3733b8c6d7737a1a0",
+    "REVIEW.md": "4513c18d7de1bb4609c8c5c1de68c6cd9cd516fc10ca42b2adedc5d52c90569c"
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "status": "PASS",
+  "date": "2026-10-13",
+  "timezone": "Pacific/Auckland",
+  "outputs": [
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "067dd996f4efea216453c42057653b38e56b8261db3184bbae6b3cd002a1cee8",
+      "bytes": 80294
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "cdd8b4b2d1bd0a6f53513ff4de1d307e86cab44731a63a83f08ba12e082e89bd",
+      "bytes": 70138
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "10e2ba885b1e878c6801b862861f8d81e72de1583d5a12392e737f1b2367f14f",
+      "bytes": 410382
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-126-4c91_WORKFLOW_CORRECTIONS.md",
+      "sha256": "fd06c8f9a644790ac5f573950d3574fb524e49e46ee75239bd2b871c2fb72731",
+      "bytes": 6257
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-126-4c91_CE-R126-CORRECTIONS.md",
+      "sha256": "182e43b829bad368bfe86d11862d8cfdf5a8c3d1b4557692dd829f1a9579ad81",
+      "bytes": 6290
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/AFFECTED_FIELD_MAP_REVIEW.md",
+      "sha256": "e0f45c0cd3052d5ba51781be609ab4c29283bea80098b73c7e030498ea3e1312",
+      "bytes": 9010
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/ACTIVITY_FIELD_TREATMENTS.json",
+      "sha256": "ded9a41cdbc4a38a41eca3e97291bd1639d1d7d3e5010d22b136096b6bbfb29d",
+      "bytes": 55261
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/ADDED_DESIGN_REQUIREMENTS.json",
+      "sha256": "03b4e496018047a7d7761f5389161185603ba9a4f584a2be4cb3500bec01d9ad",
+      "bytes": 4712
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/AFFECTED_FIELD_MAP.json",
+      "sha256": "818ed7c587078c452c58159aba69f6ab9c4093052195ffe04a8da22613192cbe",
+      "bytes": 1950312
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CHANGES.json",
+      "sha256": "c44feac16dbdb48591c68ebcf753db128ae21cccfe38e819fef9d9e13e9deb84",
+      "bytes": 4544
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CHECKS.json",
+      "sha256": "f9828625c658fd8e692e36704b220aa954882ad1da954c183f7892d13234174b",
+      "bytes": 4172
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CHECK_ATTEMPTS.md",
+      "sha256": "ce62940638713b749c2c89ba1e2b85abbbbeb328b465d9d943e0e888ec40901c",
+      "bytes": 717
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CONCURRENT_GOVERNANCE.json",
+      "sha256": "597e871fce8ed01cedfd3b7b0f20f68a24a8611dbe6b796e2ea5cb5c88bbb334",
+      "bytes": 1237
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/CORRECTION_RECORD.json",
+      "sha256": "2d7c713efa755f4cb683ac18b4c525d6f1c6fce5321550f3f501fa3d9aac1559",
+      "bytes": 2523
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/COVERAGE.json",
+      "sha256": "2a72f60349296ef173cfed7c266153af514bfddaff2ab85dea257480a3b5364a",
+      "bytes": 294
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DIFF_AFFECTED_FIELD_MAP_REVIEW.txt",
+      "sha256": "4149ba81a62d4225f02463730fcafdba32bc62b2a26c8805d6b24fb05487bcd3",
+      "bytes": 4728
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DIFF_DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.txt",
+      "sha256": "ebe86814259add360f8c5a5fd4270493b6676ce746021761b1a85bcc0536b4d4",
+      "bytes": 940
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DIFF_EXAMPLES_AND_CHECKS_REVIEW.txt",
+      "sha256": "fd620659c9fdc0b93b2ad97ac87800016e03c8f6abb11621ca511015873db09c",
+      "bytes": 6248
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DIFF_FACILITATOR_NOTES_REVIEW.txt",
+      "sha256": "a2632c3f06081a3e1622f21cb87e94e7c91a47006ea7fea837b86a02077d40f9",
+      "bytes": 3521
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DIFF_LINKED_STRUCTURE_REVIEW.txt",
+      "sha256": "2bb9d5b8e078c2c79383737d6bc6c914191b46153896d39b73c18b054c447542",
+      "bytes": 4529
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DIFF_REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.txt",
+      "sha256": "005fdf32c7fd69ec869635c628333168e0b22b0901893f27db58fdf69a9421eb",
+      "bytes": 2161
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DIFF_REVIEW.txt",
+      "sha256": "2409707523100a3693569d711a6187b6b2b820cc855eefcfb3dd410895afd786",
+      "bytes": 5042
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DIFF_WORKFLOW_QUESTIONS_REVIEW.txt",
+      "sha256": "d296e06c727a2d62d1af5c5b199d8f63e4f2e4e309b3f4ec83f716db2e2bf5fd",
+      "bytes": 2431
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/DYNAMIC_FIELD_TREATMENTS.json",
+      "sha256": "32bdd74a6c348103e358f7fd93da0276b3c2d65f0474890b34258c63636e9cf4",
+      "bytes": 47296
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/PROTECTED_START.json",
+      "sha256": "eb04f4c16eb544c734de874dea88bf273a9ef8c7274c1aa4ca10dc6380092891",
+      "bytes": 812499
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REPEAT_TREATMENT.json",
+      "sha256": "6222f9297e0463a91b152a71676719fc8d51fbbaa39cf7b4ea1fa9ac605e1c72",
+      "bytes": 1813
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REQUEST.md",
+      "sha256": "40c70cdab1be2435669b7d19d5669243a3765fd4339c75f655978d28c839a643",
+      "bytes": 132
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/REVIEW_RECORD.md",
+      "sha256": "3c2a78d914e56bee59e5940bddacde122f17fb41eeee3ccba6737abd1f08f295",
+      "bytes": 12126
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/SESSION.json",
+      "sha256": "2e9cf1fc48bf3fc81c4f79da8f10f79d3c45a47c997c49454fb8b031a61e4743",
+      "bytes": 453
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/SHARED_RECORD_TREATMENTS.json",
+      "sha256": "702c336e2b462558132f78d208b5f72246f5666b587836b2f23f49decae40e67",
+      "bytes": 34179
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/Background/SOURCE_VERIFICATION.json",
+      "sha256": "d833f521a8cf400feef6bf00a86c3ee7821c784a187eedf61586b4eeeee2d304",
+      "bytes": 10111
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md",
+      "sha256": "2123e5ae504ddfeb27923e7bec616f545c8379d999d5a3beb9fd7dd09de45979",
+      "bytes": 7564
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/EXAMPLES_AND_CHECKS_REVIEW.md",
+      "sha256": "87a5bef03a193b2de3653ebd9bf69c0353092676da759039e7ef57af666b4afc",
+      "bytes": 12883
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/FACILITATOR_NOTES_REVIEW.md",
+      "sha256": "770a617f736b1e957d73131631ce4ea7468951edd44b9a9427c4006f1a1564ad",
+      "bytes": 4261
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/LINKED_STRUCTURE_REVIEW.md",
+      "sha256": "29212116f5d17bd37f57b16a1025c53ddbd75efc65a548181f3d6c7ea71e0683",
+      "bytes": 10585
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md",
+      "sha256": "d67d0329d17e2f2cf8d5cae3819b62ee8a3a20398f11249c910b04c6e6cc2b59",
+      "bytes": 10092
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "sha256": "6fc3ec926d4ebe6012e83583ebba795cc0652804daba0c58af9fc1e7a6d00f7b",
+      "bytes": 2540
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVISED_QUESTIONS.md",
+      "sha256": "cd717a37bb34007e09f0f60f32f3699ec7474cc41623cf10e7d0d8c923e61760",
+      "bytes": 6654
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/WORKFLOW_QUESTIONS_REVIEW.md",
+      "sha256": "28fb2e2aa0f27fd55389b7a569de70999c782fc8e24a4d8b5a72fa23d86aec4c",
+      "bytes": 11843
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/LOCK_AND_READBACK.json",
+      "sha256": "a833195bcbca5ca9530da846ef73c771991e321c4baccb6784d38051eafe8fe9",
+      "bytes": 2856
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/after/00_Governance/NEXT_SESSION.md",
+      "sha256": "067dd996f4efea216453c42057653b38e56b8261db3184bbae6b3cd002a1cee8",
+      "bytes": 80294
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/after/00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "cdd8b4b2d1bd0a6f53513ff4de1d307e86cab44731a63a83f08ba12e082e89bd",
+      "bytes": 70138
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/after/00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "10e2ba885b1e878c6801b862861f8d81e72de1583d5a12392e737f1b2367f14f",
+      "bytes": 410382
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/after/04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "5f0f520b77af0ec5bddb3f02d224c7b53f2fbdebdb973e353c2f9605b4cda06b",
+      "bytes": 51111
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/before/00_Governance/NEXT_SESSION.md",
+      "sha256": "8bafa0d9b76e9a351447e3e0d62151a0a9fec0da040d8aac8f8b5489be059ea3",
+      "bytes": 76791
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/before/00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "6a3bdc8dabf5e68fba9cd06d9e720ae02f19bf89c72d1173e34a189eb4418786",
+      "bytes": 68959
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/before/00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "ffc9bd998440f30b496a29e03bdbdc26963fe0e996970abe66a4036b0ab2f15c",
+      "bytes": 401266
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/before/04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "3053f96116836d0f1fcd77fc6bc4b74addb61ce716821d9d63d1033fc34f90cb",
+      "bytes": 50119
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/concurrent-observed/00_Governance/NEXT_SESSION.md",
+      "sha256": "8bafa0d9b76e9a351447e3e0d62151a0a9fec0da040d8aac8f8b5489be059ea3",
+      "bytes": 76791
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/concurrent-observed/00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "6a3bdc8dabf5e68fba9cd06d9e720ae02f19bf89c72d1173e34a189eb4418786",
+      "bytes": 68959
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/concurrent-observed/00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "ffc9bd998440f30b496a29e03bdbdc26963fe0e996970abe66a4036b0ab2f15c",
+      "bytes": 401266
+    },
+    {
+      "path": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/governance/concurrent-observed/04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "3053f96116836d0f1fcd77fc6bc4b74addb61ce716821d9d63d1033fc34f90cb",
+      "bytes": 50119
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "5f0f520b77af0ec5bddb3f02d224c7b53f2fbdebdb973e353c2f9605b4cda06b",
+      "bytes": 51111
+    }
+  ],
+  "protectedNonGovernanceFiles": 5084,
+  "sourceFilesUnchanged": true,
+  "earlierDecisionRowsPreserved": true,
+  "pointerPathsMatch": true,
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "modelEvidence": "Current host tool metadata; recommendation only.",
+  "contentAcceptance": null,
+  "implementationAuthorised": false,
+  "concurrentPrimaryTaskPreserved": "CE-GITHUB-126",
+  "localReferencePaths": 57,
+  "finalInternalReadback": true
+}

@@ -1,0 +1,369 @@
+{
+  "asset": "CE-DISCOVERY-BLUEPRINT-117",
+  "version": "1.0",
+  "status": "Review",
+  "date": "2026-10-12 Pacific/Auckland",
+  "result": "PASS",
+  "checks": [
+    {
+      "name": "Exact source occurrence coverage",
+      "passed": true,
+      "detail": 2447
+    },
+    {
+      "name": "Original definitions and contexts unchanged in map",
+      "passed": true,
+      "detail": "Exact equality, including hints/options/conditions and historical definitions"
+    },
+    {
+      "name": "Each occurrence has one existing facet",
+      "passed": true,
+      "detail": "Every source occurrence to explicit conservative variant"
+    },
+    {
+      "name": "Unique target identities",
+      "passed": true,
+      "detail": 722
+    },
+    {
+      "name": "Meaning/control variants are retained",
+      "passed": true,
+      "detail": "Exact definition equality within each facet, no cross-variant silent merge"
+    },
+    {
+      "name": "Required facet contract fields",
+      "passed": true,
+      "detail": "Meaning/audience/control/conditions/evidence/output/preservation"
+    },
+    {
+      "name": "Shared-field references resolve",
+      "passed": true,
+      "detail": "All facet shared records exist"
+    },
+    {
+      "name": "Dynamic metadata destinations",
+      "passed": true,
+      "detail": 64
+    },
+    {
+      "name": "All original S111 routes",
+      "passed": true,
+      "detail": "158 source-definition facets plus 2 dynamic review routes"
+    },
+    {
+      "name": "All proposal and name-audit rows",
+      "passed": true,
+      "detail": "437 name/control treatments, no orphan reviewNotes"
+    },
+    {
+      "name": "All 29 reconciliation rows",
+      "passed": true,
+      "detail": "Individual treatment and record/case links"
+    },
+    {
+      "name": "All independent risk contracts",
+      "passed": true,
+      "detail": "Each trigger retains conditions/evidence/hold, combining all relevant requirements"
+    },
+    {
+      "name": "All baseline headings",
+      "passed": true,
+      "detail": "10 discovery, 10 security, 8 independent risk triggers"
+    },
+    {
+      "name": "All output requirements and exact inherited meaning",
+      "passed": true,
+      "detail": "19 exact S114 common/section requirement clauses retained"
+    },
+    {
+      "name": "Output input and shared links resolve",
+      "passed": true,
+      "detail": "Candidate sources are potential suppliers; each actual claim still needs exact permitted input references"
+    },
+    {
+      "name": "Section links reciprocal",
+      "passed": true,
+      "detail": "Every declared possible section lists the source target"
+    },
+    {
+      "name": "Evidence groups unchanged",
+      "passed": true,
+      "detail": "All 12 exact minimum/timing/owner records"
+    },
+    {
+      "name": "Activity extensions cover C10-C15",
+      "passed": true,
+      "detail": "Exact per-branch fields, relevance and evidence/gap owner"
+    },
+    {
+      "name": "Condition vocabulary complete",
+      "passed": true,
+      "detail": "Scoped relevance facts, same-record literals and unknown effects"
+    },
+    {
+      "name": "Forty cases accounted for",
+      "passed": true,
+      "detail": "29 predicate/model checks and 11 explicitly labelled semantic desk reviews; not runtime evidence"
+    },
+    {
+      "name": "Permission and state safeguards are specified",
+      "passed": true,
+      "detail": "Separate exact authority/control/applicability/answer, preprocessing filters, section states and change invalidation"
+    },
+    {
+      "name": "Competency remains excluded",
+      "passed": true,
+      "detail": "30 exact pilot definition variants preserved, no reusable scored/applied assessment"
+    },
+    {
+      "name": "Source fingerprints current",
+      "passed": true,
+      "detail": "17 question/control + 15 supporting routes"
+    },
+    {
+      "name": "All protected starting files unchanged",
+      "passed": true,
+      "detail": {
+        "count": 4862,
+        "changed": []
+      }
+    },
+    {
+      "name": "Authored prose house style",
+      "passed": true,
+      "detail": "No em dashes; plain NZ wording editorially reviewed; source wording preserved in evidence"
+    },
+    {
+      "name": "Local Markdown links resolve",
+      "passed": true,
+      "detail": {
+        "count": 49,
+        "missing": []
+      }
+    }
+  ],
+  "counts": {
+    "sourceOccurrences": 2447,
+    "targetFacets": 722,
+    "sharedFields": 32,
+    "activityExtensionFields": 39,
+    "dynamicFields": 64,
+    "originalRoutes": 160,
+    "nameAuditRows": 437,
+    "reconciliationRows": 29,
+    "baselineHeadings": 28,
+    "outputRequirements": 19,
+    "evidenceGroups": 12,
+    "planningCases": 40,
+    "predicateModelChecks": 29,
+    "semanticDeskReviews": 11,
+    "protectedFiles": 4862,
+    "localLinks": 49
+  },
+  "readback": [
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/EVIDENCE_OUTPUT_REVIEW.md",
+      "bytes": 8956,
+      "sha256": "2130af8e33a60b53f3367a39250c6767d47a99b3679d6136b0c86ae026ede496"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/REVIEW.md",
+      "bytes": 2966,
+      "sha256": "21d35927e7ea37eeb9359ae9cd01d2541d824d3b28706a4f27d393b94dc3aa47"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/CONDITIONS_REVIEW.md",
+      "bytes": 13774,
+      "sha256": "525161724d6a8ae387eb26a50031fae56d6c39eeb79de39c6c00fe1965f27c71"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/SHARED_RECORD_FIELDS.json",
+      "bytes": 29127,
+      "sha256": "23db1013b38e076bfa98e0137958d8b9d8ab4e76e0c7e5a509907b65d8c5e20f"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/extend_contract.py",
+      "bytes": 24966,
+      "sha256": "6c204de89a3365c4bc4ec7bd13a4e3d1924042aec05641d506f9d3d13a6e85a5"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/PROPOSAL_AND_NAME_MAP.json",
+      "bytes": 328087,
+      "sha256": "af9a248ce8fb81f1bf0f2b989e972e9ac4ca685181c54833c7619bc31955c9c1"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/CONDITION_VOCABULARY.json",
+      "bytes": 64762,
+      "sha256": "195819a4a379206ea90538b8fc5d4774065c898f0c4654658bf0cb668f4c86b4"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/RECONCILIATION_TRACE.json",
+      "bytes": 11619,
+      "sha256": "830a5db22f5c5e8efd181b5a7c11c76bf9aa67c4c6c8cab6b152fe81e7437587"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/ORIGINAL_160_TARGETS.json",
+      "bytes": 147134,
+      "sha256": "7aa109cd10e9ca7204f29f90939863d8b2853bb5891ae835252f2bd13e53705c"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/BEGINNER_READTHROUGH.md",
+      "bytes": 6851,
+      "sha256": "5820d52d13ae940978d060161f7e37ed30ac541d06ab6c492ba370b74b56b02e"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/BASELINE_COVERAGE.json",
+      "bytes": 221590,
+      "sha256": "d0e3879f8e81806e13283acee847ee6ad84004ec1afb3e9ed2bf5c05d536018d"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/DELIVERY_AND_PRESERVATION.md",
+      "bytes": 6511,
+      "sha256": "c9c15915d746e454ced46f57de8b5760b6ab42f08de4c013b3a26aef1e0d84dc"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/build_blueprint.py",
+      "bytes": 26463,
+      "sha256": "a0dc36af162a4c9a8f8bde9121ded7a5dfd7a744eded01b25a62154a82d423b1"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/OUTPUT_SECTION_MAP.json",
+      "bytes": 102936,
+      "sha256": "6c1e1d22bbaca6a6615810bb56c2afc86c6b6cf443d4be2aa0e27b5a72b6e5a2"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/DYNAMIC_FIELD_MAP.json",
+      "bytes": 37070,
+      "sha256": "1626f0d96293e9d6ff681ab6bdcdad2157f4fbf7d012a1a80d469f618312436c"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/EVIDENCE_MINIMUMS.json",
+      "bytes": 4970,
+      "sha256": "49d219ddf908b6d211669d10924c21f00f65f6c27973cbb3441b3d3b803c9c93"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/PLANNING_CASES.json",
+      "bytes": 24806,
+      "sha256": "c7d134baf13d5490543ff087c4d77dff62f44cdad091f47bafbc52ddebb99cf9"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/ACTIVITY_EXTENSION_FIELDS.json",
+      "bytes": 44770,
+      "sha256": "7efd00ca6e36bd243604d04518b3e63ceb9daa417c27b138ead1ba637b4e511f"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/BASELINE_REVIEW.md",
+      "bytes": 4477,
+      "sha256": "d5b7e30658f015f52fa7e804bdab595ea74086398acb2f99a121c573f7e33a0d"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/verify_review.py",
+      "bytes": 10147,
+      "sha256": "ceb321fba7cb1f1a4b5b44c788b893d9e7a92d132c07fd208c8dd0fbc82fa95d"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/INDEX.md",
+      "bytes": 3872,
+      "sha256": "2c63a0123ee67aff0f7f98f5346fb43b24ec1d1a19832ccd31e9cc4ebcf5f4c1"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/FIELD_MAP.md",
+      "bytes": 168303,
+      "sha256": "29611fffca2ac2ee4f75ce750970b4eeca696d7ff1b3412f260428e873a18ce4"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/SUPPORTING_SOURCE_FINGERPRINTS.json",
+      "bytes": 2869,
+      "sha256": "b68f73dfa595eecdf3acdb64b9668bb8cf43bf09404f3d6a9faeb45c4e207849"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/SOURCE_FIELD_MAP.json",
+      "bytes": 3066546,
+      "sha256": "415d018b3e59ed9d6118cbfc8fc606b732eaf657ddf39e33a8a586541605f7f3"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/GOVERNANCE_START.json",
+      "bytes": 441,
+      "sha256": "39aac331656c9fca155586538fe2e52ae4721e3bb12a96ac5b1b2654bf4af743"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/MODULES.json",
+      "bytes": 13295,
+      "sha256": "cf6e366b3daa77c57593e078f8c9668bfd9f10257042af412ef90f403abacd17"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/ASSET_RECORD.md",
+      "bytes": 6067,
+      "sha256": "3fe6d94740f69525ce88a496cea81bcf0f264bbf234c9fef175b2d75c67b0c2b"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/RISK_TRIGGER_CONTRACTS.json",
+      "bytes": 8121,
+      "sha256": "3c73db0e27c778e4ee5f292fa24380ab4ab27b405d4e9741dbfa491dc5a0de3c"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/complete_trace.py",
+      "bytes": 7995,
+      "sha256": "8d0f267f1eff7314ebf2f716a8d486077c004a095b17d650cb7882d7ab0d493f"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/SOURCE_FINGERPRINTS.json",
+      "bytes": 468592,
+      "sha256": "cdbf6763b4abf6f86db29f459992df66ca62251f17c1b2b5b273b8cb94c7f930"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/CHECK_ATTEMPTS.md",
+      "bytes": 2041,
+      "sha256": "24aabb4c9f55ec279819fc4bcca57d0d1084240a2053ea74db7f8c6ce162ca60"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/PROTECTED_START.json",
+      "bytes": 769900,
+      "sha256": "9ddce58a7ebacfdd17843995a6e10296502109a51e6012485d55851a16465db8"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/REPEAT_CONTRACTS.json",
+      "bytes": 1502,
+      "sha256": "ef27535f0281b2f37cd1984f3be0b65df11245599d06789f4ca5888fa74d201a"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/conditions_and_cases.py",
+      "bytes": 24591,
+      "sha256": "e5e380f295aca7f86c6e18ba6de474e8efd271d39a7b9914a007df36fd69ecab"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/TARGET_FACETS.json",
+      "bytes": 1950442,
+      "sha256": "f062385a7118d21acc349f2cf1c3a9d46f3828d34795834599e13a70688ddaf5"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/Background/CASE_REVIEW.md",
+      "bytes": 8292,
+      "sha256": "c3bddacae748137cff7f893cd8fdce5e469404cab27f4f34a7b2b9b20471cdd6"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/governance/FINAL_VERIFICATION.json",
+      "bytes": 317,
+      "sha256": "d510c6478ff70856f4d1ad9c4447590e96bd96985d566d5cde6049afcb234be1"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/governance/close_out.py",
+      "bytes": 18785,
+      "sha256": "cdc8e5c967d4dee3ac25c2d0f4b2a855d6b03f4e3bf41a150be4578676f0d38a"
+    },
+    {
+      "path": "02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/governance/LOCK_AND_READBACK.json",
+      "bytes": 2040,
+      "sha256": "3f0c3c721e7b9b69b662f1784c4cf6b98439f131d7c87c0f029d0bfc90d7529e"
+    }
+  ],
+  "limits": [
+    "No product/runtime/form generation or migration test",
+    "No save/reopen/import/export/browser/rendered interface test",
+    "No participant/burden or safe independent-use evidence",
+    "No actual client/account/control/recovery/financial or operational test",
+    "No external action, agents, installation/settings/connection/access change, spending or Git mutation",
+    "Full legacy 0.6 separate schema/import equivalence not established"
+  ],
+  "approval": "Blueprint acceptance NOT CONFIRMED; Brad review next; D128 planning authority unchanged"
+}

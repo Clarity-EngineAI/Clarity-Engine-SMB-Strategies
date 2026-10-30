@@ -1,0 +1,106 @@
+[
+  {
+    "id": "A01",
+    "meaning": "Workflow purpose and stable list/selection",
+    "requirement": "One existing workflow entry serves overview and detailed sequence.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A02",
+    "meaning": "Task/subtask boundary",
+    "requirement": "One workflow parent, optional one-level parent task, internal entry/exit/readiness gaps.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A03",
+    "meaning": "Contributions",
+    "requirement": "Many people/teams and automatic contributions; select exactly who continues.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A04",
+    "meaning": "Software use",
+    "requirement": "Many tools per task/contribution with purpose here; shared general product details and distinct accounts.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A05",
+    "meaning": "Business asset and version",
+    "requirement": "Broader materials list, blank/completed distinction, optional relevant version/location/responsible role.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A06",
+    "meaning": "Asset use",
+    "requirement": "Uses/creates/updates per task/contribution, many links per asset.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A07",
+    "meaning": "Connection",
+    "requirement": "Explicit endpoints and type; unknown next separate from known finish; multiple outgoing connections.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A08",
+    "meaning": "Parallel dependency and join",
+    "requirement": "Start dependency, incoming set, all/any/combination/unknown readiness.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A09",
+    "meaning": "Conditional/return/cross-workflow path",
+    "requirement": "Cause when added, destination, return follow-on and related-work distinction.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A10",
+    "meaning": "Handover",
+    "requirement": "Several recipients, each received information and next work; no forced transfer.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A11",
+    "meaning": "Output snapshot and independent states",
+    "requirement": "Answer version, permitted inputs/readers, form/generation/export/sharing states separately.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A12",
+    "meaning": "Report/software/asset views",
+    "requirement": "All workflows including partial, shared lists and usage references from same records.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  },
+  {
+    "id": "A13",
+    "meaning": "Preview and export",
+    "requirement": "Answer corrections regenerate views; selected/all/report SVG/PDF/PNG plus text; failures/outdated/permission holds explicit.",
+    "status": "Review",
+    "implementation": "Not performed",
+    "authority": "Current local design request only"
+  }
+]

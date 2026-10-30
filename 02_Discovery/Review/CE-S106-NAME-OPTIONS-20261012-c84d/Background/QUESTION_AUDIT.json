@@ -1,0 +1,3061 @@
+[
+  {
+    "form": "standard",
+    "id": "CE-PERM-PERSON",
+    "question": "Who is completing this form?",
+    "decision": "Remove identity shortcut",
+    "reason": "Person identifies themselves or the person agreeing to this review"
+  },
+  {
+    "form": "standard",
+    "id": "CE-PERM-SCOPE",
+    "question": "What would you like to discuss?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-PERM-SCOPE-OTHER",
+    "question": "What else would you like to discuss?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-PERM-NOTES",
+    "question": "May Clarity Engine take written notes to plan your business AI setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-PERM-RECORD",
+    "question": "May Clarity Engine record this session to help prepare your business AI setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-01",
+    "question": "What does your business do?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-02",
+    "question": "Who are your customers?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-03",
+    "question": "What is your role?",
+    "decision": "Remove identity shortcut",
+    "reason": "Person identifies themselves or the person agreeing to this review"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-04",
+    "question": "Does anyone else work in the business?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-40",
+    "question": "What roles do they have?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-05",
+    "question": "Do you or other people in the business use AI for work?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-01",
+    "question": "What is the main AI tool you use for your business?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-02",
+    "question": "Who controls this account?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-03",
+    "question": "Is it free or paid?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-07",
+    "question": "What is the paid plan called?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-04",
+    "question": "What business work do you use it for?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-05",
+    "question": "Does someone look after this account?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-08",
+    "question": "Who looks after it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-06",
+    "question": "Can anyone else use this AI account?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-09",
+    "question": "Who else can use it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AI-10",
+    "question": "How do those people sign in?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-06",
+    "question": "What do you use AI for that is working well?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-07",
+    "question": "What tasks do you find challenging when using AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-41",
+    "question": "Do other people in the business use AI for work?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-42",
+    "question": "What guidance do staff have about sharing business information with AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-43",
+    "question": "How much do you know about what staff put into AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-08",
+    "question": "What other business software do you use?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-01",
+    "question": "Which tools do you use for accounting and finance?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-02",
+    "question": "Which tools do you use for invoicing?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-03",
+    "question": "Which tools do you use for payroll?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-04",
+    "question": "Which tools do you use for sales / customer management?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-05",
+    "question": "Which tools do you use for marketing?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-06",
+    "question": "Which tools do you use for people / hr?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-07",
+    "question": "Which tools do you use for jobs / projects?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-08",
+    "question": "Which tools do you use for documents / file storage?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-09",
+    "question": "Which tools do you use for communication?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-TOOLS-10",
+    "question": "What other tools do you use?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-09",
+    "question": "Where do you keep the business information you use day to day?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-44",
+    "question": "What other place do you use?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-45",
+    "question": "Where might backup copies of your files be kept?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-BACKUP-OTHER",
+    "question": "What other backup arrangement do you know about?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-BACKUP-RECOVERY",
+    "question": "Could you recover a deleted or damaged file?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-BACKUP-CHECK",
+    "question": "Who checks backups, or can confirm how recovery works?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-10",
+    "question": "What problems do you have with business records?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-RECORD-DETAIL",
+    "question": "Anything to add about those record problems?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-11",
+    "question": "What types of information need care?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-PRIVATE-OTHER",
+    "question": "What other type needs care?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-PRIVATE-CHECK",
+    "question": "What needs checking before these types of information can be used?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-PRIVATE-OWNER",
+    "question": "Who can decide what is allowed, and under what conditions?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-12",
+    "question": "What kinds of business information have you put into an AI tool?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-13",
+    "question": "Are you concerned that private business information may have been shared with AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-46",
+    "question": "What is the concern?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-14",
+    "question": "Who manages your AI accounts and computer issues?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-SUPPORT-AI",
+    "question": "Who is the person or provider for AI accounts?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-SUPPORT-PC",
+    "question": "Who manages computer issues?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-SUPPORT-PC-NAME",
+    "question": "Who is the person or provider for computer issues?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-47",
+    "question": "Do you receive advice about changes to your business’s AI setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-48",
+    "question": "Who gives that advice?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-15",
+    "question": "Who can approve changes to the AI tools used for your business?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AUTH-OTHER",
+    "question": "Who else can approve changes?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AUTH-ANYONE",
+    "question": "Does “Anyone” mean anyone in the business?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-AUTH-CONFIRM",
+    "question": "Who will confirm the approval limits?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-16",
+    "question": "What jobs or projects would be useful to understand?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-17",
+    "question": "Which workflow shall we explore first?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-49",
+    "question": "What other workflow would you like to explore?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-18",
+    "question": "How does this workflow move from start to finish?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-21",
+    "question": "How often do you do this task?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-22",
+    "question": "How long does it take each time?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-23",
+    "question": "How would you like to improve this workflow?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-WORK-OTHER",
+    "question": "What other improvement matters?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-WORK-PROBLEMS",
+    "question": "Where do the current problems occur?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-26",
+    "question": "What needs a person’s approval before this work is used?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-28",
+    "question": "What areas of AI do you want to learn more about?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-LEARN-OTHER",
+    "question": "What else would you like to learn?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-29",
+    "question": "Choose the ways you like to learn.",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-OWNER-50",
+    "question": "What other way helps you learn?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-LEARN-FIRST",
+    "question": "Which is your first choice?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MATERIALS",
+    "question": "Which existing materials might help with the agreed setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-01-AVAILABLE",
+    "question": "Document templates: is it available?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-01-OWNER",
+    "question": "Document templates: who owns it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-01-USE",
+    "question": "Document templates: may Clarity Engine use it for the agreed setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-01-REF",
+    "question": "Document templates: file name or reference, and any conditions",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-02-AVAILABLE",
+    "question": "Completed example with private details removed: is it available?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-02-OWNER",
+    "question": "Completed example with private details removed: who owns it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-02-USE",
+    "question": "Completed example with private details removed: may Clarity Engine use it for the agreed setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-02-REF",
+    "question": "Completed example with private details removed: file name or reference, and any conditions",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-03-AVAILABLE",
+    "question": "Logo: is it available?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-03-OWNER",
+    "question": "Logo: who owns it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-03-USE",
+    "question": "Logo: may Clarity Engine use it for the agreed setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-03-REF",
+    "question": "Logo: file name or reference, and any conditions",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-04-AVAILABLE",
+    "question": "Brand guidelines: is it available?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-04-OWNER",
+    "question": "Brand guidelines: who owns it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-04-USE",
+    "question": "Brand guidelines: may Clarity Engine use it for the agreed setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-04-REF",
+    "question": "Brand guidelines: file name or reference, and any conditions",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-05-AVAILABLE",
+    "question": "Standard wording: is it available?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-05-OWNER",
+    "question": "Standard wording: who owns it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-05-USE",
+    "question": "Standard wording: may Clarity Engine use it for the agreed setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-05-REF",
+    "question": "Standard wording: file name or reference, and any conditions",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-06-AVAILABLE",
+    "question": "Other: is it available?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-06-OWNER",
+    "question": "Other: who owns it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-06-USE",
+    "question": "Other: may Clarity Engine use it for the agreed setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "standard",
+    "id": "CE-MAT-06-REF",
+    "question": "Other: file name or reference, and any conditions",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-NOTES-01",
+    "question": "Who agrees to this review?",
+    "decision": "Remove identity shortcut",
+    "reason": "Person identifies themselves or the person agreeing to this review"
+  },
+  {
+    "form": "staff",
+    "id": "CE-NOTES-02",
+    "question": "What may be discussed?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-NOTES-03",
+    "question": "May written notes be taken?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-NOTES-04",
+    "question": "Who may read the answers?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-NOTES-05",
+    "question": "Where may the answers be kept?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-NOTES-06",
+    "question": "How long may they be kept?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-01",
+    "question": "What is your role?",
+    "decision": "Remove identity shortcut",
+    "reason": "Person identifies themselves or the person agreeing to this review"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-02",
+    "question": "What work do you do most often?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-03",
+    "question": "Do you use any AI tools?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-AI-01",
+    "question": "Which AI tool is this?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-AI-02",
+    "question": "Is this a personal or business-managed account?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-AI-03",
+    "question": "Which plan do you have?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-AI-04",
+    "question": "What do you use it for?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-04",
+    "question": "What works well with AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-05",
+    "question": "What has been difficult?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-06",
+    "question": "Which other tools do you use for work?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-07",
+    "question": "What information must stay out of AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-08",
+    "question": "Who can you ask about AI use at work?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-09",
+    "question": "What work feels slow or repetitive?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-10",
+    "question": "Which task would you most like help with?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-11",
+    "question": "How do you do it now?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-12",
+    "question": "How is this work checked?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-13",
+    "question": "What would you like help learning?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "staff",
+    "id": "CE-STAFF-14",
+    "question": "How do you prefer to learn?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-01",
+    "question": "What does your business do?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-02",
+    "question": "Who are your customers?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-03",
+    "question": "Where do you work?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-04",
+    "question": "How many people work in the business?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-05",
+    "question": "What does each person do?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-06",
+    "question": "Have you used AI before?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-07",
+    "question": "Which AI tools have you tried?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-08",
+    "question": "What did you use AI for?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-09",
+    "question": "What worked well?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-10",
+    "question": "What was difficult?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q01-11",
+    "question": "What would you like us to explain about AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-01",
+    "question": "Who might use AI in the business?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-02",
+    "question": "Who keeps your business information up to date?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-03",
+    "question": "Who looks after sign-ins for your business tools?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-04",
+    "question": "Who checks work before it is used?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-05",
+    "question": "Who can agree to this discovery conversation on behalf of the business?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-06",
+    "question": "Who can approve changes to your business tools?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-07",
+    "question": "Who could help if you could not sign in?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-08",
+    "question": "Who would you contact if private business information was shared by mistake?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-09",
+    "question": "Who else could help if your sign-in contact was unavailable?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q02-10",
+    "question": "Who else could help if your private-information contact was unavailable?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q03-01",
+    "question": "Which tools do you use?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q03-02",
+    "question": "What do you use this tool for?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q03-03",
+    "question": "Is this a personal account or a business account?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q03-04",
+    "question": "Who manages this tool?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q03-05",
+    "question": "Who uses this tool?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q03-06",
+    "question": "Which plan or subscription do you have?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q04-01",
+    "question": "What information needs to stay private?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q04-02",
+    "question": "Who is allowed to see it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q04-03",
+    "question": "Where is it allowed to be stored?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q04-04",
+    "question": "What information do you already know must stay out of AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q04-05",
+    "question": "What business information has already been put into AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q04-06",
+    "question": "Are you concerned about anything already shared?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-01",
+    "question": "Does each person have their own sign-in?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-02",
+    "question": "Is a second sign-in check in place, such as a phone code?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-03",
+    "question": "Can you control who gets into the device?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-04",
+    "question": "Is the device kept updated?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-05",
+    "question": "Is account recovery help available?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-06",
+    "question": "Do you know who may read the records?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-07",
+    "question": "Do you know where copies may be shared?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-08",
+    "question": "Do you know how long records may be kept?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-09",
+    "question": "Do you know where additional copies are kept?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-10",
+    "question": "Have you checked what the AI tool does with information you put into it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-11",
+    "question": "Have you checked what the AI tool may remember for later chats?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-12",
+    "question": "Have you checked whether the provider may use your information to improve its AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-13",
+    "question": "Are the original business records still available?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-SETUP-14",
+    "question": "Could the work continue without AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-01",
+    "question": "What products or services do you offer?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-02",
+    "question": "Who is this product or service for?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-03",
+    "question": "What do customers value about it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-04",
+    "question": "What do you promise customers?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-05",
+    "question": "What is excluded?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-06",
+    "question": "What work do you refer elsewhere?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-07",
+    "question": "What would a customer need proof of?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-08",
+    "question": "How does a job move from enquiry to completion?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-09",
+    "question": "Where do misunderstandings happen?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-10",
+    "question": "Who checks the information you give customers?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q05-11",
+    "question": "Where do they check that information?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q06-01",
+    "question": "Who reads your writing?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q06-02",
+    "question": "How should it sound?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q06-03",
+    "question": "What wording should we avoid?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q06-04",
+    "question": "Which existing piece of writing shows this well?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q06-05",
+    "question": "Who approves the wording?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q07-01",
+    "question": "What do you use to create proposals or quotes?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q07-02",
+    "question": "Where do you send proposals or quotes from?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q07-03",
+    "question": "What do you use to create invoices?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q07-04",
+    "question": "Where do you send invoices from?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q07-05",
+    "question": "Do you have an invoice template?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-01",
+    "question": "Which documents do you use?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-02",
+    "question": "What is this document called?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-03",
+    "question": "What is it used for?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-04",
+    "question": "Who reads it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-05",
+    "question": "What do you start with?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-06",
+    "question": "Who made or supplied the starting document?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-07",
+    "question": "Which tool creates it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-08",
+    "question": "Which tool sends it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-09",
+    "question": "Who fills it in?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-10",
+    "question": "Who checks it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-11",
+    "question": "Who approves it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-12",
+    "question": "Who sends it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-13",
+    "question": "Where does the information used in it come from?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-14",
+    "question": "Which fields must be completed?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-15",
+    "question": "Where is the current version kept?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-16",
+    "question": "Who updates it?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-17",
+    "question": "Are there any old or conflicting versions?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q08-18",
+    "question": "Which copies could be provided for this review?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q09-01",
+    "question": "Where do people check the current business facts?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q09-02",
+    "question": "What information is missing or out of date?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q09-03",
+    "question": "How do people find the current copy?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q09-04",
+    "question": "What business material is already saved in AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q09-05",
+    "question": "Who keeps that material up to date?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q09-06",
+    "question": "What information needs to be kept separate?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-01",
+    "question": "What work feels slow, repeated or frustrating?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-02",
+    "question": "Which problem would you like to look at first?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-03",
+    "question": "Who is responsible for getting this work done?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-04",
+    "question": "How is it done now?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-05",
+    "question": "What starts this step?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-06",
+    "question": "What information is needed for this step?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-07",
+    "question": "Who does this step?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-08",
+    "question": "Which tool is used for this step?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-09",
+    "question": "What does this step produce?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-10",
+    "question": "Who receives that result?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-11",
+    "question": "Where is the result kept?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-12",
+    "question": "How is the result checked?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-13",
+    "question": "What happens when information is missing?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-14",
+    "question": "What happens in an unusual case?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q10-15",
+    "question": "What situations are missing from the examples we have discussed?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-01",
+    "question": "What would a useful improvement look like?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-02",
+    "question": "What works well in the current method?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-03",
+    "question": "What could be made simpler in the process?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-04",
+    "question": "Could a tool you already have help?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-05",
+    "question": "Could AI help prepare a first draft?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-06",
+    "question": "What are the limits of each option?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-07",
+    "question": "Who could check a draft against the original facts?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-08",
+    "question": "Which decisions must stay with people?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-09",
+    "question": "How would you do the work if AI was unavailable?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-10",
+    "question": "How often does this task happen?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-11",
+    "question": "How much time does it take now?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-12",
+    "question": "How much time could you allow to investigate this change?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-13",
+    "question": "How much time could you allow for checking the work?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-14",
+    "question": "How much time could you allow for ongoing upkeep?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-15",
+    "question": "What cost would be acceptable?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-16",
+    "question": "How would you measure whether the change helps?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-17",
+    "question": "Who would record that measure?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q11-18",
+    "question": "When would you stop and reconsider?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-01",
+    "question": "Would help with your business description be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-02",
+    "question": "Would help writing in your business voice be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-03",
+    "question": "Would step-by-step guides for using AI be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-04",
+    "question": "Would a morning report be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-05",
+    "question": "Would help with email be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-06",
+    "question": "Would help with your calendar be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-07",
+    "question": "Would personalised document templates be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-08",
+    "question": "Would help with accounting information be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-09",
+    "question": "Would help with another business tool be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q12-10",
+    "question": "Would a way to prepare notes for review be useful?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q13-01",
+    "question": "What has this person tried with AI?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q13-02",
+    "question": "What would they like help with for this task?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q13-03",
+    "question": "How would they prefer to learn?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q13-04",
+    "question": "What support would make them comfortable getting started?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q14-01",
+    "question": "What needs correcting in the proposed plan?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q14-02",
+    "question": "What would you want in the initial setup?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q14-03",
+    "question": "What would you leave for later?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q14-04",
+    "question": "What should be left out?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q14-05",
+    "question": "Who would keep the business information up to date?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q14-06",
+    "question": "Who would keep the instructions up to date?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q14-07",
+    "question": "Who would provide ongoing help?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q14-08",
+    "question": "Who would cover if that person was unavailable?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q14-09",
+    "question": "When should the plan be reviewed?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q15-01",
+    "question": "Which next step would you prefer?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q15-02",
+    "question": "Why does that step suit you?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "full",
+    "id": "CE-Q15-03",
+    "question": "Who can approve that next step?",
+    "decision": "Keep current uncertainty handling",
+    "reason": "May involve details, preferences, another person, account ownership, authority or facts still to check"
+  },
+  {
+    "form": "boost",
+    "context": "business",
+    "id": "owner",
+    "question": "Your name and role",
+    "decision": "Remove identity/title shortcut"
+  },
+  {
+    "form": "boost",
+    "context": "business",
+    "id": "business",
+    "question": "Business name",
+    "decision": "Remove identity/title shortcut"
+  },
+  {
+    "form": "boost",
+    "context": "business",
+    "id": "businessWork",
+    "question": "What does the business sell and who buys it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "business",
+    "id": "outsideHelp",
+    "question": "What outside help do you use?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "business",
+    "id": "goals",
+    "question": "What would make the biggest difference to your working week?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "business",
+    "id": "aiExperience",
+    "question": "Have you used AI tools such as ChatGPT?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "business",
+    "id": "aiUse",
+    "question": "What have you tried and what worked or caused trouble?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "business",
+    "id": "aiAccounts",
+    "question": "Which AI tools and plans do you use?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "business",
+    "id": "devices",
+    "question": "Which computers, phones or other equipment do you work on?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "emailApp",
+    "question": "Which app do you use for email?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "emailHost",
+    "question": "Who provides the mailbox behind that app?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "emailLocal",
+    "question": "Is any important mail stored only on a computer?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "emailVolume",
+    "question": "Roughly how many years of email and how many mailboxes are there?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "emailHabits",
+    "question": "How do you find customer or supplier conversations and know what needs a reply?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "websiteEntry",
+    "question": "How do website enquiries or orders reach you?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "recordTruth",
+    "question": "If two places show different details, which one do you trust?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "protect",
+    "question": "What information needs protection or permission before it can be shared?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "access",
+    "question": "Who can see or change business information now?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "setupChecks",
+    "question": "What account protections are already in place?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "backup",
+    "question": "What is backed up, where, and how often?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "recovery",
+    "question": "Has someone restored a file or record from a backup?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "recoveryDetails",
+    "question": "What was restored, when, and what is still unchecked?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiSetup",
+    "id": "aiProjectsUse",
+    "question": "Do you use Projects or similar spaces to organise AI work?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiSetup",
+    "id": "aiProjectsDetails",
+    "question": "If yes, what is each space for and who can use it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiSetup",
+    "id": "aiSavedGuidance",
+    "question": "Have you saved instructions, preferences or a custom assistant for repeated work?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiSetup",
+    "id": "aiSecurityApplied",
+    "question": "Have you put any security or privacy measures in place for AI use?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiSetup",
+    "id": "aiSecurityDetails",
+    "question": "What measures are in place, and which AI accounts do they cover?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiSetup",
+    "id": "aiSecurityCheck",
+    "question": "What has been checked, when, and what is still unknown?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiWritingInterest",
+    "question": "Would you like AI to write more like you?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiWritingStyle",
+    "question": "What should it sound like, and what should it avoid?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiLinksCurrent",
+    "question": "Is AI already connected to email, a calendar, files or other business tools?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiLinksAccess",
+    "question": "What can each existing connection see or change, and who allowed it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiEmailInterest",
+    "question": "Would you like to explore connecting your email to AI?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiCalendarInterest",
+    "question": "Would you like to explore connecting your calendar to AI?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiDriveInterest",
+    "question": "Would you like to explore connecting business files to AI?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiMcp",
+    "question": "Do you use MCP connections?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiHooks",
+    "question": "Do you use hooks?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiCommands",
+    "question": "Do you use saved commands or shortcuts?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiAutomations",
+    "question": "Do you use automations or scheduled AI tasks?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiApi",
+    "question": "Do you use API connections?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiOtherSetup",
+    "question": "Do you use any other AI add-ons, connections or shortcuts, or want to explore any?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "aiConnections",
+    "id": "aiConnectionChecks",
+    "question": "What must you check or approve before a connected tool acts?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "workflowList",
+    "question": "Which repeated tasks take time or cause frustration?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "workflowGaps",
+    "question": "Which workflows still need a walkthrough?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "xebraUse",
+    "question": "What do you use Xebra for today?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "quoteStart",
+    "question": "Where do you start a quote?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "quoteContents",
+    "question": "What must a quote contain?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "xebraTrigger",
+    "question": "When and why do you enter the quote into Xebra?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "xebraMatch",
+    "question": "How do you find or create the customer and job in Xebra?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "xebraRepeats",
+    "question": "What changes when a quote has several products or versions?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "xebraBurden",
+    "question": "How often do you do this, and how long does it take?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "xebraErrors",
+    "question": "Where does copying go wrong and how do you catch it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "xebraOptions",
+    "question": "Have you seen a way to import, export or connect Xebra to another tool?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "xebraSupport",
+    "question": "Who can confirm Xebra options, limits, support and costs?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "xebra",
+    "id": "quoteFollowup",
+    "question": "How do you track sent quotes, follow-ups and the total value awaiting a reply?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandGoal",
+    "question": "What is the finished image used for?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandInputs",
+    "question": "What do you start with and where do the files come from?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandRights",
+    "question": "Who may use the logo and product image, and where may they be shared?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandTool",
+    "question": "Which ChatGPT tool or other software do you use, and on which plan?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandKyleExample",
+    "question": "Which product image did you put a design onto, and what worked well?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandKylePrompt",
+    "question": "What exact instructions did you use for that result?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandKeep",
+    "question": "What must stay exact and what may change?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandChecks",
+    "question": "How do you check the image and get any required approval?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandFailures",
+    "question": "What fails or needs repeated attempts?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandCostMeaning",
+    "question": "When you say it costs a lot of tokens, what do you see?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandUsage",
+    "question": "What does one usable result take?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandReuse",
+    "question": "What stays the same between jobs and what changes?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "branding",
+    "id": "brandDemo",
+    "question": "Could you show a short example later?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "customerHistory",
+    "question": "How do new customers reach you and how do you recognise returning customers?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "supplierKnowledge",
+    "question": "How do you find products, specifications, current supplier prices and reliable suppliers?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "orderStart",
+    "question": "How does an accepted quote become an order?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "orderTracking",
+    "question": "How do you track artwork approval, production and delivery dates?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "financeFlow",
+    "question": "How are freight, customer invoices, payments and supplier bills handled?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "taxRecords",
+    "question": "Where are accounting and tax records kept, and who checks them?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "reorders",
+    "question": "How do you follow up after delivery and recognise a reorder opportunity?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "ownerMemory",
+    "question": "What do you have to remember for the business to work?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "continuity",
+    "question": "If you were away, what would someone struggle to find or finish?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "visibility",
+    "question": "What would you like to see at a glance each day?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "caseGaps",
+    "question": "Which types of jobs still need checking?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill1",
+    "question": "Choose a useful task for AI",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill2",
+    "question": "Give clear instructions",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill3",
+    "question": "Give useful background and source material",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill4",
+    "question": "Ask AI to use a format or example",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill5",
+    "question": "Improve an answer that misses the point",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill6",
+    "question": "Check facts, prices, calculations and invented details",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill7",
+    "question": "Protect customer and business information",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill8",
+    "question": "Handle files and customer artwork",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill9",
+    "question": "Reuse instructions that worked",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill10",
+    "question": "Manage long conversations and repeated attempts",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill11",
+    "question": "Understand usage limits and costs",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "skill12",
+    "question": "Keep business records and human approvals in place",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "practicePrompt",
+    "question": "What would you ask AI to do with a made-up customer enquiry?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "practiceCheck",
+    "question": "If AI gives you a price or delivery promise, how would you check it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "practicePrivacy",
+    "question": "What would you remove or ask permission for before adding a customer email or logo?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "trainingFirst",
+    "question": "What would you most like to learn first?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "learningStyle",
+    "question": "How do you prefer to learn?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "training",
+    "id": "learningTime",
+    "question": "What time and support can you allow for practice?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "next",
+    "id": "priority",
+    "question": "Which workflow should we investigate first, and why?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "next",
+    "id": "success",
+    "question": "What would a useful improvement look like?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "next",
+    "id": "constraints",
+    "question": "What must a proposed change fit around?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "next",
+    "id": "humanChecks",
+    "question": "Which decisions and actions must wait for your approval?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "next",
+    "id": "authority",
+    "question": "Who can approve a plan, spending, access and changes?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "next",
+    "id": "evidenceNext",
+    "question": "What should be checked next?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "next",
+    "id": "nextSession",
+    "question": "Where should we resume next time?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "next",
+    "id": "returnMethod",
+    "question": "Who may read the saved answers and how will you return the file?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "name",
+    "question": "Tool or system name",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "purpose",
+    "question": "What do you use it for?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "where",
+    "question": "Where does it run and where is its information kept?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "records",
+    "question": "Which information belongs here?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "entry",
+    "question": "How does information get into and out of it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "source",
+    "question": "Is this the record you trust?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "owner",
+    "question": "Who owns or manages it and who can access it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "plan",
+    "question": "Version, plan, support contact and cost if known",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "volume",
+    "question": "Roughly how much information is there and how old is it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "find",
+    "question": "How do you find the right record or file?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "limits",
+    "question": "What is awkward, missing or repeated?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "backup",
+    "question": "How is it backed up and has recovery been checked?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "systems",
+    "id": "links",
+    "question": "What can be imported, exported or connected?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "name",
+    "question": "Workflow name",
+    "decision": "Remove identity/title shortcut"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "otherInvolvement",
+    "question": "Does anyone else take part in this workflow?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "frequency",
+    "question": "How often, how many, and how long does it take?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "trigger",
+    "question": "What starts it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "finished",
+    "question": "What shows it is finished?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "stages",
+    "question": "Which parts of a job does this cover?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "example",
+    "question": "Example job reference and how this was checked",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "pain",
+    "question": "Where is the most time lost or where do mistakes happen?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "workflows",
+    "id": "exceptions",
+    "question": "What changes for urgent, repeat, complex or cancelled jobs?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "name",
+    "question": "What happens at this step?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "tool",
+    "question": "Which software, file or other tool is used?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "input",
+    "question": "What information starts this step, and where does it come from?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "action",
+    "question": "Exactly what do you do?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "output",
+    "question": "What is produced and where is it saved or entered?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "transfer",
+    "question": "What is copied or re-entered?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "time",
+    "question": "How much time does this step take?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "check",
+    "question": "What is checked and who approves it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "deadline",
+    "question": "How is the next action or deadline tracked?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "failure",
+    "question": "What can go wrong, and what do you do then?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "steps",
+    "id": "unknown",
+    "question": "What still needs checking?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "mappings",
+    "id": "name",
+    "question": "What information is copied?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "mappings",
+    "id": "source",
+    "question": "Where does it come from?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "mappings",
+    "id": "destination",
+    "question": "Where does it go in Xebra?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "mappings",
+    "id": "method",
+    "question": "How is it entered or changed?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "mappings",
+    "id": "repeat",
+    "question": "How often is this repeated?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "mappings",
+    "id": "validation",
+    "question": "How is it checked and what causes errors?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "mappings",
+    "id": "example",
+    "question": "Optional made-up example or reference",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "name",
+    "question": "Job reference",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "type",
+    "question": "What kind of example is it?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "workflow",
+    "question": "Which workflow does this check?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "trace",
+    "question": "Where can each part be found?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "difference",
+    "question": "What differed from the usual workflow?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "knowledge",
+    "question": "What did you know that was not recorded?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "evidence",
+    "question": "What was shown or checked, and with whose permission?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "cases",
+    "id": "followup",
+    "question": "What needs checking next?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "permission",
+    "id": "permissionPerson",
+    "question": "Who is giving these permissions?",
+    "decision": "Remove identity/title shortcut"
+  },
+  {
+    "form": "boost",
+    "context": "permission",
+    "id": "permissionScope",
+    "question": "What have we agreed to discuss and assess?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "permission",
+    "id": "permissionDate",
+    "question": "When were these permissions agreed?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "permission",
+    "id": "notesPermission",
+    "question": "May written notes and saved answers be kept for this agreed work?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "permission",
+    "id": "recordPermission",
+    "question": "May this conversation be recorded?",
+    "decision": "Keep current uncertainty handling"
+  },
+  {
+    "form": "boost",
+    "context": "review",
+    "id": "reviewer",
+    "question": "Your name",
+    "decision": "Remove identity/title shortcut"
+  },
+  {
+    "form": "boost",
+    "context": "review",
+    "id": "reviewNotes",
+    "question": "Corrections and follow-up",
+    "decision": "Keep current uncertainty handling"
+  }
+]

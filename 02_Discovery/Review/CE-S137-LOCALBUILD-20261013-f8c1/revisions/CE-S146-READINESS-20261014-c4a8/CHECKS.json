@@ -1,0 +1,30 @@
+{
+  "session": "CE-S146-READINESS-20261014-c4a8",
+  "date": "14 October 2026, Pacific/Auckland",
+  "method": "Evidence and current source review; no new execution or participant test",
+  "s145_files_match_saved_tested_bytes": true,
+  "compared_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/BACKGROUND_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S145-PERMISSIONFIX-20261014-b6e3/DECISION.md"
+  ],
+  "prior_regression_result": "66 PASS in S145, not rerun in S146",
+  "protected_count": 104,
+  "original_s145_baseline_differences": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_app.py"
+  ],
+  "release": "NOT CONFIRMED",
+  "protected_paths_unchanged_in_s146": 104,
+  "readback_and_relative_links": "PASS",
+  "matching_handover_paths_and_versions": "PASS",
+  "inherited_context_saving_match_s145_final_record": {
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": true,
+    "00_Governance/SAVING_STATUS.md": true
+  },
+  "actual_controls": "Unverified; no actual client/device/recovery/settings action",
+  "new_application_changes": 0
+}

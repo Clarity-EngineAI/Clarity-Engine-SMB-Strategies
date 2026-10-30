@@ -1,0 +1,32 @@
+{
+  "task": "CE-S195-M6ADOPT-20261016-a6d1",
+  "decision": "D-ADOPT-195-a6d1",
+  "date": "2026-10-16 Pacific/Auckland",
+  "scope_acceptance": "PASS exact recommended two-file v1.0 scope accepted by direct instruction",
+  "asset_fingerprints": {
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/CORRECTION_ADDENDUM_REVIEW.md": "9533f4f75e5494555859abbdfef48208eff4db26e2dc16e3e4a73256f755e2b7",
+    "02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/FIELD_GAP_MAP_REVIEW.md": "038c9aed9863a66b2f34226c280f7111a282c84ab4042ba9ff66c8d55451173b"
+  },
+  "assets_unchanged": true,
+  "coverage": {
+    "addendum_sections": 10,
+    "treatments": 24,
+    "workflow_requirements": 9,
+    "forms": "A-L purpose mapping"
+  },
+  "approval_boundary": "PASS existing approvals and all Holds/exclusions preserved; implementation NOT CONFIRMED",
+  "preserved_sources": [
+    "S193 exact two files",
+    "S194 recommendation/background",
+    "S188 c9a5 correction proposal"
+  ],
+  "shared_baselines_before": "PASS four reusable shared files match S194 final",
+  "before_copies": 7,
+  "routes_links_metadata": "PASS exact asset paths, Markdown links in changed/new sections, checkpoint/prompt/index/pointer and manifest formal/current routes",
+  "eligible_content_review": "PASS full new records and neutral deltas reviewed; no private/source bodies; immutable prior rows/records checked",
+  "new_visual_participant_accessibility_capability_financial_recovery_tests": "NOT RUN; unnecessary for administrative content adoption; prior limits retained",
+  "reading_limits": "Initial broad startup output truncated; exact current routes and decision sources reread selectively; historical/source bodies not audited",
+  "workflow_opportunity": "CE-136-02 checked; no material new pattern; no register/skill change",
+  "saving": "PENDING actual remote verification",
+  "preservation": "PASS all earlier decision rows and unrelated asset rows unchanged; exact assets/S194 recommendation/background/c9a5 proposal unchanged"
+}

@@ -1,0 +1,18 @@
+{
+  "session": "CE-S121-CHOICES-20261013-c744",
+  "restart": "CE-R121-CHOICES-c744",
+  "task": "CE-DISCOVERY-CHOICES-121",
+  "rel": "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S121-CHOICES-20261013-c744",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-121-c744_MEANING_PERMISSION_CHOICES.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-121-c744_CE-R121-CHOICES.md",
+  "shared": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ],
+  "currentRequest": "Resolve meaning and permission choices before acceptance.\nResume Clarity Engine from 00_Governance/NEXT_SESSION.md",
+  "locationChoice": null,
+  "permissionDesignChoice": null,
+  "acceptanceConfirmed": false
+}

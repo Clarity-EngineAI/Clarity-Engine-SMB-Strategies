@@ -1,0 +1,21 @@
+{
+  "asset": "CE-DISCOVERY-WORKFLOW-124",
+  "version": "1.0",
+  "status": "Review",
+  "session": "CE-S124-WORKFLOWS-20261013-8f31",
+  "restart": "CE-R124-WORKFLOWS-8f31",
+  "task": "CE-DISCOVERY-WORKFLOW-124",
+  "date": "2026-10-13",
+  "timezone": "Pacific/Auckland",
+  "authority": "Current attached request, D128 limits, D134/D135 retained; diagram-design same-turn steering",
+  "contentAcceptance": null,
+  "implementationAuthorised": false,
+  "clientHandlingAuthorised": false,
+  "delegationAuthorised": false,
+  "nextTask": "Brad reviews S124 v1.0 and records corrections or scoped content acceptance; wider question-design/blueprint acceptance separate.",
+  "manifestVersion": "2.25",
+  "contextVersion": "1.24",
+  "decision": "D136",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-124-8f31_WORKFLOW_COLLECTION_DESIGN.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-124-8f31_CE-R124-WORKFLOWS.md"
+}

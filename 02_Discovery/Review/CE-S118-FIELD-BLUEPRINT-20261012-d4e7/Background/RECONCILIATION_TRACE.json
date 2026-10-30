@@ -1,0 +1,406 @@
+[
+  {
+    "id": "RC01",
+    "treatment": "Personal experience, respondent business use, reported business-wide use and future use stay separate",
+    "sharedFields": [
+      "N-experience",
+      "N-business-use"
+    ],
+    "cases": [
+      "W01",
+      "X03"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC02",
+    "treatment": "Apply only exact respondent/current account skip conditions; unknown keeps a bounded follow-up",
+    "sharedFields": [
+      "N-current-use",
+      "N-business-use"
+    ],
+    "cases": [
+      "W01",
+      "W02",
+      "X02"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC03",
+    "treatment": "One person can hold several confirmed roles; identity never fills authority",
+    "sharedFields": [
+      "N-roles",
+      "N-authority",
+      "N-exact-action"
+    ],
+    "cases": [
+      "W20",
+      "X14"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC04",
+    "treatment": "Preserve static source shortcut differences and literal answers; no own-identity/reviewer/title automatic shortcut",
+    "sharedFields": [
+      "N-identity",
+      "N-review-decision"
+    ],
+    "cases": [
+      "X05"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC05",
+    "treatment": "Genuine unknown, declined/deferred/conflicting and optional blank remain distinct; pilot broad removal not adopted",
+    "sharedFields": [
+      "N-states"
+    ],
+    "cases": [
+      "X07",
+      "X15"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC06",
+    "treatment": "All handling meanings retained despite shorter owner/full forms; missing full agreement supplied as required shared records",
+    "sharedFields": [
+      "N-purpose",
+      "N-authority",
+      "N-continuity"
+    ],
+    "cases": [
+      "W02",
+      "W09",
+      "W13"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC07",
+    "treatment": "Old notes unknown and new Discuss first keep their literal values; each prevents method use; changed scope rechecked",
+    "sharedFields": [
+      "N-authority",
+      "N-current-use"
+    ],
+    "cases": [
+      "X07",
+      "X09"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC08",
+    "treatment": "Recording, retention, transcription/AI processing and sharing require distinct matching decisions",
+    "sharedFields": [
+      "N-authority",
+      "N-save-return"
+    ],
+    "cases": [
+      "W13",
+      "X09"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC09",
+    "treatment": "Availability, willingness, request, receipt, review and per-use permission remain independent",
+    "sharedFields": [
+      "N-material-request",
+      "N-copy-review",
+      "N-authority"
+    ],
+    "cases": [
+      "W03",
+      "W09",
+      "X08"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC10",
+    "treatment": "Choose smallest material for claim; Both justified per copy; evidence type limits conclusion",
+    "sharedFields": [
+      "N-material-request",
+      "N-copy-review"
+    ],
+    "cases": [
+      "W05"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC11",
+    "treatment": "Retain old text and control version; new choices/links/workflow structures unanswered until confirmed",
+    "sharedFields": [
+      "N-states",
+      "N-current-use",
+      "N-step-identity"
+    ],
+    "cases": [
+      "X04",
+      "X15"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC12",
+    "treatment": "Historical sources/exceptions/options/checks/fallback/effort/exclusions/next-step needs retained, including disappeared owner IDs",
+    "sharedFields": [
+      "N-copy-review",
+      "N-work-variation",
+      "N-option",
+      "N-roles",
+      "N-continuity",
+      "N-effort",
+      "N-route"
+    ],
+    "cases": [
+      "W05",
+      "W06",
+      "W07",
+      "W10",
+      "W19"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC13",
+    "treatment": "Workers/helpers/handovers/access/staff triggers independent; helper-only contact list not complete people inventory",
+    "sharedFields": [
+      "N-roles",
+      "N-attribution",
+      "N-business-use"
+    ],
+    "cases": [
+      "W01",
+      "W04"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC14",
+    "treatment": "Goals preserved across location move; workflow choice/reason and desired result remain separate; no inferred rank",
+    "sharedFields": [
+      "N-workflow-choice",
+      "N-route"
+    ],
+    "cases": [
+      "W19",
+      "X13"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC15",
+    "treatment": "Current activity and future interest separate; untouched unrecorded; no silent contradiction resolution",
+    "sharedFields": [
+      "N-activity",
+      "N-current-use"
+    ],
+    "cases": [
+      "W16",
+      "X18"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC16",
+    "treatment": "Customer origin, arrival, history, next action and future outreach separate; prose split only after confirmation",
+    "sharedFields": [
+      "N-step-identity",
+      "N-current-use"
+    ],
+    "cases": [
+      "W03",
+      "X01"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC17",
+    "treatment": "Preserve old combined check/approval prose; completion checking and exact authority separate",
+    "sharedFields": [
+      "N-roles",
+      "N-exact-action",
+      "N-copy-review"
+    ],
+    "cases": [
+      "W12",
+      "X14"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC18",
+    "treatment": "Raw combined numbers retained; confirm units/period/basis; working/waiting and overlap separate; unknown not zero",
+    "sharedFields": [
+      "N-value-basis",
+      "N-effort"
+    ],
+    "cases": [
+      "W06"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC19",
+    "treatment": "Business restoration experience, personal experience, success and actual scoped recovery proof separate",
+    "sharedFields": [
+      "N-control",
+      "N-continuity"
+    ],
+    "cases": [
+      "X06"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC20",
+    "treatment": "Optional prompt depth cannot waive actual applicable controls; current and future evidence timing separate",
+    "sharedFields": [
+      "N-control",
+      "N-trigger"
+    ],
+    "cases": [
+      "W02",
+      "X10",
+      "X11",
+      "X20"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC21",
+    "treatment": "Current/proposed account identity, ownership, manager, users/access, sign-in and environment distinct; no created link implies change authority",
+    "sharedFields": [
+      "N-identity",
+      "N-roles",
+      "N-ai-requirements",
+      "N-exact-action"
+    ],
+    "cases": [
+      "W01",
+      "W12",
+      "X02",
+      "X14"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC22",
+    "treatment": "Interest/style/exploration preference cannot authorise settings, memory, connection, samples or sending",
+    "sharedFields": [
+      "N-option",
+      "N-route",
+      "N-exact-action"
+    ],
+    "cases": [
+      "X14"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC23",
+    "treatment": "Pilot software/artwork/customer/supplier detail retained as evidence; neutral relevant branches preserve rights/checks/retries/costs",
+    "sharedFields": [
+      "N-step-identity",
+      "N-copy-review",
+      "N-value-basis",
+      "N-exact-action"
+    ],
+    "cases": [
+      "W03",
+      "W05",
+      "W06"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC24",
+    "treatment": "Pilot self-ratings/practice preserved internally; reusable scored/applied assessment excluded under D52; learning support retained",
+    "sharedFields": [
+      "N-learning-proof"
+    ],
+    "cases": [
+      "X17"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC25",
+    "treatment": "Staff IDs/person/scope/readers separate; filter raw and identifying derivatives before manual or AI processing",
+    "sharedFields": [
+      "N-identity",
+      "N-attribution",
+      "N-authority"
+    ],
+    "cases": [
+      "W04",
+      "W11",
+      "W14",
+      "W20"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC26",
+    "treatment": "Four state records and change impact separate; historical Yes/Reviewed/visibility cannot reactivate current authority",
+    "sharedFields": [
+      "N-states",
+      "N-current-use",
+      "N-change-impact"
+    ],
+    "cases": [
+      "W08",
+      "W17",
+      "W18",
+      "X19"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC27",
+    "treatment": "Package/path/asset/data versions/fingerprints and static/runtime controls distinguished; no import support inferred",
+    "sharedFields": [
+      "N-identity",
+      "N-save-return"
+    ],
+    "cases": [
+      "X04",
+      "X05",
+      "X16"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC28",
+    "treatment": "All registered occurrences, dynamic metadata, historical fields and linked lists mapped; original 160 preserved as scoped audit only",
+    "sharedFields": [
+      "N-identity",
+      "N-step-identity",
+      "N-review-decision"
+    ],
+    "cases": [
+      "X04",
+      "X16"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  },
+  {
+    "id": "RC29",
+    "treatment": "D128 accepted discovery views and non-AI routes for planning; no AI pack without AI selection; D124/D52 scopes retained",
+    "sharedFields": [
+      "N-route",
+      "N-section-state"
+    ],
+    "cases": [
+      "W10",
+      "X17"
+    ],
+    "authority": "D128 planning only; S117 source treatment remains Review; no client authority inferred"
+  }
+]

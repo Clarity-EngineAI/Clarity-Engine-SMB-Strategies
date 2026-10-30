@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-13",
+  "timezone": "Pacific/Auckland",
+  "guardResult": "Stopped before shared writes or checkpoint/prompt creation.",
+  "changedSinceStart": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "currentExpectedHashes": {
+    "00_Governance/PROJECT_MANIFEST.md": "ffc9bd998440f30b496a29e03bdbdc26963fe0e996970abe66a4036b0ab2f15c",
+    "00_Governance/NEXT_SESSION.md": "8bafa0d9b76e9a351447e3e0d62151a0a9fec0da040d8aac8f8b5489be059ea3",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "6a3bdc8dabf5e68fba9cd06d9e720ae02f19bf89c72d1173e34a189eb4418786",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "3053f96116836d0f1fcd77fc6bc4b74addb61ce716821d9d63d1033fc34f90cb"
+  },
+  "observedManifest": "2.27",
+  "separateTask": "CE-GITHUB-126 REVIEW",
+  "separateEvidence": "00_Governance/CE-126_GITHUB_WORKFLOW_PLAN_REVIEW.md",
+  "resolution": "Preserve the newer GitHub main-task priority and every saved record; add this correction as an independent exact-version review route. Advance shared manifest to v2.28, context to v1.26. D138 remains unused and is allocated only to this correction scope.",
+  "noCommitPushAuthorityInferred": true
+}

@@ -1,0 +1,752 @@
+{
+  "schema": "ce-managed-1",
+  "revision": 0,
+  "answers": {
+    "consent.notes": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "consent.sharing": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "business.name": {
+      "state": "answered",
+      "value": "Sample Service Workshop"
+    },
+    "business.work": {
+      "state": "answered",
+      "value": "Receive and repair general equipment"
+    },
+    "business.areas": {
+      "state": "answered",
+      "value": [
+        "Sales and customer relationships",
+        "Operations, jobs and service delivery"
+      ]
+    },
+    "ai.personal": {
+      "state": "answered",
+      "value": "No"
+    },
+    "ai.business": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "ai.business.detail": {
+      "state": "answered",
+      "value": "A support colleague summarises general instructions"
+    },
+    "ai.tried": {
+      "state": "answered",
+      "value": "Earlier personal example must be inactive"
+    },
+    "people.roles": {
+      "state": "answered",
+      "value": "Coordinator and service team"
+    },
+    "protection.information": {
+      "state": "answered",
+      "value": "Contact and payment information types only"
+    },
+    "summary.limits": {
+      "state": "answered",
+      "value": "Statements only; backups and recovery not demonstrated"
+    },
+    "work.marketing": {
+      "state": "unknown",
+      "value": ""
+    },
+    "work.people": {
+      "state": "deferred",
+      "value": ""
+    },
+    "tools.overview": {
+      "state": "unanswered",
+      "value": ""
+    }
+  },
+  "people": [
+    {
+      "id": "person-coordinator",
+      "name": "Coordinator",
+      "role": "Coordinates work"
+    },
+    {
+      "id": "person-reviewer",
+      "name": "Reviewer",
+      "role": "Checks records"
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-tracker",
+      "name": "Shared work tracker",
+      "business_use": "Record progress",
+      "website": "https://example.com",
+      "help_link": "https://example.com/help",
+      "limitations": "",
+      "account_use": "",
+      "controller": "",
+      "settings": "",
+      "users": "",
+      "connected_ai": "I don't know yet",
+      "connected_ai_detail": "",
+      "automatic_ai": "No",
+      "automatic_ai_detail": "",
+      "incoming_ai": "Yes",
+      "incoming_ai_detail": "Externally prepared general summaries",
+      "accounts": []
+    }
+  ],
+  "materials": [
+    {
+      "id": "material-job",
+      "name": "Job checklist",
+      "kind": "Checklist",
+      "version": "3",
+      "location": "Shared work folder"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "workflow-main",
+      "name": "General service request",
+      "purpose": "Understand current work",
+      "start": "New request received",
+      "finish": "Work checked and closed",
+      "performer_mode": "More than one person",
+      "review": "Confirm with the responsible team",
+      "areas": [
+        "Operations, jobs and service delivery"
+      ],
+      "tasks": [
+        {
+          "id": "task-intake",
+          "name": "Receive request",
+          "parent": "",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "General request",
+          "outputs": "Recorded work",
+          "join_rule": "",
+          "contributions": [
+            {
+              "id": "contrib-intake-human",
+              "person": "person-coordinator",
+              "tool": "tool-tracker",
+              "kind": "mixed",
+              "work": "Record request",
+              "continues": "Reviewer checks it"
+            },
+            {
+              "id": "contrib-intake-review",
+              "person": "person-reviewer",
+              "tool": "",
+              "kind": "human",
+              "work": "Confirm required information",
+              "continues": ""
+            },
+            {
+              "id": "contrib-intake-soft",
+              "person": "",
+              "tool": "tool-tracker",
+              "kind": "software",
+              "work": "Show current status",
+              "continues": ""
+            },
+            {
+              "id": "contrib-intake-unknown",
+              "person": "",
+              "tool": "",
+              "kind": "unknown",
+              "work": "I don't know yet",
+              "continues": ""
+            }
+          ],
+          "material_links": [
+            {
+              "id": "mat-use",
+              "material": "material-job",
+              "action": "uses",
+              "purpose": "Check fields",
+              "version": "3"
+            },
+            {
+              "id": "mat-update",
+              "material": "material-job",
+              "action": "updates",
+              "purpose": "Record progress",
+              "version": "3"
+            },
+            {
+              "id": "mat-create",
+              "material": "material-job",
+              "action": "creates",
+              "purpose": "New work copy",
+              "version": "3"
+            }
+          ],
+          "handovers": [
+            {
+              "id": "handover-review",
+              "recipient": "person-reviewer",
+              "receives": "Recorded request",
+              "next": "Review required fields"
+            }
+          ],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "person-reviewer",
+            "other": "Confirm with coordinator",
+            "what": "Required details",
+            "when": "Before acceptance",
+            "wrong": "Return to coordinator",
+            "methods": [
+              "Read source",
+              "Something else"
+            ]
+          },
+          "approval": {
+            "who": "Responsible manager",
+            "action": "Agree scope",
+            "wait": "Before commitment",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-all",
+          "name": "Prepare work",
+          "parent": "",
+          "completion_rule": "All subtasks",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-all-child-a",
+          "name": "Prepare checklist",
+          "parent": "task-all",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-all-child-b",
+          "name": "Prepare materials",
+          "parent": "task-all",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-any",
+          "name": "Choose suitable route",
+          "parent": "",
+          "completion_rule": "Any one",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-any-child-a",
+          "name": "Route A",
+          "parent": "task-any",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-any-child-b",
+          "name": "Route B",
+          "parent": "task-any",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-combination",
+          "name": "Combine checks",
+          "parent": "",
+          "completion_rule": "A particular combination",
+          "combination": "Check one and check two",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-comb-child-a",
+          "name": "Check one",
+          "parent": "task-combination",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-comb-child-b",
+          "name": "Check two",
+          "parent": "task-combination",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-unknown",
+          "name": "Clarify completion",
+          "parent": "",
+          "completion_rule": "I don't know yet",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-unknown-child",
+          "name": "Known subtask",
+          "parent": "task-unknown",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-join",
+          "name": "Review combined work",
+          "parent": "",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "Both paths recorded ready",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [
+            "task-all",
+            "task-any"
+          ],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        },
+        {
+          "id": "task-close",
+          "name": "Close work",
+          "parent": "",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": true,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        }
+      ],
+      "connections": [
+        {
+          "id": "connection-next",
+          "from": "task-intake",
+          "to": "task-all",
+          "workflow": "",
+          "kind": "next",
+          "condition": "",
+          "required": []
+        },
+        {
+          "id": "connection-parallel-a",
+          "from": "task-all",
+          "to": "task-any",
+          "workflow": "",
+          "kind": "parallel",
+          "condition": "",
+          "required": []
+        },
+        {
+          "id": "connection-parallel-b",
+          "from": "task-all",
+          "to": "task-combination",
+          "workflow": "",
+          "kind": "parallel",
+          "condition": "",
+          "required": []
+        },
+        {
+          "id": "connection-condition",
+          "from": "task-any",
+          "to": "task-join",
+          "workflow": "",
+          "kind": "conditional",
+          "condition": "Selected route is checked",
+          "required": [
+            "task-any"
+          ]
+        },
+        {
+          "id": "connection-related",
+          "from": "task-intake",
+          "to": "task-partial",
+          "workflow": "workflow-partial",
+          "kind": "related",
+          "condition": "",
+          "required": []
+        },
+        {
+          "id": "connection-return",
+          "from": "task-join",
+          "to": "task-intake",
+          "workflow": "",
+          "kind": "return",
+          "condition": "Required details missing",
+          "required": []
+        },
+        {
+          "id": "connection-finish",
+          "from": "task-close",
+          "to": "",
+          "workflow": "",
+          "kind": "finished",
+          "condition": "",
+          "required": []
+        },
+        {
+          "id": "connection-unknown",
+          "from": "task-unknown",
+          "to": "",
+          "workflow": "",
+          "kind": "unknown",
+          "condition": "",
+          "required": []
+        }
+      ]
+    },
+    {
+      "id": "workflow-partial",
+      "name": "Follow-up work",
+      "purpose": "",
+      "start": "",
+      "finish": "",
+      "performer_mode": "I don't know yet",
+      "review": "Purpose and next work remain unknown",
+      "areas": [],
+      "tasks": [
+        {
+          "id": "task-partial",
+          "name": "Clarify follow-up",
+          "parent": "",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "",
+          "outputs": "",
+          "join_rule": "",
+          "contributions": [],
+          "material_links": [],
+          "handovers": [],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "",
+            "other": "",
+            "what": "",
+            "when": "",
+            "wrong": "",
+            "methods": []
+          },
+          "approval": {
+            "who": "",
+            "action": "",
+            "wait": "",
+            "evidence": ""
+          }
+        }
+      ],
+      "connections": []
+    }
+  ],
+  "improvements": [
+    {
+      "id": "improvement-checklist",
+      "title": "Review the existing checklist",
+      "workflow": "workflow-main",
+      "task": "task-intake",
+      "type": "process",
+      "dependency": "Confirm the recorded workflow first",
+      "effort": "Estimate: one review",
+      "complexity": "I don't know yet",
+      "value": "Possible clearer handover; not measured",
+      "uncertainty": "Statement only",
+      "risk": "Incomplete information",
+      "exposure": "",
+      "access": "",
+      "incorrect": "",
+      "external": "",
+      "cost": "",
+      "failure": "",
+      "safeguards": "",
+      "human_checks": "Responsible reviewer checks proposed changes",
+      "fallback": "",
+      "approvals": "",
+      "included": "",
+      "excluded": "",
+      "state": "proposed"
+    }
+  ],
+  "review": {
+    "corrections": "No participant trial performed",
+    "limits": "Neutral local checks only",
+    "next": "Owner reviews missing details before any implementation"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "task": "CE-S157-ACCESS-20261014-3b82",
+  "authority": "D-SAVE-130-3f82",
+  "content_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/HANDLING_PLAN_REVIEW.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S156-HANDLING-20261014-7a42/BACKGROUND_REVIEW.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-14-157-3b82_ACCESS_CHOICES.md",
+    "00_Governance/Sessions/Prompts/2026-10-14-157-3b82_CE-R157-ACCESS.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/CHECKS.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/PREFLIGHT.json",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/INCLUSION.json"
+  ],
+  "record_paths": [
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/SAVE_RECEIPT.md",
+    "02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S157-ACCESS-20261014-3b82/CONTENT_REMOTE_VERIFICATION.json"
+  ],
+  "review": "Project-owned neutral text/JSON; current choices only, no account identifiers/client facts/private paths. Existing files byte-matched S156 then exact edits reviewed.",
+  "exclusions": [
+    "Three historical navigation files",
+    "local-evidence and private/client/runtime/account/access material",
+    "Original/screenshot/binary/licence-uncertain material and mixed backlog"
+  ],
+  "limit": "Project saving only; no Drive backup or permission change"
+}

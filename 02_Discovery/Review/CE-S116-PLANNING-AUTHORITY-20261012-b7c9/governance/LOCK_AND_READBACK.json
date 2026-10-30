@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETE",
+  "lock": {
+    "owner": "CE-S116-PLANNING-AUTHORITY-20261012-b7c9",
+    "createdUTC": "2026-10-12T08:05:02.214581+00:00",
+    "expiresUTC": "2026-10-12T08:07:02.214581+00:00",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md"
+    ],
+    "path": "00_Governance/.shared-governance.lock"
+  },
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSHA256": "9aa40d69c5895f3d0bc11137b49ac4c6dcfc1d7f793c3ec213897b247209cadf",
+      "afterSHA256": "1990b802c5790c2333b1ff224abbcaa5130f783b4229297738dc8b000a9164f0",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSHA256": "8759e712da94fa38ac516247b5dfd18741b5253c0f7dd0e89f3aa2bdbdf60a1f",
+      "afterSHA256": "3400ebe0c75a01b76432586d43017904e12d8ac2342688e9151c8b0de064cdba",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSHA256": "892983e749aace98c1cf4b9bec2f860b96fbc4818a181458ba2ab5aae708b265",
+      "afterSHA256": "8307799a0a413395717f928d5321e688805c73b57cdb2372d4ad11df388212dc",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSHA256": "2681dada91ab1559a06906f95c28c18bd5ee0735ceb26949f56ddb48a697113b",
+      "afterSHA256": "7e5ed58405f8811c671b3feb32c7247f164afcb85b81cd13cf76f5a1c395c35b",
+      "readback": true
+    }
+  ],
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-116-b7c9_PLANNING_AUTHORITY.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-12-116-b7c9_CE-R116-PLANNING-AUTHORITY.md",
+  "review": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/REVIEW.md",
+  "manifestVersion": "2.17",
+  "contextVersion": "1.16",
+  "decision": "D128",
+  "planningBasis": "ACCEPTED FOR PLANNING",
+  "blueprintPlanning": "AUTHORISED UNDER FOUR CONDITIONS",
+  "blueprintAcceptance": "NOT CONFIRMED",
+  "buildAuthority": "NOT GRANTED BY D128",
+  "ownerLockRemoved": true,
+  "pathsVerified": true,
+  "protectedFiles": 1223,
+  "checks": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/CHECKS.json"
+}

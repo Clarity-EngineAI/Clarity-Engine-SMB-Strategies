@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "originalFormSourcesUnchanged": [
+    "standard",
+    "boost",
+    "staff",
+    "full"
+  ],
+  "questionDescriptorsAudited": 437,
+  "outputs": {
+    "Forms/BOOST/Owner_Discovery.html": "5635c68e2d7d07f7a1d860f80d71a0396a1aadecbe9cf87b41ce052a32913da7",
+    "Forms/Standard/START_HERE.html": "4d9adcdf0cd84eab06c6225c69ae4a00c8c324b3eee247776a0fedf290dd5b38",
+    "Forms/Staff/START_HERE.html": "fb5cbfc6e8b3e841733b6963df25673fb6f323bf2bfa29911779ada2f13785d2"
+  },
+  "integration": "Shared forms/builders and earlier review versions unchanged. Candidate source patch is unapplied."
+}

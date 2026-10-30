@@ -1,0 +1,60 @@
+{
+  "full": [
+    {
+      "code": "CE-Q03",
+      "title": "Another tool",
+      "from": 2,
+      "to": 6
+    },
+    {
+      "code": "CE-Q05",
+      "title": "Another product or service",
+      "from": 2,
+      "to": 11
+    },
+    {
+      "code": "CE-Q06",
+      "title": "Another writing audience",
+      "from": 1,
+      "to": 5
+    },
+    {
+      "code": "CE-Q08",
+      "title": "Another document",
+      "from": 2,
+      "to": 18
+    },
+    {
+      "code": "CE-Q10",
+      "title": "Another work step",
+      "from": 5,
+      "to": 14
+    },
+    {
+      "code": "CE-Q13",
+      "title": "Another person or task",
+      "from": 1,
+      "to": 4
+    }
+  ],
+  "owner": [
+    {
+      "code": "CE-AI",
+      "title": "AI tool or separate account",
+      "from": 1,
+      "to": 10,
+      "anchor": "CE-AI-10",
+      "help": "Use this only for another AI tool or a separate account. List extra users above; they do not need another account entry."
+    }
+  ],
+  "staff": [
+    {
+      "code": "CE-AI",
+      "title": "AI account",
+      "from": 1,
+      "to": 4
+    }
+  ],
+  "targetRule": "Each repeated item needs assessment/respondent/family/record identity; step links also require parent workflow. Retain original ordinal/name keys as source aliases. Removal/reorder/rename cannot delete meaning or change authority. Reuse only an explicitly matched record; all field relevance and current-use guards apply independently per repeat. Source numeric limits are historical, not adopted target limits.",
+  "reviewOverlay": "Add a workflow at overall level; Add a task within the selected workflow; Add a subtask only under a parent task, one level. General people/software/assets are shared. Original repeat/name/index identities retained; new semantic link needs confirmation. No runtime or repeat-limit change."
+}

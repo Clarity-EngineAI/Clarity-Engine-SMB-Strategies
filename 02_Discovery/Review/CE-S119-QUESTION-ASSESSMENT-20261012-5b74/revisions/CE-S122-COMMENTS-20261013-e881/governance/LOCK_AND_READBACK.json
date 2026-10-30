@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "lock": {
+    "owner": "CE-S122-COMMENTS-20261013-e881-29985",
+    "task": "CE-DISCOVERY-COMMENTS-122",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ],
+    "createdUTC": "2026-10-12T20:44:48.941950+00:00",
+    "expiresUTC": "2026-10-12T20:46:48.942298+00:00"
+  },
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "1475754768fd3eb5467ea5f987d588530db4ab283058696c33af576e81e2fb89",
+      "afterSha256": "b8c86e711407e0b371a5d1b2adb3a7b4b3bda6a26d0efa143f49a2de2f29778b",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "4dad33f5a51c719c425873ec47096593dacc0a499a1252d08abca54d18a11595",
+      "afterSha256": "fe32b8c1d19def1ab9ae5ca1afb21d731d611fe5be7a537378fe8f71ddd91ad0",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "37d7d7f54fb4f2b053dc0961a8f93778ec14448137a2652da84ee721492db635",
+      "afterSha256": "7d94abc0bcef0ead4d60cd94e2151fccc71e340a8a45a3aa7f69622d26fbaec7",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "2e22f5ff2c9bf52cc8271e47535a11cfa17fff3fa5f71947065840ed94f91327",
+      "afterSha256": "68b2a6f3ce367a187e052e7364653c84d51750c71c6258627b29f20d7562c292",
+      "readback": true
+    }
+  ],
+  "manifestVersion": "2.23",
+  "contextVersion": "1.22",
+  "decision": "D134",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-122-e881_DISCOVERY_COMMENT_RECONCILIATION.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-122-e881_CE-R122-COMMENTS.md",
+  "nextTask": "Brad reviews REVIEW_LIMITS_AND_PERMISSION.md and records the R07 review-limit treatment and R08 separate-choice permission presentation decisions; record each only within its stated scope.",
+  "questionDesignAcceptance": false,
+  "blueprintAcceptance": false,
+  "clientHandlingAuthorised": false
+}

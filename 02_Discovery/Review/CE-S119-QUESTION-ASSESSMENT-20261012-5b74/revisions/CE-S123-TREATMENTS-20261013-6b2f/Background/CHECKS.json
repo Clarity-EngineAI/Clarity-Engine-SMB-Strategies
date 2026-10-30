@@ -1,0 +1,131 @@
+{
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "Two scoped direct acceptances; no whole approval or client permission",
+      "passed": true,
+      "detail": {
+        "decisions": [
+          "D135-R07",
+          "D135-R08"
+        ]
+      }
+    },
+    {
+      "check": "Exact source question/shared IDs and positions retained",
+      "passed": true,
+      "detail": {
+        "distinctReferences": 55,
+        "allComments": 8,
+        "acceptedQuestionVariants": 8,
+        "acceptedSharedRecords": 8
+      }
+    },
+    {
+      "check": "R01-R06 comments and wording map unchanged from S122",
+      "passed": true,
+      "detail": {
+        "comments": 6,
+        "workflowMap": "byte-identical"
+      }
+    },
+    {
+      "check": "Empty review limit with exact instruction and no sample observation",
+      "passed": true,
+      "detail": {
+        "currentViews": [
+          "REVISED_QUESTIONS.md",
+          "REVIEW_LIMITS_AND_PERMISSION.md"
+        ],
+        "answer": null,
+        "example": null
+      }
+    },
+    {
+      "check": "One agreement; four independent initially unselected conditional row patterns",
+      "passed": true,
+      "detail": {
+        "rows": 4,
+        "clientPermission": false,
+        "actualUseProposed": null
+      }
+    },
+    {
+      "check": "Relevant-only rule and current scope/permission distinctions recorded",
+      "passed": true,
+      "detail": {
+        "writtenRuleOnly": true,
+        "implementedFiltering": false
+      }
+    },
+    {
+      "check": "Saved Markdown links and new prose punctuation",
+      "passed": true,
+      "detail": {
+        "links": 67,
+        "broken": [],
+        "emDashes": 0
+      }
+    },
+    {
+      "check": "Protected existing files outside four shared governance writes unchanged",
+      "passed": true,
+      "detail": {
+        "protectedFiles": 2899,
+        "mismatch": [],
+        "scope": "Prior S122 starting inventory, all S122 revision files, root instructions and S122 checkpoint/prompt, rehashed now. Not a whole-disk inventory or backup."
+      }
+    },
+    {
+      "check": "Four governance writes match saved readback",
+      "passed": true,
+      "detail": {
+        "files": 4
+      }
+    },
+    {
+      "check": "Earlier decision rows preserved exactly",
+      "passed": true,
+      "detail": {
+        "rows": 134
+      }
+    },
+    {
+      "check": "Manifest, checkpoint, prompt, index and latest routes agree",
+      "passed": true,
+      "detail": {
+        "manifestVersion": "2.24",
+        "contextVersion": "1.23",
+        "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-123-6b2f_REVIEW_PERMISSION_TREATMENTS.md",
+        "prompt": "00_Governance/Sessions/Prompts/2026-10-13-123-6b2f_CE-R123-TREATMENTS.md"
+      }
+    },
+    {
+      "check": "Next review and acceptance boundaries stay separate",
+      "passed": true,
+      "detail": {
+        "nextTask": "Brad reviews the S123 revised wording, agreement and linked map, and records exact-version corrections or content acceptance; location and checking copy remain pending. Keep final question-design and blueprint acceptance separate."
+      }
+    }
+  ],
+  "checkCount": 12,
+  "limits": "Targeted saved-text/source-position/link/readback and scoped preservation checks only. No rendered interface, runtime/model rerun, participant, comprehension/burden, import/migration, actual client/control or all-variant semantic test.",
+  "outputReadback": {
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVISED_QUESTIONS.md": "a7510dd6a567799bdd92c99c19f83e5f5ae0432ede03ca108ccd1027e3c00ae1",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/INFORMATION_AGREEMENT_REVIEW.md": "465c0bcf35f78bfc8a7cc81c1434af566e4f27fe76ee0a6cacaa985e1359075e",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/WORKFLOW_MAP.md": "1392299e42cec26d77cef857cb56b53b440c6fdb0f4a155112f70045dbd911ab",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/COMMENT_RECONCILIATION.md": "6200636af9db34253c006a26c5682b955a66e67bc8124b568b2eef146f0340ff",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW.md": "a84668a2e0ae8e211b8a996451e6c8691ffe7544caed864a5d9ebe23bb3ef9ff",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW_LIMITS_AND_PERMISSION.md": "3348c96fa3770cb66e442e9aec22940403bd0d108a9343976223a49ea53a2a01",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/SESSION.json": "729971d25e98037da64af198eb505eed4f7a15501a87b748cb09677d2612ee57",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/ACCEPTANCE_RECORD.json": "74b36d3067038f53e643dd4d9bec4cb2597744a56cf4754b2d212a727a69a7f2",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/REVIEW_RECORD.md": "5d07c23428ea54e7afd2feac4fd377ee714f446b6338026aacbcf391701bbc9d",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/PERMISSION_RECORD.json": "bbc24555b5ef20776d7f20d67d5b1ebe43a46be52f660cb46cc43d0c50ffc993",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/WORDING_MAP.json": "28302596db3718e23f305c061b9b677272cb7a532e7375ac275f15e80dba993c",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/AGREEMENT_PREPARATION.md": "eb38121448db5c7f1fe6e565a0aa11e8439b79bf231f3c7c38abcbc8bfa4cbed",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/REQUEST.md": "c06f77e21caceae8dc136df539103bcbf216f9138e3e3344164b47b2560a887a",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/COMMENT_RECORDS.json": "f80b8e248a8cb06ab6086846d15d4411893cb33821bd3ce223d83d70c45a4d40",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/CHECK_ATTEMPTS.md": "dd60333ef8c22868c4109b553048187524c5b2ba3f1336f1853934c33d925989",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/Background/PROTECTED_START.json": "5a5ec7e33d2ab2f4383381227e5573876b00d11bdcbc4b52424ee0d4ee6b6e9b"
+  }
+}

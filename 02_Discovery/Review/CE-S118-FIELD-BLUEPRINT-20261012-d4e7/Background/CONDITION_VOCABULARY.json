@@ -1,0 +1,770 @@
+[
+  {
+    "id": "action_decision_needed",
+    "meaning": "action decision needed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "activity_branch_relevant",
+    "meaning": "The activity is selected and its specific branch changes evidence, checking or scope.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "administrative_scoping",
+    "meaning": "The minimal contact, purpose, method and authority-reference exchange is selected. This exchange authorises no wider collection.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "ai_option_exploration",
+    "meaning": "ai option exploration, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "ai_route_selected",
+    "meaning": "An explicit outcome-owner route choice selects bounded AI investigation; progression and exact changes remain separate.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "answer_review_proposed",
+    "meaning": "answer review proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "artwork_step_relevant",
+    "meaning": "The selected current workflow includes the relevant artwork step; pilot experience is not presumed.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "authorised_test_executed",
+    "meaning": "A permitted test has actually run with an observation. A plan or prefilled success cannot satisfy this fact.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "basic_continuity_needed",
+    "meaning": "basic continuity needed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "business_ai_use_unknown",
+    "meaning": "The business-wide use check is unknown or incomplete. Open only a necessary follow-up; do not infer No.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "business_overview_selected",
+    "meaning": "business overview selected, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "business_use_scoping_selected",
+    "meaning": "business use scoping selected, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "change_or_exposure_present",
+    "meaning": "A material change or suspected exposure affects current evidence or authority. Establish the boundary and apply holds.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "copy_review_proposed",
+    "meaning": "copy review proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "copying_step_relevant",
+    "meaning": "The selected workflow includes the relevant copied/re-entered information step.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "coverage_claim_proposed",
+    "meaning": "A proposed conclusion relies on coverage/status/currentness/completeness. Its exact scope must be established.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "current_environment_scoping_relevant",
+    "meaning": "A current environment/use question is needed independently of interest in a future AI route.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "current_handling_control_needed",
+    "meaning": "This control applies to the actual current collection/processing/storage method. Resolve before that handling.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "decision_owner_needed",
+    "meaning": "decision owner needed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "experience_unknown_followup",
+    "meaning": "Personal experience is unknown and a short clarification is needed. Detailed tried-tool prompts may remain unanswered.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "future_method_control_needed",
+    "meaning": "This control applies to the selected future method. Record expected evidence and hold future use until verified.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "gap_or_conflict_present",
+    "meaning": "gap or conflict present, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "handover_relevant",
+    "meaning": "handover relevant, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "learning_support_relevant",
+    "meaning": "learning support relevant, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "material_descriptor_needed",
+    "meaning": "Identifying the smallest useful material is necessary within the permitted scope. Contents/receipt need a separate use decision.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "named_evidence_question",
+    "meaning": "A specific claim, workflow step or question has an evidence need. Do not request material merely because a file exists.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "offering_writing_or_document_branch_relevant",
+    "meaning": "The selected offering, writing audience or document route is relevant; ask only its missing specific detail.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "options_comparison_selected",
+    "meaning": "options comparison selected, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "other_workers_relevant",
+    "meaning": "Other workers are relevant to this inquiry; headcount does not grant staff collection permission.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "outcome_defined",
+    "meaning": "outcome defined, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "outside_help_relevant",
+    "meaning": "A helper/contractor/adviser is relevant to this inquiry, even when the business describes itself as solo.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "people_overview_selected",
+    "meaning": "people overview selected, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "proposed_ai_environment",
+    "meaning": "proposed ai environment, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "proposed_ai_instructions",
+    "meaning": "proposed ai instructions, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "proposed_ai_space",
+    "meaning": "proposed ai space, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "proposed_connection",
+    "meaning": "proposed connection, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "quote_or_copying_step_relevant",
+    "meaning": "The selected current workflow includes relevant quote or copying work in a confirmed business tool.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "record_exists",
+    "meaning": "record exists, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "relevant_existing_tool",
+    "meaning": "relevant existing tool, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "reported_business_ai",
+    "meaning": "A dated statement reports current AI use for this business, including by relevant helpers. It is not a verified inventory.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "reported_current_connection",
+    "meaning": "reported current connection, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "reported_current_instructions",
+    "meaning": "reported current instructions, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "reported_current_space",
+    "meaning": "reported current space, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "respondent_business_use_scoping_selected",
+    "meaning": "respondent business use scoping selected, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "respondent_current_ai_use",
+    "meaning": "This named respondent reports current AI use in the question’s business/personal scope.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "respondent_experience_selected",
+    "meaning": "respondent experience selected, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "respondent_has_tried_ai",
+    "meaning": "This named respondent reports having tried AI. It says nothing about anyone else.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "restore_or_revocation_reliance",
+    "meaning": "The proposed activity relies on restoration or access removal/copy handling; actual relevant proof is due before it.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "restricted_information_proposed",
+    "meaning": "restricted information proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "reuse_proposed",
+    "meaning": "reuse proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "route_decision_proposed",
+    "meaning": "route decision proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-AI-03",
+    "meaning": "Literal parent field CE-AI-03 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-AI-05",
+    "meaning": "Literal parent field CE-AI-05 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-AI-06",
+    "meaning": "Literal parent field CE-AI-06 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-MATERIALS",
+    "meaning": "Literal parent field CE-MATERIALS within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-05",
+    "meaning": "Literal parent field CE-OWNER-05 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-08",
+    "meaning": "Literal parent field CE-OWNER-08 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-09",
+    "meaning": "Literal parent field CE-OWNER-09 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-11",
+    "meaning": "Literal parent field CE-OWNER-11 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-13",
+    "meaning": "Literal parent field CE-OWNER-13 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-14",
+    "meaning": "Literal parent field CE-OWNER-14 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-15",
+    "meaning": "Literal parent field CE-OWNER-15 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-17",
+    "meaning": "Literal parent field CE-OWNER-17 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-23",
+    "meaning": "Literal parent field CE-OWNER-23 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-28",
+    "meaning": "Literal parent field CE-OWNER-28 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-29",
+    "meaning": "Literal parent field CE-OWNER-29 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-45",
+    "meaning": "Literal parent field CE-OWNER-45 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-OWNER-47",
+    "meaning": "Literal parent field CE-OWNER-47 within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-PERM-SCOPE",
+    "meaning": "Literal parent field CE-PERM-SCOPE within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:CE-SUPPORT-PC",
+    "meaning": "Literal parent field CE-SUPPORT-PC within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:aiExperience",
+    "meaning": "Literal parent field aiExperience within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:kind",
+    "meaning": "Literal parent field kind within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:recoveryPersonal",
+    "meaning": "Literal parent field recoveryPersonal within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:repeat",
+    "meaning": "Literal parent field repeat within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:sharing",
+    "meaning": "Literal parent field sharing within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "same_record.answer:writingInterest",
+    "meaning": "Literal parent field writingInterest within the same assessment/respondent and relevant repeated record; link to a confirmed parent if needed",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "save_return_proposed",
+    "meaning": "save return proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "scope_review_proposed",
+    "meaning": "scope review proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "section_preparation_proposed",
+    "meaning": "section preparation proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "shared_access_relevant",
+    "meaning": "Relevant accounts, records or intended readers cross a person/audience boundary; actual access needs checking.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "staff_input_proposed",
+    "meaning": "staff input proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "staff_input_selected_with_business_and_individual_scope",
+    "meaning": "Staff input is selected and the business scope plus this respondent’s applicable purpose/readers/attribution choices have been established. G0 is still required.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "step_kind_relevant",
+    "meaning": "The selected step has the relevant kind; use its stable parent workflow and step identity.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "support_option_exploration",
+    "meaning": "support option exploration, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "use_proposed",
+    "meaning": "use proposed, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "variation_relevant",
+    "meaning": "variation relevant, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "work_overview_selected",
+    "meaning": "work overview selected, explicitly selected or established for the current scoped inquiry/use",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "workflow_scope_relevant",
+    "meaning": "Current work is within the selected description scope. Future ideas stay proposals and cannot satisfy current-practice evidence.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "workflow_selected",
+    "meaning": "The owner has explicitly chosen an identified workflow to describe first. A name match or rank inference cannot satisfy it.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "writing_preference_relevant",
+    "meaning": "Writing support is being considered for the selected work. A style preference never supplies setup authority.",
+    "states": "true/false/unknown/conflict for relevance facts; literal original choices for same_record.answer",
+    "unknownEffect": "Does not satisfy a positive test. Record a targeted required follow-up and hold dependent use; never convert to No, not applicable or permission.",
+    "source": "S114 C01-C32, S117 RC01-RC29 and exact original field condition; target planning interpretation",
+    "scope": "Assessment/respondent/source family/repeat identity, plus parent workflow/account/material as applicable"
+  },
+  {
+    "id": "booking_branch_relevant",
+    "meaning": "This selected workflow has relevant booking work whose detail changes evidence/checking/scope.",
+    "states": "true/false/unknown/conflict",
+    "unknownEffect": "Targeted clarification; no assumed activity or permission",
+    "scope": "Assessment/workflow/step",
+    "source": "S114 C10"
+  },
+  {
+    "id": "stock_branch_relevant",
+    "meaning": "This selected workflow has relevant product, purchasing or stock work whose detail changes evidence/checking/scope.",
+    "states": "true/false/unknown/conflict",
+    "unknownEffect": "Targeted clarification; no assumed activity or permission",
+    "scope": "Assessment/workflow/step",
+    "source": "S114 C11"
+  },
+  {
+    "id": "job_branch_relevant",
+    "meaning": "This selected workflow has relevant job, service, project or production work whose detail changes evidence/checking/scope.",
+    "states": "true/false/unknown/conflict",
+    "unknownEffect": "Targeted clarification; no assumed activity or permission",
+    "scope": "Assessment/workflow/step",
+    "source": "S114 C12"
+  },
+  {
+    "id": "recurring_branch_relevant",
+    "meaning": "This selected workflow has relevant recurring work whose detail changes evidence/checking/scope.",
+    "states": "true/false/unknown/conflict",
+    "unknownEffect": "Targeted clarification; no assumed activity or permission",
+    "scope": "Assessment/workflow/step",
+    "source": "S114 C13"
+  },
+  {
+    "id": "customer_branch_relevant",
+    "meaning": "This selected workflow has relevant customer enquiry or relationship work whose detail changes evidence/checking/scope.",
+    "states": "true/false/unknown/conflict",
+    "unknownEffect": "Targeted clarification; no assumed activity or permission",
+    "scope": "Assessment/workflow/step",
+    "source": "S114 C14"
+  },
+  {
+    "id": "promotion_branch_relevant",
+    "meaning": "This selected workflow has relevant promotion work whose detail changes evidence/checking/scope.",
+    "states": "true/false/unknown/conflict",
+    "unknownEffect": "Targeted clarification; no assumed activity or permission",
+    "scope": "Assessment/workflow/step",
+    "source": "S114 C15"
+  }
+]

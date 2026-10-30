@@ -1,0 +1,57 @@
+{
+  "task": "CE-S160-LOCALSETUP-20261014-7e26",
+  "checked_at": "2026-10-14T19:01:42.474470+13:00",
+  "result": "LOCAL SETUP PASS; DRIVE RESTRICTION SAVED-VIEW PASS; EXTRA REOPEN CHECK OUTSTANDING; RECOVERY NOT RUN",
+  "local": {
+    "supplied_parent_verified": true,
+    "parent_empty_before": true,
+    "no_symlink": true,
+    "names_absent_before": true,
+    "owner_current_user": true,
+    "new_directory_modes": "0700",
+    "private_record_mode": "0600",
+    "displayed_acl_entries": 0,
+    "parent_mode_preserved": "0755",
+    "private_record_readback": "PASS",
+    "exact_values_outside_repository": true
+  },
+  "drive": {
+    "plugin_discovery": "installed/enabled; no operation tools exposed",
+    "browser_tab_control": "two request-header-policy errors",
+    "native_edge": "supplied folder opened; sharing visible",
+    "named_access_count": 1,
+    "named_role": "Brad owner",
+    "general_access": "Restricted",
+    "link_role": "not applicable after restriction",
+    "sign_in_required": true,
+    "breadcrumb_parent": "My Drive",
+    "intended_sole_access": "saved sharing view PASS: one named owner, Restricted",
+    "change_authority": "explicit Yes, make it Restricted; 14 October 2026",
+    "changes_performed": "General access only",
+    "initial_general_access": "Anyone with the link",
+    "initial_link_role": "Editor",
+    "displayed_message": "Access updated; Only people with access can open with the link",
+    "extra_reopen_check": "Interrupted by concurrent browser activity; required before transfer"
+  },
+  "unverified": [
+    "extra reopened Drive sharing check before transfer",
+    "disk encryption",
+    "privileged access restrictions",
+    "sync/backup agents",
+    "Google sign-in protection",
+    "upload/download",
+    "complete restore",
+    "loss-of-device recovery"
+  ],
+  "checks": [
+    "direct filesystem inspection/readback",
+    "direct browser sharing read",
+    "beginner content read-through",
+    "source/approval scope review"
+  ],
+  "excluded_checks": [
+    "participant trial",
+    "application tests",
+    "recovery exercise"
+  ]
+}

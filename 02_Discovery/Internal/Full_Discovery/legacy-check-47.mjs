@@ -1,0 +1,12 @@
+import {chromium} from '/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import {readFile,writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+const b=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'}),p=await b.newPage({viewport:{width:1280,height:1000}});
+await p.goto(pathToFileURL(path.resolve('02_Discovery/Client-facing/Full_Discovery/START_HERE.html')).href);
+const legacy=path.resolve('00_Governance/Sessions/Checkpoints/2026-10-09-46_CHECKS/FICTIONAL_SAVED_DRAFT.html');
+await p.locator('#open-draft').setInputFiles(legacy);await p.waitForFunction(()=>document.getElementById('status').textContent==='Saved draft opened.');
+assert.match(await p.locator('[data-answer="CE-Q01-01"]').inputValue(),/Fictional workshop/);assert.equal(await p.locator('[data-answer="CE-Q03-02--2"]').inputValue(),'Second tool, fictional use.');
+await p.goto(pathToFileURL(path.resolve('02_Discovery/Client-facing/Owner_Discovery/START_HERE.html')).href);await p.locator('[data-answer="CE-AI-02"]').scrollIntoViewIfNeeded();await p.screenshot({path:'00_Governance/Sessions/Checkpoints/2026-10-09-47_CHECKS/owner-accounts.png'});
+await writeFile('00_Governance/Sessions/Checkpoints/2026-10-09-47_CHECKS/LEGACY_RESULT.json',JSON.stringify({status:'PASS',previousFullDraftImport:true,answersAndRepeatsPreserved:true})+'\n');await b.close();console.log('Previous full draft imports with original answers and repeated items intact.');

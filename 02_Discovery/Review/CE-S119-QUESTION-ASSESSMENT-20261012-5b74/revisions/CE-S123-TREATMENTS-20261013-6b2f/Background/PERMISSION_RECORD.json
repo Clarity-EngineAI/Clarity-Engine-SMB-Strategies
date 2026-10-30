@@ -1,0 +1,112 @@
+{
+  "asset": "CE-DISCOVERY-TREATMENTS-123",
+  "version": "1.0",
+  "status": "Review",
+  "presentationAcceptance": "D135-R08",
+  "acceptanceEvidence": "Background/ACCEPTANCE_RECORD.json",
+  "actualClientPermission": false,
+  "realHandlingTermsEstablished": false,
+  "agreement": "INFORMATION_AGREEMENT_REVIEW.md",
+  "rowTreatment": "These are conditional wording patterns for review, not real proposed uses. Retain only rows for uses actually proposed before asking; omit all others. No client agreement is ready while exact terms are unset.",
+  "uses": [
+    {
+      "useType": "notes_and_saved_answers",
+      "title": "Notes and saved answers",
+      "proposalPlaceholder": "{{information_use.notes_and_saved_answers}}",
+      "actualUseProposed": null,
+      "showOnlyWhen": "This use is actually proposed and its exact terms are explained",
+      "choices": [
+        "Yes",
+        "No",
+        "Discuss first"
+      ],
+      "selectedChoice": null,
+      "decisionMaker": null,
+      "authorityEvidence": null,
+      "decisionDate": null,
+      "scopeVersion": null
+    },
+    {
+      "useType": "recording",
+      "title": "Recording",
+      "proposalPlaceholder": "{{information_use.recording}}",
+      "actualUseProposed": null,
+      "showOnlyWhen": "This use is actually proposed and its exact terms are explained",
+      "choices": [
+        "Yes",
+        "No",
+        "Discuss first"
+      ],
+      "selectedChoice": null,
+      "decisionMaker": null,
+      "authorityEvidence": null,
+      "decisionDate": null,
+      "scopeVersion": null
+    },
+    {
+      "useType": "ai_processing",
+      "title": "AI processing",
+      "proposalPlaceholder": "{{information_use.ai_processing}}",
+      "actualUseProposed": null,
+      "showOnlyWhen": "This use is actually proposed and its exact terms are explained",
+      "choices": [
+        "Yes",
+        "No",
+        "Discuss first"
+      ],
+      "selectedChoice": null,
+      "decisionMaker": null,
+      "authorityEvidence": null,
+      "decisionDate": null,
+      "scopeVersion": null
+    },
+    {
+      "useType": "sharing",
+      "title": "Sharing",
+      "proposalPlaceholder": "{{information_use.sharing}}",
+      "actualUseProposed": null,
+      "showOnlyWhen": "This use is actually proposed and its exact terms are explained",
+      "choices": [
+        "Yes",
+        "No",
+        "Discuss first"
+      ],
+      "selectedChoice": null,
+      "decisionMaker": null,
+      "authorityEvidence": null,
+      "decisionDate": null,
+      "scopeVersion": null
+    }
+  ],
+  "requiredTerms": [
+    "information and relevant copy/version",
+    "purpose",
+    "people handling information and named readers",
+    "method/service/surface/account for each use",
+    "storage and destinations",
+    "keeping period",
+    "included actions",
+    "conditions and exclusions",
+    "fallback without declined optional uses",
+    "stop/help contact; incident contact before restricted information"
+  ],
+  "sharedRecords": [
+    "N-authority",
+    "N-purpose",
+    "N-current-use",
+    "N-review-decision",
+    "N-save-return",
+    "N-attribution"
+  ],
+  "stateTreatment": {
+    "blank_unknown_discuss_first": "Hold that use; clarify without collecting restricted details.",
+    "no": "Exclude that use; continue only independently permitted work.",
+    "yes": "Check decision-maker authority, exact current scope and applicable protections before that use.",
+    "disputed_narrowed_withdrawn": "Hold affected future uses and assess linked records; preserve history only under its rules.",
+    "changed_scope": "Preserve prior decision and seek matching authority before changed use."
+  },
+  "scopeMatch": "Faithful readability-only edits do not automatically require renewed permission if all actual terms match. Changed information, purpose, people, service/account, storage, keeping period, action or conditions cannot inherit a broader Yes.",
+  "staffRestrictions": "Apply business and individual staff decisions within their separate authority before collection, saving, manual preparation, retrieval, AI processing and sharing. Include indirect identification from quotes, roles, sites and combinations. No default owner readership or anonymity promise.",
+  "originalHistory": "Preserve original literal options, values, version, scope and decision evidence. No automatic translation, merged Yes or client consent date.",
+  "actualReviewLimits": null
+}

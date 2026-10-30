@@ -1,0 +1,1077 @@
+[
+  {
+    "fromVersion": "0.1",
+    "id": "CE-NOTES-01",
+    "beforeKey": "O::/olderSchemas/0.1/0",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-NOTES-02",
+    "beforeKey": "O::/olderSchemas/0.1/1",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-NOTES-03",
+    "beforeKey": "O::/olderSchemas/0.1/2",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-NOTES-04",
+    "beforeKey": "O::/olderSchemas/0.1/3",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-NOTES-05",
+    "beforeKey": "O::/olderSchemas/0.1/4",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-NOTES-06",
+    "beforeKey": "O::/olderSchemas/0.1/5",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-05",
+    "beforeKey": "O::/olderSchemas/0.1/10",
+    "afterKey": "O::/sections/0/questions/5",
+    "changes": {
+      "title": {
+        "before": "Do you use AI for business work?",
+        "after": "Do you or other people in the business use AI for work?"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-08",
+    "beforeKey": "O::/olderSchemas/0.1/19",
+    "afterKey": "O::/sections/1/questions/0",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "I don’t know"
+        ]
+      },
+      "hint": {
+        "before": "List each tool’s name. For example: Outlook, Xero, Google Workspace or a booking system.",
+        "after": "Choose categories, then name the tools. Reuse a tool already listed if it does more than one job."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Accounting and finance",
+          "Invoicing",
+          "Payroll",
+          "Sales / customer management",
+          "Marketing",
+          "People / HR",
+          "Jobs / projects",
+          "Documents / file storage",
+          "Communication",
+          "Other",
+          "I don’t know"
+        ]
+      },
+      "title": {
+        "before": "What other software tools do you use in the business?",
+        "after": "What other business software do you use?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-10",
+    "beforeKey": "O::/olderSchemas/0.1/21",
+    "afterKey": "O::/sections/1/questions/17",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "None that come to mind",
+          "I don’t know"
+        ]
+      },
+      "hint": {
+        "before": "For example: old price lists, missing job notes or different versions of a template. “Nothing comes to mind” is fine.",
+        "after": "Choose all that apply."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Missing records",
+          "Hard to find files",
+          "Outdated information",
+          "Duplicates",
+          "Multiple versions with no clear current version",
+          "None that come to mind",
+          "I don’t know"
+        ]
+      },
+      "title": {
+        "before": "Are any business records missing, hard to find or out of date?",
+        "after": "What problems do you have with business records?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-11",
+    "beforeKey": "O::/olderSchemas/0.1/22",
+    "afterKey": "O::/sections/1/questions/19",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "Not sure",
+          "None that come to mind"
+        ]
+      },
+      "hint": {
+        "before": "For example: customer details or pricing, staff contracts, pay, bank details or confidential agreements. List types only. “I’m not sure” is fine.",
+        "after": "Types only. Leave out passwords, private records and sensitive examples. We will check what can be used and under which conditions."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Customer / supplier details",
+          "Staff / pay information",
+          "Prices / financial information",
+          "Contracts / confidential work",
+          "Health / personal information",
+          "Other",
+          "Not sure",
+          "None that come to mind"
+        ]
+      },
+      "title": {
+        "before": "What kinds of business information might need to stay private?",
+        "after": "What types of information need care?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-14",
+    "beforeKey": "O::/olderSchemas/0.1/25",
+    "afterKey": "O::/sections/1/questions/26",
+    "changes": {
+      "hint": {
+        "before": "You, a staff role, an IT company or “No help arranged”.",
+        "after": "First choose who manages AI accounts. Computer support can be different."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Me, the owner",
+          "Someone in the business",
+          "An outside provider",
+          "No one arranged",
+          "Other",
+          "I don’t know"
+        ]
+      },
+      "title": {
+        "before": "Who helps with your AI account and computer issues?",
+        "after": "Who manages your AI accounts and computer issues?"
+      },
+      "type": {
+        "before": "text",
+        "after": "select"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-15",
+    "beforeKey": "O::/olderSchemas/0.1/26",
+    "afterKey": "O::/sections/1/questions/32",
+    "changes": {
+      "hint": {
+        "before": "For example: me, the owner or the IT manager. This answer does not approve any changes.",
+        "after": "This answer does not approve changes. Specific authority must be checked before implementation."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Owner / director",
+          "IT manager / account administrator",
+          "An authorised manager",
+          "Anyone",
+          "Other",
+          "I don’t know"
+        ]
+      },
+      "type": {
+        "before": "short",
+        "after": "select"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-16",
+    "beforeKey": "O::/olderSchemas/0.1/27",
+    "afterKey": "O::/sections/2/questions/0",
+    "changes": {
+      "hint": {
+        "before": "Add one task per line below. For example: preparing quotes, booking jobs or following up invoices.",
+        "after": "Start with one, such as a customer enquiry through to completed work. Add more only if useful."
+      },
+      "title": {
+        "before": "What repeated work tasks take up your time?",
+        "after": "What jobs or projects would be useful to understand?"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-17",
+    "beforeKey": "O::/olderSchemas/0.1/28",
+    "afterKey": "O::/sections/2/questions/1",
+    "changes": {
+      "hint": {
+        "before": "Choose one to explore. You do not need to know whether AI can help.",
+        "after": "Choose one. You do not need to know where AI might help."
+      },
+      "title": {
+        "before": "Which of these tasks would be most useful to make easier?",
+        "after": "Which workflow shall we explore first?"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-18",
+    "beforeKey": "O::/olderSchemas/0.1/29",
+    "afterKey": "O::/sections/2/questions/3",
+    "changes": {
+      "hint": {
+        "before": "List the main steps from start to finish. If unsure which task to choose, leave these details for the meeting.",
+        "after": "Choose an editable example or describe your own. Examples are prompts, not facts about your business. Open each step for details. “I don’t know” is fine."
+      },
+      "title": {
+        "before": "How do you do this task now?",
+        "after": "How does this workflow move from start to finish?"
+      },
+      "type": {
+        "before": "text",
+        "after": "workflow"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-19",
+    "beforeKey": "O::/olderSchemas/0.1/30",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-20",
+    "beforeKey": "O::/olderSchemas/0.1/31",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-23",
+    "beforeKey": "O::/olderSchemas/0.1/34",
+    "afterKey": "O::/sections/2/questions/6",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "I don’t know"
+        ]
+      },
+      "hint": {
+        "before": "For example: less retyping, fewer mistakes or faster replies.",
+        "after": "Choose useful outcomes. Some steps may be better kept with a person."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Save time",
+          "Reduce repeated entry",
+          "Improve accuracy",
+          "Keep reliable records",
+          "Clarify responsibility",
+          "Improve reporting",
+          "Automate suitable steps",
+          "Other",
+          "I don’t know"
+        ]
+      },
+      "title": {
+        "before": "What would you like to improve about this task?",
+        "after": "How would you like to improve this workflow?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-24",
+    "beforeKey": "O::/olderSchemas/0.1/35",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-25",
+    "beforeKey": "O::/olderSchemas/0.1/36",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-27",
+    "beforeKey": "O::/olderSchemas/0.1/38",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-28",
+    "beforeKey": "O::/olderSchemas/0.1/39",
+    "afterKey": "O::/sections/3/questions/0",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "Not sure yet",
+          "No training needed at present"
+        ]
+      },
+      "hint": {
+        "before": "For example: getting started, writing a clear question or checking an answer. “I’m not sure yet” is fine.",
+        "after": "A prompt is a request you give AI. Reusable instructions or skills save guidance for jobs you repeat."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Everyday business uses",
+          "Writing effective prompts",
+          "Working with documents and information",
+          "Checking answers",
+          "Creating reusable instructions or skills",
+          "Automating suitable tasks",
+          "Privacy / security",
+          "Other",
+          "Not sure yet",
+          "No training needed at present"
+        ]
+      },
+      "title": {
+        "before": "What would you like help learning about AI?",
+        "after": "What areas of AI do you want to learn more about?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-29",
+    "beforeKey": "O::/olderSchemas/0.1/40",
+    "afterKey": "O::/sections/3/questions/2",
+    "changes": {
+      "exclusive": {
+        "before": [
+          "I’m not sure yet"
+        ],
+        "after": [
+          "Not sure yet"
+        ]
+      },
+      "hint": {
+        "before": "Choose all that suit you.",
+        "after": "Choose all that suit you. You can choose a first preference below."
+      },
+      "options": {
+        "before": [
+          "Try it with help",
+          "Written steps",
+          "A demonstration",
+          "Another way",
+          "I’m not sure yet"
+        ],
+        "after": [
+          "Try it with help",
+          "Written steps",
+          "A demonstration",
+          "Short videos",
+          "Other",
+          "Not sure yet"
+        ]
+      },
+      "title": {
+        "before": "How do you prefer to learn?",
+        "after": "Choose the ways you like to learn."
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-30",
+    "beforeKey": "O::/olderSchemas/0.1/41",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-31",
+    "beforeKey": "O::/olderSchemas/0.1/42",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.1",
+    "id": "CE-OWNER-32",
+    "beforeKey": "O::/olderSchemas/0.1/43",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-NOTES-01",
+    "beforeKey": "O::/olderSchemas/0.2/0",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-NOTES-02",
+    "beforeKey": "O::/olderSchemas/0.2/1",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-NOTES-03",
+    "beforeKey": "O::/olderSchemas/0.2/2",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-NOTES-04",
+    "beforeKey": "O::/olderSchemas/0.2/3",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-NOTES-05",
+    "beforeKey": "O::/olderSchemas/0.2/4",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-NOTES-06",
+    "beforeKey": "O::/olderSchemas/0.2/5",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-08",
+    "beforeKey": "O::/olderSchemas/0.2/27",
+    "afterKey": "O::/sections/1/questions/0",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "I don’t know"
+        ]
+      },
+      "hint": {
+        "before": "List each tool’s name. For example: Outlook, Xero, Google Workspace or a booking system.",
+        "after": "Choose categories, then name the tools. Reuse a tool already listed if it does more than one job."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Accounting and finance",
+          "Invoicing",
+          "Payroll",
+          "Sales / customer management",
+          "Marketing",
+          "People / HR",
+          "Jobs / projects",
+          "Documents / file storage",
+          "Communication",
+          "Other",
+          "I don’t know"
+        ]
+      },
+      "title": {
+        "before": "What other software tools do you use in the business?",
+        "after": "What other business software do you use?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-45",
+    "beforeKey": "O::/olderSchemas/0.2/30",
+    "afterKey": "O::/sections/1/questions/13",
+    "changes": {
+      "exclusive": {
+        "before": [
+          "No backup that I know of",
+          "I’m not sure"
+        ],
+        "after": [
+          "No backup that I know of",
+          "I don’t know"
+        ]
+      },
+      "hint": {
+        "before": "A backup is an extra copy used if information is lost. Choose all that apply.",
+        "after": "Storage or syncing is not proof of a recoverable backup. Choose what you know; we will check recovery separately."
+      },
+      "options": {
+        "before": [
+          "External hard drive",
+          "Online or offsite backup",
+          "Our IT company manages backups",
+          "Someone in the business manages backups",
+          "No backup that I know of",
+          "I’m not sure"
+        ],
+        "after": [
+          "Google Drive / Google Workspace",
+          "Microsoft 365 / OneDrive / SharePoint",
+          "External drives",
+          "A backup service",
+          "Other",
+          "No backup that I know of",
+          "I don’t know"
+        ]
+      },
+      "title": {
+        "before": "What do you know about your backups?",
+        "after": "Where might backup copies of your files be kept?"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-10",
+    "beforeKey": "O::/olderSchemas/0.2/31",
+    "afterKey": "O::/sections/1/questions/17",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "None that come to mind",
+          "I don’t know"
+        ]
+      },
+      "hint": {
+        "before": "For example: old price lists, missing job notes or different versions of a template. “Nothing comes to mind” is fine.",
+        "after": "Choose all that apply."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Missing records",
+          "Hard to find files",
+          "Outdated information",
+          "Duplicates",
+          "Multiple versions with no clear current version",
+          "None that come to mind",
+          "I don’t know"
+        ]
+      },
+      "title": {
+        "before": "Are any business records missing, hard to find or out of date?",
+        "after": "What problems do you have with business records?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-11",
+    "beforeKey": "O::/olderSchemas/0.2/32",
+    "afterKey": "O::/sections/1/questions/19",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "Not sure",
+          "None that come to mind"
+        ]
+      },
+      "hint": {
+        "before": "For example: customer details or pricing, staff contracts, pay, bank details or confidential agreements. List types only. “I’m not sure” is fine.",
+        "after": "Types only. Leave out passwords, private records and sensitive examples. We will check what can be used and under which conditions."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Customer / supplier details",
+          "Staff / pay information",
+          "Prices / financial information",
+          "Contracts / confidential work",
+          "Health / personal information",
+          "Other",
+          "Not sure",
+          "None that come to mind"
+        ]
+      },
+      "title": {
+        "before": "What kinds of business information might need to stay private?",
+        "after": "What types of information need care?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-14",
+    "beforeKey": "O::/olderSchemas/0.2/36",
+    "afterKey": "O::/sections/1/questions/26",
+    "changes": {
+      "hint": {
+        "before": "You, a staff role, an IT company or “No help arranged”.",
+        "after": "First choose who manages AI accounts. Computer support can be different."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Me, the owner",
+          "Someone in the business",
+          "An outside provider",
+          "No one arranged",
+          "Other",
+          "I don’t know"
+        ]
+      },
+      "title": {
+        "before": "Who helps with your AI account and computer issues?",
+        "after": "Who manages your AI accounts and computer issues?"
+      },
+      "type": {
+        "before": "text",
+        "after": "select"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-15",
+    "beforeKey": "O::/olderSchemas/0.2/39",
+    "afterKey": "O::/sections/1/questions/32",
+    "changes": {
+      "hint": {
+        "before": "For example: me, the owner or the IT manager. This answer does not approve any changes.",
+        "after": "This answer does not approve changes. Specific authority must be checked before implementation."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Owner / director",
+          "IT manager / account administrator",
+          "An authorised manager",
+          "Anyone",
+          "Other",
+          "I don’t know"
+        ]
+      },
+      "type": {
+        "before": "short",
+        "after": "select"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-16",
+    "beforeKey": "O::/olderSchemas/0.2/40",
+    "afterKey": "O::/sections/2/questions/0",
+    "changes": {
+      "hint": {
+        "before": "Add one task per line below. For example: preparing quotes, booking jobs or following up invoices.",
+        "after": "Start with one, such as a customer enquiry through to completed work. Add more only if useful."
+      },
+      "title": {
+        "before": "What repeated work tasks take up your time?",
+        "after": "What jobs or projects would be useful to understand?"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-17",
+    "beforeKey": "O::/olderSchemas/0.2/41",
+    "afterKey": "O::/sections/2/questions/1",
+    "changes": {
+      "hint": {
+        "before": "Choose one to explore. You do not need to know whether AI can help.",
+        "after": "Choose one. You do not need to know where AI might help."
+      },
+      "title": {
+        "before": "Which of these tasks would be most useful to make easier?",
+        "after": "Which workflow shall we explore first?"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-49",
+    "beforeKey": "O::/olderSchemas/0.2/42",
+    "afterKey": "O::/sections/2/questions/2",
+    "changes": {
+      "title": {
+        "before": "What other task would you like to explore?",
+        "after": "What other workflow would you like to explore?"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-18",
+    "beforeKey": "O::/olderSchemas/0.2/43",
+    "afterKey": "O::/sections/2/questions/3",
+    "changes": {
+      "hint": {
+        "before": "List the main steps from start to finish. If unsure which task to choose, leave these details for the meeting.",
+        "after": "Choose an editable example or describe your own. Examples are prompts, not facts about your business. Open each step for details. “I don’t know” is fine."
+      },
+      "title": {
+        "before": "How do you do this task now?",
+        "after": "How does this workflow move from start to finish?"
+      },
+      "type": {
+        "before": "text",
+        "after": "workflow"
+      },
+      "when": {
+        "before": {
+          "task": true
+        },
+        "after": null
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-19",
+    "beforeKey": "O::/olderSchemas/0.2/44",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-20",
+    "beforeKey": "O::/olderSchemas/0.2/45",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-21",
+    "beforeKey": "O::/olderSchemas/0.2/46",
+    "afterKey": "O::/sections/2/questions/4",
+    "changes": {
+      "when": {
+        "before": {
+          "task": true
+        },
+        "after": null
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-22",
+    "beforeKey": "O::/olderSchemas/0.2/47",
+    "afterKey": "O::/sections/2/questions/5",
+    "changes": {
+      "when": {
+        "before": {
+          "task": true
+        },
+        "after": null
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-23",
+    "beforeKey": "O::/olderSchemas/0.2/48",
+    "afterKey": "O::/sections/2/questions/6",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "I don’t know"
+        ]
+      },
+      "hint": {
+        "before": "For example: less retyping, fewer mistakes or faster replies.",
+        "after": "Choose useful outcomes. Some steps may be better kept with a person."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Save time",
+          "Reduce repeated entry",
+          "Improve accuracy",
+          "Keep reliable records",
+          "Clarify responsibility",
+          "Improve reporting",
+          "Automate suitable steps",
+          "Other",
+          "I don’t know"
+        ]
+      },
+      "title": {
+        "before": "What would you like to improve about this task?",
+        "after": "How would you like to improve this workflow?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      },
+      "when": {
+        "before": {
+          "task": true
+        },
+        "after": null
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-24",
+    "beforeKey": "O::/olderSchemas/0.2/49",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-25",
+    "beforeKey": "O::/olderSchemas/0.2/50",
+    "afterKey": null,
+    "changes": null,
+    "treatment": "Preserve historical answer and meaning; include the original need in the full blueprint or explain exclusion. Disappearance from short form does not waive baseline requirements."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-26",
+    "beforeKey": "O::/olderSchemas/0.2/51",
+    "afterKey": "O::/sections/2/questions/9",
+    "changes": {
+      "when": {
+        "before": {
+          "task": true
+        },
+        "after": null
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-28",
+    "beforeKey": "O::/olderSchemas/0.2/52",
+    "afterKey": "O::/sections/3/questions/0",
+    "changes": {
+      "exclusive": {
+        "before": null,
+        "after": [
+          "Not sure yet",
+          "No training needed at present"
+        ]
+      },
+      "hint": {
+        "before": "For example: getting started, writing a clear question or checking an answer. “I’m not sure yet” is fine.",
+        "after": "A prompt is a request you give AI. Reusable instructions or skills save guidance for jobs you repeat."
+      },
+      "options": {
+        "before": null,
+        "after": [
+          "Everyday business uses",
+          "Writing effective prompts",
+          "Working with documents and information",
+          "Checking answers",
+          "Creating reusable instructions or skills",
+          "Automating suitable tasks",
+          "Privacy / security",
+          "Other",
+          "Not sure yet",
+          "No training needed at present"
+        ]
+      },
+      "title": {
+        "before": "What would you like help learning about AI?",
+        "after": "What areas of AI do you want to learn more about?"
+      },
+      "type": {
+        "before": "text",
+        "after": "checkbox"
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-29",
+    "beforeKey": "O::/olderSchemas/0.2/53",
+    "afterKey": "O::/sections/3/questions/2",
+    "changes": {
+      "exclusive": {
+        "before": [
+          "I’m not sure yet"
+        ],
+        "after": [
+          "Not sure yet"
+        ]
+      },
+      "hint": {
+        "before": "Choose all that suit you.",
+        "after": "Choose all that suit you. You can choose a first preference below."
+      },
+      "options": {
+        "before": [
+          "Try it with help",
+          "Written steps",
+          "A demonstration",
+          "Another way",
+          "I’m not sure yet"
+        ],
+        "after": [
+          "Try it with help",
+          "Written steps",
+          "A demonstration",
+          "Short videos",
+          "Other",
+          "Not sure yet"
+        ]
+      },
+      "title": {
+        "before": "How do you prefer to learn?",
+        "after": "Choose the ways you like to learn."
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  },
+  {
+    "fromVersion": "0.2",
+    "id": "CE-OWNER-50",
+    "beforeKey": "O::/olderSchemas/0.2/54",
+    "afterKey": "O::/sections/3/questions/3",
+    "changes": {
+      "when": {
+        "before": {
+          "id": "CE-OWNER-29",
+          "values": [
+            "Another way"
+          ]
+        },
+        "after": {
+          "id": "CE-OWNER-29",
+          "values": [
+            "Other",
+            "Another way"
+          ]
+        }
+      }
+    },
+    "treatment": "Preserve original value/label/version. No same-ID equivalence; confirm expanded meaning or new control values. Changed permission scope needs matching explicit authority."
+  }
+]

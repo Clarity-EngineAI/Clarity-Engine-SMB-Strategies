@@ -1,0 +1,88 @@
+--- 02_Discovery/Internal/Full_Discovery/owner-ui.mjs
++++ 02_Discovery/Internal/Full_Discovery/owner-ui.mjs
+@@ -27,7 +27,7 @@
+  else if(q.type==='short')control=`<input type="text" id="a-${key}" data-answer="${key}" maxlength="12000" placeholder="${safe(q.placeholder||'Your answer')}" ${q.toolNames?'list="known-tools"':''} ${desc}>`;
+  else control=`<textarea id="a-${key}" data-answer="${key}" rows="${q.rows||2}" maxlength="12000" placeholder="Your answer" ${desc}></textarea>`;
+  control=`<label class="question" for="${q.type==='tasks'?'task-'+key+'-0':q.type==='workflow'?'workflow-example':'a-'+key}">${safe(title)}</label>${q.type==='tasks'?hint:''}${control}${q.type==='tasks'?'':hint}`;
+- if(!['taskChoice','tasks','select','learningFirst','workflow'].includes(q.type))control+=`<div class="answer-tools no-print"><button type="button" class="link-button" data-unknown="${key}">I don’t know yet</button></div>`;
++ if(!['CE-PERM-PERSON','CE-OWNER-03'].includes(q.id)&&!['taskChoice','tasks','select','learningFirst','workflow'].includes(q.type))control+=`<div class="answer-tools no-print"><button type="button" class="link-button" data-unknown="${key}">I don’t know yet</button></div>`;
+  }
+  return `<div class="row owner-row" data-row="${key}"><span class="num">${safe(number)}</span><div>${control}<p class="print-answer" data-print="${key}"></p></div></div>`;
+ }
+--- 02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/Source/runtime.js
++++ 02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/Source/runtime.js
+@@ -76,7 +76,7 @@
+     el.value=value;el.dataset.field=q.id;
+     if(q.hint){const hint=document.createElement('p');hint.id=id+'-hint';hint.className='hint';hint.textContent=q.hint;el.setAttribute('aria-describedby',hint.id);group.append(hint);}
+     el.addEventListener(el.tagName==='SELECT'?'change':'input',()=>{onInput(el.value);changed();});group.append(el);
+-    if(q.type!=='select'){const b=document.createElement('button');b.type='button';b.className='text-button no-print';b.textContent="I don't know yet";b.setAttribute('aria-label',q.label+": I don't know yet");b.addEventListener('click',()=>{if(el.value.trim()){message('Your answer is already recorded. Edit it to change it.');return;}el.value="I don't know yet";onInput(el.value);changed();});group.append(b);}
++    if(q.type!=='select'&&q.allowUnknown!==false){const b=document.createElement('button');b.type='button';b.className='text-button no-print';b.textContent="I don't know yet";b.setAttribute('aria-label',q.label+": I don't know yet");b.addEventListener('click',()=>{if(el.value.trim()){message('Your answer is already recorded. Edit it to change it.');return;}el.value="I don't know yet";onInput(el.value);changed();});group.append(b);}
+     return group;
+   }
+   function fields(host, qs, values, prefix, onChange=()=>{}) {for(const q of qs)host.append(control(q,values[q.id],prefix,v=>{values[q.id]=v;onChange(q.id,v);}));}
+@@ -147,7 +147,7 @@
+   function renderLegacy() {const host=$('legacy');host.replaceChildren();const count=retiredDetails(host);$('legacy-wrap').hidden=!record.legacy&&!count;legacyDetails(host);}
+ 
+   function render() {
+-    $('review-extra-fields').replaceChildren();fields($('review-extra-fields'),[{id:'reviewer',label:'Your name',type:'short'},{id:'reviewNotes',label:'Corrections and follow-up',hint:'Keep changes or questions here while you check your answers.'}],record.answers,'answer');
++    $('review-extra-fields').replaceChildren();fields($('review-extra-fields'),[{id:'reviewer',label:'Your name',type:'short',allowUnknown:false},{id:'reviewNotes',label:'Corrections and follow-up',hint:'Keep changes or questions here while you check your answers.'}],record.answers,'answer');
+     $('date').value=record.date;$('date').oninput=()=>{record.date=$('date').value;changed();};
+     $('permission-fields').replaceChildren();fields($('permission-fields'),PERMISSIONS,record.answers,'answer',()=>{document.body.dataset.notes=record.answers.notesPermission==='Yes'?'yes':'hold';});
+     FORM.sections.forEach((section,i)=>{
+--- 02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/Source/schema.json
++++ 02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/Source/schema.json
+@@ -11,13 +11,15 @@
+           "id": "owner",
+           "label": "Your name and role",
+           "hint": "",
+-          "type": "text"
++          "type": "text",
++          "allowUnknown": false
+         },
+         {
+           "id": "business",
+           "label": "Business name",
+           "hint": "",
+-          "type": "text"
++          "type": "text",
++          "allowUnknown": false
+         },
+         {
+           "id": "businessWork",
+@@ -939,7 +941,8 @@
+           "id": "name",
+           "label": "Workflow name",
+           "hint": "For example: enter a customer quote into Xebra.",
+-          "type": "short"
++          "type": "short",
++          "allowUnknown": false
+         },
+         {
+           "id": "otherInvolvement",
+@@ -2376,4 +2379,4 @@
+       }
+     }
+   }
+-}+}
+--- 02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/Source/build.mjs
++++ 02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/Source/build.mjs
+@@ -9,7 +9,7 @@
+ const safe=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const json=v=>JSON.stringify(v).replace(/</g,'\\u003c').replace(/>/g,'\\u003e').replace(/&/g,'\\u0026');
+ const permissions=[
+-{id:'permissionPerson',label:'Who is giving these permissions?',type:'short'},
++{id:'permissionPerson',label:'Who is giving these permissions?',type:'short',allowUnknown:false},
+ {id:'permissionScope',label:'What have we agreed to discuss and assess?',hint:'For example: business systems, repeated workflows and AI training needs. This does not approve access or changes.'},
+ {id:'permissionDate',label:'When were these permissions agreed?',hint:'Date and, if useful, the session or meeting reference.',type:'short'},
+ {id:'notesPermission',label:'May written notes and saved answers be kept for this agreed work?',hint:'Choose separately from recording. With No, continue by discussion without saving, printing or sharing answers.',type:'select',options:['Yes','No',"I don't know yet"]},
+--- 02_Discovery/Internal/Full_Discovery/build.mjs
++++ 02_Discovery/Internal/Full_Discovery/build.mjs
+@@ -48,7 +48,7 @@
+  if(p.startsWith('**Master content approval'))return '';
+  return `<p class="small">${ESC(plain(p)).replace(/\n/g,'<br>')}</p>`;
+ }).join('');}
+-function row(q,key=q.id,label='') {if(variant==='owner')return ownerRow(q,key,String(questions.findIndex(x=>x.id===q.id)+1).padStart(2,'0'));return `<div class="row" data-row="${ESC(key)}"><span class="num">${String(questions.findIndex(x=>x.id===q.id)+1).padStart(2,'0')}</span><div><label class="question" for="a-${ESC(key)}">${ESC(q.title)}</label>${q.hint?`<p class="hint" id="h-${ESC(key)}">${ESC(q.hint).replace(/\n/g,'<br>')}</p>`:''}<textarea id="a-${ESC(key)}" data-answer="${ESC(key)}" maxlength="12000" ${q.hint?`aria-describedby="h-${ESC(key)}"`:''} placeholder="Your answer"></textarea><div class="answer-tools no-print"><button type="button" class="link-button" data-unknown="${ESC(key)}">I don't know yet</button><button type="button" class="link-button" data-na="${ESC(key)}">Not applicable</button></div></div></div>`;}
++function row(q,key=q.id,label='') {if(variant==='owner')return ownerRow(q,key,String(questions.findIndex(x=>x.id===q.id)+1).padStart(2,'0'));return `<div class="row" data-row="${ESC(key)}"><span class="num">${String(questions.findIndex(x=>x.id===q.id)+1).padStart(2,'0')}</span><div><label class="question" for="a-${ESC(key)}">${ESC(q.title)}</label>${q.hint?`<p class="hint" id="h-${ESC(key)}">${ESC(q.hint).replace(/\n/g,'<br>')}</p>`:''}<textarea id="a-${ESC(key)}" data-answer="${ESC(key)}" maxlength="12000" ${q.hint?`aria-describedby="h-${ESC(key)}"`:''} placeholder="Your answer"></textarea>${['CE-STAFF-01','CE-NOTES-01'].includes(q.id)?'':`<div class="answer-tools no-print"><button type="button" class="link-button" data-unknown="${ESC(key)}">I don't know yet</button><button type="button" class="link-button" data-na="${ESC(key)}">Not applicable</button></div>`}</div></div>`;}
+ const panels=sections.map(s=>`<section class="panel" id="section-${s.index}" ${s.index?'hidden':''} aria-labelledby="heading-${s.index}"><span class="kicker">Section ${s.index+1} of ${sections.length}</span><h2 id="heading-${s.index}" tabindex="-1">${ESC(s.title)}</h2>${prose(s.intro)}${s.questions.map(q=>{
+  const repeat=repeatGroups.find(g=>q.id===(g.anchor||`${g.code}-${String(g.to).padStart(2,'0')}`));
+  return row(q)+(variant==='owner'&&q.id==='CE-OWNER-17'?'<p id="selected-task" class="selected-task" hidden></p>':'')+(q.id===FORM.skip.answerId&&variant!=='owner'?'<p class="small no-print"><button type="button" class="link-button" id="skip-experience">I don’t use AI. Skip these questions.</button><button type="button" class="link-button" id="show-experience" hidden>Show experience questions again</button></p>':'')+(repeat?`${variant==='owner'?`<p class="small no-print" id="account-help">${ESC(repeat.help)}</p>`:''}<div data-repeat-host="${repeat.code}"></div><button type="button" class="secondary add-repeat no-print" data-repeat="${repeat.code}">${variant==='owner'?'Add another AI tool or separate account':repeat.title==='AI account'?'Add another AI account':'Add '+repeat.title.toLowerCase()}</button>`:'')+prose(q.after);

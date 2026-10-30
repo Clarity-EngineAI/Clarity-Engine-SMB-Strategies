@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "X-booking-statusRecord",
+    "module": "M09",
+    "branch": "booking",
+    "meaning": "statusRecord",
+    "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "booking_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+    "rule": "C10",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C10",
+    "status": "Review"
+  },
+  {
+    "id": "X-booking-bookingRules",
+    "module": "M09",
+    "branch": "booking",
+    "meaning": "bookingRules",
+    "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "booking_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+    "rule": "C10",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C10",
+    "status": "Review"
+  },
+  {
+    "id": "X-booking-changeRules",
+    "module": "M09",
+    "branch": "booking",
+    "meaning": "changeRules",
+    "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "booking_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+    "rule": "C10",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C10",
+    "status": "Review"
+  },
+  {
+    "id": "X-booking-cancellationRules",
+    "module": "M09",
+    "branch": "booking",
+    "meaning": "cancellationRules",
+    "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "booking_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+    "rule": "C10",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C10",
+    "status": "Review"
+  },
+  {
+    "id": "X-booking-noShowRules",
+    "module": "M09",
+    "branch": "booking",
+    "meaning": "noShowRules",
+    "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "booking_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+    "rule": "C10",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C10",
+    "status": "Review"
+  },
+  {
+    "id": "X-booking-exceptionPath",
+    "module": "M09",
+    "branch": "booking",
+    "meaning": "exceptionPath",
+    "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "booking_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+    "rule": "C10",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C10",
+    "status": "Review"
+  },
+  {
+    "id": "X-booking-checkOwner",
+    "module": "M09",
+    "branch": "booking",
+    "meaning": "checkOwner",
+    "prompt": "Which record shows the current booking? What happens if it changes, is cancelled or the person does not arrive?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "booking_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Booking diary rules or a permitted walkthrough; no customer diary by default",
+    "rule": "C10",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C10",
+    "status": "Review"
+  },
+  {
+    "id": "X-stock-statusRecord",
+    "module": "M09",
+    "branch": "stock",
+    "meaning": "statusRecord",
+    "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "stock_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+    "rule": "C11",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C11",
+    "status": "Review"
+  },
+  {
+    "id": "X-stock-sourceVersion",
+    "module": "M09",
+    "branch": "stock",
+    "meaning": "sourceVersion",
+    "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "stock_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+    "rule": "C11",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C11",
+    "status": "Review"
+  },
+  {
+    "id": "X-stock-stockChecker",
+    "module": "M09",
+    "branch": "stock",
+    "meaning": "stockChecker",
+    "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "stock_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+    "rule": "C11",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C11",
+    "status": "Review"
+  },
+  {
+    "id": "X-stock-shortage",
+    "module": "M09",
+    "branch": "stock",
+    "meaning": "shortage",
+    "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "stock_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+    "rule": "C11",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C11",
+    "status": "Review"
+  },
+  {
+    "id": "X-stock-substitution",
+    "module": "M09",
+    "branch": "stock",
+    "meaning": "substitution",
+    "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "stock_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+    "rule": "C11",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C11",
+    "status": "Review"
+  },
+  {
+    "id": "X-stock-returnPath",
+    "module": "M09",
+    "branch": "stock",
+    "meaning": "returnPath",
+    "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "stock_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+    "rule": "C11",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C11",
+    "status": "Review"
+  },
+  {
+    "id": "X-stock-reconciliation",
+    "module": "M09",
+    "branch": "stock",
+    "meaning": "reconciliation",
+    "prompt": "Where do you check stock or supplier details? What happens if something is unavailable, substituted or returned?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "stock_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Authoritative record/version and relevant permitted observation; reported availability is not verified stock",
+    "rule": "C11",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C11",
+    "status": "Review"
+  },
+  {
+    "id": "X-job-handover",
+    "module": "M09",
+    "branch": "job",
+    "meaning": "handover",
+    "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "job_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+    "rule": "C12",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C12",
+    "status": "Review"
+  },
+  {
+    "id": "X-job-changeApprover",
+    "module": "M09",
+    "branch": "job",
+    "meaning": "changeApprover",
+    "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "job_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+    "rule": "C12",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C12",
+    "status": "Review"
+  },
+  {
+    "id": "X-job-acceptanceCheck",
+    "module": "M09",
+    "branch": "job",
+    "meaning": "acceptanceCheck",
+    "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "job_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+    "rule": "C12",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C12",
+    "status": "Review"
+  },
+  {
+    "id": "X-job-locationVariation",
+    "module": "M09",
+    "branch": "job",
+    "meaning": "locationVariation",
+    "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "job_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+    "rule": "C12",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C12",
+    "status": "Review"
+  },
+  {
+    "id": "X-job-jobVariation",
+    "module": "M09",
+    "branch": "job",
+    "meaning": "jobVariation",
+    "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "job_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+    "rule": "C12",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C12",
+    "status": "Review"
+  },
+  {
+    "id": "X-job-statusRecord",
+    "module": "M09",
+    "branch": "job",
+    "meaning": "statusRecord",
+    "prompt": "Who takes over at each stage? Who agrees changes and checks the finished work?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "job_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Selected current steps, handover and material variation evidence; specialist effects open relevant triggers",
+    "rule": "C12",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C12",
+    "status": "Review"
+  },
+  {
+    "id": "X-recurring-dueTrigger",
+    "module": "M09",
+    "branch": "recurring",
+    "meaning": "dueTrigger",
+    "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "recurring_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+    "rule": "C13",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C13",
+    "status": "Review"
+  },
+  {
+    "id": "X-recurring-nextActionRecord",
+    "module": "M09",
+    "branch": "recurring",
+    "meaning": "nextActionRecord",
+    "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "recurring_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+    "rule": "C13",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C13",
+    "status": "Review"
+  },
+  {
+    "id": "X-recurring-owner",
+    "module": "M09",
+    "branch": "recurring",
+    "meaning": "owner",
+    "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "recurring_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+    "rule": "C13",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C13",
+    "status": "Review"
+  },
+  {
+    "id": "X-recurring-pausePath",
+    "module": "M09",
+    "branch": "recurring",
+    "meaning": "pausePath",
+    "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "recurring_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+    "rule": "C13",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C13",
+    "status": "Review"
+  },
+  {
+    "id": "X-recurring-missedPath",
+    "module": "M09",
+    "branch": "recurring",
+    "meaning": "missedPath",
+    "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "recurring_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+    "rule": "C13",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C13",
+    "status": "Review"
+  },
+  {
+    "id": "X-recurring-cancellationPath",
+    "module": "M09",
+    "branch": "recurring",
+    "meaning": "cancellationPath",
+    "prompt": "What makes this work due? Where is the next action kept, and what happens if it is missed or paused?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "recurring_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Dated trigger/status scope and permitted current record; no inferred renewed commitment",
+    "rule": "C13",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C13",
+    "status": "Review"
+  },
+  {
+    "id": "X-customer-origin",
+    "module": "M09",
+    "branch": "customer",
+    "meaning": "origin",
+    "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "customer_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+    "rule": "C14",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C14",
+    "status": "Review"
+  },
+  {
+    "id": "X-customer-arrival",
+    "module": "M09",
+    "branch": "customer",
+    "meaning": "arrival",
+    "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "customer_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+    "rule": "C14",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C14",
+    "status": "Review"
+  },
+  {
+    "id": "X-customer-customerHistory",
+    "module": "M09",
+    "branch": "customer",
+    "meaning": "customerHistory",
+    "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "customer_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+    "rule": "C14",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C14",
+    "status": "Review"
+  },
+  {
+    "id": "X-customer-nextAction",
+    "module": "M09",
+    "branch": "customer",
+    "meaning": "nextAction",
+    "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "customer_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+    "rule": "C14",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C14",
+    "status": "Review"
+  },
+  {
+    "id": "X-customer-quoteOrderClosure",
+    "module": "M09",
+    "branch": "customer",
+    "meaning": "quoteOrderClosure",
+    "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "customer_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+    "rule": "C14",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C14",
+    "status": "Review"
+  },
+  {
+    "id": "X-customer-noReplyPath",
+    "module": "M09",
+    "branch": "customer",
+    "meaning": "noReplyPath",
+    "prompt": "How did they hear about you? How does the enquiry reach you, and where do you keep history and the next action?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "customer_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Origin, arrival and record locations separate; no customer identities needed",
+    "rule": "C14",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C14",
+    "status": "Review"
+  },
+  {
+    "id": "X-promotion-currentOffer",
+    "module": "M09",
+    "branch": "promotion",
+    "meaning": "currentOffer",
+    "prompt": "What do you promote now, who is it for, and how do you check the result?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "promotion_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+    "rule": "C15",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C15",
+    "status": "Review"
+  },
+  {
+    "id": "X-promotion-audience",
+    "module": "M09",
+    "branch": "promotion",
+    "meaning": "audience",
+    "prompt": "What do you promote now, who is it for, and how do you check the result?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "promotion_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+    "rule": "C15",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C15",
+    "status": "Review"
+  },
+  {
+    "id": "X-promotion-timing",
+    "module": "M09",
+    "branch": "promotion",
+    "meaning": "timing",
+    "prompt": "What do you promote now, who is it for, and how do you check the result?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "promotion_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+    "rule": "C15",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C15",
+    "status": "Review"
+  },
+  {
+    "id": "X-promotion-materials",
+    "module": "M09",
+    "branch": "promotion",
+    "meaning": "materials",
+    "prompt": "What do you promote now, who is it for, and how do you check the result?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "promotion_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+    "rule": "C15",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C15",
+    "status": "Review"
+  },
+  {
+    "id": "X-promotion-reviewer",
+    "module": "M09",
+    "branch": "promotion",
+    "meaning": "reviewer",
+    "prompt": "What do you promote now, who is it for, and how do you check the result?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "promotion_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+    "rule": "C15",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C15",
+    "status": "Review"
+  },
+  {
+    "id": "X-promotion-resultBasis",
+    "module": "M09",
+    "branch": "promotion",
+    "meaning": "resultBasis",
+    "prompt": "What do you promote now, who is it for, and how do you check the result?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "promotion_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+    "rule": "C15",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C15",
+    "status": "Review"
+  },
+  {
+    "id": "X-promotion-relevantVariation",
+    "module": "M09",
+    "branch": "promotion",
+    "meaning": "relevantVariation",
+    "prompt": "What do you promote now, who is it for, and how do you check the result?",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "isTrue": "promotion_branch_relevant"
+        }
+      ]
+    },
+    "control": "Short statement/reference with I do not know yet and separate decline/defer/conflict; reuse existing workflow/person/source records",
+    "collectionGuard": "G0_MATCH",
+    "evidenceGroups": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "evidenceMinimum": "Current practice versus future idea; untracked results may remain qualitative; no implied sharing permission",
+    "rule": "C15",
+    "sections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Relevant workflow/source owner",
+    "gapEffect": "Hold or narrow only the claim/use requiring this missing detail; keep N-gap",
+    "source": "S114 C15",
+    "status": "Review"
+  }
+]

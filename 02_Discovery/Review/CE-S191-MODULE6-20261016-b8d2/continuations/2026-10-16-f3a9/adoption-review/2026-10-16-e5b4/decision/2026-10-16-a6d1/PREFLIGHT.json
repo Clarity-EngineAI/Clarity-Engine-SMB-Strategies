@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-10-16T02:47:45.064437+00:00",
+  "account": "Clarity-EngineAI",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "has_pages": false,
+  "workflows": 0,
+  "webhooks": 0,
+  "deployments": 0,
+  "active_local_hooks": [],
+  "core_hooks_path": null,
+  "base_branch": "codex/module6-adoption-review-20261016-e5b4",
+  "base_commit": "3040db199822a95a7e39c2a811b936690ebae69f",
+  "base_remote_exact_match": true,
+  "base_pr": {
+    "number": 64,
+    "state": "OPEN",
+    "draft": true
+  },
+  "installation_inventory": "Prior S194 check unavailable (401); not rechecked, completeness unverified; no access expansion.",
+  "root_branch": "main",
+  "root_staged_paths": [],
+  "root_preservation": "Dirty root and index preserved; isolated named branch/index",
+  "sole_writer_saver": "CE-S195-M6ADOPT-20261016-a6d1",
+  "shared_baselines_match_base": [
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/service-and-onboarding.md",
+    "USER_GUIDE.md"
+  ]
+}

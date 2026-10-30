@@ -1,0 +1,136 @@
+--- a/web/app.js
++++ b/web/app.js
+@@ -22,6 +22,7 @@
+   let session, record, current = 'agreement', route = 'short', dirty = false, saving = false, permittedCollection = false;
+   let assignments = [], lastReport=null, reportFailed=false;
+   let saveFeedbackTarget=null, managedSaveError=null, managedSaveMessage=null, managedSaveStatus=null;
++  let managedEditVersion=0;
+   let instructionSourceView=null, instructionPreview=null, instructionChecked=new Set(), replaceInstructionTarget=false, instructionSavedTarget=null, instructionPermissionDraft=null, instructionEditedCopies={};
+   const openObjects=new Set(), objectIds=new WeakMap();
+   const uiId=o=>{if(!objectIds.has(o))objectIds.set(o,crypto.randomUUID());return objectIds.get(o);};
+@@ -129,7 +130,7 @@
+   }
+
+   function announce(message,error=false){const n=$('notice');n.replaceChildren(E('span',message));if(error){n.append(E('span',' Support: '),helpLink());}n.classList.toggle('error',error);n.hidden=false;}
+-  function markDirty(){if(shared){shared.changed();return;}dirty=true;managedSaveError=null;managedSaveMessage=null;managedSaveStatus=null;instructionPreview=null;instructionChecked.clear();document.getElementById('instruction-preview')?.replaceChildren(E('p','Save the changes, then check a fresh preview.'));updateSaveState();const output=document.querySelector('.output');if(output&&lastReport)paintReport(output);}
++  function markDirty(){if(shared){shared.changed();return;}managedEditVersion++;dirty=true;managedSaveError=null;managedSaveMessage=null;managedSaveStatus=null;instructionPreview=null;instructionChecked.clear();document.getElementById('instruction-preview')?.replaceChildren(E('p','Save the changes, then check a fresh preview.'));updateSaveState();const output=document.querySelector('.output');if(output&&lastReport)paintReport(output);}
+   function admin(){return session?.role==='admin'&&!shared;}
+   function answer(id){return record.answers[id]??{state:'unanswered',value:''};}
+   function condition(f){if(f.legacy_hidden)return false;if(!f.when)return true;const a=record.answers[f.when.id]||record.context?.[f.when.id];if(!a)return !admin();let v=Array.isArray(a.value)?a.value:[a.value];if(f.when.id==='business.areas'&&v.includes('The whole business'))v=areas;return a.state==='answered'&&f.when.values.some(x=>v.includes(x));}
+@@ -377,7 +378,28 @@
+     const result=E('div');form.append(action('Create assigned view',async()=>{if(dirty){announce('Save the master answers before creating an assigned view.',true);return;}try{const created=await api('/api/assign',draft);result.replaceChildren(E('p','Assigned view created. Its recipient makes their own information choices.'));const link=E('a','Open '+(draft.name||'assigned view'),'copy-link');link.href=created.url;link.target='_blank';link.rel='noopener';result.append(link,E('p','This link works only on the computer running the form. Use a normal window for Brad and a private window for the client, or separate browser profiles. Two tabs in the same profile share one sign-in.','small'));announce('Assigned view created. Use the link only for the agreed recipient.');loadAssignments(main);}catch(e){announce(e.message,true);}},false),result);main.append(form);loadAssignments(main);
+   }
+   async function loadAssignments(main){let host=main.querySelector('#assignment-list');if(!host){host=E('section',undefined,'collection');host.id='assignment-list';main.append(host);}try{const data=await api('/api/assignments');assignments=Array.isArray(data)?data:(data.assignments||[]);host.replaceChildren(E('h2','Existing assigned views'));if(!assignments.length)host.append(E('p','No assigned views yet.','empty'));for(const a of assignments){const row=E('div',undefined,'assignment');row.append(E('h3',a.name||'Assigned view'),E('p',(a.role==='owner'?'Owner':'Staff')+' · '+(a.active?'Active':'Access revoked')+' · version '+a.revision,'small'));if(a.active){row.append(action('Open shared response',async()=>{if(dirty){announce('Save the managed answers before opening a response.',true);return;}try{await api('/api/collab/enable',{response:a.id});location.href='/?response='+encodeURIComponent(a.id);}catch(e){announce(e.message,true);}}));row.append(action('Review permitted returned answers',async()=>{try{const returned=await api('/api/returns?id='+encodeURIComponent(a.id));const d=E('details',undefined,'terms');d.open=true;d.append(E('summary','Separate respondent answers'),E('p','Respondent version '+returned.record.revision+'. These do not replace owner answers.','small'));for(const [id,answer] of Object.entries(returned.record.answers||{})){if(id.startsWith('consent.'))continue;const label=(session.assignment_fields||session.fields).find(f=>f.id===id)?.label||id;d.append(E('h3',label),E('p',(Array.isArray(answer.value)?answer.value.join(', '):answer.value)||states.find(x=>x[0]===answer.state)?.[1]||'Unanswered','readonly'));}row.append(d);}catch(e){announce(e.message,true);}}));row.append(action('Revoke access',async()=>{try{await api('/api/revoke',{id:a.id});announce('Access revoked. Copies already saved or screenshots cannot be recalled.');loadAssignments(main);}catch(e){announce(e.message,true);}}));if(a.role==='owner'){const selected=[];row.append(fieldBox('Explicitly permitted diagram downloads',multi(selected,workflows(),v=>selected.splice(0,selected.length,...v))));row.append(action('Enable selected workflow downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:true,workflows:selected});announce('Downloads enabled only for the selected permitted workflows.');}catch(e){announce(e.message,true);}}),action('Disable downloads',async()=>{try{await api('/api/download-control',{id:a.id,enabled:false,workflows:[]});announce('Downloads disabled.');}catch(e){announce(e.message,true);}}));}}host.append(row);}}catch(e){host.replaceChildren(E('p',e.message,'error-text'));}}
+-  async function save(){if(shared)return shared.flush();if(saving||!dirty)return;saving=true;managedSaveError=null;managedSaveMessage=null;managedSaveStatus=null;updateSaveState();try{const payload=Object.fromEntries(['schema','revision','answers','people','tools','materials','workflows','improvements','review','instruction_setup'].filter(k=>k in record).map(k=>[k,record[k]]));const result=await api('/api/save',{revision:record.revision,record:payload,replace_instruction_setup:replaceInstructionTarget});record=result.record;instructionSavedTarget=clone(record.instruction_setup?.target);dirty=false;replaceInstructionTarget=false;instructionSourceView=null;instructionPreview=null;permittedCollection=acceptedTerms();announce(result.message||'Answers saved. Reports, diagrams and plans now need this version.');render();}catch(e){managedSaveError=e.network?'Offline':'Save failed';managedSaveMessage=e.message;managedSaveStatus=e.status;announce(e.message,true);}finally{saving=false;updateSaveState();}}
++  async function save(){
++    if(shared)return shared.flush();if(saving||!dirty)return;
++    const editVersion=managedEditVersion;
++    saving=true;managedSaveError=null;managedSaveMessage=null;managedSaveStatus=null;updateSaveState();
++    try{
++      // Send an immutable snapshot; a late reply confirms only this version of the draft.
++      const payload=clone(Object.fromEntries(['schema','revision','answers','people','tools','materials','workflows','improvements','review','instruction_setup'].filter(k=>k in record).map(k=>[k,record[k]])));
++      const result=await api('/api/save',{revision:payload.revision,record:payload,replace_instruction_setup:replaceInstructionTarget});
++      const newerEdits=managedEditVersion!==editVersion;
++      if(newerEdits){
++        record.revision=result.record.revision;
++        for(const key of ['context','source_revision'])if(key in result.record)record[key]=clone(result.record[key]);
++      }else record=result.record;
++      instructionSavedTarget=clone(result.record.instruction_setup?.target);
++      dirty=newerEdits;
++      replaceInstructionTarget=newerEdits&&JSON.stringify(record.instruction_setup?.target)!==JSON.stringify(instructionSavedTarget);
++      instructionSourceView=null;instructionPreview=null;permittedCollection=acceptedTerms();
++      announce(newerEdits?'Earlier changes saved. Your newer changes are still unsaved. Select Save answers again.':result.message||'Answers saved. Reports, diagrams and plans now need this version.');
++      render();
++    }catch(e){managedSaveError=e.network?'Offline':'Save failed';managedSaveMessage=e.message;managedSaveStatus=e.status;announce(e.message,true);}
++    finally{saving=false;updateSaveState();}
++  }
+   function helpLink(){const link=E('a','support@clarityengine.co.nz','help-link');link.href='mailto:support@clarityengine.co.nz';return link;}
+   function showOpeningHelp(error){
+     document.body.classList.add('getting-started');$('save-state').textContent='Form not open';
+--- a/model.py
++++ b/model.py
+@@ -212,10 +212,16 @@
+ def has_content(record):
+     return any(not k.startswith('consent.') and (a.get('value') or a.get('state')!='unanswered') for k,a in record['answers'].items()) or any(record[k] for k in ['people','tools','materials','workflows','improvements']) or any(record.get('review',{}).values()) or bool(record.get('instruction_setup'))
+
++def check_restrictions(record):
++    """An unresolved limit never grants output or sharing permission."""
++    limit=record.get('answers',{}).get('consent.restrictions',{})
++    if limit.get('state','unanswered') not in ['answered','unanswered'] or limit.get('value',''):
++        raise PermissionError('Recorded information limits need clarification before outputs or shared copies can be prepared. Private saved answers are kept.')
++
+ def permitted(record):
+     if choice(record,'terms')!='Yes': raise PermissionError('Accept the privacy and security terms before using discovery answers.')
+     if choice(record,'notes')!='Yes': raise PermissionError('Notes and saved answers are waiting for permission. Choose Yes only after the terms are agreed.')
+-    if record.get('answers',{}).get('consent.restrictions',{}).get('value','').strip(): raise PermissionError('Recorded restrictions need a specific review before outputs can be prepared.')
++    check_restrictions(record)
+     out=copy.deepcopy(record)
+     out.pop('instruction_setup',None) # Setup belongs only to managed instruction preparation and private recovery.
+     out['field_labels']={d['id']:d['label'] for d in FIELDS}
+--- a/server.py
++++ b/server.py
+@@ -79,7 +79,8 @@
+             raise PermissionError('Sharing is on hold until the current privacy and security terms are agreed. Private saved answers are kept.')
+         if model.choice(record,'notes')!='Yes' or model.choice(record,'sharing')!='Yes':
+             raise PermissionError('Sharing is on hold because notes or sharing permission is missing or has changed. Private saved answers are kept.')
+-        if record['answers'].get('consent.restrictions',{}).get('value') or terms['restrictions'].strip().lower() not in ['none','no additional restrictions','none recorded']:
++        model.check_restrictions(record)
++        if terms['restrictions'].strip().lower() not in ['none','no additional restrictions','none recorded']:
+             raise PermissionError('Sharing is on hold while the recorded limits are reviewed. Private saved answers are kept.')
+     def permitted(self,record):
+         if not self.accepted(record):raise PermissionError('Accept the current privacy and security terms before preparing outputs.')
+@@ -116,10 +117,12 @@
+         # One source decision covers initial loads, refreshes and save responses.
+         try:
+             self.check_sharing(master)
++            current_answers=self.permitted(master)['answers']
+             sharing_current=True
+         except (PermissionError,ValueError):
+             sharing_current=False
+-        own['context']=a['shared'] if sharing_current else {}
++        # Filter the saved snapshot for current eligibility without rewriting it or adding new fields.
++        own['context']={k:v for k,v in a['shared'].items() if k in current_answers} if sharing_current else {}
+         if a.get('workflow_record') and not sharing_current:
+             for key in ['people','tools','materials','workflows','improvements']:own[key]=[]
+         own['source_revision']=a['source_revision'] if own['context'] or a.get('workflow_record') and sharing_current else None
+@@ -130,8 +133,8 @@
+         recipient=self.store.own(a);terms=self.check_terms(self.terms(a))
+         if not self.accepted(master) or not self.accepted(recipient,a):raise PermissionError('Current privacy and security terms must be accepted before downloads.')
+         # Receiving permitted source material is separate from sharing one's own answers.
+-        recipient_limit=recipient['answers'].get('consent.restrictions',{})
+-        if recipient_limit.get('state','unanswered') not in ['answered','unanswered'] or recipient_limit.get('value') or terms['restrictions'].strip().lower() not in ['none','no additional restrictions','none recorded']:
++        model.check_restrictions(recipient)
++        if terms['restrictions'].strip().lower() not in ['none','no additional restrictions','none recorded']:
+             raise PermissionError('Downloads are on hold while the recipient limits are reviewed. Private saved answers are kept.')
+         if model.choice(master,'sharing')!='Yes':raise PermissionError('Sharing permission is missing or has changed.')
+         filtered=self.permitted(master);ids=set(workflow if isinstance(workflow,list) else [workflow]);filtered['workflows']=[w for w in filtered['workflows'] if w['id'] in ids]
+@@ -144,9 +147,6 @@
+         import instruction_templates as instructions
+         # Existing source/current-terms gates run before reading setup or producing candidates.
+         permitted=self.permitted(record)
+-        limit=record['answers'].get('consent.restrictions',{})
+-        if limit.get('state','unanswered') not in ['answered','unanswered']:
+-            raise PermissionError('Instruction preparation is on hold until the information limits are clear. Ask the information owner.')
+         setup=record.get('instruction_setup',instructions.blank())
+         stamp=instructions.fingerprint([str(self.store.path.resolve()),instructions.preparation_snapshot(record,setup,self.terms())])
+         if require_preparation and setup['preparation'].get('fingerprint')!=stamp:
+@@ -321,12 +321,17 @@
+             if role not in ['staff','owner'] or not (fields or workflow_ids) or not set(fields)<=available or any(k.startswith('consent.') for k in shared):raise ValueError('Choose a role and valid assigned questions. Sharing choices cannot be copied.')
+             if role=='staff' and any(not k.startswith('staff.') and not k.startswith('consent.') for k in fields):raise ValueError('Use the shorter staff question set for a staff assignment.')
+             if workflow_ids and (role!='owner' or not set(workflow_ids)<={w['id'] for w in master['workflows']}):raise ValueError('Choose existing workflows for an assigned owner view.')
++            current_answers={}
+             if shared or workflow_ids:
+-                app.permitted(master)
++                permitted=app.permitted(master)
++                current_answers=permitted['answers']
++                app.check_sharing(master)
+                 if data.get('sharing')!='Yes' or model.choice(master,'sharing')!='Yes':raise PermissionError('Sharing needs a matching explicit Yes before preparing the assigned context.')
+                 if not set(shared)<=available:raise ValueError('An approved shared section is unknown.')
++                unavailable=[next(d['label'] for d in model.FIELDS if d['id']==k) for k in shared if k not in current_answers]
++                if unavailable:raise ValueError('These selected background answers are inactive or unavailable: '+', '.join(unavailable)+'. Review the selection before creating this view. Earlier answers are kept privately.')
+             terms=app.check_terms(data.get('terms'));id='a_'+secrets.token_hex(12);key=secrets.token_urlsafe(32)
+-            a=dict(id=id,name=model.text(data.get('name',''),160),role=role,fields=fields,shared={k:copy.deepcopy(master['answers'][k]) for k in shared if k in master['answers']},source_revision=master['revision'],terms=terms,active=True,downloads=False,download_workflows=[],workflow_ids=workflow_ids,workflow_record=app.workflow_subset(app.permitted(master),workflow_ids) if workflow_ids else None)
++            a=dict(id=id,name=model.text(data.get('name',''),160),role=role,fields=fields,shared={k:copy.deepcopy(current_answers[k]) for k in shared if k in master['answers']},source_revision=master['revision'],terms=terms,active=True,downloads=False,download_workflows=[],workflow_ids=workflow_ids,workflow_record=app.workflow_subset(app.permitted(master),workflow_ids) if workflow_ids else None)
+             if not a['name'].strip():raise ValueError('Give this assignment a recipient label. A role is enough.')
+             store.db.execute('INSERT INTO assignments VALUES (?,?,?)',(id,tokenhash(key),dumps(a)));store.db.commit();return self.send(200,{'url':f'{app.origin}/access?key={key}','id':id,'message':('Assigned view created. Keep this link private; it works only during this rehearsal on the two agreed computers.' if app.secure else 'Local assigned view created. A named participant receives no automatic access. This link works only on this computer.')})
+         if path=='/api/assignments' and not write:

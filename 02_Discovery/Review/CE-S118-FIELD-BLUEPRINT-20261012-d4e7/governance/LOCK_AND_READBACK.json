@@ -1,0 +1,52 @@
+{
+  "lock": {
+    "owner": "CE-S118-FIELD-BLUEPRINT-20261012-d4e7-37001",
+    "task": "CE-DISCOVERY-BLUEPRINT-117",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ],
+    "createdUTC": "2026-10-12T09:11:06.300634+00:00",
+    "expiresUTC": "2026-10-12T09:13:06.300634+00:00"
+  },
+  "status": "PASS",
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "57ed383a34207352cb15e03eb91d33e94c46bb3e3b009384dfc85b9c5282397a",
+      "afterSha256": "a6b58d76355a67a204cb6b80267bbc6844ea6362773f75a65741ec11d34736a4",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "89e4167650dd50c07a9b9e8f23f293aa61f37bdea08f6565a91bd5ba59734c18",
+      "afterSha256": "499eca44c0e5948442764e5dcbb4511140d00a0732808998b95ada6b40609cd1",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "617a54ccaca109523945e96ec76c5da21b65e76059fb34d8bc36b8e7c3b3e733",
+      "afterSha256": "43a1bf459cd7b695892d44ac7473b6b81a01edb351d1762e2977d7bed3bf8f43",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "e8a3710a42ef3d6bc702c84d3910d2840ba7c0663e3fc22b0a2f5df5ffc6ea11",
+      "afterSha256": "5a4b0c59df5816f38ff8e8e904fc87b4429c31924879e32449a8ba2d7f49dd19",
+      "readback": true
+    }
+  ],
+  "manifestVersion": "2.19",
+  "contextVersion": "1.18",
+  "decision": "D130",
+  "protectedFiles": 4862,
+  "originalDecisionRowsUnchanged": true,
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-118-d4e7_FIELD_BLUEPRINT.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-12-118-d4e7_CE-R118-FIELD-BLUEPRINT.md",
+  "nextTask": "Brad reviews CE-DISCOVERY-BLUEPRINT-117 and records acceptance or corrections",
+  "taskStatus": "REVIEW",
+  "newApproval": false,
+  "noBuild": true
+}

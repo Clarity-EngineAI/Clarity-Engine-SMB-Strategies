@@ -1,0 +1,50 @@
+{
+  "lock": {
+    "owner": "CE-S117-SOURCE-RECONCILE-20261012-f2a8-19622",
+    "task": "CE-DISCOVERY-SOURCES-117",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ],
+    "createdUTC": "2026-10-12T08:31:19.837332+00:00",
+    "expiresUTC": "2026-10-12T08:33:19.837332+00:00"
+  },
+  "status": "PASS",
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "1990b802c5790c2333b1ff224abbcaa5130f783b4229297738dc8b000a9164f0",
+      "afterSha256": "57ed383a34207352cb15e03eb91d33e94c46bb3e3b009384dfc85b9c5282397a",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "8307799a0a413395717f928d5321e688805c73b57cdb2372d4ad11df388212dc",
+      "afterSha256": "89e4167650dd50c07a9b9e8f23f293aa61f37bdea08f6565a91bd5ba59734c18",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "7e5ed58405f8811c671b3feb32c7247f164afcb85b81cd13cf76f5a1c395c35b",
+      "afterSha256": "617a54ccaca109523945e96ec76c5da21b65e76059fb34d8bc36b8e7c3b3e733",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "3400ebe0c75a01b76432586d43017904e12d8ac2342688e9151c8b0de064cdba",
+      "afterSha256": "e8a3710a42ef3d6bc702c84d3910d2840ba7c0663e3fc22b0a2f5df5ffc6ea11",
+      "readback": true
+    }
+  ],
+  "manifestVersion": "2.18",
+  "contextVersion": "1.17",
+  "decision": "D129",
+  "protectedFiles": 1261,
+  "originalDecisionRowsUnchanged": true,
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-12-117-f2a8_SOURCE_RECONCILIATION.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-12-117-f2a8_CE-R117-SOURCE-RECONCILE.md",
+  "nextTask": "Complete CE-DISCOVERY-BLUEPRINT-117 field mapping under D128",
+  "noBuild": true
+}

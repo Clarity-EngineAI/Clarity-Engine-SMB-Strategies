@@ -1,0 +1,165 @@
+[
+  {
+    "id": "R01",
+    "condition": "Personal, customer, employee, confidential commercial or otherwise restricted information is proposed",
+    "requiredEvidence": "Data owner establishes permitted purpose/readers, contractual/privacy conditions, minimum fields, storage/retention; authorised adviser resolves unclear obligations",
+    "hold": "No affected collection/upload/retrieval/disclosure, including processing originals to make derivatives",
+    "evidenceGroups": [
+      "E01",
+      "E06",
+      "E10"
+    ],
+    "sharedFields": [
+      "N-authority",
+      "N-control",
+      "N-material-request"
+    ],
+    "applicability": "selected/not applicable/deferred with reason and scoped authority; unknown is unresolved",
+    "combination": "Evaluate all eight independently for each intended use. Every selected requirement applies. One satisfied trigger cannot override another restriction. No score or headcount shortcut.",
+    "source": "CE-004 security baseline v0.2 \u00a73; S114 C01-C32",
+    "status": "Review"
+  },
+  {
+    "id": "R02",
+    "condition": "Multiple audiences/client boundaries, shared sources/accounts/workspaces or staff attribution restrictions apply",
+    "requiredEvidence": "System/data owners establish actual membership/sharing/access; keep memory/context separate; check indirect identification",
+    "hold": "No cross-boundary processing or final configuration on assumed isolation",
+    "evidenceGroups": [
+      "E01",
+      "E03",
+      "E06",
+      "E11"
+    ],
+    "sharedFields": [
+      "N-attribution",
+      "N-control",
+      "N-ai-requirements"
+    ],
+    "applicability": "selected/not applicable/deferred with reason and scoped authority; unknown is unresolved",
+    "combination": "Evaluate all eight independently for each intended use. Every selected requirement applies. One satisfied trigger cannot override another restriction. No score or headcount shortcut.",
+    "source": "CE-004 security baseline v0.2 \u00a73; S114 C01-C32",
+    "status": "Review"
+  },
+  {
+    "id": "R03",
+    "condition": "Connection, installation, settings/memory change or access expansion is proposed",
+    "requiredEvidence": "System owner establishes exact read/write/change, minimum access, preservation, recovery/revocation and required checks; matching G3 decision before change",
+    "hold": "No proposed action; existing authorised observations may continue within exact scope",
+    "evidenceGroups": [
+      "E06",
+      "E09",
+      "E10"
+    ],
+    "sharedFields": [
+      "N-exact-action",
+      "N-continuity",
+      "N-control"
+    ],
+    "applicability": "selected/not applicable/deferred with reason and scoped authority; unknown is unresolved",
+    "combination": "Evaluate all eight independently for each intended use. Every selected requirement applies. One satisfied trigger cannot override another restriction. No score or headcount shortcut.",
+    "source": "CE-004 security baseline v0.2 \u00a73; S114 C01-C32",
+    "status": "Review"
+  },
+  {
+    "id": "R04",
+    "condition": "Consequential reliance/customer decision or sending, spending, commitment, irreversible deletion or external client-record change is proposed",
+    "requiredEvidence": "Capable reviewer checks independently supported payload/output; action owner explicitly authorises exact action; specialist review where applicable",
+    "hold": "No consequential reliance or external action without required evidence and exact authority",
+    "evidenceGroups": [
+      "E03",
+      "E06",
+      "E09",
+      "E12"
+    ],
+    "sharedFields": [
+      "N-roles",
+      "N-exact-action",
+      "N-actual-test"
+    ],
+    "applicability": "selected/not applicable/deferred with reason and scoped authority; unknown is unresolved",
+    "combination": "Evaluate all eight independently for each intended use. Every selected requirement applies. One satisfied trigger cannot override another restriction. No score or headcount shortcut.",
+    "source": "CE-004 security baseline v0.2 \u00a73; S114 C01-C32",
+    "status": "Review"
+  },
+  {
+    "id": "R05",
+    "condition": "Financial question, forecast, profitability, tax/accounting or financial interpretation is proposed, including supplied-file analysis",
+    "requiredEvidence": "Outcome owner and adviser define question/period/units/currency/GST/basis; compatible sources, reproducible calculation/reconciliation and appropriate review",
+    "hold": "No unsupported financial conclusion; unknown costs are not zero",
+    "evidenceGroups": [
+      "E03",
+      "E05",
+      "E07"
+    ],
+    "sharedFields": [
+      "N-value-basis",
+      "N-roles",
+      "N-gap"
+    ],
+    "applicability": "selected/not applicable/deferred with reason and scoped authority; unknown is unresolved",
+    "combination": "Evaluate all eight independently for each intended use. Every selected requirement applies. One satisfied trigger cannot override another restriction. No score or headcount shortcut.",
+    "source": "CE-004 security baseline v0.2 \u00a73; S114 C01-C32",
+    "status": "Review"
+  },
+  {
+    "id": "R06",
+    "condition": "Current status, complete coverage or no outstanding work is claimed",
+    "requiredEvidence": "Outcome/source owners establish authoritative status list/version, identities, window, access scope, comparison/observation and confirmation",
+    "hold": "Narrow to supported scope; no absence inferred from not-found",
+    "evidenceGroups": [
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "sharedFields": [
+      "N-status-proof",
+      "N-work-variation",
+      "N-gap"
+    ],
+    "applicability": "selected/not applicable/deferred with reason and scoped authority; unknown is unresolved",
+    "combination": "Evaluate all eight independently for each intended use. Every selected requirement applies. One satisfied trigger cannot override another restriction. No score or headcount shortcut.",
+    "source": "CE-004 security baseline v0.2 \u00a73; S114 C01-C32",
+    "status": "Review"
+  },
+  {
+    "id": "R07",
+    "condition": "Preservation, clean-up, migration, offboarding/access loss or reliance on a sole workflow is proposed or present",
+    "requiredEvidence": "Record/system owners decide permitted originals/history/retention/disposal; establish fallback and recovery owner; relevant restore/revocation/copy proof before reliance",
+    "hold": "No irreversible change; revocation is not deletion of retained copies",
+    "evidenceGroups": [
+      "E06",
+      "E09",
+      "E10"
+    ],
+    "sharedFields": [
+      "N-continuity",
+      "N-change-impact",
+      "N-exact-action"
+    ],
+    "applicability": "selected/not applicable/deferred with reason and scoped authority; unknown is unresolved",
+    "combination": "Evaluate all eight independently for each intended use. Every selected requirement applies. One satisfied trigger cannot override another restriction. No score or headcount shortcut.",
+    "source": "CE-004 security baseline v0.2 \u00a73; S114 C01-C32",
+    "status": "Review"
+  },
+  {
+    "id": "R08",
+    "condition": "Source/person/account/tool/model/setting/workflow/data/authority changes, access is lost or suspicious source content/exposure arises",
+    "requiredEvidence": "Relevant owner bounds affected uses/claims/sections/copies/versions; targeted evidence/retest and explicit re-entry; incident owner directs suspected exposure route",
+    "hold": "Hold affected continued use; unbounded impact holds whole candidate route; no incident payload upload or improvised notification/deletion",
+    "evidenceGroups": [
+      "E05",
+      "E06",
+      "E10",
+      "E12"
+    ],
+    "sharedFields": [
+      "N-change-impact",
+      "N-current-use",
+      "N-gap"
+    ],
+    "applicability": "selected/not applicable/deferred with reason and scoped authority; unknown is unresolved",
+    "combination": "Evaluate all eight independently for each intended use. Every selected requirement applies. One satisfied trigger cannot override another restriction. No score or headcount shortcut.",
+    "source": "CE-004 security baseline v0.2 \u00a73; S114 C01-C32",
+    "status": "Review"
+  }
+]

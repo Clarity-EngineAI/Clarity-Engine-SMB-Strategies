@@ -1,0 +1,4276 @@
+{
+  "questionRecords": [
+    {
+      "id": "Q-013f77014c84",
+      "ordinal": 351,
+      "sourceFamily": "B",
+      "sourceId": "aiMcp",
+      "module": "M16",
+      "part": "Part 3 requirements",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Do you use MCP connections?",
+      "blueprintQuestion": "Do you use MCP connections?",
+      "originalDefinition": {
+        "id": "aiMcp",
+        "label": "Do you use MCP connections?",
+        "hint": "MCP means Model Context Protocol, a way for AI to use connected tools or information. If used, name the tool and what it does. Otherwise write None or choose I don't know yet.",
+        "type": "text"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/sections/3/questions/7",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/sections/3/questions/7",
+          "namespace": "aiConnections",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112::/retired/questions/27",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/retired/questions/27",
+          "namespace": "retired",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106B::/sections/3/questions/7",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/sections/3/questions/7",
+          "namespace": "aiConnections",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/sections/3/questions/7",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/sections/3/questions/7",
+          "namespace": "aiConnections",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/retired/questions/27",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/retired/questions/27",
+          "namespace": "retired",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "B/aiMcp",
+      "question": "Does AI use any connected tools or services for this work?",
+      "purpose": "Use an observable question before a technical label.",
+      "example": "I am not sure. Our support provider can check.",
+      "note": "Move MCP, meaning Model Context Protocol, to an optional support question. Do not make the client identify a protocol.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Technical identification belongs in optional support follow-up, after a plain current-behaviour question."
+      ],
+      "existingRelevance": {
+        "isTrue": "current_environment_scoping_relevant"
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/sections/3/questions/7",
+        "B112::/retired/questions/27",
+        "N106B::/sections/3/questions/7",
+        "B108H::/sections/3/questions/7",
+        "B112H::/retired/questions/27"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-09361a14141e",
+      "ordinal": 542,
+      "sourceFamily": "B",
+      "sourceId": "support",
+      "module": "M05",
+      "part": "Part 1 overview and Part 2 detail",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Website and support contact",
+      "blueprintQuestion": "Website and support contact",
+      "originalDefinition": {
+        "id": "support",
+        "label": "Website and support contact",
+        "type": "short",
+        "allowUnknown": false,
+        "hint": "",
+        "optionalDetail": true
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112::/repeaters/systems/fields/9",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/repeaters/systems/fields/9",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/repeaters/systems/fields/9",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/systems/fields/9",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.systems/support",
+      "question": "Who provides support for this tool?",
+      "purpose": "Find help.",
+      "example": "The software provider's support team.",
+      "note": "Reuse a contact or public support-page reference. No private access link.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "any": [
+          {
+            "isTrue": "relevant_existing_tool"
+          },
+          {
+            "isTrue": "reported_business_ai"
+          },
+          {
+            "isTrue": "proposed_ai_environment"
+          },
+          {
+            "isTrue": "shared_access_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "short",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112::/repeaters/systems/fields/9",
+        "B112H::/repeaters/systems/fields/9"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-0b9af8c81adf",
+      "ordinal": 475,
+      "sourceFamily": "B",
+      "sourceId": "owner",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Who does this work?",
+      "blueprintQuestion": "Who does this work?",
+      "originalDefinition": {
+        "id": "owner",
+        "label": "Who does this work?",
+        "hint": "",
+        "type": "text",
+        "reason": "Kyle is the default operator. Other involvement is recorded only where it changes the workflow."
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/retired/repeaters/workflows/0",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/retired/repeaters/workflows/0",
+          "namespace": "retired.repeat.workflows",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "B112::/retired/repeaters/workflows/0",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/retired/repeaters/workflows/0",
+          "namespace": "retired.repeat.workflows",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106B::/retired/repeaters/workflows/0",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/retired/repeaters/workflows/0",
+          "namespace": "retired.repeat.workflows",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "B108H::/retired/repeaters/workflows/0",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/retired/repeaters/workflows/0",
+          "namespace": "retired.repeat.workflows",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "B112H::/retired/repeaters/workflows/0",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/retired/repeaters/workflows/0",
+          "namespace": "retired.repeat.workflows",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "B/repeat.workflows/owner",
+      "question": "Who is responsible for this task?",
+      "purpose": "Identify responsibility.",
+      "example": "The administrator.",
+      "note": "Different from each step's worker; reuse contacts.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": false,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/retired/repeaters/workflows/0",
+        "B112::/retired/repeaters/workflows/0",
+        "N106B::/retired/repeaters/workflows/0",
+        "B108H::/retired/repeaters/workflows/0",
+        "B112H::/retired/repeaters/workflows/0"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC03/RC17: reported responsibility or approval practice cannot populate exact authority."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-0da251ceb6e0",
+      "ordinal": 421,
+      "sourceFamily": "B",
+      "sourceId": "name",
+      "module": "M05",
+      "part": "Part 1 overview and Part 2 detail",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Tool or system name",
+      "blueprintQuestion": "Tool or system name",
+      "originalDefinition": {
+        "id": "name",
+        "label": "Tool or system name",
+        "hint": "For example: Xebra, email, accounting software, a spreadsheet or a paper diary.",
+        "type": "short"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/repeaters/systems/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/repeaters/systems/fields/0",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106B::/repeaters/systems/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/repeaters/systems/fields/0",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/repeaters/systems/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/systems/fields/0",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.systems/name",
+      "question": "Tool or record name",
+      "purpose": "Identify a relevant tool once.",
+      "example": "Business email, job system or paper diary.",
+      "note": "Use confirmed {{business.systems}}; pilot names are not defaults.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Pilot name, tool or reported fact needs neutralisation and discovery; a placeholder alone is insufficient."
+      ],
+      "existingRelevance": {
+        "any": [
+          {
+            "isTrue": "relevant_existing_tool"
+          },
+          {
+            "isTrue": "reported_business_ai"
+          },
+          {
+            "isTrue": "proposed_ai_environment"
+          },
+          {
+            "isTrue": "shared_access_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "short",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/repeaters/systems/fields/0",
+        "N106B::/repeaters/systems/fields/0",
+        "B108H::/repeaters/systems/fields/0"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-1aced507f464",
+      "ordinal": 252,
+      "sourceFamily": "O",
+      "sourceId": "CE-PERM-NOTES",
+      "module": "M00",
+      "part": "Before Part 1",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "May Clarity Engine take written notes to plan your business AI setup?",
+      "blueprintQuestion": "May Clarity Engine take written notes to plan your business AI setup?",
+      "originalDefinition": {
+        "id": "CE-PERM-NOTES",
+        "title": "May Clarity Engine take written notes to plan your business AI setup?",
+        "type": "radio",
+        "hint": "If No, we can talk without notes. Do not save, print or share answers. Earlier saved copies remain separate.",
+        "after": "",
+        "sources": [
+          "D75 / CE-S068: owner discovery revision"
+        ],
+        "rows": 2,
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "O::/agreement/3",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/agreement/3",
+          "namespace": "agreement",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "O::/olderSchemas/0.3/3",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/olderSchemas/0.3/3",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/agreement/3",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/agreement/3",
+          "namespace": "agreement",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "OH::/olderSchemas/0.3/3",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/3",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/agreement/3",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/agreement/3",
+          "namespace": "agreement",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106O::/olderSchemas/0.3/3",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/3",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "O/CE-PERM-NOTES/NOTES",
+      "question": "May Clarity Engine keep written notes and saved answers for the agreed review?",
+      "purpose": "Obtain a separate notes decision.",
+      "example": null,
+      "note": "Show exact purpose, readers, storage, retention, exclusions and stop/help route first. No preselected answer. If No or unresolved, no dependent saving, printing or sharing.",
+      "exampleDecision": "No model answer. Explain the decision, activity or familiar field; keep the actual response empty.",
+      "findings": [],
+      "existingRelevance": {
+        "isTrue": "administrative_scoping"
+      },
+      "collectionGuard": "ADMIN_SCOPE for minimal authority negotiation only; G0_MATCH before any detailed answer or private scope content",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "radio",
+        "sourceOptions": [
+          "Yes",
+          "No"
+        ],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "O::/agreement/3",
+        "O::/olderSchemas/0.3/3",
+        "OH::/agreement/3",
+        "OH::/olderSchemas/0.3/3",
+        "N106O::/agreement/3",
+        "N106O::/olderSchemas/0.3/3"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC06-RC08: keep original wording, method, scope and literal value; notes, recording, storage, AI processing and sharing are distinct uses."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-1dccf7f66495",
+      "ordinal": 692,
+      "sourceFamily": "B",
+      "sourceId": "limits",
+      "module": "M10",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What was not checked?",
+      "blueprintQuestion": "What was not checked?",
+      "originalDefinition": {
+        "id": "limits",
+        "label": "What was not checked?",
+        "type": "text",
+        "allowUnknown": false,
+        "hint": ""
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "L112::/versions/fields/8",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/linked-model.json",
+          "sourceLocator": "/versions/fields/8",
+          "namespace": "linked.versions",
+          "context": {
+            "condition": null,
+            "section": "next"
+          },
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::const LINK_MODEL/versions/fields/8",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "const LINK_MODEL/versions/fields/8",
+          "namespace": "linked.versions",
+          "context": {
+            "condition": null,
+            "section": "next"
+          },
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/linked.versions/limits",
+      "question": "What was not checked or could not be seen?",
+      "purpose": "Record review limits.",
+      "example": "Only the template fields were reviewed; no completed job was checked.",
+      "note": "Reviewer confirms actual limits; no claim of whole-business coverage.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "named_evidence_question"
+          },
+          {
+            "isTrue": "material_descriptor_needed"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "L112::/versions/fields/8",
+        "B112H::const LINK_MODEL/versions/fields/8"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-24314bd1cce6",
+      "ordinal": 189,
+      "sourceFamily": "O",
+      "sourceId": "CE-BACKUP-CHECK",
+      "module": "M14",
+      "part": "Before current handling and before dependent change or reliance",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Who checks backups, or can confirm how recovery works?",
+      "blueprintQuestion": "Who checks backups, or can confirm how recovery works?",
+      "originalDefinition": {
+        "id": "CE-BACKUP-CHECK",
+        "title": "Who checks backups, or can confirm how recovery works?",
+        "type": "short",
+        "hint": "A role or provider is enough. “I don’t know” is fine.",
+        "after": "",
+        "sources": [
+          "D75 / CE-S068: owner discovery revision"
+        ],
+        "rows": 2
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "O::/sections/1/questions/16",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/sections/1/questions/16",
+          "namespace": "Your tools and information",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "O::/olderSchemas/0.3/42",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/olderSchemas/0.3/42",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/sections/1/questions/16",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/sections/1/questions/16",
+          "namespace": "Your tools and information",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "OH::/olderSchemas/0.3/42",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/42",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/sections/1/questions/16",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/sections/1/questions/16",
+          "namespace": "Your tools and information",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106O::/olderSchemas/0.3/42",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/42",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "O/CE-BACKUP-CHECK/CE-Q02-07",
+      "question": "Who could help if you could not sign in?",
+      "purpose": "Find a recovery contact.",
+      "example": "Our computer support provider.",
+      "note": "",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "any": [
+          {
+            "isTrue": "basic_continuity_needed"
+          },
+          {
+            "isTrue": "restore_or_revocation_reliance"
+          },
+          {
+            "isTrue": "change_or_exposure_present"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "short",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "O::/sections/1/questions/16",
+        "O::/olderSchemas/0.3/42",
+        "OH::/sections/1/questions/16",
+        "OH::/olderSchemas/0.3/42",
+        "N106O::/sections/1/questions/16",
+        "N106O::/olderSchemas/0.3/42"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-2df9de66f166",
+      "ordinal": 720,
+      "sourceFamily": "B",
+      "sourceId": "notesPermission",
+      "module": "M00",
+      "part": "Before Part 1",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "May written notes and saved answers be kept for this agreed work?",
+      "blueprintQuestion": "May written notes and saved answers be kept for this agreed work?",
+      "originalDefinition": {
+        "id": "notesPermission",
+        "label": "May written notes and saved answers be kept for this agreed work?",
+        "hint": "Choose separately from recording. With No, continue by discussion without saving, printing or sharing answers.",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No",
+          "I don't know yet"
+        ]
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "N106P::/3",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-permission.json",
+          "sourceLocator": "/3",
+          "namespace": "permission",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::const PERMISSIONS/3",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "const PERMISSIONS/3",
+          "namespace": "permission",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/notesPermission",
+      "question": "May Clarity Engine keep written notes and saved answers for this agreed review?",
+      "purpose": "Obtain a notes decision.",
+      "example": null,
+      "note": "Display purpose, method, readers, storage, retention and stop/help first. No preselected Yes. If No or unresolved, do not save, print or share dependent answers.",
+      "exampleDecision": "No model answer. Explain the decision, activity or familiar field; keep the actual response empty.",
+      "findings": [
+        "Preserve separate progress, actual observation, preference and scoped permission; no default or inherited authority."
+      ],
+      "existingRelevance": {
+        "isTrue": "administrative_scoping"
+      },
+      "collectionGuard": "ADMIN_SCOPE for minimal authority negotiation only; G0_MATCH before any detailed answer or private scope content",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "select",
+        "sourceOptions": [
+          "Yes",
+          "No",
+          "I don't know yet"
+        ],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "N106P::/3",
+        "B108H::const PERMISSIONS/3"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC06-RC08: keep original wording, method, scope and literal value; notes, recording, storage, AI processing and sharing are distinct uses."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-3400effb793f",
+      "ordinal": 99,
+      "sourceFamily": "F",
+      "sourceId": "CE-Q10-07",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Who does this step?",
+      "blueprintQuestion": "Who does this step?",
+      "originalDefinition": {
+        "id": "CE-Q10-07",
+        "title": "Who does this step?",
+        "hint": "",
+        "after": ""
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "F::/sections/3/questions/6",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+          "sourceLocator": "/sections/3/questions/6",
+          "namespace": "Work that takes too much time",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "F/CE-Q10-07",
+      "question": "Who does this step?",
+      "purpose": "Find the worker.",
+      "example": "The administrator.",
+      "note": "Reuse people; roles can be enough.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "source text/static control",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "F::/sections/3/questions/6"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-37abbb3e6f80",
+      "ordinal": 586,
+      "sourceFamily": "B",
+      "sourceId": "nextWorkflow",
+      "module": "M09",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Does this lead to another workflow?",
+      "blueprintQuestion": "Does this lead to another workflow?",
+      "originalDefinition": {
+        "id": "nextWorkflow",
+        "label": "Does this lead to another workflow?",
+        "type": "reference",
+        "allowUnknown": false,
+        "hint": "",
+        "target": "workflows"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112::/repeaters/steps/fields/25",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/repeaters/steps/fields/25",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/repeaters/steps/fields/25",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/steps/fields/25",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.steps/nextWorkflow",
+      "question": "Does this step lead to another task already listed?",
+      "purpose": "Link tasks without duplicate description.",
+      "example": "Choose the order-preparation task if it follows.",
+      "note": "A link is not permission to progress.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          },
+          {
+            "any": [
+              {
+                "isTrue": "step_kind_relevant"
+              },
+              {
+                "isTrue": "activity_branch_relevant"
+              }
+            ]
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "reference",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112::/repeaters/steps/fields/25",
+        "B112H::/repeaters/steps/fields/25"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-3c18a0623297",
+      "ordinal": 447,
+      "sourceFamily": "B",
+      "sourceId": "output",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What is produced and where is it saved or entered?",
+      "blueprintQuestion": "What is produced and where is it saved or entered?",
+      "originalDefinition": {
+        "id": "output",
+        "label": "What is produced and where is it saved or entered?",
+        "hint": "Name the destination system, record, folder or file. What links it to the customer and job?",
+        "type": "text"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/repeaters/steps/fields/4",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/repeaters/steps/fields/4",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106B::/repeaters/steps/fields/4",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/repeaters/steps/fields/4",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/repeaters/steps/fields/4",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/steps/fields/4",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.steps/output",
+      "question": "What is ready afterwards? Where is it saved or recorded?",
+      "purpose": "Understand the result and destination.",
+      "example": "A checked quote in the job system, linked by job number.",
+      "note": "Split result and location if needed.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/repeaters/steps/fields/4",
+        "N106B::/repeaters/steps/fields/4",
+        "B108H::/repeaters/steps/fields/4"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-3f22ad453b58",
+      "ordinal": 636,
+      "sourceFamily": "B",
+      "sourceId": "owner",
+      "module": "M05",
+      "part": "Part 1 overview and Part 2 detail",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Personal or business, and who manages it?",
+      "blueprintQuestion": "Personal or business, and who manages it?",
+      "originalDefinition": {
+        "id": "owner",
+        "label": "Personal or business, and who manages it?",
+        "type": "short",
+        "allowUnknown": false,
+        "hint": ""
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "L112::/accounts/fields/3",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/linked-model.json",
+          "sourceLocator": "/accounts/fields/3",
+          "namespace": "linked.accounts",
+          "context": {
+            "condition": null,
+            "section": "aiSetup"
+          },
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::const LINK_MODEL/accounts/fields/3",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "const LINK_MODEL/accounts/fields/3",
+          "namespace": "linked.accounts",
+          "context": {
+            "condition": null,
+            "section": "aiSetup"
+          },
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/linked.accounts/owner",
+      "question": "Who controls this account? Who looks after its settings?",
+      "purpose": "Separate owner and manager.",
+      "example": "The business controls it. Our administrator manages settings.",
+      "note": "Two fields; access and action authority remain separate.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "any": [
+          {
+            "isTrue": "relevant_existing_tool"
+          },
+          {
+            "isTrue": "reported_business_ai"
+          },
+          {
+            "isTrue": "proposed_ai_environment"
+          },
+          {
+            "isTrue": "shared_access_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "short",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": false,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "L112::/accounts/fields/3",
+        "B112H::const LINK_MODEL/accounts/fields/3"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC03/RC17: reported responsibility or approval practice cannot populate exact authority."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-435e98e73e94",
+      "ordinal": 721,
+      "sourceFamily": "B",
+      "sourceId": "recordPermission",
+      "module": "M00",
+      "part": "Before Part 1",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "May this conversation be recorded?",
+      "blueprintQuestion": "May this conversation be recorded?",
+      "originalDefinition": {
+        "id": "recordPermission",
+        "label": "May this conversation be recorded?",
+        "hint": "This form does not record. Agree any recording method and use of an AI service separately.",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No",
+          "Discuss first"
+        ]
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "N106P::/4",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-permission.json",
+          "sourceLocator": "/4",
+          "namespace": "permission",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::const PERMISSIONS/4",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "const PERMISSIONS/4",
+          "namespace": "permission",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::const PERMISSIONS/4",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "const PERMISSIONS/4",
+          "namespace": "permission",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/recordPermission",
+      "question": "May Clarity Engine record this conversation using the agreed method?",
+      "purpose": "Obtain a separate recording decision.",
+      "example": null,
+      "note": "Explain the method and handling first. Recording consent cannot authorise AI transcription, upload or sharing; offer a no-recording route.",
+      "exampleDecision": "No model answer. Explain the decision, activity or familiar field; keep the actual response empty.",
+      "findings": [
+        "Preserve separate progress, actual observation, preference and scoped permission; no default or inherited authority."
+      ],
+      "existingRelevance": {
+        "isTrue": "administrative_scoping"
+      },
+      "collectionGuard": "ADMIN_SCOPE for minimal authority negotiation only; G0_MATCH before any detailed answer or private scope content",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "select",
+        "sourceOptions": [
+          "Yes",
+          "No",
+          "Discuss first"
+        ],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "N106P::/4",
+        "B108H::const PERMISSIONS/4",
+        "B112H::const PERMISSIONS/4"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC06-RC08: keep original wording, method, scope and literal value; notes, recording, storage, AI processing and sharing are distinct uses."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-43f59b1ffcdd",
+      "ordinal": 563,
+      "sourceFamily": "B",
+      "sourceId": "output",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What is produced and where is it saved or entered?",
+      "blueprintQuestion": "What is produced and where is it saved or entered?",
+      "originalDefinition": {
+        "id": "output",
+        "label": "What is produced and where is it saved or entered?",
+        "hint": "Name the destination system, record, folder or file. What links it to the customer and job?",
+        "type": "text",
+        "allowUnknown": false
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112::/repeaters/steps/fields/2",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/repeaters/steps/fields/2",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/repeaters/steps/fields/2",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/steps/fields/2",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.steps/output",
+      "question": "What is ready afterwards? Where is it saved or recorded?",
+      "purpose": "Understand the result and destination.",
+      "example": "A checked quote in the job system, linked by job number.",
+      "note": "Split result and location if needed.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112::/repeaters/steps/fields/2",
+        "B112H::/repeaters/steps/fields/2"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-48fc2c6e55bf",
+      "ordinal": 296,
+      "sourceFamily": "T",
+      "sourceId": "CE-AI-02",
+      "module": "M05",
+      "part": "Part 1 overview and Part 2 detail",
+      "audience": "Staff respondent within their own agreed readers",
+      "originalQuestion": "Is this a personal or business-managed account?",
+      "blueprintQuestion": "Is this a personal or business-managed account?",
+      "originalDefinition": {
+        "id": "CE-AI-02",
+        "title": "Is this a personal or business-managed account?",
+        "hint": "Personal / business-managed / not sure. Business-managed means the business controls the account.",
+        "after": "",
+        "sources": [
+          "CE-Q03-03"
+        ]
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "T::/sections/0/questions/4",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/staff-questions.json",
+          "sourceLocator": "/sections/0/questions/4",
+          "namespace": "Your work and AI",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "TH::/sections/0/questions/4",
+          "sourcePath": "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+          "sourceLocator": "/sections/0/questions/4",
+          "namespace": "Your work and AI",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106T::/sections/0/questions/4",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Staff/START_HERE.html",
+          "sourceLocator": "/sections/0/questions/4",
+          "namespace": "Your work and AI",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "T/CE-AI-02/CE-Q03-03",
+      "question": "Who controls this account: you personally or the business?",
+      "purpose": "Distinguish account control from the number of users.",
+      "example": null,
+      "note": "Explain that a business-controlled account may have one user. Keep an unsure choice; check control separately. Ask only about this staff member's knowledge and work. Business scope and the individual's collection/readers/attribution choices apply before answers or synthesis.",
+      "exampleDecision": "No model answer. Explain the decision, activity or familiar field; keep the actual response empty.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "any": [
+              {
+                "isTrue": "relevant_existing_tool"
+              },
+              {
+                "isTrue": "reported_business_ai"
+              },
+              {
+                "isTrue": "proposed_ai_environment"
+              },
+              {
+                "isTrue": "shared_access_relevant"
+              }
+            ]
+          },
+          {
+            "isTrue": "respondent_current_ai_use"
+          },
+          {
+            "isTrue": "staff_input_selected_with_business_and_individual_scope"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "source text/static control",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "T::/sections/0/questions/4",
+        "TH::/sections/0/questions/4",
+        "N106T::/sections/0/questions/4"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC25: the staff respondent and this account only; owner IDs cannot supply this answer."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-5dd22f6e93eb",
+      "ordinal": 260,
+      "sourceFamily": "O",
+      "sourceId": "CE-OWNER-08",
+      "module": "M05",
+      "part": "Part 1 overview and Part 2 detail",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What other software tools do you use in the business?",
+      "blueprintQuestion": "What other software tools do you use in the business?",
+      "originalDefinition": {
+        "id": "CE-OWNER-08",
+        "title": "What other software tools do you use in the business?",
+        "hint": "List each tool’s name. For example: Outlook, Xero, Google Workspace or a booking system.",
+        "after": "",
+        "sources": [
+          "CE-Q03-01",
+          "CE-Q07-01",
+          "CE-Q07-03"
+        ],
+        "type": "text",
+        "rows": 3
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "O::/legacyQuestions/19",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/legacyQuestions/19",
+          "namespace": "legacyQuestions",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "O::/olderSchemas/0.1/19",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/olderSchemas/0.1/19",
+          "namespace": "older.0.1",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "O::/olderSchemas/0.2/27",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/olderSchemas/0.2/27",
+          "namespace": "older.0.2",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/legacyQuestions/19",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/legacyQuestions/19",
+          "namespace": "legacyQuestions",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/olderSchemas/0.1/19",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.1/19",
+          "namespace": "older.0.1",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/olderSchemas/0.2/27",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.2/27",
+          "namespace": "older.0.2",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/legacyQuestions/19",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/legacyQuestions/19",
+          "namespace": "legacyQuestions",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/olderSchemas/0.1/19",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.1/19",
+          "namespace": "older.0.1",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/olderSchemas/0.2/27",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.2/27",
+          "namespace": "older.0.2",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "O/CE-OWNER-08/CE-Q03-01",
+      "question": "Which tools do you use for this work?",
+      "purpose": "Create the relevant tool list.",
+      "example": "Email, a spreadsheet and a paper diary.",
+      "note": "",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "any": [
+          {
+            "isTrue": "relevant_existing_tool"
+          },
+          {
+            "isTrue": "reported_business_ai"
+          },
+          {
+            "isTrue": "proposed_ai_environment"
+          },
+          {
+            "isTrue": "shared_access_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "O::/legacyQuestions/19",
+        "O::/olderSchemas/0.1/19",
+        "O::/olderSchemas/0.2/27",
+        "OH::/legacyQuestions/19",
+        "OH::/olderSchemas/0.1/19",
+        "OH::/olderSchemas/0.2/27",
+        "N106O::/legacyQuestions/19",
+        "N106O::/olderSchemas/0.1/19",
+        "N106O::/olderSchemas/0.2/27"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-70364a0772ba",
+      "ordinal": 378,
+      "sourceFamily": "B",
+      "sourceId": "brandChecks",
+      "module": "M09",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "How do you check the image and get any required approval?",
+      "blueprintQuestion": "How do you check the image and get any required approval?",
+      "originalDefinition": {
+        "id": "brandChecks",
+        "label": "How do you check the image and get any required approval?",
+        "hint": "How do you spot altered lettering, wrong colours or an image unsuitable for printing? Include customer proof approval or supplier checks where needed.",
+        "type": "text"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/sections/6/questions/7",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/sections/6/questions/7",
+          "namespace": "branding",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112::/retired/questions/54",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/retired/questions/54",
+          "namespace": "retired",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106B::/sections/6/questions/7",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/sections/6/questions/7",
+          "namespace": "branding",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/sections/6/questions/7",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/sections/6/questions/7",
+          "namespace": "branding",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/retired/questions/54",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/retired/questions/54",
+          "namespace": "retired",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "B/brandChecks",
+      "question": "What do you check in the image? Who must agree before it is used?",
+      "purpose": "Separate accuracy checking and approval.",
+      "example": "I compare the lettering with the original. The customer approves the preview.",
+      "note": "Reported practice only; exact sharing/production authority remains separate.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "all": [
+              {
+                "isTrue": "workflow_selected"
+              },
+              {
+                "isTrue": "workflow_scope_relevant"
+              },
+              {
+                "any": [
+                  {
+                    "isTrue": "step_kind_relevant"
+                  },
+                  {
+                    "isTrue": "activity_branch_relevant"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "isTrue": "artwork_step_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/sections/6/questions/7",
+        "B112::/retired/questions/54",
+        "N106B::/sections/6/questions/7",
+        "B108H::/sections/6/questions/7",
+        "B112H::/retired/questions/54"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-706cb62ebb30",
+      "ordinal": 253,
+      "sourceFamily": "O",
+      "sourceId": "CE-PERM-RECORD",
+      "module": "M00",
+      "part": "Before Part 1",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "May Clarity Engine record this session to help prepare your business AI setup?",
+      "blueprintQuestion": "May Clarity Engine record this session to help prepare your business AI setup?",
+      "originalDefinition": {
+        "id": "CE-PERM-RECORD",
+        "title": "May Clarity Engine record this session to help prepare your business AI setup?",
+        "type": "radio",
+        "hint": "Optional. If No, discovery can continue without recording. Yes does not allow the recording to be sent to an AI service. This form cannot record.",
+        "after": "",
+        "sources": [
+          "D75 / CE-S068: owner discovery revision"
+        ],
+        "rows": 2,
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "O::/agreement/4",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/agreement/4",
+          "namespace": "agreement",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "O::/olderSchemas/0.3/4",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/olderSchemas/0.3/4",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/agreement/4",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/agreement/4",
+          "namespace": "agreement",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "OH::/olderSchemas/0.3/4",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/4",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/agreement/4",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/agreement/4",
+          "namespace": "agreement",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106O::/olderSchemas/0.3/4",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/4",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "O/CE-PERM-RECORD/RECORDING",
+      "question": "May Clarity Engine record this conversation using the agreed method?",
+      "purpose": "Obtain a separate recording decision.",
+      "example": null,
+      "note": "Show method, purpose, readers, storage and retention before the choice. No default. AI transcription, upload and sharing require their own matching decisions. Offer discussion without recording.",
+      "exampleDecision": "No model answer. Explain the decision, activity or familiar field; keep the actual response empty.",
+      "findings": [],
+      "existingRelevance": {
+        "isTrue": "administrative_scoping"
+      },
+      "collectionGuard": "ADMIN_SCOPE for minimal authority negotiation only; G0_MATCH before any detailed answer or private scope content",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "radio",
+        "sourceOptions": [
+          "Yes",
+          "No"
+        ],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "O::/agreement/4",
+        "O::/olderSchemas/0.3/4",
+        "OH::/agreement/4",
+        "OH::/olderSchemas/0.3/4",
+        "N106O::/agreement/4",
+        "N106O::/olderSchemas/0.3/4"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC06-RC08: keep original wording, method, scope and literal value; notes, recording, storage, AI processing and sharing are distinct uses."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-797ac73a96ad",
+      "ordinal": 446,
+      "sourceFamily": "B",
+      "sourceId": "action",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Exactly what do you do?",
+      "blueprintQuestion": "Exactly what do you do?",
+      "originalDefinition": {
+        "id": "action",
+        "label": "Exactly what do you do?",
+        "hint": "Include searches, clicks, typing, copying, calculations and physical work. Record any handover to or from someone else.",
+        "type": "text"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/repeaters/steps/fields/3",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/repeaters/steps/fields/3",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106B::/repeaters/steps/fields/3",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/repeaters/steps/fields/3",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/repeaters/steps/fields/3",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/steps/fields/3",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.steps/action",
+      "question": "What do you do at this step?",
+      "purpose": "Describe actual work.",
+      "example": "Read the enquiry, check the quantity, then enter it in the quote.",
+      "note": "Ask clicks and technical detail only for the relevant copying or automation investigation; no full click diary by default.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/repeaters/steps/fields/3",
+        "N106B::/repeaters/steps/fields/3",
+        "B108H::/repeaters/steps/fields/3"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-79821d9dd997",
+      "ordinal": 101,
+      "sourceFamily": "F",
+      "sourceId": "CE-Q10-09",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What does this step produce?",
+      "blueprintQuestion": "What does this step produce?",
+      "originalDefinition": {
+        "id": "CE-Q10-09",
+        "title": "What does this step produce?",
+        "hint": "",
+        "after": ""
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "F::/sections/3/questions/8",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+          "sourceLocator": "/sections/3/questions/8",
+          "namespace": "Work that takes too much time",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "F/CE-Q10-09",
+      "question": "What is ready when this step is finished?",
+      "purpose": "Explain an output.",
+      "example": "A quote ready for the owner to check.",
+      "note": "",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "source text/static control",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "F::/sections/3/questions/8"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-7a1ffe835b7b",
+      "ordinal": 459,
+      "sourceFamily": "B",
+      "sourceId": "validation",
+      "module": "M09",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "How is it checked and what causes errors?",
+      "blueprintQuestion": "How is it checked and what causes errors?",
+      "originalDefinition": {
+        "id": "validation",
+        "label": "How is it checked and what causes errors?",
+        "hint": "",
+        "type": "text"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/repeaters/mappings/fields/5",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/repeaters/mappings/fields/5",
+          "namespace": "repeat.mappings",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106B::/repeaters/mappings/fields/5",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/repeaters/mappings/fields/5",
+          "namespace": "repeat.mappings",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/repeaters/mappings/fields/5",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/mappings/fields/5",
+          "namespace": "repeat.mappings",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.mappings/validation",
+      "question": "How do you check the copied information? What mistakes happen?",
+      "purpose": "Separate checks and errors.",
+      "example": "Compare each quantity with the quote. Sometimes a line is missed.",
+      "note": "Two short prompts; no verification inferred.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "all": [
+              {
+                "isTrue": "workflow_selected"
+              },
+              {
+                "isTrue": "workflow_scope_relevant"
+              },
+              {
+                "any": [
+                  {
+                    "isTrue": "step_kind_relevant"
+                  },
+                  {
+                    "isTrue": "activity_branch_relevant"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "isTrue": "copying_step_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/repeaters/mappings/fields/5",
+        "N106B::/repeaters/mappings/fields/5",
+        "B108H::/repeaters/mappings/fields/5"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-813b8db30607",
+      "ordinal": 722,
+      "sourceFamily": "B",
+      "sourceId": "notesPermission",
+      "module": "M00",
+      "part": "Before Part 1",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "May written notes and saved answers be kept for this agreed work?",
+      "blueprintQuestion": "May written notes and saved answers be kept for this agreed work?",
+      "originalDefinition": {
+        "id": "notesPermission",
+        "label": "May written notes and saved answers be kept for this agreed work?",
+        "hint": "Choose separately from recording. With No, continue by discussion without saving, printing or sharing answers.",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No",
+          "Discuss first"
+        ]
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112H::const PERMISSIONS/3",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "const PERMISSIONS/3",
+          "namespace": "permission",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/notesPermission",
+      "question": "May Clarity Engine keep written notes and saved answers for this agreed review?",
+      "purpose": "Obtain a notes decision.",
+      "example": null,
+      "note": "Display purpose, method, readers, storage, retention and stop/help first. No preselected Yes. If No or unresolved, do not save, print or share dependent answers.",
+      "exampleDecision": "No model answer. Explain the decision, activity or familiar field; keep the actual response empty.",
+      "findings": [
+        "Preserve separate progress, actual observation, preference and scoped permission; no default or inherited authority."
+      ],
+      "existingRelevance": {
+        "isTrue": "administrative_scoping"
+      },
+      "collectionGuard": "ADMIN_SCOPE for minimal authority negotiation only; G0_MATCH before any detailed answer or private scope content",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "select",
+        "sourceOptions": [
+          "Yes",
+          "No",
+          "Discuss first"
+        ],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112H::const PERMISSIONS/3"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC06-RC08: keep original wording, method, scope and literal value; notes, recording, storage, AI processing and sharing are distinct uses."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-85664de5fa7d",
+      "ordinal": 598,
+      "sourceFamily": "B",
+      "sourceId": "validation",
+      "module": "M09",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "How is it checked and what causes errors?",
+      "blueprintQuestion": "How is it checked and what causes errors?",
+      "originalDefinition": {
+        "id": "validation",
+        "label": "How is it checked and what causes errors?",
+        "hint": "",
+        "type": "text",
+        "allowUnknown": false
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112::/repeaters/mappings/fields/5",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/repeaters/mappings/fields/5",
+          "namespace": "repeat.mappings",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/repeaters/mappings/fields/5",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/mappings/fields/5",
+          "namespace": "repeat.mappings",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.mappings/validation",
+      "question": "How do you check the copied information? What mistakes happen?",
+      "purpose": "Separate checks and errors.",
+      "example": "Compare each quantity with the quote. Sometimes a line is missed.",
+      "note": "Two short prompts; no verification inferred.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "all": [
+              {
+                "isTrue": "workflow_selected"
+              },
+              {
+                "isTrue": "workflow_scope_relevant"
+              },
+              {
+                "any": [
+                  {
+                    "isTrue": "step_kind_relevant"
+                  },
+                  {
+                    "isTrue": "activity_branch_relevant"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "isTrue": "copying_step_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112::/repeaters/mappings/fields/5",
+        "B112H::/repeaters/mappings/fields/5"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-8ba876797ad8",
+      "ordinal": 570,
+      "sourceFamily": "B",
+      "sourceId": "check",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What do you check before this is finished?",
+      "blueprintQuestion": "What do you check before this is finished?",
+      "originalDefinition": {
+        "id": "check",
+        "label": "What do you check before this is finished?",
+        "hint": "What shows the step is complete? Note any customer, supplier or other approval needed before the next step.",
+        "type": "text",
+        "optionalDetail": true,
+        "allowUnknown": false
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112::/repeaters/steps/fields/9",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/repeaters/steps/fields/9",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/repeaters/steps/fields/9",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/steps/fields/9",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.steps/check",
+      "question": "What do you check before finishing? Does anyone need to approve the next action?",
+      "purpose": "Separate accuracy checks and approval.",
+      "example": "I compare quantities with the enquiry. The owner approves the price before sending.",
+      "note": "Mandatory authority remains; reported checks are not verified performance.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112::/repeaters/steps/fields/9",
+        "B112H::/repeaters/steps/fields/9"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC17: preserve checking and any approval named in old combined prose; explicit exact-action authority remains separate."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-8e92bb6f55d3",
+      "ordinal": 102,
+      "sourceFamily": "F",
+      "sourceId": "CE-Q10-10",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Who receives that result?",
+      "blueprintQuestion": "Who receives that result?",
+      "originalDefinition": {
+        "id": "CE-Q10-10",
+        "title": "Who receives that result?",
+        "hint": "",
+        "after": ""
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "F::/sections/3/questions/9",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+          "sourceLocator": "/sections/3/questions/9",
+          "namespace": "Work that takes too much time",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "F/CE-Q10-10",
+      "question": "Who receives the result of this step?",
+      "purpose": "Understand the handover.",
+      "example": "The owner receives the quote for checking.",
+      "note": "",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "source text/static control",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "F::/sections/3/questions/9"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-917e475bc59d",
+      "ordinal": 443,
+      "sourceFamily": "B",
+      "sourceId": "name",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What happens at this step?",
+      "blueprintQuestion": "What happens at this step?",
+      "originalDefinition": {
+        "id": "name",
+        "label": "What happens at this step?",
+        "hint": "Use an action, such as copy the product description into Xebra.",
+        "type": "short"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/repeaters/steps/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/repeaters/steps/fields/0",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106B::/repeaters/steps/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/repeaters/steps/fields/0",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/repeaters/steps/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/steps/fields/0",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.steps/name",
+      "question": "What do you do at this step?",
+      "purpose": "Name one action.",
+      "example": "Check the quote quantities.",
+      "note": "Show the parent task and step number; chosen title needs an actual value.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Pilot name, tool or reported fact needs neutralisation and discovery; a placeholder alone is insufficient."
+      ],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "short",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": false,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/repeaters/steps/fields/0",
+        "N106B::/repeaters/steps/fields/0",
+        "B108H::/repeaters/steps/fields/0"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-a94daeecd008",
+      "ordinal": 355,
+      "sourceFamily": "B",
+      "sourceId": "aiApi",
+      "module": "M16",
+      "part": "Part 3 requirements",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Do you use API connections?",
+      "blueprintQuestion": "Do you use API connections?",
+      "originalDefinition": {
+        "id": "aiApi",
+        "label": "Do you use API connections?",
+        "hint": "API means application programming interface, a way for software to exchange information or request actions. If used, name the tools, purpose and who manages it. Leave out API keys and access tokens, which are secret access codes. Otherwise write None or choose I don't know yet.",
+        "type": "text"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/sections/3/questions/11",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/sections/3/questions/11",
+          "namespace": "aiConnections",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112::/retired/questions/31",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/retired/questions/31",
+          "namespace": "retired",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106B::/sections/3/questions/11",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/sections/3/questions/11",
+          "namespace": "aiConnections",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/sections/3/questions/11",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/sections/3/questions/11",
+          "namespace": "aiConnections",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/retired/questions/31",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/retired/questions/31",
+          "namespace": "retired",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "B/aiApi",
+      "question": "Do any apps send information to AI automatically or ask it to do work?",
+      "purpose": "Explain an API connection by observable behaviour.",
+      "example": "Our provider set something up, but I do not know the details.",
+      "note": "Move API, meaning application programming interface, to support follow-up. No access keys or tokens.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Technical identification belongs in optional support follow-up, after a plain current-behaviour question."
+      ],
+      "existingRelevance": {
+        "isTrue": "current_environment_scoping_relevant"
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/sections/3/questions/11",
+        "B112::/retired/questions/31",
+        "N106B::/sections/3/questions/11",
+        "B108H::/sections/3/questions/11",
+        "B112H::/retired/questions/31"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-b06d2a8676f9",
+      "ordinal": 173,
+      "sourceFamily": "O",
+      "sourceId": "CE-OWNER-08",
+      "module": "M05",
+      "part": "Part 1 overview and Part 2 detail",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What other business software do you use?",
+      "blueprintQuestion": "What other business software do you use?",
+      "originalDefinition": {
+        "id": "CE-OWNER-08",
+        "title": "What other business software do you use?",
+        "hint": "Choose categories, then name the tools. Reuse a tool already listed if it does more than one job.",
+        "after": "",
+        "sources": [
+          "CE-Q03-01",
+          "CE-Q07-01",
+          "CE-Q07-03"
+        ],
+        "type": "checkbox",
+        "rows": 3,
+        "options": [
+          "Accounting and finance",
+          "Invoicing",
+          "Payroll",
+          "Sales / customer management",
+          "Marketing",
+          "People / HR",
+          "Jobs / projects",
+          "Documents / file storage",
+          "Communication",
+          "Other",
+          "I don’t know"
+        ],
+        "exclusive": [
+          "I don’t know"
+        ]
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "O::/sections/1/questions/0",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/sections/1/questions/0",
+          "namespace": "Your tools and information",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "O::/olderSchemas/0.3/26",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/olderSchemas/0.3/26",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/sections/1/questions/0",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/sections/1/questions/0",
+          "namespace": "Your tools and information",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "OH::/olderSchemas/0.3/26",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/26",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/sections/1/questions/0",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/sections/1/questions/0",
+          "namespace": "Your tools and information",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106O::/olderSchemas/0.3/26",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/26",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "O/CE-OWNER-08/CE-Q03-01",
+      "question": "Which tools do you use for this work?",
+      "purpose": "Create the relevant tool list.",
+      "example": "Email, a spreadsheet and a paper diary.",
+      "note": "",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "any": [
+          {
+            "isTrue": "relevant_existing_tool"
+          },
+          {
+            "isTrue": "reported_business_ai"
+          },
+          {
+            "isTrue": "proposed_ai_environment"
+          },
+          {
+            "isTrue": "shared_access_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "checkbox",
+        "sourceOptions": [
+          "Accounting and finance",
+          "Invoicing",
+          "Payroll",
+          "Sales / customer management",
+          "Marketing",
+          "People / HR",
+          "Jobs / projects",
+          "Documents / file storage",
+          "Communication",
+          "Other",
+          "I don’t know"
+        ],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "O::/sections/1/questions/0",
+        "O::/olderSchemas/0.3/26",
+        "OH::/sections/1/questions/0",
+        "OH::/olderSchemas/0.3/26",
+        "N106O::/sections/1/questions/0",
+        "N106O::/olderSchemas/0.3/26"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-b1dee64ce698",
+      "ordinal": 561,
+      "sourceFamily": "B",
+      "sourceId": "name",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What happens at this step?",
+      "blueprintQuestion": "What happens at this step?",
+      "originalDefinition": {
+        "id": "name",
+        "label": "What happens at this step?",
+        "hint": "Use an action, such as copy the product description into Xebra.",
+        "type": "short",
+        "allowUnknown": false
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112::/repeaters/steps/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/repeaters/steps/fields/0",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/repeaters/steps/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/steps/fields/0",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.steps/name",
+      "question": "What do you do at this step?",
+      "purpose": "Name one action.",
+      "example": "Check the quote quantities.",
+      "note": "Show the parent task and step number; chosen title needs an actual value.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Pilot name, tool or reported fact needs neutralisation and discovery; a placeholder alone is insufficient."
+      ],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "short",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": false,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112::/repeaters/steps/fields/0",
+        "B112H::/repeaters/steps/fields/0"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-b28745996daa",
+      "ordinal": 533,
+      "sourceFamily": "B",
+      "sourceId": "name",
+      "module": "M05",
+      "part": "Part 1 overview and Part 2 detail",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Tool or system name",
+      "blueprintQuestion": "Tool or system name",
+      "originalDefinition": {
+        "id": "name",
+        "label": "Tool or system name",
+        "hint": "For example: Xebra, email, accounting software, a spreadsheet or a paper diary.",
+        "type": "short",
+        "allowUnknown": false
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112::/repeaters/systems/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/repeaters/systems/fields/0",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/repeaters/systems/fields/0",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/systems/fields/0",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.systems/name",
+      "question": "Tool or record name",
+      "purpose": "Identify a relevant tool once.",
+      "example": "Business email, job system or paper diary.",
+      "note": "Use confirmed {{business.systems}}; pilot names are not defaults.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Pilot name, tool or reported fact needs neutralisation and discovery; a placeholder alone is insufficient."
+      ],
+      "existingRelevance": {
+        "any": [
+          {
+            "isTrue": "relevant_existing_tool"
+          },
+          {
+            "isTrue": "reported_business_ai"
+          },
+          {
+            "isTrue": "proposed_ai_environment"
+          },
+          {
+            "isTrue": "shared_access_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "short",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112::/repeaters/systems/fields/0",
+        "B112H::/repeaters/systems/fields/0"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-b8db73c5beea",
+      "ordinal": 291,
+      "sourceFamily": "O",
+      "sourceId": "CE-OWNER-25",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Who does each part of the task, and who checks the finished work?",
+      "blueprintQuestion": "Who does each part of the task, and who checks the finished work?",
+      "originalDefinition": {
+        "id": "CE-OWNER-25",
+        "title": "Who does each part of the task, and who checks the finished work?",
+        "hint": "Include the check before it goes to a customer or is used in the business. “I do it all” is fine.",
+        "after": "",
+        "sources": [
+          "CE-Q11-07"
+        ],
+        "type": "text",
+        "rows": 2
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "O::/olderSchemas/0.1/36",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/olderSchemas/0.1/36",
+          "namespace": "older.0.1",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/olderSchemas/0.1/36",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.1/36",
+          "namespace": "older.0.1",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/olderSchemas/0.1/36",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.1/36",
+          "namespace": "older.0.1",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "O/CE-OWNER-25/WORK-PEOPLE",
+      "question": "Who does each step? Who checks the finished work?",
+      "purpose": "Separate workers and reviewers.",
+      "example": "I prepare the quote. The owner checks it before sending.",
+      "note": "Split into two short questions linked to the same task.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Several answers are bundled; present the proposed topics as separate short prompts."
+      ],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "O::/olderSchemas/0.1/36",
+        "OH::/olderSchemas/0.1/36",
+        "N106O::/olderSchemas/0.1/36"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-b92ca5cef888",
+      "ordinal": 352,
+      "sourceFamily": "B",
+      "sourceId": "aiHooks",
+      "module": "M16",
+      "part": "Part 3 requirements",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Do you use hooks?",
+      "blueprintQuestion": "Do you use hooks?",
+      "originalDefinition": {
+        "id": "aiHooks",
+        "label": "Do you use hooks?",
+        "hint": "Hooks are automatic steps that run when something happens in an AI tool, such as a check before an action. If used, name the tool and what starts the step. Otherwise write None or choose I don't know yet.",
+        "type": "text"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/sections/3/questions/8",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/sections/3/questions/8",
+          "namespace": "aiConnections",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112::/retired/questions/28",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/retired/questions/28",
+          "namespace": "retired",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106B::/sections/3/questions/8",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/sections/3/questions/8",
+          "namespace": "aiConnections",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/sections/3/questions/8",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/sections/3/questions/8",
+          "namespace": "aiConnections",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/retired/questions/28",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/retired/questions/28",
+          "namespace": "retired",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "B/aiHooks",
+      "question": "Does anything run automatically when you use an AI tool?",
+      "purpose": "Understand event-driven behaviour.",
+      "example": "A check runs before an action. I do not know how it was set up.",
+      "note": "Move hooks to optional technical follow-up. Do not assume this feature exists in the client's tool.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Technical identification belongs in optional support follow-up, after a plain current-behaviour question."
+      ],
+      "existingRelevance": {
+        "isTrue": "current_environment_scoping_relevant"
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/sections/3/questions/8",
+        "B112::/retired/questions/28",
+        "N106B::/sections/3/questions/8",
+        "B108H::/sections/3/questions/8",
+        "B112H::/retired/questions/28"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-c7c3ec2c9bf4",
+      "ordinal": 3,
+      "sourceFamily": "F",
+      "sourceId": "CE-Q01-03",
+      "module": "M01",
+      "part": "Part 1",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Where do you work?",
+      "blueprintQuestion": "Where do you work?",
+      "originalDefinition": {
+        "id": "CE-Q01-03",
+        "title": "Where do you work?",
+        "hint": "",
+        "after": ""
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "F::/sections/0/questions/2",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+          "sourceLocator": "/sections/0/questions/2",
+          "namespace": "Your business, people and tools",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "F/CE-Q01-03",
+      "question": "Where is the business based? Which areas does it serve?",
+      "purpose": "Understand location and service coverage, rather than repeat the business name. Confirm this interpretation before replacing the ambiguous original.",
+      "example": "We are based in Lower Hutt and serve the Wellington region.",
+      "note": "Meaning clarification needs acceptance. Use separate short answers and ask service area only if relevant to the review. Do not collect a home or street address. Ask about actual work locations separately only if relevant.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Ambiguous location versus employer meaning; acceptance needed before changing scope."
+      ],
+      "existingRelevance": {
+        "isTrue": "business_overview_selected"
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "source text/static control",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "F::/sections/0/questions/2"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-ca2f264ee327",
+      "ordinal": 227,
+      "sourceFamily": "O",
+      "sourceId": "CE-MAT-01-USE",
+      "module": "M10",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Document templates: may Clarity Engine use it for the agreed setup?",
+      "blueprintQuestion": "Document templates: may Clarity Engine use it for the agreed setup?",
+      "originalDefinition": {
+        "id": "CE-MAT-01-USE",
+        "title": "Document templates: may Clarity Engine use it for the agreed setup?",
+        "type": "select",
+        "hint": "This records your answer. Ownership, handling and any conditions still need checking before use. It does not allow upload to AI.",
+        "after": "",
+        "sources": [
+          "D75 / CE-S068: owner discovery revision"
+        ],
+        "rows": 2,
+        "options": [
+          "Yes, for the agreed setup",
+          "No",
+          "Needs permission",
+          "I don’t know"
+        ],
+        "when": {
+          "id": "CE-MATERIALS",
+          "values": [
+            "Document templates"
+          ]
+        }
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "O::/sections/3/questions/8",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/sections/3/questions/8",
+          "namespace": "Help and next steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "O::/olderSchemas/0.3/80",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/olderSchemas/0.3/80",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/sections/3/questions/8",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/sections/3/questions/8",
+          "namespace": "Help and next steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "OH::/olderSchemas/0.3/80",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/80",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/sections/3/questions/8",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/sections/3/questions/8",
+          "namespace": "Help and next steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106O::/olderSchemas/0.3/80",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.3/80",
+          "namespace": "older.0.3",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "O/CE-MAT-01-USE/MAT-USE",
+      "question": "May Clarity Engine use the named copy for this exact agreed purpose and method?",
+      "purpose": "Obtain a bounded material-use decision.",
+      "example": null,
+      "note": "Replace vague agreed setup with the displayed copy/version, purpose, method/account, readers, storage/retention, actions and conditions. No inherited Yes or AI-upload permission.",
+      "exampleDecision": "No model answer. Explain the decision, activity or familiar field; keep the actual response empty.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "all": [
+              {
+                "isTrue": "named_evidence_question"
+              },
+              {
+                "isTrue": "material_descriptor_needed"
+              }
+            ]
+          },
+          {
+            "in": [
+              "same_record.answer:CE-MATERIALS",
+              [
+                "Document templates"
+              ]
+            ]
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "select",
+        "sourceOptions": [
+          "Yes, for the agreed setup",
+          "No",
+          "Needs permission",
+          "I don’t know"
+        ],
+        "sourceCondition": {
+          "id": "CE-MATERIALS",
+          "values": [
+            "Document templates"
+          ]
+        },
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "O::/sections/3/questions/8",
+        "O::/olderSchemas/0.3/80",
+        "OH::/sections/3/questions/8",
+        "OH::/olderSchemas/0.3/80",
+        "N106O::/sections/3/questions/8",
+        "N106O::/olderSchemas/0.3/80"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC09: historical agreed-setup use is limited to the actual decision; AI, export and new scope need a matching explicit decision."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-d0b293a0f869",
+      "ordinal": 568,
+      "sourceFamily": "B",
+      "sourceId": "action",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Exactly what do you do?",
+      "blueprintQuestion": "Exactly what do you do?",
+      "originalDefinition": {
+        "id": "action",
+        "label": "Exactly what do you do?",
+        "hint": "Include searches, clicks, typing, copying, calculations and physical work. Record any handover to or from someone else.",
+        "type": "text",
+        "optionalDetail": true,
+        "allowUnknown": false
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112::/repeaters/steps/fields/7",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/repeaters/steps/fields/7",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/repeaters/steps/fields/7",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/steps/fields/7",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.steps/action",
+      "question": "What do you do at this step?",
+      "purpose": "Describe actual work.",
+      "example": "Read the enquiry, check the quantity, then enter it in the quote.",
+      "note": "Ask clicks and technical detail only for the relevant copying or automation investigation; no full click diary by default.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112::/repeaters/steps/fields/7",
+        "B112H::/repeaters/steps/fields/7"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-d90300f5b7f7",
+      "ordinal": 679,
+      "sourceFamily": "B",
+      "sourceId": "permission",
+      "module": "M10",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Exact permission for the item and method",
+      "blueprintQuestion": "Exact permission for the item and method",
+      "originalDefinition": {
+        "id": "permission",
+        "label": "Exact permission for the item and method",
+        "type": "reference",
+        "allowUnknown": false,
+        "hint": "",
+        "target": "permissions"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "L112::/materials/fields/12",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/linked-model.json",
+          "sourceLocator": "/materials/fields/12",
+          "namespace": "linked.materials",
+          "context": {
+            "condition": null,
+            "section": "next"
+          },
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::const LINK_MODEL/materials/fields/12",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "const LINK_MODEL/materials/fields/12",
+          "namespace": "linked.materials",
+          "context": {
+            "condition": null,
+            "section": "next"
+          },
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/linked.materials/permission",
+      "question": "Which decision permits this exact item and handling method?",
+      "purpose": "Link current bounded use authority.",
+      "example": null,
+      "note": "No prefilled permission reference. Check copy/version, purpose, method/account, readers, storage/retention and conditions.",
+      "exampleDecision": "No model answer. Explain the decision, activity or familiar field; keep the actual response empty.",
+      "findings": [
+        "Preserve separate progress, actual observation, preference and scoped permission; no default or inherited authority."
+      ],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "named_evidence_question"
+          },
+          {
+            "isTrue": "material_descriptor_needed"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "reference",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "L112::/materials/fields/12",
+        "B112H::const LINK_MODEL/materials/fields/12"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-da5a83efce97",
+      "ordinal": 476,
+      "sourceFamily": "B",
+      "sourceId": "person",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Who does it?",
+      "blueprintQuestion": "Who does it?",
+      "originalDefinition": {
+        "id": "person",
+        "label": "Who does it?",
+        "hint": "Owner, staff member, supplier or customer?",
+        "type": "short",
+        "reason": "Kyle is the default operator. Other involvement is recorded only where it changes the workflow."
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/retired/repeaters/steps/0",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/retired/repeaters/steps/0",
+          "namespace": "retired.repeat.steps",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "B112::/retired/repeaters/steps/0",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/retired/repeaters/steps/0",
+          "namespace": "retired.repeat.steps",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106B::/retired/repeaters/steps/0",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/retired/repeaters/steps/0",
+          "namespace": "retired.repeat.steps",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "B108H::/retired/repeaters/steps/0",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/retired/repeaters/steps/0",
+          "namespace": "retired.repeat.steps",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "B112H::/retired/repeaters/steps/0",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/retired/repeaters/steps/0",
+          "namespace": "retired.repeat.steps",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "B/repeat.steps/person",
+      "question": "Who does this step?",
+      "purpose": "Identify the worker.",
+      "example": "The office administrator.",
+      "note": "Role or linked contact; no new authority inferred.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "short",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/retired/repeaters/steps/0",
+        "B112::/retired/repeaters/steps/0",
+        "N106B::/retired/repeaters/steps/0",
+        "B108H::/retired/repeaters/steps/0",
+        "B112H::/retired/repeaters/steps/0"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-e20693dd20ef",
+      "ordinal": 427,
+      "sourceFamily": "B",
+      "sourceId": "owner",
+      "module": "M05",
+      "part": "Part 1 overview and Part 2 detail",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Who owns or manages it and who can access it?",
+      "blueprintQuestion": "Who owns or manages it and who can access it?",
+      "originalDefinition": {
+        "id": "owner",
+        "label": "Who owns or manages it and who can access it?",
+        "hint": "Account ownership and actual access matter even when you do the work. Refer to outside help above. Leave unknown permissions unconfirmed.",
+        "type": "text"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/repeaters/systems/fields/6",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/repeaters/systems/fields/6",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106B::/repeaters/systems/fields/6",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/repeaters/systems/fields/6",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/repeaters/systems/fields/6",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/systems/fields/6",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.systems/owner",
+      "question": "Who controls this account? Who manages it? Who can see or change it?",
+      "purpose": "Separate ownership, administration and actual access.",
+      "example": "The business controls it. Our provider manages access. The administrator enters jobs.",
+      "note": "Three linked answers; reuse contacts. No inferred change authority.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Several answers are bundled; present the proposed topics as separate short prompts."
+      ],
+      "existingRelevance": {
+        "any": [
+          {
+            "isTrue": "relevant_existing_tool"
+          },
+          {
+            "isTrue": "reported_business_ai"
+          },
+          {
+            "isTrue": "proposed_ai_environment"
+          },
+          {
+            "isTrue": "shared_access_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": false,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/repeaters/systems/fields/6",
+        "N106B::/repeaters/systems/fields/6",
+        "B108H::/repeaters/systems/fields/6"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC03/RC17: reported responsibility or approval practice cannot populate exact authority."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-e29759a53c0e",
+      "ordinal": 104,
+      "sourceFamily": "F",
+      "sourceId": "CE-Q10-12",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "How is the result checked?",
+      "blueprintQuestion": "How is the result checked?",
+      "originalDefinition": {
+        "id": "CE-Q10-12",
+        "title": "How is the result checked?",
+        "hint": "",
+        "after": ""
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "F::/sections/3/questions/11",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+          "sourceLocator": "/sections/3/questions/11",
+          "namespace": "Work that takes too much time",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "F/CE-Q10-12",
+      "question": "What is checked before this step is finished?",
+      "purpose": "Understand the check.",
+      "example": "The quantities and prices are compared with the request and price list.",
+      "note": "",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "source text/static control",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "F::/sections/3/questions/11"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-e43896749fbf",
+      "ordinal": 538,
+      "sourceFamily": "B",
+      "sourceId": "owner",
+      "module": "M05",
+      "part": "Part 1 overview and Part 2 detail",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Who owns or manages it and who can access it?",
+      "blueprintQuestion": "Who owns or manages it and who can access it?",
+      "originalDefinition": {
+        "id": "owner",
+        "label": "Who owns or manages it and who can access it?",
+        "hint": "Account ownership and actual access matter even when you do the work. Refer to outside help above. Leave unknown permissions unconfirmed.",
+        "type": "text",
+        "optionalDetail": true,
+        "allowUnknown": false
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B112::/repeaters/systems/fields/5",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+          "sourceLocator": "/repeaters/systems/fields/5",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B112H::/repeaters/systems/fields/5",
+          "sourcePath": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/systems/fields/5",
+          "namespace": "repeat.systems",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.systems/owner",
+      "question": "Who controls this account? Who manages it? Who can see or change it?",
+      "purpose": "Separate ownership, administration and actual access.",
+      "example": "The business controls it. Our provider manages access. The administrator enters jobs.",
+      "note": "Three linked answers; reuse contacts. No inferred change authority.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Several answers are bundled; present the proposed topics as separate short prompts."
+      ],
+      "existingRelevance": {
+        "any": [
+          {
+            "isTrue": "relevant_existing_tool"
+          },
+          {
+            "isTrue": "reported_business_ai"
+          },
+          {
+            "isTrue": "proposed_ai_environment"
+          },
+          {
+            "isTrue": "shared_access_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": false,
+        "targetUnknownShortcut": false,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B112::/repeaters/systems/fields/5",
+        "B112H::/repeaters/systems/fields/5"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC03/RC17: reported responsibility or approval practice cannot populate exact authority."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-ea3f6ba77fd6",
+      "ordinal": 450,
+      "sourceFamily": "B",
+      "sourceId": "check",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "What is checked and who approves it?",
+      "blueprintQuestion": "What is checked and who approves it?",
+      "originalDefinition": {
+        "id": "check",
+        "label": "What is checked and who approves it?",
+        "hint": "What shows the step is complete? Note any customer, supplier or other approval needed before the next step.",
+        "type": "text"
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "B108::/repeaters/steps/fields/7",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+          "sourceLocator": "/repeaters/steps/fields/7",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "N106B::/repeaters/steps/fields/7",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+          "sourceLocator": "/repeaters/steps/fields/7",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        },
+        {
+          "sourceKey": "B108H::/repeaters/steps/fields/7",
+          "sourcePath": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+          "sourceLocator": "/repeaters/steps/fields/7",
+          "namespace": "repeat.steps",
+          "context": {},
+          "archivedSource": false
+        }
+      ],
+      "treatmentId": "B/repeat.steps/check",
+      "question": "What do you check before finishing? Does anyone need to approve the next action?",
+      "purpose": "Separate accuracy checks and approval.",
+      "example": "I compare quantities with the enquiry. The owner approves the price before sending.",
+      "note": "Mandatory authority remains; reported checks are not verified performance.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [],
+      "existingRelevance": {
+        "all": [
+          {
+            "isTrue": "workflow_selected"
+          },
+          {
+            "isTrue": "workflow_scope_relevant"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": null,
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "B108::/repeaters/steps/fields/7",
+        "N106B::/repeaters/steps/fields/7",
+        "B108H::/repeaters/steps/fields/7"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [
+        "RC17: preserve checking and any approval named in old combined prose; explicit exact-action authority remains separate."
+      ],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    },
+    {
+      "id": "Q-ec664d229ef8",
+      "ordinal": 274,
+      "sourceFamily": "O",
+      "sourceId": "CE-OWNER-25",
+      "module": "M08",
+      "part": "Part 2",
+      "audience": "Owner or relevant role within agreed readers",
+      "originalQuestion": "Who does each part of the task, and who checks the finished work?",
+      "blueprintQuestion": "Who does each part of the task, and who checks the finished work?",
+      "originalDefinition": {
+        "id": "CE-OWNER-25",
+        "title": "Who does each part of the task, and who checks the finished work?",
+        "hint": "Include the check before it goes to a customer or is used in the business. “I do it all” is fine.",
+        "after": "",
+        "sources": [
+          "CE-Q11-07"
+        ],
+        "type": "text",
+        "rows": 2,
+        "when": {
+          "task": true
+        }
+      },
+      "originalContexts": [
+        {
+          "sourceKey": "O::/legacyQuestions/36",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/legacyQuestions/36",
+          "namespace": "legacyQuestions",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "O::/olderSchemas/0.2/50",
+          "sourcePath": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+          "sourceLocator": "/olderSchemas/0.2/50",
+          "namespace": "older.0.2",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/legacyQuestions/36",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/legacyQuestions/36",
+          "namespace": "legacyQuestions",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "OH::/olderSchemas/0.2/50",
+          "sourcePath": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.2/50",
+          "namespace": "older.0.2",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/legacyQuestions/36",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/legacyQuestions/36",
+          "namespace": "legacyQuestions",
+          "context": {},
+          "archivedSource": true
+        },
+        {
+          "sourceKey": "N106O::/olderSchemas/0.2/50",
+          "sourcePath": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+          "sourceLocator": "/olderSchemas/0.2/50",
+          "namespace": "older.0.2",
+          "context": {},
+          "archivedSource": true
+        }
+      ],
+      "treatmentId": "O/CE-OWNER-25/WORK-PEOPLE",
+      "question": "Who does each step? Who checks the finished work?",
+      "purpose": "Separate workers and reviewers.",
+      "example": "I prepare the quote. The owner checks it before sending.",
+      "note": "Split into two short questions linked to the same task.",
+      "exampleDecision": "Show one separate, non-saving example beside the answer area.",
+      "findings": [
+        "Several answers are bundled; present the proposed topics as separate short prompts."
+      ],
+      "existingRelevance": {
+        "all": [
+          {
+            "all": [
+              {
+                "isTrue": "workflow_selected"
+              },
+              {
+                "isTrue": "workflow_scope_relevant"
+              }
+            ]
+          },
+          {
+            "isTrue": "workflow_selected"
+          }
+        ]
+      },
+      "collectionGuard": "G0_MATCH",
+      "currentEvidenceGuard": "CURRENT_USE_MATCH",
+      "originalControlPolicy": {
+        "sourceControl": "text",
+        "sourceOptions": [],
+        "sourceCondition": {
+          "task": true
+        },
+        "sourceUnknown": "not stated; inspect source controls",
+        "targetUnknownShortcut": true,
+        "targetHandling": "Preserve literal source options. Offer I do not know yet for genuine gaps, with separate decline/defer/conflict state. Optional text may stay blank. For own identity and a chosen title, no automatic unknown/not-applicable shortcut; unresolved required identity still holds its dependent use. A historical shortcut remains a historical value.",
+        "newShape": "Unanswered until confirmed; text is not silently parsed into choices, numbers, links or permission."
+      },
+      "sourceKeys": [
+        "O::/legacyQuestions/36",
+        "O::/olderSchemas/0.2/50",
+        "OH::/legacyQuestions/36",
+        "OH::/olderSchemas/0.2/50",
+        "N106O::/legacyQuestions/36",
+        "N106O::/olderSchemas/0.2/50"
+      ],
+      "sourceDisposition": "retained source meaning as a separate facet; use a confirmed shared answer or ask only the missing part",
+      "meaningLimits": [],
+      "eligibleForQuestionCopy": true,
+      "authority": "Editorial proposal for Review only. No source equivalence, answer conversion, permission, verification or build approval.",
+      "state": "Review"
+    }
+  ],
+  "sharedRecords": [
+    {
+      "id": "N-ai-requirements",
+      "sourceContract": {
+        "id": "N-ai-requirements",
+        "module": "M16",
+        "purpose": "Separate future AI design from current setup",
+        "requiredContents": "Chosen AI route, current official capability expectations for exact product/surface/version, actual authorised account observations, source placement/workspace boundaries, approved instruction requirements and expected tests/stop criteria",
+        "control": "Requirement/check records; proposed configuration never operational",
+        "relevance": {
+          "isTrue": "ai_route_selected"
+        },
+        "evidence": [
+          "E06",
+          "E08",
+          "E09",
+          "E10",
+          "E11"
+        ],
+        "sections": [
+          "CP.1",
+          "CP.2",
+          "CP.3"
+        ],
+        "owner": "Source/system/outcome owners",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "If AI is the chosen route, what must it do and what must it leave to people?",
+      "purpose": "Describe future requirements in ordinary words.",
+      "example": "Prepare a first version from permitted facts; a person checks and sends it.",
+      "note": "Clarity Engine records exact product/surface/account expectations, actual observations, source boundaries, instruction requirements and tests. Proposed design is not operational setup; no AI pack for a non-AI route.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-attribution",
+      "sourceContract": {
+        "id": "N-attribution",
+        "module": "M02",
+        "purpose": "Protect staff choices",
+        "requiredContents": "Business review scope, individual collection choice, readers, attribution, quote/role/site indirect identification limits and derivative uses",
+        "control": "Separate business and individual decisions; neutral gap permission",
+        "relevance": {
+          "isTrue": "staff_input_proposed"
+        },
+        "evidence": [
+          "E01",
+          "E03",
+          "E05"
+        ],
+        "sections": [
+          "ALL.1",
+          "BS.3",
+          "PR.3"
+        ],
+        "owner": "Business information owner and staff respondent within their respective authority",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "Who may read your answers? May anything identify you in a summary?",
+      "purpose": "Protect each contributor's choices.",
+      "example": null,
+      "note": "Agree business scope and individual collection first. Explain names, quotes, roles, sites and combinations can identify someone. No default owner readership, anonymity promise or inferred consent.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-authority",
+      "sourceContract": {
+        "id": "N-authority",
+        "module": "M00",
+        "purpose": "Record permission for one exact use",
+        "requiredContents": "Decision ID/type/version, decision maker and authority evidence, date, assessment, data/material/copy versions, purpose, participants, method/service/surface/account, readers, storage/retention/destinations, actions, conditions, exclusions, prior decision and change effect",
+        "control": "Explicit scoped Yes / No / Discuss first / pending / disputed / narrowed / withdrawn; exact scope checked separately",
+        "relevance": {
+          "isTrue": "use_proposed"
+        },
+        "evidence": [
+          "E01",
+          "E03",
+          "E09",
+          "E10"
+        ],
+        "sections": [
+          "ALL.1",
+          "ALL.2",
+          "SW.2",
+          "CP.2"
+        ],
+        "owner": "Relevant information/system/action owner",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "Do you agree to this exact use of the named information?",
+      "purpose": "Obtain bounded authority after a concrete proposal.",
+      "example": null,
+      "note": "Show each purpose, item/copy/version, method/account, readers, storage, retention, action and exclusion plainly. Separate choices, maker, authority and actual date. References and prior-decision links are internal; no sample Yes.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-control",
+      "sourceContract": {
+        "id": "N-control",
+        "module": "M06",
+        "purpose": "Check a required protection for the exact method",
+        "requiredContents": "Control/expected condition fixed before check, authorised observation, account/device/data/method/scope, checker/date/source, actual result verified/not verified/failed, limit, affected use and next check",
+        "control": "Expected and actual evidence separate; reported Yes cannot prefill result",
+        "relevance": {
+          "any": [
+            {
+              "isTrue": "current_handling_control_needed"
+            },
+            {
+              "isTrue": "future_method_control_needed"
+            }
+          ]
+        },
+        "evidence": [
+          "E06",
+          "E10",
+          "E11",
+          "E12"
+        ],
+        "sections": [
+          "ALL.1",
+          "SP.2",
+          "CP.2",
+          "CP.3"
+        ],
+        "owner": "System/information owner; capable checker",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "What protection needs checking for the named account or method?",
+      "purpose": "Check a required protection before dependent use.",
+      "example": null,
+      "note": "Client identifies known practice and helper. Capable checker fixes expectation, gets observation authority, records actual method/date/scope/result/limits. No prefilled verified result; unsure and failed differ.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-copy-review",
+      "sourceContract": {
+        "id": "N-copy-review",
+        "module": "M10",
+        "purpose": "Record what a particular copy supports",
+        "requiredContents": "Material/copy/version/kind, permitted location and receipt, handling decision at review, reviewer/date/method/observation/limits, linked claim/step, current per-use decision",
+        "control": "Separate copy observation; Reviewed is not permission or control verification",
+        "relevance": {
+          "isTrue": "copy_review_proposed"
+        },
+        "evidence": [
+          "E01",
+          "E04",
+          "E05",
+          "E10"
+        ],
+        "sections": [
+          "PR.1",
+          "SW.2",
+          "CP.1"
+        ],
+        "owner": "Material reviewer and information owner",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "Which exact copy was reviewed, and what did it show?",
+      "purpose": "Record actual evidence after permitted review.",
+      "example": null,
+      "note": "Reviewer records item/version/kind, location/receipt, permission at review, date/method/observation/limits and claim links. Client does not complete technical review metadata; no sample observation or success.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-current-use",
+      "sourceContract": {
+        "id": "N-current-use",
+        "module": "M17",
+        "purpose": "Decide whether an old answer can support this use",
+        "requiredContents": "Semantic/person/assessment/workflow/step/account/copy identity match, source/version/date, relevance, currency, permitted retention, exact purpose/method/readers/action match, conflict/change holds and explicit re-entry when required",
+        "control": "Per-use active/inactive with reason; no activation from visibility",
+        "relevance": {
+          "isTrue": "reuse_proposed"
+        },
+        "evidence": [
+          "E01",
+          "E05",
+          "E10"
+        ],
+        "sections": [
+          "ALL.2"
+        ],
+        "owner": "Source and information owners",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "Is this earlier answer still accurate for this task and intended use?",
+      "purpose": "Confirm relevant reuse without repeating the question.",
+      "example": null,
+      "note": "Show the permitted prior answer only to allowed readers. Clarity Engine checks meaning, person, record, version, date, retention and purpose/method/audience/action scope. Reconfirmation is not renewed permission; changed use needs a matching decision.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-identity",
+      "sourceContract": {
+        "id": "N-identity",
+        "module": "M00",
+        "purpose": "Keep the assessment and people distinct",
+        "requiredContents": "Assessment ID/version, {{business.name}}, {{project.name}}, respondent ID/role, facilitator if any, date, source/package/data versions and fingerprints",
+        "control": "Short identity references; no automatic unknown shortcut for own name",
+        "relevance": {
+          "isTrue": "administrative_scoping"
+        },
+        "evidence": [
+          "E01",
+          "E03"
+        ],
+        "sections": [
+          "ALL.1",
+          "BS.1"
+        ],
+        "owner": "Business contact",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "Confirm the business, review and person answering.",
+      "purpose": "Keep answers attached to the right assessment and respondent.",
+      "example": null,
+      "note": "Reuse confirmed business name and own identity. Clarity Engine maintains IDs, versions and fingerprints in background; never ask the client to supply hashes or source versions.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-option",
+      "sourceContract": {
+        "id": "N-option",
+        "module": "M12",
+        "purpose": "Consider a simpler solution",
+        "requiredContents": "Current method, process fix, existing tool, bounded AI, defer/stop/no change, same outcome, known benefits/limits and unknown cost/effort",
+        "control": "Comparable option records with no universal score",
+        "relevance": {
+          "isTrue": "options_comparison_selected"
+        },
+        "evidence": [
+          "E07",
+          "E08"
+        ],
+        "sections": [
+          "PR.2",
+          "SP.1"
+        ],
+        "owner": "Outcome owner",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "Would a simpler process, a tool you already have or AI help with the same problem?",
+      "purpose": "Compare understandable alternatives.",
+      "example": "A shared checklist might help before we investigate anything else.",
+      "note": "Clarity Engine explains plausible options, costs, limits and unknowns first. Defer, stop and no change valid; no technology knowledge required.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-purpose",
+      "sourceContract": {
+        "id": "N-purpose",
+        "module": "M00",
+        "purpose": "Agree what the conversation covers",
+        "requiredContents": "Purpose, proposed handling method, participants, authority reference and administrative scope",
+        "control": "Short scope and explicit scope decision",
+        "relevance": {
+          "isTrue": "administrative_scoping"
+        },
+        "evidence": [
+          "E01"
+        ],
+        "sections": [
+          "ALL.1",
+          "BS.1"
+        ],
+        "owner": "Information owner",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "What should this review cover, and how would you like to take part?",
+      "purpose": "Agree purpose and proposed handling before details.",
+      "example": null,
+      "note": "Use a plain summary with scope, participants and method. Authority reference is background. No prefilled agreement or assumed facilitator.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-review-decision",
+      "sourceContract": {
+        "id": "N-review-decision",
+        "module": "M17",
+        "purpose": "Separate correction from permission",
+        "requiredContents": "Review target/version/snapshot, reviewer/authority/date, corrections and their links, acknowledgement, decision type content acceptance/route/progression/exact action/operational acceptance",
+        "control": "Acknowledgement invalidated for revised content; prior review retained as history",
+        "relevance": {
+          "isTrue": "answer_review_proposed"
+        },
+        "evidence": [
+          "E05",
+          "E09",
+          "E10",
+          "E12"
+        ],
+        "sections": [
+          "ALL.2",
+          "SW.2",
+          "QG.2"
+        ],
+        "owner": "Relevant fact/decision reviewer",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "Is this specific summary accurate? What needs changing?",
+      "purpose": "Separate fact correction from permission.",
+      "example": "The booking steps are right, but the support contact needs changing.",
+      "note": "Show the exact snapshot/version first. Reviewer/date/authority and decision type recorded separately. Changed content needs a new acknowledgement; no action authority inherited.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-roles",
+      "sourceContract": {
+        "id": "N-roles",
+        "module": "M02",
+        "purpose": "Find the right person for each decision",
+        "requiredContents": "Person IDs with separate outcome, information, system, factual review, exact-action and operational responsibilities; authority/ability evidence; substitute/help route",
+        "control": "Repeat role assignments; same person may hold several confirmed roles",
+        "relevance": {
+          "isTrue": "decision_owner_needed"
+        },
+        "evidence": [
+          "E03",
+          "E09"
+        ],
+        "sections": [
+          "BS.1",
+          "SW.1",
+          "SW.2"
+        ],
+        "owner": "Relevant client owner",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "Who does, checks or decides each relevant part of the work?",
+      "purpose": "Find the right people for the task.",
+      "example": "The administrator prepares quotes. The owner checks prices.",
+      "note": "Different roles for outcome, information, systems, facts, actions and operation. Authority/ability and substitutes checked separately; no universal owner authority.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-save-return",
+      "sourceContract": {
+        "id": "N-save-return",
+        "module": "M17",
+        "purpose": "Agree where saved copies may go",
+        "requiredContents": "Authorised storage/retention, copy/version/assessment/respondent identity, intended readers/return method, export action decision, outstanding changes, permitted preserved history and recovery owner",
+        "control": "Save receipt/reopen proof kept separate from permission; format/support versions open for build scope",
+        "relevance": {
+          "isTrue": "save_return_proposed"
+        },
+        "evidence": [
+          "E01",
+          "E10"
+        ],
+        "sections": [
+          "ALL.1",
+          "ALL.2"
+        ],
+        "owner": "Information owner",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "Who may receive this copy, where may it be kept and how may it be returned?",
+      "purpose": "Agree delivery for a particular version.",
+      "example": null,
+      "note": "Reuse exact readers/storage/retention agreement if still current. Clarity Engine manages identity, versions/history and save/reopen proof. No consent from successful saving or permission from a receipt.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    },
+    {
+      "id": "N-step-identity",
+      "sourceContract": {
+        "id": "N-step-identity",
+        "module": "M08",
+        "purpose": "Keep steps linked when names or order change",
+        "requiredContents": "Assessment/workflow/step IDs, sequence and sequence basis, current task version, source/history, archived state and impact links",
+        "control": "Stable IDs and explicit order; name is not an ID",
+        "relevance": {
+          "isTrue": "workflow_selected"
+        },
+        "evidence": [
+          "E04",
+          "E05",
+          "E10"
+        ],
+        "sections": [
+          "PR.1",
+          "SW.2",
+          "ALL.2"
+        ],
+        "owner": "Workflow owner",
+        "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+        "reuse": "Link one matching current record; ask only missing scope",
+        "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+        "status": "Review"
+      },
+      "question": "What happens at this step, and where does it fit in the task?",
+      "purpose": "Keep the sequence understandable.",
+      "example": "Check the quote after preparing it and before sending it.",
+      "note": "Ask for actions only. Stable task/step IDs, history, order and archive links are internal and survive renaming or reordering.",
+      "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+      "state": "Review"
+    }
+  ],
+  "limit": "Targeted exact source extracts; not a semantic reassessment of all variants."
+}

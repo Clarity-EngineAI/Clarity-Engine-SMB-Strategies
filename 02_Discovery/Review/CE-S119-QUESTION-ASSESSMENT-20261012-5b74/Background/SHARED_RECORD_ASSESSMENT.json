@@ -1,0 +1,1077 @@
+[
+  {
+    "id": "N-identity",
+    "sourceContract": {
+      "id": "N-identity",
+      "module": "M00",
+      "purpose": "Keep the assessment and people distinct",
+      "requiredContents": "Assessment ID/version, {{business.name}}, {{project.name}}, respondent ID/role, facilitator if any, date, source/package/data versions and fingerprints",
+      "control": "Short identity references; no automatic unknown shortcut for own name",
+      "relevance": {
+        "isTrue": "administrative_scoping"
+      },
+      "evidence": [
+        "E01",
+        "E03"
+      ],
+      "sections": [
+        "ALL.1",
+        "BS.1"
+      ],
+      "owner": "Business contact",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Confirm the business, review and person answering.",
+    "purpose": "Keep answers attached to the right assessment and respondent.",
+    "example": null,
+    "note": "Reuse confirmed business name and own identity. Clarity Engine maintains IDs, versions and fingerprints in background; never ask the client to supply hashes or source versions.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-purpose",
+    "sourceContract": {
+      "id": "N-purpose",
+      "module": "M00",
+      "purpose": "Agree what the conversation covers",
+      "requiredContents": "Purpose, proposed handling method, participants, authority reference and administrative scope",
+      "control": "Short scope and explicit scope decision",
+      "relevance": {
+        "isTrue": "administrative_scoping"
+      },
+      "evidence": [
+        "E01"
+      ],
+      "sections": [
+        "ALL.1",
+        "BS.1"
+      ],
+      "owner": "Information owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What should this review cover, and how would you like to take part?",
+    "purpose": "Agree purpose and proposed handling before details.",
+    "example": null,
+    "note": "Use a plain summary with scope, participants and method. Authority reference is background. No prefilled agreement or assumed facilitator.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-authority",
+    "sourceContract": {
+      "id": "N-authority",
+      "module": "M00",
+      "purpose": "Record permission for one exact use",
+      "requiredContents": "Decision ID/type/version, decision maker and authority evidence, date, assessment, data/material/copy versions, purpose, participants, method/service/surface/account, readers, storage/retention/destinations, actions, conditions, exclusions, prior decision and change effect",
+      "control": "Explicit scoped Yes / No / Discuss first / pending / disputed / narrowed / withdrawn; exact scope checked separately",
+      "relevance": {
+        "isTrue": "use_proposed"
+      },
+      "evidence": [
+        "E01",
+        "E03",
+        "E09",
+        "E10"
+      ],
+      "sections": [
+        "ALL.1",
+        "ALL.2",
+        "SW.2",
+        "CP.2"
+      ],
+      "owner": "Relevant information/system/action owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Do you agree to this exact use of the named information?",
+    "purpose": "Obtain bounded authority after a concrete proposal.",
+    "example": null,
+    "note": "Show each purpose, item/copy/version, method/account, readers, storage, retention, action and exclusion plainly. Separate choices, maker, authority and actual date. References and prior-decision links are internal; no sample Yes.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-attribution",
+    "sourceContract": {
+      "id": "N-attribution",
+      "module": "M02",
+      "purpose": "Protect staff choices",
+      "requiredContents": "Business review scope, individual collection choice, readers, attribution, quote/role/site indirect identification limits and derivative uses",
+      "control": "Separate business and individual decisions; neutral gap permission",
+      "relevance": {
+        "isTrue": "staff_input_proposed"
+      },
+      "evidence": [
+        "E01",
+        "E03",
+        "E05"
+      ],
+      "sections": [
+        "ALL.1",
+        "BS.3",
+        "PR.3"
+      ],
+      "owner": "Business information owner and staff respondent within their respective authority",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Who may read your answers? May anything identify you in a summary?",
+    "purpose": "Protect each contributor's choices.",
+    "example": null,
+    "note": "Agree business scope and individual collection first. Explain names, quotes, roles, sites and combinations can identify someone. No default owner readership, anonymity promise or inferred consent.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-states",
+    "sourceContract": {
+      "id": "N-states",
+      "module": "M17",
+      "purpose": "Keep an answer separate from a check and permission",
+      "requiredContents": "Answer: answered/unanswered/unknown/declined/deferred/conflict; applicability: selected/not applicable/deferred with reason; control: verified/not verified/failed; authority references separate; explicit No stays an answered value",
+      "control": "Four linked records, never one completion flag",
+      "relevance": {
+        "isTrue": "record_exists"
+      },
+      "evidence": [
+        "E01",
+        "E05",
+        "E06",
+        "E09"
+      ],
+      "sections": [
+        "ALL.1",
+        "ALL.2"
+      ],
+      "owner": "Record owner; relevant decision/check owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Would you like to answer, leave this for later or decline?",
+    "purpose": "Keep different missing-answer meanings distinct.",
+    "example": null,
+    "note": "Offer I don't know yet for genuine gaps. Keep explicit No, blank, declined, deferred and conflict separate. Applicability, actual control results and permission are separate internal records.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-current-use",
+    "sourceContract": {
+      "id": "N-current-use",
+      "module": "M17",
+      "purpose": "Decide whether an old answer can support this use",
+      "requiredContents": "Semantic/person/assessment/workflow/step/account/copy identity match, source/version/date, relevance, currency, permitted retention, exact purpose/method/readers/action match, conflict/change holds and explicit re-entry when required",
+      "control": "Per-use active/inactive with reason; no activation from visibility",
+      "relevance": {
+        "isTrue": "reuse_proposed"
+      },
+      "evidence": [
+        "E01",
+        "E05",
+        "E10"
+      ],
+      "sections": [
+        "ALL.2"
+      ],
+      "owner": "Source and information owners",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Is this earlier answer still accurate for this task and intended use?",
+    "purpose": "Confirm relevant reuse without repeating the question.",
+    "example": null,
+    "note": "Show the permitted prior answer only to allowed readers. Clarity Engine checks meaning, person, record, version, date, retention and purpose/method/audience/action scope. Reconfirmation is not renewed permission; changed use needs a matching decision.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-experience",
+    "sourceContract": {
+      "id": "N-experience",
+      "module": "M03",
+      "purpose": "Keep personal experience separate",
+      "requiredContents": "Respondent experience, explanation/help needed, own use and successes/difficulties",
+      "control": "Yes / A little / No / I do not know yet; decline/defer in answer state",
+      "relevance": {
+        "isTrue": "respondent_experience_selected"
+      },
+      "evidence": [
+        "E02"
+      ],
+      "sections": [
+        "BS.2",
+        "SP.3"
+      ],
+      "owner": "Respondent",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Have you personally tried AI? What help would you like?",
+    "purpose": "Understand the person's experience.",
+    "example": "I tried drafting an email and would like help checking it.",
+    "note": "Separate the neutral experience choice from open support detail. No assumption about other business users.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-business-use",
+    "sourceContract": {
+      "id": "N-business-use",
+      "module": "M04",
+      "purpose": "Check whether anyone uses AI for this business",
+      "requiredContents": "Reported current business use, respondent use, other-person/helper use, known scope/unknown check; proposed future use separate",
+      "control": "Yes / No / I do not know yet with scope/date; No requires the business-wide question",
+      "relevance": {
+        "isTrue": "business_use_scoping_selected"
+      },
+      "evidence": [
+        "E02",
+        "E03",
+        "E06"
+      ],
+      "sections": [
+        "BS.2",
+        "CP.2"
+      ],
+      "owner": "Business respondent; relevant system owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Does anyone use AI for this business, including outside helpers?",
+    "purpose": "Find actual business use.",
+    "example": null,
+    "note": "Separate you, other workers, helpers and unknown scope. Ask proposed future use separately; business-wide No requires a business-wide basis.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-roles",
+    "sourceContract": {
+      "id": "N-roles",
+      "module": "M02",
+      "purpose": "Find the right person for each decision",
+      "requiredContents": "Person IDs with separate outcome, information, system, factual review, exact-action and operational responsibilities; authority/ability evidence; substitute/help route",
+      "control": "Repeat role assignments; same person may hold several confirmed roles",
+      "relevance": {
+        "isTrue": "decision_owner_needed"
+      },
+      "evidence": [
+        "E03",
+        "E09"
+      ],
+      "sections": [
+        "BS.1",
+        "SW.1",
+        "SW.2"
+      ],
+      "owner": "Relevant client owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Who does, checks or decides each relevant part of the work?",
+    "purpose": "Find the right people for the task.",
+    "example": "The administrator prepares quotes. The owner checks prices.",
+    "note": "Different roles for outcome, information, systems, facts, actions and operation. Authority/ability and substitutes checked separately; no universal owner authority.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-activity",
+    "sourceContract": {
+      "id": "N-activity",
+      "module": "M07",
+      "purpose": "Separate current work from future interest",
+      "requiredContents": "Activity ID, current state done now/not done/not sure/unrecorded, future interest interested/not interested/unknown, links to shared workflow, coverage state and contradiction record",
+      "control": "Two selections plus linked workflow; no exclusive group joining current/future",
+      "relevance": {
+        "isTrue": "work_overview_selected"
+      },
+      "evidence": [
+        "E02",
+        "E04",
+        "E05"
+      ],
+      "sections": [
+        "BS.2",
+        "PR.1",
+        "SP.1"
+      ],
+      "owner": "Outcome owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Is this work done now? Would you like to explore it later?",
+    "purpose": "Separate current work and future interest.",
+    "example": null,
+    "note": "Separate choices and progress. Not done now can coexist with future interest. Clarity Engine links activity and workflow IDs and records contradictions without forcing a branch.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-workflow-choice",
+    "sourceContract": {
+      "id": "N-workflow-choice",
+      "module": "M07",
+      "purpose": "Choose one workflow to describe first",
+      "requiredContents": "Stable workflow ID, choice/reason, no-choice state, desired result separate from forecast benefit",
+      "control": "Workflow reference plus reason; no choice gives questions/coverage only",
+      "relevance": {
+        "isTrue": "work_overview_selected"
+      },
+      "evidence": [
+        "E02",
+        "E03",
+        "E08"
+      ],
+      "sections": [
+        "PR.1",
+        "SP.1"
+      ],
+      "owner": "Outcome owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Which listed task would you like to describe first, and why?",
+    "purpose": "Choose one task.",
+    "example": "Quote preparation, because details are entered twice.",
+    "note": "Keep choice, reason and desired result separate. No choice is valid; IDs and no-choice tracking are background.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-step-identity",
+    "sourceContract": {
+      "id": "N-step-identity",
+      "module": "M08",
+      "purpose": "Keep steps linked when names or order change",
+      "requiredContents": "Assessment/workflow/step IDs, sequence and sequence basis, current task version, source/history, archived state and impact links",
+      "control": "Stable IDs and explicit order; name is not an ID",
+      "relevance": {
+        "isTrue": "workflow_selected"
+      },
+      "evidence": [
+        "E04",
+        "E05",
+        "E10"
+      ],
+      "sections": [
+        "PR.1",
+        "SW.2",
+        "ALL.2"
+      ],
+      "owner": "Workflow owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What happens at this step, and where does it fit in the task?",
+    "purpose": "Keep the sequence understandable.",
+    "example": "Check the quote after preparing it and before sending it.",
+    "note": "Ask for actions only. Stable task/step IDs, history, order and archive links are internal and survive renaming or reordering.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-work-variation",
+    "sourceContract": {
+      "id": "N-work-variation",
+      "module": "M11",
+      "purpose": "Explain what the evidence covers",
+      "requiredContents": "Normal path, relevant exception/role/site/time/material variations, inaccessible cases, rationale and restricted conclusions",
+      "control": "Coverage links and reason; no default example count",
+      "relevance": {
+        "isTrue": "coverage_claim_proposed"
+      },
+      "evidence": [
+        "E04",
+        "E05"
+      ],
+      "sections": [
+        "BS.3",
+        "PR.1",
+        "PR.3"
+      ],
+      "owner": "Source/outcome owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What changes for another person, location, time or kind of job?",
+    "purpose": "Scope the evidence.",
+    "example": "Urgent jobs need an extra availability check.",
+    "note": "Ask only relevant differences. Clarity Engine records coverage, inaccessible cases and limits; no burden to prove every case.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-status-proof",
+    "sourceContract": {
+      "id": "N-status-proof",
+      "module": "M11",
+      "purpose": "Support a current or complete status claim",
+      "requiredContents": "Authoritative record/version/owner, identities, time window, accessible scope, comparison method/observation/checker/date, confirmation and gaps",
+      "control": "Observed evidence plus conclusion limit",
+      "relevance": {
+        "isTrue": "coverage_claim_proposed"
+      },
+      "evidence": [
+        "E04",
+        "E05",
+        "E06"
+      ],
+      "sections": [
+        "BS.3",
+        "PR.3"
+      ],
+      "owner": "Authoritative source/outcome owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Where is the current status recorded, and who can confirm it?",
+    "purpose": "Identify the source for a status claim.",
+    "example": "The job system shows current jobs. The administrator can explain the list.",
+    "note": "Clarity Engine/checker records identities, time window, access scope, comparison, date and limits. Description alone cannot prove completeness.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-material-request",
+    "sourceContract": {
+      "id": "N-material-request",
+      "module": "M10",
+      "purpose": "Ask for the smallest material needed",
+      "requiredContents": "Named evidence question/claim/step, material ID, version/kind needed and reason, blank/completed/both justification, availability, willingness, provider, request progress and alternative",
+      "control": "Separate request record; no default receipt or automatic fetch",
+      "relevance": {
+        "isTrue": "named_evidence_question"
+      },
+      "evidence": [
+        "E01",
+        "E04",
+        "E05"
+      ],
+      "sections": [
+        "PR.1",
+        "PR.3",
+        "SW.2"
+      ],
+      "owner": "Information/material owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What small example could answer this specific question, if needed?",
+    "purpose": "Explain evidence necessity.",
+    "example": "A blank quote template could show its required fields.",
+    "note": "Clarity Engine gives the gap and reason for each copy first. Availability, willingness, provider, request state and alternative separate. No collection before exact handling agreement.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-copy-review",
+    "sourceContract": {
+      "id": "N-copy-review",
+      "module": "M10",
+      "purpose": "Record what a particular copy supports",
+      "requiredContents": "Material/copy/version/kind, permitted location and receipt, handling decision at review, reviewer/date/method/observation/limits, linked claim/step, current per-use decision",
+      "control": "Separate copy observation; Reviewed is not permission or control verification",
+      "relevance": {
+        "isTrue": "copy_review_proposed"
+      },
+      "evidence": [
+        "E01",
+        "E04",
+        "E05",
+        "E10"
+      ],
+      "sections": [
+        "PR.1",
+        "SW.2",
+        "CP.1"
+      ],
+      "owner": "Material reviewer and information owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Which exact copy was reviewed, and what did it show?",
+    "purpose": "Record actual evidence after permitted review.",
+    "example": null,
+    "note": "Reviewer records item/version/kind, location/receipt, permission at review, date/method/observation/limits and claim links. Client does not complete technical review metadata; no sample observation or success.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-control",
+    "sourceContract": {
+      "id": "N-control",
+      "module": "M06",
+      "purpose": "Check a required protection for the exact method",
+      "requiredContents": "Control/expected condition fixed before check, authorised observation, account/device/data/method/scope, checker/date/source, actual result verified/not verified/failed, limit, affected use and next check",
+      "control": "Expected and actual evidence separate; reported Yes cannot prefill result",
+      "relevance": {
+        "any": [
+          {
+            "isTrue": "current_handling_control_needed"
+          },
+          {
+            "isTrue": "future_method_control_needed"
+          }
+        ]
+      },
+      "evidence": [
+        "E06",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "sections": [
+        "ALL.1",
+        "SP.2",
+        "CP.2",
+        "CP.3"
+      ],
+      "owner": "System/information owner; capable checker",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What protection needs checking for the named account or method?",
+    "purpose": "Check a required protection before dependent use.",
+    "example": null,
+    "note": "Client identifies known practice and helper. Capable checker fixes expectation, gets observation authority, records actual method/date/scope/result/limits. No prefilled verified result; unsure and failed differ.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-trigger",
+    "sourceContract": {
+      "id": "N-trigger",
+      "module": "M06",
+      "purpose": "Apply every relevant risk condition",
+      "requiredContents": "R01-R08 selected/not applicable/deferred with reason/scope, affected activity, evidence due and responsible owner; unknown stays unresolved",
+      "control": "Independent trigger records; several may apply",
+      "relevance": {
+        "isTrue": "use_proposed"
+      },
+      "evidence": [
+        "E06",
+        "E09",
+        "E10"
+      ],
+      "sections": [
+        "ALL.1",
+        "SP.2",
+        "SW.2"
+      ],
+      "owner": "Relevant information/system/outcome owner; adviser when needed",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Which of these proposed uses needs an extra check?",
+    "purpose": "Apply all relevant risks without a score.",
+    "example": null,
+    "note": "Clarity Engine explains relevant restricted information, shared access, changes/actions, financial/status claims, recovery or changed content. Client confirms known facts; adviser records all applicable triggers and held uses.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-value-basis",
+    "sourceContract": {
+      "id": "N-value-basis",
+      "module": "M12",
+      "purpose": "Compare the same outcome fairly",
+      "requiredContents": "Question/outcome, number/unit/period, measured/estimated/not tracked basis, working/waiting, step overlap, corrections/checking/admin/upkeep, tool/running costs, currency/GST and calculation/reviewer where used",
+      "control": "Raw values retained; compatible numeric inputs required for calculation; unknown is not zero",
+      "relevance": {
+        "isTrue": "options_comparison_selected"
+      },
+      "evidence": [
+        "E07"
+      ],
+      "sections": [
+        "PR.2",
+        "SP.3"
+      ],
+      "owner": "Outcome owner; appropriate financial reviewer",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "How often does the task happen, and what time or cost does it take?",
+    "purpose": "Compare like with like.",
+    "example": "About 10 a week and 20 minutes working each, estimated. Waiting and costs are not measured.",
+    "note": "Split value/unit/period/basis, working/waiting, corrections/checking/admin/upkeep, recurring costs, currency/GST. No 0 default, double counting or net-saving claim without compatible calculation and review.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-option",
+    "sourceContract": {
+      "id": "N-option",
+      "module": "M12",
+      "purpose": "Consider a simpler solution",
+      "requiredContents": "Current method, process fix, existing tool, bounded AI, defer/stop/no change, same outcome, known benefits/limits and unknown cost/effort",
+      "control": "Comparable option records with no universal score",
+      "relevance": {
+        "isTrue": "options_comparison_selected"
+      },
+      "evidence": [
+        "E07",
+        "E08"
+      ],
+      "sections": [
+        "PR.2",
+        "SP.1"
+      ],
+      "owner": "Outcome owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Would a simpler process, a tool you already have or AI help with the same problem?",
+    "purpose": "Compare understandable alternatives.",
+    "example": "A shared checklist might help before we investigate anything else.",
+    "note": "Clarity Engine explains plausible options, costs, limits and unknowns first. Defer, stop and no change valid; no technology knowledge required.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-effort",
+    "sourceContract": {
+      "id": "N-effort",
+      "module": "M13",
+      "purpose": "Agree limits before route progression",
+      "requiredContents": "Assessment/review/maintenance effort, running-cost limit, measurement question/owner/period, stop/reconsider point; dates and commitments only if explicitly agreed",
+      "control": "Separate agreements; qualitative measurement plan allowed; unknown figures do not become zero",
+      "relevance": {
+        "isTrue": "route_decision_proposed"
+      },
+      "evidence": [
+        "E07",
+        "E08"
+      ],
+      "sections": [
+        "SP.3",
+        "SW.1"
+      ],
+      "owner": "Outcome owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What time and cost limits could you agree for investigation, checking and upkeep?",
+    "purpose": "Agree proportionate limits before progression.",
+    "example": "Time to investigate: about one hour a week, to discuss. Cost not decided.",
+    "note": "Separate proposed capacity from agreed limits. Record measurement owner/period and stop point. No suggested financial consent, dates or commitment.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-route",
+    "sourceContract": {
+      "id": "N-route",
+      "module": "M13",
+      "purpose": "Record the selected option",
+      "requiredContents": "Selected route/reason, evidence, scope/modules/data/actions/exclusions, human decisions, effort/measurement agreement and G1 decision",
+      "control": "Process fix / existing tool / AI investigation / defer / no change; explicit progression decision separate",
+      "relevance": {
+        "isTrue": "route_decision_proposed"
+      },
+      "evidence": [
+        "E08"
+      ],
+      "sections": [
+        "SP.1",
+        "SW.1",
+        "CP.1"
+      ],
+      "owner": "Outcome owner within authority",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Which option do you choose to investigate, and what should it include or leave out?",
+    "purpose": "Record a route choice with scope.",
+    "example": null,
+    "note": "Show supported options, reason, evidence, effort, measures and human decisions. Route choice and progression decision separate from exact action. No preselected AI.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-exact-action",
+    "sourceContract": {
+      "id": "N-exact-action",
+      "module": "M13",
+      "purpose": "Authorise one change or consequential action",
+      "requiredContents": "Exact reads/writes/payload/change, system/account, minimum access, authority evidence, applicable controls, preservation/undo/recovery, expected checks, exclusions, G3 and exact-action decision",
+      "control": "Pending until matching explicit authority and prerequisites; review acceptance cannot fill it",
+      "relevance": {
+        "isTrue": "action_decision_needed"
+      },
+      "evidence": [
+        "E09",
+        "E06",
+        "E10"
+      ],
+      "sections": [
+        "SW.2",
+        "CP.2",
+        "QG.1"
+      ],
+      "owner": "System/action owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Do you authorise the exact action described here, subject to these checks and limits?",
+    "purpose": "Obtain specific change or consequential-action authority.",
+    "example": null,
+    "note": "Display exact reads/writes/payload/system/account, minimum access, prerequisites, preservation/recovery and exclusions. Pending until actual authorised decision. Review acceptance cannot supply it; later-stage only.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-continuity",
+    "sourceContract": {
+      "id": "N-continuity",
+      "module": "M14",
+      "purpose": "Keep work recoverable and help reachable",
+      "requiredContents": "Originals/system of record, permitted retention/disposal, manual fallback, recovery and access-removal owners, stop/help and incident route, relevant restore/revocation/copy evidence due before reliance",
+      "control": "Basic continuity now; actual restoration/revocation proof at dependent gate",
+      "relevance": {
+        "isTrue": "basic_continuity_needed"
+      },
+      "evidence": [
+        "E06",
+        "E10"
+      ],
+      "sections": [
+        "SP.2",
+        "CP.2",
+        "QG.1"
+      ],
+      "owner": "Information/system/incident owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "How would work continue if the tool or main helper was unavailable?",
+    "purpose": "Find practical fallback and help.",
+    "example": "Use the original template and call our support provider.",
+    "note": "Separate originals, retention/disposal, recovery/access-removal owner and stop/incident contacts. Basic route needed now; actual restore/revocation proof before reliance. No credentials or deletion implied.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-change-impact",
+    "sourceContract": {
+      "id": "N-change-impact",
+      "module": "M14",
+      "purpose": "Hold affected use when something changes",
+      "requiredContents": "Changed source/person/account/tool/model/workflow/permission, affected claims/sections/copies/activities, bounded scope, retained history permission, evidence and explicit re-entry decision",
+      "control": "If impact unbounded, hold whole candidate route; no automatic deletion",
+      "relevance": {
+        "isTrue": "change_or_exposure_present"
+      },
+      "evidence": [
+        "E05",
+        "E10"
+      ],
+      "sections": [
+        "ALL.2",
+        "SP.2",
+        "CP.2"
+      ],
+      "owner": "Relevant source/system/information/incident owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What has changed, and which work or information might it affect?",
+    "purpose": "Identify changes safely.",
+    "example": "The person managing the account has changed.",
+    "note": "Clarity Engine links affected sources/permissions/claims/copies/activities and holds dependent use. Unbounded impact holds route; history retention and explicit re-entry decision remain separate.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-ai-requirements",
+    "sourceContract": {
+      "id": "N-ai-requirements",
+      "module": "M16",
+      "purpose": "Separate future AI design from current setup",
+      "requiredContents": "Chosen AI route, current official capability expectations for exact product/surface/version, actual authorised account observations, source placement/workspace boundaries, approved instruction requirements and expected tests/stop criteria",
+      "control": "Requirement/check records; proposed configuration never operational",
+      "relevance": {
+        "isTrue": "ai_route_selected"
+      },
+      "evidence": [
+        "E06",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "sections": [
+        "CP.1",
+        "CP.2",
+        "CP.3"
+      ],
+      "owner": "Source/system/outcome owners",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "If AI is the chosen route, what must it do and what must it leave to people?",
+    "purpose": "Describe future requirements in ordinary words.",
+    "example": "Prepare a first version from permitted facts; a person checks and sends it.",
+    "note": "Clarity Engine records exact product/surface/account expectations, actual observations, source boundaries, instruction requirements and tests. Proposed design is not operational setup; no AI pack for a non-AI route.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-actual-test",
+    "sourceContract": {
+      "id": "N-actual-test",
+      "module": "M16",
+      "purpose": "Record a real test only after it happens",
+      "requiredContents": "Prior expectation and authorised test scope, input/source/asset versions, method/checker/date, actual observation, result/limits, required retest and reviewer decision",
+      "control": "Expected results and actual results separate; actual remains empty until observed",
+      "relevance": {
+        "isTrue": "authorised_test_executed"
+      },
+      "evidence": [
+        "E12"
+      ],
+      "sections": [
+        "SW.2",
+        "CP.3",
+        "QG.1",
+        "QG.2"
+      ],
+      "owner": "Test reviewer/operational owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What happened when the authorised test was run?",
+    "purpose": "Record actual results only after an event.",
+    "example": null,
+    "note": "Checker-only actual scope/input/source/asset versions, date/method/observation/result/limits/retest and review. Expected result stays separate; no preset success.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-learning-proof",
+    "sourceContract": {
+      "id": "N-learning-proof",
+      "module": "M15",
+      "purpose": "Check support and later safe independent use",
+      "requiredContents": "Reader/support/access/language preference, selected task/user/help, learning plan; later demonstration evidence and separate operational/handover decision/version",
+      "control": "Preference is not competence; read-through is not participant evidence",
+      "relevance": {
+        "isTrue": "learning_support_relevant"
+      },
+      "evidence": [
+        "E02",
+        "E03",
+        "E08",
+        "E12"
+      ],
+      "sections": [
+        "SP.3",
+        "SW.3",
+        "QG.2"
+      ],
+      "owner": "Intended user/help owner; operational reviewer",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What would make this task easier to learn and use safely?",
+    "purpose": "Find reader and support needs.",
+    "example": "Short written steps and someone I can ask for help.",
+    "note": "Ask language, access and learning preferences without health detail. Later participant demonstration and operational/handover decision separate from preference or editorial reading.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-section-state",
+    "sourceContract": {
+      "id": "N-section-state",
+      "module": "M17",
+      "purpose": "Show what each section can support",
+      "requiredContents": "Section/use/version/purpose/method/readers, exact permitted claim/input refs, evidence/decision refs, supported/partial/held, reason, held activity, gap owner, next check and review point if agreed",
+      "control": "Per-section preparation state; no whole-document approval inferred",
+      "relevance": {
+        "isTrue": "section_preparation_proposed"
+      },
+      "evidence": [
+        "E01",
+        "E05",
+        "E06",
+        "E10"
+      ],
+      "sections": [
+        "ALL.1",
+        "ALL.2"
+      ],
+      "owner": "Output reviewer and relevant information/outcome owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What can this part of the report safely say, and what must wait?",
+    "purpose": "Keep output claims within evidence.",
+    "example": null,
+    "note": "Clarity Engine records exact permitted inputs, purpose/method/readers/version, evidence/decision links, supported/partial/held, safe reason and next check. No burden on client to classify technical section states.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-review-decision",
+    "sourceContract": {
+      "id": "N-review-decision",
+      "module": "M17",
+      "purpose": "Separate correction from permission",
+      "requiredContents": "Review target/version/snapshot, reviewer/authority/date, corrections and their links, acknowledgement, decision type content acceptance/route/progression/exact action/operational acceptance",
+      "control": "Acknowledgement invalidated for revised content; prior review retained as history",
+      "relevance": {
+        "isTrue": "answer_review_proposed"
+      },
+      "evidence": [
+        "E05",
+        "E09",
+        "E10",
+        "E12"
+      ],
+      "sections": [
+        "ALL.2",
+        "SW.2",
+        "QG.2"
+      ],
+      "owner": "Relevant fact/decision reviewer",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Is this specific summary accurate? What needs changing?",
+    "purpose": "Separate fact correction from permission.",
+    "example": "The booking steps are right, but the support contact needs changing.",
+    "note": "Show the exact snapshot/version first. Reviewer/date/authority and decision type recorded separately. Changed content needs a new acknowledgement; no action authority inherited.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-save-return",
+    "sourceContract": {
+      "id": "N-save-return",
+      "module": "M17",
+      "purpose": "Agree where saved copies may go",
+      "requiredContents": "Authorised storage/retention, copy/version/assessment/respondent identity, intended readers/return method, export action decision, outstanding changes, permitted preserved history and recovery owner",
+      "control": "Save receipt/reopen proof kept separate from permission; format/support versions open for build scope",
+      "relevance": {
+        "isTrue": "save_return_proposed"
+      },
+      "evidence": [
+        "E01",
+        "E10"
+      ],
+      "sections": [
+        "ALL.1",
+        "ALL.2"
+      ],
+      "owner": "Information owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "Who may receive this copy, where may it be kept and how may it be returned?",
+    "purpose": "Agree delivery for a particular version.",
+    "example": null,
+    "note": "Reuse exact readers/storage/retention agreement if still current. Clarity Engine manages identity, versions/history and save/reopen proof. No consent from successful saving or permission from a receipt.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  },
+  {
+    "id": "N-gap",
+    "sourceContract": {
+      "id": "N-gap",
+      "module": "M17",
+      "purpose": "Keep the next check clear",
+      "requiredContents": "Affected claim/section/activity, last permitted scope, safe gap wording, responsible role, question/alternative, agreed review point or unagreed date, restricted detail excluded",
+      "control": "Gap record with independent next action; no fabricated deadline",
+      "relevance": {
+        "isTrue": "gap_or_conflict_present"
+      },
+      "evidence": [
+        "E03",
+        "E05",
+        "E10"
+      ],
+      "sections": [
+        "BS.3",
+        "PR.3",
+        "ALL.2"
+      ],
+      "owner": "Relevant owner",
+      "authority": "D128 planning only; actual scoped client decision/evidence required for use",
+      "reuse": "Link one matching current record; ask only missing scope",
+      "source": "S114 resolved rules/document dependencies; D05/D23 baselines",
+      "status": "Review"
+    },
+    "question": "What still needs checking, and who can help?",
+    "purpose": "Keep one next action useful.",
+    "example": "Ask the software provider whether quote fields can be reused.",
+    "note": "Clarity Engine summarises the gap, affected claim/use, safe wording, owner and alternative. Dates only if agreed. Do not reveal restricted contributors through the gap.",
+    "presentation": "Use staged client questions for the stated facts or decisions; Clarity Engine/checker maintains IDs, links, scope/evidence and event records in background. Do not turn every contract component into a client question.",
+    "state": "Review"
+  }
+]

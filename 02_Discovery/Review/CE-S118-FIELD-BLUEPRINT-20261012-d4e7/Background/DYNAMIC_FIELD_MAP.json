@@ -1,0 +1,828 @@
+[
+  {
+    "id": "DYN-common-kind",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /kind",
+    "meaning": "Form/record family",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-common-version",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /version",
+    "meaning": "Saved record format version",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-common-sourceVersion",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /sourceVersion",
+    "meaning": "Question/data source version, distinct from asset version",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-common-business",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /business",
+    "meaning": "Business label",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-common-date",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /date",
+    "meaning": "Interview date; not permission date or verified current date",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-common-section",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /section",
+    "meaning": "Navigation position only",
+    "target": "N-save-return",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-common-skipExperience",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /skipExperience",
+    "meaning": "Derived visibility flag; not business-use fact",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-common-repeats.code",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /repeats.code",
+    "meaning": "Repeat-group family",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-common-repeats.number",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /repeats.number",
+    "meaning": "Repeat occurrence identity within original source",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-common-answers[key]",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "valid(input); ce-data /answers[key]",
+    "meaning": "Exact answer keyed by source/question/repeat identity",
+    "target": "N-states",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyAnswers",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime.valid /legacyAnswers",
+    "meaning": "Earlier answer key/value archive",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyEntries.id",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime.valid /legacyEntries.id",
+    "meaning": "Earlier question/repeat ID",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyEntries.title",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime.valid /legacyEntries.title",
+    "meaning": "Earlier original label",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyEntries.value",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime.valid /legacyEntries.value",
+    "meaning": "Earlier literal answer",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-legacyEntries.sourceVersion",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime.valid /legacyEntries.sourceVersion",
+    "meaning": "Earlier source version",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-taskDrafts[name][id]",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime.valid /taskDrafts[name][id]",
+    "meaning": "Workflow-specific answers keyed by old display name; preserve old association, confirm stable ID",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-step-name",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/name",
+    "meaning": "What happens?",
+    "target": "N-step-identity",
+    "module": "M08",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-step-owner",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/owner",
+    "meaning": "Who is responsible?",
+    "target": "N-step-identity",
+    "module": "M08",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-step-starts",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/starts",
+    "meaning": "What starts this step?",
+    "target": "N-step-identity",
+    "module": "M08",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-step-complete",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/complete",
+    "meaning": "What shows it is complete?",
+    "target": "N-step-identity",
+    "module": "M08",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-step-tools",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/tools",
+    "meaning": "Which tools are used?",
+    "target": "N-step-identity",
+    "module": "M08",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-step-saved",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/saved",
+    "meaning": "Where is information saved?",
+    "target": "N-step-identity",
+    "module": "M08",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-step-output",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/output",
+    "meaning": "What is produced or communicated?",
+    "target": "N-step-identity",
+    "module": "M08",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-step-requirements",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/requirements",
+    "meaning": "Requirements, deadlines, checks or reported obligations",
+    "target": "N-step-identity",
+    "module": "M08",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-owner-step-confirm",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html"
+    ],
+    "sourceLocator": "ownerRuntime workflowFields /CE-OWNER-18/steps[*]/confirm",
+    "meaning": "Who can confirm anything missing?",
+    "target": "N-step-identity",
+    "module": "M08",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-original-review-notes[key]",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "makeReview/reviewRuntime /notes[key]",
+    "meaning": "Correction linked to original question/answer version",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-original-review-reviewer",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "makeReview/reviewRuntime /reviewer",
+    "meaning": "Reviewer identity",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-original-review-acknowledgedAt",
+    "sourcePaths": [
+      "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+      "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html"
+    ],
+    "sourceLocator": "makeReview/reviewRuntime /acknowledgedAt",
+    "meaning": "Acknowledgement time for exact review snapshot; no action authority",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-kind",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /kind",
+    "meaning": "Pilot saved-record family",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-version",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /version",
+    "meaning": "Record format version",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-sourceVersion",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /sourceVersion",
+    "meaning": "Pilot data source version",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-section",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /section",
+    "meaning": "Navigation position",
+    "target": "N-save-return",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-date",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /date",
+    "meaning": "Assessment date",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-savedAt",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /savedAt",
+    "meaning": "Reported serialisation timestamp, not proof of successful reopen",
+    "target": "N-save-return",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-progress[section]",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /progress[section]",
+    "meaning": "Self-reported progress, not evidential sufficiency",
+    "target": "N-section-state",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-answers[id]",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /answers[id]",
+    "meaning": "Core and permission answers, retained labels and retired values",
+    "target": "N-states",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-systems[*].id",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /systems[*].id",
+    "meaning": "System identity independent of name",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-workflows[*].id",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /workflows[*].id",
+    "meaning": "Workflow identity independent of name",
+    "target": "N-step-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-workflows[*].steps[*].id",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /workflows[*].steps[*].id",
+    "meaning": "Step identity independent of order/name",
+    "target": "N-step-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-mappings[*].id",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /mappings[*].id",
+    "meaning": "Copying mapping identity",
+    "target": "N-step-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-cases[*].id",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /cases[*].id",
+    "meaning": "Case identity",
+    "target": "N-work-variation",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-repeat[*].values[id]",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /repeat[*].values[id]",
+    "meaning": "Per-record field values, not global shared ID answers",
+    "target": "N-states",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-legacy",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "blank/valid/newItem /legacy",
+    "meaning": "Old pilot record and original field IDs",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.version",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.version",
+    "meaning": "Linked data version",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.assessmentId",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.assessmentId",
+    "meaning": "Assessment boundary",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.lists[key][*].id",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.lists[key][*].id",
+    "meaning": "Stable linked record ID",
+    "target": "N-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.lists[key][*].values[id]",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.lists[key][*].values[id]",
+    "meaning": "Linked source fields, scoped to this record",
+    "target": "N-states",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.lists[key][*].archived",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.lists[key][*].archived",
+    "meaning": "Archived state, independent of permission",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.removed[*].type",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.removed[*].type",
+    "meaning": "Archived record family",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.removed[*].workflowId",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.removed[*].workflowId",
+    "meaning": "Parent workflow for archived step",
+    "target": "N-step-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.removed[*].index",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.removed[*].index",
+    "meaning": "Original order for proposed restore; no current evidence activation",
+    "target": "N-step-identity",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.removed[*].item",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.removed[*].item",
+    "meaning": "Whole archived record including child steps and links",
+    "target": "N-current-use",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].at",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].at",
+    "meaning": "Change timestamp",
+    "target": "N-change-impact",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].subject",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].subject",
+    "meaning": "Changed record identity",
+    "target": "N-change-impact",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].before",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].before",
+    "meaning": "Earlier literal status/value",
+    "target": "N-change-impact",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].after",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].after",
+    "meaning": "Later literal status/value",
+    "target": "N-change-impact",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-linked-linked.history[*].note",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "emptyLinked/validateLinked/remember /linked.history[*].note",
+    "meaning": "Reason or explanation of change",
+    "target": "N-change-impact",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-reviewer",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "render/review-extra-fields /answers/reviewer",
+    "meaning": "Reviewer name, no automatic unknown shortcut",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-reviewNotes",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "render/review-extra-fields /answers/reviewNotes",
+    "meaning": "Corrections and follow-up notes",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-review-kind",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "reviewRuntime /review-data/kind",
+    "meaning": "Pilot answer-review family",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-review-version",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "reviewRuntime /review-data/version",
+    "meaning": "Review format version",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-review-notes",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "reviewRuntime /review-data/notes",
+    "meaning": "Correction text",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-review-reviewer",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "reviewRuntime /review-data/reviewer",
+    "meaning": "Reviewing person",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  },
+  {
+    "id": "DYN-pilot-review-pending",
+    "sourcePaths": [
+      "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html"
+    ],
+    "sourceLocator": "reviewRuntime /review-data/pending",
+    "meaning": "Transient on-page copy-request flag; no persisted reopen or acceptance decision",
+    "target": "N-review-decision",
+    "module": "M17",
+    "preservation": "Retain permitted original value and identity/history; no automatic authority, control, saved-copy success or semantic conversion.",
+    "status": "Review"
+  }
+]

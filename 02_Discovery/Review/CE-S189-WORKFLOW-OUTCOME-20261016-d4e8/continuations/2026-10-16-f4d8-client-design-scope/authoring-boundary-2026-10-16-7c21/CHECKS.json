@@ -1,0 +1,59 @@
+{
+  "task": "CE-SCOPEBOUNDARY-20261016-7c21",
+  "asset": "CE-REPORTBOUNDARY-7c21 v1.0 Review",
+  "assistant_boundary_review": "Complete",
+  "authoring_approval": "Not received",
+  "manifest_at_start": "v3.11 REVIEW",
+  "context_at_start": "v2.08",
+  "required_S199_documents": "Read",
+  "source_fingerprints": {
+    "matched": 19,
+    "mismatched": 0
+  },
+  "counts": {
+    "answers": 30,
+    "answer_states": {
+      "answered": 12,
+      "unanswered": 18
+    },
+    "tasks": 14,
+    "main_tasks": 7,
+    "subtasks": 7,
+    "relationships": 8,
+    "contributions": 4,
+    "material_actions": 3,
+    "handovers": 1,
+    "people": 2,
+    "tools": 1,
+    "materials": 1,
+    "improvements": 1,
+    "findings": 132,
+    "distinct_finding_references": 33,
+    "finding_states": {
+      "unanswered": 117,
+      "unfinished": 13,
+      "unverified": 1,
+      "unknown": 1
+    }
+  },
+  "coverage_rule": "Source hash and full source path; retain finding array position and original reference; no deduplication by reference",
+  "source_to_rendered_pages": "Required during authorised production, not yet available",
+  "representative_pages_produced": false,
+  "repeat_PDF_review": false,
+  "export_regeneration": false,
+  "participant_trial": false,
+  "software_capability_test": false,
+  "recovery_test": false,
+  "S197": "Fail retained; identity resolved",
+  "S196": "Technical completion retained",
+  "M6": "Bounded adoption retained; hashes match",
+  "concurrency": "Other-owner lock respected; independent rehearsal not executed",
+  "shared_closeout": "Pending other-owner lock release",
+  "routine_save": "Pending other-owner lock release",
+  "guide": "No operating change",
+  "opportunity": "CE-136-03 refinement only; shared register update pending lock release",
+  "next_task": "Brad reviews and records acceptance or corrections to exact S199 authoring scope",
+  "approval_gate": "No production before explicit bounded authoring approval",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-16-7c21_REPORT_AUTHORING_BOUNDARY.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-16-7c21_REPORT_AUTHORING_BOUNDARY_REVIEW.md"
+}

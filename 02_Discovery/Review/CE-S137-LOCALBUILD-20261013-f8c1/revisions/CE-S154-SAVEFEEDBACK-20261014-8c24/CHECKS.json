@@ -1,0 +1,74 @@
+{
+  "task": "CE-S154-SAVEFEEDBACK-20261014-8c24",
+  "date": "2026-10-14",
+  "javascript_syntax": "PASS",
+  "save_feedback_browser": {
+    "passed": true,
+    "checks": [
+      "Both roles: inline unsaved/saving/confirmed saved with header above viewport; typing focus retained",
+      "Incoming update preserves active answer/caret and confirmed feedback",
+      "Rejected save never shows saved; draft retained and explicit retry confirms success",
+      "Offline draft remains visible and is confirmed only after reconnect/save",
+      "390 px mobile: inline confirmation fits viewport, no horizontal overflow, accessible status and field description",
+      "Done and conditional select rerender preserve inline confirmation",
+      "Repeated workflow answer uses the same inline save state",
+      "Managed record stays separate; manual save success/failure also displays beside the answer"
+    ],
+    "pageErrors": []
+  },
+  "existing_collaboration_browser": {
+    "passed": true,
+    "checks": [
+      "one-link admin sign-in selects response",
+      "distinct role/business/response/local-only labels",
+      "managed return and separation",
+      "two independent sessions",
+      "parallel fields",
+      "saved update polling",
+      "presence and lock contention",
+      "active draft and caret preservation",
+      "offline retry",
+      "reload draft recovery",
+      "stale conflict review and recovery",
+      "lost confirmation idempotent retry",
+      "real stale-lock expiry",
+      "admin consent denied",
+      "conditional hide/show retention",
+      "stable repeated field",
+      "plain history labels and values",
+      "history restore interface",
+      "desktop/mobile render and visible save status"
+    ],
+    "pageErrors": []
+  },
+  "visual_inspection": [
+    "desktop host saved state",
+    "390 px client saved state"
+  ],
+  "scope": "fresh independent synthetic meetings on loopback; no original restart or physical retry",
+  "preservation": "12 named before copies and fingerprints; failed-run evidence retained locally",
+  "limitations": [
+    "No new physical two-Mac test",
+    "Open original tab not reloaded",
+    "No participant/full accessibility/private recovery trial",
+    "Earlier watched tab not independently established; no new same-response physical retry"
+  ],
+  "security_review": "Plain text rendering; no new data endpoint, permission, credential, dependency or answer storage; confirmed success and failure paths checked",
+  "answer_comparison": {
+    "question": "What does the business do?",
+    "expected": "Repair garden equipment on site",
+    "screenshot_matched_response": {
+      "revision": 8,
+      "business_name": "The Repair Shop",
+      "value": "Repair equipment"
+    },
+    "S153_response": {
+      "activity_saved_at_revision": 2,
+      "final_revision": 3,
+      "value": "Repair garden equipment on site"
+    },
+    "finding": "Different practice responses/databases; current screenshot difference explained",
+    "method": "User screenshot plus read-only database/history inspection; stopped S153 database hash unchanged",
+    "correction": "Initially inspected unrelated Chrome managed record; explanation withdrawn for supplied private-window screenshot"
+  }
+}

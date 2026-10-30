@@ -1,0 +1,653 @@
+[
+  {
+    "id": "M00",
+    "title": "Agree the purpose and handling",
+    "part": "Before Part 1",
+    "relevance": {
+      "isTrue": "administrative_scoping"
+    },
+    "rules": [
+      "C01",
+      "C02",
+      "C19",
+      "C32"
+    ],
+    "evidence": [
+      "E01",
+      "E03",
+      "E06",
+      "E10"
+    ],
+    "possibleSections": [
+      "ALL.1",
+      "BS.1"
+    ],
+    "gapOwner": "Information owner; system owner for handling",
+    "record": "Minimal contact, authority reference, purpose and proposed method; separate per-use decisions before detail"
+  },
+  {
+    "id": "M01",
+    "title": "Describe the business",
+    "part": "Part 1",
+    "relevance": {
+      "isTrue": "business_overview_selected"
+    },
+    "rules": [
+      "C01",
+      "C03",
+      "C08",
+      "C30"
+    ],
+    "evidence": [
+      "E02",
+      "E05"
+    ],
+    "possibleSections": [
+      "BS.1",
+      "BS.2"
+    ],
+    "gapOwner": "Business respondent",
+    "record": "Business, offerings, customers, location, goals and dated statements"
+  },
+  {
+    "id": "M02",
+    "title": "Identify people and responsibilities",
+    "part": "Part 1 and before each decision",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "people_overview_selected"
+        },
+        {
+          "isTrue": "handover_relevant"
+        },
+        {
+          "isTrue": "shared_access_relevant"
+        },
+        {
+          "isTrue": "staff_input_proposed"
+        },
+        {
+          "isTrue": "decision_owner_needed"
+        }
+      ]
+    },
+    "rules": [
+      "C05",
+      "C06",
+      "C20",
+      "C22",
+      "C32"
+    ],
+    "evidence": [
+      "E03",
+      "E05",
+      "E09"
+    ],
+    "possibleSections": [
+      "BS.1",
+      "BS.2",
+      "BS.3",
+      "SP.3",
+      "SW.1"
+    ],
+    "gapOwner": "Relevant outcome, information, system or action owner",
+    "record": "One person reference with separate responsibility assignments and evidence of authority/ability"
+  },
+  {
+    "id": "M03",
+    "title": "Understand personal AI experience",
+    "part": "Part 1",
+    "relevance": {
+      "isTrue": "respondent_experience_selected"
+    },
+    "rules": [
+      "C03",
+      "C07"
+    ],
+    "evidence": [
+      "E02"
+    ],
+    "possibleSections": [
+      "BS.2",
+      "SP.3",
+      "SW.3"
+    ],
+    "gapOwner": "Respondent",
+    "record": "Experience of the named person; tools tried, uses, successes, difficulties and questions"
+  },
+  {
+    "id": "M04",
+    "title": "Check business AI use",
+    "part": "Part 1",
+    "relevance": {
+      "isTrue": "business_use_scoping_selected"
+    },
+    "rules": [
+      "C03",
+      "C04",
+      "C06",
+      "C20"
+    ],
+    "evidence": [
+      "E02",
+      "E03",
+      "E06"
+    ],
+    "possibleSections": [
+      "BS.2",
+      "CP.2"
+    ],
+    "gapOwner": "Business respondent; system owner confirms environment",
+    "record": "Separate reported respondent use, other-person use, business-wide use and unknown follow-up"
+  },
+  {
+    "id": "M05",
+    "title": "Describe tools and accounts",
+    "part": "Part 1 overview and Part 2 detail",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "relevant_existing_tool"
+        },
+        {
+          "isTrue": "reported_business_ai"
+        },
+        {
+          "isTrue": "proposed_ai_environment"
+        },
+        {
+          "isTrue": "shared_access_relevant"
+        }
+      ]
+    },
+    "rules": [
+      "C04",
+      "C05",
+      "C20",
+      "C21"
+    ],
+    "evidence": [
+      "E02",
+      "E03",
+      "E04",
+      "E06",
+      "E11"
+    ],
+    "possibleSections": [
+      "BS.2",
+      "SP.2",
+      "CP.2"
+    ],
+    "gapOwner": "System owner",
+    "record": "Software, device, account, owner, manager, users, sign-in method, plan, storage and capabilities, each separate"
+  },
+  {
+    "id": "M06",
+    "title": "Check information and handling",
+    "part": "Before each applicable method",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "current_handling_control_needed"
+        },
+        {
+          "isTrue": "future_method_control_needed"
+        },
+        {
+          "isTrue": "restricted_information_proposed"
+        }
+      ]
+    },
+    "rules": [
+      "C01",
+      "C02",
+      "C04",
+      "C19",
+      "C20",
+      "C21",
+      "C26"
+    ],
+    "evidence": [
+      "E01",
+      "E06",
+      "E09",
+      "E10",
+      "E11"
+    ],
+    "possibleSections": [
+      "ALL.1",
+      "SP.2",
+      "CP.2"
+    ],
+    "gapOwner": "Information/system owner; adviser for unclear restrictions",
+    "record": "Data types, exclusions, readers, storage/retention and method-specific control observations"
+  },
+  {
+    "id": "M07",
+    "title": "Choose work to understand",
+    "part": "Part 1",
+    "relevance": {
+      "isTrue": "work_overview_selected"
+    },
+    "rules": [
+      "C08",
+      "C09",
+      "C29"
+    ],
+    "evidence": [
+      "E02",
+      "E03",
+      "E08"
+    ],
+    "possibleSections": [
+      "BS.2",
+      "PR.1",
+      "SP.1"
+    ],
+    "gapOwner": "Outcome owner",
+    "record": "Activity current state and future interest separately; chosen workflow reference and reason"
+  },
+  {
+    "id": "M08",
+    "title": "Describe current work",
+    "part": "Part 2",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        }
+      ]
+    },
+    "rules": [
+      "C09",
+      "C12",
+      "C16",
+      "C17",
+      "C22",
+      "C24"
+    ],
+    "evidence": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "possibleSections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Workflow/source owner",
+    "record": "Trigger, finish, stable step references, sequence, roles, inputs, outputs, tools, checks and exceptions"
+  },
+  {
+    "id": "M09",
+    "title": "Add relevant work detail",
+    "part": "Part 2",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "isTrue": "workflow_scope_relevant"
+        },
+        {
+          "any": [
+            {
+              "isTrue": "step_kind_relevant"
+            },
+            {
+              "isTrue": "activity_branch_relevant"
+            }
+          ]
+        }
+      ]
+    },
+    "rules": [
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C22"
+    ],
+    "evidence": [
+      "E03",
+      "E04",
+      "E05",
+      "E09"
+    ],
+    "possibleSections": [
+      "PR.1",
+      "PR.3",
+      "SW.1",
+      "SW.2"
+    ],
+    "gapOwner": "Workflow/source owner; capable reviewer",
+    "record": "Booking, purchasing/stock, jobs/services, recurring work, customer journey, promotion, artwork or copying at relevant steps"
+  },
+  {
+    "id": "M10",
+    "title": "Link the smallest useful material",
+    "part": "Part 2",
+    "relevance": {
+      "all": [
+        {
+          "isTrue": "named_evidence_question"
+        },
+        {
+          "isTrue": "material_descriptor_needed"
+        }
+      ]
+    },
+    "rules": [
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C25",
+      "C31"
+    ],
+    "evidence": [
+      "E01",
+      "E04",
+      "E05",
+      "E06",
+      "E10"
+    ],
+    "possibleSections": [
+      "PR.1",
+      "PR.3",
+      "SW.2",
+      "CP.1"
+    ],
+    "gapOwner": "Material/information owner; copy reviewer",
+    "record": "Material, request, availability, willingness, versions, observations and per-use permission remain separate"
+  },
+  {
+    "id": "M11",
+    "title": "Check coverage and conflicts",
+    "part": "Part 2 and before each claim",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "coverage_claim_proposed"
+        },
+        {
+          "isTrue": "variation_relevant"
+        },
+        {
+          "isTrue": "gap_or_conflict_present"
+        }
+      ]
+    },
+    "rules": [
+      "C16",
+      "C18",
+      "C24",
+      "C27",
+      "C30"
+    ],
+    "evidence": [
+      "E04",
+      "E05",
+      "E10"
+    ],
+    "possibleSections": [
+      "BS.3",
+      "PR.1",
+      "PR.3",
+      "ALL.2"
+    ],
+    "gapOwner": "Source/outcome owner",
+    "record": "Normal/exception/role/site/time scope, authoritative status, missing sources and conflicts"
+  },
+  {
+    "id": "M12",
+    "title": "Compare effort and options",
+    "part": "Part 2 and Part 3",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "workflow_selected"
+        },
+        {
+          "all": [
+            {
+              "isTrue": "outcome_defined"
+            },
+            {
+              "isTrue": "options_comparison_selected"
+            }
+          ]
+        }
+      ]
+    },
+    "rules": [
+      "C23",
+      "C28",
+      "C29"
+    ],
+    "evidence": [
+      "E03",
+      "E07",
+      "E08"
+    ],
+    "possibleSections": [
+      "PR.2",
+      "SP.3"
+    ],
+    "gapOwner": "Outcome owner; financial reviewer when needed",
+    "record": "Current method, process fix, existing tool, bounded AI, defer/no change; comparable effort/cost/benefit basis"
+  },
+  {
+    "id": "M13",
+    "title": "Choose the route and boundaries",
+    "part": "Part 3",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "route_decision_proposed"
+        },
+        {
+          "isTrue": "scope_review_proposed"
+        },
+        {
+          "isTrue": "action_decision_needed"
+        }
+      ]
+    },
+    "rules": [
+      "C21",
+      "C22",
+      "C28",
+      "C29",
+      "C32"
+    ],
+    "evidence": [
+      "E03",
+      "E08",
+      "E09"
+    ],
+    "possibleSections": [
+      "SP.1",
+      "SW.1",
+      "SW.2",
+      "CP.1"
+    ],
+    "gapOwner": "Outcome owner; separate system/action authority",
+    "record": "Content review, route, progression, exact action and operational acceptance are distinct decisions"
+  },
+  {
+    "id": "M14",
+    "title": "Plan continuity and changed use",
+    "part": "Before current handling and before dependent change or reliance",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "basic_continuity_needed"
+        },
+        {
+          "isTrue": "restore_or_revocation_reliance"
+        },
+        {
+          "isTrue": "change_or_exposure_present"
+        }
+      ]
+    },
+    "rules": [
+      "C25",
+      "C26",
+      "C27"
+    ],
+    "evidence": [
+      "E03",
+      "E06",
+      "E10"
+    ],
+    "possibleSections": [
+      "SP.2",
+      "CP.2",
+      "QG.1",
+      "ALL.2"
+    ],
+    "gapOwner": "Information/system/incident owner",
+    "record": "Originals, permitted history, fallback/help, recovery scope, affected copies and re-entry decisions"
+  },
+  {
+    "id": "M15",
+    "title": "Plan learning and support",
+    "part": "Part 1 support and Part 3 plan",
+    "relevance": {
+      "isTrue": "learning_support_relevant"
+    },
+    "rules": [
+      "C07",
+      "C28",
+      "C30"
+    ],
+    "evidence": [
+      "E02",
+      "E03",
+      "E08",
+      "E12"
+    ],
+    "possibleSections": [
+      "SP.3",
+      "SW.3",
+      "QG.2"
+    ],
+    "gapOwner": "Intended user and help owner",
+    "record": "Preferences, access/language needs, help, time and later actual safe-use demonstration"
+  },
+  {
+    "id": "M16",
+    "title": "Describe a possible AI setup",
+    "part": "Part 3 requirements",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "ai_option_exploration"
+        },
+        {
+          "isTrue": "ai_route_selected"
+        }
+      ]
+    },
+    "rules": [
+      "C04",
+      "C20",
+      "C21",
+      "C22",
+      "C29",
+      "C30",
+      "C32"
+    ],
+    "evidence": [
+      "E06",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12"
+    ],
+    "possibleSections": [
+      "SP.2",
+      "CP.1",
+      "CP.2",
+      "CP.3"
+    ],
+    "gapOwner": "System/source/outcome owners; Brad for master design",
+    "record": "Future environment, boundaries, instructions, intended access and expected tests; no operational setup authority inferred"
+  },
+  {
+    "id": "M17",
+    "title": "Review answers and keep versions",
+    "part": "Across parts and return/review",
+    "relevance": {
+      "any": [
+        {
+          "isTrue": "answer_review_proposed"
+        },
+        {
+          "isTrue": "save_return_proposed"
+        },
+        {
+          "isTrue": "change_or_exposure_present"
+        }
+      ]
+    },
+    "rules": [
+      "C25",
+      "C26",
+      "C27",
+      "C30",
+      "C31",
+      "C32"
+    ],
+    "evidence": [
+      "E01",
+      "E05",
+      "E09",
+      "E10",
+      "E12"
+    ],
+    "possibleSections": [
+      "ALL.1",
+      "ALL.2",
+      "BS.3",
+      "PR.3",
+      "QG.2"
+    ],
+    "gapOwner": "Fact reviewer; information owner for copies",
+    "record": "Versioned corrections, acceptance type, delivery scope, saved copies, conflicts and impact links"
+  },
+  {
+    "id": "M18",
+    "title": "Preserve pilot competency inputs",
+    "part": "Internal background only",
+    "relevance": {
+      "literal": false
+    },
+    "rules": [
+      "C07",
+      "C30",
+      "C32"
+    ],
+    "evidence": [
+      "E02"
+    ],
+    "possibleSections": [
+      "SW.3"
+    ],
+    "gapOwner": "Brad for any separate reusable assessment scope",
+    "record": "Pilot skill self-ratings and practice answers kept as source evidence; reusable scored/applied assessment excluded under D52"
+  }
+]

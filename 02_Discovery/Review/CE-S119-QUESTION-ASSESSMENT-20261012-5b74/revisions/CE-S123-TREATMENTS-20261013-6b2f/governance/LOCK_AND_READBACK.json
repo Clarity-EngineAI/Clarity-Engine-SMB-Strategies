@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "lock": {
+    "session": "CE-S123-TREATMENTS-20261013-6b2f",
+    "pid": 60761,
+    "createdUTC": "2026-10-12T21:56:58.458670+00:00",
+    "expiresUTC": "2026-10-12T21:58:58.459008+00:00",
+    "paths": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ]
+  },
+  "lockPath": "00_Governance/.shared-record-write.lock",
+  "guard": "All four before-copies compared before first shared write; atomic replace per file, readback, own lock only released.",
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "b8c86e711407e0b371a5d1b2adb3a7b4b3bda6a26d0efa143f49a2de2f29778b",
+      "afterSha256": "83de71366dbb227151ea0319ff1c6b194244f7cfe8aa6f4af5c7ed4bdd4d4868",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "fe32b8c1d19def1ab9ae5ca1afb21d731d611fe5be7a537378fe8f71ddd91ad0",
+      "afterSha256": "5e284c08446a03044c21fa6fe808e4a1340fca240ef3cd4e211e8aac12314ed8",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "7d94abc0bcef0ead4d60cd94e2151fccc71e340a8a45a3aa7f69622d26fbaec7",
+      "afterSha256": "6466c5d50feb9bb3d948b103b68bf3657655fb57753b76d5be237f1f4e65f5c9",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "68b2a6f3ce367a187e052e7364653c84d51750c71c6258627b29f20d7562c292",
+      "afterSha256": "50a3d15c933c051f3b4587f15bd846b3a3a6d4879ff1866ac4f174570ffbfbde",
+      "readback": true
+    }
+  ],
+  "manifestVersion": "2.24",
+  "contextVersion": "1.23",
+  "decision": "D135",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-123-6b2f_REVIEW_PERMISSION_TREATMENTS.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-123-6b2f_CE-R123-TREATMENTS.md",
+  "nextTask": "Brad reviews the S123 revised wording, agreement and linked map, and records exact-version corrections or content acceptance; location and checking copy remain pending. Keep final question-design and blueprint acceptance separate.",
+  "wholeQuestionDesignAcceptance": false,
+  "blueprintAcceptance": false,
+  "implementationAuthorised": false,
+  "clientHandlingAuthorised": false,
+  "finalReadbackCorrection": {
+    "reason": "Give the new current question row its own Markdown table header without rewriting historical tables; refresh next-session index header date.",
+    "writes": [
+      {
+        "path": "00_Governance/PROJECT_MANIFEST.md",
+        "beforeSha256": "ccbd4689793ed7f04c83182d5b0e6fe008c71a7a0aab3b2e5e374efa7bbb20e7",
+        "afterSha256": "83de71366dbb227151ea0319ff1c6b194244f7cfe8aa6f4af5c7ed4bdd4d4868",
+        "readback": true
+      },
+      {
+        "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+        "beforeSha256": "6f2348caccc4463fc99e4ac943f735052bfb07b5a17d7a0bf5c41caec3bcf7f7",
+        "afterSha256": "6466c5d50feb9bb3d948b103b68bf3657655fb57753b76d5be237f1f4e65f5c9",
+        "readback": true
+      }
+    ]
+  }
+}

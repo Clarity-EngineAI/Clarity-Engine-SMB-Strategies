@@ -1,0 +1,54 @@
+{
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "Written recommendations retain eight correction subjects and distinct permission uses",
+      "pass": true,
+      "limit": "Desk review only; choices pending."
+    },
+    {
+      "check": "Review/source local links",
+      "pass": true,
+      "count": 8
+    },
+    {
+      "check": "Protected starting files outside four governed writes",
+      "pass": true,
+      "count": 2866,
+      "mismatch": []
+    },
+    {
+      "check": "Existing approval rows preserved exactly",
+      "pass": true,
+      "count": 132
+    },
+    {
+      "check": "Shared files match saved readback",
+      "pass": true,
+      "count": 4
+    },
+    {
+      "check": "Checkpoint/prompt/review paths consistent across four shared records",
+      "pass": true
+    },
+    {
+      "check": "New prose contains no em dashes",
+      "pass": true
+    },
+    {
+      "check": "No answer or acceptance manufactured",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "Written review only; no runtime, participant, rendered form or actual control test.",
+    "Neither choice has been answered; this is review preparation, not completed resolution.",
+    "Source identity is not semantic equivalence, client permission or backup."
+  ],
+  "outputReadback": {
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S121-CHOICES-20261013-c744/DECISION_REVIEW.md": "7210d48cf8ce397f9984d17817ebe7670cb2b45bd3a92901f1161d5cc94ccdb5",
+    "02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S121-CHOICES-20261013-c744/Background/DECISION_RECORD.md": "bc88f451e41465d07ee36e53a749f11420b955efd80474fca9d339351a49f140",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-121-c744_MEANING_PERMISSION_CHOICES.md": "c6a207bb44ca5db634fdc1f6fab16a214b3cf2b120ec65438f35bc6a661b20ad",
+    "00_Governance/Sessions/Prompts/2026-10-13-121-c744_CE-R121-CHOICES.md": "9ae98dcd5ed7a5ea87b2edfe71ca058247a9e6408e03b1d7edb88c93c190f7df"
+  }
+}

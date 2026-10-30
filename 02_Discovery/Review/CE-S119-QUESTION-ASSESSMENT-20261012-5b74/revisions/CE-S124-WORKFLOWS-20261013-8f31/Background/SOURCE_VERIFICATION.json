@@ -1,0 +1,226 @@
+[
+  {
+    "key": "F",
+    "path": "02_Discovery/Internal/Full_Discovery/QUESTIONS.json",
+    "expectedSha256": "bf252a8cfad1b2d47a3b96bbc5567d75ffcf3a36c9c4c0aae5c4d43919636b6b",
+    "actualSha256": "bf252a8cfad1b2d47a3b96bbc5567d75ffcf3a36c9c4c0aae5c4d43919636b6b",
+    "matches": true
+  },
+  {
+    "key": "O",
+    "path": "02_Discovery/Internal/Full_Discovery/owner-questions.json",
+    "expectedSha256": "77efa392be29194600e2af84f13bb88d42bb2df9571d4d17f703d0a942b6768e",
+    "actualSha256": "77efa392be29194600e2af84f13bb88d42bb2df9571d4d17f703d0a942b6768e",
+    "matches": true
+  },
+  {
+    "key": "T",
+    "path": "02_Discovery/Internal/Full_Discovery/staff-questions.json",
+    "expectedSha256": "78d46446e8366aadf6010cabe87578fb149268953cec628ae0d4544bb7d0c1f6",
+    "actualSha256": "78d46446e8366aadf6010cabe87578fb149268953cec628ae0d4544bb7d0c1f6",
+    "matches": true
+  },
+  {
+    "key": "B108",
+    "path": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Source/schema.json",
+    "expectedSha256": "3ece09dff582beae8051b9201882ece7346dd5dbbfd5182df969b63c532dc0f3",
+    "actualSha256": "3ece09dff582beae8051b9201882ece7346dd5dbbfd5182df969b63c532dc0f3",
+    "matches": true
+  },
+  {
+    "key": "B111",
+    "path": "02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/Background/FIELD_AUDIT.json",
+    "expectedSha256": "0e96751cb4cc21a12317fc845bf0a91a6bb25f12c8a787a4e0a3e132ea5f094e",
+    "actualSha256": "0e96751cb4cc21a12317fc845bf0a91a6bb25f12c8a787a4e0a3e132ea5f094e",
+    "matches": true
+  },
+  {
+    "key": "B112",
+    "path": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/schema.json",
+    "expectedSha256": "6dcd8dcddbcda6369cf0cb792b934ee0b4d71515e72ecc9896a40ccf0c78d153",
+    "actualSha256": "6dcd8dcddbcda6369cf0cb792b934ee0b4d71515e72ecc9896a40ccf0c78d153",
+    "matches": true
+  },
+  {
+    "key": "L112",
+    "path": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Source/linked-model.json",
+    "expectedSha256": "791bc312138c33c7b80fe42cc3ee9e62d561740a1b8fcd42ac63d723a51abc5c",
+    "actualSha256": "791bc312138c33c7b80fe42cc3ee9e62d561740a1b8fcd42ac63d723a51abc5c",
+    "matches": true
+  },
+  {
+    "key": "N106B",
+    "path": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-schema.json",
+    "expectedSha256": "65f660be88328a10e50b17252f0df72f8328fa0956b52dab1ba34261b85562ab",
+    "actualSha256": "65f660be88328a10e50b17252f0df72f8328fa0956b52dab1ba34261b85562ab",
+    "matches": true
+  },
+  {
+    "key": "N106P",
+    "path": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/boost-permission.json",
+    "expectedSha256": "b521cbb66dd816ad3a796bf56e621464a384015fbdfe9abf7d0411d28acc9281",
+    "actualSha256": "b521cbb66dd816ad3a796bf56e621464a384015fbdfe9abf7d0411d28acc9281",
+    "matches": true
+  },
+  {
+    "key": "N106A",
+    "path": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Background/QUESTION_AUDIT.json",
+    "expectedSha256": "4a4b8ccf85eb38a09a8312c828c18065bfbbca7e0f21f9c50ab74f1d0e11174b",
+    "actualSha256": "4a4b8ccf85eb38a09a8312c828c18065bfbbca7e0f21f9c50ab74f1d0e11174b",
+    "matches": true
+  },
+  {
+    "key": "OH",
+    "path": "02_Discovery/Client-facing/Owner_Discovery/START_HERE.html",
+    "expectedSha256": "db58187d8a816229a413637e3fd3ec5eb62a91e3cf20ef208ab6095490ac3cad",
+    "actualSha256": "db58187d8a816229a413637e3fd3ec5eb62a91e3cf20ef208ab6095490ac3cad",
+    "matches": true
+  },
+  {
+    "key": "TH",
+    "path": "02_Discovery/Client-facing/Staff_Discovery/START_HERE.html",
+    "expectedSha256": "6cae8db6fac5fb38a3f7081a2a59601f5c52d31aff953c7869f61bc49ca7a8a2",
+    "actualSha256": "6cae8db6fac5fb38a3f7081a2a59601f5c52d31aff953c7869f61bc49ca7a8a2",
+    "matches": true
+  },
+  {
+    "key": "FH",
+    "path": "02_Discovery/Client-facing/Full_Discovery/START_HERE.html",
+    "expectedSha256": "4b6f8679123ddd7605a98b8406d9f229fe923f6becd917817c84f811dedcad5d",
+    "actualSha256": "4b6f8679123ddd7605a98b8406d9f229fe923f6becd917817c84f811dedcad5d",
+    "matches": true
+  },
+  {
+    "key": "N106O",
+    "path": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Standard/START_HERE.html",
+    "expectedSha256": "4d9adcdf0cd84eab06c6225c69ae4a00c8c324b3eee247776a0fedf290dd5b38",
+    "actualSha256": "4d9adcdf0cd84eab06c6225c69ae4a00c8c324b3eee247776a0fedf290dd5b38",
+    "matches": true
+  },
+  {
+    "key": "N106T",
+    "path": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Forms/Staff/START_HERE.html",
+    "expectedSha256": "fb5cbfc6e8b3e841733b6963df25673fb6f323bf2bfa29911779ada2f13785d2",
+    "actualSha256": "fb5cbfc6e8b3e841733b6963df25673fb6f323bf2bfa29911779ada2f13785d2",
+    "matches": true
+  },
+  {
+    "key": "B108H",
+    "path": "02_Discovery/Review/CE-S108-BOOST-20261012-e42a/Forms/Owner_Discovery.html",
+    "expectedSha256": "ae36c15d4f5ab69805e21404dd1f3fc82ae3853544929bf7ad1e38a9d835d1f0",
+    "actualSha256": "ae36c15d4f5ab69805e21404dd1f3fc82ae3853544929bf7ad1e38a9d835d1f0",
+    "matches": true
+  },
+  {
+    "key": "B112H",
+    "path": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Forms/Owner_Discovery.html",
+    "expectedSha256": "fdf56684c9ed7eb19d50994d17ce374e87b07e1285b544f85f826466574548ae",
+    "actualSha256": "fdf56684c9ed7eb19d50994d17ce374e87b07e1285b544f85f826466574548ae",
+    "matches": true
+  },
+  {
+    "key": "A128",
+    "path": "02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/Background/AUTHORITY_RECORD.md",
+    "expectedSha256": "a99603f36897f5e791edbf2536fa55cccad781a893027423240e706bf48f8ca5",
+    "actualSha256": "a99603f36897f5e791edbf2536fa55cccad781a893027423240e706bf48f8ca5",
+    "matches": true
+  },
+  {
+    "key": "C115",
+    "path": "02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/REVIEW.md",
+    "expectedSha256": "d8aa320621867140332ab0fceb19845bcf8ddbdeb4100e1daa08c037c9bdd608",
+    "actualSha256": "d8aa320621867140332ab0fceb19845bcf8ddbdeb4100e1daa08c037c9bdd608",
+    "matches": true
+  },
+  {
+    "key": "R114",
+    "path": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/RULES_REVIEW.md",
+    "expectedSha256": "298ef934014e607a03105f9bcbab19412b838bdd8d093a67cd60359da4d28e8e",
+    "actualSha256": "298ef934014e607a03105f9bcbab19412b838bdd8d093a67cd60359da4d28e8e",
+    "matches": true
+  },
+  {
+    "key": "E114",
+    "path": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/DOCUMENT_DEPENDENCIES_REVIEW.md",
+    "expectedSha256": "fc81a640cdb484955ce389e17884c572e26184f2f3d19fd2d62bc90df8bf4360",
+    "actualSha256": "fc81a640cdb484955ce389e17884c572e26184f2f3d19fd2d62bc90df8bf4360",
+    "matches": true
+  },
+  {
+    "key": "W114",
+    "path": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SCENARIO_CHECKS.md",
+    "expectedSha256": "4a8a10c56adb630d89128beafd0879a1fa924a55209c92fa326ab429d79f3bbc",
+    "actualSha256": "4a8a10c56adb630d89128beafd0879a1fa924a55209c92fa326ab429d79f3bbc",
+    "matches": true
+  },
+  {
+    "key": "Q111",
+    "path": "02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/QUESTION_DESIGN_REVIEW.md",
+    "expectedSha256": "1bf087c4f76fc053e58f36bf6608faf5a8b4e63d7db140a700fb94b8402cb205",
+    "actualSha256": "1bf087c4f76fc053e58f36bf6608faf5a8b4e63d7db140a700fb94b8402cb205",
+    "matches": true
+  },
+  {
+    "key": "M111",
+    "path": "02_Discovery/Review/CE-S111-BOOST-GROWTH-20261012-3e91/Background/RECORD_MODEL_REVIEW.md",
+    "expectedSha256": "1dc158724208d7c9f09d1044dab58a68d8ccd1b924e48960c3ec9fbd09d9730b",
+    "actualSha256": "1dc158724208d7c9f09d1044dab58a68d8ccd1b924e48960c3ec9fbd09d9730b",
+    "matches": true
+  },
+  {
+    "key": "I112",
+    "path": "02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/Background/IMPLEMENTATION_RECORD.md",
+    "expectedSha256": "558aee11945c6f00f85c3c8ebec9e6ba899d21b4d253a5e10e33c5be26314323",
+    "actualSha256": "558aee11945c6f00f85c3c8ebec9e6ba899d21b4d253a5e10e33c5be26314323",
+    "matches": true
+  },
+  {
+    "key": "N106",
+    "path": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/REVIEW.md",
+    "expectedSha256": "2bc82f1d963af2f24abd5da026cf5ed2111fa2ac281e9cceecc61359f89b44a7",
+    "actualSha256": "2bc82f1d963af2f24abd5da026cf5ed2111fa2ac281e9cceecc61359f89b44a7",
+    "matches": true
+  },
+  {
+    "key": "NP106",
+    "path": "02_Discovery/Review/CE-S106-NAME-OPTIONS-20261012-c84d/Source/BUILDER_CORRECTIONS.patch",
+    "expectedSha256": "46e212c6101e5375fbec93c45002193191506d5ee0c5e62951427bb77f602817",
+    "actualSha256": "46e212c6101e5375fbec93c45002193191506d5ee0c5e62951427bb77f602817",
+    "matches": true
+  },
+  {
+    "key": "D004",
+    "path": "02_Discovery/CE-004_DISCOVERY_BASELINE.md",
+    "expectedSha256": "35bc8152ef3226b653a51008095d9d277f69e35f973a6e5dccfe45ae34a638a0",
+    "actualSha256": "35bc8152ef3226b653a51008095d9d277f69e35f973a6e5dccfe45ae34a638a0",
+    "matches": true
+  },
+  {
+    "key": "S004",
+    "path": "03_Security/CE-004_SECURITY_BASELINE.md",
+    "expectedSha256": "6d503d1014862f6565c3c4e20ec514ef1dc042c99723ee59153ad7d96f214b05",
+    "actualSha256": "6d503d1014862f6565c3c4e20ec514ef1dc042c99723ee59153ad7d96f214b05",
+    "matches": true
+  },
+  {
+    "key": "STR112",
+    "path": "02_Discovery/Review/CE-S112-DISCOVERY-20261012-9c27/STRATEGY_REVIEW.md",
+    "expectedSha256": "9e345127a5f4990113a73688fca8da661cffeef41156bcceabea7e513a693a87",
+    "actualSha256": "9e345127a5f4990113a73688fca8da661cffeef41156bcceabea7e513a693a87",
+    "matches": true
+  },
+  {
+    "key": "S113",
+    "path": "02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/Background/SOURCE_REGISTER.md",
+    "expectedSha256": "ddf60ea4975d51f65b632e52af0d7796ff8d7921bebbb7ec7a9f27f7a0ea9742",
+    "actualSha256": "ddf60ea4975d51f65b632e52af0d7796ff8d7921bebbb7ec7a9f27f7a0ea9742",
+    "matches": true
+  },
+  {
+    "key": "S114",
+    "path": "02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/Background/SOURCE_REGISTER.md",
+    "expectedSha256": "41cfeb67d2aabc9b6e616cf0471eac821f89e76cb7fd41a2c4a2c22d2fed90d9",
+    "actualSha256": "41cfeb67d2aabc9b6e616cf0471eac821f89e76cb7fd41a2c4a2c22d2fed90d9",
+    "matches": true
+  }
+]

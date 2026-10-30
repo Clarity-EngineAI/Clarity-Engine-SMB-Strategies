@@ -1,0 +1,183 @@
+{
+  "session": "CE-S144-PERMISSIONS-20261014-9c2f",
+  "date": "2026-10-14 Pacific/Auckland",
+  "method": "Unmodified current application; temporary invented records; ephemeral loopback service; policy simulation in memory reset in finally; no original runtime API or client records",
+  "checks": [
+    {
+      "check": "Save neutral source terms",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Save neutral source with current agreement",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Create scoped staff assignment",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Create scoped owner assignment",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "staff accepts current terms and saves own record",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "staff sees selected context without private source answer",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "owner accepts current terms and saves own record",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "owner sees selected context without private source answer",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Assigned owner workflow copy present",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Permitted respondent return available",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Changed source terms make source agreement stale",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "/api/report holds on stale source agreement",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "/api/findings holds on stale source agreement",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "/api/diagram holds on stale source agreement",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "staff /api/session still exposes frozen context on stale source agreement",
+      "result": "PASS",
+      "kind": "gap reproduced"
+    },
+    {
+      "check": "staff /api/record still exposes frozen context on stale source agreement",
+      "result": "PASS",
+      "kind": "gap reproduced"
+    },
+    {
+      "check": "owner /api/session still exposes frozen context on stale source agreement",
+      "result": "PASS",
+      "kind": "gap reproduced"
+    },
+    {
+      "check": "Owner /api/session still exposes copied workflow on stale source agreement",
+      "result": "PASS",
+      "kind": "gap reproduced"
+    },
+    {
+      "check": "owner /api/record still exposes frozen context on stale source agreement",
+      "result": "PASS",
+      "kind": "gap reproduced"
+    },
+    {
+      "check": "Owner /api/record still exposes copied workflow on stale source agreement",
+      "result": "PASS",
+      "kind": "gap reproduced"
+    },
+    {
+      "check": "Staff save response also exposes frozen context on stale source agreement",
+      "result": "PASS",
+      "kind": "gap reproduced"
+    },
+    {
+      "check": "Source can accept changed terms",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Source report works after current re-agreement",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Policy simulation invalidates respondent agreement",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Return still exposes respondent statement on stale agreement",
+      "result": "PASS",
+      "kind": "gap reproduced"
+    },
+    {
+      "check": "Respondent can accept assignment terms containing restrictions",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Return ignores assignment-term restriction despite current agreement",
+      "result": "PASS",
+      "kind": "gap reproduced"
+    },
+    {
+      "check": "Respondent can withdraw sharing",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Withdrawal holds return with no statement content",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Source can withdraw sharing",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "staff source withdrawal hides context and copied workflows",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "owner source withdrawal hides context and copied workflows",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "Revocation rejects existing assigned session",
+      "result": "PASS",
+      "kind": "existing control"
+    },
+    {
+      "check": "103 protected application, evidence and runtime files unchanged",
+      "result": "PASS",
+      "kind": "existing control"
+    }
+  ],
+  "protected_files": 103,
+  "limitations": [
+    "Evidence assertions reproduce failures; PASS is not a successful fix",
+    "No application code changed; proposed fix tests remain unrun",
+    "No browser, participant, accessibility or actual client-handling check"
+  ]
+}
