@@ -1,0 +1,128 @@
+{
+  "task": "CE-S252-EDITORIAL-SPEC-20261025-c6d9",
+  "source_fingerprints": [
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/build_sample.mjs",
+      "expected": "a5be92451170ce2af556e8b311903fa71624936de02f1d67bf572b55dc9bfb61",
+      "actual": "a5be92451170ce2af556e8b311903fa71624936de02f1d67bf572b55dc9bfb61"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/sample.css",
+      "expected": "8816522143853321db430ce100493b90e9417c00619efc483a06ab3005a6c21f",
+      "actual": "8816522143853321db430ce100493b90e9417c00619efc483a06ab3005a6c21f"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/flowchart_fragment.html",
+      "expected": "c1d0508fd9e53c4dae228867d1579f097b915edcfa100810ee284b5e3ce5b07c",
+      "actual": "c1d0508fd9e53c4dae228867d1579f097b915edcfa100810ee284b5e3ce5b07c"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/check-flow.html",
+      "expected": "6d33826b28e646980b3cb0c1ec5599767ad7cddf6d8b6ff6d15e70e37b627429",
+      "actual": "6d33826b28e646980b3cb0c1ec5599767ad7cddf6d8b6ff6d15e70e37b627429"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/render_sample.mjs",
+      "expected": "4934ebc68608a3c24811aee87a68a04df6c733d307b49f5c51d53d4864f51fde",
+      "actual": "4934ebc68608a3c24811aee87a68a04df6c733d307b49f5c51d53d4864f51fde"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/render_visual_pdf.py",
+      "expected": "45a40a7b38d8105970cf5d048a6601073f095dbd22d72829ee57e51599dceaf4",
+      "actual": "45a40a7b38d8105970cf5d048a6601073f095dbd22d72829ee57e51599dceaf4"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/check_sample.mjs",
+      "expected": "b2412a3abaf03b281f2b7235c8ec443a885229587216c30c535c087961dce791",
+      "actual": "b2412a3abaf03b281f2b7235c8ec443a885229587216c30c535c087961dce791"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/neutral-harbour.json",
+      "expected": "b36283e3ff3c12038ca34f49d551781c315c28e280b2278792c17b1d6588fb86",
+      "actual": "b36283e3ff3c12038ca34f49d551781c315c28e280b2278792c17b1d6588fb86"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/neutral-kowhai.json",
+      "expected": "d516cbac7637145e8d0cb31242f71530d4b4fe60c997a9f429032d7b0b271805",
+      "actual": "d516cbac7637145e8d0cb31242f71530d4b4fe60c997a9f429032d7b0b271805"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/mockup-harbour.html",
+      "expected": "de002b938a5ec80500e7cc92c521abe67debc722b992389cf4e5609f69dd6682",
+      "actual": "de002b938a5ec80500e7cc92c521abe67debc722b992389cf4e5609f69dd6682"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/mockup-kowhai.html",
+      "expected": "ba8ff0eba4524c05e3252c99256f1b0ab9768019ca6b5b71c5512a002dde4a20",
+      "actual": "ba8ff0eba4524c05e3252c99256f1b0ab9768019ca6b5b71c5512a002dde4a20"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/BACKGROUND.md",
+      "expected": "ec1d9d857d08b4c5ce47687d55a74dc92ece84d2cc677f1e805beecc4fc86dc3",
+      "actual": "ec1d9d857d08b4c5ce47687d55a74dc92ece84d2cc677f1e805beecc4fc86dc3"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/CHECKS.json",
+      "expected": "95e98b60c2d2d46352f86247147d769aaac3928e17c73ee795b03e0f9fb82502",
+      "actual": "95e98b60c2d2d46352f86247147d769aaac3928e17c73ee795b03e0f9fb82502"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/ELEMENT_COVERAGE.md",
+      "expected": "a2713e9da815618aeb04b72666d5d303a6c21fc36aeebbb35786031becdb29cd",
+      "actual": "a2713e9da815618aeb04b72666d5d303a6c21fc36aeebbb35786031becdb29cd"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/EDITORIAL_CHECKS.json",
+      "expected": "804057bdef5563a4df128bf9dbc4badabd394d4ef94ccd7ae3f083520a892cf6",
+      "actual": "804057bdef5563a4df128bf9dbc4badabd394d4ef94ccd7ae3f083520a892cf6"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/RENDER_CHECK.json",
+      "expected": "647312da1f81980ae4150e33aba3c4d49ebf1474b30fcbe7ce05094c4bd92ee2",
+      "actual": "647312da1f81980ae4150e33aba3c4d49ebf1474b30fcbe7ce05094c4bd92ee2"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/PDF_CHECKS.json",
+      "expected": "bddf8ad76ba18ca066c4a45c2e301e32980af46b12702d4bced0c21af75dcc9a",
+      "actual": "bddf8ad76ba18ca066c4a45c2e301e32980af46b12702d4bced0c21af75dcc9a"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/APPROVAL_RECORD.md",
+      "expected": "b765863c8ff5467989e6aed1e95729d8cac4e19fdc36a1c2e37c760ea4646362",
+      "actual": "b765863c8ff5467989e6aed1e95729d8cac4e19fdc36a1c2e37c760ea4646362"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/EDITORIAL_CORRECTION.md",
+      "expected": "d2668e8e01e10076b60659a676fb31d6f5b5098b72ad5905b96b84c2e2c08872",
+      "actual": "d2668e8e01e10076b60659a676fb31d6f5b5098b72ad5905b96b84c2e2c08872"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/SOURCE_CHECK.json",
+      "expected": "e1a6bb5dd42c7cedb38d9efddc01ff9db0aa6466feb57cc9d5f02a55cbd49a51",
+      "actual": "e1a6bb5dd42c7cedb38d9efddc01ff9db0aa6466feb57cc9d5f02a55cbd49a51"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/SAVE_RECEIPT.md",
+      "expected": "88eafbdb9605188ccbc1f550ca61fca622bb53b5db9a276ac62d131779673cd5",
+      "actual": "88eafbdb9605188ccbc1f550ca61fca622bb53b5db9a276ac62d131779673cd5"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/REMOTE_VERIFICATION.json",
+      "expected": "f0f54684ab4ff54cdbdbdd08381cc46634f465e085af9cedb47b63ddeacce2e1",
+      "actual": "f0f54684ab4ff54cdbdbdd08381cc46634f465e085af9cedb47b63ddeacce2e1"
+    }
+  ],
+  "all_match": true,
+  "approved_collection_before": {
+    "Approved_Library/Editorial_Design_v1.0/04_Workbook_Worked_Example.png": "558ef26f5baad6e4426c86e193d7c6a7f02ab2fa72417dacf228576ee437b6c6",
+    "Approved_Library/Editorial_Design_v1.0/SOURCE_REFERENCES.json": "9d50b74709677c97ea2affc9f3835a3770fe76c73fa258702492dc71b45f264f",
+    "Approved_Library/Editorial_Design_v1.0/DESIGN_DIRECTION.md": "642ef9a1baff60541d3abbb395b38c93aa574993e0ab9e9340fe0d471cef696d",
+    "Approved_Library/Editorial_Design_v1.0/01_Newsletter.png": "23f2799bb7969cead60e00439a386c81bca86f4e56365f0ffbcd0564c4b012eb",
+    "Approved_Library/Editorial_Design_v1.0/02_Guide_Quick_Reference.png": "026e2abe03aae8728a91bf1cb2215dca894430ce976df5cba55a60fa62197484",
+    "Approved_Library/Editorial_Design_v1.0/README.md": "a9586d74074224de9e24688d75539a71bc087710437ee748ba7dc5cb36d95e11",
+    "Approved_Library/Editorial_Design_v1.0/03_Guide_Flowchart.png": "9c51d68626df085ae08ca66652e6a6b809b55020662c16d8e26abf0a376fe637",
+    "Approved_Library/Editorial_Design_v1.0/05_Workbook_Exercise.png": "b3263d50f5b664d28459997e09c4c7f68aac68319d3ccfe60a629dcfbde0779e",
+    "Approved_Library/Editorial_Design_v1.0/FILE_MANIFEST.json": "4b11485394f7e88d719f92c82675b35b1fb5b66bc1f0bb4b1ee48693e404eace",
+    "Approved_Library/Editorial_Design_v1.0/Clarity_Engine_Editorial_Design_Reference_v1.0.pdf": "3ab42cf827cec97e3e0c6335cc99a164a58cc32f814ae63e61d23ee62767690c"
+  }
+}

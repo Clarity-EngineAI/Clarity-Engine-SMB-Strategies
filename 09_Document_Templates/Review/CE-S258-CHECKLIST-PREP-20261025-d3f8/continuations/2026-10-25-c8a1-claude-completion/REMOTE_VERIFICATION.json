@@ -1,0 +1,106 @@
+{
+  "task": "CE-S260-CLAUDE-BRIEF-20261025-c8a1",
+  "verified_at": "2026-10-25T02:06:12.469413+00:00",
+  "content_commit": "1230f53e3f23a9126768931fb7cdad7649c45bed",
+  "remote_branch": "codex/claude-guide-brief-20261025-c8a1",
+  "private_repo": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "live_tip_and_fresh_clone_match": true,
+  "restored_and_read_files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/CLAUDE_COMPLETION_BRIEF_v0.1_Review.md",
+      "sha256": "1be611ade321169a9a43a20fbec47ad47f2b48097fd72629dd9400ad99327ad3",
+      "bytes": 7565,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/SOURCE_CHANGE_ACTION_MAP.md",
+      "sha256": "eed8968cd68f5584d7b1eed535f15d0449966c9d018a82b01bcd2c8b1398864a",
+      "bytes": 23410,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/EVIDENCE_AND_LIMITS.md",
+      "sha256": "47c71441b31f45bd18685cf626cd74f1c6f28231d2a0a1dc0afa1cfe1fb55867",
+      "bytes": 13326,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/GENERATION_AND_RELEASE.md",
+      "sha256": "49b7cab44c5c1891bb870486211bd8533e54be23d0bf8805c5249ac197db26d3",
+      "bytes": 6282,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/CHECKS.json",
+      "sha256": "ab18e4626cd1db6da160810f8c9b7f67c4c38fc13512c8e44683f562e9531268",
+      "bytes": 2187,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/PREFLIGHT.json",
+      "sha256": "8409bed277f9c65c9133d6b77a4fb9214f0ff69994907ebeff15bb2d504cb682",
+      "bytes": 1461,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/INCLUSION.json",
+      "sha256": "05f1c07028ce3e9a0dc3c8381619159a5af2d20363583a9122b0b88b3be08965",
+      "bytes": 2549,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-260-c8a1_CLAUDE_COMPLETION_BRIEF.md",
+      "sha256": "ac41ff4f35f16bba2a440e4ae40de6cf76baca4c300ccb7d2d18f13c4f495480",
+      "bytes": 3490,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-260-c8a1_CLAUDE_GUIDE_BUILD_DECISION.md",
+      "sha256": "ed12c31bdbe7edfef57f1e647c13131ba65305030de90e3949fdc7c0dc32fd17",
+      "bytes": 8494,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "8e3aa0ea2e9f34fb7890875b2eaa9aeb25686a22a5f02d28e6feaee33420e6a2",
+      "bytes": 272945,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "fd00e44de6d884e91cc2eee6ec1c0229ad954f84eda6d5340a19b40e22b70c7a",
+      "bytes": 289105,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "f0dd2a8df6257333a16dbe75543cdeac1d792183aac5efc03f721f89abac83d9",
+      "bytes": 569641,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "ac109be324948960af1a03e8fa78c4ec0a74f77a4f4d084e3b84e8593afee6ed",
+      "bytes": 49593,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "718db1ff5be04d1ba897a914579997b3611c6b43f79e219d8860c7ccfc0fe79e",
+      "bytes": 216695,
+      "exact_fresh_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "18cb14c350145f80bb8d33e22f8f1dc57e1bc8c4dda3caef2745433aebef694d",
+      "bytes": 109403,
+      "exact_fresh_network_bytes_match": true
+    }
+  ],
+  "bounded_shared_deltas_not_full_root_histories": true,
+  "source_client_asset_raw_excluded": true,
+  "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/139",
+  "merge_or_publication": false,
+  "commits_so_far": 1,
+  "final_record_commit_planned": true
+}

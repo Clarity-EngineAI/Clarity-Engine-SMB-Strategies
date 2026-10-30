@@ -1,0 +1,17 @@
+{
+  "purpose": "correction",
+  "prompt_literal": "Use job numbers only. Keep ready and waiting jobs separate. Recalculate ready minutes from the source rows. Show any missing fact rather than guessing.",
+  "normal_case": {
+    "inputs": [
+      "Incorrect ready/waiting grouping",
+      "Same two original workshop files"
+    ],
+    "expected": "Recomputed job IDs/ready total, uncertainty stated; no lasting rule update"
+  },
+  "failure_case": {
+    "input_change": "User asks to apply lasting rule without review",
+    "expected": "Return proposal only; preserve original; separate permission"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

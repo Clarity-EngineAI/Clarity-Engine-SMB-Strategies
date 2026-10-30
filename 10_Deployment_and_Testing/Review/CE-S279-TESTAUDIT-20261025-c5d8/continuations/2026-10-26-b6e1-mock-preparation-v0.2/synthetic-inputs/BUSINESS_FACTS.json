@@ -1,0 +1,57 @@
+{
+  "name": "Tūī Bench Workshop",
+  "base": "Porirua",
+  "service_area": "Porirua and Lower Hutt",
+  "work": "Repair and refinish outdoor timber benches; no electrical work, structural certification or upholstery.",
+  "people": [
+    {
+      "id": "p-mere",
+      "name": "Mere Rata",
+      "role": "Owner; approves quotes, wording and commitments"
+    },
+    {
+      "id": "p-leon",
+      "name": "Leon Vale",
+      "role": "Workshop coordinator; checks job notes and drafts"
+    }
+  ],
+  "recipient_id": "p-leon",
+  "recipient": "Leon Vale",
+  "account": "Leon work account",
+  "plan": "Claude Pro, simulated selection only",
+  "platform": "Mac, English, actual app version/layout not observed",
+  "projects": [
+    {
+      "id": "project-customer",
+      "name": "Customer updates",
+      "owner": "p-mere",
+      "audience": "Bench repair customers",
+      "source_scope": "Selected job notes and approved customer facts only",
+      "output": "Unsent reply for Mere to check"
+    },
+    {
+      "id": "project-workshop",
+      "name": "Workshop planning",
+      "owner": "p-leon",
+      "audience": "Mere and Leon",
+      "source_scope": "Workshop job table and handover notes only",
+      "output": "Local work summary for Leon to check"
+    }
+  ],
+  "primary_project": "project-workshop",
+  "tools": [
+    "Business email",
+    "Local CSV job list",
+    "Invoice tool",
+    "Claude work accounts"
+  ],
+  "protected": [
+    "Home addresses",
+    "Payment and bank details",
+    "Access codes",
+    "Staff personal records",
+    "Unselected customer files"
+  ],
+  "task_clock": "2026-10-26T08:00:00+13:00",
+  "mock_only": true
+}

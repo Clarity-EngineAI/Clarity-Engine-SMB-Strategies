@@ -1,0 +1,30 @@
+{
+  "task": "CE-S279-TESTAUDIT-20261025-c5d8",
+  "date_nz": "2026-10-25",
+  "check_scope": "Prompt/readback/coverage/navigation only",
+  "checks": {
+    "20_requirements_mapped": true,
+    "named_prompt_source_paths_exist": true,
+    "other_owner_lock_respected": true,
+    "fresh_S278_approval_and_updates_preserved": true,
+    "S276_plan_preserved": true,
+    "no_execution_or_master_acceptance_claim": true,
+    "all_new_paths_exist": true,
+    "new_markdown_links_root_and_save_checkout_pass": true,
+    "source_plan_v01_matches_verified_prior_remote": true,
+    "preserved_all_fresh_shared_content": true,
+    "new_copy_no_em_dash": true
+  },
+  "not_run": [
+    "forensic plan/implementation examination",
+    "synthetic corpus/asset generation",
+    "form completion/transfer",
+    "voice/brand/instruction generation",
+    "guide rendering and participant trial"
+  ],
+  "versions": {
+    "manifest": "3.99",
+    "context": "2.96",
+    "scope": "0.17"
+  }
+}

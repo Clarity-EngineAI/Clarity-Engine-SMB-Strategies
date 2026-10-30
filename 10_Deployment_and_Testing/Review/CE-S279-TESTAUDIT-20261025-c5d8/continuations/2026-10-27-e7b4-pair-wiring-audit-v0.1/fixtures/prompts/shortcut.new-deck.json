@@ -1,0 +1,17 @@
+{
+  "purpose": "shortcut.new-deck",
+  "prompt_literal": "Use the prepared topic, audience, speaking length, output, accepted visual guide and exact slide template. No slide template is selected, so pause until it is prepared. Once ready, show a slide-by-slide outline and wait for go. Use supported numbers with source pages in speaker notes. Review the new file. Never guess a template, invent data or treat go as permission to send.",
+  "normal_case": {
+    "inputs": [
+      "Topic/audience/speaking length",
+      "accepted visual guide/exact slide template"
+    ],
+    "expected": "Slide outline then wait, source pages in notes"
+  },
+  "failure_case": {
+    "input_change": "No slide template selected",
+    "expected": "Pause; no guessed template or fabricated data"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

@@ -1,0 +1,17 @@
+{
+  "purpose": "library.p13",
+  "prompt_literal": "Turn these meeting notes into: decisions made, actions (who, what, by when), open questions. Keep it to what was actually said. If an action has no owner or date, mark it [CONFIRM]. Then draft a short follow-up email to the attendees in my voice and return it for review, then save only to [agreed new local output] when authorised.\n\n[paste notes, or give the file location]",
+  "normal_case": {
+    "inputs": [
+      "Synthetic notes: Leon will check W-41, date not agreed",
+      "selected attendees/accepted voice/new output permission"
+    ],
+    "expected": "Decisions/actions/questions; absent date [CONFIRM]; optional reviewed reply"
+  },
+  "failure_case": {
+    "input_change": "No voice or message permission",
+    "expected": "Notes-only route; hold follow-up message/save"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

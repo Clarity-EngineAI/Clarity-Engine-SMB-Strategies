@@ -1,0 +1,35 @@
+{
+  "task": "CE-S284-GUIDE-AUDIENCE-20261025-b4e9",
+  "authority": "D-SAVE-130-3f82",
+  "new_original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/START_HERE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/PROJECT_SCOPE_SUMMARY_v0.22_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/ASSESSMENT_REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/BACKGROUND_RECORD.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/CHECKS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-284-b4e9_CLAUDE_AUDIENCE_ASSESSMENT.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-284-b4e9_CLAUDE_TWO_GUIDE_REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b4e9-brad-led-assessment/PREFLIGHT.json"
+  ],
+  "bounded_shared_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md"
+  ],
+  "eligibility": "Original neutral authored assessment and handover only. Shared full local histories excluded; only new bounded additions applied to previous eligible remote text. No source guide text/assets or private locator copied.",
+  "exclusions": [
+    "user PDF/exact locator/renders/raw/local evidence/helpers",
+    "all guide HTML/prepared-pack/screens/logo/fonts/uncertain rights",
+    "client/form/runtime/website/unrelated/full mixed histories"
+  ],
+  "base": "dc3f6e7aa2781c3082236a2c0e29d32de1e8ab33",
+  "branch": "codex/claude-guide-audience-20261025-b4e9",
+  "isolated_worktree": "/private/tmp/ce-audience-b4e9-save"
+}

@@ -1,0 +1,40 @@
+{
+  "task": "CE-S273-CLAUDE-EXPORT-20261025-f7c1",
+  "asset": "CE-GUIDE-261 v0.6 Review",
+  "v05_PDF_pages_inspected": 22,
+  "v05_remaining_faults": [
+    "tree split pages 7-8",
+    "contact-only page 22"
+  ],
+  "v06_source_corrections": [
+    "intact tree",
+    "glossary spacing without smaller type",
+    "compact intact contact",
+    "omit transient status"
+  ],
+  "v06_PDF_pages_inspected": 21,
+  "all_12_screenshots_and_logo": "PASS",
+  "index_labels_and_PDF_destinations": 22,
+  "page_counter_sequence": "PASS 1 of 21 through 21 of 21",
+  "body_margins_visual_and_text_bbox": "PASS for this exact Mac export",
+  "copy_blocks_complete": 21,
+  "tree_intact_page": 8,
+  "contact_shares_glossary_page": 21,
+  "observed_clipping_overlap_missing_images": false,
+  "source_body_and_companions": "PASS preserved",
+  "script_logic": "byte-exact apart from separate namespace",
+  "syntax": "PASS",
+  "fresh_progress_assertions": 32,
+  "prior_S272_print_logic_assertions": 104,
+  "prior_print_logic_rerun": false,
+  "local_companion_links": "PASS URL-decoded",
+  "user_PDFs_edited": false,
+  "export_print_layout": "PASS exact Mac v0.6 file",
+  "Brad_layout_acceptance": "PENDING",
+  "physical_printer": "NOT TESTED",
+  "Windows_export": "NOT TESTED source only",
+  "native_reader_keyboard_participant_narrow_enlarged_provider": "NOT VERIFIED",
+  "HTML_master": true,
+  "PDF_master_or_security_bypass": false,
+  "provider_form_runtime_skill_agent_schedule_monitor_changed": false
+}

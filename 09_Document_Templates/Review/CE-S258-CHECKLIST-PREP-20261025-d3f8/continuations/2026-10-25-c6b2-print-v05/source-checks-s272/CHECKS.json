@@ -1,0 +1,33 @@
+{
+  "task": "CE-S272-CLAUDE-PRINT-20261025-e9a1",
+  "state": "v0.5 Review; source complete, new export verification pending",
+  "old_PDF": {
+    "fingerprint_unchanged": true,
+    "pages": 21,
+    "screenshots_in_image_inventory": 0,
+    "logo_images": 1,
+    "visually_inspected_pages": [
+      1,
+      2,
+      6,
+      13
+    ],
+    "inspection_scope": "bounded diagnosis, not full old-output approval"
+  },
+  "syntax": "PASS",
+  "print_logic_assertions": 104,
+  "progress_storage_assertions": 32,
+  "original_files_unchanged": 30,
+  "byte_exact_companions": 28,
+  "normalised_body_exact_to_v04": true,
+  "sections": 22,
+  "copy_blocks": 21,
+  "additional_tree_pre": 1,
+  "ending_controls": 10,
+  "PNG_CRC_checks": "PASS",
+  "new_export": "PENDING user supplied path",
+  "print_ready": false,
+  "browser_policy_bypass": false,
+  "provider_form_account_changes": false,
+  "skill_agent_schedule_monitoring": false
+}

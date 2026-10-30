@@ -1,0 +1,20 @@
+{
+  "task": "CE-S265-CLAUDE-HANDOVER-20261025-d9c7",
+  "checked_at": "2026-10-25T03:40:23.177556+00:00",
+  "lock_owner": "CE-S265-CLAUDE-HANDOVER-20261025-d9c7",
+  "sole_saver_writer": true,
+  "former_lock": "S264 respected until released",
+  "root_branch": "main",
+  "root_head": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "root_index_sha256": "c84e152f779319190bb8c831abc043235b0b090974e8e4cd7b380d6a7595d59c",
+  "private_repo": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "visibility": "PRIVATE",
+  "account": "Clarity-EngineAI",
+  "base_branch": "codex/instructions-scope-skills-20261025-f8b2",
+  "base_commit": "641dfa380475302d4f72ca36f539ebfee89e9298",
+  "new_branch": "codex/claude-guide-handover-20261025-d9c7",
+  "custom_hooks": [],
+  "remote_hooks": [],
+  "workflows": [],
+  "settings_or_permissions_changed": false
+}

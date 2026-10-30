@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "lock": "/Users/admin/Developer/____Clarity Engine Business Setup/.git/ce-machine-governance.lock",
+  "method": "exclusive flock plus compare-before-write and readback; cannot prevent all writers",
+  "manifestVersion": "2.29",
+  "contextVersion": "1.27",
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "10e2ba885b1e878c6801b862861f8d81e72de1583d5a12392e737f1b2367f14f",
+      "afterSha256": "0f74d5a1ae48819e23e9463fc952c4868c1665c4abeee35f228f775d2045a393",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "067dd996f4efea216453c42057653b38e56b8261db3184bbae6b3cd002a1cee8",
+      "afterSha256": "cd8880d941a46fefb4807a2a6b4f9a92a651d68eed23ed683feae5ce16cd02e4",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "cdd8b4b2d1bd0a6f53513ff4de1d307e86cab44731a63a83f08ba12e082e89bd",
+      "afterSha256": "0bce945050370f04c97ace7dcb885bc61fd5f7d5e0394367c08cf3c025e722a6",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "5f0f520b77af0ec5bddb3f02d224c7b53f2fbdebdb973e353c2f9605b4cda06b",
+      "afterSha256": "46618f0f310318db68e3b6b2708ef4f68c804a66ab2e952b9db51a21ce3597a5",
+      "readback": true
+    }
+  ],
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-13-127-8f4c_CONTEXT_MODE_TRIAL.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-13-127-8f4c_CE-R127-CONTEXT.md"
+}

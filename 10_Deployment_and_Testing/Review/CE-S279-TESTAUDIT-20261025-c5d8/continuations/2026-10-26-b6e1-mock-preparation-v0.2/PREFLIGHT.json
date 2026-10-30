@@ -1,0 +1,29 @@
+{
+  "task": "CE-S292-MOCKPREP-20261026-b6e1",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "account": "Clarity-EngineAI",
+  "has_pages": false,
+  "workflows": 0,
+  "webhooks": 0,
+  "local_active_hooks": "None; sample files only; no custom hooksPath",
+  "root_branch": "main unchanged",
+  "base_branch": "codex/guide-review-mock-readiness-20261026-a4d8",
+  "base_commit": "c57d25b07ffb429c3d923551337258d2d16424fc",
+  "save_branch": "codex/claude-mock-preparation-20261026-b6e1",
+  "isolated_index": true,
+  "lock": "Exclusive owned CE-S292-MOCKPREP-20261026-b6e1",
+  "shared_preedit_remote_hashes": {
+    "00_Governance/PROJECT_MANIFEST.md": "ab4cd62a5e641cfb41cce2d9c008c137b12781a4790aa4962f2c0ff28e21630a",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "7dab44acf4a2427e0242641dc7ff3e8b72c33284a7739e90b796bacf4b8ea454",
+    "00_Governance/NEXT_SESSION.md": "4564367670ee7a57d35cf253d0af3f3f7f615ed3268b743f5bef17520222ab8f",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md": "e45dc8c49e899bdc5c1305fa685b37c2d993f8cfe9742f265c209ca2814586f8",
+    "00_Governance/SAVING_STATUS.md": "17e5f1b884029e3e16fc92d3be81af8bc4922f92983a9d19bfc0e345e00213b3",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md": "0eb54eb7eafe583fb58c8b80375703aed7b88475a8ad66f66bfd08f074a2ec74",
+    "USER_GUIDE.md": "8a21fa3314b3028ca104ceb9765e8650e5cc00386b997f4e97cc14fd5fd54584",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": "3f349adcf6c7ecb3ba4a3988633c05a77c182370bf800dc973016ea2a4ec00be",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "d1ecd721c9511fa0686685aae8ddade1813343d0dfdb73c1c30b15d3634403d0"
+  },
+  "review": "New original neutral prose/aggregate checks; bounded shared additions on existing verified neutral remote history. Entire local mixed history not copied. Actual data/assets/derived materials excluded.",
+  "sequence": "One content commit and one receipt/verification commit. No merge."
+}

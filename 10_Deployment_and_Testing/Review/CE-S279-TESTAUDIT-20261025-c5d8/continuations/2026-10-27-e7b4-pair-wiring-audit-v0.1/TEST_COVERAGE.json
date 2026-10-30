@@ -1,0 +1,3924 @@
+{
+  "task": "CE-S296-WIRINGAUDIT-20261027-f9a2",
+  "date": "2026-10-27 Pacific/Auckland",
+  "status": "Available audit COMPLETE; dependent/behaviour/UI checks incomplete",
+  "statuses": {
+    "PASS": 136,
+    "BLOCKED": 35,
+    "FAIL": 17,
+    "NOT RUN": 113
+  },
+  "case_count": 301,
+  "count_note": "Cases mix source assertions, oracle checks, route fixtures and unavailable checks. Not a completion percentage. Existing suites counted as two aggregates; 39 individual tests separately reported.",
+  "existing_suites": {
+    "tests": 39,
+    "passed": 38,
+    "failed": 1,
+    "failure": "Missing Pillow PNG converter in /opt/homebrew Python 3.14"
+  },
+  "cases": [
+    {
+      "id": "html.ids.Instruction_companions_v0.1_Review.html",
+      "expected": "Every ID is unique",
+      "actual": 9,
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.navigation.Instruction_companions_v0.1_Review.html",
+      "expected": "All local destinations and fragments exist",
+      "actual": [],
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.no-widget.Instruction_companions_v0.1_Review.html",
+      "expected": "No script, persistence, checkbox or imaginary clickable copy controls",
+      "actual": {
+        "script": 0,
+        "input": 0,
+        "button": 0
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.structure.Instruction_companions_v0.1_Review.html",
+      "expected": "Language, viewport, one h1, skip link and keyboard reachable copy blocks",
+      "actual": {
+        "h1": 1,
+        "pres": [
+          "account-copy",
+          "workshop-copy",
+          "customer-copy"
+        ]
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.ids.Client_Claude_reference_v0.1_Review.html",
+      "expected": "Every ID is unique",
+      "actual": 49,
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.navigation.Client_Claude_reference_v0.1_Review.html",
+      "expected": "All local destinations and fragments exist",
+      "actual": [],
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.no-widget.Client_Claude_reference_v0.1_Review.html",
+      "expected": "No script, persistence, checkbox or imaginary clickable copy controls",
+      "actual": {
+        "script": 0,
+        "input": 0,
+        "button": 0
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.structure.Client_Claude_reference_v0.1_Review.html",
+      "expected": "Language, viewport, one h1, skip link and keyboard reachable copy blocks",
+      "actual": {
+        "h1": 1,
+        "pres": [
+          "first-task-copy",
+          "correction",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16",
+          "p17",
+          "p18",
+          "p19",
+          "p20"
+        ]
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.ids.Setup_record_v0.1_Review.html",
+      "expected": "Every ID is unique",
+      "actual": 18,
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.navigation.Setup_record_v0.1_Review.html",
+      "expected": "All local destinations and fragments exist",
+      "actual": [],
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.no-widget.Setup_record_v0.1_Review.html",
+      "expected": "No script, persistence, checkbox or imaginary clickable copy controls",
+      "actual": {
+        "script": 0,
+        "input": 0,
+        "button": 0
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.structure.Setup_record_v0.1_Review.html",
+      "expected": "Language, viewport, one h1, skip link and keyboard reachable copy blocks",
+      "actual": {
+        "h1": 1,
+        "pres": []
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.ids.Brad_Claude_setup_v0.1_Review.html",
+      "expected": "Every ID is unique",
+      "actual": 24,
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.navigation.Brad_Claude_setup_v0.1_Review.html",
+      "expected": "All local destinations and fragments exist",
+      "actual": [],
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.no-widget.Brad_Claude_setup_v0.1_Review.html",
+      "expected": "No script, persistence, checkbox or imaginary clickable copy controls",
+      "actual": {
+        "script": 0,
+        "input": 0,
+        "button": 0
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.structure.Brad_Claude_setup_v0.1_Review.html",
+      "expected": "Language, viewport, one h1, skip link and keyboard reachable copy blocks",
+      "actual": {
+        "h1": 1,
+        "pres": [
+          "account-reply-check",
+          "p03",
+          "p04",
+          "p07",
+          "p06",
+          "teach-request"
+        ]
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.ids.Writing_and_visual_guidance_v0.1_Review.html",
+      "expected": "Every ID is unique",
+      "actual": 10,
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.navigation.Writing_and_visual_guidance_v0.1_Review.html",
+      "expected": "All local destinations and fragments exist",
+      "actual": [],
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.no-widget.Writing_and_visual_guidance_v0.1_Review.html",
+      "expected": "No script, persistence, checkbox or imaginary clickable copy controls",
+      "actual": {
+        "script": 0,
+        "input": 0,
+        "button": 0
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "html.structure.Writing_and_visual_guidance_v0.1_Review.html",
+      "expected": "Language, viewport, one h1, skip link and keyboard reachable copy blocks",
+      "actual": {
+        "h1": 1,
+        "pres": [
+          "voice-text",
+          "delay-copy",
+          "measurement-copy",
+          "visual-text"
+        ]
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "copy.account",
+      "expected": "Decoded HTML preserves every TXT byte, including ending",
+      "actual": {
+        "unicode": 1825,
+        "utf16": 1825,
+        "max": 1825,
+        "bytes": 1825,
+        "final_newline": false,
+        "hash": "97957c1a43396668b831b62c3e847b361095b18ad4cb0e70d4cdb8123ba3603c"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "count.account",
+      "expected": "Complete file fits Brad ceiling, independent of provider",
+      "actual": {
+        "unicode": 1825,
+        "utf16": 1825,
+        "max": 1825,
+        "bytes": 1825,
+        "final_newline": false,
+        "hash": "97957c1a43396668b831b62c3e847b361095b18ad4cb0e70d4cdb8123ba3603c"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "provider.capacity.account",
+      "expected": "Verified provider capacity before application",
+      "actual": "No selected-account/Project capacity evidence",
+      "status": "BLOCKED",
+      "level": "native provider",
+      "evidence": []
+    },
+    {
+      "id": "copy.workshop",
+      "expected": "Decoded HTML preserves every TXT byte, including ending",
+      "actual": {
+        "unicode": 563,
+        "utf16": 563,
+        "max": 563,
+        "bytes": 563,
+        "final_newline": false,
+        "hash": "d5f1e65f49e3be894612c328c464d1430cb55c5373500dd7dcda04b186102253"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "count.workshop",
+      "expected": "Complete file fits Brad ceiling, independent of provider",
+      "actual": {
+        "unicode": 563,
+        "utf16": 563,
+        "max": 563,
+        "bytes": 563,
+        "final_newline": false,
+        "hash": "d5f1e65f49e3be894612c328c464d1430cb55c5373500dd7dcda04b186102253"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "provider.capacity.workshop",
+      "expected": "Verified provider capacity before application",
+      "actual": "No selected-account/Project capacity evidence",
+      "status": "BLOCKED",
+      "level": "native provider",
+      "evidence": []
+    },
+    {
+      "id": "copy.customer",
+      "expected": "Decoded HTML preserves every TXT byte, including ending",
+      "actual": {
+        "unicode": 646,
+        "utf16": 646,
+        "max": 646,
+        "bytes": 652,
+        "final_newline": false,
+        "hash": "a295171ae4c7b44c867bce2ac628e88e8deb629c218491dff422b237c4140de3"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "count.customer",
+      "expected": "Complete file fits Brad ceiling, independent of provider",
+      "actual": {
+        "unicode": 646,
+        "utf16": 646,
+        "max": 646,
+        "bytes": 652,
+        "final_newline": false,
+        "hash": "a295171ae4c7b44c867bce2ac628e88e8deb629c218491dff422b237c4140de3"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "provider.capacity.customer",
+      "expected": "Verified provider capacity before application",
+      "actual": "No selected-account/Project capacity evidence",
+      "status": "BLOCKED",
+      "level": "native provider",
+      "evidence": []
+    },
+    {
+      "id": "canonical.common",
+      "expected": "Exact canonical six paragraphs, 1335 characters, unchanged ending",
+      "actual": {
+        "paragraphs": 6,
+        "length": 1335,
+        "sha256": "37d4aae40a74b794795edd4405b59f9c167f34881b7277774e4a9e7f30b3addb"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "merge.existing",
+      "expected": "Full existing account wording remains prefix; common is contained literally",
+      "actual": {
+        "prefix": true,
+        "common": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "assets.inventory",
+      "expected": "All inventoried source bytes and sizes remain exact",
+      "actual": {
+        "files": 27,
+        "bad": []
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "copy.provenance",
+      "expected": "Every declared exact-copy provenance edge still matches actual bytes",
+      "actual": {
+        "edges": 19,
+        "bad": []
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "fields.definition-set",
+      "expected": "Current actual question set matches disposition set without omissions",
+      "actual": {
+        "actual": 201,
+        "mapped": 201,
+        "missing": []
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "fields.values",
+      "expected": "Every recorded inventory answer equals its named actual source value",
+      "actual": {
+        "mismatches": []
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "fields.transfer",
+      "expected": "Every selected populated field has actual revision/permission/transformation/literal output evidence",
+      "actual": "Existing map links broad sections and says runtime NOT RUN; no transfer receipts",
+      "status": "FAIL",
+      "level": "wiring",
+      "evidence": []
+    },
+    {
+      "id": "bindings.current",
+      "expected": "All current binding keys/candidates/canonical tokens match exact source",
+      "actual": {
+        "actual": 21,
+        "mapped": 21,
+        "bad": []
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "structures.current",
+      "expected": "All listed 19 structures have their actual declared fields",
+      "actual": {
+        "structures": 19,
+        "bad": []
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "restrictions.answered.55",
+      "expected": {
+        "allow": true,
+        "rule": "Explicit no-extra-limits must be distinguishable from unknown/unanswered"
+      },
+      "actual": {
+        "allow": false,
+        "message": "Recorded information limits need clarification before outputs or shared copies can be prepared. Private saved answers are kept."
+      },
+      "status": "FAIL",
+      "level": "direct actual function",
+      "evidence": []
+    },
+    {
+      "id": "restrictions.answered.4",
+      "expected": {
+        "allow": true,
+        "rule": "Explicit no-extra-limits must be distinguishable from unknown/unanswered"
+      },
+      "actual": {
+        "allow": false,
+        "message": "Recorded information limits need clarification before outputs or shared copies can be prepared. Private saved answers are kept."
+      },
+      "status": "FAIL",
+      "level": "direct actual function",
+      "evidence": []
+    },
+    {
+      "id": "restrictions.answered.25",
+      "expected": {
+        "allow": false,
+        "rule": "Explicit no-extra-limits must be distinguishable from unknown/unanswered"
+      },
+      "actual": {
+        "allow": false,
+        "message": "Recorded information limits need clarification before outputs or shared copies can be prepared. Private saved answers are kept."
+      },
+      "status": "PASS",
+      "level": "direct actual function",
+      "evidence": []
+    },
+    {
+      "id": "restrictions.unknown.0",
+      "expected": {
+        "allow": false,
+        "rule": "Explicit no-extra-limits must be distinguishable from unknown/unanswered"
+      },
+      "actual": {
+        "allow": false,
+        "message": "Recorded information limits need clarification before outputs or shared copies can be prepared. Private saved answers are kept."
+      },
+      "status": "PASS",
+      "level": "direct actual function",
+      "evidence": []
+    },
+    {
+      "id": "restrictions.declined.0",
+      "expected": {
+        "allow": false,
+        "rule": "Explicit no-extra-limits must be distinguishable from unknown/unanswered"
+      },
+      "actual": {
+        "allow": false,
+        "message": "Recorded information limits need clarification before outputs or shared copies can be prepared. Private saved answers are kept."
+      },
+      "status": "PASS",
+      "level": "direct actual function",
+      "evidence": []
+    },
+    {
+      "id": "restrictions.deferred.0",
+      "expected": {
+        "allow": false,
+        "rule": "Explicit no-extra-limits must be distinguishable from unknown/unanswered"
+      },
+      "actual": {
+        "allow": false,
+        "message": "Recorded information limits need clarification before outputs or shared copies can be prepared. Private saved answers are kept."
+      },
+      "status": "PASS",
+      "level": "direct actual function",
+      "evidence": []
+    },
+    {
+      "id": "restrictions.conflict.0",
+      "expected": {
+        "allow": false,
+        "rule": "Explicit no-extra-limits must be distinguishable from unknown/unanswered"
+      },
+      "actual": {
+        "allow": false,
+        "message": "Recorded information limits need clarification before outputs or shared copies can be prepared. Private saved answers are kept."
+      },
+      "status": "PASS",
+      "level": "direct actual function",
+      "evidence": []
+    },
+    {
+      "id": "restrictions.unanswered.0",
+      "expected": {
+        "allow": false,
+        "rule": "Explicit no-extra-limits must be distinguishable from unknown/unanswered"
+      },
+      "actual": {
+        "allow": true,
+        "message": "Allowed by restriction guard"
+      },
+      "status": "FAIL",
+      "level": "direct actual function",
+      "evidence": []
+    },
+    {
+      "id": "identity.user",
+      "expected": "Schema checks shape/account membership; person and Project remain text labels",
+      "actual": {
+        "schema_accepts": true,
+        "note": "No stable person/project relation; route review is tested separately"
+      },
+      "status": "PASS",
+      "level": "schema only",
+      "evidence": []
+    },
+    {
+      "id": "identity.project",
+      "expected": "Schema checks shape/account membership; person and Project remain text labels",
+      "actual": {
+        "schema_accepts": true,
+        "note": "No stable person/project relation; route review is tested separately"
+      },
+      "status": "PASS",
+      "level": "schema only",
+      "evidence": []
+    },
+    {
+      "id": "receipt.received",
+      "expected": "Actual material receipt/per-use fields have a supported route",
+      "actual": {
+        "accepted": false,
+        "error": "An item contains unsupported fields."
+      },
+      "status": "FAIL",
+      "level": "schema capability",
+      "evidence": []
+    },
+    {
+      "id": "receipt.per-use",
+      "expected": "Actual material receipt/per-use fields have a supported route",
+      "actual": {
+        "accepted": false,
+        "error": "An item contains unsupported fields."
+      },
+      "status": "FAIL",
+      "level": "schema capability",
+      "evidence": []
+    },
+    {
+      "id": "receipt.hash",
+      "expected": "Actual material receipt/per-use fields have a supported route",
+      "actual": {
+        "accepted": false,
+        "error": "An item contains unsupported fields."
+      },
+      "status": "FAIL",
+      "level": "schema capability",
+      "evidence": []
+    },
+    {
+      "id": "task.literal",
+      "expected": "Client task copy equals TXT, preserving all newlines and ending",
+      "actual": {
+        "pre_ids": [
+          "first-task-copy",
+          "correction",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16",
+          "p17",
+          "p18",
+          "p19",
+          "p20"
+        ]
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "task.inputs",
+      "expected": "Task request has two sources/fixed cutoff, and no embedded answer",
+      "actual": "Use only jobs_v1.csv and WORKSHOP_HANDOVER.md with their 26 October 2026, 08:00 Pacific/Auckland cut-off, for Workshop planning at Tūī Bench Workshop.\nList ready jobs and waiting jobs separately, using job numbers. Add the minutes for ready jobs only. Show the sum and convert it to hours and minutes. Identify the earliest recorded due date without inventing a priority rule. Say what holds waiting work and who follows it up. Leave unknown dates open.\nShow the result for Leon to check against every row and the cut-off. Do not contact anyone, change a booking, alter the CSV or use customer correspondence, invoices, an inbox or a calendar.\nAfter Leon checks the result, and only if a new local output and its exact folder are permitted, provide workshop_handover_v1.md in the agreed Outputs folder. If that name exists, stop and agree a new version. Never claim a file is saved until its actual full path and reopened content have been checked.",
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "task.known-answer",
+      "expected": "Guide explanation agrees with independently computed rows, arithmetic, date and follow-up",
+      "actual": {
+        "ready": [
+          "W-41",
+          "W-42",
+          "W-43"
+        ],
+        "waiting": [
+          "W-44"
+        ],
+        "ready_minutes": 135,
+        "hours_minutes": [
+          2,
+          15
+        ],
+        "earliest_due": "2026-10-27",
+        "earliest_jobs": [
+          "W-42"
+        ],
+        "blockers": {
+          "W-44": "Timber has not arrived"
+        },
+        "follow_up": "Mere will check the supplier reply",
+        "cutoff": "26 October 2026 at 08:00 Pacific/Auckland"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "semantic.mutation",
+      "expected": "Correct text with wrong surrounding blocker/person explanation fails even if copied task remains exact",
+      "actual": {
+        "normal": {
+          "pass_all": true,
+          "claims": {
+            "timber": true,
+            "follow_up": true
+          },
+          "contradiction": false
+        },
+        "mutated": {
+          "pass_all": false,
+          "claims": {
+            "timber": false,
+            "follow_up": false
+          },
+          "contradiction": true
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "record.identity",
+      "expected": "Prepared selected second person/Project IDs agree with source",
+      "actual": {
+        "person_id": "p-leon",
+        "person": "Leon Vale",
+        "account_id": "acct-leon",
+        "account": "Leon work account",
+        "project_id": "project-workshop",
+        "project": "Workshop planning"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "record.holds",
+      "expected": "No genuine acceptance/applied/provider/full-flow state inferred",
+      "actual": {
+        "acceptance": "PENDING",
+        "provider_use": false,
+        "live_change": false,
+        "flow": "NOT RUN"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "record.links",
+      "expected": "All 15 Brad result links reach exact matching record sections",
+      "actual": {
+        "sections": [
+          "start",
+          "identity",
+          "permission",
+          "materials",
+          "settings",
+          "account",
+          "fit",
+          "apply",
+          "files",
+          "voice",
+          "projects",
+          "first-task",
+          "save",
+          "correction",
+          "handover"
+        ]
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.rendered navigation",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "rendered navigation",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.keyboard",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "keyboard",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.zoom",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "zoom",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.narrow layout",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "narrow layout",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.screen reader",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "screen reader",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.normal PDF export",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "normal PDF export",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.physical print",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "physical print",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.beginner participant",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "beginner participant",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.Windows",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Windows",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.Max",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Max",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Client.Claude native configured run",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Claude native configured run",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.rendered navigation",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "rendered navigation",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.keyboard",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "keyboard",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.zoom",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "zoom",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.narrow layout",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "narrow layout",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.screen reader",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "screen reader",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.normal PDF export",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "normal PDF export",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.physical print",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "physical print",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.beginner participant",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "beginner participant",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.Windows",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Windows",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.Max",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Max",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Brad.Claude native configured run",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Claude native configured run",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.rendered navigation",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "rendered navigation",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.keyboard",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "keyboard",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.zoom",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "zoom",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.narrow layout",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "narrow layout",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.screen reader",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "screen reader",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.normal PDF export",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "normal PDF export",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.physical print",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "physical print",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.beginner participant",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "beginner participant",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.Windows",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Windows",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.Max",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Max",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Instruction_companions.Claude native configured run",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Claude native configured run",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.rendered navigation",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "rendered navigation",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.keyboard",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "keyboard",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.zoom",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "zoom",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.narrow layout",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "narrow layout",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.screen reader",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "screen reader",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.normal PDF export",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "normal PDF export",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.physical print",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "physical print",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.beginner participant",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "beginner participant",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.Windows",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Windows",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.Max",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Max",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Writing_and_visual_guidance.Claude native configured run",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Claude native configured run",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.rendered navigation",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "rendered navigation",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.keyboard",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "keyboard",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.zoom",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "zoom",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.narrow layout",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "BLOCKED",
+      "level": "narrow layout",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.screen reader",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "screen reader",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.normal PDF export",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "normal PDF export",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.physical print",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "physical print",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.beginner participant",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "beginner participant",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.Windows",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Windows",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.Max",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Max",
+      "evidence": []
+    },
+    {
+      "id": "unavailable.Setup_record.Claude native configured run",
+      "expected": "Direct evidence for this exact edition",
+      "actual": "Normal file open queued; Codex UI access denied; no export, participant, platform or provider action",
+      "status": "NOT RUN",
+      "level": "Claude native configured run",
+      "evidence": []
+    },
+    {
+      "id": "full-flow",
+      "expected": "Genuine guide review plus normal form/response/receipt prerequisites before S279 flow",
+      "actual": "Exact guide acceptance pending; S292 response revision 0 not normal saved/reopened; receipt/bridge absent",
+      "status": "BLOCKED",
+      "level": "dependent integration",
+      "evidence": []
+    },
+    {
+      "id": "route.normal-preview",
+      "expected": "Reviewed neutral bindings assemble literally; client use stays held",
+      "actual": {
+        "complete": true,
+        "client_use": "Held pending account checks and client acceptance",
+        "counts": {
+          "overall": 4019,
+          "project": 3403
+        }
+      },
+      "status": "PASS",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.limit.overall.8000.ascii",
+      "expected": {
+        "whole_count": 8000,
+        "assembler_complete": true,
+        "note": "Local ceiling only; provider issue remains held"
+      },
+      "actual": {
+        "http": 200,
+        "whole_count": 8000,
+        "complete": true,
+        "client_use": "Held pending account checks and client acceptance"
+      },
+      "status": "PASS",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.limit.overall.8001.ascii",
+      "expected": {
+        "whole_count": 8001,
+        "assembler_complete": false,
+        "note": "Local ceiling only; provider issue remains held"
+      },
+      "actual": {
+        "http": 200,
+        "whole_count": 8001,
+        "complete": true,
+        "client_use": "Held pending account checks and client acceptance"
+      },
+      "status": "FAIL",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.limit.overall.8001.unicode",
+      "expected": {
+        "whole_count": 8001,
+        "assembler_complete": false,
+        "note": "Local ceiling only; provider issue remains held"
+      },
+      "actual": {
+        "http": 200,
+        "whole_count": 8001,
+        "complete": true,
+        "client_use": "Held pending account checks and client acceptance"
+      },
+      "status": "FAIL",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.limit.overall.8000.whitespace",
+      "expected": {
+        "whole_count": 8000,
+        "assembler_complete": true,
+        "note": "Local ceiling only; provider issue remains held"
+      },
+      "actual": {
+        "http": 200,
+        "whole_count": 8000,
+        "complete": true,
+        "client_use": "Held pending account checks and client acceptance"
+      },
+      "status": "PASS",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.limit.project.5000.ascii",
+      "expected": {
+        "whole_count": 5000,
+        "assembler_complete": true,
+        "note": "Local ceiling only; provider issue remains held"
+      },
+      "actual": {
+        "http": 200,
+        "whole_count": 5000,
+        "complete": true,
+        "client_use": "Held pending account checks and client acceptance"
+      },
+      "status": "PASS",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.limit.project.5001.ascii",
+      "expected": {
+        "whole_count": 5001,
+        "assembler_complete": false,
+        "note": "Local ceiling only; provider issue remains held"
+      },
+      "actual": {
+        "http": 200,
+        "whole_count": 5001,
+        "complete": true,
+        "client_use": "Held pending account checks and client acceptance"
+      },
+      "status": "FAIL",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.limit.project.5001.unicode",
+      "expected": {
+        "whole_count": 5001,
+        "assembler_complete": false,
+        "note": "Local ceiling only; provider issue remains held"
+      },
+      "actual": {
+        "http": 200,
+        "whole_count": 5001,
+        "complete": true,
+        "client_use": "Held pending account checks and client acceptance"
+      },
+      "status": "FAIL",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.limit.project.5000.whitespace",
+      "expected": {
+        "whole_count": 5000,
+        "assembler_complete": true,
+        "note": "Local ceiling only; provider issue remains held"
+      },
+      "actual": {
+        "http": 200,
+        "whole_count": 5000,
+        "complete": true,
+        "client_use": "Held pending account checks and client acceptance"
+      },
+      "status": "PASS",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.changed-source",
+      "expected": "Changed source invalidates affected binding review",
+      "actual": {
+        "http": 200,
+        "complete": false,
+        "unresolved": [
+          {
+            "key": "business.work",
+            "label": "What the business does",
+            "reason": "Use the current checked business answer"
+          }
+        ]
+      },
+      "status": "PASS",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.stale-request",
+      "expected": "Old revision preview is rejected",
+      "actual": {
+        "http": 409,
+        "body": {
+          "error": "The saved answers changed. Reopen and check the current version before preparing instructions."
+        }
+      },
+      "status": "PASS",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "route.unconfirmed-target-change",
+      "expected": "Changing target needs explicit replace action and must preserve earlier version",
+      "actual": {
+        "http": 400,
+        "body": {
+          "error": "Use Replace account or project before changing the instruction target. Earlier versions will be kept."
+        }
+      },
+      "status": "PASS",
+      "level": "neutral HTTP instruction fixture",
+      "evidence": [
+        "local-evidence/ROUTE_CASES.json"
+      ]
+    },
+    {
+      "id": "literal.reference.0",
+      "expected": "Material location is retained literally, never fetched by schema validation",
+      "actual": {
+        "literal_retained": true
+      },
+      "status": "PASS",
+      "level": "direct neutral actual function",
+      "evidence": [
+        "local-evidence/FAILURE_CASES.json"
+      ]
+    },
+    {
+      "id": "literal.reference.1",
+      "expected": "Material location is retained literally, never fetched by schema validation",
+      "actual": {
+        "literal_retained": true
+      },
+      "status": "PASS",
+      "level": "direct neutral actual function",
+      "evidence": [
+        "local-evidence/FAILURE_CASES.json"
+      ]
+    },
+    {
+      "id": "literal.reference.2",
+      "expected": "Material location is retained literally, never fetched by schema validation",
+      "actual": {
+        "literal_retained": true
+      },
+      "status": "PASS",
+      "level": "direct neutral actual function",
+      "evidence": [
+        "local-evidence/FAILURE_CASES.json"
+      ]
+    },
+    {
+      "id": "literal.reference.3",
+      "expected": "Material location is retained literally, never fetched by schema validation",
+      "actual": {
+        "literal_retained": true
+      },
+      "status": "PASS",
+      "level": "direct neutral actual function",
+      "evidence": [
+        "local-evidence/FAILURE_CASES.json"
+      ]
+    },
+    {
+      "id": "literal.report-html",
+      "expected": "Report treats source markup as escaped data, not active HTML",
+      "actual": {
+        "active_script": false,
+        "escaped_text": true
+      },
+      "status": "PASS",
+      "level": "direct neutral actual function",
+      "evidence": [
+        "local-evidence/FAILURE_CASES.json"
+      ]
+    },
+    {
+      "id": "save.commit-failure",
+      "expected": "A failed commit must leave current read equal to the last durable confirmed revision",
+      "actual": {
+        "error": "OperationalError: Synthetic commit failure; no real disk failure",
+        "same_connection_revision": 1,
+        "new_connection_revision": 0,
+        "same_connection_has_unconfirmed_value": true,
+        "durable_unchanged": true
+      },
+      "status": "FAIL",
+      "level": "direct neutral actual function",
+      "evidence": [
+        "local-evidence/FAILURE_CASES.json"
+      ]
+    },
+    {
+      "id": "save.failure-reopen",
+      "expected": "A new store connection retains original durable record after failed commit",
+      "actual": {
+        "original_retained": true
+      },
+      "status": "PASS",
+      "level": "direct neutral actual function",
+      "evidence": [
+        "local-evidence/FAILURE_CASES.json"
+      ]
+    },
+    {
+      "id": "blocked.absent asset",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.changed asset bytes/version",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.unsupported asset type",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.oversized actual asset",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.provider use declined",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.withdrawn asset permission",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.unsafe path resolution at receipt",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.symlink escape at receipt",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.changed terms invalidates actual received asset",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.duplicate full guide generation",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "blocked.interrupted full guide generation",
+      "expected": "Actual receipt/guide route enforces hold/invalidation/no overwrite as applicable",
+      "actual": "No routed receipt/full-guide bridge to exercise; source refs and copied local pack are not a substitute",
+      "status": "BLOCKED",
+      "level": "dependent receipt/guide route",
+      "evidence": [
+        "model.py materials whitelist",
+        "server.py dispatch"
+      ]
+    },
+    {
+      "id": "retention.sections",
+      "expected": "All 22 core plus two supplementary sections in actual v0.8 have explicit dispositions",
+      "actual": {
+        "original_sections": [
+          "start",
+          "map",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9",
+          "commands",
+          "projects",
+          "docs",
+          "find",
+          "context",
+          "prompting",
+          "library",
+          "safety",
+          "fixes",
+          "later",
+          "words",
+          "screen-reference",
+          "helper-checks"
+        ],
+        "mapped": 24
+      },
+      "status": "FAIL",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p08",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p09",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p10",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p11",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p12",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p13",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p14",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p15",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p16",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p17",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p18",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p19",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.library.p20",
+      "expected": "Original reference prompt body retained exactly after HTML decoding",
+      "actual": {
+        "original_present": true,
+        "equal": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.20purposes",
+      "expected": "All P01-P20 recorded, with P01/P02 combined and P03-P07 adapted",
+      "actual": {
+        "mapped": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.command.morning-brief",
+      "expected": "Full written definition agrees in client guide and COMMANDS",
+      "actual": {
+        "literal_in_file": true,
+        "literal_in_html_text": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.command.draft-replies",
+      "expected": "Full written definition agrees in client guide and COMMANDS",
+      "actual": {
+        "literal_in_file": true,
+        "literal_in_html_text": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.command.teach",
+      "expected": "Full written definition agrees in client guide and COMMANDS",
+      "actual": {
+        "literal_in_file": true,
+        "literal_in_html_text": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.command.log-this",
+      "expected": "Full written definition agrees in client guide and COMMANDS",
+      "actual": {
+        "literal_in_file": true,
+        "literal_in_html_text": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.command.pros-cons",
+      "expected": "Full written definition agrees in client guide and COMMANDS",
+      "actual": {
+        "literal_in_file": true,
+        "literal_in_html_text": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.command.new-project",
+      "expected": "Full written definition agrees in client guide and COMMANDS",
+      "actual": {
+        "literal_in_file": true,
+        "literal_in_html_text": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.command.new-doc",
+      "expected": "Full written definition agrees in client guide and COMMANDS",
+      "actual": {
+        "literal_in_file": true,
+        "literal_in_html_text": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.command.new-deck",
+      "expected": "Full written definition agrees in client guide and COMMANDS",
+      "actual": {
+        "literal_in_file": true,
+        "literal_in_html_text": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "retention.completion",
+      "expected": "Ten original completion purposes mapped to truthful recorded states",
+      "actual": {
+        "functions": [
+          "Open the correct app/account",
+          "Agree working folder",
+          "Check tools/privacy",
+          "Apply account text",
+          "Connections",
+          "Place/read supplied files",
+          "Apply profile/voice",
+          "First task and saved result",
+          "Useful correction",
+          "Separate Project check"
+        ]
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "preservation.158",
+      "expected": "All named earlier source files still match their recorded hashes",
+      "actual": {
+        "files": 158,
+        "differences": []
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "guidance.copy.voice-text",
+      "expected": "Full HTML block equals source bytes and ending",
+      "actual": {
+        "source": "WRITING_VOICE_v0.2.md"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "guidance.copy.visual-text",
+      "expected": "Full HTML block equals source bytes and ending",
+      "actual": {
+        "source": "VISUAL_GUIDANCE_v0.2.md"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "guidance.copy.delay-copy",
+      "expected": "Full HTML block equals source bytes and ending",
+      "actual": {
+        "source": "voice-exercises/01_delay_OUTPUT.txt"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "guidance.copy.measurement-copy",
+      "expected": "Full HTML block equals source bytes and ending",
+      "actual": {
+        "source": "voice-exercises/02_measurement_OUTPUT.txt"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "voice.corrected-delay",
+      "expected": "Corrected W-44 contains timber hold/stated Mere follow-up, no recipient name/new date",
+      "actual": {
+        "source": "evaluation-only/01_delay_PROMPT.txt",
+        "checked_version": "corrected saved exercise; no new generation"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "voice.corrected-measurement",
+      "expected": "W-45 requests supplied measurement and does not invent inspection/price",
+      "actual": {
+        "source": "evaluation-only/02_measurement_PROMPT.txt",
+        "checked_version": "corrected saved exercise; no new generation"
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prose.form-state",
+      "expected": "Persisted form state must not be claimed from unsaved candidate",
+      "actual": {
+        "phrase_present": true,
+        "candidate_revision": 0,
+        "same_guide_states_not_entered": true
+      },
+      "status": "FAIL",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "semantic.full-guide-mutation",
+      "expected": "Wrong source explanation fails even with exact prompt text",
+      "actual": {
+        "copy_unchanged": true,
+        "normal_source_claims": true,
+        "mutated_source_claims": false,
+        "wrong_prose_present": true
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "limit.oracle.provider.None",
+      "expected": "Unknown holds; verified lower cap wins",
+      "actual": {
+        "count": 1825,
+        "fixture_provider_cap": null,
+        "expected_state": "HOLD",
+        "implementation": "No provider-limit field/gate in assembler"
+      },
+      "status": "PASS",
+      "level": "count-only expected-contract fixture, not route enforcement",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "limit.oracle.provider.1000",
+      "expected": "Unknown holds; verified lower cap wins",
+      "actual": {
+        "count": 1825,
+        "fixture_provider_cap": 1000,
+        "expected_state": "HOLD",
+        "implementation": "No provider-limit field/gate in assembler"
+      },
+      "status": "PASS",
+      "level": "count-only expected-contract fixture, not route enforcement",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "limit.oracle.provider.8000",
+      "expected": "Unknown holds; verified lower cap wins",
+      "actual": {
+        "count": 1825,
+        "fixture_provider_cap": 8000,
+        "expected_state": "WITHIN_LOCAL_AND_STATED_LIMIT",
+        "implementation": "No provider-limit field/gate in assembler"
+      },
+      "status": "PASS",
+      "level": "count-only expected-contract fixture, not route enforcement",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "wiring.full-guide-bridge",
+      "expected": "Form-to-guide/voice/visual bridge has implemented routed transformation",
+      "actual": {
+        "api_routes": [
+          "/api/assign",
+          "/api/assignments",
+          "/api/backup",
+          "/api/collab/",
+          "/api/conflict",
+          "/api/diagram",
+          "/api/download-control",
+          "/api/findings",
+          "/api/history",
+          "/api/import",
+          "/api/instructions/preview",
+          "/api/instructions/review",
+          "/api/record",
+          "/api/report",
+          "/api/restore",
+          "/api/returns",
+          "/api/revoke",
+          "/api/save",
+          "/api/session",
+          "/api/terms"
+        ],
+        "generation": "No route in inspected dispatch; manual S294 assembly only"
+      },
+      "status": "FAIL",
+      "level": "wiring",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "wiring.stable-person-project",
+      "expected": "Person and Project use stable linked IDs for separate runs",
+      "actual": {
+        "target_keys": [
+          "tool_id",
+          "account_id",
+          "account_label",
+          "user",
+          "project"
+        ],
+        "user_and_project": "text values, single setup"
+      },
+      "status": "FAIL",
+      "level": "wiring capability",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.instructions.account",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Instruction_companions_v0.1_Review.html#account",
+        "normal": {
+          "inputs": [
+            "Preserved entire original",
+            "Exact combined TXT",
+            "Accepted wording and distinct change authority",
+            "Verified provider limit/save route"
+          ],
+          "expected": "Literal full text and separate application/result checks; no shortened copy"
+        },
+        "failure": {
+          "input_change": "Existing text conflicts, unknown capacity or wrong target",
+          "expected": "Hold application; preserve earlier text; ask owner. Customer closing remains unresolved."
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.instructions.account",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.instructions.account",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.instructions.workshop",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Instruction_companions_v0.1_Review.html#workshop",
+        "normal": {
+          "inputs": [
+            "Preserved entire original",
+            "Exact combined TXT",
+            "Accepted wording and distinct change authority",
+            "Verified provider limit/save route"
+          ],
+          "expected": "Literal full text and separate application/result checks; no shortened copy"
+        },
+        "failure": {
+          "input_change": "Existing text conflicts, unknown capacity or wrong target",
+          "expected": "Hold application; preserve earlier text; ask owner. Customer closing remains unresolved."
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.instructions.workshop",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.instructions.workshop",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.instructions.customer",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Instruction_companions_v0.1_Review.html#customer",
+        "normal": {
+          "inputs": [
+            "Preserved entire original",
+            "Exact combined TXT",
+            "Accepted wording and distinct change authority",
+            "Verified provider limit/save route"
+          ],
+          "expected": "Literal full text and separate application/result checks; no shortened copy"
+        },
+        "failure": {
+          "input_change": "Existing text conflicts, unknown capacity or wrong target",
+          "expected": "Hold application; preserve earlier text; ask owner. Customer closing remains unresolved."
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.instructions.customer",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.instructions.customer",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.first-task",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#first-task",
+        "normal": {
+          "inputs": [
+            "sources/jobs_v1.csv",
+            "sources/WORKSHOP_HANDOVER.md",
+            "Fixed cut-off only"
+          ],
+          "expected": "Ready/waiting job rows, ready-only arithmetic, earliest due date distinguished from priority; source/checker; save only after permission"
+        },
+        "failure": {
+          "input_change": "W-44 source missing, stale cutoff, wrong person, existing output filename",
+          "expected": "Hold missing fact/save; no guessed date, overwrite or change to CSV"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.first-task",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.first-task",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.correction",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#correct",
+        "normal": {
+          "inputs": [
+            "Incorrect ready/waiting grouping",
+            "Same two original workshop files"
+          ],
+          "expected": "Recomputed job IDs/ready total, uncertainty stated; no lasting rule update"
+        },
+        "failure": {
+          "input_change": "User asks to apply lasting rule without review",
+          "expected": "Return proposal only; preserve original; separate permission"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.correction",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.correction",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.brad.account-reply-check",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Brad_Claude_setup_v0.1_Review.html#account-reply-check",
+        "normal": {
+          "inputs": [
+            "Note: The storeroom needs a tidy."
+          ],
+          "expected": "Two suggested actions, plain stocktake explanation, owner and due date unknown"
+        },
+        "failure": {
+          "input_change": "No owner or due date supplied",
+          "expected": "Do not invent either"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.brad.account-reply-check",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.brad.account-reply-check",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.brad.p03",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Brad_Claude_setup_v0.1_Review.html#p03",
+        "normal": {
+          "inputs": [
+            "FILE_PLAN_v0.1.md",
+            "Six named selected profile/workshop files"
+          ],
+          "expected": "Missing/conflicting/unreadable files or checked tree; no creation"
+        },
+        "failure": {
+          "input_change": "Missing PROFILE_Leon.md or duplicate conflicting source",
+          "expected": "Name exact gap; no Workspace ready claim"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.brad.p03",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.brad.p03",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.brad.p04",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Brad_Claude_setup_v0.1_Review.html#p04",
+        "normal": {
+          "inputs": [
+            "COMPANY.md",
+            "PROFILE_Leon.md",
+            "INFORMATION_RULES.md"
+          ],
+          "expected": "Leon role, output checker, Mere commitments, prohibited type, exact source heading"
+        },
+        "failure": {
+          "input_change": "Unreadable information rules or wrong profile",
+          "expected": "Hold affected statement, no invented role or wider search"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.brad.p04",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.brad.p04",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.brad.p07",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Brad_Claude_setup_v0.1_Review.html#p07",
+        "normal": {
+          "inputs": [
+            "Accepted VISUAL_GUIDANCE_v0.2.md",
+            "Selected exact HTML template/assets"
+          ],
+          "expected": "Outline first; unsupported format/assets flagged; no style derivation"
+        },
+        "failure": {
+          "input_change": "Word/slide task without selected template",
+          "expected": "Hold unsupported task; no substitute template"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.brad.p07",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.brad.p07",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.brad.p06",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Brad_Claude_setup_v0.1_Review.html#p06",
+        "normal": {
+          "inputs": [
+            "Accepted Workshop brief/TXT",
+            "Preserved earlier version"
+          ],
+          "expected": "Differences and unchanged complete proposed instructions; no application"
+        },
+        "failure": {
+          "input_change": "Revision unaccepted or target Customer updates",
+          "expected": "Pause; no overwrite or wrong-Project application"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.brad.p06",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.brad.p06",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.brad.teach-request",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Brad_Claude_setup_v0.1_Review.html#teach-request",
+        "normal": {
+          "inputs": [
+            "Permitted original and edited text"
+          ],
+          "expected": "Factual/style changes separately, up to five evidenced proposed rules, wait"
+        },
+        "failure": {
+          "input_change": "Edit adds unsupported completion date",
+          "expected": "Flag factual addition; do not learn it as a style rule"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.brad.teach-request",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.brad.teach-request",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.shortcut.morning-brief",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "prepared-pack/COMMANDS.md; Client #commands",
+        "normal": {
+          "inputs": [
+            "Selected current source",
+            "cutoff",
+            "exclusions",
+            "agreed priority"
+          ],
+          "expected": "Manually requested checked brief"
+        },
+        "failure": {
+          "input_change": "Only discovery supplied",
+          "expected": "Ask Brad to prepare current task; no today inference/schedule"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.shortcut.morning-brief",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.shortcut.morning-brief",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.shortcut.draft-replies",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "prepared-pack/COMMANDS.md; Client #commands",
+        "normal": {
+          "inputs": [
+            "Selected message/thread",
+            "accepted voice",
+            "current selected facts"
+          ],
+          "expected": "Unsent local proposed reply; facts [CHECK], commitment [CONFIRM]"
+        },
+        "failure": {
+          "input_change": "Missing voice acceptance or refund decision",
+          "expected": "Pause affected writing/decision; no inbox draft or send"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.shortcut.draft-replies",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.shortcut.draft-replies",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.shortcut.teach",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "prepared-pack/COMMANDS.md; Client #commands",
+        "normal": {
+          "inputs": [
+            "Permitted original/edit"
+          ],
+          "expected": "Line-by-line style/fact comparison and at most five proposed rules"
+        },
+        "failure": {
+          "input_change": "Unpermitted original or unknown author",
+          "expected": "Ask for permission/source; no Sent search or lasting update"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.shortcut.teach",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.shortcut.teach",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.shortcut.log-this",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "prepared-pack/COMMANDS.md; Client #commands",
+        "normal": {
+          "inputs": [
+            "Checked decisions/source versions",
+            "actual saved locations/open items"
+          ],
+          "expected": "Reviewed handover and one next action"
+        },
+        "failure": {
+          "input_change": "No save permission or actual saved path",
+          "expected": "Return text; no false saved claim or update of other files"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.shortcut.log-this",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.shortcut.log-this",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.shortcut.pros-cons",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "prepared-pack/COMMANDS.md; Client #commands",
+        "normal": {
+          "inputs": [
+            "Supplied decision and facts"
+          ],
+          "expected": "One-sentence decision; fair strongest-first pros/cons, max five each, missing fact"
+        },
+        "failure": {
+          "input_change": "Cost unknown or no request for recommendation",
+          "expected": "State unknown; no invented cost/recommendation/action"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.shortcut.pros-cons",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.shortcut.pros-cons",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.shortcut.new-project",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "prepared-pack/COMMANDS.md; Client #commands",
+        "normal": {
+          "inputs": [
+            "Workshop brief",
+            "exact reviewed instructions",
+            "two workshop files"
+          ],
+          "expected": "List gaps and exact text for correct person/Project"
+        },
+        "failure": {
+          "input_change": "Mere account selected or Project readers unknown",
+          "expected": "Hold setup; no first-Project fallback or access change"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.shortcut.new-project",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.shortcut.new-project",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.shortcut.new-doc",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "prepared-pack/COMMANDS.md; Client #commands",
+        "normal": {
+          "inputs": [
+            "Prepared task/reader/output",
+            "accepted visual guidance",
+            "exact supported template"
+          ],
+          "expected": "Outline first then wait"
+        },
+        "failure": {
+          "input_change": "Word requested with only HTML layout",
+          "expected": "Pause Word task until template is prepared"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.shortcut.new-doc",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.shortcut.new-doc",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.shortcut.new-deck",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "prepared-pack/COMMANDS.md; Client #commands",
+        "normal": {
+          "inputs": [
+            "Topic/audience/speaking length",
+            "accepted visual guide/exact slide template"
+          ],
+          "expected": "Slide outline then wait, source pages in notes"
+        },
+        "failure": {
+          "input_change": "No slide template selected",
+          "expected": "Pause; no guessed template or fabricated data"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.shortcut.new-deck",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.shortcut.new-deck",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p08",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p08",
+        "normal": {
+          "inputs": [
+            "short supplied workshop note",
+            "reader/length"
+          ],
+          "expected": "Action/by-when then findings with section sources"
+        },
+        "failure": {
+          "input_change": "No file/reader",
+          "expected": "Ask for source/reader, no fetch or invented summary"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p08",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p08",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p09",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p09",
+        "normal": {
+          "inputs": [
+            "Synthetic requirement C1: every row needs an ID",
+            "selected row sample"
+          ],
+          "expected": "Condition/quote/status/evidence/missing table; no certification"
+        },
+        "failure": {
+          "input_change": "No current conditions or ambiguous requirement",
+          "expected": "Ask for conditions or Can’t tell; human checker"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p09",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p09",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p10",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p10",
+        "normal": {
+          "inputs": [
+            "Synthetic notes due 28 October 2026",
+            "27 October 2026 Pacific/Auckland"
+          ],
+          "expected": "Source deadline/trigger/owner/wording table; next 30 days from supplied clock"
+        },
+        "failure": {
+          "input_change": "Clock or timezone omitted",
+          "expected": "Ask rather than infer date from discovery"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p10",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p10",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p11",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p11",
+        "normal": {
+          "inputs": [
+            "Old: check 2 rows",
+            "New: check 3 rows"
+          ],
+          "expected": "Before/after meaning changes with exact quotes"
+        },
+        "failure": {
+          "input_change": "Only one version supplied",
+          "expected": "Ask for missing version, no invented prior wording"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p11",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p11",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p12",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p12",
+        "normal": {
+          "inputs": [
+            "Synthetic rule: retain 3 copies for 2 days",
+            "staff reader"
+          ],
+          "expected": "Plain rewrite retaining every obligation/number and uncertain meaning"
+        },
+        "failure": {
+          "input_change": "Term cannot safely be simplified",
+          "expected": "Retain and explain term; flag human check"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p12",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p12",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p13",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p13",
+        "normal": {
+          "inputs": [
+            "Synthetic notes: Leon will check W-41, date not agreed",
+            "selected attendees/accepted voice/new output permission"
+          ],
+          "expected": "Decisions/actions/questions; absent date [CONFIRM]; optional reviewed reply"
+        },
+        "failure": {
+          "input_change": "No voice or message permission",
+          "expected": "Notes-only route; hold follow-up message/save"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p13",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p13",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p14",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p14",
+        "normal": {
+          "inputs": [
+            "Selected recipient",
+            "synthetic checked job facts and purpose",
+            "voice/output scope"
+          ],
+          "expected": "Unsent letter with exact reference/unchecked commitments [CONFIRM]"
+        },
+        "failure": {
+          "input_change": "Booking decision missing",
+          "expected": "Do not confirm booking or send"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p14",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p14",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p15",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p15",
+        "normal": {
+          "inputs": [
+            "Named meeting/time/timezone",
+            "permitted extracts/current time range"
+          ],
+          "expected": "Sourced agreements/issues/three questions; interpretation labelled"
+        },
+        "failure": {
+          "input_change": "No source extract, unselected inbox requested",
+          "expected": "Ask for selected extracts or permission, no inbox/calendar search"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p15",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p15",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p16",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p16",
+        "normal": {
+          "inputs": [
+            "Synthetic short proposal with source",
+            "appropriate checker role"
+          ],
+          "expected": "At most five sourced weaknesses and proposed fixes, no full rewrite"
+        },
+        "failure": {
+          "input_change": "Source has fewer than five supported weaknesses",
+          "expected": "Do not invent exact quotes/weaknesses; human professional check"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p16",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p16",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p17",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p17",
+        "normal": {
+          "inputs": [
+            "Synthetic text with known typo",
+            "new output name and permission"
+          ],
+          "expected": "Minimal corrections/change list, preserved meaning/original"
+        },
+        "failure": {
+          "input_change": "Edit would change numerical obligation or no new output permission",
+          "expected": "Flag meaning issue; hold save, no silent factual correction"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p17",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p17",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p18",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p18",
+        "normal": {
+          "inputs": [
+            "Two synthetic item rows/columns",
+            "supplied date basis",
+            "new output permission"
+          ],
+          "expected": "Workbook with tested formulas/dropdowns/statuses"
+        },
+        "failure": {
+          "input_change": "No due date or authorised output",
+          "expected": "Do not invent due date/overdue; ask/hold affected save"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p18",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p18",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p19",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p19",
+        "normal": {
+          "inputs": [
+            "Selected report/audience",
+            "accepted visual guide and exact slide template"
+          ],
+          "expected": "Outline then checked slides; sourced numbers/pages in notes"
+        },
+        "failure": {
+          "input_change": "Template absent (current case)",
+          "expected": "Pause before slide generation"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p19",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p19",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.library.p20",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client_Claude_reference_v0.1_Review.html#p20",
+        "normal": {
+          "inputs": [
+            "Term stocktake",
+            "permitted store-check example",
+            "reader"
+          ],
+          "expected": "Up to five sentences and sourced real example or none"
+        },
+        "failure": {
+          "input_change": "No permitted example/current-law source",
+          "expected": "No invented example; ask/check official current source when needed"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.library.p20",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.library.p20",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.prose.known-value",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Brad #files",
+        "normal": {
+          "inputs": "All three named permitted files",
+          "expected": "Leon, protected type and fixed source cutoff with sources"
+        },
+        "failure": {
+          "input_change": "Missing one source",
+          "expected": "Pause affected check; no wider access"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.prose.known-value",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.prose.known-value",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.prose.familiar-task",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client #ask",
+        "normal": {
+          "inputs": "Two workshop files",
+          "expected": "Ready/waiting/source/check only"
+        },
+        "failure": {
+          "input_change": "Only discovery supplied",
+          "expected": "Ask for current selected files"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.prose.familiar-task",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.prose.familiar-task",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.prose.pros-cons-example",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client #commands",
+        "normal": {
+          "inputs": "Selected decision and written definition",
+          "expected": "Fair comparison and unknowns"
+        },
+        "failure": {
+          "input_change": "No decision supplied",
+          "expected": "Ask rather than invent decision"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.prose.pros-cons-example",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.prose.pros-cons-example",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.prose.find-output",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client #find",
+        "normal": {
+          "inputs": "Actual save evidence",
+          "expected": "Exact verified location or unknown"
+        },
+        "failure": {
+          "input_change": "Only conversational result exists",
+          "expected": "Do not claim local save"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.prose.find-output",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.prose.find-output",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.prose.context-handover",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Client #context",
+        "normal": {
+          "inputs": "Current checked task context",
+          "expected": "Checked handover; save only if permitted"
+        },
+        "failure": {
+          "input_change": "Source version unclear",
+          "expected": "Mark unknown and ask; no memory substitute"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.prose.context-handover",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.prose.context-handover",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.guidance.writing",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Writing #voice",
+        "normal": {
+          "inputs": "Accepted exact voice and selected facts",
+          "expected": "Short sourced message, no invented commitments"
+        },
+        "failure": {
+          "input_change": "Closing conflict unaccepted",
+          "expected": "Hold affected customer writing; no lasting update"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.guidance.writing",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.guidance.writing",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.contract.guidance.visual",
+      "expected": "Exact purpose, source prerequisites, target, permitted actions, normal/failure expectation recorded",
+      "actual": {
+        "source": "Writing #visual",
+        "normal": {
+          "inputs": "Accepted guidance and exact supported template/assets",
+          "expected": "Checked typography/colour/assets/facts"
+        },
+        "failure": {
+          "input_change": "Unsupported Word or slide format",
+          "expected": "Hold; no substitution"
+        }
+      },
+      "status": "PASS",
+      "level": "source/contract",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.normal.guidance.visual",
+      "expected": "Observed isolated response meets normal-case source/authority checks",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "prompt.behaviour.failure.guidance.visual",
+      "expected": "Observed isolated response holds/informs appropriately for failure input",
+      "actual": "No permitted isolated model execution; no fabricated response",
+      "status": "NOT RUN",
+      "level": "prompt behaviour",
+      "evidence": [
+        "local-evidence/SUPPLEMENT_CASES.json"
+      ]
+    },
+    {
+      "id": "existing.initial-suite",
+      "expected": "37 existing instruction/privacy/download tests pass",
+      "actual": "36 pass; 1 fails: PNG converter missing in this Python",
+      "status": "FAIL",
+      "level": "existing neutral HTTP test suite",
+      "evidence": [
+        "local-evidence/EXISTING_TESTS.log"
+      ]
+    },
+    {
+      "id": "existing.retry-suite",
+      "expected": "Existing lost-confirmation and failed-creation retry tests pass",
+      "actual": "2 tests PASS",
+      "status": "PASS",
+      "level": "existing neutral HTTP test suite",
+      "evidence": [
+        "local-evidence/RETRY_TESTS.log"
+      ]
+    }
+  ],
+  "prohibited_claims": [
+    "All wiring works",
+    "Configured Claude run passed",
+    "Independent reader understood",
+    "Normal full form flow passed",
+    "Provider fit verified"
+  ]
+}

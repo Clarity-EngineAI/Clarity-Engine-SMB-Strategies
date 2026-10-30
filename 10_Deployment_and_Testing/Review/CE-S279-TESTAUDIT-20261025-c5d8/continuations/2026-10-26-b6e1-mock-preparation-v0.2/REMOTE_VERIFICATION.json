@@ -1,0 +1,161 @@
+{
+  "task": "CE-S292-MOCKPREP-20261026-b6e1",
+  "checked_at_utc": "2026-10-25T22:10:46.870662+00:00",
+  "content_commit": "c24c000d5c53410ffc505351c5247f7fa2a221ca",
+  "remote_branch": "codex/claude-mock-preparation-20261026-b6e1",
+  "fresh_clone_head": "c24c000d5c53410ffc505351c5247f7fa2a221ca",
+  "PR": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/171",
+  "PR_draft": true,
+  "files": [
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/AUTHORITY_AND_REVIEW.md",
+      "bytes": 1703,
+      "sha256": "faf73e465b1312d9da4495146532c1443acc848cf535cbbd970fd57403307019",
+      "git_blob": "e05d3d3db6f84673174c3a3919595170dc3b49c1",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/METHOD_v0.2_Review.md",
+      "bytes": 5608,
+      "sha256": "dec19f15b34d84fcb8d17e9fff52118ed59895c4ec5588eb2fdb902b03e3b536",
+      "git_blob": "c04f76897eba8c7b68339e115b5e9053c891e1e0",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/FINDINGS_v0.2.md",
+      "bytes": 5442,
+      "sha256": "cd80abd4b9198585b694920d5e33c6e5494ee51b68391b22fb2bb770041c4e5f",
+      "git_blob": "acc290690816c404591ee53f70d407e286c94b3c",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/CONTENT_CONNECTION_REVIEW.md",
+      "bytes": 2666,
+      "sha256": "6dc4181540bdca7947520615c68b535547576e9949ab1819da5c41502bf8dc78",
+      "git_blob": "95f77c0b884b0958b46617600c7d83c8963d1df8",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/OPERATIONAL_CORRECTION_SPEC.md",
+      "bytes": 1980,
+      "sha256": "8b3eb48f8d27c1b141135b64d8870b09478b07987939789cdf1bba6dcbbcf702",
+      "git_blob": "ec92434d939e803fd1b90eb7f71f4d71430e24c4",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/RESULT_FOR_BRAD.md",
+      "bytes": 1978,
+      "sha256": "1da1e77d91e75e96f62a7106a7f284f125d1369ad05cb5dee6c48dcdb65f8696",
+      "git_blob": "1cdbcf216fab3432f2c5554a2dfff460b10699d1",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/CHECKS.json",
+      "bytes": 4503,
+      "sha256": "7224d0cde6fcb92b3efa02ad982a80e3edfedb1f08ca1e8bd22a095405423e31",
+      "git_blob": "68f2e025f53ee57a98c20a06bcbb983f7bb1e57f",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/PROJECT_SCOPE_SUMMARY_v0.30_Snapshot.md",
+      "bytes": 1831,
+      "sha256": "83d3c6fc3131b7e8bffcae034f6d5ef023bdea9644d0657f746c7fe9f8eb515e",
+      "git_blob": "31aa88972163cb5095e925eae6d46051f38a365a",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-26-292-b6e1_MOCK_PREPARATION.md",
+      "bytes": 5216,
+      "sha256": "318f6f6ff13b0cc7d11612e826173c8a16962374ccb6f5d577244db7bda0e4b6",
+      "git_blob": "5bca3289120a8d8a51425fe55ad4606c4ca68473",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-26-292-b6e1_CLAUDE_FORM_CONTENT_REVIEW.md",
+      "bytes": 5956,
+      "sha256": "bab55da51de3f68ef2376c2c6266a6f1e61c6a59f0dad81c7d64f49f66557c04",
+      "git_blob": "b80fbf245f601fa87d5e84af76d2ac050713bf33",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 415179,
+      "sha256": "f290a06f7f7f3c3428f31a5731b5c5854cb9a80b5852fa413f70c45a1525872b",
+      "git_blob": "35bb939e550f89c91326c9a68cbf445f0500983c",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 695475,
+      "sha256": "47298dab1a5c8d4f0089b73d7a0f5b91d1827527acf6866813880aefd928d65a",
+      "git_blob": "38efae23de3d811da71cc442f8e23f2ea62e1970",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 397181,
+      "sha256": "22ab9f4f440d3c828f2a79c695b2b2f9035cb9208a8929e2f1cfb9a434b52020",
+      "git_blob": "241c4ef06827aedaba473fb1cb1a2c7dfdb5cb7b",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 52752,
+      "sha256": "2aadc9ca096ec2d31cc51a72b8455fc2ec815e7eeb5b1a029183d2cbe497f1e8",
+      "git_blob": "33c3b059080e04332ef703820626ec2b3836767f",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 248675,
+      "sha256": "0109eb6e765ee448df629970632d53f2997a6ecac0201ffd57d273fdc38a310c",
+      "git_blob": "9730103a2c73546fe66775a262b7f0b8ef91b140",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 51722,
+      "sha256": "4f5305b0f122b1f12f4f7e1899d75d404fb75127794bc99e8b18134d123ccdb6",
+      "git_blob": "343b7b7bc8d7841e95b0c0a104502b161fb141cd",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 19063,
+      "sha256": "11e065eba2f8353330e5095184ba3009c3498d4c34bda877bed090e92b5652cf",
+      "git_blob": "69dba878fb2bfeaa7ae3812abc270675e02b71d2",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 136210,
+      "sha256": "f604386d120b8920b9271c0696e6e30e7614a14be9e3388abc8de89428fc8d4d",
+      "git_blob": "6d7c84b556fba069029b23839b4b541d5e0a56f9",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 72738,
+      "sha256": "40dd32fa4761e95070a24c02fd5d60decc992d172f669b709d528c1cc0214a50",
+      "git_blob": "4af2f4620a5f8e2b2498d89ebb2fc9db4f5855e1",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/PREFLIGHT.json",
+      "bytes": 1967,
+      "sha256": "28498b17c060d6f6707bcd70ac3410a50b7ea8aa084ee90021d1e6c5a5631d47",
+      "git_blob": "a6ba82fe61d91097cef2fe90b81cdb3735681887",
+      "full_readback_restore_match": "PASS"
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-b6e1-mock-preparation-v0.2/INCLUSION.json",
+      "bytes": 3133,
+      "sha256": "a19bc8a17589ea7520fff9beb9d60235390beefede3b5417c4dd21c1cb47fab5",
+      "git_blob": "1ae39922be40b18ae95bc01771496018dc43bdb6",
+      "full_readback_restore_match": "PASS"
+    }
+  ],
+  "result": "PASS: 21 named neutral files freshly restored and byte/hash/readback matched",
+  "exclusions": "All raw/derived case inputs and outputs, assets, field/destination inventories, protected evidence/runtime/helpers/website/full local mixed histories remain local-only. Scoped save not complete backup.",
+  "sequence": "One final receipt/verification commit follows. No third commit."
+}

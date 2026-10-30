@@ -1,0 +1,17 @@
+{
+  "purpose": "library.p11",
+  "prompt_literal": "Compare [old file location] and [new file location]. List every change that affects meaning: obligations added or removed, dates, numbers, defined terms, who is responsible. Quote before and after for each. Ignore formatting-only changes. Put the most important change first.",
+  "normal_case": {
+    "inputs": [
+      "Old: check 2 rows",
+      "New: check 3 rows"
+    ],
+    "expected": "Before/after meaning changes with exact quotes"
+  },
+  "failure_case": {
+    "input_change": "Only one version supplied",
+    "expected": "Ask for missing version, no invented prior wording"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

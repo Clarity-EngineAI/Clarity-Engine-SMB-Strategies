@@ -1,0 +1,17 @@
+{
+  "purpose": "library.p15",
+  "prompt_literal": "I'm meeting [who] at [time and timezone] about [topic]. Use only [selected permitted notes, message extracts and project files] for [agreed time range]. Give me: what they may want (label this as interpretation), what sources show we've agreed, open issues, 3 questions I should ask, and any sourced uncompleted promise. Do not access an inbox or calendar unless separately authorised.",
+  "normal_case": {
+    "inputs": [
+      "Named meeting/time/timezone",
+      "permitted extracts/current time range"
+    ],
+    "expected": "Sourced agreements/issues/three questions; interpretation labelled"
+  },
+  "failure_case": {
+    "input_change": "No source extract, unselected inbox requested",
+    "expected": "Ask for selected extracts or permission, no inbox/calendar search"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

@@ -1,0 +1,133 @@
+{
+  "task": "CE-S294-FULLPAIR-20261026-d8f3",
+  "checked_at_utc": "2026-10-25T22:44:41.979103+00:00",
+  "result": "PASS",
+  "scope": "Source-led full content authoring only; not automatic form transfer, rendered, participant or account validation",
+  "assertions": 1144,
+  "passed": 1144,
+  "failed": [],
+  "local_html_links": 205,
+  "source_preserved_files": 158,
+  "source_assets": 27,
+  "instruction_counts": {
+    "account": {
+      "unicode_characters": 1825,
+      "utf16_units": 1825,
+      "measured": 1825,
+      "ceiling": 8000,
+      "local_ceiling": "PASS",
+      "provider_capacity": "UNKNOWN / HOLD",
+      "saved_txt_sha256": "97957c1a43396668b831b62c3e847b361095b18ad4cb0e70d4cdb8123ba3603c",
+      "provider_save_reopen": "NOT RUN"
+    },
+    "workshop": {
+      "unicode_characters": 563,
+      "utf16_units": 563,
+      "measured": 563,
+      "ceiling": 5000,
+      "local_ceiling": "PASS",
+      "provider_capacity": "UNKNOWN / HOLD",
+      "saved_txt_sha256": "d5f1e65f49e3be894612c328c464d1430cb55c5373500dd7dcda04b186102253",
+      "provider_save_reopen": "NOT RUN"
+    },
+    "customer": {
+      "unicode_characters": 646,
+      "utf16_units": 646,
+      "measured": 646,
+      "ceiling": 5000,
+      "local_ceiling": "PASS",
+      "provider_capacity": "UNKNOWN / HOLD",
+      "saved_txt_sha256": "a295171ae4c7b44c867bce2ac628e88e8deb629c218491dff422b237c4140de3",
+      "provider_save_reopen": "NOT RUN"
+    }
+  },
+  "coverage": {
+    "Instruction_companions_v0.1_Review.html": {
+      "source_structure_links_text": "PASS",
+      "rendered_screen_keyboard_zoom_narrow": "NOT RUN",
+      "screen_reader": "NOT RUN",
+      "normal_export_every_page": "NOT RUN",
+      "physical_print": "NOT RUN",
+      "participant": "NOT RUN",
+      "provider_account_operation": "NOT RUN",
+      "Windows": "NOT RUN; selected case Mac only"
+    },
+    "Client_Claude_reference_v0.1_Review.html": {
+      "source_structure_links_text": "PASS",
+      "rendered_screen_keyboard_zoom_narrow": "NOT RUN",
+      "screen_reader": "NOT RUN",
+      "normal_export_every_page": "NOT RUN",
+      "physical_print": "NOT RUN",
+      "participant": "NOT RUN",
+      "provider_account_operation": "NOT RUN",
+      "Windows": "NOT RUN; selected case Mac only"
+    },
+    "Setup_record_v0.1_Review.html": {
+      "source_structure_links_text": "PASS",
+      "rendered_screen_keyboard_zoom_narrow": "NOT RUN",
+      "screen_reader": "NOT RUN",
+      "normal_export_every_page": "NOT RUN",
+      "physical_print": "NOT RUN",
+      "participant": "NOT RUN",
+      "provider_account_operation": "NOT RUN",
+      "Windows": "NOT RUN; selected case Mac only"
+    },
+    "Brad_Claude_setup_v0.1_Review.html": {
+      "source_structure_links_text": "PASS",
+      "rendered_screen_keyboard_zoom_narrow": "NOT RUN",
+      "screen_reader": "NOT RUN",
+      "normal_export_every_page": "NOT RUN",
+      "physical_print": "NOT RUN",
+      "participant": "NOT RUN",
+      "provider_account_operation": "NOT RUN",
+      "Windows": "NOT RUN; selected case Mac only"
+    },
+    "Writing_and_visual_guidance_v0.1_Review.html": {
+      "source_structure_links_text": "PASS",
+      "rendered_screen_keyboard_zoom_narrow": "NOT RUN",
+      "screen_reader": "NOT RUN",
+      "normal_export_every_page": "NOT RUN",
+      "physical_print": "NOT RUN",
+      "participant": "NOT RUN",
+      "provider_account_operation": "NOT RUN",
+      "Windows": "NOT RUN; selected case Mac only"
+    }
+  },
+  "field_coverage": {
+    "definitions": 201,
+    "structures": 19,
+    "bindings": 21
+  },
+  "known_input_result": {
+    "ready": [
+      "W-41",
+      "W-42",
+      "W-43"
+    ],
+    "waiting": [
+      "W-44"
+    ],
+    "ready_minutes": 135,
+    "hours_minutes": [
+      2,
+      15
+    ],
+    "earliest_due": "2026-10-27",
+    "earliest_job": "W-42",
+    "blocker": "Timber has not arrived",
+    "follow_up": "Mere checks supplier reply",
+    "basis": "Independently recomputed from copied CSV and handover after authoring; separate S292 expected used only for comparison afterwards",
+    "provider_task": "NOT RUN"
+  },
+  "contrast": {
+    "body": 15.3561866465769,
+    "muted": 7.732573121714652,
+    "link": 11.476422941500312,
+    "copy": 14.712299594265593
+  },
+  "original_fingerprints": "local-evidence/ORIGINALS.json",
+  "full_assertions": "local-evidence/ASSERTIONS.json",
+  "raw_protected_exclusion": "No email bodies in guide HTML, browser storage, pack or upload scope; raw/failed/evaluation remain separate",
+  "opening": "Both exact normal file openings queued; display NOT CONFIRMED, no workaround",
+  "limitations": "Same author; content acceptance pending; source checks do not clear provider capacity, permission, form receipt/bridge, Windows/Max, participant, accessibility or print."
+}

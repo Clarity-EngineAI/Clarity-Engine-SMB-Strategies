@@ -1,0 +1,19 @@
+{
+  "task": "CE-S282-PDFCORRECT-20261025-f6a3",
+  "account": "Clarity-EngineAI",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "pages": false,
+  "workflows": 0,
+  "webhooks": 0,
+  "deployments": 0,
+  "active_local_hooks": [],
+  "custom_hooks_path": null,
+  "root_branch": "main",
+  "root_preserved": true,
+  "base": "f3a1c1fd7a13e2e8007aec537f78f9ec25fb3a04",
+  "branch": "codex/claude-mac-all-page-corrections-20261025-f6a3",
+  "isolated_worktree": "/private/tmp/ce-mac-f6a3-save",
+  "owned_lock": true,
+  "source": "Live gh API/remote tip/config/hooks checks this session; no settings changed"
+}

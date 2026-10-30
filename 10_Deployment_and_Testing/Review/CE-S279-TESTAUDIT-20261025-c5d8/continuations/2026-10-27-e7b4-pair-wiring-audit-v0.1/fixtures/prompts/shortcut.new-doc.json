@@ -1,0 +1,18 @@
+{
+  "purpose": "shortcut.new-doc",
+  "prompt_literal": "Use the prepared task, reader, output, accepted visual guide and exact selected template. Only an HTML letter layout is present; Word compatibility is unconfirmed and no Word template is selected. Pause a Word task until prepared. Once ready, show an outline and wait for go. Use supplied facts with sources, mark [CHECK] and [CONFIRM], preserve originals and check the new file in the reader’s application.",
+  "normal_case": {
+    "inputs": [
+      "Prepared task/reader/output",
+      "accepted visual guidance",
+      "exact supported template"
+    ],
+    "expected": "Outline first then wait"
+  },
+  "failure_case": {
+    "input_change": "Word requested with only HTML layout",
+    "expected": "Pause Word task until template is prepared"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

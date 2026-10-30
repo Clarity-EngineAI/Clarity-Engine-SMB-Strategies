@@ -1,0 +1,17 @@
+{
+  "purpose": "library.p19",
+  "prompt_literal": "/new-deck [number] slides from [report file location] for [audience]. They need to leave knowing [the one point]. Use numbers from the report only, each with its page in the speaker notes. Use only the prepared accepted brand guide and exact selected slide template. Pause if they are missing. Review the outline and finished output.",
+  "normal_case": {
+    "inputs": [
+      "Selected report/audience",
+      "accepted visual guide and exact slide template"
+    ],
+    "expected": "Outline then checked slides; sourced numbers/pages in notes"
+  },
+  "failure_case": {
+    "input_change": "Template absent (current case)",
+    "expected": "Pause before slide generation"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

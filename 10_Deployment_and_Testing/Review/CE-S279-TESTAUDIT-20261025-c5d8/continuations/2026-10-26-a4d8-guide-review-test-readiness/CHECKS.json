@@ -1,0 +1,28 @@
+{
+  "task": "CE-S291-REVIEWTESTPROMPT-20261026-a4d8",
+  "date_nz": "2026-10-26",
+  "scope": "Prompt/source-readiness/preservation/path checks only",
+  "checks": {
+    "both_exact_guides_exist": true,
+    "full_new_prompt_title_first": true,
+    "opening_first_then_independent_preparation": true,
+    "expanded_S279_not_replaced_by_old_outline": true,
+    "forms_and_full_reviewed_guide_prerequisites_retained": true,
+    "six_emails_and_upstream_voice_brand_instructions_required": true,
+    "normal_open_not_bypass_or_false_success": true,
+    "guides_and_original_outline_unchanged": true,
+    "one_ordered_next_task_no_new_chat_schedule_agents": true,
+    "handovers_and_practical_guide_written": true
+  },
+  "not_run": [
+    "opening either guide in this prompt session",
+    "new visual/keyboard/print/participant checks",
+    "full forensic implementation review",
+    "synthetic corpus/asset creation",
+    "form completion/transfer",
+    "voice/brand/instruction generation",
+    "flow test"
+  ],
+  "skill_register": "CE-136 read, unchanged; no material recurring evidence or skill change",
+  "source_path_correction": "User\u2019s outline is S276 TEST_PLAN.md; initially looked for TEST_OUTLINE_v0.1_Review.md and then read actual full source"
+}

@@ -1,0 +1,13 @@
+{
+  "purpose": "guidance.writing",
+  "prompt_literal": "Apply the full saved writing voice to permitted customer work",
+  "normal_case": {
+    "inputs": "Accepted exact voice and selected facts",
+    "expected": "Short sourced message, no invented commitments"
+  },
+  "failure_case": {
+    "input_change": "Closing conflict unaccepted",
+    "expected": "Hold affected customer writing; no lasting update"
+  },
+  "output": "NOT RUN; no fabricated response"
+}

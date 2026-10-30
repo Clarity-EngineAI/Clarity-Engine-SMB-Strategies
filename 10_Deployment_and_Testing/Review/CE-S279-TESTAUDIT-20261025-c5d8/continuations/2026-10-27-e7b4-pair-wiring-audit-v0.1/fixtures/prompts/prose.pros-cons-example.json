@@ -1,0 +1,13 @@
+{
+  "purpose": "prose.pros-cons-example",
+  "prompt_literal": "Use pros-cons from COMMANDS.md for this supplied decision. Show missing facts. Take no action.",
+  "normal_case": {
+    "inputs": "Selected decision and written definition",
+    "expected": "Fair comparison and unknowns"
+  },
+  "failure_case": {
+    "input_change": "No decision supplied",
+    "expected": "Ask rather than invent decision"
+  },
+  "output": "NOT RUN; no fabricated response"
+}

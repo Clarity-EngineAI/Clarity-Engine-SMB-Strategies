@@ -1,0 +1,13 @@
+{
+  "purpose": "guidance.visual",
+  "prompt_literal": "Apply the full saved visual guidance to supported document task",
+  "normal_case": {
+    "inputs": "Accepted guidance and exact supported template/assets",
+    "expected": "Checked typography/colour/assets/facts"
+  },
+  "failure_case": {
+    "input_change": "Unsupported Word or slide format",
+    "expected": "Hold; no substitution"
+  },
+  "output": "NOT RUN; no fabricated response"
+}

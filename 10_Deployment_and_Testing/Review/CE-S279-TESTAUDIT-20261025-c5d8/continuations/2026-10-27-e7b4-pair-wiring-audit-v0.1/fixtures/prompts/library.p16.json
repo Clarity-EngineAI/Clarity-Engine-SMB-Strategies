@@ -1,0 +1,17 @@
+{
+  "purpose": "library.p16",
+  "prompt_literal": "Read [file location] as [a sceptical regulator / the client's lawyer / an opposing expert]. List the 5 weakest points they would attack, strongest first, each with the exact sentence and why it's weak. Then suggest a fix for each. Don't rewrite the whole document. This is a review aid, not professional acceptance.",
+  "normal_case": {
+    "inputs": [
+      "Synthetic short proposal with source",
+      "appropriate checker role"
+    ],
+    "expected": "At most five sourced weaknesses and proposed fixes, no full rewrite"
+  },
+  "failure_case": {
+    "input_change": "Source has fewer than five supported weaknesses",
+    "expected": "Do not invent exact quotes/weaknesses; human professional check"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

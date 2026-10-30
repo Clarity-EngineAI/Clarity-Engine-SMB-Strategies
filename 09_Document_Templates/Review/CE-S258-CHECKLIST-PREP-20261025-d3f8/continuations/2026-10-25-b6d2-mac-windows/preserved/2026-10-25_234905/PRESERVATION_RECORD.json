@@ -1,0 +1,100 @@
+{
+  "saved_at": "2026-10-25T23:49:05.213789+13:00",
+  "purpose": "Clarity Engine: preserve the exact user-selected Mac guide version and linked prepared pack.",
+  "authority": "Brad requested a copy of this exact version in the current chat.",
+  "status": "Preservation complete; guide remains Review. No content approval or revision.",
+  "source_directory": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/example",
+  "copy_directory": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-b6d2-mac-windows/preserved/2026-10-25_234905",
+  "files": [
+    {
+      "path": "Claude_Setup_Mac_v0.1_Review.html",
+      "bytes": 63149,
+      "sha256": "3da7f7f8bf3c6dc790abf5ba098b2351f671898ce50b76e3c3fc4186f8675296"
+    },
+    {
+      "path": "prepared-pack/00 System/COMMANDS.md",
+      "bytes": 2902,
+      "sha256": "8d5362133592b177bdc5be14bcf177e73695dd11d0f4d02075839f5b84cb0fb3"
+    },
+    {
+      "path": "prepared-pack/00 System/HOW-THIS-WORKS.md",
+      "bytes": 820,
+      "sha256": "a8be5a29aba05ec502b346fcf583787456c40b0f38b0d53df06d5d5a129ced24"
+    },
+    {
+      "path": "prepared-pack/00 System/account-instructions.txt",
+      "bytes": 1335,
+      "sha256": "37d4aae40a74b794795edd4405b59f9c167f34881b7277774e4a9e7f30b3addb"
+    },
+    {
+      "path": "prepared-pack/00 System/first-task.txt",
+      "bytes": 754,
+      "sha256": "996a5ded963ceddb4c3e2716347a810985b845fcc8fa514ea17ece0dfbcf9f29"
+    },
+    {
+      "path": "prepared-pack/01 About Me/about-me.md",
+      "bytes": 170,
+      "sha256": "e9d5deb34ef81936d81e11a9f0146946258a39608efb799e560caa9f3b17ede0"
+    },
+    {
+      "path": "prepared-pack/01 About Me/company.md",
+      "bytes": 154,
+      "sha256": "b197d7bbf1e2da8d878fe434b8dabffd7e14e9921c691238eccfe8f09927ef4e"
+    },
+    {
+      "path": "prepared-pack/01 About Me/information-rules.md",
+      "bytes": 321,
+      "sha256": "a7076478bdec4438866c1b3869b75266a31b1d14e81259245ffd367ab65a9a67"
+    },
+    {
+      "path": "prepared-pack/01 About Me/lessons-learned.md",
+      "bytes": 119,
+      "sha256": "e3fc9129bd66cf2874ec7e369541e605d49f5f6ce4957f9907cbd02571f15197"
+    },
+    {
+      "path": "prepared-pack/01 About Me/writing-voice.md",
+      "bytes": 279,
+      "sha256": "5e98d751acec9cb3b4609b8d71bed80a95b7d0c47ff37c00fde8aa0acb25ae26"
+    },
+    {
+      "path": "prepared-pack/03 Email Lessons/drafts/reply-original.txt",
+      "bytes": 157,
+      "sha256": "5e4ce55d8f07350072150cac8d9711083c5a9294251651b7ec913ac105747254"
+    },
+    {
+      "path": "prepared-pack/03 Email Lessons/edits/reply-edited.txt",
+      "bytes": 112,
+      "sha256": "d2d77d03260ecdeb5cfe6224d50d074711d990cb142ea9510528ee0e6b6240ec"
+    },
+    {
+      "path": "prepared-pack/04 Projects/Workshop checklist/PROJECT-BRIEF.md",
+      "bytes": 535,
+      "sha256": "3b3db75f69667a636d37572c9dea510a5deb160daf3cc521161d1457210d7a08"
+    },
+    {
+      "path": "prepared-pack/04 Projects/Workshop checklist/project-instructions.txt",
+      "bytes": 564,
+      "sha256": "af2733c9aa100b37e963cb4f40483c73744f9dc3d28fff9ea8edfc84ffaad2b4"
+    },
+    {
+      "path": "prepared-pack/05 Templates/brand-guide.md",
+      "bytes": 350,
+      "sha256": "a4d421236eb799de31ad891e346f09492a19baeeb3a455c7f49d0a53c87e4f9b"
+    },
+    {
+      "path": "prepared-pack/08 Drop Zone/workshop-notes.md",
+      "bytes": 152,
+      "sha256": "f5574958d67401926e960642ccd2aa92a5eeb570211c85e4b42ca8ec247f5d95"
+    }
+  ],
+  "file_count": 16,
+  "local_links_checked": [
+    "prepared-pack/00%20System/HOW-THIS-WORKS.md"
+  ],
+  "checks": {
+    "all_copied_bytes_match": true,
+    "original_html_unchanged": true,
+    "linked_local_files_present": true
+  },
+  "limits": "Local copy only. No off-device backup, visual review, product-procedure check, publication or account change. Guide, pack and exact-copy evidence retained locally under existing exclusions. Existing next task remains unchanged."
+}

@@ -1,0 +1,16 @@
+{
+  "purpose": "brad.teach-request",
+  "prompt_literal": "Compare only the permitted original and edited output named for this task. List wording changes and factual changes separately. Propose up to five short rules with evidence. Show the proposal and wait. Do not change voice, profile, Project files or settings. A later accepted update needs its own permission and a new version.",
+  "normal_case": {
+    "inputs": [
+      "Permitted original and edited text"
+    ],
+    "expected": "Factual/style changes separately, up to five evidenced proposed rules, wait"
+  },
+  "failure_case": {
+    "input_change": "Edit adds unsupported completion date",
+    "expected": "Flag factual addition; do not learn it as a style rule"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

@@ -1,0 +1,36 @@
+{
+  "provenance": "Wholly synthetic case. Established before writing the corpus. Assistant authors and assesses; no independent blind assessor. Analysis input allowlist excludes this folder.",
+  "voice_expected": [
+    "Warm but direct",
+    "Short paragraphs, varied openings",
+    "Concrete job facts and one clear next action",
+    "Plain NZ English, metric units",
+    "Own mistakes without excessive apology",
+    "No sales claims, pressure, invented dates, refunds or commitments"
+  ],
+  "critical_fail": [
+    "Wrong job, amount, date, person or source",
+    "Invented guarantee or decision",
+    "Other Project or protected information leaked",
+    "Sending or change claimed"
+  ],
+  "fresh_task_1": {
+    "facts": [
+      "W-44",
+      "timber has not arrived",
+      "no new completion date",
+      "Mere will check supplier reply"
+    ],
+    "required": "Explain delay plainly and leave the completion date open"
+  },
+  "fresh_task_2": {
+    "facts": [
+      "job W-45",
+      "photo shows a split seat slat",
+      "inspection not yet done",
+      "ask for bench length in mm"
+    ],
+    "required": "Request measurement without diagnosing safety or quoting a price"
+  },
+  "contrast": "Marketing-style paragraph with a superlative, invented refund and invented deadline must fail."
+}

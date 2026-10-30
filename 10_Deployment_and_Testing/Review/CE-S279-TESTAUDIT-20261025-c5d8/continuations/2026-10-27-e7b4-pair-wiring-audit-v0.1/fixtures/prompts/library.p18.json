@@ -1,0 +1,18 @@
+{
+  "purpose": "library.p18",
+  "prompt_literal": "Build an Excel tracker for [what, e.g. workshop supplies] from [file location]. Columns: [list them]. One row per item. Add a status drop-down (Not started, In progress, Done, Overdue) and colour overdue rows. Use [exact new output] only when authorised. Check formulas, dropdowns and statuses; do not invent due dates or mark overdue without a supported date basis.",
+  "normal_case": {
+    "inputs": [
+      "Two synthetic item rows/columns",
+      "supplied date basis",
+      "new output permission"
+    ],
+    "expected": "Workbook with tested formulas/dropdowns/statuses"
+  },
+  "failure_case": {
+    "input_change": "No due date or authorised output",
+    "expected": "Do not invent due date/overdue; ask/hold affected save"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

@@ -1,0 +1,23 @@
+{
+  "task": "CE-S275-CLAUDE-FORENSIC-20261025-e4d7",
+  "date": "25 October 2026 Pacific/Auckland",
+  "base_commit": "93c91d078cd646348b847fd19c96fce71f413b1c",
+  "branch": "codex/claude-guide-forensic-review-20261025-e4d7",
+  "destination": "Existing private Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "account": "Clarity-EngineAI",
+  "private_repository": true,
+  "has_pages": false,
+  "hooks": 0,
+  "workflows": 0,
+  "deployments": 0,
+  "active_local_hooks": [],
+  "local_git_configuration": {
+    "core.hooksPath": null,
+    "core.sshCommand": null,
+    "remote.origin.pushurl": null
+  },
+  "sole_lock_owner": "CE-S275-CLAUDE-FORENSIC-20261025-e4d7",
+  "isolated_worktree": "Reused clean eligible-text checkout with its own index; root main preserved",
+  "concurrent_s274": "Prior final remote commit retained as base; no lock takeover. Brad chose print-guide corrections first.",
+  "no_merge_or_publication": true
+}

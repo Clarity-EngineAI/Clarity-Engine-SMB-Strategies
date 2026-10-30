@@ -1,0 +1,13 @@
+{
+  "purpose": "prose.context-handover",
+  "prompt_literal": "Prepare decisions, source versions, actual files, open items and one next action",
+  "normal_case": {
+    "inputs": "Current checked task context",
+    "expected": "Checked handover; save only if permitted"
+  },
+  "failure_case": {
+    "input_change": "Source version unclear",
+    "expected": "Mark unknown and ask; no memory substitute"
+  },
+  "output": "NOT RUN; no fabricated response"
+}

@@ -1,0 +1,17 @@
+{
+  "purpose": "library.p09",
+  "prompt_literal": "Check [file location] against the conditions in [location of the consent, permit or checklist]. Make a table with columns: Condition number, What it requires (quoted), Does the document meet it (Yes / No / Partly / Can't tell), Evidence with page number, What's missing. Don't guess: if the document doesn't say, write \"Can't tell\".",
+  "normal_case": {
+    "inputs": [
+      "Synthetic requirement C1: every row needs an ID",
+      "selected row sample"
+    ],
+    "expected": "Condition/quote/status/evidence/missing table; no certification"
+  },
+  "failure_case": {
+    "input_change": "No current conditions or ambiguous requirement",
+    "expected": "Ask for conditions or Can’t tell; human checker"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

@@ -1,0 +1,19 @@
+{
+  "purpose": "instructions.workshop",
+  "prompt_literal": "Use job numbers rather than customer names. Separate ready jobs from waiting jobs. Add the minutes for ready jobs only. Leon checks the result before it is used.\n\nProject: Workshop planning. User/checker: Leon Vale. Use jobs_v1.csv and WORKSHOP_HANDOVER.md at their stated cut-off. Show job IDs, status, ready minutes, waiting reason and earliest due date. Exclude customer correspondence and invoice details. Do not change bookings, send messages or alter the source table. Missing or conflicting input holds the affected statement. Mere resolves business facts.",
+  "normal_case": {
+    "inputs": [
+      "Preserved entire original",
+      "Exact combined TXT",
+      "Accepted wording and distinct change authority",
+      "Verified provider limit/save route"
+    ],
+    "expected": "Literal full text and separate application/result checks; no shortened copy"
+  },
+  "failure_case": {
+    "input_change": "Existing text conflicts, unknown capacity or wrong target",
+    "expected": "Hold application; preserve earlier text; ask owner. Customer closing remains unresolved."
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

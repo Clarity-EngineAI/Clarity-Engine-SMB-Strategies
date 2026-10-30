@@ -1,0 +1,17 @@
+{
+  "purpose": "library.p08",
+  "prompt_literal": "Summarise [file location] for [who reads it and what they know]. [Length, e.g. one page]. Start with what they need to do and by when. Then the key findings, each with the page or section it comes from. Mark anything uncertain [CHECK].",
+  "normal_case": {
+    "inputs": [
+      "short supplied workshop note",
+      "reader/length"
+    ],
+    "expected": "Action/by-when then findings with section sources"
+  },
+  "failure_case": {
+    "input_change": "No file/reader",
+    "expected": "Ask for source/reader, no fetch or invented summary"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

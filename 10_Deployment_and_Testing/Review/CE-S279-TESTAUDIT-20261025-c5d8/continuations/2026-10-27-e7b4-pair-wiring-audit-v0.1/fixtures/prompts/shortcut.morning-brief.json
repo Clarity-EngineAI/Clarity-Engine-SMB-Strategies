@@ -1,0 +1,19 @@
+{
+  "purpose": "shortcut.morning-brief",
+  "prompt_literal": "Prepare a useful start-of-day brief from explicitly selected current sources, their cut-off, exclusions and agreed priority basis. No morning task or schedule is prepared here. Ask Brad to prepare those details first. Do not assume inbox or calendar access, infer today’s facts from discovery or schedule anything.",
+  "normal_case": {
+    "inputs": [
+      "Selected current source",
+      "cutoff",
+      "exclusions",
+      "agreed priority"
+    ],
+    "expected": "Manually requested checked brief"
+  },
+  "failure_case": {
+    "input_change": "Only discovery supplied",
+    "expected": "Ask Brad to prepare current task; no today inference/schedule"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

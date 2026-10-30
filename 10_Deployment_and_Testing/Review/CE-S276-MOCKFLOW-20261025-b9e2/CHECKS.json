@@ -1,0 +1,23 @@
+{
+  "task": "CE-S276-MOCKFLOW-20261025-b9e2",
+  "date_nz": "2026-10-25",
+  "status": "requirement recorded; execution NOT STARTED",
+  "guide_gate": "S275 correction scope review pending",
+  "checks": {
+    "all_named_paths_exist": true,
+    "current_shared_headers_match": true,
+    "no_test_execution_claimed": true,
+    "current_sources_exist": true,
+    "prior_shared_bytes_preserved": true,
+    "new_relative_links_resolve_root_and_save_worktree": true,
+    "copy_no_em_dash": true,
+    "scope_snapshot_inherits_linked_v0_13": true
+  },
+  "unverified": [
+    "form-to-guide runtime field inventory",
+    "data-flow test",
+    "guide completion/acceptance",
+    "provider account actions",
+    "participant/accessibility/platform checks"
+  ]
+}

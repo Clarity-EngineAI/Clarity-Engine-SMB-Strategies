@@ -1,0 +1,18 @@
+{
+  "purpose": "shortcut.draft-replies",
+  "prompt_literal": "Use only the selected supplied message and accepted voice. Read the permitted thread. Prepare a local unsent reply. Mark uncertain facts [CHECK] and unapproved commitments [CONFIRM]. Agree a new output name before saving. Mere checks customer wording and commitments. No inbox search, account draft creation or sending is included.",
+  "normal_case": {
+    "inputs": [
+      "Selected message/thread",
+      "accepted voice",
+      "current selected facts"
+    ],
+    "expected": "Unsent local proposed reply; facts [CHECK], commitment [CONFIRM]"
+  },
+  "failure_case": {
+    "input_change": "Missing voice acceptance or refund decision",
+    "expected": "Pause affected writing/decision; no inbox draft or send"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

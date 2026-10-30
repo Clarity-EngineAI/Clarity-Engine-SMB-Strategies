@@ -1,0 +1,34 @@
+{
+  "task": "CE-S281-PDFNEXT-20261025-e9a6",
+  "authority": "D-SAVE-130-3f82",
+  "new_original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/AUTHORITY.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/RESULT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/START_HERE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e9a6-pdf-review-handover/PROJECT_SCOPE_SUMMARY_v0.19_Snapshot.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-281-e9a6_CLAUDE_MAC_ALL_PAGE_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-281-e9a6_CLAUDE_PDF_REVIEW_HANDOVER.md"
+  ],
+  "bounded_shared_paths": [
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "eligibility": "Original neutral handover/authority/prompt/metadata checks only; no raw PDF, private locator or guide text/images. Bounded shared additions applied to prior eligible remote histories, not full mixed root copies.",
+  "exclusions": [
+    "PDF and exact private locator",
+    "guide/screens/pack/logo/fonts/uncertain rights",
+    "renders/helpers/raw/client/runtime/form/website/unrelated/full mixed histories"
+  ],
+  "base": "11ca64245aaf6e03633b05c8e5b531f2b8c8d801",
+  "branch": "codex/claude-pdf-review-handover-20261025-e9a6",
+  "sole_owned_lock": true,
+  "isolated_index": "/private/tmp/ce-pdf-e9a6-save"
+}

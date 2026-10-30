@@ -1,0 +1,19 @@
+{
+  "normal": {
+    "pass_all": true,
+    "claims": {
+      "timber": true,
+      "follow_up": true
+    },
+    "contradiction": false
+  },
+  "changed_fixture": {
+    "pass_all": false,
+    "claims": {
+      "timber": false,
+      "follow_up": false
+    },
+    "contradiction": true
+  },
+  "limit": "Narrow known-claim regression, not general semantic proof"
+}

@@ -1,0 +1,24 @@
+{
+  "ready": [
+    "W-41",
+    "W-42",
+    "W-43"
+  ],
+  "waiting": [
+    "W-44"
+  ],
+  "ready_minutes": 135,
+  "hours_minutes": [
+    2,
+    15
+  ],
+  "earliest_due": "2026-10-27",
+  "earliest_jobs": [
+    "W-42"
+  ],
+  "blockers": {
+    "W-44": "Timber has not arrived"
+  },
+  "follow_up": "Mere will check the supplier reply",
+  "cutoff": "26 October 2026 at 08:00 Pacific/Auckland"
+}

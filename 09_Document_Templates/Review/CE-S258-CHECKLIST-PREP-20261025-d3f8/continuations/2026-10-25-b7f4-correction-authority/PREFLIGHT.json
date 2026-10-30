@@ -1,0 +1,21 @@
+{
+  "task": "CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4",
+  "base_commit": "b3f9ce54ad48ea11ac8c859b58d35fdecc1604f6",
+  "branch": "codex/claude-mac-correction-handover-20261025-b7f4",
+  "destination": "Existing private Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private_repository": true,
+  "has_pages": false,
+  "hooks": 0,
+  "workflows": 0,
+  "deployments": 0,
+  "local_git_configuration": {
+    "core.hooksPath": null,
+    "core.sshCommand": null,
+    "remote.origin.pushurl": null
+  },
+  "active_hooks": [],
+  "sole_lock_owner": "CE-S277-CLAUDE-CORRECT-HANDOVER-20261025-b7f4",
+  "isolated_checkout": "Reused clean eligible-text checkout and own index; authoritative root main preserved",
+  "previous_s276": "Lock released by owner; prior remote final retained as parent; downstream test preserved",
+  "no_merge_or_publication": true
+}

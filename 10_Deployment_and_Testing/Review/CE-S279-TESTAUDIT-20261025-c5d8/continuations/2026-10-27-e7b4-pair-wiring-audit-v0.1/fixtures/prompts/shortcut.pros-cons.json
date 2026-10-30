@@ -1,0 +1,16 @@
+{
+  "purpose": "shortcut.pros-cons",
+  "prompt_literal": "Restate the supplied decision in one sentence. Give the strongest pros and strongest cons, up to five each, equally fair and strongest first. Include relevant cost, reputation and rule risks. Name a missing fact that could change the decision. Make no recommendation unless asked. Take no consequential action.",
+  "normal_case": {
+    "inputs": [
+      "Supplied decision and facts"
+    ],
+    "expected": "One-sentence decision; fair strongest-first pros/cons, max five each, missing fact"
+  },
+  "failure_case": {
+    "input_change": "Cost unknown or no request for recommendation",
+    "expected": "State unknown; no invented cost/recommendation/action"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

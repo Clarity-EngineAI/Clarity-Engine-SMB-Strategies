@@ -1,0 +1,1368 @@
+{
+  "schema": "ce-managed-1",
+  "revision": 0,
+  "answers": {
+    "business.name": {
+      "state": "answered",
+      "value": "Tūī Bench Workshop"
+    },
+    "business.work": {
+      "state": "answered",
+      "value": "Repair and refinish outdoor timber benches. No electrical work, structural certification or upholstery."
+    },
+    "business.areas": {
+      "state": "answered",
+      "value": [
+        "The whole business"
+      ]
+    },
+    "business.arrangements": {
+      "state": "answered",
+      "value": [
+        "Hybrid"
+      ]
+    },
+    "business.locations": {
+      "state": "answered",
+      "value": [
+        "Business premises",
+        "Customer sites"
+      ]
+    },
+    "business.base": {
+      "state": "answered",
+      "value": "Porirua"
+    },
+    "business.service_areas": {
+      "state": "answered",
+      "value": "Porirua and Lower Hutt"
+    },
+    "ai.personal": {
+      "state": "answered",
+      "value": "A little"
+    },
+    "ai.tried": {
+      "state": "answered",
+      "value": "Leon tried two short note summaries. Mere tried drafting an enquiry reply using invented facts."
+    },
+    "ai.business": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "ai.business.detail": {
+      "state": "answered",
+      "value": "Mere and Leon have only tried invented writing and summary examples; no customer files in AI."
+    },
+    "ai.help": {
+      "state": "answered",
+      "value": "How to choose safe files, ask a clear question and check an answer."
+    },
+    "people.roles": {
+      "state": "answered",
+      "value": "Mere Rata: owner and customer decisions. Leon Vale: workshop coordinator and job checks."
+    },
+    "people.outside": {
+      "state": "answered",
+      "value": "Bookkeeper for invoices; device-support provider for recovery help. Roles only; no real supplier."
+    },
+    "tools.overview": {
+      "state": "answered",
+      "value": "Business email, local CSV job list, invoice tool and separate Claude work accounts."
+    },
+    "protection.information": {
+      "state": "answered",
+      "value": "Home addresses, payment and bank details, access codes, staff personal records and unselected customer files."
+    },
+    "protection.backup_help": {
+      "state": "answered",
+      "value": "Mere contacts the device-support provider. Actual recovery has not been observed."
+    },
+    "protection.signin_help": {
+      "state": "answered",
+      "value": "Mere is primary contact; device-support provider is backup. No credentials recorded."
+    },
+    "protection.setup": {
+      "state": "answered",
+      "value": "Check current account identity, plan, app layout, memory, sharing, capacity and save/reopen behaviour. Check recovery independently before client use."
+    },
+    "work.ordinary": {
+      "state": "answered",
+      "value": "Enquiry arrives in business email. Mere reviews photos and scope, prepares a quote, agrees the job, records it in the CSV, Leon repairs and checks it, Mere arranges collection and issues an invoice."
+    },
+    "work.sales": {
+      "state": "answered",
+      "value": "Mere records enquiries in the job list and checks follow-up before the next customer message."
+    },
+    "work.sales_gaps": {
+      "state": "answered",
+      "value": "Quote follow-ups can be missed when workshop work interrupts email checking."
+    },
+    "work.marketing": {
+      "state": "answered",
+      "value": "Referrals and occasional bench photos with separate owner/customer permission. No advertising campaign."
+    },
+    "work.marketing_checks": {
+      "state": "answered",
+      "value": "Mere checks facts and photo permission before any post. Publication remains a human action."
+    },
+    "work.marketing_results": {
+      "state": "answered",
+      "value": "No measured result supplied. Ask new customers how they heard about the workshop; no benefit claim."
+    },
+    "work.people": {
+      "state": "answered",
+      "value": "Two-person job allocation and basic training; hiring and employment cases excluded."
+    },
+    "work.people_privacy": {
+      "state": "answered",
+      "value": "Staff personal records stay out of AI. Only roles and work responsibilities are included."
+    },
+    "exceptions.case": {
+      "state": "answered",
+      "value": "Missing timber holds work. Mere checks the supplier; no new completion promise without checking. Customer complaints go to Mere."
+    },
+    "frustrations.work": {
+      "state": "answered",
+      "value": "Rewriting similar customer updates and adding ready-job minutes for handover."
+    },
+    "frustrations.frequency": {
+      "state": "answered",
+      "value": "Owner estimate: about six messages a week, 10 minutes each; daily job summary about 10 minutes including checks. Not measured."
+    },
+    "summary.review": {
+      "state": "answered",
+      "value": "Business, two roles, tools and two distinct tasks recorded. Need real form receipt and full-guide checks before claiming flow completion."
+    },
+    "summary.limits": {
+      "state": "answered",
+      "value": "Synthetic answers only. No live provider, participant, recovery, print or operational acceptance check."
+    },
+    "summary.next": {
+      "state": "answered",
+      "value": "Assistant prepares the isolated test inputs. Brad reviews the remaining form-to-guide correction scope."
+    },
+    "consent.terms": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "consent.notes": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "consent.recording": {
+      "state": "answered",
+      "value": "No"
+    },
+    "consent.ai": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "consent.sharing": {
+      "state": "answered",
+      "value": "No"
+    },
+    "consent.restrictions": {
+      "state": "answered",
+      "value": "None beyond the handling terms."
+    },
+    "CE-Q01-01": {
+      "state": "answered",
+      "value": "Repair and refinish outdoor timber benches."
+    },
+    "CE-Q01-02": {
+      "state": "answered",
+      "value": "Households and small local facilities with outdoor timber seating."
+    },
+    "CE-Q01-03": {
+      "state": "answered",
+      "value": "Workshop and customer-site work; no home addresses needed."
+    },
+    "CE-Q01-04": {
+      "state": "answered",
+      "value": "Two: Mere and Leon."
+    },
+    "CE-Q01-05": {
+      "state": "answered",
+      "value": "Mere approves commercial and customer matters; Leon coordinates jobs and checks workshop summaries."
+    },
+    "CE-Q01-06": {
+      "state": "answered",
+      "value": "A little."
+    },
+    "CE-Q01-07": {
+      "state": "answered",
+      "value": "Claude with invented notes only."
+    },
+    "CE-Q01-08": {
+      "state": "answered",
+      "value": "Short summaries and an enquiry reply."
+    },
+    "CE-Q01-09": {
+      "state": "answered",
+      "value": "A short list helped spot missing facts."
+    },
+    "CE-Q01-10": {
+      "state": "answered",
+      "value": "A reply added an unagreed completion date, so it was discarded."
+    },
+    "CE-Q01-11": {
+      "state": "answered",
+      "value": "How to choose safe sources and check every proposed fact."
+    },
+    "CE-Q02-01": {
+      "state": "answered",
+      "value": "Mere and Leon, each in their own work account."
+    },
+    "CE-Q02-02": {
+      "state": "answered",
+      "value": "Mere owns business facts; Leon maintains the job list."
+    },
+    "CE-Q02-03": {
+      "state": "answered",
+      "value": "Mere with device-support help."
+    },
+    "CE-Q02-04": {
+      "state": "answered",
+      "value": "Leon checks workshop facts; Mere checks customer wording, price and commitments."
+    },
+    "CE-Q02-05": {
+      "state": "answered",
+      "value": "Mere for the invented business; synthetic test authority only."
+    },
+    "CE-Q02-06": {
+      "state": "answered",
+      "value": "Mere, but no real tool changes are authorised by this record."
+    },
+    "CE-Q02-07": {
+      "state": "answered",
+      "value": "Mere, then the device-support provider."
+    },
+    "CE-Q02-08": {
+      "state": "answered",
+      "value": "Mere; stop sharing and use the agreed support route."
+    },
+    "CE-Q02-09": {
+      "state": "answered",
+      "value": "Device-support provider."
+    },
+    "CE-Q02-10": {
+      "state": "answered",
+      "value": "Device-support provider through Mere; no real incident details."
+    },
+    "CE-Q03-01": {
+      "state": "answered",
+      "value": "Business email, CSV job list, invoice tool and Claude."
+    },
+    "CE-Q03-02": {
+      "state": "answered",
+      "value": "Email: correspondence; CSV: work status and minutes; invoice tool: invoices; Claude: checked local preparation from safe copies."
+    },
+    "CE-Q03-03": {
+      "state": "answered",
+      "value": "Separate business accounts; no personal inbox."
+    },
+    "CE-Q03-04": {
+      "state": "answered",
+      "value": "Mere owns accounts; Leon uses his own permitted work account."
+    },
+    "CE-Q03-05": {
+      "state": "answered",
+      "value": "Mere and Leon with separate sign-ins."
+    },
+    "CE-Q03-06": {
+      "state": "answered",
+      "value": "Claude Pro is the case choice. Actual subscription and capacity unverified; other plan details not supplied and outside this case."
+    },
+    "CE-Q04-01": {
+      "state": "answered",
+      "value": "Private addresses, bank/payment details, access codes, personal staff files."
+    },
+    "CE-Q04-02": {
+      "state": "answered",
+      "value": "Mere controls full business information; Leon sees assigned job information."
+    },
+    "CE-Q04-03": {
+      "state": "answered",
+      "value": "Existing business records stay in their systems. Synthetic test files stay in this continuation only."
+    },
+    "CE-Q04-04": {
+      "state": "answered",
+      "value": "Private addresses, bank details, credentials and personal staff material."
+    },
+    "CE-Q04-05": {
+      "state": "answered",
+      "value": "Only invented notes have been used."
+    },
+    "CE-Q04-06": {
+      "state": "answered",
+      "value": "No real disclosure asserted; earlier invented reply guessed a date and was rejected."
+    },
+    "CE-Q05-01": {
+      "state": "answered",
+      "value": "Timber bench repair, slat replacement and refinishing."
+    },
+    "CE-Q05-02": {
+      "state": "answered",
+      "value": "Local bench owners and small facilities."
+    },
+    "CE-Q05-03": {
+      "state": "answered",
+      "value": "Clear scope and a useful repair explanation; preference, not measured benefit."
+    },
+    "CE-Q05-04": {
+      "state": "answered",
+      "value": "Confirm scope and price after assessment. Never guarantee a finish date without checking."
+    },
+    "CE-Q05-05": {
+      "state": "answered",
+      "value": "Electrical work, structural certification and upholstery."
+    },
+    "CE-Q05-06": {
+      "state": "answered",
+      "value": "Specialist work goes to an appropriate professional chosen by the customer."
+    },
+    "CE-Q05-07": {
+      "state": "answered",
+      "value": "Agreed scope, quote lines and completion check; no invented certification."
+    },
+    "CE-Q05-08": {
+      "state": "answered",
+      "value": "Enquiry, assessment, quote agreement, workshop job, check, collection, invoice."
+    },
+    "CE-Q05-09": {
+      "state": "answered",
+      "value": "Assuming a quote books work or assuming an estimate is a confirmed date."
+    },
+    "CE-Q05-10": {
+      "state": "answered",
+      "value": "Mere."
+    },
+    "CE-Q05-11": {
+      "state": "answered",
+      "value": "Selected job notes, quote and invoice record, not AI recollection."
+    },
+    "CE-Q06-01": {
+      "state": "answered",
+      "value": "Customers for correspondence; Mere and Leon for workshop notes."
+    },
+    "CE-Q06-02": {
+      "state": "answered",
+      "value": "Plain, helpful and direct; no pressure."
+    },
+    "CE-Q06-03": {
+      "state": "answered",
+      "value": "Superlatives, jargon, guaranteed dates and automatic refund promises."
+    },
+    "CE-Q06-04": {
+      "state": "answered",
+      "value": "Six complete supplied emails, 01_enquiry.eml through 06_complaint.eml."
+    },
+    "CE-Q06-05": {
+      "state": "answered",
+      "value": "Mere for customer writing. Synthetic voice review remains a fixture; no real acceptance."
+    },
+    "CE-Q07-01": {
+      "state": "answered",
+      "value": "Existing quote layout and selected job notes."
+    },
+    "CE-Q07-02": {
+      "state": "answered",
+      "value": "Business email, manually by Mere after approval."
+    },
+    "CE-Q07-03": {
+      "state": "answered",
+      "value": "Existing invoice tool; no tool access is part of this trial."
+    },
+    "CE-Q07-04": {
+      "state": "answered",
+      "value": "Invoice tool by Mere."
+    },
+    "CE-Q07-05": {
+      "state": "answered",
+      "value": "Yes in the scenario; no genuine invoice template supplied or required for the first workshop task. The neutral letter layout is a separate asset."
+    },
+    "CE-Q08-01": {
+      "state": "answered",
+      "value": "Quotes, workshop handovers, invoice queries and customer letters."
+    },
+    "CE-Q08-02": {
+      "state": "answered",
+      "value": "Workshop handover."
+    },
+    "CE-Q08-03": {
+      "state": "answered",
+      "value": "Show ready work, waiting work and ready minutes."
+    },
+    "CE-Q08-04": {
+      "state": "answered",
+      "value": "Mere and Leon."
+    },
+    "CE-Q08-05": {
+      "state": "answered",
+      "value": "jobs_v1.csv and WORKSHOP_HANDOVER.md."
+    },
+    "CE-Q08-06": {
+      "state": "answered",
+      "value": "New synthetic files authored for this case."
+    },
+    "CE-Q08-07": {
+      "state": "answered",
+      "value": "Plain text editor or local summary preparation; no live provider chosen."
+    },
+    "CE-Q08-08": {
+      "state": "answered",
+      "value": "No sending tool: saved locally for review."
+    },
+    "CE-Q08-09": {
+      "state": "answered",
+      "value": "Leon."
+    },
+    "CE-Q08-10": {
+      "state": "answered",
+      "value": "Leon checks each row and sum."
+    },
+    "CE-Q08-11": {
+      "state": "answered",
+      "value": "Mere approves customer consequences; internal summary checked by Leon."
+    },
+    "CE-Q08-12": {
+      "state": "answered",
+      "value": "Nobody sends this first-task output."
+    },
+    "CE-Q08-13": {
+      "state": "answered",
+      "value": "Named CSV and handover, controlled cut-off 26 October 2026 at 08:00 Pacific/Auckland."
+    },
+    "CE-Q08-14": {
+      "state": "answered",
+      "value": "Job ID, ready/waiting state, minutes, due date and blocker."
+    },
+    "CE-Q08-15": {
+      "state": "answered",
+      "value": "sources/jobs_v1.csv, version 1, immutable input."
+    },
+    "CE-Q08-16": {
+      "state": "answered",
+      "value": "Leon updates future job-list versions after checking."
+    },
+    "CE-Q08-17": {
+      "state": "answered",
+      "value": "No conflicting source version in successful candidate. Separate stale fixtures planned."
+    },
+    "CE-Q08-18": {
+      "state": "answered",
+      "value": "Six emails, company/profile/rules, project briefs, existing instructions, jobs CSV, handover, original SVG mark and HTML letter layout are present in the source pack. Form receipt is still absent."
+    },
+    "CE-Q09-01": {
+      "state": "answered",
+      "value": "Current job list, job notes, quotes and invoice tool."
+    },
+    "CE-Q09-02": {
+      "state": "answered",
+      "value": "Real account layout, provider capacity, save behaviour and recovery remain unverified."
+    },
+    "CE-Q09-03": {
+      "state": "answered",
+      "value": "Use the named version and source cut-off; ask Mere if two versions disagree."
+    },
+    "CE-Q09-04": {
+      "state": "answered",
+      "value": "No real material saved in AI is asserted. Only invented notes have been tried."
+    },
+    "CE-Q09-05": {
+      "state": "answered",
+      "value": "Mere owns company material; Leon owns job-list maintenance."
+    },
+    "CE-Q09-06": {
+      "state": "answered",
+      "value": "Customer correspondence, workshop notes and protected financial/personal records have separate scope."
+    },
+    "CE-Q10-01": {
+      "state": "answered",
+      "value": "Similar customer messages and workshop handovers."
+    },
+    "CE-Q10-02": {
+      "state": "answered",
+      "value": "Workshop ready/waiting summary from the supplied table."
+    },
+    "CE-Q10-03": {
+      "state": "answered",
+      "value": "Leon."
+    },
+    "CE-Q10-04": {
+      "state": "answered",
+      "value": "Read rows, separate ready from waiting, add ready minutes, check job numbers."
+    },
+    "CE-Q10-05": {
+      "state": "answered",
+      "value": "A manual request with the supplied job snapshot."
+    },
+    "CE-Q10-06": {
+      "state": "answered",
+      "value": "jobs_v1.csv and WORKSHOP_HANDOVER.md."
+    },
+    "CE-Q10-07": {
+      "state": "answered",
+      "value": "Leon prepares/checks; assistant may prepare a local candidate."
+    },
+    "CE-Q10-08": {
+      "state": "answered",
+      "value": "Existing local CSV and text files."
+    },
+    "CE-Q10-09": {
+      "state": "answered",
+      "value": "One local summary with ready list, waiting list, total and source cut-off."
+    },
+    "CE-Q10-10": {
+      "state": "answered",
+      "value": "Mere and Leon."
+    },
+    "CE-Q10-11": {
+      "state": "answered",
+      "value": "A new versioned output file; no overwrite of sources."
+    },
+    "CE-Q10-12": {
+      "state": "answered",
+      "value": "Compare every row, arithmetic, due dates and blocker against inputs."
+    },
+    "CE-Q10-13": {
+      "state": "answered",
+      "value": "Hold the affected statement and ask Mere; never infer missing time or date."
+    },
+    "CE-Q10-14": {
+      "state": "answered",
+      "value": "W-44 waits for timber and is excluded from ready minutes."
+    },
+    "CE-Q10-15": {
+      "state": "answered",
+      "value": "Contradictory due dates, duplicate job rows and missing time values need separate failure cases."
+    },
+    "CE-Q11-01": {
+      "state": "answered",
+      "value": "A correct short summary with no invented facts."
+    },
+    "CE-Q11-02": {
+      "state": "answered",
+      "value": "Existing job IDs and statuses are useful."
+    },
+    "CE-Q11-03": {
+      "state": "answered",
+      "value": "Use one stable table and one checked summary."
+    },
+    "CE-Q11-04": {
+      "state": "answered",
+      "value": "The existing CSV can calculate time; check that simpler option before ongoing AI work."
+    },
+    "CE-Q11-05": {
+      "state": "answered",
+      "value": "Yes, local candidate for checking, within synthetic authority."
+    },
+    "CE-Q11-06": {
+      "state": "answered",
+      "value": "CSV: needs careful rows. AI: can invent facts. Neither approves customer commitments."
+    },
+    "CE-Q11-07": {
+      "state": "answered",
+      "value": "Leon."
+    },
+    "CE-Q11-08": {
+      "state": "answered",
+      "value": "Price, booking, refunds, customer messages, security and access choices."
+    },
+    "CE-Q11-09": {
+      "state": "answered",
+      "value": "Read the CSV and add the ready minutes manually."
+    },
+    "CE-Q11-10": {
+      "state": "answered",
+      "value": "Daily internal handover; owner estimate."
+    },
+    "CE-Q11-11": {
+      "state": "answered",
+      "value": "About 10 minutes including checks, estimate only."
+    },
+    "CE-Q11-12": {
+      "state": "answered",
+      "value": "For this case, one 30-minute investigation slot is an assumed test allowance, not a client commitment."
+    },
+    "CE-Q11-13": {
+      "state": "answered",
+      "value": "Assume five minutes to check a small summary for this case only."
+    },
+    "CE-Q11-14": {
+      "state": "answered",
+      "value": "Assume 10 minutes monthly to review source/template changes; no schedule created."
+    },
+    "CE-Q11-15": {
+      "state": "answered",
+      "value": "No spend authorised. Use existing tools only; pricing remains outside the case."
+    },
+    "CE-Q11-16": {
+      "state": "answered",
+      "value": "Compare correct rows, missed blockers and total checked time with the current method."
+    },
+    "CE-Q11-17": {
+      "state": "answered",
+      "value": "Leon records trial observations."
+    },
+    "CE-Q11-18": {
+      "state": "answered",
+      "value": "Stop if facts are wrong, permissions unclear or checking takes longer than the manual method."
+    },
+    "CE-Q12-01": {
+      "state": "answered",
+      "value": "Yes, using the supplied company facts."
+    },
+    "CE-Q12-02": {
+      "state": "answered",
+      "value": "Yes, derive from the six supplied emails and test fresh tasks."
+    },
+    "CE-Q12-03": {
+      "state": "answered",
+      "value": "Yes, short steps and one task at a time."
+    },
+    "CE-Q12-04": {
+      "state": "answered",
+      "value": "A manually requested workshop summary could help; no inbox/calendar brief or schedule."
+    },
+    "CE-Q12-05": {
+      "state": "answered",
+      "value": "Yes, prepare unsent customer drafts later after voice review."
+    },
+    "CE-Q12-06": {
+      "state": "answered",
+      "value": "Excluded from the first task; no calendar access."
+    },
+    "CE-Q12-07": {
+      "state": "answered",
+      "value": "Use the supplied letter layout as visual evidence; real Word template compatibility remains untested."
+    },
+    "CE-Q12-08": {
+      "state": "answered",
+      "value": "Excluded: no accounting analysis or live invoice changes."
+    },
+    "CE-Q12-09": {
+      "state": "answered",
+      "value": "No new integration proposed for this case."
+    },
+    "CE-Q12-10": {
+      "state": "answered",
+      "value": "Yes, a local handover for checking."
+    },
+    "CE-Q13-01": {
+      "state": "answered",
+      "value": "Leon tried two invented summaries; Mere tried an enquiry reply."
+    },
+    "CE-Q13-02": {
+      "state": "answered",
+      "value": "Leon wants to read/check one ready-job summary."
+    },
+    "CE-Q13-03": {
+      "state": "answered",
+      "value": "See one example, do one task, check it against source."
+    },
+    "CE-Q13-04": {
+      "state": "answered",
+      "value": "Plain steps, a clear expected result and Mere available for missing business facts."
+    },
+    "CE-Q14-01": {
+      "state": "answered",
+      "value": "Do not call static preparation a working form-to-guide flow."
+    },
+    "CE-Q14-02": {
+      "state": "answered",
+      "value": "Checked account/Project instructions, company/rules, voice, separate visual guidance and one safe task."
+    },
+    "CE-Q14-03": {
+      "state": "answered",
+      "value": "Visual polish, complex tasks, calendar and any connections."
+    },
+    "CE-Q14-04": {
+      "state": "answered",
+      "value": "Real customer files, sending, automatic actions, accounting changes and installations."
+    },
+    "CE-Q14-05": {
+      "state": "answered",
+      "value": "Mere for company facts; Leon for job list."
+    },
+    "CE-Q14-06": {
+      "state": "answered",
+      "value": "Mere reviews wording; an authorised helper may prepare a new version after agreement."
+    },
+    "CE-Q14-07": {
+      "state": "answered",
+      "value": "Mere for work questions; agreed support role for technical issues. No real service promise."
+    },
+    "CE-Q14-08": {
+      "state": "answered",
+      "value": "Device-support provider for access; business decisions wait for Mere if she is unavailable."
+    },
+    "CE-Q14-09": {
+      "state": "answered",
+      "value": "After the first checked task and whenever inputs, permissions or product route change; no date or schedule invented."
+    },
+    "CE-Q15-01": {
+      "state": "answered",
+      "value": "Review the form-to-guide gaps and complete the missing bounded route when authorised."
+    },
+    "CE-Q15-02": {
+      "state": "answered",
+      "value": "It checks the actual content path before spending time on further visual design."
+    },
+    "CE-Q15-03": {
+      "state": "answered",
+      "value": "Brad approves Clarity Engine work scope; Mere is only a synthetic fixture authority."
+    },
+    "CE-SETUP-01": {
+      "state": "answered",
+      "value": "Each person has a separate sign-in in the scenario; real account check not performed."
+    },
+    "CE-SETUP-02": {
+      "state": "answered",
+      "value": "Second sign-in check assumed as a requirement; actual state not observed."
+    },
+    "CE-SETUP-03": {
+      "state": "answered",
+      "value": "Device access check is required before real use."
+    },
+    "CE-SETUP-04": {
+      "state": "answered",
+      "value": "Update status unverified; check before real use."
+    },
+    "CE-SETUP-05": {
+      "state": "answered",
+      "value": "Mere and device-support role named; recovery not tested."
+    },
+    "CE-SETUP-06": {
+      "state": "answered",
+      "value": "Mere and Leon are named readers for the local case."
+    },
+    "CE-SETUP-07": {
+      "state": "answered",
+      "value": "No external sharing authorised. Brad may review minimum derived outputs under S279."
+    },
+    "CE-SETUP-08": {
+      "state": "answered",
+      "value": "Preserve trial inputs until review; longer-term period undecided, no deletion authorised."
+    },
+    "CE-SETUP-09": {
+      "state": "answered",
+      "value": "This continuation holds synthetic copies. No complete-backup claim."
+    },
+    "CE-SETUP-10": {
+      "state": "answered",
+      "value": "Provider handling not checked for this account; real use held."
+    },
+    "CE-SETUP-11": {
+      "state": "answered",
+      "value": "Memory choice not verified; real use held."
+    },
+    "CE-SETUP-12": {
+      "state": "answered",
+      "value": "Provider improvement setting not verified; real use held."
+    },
+    "CE-SETUP-13": {
+      "state": "answered",
+      "value": "Original source files retained and fingerprinted."
+    },
+    "CE-SETUP-14": {
+      "state": "answered",
+      "value": "Yes: read the CSV and add ready minutes manually."
+    },
+    "consent.terms_version": {
+      "state": "answered",
+      "value": "cd9dc4aa04518caf01c4e4ca87a35a8f2160f2cf0125b6a4353ac94495308871"
+    }
+  },
+  "people": [
+    {
+      "id": "p-mere",
+      "name": "Mere Rata",
+      "role": "Owner; approves quotes, wording and commitments"
+    },
+    {
+      "id": "p-leon",
+      "name": "Leon Vale",
+      "role": "Workshop coordinator; checks job notes and drafts"
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-claude",
+      "name": "Claude",
+      "business_use": "Local synthetic preparation only; provider operation held",
+      "website": "",
+      "help_link": "",
+      "limitations": "Capacity and account behaviour unverified",
+      "account_use": "Business",
+      "controller": "Mere",
+      "settings": "No real setting change authorised",
+      "users": "Mere and Leon separately",
+      "connected_ai": "No",
+      "connected_ai_detail": "",
+      "automatic_ai": "No",
+      "automatic_ai_detail": "",
+      "incoming_ai": "No",
+      "incoming_ai_detail": "",
+      "accounts": [
+        {
+          "id": "acct-mere",
+          "label": "Mere work account",
+          "use": "Business",
+          "controller": "Mere",
+          "settings": "Unverified",
+          "users": "Mere"
+        },
+        {
+          "id": "acct-leon",
+          "label": "Leon work account",
+          "use": "Business",
+          "controller": "Mere",
+          "settings": "Unverified",
+          "users": "Leon"
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-1",
+      "name": "ASSET_USE_NOTES.json",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/ASSET_USE_NOTES.json"
+    },
+    {
+      "id": "mat-2",
+      "name": "BUSINESS_FACTS.json",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/BUSINESS_FACTS.json"
+    },
+    {
+      "id": "mat-3",
+      "name": "COMPANY.md",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/COMPANY.md"
+    },
+    {
+      "id": "mat-4",
+      "name": "INFORMATION_RULES.md",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/INFORMATION_RULES.md"
+    },
+    {
+      "id": "mat-5",
+      "name": "PROFILE_Leon.md",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/PROFILE_Leon.md"
+    },
+    {
+      "id": "mat-6",
+      "name": "PROJECT_BRIEFS.md",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/PROJECT_BRIEFS.md"
+    },
+    {
+      "id": "mat-7",
+      "name": "VOICE_ANALYSIS_INPUTS.json",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/VOICE_ANALYSIS_INPUTS.json"
+    },
+    {
+      "id": "mat-8",
+      "name": "WRITING_PREFERENCES.md",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/WRITING_PREFERENCES.md"
+    },
+    {
+      "id": "mat-9",
+      "name": "01_enquiry.eml",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/emails/01_enquiry.eml"
+    },
+    {
+      "id": "mat-10",
+      "name": "02_quote_followup.eml",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/emails/02_quote_followup.eml"
+    },
+    {
+      "id": "mat-11",
+      "name": "03_schedule_change.eml",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/emails/03_schedule_change.eml"
+    },
+    {
+      "id": "mat-12",
+      "name": "04_progress.eml",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/emails/04_progress.eml"
+    },
+    {
+      "id": "mat-13",
+      "name": "05_invoice_query.eml",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/emails/05_invoice_query.eml"
+    },
+    {
+      "id": "mat-14",
+      "name": "06_complaint.eml",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/emails/06_complaint.eml"
+    },
+    {
+      "id": "mat-15",
+      "name": "CORPUS_CONTEXT.json",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/emails/CORPUS_CONTEXT.json"
+    },
+    {
+      "id": "mat-16",
+      "name": "ACCOUNT_EXISTING.txt",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/existing-instructions/ACCOUNT_EXISTING.txt"
+    },
+    {
+      "id": "mat-17",
+      "name": "CUSTOMER_EXISTING.txt",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/existing-instructions/CUSTOMER_EXISTING.txt"
+    },
+    {
+      "id": "mat-18",
+      "name": "WORKSHOP_EXISTING.txt",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/existing-instructions/WORKSHOP_EXISTING.txt"
+    },
+    {
+      "id": "mat-19",
+      "name": "WORKSHOP_HANDOVER.md",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/sources/WORKSHOP_HANDOVER.md"
+    },
+    {
+      "id": "mat-20",
+      "name": "jobs_v1.csv",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/sources/jobs_v1.csv"
+    },
+    {
+      "id": "mat-21",
+      "name": "INPUT_CHOICES.md",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/visual/INPUT_CHOICES.md"
+    },
+    {
+      "id": "mat-22",
+      "name": "letter-layout_v1.html",
+      "kind": "blank template",
+      "version": "1",
+      "location": "synthetic-inputs/visual/letter-layout_v1.html"
+    },
+    {
+      "id": "mat-23",
+      "name": "tui-bench-mark_v1.svg",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/visual/tui-bench-mark_v1.svg"
+    },
+    {
+      "id": "mat-common",
+      "name": "COMMON_CANDIDATE_1335.txt",
+      "kind": "other",
+      "version": "1",
+      "location": "synthetic-inputs/existing-instructions/COMMON_CANDIDATE_1335.txt"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "wf-1",
+      "name": "Customer updates",
+      "purpose": "Prepare an unsent customer reply",
+      "start": "Manual request with named source version",
+      "finish": "Checker verifies a new local output",
+      "performer_mode": "One person",
+      "review": "Source and authority check before use",
+      "areas": [
+        "Operations, jobs and service delivery"
+      ],
+      "tasks": [
+        {
+          "id": "task-1",
+          "name": "Prepare an unsent customer reply",
+          "parent": "",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "Selected job facts and derived voice",
+          "outputs": "One message for Mere",
+          "join_rule": "",
+          "contributions": [
+            {
+              "id": "contrib-1",
+              "person": "p-mere",
+              "tool": "tool-claude",
+              "kind": "mixed",
+              "work": "Prepare candidate and check source",
+              "continues": "p-mere"
+            }
+          ],
+          "material_links": [
+            {
+              "id": "link-wf-1-1",
+              "material": "mat-6",
+              "action": "uses",
+              "purpose": "Selected task source",
+              "version": "1"
+            },
+            {
+              "id": "link-wf-1-2",
+              "material": "mat-4",
+              "action": "uses",
+              "purpose": "Selected task source",
+              "version": "1"
+            },
+            {
+              "id": "link-wf-1-3",
+              "material": "mat-8",
+              "action": "uses",
+              "purpose": "Selected task source",
+              "version": "1"
+            }
+          ],
+          "handovers": [
+            {
+              "id": "handover-1",
+              "recipient": "p-mere",
+              "receives": "One message for Mere",
+              "next": "Check facts before use"
+            }
+          ],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "p-mere",
+            "other": "",
+            "what": "Source facts, scope and no invented commitment",
+            "when": "Before use",
+            "wrong": "Hold and correct affected output",
+            "methods": [
+              "Comparing trusted records"
+            ]
+          },
+          "approval": {
+            "who": "p-mere",
+            "action": "Customer commitments only by Mere",
+            "wait": "No sending or record change",
+            "evidence": "Synthetic case rules"
+          }
+        }
+      ],
+      "connections": []
+    },
+    {
+      "id": "wf-2",
+      "name": "Workshop planning",
+      "purpose": "Prepare a ready/waiting work summary",
+      "start": "Manual request with named source version",
+      "finish": "Checker verifies a new local output",
+      "performer_mode": "One person",
+      "review": "Source and authority check before use",
+      "areas": [
+        "Operations, jobs and service delivery"
+      ],
+      "tasks": [
+        {
+          "id": "task-2",
+          "name": "Prepare a ready/waiting work summary",
+          "parent": "",
+          "completion_rule": "",
+          "combination": "",
+          "inputs": "jobs_v1.csv and WORKSHOP_HANDOVER.md",
+          "outputs": "Ready list, waiting list and checked ready minutes",
+          "join_rule": "",
+          "contributions": [
+            {
+              "id": "contrib-2",
+              "person": "p-leon",
+              "tool": "tool-claude",
+              "kind": "mixed",
+              "work": "Prepare candidate and check source",
+              "continues": "p-leon"
+            }
+          ],
+          "material_links": [
+            {
+              "id": "link-wf-2-1",
+              "material": "mat-6",
+              "action": "uses",
+              "purpose": "Selected task source",
+              "version": "1"
+            },
+            {
+              "id": "link-wf-2-2",
+              "material": "mat-4",
+              "action": "uses",
+              "purpose": "Selected task source",
+              "version": "1"
+            },
+            {
+              "id": "link-wf-2-3",
+              "material": "mat-20",
+              "action": "uses",
+              "purpose": "Selected task source",
+              "version": "1"
+            },
+            {
+              "id": "link-wf-2-4",
+              "material": "mat-19",
+              "action": "uses",
+              "purpose": "Selected task source",
+              "version": "1"
+            }
+          ],
+          "handovers": [
+            {
+              "id": "handover-2",
+              "recipient": "p-leon",
+              "receives": "Ready list, waiting list and checked ready minutes",
+              "next": "Check facts before use"
+            }
+          ],
+          "join_required": [],
+          "finished": false,
+          "checks": {
+            "who": "p-leon",
+            "other": "",
+            "what": "Source facts, scope and no invented commitment",
+            "when": "Before use",
+            "wrong": "Hold and correct affected output",
+            "methods": [
+              "Comparing trusted records"
+            ]
+          },
+          "approval": {
+            "who": "p-mere",
+            "action": "Customer commitments only by Mere",
+            "wait": "No sending or record change",
+            "evidence": "Synthetic case rules"
+          }
+        }
+      ],
+      "connections": []
+    }
+  ],
+  "improvements": [
+    {
+      "id": "imp-summary",
+      "title": "Checked workshop summary",
+      "workflow": "wf-2",
+      "task": "task-2",
+      "type": "Local draft assistance",
+      "dependency": "Completed/reviewed guide and receipt/bridge scope",
+      "effort": "One small manual trial",
+      "complexity": "Existing CSV first; no new framework",
+      "value": "Correct brief handover; no measured saving",
+      "uncertainty": "Actual route, provider capacity and participant understanding untested",
+      "risk": "Wrong ready time could confuse job planning",
+      "exposure": "Synthetic files only",
+      "access": "Named local inputs only",
+      "incorrect": "Wrong job or minutes; checker holds use",
+      "external": "No external action",
+      "cost": "No spending authorised",
+      "failure": "Stop and use manual table",
+      "safeguards": "Separate source versions and current permission",
+      "human_checks": "Leon checks rows and arithmetic",
+      "fallback": "Manual CSV summary",
+      "approvals": "Brad for project scope; Mere fixture only",
+      "included": "Local source preparation and checking",
+      "excluded": "Sending, scheduling, account changes and live records",
+      "state": "proposed"
+    }
+  ],
+  "review": {
+    "corrections": "Candidate only. Full-guide gate unfinished. Explicit no-extra-restrictions text currently holds preparation.",
+    "limits": "No normal form entry, receipt, provider, participant or rendered guide test performed.",
+    "next": "Review minimal form/receipt/guide bridge correction proposal."
+  },
+  "instruction_setup": {
+    "version": 1,
+    "target": {
+      "tool_id": "tool-claude",
+      "account_id": "acct-leon",
+      "account_label": "Leon work account",
+      "user": "Leon Vale",
+      "project": "Workshop planning"
+    },
+    "bindings": {
+      "business.name": {
+        "state": "answered",
+        "value": "Tūī Bench Workshop",
+        "sources": [
+          "answer:business.name"
+        ]
+      },
+      "business.work": {
+        "state": "answered",
+        "value": "Repair and refinish outdoor timber benches. No electrical work, structural certification or upholstery.",
+        "sources": [
+          "answer:business.work"
+        ]
+      },
+      "business.systems": {
+        "state": "answered",
+        "value": "Business email, CSV job list, invoice tool and Claude",
+        "sources": [
+          "setup"
+        ]
+      },
+      "preferences.language": {
+        "state": "answered",
+        "value": "NZ English",
+        "sources": [
+          "setup"
+        ]
+      },
+      "preferences.units": {
+        "state": "answered",
+        "value": "Metric units",
+        "sources": [
+          "setup"
+        ]
+      },
+      "preferences.tone": {
+        "state": "answered",
+        "value": "Plain, direct and helpful",
+        "sources": [
+          "setup"
+        ]
+      },
+      "preferences.presentation": {
+        "state": "answered",
+        "value": "Short paragraphs; bullets for job summaries",
+        "sources": [
+          "setup"
+        ]
+      },
+      "preferences.explanation_level": {
+        "state": "answered",
+        "value": "One step at a time; explain unfamiliar terms",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.name": {
+        "state": "answered",
+        "value": "Workshop planning",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.purpose": {
+        "state": "answered",
+        "value": "Prepare a checked ready/waiting handover",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.scope": {
+        "state": "answered",
+        "value": "Selected job rows and handover",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.exclusions": {
+        "state": "answered",
+        "value": "No customer correspondence, invoice contents, sending or booking changes",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.readers": {
+        "state": "answered",
+        "value": "Mere and Leon",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.tasks": {
+        "state": "answered",
+        "value": "Manually requested job summary",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.outputs": {
+        "state": "answered",
+        "value": "Ready/waiting lists, ready minutes, earliest due date; Leon checks",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.voice": {
+        "state": "answered",
+        "value": "WRITING_VOICE_v0.2.md is a candidate; customer voice acceptance not required for arithmetic summary",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.sources": {
+        "state": "answered",
+        "value": "jobs_v1.csv and WORKSHOP_HANDOVER.md only",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.protected_information": {
+        "state": "answered",
+        "value": "No private addresses, payment details, credentials or personal staff files",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.roles": {
+        "state": "answered",
+        "value": "Leon checks; Mere decides customer consequences",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.knowledge_record": {
+        "state": "answered",
+        "value": "Original CSV retained; new local version only",
+        "sources": [
+          "setup"
+        ]
+      },
+      "project.upkeep": {
+        "state": "answered",
+        "value": "Record cut-off and changed source; no automatic schedule",
+        "sources": [
+          "setup"
+        ]
+      }
+    },
+    "preparation": {},
+    "review": {}
+  }
+}

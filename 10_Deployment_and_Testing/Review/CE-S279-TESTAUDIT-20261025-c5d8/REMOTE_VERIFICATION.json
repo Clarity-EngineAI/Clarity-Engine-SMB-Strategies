@@ -1,0 +1,131 @@
+{
+  "task": "CE-S279-TESTAUDIT-20261025-c5d8",
+  "branch": "codex/mock-form-forensic-prompt-20261025-c5d8",
+  "content_commit": "bc94ec04207d384c47ebef8db0c21682ebcaf6ca",
+  "verified_at_utc": "2026-10-25T07:22:55.248991+00:00",
+  "exact_remote_commit_verified": true,
+  "all_named_files_full_bytes_utf8_readback_match": true,
+  "files": [
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-279-c5d8_MOCK_FORM_FORENSIC_TEST.md",
+      "sha256": "6069d1352be930640ec694ccb4b72e96e2043cf25319bc2360d2076ccc576090",
+      "git_blob": "3dec6256e1dfeb30dbb29434870daf5267773901",
+      "bytes": 17539,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-279-c5d8_MOCK_SEQUENCE_PROMPT.md",
+      "sha256": "1be977d4e7388a79c0eef8f027255a301790ca522b62a8c8240900f436a5e014",
+      "git_blob": "4e36b9fa2c5c41f60d64fc3bfaba21400d94aa8a",
+      "bytes": 2544,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/AUTHORITY_AND_SCOPE.md",
+      "sha256": "2ffecce1cf55af9c0ee7bfbdef538fdc9653ecdae74cf02eb413e0f2545515c7",
+      "git_blob": "f4586f5dd9ea738c8ce83eae00cecbe9e8cd955a",
+      "bytes": 3621,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/START_HERE.md",
+      "sha256": "01b0d61a669deb47a8d4e2b0b2895f7c54ec5f787893eca5c505babcc02639c2",
+      "git_blob": "8dd4e50d46830cb3621f80dbf8722b59e4e45537",
+      "bytes": 1581,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/PROMPT_COVERAGE.json",
+      "sha256": "6a5231baeed1b2db13e7d4d98100c3933b9acaa5fa6abb624313f78ba2cdc330",
+      "git_blob": "abc761dc5489cfa6d49313f2f7cce6b310f61593",
+      "bytes": 2454,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/PROJECT_SCOPE_SUMMARY_v0.17_Snapshot.md",
+      "sha256": "74342626367dffc49cbd0995852165445b516201c4b91b6e2a06eb31a82f0b7d",
+      "git_blob": "e7c8ca29b0a1f70ea323cf893ad0c7d0324f6334",
+      "bytes": 2466,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "5c351f65d55d6401ce0318b6ff0c54585c8411b3567c6b26123261e49069ad6e",
+      "git_blob": "f015510e6024779a448818618c44a28000040189",
+      "bytes": 374129,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "62f026ff19261237e6d60a1f83bd9359e781b35557df78c0d79674c28941850e",
+      "git_blob": "c0df08a400d0564e3316668a2da08b4206be3a8c",
+      "bytes": 356469,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "39778bdbb4c161d74b128fea6c4b9af6145915406d7a366831591c4bf5115e93",
+      "git_blob": "9f8ccfe9c8cae074685ee2bf14433de17ad696f0",
+      "bytes": 654529,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "sha256": "8520a555cdc7dee7f248ac896ddf4f2313531b8c85f3084b73c1d26d4a5ca0ad",
+      "git_blob": "ecd5613839965cf7fad5643c0b62d453e0375a60",
+      "bytes": 31406,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "dc482adbd795317433f9a9eba20ad807fa808e9e320e99005ac3d6134e0fb7ee",
+      "git_blob": "63add40d06ee28080e26aac5cfeb1607a8bd97ae",
+      "bytes": 237581,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "sha256": "4b5cf881b88d38d84b5220cf538986dd24be314a9fc8d19cd49925e3023316a3",
+      "git_blob": "f37019b677adca92f253b3b04cbcc64554a6ad90",
+      "bytes": 15344,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "sha256": "91c118580a2a6ab489c8a6843b2c7989dc0a55d5172c95797485bc8e69a2db29",
+      "git_blob": "05691bf8d27a8c59c24acef418befad7964e5a46",
+      "bytes": 36729,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "05428c6db08c9bedeca2a7532babd53e348145f0bb3618f3aa1a1bd582ad3192",
+      "git_blob": "64550162b9e9cf2529d215ddcb91440002bb209d",
+      "bytes": 64367,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "1118566405a23d98149d65790768f55e114b92d8ace403c958618fd823bede53",
+      "git_blob": "9cff0fcd675227f334427dbc04d7546617424210",
+      "bytes": 124479,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/CHECKS.json",
+      "sha256": "4711a418c2ff5dfb9030bb3abf68850fe0e8a42e0b63cc4d46f376dbde6f8c5a",
+      "git_blob": "12a3108ced7775ae6845ecfe76247c19ac8aaf06",
+      "bytes": 964,
+      "remote_restored_readback_match": true
+    },
+    {
+      "path": "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/INCLUSION.json",
+      "sha256": "9348881e697f988af54eca21de1d77c7a19ef16129350c23ce4816be6d2632b8",
+      "git_blob": "bb6f887ad358fddd6b2c83761fe4f69ee88cc425",
+      "bytes": 1741,
+      "remote_restored_readback_match": true
+    }
+  ],
+  "scope": "neutral prompt/records only; no forensic review or full mock sequence executed",
+  "exclusions": "full mixed histories; guides/assets/private/raw/client/local-evidence/helpers/form/runtime/unrelated website work"
+}

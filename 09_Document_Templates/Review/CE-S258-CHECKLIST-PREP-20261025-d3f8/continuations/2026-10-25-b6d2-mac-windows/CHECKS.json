@@ -1,0 +1,63 @@
+{
+  "task": "CE-S261-CLAUDE-EXAMPLES-20261025-b6d2",
+  "status": "PASS for local example scope; asset Review",
+  "built": [
+    "Mac HTML",
+    "Windows HTML",
+    "shared source",
+    "neutral prepared pack",
+    "form-to-guide specification"
+  ],
+  "both_editions": {
+    "source_sections": 22,
+    "original_checkbox_ids": 10,
+    "setup_steps": 9,
+    "separate_projects_tick": 1,
+    "not_included_connections": 1,
+    "copy_blocks": 21,
+    "library_purposes": 13,
+    "matching_command_definitions": 8,
+    "print_pages": 17,
+    "print_words": {
+      "Mac": 5261,
+      "Windows": 5266
+    }
+  },
+  "browser_checks": "PASS; local-evidence/BROWSER_CHECKS.json",
+  "copy_companions_exact": true,
+  "all_print_prompt_text_present": true,
+  "source_originals_unchanged": true,
+  "external_copies_match": true,
+  "contrast_ratios": {
+    "body_on_page": 14.96,
+    "muted_on_page": 7.34,
+    "link_on_sidebar": 8.89,
+    "note_text": 12.55,
+    "check_text": 13.16,
+    "button_border": 4.51,
+    "focus_on_page": 8.57
+  },
+  "visual_review": "Both desktop/mobile editions and all 34 print pages in contact sheets; selected Mac print page full resolution. No clipping/overlap/blank forced page observed. Natural breaks remain.",
+  "corrections": [
+    "Aligned account copy text and companion without trailing blank line",
+    "Removed duplicate print labels and adjusted spacing without smaller type; kept prompt boxes together where they fit"
+  ],
+  "not_run": [
+    "Actual Claude save/upload/folder/read/write/task",
+    "Native Windows or Max",
+    "Intended beginner or native screen reader",
+    "Real phone or physical print",
+    "Real sample collection/analysis and permissions",
+    "Reusable generator/live form integration"
+  ],
+  "holds": [
+    "Claude logo artwork/use permission",
+    "Exact brand font packaging; local Arial/Menlo fallback recorded",
+    "Practical product checks before client issue"
+  ],
+  "live_form_modified": false,
+  "real_emails_analysed": false,
+  "issued_or_published": false,
+  "new_dependencies": false,
+  "subagents": false
+}

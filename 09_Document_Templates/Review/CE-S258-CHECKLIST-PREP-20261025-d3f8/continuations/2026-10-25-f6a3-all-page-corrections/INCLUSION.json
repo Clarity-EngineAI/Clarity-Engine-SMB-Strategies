@@ -1,0 +1,41 @@
+{
+  "task": "CE-S282-PDFCORRECT-20261025-f6a3",
+  "authority": "D-SAVE-130-3f82",
+  "new_original_neutral_paths": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/RESULT.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/BACKGROUND_REVIEW.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/AUTHORITY.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/PAGE_REVIEW.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/PAGE_MAP.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/ISSUE_DISPOSITIONS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/CHECKS.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/START_HERE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/CONTINUE_IN_NEW_SESSION.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/PROJECT_SCOPE_SUMMARY_v0.20_Snapshot.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/INCLUSION.json",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f6a3-all-page-corrections/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-282-f6a3_CLAUDE_MAC_ALL_PAGE_CORRECTIONS.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-282-f6a3_CLAUDE_MAC_V08_PRINT_CHECK.md"
+  ],
+  "bounded_shared_paths": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md"
+  ],
+  "eligibility": "Original neutral authored findings/page observations/check summaries/scope/handover only. No guide source/copy blocks, image bytes, exact PDF locator or raw screenshot/PDF evidence. Shared root histories not copied; only authored bounded additions applied to prior eligible remote files.",
+  "exclusions": [
+    "all guide HTML/screens/prepared-pack/logo/fonts/uncertain rights",
+    "PDF/private exact locators/renders/raw capture/local evidence/helpers",
+    "client/form/runtime/website/unrelated/full mixed histories"
+  ],
+  "review": "Full newly authored records and exact staged group reviewed. References to local-only guide paths do not promise remote asset coverage.",
+  "base": "f3a1c1fd7a13e2e8007aec537f78f9ec25fb3a04",
+  "branch": "codex/claude-mac-all-page-corrections-20261025-f6a3",
+  "isolated_index": "/private/tmp/ce-mac-f6a3-save"
+}

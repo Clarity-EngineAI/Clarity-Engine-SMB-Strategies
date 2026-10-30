@@ -1,0 +1,32 @@
+{
+  "task": "CE-S293-FULLGUIDEPROMPT-20261026-c7d2",
+  "included_paths": [
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/APPROVAL_RECORD.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/SESSION_CONTEXT.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/START_HERE.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/PROJECT_SCOPE_SUMMARY_v0.31_Snapshot.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/CHECKS.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/PREFLIGHT.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-c7d2-approved-full-guide-handover/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-26-293-c7d2_APPROVED_FULL_GUIDE_HANDOVER.md",
+    "00_Governance/Sessions/Prompts/2026-10-26-293-c7d2_CLAUDE_FULL_GUIDE_CONTENT.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "review": "Original neutral prose and direct user approval for project use; no raw data, credentials, licensed assets or private client material. Full new contents and exact bounded additions reviewed. Existing remote neutral history preserved instead of copying full local mixed histories.",
+  "dependencies": "Complete execution relies on local-only guide sources/S292 data and asset packs; remote prompt save is not a runnable source or complete backup.",
+  "exclusions": [
+    "All actual guide HTML/TXT/shared records and assets",
+    "All S292 synthetic raw/derived/evaluation/field/destination data and prior packs",
+    "local-evidence/** including snapshots/private original fingerprints",
+    "Runtime, operational form/configuration, helper scripts, website and unrelated work",
+    "Full local mixed shared-file histories"
+  ],
+  "statuses": "Authoring scope approved; prompt complete; guides not yet authored or accepted. No operational change approval."
+}

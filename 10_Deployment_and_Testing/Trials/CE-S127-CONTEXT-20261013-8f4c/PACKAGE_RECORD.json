@@ -1,0 +1,32 @@
+{
+  "id": "CE-CTX-127",
+  "version": "1.0",
+  "status": "REVIEW",
+  "package": "context-mode",
+  "packageVersion": "1.0.169",
+  "resolved": "https://registry.npmjs.org/context-mode/-/context-mode-1.0.169.tgz",
+  "integrity": "sha512-94JIaFuLjF9SO2BsGTrbGtyT44K95+9OC8BdbaL/UT76xOkanJLfUR5CzmNw+GELXZQqH4nBrKg9wjBnSFkVnQ==",
+  "installScripts": "disabled for all packages",
+  "installedLocation": "/Users/admin/.local/share/clarity-engine/context-mode-trial/20261013-131728",
+  "tools": [
+    "ctx_index",
+    "ctx_search"
+  ],
+  "hooksInstalled": false,
+  "autoRoutingInstalled": false,
+  "captureInstalled": false,
+  "runtime": "/opt/homebrew/Cellar/node/25.9.0_2/bin/node",
+  "allowedFiles": [
+    "/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/NEXT_SESSION.md",
+    "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S125-LINKED-REVIEW-20261013-2a96/REVIEW.md",
+    "/Users/admin/.local/share/clarity-engine/context-mode-trial/20261013-131728/synthetic-review.md"
+  ],
+  "sourceHashes": {
+    "server.mjs": "9e1e9343e4e4b850fc14f812c221400cee6ccc31a251e295a6f69a996a3792a3",
+    "launch.py": "28b7bb368a58a32d3a69ff8ab922977944c8c7f4a628d92bfa124dbd2dbdcb71",
+    "rollback.py": "710d40774a70543cf8ef0ceb1b3deef07e2c951d2404fb49564ea89da3157df0",
+    "trial.sb": "83a27cd48a31dbfc6f14f9b22c3a2784ddf2f155509b0da66386b0fbcc5b4f19",
+    "package-lock.json": "1fd689cfbde1b466386ca5fd4386b6d1b6b66781aebb3c75df4806aa23a5bf62",
+    "node_modules/context-mode/build/server.js": "e7162fe44bc899b6a8582864b47d3e00e5f84fa3098022226a5725b3822709ec"
+  }
+}

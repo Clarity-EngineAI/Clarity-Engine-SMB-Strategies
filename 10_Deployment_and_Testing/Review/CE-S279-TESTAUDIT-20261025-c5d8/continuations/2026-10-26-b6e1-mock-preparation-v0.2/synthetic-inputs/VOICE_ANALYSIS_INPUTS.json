@@ -1,0 +1,17 @@
+{
+  "files": [
+    "emails/01_enquiry.eml",
+    "emails/02_quote_followup.eml",
+    "emails/03_schedule_change.eml",
+    "emails/04_progress.eml",
+    "emails/05_invoice_query.eml",
+    "emails/06_complaint.eml",
+    "WRITING_PREFERENCES.md"
+  ],
+  "excluded": [
+    "../evaluation-only",
+    "derived-preparation",
+    "existing-instructions"
+  ],
+  "method": "Assistant reads this source set; expected rubric physically separate, but same author has prior context. No blinded-derivation claim."
+}

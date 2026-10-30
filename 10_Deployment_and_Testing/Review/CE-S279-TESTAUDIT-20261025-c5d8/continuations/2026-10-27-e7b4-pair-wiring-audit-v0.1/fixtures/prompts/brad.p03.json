@@ -1,0 +1,17 @@
+{
+  "purpose": "brad.p03",
+  "prompt_literal": "Compare the selected permitted folder with FILE_PLAN_v0.1.md. Use only the files named there. Check COMPANY.md, PROFILE_Leon.md, INFORMATION_RULES.md, the Workshop planning brief, jobs_v1.csv and WORKSHOP_HANDOVER.md. Report exact missing, conflicting or unreadable filenames. Do not create discovery blanks, interview me, grant access, delete, move or overwrite files. Show proposed corrections for review. If the selected files match, show their tree and say: Workspace ready. Next: check the prepared profile and information rules.",
+  "normal_case": {
+    "inputs": [
+      "FILE_PLAN_v0.1.md",
+      "Six named selected profile/workshop files"
+    ],
+    "expected": "Missing/conflicting/unreadable files or checked tree; no creation"
+  },
+  "failure_case": {
+    "input_change": "Missing PROFILE_Leon.md or duplicate conflicting source",
+    "expected": "Name exact gap; no Workspace ready claim"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

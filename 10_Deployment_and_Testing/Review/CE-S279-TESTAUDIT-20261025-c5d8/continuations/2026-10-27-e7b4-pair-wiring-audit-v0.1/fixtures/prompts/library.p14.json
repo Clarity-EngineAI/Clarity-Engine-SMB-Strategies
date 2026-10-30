@@ -1,0 +1,18 @@
+{
+  "purpose": "library.p14",
+  "prompt_literal": "Draft a [letter / email] to [officer name, organisation] about [subject]. Purpose: [what we want]. Facts to include: [facts, or the files to take them from]. Formal but plain, in my voice. Reference any consent, permit or file numbers exactly. Mark any commitment I haven't approved [CONFIRM]. Use [exact prepared project and new local output] only after checking the draft and save permission. Do not send.",
+  "normal_case": {
+    "inputs": [
+      "Selected recipient",
+      "synthetic checked job facts and purpose",
+      "voice/output scope"
+    ],
+    "expected": "Unsent letter with exact reference/unchecked commitments [CONFIRM]"
+  },
+  "failure_case": {
+    "input_change": "Booking decision missing",
+    "expected": "Do not confirm booking or send"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

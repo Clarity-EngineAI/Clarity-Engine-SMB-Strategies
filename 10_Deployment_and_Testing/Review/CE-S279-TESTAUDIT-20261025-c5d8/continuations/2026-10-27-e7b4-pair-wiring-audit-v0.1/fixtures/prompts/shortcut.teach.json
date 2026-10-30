@@ -1,0 +1,16 @@
+{
+  "purpose": "shortcut.teach",
+  "prompt_literal": "Compare only the permitted original and edited text line by line. Show wording, tone, length, order and factual changes separately. Propose up to five short voice rules with evidence. Wait for acceptance and separate permission before any new version. Do not search Sent or change notes automatically.",
+  "normal_case": {
+    "inputs": [
+      "Permitted original/edit"
+    ],
+    "expected": "Line-by-line style/fact comparison and at most five proposed rules"
+  },
+  "failure_case": {
+    "input_change": "Unpermitted original or unknown author",
+    "expected": "Ask for permission/source; no Sent search or lasting update"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

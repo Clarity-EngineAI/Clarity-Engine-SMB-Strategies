@@ -1,0 +1,16 @@
+{
+  "task": "CE-S287-MANUALPROMPT-20261025-f2a8",
+  "prompt": "COMPLETE",
+  "next_pair": "NOT STARTED",
+  "reference_inspection": "SOURCE ONLY; exact file accessed, markup/config/header/task/index/copy/result/footer inspected; no script executed or product audit",
+  "preserved_v01_and_reference": "PASS: all inventoried v0.1 files and exact reference unchanged",
+  "no_skill_html_edit": true,
+  "current_product_claims": "none introduced; next execution must verify current official documentation",
+  "render_print_participant": "NOT RUN; prompt task only",
+  "copyable_launcher": "Claude operating-manual sample pair: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.",
+  "full_prompt": "00_Governance/Sessions/Prompts/2026-10-25-287-f2a8_CLAUDE_OPERATING_MANUAL_PAIR.md",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-25-287-f2a8_MANUAL_PROMPT.md",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "prompt_readback": "PASS: complete prompt and handover outputs read back, title/source/output/approval/check fields present"
+}

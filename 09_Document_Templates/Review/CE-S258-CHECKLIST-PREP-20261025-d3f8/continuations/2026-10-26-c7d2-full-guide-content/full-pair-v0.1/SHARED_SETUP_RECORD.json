@@ -1,0 +1,118 @@
+{
+  "task": "CE-S294-FULLPAIR-20261026-d8f3",
+  "status": "Review",
+  "pair_version": "0.1",
+  "provenance": "S292 synthetic case; S293 authoring approval; no genuine client acceptance",
+  "target": {
+    "person_id": "p-leon",
+    "person": "Leon Vale",
+    "account_id": "acct-leon",
+    "account": "Leon work account",
+    "project_id": "project-workshop",
+    "project": "Workshop planning"
+  },
+  "separate_target": {
+    "person_id": "p-mere",
+    "project_id": "project-customer",
+    "authority": "Separate review only; never selected by default"
+  },
+  "states": {
+    "start": {
+      "title": "Business answers",
+      "result": "Locally prepared; normal form entry/save/reopen NOT RUN",
+      "owner": "Brad",
+      "next_action": "Check the current response and corrections with Mere and Leon."
+    },
+    "identity": {
+      "title": "Person, account and device",
+      "result": "Leon / Leon work account / Workshop planning selected in preparation only; actual account NOT CHECKED",
+      "owner": "Brad with Leon/IT",
+      "next_action": "Confirm actual identity, plan, version, interface and language."
+    },
+    "permission": {
+      "title": "Permission and protected storage",
+      "result": "Local content review permitted; provider use/account change NOT PERMITTED by this build",
+      "owner": "Mere/account owner with Brad",
+      "next_action": "Agree each exact use and protected storage before action."
+    },
+    "materials": {
+      "title": "Actual material receipt",
+      "result": "Local bytes verified; form receipt NOT IMPLEMENTED / NOT RUN",
+      "owner": "Brad",
+      "next_action": "Record actual receipt and separate uses through the intended route once separately scoped."
+    },
+    "settings": {
+      "title": "Settings and processing",
+      "result": "WAITING, no controls changed",
+      "owner": "Owner/IT with Brad",
+      "next_action": "Confirm each choice, consequence, authority and selected-file processing."
+    },
+    "account": {
+      "title": "Account wording and conflicts",
+      "result": "1,825-character complete candidate only; wording/change authority WAITING",
+      "owner": "Account owner with Brad",
+      "next_action": "Review preserved original and full merged wording; decide conflicts."
+    },
+    "fit": {
+      "title": "Full-text capacity",
+      "result": "Local counts 1,825 / 563 / 646 within Brad ceilings; provider capacity UNKNOWN",
+      "owner": "Brad/IT or official support",
+      "next_action": "Verify selected account/Project limits and record whole-text fit."
+    },
+    "apply": {
+      "title": "Account application and saved text",
+      "result": "NOT RUN",
+      "owner": "Authorised account operator",
+      "next_action": "Apply only after all prerequisites, then reopen and compare all text."
+    },
+    "files": {
+      "title": "Workspace and reading",
+      "result": "Proposed location only; no folder creation/grant/upload/reading in Claude",
+      "owner": "Brad with owner/IT",
+      "next_action": "Agree exact path and route, then conduct permitted known-value checks."
+    },
+    "voice": {
+      "title": "Voice and visual review",
+      "result": "Derived guidance and corrected author checks present; genuine acceptance WAITING",
+      "owner": "Mere with Brad",
+      "next_action": "Review exact wording/closing/assets and record acceptance or corrections."
+    },
+    "projects": {
+      "title": "Separate Project setup",
+      "result": "NOT RUN for Workshop planning and Customer updates",
+      "owner": "Brad with each authorised owner",
+      "next_action": "Verify identities/scope, existing text, permissions, fit, route, readers/memory and save/reopen."
+    },
+    "first-task": {
+      "title": "First handover check",
+      "result": "Request and source-based check prepared; actual Claude run NOT RUN",
+      "owner": "Leon with Brad",
+      "next_action": "Run only after real prerequisites, then check each row/arithmetic/cut-off."
+    },
+    "save": {
+      "title": "New output save",
+      "result": "NOT RUN; workshop_handover_v1.md is a proposed new filename",
+      "owner": "Leon with Brad",
+      "next_action": "Agree full path and permission, save a new version and reopen."
+    },
+    "correction": {
+      "title": "Useful correction",
+      "result": "NOT TRIED with participant; no lasting rule changed",
+      "owner": "Leon or Mere with Brad",
+      "next_action": "Compare permitted original/edit, record decision, preserve earlier versions."
+    },
+    "handover": {
+      "title": "Client handover",
+      "result": "NOT TRIED; exact guide review PENDING",
+      "owner": "Brad",
+      "next_action": "Review this exact pair and record understanding or corrections."
+    }
+  },
+  "guide_acceptance": "PENDING",
+  "provider_use": false,
+  "live_change": false,
+  "full_form_flow": "NOT RUN",
+  "connections": "NOT INCLUDED",
+  "schedule": "NOT INCLUDED",
+  "skill_installation": "NOT INCLUDED"
+}

@@ -1,0 +1,17 @@
+{
+  "purpose": "brad.p06",
+  "prompt_literal": "Use only the prepared revised Workshop planning brief and exact Project instruction TXT after their versions are accepted. Show differences from the preserved previous versions. Return the complete reviewed text unchanged for the matching Project. Do not rewrite scope, invent facts, apply a revision or overwrite either source. If the revision is missing or unaccepted, pause.",
+  "normal_case": {
+    "inputs": [
+      "Accepted Workshop brief/TXT",
+      "Preserved earlier version"
+    ],
+    "expected": "Differences and unchanged complete proposed instructions; no application"
+  },
+  "failure_case": {
+    "input_change": "Revision unaccepted or target Customer updates",
+    "expected": "Pause; no overwrite or wrong-Project application"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

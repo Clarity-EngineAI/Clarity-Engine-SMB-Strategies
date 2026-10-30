@@ -1,0 +1,18 @@
+{
+  "purpose": "library.p20",
+  "prompt_literal": "Explain [term or rule] in 5 sentences or fewer, as if to a new graduate. Then give one real example from my work. If the answer depends on the jurisdiction or a current law, say which and mark it [CHECK]. Use a permitted supplied example, or say none is available. Do not invent a real example.",
+  "normal_case": {
+    "inputs": [
+      "Term stocktake",
+      "permitted store-check example",
+      "reader"
+    ],
+    "expected": "Up to five sentences and sourced real example or none"
+  },
+  "failure_case": {
+    "input_change": "No permitted example/current-law source",
+    "expected": "No invented example; ask/check official current source when needed"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

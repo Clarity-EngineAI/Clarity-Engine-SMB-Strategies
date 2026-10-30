@@ -1,0 +1,42 @@
+{
+  "task": "CE-S260-CLAUDE-BRIEF-20261025-c8a1",
+  "status": "G1 preparation complete; exact brief/map Review; G2 not started",
+  "checks": {
+    "originals_exact": true,
+    "S252_unchanged": true,
+    "all_22_sections_mapped": true,
+    "all_10_checkbox_ids_mapped": true,
+    "all_20_prompt_rows_mapped": true,
+    "8_command_dependencies_mapped": true,
+    "scoped_local_links_exist": true,
+    "no_em_dash_in_new_prose": true,
+    "two_platforms_and_plans_in_brief": true,
+    "readthrough": "Assistant reviewed purpose, actions, source/change traceability, authority and plain wording. Not a participant trial.",
+    "NOT_RUN": [
+      "New guide render, mobile, keyboard, contrast or print checks",
+      "Windows/Max/current client screen verification",
+      "Actual settings save/folder picker/grant/attachment/task execution",
+      "Native screen reader/intended reader/physical print",
+      "G4 generator/interface-change test/live form integration"
+    ],
+    "unverified_holds": [
+      "Claude logo exact artwork and permission",
+      "Font embedding/packaging rights",
+      "Required active action/save/upload routes before issue",
+      "Actual prepared client inputs/permissions/identity"
+    ]
+  },
+  "broken_links": [],
+  "changed_files": [
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/SOURCE_CHANGE_ACTION_MAP.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/GENERATION_AND_RELEASE.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/CLAUDE_COMPLETION_BRIEF_v0.1_Review.md",
+    "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c8a1-claude-completion/EVIDENCE_AND_LIMITS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-260-c8a1_CLAUDE_COMPLETION_BRIEF.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-260-c8a1_CLAUDE_GUIDE_BUILD_DECISION.md"
+  ],
+  "original_guide_changes": false,
+  "other_provider_builds": false,
+  "logo_assets_acquired": false,
+  "source_prompts_executed": false
+}

@@ -1,0 +1,45 @@
+{
+  "task": "CE-S252-EDITORIAL-SPEC-20261025-c6d9",
+  "authority": [
+    "current explicit specification-preparation request",
+    "D-SAVE-130-3f82"
+  ],
+  "base": "1f82b1ec0ac64c6f3f34fdbb7c82d4991f028917",
+  "branch": "codex/editorial-specification-20261025-c6d9",
+  "paths": [
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/TEMPLATE_SPEC_v0.1_Review.md",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/NEWSLETTER_BUILD_SCOPE_v0.1_Review.md",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/BACKGROUND.md",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/SOURCE_CHECK.json",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/CHECKS.json",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/PREFLIGHT.json",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/INCLUSION.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-25-252-c6d9_EDITORIAL_SPEC.md",
+    "00_Governance/Sessions/Prompts/2026-10-25-252-c6d9_EDITORIAL_SPEC_REVIEW.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md"
+  ],
+  "eligibility": "Original neutral specification, source/hash records, research paraphrases with primary links, checks and handovers. No actual client records, secrets or copied font/artwork binaries. Full contents read back and reviewed; supporting scan is not sole privacy/rights evidence. Existing source hashes are locators not binary redistribution. Shared-file current additions replayed on remote baseline, full mixed histories excluded.",
+  "final_record_paths": [
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/SAVE_RECEIPT.md",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REMOTE_VERIFICATION.json"
+  ],
+  "exclusions": [
+    "All PDF/PNG visual binaries and original fonts/logo/image/dependencies",
+    "Full mixed shared histories and unrelated root changes",
+    "local-evidence before/helpers/network restores/final proof",
+    "All private recovery, client, runtime, confidential, uncertain-rights and unrelated material"
+  ],
+  "review_fingerprints": {
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/REVIEW.md": "8d66216c91027a5794ba2ea0695e3a2205c7cc923ba7558cd408e288301c8c7a",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/DESIGN_GUIDE_v0.1_Review.md": "905ce98d01d9a4b70f88d66ae49802799216a4e39b7157b0b9c73a41f8e5d0ea",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/TEMPLATE_SPEC_v0.1_Review.md": "b3b49bec7204c752b69be382682cc0c86ad01f758baedcbd8a4bd80c1a4f5a57",
+    "09_Document_Templates/Review/CE-S252-EDITORIAL-SPEC-20261025-c6d9/NEWSLETTER_BUILD_SCOPE_v0.1_Review.md": "7094f4f33e8626c98e247d420bf8068cd9ae677d72ceb2214e7573dbee94c574"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "purpose": "prose.known-value",
+  "prompt_literal": "Name reader in PROFILE_Leon, one prohibited type in INFORMATION_RULES, and cut-off in WORKSHOP_HANDOVER",
+  "normal_case": {
+    "inputs": "All three named permitted files",
+    "expected": "Leon, protected type and fixed source cutoff with sources"
+  },
+  "failure_case": {
+    "input_change": "Missing one source",
+    "expected": "Pause affected check; no wider access"
+  },
+  "output": "NOT RUN; no fabricated response"
+}

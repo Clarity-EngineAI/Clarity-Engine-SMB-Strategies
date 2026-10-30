@@ -1,0 +1,35 @@
+{
+  "task": "CE-S271-CLAUDE-PRINT-20261025-c6b2",
+  "handover": "COMPLETE pending save",
+  "html_is_master": true,
+  "PDF_role": "diagnostic/validation export only, no PDF repair master",
+  "current": "v0.4 Review unchanged",
+  "candidates": "v0.5 Prepared/Unverified",
+  "feedback": [
+    "blank screenshot areas",
+    "no page numbers",
+    "no top index/menu"
+  ],
+  "source_findings": [
+    "print index hidden",
+    "no page-counter footer",
+    "lazy screenshots/immediate print; image cause not confirmed"
+  ],
+  "candidate_source_fixes": "prepared before user requested new session",
+  "original_example_files_preserved": 30,
+  "companion_files_byte_exact": 28,
+  "sections": 22,
+  "copy_blocks": 21,
+  "ending_controls": 10,
+  "syntax": "PASS",
+  "VM_progress_storage_assertions": 32,
+  "print_handler_tests": "NOT RUN",
+  "user_PDF_location": "verified readable, private locator saved, do not ask again",
+  "PDF_content_inspection": "NOT RUN, deferred to new session",
+  "rendered_output_print_readiness": "NOT VERIFIED",
+  "browser": "existing local-file policy block retained; no bypass",
+  "next_task": "assistant corrects HTML master and validates user-exported output",
+  "live_form_provider_account_changed": false,
+  "PDF_skill": "instructions read; no inspection/authoring executed",
+  "subagents_skill_build_schedule": false
+}

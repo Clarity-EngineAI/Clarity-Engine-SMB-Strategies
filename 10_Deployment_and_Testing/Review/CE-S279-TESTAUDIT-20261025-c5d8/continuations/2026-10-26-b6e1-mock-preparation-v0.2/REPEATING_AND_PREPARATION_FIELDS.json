@@ -1,0 +1,397 @@
+{
+  "source": "model.py 231-305; server.py 11,62-70,146-153,270-301; web/app.js 266-394; instruction_templates.py 37-99",
+  "collections": {
+    "people": [
+      "id",
+      "name",
+      "role"
+    ],
+    "tools": [
+      "id",
+      "name",
+      "business_use",
+      "website",
+      "help_link",
+      "limitations",
+      "account_use",
+      "controller",
+      "settings",
+      "users",
+      "connected_ai",
+      "connected_ai_detail",
+      "automatic_ai",
+      "automatic_ai_detail",
+      "incoming_ai",
+      "incoming_ai_detail"
+    ],
+    "tools.accounts": [
+      "id",
+      "label",
+      "use",
+      "controller",
+      "settings",
+      "users"
+    ],
+    "materials": [
+      "id",
+      "name",
+      "kind",
+      "version",
+      "location"
+    ],
+    "workflows": [
+      "id",
+      "name",
+      "purpose",
+      "start",
+      "finish",
+      "performer_mode",
+      "areas",
+      "review"
+    ],
+    "workflows.tasks": [
+      "id",
+      "name",
+      "parent",
+      "completion_rule",
+      "combination",
+      "inputs",
+      "outputs",
+      "join_rule",
+      "join_required",
+      "finished"
+    ],
+    "tasks.contributions": [
+      "id",
+      "person",
+      "tool",
+      "kind",
+      "work",
+      "continues"
+    ],
+    "tasks.material_links": [
+      "id",
+      "material",
+      "action",
+      "purpose",
+      "version"
+    ],
+    "tasks.handovers": [
+      "id",
+      "recipient",
+      "receives",
+      "next"
+    ],
+    "tasks.checks": [
+      "who",
+      "methods",
+      "other",
+      "what",
+      "when",
+      "wrong"
+    ],
+    "tasks.approval": [
+      "who",
+      "action",
+      "wait",
+      "evidence"
+    ],
+    "workflows.connections": [
+      "id",
+      "from",
+      "to",
+      "workflow",
+      "kind",
+      "condition",
+      "required"
+    ],
+    "improvements": [
+      "id",
+      "title",
+      "workflow",
+      "task",
+      "type",
+      "dependency",
+      "effort",
+      "complexity",
+      "value",
+      "uncertainty",
+      "risk",
+      "exposure",
+      "access",
+      "incorrect",
+      "external",
+      "cost",
+      "failure",
+      "safeguards",
+      "human_checks",
+      "fallback",
+      "approvals",
+      "included",
+      "excluded",
+      "state"
+    ],
+    "review": [
+      "corrections",
+      "limits",
+      "next"
+    ],
+    "handling_terms": [
+      "information",
+      "purpose",
+      "readers",
+      "storage",
+      "retention",
+      "restrictions",
+      "help",
+      "alternatives",
+      "proposed"
+    ],
+    "instruction_setup.target": [
+      "tool_id",
+      "account_id",
+      "account_label",
+      "user",
+      "project"
+    ],
+    "instruction_setup.bindings": [
+      "state",
+      "value",
+      "sources"
+    ],
+    "instruction_setup.preparation": [
+      "fingerprint",
+      "by",
+      "evidence"
+    ],
+    "instruction_setup.review": [
+      "fingerprint",
+      "keys",
+      "checks"
+    ]
+  },
+  "instruction_details": {
+    "business.name": {
+      "placeholder": "{{business.name}}",
+      "status": "direct_existing_field",
+      "source_candidates": [
+        "answers.business.name"
+      ],
+      "binding_rule": "Use answered value from the permitted current record. No business identity added to whole-account instructions.",
+      "label": "Business name"
+    },
+    "business.work": {
+      "placeholder": "{{business.work}}",
+      "status": "direct_existing_field",
+      "source_candidates": [
+        "answers.business.work"
+      ],
+      "binding_rule": "Use answered value; CE-Q01-01 is an existing reuse alias, not a second answer to merge.",
+      "label": "What the business does"
+    },
+    "business.systems": {
+      "placeholder": "{{business.systems}}",
+      "status": "existing_list_needs_selection",
+      "source_candidates": [
+        "tools[].name",
+        "answers.tools.overview"
+      ],
+      "binding_rule": "Use relevant recorded tool names after review. Do not infer access, licence or connections; deduplicate only confirmed matching names.",
+      "label": "Existing tools"
+    },
+    "preferences.language": {
+      "placeholder": "{{preferences.language}}",
+      "status": "missing_specific_setup_field",
+      "source_candidates": [],
+      "binding_rule": "Collect and confirm account-user language; never infer NZ English from Brad or business location.",
+      "label": "Language"
+    },
+    "preferences.units": {
+      "placeholder": "{{preferences.units}}",
+      "status": "missing_specific_setup_field",
+      "source_candidates": [],
+      "binding_rule": "Collect and confirm preferred units; preserve required source/API units.",
+      "label": "Units"
+    },
+    "preferences.tone": {
+      "placeholder": "{{preferences.tone}}",
+      "status": "related_answers_need_account_scope_confirmation",
+      "source_candidates": [
+        "answers.CE-Q06-02",
+        "answers.CE-Q06-03"
+      ],
+      "binding_rule": "Writing-style answers are candidates, not automatically account-wide preference approval.",
+      "label": "Tone"
+    },
+    "preferences.presentation": {
+      "placeholder": "{{preferences.presentation}}",
+      "status": "missing_specific_setup_field",
+      "source_candidates": [],
+      "binding_rule": "Collect punctuation/visual preferences. Never assume Brad's no-emoji/no-em-dash rules for clients.",
+      "label": "Presentation"
+    },
+    "preferences.explanation_level": {
+      "placeholder": "{{preferences.explanation_level}}",
+      "status": "related_answers_need_confirmation",
+      "source_candidates": [
+        "answers.ai.help",
+        "answers.CE-Q13-03",
+        "answers.CE-Q13-04"
+      ],
+      "binding_rule": "Ask what explanations suit this user; experience is not a score or automatic reading-level decision.",
+      "label": "Explanation level"
+    },
+    "project.name": {
+      "placeholder": "{{project.name}}",
+      "status": "missing_specific_setup_field",
+      "source_candidates": [],
+      "binding_rule": "Confirm a specific project name. A workflow title is only a candidate when the project is explicitly that workflow.",
+      "label": "Project name"
+    },
+    "project.purpose": {
+      "placeholder": "{{project.purpose}}",
+      "status": "related_answers_need_project_selection",
+      "source_candidates": [
+        "answers.CE-Q14-02",
+        "workflows[]",
+        "improvements[]"
+      ],
+      "binding_rule": "Select/confirm project purpose; proposed improvements do not authorise work.",
+      "label": "Project purpose"
+    },
+    "project.scope": {
+      "placeholder": "{{project.scope}}",
+      "status": "related_answers_need_project_selection",
+      "source_candidates": [
+        "answers.business.areas",
+        "answers.CE-Q14-02",
+        "workflows[]"
+      ],
+      "binding_rule": "Confirm included project work. Discovery areas alone are not approved implementation scope.",
+      "label": "Included work"
+    },
+    "project.exclusions": {
+      "placeholder": "{{project.exclusions}}",
+      "status": "related_answers_need_confirmation",
+      "source_candidates": [
+        "answers.CE-Q14-03",
+        "answers.CE-Q14-04",
+        "answers.summary.limits"
+      ],
+      "binding_rule": "Confirm project exclusions and work left for later. No automatic enlargement of authority.",
+      "label": "Excluded work"
+    },
+    "project.readers": {
+      "placeholder": "{{project.readers}}",
+      "status": "related_answers_need_project_confirmation",
+      "source_candidates": [
+        "answers.CE-Q02-01",
+        "answers.CE-Q04-02",
+        "answers.CE-Q06-01"
+      ],
+      "binding_rule": "Distinguish output audience, permitted data readers and allowed account users; do not merge them indiscriminately.",
+      "label": "Readers and users"
+    },
+    "project.tasks": {
+      "placeholder": "{{project.tasks}}",
+      "status": "existing_list_needs_project_selection",
+      "source_candidates": [
+        "workflows[]",
+        "answers.work.ordinary",
+        "answers.frustrations.work"
+      ],
+      "binding_rule": "Select authorised recurring tasks; slow work is a need, not approved automation.",
+      "label": "Regular tasks"
+    },
+    "project.outputs": {
+      "placeholder": "{{project.outputs}}",
+      "status": "existing_workflow_fields_need_output_agreement",
+      "source_candidates": [
+        "workflows[].tasks[].outputs",
+        "workflows[].tasks[].checks",
+        "workflows[].tasks[].material_links"
+      ],
+      "binding_rule": "Confirm output format, length, template, required contents and checks. Do not infer the accepted format from a file name.",
+      "label": "Output and checks"
+    },
+    "project.voice": {
+      "placeholder": "{{project.voice}}",
+      "status": "related_answers_need_voice_acceptance",
+      "source_candidates": [
+        "answers.CE-Q06-02",
+        "answers.CE-Q06-03",
+        "answers.CE-Q06-04",
+        "answers.CE-Q06-05"
+      ],
+      "binding_rule": "Use accepted wording/reference only. Suggested examples still need sample-analysis permission and practical voice acceptance.",
+      "label": "Accepted voice"
+    },
+    "project.sources": {
+      "placeholder": "{{project.sources}}",
+      "status": "existing_list_needs_permission_review",
+      "source_candidates": [
+        "materials[]",
+        "workflows[].tasks[].material_links"
+      ],
+      "binding_rule": "Select current permitted references with version/owner/readers. A materials location is not access or consent.",
+      "label": "Permitted sources"
+    },
+    "project.protected_information": {
+      "placeholder": "{{project.protected_information}}",
+      "status": "related_answers_need_scope_review",
+      "source_candidates": [
+        "answers.protection.information",
+        "answers.CE-Q04-02",
+        "answers.CE-Q04-03",
+        "answers.CE-Q04-04",
+        "answers.consent.restrictions"
+      ],
+      "binding_rule": "Use types/limits, not private contents. Source restrictions can hold generation and never become a bypass.",
+      "label": "Protected information"
+    },
+    "project.roles": {
+      "placeholder": "{{project.roles}}",
+      "status": "related_answers_need_action_specific_confirmation",
+      "source_candidates": [
+        "answers.CE-Q02-02",
+        "answers.CE-Q02-04",
+        "answers.CE-Q02-06",
+        "people[]"
+      ],
+      "binding_rule": "Confirm owner/checker/approver for this output. Named role or discovery authority does not approve account changes.",
+      "label": "People and authority"
+    },
+    "project.knowledge_record": {
+      "placeholder": "{{project.knowledge_record}}",
+      "status": "related_storage_answer_insufficient",
+      "source_candidates": [
+        "answers.CE-Q04-03",
+        "answers.CE-Q02-02"
+      ],
+      "binding_rule": "A permitted storage answer does not specify a knowledge record or save method. Confirm location, readers, owner and actual supported save route.",
+      "label": "Knowledge record and saving"
+    },
+    "project.upkeep": {
+      "placeholder": "{{project.upkeep}}",
+      "status": "related_answers_need_record_location_confirmation",
+      "source_candidates": [
+        "answers.CE-Q14-05",
+        "answers.CE-Q14-06",
+        "answers.CE-Q14-07",
+        "answers.CE-Q14-08",
+        "answers.CE-Q14-09"
+      ],
+      "binding_rule": "Reuse confirmed maintainers/help/review answers. Agree progress/handover location and triggers, with no invented dates or commitments.",
+      "label": "Progress and upkeep"
+    }
+  },
+  "applicability": {
+    "subtasks_and_joins": "Optional, excluded for these two single-task workflows. No false finished tick.",
+    "connections": "Optional, no actual link between distinct Projects; no invented sequence.",
+    "other_method": "Inactive because Comparing trusted records is selected.",
+    "legacy_account_fields": "Retained when present; actual accounts use Business option.",
+    "website_help_links": "Optional blank, no external lookup or private URL required.",
+    "permission_review_stamps": "Intentionally empty. Only normal API actions may create them after real prerequisites.",
+    "additional_skills": "Requirements below only; not installed or built."
+  }
+}

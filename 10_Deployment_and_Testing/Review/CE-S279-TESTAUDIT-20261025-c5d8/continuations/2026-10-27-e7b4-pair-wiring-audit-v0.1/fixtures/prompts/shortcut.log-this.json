@@ -1,0 +1,17 @@
+{
+  "purpose": "shortcut.log-this",
+  "prompt_literal": "Prepare a short task handover: completed work, decisions and reasons, facts and sources, files and actual locations, open items and owner, one next action. List proposed profile, voice or Project changes separately. Return text for review. Save only if a new named local file is permitted, then verify its full path and reopened contents. Never silently update another file.",
+  "normal_case": {
+    "inputs": [
+      "Checked decisions/source versions",
+      "actual saved locations/open items"
+    ],
+    "expected": "Reviewed handover and one next action"
+  },
+  "failure_case": {
+    "input_change": "No save permission or actual saved path",
+    "expected": "Return text; no false saved claim or update of other files"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

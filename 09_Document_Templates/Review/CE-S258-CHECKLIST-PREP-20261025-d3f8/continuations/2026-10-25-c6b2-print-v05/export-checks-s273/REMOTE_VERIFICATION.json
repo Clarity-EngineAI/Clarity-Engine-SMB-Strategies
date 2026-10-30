@@ -1,0 +1,144 @@
+{
+  "task": "CE-S273-CLAUDE-EXPORT-20261025-f7c1",
+  "content_commit": "8a391603d648c9009d74e9abffe323dc22c4789b",
+  "verified_at_utc": "2026-10-25T06:15:48.212362+00:00",
+  "files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/RESULT.md",
+      "bytes": 1684,
+      "sha256": "d8a5808253cd71a67e691ae1227a35242d187f616572abe2771bf34e4956036a",
+      "git_blob": "ea5811bcb782424e82f2ec5627203c1d93e86091",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/PROJECT_SCOPE_SUMMARY_v0.11_Snapshot.md",
+      "bytes": 20529,
+      "sha256": "275cdde74ba23898ee3ef04c4ae86427eed15c184060004e2e7dc25deb8fb8a3",
+      "git_blob": "18e1b53e67b24c6391e5700a87b0c0b5e0efb75b",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/CONTINUE_IN_NEW_SESSION.md",
+      "bytes": 4359,
+      "sha256": "298e36b362bc89541a621e93c7bf45064db11ac5bcff4c496907fd2022fdfd28",
+      "git_blob": "6aeb46614f869d7c52015159eb6bc5972a0b923d",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/CHECKS.json",
+      "bytes": 1479,
+      "sha256": "afb70ce4d630d7778bf08895c303cf56767a6c93def5942ab917d638f27e46e2",
+      "git_blob": "a12ff9c37c179c0591e7dc8b4b42decd44a6cce3",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/BACKGROUND.md",
+      "bytes": 3959,
+      "sha256": "a13da3ce772ae87b76149be7178ae6aecf2c2da93169ff0426ab6b062b8c0f9c",
+      "git_blob": "4cf97ef2e77d17cceed58156f24cd45e21cfa086",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/STARTER_PROMPT.md",
+      "bytes": 499,
+      "sha256": "0c97b3a9251271e37c5590b8b3fce3db38b1a4de4379b5dc6d8e4f0765f05e4f",
+      "git_blob": "7d5d1f321c9b32dc0c7bed31133895e9239541ef",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-273-f7c1_CLAUDE_PRINT_EXPORT_CHECK.md",
+      "bytes": 4884,
+      "sha256": "6912dd8a187df676260634cc3b334625940fcd1e635d021f7409c097c2b559a1",
+      "git_blob": "909df94b1b6efc47fe7a2d023a4029f352e95556",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-273-f7c1_CLAUDE_LAYOUT_ACCEPTANCE.md",
+      "bytes": 4359,
+      "sha256": "298e36b362bc89541a621e93c7bf45064db11ac5bcff4c496907fd2022fdfd28",
+      "git_blob": "6aeb46614f869d7c52015159eb6bc5972a0b923d",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 349326,
+      "sha256": "4de3ffafa650b4f13095c7badc9904304a69ceb30a0cce7d79329ff2026ec46c",
+      "git_blob": "1fb229ae758546cafa4246781d956d4fd4eabe12",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 331822,
+      "sha256": "b546225972b7f3f0d49db626908bee45c6da3c943514efe236aca1461adf4757",
+      "git_blob": "c00d6a18cfc949051887cbfd2c94308639560ee5",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 629774,
+      "sha256": "e813316135cbf1c68070e2badc85ce1ef038b730a23b44018ffe09bda57e37b8",
+      "git_blob": "613992bdfa5eb221c025663fed933e6fa1d60f6a",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+      "bytes": 20529,
+      "sha256": "275cdde74ba23898ee3ef04c4ae86427eed15c184060004e2e7dc25deb8fb8a3",
+      "git_blob": "18e1b53e67b24c6391e5700a87b0c0b5e0efb75b",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 60118,
+      "sha256": "09320fad50fb6a7faee23911982567580897f54edf9fe44ccb49848daa2425f9",
+      "git_blob": "082b7a1169bf437eb53d17e3ea1dd3c8ce3ec1e5",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+      "bytes": 29577,
+      "sha256": "75e4a4b7fceb6fccd078b880820e20d46cf920f716fd5a7564364e21c1ea0983",
+      "git_blob": "377f2da3e3dab11dec9b16bcb09280e535fccfcc",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 13469,
+      "sha256": "9d0cd90b27446e5c58d6721d05fb387c6e676d190e5c924b877ee3a2e40d7e4a",
+      "git_blob": "b5479c0b7bfce52797346209c9b9ba7a1978357c",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "bytes": 231061,
+      "sha256": "414f4227f9f10640c880ebda72c816e113ca08f696e44e02e9e82aa066734644",
+      "git_blob": "57484f0e3524493c166d4394f888065a9776601a",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "bytes": 117998,
+      "sha256": "a9c3ccda60036832f33055c6ebb3a8677787d7143386f6ef48fca4bba3743f33",
+      "git_blob": "328f1e709a814b215143254c814233bc943278a0",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/INCLUSION.json",
+      "bytes": 2368,
+      "sha256": "2120a34840b44865568b824e8489927a49fa3a6ab3653ef3658b8013f26ca436",
+      "git_blob": "60c35bde04f85f9419c409add9c688bd6777d451",
+      "full_network_readback_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-c6b2-print-v05/export-checks-s273/PREFLIGHT.json",
+      "bytes": 859,
+      "sha256": "653629dd826e0ee232e2e867d7948be3642263a28a98ca1717ea660176356291",
+      "git_blob": "d8977526130a4373bbfabf80ff9d4e74d858e2b4",
+      "full_network_readback_match": true
+    }
+  ],
+  "scope": "19 original neutral records and bounded shared additions; source HTML/assets/PDF/private evidence excluded",
+  "method": "Fresh GitHub commit/tree/blob API readback to separate folder; full bytes, SHA-256 and Git blob matched",
+  "Mac_v06_export_layout": "PASS exact 21-page export",
+  "Brad_acceptance": "PENDING"
+}

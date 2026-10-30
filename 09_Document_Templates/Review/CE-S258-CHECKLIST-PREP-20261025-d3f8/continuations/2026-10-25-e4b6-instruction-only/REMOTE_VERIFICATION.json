@@ -1,0 +1,82 @@
+{
+  "task": "CE-S258-INSTRUCTION-ONLY-20261025-e4b6",
+  "content_commit": "55711f3c0c9aca540a38ae6774c3915ddffa5d1d",
+  "verified_at": "2026-10-25T01:36:18.277747+00:00",
+  "branch": "codex/checklist-instruction-only-20261025-e4b6",
+  "private_repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "fresh_network_restore": true,
+  "files": [
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/REVIEW.md",
+      "sha256": "14056609bc6befbb829929bf12bf4c1f242561b3e1641be3fe880e024724de86",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/HANDOFF_REQUIREMENTS.md",
+      "sha256": "e50b01d6a7b46b000945affdf64e66dfb3c8b87ba9e0475d2a8b108eb0f75c93",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/CORRECTION_RECORD.md",
+      "sha256": "be8e901fa0590ac0c2efe9266256841e17f9947301fb7b57225f70aecbdd44d7",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/CHECKS.json",
+      "sha256": "7eaa6b292e92f9d2fc51168aa1a26b3e8bda292b12b05f9624b65aef7155f5df",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-25-258-e4b6_INSTRUCTION_ONLY.md",
+      "sha256": "f9e461ad549d8d01a354ee3b6524c855b15b02300b620afc04d04649b55e948c",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-25-258-e4b6_INSTRUCTIONAL_GUIDE_REVIEW.md",
+      "sha256": "bcce0621cb37cd82312bfef0c637cf0eac59fb3965e11216416ecdcdc61c6b65",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "sha256": "66b49ea64bb04a7d7f5e18d54d16fdf8c0f6c0a622ee19a49f9936e7029a36c5",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "69252aff3817d48dd4eb7e0cbba820712926e76b24904de0b5892223c7169b41",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "sha256": "004cdc76ceb52c4a59d57479df02fdb5f7f5716102591ab5951ef0daeac168f5",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "sha256": "c0203c595e42bf856d051dc78f8d6b82ea305f3dc7790f407c0a155bde6b7d88",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "sha256": "bc8d6b7ef2ede240516bbc1513fa1f80330ef8aafbc5c940b3d61fe3212f9e40",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "cf43e3a13b48db10be851f44f8b482b7b08b56b2ed2c0a593330cd9d0be1828e",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/PREFLIGHT.json",
+      "sha256": "8ebd74cde6050854113117e8c3e8c812e5345b2f771b8b70e083ef7a1c432e5f",
+      "exact_network_bytes_match": true
+    },
+    {
+      "path": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-e4b6-instruction-only/INCLUSION.json",
+      "sha256": "69da6c0cd05884d4436d7ab76ebbee4b80db3be6654ac5fbbf6c0e6f5fb2b97d",
+      "exact_network_bytes_match": true
+    }
+  ],
+  "original_S252_parent_v01_unchanged": true,
+  "client_source_assets_raw_excluded": true
+}

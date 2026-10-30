@@ -1,0 +1,17 @@
+{
+  "purpose": "library.p17",
+  "prompt_literal": "Proofread [file location]. Fix spelling, grammar and consistency (terms, dates, numbers, defined words) only. Don't change meaning or my voice. Save it as a new version and list every change you made. Preserve the original. Agree the exact new output name and check the result before use.",
+  "normal_case": {
+    "inputs": [
+      "Synthetic text with known typo",
+      "new output name and permission"
+    ],
+    "expected": "Minimal corrections/change list, preserved meaning/original"
+  },
+  "failure_case": {
+    "input_change": "Edit would change numerical obligation or no new output permission",
+    "expected": "Flag meaning issue; hold save, no silent factual correction"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

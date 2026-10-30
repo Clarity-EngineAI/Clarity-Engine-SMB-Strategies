@@ -1,0 +1,122 @@
+[
+  {
+    "id": "I01 identity/setup",
+    "source": "business.name/work; people p-leon; acct-leon; guide fixture choices",
+    "expected": "Leon Vale, Tūī Bench Workshop, Workshop planning",
+    "destination": "Opening and setup summary",
+    "result": "Candidate identity prepared; runtime BLOCKED",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "I02 account",
+    "source": "Existing account text + unchanged common candidate + Leon scope",
+    "expected": "Complete ACCOUNT_MERGE_CANDIDATE_v0.2.txt",
+    "destination": "Brad setup copy block + exact TXT",
+    "result": "Independent candidate only; preview/merge transfer BLOCKED",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "I03 workspace",
+    "source": "Named permitted sources and file-plan choices",
+    "expected": "Separate Company, Customer updates, Workshop planning, Outputs",
+    "destination": "Folders/reference",
+    "result": "Prepared file plan; actual creation/access NOT RUN",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "I04 profile/rules",
+    "source": "COMPANY.md, PROFILE_Leon.md, INFORMATION_RULES.md",
+    "expected": "Mere owns decisions, Leon checks jobs, protected types excluded",
+    "destination": "Profile/reference companion",
+    "result": "Prepared; actual receipt/transfer BLOCKED",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "I05 voice",
+    "source": "Six emails + explicit preferences, excluded evaluation files",
+    "expected": "Short, practical correspondence, exact scope limits",
+    "destination": "WRITING_VOICE_v0.2.md and direct guide reference",
+    "result": "Derived and two fresh exercises checked; genuine acceptance BLOCKED",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "I06 visual",
+    "source": "Original SVG, input choices, HTML letter layout",
+    "expected": "Green/cream/charcoal, Arial fallback, exact permitted assets",
+    "destination": "VISUAL_GUIDANCE_v0.2.md and document reference",
+    "result": "Derived source guidance; rendering/provider/transfer NOT RUN",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "I07 first task",
+    "source": "jobs_v1.csv, WORKSHOP_HANDOVER.md, selected wf-2",
+    "expected": "W-41/42/43 ready, 135 minutes; W-44 waiting",
+    "destination": "First-task block/check/new output",
+    "result": "Prompt and separate expected prepared; normal execution NOT RUN",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "I08 Project one",
+    "source": "project-customer; p-mere; selected customer sources",
+    "expected": "Customer updates; no Workshop sources",
+    "destination": "Separate Project instructions/TXT",
+    "result": "Independent candidate; actual explicit target run NOT RUN",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "I08 Project two",
+    "source": "project-workshop; p-leon; job sources",
+    "expected": "Workshop planning; no customer email/invoice content",
+    "destination": "Separate Project instructions/TXT",
+    "result": "Independent candidate; actual explicit target run NOT RUN",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "I09 settings/actions",
+    "source": "Terms and per-use scope; account/layout checks",
+    "expected": "No provider changes/connections/sending/schedule; actual settings unknown",
+    "destination": "Readiness/held-step summary",
+    "result": "Candidate decisions only; actual settings NOT RUN",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "Skills requirements",
+    "source": "wf-2 task/checker/failure/fallback",
+    "expected": "Possible reusable handover instructions; CSV alternative first",
+    "destination": "Requirements file only",
+    "result": "Prepared; no skill creation/installation",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  },
+  {
+    "id": "Release/progress",
+    "source": "Response/terms/assets + exact reviewed guide/version",
+    "expected": "New immutable output and new namespace; no raw corpus in HTML/storage",
+    "destination": "Internal release manifest and guide companions",
+    "result": "BLOCKED: route and genuine guide prerequisites unfinished",
+    "permission": "S279 synthetic local preparation only; no real account/client release",
+    "actual_saved": "See derived-preparation for independent candidates, not generated guide",
+    "revision": "S292 candidate v0.2; source hashes in local inventory"
+  }
+]

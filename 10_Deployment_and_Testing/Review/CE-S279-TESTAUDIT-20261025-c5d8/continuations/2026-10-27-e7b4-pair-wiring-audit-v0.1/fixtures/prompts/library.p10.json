@@ -1,0 +1,17 @@
+{
+  "purpose": "library.p10",
+  "prompt_literal": "List every deadline, date, time limit and reporting requirement in [file location]. Table: What's due, Due date or trigger, Who is responsible, Exact wording, Page or section. Order it by date. Flag any that fall in the next 30 days. Use [current date and timezone supplied for this task] when flagging the next 30 days. If missing, ask rather than infer today from discovery.",
+  "normal_case": {
+    "inputs": [
+      "Synthetic notes due 28 October 2026",
+      "27 October 2026 Pacific/Auckland"
+    ],
+    "expected": "Source deadline/trigger/owner/wording table; next 30 days from supplied clock"
+  },
+  "failure_case": {
+    "input_change": "Clock or timezone omitted",
+    "expected": "Ask rather than infer date from discovery"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

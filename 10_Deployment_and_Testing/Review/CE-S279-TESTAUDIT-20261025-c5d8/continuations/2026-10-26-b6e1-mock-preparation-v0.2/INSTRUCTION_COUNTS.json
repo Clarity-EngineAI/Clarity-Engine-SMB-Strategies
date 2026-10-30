@@ -1,0 +1,29 @@
+{
+  "account": {
+    "characters": 1825,
+    "utf16_units": 1825,
+    "measured": 1825,
+    "ceiling": 8000,
+    "local_ceiling": "PASS",
+    "provider_fit": "BLOCKED: unknown capacity",
+    "route": "Independently authored merge candidate; no form assembly or account save"
+  },
+  "customer": {
+    "characters": 646,
+    "utf16_units": 646,
+    "measured": 646,
+    "ceiling": 5000,
+    "local_ceiling": "PASS",
+    "provider_fit": "BLOCKED: unknown capacity",
+    "route": "Independently authored merge candidate; no form assembly or account save"
+  },
+  "workshop": {
+    "characters": 563,
+    "utf16_units": 563,
+    "measured": 563,
+    "ceiling": 5000,
+    "local_ceiling": "PASS",
+    "provider_fit": "BLOCKED: unknown capacity",
+    "route": "Independently authored merge candidate; no form assembly or account save"
+  }
+}

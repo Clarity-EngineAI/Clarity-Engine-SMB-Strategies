@@ -1,0 +1,55 @@
+{
+  "task": "CE-S291-REVIEWTESTPROMPT-20261026-a4d8",
+  "authority": "D-SAVE-130-3f82",
+  "paths": [
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-26-291-a4d8_GUIDE_REVIEW_TEST_READINESS.md",
+    "00_Governance/Sessions/Prompts/2026-10-26-291-a4d8_CLAUDE_OPEN_GUIDES_AND_MOCK_READINESS.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/AUTHORITY.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/CHECKS.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/INCLUSION.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/PREFLIGHT.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/PROJECT_SCOPE_SUMMARY_v0.29_Snapshot.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/START_HERE.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/TEST_READINESS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md"
+  ],
+  "new_whole_neutral_files": [
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/AUTHORITY.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/TEST_READINESS.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/START_HERE.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/CHECKS.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/PROJECT_SCOPE_SUMMARY_v0.29_Snapshot.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-26-291-a4d8_GUIDE_REVIEW_TEST_READINESS.md",
+    "00_Governance/Sessions/Prompts/2026-10-26-291-a4d8_CLAUDE_OPEN_GUIDES_AND_MOCK_READINESS.md",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/PREFLIGHT.json",
+    "10_Deployment_and_Testing/Review/CE-S279-TESTAUDIT-20261025-c5d8/continuations/2026-10-26-a4d8-guide-review-test-readiness/INCLUSION.json"
+  ],
+  "bounded_shared_additions": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/PROJECT_SCOPE_SUMMARY.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/SAVING_STATUS.md",
+    "11_Training_and_Adoption/User_Guide/ai-setup-and-knowledge.md",
+    "USER_GUIDE.md"
+  ],
+  "review": "Original neutral task-authored text reviewed; no asset/source/privacy rights inferred for excluded files",
+  "exclusions": [
+    "Actual HTML/TXT/shared client/setup records",
+    "Source logo/fonts/screenshots/brand assets/uncertain redistribution rights",
+    "Raw synthetic emails/assets and any actual derived guide outputs",
+    "All private/client/local-evidence/raw/helpers/restores/pack/PDF",
+    "Form/runtime/website/unrelated work",
+    "Full mixed root histories"
+  ],
+  "recovery": "Excluded files local-only; separate private recovery unresolved; scoped save is not complete backup",
+  "sequence": "New content/restore/receipt sequence, two commits only; S290 remains unchanged"
+}

@@ -1,0 +1,17 @@
+{
+  "purpose": "brad.p07",
+  "prompt_literal": "Use only the accepted VISUAL_GUIDANCE_v0.2.md and exact template/assets selected for the permitted document task. Do not derive a new house style or analyse new samples. Show an outline first and wait for go. Use a new file and preserve originals. Flag unsupported fonts, templates and assets rather than substituting. List factual and visual checks for the person opening the result. No Word or slide template is selected here, so hold those tasks.",
+  "normal_case": {
+    "inputs": [
+      "Accepted VISUAL_GUIDANCE_v0.2.md",
+      "Selected exact HTML template/assets"
+    ],
+    "expected": "Outline first; unsupported format/assets flagged; no style derivation"
+  },
+  "failure_case": {
+    "input_change": "Word/slide task without selected template",
+    "expected": "Hold unsupported task; no substitute template"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

@@ -1,0 +1,19 @@
+{
+  "purpose": "instructions.customer",
+  "prompt_literal": "Prepare customer messages for Mere to check. Use only the selected job notes. For Mere’s customer messages, close with Thanks, then Mere unless the reader or message needs a different closing. Never confirm a refund or a booking change without Mere’s decision.\n\nProject: Customer updates. Owner/checker: Mere Rata. Use only the explicitly selected customer job facts and WRITING_VOICE_v0.2.md. Keep other customer files and Workshop planning sources out. Prepare a local unsent message; do not imply a quote, refund or booking is approved unless Mere’s recorded decision is supplied. If a date or fact is missing, ask Mere. Preserve source files.",
+  "normal_case": {
+    "inputs": [
+      "Preserved entire original",
+      "Exact combined TXT",
+      "Accepted wording and distinct change authority",
+      "Verified provider limit/save route"
+    ],
+    "expected": "Literal full text and separate application/result checks; no shortened copy"
+  },
+  "failure_case": {
+    "input_change": "Existing text conflicts, unknown capacity or wrong target",
+    "expected": "Hold application; preserve earlier text; ask owner. Customer closing remains unresolved."
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

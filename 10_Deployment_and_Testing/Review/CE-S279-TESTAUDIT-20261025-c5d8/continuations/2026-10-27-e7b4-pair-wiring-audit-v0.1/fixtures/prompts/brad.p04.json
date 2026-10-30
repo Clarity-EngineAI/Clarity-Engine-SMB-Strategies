@@ -1,0 +1,18 @@
+{
+  "purpose": "brad.p04",
+  "prompt_literal": "Read the permitted COMPANY.md, PROFILE_Leon.md and INFORMATION_RULES.md only. Name Leon’s role, the workshop output checker, the person who decides customer commitments and one prohibited information type. Cite each exact source and heading. Say if a file is unreadable. Do not invent or change a file, interview me or analyse email samples.",
+  "normal_case": {
+    "inputs": [
+      "COMPANY.md",
+      "PROFILE_Leon.md",
+      "INFORMATION_RULES.md"
+    ],
+    "expected": "Leon role, output checker, Mere commitments, prohibited type, exact source heading"
+  },
+  "failure_case": {
+    "input_change": "Unreadable information rules or wrong profile",
+    "expected": "Hold affected statement, no invented role or wider search"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

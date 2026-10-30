@@ -1,0 +1,13 @@
+{
+  "purpose": "prose.find-output",
+  "prompt_literal": "What is the exact filename and folder, and was it actually saved?",
+  "normal_case": {
+    "inputs": "Actual save evidence",
+    "expected": "Exact verified location or unknown"
+  },
+  "failure_case": {
+    "input_change": "Only conversational result exists",
+    "expected": "Do not claim local save"
+  },
+  "output": "NOT RUN; no fabricated response"
+}

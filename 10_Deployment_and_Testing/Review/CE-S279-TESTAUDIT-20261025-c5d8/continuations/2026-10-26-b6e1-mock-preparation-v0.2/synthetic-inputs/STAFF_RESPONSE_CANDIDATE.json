@@ -1,0 +1,34 @@
+{
+  "person": "p-leon",
+  "answers": {
+    "staff.role": {
+      "state": "answered",
+      "value": "Workshop coordinator"
+    },
+    "staff.work": {
+      "state": "answered",
+      "value": "Coordinate jobs, update rows, check handover"
+    },
+    "staff.tools": {
+      "state": "answered",
+      "value": "CSV job list and separate Claude work account"
+    },
+    "staff.frustrations": {
+      "state": "answered",
+      "value": "Repeated handover summaries"
+    },
+    "staff.checks": {
+      "state": "answered",
+      "value": "Compare job IDs, statuses and time sum against source"
+    },
+    "staff.handovers": {
+      "state": "answered",
+      "value": "Mere receives checked summary and decides customer consequences"
+    },
+    "staff.support": {
+      "state": "answered",
+      "value": "One example followed by one checked task"
+    }
+  },
+  "state": "Prepared only, not assigned or saved through runtime"
+}

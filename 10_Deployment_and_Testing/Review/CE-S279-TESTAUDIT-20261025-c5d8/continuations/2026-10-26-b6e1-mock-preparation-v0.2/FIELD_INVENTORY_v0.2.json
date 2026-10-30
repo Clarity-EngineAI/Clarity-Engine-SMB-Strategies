@@ -1,0 +1,3340 @@
+[
+  {
+    "id": "consent.terms",
+    "section": "agreement",
+    "label": "Accept the privacy and security terms",
+    "hint": "",
+    "type": "select",
+    "followup": false,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "consent.terms_version",
+    "section": "agreement",
+    "label": "Accepted handling version",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "cd9dc4aa04518caf01c4e4ca87a35a8f2160f2cf0125b6a4353ac94495308871"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "consent.notes",
+    "section": "agreement",
+    "label": "Notes and saved answers",
+    "hint": "",
+    "type": "select",
+    "followup": false,
+    "options": [
+      "Yes",
+      "No",
+      "Discuss first"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "consent.recording",
+    "section": "agreement",
+    "label": "Recording",
+    "hint": "",
+    "type": "select",
+    "followup": false,
+    "options": [
+      "Yes",
+      "No",
+      "Discuss first"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "consent.ai",
+    "section": "agreement",
+    "label": "AI processing",
+    "hint": "",
+    "type": "select",
+    "followup": false,
+    "options": [
+      "Yes",
+      "No",
+      "Discuss first"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "consent.sharing",
+    "section": "agreement",
+    "label": "Sharing",
+    "hint": "",
+    "type": "select",
+    "followup": false,
+    "options": [
+      "Yes",
+      "No",
+      "Discuss first"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "consent.restrictions",
+    "section": "agreement",
+    "label": "Are there any limits on these uses?",
+    "hint": "You can change your choice. A blank answer or Discuss first means the affected use waits.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "None beyond the handling terms."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.name",
+    "section": "business",
+    "label": "What is the business called?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Tūī Bench Workshop"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.work",
+    "section": "business",
+    "label": "What does the business do?",
+    "hint": "For example: we repair garden equipment.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Repair and refinish outdoor timber benches. No electrical work, structural certification or upholstery."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.areas",
+    "section": "business",
+    "label": "Which parts of the business should we understand?",
+    "hint": "Choose the whole business or select particular parts.",
+    "type": "multi",
+    "followup": false,
+    "options": [
+      "The whole business",
+      "Sales and customer relationships",
+      "Marketing and promotion",
+      "People and HR",
+      "Finance and administration",
+      "Operations, jobs and service delivery",
+      "Purchasing, suppliers and stock",
+      "Customer support",
+      "IT, information and security",
+      "Management and planning",
+      "Something else",
+      "I don't know yet"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": [
+        "The whole business"
+      ]
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.other_area",
+    "section": "business",
+    "label": "Which other part?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "business.areas",
+      "values": [
+        "Something else"
+      ]
+    },
+    "applicability": "conditionally inactive",
+    "reason": "Trigger choice not selected.",
+    "answer": null,
+    "source": null,
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.arrangements",
+    "section": "business",
+    "label": "How is work arranged?",
+    "hint": "Hybrid means a mix of work at business premises and elsewhere.",
+    "type": "multi",
+    "followup": false,
+    "options": [
+      "Office based",
+      "Remote",
+      "Hybrid",
+      "Varying",
+      "I don't know yet"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": [
+        "Hybrid"
+      ]
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.locations",
+    "section": "business",
+    "label": "Where does the work happen?",
+    "hint": "Choose types of places. Do not give home addresses.",
+    "type": "multi",
+    "followup": false,
+    "options": [
+      "Business premises",
+      "Home",
+      "Customer sites",
+      "Travelling",
+      "Somewhere else",
+      "I don't know yet"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": [
+        "Business premises",
+        "Customer sites"
+      ]
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.location_other",
+    "section": "business",
+    "label": "Where else?",
+    "hint": "No private addresses.",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "business.locations",
+      "values": [
+        "Somewhere else"
+      ]
+    },
+    "applicability": "conditionally inactive",
+    "reason": "Trigger choice not selected.",
+    "answer": null,
+    "source": null,
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.location_relevant",
+    "section": "business",
+    "label": "Earlier location choice",
+    "hint": "",
+    "type": "select",
+    "followup": true,
+    "options": [
+      "Yes",
+      "No",
+      "I don't know yet"
+    ],
+    "legacy_hidden": true,
+    "applicability": "excluded legacy",
+    "reason": "Hidden old location question; preserve history, not a new answer.",
+    "answer": null,
+    "source": null,
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.base",
+    "section": "business",
+    "label": "Where is the business based?",
+    "hint": "Town, city or region is enough. Leave out private addresses.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Porirua"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "business.service_areas",
+    "section": "business",
+    "label": "Which towns, regions or countries do you serve?",
+    "hint": "For example: Wellington region, all of New Zealand, or online worldwide. You can choose I don’t know yet below.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Porirua and Lower Hutt"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "ai.personal",
+    "section": "ai",
+    "label": "Have you used AI before?",
+    "hint": "AI means artificial intelligence: software that can help with writing or summarising. It can make mistakes.",
+    "type": "select",
+    "followup": false,
+    "options": [
+      "Yes",
+      "A little",
+      "No",
+      "I don't know yet"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "A little"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "ai.tried",
+    "section": "ai",
+    "label": "What have you tried?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "ai.personal",
+      "values": [
+        "Yes",
+        "A little"
+      ]
+    },
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon tried two short note summaries. Mere tried drafting an enquiry reply using invented facts."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "ai.business",
+    "section": "ai",
+    "label": "Does anyone use AI for this business?",
+    "hint": "",
+    "type": "select",
+    "followup": false,
+    "options": [
+      "Yes",
+      "No",
+      "I don't know yet"
+    ],
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes"
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "ai.business.detail",
+    "section": "ai",
+    "label": "What do staff or outside helpers use it for?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "ai.business",
+      "values": [
+        "Yes"
+      ]
+    },
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere and Leon have only tried invented writing and summary examples; no customer files in AI."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "ai.help",
+    "section": "ai",
+    "label": "What would you like help understanding?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "How to choose safe files, ask a clear question and check an answer."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "people.roles",
+    "section": "people",
+    "label": "Who does the work?",
+    "hint": "Roles or teams are enough. Add shared people below if you need to link them to tasks.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere Rata: owner and customer decisions. Leon Vale: workshop coordinator and job checks."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "people.outside",
+    "section": "people",
+    "label": "Who helps from outside the business?",
+    "hint": "A role or support company is enough.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Bookkeeper for invoices; device-support provider for recovery help. Roles only; no real supplier."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "tools.overview",
+    "section": "tools",
+    "label": "Which accounts and tools do you already use?",
+    "hint": "List names only. Never enter passwords, sign-in codes or private account links. Add shared software below for task links.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Business email, local CSV job list, invoice tool and separate Claude work accounts."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "protection.information",
+    "section": "protection",
+    "label": "What information needs protecting?",
+    "hint": "Name types of information, not private contents.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Home addresses, payment and bank details, access codes, staff personal records and unselected customer files."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "protection.backup_help",
+    "section": "protection",
+    "label": "Who checks your backups or can help confirm how files would be recovered?",
+    "hint": "A role or support company is enough.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere contacts the device-support provider. Actual recovery has not been observed."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "protection.signin_help",
+    "section": "protection",
+    "label": "Who can help with signing in?",
+    "hint": "Keep this separate from backup and recovery help. Do not enter credentials.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere is primary contact; device-support provider is backup. No credentials recorded."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "protection.setup",
+    "section": "protection",
+    "label": "What setup checks are still needed?",
+    "hint": "For example: confirm access, file keeping periods, backup scope or recovery. An interview answer does not prove a check worked.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Check current account identity, plan, app layout, memory, sharing, capacity and save/reopen behaviour. Check recovery independently before client use."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "work.ordinary",
+    "section": "work",
+    "label": "Follow one ordinary piece of work. What happens?",
+    "hint": "Start to finish, using general labels rather than customer names. Add or reopen its workflow below.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Enquiry arrives in business email. Mere reviews photos and scope, prepares a quote, agrees the job, records it in the CSV, Leon repairs and checks it, Mere arranges collection and issues an invoice."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "work.sales",
+    "section": "work",
+    "label": "How do you record and follow up a new enquiry?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "business.areas",
+      "values": [
+        "Sales and customer relationships"
+      ]
+    },
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere records enquiries in the job list and checks follow-up before the next customer message."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "work.sales_gaps",
+    "section": "work",
+    "label": "Where do enquiries or follow-ups get missed, delayed or repeated?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "business.areas",
+      "values": [
+        "Sales and customer relationships"
+      ]
+    },
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Quote follow-ups can be missed when workshop work interrupts email checking."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "work.marketing",
+    "section": "work",
+    "label": "What do you do now to promote the business?",
+    "hint": "For example: referrals, a website or social posts.",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "business.areas",
+      "values": [
+        "Marketing and promotion"
+      ]
+    },
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Referrals and occasional bench photos with separate owner/customer permission. No advertising campaign."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "work.marketing_checks",
+    "section": "work",
+    "label": "How is that work planned, checked and approved?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "business.areas",
+      "values": [
+        "Marketing and promotion"
+      ]
+    },
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere checks facts and photo permission before any post. Publication remains a human action."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "work.marketing_results",
+    "section": "work",
+    "label": "How do you tell whether it helped?",
+    "hint": "Record the source and period. Keep estimates separate from measured results.",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "business.areas",
+      "values": [
+        "Marketing and promotion"
+      ]
+    },
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No measured result supplied. Ask new customers how they heard about the workshop; no benefit claim."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "work.people",
+    "section": "work",
+    "label": "Which work involving people should we understand?",
+    "hint": "For example: hiring, starting work, leave, rosters, training or leaving. Do not give private employment case details.",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "business.areas",
+      "values": [
+        "People and HR"
+      ]
+    },
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Two-person job allocation and basic training; hiring and employment cases excluded."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "work.people_privacy",
+    "section": "work",
+    "label": "Which parts need to stay private, and who may use them?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "when": {
+      "id": "business.areas",
+      "values": [
+        "People and HR"
+      ]
+    },
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Staff personal records stay out of AI. Only roles and work responsibilities are included."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "exceptions.case",
+    "section": "exceptions",
+    "label": "What changes when the usual steps do not work?",
+    "hint": "Record useful exceptions, returns or waiting work in the same workflow.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Missing timber holds work. Mere checks the supplier; no new completion promise without checking. Customer complaints go to Mere."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "frustrations.work",
+    "section": "frustrations",
+    "label": "What work feels slow, repeated or frustrating?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Rewriting similar customer updates and adding ready-job minutes for handover."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "frustrations.frequency",
+    "section": "frustrations",
+    "label": "How often does it happen, and how long does it take?",
+    "hint": "Include checking and correction. Say whether this is an estimate or a measurement.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Owner estimate: about six messages a week, 10 minutes each; daily job summary about 10 minutes including checks. Not measured."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "summary.review",
+    "section": "summary",
+    "label": "Does this show how the work happens? What is missing or wrong?",
+    "hint": "Correct the underlying answer or workflow, then refresh the summary.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Business, two roles, tools and two distinct tasks recorded. Need real form receipt and full-guide checks before claiming flow completion."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "summary.limits",
+    "section": "summary",
+    "label": "What was not checked or could not be seen?",
+    "hint": "Record what you could not check and how that limits the result.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Synthetic answers only. No live provider, participant, recovery, print or operational acceptance check."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "summary.next",
+    "section": "summary",
+    "label": "What is the next step, and who will follow it up?",
+    "hint": "Reviewing answers does not give permission to change anything.",
+    "type": "text",
+    "followup": false,
+    "applicability": "active main form",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Assistant prepares the isolated test inputs. Brad reviews the remaining form-to-guide correction scope."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "staff.role",
+    "section": "people",
+    "label": "What is your role?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "separate optional staff form",
+    "reason": "Prepared in separate staff response; not the main owner record.",
+    "answer": "Workshop coordinator",
+    "source": "STAFF_RESPONSE_CANDIDATE.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "staff.work",
+    "section": "work",
+    "label": "What work do you usually do?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "separate optional staff form",
+    "reason": "Prepared in separate staff response; not the main owner record.",
+    "answer": "Coordinate jobs, update rows, check handover",
+    "source": "STAFF_RESPONSE_CANDIDATE.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "staff.tools",
+    "section": "tools",
+    "label": "Which tools or AI do you use for this work?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "separate optional staff form",
+    "reason": "Prepared in separate staff response; not the main owner record.",
+    "answer": "CSV job list and separate Claude work account",
+    "source": "STAFF_RESPONSE_CANDIDATE.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "staff.frustrations",
+    "section": "frustrations",
+    "label": "What feels slow, repeated or frustrating?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "separate optional staff form",
+    "reason": "Prepared in separate staff response; not the main owner record.",
+    "answer": "Repeated handover summaries",
+    "source": "STAFF_RESPONSE_CANDIDATE.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "staff.checks",
+    "section": "work",
+    "label": "How do you check the result?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "separate optional staff form",
+    "reason": "Prepared in separate staff response; not the main owner record.",
+    "answer": "Compare job IDs, statuses and time sum against source",
+    "source": "STAFF_RESPONSE_CANDIDATE.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "staff.handovers",
+    "section": "work",
+    "label": "Who do you pass work to, what do they receive and what do they do next?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "separate optional staff form",
+    "reason": "Prepared in separate staff response; not the main owner record.",
+    "answer": "Mere receives checked summary and decides customer consequences",
+    "source": "STAFF_RESPONSE_CANDIDATE.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "staff.support",
+    "section": "frustrations",
+    "label": "What support or training would help?",
+    "hint": "",
+    "type": "text",
+    "followup": false,
+    "applicability": "separate optional staff form",
+    "reason": "Prepared in separate staff response; not the main owner record.",
+    "answer": "One example followed by one checked task",
+    "source": "STAFF_RESPONSE_CANDIDATE.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-01",
+    "section": "followup",
+    "label": "What does your business do?",
+    "hint": "Example: “We repair garden equipment.”",
+    "type": "text",
+    "followup": true,
+    "reuse_of": "business.work",
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Repair and refinish outdoor timber benches."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-02",
+    "section": "followup",
+    "label": "Who are your customers?",
+    "hint": "Example: “Households and gardening businesses.”",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Households and small local facilities with outdoor timber seating."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-03",
+    "section": "followup",
+    "label": "Do the work arrangement and location answers need more detail?",
+    "hint": "Reopen Your business to change the work arrangements or types of locations. Do not give home addresses.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Workshop and customer-site work; no home addresses needed."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-04",
+    "section": "followup",
+    "label": "How many people work in the business?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Two: Mere and Leon."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-05",
+    "section": "followup",
+    "label": "What does each person do?",
+    "hint": "List roles. Names are only needed where responsibility matters.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere approves commercial and customer matters; Leon coordinates jobs and checks workshop summaries."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-06",
+    "section": "followup",
+    "label": "Have you used AI before?",
+    "hint": "Yes / no / I don't know yet. If no, skip the next four questions and go to “What would you like us to explain about AI?”",
+    "type": "text",
+    "followup": true,
+    "reuse_of": "ai.personal",
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "A little."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-07",
+    "section": "followup",
+    "label": "Which AI tools have you tried?",
+    "hint": "Examples: ChatGPT, Claude or Gemini. If none, skip the next three questions.",
+    "type": "text",
+    "followup": true,
+    "reuse_of": "ai.tried",
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Claude with invented notes only."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-08",
+    "section": "followup",
+    "label": "What did you use AI for?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Short summaries and an enquiry reply."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-09",
+    "section": "followup",
+    "label": "What worked well?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "A short list helped spot missing facts."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-10",
+    "section": "followup",
+    "label": "What was difficult?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "A reply added an unagreed completion date, so it was discarded."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q01-11",
+    "section": "followup",
+    "label": "What would you like us to explain about AI?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "reuse_of": "ai.help",
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "How to choose safe sources and check every proposed fact."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-01",
+    "section": "followup",
+    "label": "Who might use AI in the business?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere and Leon, each in their own work account."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-02",
+    "section": "followup",
+    "label": "Who keeps your business information up to date?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere owns business facts; Leon maintains the job list."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-03",
+    "section": "followup",
+    "label": "Who looks after sign-ins for your business tools?",
+    "hint": "For example, you, a staff member or outside support. We are asking who helps with access, not who does your accounting.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere with device-support help."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-04",
+    "section": "followup",
+    "label": "Who checks work before it is used?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon checks workshop facts; Mere checks customer wording, price and commitments."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-05",
+    "section": "followup",
+    "label": "Who can agree to this discovery conversation on behalf of the business?",
+    "hint": "Reuse the agreement recorded before starting.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere for the invented business; synthetic test authority only."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-06",
+    "section": "followup",
+    "label": "Who can approve changes to your business tools?",
+    "hint": "Naming someone here does not give permission to make a change.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere, but no real tool changes are authorised by this record."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-07",
+    "section": "followup",
+    "label": "Who could help if you could not sign in?",
+    "hint": "“No support arranged” is a valid answer. The facilitator records help to arrange before the tool is used for the selected work.",
+    "type": "text",
+    "followup": true,
+    "reuse_of": "protection.signin_help",
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere, then the device-support provider."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-08",
+    "section": "followup",
+    "label": "Who would you contact if private business information was shared by mistake?",
+    "hint": "If you do not know, record that. The facilitator helps identify a responsible person or suitable adviser before affected information is collected or used.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere; stop sharing and use the agreed support route."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-09",
+    "section": "followup",
+    "label": "Who else could help if your sign-in contact was unavailable?",
+    "hint": "If no contact is arranged, record the gap once and skip this follow-up.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Device-support provider."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q02-10",
+    "section": "followup",
+    "label": "Who else could help if your private-information contact was unavailable?",
+    "hint": "If no contact is arranged, record the gap once and skip this follow-up.\n\nThe facilitator records contact methods separately. Never include passwords or recovery codes.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Device-support provider through Mere; no real incident details."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q03-01",
+    "section": "followup",
+    "label": "Which tools do you use?",
+    "hint": "Think of email, calendars, files, customer records, job records, documents, accounting and AI. Tool names are enough to start. You do not need to choose or buy anything.",
+    "type": "text",
+    "followup": true,
+    "reuse_of": "tools.overview",
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Business email, CSV job list, invoice tool and Claude."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q03-02",
+    "section": "followup",
+    "label": "What do you use this tool for?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Email: correspondence; CSV: work status and minutes; invoice tool: invoices; Claude: checked local preparation from safe copies."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q03-03",
+    "section": "followup",
+    "label": "Is this a personal account or a business account?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Separate business accounts; no personal inbox."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q03-04",
+    "section": "followup",
+    "label": "Who manages this tool?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere owns accounts; Leon uses his own permitted work account."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q03-05",
+    "section": "followup",
+    "label": "Who uses this tool?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere and Leon with separate sign-ins."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q03-06",
+    "section": "followup",
+    "label": "Which plan or subscription do you have?",
+    "hint": "“I don't know yet” is fine. No sign-in needed now.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Claude Pro is the case choice. Actual subscription and capacity unverified; other plan details not supplied and outside this case."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q04-01",
+    "section": "followup",
+    "label": "What information needs to stay private?",
+    "hint": "Examples: customer details, staff records, contracts or bank details. Name the kind of information, not its contents.",
+    "type": "text",
+    "followup": true,
+    "reuse_of": "protection.information",
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Private addresses, bank/payment details, access codes, personal staff files."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q04-02",
+    "section": "followup",
+    "label": "Who is allowed to see it?",
+    "hint": "If this has not been decided, write “not agreed yet”.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere controls full business information; Leon sees assigned job information."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q04-03",
+    "section": "followup",
+    "label": "Where is it allowed to be stored?",
+    "hint": "If this has not been decided, write “not agreed yet”.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Existing business records stay in their systems. Synthetic test files stay in this continuation only."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q04-04",
+    "section": "followup",
+    "label": "What information do you already know must stay out of AI?",
+    "hint": "If no rules have been agreed, write “not agreed yet”. Never enter passwords or sign-in codes. Leave private information out until its use is agreed and the relevant checks are complete. The facilitator helps identify what needs a decision.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Private addresses, bank details, credentials and personal staff material."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q04-05",
+    "section": "followup",
+    "label": "What business information has already been put into AI?",
+    "hint": "“None” or “I don't know yet” are valid answers. Name categories only.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Only invented notes have been used."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q04-06",
+    "section": "followup",
+    "label": "Are you concerned about anything already shared?",
+    "hint": "Describe the concern without copying the private information. The facilitator pauses affected sharing and uses the recorded help contact. If none is known, identify suitable help first.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No real disclosure asserted; earlier invented reply guessed a date and was rejected."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-01",
+    "section": "followup",
+    "label": "Does each person have their own sign-in?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Each person has a separate sign-in in the scenario; real account check not performed."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-02",
+    "section": "followup",
+    "label": "Is a second sign-in check in place, such as a phone code?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Second sign-in check assumed as a requirement; actual state not observed."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-03",
+    "section": "followup",
+    "label": "Can you control who gets into the device?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Device access check is required before real use."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-04",
+    "section": "followup",
+    "label": "Is the device kept updated?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Update status unverified; check before real use."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-05",
+    "section": "followup",
+    "label": "Is account recovery help available?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere and device-support role named; recovery not tested."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-06",
+    "section": "followup",
+    "label": "Do you know who may read the records?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere and Leon are named readers for the local case."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-07",
+    "section": "followup",
+    "label": "Do you know where copies may be shared?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No external sharing authorised. Brad may review minimum derived outputs under S279."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-08",
+    "section": "followup",
+    "label": "Do you know how long records may be kept?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Preserve trial inputs until review; longer-term period undecided, no deletion authorised."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-09",
+    "section": "followup",
+    "label": "Do you know where additional copies are kept?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "This continuation holds synthetic copies. No complete-backup claim."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-10",
+    "section": "followup",
+    "label": "Have you checked what the AI tool does with information you put into it?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Provider handling not checked for this account; real use held."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-11",
+    "section": "followup",
+    "label": "Have you checked what the AI tool may remember for later chats?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Memory choice not verified; real use held."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-12",
+    "section": "followup",
+    "label": "Have you checked whether the provider may use your information to improve its AI?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Provider improvement setting not verified; real use held."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-13",
+    "section": "followup",
+    "label": "Are the original business records still available?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Original source files retained and fingerprinted."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-SETUP-14",
+    "section": "followup",
+    "label": "Could the work continue without AI?",
+    "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes: read the CSV and add ready minutes manually."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-01",
+    "section": "followup",
+    "label": "What products or services do you offer?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Timber bench repair, slat replacement and refinishing."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-02",
+    "section": "followup",
+    "label": "Who is this product or service for?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Local bench owners and small facilities."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-03",
+    "section": "followup",
+    "label": "What do customers value about it?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Clear scope and a useful repair explanation; preference, not measured benefit."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-04",
+    "section": "followup",
+    "label": "What do you promise customers?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Confirm scope and price after assessment. Never guarantee a finish date without checking."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-05",
+    "section": "followup",
+    "label": "What is excluded?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Electrical work, structural certification and upholstery."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-06",
+    "section": "followup",
+    "label": "What work do you refer elsewhere?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Specialist work goes to an appropriate professional chosen by the customer."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-07",
+    "section": "followup",
+    "label": "What would a customer need proof of?",
+    "hint": "Example: a guarantee or a claim that a service saves money.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Agreed scope, quote lines and completion check; no invented certification."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-08",
+    "section": "followup",
+    "label": "How does a job move from enquiry to completion?",
+    "hint": "Describe the steps in order. The facilitator follows up on one step at a time.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Enquiry, assessment, quote agreement, workshop job, check, collection, invoice."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-09",
+    "section": "followup",
+    "label": "Where do misunderstandings happen?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Assuming a quote books work or assuming an estimate is a confirmed date."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-10",
+    "section": "followup",
+    "label": "Who checks the information you give customers?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q05-11",
+    "section": "followup",
+    "label": "Where do they check that information?",
+    "hint": "Keep changing prices and terms in their current business record.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Selected job notes, quote and invoice record, not AI recollection."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q06-01",
+    "section": "followup",
+    "label": "Who reads your writing?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Customers for correspondence; Mere and Leon for workshop notes."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q06-02",
+    "section": "followup",
+    "label": "How should it sound?",
+    "hint": "Example: “Friendly and clear about what happens next.”",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Plain, helpful and direct; no pressure."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q06-03",
+    "section": "followup",
+    "label": "What wording should we avoid?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Superlatives, jargon, guaranteed dates and automatic refund promises."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q06-04",
+    "section": "followup",
+    "label": "Which existing piece of writing shows this well?",
+    "hint": "Name it here. Use section 3 for a permitted copy.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Six complete supplied emails, 01_enquiry.eml through 06_complaint.eml."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q06-05",
+    "section": "followup",
+    "label": "Who approves the wording?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere for customer writing. Synthetic voice review remains a fixture; no real acceptance."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q07-01",
+    "section": "followup",
+    "label": "What do you use to create proposals or quotes?",
+    "hint": "If you do not use them, write “not used”.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Existing quote layout and selected job notes."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q07-02",
+    "section": "followup",
+    "label": "Where do you send proposals or quotes from?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Business email, manually by Mere after approval."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q07-03",
+    "section": "followup",
+    "label": "What do you use to create invoices?",
+    "hint": "If you do not use them, write “not used”.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Existing invoice tool; no tool access is part of this trial."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q07-04",
+    "section": "followup",
+    "label": "Where do you send invoices from?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Invoice tool by Mere."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q07-05",
+    "section": "followup",
+    "label": "Do you have an invoice template?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes in the scenario; no genuine invoice template supplied or required for the first workshop task. The neutral letter layout is a separate asset."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-01",
+    "section": "followup",
+    "label": "Which documents do you use?",
+    "hint": "Examples: proposals, quotes, invoices, terms, contracts, job sheets, checklists, reports, messages, staff guides and brand material.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Quotes, workshop handovers, invoice queries and customer letters."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-02",
+    "section": "followup",
+    "label": "What is this document called?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Workshop handover."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-03",
+    "section": "followup",
+    "label": "What is it used for?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Show ready work, waiting work and ready minutes."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-04",
+    "section": "followup",
+    "label": "Who reads it?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere and Leon."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-05",
+    "section": "followup",
+    "label": "What do you start with?",
+    "hint": "A blank template / an old document / a system-generated document / a blank page / I don't know yet.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "jobs_v1.csv and WORKSHOP_HANDOVER.md."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-06",
+    "section": "followup",
+    "label": "Who made or supplied the starting document?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "New synthetic files authored for this case."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-07",
+    "section": "followup",
+    "label": "Which tool creates it?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Plain text editor or local summary preparation; no live provider chosen."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-08",
+    "section": "followup",
+    "label": "Which tool sends it?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No sending tool: saved locally for review."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-09",
+    "section": "followup",
+    "label": "Who fills it in?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-10",
+    "section": "followup",
+    "label": "Who checks it?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon checks each row and sum."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-11",
+    "section": "followup",
+    "label": "Who approves it?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere approves customer consequences; internal summary checked by Leon."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-12",
+    "section": "followup",
+    "label": "Who sends it?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Nobody sends this first-task output."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-13",
+    "section": "followup",
+    "label": "Where does the information used in it come from?",
+    "hint": "Name the source for each fact, price, term or calculation. Invoice sources should cover payment details and goods and services tax (GST), where relevant.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Named CSV and handover, controlled cut-off 26 October 2026 at 08:00 Pacific/Auckland."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-14",
+    "section": "followup",
+    "label": "Which fields must be completed?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Job ID, ready/waiting state, minutes, due date and blocker."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-15",
+    "section": "followup",
+    "label": "Where is the current version kept?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "sources/jobs_v1.csv, version 1, immutable input."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-16",
+    "section": "followup",
+    "label": "Who updates it?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon updates future job-list versions after checking."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-17",
+    "section": "followup",
+    "label": "Are there any old or conflicting versions?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No conflicting source version in successful candidate. Separate stale fixtures planned."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q08-18",
+    "section": "followup",
+    "label": "Which copies could be provided for this review?",
+    "hint": "A current blank template and a suitable completed example. For system-generated documents, a permitted sample, export or layout view. “Not available”, “withheld” and “I don't know yet” are valid answers.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Six emails, company/profile/rules, project briefs, existing instructions, jobs CSV, handover, original SVG mark and HTML letter layout are present in the source pack. Form receipt is still absent."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q09-01",
+    "section": "followup",
+    "label": "Where do people check the current business facts?",
+    "hint": "For each relevant item, name the place people check: services, prices, job status and working instructions. For example, a current service sheet or job list. Reuse document answers.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Current job list, job notes, quotes and invoice tool."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q09-02",
+    "section": "followup",
+    "label": "What information is missing or out of date?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Real account layout, provider capacity, save behaviour and recovery remain unverified."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q09-03",
+    "section": "followup",
+    "label": "How do people find the current copy?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Use the named version and source cut-off; ask Mere if two versions disagree."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q09-04",
+    "section": "followup",
+    "label": "What business material is already saved in AI?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No real material saved in AI is asserted. Only invented notes have been tried."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q09-05",
+    "section": "followup",
+    "label": "Who keeps that material up to date?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere owns company material; Leon owns job-list maintenance."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q09-06",
+    "section": "followup",
+    "label": "What information needs to be kept separate?",
+    "hint": "For example, staff matters or information belonging to different customers.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Customer correspondence, workshop notes and protected financial/personal records have separate scope."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-01",
+    "section": "followup",
+    "label": "What work feels slow, repeated or frustrating?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "reuse_of": "frustrations.work",
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Similar customer messages and workshop handovers."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-02",
+    "section": "followup",
+    "label": "Which problem would you like to look at first?",
+    "hint": "You can leave this open. If no problem is chosen, record a follow-up and skip the task walkthrough.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Workshop ready/waiting summary from the supplied table."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-03",
+    "section": "followup",
+    "label": "Who is responsible for getting this work done?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-04",
+    "section": "followup",
+    "label": "How is it done now?",
+    "hint": "Describe the steps in order. Reuse the work path and document answers. Use the step questions below for missing details. Write “I don’t know yet” where needed.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Read rows, separate ready from waiting, add ready minutes, check job numbers."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-05",
+    "section": "followup",
+    "label": "What starts this step?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "A manual request with the supplied job snapshot."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-06",
+    "section": "followup",
+    "label": "What information is needed for this step?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "jobs_v1.csv and WORKSHOP_HANDOVER.md."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-07",
+    "section": "followup",
+    "label": "Who does this step?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon prepares/checks; assistant may prepare a local candidate."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-08",
+    "section": "followup",
+    "label": "Which tool is used for this step?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Existing local CSV and text files."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-09",
+    "section": "followup",
+    "label": "What does this step produce?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "One local summary with ready list, waiting list, total and source cut-off."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-10",
+    "section": "followup",
+    "label": "Who receives that result?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere and Leon."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-11",
+    "section": "followup",
+    "label": "Where is the result kept?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "A new versioned output file; no overwrite of sources."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-12",
+    "section": "followup",
+    "label": "How is the result checked?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Compare every row, arithmetic, due dates and blocker against inputs."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-13",
+    "section": "followup",
+    "label": "What happens when information is missing?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Hold the affected statement and ask Mere; never infer missing time or date."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-14",
+    "section": "followup",
+    "label": "What happens in an unusual case?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "W-44 waits for timber and is excluded from ready minutes."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q10-15",
+    "section": "followup",
+    "label": "What situations are missing from the examples we have discussed?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Contradictory due dates, duplicate job rows and missing time values need separate failure cases."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-01",
+    "section": "followup",
+    "label": "What would a useful improvement look like?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "A correct short summary with no invented facts."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-02",
+    "section": "followup",
+    "label": "What works well in the current method?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Existing job IDs and statuses are useful."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-03",
+    "section": "followup",
+    "label": "What could be made simpler in the process?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Use one stable table and one checked summary."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-04",
+    "section": "followup",
+    "label": "Could a tool you already have help?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "The existing CSV can calculate time; check that simpler option before ongoing AI work."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-05",
+    "section": "followup",
+    "label": "Could AI help prepare a first draft?",
+    "hint": "For example, a customer reply, shift note or proposal for a person to check. “I don't know yet” is fine; the facilitator can explain a relevant example.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes, local candidate for checking, within synthetic authority."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-06",
+    "section": "followup",
+    "label": "What are the limits of each option?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "CSV: needs careful rows. AI: can invent facts. Neither approves customer commitments."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-07",
+    "section": "followup",
+    "label": "Who could check a draft against the original facts?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-08",
+    "section": "followup",
+    "label": "Which decisions must stay with people?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Price, booking, refunds, customer messages, security and access choices."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-09",
+    "section": "followup",
+    "label": "How would you do the work if AI was unavailable?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Read the CSV and add the ready minutes manually."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-10",
+    "section": "followup",
+    "label": "How often does this task happen?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Daily internal handover; owner estimate."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-11",
+    "section": "followup",
+    "label": "How much time does it take now?",
+    "hint": "Include doing the work, checking, correcting and administration. Separate these amounts in your answer. Use minutes or hours per stated period. Mark figures as reported, guessed or measured.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "About 10 minutes including checks, estimate only."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-12",
+    "section": "followup",
+    "label": "How much time could you allow to investigate this change?",
+    "hint": "Include the owner's and facilitator's time.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "For this case, one 30-minute investigation slot is an assumed test allowance, not a client commitment."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-13",
+    "section": "followup",
+    "label": "How much time could you allow for checking the work?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Assume five minutes to check a small summary for this case only."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-14",
+    "section": "followup",
+    "label": "How much time could you allow for ongoing upkeep?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Assume 10 minutes monthly to review source/template changes; no schedule created."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-15",
+    "section": "followup",
+    "label": "What cost would be acceptable?",
+    "hint": "Use NZ dollars per stated period. Include setup and running costs separately. State whether GST is included or unknown.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No spend authorised. Use existing tools only; pricing remains outside the case."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-16",
+    "section": "followup",
+    "label": "How would you measure whether the change helps?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Compare correct rows, missed blockers and total checked time with the current method."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-17",
+    "section": "followup",
+    "label": "Who would record that measure?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon records trial observations."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q11-18",
+    "section": "followup",
+    "label": "When would you stop and reconsider?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Stop if facts are wrong, permissions unclear or checking takes longer than the manual method."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-01",
+    "section": "followup",
+    "label": "Would help with your business description be useful?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes, using the supplied company facts."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-02",
+    "section": "followup",
+    "label": "Would help writing in your business voice be useful?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes, derive from the six supplied emails and test fresh tasks."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-03",
+    "section": "followup",
+    "label": "Would step-by-step guides for using AI be useful?",
+    "hint": "These explain how to ask AI for a particular piece of work.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes, short steps and one task at a time."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-04",
+    "section": "followup",
+    "label": "Would a morning report be useful?",
+    "hint": "For example, a summary of known appointments and jobs to prepare for.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "A manually requested workshop summary could help; no inbox/calendar brief or schedule."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-05",
+    "section": "followup",
+    "label": "Would help with email be useful?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes, prepare unsent customer drafts later after voice review."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-06",
+    "section": "followup",
+    "label": "Would help with your calendar be useful?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Excluded from the first task; no calendar access."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-07",
+    "section": "followup",
+    "label": "Would personalised document templates be useful?",
+    "hint": "Reuse the documents listed in section 3.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Use the supplied letter layout as visual evidence; real Word template compatibility remains untested."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-08",
+    "section": "followup",
+    "label": "Would help with accounting information be useful?",
+    "hint": "For example, preparing a summary for your accountant to check. This does not agree to financial advice or changes to records.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Excluded: no accounting analysis or live invoice changes."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-09",
+    "section": "followup",
+    "label": "Would help with another business tool be useful?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "No new integration proposed for this case."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q12-10",
+    "section": "followup",
+    "label": "Would a way to prepare notes for review be useful?",
+    "hint": "For example, “log this” could prepare a note. Saving it needs an authorised method.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Yes, a local handover for checking."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q13-01",
+    "section": "followup",
+    "label": "What has this person tried with AI?",
+    "hint": "Reuse section 1. “Nothing yet” is fine. This is their description, not a skills check.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon tried two invented summaries; Mere tried an enquiry reply."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q13-02",
+    "section": "followup",
+    "label": "What would they like help with for this task?",
+    "hint": "For example, making a request, finding the right file or checking a draft. They can say “I don't know yet”. The facilitator records possible lessons separately.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Leon wants to read/check one ready-job summary."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q13-03",
+    "section": "followup",
+    "label": "How would they prefer to learn?",
+    "hint": "Examples: practising together, written steps, short demonstrations or accessibility help.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "See one example, do one task, check it against source."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q13-04",
+    "section": "followup",
+    "label": "What support would make them comfortable getting started?",
+    "hint": "For example, practising together, having someone check their first drafts or knowing who to ask for help.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Plain steps, a clear expected result and Mere available for missing business facts."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q14-01",
+    "section": "followup",
+    "label": "What needs correcting in the proposed plan?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Do not call static preparation a working form-to-guide flow."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q14-02",
+    "section": "followup",
+    "label": "What would you want in the initial setup?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Checked account/Project instructions, company/rules, voice, separate visual guidance and one safe task."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q14-03",
+    "section": "followup",
+    "label": "What would you leave for later?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Visual polish, complex tasks, calendar and any connections."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q14-04",
+    "section": "followup",
+    "label": "What should be left out?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Real customer files, sending, automatic actions, accounting changes and installations."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q14-05",
+    "section": "followup",
+    "label": "Who would keep the business information up to date?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere for company facts; Leon for job list."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q14-06",
+    "section": "followup",
+    "label": "Who would keep the instructions up to date?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere reviews wording; an authorised helper may prepare a new version after agreement."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q14-07",
+    "section": "followup",
+    "label": "Who would provide ongoing help?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Mere for work questions; agreed support role for technical issues. No real service promise."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q14-08",
+    "section": "followup",
+    "label": "Who would cover if that person was unavailable?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Device-support provider for access; business decisions wait for Mere if she is unavailable."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q14-09",
+    "section": "followup",
+    "label": "When should the plan be reviewed?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "After the first checked task and whenever inputs, permissions or product route change; no date or schedule invented."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q15-01",
+    "section": "followup",
+    "label": "Which next step would you prefer?",
+    "hint": "Keep the method / investigate a simpler process / investigate an existing tool / investigate the first AI candidate / find missing information / stop / I need time.",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Review the form-to-guide gaps and complete the missing bounded route when authorised."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q15-02",
+    "section": "followup",
+    "label": "Why does that step suit you?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "It checks the actual content path before spending time on further visual design."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  },
+  {
+    "id": "CE-Q15-03",
+    "section": "followup",
+    "label": "Who can approve that next step?",
+    "hint": "",
+    "type": "text",
+    "followup": true,
+    "applicability": "optional retained follow-up, answered for broad coverage",
+    "reason": "",
+    "answer": {
+      "state": "answered",
+      "value": "Brad approves Clarity Engine work scope; Mere is only a synthetic fixture authority."
+    },
+    "source": "FORM_RESPONSE_CANDIDATE_v0.2.json",
+    "normal_save": "NOT RUN"
+  }
+]

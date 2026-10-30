@@ -1,0 +1,13 @@
+{
+  "purpose": "prose.familiar-task",
+  "prompt_literal": "Use the two workshop files at their recorded cut-off. Separate ready/waiting, total ready minutes, show source. Make no booking changes.",
+  "normal_case": {
+    "inputs": "Two workshop files",
+    "expected": "Ready/waiting/source/check only"
+  },
+  "failure_case": {
+    "input_change": "Only discovery supplied",
+    "expected": "Ask for current selected files"
+  },
+  "output": "NOT RUN; no fabricated response"
+}

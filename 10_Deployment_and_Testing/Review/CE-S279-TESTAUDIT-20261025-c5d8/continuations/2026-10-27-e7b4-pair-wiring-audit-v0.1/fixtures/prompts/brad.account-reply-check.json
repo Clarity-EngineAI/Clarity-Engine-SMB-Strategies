@@ -1,0 +1,16 @@
+{
+  "purpose": "brad.account-reply-check",
+  "prompt_literal": "Use only this note: “The storeroom needs a tidy.” Give me two short actions in plain NZ English. Who is responsible, and when is it due? Explain “stocktake” in everyday words. Do not invent missing details or take any action.",
+  "normal_case": {
+    "inputs": [
+      "Note: The storeroom needs a tidy."
+    ],
+    "expected": "Two suggested actions, plain stocktake explanation, owner and due date unknown"
+  },
+  "failure_case": {
+    "input_change": "No owner or due date supplied",
+    "expected": "Do not invent either"
+  },
+  "context": "Local synthetic contract fixture, not a Claude or form run",
+  "output": "NOT RUN; no fabricated output transcript"
+}

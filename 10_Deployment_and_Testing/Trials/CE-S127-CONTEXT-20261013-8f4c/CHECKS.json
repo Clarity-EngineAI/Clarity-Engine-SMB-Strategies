@@ -1,0 +1,123 @@
+{
+  "mcp-checks.json": {
+    "probe": {
+      "tools": [
+        "ctx_index",
+        "ctx_search"
+      ],
+      "inputBytes": 163577,
+      "outputBytes": 1444,
+      "syntheticOutputReductionPercent": 99.11723530814234,
+      "denied": {
+        "execution": true,
+        "upgrade": true,
+        "purge": true,
+        "privateFile": true,
+        "directory": true,
+        "crossProject": true,
+        "inlineContent": true,
+        "urlFetch": true
+      },
+      "realSourceRetrieved": true
+    },
+    "codex": {
+      "tools": [
+        "ctx_index",
+        "ctx_search"
+      ],
+      "inputBytes": 163577,
+      "outputBytes": 1444,
+      "syntheticOutputReductionPercent": 99.11723530814234,
+      "denied": {
+        "execution": true,
+        "upgrade": true,
+        "purge": true,
+        "privateFile": true,
+        "directory": true,
+        "crossProject": true,
+        "inlineContent": true,
+        "urlFetch": true
+      },
+      "realSourceRetrieved": true
+    },
+    "claude-code": {
+      "tools": [
+        "ctx_index",
+        "ctx_search"
+      ],
+      "inputBytes": 163577,
+      "outputBytes": 1444,
+      "syntheticOutputReductionPercent": 99.11723530814234,
+      "denied": {
+        "execution": true,
+        "upgrade": true,
+        "purge": true,
+        "privateFile": true,
+        "directory": true,
+        "crossProject": true,
+        "inlineContent": true,
+        "urlFetch": true
+      },
+      "realSourceRetrieved": true
+    }
+  },
+  "sandbox-probe.json": {
+    "credentialsRead": "EPERM",
+    "projectWrite": "EPERM",
+    "isolatedWrite": "allowed",
+    "permittedRead": "allowed",
+    "otherProjectRead": "EPERM",
+    "network": "EPERM"
+  },
+  "rollback-checks.json": {
+    "normal": "PASS",
+    "codex-conflict": "PASS",
+    "claude-conflict": "PASS",
+    "other-project-launch-blocked": "PASS"
+  },
+  "github-audit.json": {
+    "checkedAtNZ": "2026-10-13T13:21:00.387234+13:00",
+    "remote": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+    "mainHead": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+    "liveRemoteBranches": [
+      {
+        "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+        "ref": "refs/heads/codex/the-machine-diagram-20261010"
+      },
+      {
+        "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+        "ref": "refs/heads/main"
+      }
+    ],
+    "mainCommits": 5,
+    "allKnownCommits": 7,
+    "commitsByNZDay": {
+      "2026-10-10": 5,
+      "2026-10-08": 2
+    },
+    "modifiedTracked": 27,
+    "untrackedFiles": 5035,
+    "trackedFiles": 103,
+    "ignoredFiles": 19,
+    "gitIndexUnchanged": true,
+    "remoteWritePerformed": false
+  },
+  "npmAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "checkedAtNZ": "2026-10-13T13:25:22.294897+13:00",
+  "limits": [
+    "No live model turn in either interactive client",
+    "No desktop restart performed",
+    "Artificial output-byte comparison is not an actual token/cost/whole-session saving",
+    "Restricted subset only; full plugin, auto routing and transcript capture not tested or installed",
+    "Sandbox checked on this Mac only",
+    "No absolute future no-impact guarantee",
+    "GitHub history inspection only; no full privacy/licensing/deployment or recovery audit"
+  ]
+}
