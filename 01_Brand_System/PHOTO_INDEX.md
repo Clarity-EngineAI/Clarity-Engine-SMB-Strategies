@@ -2,9 +2,9 @@
 
 One place to find the photos and colour treatments. Checked 30 October 2026.
 
-**Start here:** [New session: colour washes only](<../00_Governance/Sessions/Prompts/2026-10-30-PHOTO-WASH-d9f6_COLOUR_ONLY.md>) · [See the latest twelve natural photos](<Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET.png>).
+**Start here:** [Eight colour-only choices on three photographs](<Review/CE-PHOTO-WASH-20261030-d9f6/outputs/REVIEW.md>) · [See the latest twelve natural photos](<Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET.png>).
 
-Current direction, corrected by Brad on 30 October: adjust the colours of the photographs themselves, using a wider range of colour washes than gold and teal. Keep the photographs intact. All nine graphic treatments below are rejected. The latest twelve natural photos have separate gold/teal test copies, but the wider colour-only comparison has not started.
+Current direction, corrected by Brad on 30 October: adjust the colours of the photographs themselves, using a wider range of colour washes than gold and teal. Keep the photographs intact. All nine graphic treatments below are rejected. The latest twelve natural photos have separate gold/teal test copies, but the wider colour-only comparison is complete: 24 full-size variants, three comparison sheets, unchanged originals and repeatable settings. Brad’s colour choice is pending.
 
 ## Latest photos: twelve natural-colour candidates
 
@@ -85,8 +85,8 @@ These rejected images do not define the new colour direction or approved brand c
 
 ## What is finished, and what still waits
 
-- **Finished files:** latest twelve natural photos, their twelve colour proofs, nine designed treatment choices, earlier recolours and historical versions linked here.
-- **Next photo-treatment task:** start the linked colour-only session to make a wider comparison. All nine graphic treatments are rejected. No new colour-only variants have been made yet. Photo selections and full-set rollout remain separate.
+- **Finished files:** latest twelve natural photos, their twelve colour proofs, 24 colour-only variants, nine rejected graphic treatments, earlier recolours and historical versions linked here.
+- **Next photo-treatment task:** Brad reviews the linked eight-option colour-only comparison and chooses a direction or requests a correction. All nine graphic treatments are rejected. The 24 colour-only variants are complete and in Review. Photo selections and full-set rollout remain separate.
 - **Website:** this index does not change the site. Treatment choice, website application and publication remain separate.
 - **Finding files:** originals stay in their existing folders. This is the common entry point; it does not duplicate or replace the images.
 - **Coverage:** checked the project photo folders, the five relevant recent Codex image chats and their generation folders, plus the two older source photos traced through website provenance. Other website copies are not new photos. Screenshots, logos, icons and document renders are excluded. Chat-only work outside these checked sources is not claimed complete.
