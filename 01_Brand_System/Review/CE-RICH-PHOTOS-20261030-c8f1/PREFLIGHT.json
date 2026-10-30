@@ -1,0 +1,21 @@
+{
+  "task": "CE-RICH-PHOTOS-20261030-c8f1",
+  "private_repository": true,
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "root_branch": "claude/step5-connect-302",
+  "save_branch": "codex/rich-photos-20261030-c8f1",
+  "base": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "shared_files": {
+    "00_Governance/PROJECT_MANIFEST.md": "1e086a94b548b9633c0ab0ec22b83d2d251f52e6895f36648d8d854294fd2d36",
+    "00_Governance/NEXT_SESSION.md": "297e2c4029cd3c9bf88fa5bdc9f0b98a8d555ab7633bb0f8c4e211e95d0c0324",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "184d898159fec2fb62e2d5ce5e3e88410911cfb7a8806484f8d537155afb7eeb",
+    "FIND_IT.md": "9399f094b40d09cbcefb84a796d588eb8575942a2bb4a3e1df7e69ce750bdd3c",
+    "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md": "b14cb61affd9d19bbd88115d1d65b4f592a20151399d32d183085be8a1d702be"
+  },
+  "hooks": "No configured core.hooksPath; sample-only hooks",
+  "github_workflows": 0,
+  "github_hooks": 0,
+  "branch_protection_check": "403 unavailable on current private repository plan; no settings changed",
+  "scope": "new neutral authored recipe/review/checks/handovers only; no deployment paths",
+  "excluded": "all raster/photo/ZIP/font files, shared dirty records, unrelated work. Photographic redistribution eligibility unconfirmed."
+}

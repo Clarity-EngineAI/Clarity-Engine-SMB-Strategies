@@ -1,0 +1,11 @@
+{
+  "version": "1.0-pilot",
+  "method": "Brightness-to-colour mapping; weighted sRGB brightness, gamma, non-uniform linear RGB stops; no masks, synthesis or per-photo corrections",
+  "weights": [0.2126, 0.7152, 0.0722],
+  "gamma": 1.08,
+  "recipes": [
+    {"id":"blue-apricot","name":"Richer blue and apricot","stops":[[0,"#050C1C"],[0.12,"#10223D"],[0.30,"#224769"],[0.48,"#3D7296"],[0.60,"#A9785C"],[0.76,"#DA9763"],[0.92,"#EDBC89"],[1,"#F4D7B3"]]},
+    {"id":"teal-gold","name":"Deep teal and warm gold","stops":[[0,"#040F12"],[0.12,"#092C32"],[0.30,"#12545B"],[0.48,"#317E7A"],[0.60,"#A18B51"],[0.76,"#D3AA60"],[0.92,"#E9CB8D"],[1,"#F2DEB2"]]},
+    {"id":"plum-copper","name":"Black plum and copper","stops":[[0,"#100A13"],[0.12,"#291C30"],[0.30,"#54324D"],[0.48,"#96585D"],[0.60,"#B77A60"],[0.76,"#DDA374"],[0.92,"#EBC49A"],[1,"#F3DEBA"]]}
+  ]
+}

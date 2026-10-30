@@ -1,0 +1,126 @@
+{
+  "version": "1.0",
+  "method": "Brightness-to-colour mapping; weighted sRGB brightness, gamma, non-uniform linear RGB stops; no masks, synthesis or per-photo corrections",
+  "weights": [
+    0.2126,
+    0.7152,
+    0.0722
+  ],
+  "gamma": 1.03,
+  "recipes": [
+    {
+      "id": "blue-apricot",
+      "name": "Richer blue and apricot",
+      "stops": [
+        [
+          0,
+          "#050C1C"
+        ],
+        [
+          0.1,
+          "#10223D"
+        ],
+        [
+          0.24,
+          "#244C70"
+        ],
+        [
+          0.36,
+          "#4D7188"
+        ],
+        [
+          0.49,
+          "#A27B66"
+        ],
+        [
+          0.67,
+          "#CC956B"
+        ],
+        [
+          0.86,
+          "#E6B486"
+        ],
+        [
+          1,
+          "#F2D4AD"
+        ]
+      ]
+    },
+    {
+      "id": "teal-gold",
+      "name": "Deep teal and warm gold",
+      "stops": [
+        [
+          0,
+          "#040F12"
+        ],
+        [
+          0.1,
+          "#092C32"
+        ],
+        [
+          0.24,
+          "#15545A"
+        ],
+        [
+          0.36,
+          "#426F6C"
+        ],
+        [
+          0.49,
+          "#94865B"
+        ],
+        [
+          0.67,
+          "#C3A060"
+        ],
+        [
+          0.86,
+          "#E2BE7E"
+        ],
+        [
+          1,
+          "#EFDAAC"
+        ]
+      ]
+    },
+    {
+      "id": "plum-copper",
+      "name": "Black plum and copper",
+      "stops": [
+        [
+          0,
+          "#100A13"
+        ],
+        [
+          0.1,
+          "#291C30"
+        ],
+        [
+          0.24,
+          "#54324D"
+        ],
+        [
+          0.36,
+          "#825158"
+        ],
+        [
+          0.49,
+          "#AD755E"
+        ],
+        [
+          0.67,
+          "#CF996D"
+        ],
+        [
+          0.86,
+          "#E5B88C"
+        ],
+        [
+          1,
+          "#F0D7B2"
+        ]
+      ]
+    }
+  ]
+}

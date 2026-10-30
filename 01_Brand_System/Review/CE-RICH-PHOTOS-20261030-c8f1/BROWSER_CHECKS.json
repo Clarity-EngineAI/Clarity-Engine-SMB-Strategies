@@ -1,0 +1,149 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "horizontal_overflow": 0,
+      "broken_images": [],
+      "h1_lines": 1,
+      "findings": [
+        {
+          "level": "WARN",
+          "id": "no-footage",
+          "width": 1440,
+          "message": "No video anywhere on the page.",
+          "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "horizontal_overflow": 0,
+      "broken_images": [],
+      "h1_lines": 1,
+      "findings": []
+    },
+    {
+      "width": 390,
+      "horizontal_overflow": 0,
+      "broken_images": [],
+      "h1_lines": 1,
+      "findings": []
+    }
+  ],
+  "findings": [
+    {
+      "level": "WARN",
+      "id": "no-footage",
+      "width": 1440,
+      "message": "No video anywhere on the page.",
+      "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+    }
+  ],
+  "still_page_allowance": "Controlled photographic comparison must stay still; no motion or footage is appropriate.",
+  "links": [
+    {
+      "path": "BACKGROUND.md",
+      "exists": true
+    },
+    {
+      "path": "RECIPES.md",
+      "exists": true
+    },
+    {
+      "path": "exports/01-tradesperson-in-van-blue-apricot.png",
+      "exists": true
+    },
+    {
+      "path": "exports/01-tradesperson-in-van-comparison.jpg",
+      "exists": true
+    },
+    {
+      "path": "exports/01-tradesperson-in-van-plum-copper.png",
+      "exists": true
+    },
+    {
+      "path": "exports/01-tradesperson-in-van-teal-gold.png",
+      "exists": true
+    },
+    {
+      "path": "exports/03-consultant-and-builder-onsite-blue-apricot.png",
+      "exists": true
+    },
+    {
+      "path": "exports/03-consultant-and-builder-onsite-comparison.jpg",
+      "exists": true
+    },
+    {
+      "path": "exports/03-consultant-and-builder-onsite-plum-copper.png",
+      "exists": true
+    },
+    {
+      "path": "exports/03-consultant-and-builder-onsite-teal-gold.png",
+      "exists": true
+    },
+    {
+      "path": "exports/04-dentist-and-patient-blue-apricot.png",
+      "exists": true
+    },
+    {
+      "path": "exports/04-dentist-and-patient-comparison.jpg",
+      "exists": true
+    },
+    {
+      "path": "exports/04-dentist-and-patient-plum-copper.png",
+      "exists": true
+    },
+    {
+      "path": "exports/04-dentist-and-patient-teal-gold.png",
+      "exists": true
+    },
+    {
+      "path": "exports/11-cafe-owner-at-counter-blue-apricot.png",
+      "exists": true
+    },
+    {
+      "path": "exports/11-cafe-owner-at-counter-comparison.jpg",
+      "exists": true
+    },
+    {
+      "path": "exports/11-cafe-owner-at-counter-plum-copper.png",
+      "exists": true
+    },
+    {
+      "path": "exports/11-cafe-owner-at-counter-teal-gold.png",
+      "exists": true
+    },
+    {
+      "path": "full-size-and-recipes.zip",
+      "exists": true
+    },
+    {
+      "path": "originals/01-tradesperson-in-van.png",
+      "exists": true
+    },
+    {
+      "path": "originals/03-consultant-and-builder-onsite.png",
+      "exists": true
+    },
+    {
+      "path": "originals/04-dentist-and-patient.png",
+      "exists": true
+    },
+    {
+      "path": "originals/11-cafe-owner-at-counter.png",
+      "exists": true
+    },
+    {
+      "path": "review.css",
+      "exists": true
+    }
+  ],
+  "direct_file_preview": "Attempted through in-app browser; file: protocol rejected by browser security policy. No workaround attempted. Browser screenshot checks completed separately before this attempt.",
+  "not_tested": [
+    "physical phone",
+    "calibrated display",
+    "participant use",
+    "screen reader",
+    "whole website"
+  ]
+}
