@@ -65,12 +65,9 @@ def main():
     (HERE / "ce-icons.svg").write_text(sprite)
     print(f"icons written: {len(ICONS)}")
 
-    pairs = [("Tidal ink", "#051C1F", "White", "#FFFFFF"), ("Tidal ink", "#051C1F", "Chalk", "#F8FAFD"),
-             ("Tidal ink", "#051C1F", "Mist", "#EBF1F4"), ("Tidal ink", "#051C1F", "Foam", "#D7F4F3"),
-             ("Tidal ink", "#051C1F", "Kowhai", "#FCBB20"),
-             ("Tide", "#005860", "White", "#FFFFFF"), ("Tide", "#005860", "Chalk", "#F8FAFD"),
-             ("Tide", "#005860", "Mist", "#EBF1F4"), ("Tide", "#005860", "Foam", "#D7F4F3"),
-             ("Chalk", "#F8FAFD", "Tidal ink", "#051C1F"), ("Chalk", "#F8FAFD", "Tide", "#005860"),
+    pairs = [("Tidal ink", "#051C1F", "White", "#FFFFFF"), ("Tidal ink", "#051C1F", "Kowhai", "#FCBB20"),
+             ("Tide", "#005860", "White", "#FFFFFF"),
+             ("White", "#FFFFFF", "Tidal ink", "#051C1F"), ("White", "#FFFFFF", "Tide", "#005860"),
              ("Kowhai (never)", "#FCBB20", "White", "#FFFFFF"), ("Tide (never)", "#005860", "Kowhai", "#FCBB20")]
     for icon, ic, ground, gc in pairs:
         print(f"{icon} on {ground}: {ratio(ic, gc):.2f} to 1")

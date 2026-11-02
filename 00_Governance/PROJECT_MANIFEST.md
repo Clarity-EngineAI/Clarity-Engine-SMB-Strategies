@@ -1,5 +1,17 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Brad's replies to the five quick reviews | 30 October 2026 | CE-MINDMAP-20261030-7b3e
+
+- Step 3 photos: no images are accepted; work continues. Palette steps 4 to 6 stay held. All nine graphic photo treatments rejected. Natural photos: none accepted yet; numbers to keep or redo still needed.
+- Not yet answered: ChatGPT card and Mac and Windows steps; guides accepted, GST, 30 hours per client; IP protection plan.
+- Mind map rebuilt end to end and review files now open as web pages: `00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/index.html`. Answers table: `00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/BRAD_ANSWERS_2026-10-30.md`.
+- Next: Brad answers the open reviews; colour-only photo wash session in Codex. Approval needed: Brad's yes on each open review. Model: Claude Sonnet 5.5, medium.
+
+## Photo treatments | 30 October 2026 | CE-PHOTO-TREATMENTS-20261030-f7d2
+
+Done, Review v1.0: six distinct finished treatments and three Open Arch colourways, all 1536 × 1024; recipes, colour rationale, source/prompt and checks in `01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md`. Source photos and website unchanged. Built-in image generation can redraw photographic details; exact preservation/editable repeatability needs original photo layers. Site/mobile/user/12-photo checks not run. Next: Brad chooses a treatment and colourway or asks for a focused correction. Recommendation: Open Arch, Cobalt and Gold for brighter colour; Colour Echo second. Choice does not approve brand standards, rollout or website use. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-TREATMENTS-f7d2_COMPLETE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-30-PHOTO-TREATMENTS-f7d2_REVIEW.md`. Save: review folder SAVE_RECEIPT.md; unrelated history excluded. Model: gpt-6.1-sol, medium, for focused review/correction.
+
+
 ## ChatGPT form-to-guide example | 30 October 2026
 
 - Done (Review): ChatGPT platform card v1.0 with OpenAI help links dated 30 October 2026; Claude starting card v0.1 (every plan Not checked); nine platform profile questions in the form; record-plus-card pack builder; sample pack for a made-up client. 161 tests pass, including the platforms review tests 1 to 6. Decision in force: D-PLATFORMCARDS-20261030.

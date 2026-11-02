@@ -18,7 +18,7 @@ const OUT = KIT + "/TEMPLATES/";
 
 // Direction A, from KIT/kit.css. The same values as build_slides.js.
 const HEX = {
-  white: "FFFFFF", chalk: "F8FAFD", mist: "EBF1F4", foam: "D7F4F3", rule: "D0D9DD",
+  white: "FFFFFF", rule: "D0D9DD",
   ink: "051C1F", slate: "445D60", kowhai: "FCBB20", tide: "005860", leaf: "276438", red: "8D1B19",
 };
 
@@ -123,9 +123,9 @@ const STYLES = {
     st("CELede", "CE Lede", R(14, HEX.slate), { spacing: Object.assign({ after: tw(2.6) }, line(1.4)) }),
     st("CESmall", "CE Small", R(10, HEX.slate), { spacing: { after: tw(2.6) } }),
     st("CELogo", "CE Logo", R(10.5, HEX.ink), { spacing: { after: tw(5.5) } }),
-    st("CECoverTitle", "CE Cover Title", R(35, HEX.chalk, Object.assign({ characterSpacing: -7 }, HF)), { spacing: Object.assign({ before: tw(46), after: tw(5) }, line(1.05)) }, "Title"),
-    st("CECoverLede", "CE Cover Lede", R(14, HEX.chalk), { spacing: Object.assign({ after: tw(2.6) }, line(1.4)) }, "CELede"),
-    st("CECoverSmall", "CE Cover Small", R(10, HEX.chalk), { spacing: { before: tw(8), after: 0 } }, "CESmall"),
+    st("CECoverTitle", "CE Cover Title", R(35, HEX.white, Object.assign({ characterSpacing: -7 }, HF)), { spacing: Object.assign({ before: tw(46), after: tw(5) }, line(1.05)) }, "Title"),
+    st("CECoverLede", "CE Cover Lede", R(14, HEX.white), { spacing: Object.assign({ after: tw(2.6) }, line(1.4)) }, "CELede"),
+    st("CECoverSmall", "CE Cover Small", R(10, HEX.white), { spacing: { before: tw(8), after: 0 } }, "CESmall"),
     st("CEBand", "CE Band", R(12, HEX.ink), { spacing: { after: 0 } }),
     st("CEEndHeading", "CE End Heading", R(28, HEX.ink, Object.assign({ characterSpacing: -6 }, HF)), { spacing: Object.assign({ before: 0, after: tw(4) }, line(1.05)), outlineLevel: 0 }, "Heading1"),
     st("CENoteLabel", "CE Notice Label", R(8, HEX.ink, { allCaps: true, characterSpacing: 10 }), { spacing: { after: tw(1) }, keepNext: true }),
@@ -179,10 +179,15 @@ const table = (cols, rows, o) => new Table(Object.assign({
 }, o));
 const gap = (mm) => new Paragraph({ spacing: { before: 0, after: 0, line: Math.max(20, tw(mm)), lineRule: LineRuleType.EXACT }, children: [] });
 
+// Panels have no pale fill (D-COLOURREC-338-5e1b): white, a Rule line round the edge and a 4 pt Tide bar on the left.
+const PANEL = { shading: shade(HEX.white), borders: {
+  top: { style: BorderStyle.SINGLE, size: 6, color: HEX.rule }, bottom: { style: BorderStyle.SINGLE, size: 6, color: HEX.rule },
+  right: { style: BorderStyle.SINGLE, size: 6, color: HEX.rule }, left: { style: BorderStyle.SINGLE, size: 24, color: HEX.tide } } };
+
 // A notice: a small capital label, then the words. Colour is never the only signal (setup plan "Notices").
-const notice = (fill, label, body) => [
+const notice = (label, body) => [
   gap(3),
-  table([TEXT_W], [new TableRow({ children: [cell(TEXT_W, [P("CENoteLabel", label), ...body], Object.assign({ shading: shade(fill) }, pad(4, 4, 4, 4)))] })]),
+  table([TEXT_W], [new TableRow({ children: [cell(TEXT_W, [P("CENoteLabel", label), ...body], Object.assign({}, PANEL, pad(4, 4, 4, 4)))] })]),
   gap(3),
 ];
 
@@ -249,7 +254,7 @@ function setupPlan() {
   ];
 
   const facts = table([54, 4, 54, 4, 54], [new TableRow({ children: [1, 0, 2, 0, 3].map((n) => n
-    ? cell(54, [P("CEFigure", `{{n${n}}}`), P("CEFigureLabel", `{{n${n}.words}}`)], Object.assign({ shading: shade(HEX.mist) }, pad(4, 4, 4, 4)))
+    ? cell(54, [P("CEFigure", `{{n${n}}}`), P("CEFigureLabel", `{{n${n}.words}}`)], Object.assign({}, PANEL, pad(4, 4, 4, 4)))
     : cell(4, [new Paragraph({ children: [] })])) })]);
 
   const tHead = { bottom: { style: BorderStyle.SINGLE, size: 12, color: HEX.ink } };
@@ -284,7 +289,7 @@ function setupPlan() {
     contents(1, "What we heard", 3, "start"), contents(2, "What we will set up first", 4), contents(3, "The first six weeks", 4),
     contents(4, "What stays with people", 4), contents(5, "Next step", 5, "end"),
     gap(5),
-    ...notice(HEX.foam, "In short", [P("CENoteText", "{{plan.summary}}")]),
+    ...notice("In short", [P("CENoteText", "{{plan.summary}}")]),
     P("Heading2", "How to read this plan"),
     P("Normal", "Each section starts with what we found, then what we suggest. Anything that needs your yes is marked Check this. You can say no to any part."),
 
@@ -294,7 +299,7 @@ function setupPlan() {
     gap(3), facts, gap(6),
     P("Normal", "{{heard.summary}}"),
     gap(2), tools, gap(3),
-    ...notice(HEX.kowhai, "Check this", [P("CENoteText", "{{heard.check_this}}")]),
+    ...notice("Check this", [P("CENoteText", "{{heard.check_this}}")]),
 
     // Page 4: what we set up first, the first six weeks, what stays with people
     P("CESection", "2 · What we will set up first", { pageBreakBefore: true }),
@@ -311,7 +316,7 @@ function setupPlan() {
     ]),
     gap(2),
     P("CESection", "4 · What stays with people"),
-    ...notice(HEX.mist, "People decide", [P("CENoteText", "Prices, promises to customers, anything sent in your name, and any change in {{business.systems}}.")]),
+    ...notice("People decide", [P("CENoteText", "Prices, promises to customers, anything sent in your name, and any change in {{business.systems}}.")]),
   ];
 
   const end = [
@@ -356,9 +361,9 @@ function cheatSheet() {
       P("CENoteLabel", "Try this"),
       P("CENoteText", "Copy this into {{tool.name}}, then add your own notes at the end.", { spacing: { after: tw(2) } }),
       P("CEPrompt", "{{prompt.text}}"),
-    ], Object.assign({ shading: shade(HEX.foam) }, pad(4, 4, 4, 4)))] })]),
+    ], Object.assign({}, PANEL, pad(4, 4, 4, 4)))] })]),
     gap(3),
-    ...notice(HEX.kowhai, "Check this", [P("CENoteText", "Never paste passwords, bank details or anything about someone's health.")]),
+    ...notice("Check this", [P("CENoteText", "Never paste passwords, bank details or anything about someone's health.")]),
   ];
   const styles = JSON.parse(JSON.stringify(STYLES));
   // Cheat sheet title is 10 mm (28 pt), smaller than the plan's 35 pt Title.
@@ -375,9 +380,9 @@ function cheatSheet() {
 // ---------- XML fix-ups docx-js cannot express ----------
 const THEME_COLOURS = `<a:clrScheme name="Clarity Engine">` +
   `<a:dk1><a:srgbClr val="${HEX.ink}"/></a:dk1><a:lt1><a:srgbClr val="${HEX.white}"/></a:lt1>` +
-  `<a:dk2><a:srgbClr val="${HEX.slate}"/></a:dk2><a:lt2><a:srgbClr val="${HEX.chalk}"/></a:lt2>` +
+  `<a:dk2><a:srgbClr val="${HEX.slate}"/></a:dk2><a:lt2><a:srgbClr val="${HEX.white}"/></a:lt2>` +
   `<a:accent1><a:srgbClr val="${HEX.tide}"/></a:accent1><a:accent2><a:srgbClr val="${HEX.kowhai}"/></a:accent2>` +
-  `<a:accent3><a:srgbClr val="${HEX.mist}"/></a:accent3><a:accent4><a:srgbClr val="${HEX.foam}"/></a:accent4>` +
+  `<a:accent3><a:srgbClr val="${HEX.rule}"/></a:accent3><a:accent4><a:srgbClr val="${HEX.slate}"/></a:accent4>` +
   `<a:accent5><a:srgbClr val="${HEX.leaf}"/></a:accent5><a:accent6><a:srgbClr val="${HEX.red}"/></a:accent6>` +
   `<a:hlink><a:srgbClr val="${HEX.tide}"/></a:hlink><a:folHlink><a:srgbClr val="${HEX.slate}"/></a:folHlink></a:clrScheme>`;
 

@@ -264,3 +264,53 @@ New findings:
 - F20 Opening an owner link in the same browser profile silently signs Brad out of his own view. His tab still looks like his view, but his actions fail with "This action is available only in the Clarity Engine managed record." The only warning is the small line "Use separate browser profiles for different people." Recommended: when the sign-in changes under an open tab, say so plainly and tell Brad how to get back (reopen OPEN_FORM.command).
 
 Result: F2, F3, F6 and F15 to F17 worked in this trial. F1 untested. F18 to F20 are new and wait for Brad. Not approved: F1 to F20, release, client-run delivery, account instruction text, publication. B1, B2 and T7 still wait for Brad.
+
+## View confusion fixes (28 October 2026, F18 to F20)
+
+Brad confirmed the recommended path in chat ("Confirm the recommended path"). Files changed: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js` and `web/style.css`. Originals with hashes: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S303-RELEASE-20261027-f1a3/originals_f18_f20/` (`SHA256.txt`).
+
+- F19 fixed. Brad's view now has a dark band across the very top: "Brad: your Clarity Engine view. Your client does not see this screen." Owner and staff views have no band. Seen in a browser on a throwaway copy (band on Brad's view, absent on the owner view).
+- F20 fixed. When Brad's tab and the browser's sign-in no longer match (for example an owner link was opened in the same browser), the tab now says: "This browser is now signed in to a different view, so this screen is out of date and your actions will fail. Close this tab and reopen your own view (Brad: use OPEN_FORM.command)." It checks when the tab is clicked back into. The one-sign-in-per-browser safety is unchanged. The failed-action message "available only in the Clarity Engine managed record" is replaced by the same sentence for Brad. After creating an assigned view, the advice "Open this link in a private window or a different browser profile. Opening it in this window signs you out of your own view." now shows in bold above the link. Seen in a browser: opened an owner link in a second tab, then the first tab showed the notice. Not seen: the replaced failed-action message (code path only).
+- F18 explained, no behaviour change. Owner boxes stay blank. Under "Questions this person may answer" the setup now says: "The owner answers these in their own blank boxes. Your own answers do not appear there unless you tick them as shared context below, and then they are read-only." Seen in a browser.
+- F1 now tested. In the owner view, typing "Keep our supplier prices private" in the limits box showed "You wrote a limit. Brad will talk it through with you before he reads or uses your answers. If there is nothing to leave out, clear the box and tick No extra limits."
+- Back to top in the owner view: clicking it returned the page from 2134 px down to the top.
+
+Checks run: `node --check web/app.js` OK; private Python `Ran 151 tests ... OK`; `16 save concurrency checks passed`; `8 question retention checks passed`. Browser: throwaway copy in the scratchpad on port 8795 with made-up details (since stopped). Brad's .local records were not touched.
+
+Not tested: `test_save_feedback.cjs` (needs access-link set-up files, as before); phone width of the new band; screen reader; the check when the browser window regains focus on Brad's real Mac (here the focus event was triggered by script); the owner part on Brad's Mac. A tab left in the background will only notice a sign-in change when it is next clicked into.
+
+Not approved: F1 to F20, release, client-run delivery, account instruction text, publication. B1, B2 and T7 wait for Brad.
+
+Next: Brad opens the form on his Mac, checks the band, and approves or rejects F1 to F20.
+
+## Approval walk-through, checks 1 and 2 (28 October 2026)
+
+Brad on his Mac, made-up details. Nothing in the form was changed.
+
+- Check 1, dark band (F19): passed. Brad saw "Clarity Engine view" at the top of his view.
+- Check 2, advice above the owner link (F20): passed. After creating "Owner test 4", the bold advice showed above "Open Owner test 4", with "Set up another view" below it.
+
+New findings from Brad (not fixed; for a later tidy-up pass):
+- F21 The instruction at the top of the Assigned sections page is ambiguous. Brad wants something simple like "Select the questions the client will answer."
+- F22 No quick way up and down the page. The "Back to top" link from F10 is a plain link at the very bottom of the page (`web/index.html` line 33), so Brad cannot see it while scrolling and had to scroll by hand. F10 does not meet what Brad wanted. He wants a way to jump up and down from anywhere on the page.
+- F23 Layout and wording of the Assigned sections page are not intuitive (see Brad's screenshot of "Owner test 4"). Goal: a person who does not know what to do can follow it. Needs a tighten-up of instructions and layout, not just wording.
+
+Not approved: F1 to F20, release, client-run delivery, account instruction text, publication. Check 3 (owner link in a private window) still to run.
+
+### Check 3 (28 October 2026)
+
+- Check 3, owner view has no band (F19): passed. Brad's screenshot of the owner view shows the Clarity Engine logo, "Business Discovery" and "Client: your response" with "Response: Owner test 4". No dark band.
+- F24 (new, from Brad, not fixed): "Client: your response" reads like a single response. Wording should be familiar and obvious for non-technical people, without talking down. Brad's example: "Client form - your answers". Add to the F21 to F23 tidy-up pass.
+
+Not approved: F1 to F20, release, client-run delivery, account instruction text, publication.
+
+### Decision (28 October 2026)
+
+Brad confirmed the recommended path in chat ("Confirm the recommended path", D-F1-F20-DECIDED-303-f1a3).
+- Approved: F1 to F9 and F11 to F20, as seen on his Mac or on the throwaway copy. Scope: those fixes only.
+- Rejected: F10 (Back to top). It does not give a quick way up and down; folded into F22.
+- Open, for the style guide pass: F10, F21, F22, F23, F24, and Brad's point that the form lacks visual hierarchy ("really just words").
+- Brad directed that the next task applies the current design guide to the form in one pass: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_APPLY_STYLE_GUIDE_TO_FORM.md`.
+- Not approved: release, client-run delivery, account instruction text, publication. B1, B2 and T7 wait for Brad.
+
+Update (28 October 2026): Brad confirmed the brand basics are settled first, then the form pass. Prompts: `00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_BRAND_BASICS.md`, then `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_APPLY_STYLE_GUIDE_TO_FORM.md`.

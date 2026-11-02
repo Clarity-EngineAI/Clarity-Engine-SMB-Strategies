@@ -24,6 +24,8 @@ Written 29 October 2026. It lists what the folder names and files showed on that
 | Find the client discovery form | `02_Discovery/` |
 | Find the guides for staff | `11_Training_and_Adoption/User_Guide/` (contents: [USER_GUIDE.md](USER_GUIDE.md)) |
 | Find why a decision was made | `00_Governance/PROJECT_SCOPE_SUMMARY.md` |
+| Find the current copy of anything | [FIND_IT.md](FIND_IT.md) |
+| Find sales, marketing, operations and finance files | [12_Business/](12_Business/) |
 
 ## The numbered folders
 
@@ -34,12 +36,13 @@ Written 29 October 2026. It lists what the folder names and files showed on that
 - `04_Memory_and_Knowledge`: `PROJECT_CONTEXT.md` tells a new session which files to read.
 - `05_Instruction_Generators`, `06_Project_Architecture`, `07_Integrations`, `08_Workflows_and_Prompts`, `09_Document_Templates`, `10_Deployment_and_Testing`: later parts of the service. I did not open these today, so I cannot say how full they are.
 - `11_Training_and_Adoption`: teaching material and the staff user guide.
+- `12_Business`: current working copies of sales, marketing, operations and finance files. Added 29 October 2026.
 
 ## The loose files at the top
 
 - `AGENTS.md`: rules for Claude and Codex. Read first by every session.
 - `README.md`, `USER_GUIDE.md`, `WHERE-WE-ARE.md`: overview files. `WHERE-WE-ARE.md` was last updated 27 October and is now out of date; the real current position is in `00_Governance/NEXT_SESSION.md`.
-- `Archive/`, `Clarity_Engine_Transfer`, `Clarity_Engine_Transfer 2`, the two `.zip` files, `Clarity_Engine_Conversation_Handover.md`, `CLAUDE_HANDOVER.md` and the two Knowledge Transfer reports: older hand-over material. Not needed for day-to-day work.
+- `Archive/`, `Clarity_Engine_Transfer` (a second identical copy was moved to the Trash on 29 October 2026), the two `.zip` files, `Clarity_Engine_Conversation_Handover.md`, `CLAUDE_HANDOVER.md` and the two Knowledge Transfer reports: older hand-over material. Not needed for day-to-day work.
 - `Approved_Library`, `LIve files`: not opened today.
 
 ## Where the project stands (29 October 2026)

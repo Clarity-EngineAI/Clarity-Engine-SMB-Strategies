@@ -2,6 +2,12 @@
 
 Updated 27 October 2026, after fixing release blockers B1 and B2.
 
+## Brad's replies, 30 October 2026
+
+- Step 3 photos: none accepted, work continues. Nine graphic photo treatments rejected.
+- Still open: ChatGPT card and Mac and Windows steps; guides accepted, GST, 30 hours per client; IP protection plan; which natural photos to keep.
+- Live map: `00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/index.html`.
+
 ## What this project is
 
 Clarity Engine helps New Zealand small businesses set up and use AI tools such as ChatGPT and Claude safely. This folder holds the reusable parts of that service: a discovery form the owner fills in, setup guides built from the answers, training material, governance records and the website mock-up.
@@ -49,6 +55,8 @@ Brad decided (D-DELIVERY-303-f1a3): the form runs on his Mac first, bugs get fix
 3. Brad reviews the IP protection plan.
 
 ## Where to start reading
+
+Lost a file? [FIND_IT.md](FIND_IT.md) lists the current copy of everything.
 
 1. This file.
 2. `00_Governance/NEXT_SESSION.md`.

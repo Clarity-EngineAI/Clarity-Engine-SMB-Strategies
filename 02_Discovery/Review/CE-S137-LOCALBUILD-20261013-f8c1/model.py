@@ -41,6 +41,18 @@ field('reply.tried','ai','Which styles did you try before choosing?','For exampl
 field('people.roles','people','Who does the work?','Roles or teams are enough. Add shared people below if you need to link them to tasks.')
 field('people.outside','people','Who helps from outside the business?','A role or support company is enough.')
 field('tools.overview','tools','Which accounts and tools do you already use?','List names only. Never enter passwords, sign-in codes or private account links. Add shared software below for task links.')
+# Platform profile (CE-FORM-PLATFORMS-CHATGPT). Plan choices match the plan names in platform_cards/; a provider without a card keeps a written answer.
+PROVIDERS=['ChatGPT (OpenAI)','Claude (Anthropic)','Gemini (Google)','Copilot (Microsoft)','Grok (xAI)','Something else','None yet']
+PLANS={'ChatGPT (OpenAI)':['Free','Go','Plus','Pro','Business','Enterprise'],'Claude (Anthropic)':['Pro','Max']}
+field('platform.provider','tools','Which AI service will this setup use?','Pick the one the business uses most. You can add others later.',type='select',options=[*PROVIDERS,UNKNOWN])
+field('platform.provider_other','tools','Which other AI service?',when={'id':'platform.provider','values':['Something else']})
+field('platform.plan_chatgpt','tools','Which ChatGPT plan is it?','The plan name shows in ChatGPT under Settings. No sign-in needed now.',type='select',options=[*PLANS['ChatGPT (OpenAI)'],UNKNOWN],when={'id':'platform.provider','values':['ChatGPT (OpenAI)']})
+field('platform.plan_claude','tools','Which Claude plan is it?','The plan name shows in Claude under Settings. No sign-in needed now.',type='select',options=[*PLANS['Claude (Anthropic)'],'Another plan',UNKNOWN],when={'id':'platform.provider','values':['Claude (Anthropic)']})
+field('platform.plan_other','tools','Which plan is it?','Write the plan name as it shows in the account.',when={'id':'platform.provider','values':['Gemini (Google)','Copilot (Microsoft)','Grok (xAI)','Something else']})
+field('platform.account_type','tools','Whose account is it?','Personal means someone pays for it themselves. Managed means a workplace or school controls it.',type='select',options=['Personal','Business','Managed by work or school',UNKNOWN])
+field('platform.devices','tools','Where will people use it?',type='multi',options=['Web browser','Mac app','Windows app','iPhone or iPad app','Android app',UNKNOWN])
+field('platform.settings_control','tools','Who can change the account settings?','A role or support company is enough.',type='select',options=['The owner','Someone else in the business','An outside IT helper','A workplace administrator',UNKNOWN])
+field('platform.seen_date','tools','When was the plan last seen in the account?','For example: 30 October 2026. Leave it blank if nobody has looked yet.')
 field('protection.information','protection','What information needs protecting?','Name types of information, not private contents.')
 field('protection.backup_help','protection','Who checks your backups or can help confirm how files would be recovered?','A role or support company is enough.')
 field('protection.signin_help','protection','Who can help with signing in?','Keep this separate from backup and recovery help. Do not enter credentials.')

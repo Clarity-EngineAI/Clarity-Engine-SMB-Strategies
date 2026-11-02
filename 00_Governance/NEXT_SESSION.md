@@ -1,3 +1,17 @@
+# Photo treatment review (separate website image task)
+
+30 October 2026. Six finished treatments and three Open Arch colourways are ready in [the review set](../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md). All nine images are 1536 × 1024. Brad reviews and chooses a treatment/colourway or gives a focused correction. Recommendation: Open Arch, Cobalt and Gold for a brighter alternative; Colour Echo second. No website or current brand file changed. Generated details may differ from the original photo; exact preservation requires original photo layers. Direction choice only, with rollout and website permission separate.
+
+Photo treatment review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-TREATMENTS-f7d2_COMPLETE.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-30-PHOTO-TREATMENTS-f7d2_REVIEW.md`. Save result: `01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/SAVE_RECEIPT.md`.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: compare the finished images with Brad's choice and make a focused correction.
+
+Other active tracks below are preserved.
+
 # Current task (form and platforms track): Mac and Windows card differences, and the one-button outputs plan
 
 In plain words: the ChatGPT example is built and tested (161 tests pass). Next, add Mac and Windows differences to the platform cards and plan the one-button outputs from a finished form. Brad's review of the ChatGPT card and sample pack is still open.

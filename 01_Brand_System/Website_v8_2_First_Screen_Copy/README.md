@@ -1,6 +1,6 @@
 # Clarity Engine website v8.2: home first-screen copy
 
-Asset: CE-WEB-001 copy. Status: Review. Date: 29 October 2026 (S337). Approval authority: Brad Friis.
+Asset: CE-WEB-001 copy. Status: Rejected by Brad on 29 October 2026. History only, do not build from it. Date: 29 October 2026 (S337). Approval authority: Brad Friis.
 Purpose: shows the approved first-screen words (D-FIRSTWORDS-336-9d2c) on a copy of the home page, beside today's page in `../Website_v8_1_TypeUI_Working_Copy/`. Only `index.html` changed, plus the new `first-screen.css`. Every other file is an unchanged copy of v8.1. Picture is a stand-in (today's people picture). Note for Brad: `../../00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_FIRST_SCREEN_COPY_NOTE.md`.
 
 The v8.1 notes follow, kept for history.
