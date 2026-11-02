@@ -1,0 +1,33 @@
+{
+  "all_outputs_readable": true,
+  "ids_unchanged": true,
+  "ids_unique": true,
+  "question_count": 137,
+  "answer_space_count": 137,
+  "all_example_labels_match": true,
+  "six_sections": true,
+  "competency_body_preserved": true,
+  "nine_originals_preserved": true,
+  "new_experience_skip_count": true,
+  "parked_task_backlog": true,
+  "no_date_set": true,
+  "model_consistent": true,
+  "missing_local_links": [],
+  "unmatched_local_anchors": [],
+  "saved_output_sha256": {
+    "02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md": "14defef681ed9a97d8c75a8f6f8d8e0e6d859e22b6db8a54104e0531b0267561",
+    "02_Discovery/CE-005_FACILITATOR_GUIDE.md": "f999c417d01efacb43fcfe7538d176747cb137f84e46abbf5749f9e6a1b304f0",
+    "02_Discovery/CE-005_ASSESSMENT_BACKGROUND.md": "f50c95f12779804ba2ad5927ebdb5081711fede4d12245e83aeea7a0dd4b7043",
+    "02_Discovery/CE-005_FICTIONAL_WORKED_EXAMPLE.md": "fabba6330a963816c43eb817a2cb149ef6d1775079d268b4c20269607275bebb",
+    "02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md": "cc3bcb9980dce6eaf267944554369ec252876c23ad251ee92177ccd5616b29c8",
+    "02_Discovery/Internal/CE-005_AI_COMPETENCY_BACKLOG.md": "37da9b67581928d9583006ff6cb09baad5ff1ff27b8251d2934395724ae6cd3f",
+    "00_Governance/PROJECT_MANIFEST.md": "8ec348f19e583d0f046bb67389ef8b6193c2c69d433c27596d2cef731eccfe78",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "22dd6142b91005edb97599a9ed538ca9e27f3cc3dce233850b9ed237f5200019",
+    "00_Governance/NEXT_SESSION.md": "9fc96f26b5b56621e5cb921c620746f662c8f0bd15dbbd3bae6594e88425488b",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "08b38a8a6a68c6780b036f9e9fa37de2700e6e0dae213231c39aac6d13c1d823",
+    "00_Governance/Sessions/Checkpoints/2026-10-09-45_CE-005_DISCOVERY_REFOCUS.md": "456b9de2c0586bca97a20779509bc403e4d12baa2cceff1e1f845eae53c7c608",
+    "00_Governance/Sessions/Prompts/2026-10-09-45_CE-R045.md": "e6ad7d82f31acd0c637e6e7fe9f199ea27b98e336129124dd20cf603f2c1f243"
+  },
+  "limits": "Document inspection only. No participant trial, rendered interface, account procedure, measured interview effort, commit/push or verified backup.",
+  "validation_note": "First validation incorrectly required a model recommendation in the historical index and treated its local NEXT_SESSION.md reference as root-relative. Corrected the validator; no document change was needed."
+}

@@ -1,0 +1,22 @@
+Finish MacBook Air preparation checks: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+# Clarity Engine | Finish target preparation readiness
+
+Manifest version: v2.90 REVIEW; context v1.87.
+Task ID/status: CE-S184-DEPENDENCIES-20261015-a7e9 local dependency preparation COMPLETE; target confirmation IN PROGRESS; asset CE-RECOVERYDEPS-184 v1.0 Review. Exact target preparation/private rehearsal decisions pending.
+Objective: finish target software checks and review the exact fresh-folder/environment/neutral-check scope before private rehearsal approval.
+Sources: AGENTS, current NEXT_SESSION/manifest header/formal metadata/current route/2.1 and context startup; `03_Security/Internal/CE-S184-DEPENDENCIES-20261015-a7e9/DEPENDENCIES_REVIEW.md`, PREPARATION_SCOPE.md, BACKGROUND.md, BASELINE.json, SOFTWARE_SOURCES.json, PACKAGE.json, CHECKS.json, PACKAGE_CHECKS.json, INCLUSION.json and save receipt; protected proposed operating sheet local-evidence/PRIVATE_OPERATING_SHEET.md. S183 rehearsal proposal and existing S180/S182 private locators only as necessary. CE-130/CE-136, guide/menu.
+Approvals: D-DEPS-184-a7e9 reversible local candidate preparation/neutral checks only; D-DEVICE-184-a7e9 operator reports; D-SOFTWAREHELP-184-a7e9 Brad-requested software checking/install guidance, not silent helper/global updates. Preserve earlier private-plan/local-preparation/password/custody/two scoped Keka grants/transfer authorities and D-SAVE-130-3f82. No master/client adoption or private timed trial approved.
+Questions/blockers: Brad confirms Mac/reader/Tahoe 26.6.2/200+ GB/source and locator access. Python 3.14.0 and Keka installation reported; pending reply with Python 3.14.8 and exact Keka version/opening after supplied official instructions. Reuse newer reply if it arrives; do not repeat known setup. Actual target account/expanded new paths/sharing/syncing/isolated environment and neutral checks still require concrete readback and preparation authority.
+Constraints: one main task; no agents; preserve originals/Review states and exact private values local only. No private archive copy/extraction/app opening, target changes beyond expressly agreed preparation, broad Keka grants, client release, deletion/account reset or clock claims. No whole-workspace download. Separate public source ZIP from private encrypted S180 archive. Latest two dated versions, one-session loss and one-day/earlier 24-hour target unchanged. Include preparation time in end-to-end recovery assessment.
+Output/location: continue this S184 scope or uniquely identified continuation. Update exact protected sheet and only changed guide steps. Required close-out and finite routine save; do not make a third S184 commit after completed two-commit saving.
+Checks: review actual installed software/versions, correct 3.14 wheel/requirements, source ZIP full hash/17 allowed entries/16 payload hashes, protected path access and no sharing/syncing. Current-Mac neutral checks do not establish target Python 3.14 compatibility. On approved target neutral prep, check complete export forms/macrons, explicit record selection and safe closure. Do not repeat private archive/vault tests merely for planning.
+Next action: review target preparation readiness and finish the already requested software version check. Settle exact new-folder/environment/neutral-test operations before executing them. If preparation or private rehearsal approval is absent, keep the dependent action at review.
+Approval gate: Brad agrees concrete target preparation operations after path/software readback; private timed rehearsal separately agreed with Working-copy/extraction/access/timing scope. Real-client/full account-loss/master gates remain independent.
+Saving: eligible neutral outputs/font rights/code ZIP and shared deltas only under CE-130, isolated codex/recovery-dependencies-20261015-a7e9 from verified S183 final; one content plus one receipt commit, draft PR, no merge. Actual result in SAVE_RECEIPT/REMOTE_VERIFICATION/protected proof. Full historical navigation/protected/private/runtime/earlier 3.13 proposal/held artwork/unrelated/mixed exclusions local. Scoped saving is not complete backup.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Check the target runtime and exact protected preparation scope before any private recovery rehearsal.
+
+Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
