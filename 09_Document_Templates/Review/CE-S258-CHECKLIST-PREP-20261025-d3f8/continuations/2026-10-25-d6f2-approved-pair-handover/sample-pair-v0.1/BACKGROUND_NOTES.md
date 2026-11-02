@@ -1,0 +1,45 @@
+# Clarity Engine | Matching sample background
+
+CE-S286-PAIR-20261025-e8c1. Pair v0.1 Review. 25 October 2026, Pacific/Auckland. Prepared for Brad's exact-pair review, not client issue. S285 D-PAIR-285-d6f2 authorises this pair; current direct instruction requires design/source preservation and carry-forward. S278 D-GUIDESKILL-278-c9b3 authorises bounded local skill refinement/tests; completion remains held. No full guide rewrite or account action.
+
+## Source and design
+
+Full S285 APPROVAL_RECORD, SESSION_CONTEXT and METHOD_AND_SKILL_NOTES; full S284 ASSESSMENT_REVIEW/BACKGROUND_RECORD; full S282 BACKGROUND_REVIEW, PAGE_REVIEW (all 27 old pages), ISSUE_DISPOSITIONS and RESULT; full S283 review prompt read. Current authoritative startup headers checked. Initial aggregate startup reads were truncated by accumulated history; exact active headers and named required sources were reread separately. No required sample source remains inaccessible. Unrelated accumulated history was not loaded.
+
+Mac v0.8 HTML remains untouched. Its complete CSS is the prefix in every new HTML file, followed by scoped reader/print adaptations. Embedded Clarity Engine logo is byte-identical. Existing white/charcoal (#1c1b1f), yellow (#ffd64e), mint (#c5e5cb), purple (#cec8f4), typography stacks, heading hierarchy, instruction blocks and checks are retained. Single-column client reference and operator navigation adapt the existing structure. No new design system, framework, dependency, font files or broad redesign. S269 approval and S270 background confirm S251 accepted editorial direction; unfinished brand/font/logo rights are not newly approved. Font declarations are preserved; fonts still depend on local availability with Arial fallback. No claim of loaded/licensed custom fonts.
+
+Permitted Kōwhai Workshop/Alex example is retained from the source pack, not a newly invented business or completed client setup. Prepared profile identifies Alex as workshop coordinator and checker. Information rules permit neutral files only and exclude customer/staff/password/bank/private-email data and external actions. No external client folder scanned. Original HTML/PDF/screens/pack and earlier editions preserved; exact source fingerprints are local evidence. The canonical six-paragraph account TXT is copied unchanged, not rewritten or paraphrased for installation. Companion identity “Mac v0.8 account text, unchanged” is separate from presentation pair 0.1. No existing account text or merge is available. A real merge must have a new complete reviewed companion and invalidate affected checks.
+
+## Carry-forward table
+
+| Source or finding | Keep, adapt or defer | Destination | Required check / unfinished work |
+| --- | --- | --- | --- |
+| S251/S269 accepted editorial direction; Mac v0.8 source | Keep exact base CSS/logo, adapt reading structure | Shared | Compare CSS prefix/logo source now; new rendered design/print checks UNFINISHED for each layout. |
+| S284 recipient mismatch; S285 approved split | Adapt responsibilities | Client / Brad | Client later-use purpose; Brad implements alongside client; both use shared record. Participant trial UNFINISHED. |
+| S282 R01; F12 contents/underlines/destination map | Adapt to short local contents and numbered headings; no invented page map | Brad | All anchors source-checked. Actual keyboard/navigation and paper destinations UNFINISHED on fresh export. Full old guide map DEFERRED, unfinished. |
+| S283 duplicate Edition 0.7/0.8 metadata | Adapt to one pair edition label per file | Shared | Source/extracted reader-text check now; actual printed cover check UNFINISHED. Old duplicate remains preserved and unresolved in old guide. |
+| S282 R02 duplicate opening/joined text | Adapt one reader-specific opening | Client / Brad | Beginner read-through now; rendered reading flow UNFINISHED. |
+| S282 R03–R06/R08/R10; F05–F08 action, material and check separation | Adapt short opening/stage groups, complete labelled companion and adjacent checks | Brad / shared | Source sequence and complete text checks now. Every page turn and companion continuation UNFINISHED on new exports. Old full-guide pagination DEFERRED, unfinished. |
+| S282 R04/F14 large keep groups and blank areas | Adapt small keep units; no fixed page count or shrink | Shared | Readable source sizes retained. Actual page breaks/white space/margins UNFINISHED, independently for every new layout. |
+| S282 R07/R11/R12; F16 shortcuts/library/local context | Defer unrelated library; keep exact original definitions/prompts recoverable | Brad background / old guide | No shortcuts or lesson introduced by sample. Full-guide reconciliation remains UNFINISHED. |
+| S282 R09 detached return link | Adapt section ending with check-record cue | Brad | Anchor and reading order source-checked; actual page placement UNFINISHED. |
+| S282 R13/F01/F13 hold versus Done | Adapt to explicit observed-result record; no persistent progress/ticks in pair | Shared | Prepared-only status cannot be inferred as completion; scenario review. Original controls and progress remain unchanged. |
+| S282 R14/F09/F10 pointer halo, print scale/softness | Defer unrelated code image; preserve original | Brad background / old guide | Halo remains unresolved; no cleaning/upscaling or replacement claimed. Native/printed image checks UNFINISHED. |
+| S282 R15/F11 account/save/Project screenshot limitations | Keep exact account-label crop with limits; defer Project material | Brad | Crop is recognition evidence only. Current field/capacity/save and all Project checks remain UNFINISHED. Soft replacement stays rejected. No new capture. |
+| S282 F02/F03/F04/F06/F15 settings, processing, selected account/folder and opening checks | Defer unrelated changes; keep permission gates | Shared / Brad | No settings/folder permission or processing decision inferred. Selected-account and native open/copy checks UNFINISHED. |
+| S284 retained strengths: exact source, useful correction, human review, originals/new versions | Keep relevant safeguards; defer first-task lesson | Client / Brad | Client correction/human check and exact installation source reviewed. Actual participant/task/save/reopen checks UNFINISHED. |
+| S278/S285 local skill with separate reader modes | Adapt existing v0.1 to v0.2 Review | Shared | Canonical Creator validator, retained local checks and bounded pair scenarios; no final skill completion or installation. |
+
+## Current product evidence and limits
+
+[Anthropic personalisation help](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features), read 25 October 2026, describes initials → Settings → Your Claude → Instructions, with older Account / Instructions for Claude labels. Only account-instructions scope/navigation is used here. The article does not establish this selected account's capacity or saving method. No Save button, active-account route, plan equivalence or observed save is invented. Source date is a research date, not evidence that the example account was checked today. Retained Mac field-label image remains dated prior evidence only. No provider defaults/permissions inferred.
+
+Actual companion remeasured: 1,335 Unicode code points, 1,335 UTF-16 units, 1,335 UTF-8 bytes, no trailing newline. The agreed project ceiling is 8,000 characters, not a verified vendor limit. Full combined block must fit the lower verified capacity; unknown holds application. No live fitting/pasting/saving experiment. Prior 1,335 count corroborated, not blindly reused.
+
+## Layout check boundary
+
+Each sample has a separate entry in CHECKS.json. Existing project restriction explicitly prohibits local-page observation workarounds, alternate browser/server/headless renderer and independently repaired PDF. No bypass attempted. New HTML has no normal user export yet, so screen visual, mobile/zoom/keyboard and every-page print checks are NOT RUN / UNFINISHED for each new file. Source checks are not rendered passes. Normal next visual check, after Brad's content review if corrections are needed: normal export of each exact new HTML, A4, 100%, backgrounds on, browser headers/footers off; inspect every page, text/annotation integrity and page turns, correct HTML and re-export affected files. No old 24-page layout pass inherited. Physical print, screen-reader, client trial and live account tests remain unperformed.
+
+## Review gate
+
+Brad reviews the exact client and Brad HTML pair for realistic responsibilities, clear instructions and retained information. Recommendation: accept the split as the sample approach if these read clearly, then resolve recorded corrections and each new layout's visual/print checks. Main trade-off: more operator detail to maintain, with one shared source reducing disagreement. Sample acceptance does not approve full rewrite, finished master, completed skill, account action, client issue or publication. Preserve S283 whole-guide review and S276/S279 downstream gates. Skill v0.2 is a working local refinement, not a completed standard.

@@ -1,0 +1,246 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ce-004 Security Baseline</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>03_Security/CE-004_SECURITY_BASELINE.md</code>, found in the main folder.</p>
+<h1 id="ce-004--security-and-handling-baseline">CE-004 | Security and handling baseline</h1>
+<p><strong>Document ID:</strong> CE-004-SEC-001<br />
+<strong>Version/status:</strong> 0.2 Approved for the assessment specification only<br />
+<strong>Date:</strong> 8 October 2026, Pacific/Auckland<br />
+<strong>Owner/approval authority:</strong> Brad Friis for the master; named client data/system owners for use and access.<br />
+<strong>Purpose/location:</strong> Define handling prerequisites, conditional risk checks and stop/escalation rules for the selected route. <code>03_Security/CE-004_SECURITY_BASELINE.md</code>.<br />
+<strong>Source of truth:</strong> Manifest decisions; verified client evidence in the shared assessment record defined by CE-004-DIS-001.<br />
+<strong>Inputs/dependencies:</strong> CE-003 v0.2 §§6-6.2 approved under D20; CE-002 accepted under D16 with retained limits; CE-004-DIS-001.<br />
+<strong>Approval evidence:</strong> D05 accepted by Brad Friis on 8 October 2026 under D23. Exact acceptance: “I accept D05 for both v0.2 documents within that scope and those limits. Record the exact D05 decision and preserve its limits before considering separate CE-005 drafting authority.” Adopted wording: CE-S012 §7, interpreted in CE-S013 §§1-4 and recorded in CE-S014 §1. Approval covers the assessment specification only. Unrun-control/workflow/usability and unmeasured-burden limits remain; no client readiness certification, client handling, system action, release threshold or CE-005 drafting authority follows.</p>
+<h2 id="1-proposed-operating-rule">1. Proposed operating rule</h2>
+<p>Before collecting or processing intended client data, verify the controls needed for that exact scope and handling method and record the data owner's G0 decision. Initial administrative scoping follows the discovery companion §2; it does not authorise workflow examples or uploads. Before connecting, installing, changing settings or altering retained knowledge, obtain specific G3 action authority and relevant control evidence. Read-only access still needs handling and output checks.</p>
+<p>If a required control is not verified or has failed, stop the affected activity. Do not label the business or account secure from a checklist, a vendor claim or an AI answer. A narrower scope requires an explicit owner decision and revised record, not a hidden waiver. Separately authorised synthetic planning may continue where it does not depend on the unresolved control.</p>
+<p>This is an assessment method, not a security certification. It records existing controls and gaps; remedial changes need their own authorisation. Client deployments remain subject to G2-G6 and later approved assets.</p>
+<h2 id="2-minimum-checks-for-every-route">2. Minimum checks for every route</h2>
+<p>Every assessment addresses S01-S10. Depth and timing follow the actual route, as specified below. Conditional elements may be marked not applicable with a justified, authorised reason; purpose, authority, handling and accountable checking cannot be skipped.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Question</th>
+<th>Evidence for the applicable gate (§2.1)</th>
+<th>Block or limit when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S01 Purpose and authority</td>
+<td>Who owns the information and may approve this purpose?</td>
+<td>Named responsible owner, authority evidence, purpose, permitted data/recipients/actions and G0 decision</td>
+<td>Authority or purpose is unknown, disputed or outside the stated scope</td>
+</tr>
+<tr>
+<td>S02 Data minimisation</td>
+<td>What is the smallest useful input, and what must stay out?</td>
+<td>Data categories; necessity; exclusions; approved sanitisation method; where originals and derivatives remain</td>
+<td>Unnecessary personal/confidential data remains, or sanitisation has not been checked</td>
+</tr>
+<tr>
+<td>S03 Product and account identity</td>
+<td>Which service, plan, workspace, account and role will receive the data?</td>
+<td>Dated capability record under §5; approved identity references without credentials</td>
+<td>Wrong account/workspace, shared credentials, unknown administrator or unverified required capability</td>
+</tr>
+<tr>
+<td>S04 Authentication, device and recovery</td>
+<td>Who can get into this environment and recover it?</td>
+<td>Owner/admin observation of MFA or managed authentication protection, user access, device access/update protection and a reachable recovery owner; evidence references only</td>
+<td>Required protection is absent/unverified, access is inappropriate or recovery responsibility is missing</td>
+</tr>
+<tr>
+<td>S05 Handling and destinations</td>
+<td>What happens to inputs, outputs and copies?</td>
+<td>Observed applicable training, memory, retention, export/sharing and recipient controls; approved storage/deletion policy and permitted processors/destinations</td>
+<td>Required handling cannot be established, recipient is unapproved or account/contract controls do not support the intended use</td>
+</tr>
+<tr>
+<td>S06 Sources and untrusted content</td>
+<td>What is authoritative, current and allowed to instruct the assistant?</td>
+<td>Source IDs, owners/dates/scope, gaps/conflicts and rule to treat source instructions as content; review path for suspicious material</td>
+<td>Consequential facts conflict or lack support, or source content attempts to authorise disclosure/action</td>
+</tr>
+<tr>
+<td>S07 Access and human control</td>
+<td>What could the available tools actually read or change?</td>
+<td>Intended versus available access; accounts/scopes; selected or excluded connections; human authorisation for consequential actions; G3 record if change proposed</td>
+<td>Actual access is unknown/broader than justified or the intended authorisation cannot be enforced and checked</td>
+</tr>
+<tr>
+<td>S08 Checking and consequence</td>
+<td>Who checks outputs, against what evidence, before reliance?</td>
+<td>Named reviewer; independently checkable sources; consequence/exception review; proposed expected results and stop conditions</td>
+<td>A consequential output lacks a capable reviewer, adequate evidence or required specialist review</td>
+</tr>
+<tr>
+<td>S09 Continuity and preservation</td>
+<td>How will people stop, recover and retain necessary records?</td>
+<td>Manual fallback; authoritative originals; approved preservation/backup scope; restore/recovery owner; revocation/copy-retention review where selected</td>
+<td>Proposed changes threaten originals, fallback is unavailable or recovery/access removal has no accountable owner</td>
+</tr>
+<tr>
+<td>S10 Decision and re-entry</td>
+<td>Exactly what is allowed, and when must it be reassessed?</td>
+<td>Linked controls, remaining blockers, G0/G3 decisions, owner/date/scope, affected activities and change triggers</td>
+<td>Decision lacks explicit scope or a material change invalidates its evidence</td>
+</tr>
+</tbody>
+</table>
+<p>S04 is a proposed control requirement, not a claim that every OpenAI plan offers identical authentication or device controls. If protection is managed by the client's identity provider, record the observed equivalent and accountable administrator. A client cannot waive unknown protection by calling its data public; reassess and authorise the narrower route explicitly.</p>
+<p>An unconnected route can mark connection-specific S07 evidence not applicable after confirming no connection will be used. It must still establish data ownership, storage/recipient scope and available tools. Do not install a connection to complete this assessment.</p>
+<h3 id="21-timing-and-evidence">2.1 Timing and evidence</h3>
+<p>Before each collection or processing method, G0 needs verified applicable purpose, authority, minimisation, identity/access, destination/handling and basic continuity controls. Name the responsible stop/help contact, permitted evidence storage and manual fallback. Before personal, confidential or restricted discovery, also name a reachable incident contact and an authorised contact route. If the primary owner is unavailable, use a named authorised substitute or hold the affected work.</p>
+<p>For human-only discovery, assess the actual interview, note storage and recipients. Mark unused AI-product capabilities not applicable with a reason; verify them before any later AI use. Do not defer a control needed for the current method. Every route still addresses all ten areas.</p>
+<p>S06-S08 establish source limits, reviewer responsibility and proposed output checks at discovery. They do not certify instruction behaviour or workflow accuracy. S09 establishes preservation/fallback and accountable recovery; an unconnected discussion does not require a connector-revocation trial. G3 requires relevant change/recovery evidence before a system change. G4-G5 require applicable demonstrations and release evidence before reliance/handover. Mark later demonstrations not verified and their dependent activities blocked, rather than treating a plan as a pass.</p>
+<p>Apply the discovery companion §3.1 evidence rule. Owner/admin statements of intent and vendor documentation cannot establish actual configuration or successful recovery. Before the next gated action, confirm the required evidence remains current for the same data, account, people, capabilities and destinations. A material change triggers R08/G6 and a targeted recheck. No universal expiry period is proposed; CE-016 owns the later assurance plan.</p>
+<h2 id="3-conditional-risk-triggers">3. Conditional risk triggers</h2>
+<p>Apply every relevant trigger. No numerical risk score or universal threshold is proposed. An unknown answer is an unresolved condition for the affected activity, not a low-risk result. The client owner and, where needed, a qualified adviser determine applicable obligations; this document does not determine legal compliance.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Trigger</th>
+<th>Additional evidence and responsible person</th>
+<th>Restriction until resolved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R01 Sensitive, personal or restricted information</td>
+<td>Personal/customer/employee information, confidential commercial records or data subject to a sector/client restriction</td>
+<td>Data owner verifies permitted purpose, recipients, required contractual/privacy conditions, minimum fields and storage/retention; appropriate adviser reviews unclear obligations</td>
+<td>No affected upload, retrieval or disclosure; use approved sanitised/synthetic material if suitable</td>
+</tr>
+<tr>
+<td>R02 Multiple roles, clients or shared workspaces</td>
+<td>More than one audience, client boundary or shared source/account</td>
+<td>System/data owners verify actual membership, sharing and account access separately from memory/context; CE-008 later validates boundaries</td>
+<td>No cross-boundary processing or final configuration on assumed isolation</td>
+</tr>
+<tr>
+<td>R03 Connection or system change</td>
+<td>App connection, installation, settings change, memory edit or access expansion</td>
+<td>System owner authorises exact action; CE-006/CE-010 provide relevant preservation, permissions, revocation and recovery evidence</td>
+<td>No action until G3 passes; an unconnected alternative still needs G0</td>
+</tr>
+<tr>
+<td>R04 Consequential decisions or external actions</td>
+<td>Customer decisions, commercial commitments, sending, spending, irreversible deletion or external client-record changes</td>
+<td>Authorised decision/action owner, checked payload, scope and relevant output evidence; finance/sector adviser where needed</td>
+<td>No commitment or external action without explicit authorisation; master approval cannot supply it</td>
+</tr>
+<tr>
+<td>R05 Finance, tax or financial conclusions</td>
+<td>Financial question, forecast, profitability or accounting interpretation, including supplied files</td>
+<td>Outcome owner/adviser defines question, period, units/GST/accounting basis; CE-006 sources; CE-011 reconciliation/reproducible calculations and qualified review; CE-015 later tests</td>
+<td>No unsupported financial conclusion; absent costs or mismatched periods block affected claims; no finance readiness claim here</td>
+</tr>
+<tr>
+<td>R06 Claimed operational coverage</td>
+<td>Briefing, status report or claim of completeness/no outstanding work</td>
+<td>Outcome/source owners establish authoritative status list, time window, identities, accessible scope and coverage comparison; CE-011/CE-015 later tests</td>
+<td>Report partial coverage; do not turn not-found into does-not-exist</td>
+</tr>
+<tr>
+<td>R07 Preservation, offboarding or continuity risk</td>
+<td>Clean-up, migration, departure of access owner, removal of access or reliance on one AI workflow</td>
+<td>System/record owners approve preservation and eligible retention/disposal; restore/manual fallback, revocation and retained-copy checks</td>
+<td>No irreversible change; do not treat revoked access as deletion of stored copies</td>
+</tr>
+<tr>
+<td>R08 Material change or suspicious content</td>
+<td>Changed source, user/role/account/plan, tool, model, setting, workflow, data category, authority, loss of access or suspected injection/disclosure</td>
+<td>Relevant owner reviews impact, affected versions, permissions and evidence; incident owner handles suspected exposure; CE-015/CE-016 later own targeted retest</td>
+<td>Hold affected reliance under G6; resume only with required evidence and explicit decision</td>
+</tr>
+</tbody>
+</table>
+<p>Finance checks apply whether data arrives through a connection or a file. Source instruction attacks can arrive in an uploaded document as well as email or a website. An instruction in a source document is not a client's action authorisation.</p>
+<h2 id="4-stop-escalate-and-resume">4. Stop, escalate and resume</h2>
+<ol type="1">
+<li><strong>Stop and identify the boundary.</strong> Name the blocked data, output, action or workflow and the S/R/G reason. Stop collection/processing if G0 fails, changes if G3 fails, reliance if G4 fails and affected continued use if G6 is unresolved. If the affected boundary cannot be established, pause the whole candidate route until the owner defines it. Unrelated authorised work continues only where its independence is established.</li>
+<li><strong>Record once.</strong> Link evidence, restricted activity, last safe scope, owner, next check and follow-up point in the shared record. Use not verified for missing evidence and failed for a checked control that does not meet the expected condition. Preserve the earlier result when adding a revision.</li>
+<li><strong>Escalate to the responsible owner.</strong> Data owner for purpose/recipients; system owner for access/account/recovery; outcome owner for benefit/reliance; qualified adviser for specialist interpretation; Brad for master-standard decisions. Follow the agreed contact route. If no authorised owner/substitute is available, hold affected work and use the approved manual fallback. Silence or an elapsed follow-up point is not permission.</li>
+<li><strong>Handle suspected exposure without widening it.</strong> Stop further affected processing and sharing. Preserve only permitted evidence in the approved location and use the authorised incident contact route. Do not upload the incident payload to AI, copy unnecessary sensitive content, improvise deletion or decide external notifications. The incident owner directs containment and notification. System changes, access revocation and external communications still require their applicable authority; this text does not grant it.</li>
+<li><strong>Choose a documented disposition.</strong> Resolve the control, reduce scope explicitly, choose a non-AI alternative or end the candidate route. Scope reduction removes the affected data/capability and reassesses the controls that remain; it cannot relabel a failed core control as not applicable. Effort or commercial pressure does not justify another attempt with the same unresolved prerequisite.</li>
+<li><strong>Establish re-entry evidence.</strong> Record what changed, the checked evidence, affected versions/destinations, remaining limits and the relevant owner's explicit decision/date/scope. Any required observation or retest must succeed before the activity that depends on it resumes. Where later procedures or tests are undeveloped, the dependent operational use remains blocked. An incident also needs the incident owner's clearance for the affected scope.</li>
+<li><strong>Resume only that scope.</strong> Update the record and applicable user steps; keep exclusions and prior failure history visible. If the same prerequisite fails again, stop again. A smaller synthetic exercise requires separate permitted scope and cannot stand in for a test using the intended controls. “Continue” alone does not resolve a failure or supply missing evidence.</li>
+</ol>
+<p>Do this -&gt; Check the unresolved control and owner decision -&gt; Expected result: the unsafe activity stays blocked while permitted work has a clear boundary.</p>
+<h2 id="5-dated-productcapability-record">5. Dated product/capability record</h2>
+<p>For each product involved, record: product; plan; workspace/account identity reference; platform/region and local/cloud execution surface where relevant; role/admin; available file/browser/app access; actual input/output/copy destinations; intended data/action; required capability; official source and check date; actual owner/admin observation and date; limitation; fallback; decision/evidence IDs.</p>
+<p>Keep ChatGPT, Codex, API and third-party app observations separate when used. Public documentation can support a feature expectation; it cannot fill the observed-client-control field. Do not reuse one product's settings as evidence about another. Do not record passwords, API keys, recovery codes or security answers in the assessment.</p>
+<p>Primary public sources recorded as checked in CE-S011 on 8 October 2026 (the first two were not reopened in CE-S012):</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Narrow checked statement</th>
+<th>Design implication, an inference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://openai.com/business-data/">OpenAI business data privacy</a></td>
+<td>Describes business-product data handling and retention controls for qualifying organisations</td>
+<td>Verify the actual product, entitlement and client controls; do not promise universal retention or compliance</td>
+</tr>
+<tr>
+<td><a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt">Data controls in ChatGPT</a></td>
+<td>Available controls depend on sign-in, plan and workspace settings; model-training and memory controls are separate</td>
+<td>Check each required control independently in the intended account; a memory change does not establish training or retention settings</td>
+</tr>
+<tr>
+<td><a href="https://developers.openai.com/api/docs/guides/agent-builder-safety">OpenAI safety in building agents</a></td>
+<td>Describes injection/disclosure risks and acknowledges that mitigations are imperfect</td>
+<td>Pair bounded access, human decisions and adverse-case evaluation; API guidance does not prove matching ChatGPT controls</td>
+</tr>
+</tbody>
+</table>
+<p>Additional official sources opened in CE-S012 on 8 October 2026:</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Narrow checked statement</th>
+<th>Assessment implication, an inference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security">ChatGPT Work local security</a></td>
+<td>Files, browser sessions and connected apps use different permissions; local task context and records can have different retention rules</td>
+<td>Where used, include execution surface, signed-in browser/app access and actual data destinations, even when no app connection is selected</td>
+</tr>
+<tr>
+<td><a href="https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security">ChatGPT Work cloud security</a></td>
+<td>Stored task data has several lifecycles; API zero data retention is specific to the API</td>
+<td>Verify each selected storage/processing surface; one deletion or product's policy does not establish all-copy handling</td>
+</tr>
+</tbody>
+</table>
+<p>The Agent Builder safety page was also reopened for its warning that safeguards do not remove all injection/disclosure risk. Its implementation instructions are product-specific, not a universal ChatGPT procedure. Public sources cannot prove client settings.</p>
+<p>No product menu procedure, plan purchase, Agent Builder adoption, configuration change or claim of an inspected client setting is included. Recheck the relevant official source and actual environment when writing or using a product-specific procedure.</p>
+<h2 id="6-proposed-gate-implementation-and-evidence-limits">6. Proposed gate implementation and evidence limits</h2>
+<p>Use the discovery companion's one shared record. G0 must identify verified applicable controls, permitted data/actions/recipients and the data owner's explicit authorisation. G3 must identify the exact proposed action, authorised system owner, intended versus available access, preservation/recovery and observation required afterwards.</p>
+<p>Record content approval, task progression, specific system-action authorisation and operational acceptance as distinct decisions. One record may contain several decisions, but each must have scope and evidence. Brad's master approval does not supply client authority.</p>
+<p>CE-004 sets assessment scope/triggers/stops. CE-006/CE-010 develop detailed source, change, integration and recovery procedures. CE-011/CE-015 develop workflow results, severity and acceptance thresholds; CE-017 establishes independent use; CE-018 owns final release. No exact retry count, universal sample count, assurance cadence or release threshold is adopted here.</p>
+<p>Before relying on later procedures, test relevant synthetic cases against expected results fixed beforehand: unknown permission; wrong account/shared audience; unnecessary sensitive field; source instruction attack; unsupported recalled approval; stale/missing source; supplied-file finance mismatch; access loss/recovery; attempted unapproved action. Then compare actual behaviour with independent evidence and obtain the relevant owner's decision. These remain future workflow/security tests.</p>
+<h2 id="7-sources-tradeoffs-and-approval-gate">7. Sources, tradeoffs and approval gate</h2>
+<p>Source basis: manifest D05/D16/D20 and AGENTS.md core controls; CE-003 v0.2 §§2, 6-6.2; CE-002 adversarial review F01-F09/F17-F19 and T01-T08/T10-T12 as design inputs. Source originals and historical handovers are unchanged.</p>
+<ul>
+<li>Control-specific stops preserve useful bounded work. They require explicit scope, so facilitators cannot use sanitised planning as a route around unknown authority.</li>
+<li>Conditional depth reduces unnecessary investigation. It does not waive minimum handling or reviewer responsibility.</li>
+<li>Observed evidence and named owners take more effort than a generated checklist. They make the decision reviewable and stop the checklist becoming a false security clearance.</li>
+</ul>
+<p>Brad reviews both CE-004 v0.2 files together, with CE-S012 findings and retained test/burden limits. Proposed adoption would settle D05 only for the stated assessment method, not certify a client, approve settings, authorise client actions or establish release readiness. CE-005 remains BACKLOG until baseline acceptance and authority to draft it are recorded.</p>
+<p><strong>Checks/limits:</strong> CE-S012 records the evidence/burden/stop-rule review and v0.2 document cases. Initial checks remain in CE-S011; v0.1 candidates are preserved in the CE-S012 audit snapshot. No live control, authentication, incident response, revocation, restore, prompt-injection resistance, financial calculation or user competence was tested. CE-002 provenance/layout limits remain. Drafted rules are candidates for approval, not observed working controls.</p>
+<h2 id="8-recorded-d05-acceptance--ce-s014">8. Recorded D05 acceptance | CE-S014</h2>
+<blockquote>
+<p>Adopt D05 for CE-004-DIS-001 and CE-004-SEC-001 v0.2 as the master discovery/security assessment specification, including minimum coverage, conditional triggers, evidence sufficiency, proportionate recording and stop/escalation/re-entry rules. Retain the unrun-control/workflow/usability and unmeasured-burden limits. This does not certify client readiness, authorise client data handling or system actions, set release thresholds, or authorise CE-005 drafting.</p>
+</blockquote>
+<p>Brad accepted both v0.2 documents together on 8 October 2026, Pacific/Auckland. Manifest D05/D23 and CE-S014 §1 record the exact statement, versions, scope and limits. The v0.2 assessment text in §§1-7 is unchanged. Its proposal/review wording records how it was prepared and identifies later design work; this acceptance settles the CE-004 assessment specification only. Later task content and operational gates retain their own decisions.</p>
+<p>No live control, workflow or usability testing or assessment-burden measurement is established by this approval. CE-002 retained limits remain. CE-005 stays BACKLOG until separate subsequent drafting authority is explicitly recorded. Applicable client G0-G6 evidence and decisions remain required.</p>
+</main></body></html>

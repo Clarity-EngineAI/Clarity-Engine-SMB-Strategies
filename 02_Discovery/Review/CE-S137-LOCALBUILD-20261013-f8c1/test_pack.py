@@ -1,0 +1,161 @@
+"""CE-FORM-PLATFORMS-CHATGPT: the review's tests 1 to 6 for the record-plus-card pack builder.
+Gemini, Copilot and Grok have no real cards yet, so test 1 uses stand-in cards marked Not checked, made only inside a temporary folder."""
+import copy
+import datetime
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+import model
+import pack
+
+TODAY = datetime.date(2026, 10, 30)
+CHATGPT = pack.CARDS / 'chatgpt.json'
+CLAUDE = pack.CARDS / 'claude.json'
+
+
+def answer(value, state='answered'):
+    return dict(state=state, value=value)
+
+
+def record(name, provider, plan, account='Personal'):
+    r = model.new_record()
+    r['answers'] = {'business.name': answer(name), 'platform.provider': answer(provider), 'platform.account_type': answer(account)}
+    r['answers'][pack.PLAN_FIELDS.get(provider, 'platform.plan_other')] = answer(plan)
+    return r
+
+
+def stand_in(provider, plan, folder):
+    card = json.loads(CHATGPT.read_text(encoding='utf-8'))
+    card.update(card='standin-' + provider.split()[0].lower(), provider=provider, version='0.0', sources={})
+    for f in card['features'].values():
+        f.update(steps=[], sources=[], plain='Not described yet.')
+    card['plans'] = {plan: dict(account_types=[], features={f: dict(state='Not checked', note='', sources=[]) for f in pack.FEATURES})}
+    path = Path(folder) / (card['card'] + '.json')
+    path.write_text(json.dumps(card), encoding='utf-8')
+    return path
+
+
+class PackTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def client(self, code, rec):
+        d = self.root / code
+        d.mkdir()
+        (d / 'record.json').write_text(json.dumps(model.validate(rec)), encoding='utf-8')
+        return d
+
+    def text(self, path):
+        return path.read_text(encoding='utf-8')
+
+    def test_cards_load_and_match_form_plan_choices(self):
+        for path, provider in [(CHATGPT, 'ChatGPT (OpenAI)'), (CLAUDE, 'Claude (Anthropic)')]:
+            card = pack.load_card(path)
+            self.assertEqual(card['provider'], provider)
+            self.assertEqual(list(card['plans']), model.PLANS[provider])
+            self.assertIn(provider, model.PROVIDERS)
+
+    def test_1_five_clients_five_providers_stay_separate(self):
+        clients = [('CE-TEST-01', 'Pōhutukawa Plumbing', 'ChatGPT (OpenAI)', 'Plus', CHATGPT),
+                   ('CE-TEST-02', 'Ruru Accounting', 'Claude (Anthropic)', 'Pro', CLAUDE),
+                   ('CE-TEST-03', 'Tōtara Tiling', 'Gemini (Google)', 'Standard', None),
+                   ('CE-TEST-04', 'Weka Web Design', 'Copilot (Microsoft)', 'Business Basic', None),
+                   ('CE-TEST-05', 'Kea Courier Runs', 'Grok (xAI)', 'Basic', None)]
+        names = [c[1] for c in clients]
+        built = {}
+        for code, name, provider, plan, card in clients:
+            card = card or stand_in(provider, plan, self.root)
+            path, _ = pack.build(self.client(code, record(name, provider, plan)), card, TODAY, [n for n in names if n != name])
+            built[code] = (path, name, pack.load_card(card))
+        for code, (path, name, card) in built.items():
+            doc = self.text(path)
+            self.assertIn(name, doc)
+            self.assertIn(f'{code} · {card["provider"]} card {card["version"]}', doc)
+            for other_code, (_, other_name, other_card) in built.items():
+                if other_code != code:
+                    self.assertNotIn(other_name, doc)
+                    self.assertNotIn(other_code, doc)
+                    self.assertNotIn(other_card['provider'], doc)
+            self.assertEqual(doc.count(f'<p class="stamp">Clarity Engine · {code}'), 5)
+
+    def test_1b_builder_refuses_a_pack_holding_another_clients_name(self):
+        d = self.client('CE-TEST-06', record('Tūī Cafe', 'ChatGPT (OpenAI)', 'Plus'))
+        with self.assertRaises(pack.PackRefused):
+            pack.build(d, CHATGPT, TODAY, ['Tūī Cafe'])
+        self.assertFalse((d / 'pack').exists())
+
+    def test_2_plan_without_projects_gives_no_steps(self):
+        card = json.loads(CHATGPT.read_text(encoding='utf-8'))
+        card['plans']['Free']['features']['projects'] = dict(state='Not on this plan', note='', sources=[])
+        path = self.root / 'no-projects.json'
+        path.write_text(json.dumps(card), encoding='utf-8')
+        out, _ = pack.build(self.client('CE-TEST-07', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Free')), path, TODAY)
+        block = self.text(out).split('<h3>Projects</h3>')[1].split('</section>')[0]
+        self.assertIn('Not available on this plan', block)
+        self.assertNotIn('<ol>', block)
+        self.assertNotIn('Project settings', block)
+
+    def test_3_not_checked_feature_says_check_first(self):
+        out, _ = pack.build(self.client('CE-TEST-08', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Go')), CHATGPT, TODAY)
+        block = self.text(out).split('<h3>Training on your chats</h3>')[1].split('</section>')[0]
+        self.assertIn('Check before setting up', block)
+        self.assertNotIn('<ol>', block)
+
+    def test_4_card_past_recheck_date_warns(self):
+        d = self.client('CE-TEST-09', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus'))
+        _, fresh = pack.build(d, CHATGPT, TODAY)
+        self.assertFalse(any('recheck' in w for w in fresh))
+        out, late = pack.build(d, CHATGPT, datetime.date(2027, 2, 1))
+        self.assertTrue(any('due for a recheck on 28 January 2027' in w for w in late))
+        self.assertIn('due for a recheck', self.text(out))
+
+    def test_5_changed_plan_saved_and_reopened_changes_the_pack(self):
+        d = self.client('CE-TEST-10', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Free'))
+        first = self.text(pack.build(d, None, TODAY)[0])
+        self.assertIn('Only 3 uploads a day', first)
+        saved = json.loads((d / 'record.json').read_text(encoding='utf-8'))
+        saved['answers']['platform.plan_chatgpt'] = answer('Pro')
+        (d / 'record.json').write_text(json.dumps(model.validate(saved)), encoding='utf-8')
+        reopened = model.validate(json.loads((d / 'record.json').read_text(encoding='utf-8')))
+        self.assertEqual(reopened['answers']['platform.plan_chatgpt']['value'], 'Pro')
+        second = self.text(pack.build(d, None, TODAY)[0])
+        self.assertNotIn('Only 3 uploads a day', second)
+        self.assertIn('100 GB of file storage', second)
+        self.assertIn('<td>Pro</td>', second)
+
+    def test_6_record_and_card_that_do_not_match_are_refused(self):
+        claude_client = self.client('CE-TEST-11', record('Moa Joinery', 'Claude (Anthropic)', 'Pro'))
+        with self.assertRaises(pack.PackRefused):
+            pack.build(claude_client, CHATGPT, TODAY)
+        chatgpt_client = self.client('CE-TEST-12', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus'))
+        with self.assertRaises(pack.PackRefused):
+            pack.build(chatgpt_client, CLAUDE, TODAY)
+        unknown = self.client('CE-TEST-13', record('Moa Joinery', 'ChatGPT (OpenAI)', model.UNKNOWN, ))
+        with self.assertRaises(pack.PackRefused):
+            pack.build(unknown, CHATGPT, TODAY)
+        nocard = self.client('CE-TEST-14', record('Moa Joinery', 'Gemini (Google)', 'Standard'))
+        with self.assertRaises(pack.PackRefused):
+            pack.build(nocard, None, TODAY)
+        for d in [claude_client, chatgpt_client, unknown, nocard]:
+            self.assertFalse((d / 'pack').exists())
+
+    def test_bad_client_code_is_refused(self):
+        d = self.root / 'kereru'
+        d.mkdir()
+        (d / 'record.json').write_text(json.dumps(model.validate(record('X', 'ChatGPT (OpenAI)', 'Plus'))), encoding='utf-8')
+        with self.assertRaises(pack.PackRefused):
+            pack.build(d, CHATGPT, TODAY)
+
+    def test_business_plan_on_personal_account_warns(self):
+        _, warnings = pack.build(self.client('CE-TEST-15', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business', 'Personal')), CHATGPT, TODAY)
+        self.assertTrue(any('Check the account' in w for w in warnings))
+
+
+if __name__ == '__main__':
+    unittest.main()

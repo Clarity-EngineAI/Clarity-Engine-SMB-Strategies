@@ -1,0 +1,43 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wider colour range</title>
+<style>body{margin:0;font:14px/1.4 system-ui,sans-serif;background:#fff;color:#051C1F;padding:20px}h1{font-size:20px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px}p{max-width:900px;margin:4px 0 12px}
+.g{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}figure{margin:0}canvas{width:100%;height:auto;display:block}figcaption{font-size:11.5px;margin-top:4px}figcaption b{font-size:13px}
+.sw{display:flex;height:14px;margin-top:4px}.sw i{flex:1}.tag{display:inline-block;font-size:10px;border:1px solid #445D60;padding:0 4px;margin-left:4px}
+.wheel{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 6px}.wheel div{width:118px;font-size:11px}.wheel i{display:block;height:34px;margin-bottom:3px}</style></head><body>
+<h1>A wider colour range for the photos</h1>
+<p>Ten treatments of the same two photos. Only the first is natural. The rest map the photo's light and dark onto a colour ramp that always starts from Tidal ink for the deepest shadows (so every photo still feels like Clarity Engine), then moves through colours from around the colour wheel and ends in white. Colours marked <b>style guide</b> already exist in the guide. Colours marked <b>proposed</b> are not in the guide: I picked them as complements and neighbours of Tide and Kōwhai. They need Brad's approval before any use.</p>
+<div class="wheel" id="wheel"></div>
+<div id="out"></div>
+<script>
+const hex=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
+const lerp=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
+const ramp=st=>y=>{const t=Math.min(Math.max(y,0),1)*(st.length-1),i=Math.min(Math.floor(t),st.length-2);return lerp(st[i],st[i+1],t-i)};
+const C={ink:'#051C1F',tide:'#005860',red:'#8D1B19',white:'#FFFFFF',rust:'#6B2A18',terra:'#C4562E',indigo:'#1B2A6B',blue:'#3F5FCF',plum:'#3E1A47',orchid:'#8E3F8F',coral:'#E0604F',navy:'#0A3560',sky:'#2F86CC',brown:'#4A3A2C',clay:'#B08A5E',plum2:'#4A1F52',apricot:'#E59A5A',sand:'#C9A47A',coral2:'#E0705A'};
+const SG=new Set(['ink','tide','red','white']);
+const V=[
+ {n:'A. Natural',d:'The photo as taken.',st:null},
+ {n:'1. Terracotta',d:'Complement of Tide: rust to terracotta.',st:['ink','rust','terra','white']},
+ {n:'2. Indigo',d:'Complement of Kōwhai: deep blue to cornflower.',st:['ink','indigo','blue','white']},
+ {n:'3. Plum',d:'Triad: aubergine to orchid.',st:['ink','plum','orchid','white']},
+ {n:'4. Deep red and coral',d:'Starts from the guide\'s Deep red, warms to coral.',st:['ink','red','coral','white']},
+ {n:'5. Sky blue',d:'Neighbour of Tide, cooler and brighter.',st:['ink','navy','sky','white']},
+ {n:'6. Clay',d:'Earthy and calm: brown to sand.',st:['ink','brown','clay','white']},
+ {n:'7. Tide and coral',d:'Split: teal shadows, coral highlights.',st:['ink','tide','coral2','white']},
+ {n:'8. Indigo and sand',d:'Split: blue shadows, warm sand highlights.',st:['ink','indigo','sand','white']},
+ {n:'9. Plum and apricot',d:'Split: plum shadows, apricot highlights.',st:['ink','plum2','apricot','white']}
+];
+// wheel of the colours used
+const used=[['ink','Tidal ink'],['tide','Tide'],['red','Deep red'],['terra','Terracotta'],['blue','Cornflower'],['orchid','Orchid'],['coral','Coral'],['sky','Sky'],['clay','Clay'],['apricot','Apricot']];
+document.getElementById('wheel').innerHTML=used.map(([k,n])=>`<div><i style="background:${C[k]}"></i>${n}<br>${C[k]}<br>${SG.has(k)?'style guide':'proposed'}</div>`).join('');
+const A='../../Website_v8_1_TypeUI_Working_Copy/assets/';
+const FILES=[['team-learning.webp','Two people at a desk'],['business-work.webp','One person at work']];
+const out=document.getElementById('out');
+FILES.forEach(([f,t])=>{const sec=document.createElement('div');sec.innerHTML=`<h2>${t}</h2>`;const g=document.createElement('div');g.className='g';sec.appendChild(g);out.appendChild(sec);
+ const im=new Image();im.onload=()=>{const w=Math.min(im.width,480),h=Math.round(im.height*w/im.width);
+  const b=document.createElement('canvas');b.width=w;b.height=h;const bx=b.getContext('2d');bx.drawImage(im,0,0,w,h);const src=bx.getImageData(0,0,w,h).data;
+  V.forEach(v=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');const d=x.createImageData(w,h);
+   const r=v.st?ramp(v.st.map(k=>hex(C[k]))):null;
+   for(let i=0;i<src.length;i+=4){const y=(.2126*src[i]+.7152*src[i+1]+.0722*src[i+2])/255;const o=r?r(y):[src[i],src[i+1],src[i+2]];d.data[i]=o[0];d.data[i+1]=o[1];d.data[i+2]=o[2];d.data[i+3]=255}
+   x.putImageData(d,0,0);const fg=document.createElement('figure');fg.appendChild(c);
+   fg.insertAdjacentHTML('beforeend',`<figcaption><b>${v.n}</b><br>${v.d}</figcaption>`+(v.st?`<div class="sw">${v.st.map(k=>`<i style="background:${C[k]}"></i>`).join('')}</div>`:''));g.appendChild(fg)});
+ };im.src=A+f});
+</script></body></html>

@@ -1,0 +1,69 @@
+# Clarity Engine | Next group evidence and bounded specification
+
+CE-NEXTGROUP-243 v0.1 Review. 24 October 2026, Pacific/Auckland. Internal background. Preparation and neutral diagnosis complete; no production change or correction acceptance is claimed.
+
+## Checked starting point
+
+The full S242 continuation prompt was read. All 25 application fingerprints from S241, with S242's three AFTER substitutions, match current source. The accepted questionnaire, instruction templates, map and renderer are unchanged. SOURCE_IDENTITY.json records exact identity. Startup routing still contains an older brand task in its body; the current pointer, manifest/context headers and exact S242 prompt agree on the form task and take precedence. Broad initial reads truncated; operative current headers, full prompt, exact authority, source routes and relevant findings were reread in bounded sections. No full historical audit is claimed.
+
+Source: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`. Main prior evidence: S241 FINDINGS.md F04/F05/F10/F11 and S242 RESULT.md, APPROVAL_RECORD.md, CHECKS.json, PRESERVATION.json and REMAINING_ISSUES.md. The current direct request authorises this preparation and neutral testing. Implementation authority remains NOT CONFIRMED. See APPROVAL_RECORD.md.
+
+## Neutral diagnosis executed now
+
+`tests/probe_next_group.py` creates a temporary local service/database, uses only neutral fixtures, stops the service and closes the database in its final cleanup. PROBE_RESULTS.json records 54 diagnostic cases. A confirmed old fault is a successful diagnosis, not a corrected acceptance test.
+
+- **F04:** The assigned view contains contribution-only, handover-only and continuation-only people. The download projection loses the latter two. All four text/SVG/PDF/PNG ZIP bundles were generated; their matching written TXT copies omit both names and retain the contribution-only name. Unused people, tools, materials and an unassigned workflow marker are absent. However, all four written copies contain `UNRELATED-ACCOUNT-S243`, a nested account entry on the referenced tool. That entry has no workflow account reference. This is new scope-relevant disclosure evidence. Current names and account filtering must be fixed together, not by copying every parent object more widely.
+- **F05:** Managed, ordinary owner and staff HTTP saves accept empty and whitespace-only answered text. Empty multi/select values are also accepted. Each of six states preserves a multiline macron explanation exactly for each role. The managed record saves an unrelated correction while retaining a historic blank mismatch; ordinary owner/staff unchanged resaves retain it. These are the baseline behaviours that the proposed migration-free correction must preserve where appropriate.
+- **F10:** Five connection kinds with an incompatible workflow/task, a mismatched improvement, missing task/workflow references and an end path with a destination are rejected. The errors have no field location. Every rejected request leaves the stored neutral record unchanged. The test caller's candidate remains available; browser draft preservation is an implementation acceptance check, not established by these HTTP probes.
+- **F11:** 11,999 and 12,000 code-point multiline macron answers save/reopen exactly for all three roles. 12,001 is rejected, with only the generic message and no field location; stored record and caller text remain exact. A repeated person's 12,001-character role has the same error. Existing wording says “under 12000” even though 12,000 is accepted. Proposed feedback must say “12,000 characters or fewer”.
+- **Existing fixes:** Four current `test_first_corrections` tests pass; 14 save-concurrency handler checks and eight question-retention checks pass. These are fresh targeted regressions, not a rerun of the earlier 110-test suite or delayed real-browser experiment.
+
+The first diagnostic attempt treated the visible record as if it contained an internal `workflow_record` wrapper and stopped with KeyError. Corrected the harness to use the public visible record; the complete rerun passed all 54 diagnostic assertions. No product fault is inferred from that harness error. Both runs clean up their temporary service. Neutral bundles/logs remain protected local-only.
+
+## Proposed exact implementation
+
+### F04: one bounded dependency selection
+
+Affected parts: `server.py` workflow_subset, filtered_diagram and assigned snapshot read projection; focused test files. Use one collector for people referenced by contributions, exact person-ID matches in `continues`, handover recipients, contribution tools and material links. Free prose in `continues`, checks or approvals stays prose; do not guess a person from a name or role. Keep existing external-workflow redaction and all current permission gates. Do not infer new recipients or grant downloads.
+
+New assignment snapshots and current downloads use the same collector. Existing stored snapshots and source revision are never rewritten, migrated or refreshed from newer source values. Read-filter source-supplied snapshot material only, removing unneeded nested `accounts` entries and any instruction setup from new recipient output. Preserve a respondent's own saved or typed account entries as their separate private answers; do not strip editable return data. Older copied or already-seeded respondent data cannot be recalled by this correction. Referenced tool descriptions retain the existing permitted fields; no new account permission system or output layout. Do not include unrelated people/tools/materials/workflows, business answers, improvements or private setup. If a dependency is missing from an older snapshot, show an unresolved reference rather than silently fetching a newer value. Keep every raw historical object in its original private record.
+
+Acceptance: separate handover-only, continuation-only, contribution-only, unused and unresolved markers; exact source names; all four formats and their matching written copies. Compare initial/new snapshots, old snapshot reads and current exports separately. Test nested account/setup markers in visible and downloaded content, external-workflow redaction, denied/revoked downloads and source/recipient restrictions. No narrower output may broaden access. Compare same-source-version output; inspect representative rendered output after implementation.
+
+### F05: truthful status without rewriting older answers
+
+Affected parts: `model.py`, ordinary/shared question UI, ordinary save and shared-save validation entry points. A new `answered` text value must contain non-whitespace text; multi/select must contain an allowed selection. Whitespace and every special-state explanation are preserved literally. Do not prefill permission, alter consent choices or change accepted question/template wording.
+
+For an existing blank mismatch, show the near-question review warning on load and in completion feedback. Keep its stored state/value unchanged. Permit unrelated saves only when that mismatch exactly matches the server's own saved baseline for that same record/response. Never trust a caller-supplied baseline. Once deliberately corrected, future saves cannot introduce a new blank `answered` value. Do not silently normalise imports, snapshots or earlier versions. Imported new records get no invented historic exemption. Blank saved values must not count as supplied answers or silently feed derived instruction text.
+
+Acceptance: blank/whitespace/empty multi/select; six states and explanations; typing, clearing, status change, navigation, save/reopen; the known service-area-shaped mismatch in a neutral fixture; unrelated saves with unchanged mismatch; correction then attempted reintroduction; managed/owner/staff/shared paths and server bypass attempts. Actual Brad data is not a fixture.
+
+### F10 and F11: located errors and safe recovery
+
+Affected parts: the shared `model.py` validation helpers, `server.py` response handling, `collaboration.py` field-save validation, ordinary/shared browser error presentation and affected controls. The current validator runs before obtaining a trusted ordinary-save baseline in several paths. Reorder only as needed to provide the server's own same-record baseline, retaining authentication, revision/conflict, permission, field lock, deduplication and transactional checks. Do not weaken unrelated validators.
+
+Keep the existing `error` string for compatibility. Add a small `issues` list for the scoped errors, with a stable code, role-visible field location and plain message. Resolve repeated items by stable IDs, not array positions. Example shape: `{error, issues:[{code:"invalid_reference", path:["workflows","workflow-main","connections","connection-next","to"], message}]}`. This is a proposal, not a published API standard. Do not echo private unassigned values or render supplied labels as HTML. Existing callers still receive their global fallback.
+
+Show a short linked error summary and a message beside each affected question/control. Open the necessary permitted section or details panel; focus the first invalid control after Save, without stealing focus while typing. Provide a deliberate route to an inactive question's retained answer without making it a permitted output source. Preserve every draft field, selection, cursor where relevant and the confirmed revision on rejected/offline/conflicting/late saves. Never imply the failed draft was saved.
+
+F10: point to the parent workflow and incompatible child connection/improvement task. Retain the exact old selection visibly until deliberate reselection or clearing where already allowed. Cover parent/source/destination/required-task references and end/unknown destination conflicts. No automatic choice, link deletion or guessed task equivalence.
+
+F11: use 12,000 Unicode code points consistently with Python's current validator. A plain JavaScript string length counts some characters twice, so use a matching count. Test macrons, multiline, supplementary characters and combining sequences without normalising text. Show the limit/count when near or over it and an immediate over-limit message. Keep over-limit text fully editable, selectable and copyable. Do not impose a truncating input maximum. Support ordinary answers and repeated text fields using the existing default 12,000 limit; shorter identity/URL/setup-specific limits remain distinct and unchanged.
+
+If an oversized value exists in an older stored record, show it in full with a review warning. An unrelated save may retain that exact existing value only against the server's trusted same-record baseline; new/changed oversized text must be corrected. No rewrite or shortened migration. Invalid imports are rejected with located errors, preserving the source file. Aggregate scoped errors where practical so multiple bad fields do not disappear behind the first error.
+
+Acceptance: connection/improvement cases above; managed and assigned-owner editable workflows plus shared field saves; 11,999/12,000/12,001 code points, empty/long/multiline repeated rows, two simultaneous bad fields, historical oversized fixture, keyboard route/focus, 320/390 px and desktop errors, offline/rejected/conflicting/late/repeated submission and full-text copying. Browser copy may be unverified if the tool cannot read a native clipboard; record that limit rather than inventing success. Run affected regressions, including F01/F02/F03, question retention, roles/permissions, shared operations, imports/history and exact instruction wording. Use existing bundled tools; no new framework/dependency.
+
+## Preservation, exclusions and gates
+
+No application source, accepted wording, real record, existing tab/service, earlier answer version, recovery file or installed copy was changed in S243. Tests create fresh neutral records only. No actual account, client use, wider access, dependency, configuration, merge/publication, agent, skill build, schedule or monitoring. The account marker is synthetic; no real account data was read.
+
+F06/F07/F08/F12 remain the later draft/feedback/accessibility group; F09/F13/F14 require separate representative designs and decisions. S239 human retry and wider walkthrough remain deferred and incomplete. Old reader/phone/accessibility evidence stays at its original level. No new browser rendering, PDF/PNG visual QA, participant, screen-reader, physical-phone, live-account or private-recovery certification in this scope-preparation session.
+
+Approval permits only this local correction group and its tests/guidance/records. Preserve a before snapshot/identity, work in source-only bounded revisions, test neutrally and present results before any later gate. Original open work must never be reloaded/restarted blindly. Do not interpret approval as accepting the finished result or master standard.
+
+## Reuse and saving
+
+Extend existing CE-136-03's checklist with nested dependency markers and unchanged historic invalid values beside unrelated edits. Benefit: catches accidental data expansion and validation that strands old work; unmeasured. Maintenance: a few cross-path fixtures when schema, output or save handlers change. Existing tests/checklist are sufficient; no skill build.
+
+Eligible neutral review, diagnostic code/results and current handovers may be saved under D-SAVE-130-3f82. Raw ZIPs/logs, local snapshots/helpers/restores, source/runtime/private recovery, full mixed historical shared records and unrelated/private/client/website/licensed/uncertain-rights material stay local. Shared additions are replayed on the verified safe S242 remote base. One owned lock, isolated index/worktree, explicit paths and finite content plus receipt sequence. See INCLUSION.json, SAVE_RECEIPT.md and REMOTE_VERIFICATION.json for actual coverage. A scoped save is not full backup.

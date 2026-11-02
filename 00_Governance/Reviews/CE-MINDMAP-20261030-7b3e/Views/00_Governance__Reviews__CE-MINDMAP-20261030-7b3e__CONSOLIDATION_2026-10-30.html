@@ -1,0 +1,88 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Consolidation 2026-10-30</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/CONSOLIDATION_2026-10-30.md</code>, found in the main folder.</p>
+<h1 id="session-reports-added-to-the-mind-map-30-october-2026">Session reports added to the mind map, 30 October 2026</h1>
+<p>In plain words: five Codex reports were read and their new items added to the mind map. This note lists the open questions and every file not yet on GitHub, for the Save and Join Up step.</p>
+<p>Status: Review. Made by Claude. Approves nothing, saves nothing.</p>
+<p>Reports read (all in <code>Session_Reports/</code>):</p>
+<ul>
+<li>R1 <code>2026-10-30_brand-guide-history-backup-and-claude-handover.md</code></li>
+<li>R2 <code>2026-10-30_form-platforms-review-and-claude-prompt.md</code></li>
+<li>R3 <code>2026-10-30_manual-work-photo-series-v2-b2a9.md</code></li>
+<li>R4 <code>2026-10-30_photo-style-and-manual-work-b2a9.md</code></li>
+<li>R5 <code>2026-10-30_photo-treatments.md</code></li>
+</ul>
+<p>Mind map before this change is kept at <code>index_v1_before-session-reports.html</code>.</p>
+<h2 id="what-changed-on-the-mind-map">What changed on the mind map</h2>
+<ul>
+<li>16 items added, each marked "Added from session report". New state: Historical.</li>
+<li>Two existing items changed state, old words kept with "Was: Not started": picture prompts rework (now Done), make the website pictures (now Waiting for Brad). Codex did both.</li>
+<li>Roadmap: one new step for Brad (look at the 12 photos and the treatments); notes on the two picture steps saying Codex already did them.</li>
+</ul>
+<h2 id="questions-for-brad-never-answered-in-the-reports">Questions for Brad (never answered in the reports)</h2>
+<ol type="1">
+<li>Save lock: two reports (R3, R4) quote the lock as owned by <code>codex/session-sweep-brand-history-20261030</code>, made 2026-10-29 22:56 UTC (11.56 am 30 October NZ). R1 says its save failed and it left the lock on purpose. Brad runs <code>cat .git/clarity-engine-save.lock</code> to confirm, then decides whether to clear it. Recommended: clear it, because its owner session is finished and its save failed.</li>
+<li>The 12 photos (R3): keep all, or which numbers to change? Open points: darker sky in 03, grey board in 10.</li>
+<li>Photos on the site (R3, R5): natural colour, a treatment (which style and colour pair), or the palette step 3 recolour? Full gold ramp, or ink and Tide only?</li>
+<li>Form pack scope (R2): Codex suggested a four-part pack (Brad's guide, client setup plan, short client sheet, setup record). Claude's outputs plan has four different outputs (setup plan, training plan, workflow steps, personal focus). Which is the scope? Recommended: keep Claude's outputs plan as the base and fold in "Brad's own delivery guide" if Brad wants it.</li>
+<li>Not known (R1): was the single brand specification and logo list ever finished and checked by Codex? Recorded as not known.</li>
+<li>Not known (R2): did Brad give Codex's form prompt to Claude?</li>
+</ol>
+<h2 id="things-that-contradict-each-other">Things that contradict each other</h2>
+<ul>
+<li>The mind map said the picture prompts rework was not started. Codex reworked the prompts (12, not 13) and made the pictures (R3, R4). The old rework prompt <code>00_Governance/Sessions/Prompts/2026-10-30-IMAGE-PROMPTS_REWORK.md</code> still asks for charcoal clothes and a mustard notebook, which Brad has since stopped. Do not run it as it is.</li>
+<li>The photo treatments use gold and extra colours (R5). The current brand keeps gold for buttons. Treated as a test only, not a brand change.</li>
+<li>"Connect the form to the guides" sounded broader than what was built: only the reply style reaches the guides (R2).</li>
+<li>The 28 October PDF and handover call v1.0 current (R1). It was retired on 29 October. Kept as history.</li>
+<li>On 28 October the old kit code could still recreate rejected logo names (R1). Not known whether that was later fixed.</li>
+<li>Some older receipts say the v1.0 PDF is local only. It was backed up to Drive later on 28 October (R1).</li>
+<li>R2's "151 tests passed" belongs to its own earlier run. The mind map's "166 tests pass" is a later run on the Mac and Windows branch. Both can be true.</li>
+</ul>
+<h2 id="files-not-on-github-and-files-held-back">Files not on GitHub, and files held back</h2>
+<p>For the Save and Join Up step. "Unsaved" means it should be saved once the lock is settled. "Held" means the report kept it out on purpose.</p>
+<p>From R1 (brand guide, history, backup). Its save failed before commit.</p>
+<ul>
+<li>Unsaved: the R1 report, in <code>Session_Reports/</code>.</li>
+<li>Unsaved: <code>Approved_Library/Web_and_Print_Style_Guide_v1.0/Clarity_Engine_Web_and_Print_Style_Guide_v1.0.pdf</code>. Historical PDF. The save failed only because a text check was run on it; check it by fingerprint instead.</li>
+<li>Its isolated worktree with both files staged: <code>/private/var/folders/f7/hd173fmx59x8xtmsc_pjnxqw0000gp/T/ce-session-sweep-brand-oh_ka1tu/worktree</code>.</li>
+<li>Held: newer edits to <code>01_Brand_System/CURRENT_DESIGN_GUIDE.md</code>, <code>01_Brand_System/DESIGN_GUIDE_HISTORY.md</code>, <code>11_Training_and_Adoption/User_Guide/design-guide.md</code>. Not R1's work.</li>
+<li>Held: two duplicate copies of the PDF, in <code>01_Brand_System/Review/CE-WEBPRINT-PDF-20261028-7c41/output/pdf/</code> and <code>01_Brand_System/Brand_Kit_v3/</code>. Save one copy only.</li>
+<li>Held: <code>00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/Clarity_Engine_Brand_Recovery_2026-10-28_c62a.zip</code>. Already in Drive; mixed third-party files.</li>
+<li>Held: <code>00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/local-evidence/</code> and <code>01_Brand_System/Review/CE-WEBPRINT-PDF-20261028-7c41/tmp/pdfs/</code>. Proof and preview duplicates.</li>
+</ul>
+<p>From R2 (form, platform guides, Claude prompt).</p>
+<ul>
+<li>Saved: the R2 report, on branch <code>codex/session-sweep-form-platforms-20261030-e2c7</code>, content commit <code>a784c2e4</code>. Its final receipt commit is recorded only in that chat, not in the report. Whether its lock was released is not written down; the later reports suggest it was.</li>
+</ul>
+<p>From R3 (manual-work photo series v2). Stopped by the other session's lock.</p>
+<ul>
+<li>Unsaved: the R3 report, in <code>Session_Reports/</code>.</li>
+<li>Already saved earlier: the 12 photos and records, draft pull request 182.</li>
+<li>Held (rights not checked): <code>01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET_WITH_OLD.png</code>; <code>made/v2/_references/business-work-old.webp</code>; <code>made/v2/_references/team-learning-old.webp</code>; <code>made/v2/_treatment_test/business-work-old.png</code>; <code>made/v2/_treatment_test/comparison.jpg</code>; <code>made/v2/_treatment_test/team-learning-old.png</code>.</li>
+<li>Held: original generated images in <code>/Users/admin/.codex/generated_images/01a18988-714d-7c93-b8f6-b97b539e1066/</code>. Outside the project.</li>
+<li>Held: temporary helper scripts and save/restore copies. Not deliverables.</li>
+<li>Waiting: shared-record additions in <code>01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/_records/SHARED_UPDATES_PENDING.md</code>.</li>
+</ul>
+<p>From R4 (photo style and manual work). Stopped by the other session's lock.</p>
+<ul>
+<li>Unsaved: the R4 report, in <code>Session_Reports/</code>.</li>
+<li>Already saved earlier: photo test (commit <code>8bb73714</code>) and daylight handover (commit <code>6688270c</code>, draft pull request 181).</li>
+<li>Held: reference images, temporary extracts and original generated images. Rights and backup not established.</li>
+<li>Held: later changes by other sessions in the daylight pack. Not R4's work.</li>
+<li>Waiting: shared-record additions in <code>01_Brand_System/Review/CE-PHOTOSTYLE-20261030-f6c1/SHARED_UPDATES_PENDING.md</code>.</li>
+</ul>
+<p>From R5 (photo treatments). Stopped by the form sweep's lock.</p>
+<ul>
+<li>Unsaved: the R5 report, in <code>Session_Reports/</code>.</li>
+<li>Unsaved, mixed with other sessions' work: <code>00_Governance/PROJECT_MANIFEST.md</code>, <code>00_Governance/NEXT_SESSION.md</code>, <code>00_Governance/NEXT_SESSION_MANIFEST.md</code>, <code>FIND_IT.md</code>. Its own additions are already saved in <code>01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/SHARED_ADDITIONS.json</code>.</li>
+<li>Unsaved working evidence in <code>01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/</code>: <code>COPY_LIST.json</code>, <code>SHARED_BASELINES.json</code>, <code>LOCAL_SAVE_STATE.json</code>, <code>PR_BODY.txt</code>, <code>FINAL_LOCAL_VERIFICATION.json</code>.</li>
+<li>Already saved earlier: nine treatment images and records, draft pull request 183.</li>
+<li>Outside the project: save copy <code>/Users/admin/Developer/clarity-photo-treatments-save-20261030-f7d2</code> and restore check <code>/Users/admin/Developer/clarity-photo-treatments-restore-20261030-f7d2</code>.</li>
+</ul>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Read the reports' items, decisions, questions, contradictions, not-sure and save parts in full. Did not open the photos or rerun any test.</li>
+<li>Did not read <code>.git</code> (permission rule), so the lock owner comes from the reports, not a direct check.</li>
+<li>Did not check GitHub for the pull requests or branches.</li>
+</ul>
+</main></body></html>

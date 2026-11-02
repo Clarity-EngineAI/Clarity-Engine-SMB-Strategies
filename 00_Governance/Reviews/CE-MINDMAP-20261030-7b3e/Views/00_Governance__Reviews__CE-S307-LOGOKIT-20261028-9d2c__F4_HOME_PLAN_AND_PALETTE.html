@@ -1,0 +1,67 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>F4 Home Plan And Palette</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_PLAN_AND_PALETTE.md</code>, found in the main folder.</p>
+<h1 id="home-page-plan-palette-check-and-what-still-holds">Home page plan, palette check and what still holds</h1>
+<p>Status: Review. Written 29 October 2026 (S335) by Claude for Brad, from <code>00_Governance/Sessions/Prompts/2026-10-29-335-9d2c_HOME_AND_PALETTE.md</code>. Nothing built. Brad confirms before any build.</p>
+<p>In plain words: most of the work still holds. The website's colours sit in one settings line, so the fix is small. The palette looks clinical because every pale colour is the same cool blue-green and the rules keep the strong colours hidden.</p>
+<h2 id="1-home-page-plan-words-only-no-styling">1. Home page plan (words only, no styling)</h2>
+<p><strong>First screen</strong></p>
+<ul>
+<li>Heading (yours): "AI setup and training for your business."</li>
+<li>One line that carries the order, no numbers: "We check how AI is used now, set it up safely, train your team, then build it into your everyday work."</li>
+<li>Your people picture beside the words, whole people showing, not cut off at the bottom.</li>
+<li>Main button: "See how it works" (goes to screen two). Second: "Get a free guide".</li>
+<li>No meeting ask in this screen, except the small "Let's talk" in the menu.</li>
+</ul>
+<p><strong>Second screen: how it works</strong></p>
+<ul>
+<li>The four chapters, short, in your order, no numbers: See where you are. Make it safe and steady. Train your people. Then, put it to work.</li>
+<li>Each with one line from the approved wording and what you walk away with (Setup Workbook, AI Configuration Pack, Quick Guide, then the agreed tasks).</li>
+</ul>
+<p><strong>Third screen onward</strong></p>
+<ul>
+<li>Each chapter in full, from <code>F4_HOME_CHAPTERS_WORDING.md</code>, with your existing pictures where they fit.</li>
+<li>Put it to work shows the task examples (customer replies, meeting notes, checklists).</li>
+<li>The ask comes last: "Book a 15-minute intro", free guide as second choice.</li>
+</ul>
+<h2 id="2-why-the-palette-looks-unappealing-checked">2. Why the palette looks unappealing (checked)</h2>
+<ul>
+<li><strong>The pale colours are all one family.</strong> Page (Chalk), panels (Mist), lines (Rule) and highlights (Foam) are all cool blue-green with almost no colour in them. Together they read like a hospital or a bank.</li>
+<li><strong>The old look had three different colours; the restyle merged them.</strong> The old site had a warm cream page plus yellow, periwinkle blue and pink. In today's <code>style.css</code> line 7, "blue" and "coral" both point to the same pale mint (Foam), so every place that used to have colour got the same tint.</li>
+<li><strong>The strong colours are rationed.</strong> The kit allows 78 percent near-white and one gold moment per screen. Tide, the one rich teal, is used 8 times in the website's styles. Foam, the pale mint, is used 21 times.</li>
+<li>So the colours are not the main fault. The pale tints and the rules on amounts are.</li>
+</ul>
+<p><strong>One recommended fix:</strong> keep the strong kit colours and drop the pale tints on the website.</p>
+<ul>
+<li>White page instead of blue-white Chalk.</li>
+<li>Remove Mist and Foam panels.</li>
+<li>Tide used as whole sections, not small touches.</li>
+<li>Tidal ink for the first screen and one dark section.</li>
+<li>Gold for buttons and small highlights only, never big areas.</li>
+<li>Trade-off: it stays a cool brand (teal, ink, gold). It will not be as warm as the old cream look. If a one-screen picture still feels cold, the next option is the kit's Direction C (bush green and butter cream), which is warmer but means redoing more of the kit.</li>
+</ul>
+<h2 id="3-what-still-holds-whatever-the-palette-checked">3. What still holds whatever the palette (checked)</h2>
+<ul>
+<li><strong>Logo:</strong> master files use only black (63 fills) and white (63 fills). Holds.</li>
+<li><strong>Icons:</strong> all 24 are drawn in "current colour", so they take any colour. Holds.</li>
+<li><strong>Fonts:</strong> locked (D-FONTS-LOCKED-304-9d2c). Holds.</li>
+<li><strong>Journey, service order, chapter wording, form questions, template layouts:</strong> words and structure. Hold.</li>
+<li><strong>Website pages, blog, tap sizes and audit fixes 1 to 8:</strong> hold. No colour values in any of the 22 pages or the SVGs.</li>
+</ul>
+<h2 id="4-what-a-palette-change-touches-checked">4. What a palette change touches (checked)</h2>
+<ul>
+<li><strong>Website:</strong> 11 colour values in one settings line (<code>style.css</code> line 7), 2 in <code>services.css</code>, 7 in <code>experience.css</code>. Small.</li>
+<li><strong>Kit pages:</strong> 16 HTML pages hold colour values, plus the kit's shared <code>kit.css</code>. Medium.</li>
+<li><strong>Word and slides:</strong> setup plan (73 colour values), slides (15). Letter and cheat sheet: none found. Medium.</li>
+<li><strong>Pictures and videos:</strong> 10 social videos and 13 kit example pictures would be rebuilt by the existing scripts. Logo PNGs and icon PNGs are black or white, so they stay.</li>
+<li><strong>Discovery form:</strong> 2 files. <strong>TypeUI package:</strong> describes the colours in words (13 files from S332). Small.</li>
+</ul>
+<h2 id="5-the-smallest-way-out-one-step-at-a-time">5. The smallest way out, one step at a time</h2>
+<ol type="1">
+<li>Brad confirms the page plan above (words only).</li>
+<li>One screen as a picture: the new first screen in the recommended colours, beside today's. Brad looks.</li>
+<li>If yes, change the website's settings line and the two small files. Brad looks.</li>
+<li>Then kit pages, Word and slides, videos, form and TypeUI, one group at a time, each shown.</li>
+</ol>
+<p>Not checked: how the recommended colours actually look (needs step 2), Word and slide colours by eye, the PDFs on the website.</p>
+</main></body></html>

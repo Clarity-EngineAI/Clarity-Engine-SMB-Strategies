@@ -1,0 +1,7 @@
+# Immutable current-guide session snapshot
+
+28 October 2026. CE-DESIGN-CURRENT-20261028-b83e. Brad's current instruction designates the exact delivered nine-page PDF as the current project guide and requires preserved progression/rewind. Decision D-DESIGNCURRENT-20261028-b83e. Canonical current route 01_Brand_System/CURRENT_DESIGN_GUIDE.md; exact version Approved_Library/Web_and_Print_Style_Guide_v1.0; history 01_Brand_System/DESIGN_GUIDE_HISTORY.md. The previous guide routes remain historical sources, not current defaults. The accepted S251 five-page visual reference remains supporting evidence. Full S252 template/build approval is not inferred from selecting this PDF.
+
+Original files are preserved in place with hashes; current PDF is an exact copy, not a regeneration. Rewind means Brad selects an exact earlier source, its unchanged copy is versioned, and current pointers/history are updated; no destructive Git reset or automatic implementation rollback. Clean route files and practical guide updated. Pre-existing dirty manifest/pointer/index untouched; pending bounded entries are saved. PDF/visuals local-only; eligible new original text/routes/history/records saved separately under CE-130 with exact restore verification. No skill creation, installation, configuration, agents, monitor or publication.
+
+Single next main task remains S303 guided Mac form check and Brad decision. Model: gpt-6.1-sol, medium, for guided checks and bounded approval recording.

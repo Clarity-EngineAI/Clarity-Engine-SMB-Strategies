@@ -1,0 +1,31 @@
+# Clarity Engine | Claude v0.3 ending-row record
+
+CE-S268-CLAUDE-TICK-LAYOUT-20261025-b8e2. CE-GUIDE-261 v0.3 Review. 25 October 2026, Pacific/Auckland. Layout implementation COMPLETE; Brad review PENDING. No acceptance inferred.
+
+## Authority and sources
+
+Current user request explicitly resumes S267, reuses v0.2, moves all ten existing controls below corresponding work with Back to index left and labelled tick right, preserves Projects, prior files and limits, and asks for Mac review before live connection. D-TICKLAYOUT-267-a6d4 and [saved requirement](../2026-10-25-a6d4-review-handover/TICK_LAYOUT_REQUIREMENT.md) supply the existing bounded authority. D-GUIDEBUILD-261-b6d2, D-GUIDECONTINUE-265-d9c7 and D-FORMINSTRUCTIONS-266-c2e8 retain their original scope. No new build/brief approval requested. S263/S264 menu direction settled; exact combined wording/trial remains Review.
+
+Starting sources are [Mac v0.2](../2026-10-25-c2e8-provider-captures/example/Claude_Setup_Mac_v0.2_Review.html), its Windows sibling, adjacent pack/screens and [full form mapping](../2026-10-25-c2e8-provider-captures/FORM_TO_GUIDE_v0.2_Review.md), [instruction sources/limits](../2026-10-25-c2e8-provider-captures/INSTRUCTION_SOURCE_AND_LIMITS.md) and [screen provenance map](../2026-10-25-c2e8-provider-captures/STEP_SCREEN_MAP.md). They are preserved in place; no second map or discovery interview is created. Initial broad startup reads were truncated; operative continuation, requirement, source/limit/mapping and current headers/routes were reread in bounded sections. No historical audit claimed.
+
+## Changes
+
+Both separately versioned HTML editions move the nine Done labels and Projects Tried it label from headings to the last row of their own sections, after all written work/checks/copy/screen help. Return link precedes the native labelled input in document and keyboard order. Flexible rows can wrap; labels retain readable text, non-shrinking input and existing 44-pixel minimum height. Print CSS keeps the row together and restores its Back to index link. The edition label now reads 0.3.
+
+Existing IDs, data revisions, applicability, unchecked defaults, nine-numbered-step calculation (eight included, Connections not included), separate Projects, all 22 sections, 21 copy controls and exact text, thirteen library purposes/eight shortcuts, captions/alt text, full instructions and prepared pack remain unchanged. Script differs only in edition namespace e03-s268. Content revisions remain s266-v2 because work is unchanged. A fresh namespace deliberately starts completion blank; no prior record is migrated or removed.
+
+One necessary screenshot-packaging correction: inherited meta policy permits data images only but referenced relative PNGs. v0.3 embeds the byte-identical existing crops as data images while keeping that policy and connect-src none. Adjacent PNGs/larger-image links remain. No remote request, policy expansion, recapture or browser-opening workaround. Larger HTML size is the maintenance trade-off. Static checks prove bytes/policy alignment, not successful rendering.
+
+## Checks and limits
+
+PASS: source/example inventory (30 files) unchanged; both new editions have ten ending rows/controls, no heading duplicates, associated native labels, link-before-input order, unique/preserved IDs, exact work markup after removing layout changes, 21 copy blocks, matching companions, preserved image bytes (12 Mac/five Windows placements), links and syntax. Account and Project remain 1,335/563 characters. Static CSS inspection confirms wrap/focus/input/print rules, not rendered success. A logic-only Node VM smoke check passed 32 assertions for every control event, progress/exclusion, separate Projects, reload, revision guard, old-edition isolation, corrupt/blocked storage and Mac/Windows isolation. This is not a browser or clipboard test. Checker assumptions were corrected for the extra folder-tree pre block and URL-encoded link paths before passing; guide files were unchanged by those checker corrections.
+
+NOT RUN: real keyboard/Space/Tab and pointer activation, browser persistence/clipboard, desktop/narrow/enlarged text layout, rendered/physical print, native reader and participant trial. open_in_codex returned queued for exact Mac v0.3; display unconfirmed. Earlier local-file automation restriction respected without retry, server, alternate browser or workaround. No old S261/v0.1 result is counted as v0.3 proof. No new render or provider action was attempted. Windows images remain labelled official-help crops, not native Windows/Max proof. Existing screenshot originals/provenance remain untouched, with no new fresh-original capture claim.
+
+Main form remains source of combined account, per-Project and any agreed additional skill requirements. Receipt, per-use permission, preparation/testing and acceptance remain distinct. 8,000/5,000 are Brad's ceilings, not verified Claude capacities; lower confirmed limit wins and unknown holds client delivery. No raw sample analysis, live validator/schema/runtime/form connection, account edit, send/upload/folder grant/connector/task/Project creation, client action, skill, agent or schedule.
+
+## Next gate and saving
+
+Brad reviews Mac layout/wording/screenshots, names corrections, then assistant resolves them and relevant checks before the existing live-connection gate. Review does not approve account settings, skills, client issue, publication or master standard. All earlier limits remain recorded. Existing CE-136 source-to-action checklist gets one material refinement about checking image policy against source paths; no new skill is needed.
+
+D-SAVE-130-3f82: owned exclusive lock and reused clean isolated prior S267 checkout on a new named codex branch. Only original neutral records/checks/handovers and bounded shared additions are eligible. Full local mixed histories, HTML/pack/screens, source derivatives, private evidence/helpers/exact paths, assets/fonts/logos/uncertain rights, runtime/form/website/client/unrelated work stay local. SAVE_RECEIPT.md and REMOTE_VERIFICATION.json own actual two-commit coverage, with one final receipt commit and no merge. Scoped text saving is not complete backup.

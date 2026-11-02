@@ -1,0 +1,53 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Outputs Plan</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md</code>, found in the save-and-join copy at /private/tmp/ce-save-join-20261030.</p>
+<h1 id="one-button-outputs-from-a-finished-form-plan">One-button outputs from a finished form: plan</h1>
+<p>CE-FORM-PLATFORMS-MACWIN. 30 October 2026, Pacific/Auckland. Status: REVIEW. A plan only. Nothing here is built, and approving it does not approve building.</p>
+<h2 id="in-plain-words">In plain words</h2>
+<p>When a client's form is finished, one button makes four documents for that client. Each document is one template. The template is filled from the client's answers and the one platform card that matches their AI service and plan. There is no separate guide for each service on each computer.</p>
+<h2 id="how-every-output-works">How every output works</h2>
+<ul>
+<li>It reads one client folder (named by a client code like CE-DEMO-01) and the one matching card. This is the same join the setup pack uses now (<code>pack.py</code>).</li>
+<li>It keeps the pack's safety rules: refuse if the card does not match, refuse if another client's name appears, save nothing on a refusal.</li>
+<li>A feature marked Not on this plan never gets steps. Not checked prints "Check before setting up".</li>
+<li>Mac or Windows steps print only for the computers the client picked. If nobody knows yet, both print.</li>
+<li>Every page carries the client code, card name, version and checked date.</li>
+<li>A document is a proposal. It does not give permission to change an account or start work.</li>
+</ul>
+<h2 id="1-setup-plan">1. Setup plan</h2>
+<p>What it holds: the account profile, then each setup item in a safe order. Protection first (training on chats, sharing, memory), then account instructions, projects, files, and last the desktop and phone apps. Each item says available, not on this plan, or check first, and who must agree. A change record at the end.</p>
+<p>Fed by: <code>platform.*</code> answers, <code>protection.*</code> answers, <code>consent.*</code> answers, <code>people.outside</code>; card features, plans and computers.</p>
+<p>Checks: the current pack tests still pass; protection items always come before files; every protection gap the client left blank is listed as "still to find out".</p>
+<p>Note: this is the current setup pack with a fixed order and the protection answers added. It replaces the pack rather than sitting beside it.</p>
+<h2 id="2-training-plan">2. Training plan</h2>
+<p>What it holds: short lessons in order. Each one is Do this, Check this, Expected result. Each uses one feature on the client's own plan and computer. Where the owner starts depends on their AI experience. Lessons use the reply style they chose. Features still Not checked become "after we check your plan".</p>
+<p>Fed by: <code>ai.personal</code>, <code>ai.tried</code>, <code>ai.help</code>, <code>reply.style</code>, <code>platform.devices</code>, <code>staff.support</code>; card features and computers.</p>
+<p>Checks: no lesson uses a feature that is not Available on the plan; every lesson has all three parts; no dates, prices or promises are invented; a beginner read-through, recorded as a read-through and not a trial.</p>
+<p>Gate: the project rules need the brand guide, teaching requirements and an accepted task and voice before polished training material. This output can be planned and tested, but not used with a client until those are in place.</p>
+<h2 id="3-workflow-sequences">3. Workflow sequences</h2>
+<p>What it holds: for each workflow the client recorded, the steps in order, who does each one, the tool, the checks and the handovers. Steps where AI could help are marked Proposed, with the card feature that would do it (only if Available on the plan). The diagram the form already makes goes with it.</p>
+<p>Fed by: <code>workflows</code> (tasks, contributions, handovers, checks, approval), <code>improvements</code>, <code>frustrations.*</code>, <code>work.*</code>; card features.</p>
+<p>Checks: the current report tests in <code>outputs.py</code> still pass; every AI suggestion stays Proposed; every gap is printed, never filled in.</p>
+<p>Note: <code>outputs.py</code> already makes the diagrams, gaps and recommended plan. This output reuses it and adds the plain step list and the card link.</p>
+<h2 id="4-focus-areas-for-each-person">4. Focus areas for each person</h2>
+<p>What it holds: one short page per person. Their role, the work they do, what frustrates them, where they start, two or three things to focus on, and their first lesson from the training plan.</p>
+<p>Fed by: <code>people</code> (name, role), <code>staff.*</code> answers, workflow contributions for that person; card features.</p>
+<p>Missing, needs Brad's decision before building:</p>
+<ul>
+<li>The form has no skill-level question for each person. Only the owner is asked about AI experience (<code>ai.personal</code>). Proposed new staff question: "How comfortable are you using AI?" with Never used it, Tried it a few times, Use it most weeks, I don't know yet.</li>
+<li>A person's skill level is personal information. Proposed: each page is seen only by the owner and that person, and people are never compared or ranked.</li>
+<li>How a staff member's own short form links to their entry in <code>people</code> was not checked.</li>
+</ul>
+<p>Checks: no level is ever guessed; I don't know yet prints "start at the beginning"; a page names one person only; the privacy rule holds in a test.</p>
+<h2 id="the-button">The button</h2>
+<p>The one button comes last. It runs the four outputs one after another, saves them in the client's folder, and lists any it held back and why. Each output must work on its own first.</p>
+<h2 id="recommended-build-order">Recommended build order</h2>
+<ol type="1">
+<li>Setup plan: the smallest step, as it extends the pack that already works.</li>
+<li>Workflow sequences: reuses <code>outputs.py</code>.</li>
+<li>Training plan: needs the teaching gate before client use.</li>
+<li>Focus areas: needs the new question and the privacy decision first.</li>
+<li>The button.</li>
+</ol>
+<p>Each step is its own session, with tests, then Brad's review.</p>
+</main></body></html>

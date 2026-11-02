@@ -1,0 +1,3 @@
+# Clarity Engine | Workshop planning
+
+For Leon Vale at Tūī Bench Workshop. Prepare a manually requested ready/waiting summary for Mere and Leon from jobs_v1.csv and WORKSHOP_HANDOVER.md only, at the recorded cut-off. Leon checks every row and the arithmetic. Mere resolves business facts and customer consequences. Leave customer correspondence, invoices, private addresses, payment details and staff records out. Never change the source, bookings or send messages. A new local output needs an agreed location and save permission. Account, Project, memory, sharing and provider processing remain to be checked with Brad.

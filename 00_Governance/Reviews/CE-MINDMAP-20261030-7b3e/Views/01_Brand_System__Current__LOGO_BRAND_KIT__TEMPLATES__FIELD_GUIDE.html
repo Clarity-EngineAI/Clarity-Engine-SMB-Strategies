@@ -1,0 +1,208 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Field Guide</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/FIELD_GUIDE.md</code>, found in the main folder.</p>
+<h1 id="word-template-fields">Word template fields</h1>
+<p>In plain words: each template has gaps written like {{this}}. Replace every gap with the words for that client before the file goes anywhere. Search the document for "{{" to make sure none are left.</p>
+<p>Examples use the invented business Harbour and Hill Electrical.</p>
+<h2 id="all-three-templates">All three templates</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What goes in</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>{{clarity.email}}</td>
+<td>Our public email</td>
+<td><a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a></td>
+</tr>
+<tr>
+<td>{{clarity.phone}}</td>
+<td>Our public mobile</td>
+<td>+64 22 854 9696</td>
+</tr>
+<tr>
+<td>{{clarity.website}}</td>
+<td>Our website address</td>
+<td>the address we publish</td>
+</tr>
+</tbody>
+</table>
+<h2 id="letter">Letter</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What goes in</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>{{date}}</td>
+<td>Today's date</td>
+<td>29 October 2026</td>
+</tr>
+<tr>
+<td>{{business.owner_name}}</td>
+<td>Full name of the person you are writing to</td>
+<td>Aroha Thompson</td>
+</tr>
+<tr>
+<td>{{business.owner_first_name}}</td>
+<td>Their first name, for the greeting</td>
+<td>Aroha</td>
+</tr>
+<tr>
+<td>{{business.name}}</td>
+<td>The business</td>
+<td>Harbour and Hill Electrical</td>
+</tr>
+<tr>
+<td>{{business.address}}</td>
+<td>Their postal address</td>
+<td>12 Example Street, Tauranga</td>
+</tr>
+<tr>
+<td>{{letter.subject}}</td>
+<td>One line saying what the letter is about</td>
+<td>Thank you for meeting on Tuesday</td>
+</tr>
+<tr>
+<td>{{letter.paragraph_1}} to {{letter.paragraph_3}}</td>
+<td>The body, one short paragraph each</td>
+<td>Two or three sentences each</td>
+</tr>
+<tr>
+<td>{{sender.name}}</td>
+<td>Who signs it</td>
+<td>Brad Friis</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cheat-sheet">Cheat sheet</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What goes in</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>{{tool.name}}</td>
+<td>The AI tool the sheet is for</td>
+<td>ChatGPT</td>
+</tr>
+<tr>
+<td>{{prompt.text}}</td>
+<td>The prompt to copy, ready to paste</td>
+<td>Write a reply to a customer asking about a late job. Under 100 words.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="setup-plan">Setup plan</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What goes in</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>{{plan.first_step}}</td>
+<td>The first step, on the cover band, in one line</td>
+<td>a 60 minute setup session with Aroha and the office team.</td>
+</tr>
+<tr>
+<td>{{business.name}}</td>
+<td>The business</td>
+<td>Harbour and Hill Electrical</td>
+</tr>
+<tr>
+<td>{{business.town}}</td>
+<td>Their town</td>
+<td>Tauranga</td>
+</tr>
+<tr>
+<td>{{plan.summary}}</td>
+<td>The "In short" box: what we found and what we will do, in two or three sentences</td>
+<td>Your team already uses AI for quotes and emails, on personal accounts. We will move that work to one business account.</td>
+</tr>
+<tr>
+<td>{{heard.heading}}</td>
+<td>A heading that sums up what we heard</td>
+<td>A busy office doing a lot of writing</td>
+</tr>
+<tr>
+<td>{{n1}}, {{n2}}, {{n3}}</td>
+<td>Three real figures from the discovery answers</td>
+<td>8, 3, 40</td>
+</tr>
+<tr>
+<td>{{n1.words}}, {{n2.words}}, {{n3.words}}</td>
+<td>What each figure counts</td>
+<td>people on the team, already try AI each week, quotes written a month</td>
+</tr>
+<tr>
+<td>{{heard.summary}}</td>
+<td>Two sentences on what takes the most time</td>
+<td>Quotes, job follow-ups and supplier emails take most of the office's writing time.</td>
+</tr>
+<tr>
+<td>{{tool1.name}} to {{tool4.name}}</td>
+<td>Each tool they already use</td>
+<td>Xero</td>
+</tr>
+<tr>
+<td>{{tool1.job}} to {{tool4.job}}</td>
+<td>What that tool does for them</td>
+<td>Invoices and payments</td>
+</tr>
+<tr>
+<td>{{tool1.change}} to {{tool4.change}}</td>
+<td>What changes in this plan</td>
+<td>None</td>
+</tr>
+<tr>
+<td>{{heard.check_this}}</td>
+<td>The one thing that needs their yes now</td>
+<td>Customer names and addresses have gone into personal AI accounts. We suggest stopping this now.</td>
+</tr>
+<tr>
+<td>{{setup.heading}}</td>
+<td>A heading for what we set up first</td>
+<td>One safe place for your AI</td>
+</tr>
+<tr>
+<td>{{setup.summary}}</td>
+<td>What we set up first, in two sentences</td>
+<td>We start with one business account for the team. We check its privacy settings together.</td>
+</tr>
+<tr>
+<td>{{first_job.title}}</td>
+<td>The first everyday job we teach</td>
+<td>Quotes, faster</td>
+</tr>
+<tr>
+<td>{{first_job.detail}}</td>
+<td>What the job is, in one sentence</td>
+<td>A tested way to turn job notes into a first draft quote.</td>
+</tr>
+<tr>
+<td>{{business.systems}}</td>
+<td>Their own systems that we do not change</td>
+<td>Xero or ServiceM8</td>
+</tr>
+</tbody>
+</table>
+<p>Only use figures that came from the client's own answers. If a figure is not known, leave that box out rather than guess.</p>
+<h2 id="the-contents-page">The contents page</h2>
+<p>The contents page is a Word contents field. After the plan is filled in, right-click the contents list, choose Update Field, then Update entire table, so the page numbers match.</p>
+</main></body></html>

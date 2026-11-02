@@ -1,0 +1,3 @@
+Use job numbers rather than customer names. Separate ready jobs from waiting jobs. Add the minutes for ready jobs only. Leon checks the result before it is used.
+
+Project: Workshop planning. User/checker: Leon Vale. Use jobs_v1.csv and WORKSHOP_HANDOVER.md at their stated cut-off. Show job IDs, status, ready minutes, waiting reason and earliest due date. Exclude customer correspondence and invoice details. Do not change bookings, send messages or alter the source table. Missing or conflicting input holds the affected statement. Mere resolves business facts.

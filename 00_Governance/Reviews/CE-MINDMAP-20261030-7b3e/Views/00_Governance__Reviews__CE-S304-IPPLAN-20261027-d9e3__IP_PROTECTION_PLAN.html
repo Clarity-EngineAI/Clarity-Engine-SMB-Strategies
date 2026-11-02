@@ -1,0 +1,120 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ip Protection Plan</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>00_Governance/Reviews/CE-S304-IPPLAN-20261027-d9e3/IP_PROTECTION_PLAN.md</code>, found in the save-and-join copy at /private/tmp/ce-save-join-20261030.</p>
+<h1 id="protecting-clarity-engines-intellectual-property-ce-s304-ipplan-20261027-d9e3">Protecting Clarity Engine's intellectual property (CE-S304-IPPLAN-20261027-d9e3)</h1>
+<p>27 October 2026. Status: REVIEW. Advice only. Nothing was changed, licensed or published.</p>
+<p><strong>This is not legal advice.</strong> It is a plain-English plan from an AI assistant. A New Zealand intellectual property lawyer must check the parts marked "Lawyer" before you rely on them.</p>
+<h2 id="the-short-answer">The short answer</h2>
+<ol type="1">
+<li>Your work is already protected by copyright. You do not have to register anything.</li>
+<li>The repo is private and has no licence file. That is a safe state for now.</li>
+<li>Three cheap additions close most of the gap: a copyright notice, an "all rights reserved" file, and client terms about your materials.</li>
+<li>The name "Clarity Engine" has not been checked for trade mark clashes. Do that before clients see it widely.</li>
+<li>The safest way to deliver the form is the one where the code never leaves your control. Today that is your Mac. If clients need it later, run it online yourself rather than giving them copies.</li>
+</ol>
+<h2 id="1-what-is-protected-automatically-nz-copyright">1. What is protected automatically (NZ copyright)</h2>
+<p>Under the Copyright Act 1994, copyright starts the moment something is written. No form, fee or registration. It covers:</p>
+<ul>
+<li>The form code (Python and JavaScript). Software counts as a written work.</li>
+<li>The question sets and wording (for example <code>full-questions.json</code>).</li>
+<li>Instruction templates, guides, PDFs, website text and layout.</li>
+<li>Your logo and drawings, as artwork.</li>
+</ul>
+<p>What copyright does <strong>not</strong> protect:</p>
+<ul>
+<li>Ideas, methods and approaches. Someone can copy your general way of doing discovery without copying your words.</li>
+<li>Short names and slogans.</li>
+<li>The look of a single plain question, such as "What is your business name?".</li>
+</ul>
+<p>Two things to settle (Lawyer):</p>
+<ul>
+<li><strong>Who owns it.</strong> Is the owner Brad personally, or a company? The GitHub owner is the organisation <code>Clarity-EngineAI</code>, but I found no record of which legal entity that is. Ownership must be clear before you licence or sell anything.</li>
+<li><strong>Work by others.</strong> In NZ, a person who makes something for you usually owns it unless a written agreement says otherwise. This matters for any contractor, designer or freelancer. It also matters for AI-written material: the rules on who owns AI output are unsettled. Keep a note that Brad directed and approved the work.</li>
+</ul>
+<p>Copyright in NZ lasts the author's life plus 50 years. For a business, the practical risk is copying, not expiry.</p>
+<h2 id="2-what-the-repo-already-does-checked-27-october-2026">2. What the repo already does (checked 27 October 2026)</h2>
+<ul>
+<li>It is private. Checked with GitHub: <code>visibility: PRIVATE</code>, owner <code>Clarity-EngineAI</code>, repo <code>Clarity-Engine-SMB-Strategies</code>.</li>
+<li>It has no licence file. I searched the tracked file list for LICENSE, LICENCE, NOTICE and COPYING outside the old recovery folder, and found none. The only licence text in the repo is a font licence inside <code>02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S196-OUTPUTFIX-20261016-d2f7/ClarityEngineRecovery/resources/fonts/LICENSE</code>. It belongs to the font, not to you.</li>
+<li>The website footer already says "© 2026 Clarity Engine" (<code>01_Brand_System/Website_Mockup_v3/index.html:20</code>). It also says provider names and logos belong to their owners.</li>
+<li>The form folder has no copyright notice in its own README or code that I could find. I searched it for "copyright" and "all rights". The only matches were font licences and a rights note (<code>Background/RENDERING_AND_RIGHTS.md</code>).</li>
+<li>That rights note says logos and fonts of unclear origin were kept out of the saved code, and that no client answers or credentials were saved. Good practice. It also says the saved code cannot be fully rebuilt without those excluded images.</li>
+<li><code>AGENTS.md</code> already says reusable material and client data are kept apart, and that secrets and client material are never committed.</li>
+</ul>
+<p>What "no licence file" means: nobody else has permission to use the code. All rights stay with you by default. A private repo plus no licence is the safest starting point. The risk is not the missing file. The risk is sharing a copy with someone without terms.</p>
+<p>Weak spots still open:</p>
+<ul>
+<li>Anyone with access to the private repo (including future helpers) can see everything. Keep the list of people with access short.</li>
+<li>GitHub copies and Mac backups also hold the code. Anything shared from them leaves your control.</li>
+<li>Not checked: who currently has access to the GitHub organisation, and whether any deployment or public page exists. Brad should look at the access list.</li>
+</ul>
+<h2 id="3-what-to-add-in-this-order-all-low-cost">3. What to add (in this order, all low cost)</h2>
+<ol type="1">
+<li><strong>Copyright notice.</strong> One line at the top of the main files and the README: "Copyright 2026 [owner name]. All rights reserved." The owner name depends on the ownership question above (Lawyer).</li>
+<li><strong>An "all rights reserved" licence file</strong> (<code>LICENSE</code> at the repo root). It says the material is private, may not be copied, shared or reused, and that nothing is licensed. A lawyer can write a short, proper version. Do not use an open-source licence (MIT, Apache and similar). They give everyone permission to copy.</li>
+<li><strong>Client terms that cover your materials.</strong> One clear page or clause in the engagement agreement (Lawyer). It should say:
+<ul>
+<li>Clarity Engine owns the form, questions, templates, guides and methods.</li>
+<li>The client gets a limited, personal right to use what they are given, for their own business only.</li>
+<li>No copying, sharing, reselling or training other tools on it.</li>
+<li>The client owns their own answers and business information. This is also what makes clients comfortable.</li>
+<li>What happens when the work ends (return or delete copies).</li>
+</ul></li>
+<li><strong>A confidentiality clause or short agreement</strong> for anyone who sees the code or the question sets before they are public, such as helpers, testers or contractors.</li>
+<li><strong>Marking on handed-over documents.</strong> A short footer on guides, PDFs and instruction templates: "Copyright Clarity Engine. For [client name] use only."</li>
+<li><strong>A keep list.</strong> A short record of who has what and when. It makes any later dispute much simpler.</li>
+</ol>
+<p>I have not added any of these. Each one needs your say-so, and items 2 and 3 need a lawyer.</p>
+<h2 id="4-the-clarity-engine-name-trade-marks">4. The Clarity Engine name (trade marks)</h2>
+<p>What I know and do not know:</p>
+<ul>
+<li>A trade mark protects a name or logo used to sell goods or services, so others cannot trade under a confusingly similar name. Copyright does not do this.</li>
+<li>In NZ you can register through the Intellectual Property Office of NZ (IPONZ). Registration is not compulsory. Without it you can still rely on how you have used the name (the law on passing off and misleading trading), but that is harder and slower to prove.</li>
+<li>I have <strong>not</strong> searched the IPONZ register or the wider market for similar names. "Clarity" and "Engine" are both common words, so a clash or a "too descriptive" objection is possible. Do not assume the name is clear.</li>
+</ul>
+<p>Questions for Brad and a trade mark lawyer (Lawyer):</p>
+<ol type="1">
+<li>Is "Clarity Engine" free to register for business consulting, training and software services?</li>
+<li>Is the name or the logo the more valuable thing to register? They can be registered separately.</li>
+<li>Which services should be covered (advice, training, software)?</li>
+<li>Will you work or sell outside NZ? Registration is country by country.</li>
+<li>Does the name clash with anyone, including businesses in Australia and the US?</li>
+<li>Who should own the mark: Brad or the company?</li>
+</ol>
+<p>Also: the AI company logos on the website belong to those companies. Keep the "no affiliation" line, and use their logos only as their brand rules allow.</p>
+<h2 id="5-how-each-delivery-route-exposes-the-code">5. How each delivery route exposes the code</h2>
+<ul>
+<li><strong>A. Brad's Mac only (safest).</strong> Only you can see the code. Clients see the questions and the outputs. Main risk: losing the Mac or a bad backup.</li>
+<li><strong>B. On the owner's own computer (highest exposure).</strong> The client holds a full working copy, including the question file, templates and code. Main risk: they copy, reuse or pass it on. Contract is the only protection.</li>
+<li><strong>C. Hosted online by you (middle).</strong> The code stays on your server. The pages and scripts the browser loads can be read, but the question logic and templates stay with you. Main risk: server security and client data.</li>
+</ul>
+<p>Notes on each:</p>
+<ul>
+<li><strong>A.</strong> Today the form runs only on the Mac. Nothing leaves. Clients can still see their finished outputs and the questions as they answer them. Anything you hand over (a PDF, a template) is a copy of that piece.</li>
+<li><strong>B.</strong> The form is plain Python and JavaScript, and the questions sit in a readable file (<code>full-questions.json</code>). Anyone with the folder can read, copy or change all of it. You cannot make that copy-proof. Hiding or scrambling the code is not a real defence. You would rely on a signed licence, a confidentiality clause and trust. Avoid this route unless a lawyer has written the terms.</li>
+<li><strong>C.</strong> The client only gets a link. The server code, the instruction templates and the saved answers stay on your side. This keeps the IP safest while letting clients use the form. But you become responsible for keeping client answers safe (NZ Privacy Act 2020), for logins, backups and breach handling. That needs its own security review before any client uses it. This plan has not assessed hosting.</li>
+</ul>
+<p><strong>Recommendation:</strong> keep the form on your Mac while it is being fixed. If clients need to use it later, choose route C and run it yourself. Do not ship copies to client computers (route B).</p>
+<h2 id="6-where-a-lawyer-is-needed">6. Where a lawyer is needed</h2>
+<ol type="1">
+<li>Who owns the IP, and what the right owner name is for the notice and licence.</li>
+<li>Written agreements with anyone who has contributed work.</li>
+<li>The "all rights reserved" licence wording and the client terms.</li>
+<li>A confidentiality agreement template.</li>
+<li>The trade mark search, whether to register, and which classes.</li>
+<li>Anything about AI-generated work and who owns it.</li>
+<li>Privacy Act duties if you host client answers online.</li>
+</ol>
+<p>Look for a NZ lawyer who works on IP and tech. A first meeting can be short if you bring this file. Ask for a fixed fee for items 3 and 4 together.</p>
+<h2 id="7-what-is-not-checked">7. What is not checked</h2>
+<ul>
+<li>Whether the copyright owner is a company or Brad personally.</li>
+<li>Who has access to the GitHub organisation.</li>
+<li>Any trade mark register or business-name search.</li>
+<li>Whether the AI company logos and the PDF fonts on the website can be used as they are.</li>
+<li>NZ law points are from general knowledge, not from a fresh read of the Act, and may have changed.</li>
+<li>Nothing here was tested on the form code. I did not open or touch the form folder.</li>
+</ul>
+<h2 id="recommended-next-step">Recommended next step</h2>
+<p>Book one short meeting with an NZ IP lawyer. Take this file. Ask for three things: confirm who owns the work, draft the "all rights reserved" file and client terms, and run a trade mark search for "Clarity Engine". Until then, keep the form on your Mac and share no copies of the code or question files.</p>
+</main></body></html>

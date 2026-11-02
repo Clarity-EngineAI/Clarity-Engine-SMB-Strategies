@@ -1,0 +1,29 @@
+# Clarity Engine | Operating-manual pair background
+
+CE-S288-MANUALPAIR-20261025-c4e9. Pair 0.2 Review; completed 26 October 2026, Pacific/Auckland. Authoring complete; exact-pair acceptance pending. D-PAIR-285-d6f2, D-MANUALREF-287-f2a8 and current direct execution brief authorise this separate sample version only. No full-guide rewrite, account action, publication or finished skill approval.
+
+## Inputs and preservation
+
+Complete saved S287 execution prompt, current project rules/headers/routes/CE-130/CE-136, S287 authority/format/context, S285 authority/context/method log, both complete v0.1 pages/companions/shared record/background/checks/scenarios, full S282 BACKGROUND_REVIEW and S283 review prompt read. Current local guide skill and relevant reader/method/quality/Claude/Mac references and canonical Skill Creator read. Initial broad history reads were truncated; required active sections and named sources were read in bounded follow-ups. Historical unrelated sections were not loaded. S283’s routed full-PDF audit is a preserved separate task, not executed recursively during sample authoring.
+
+Exact named external reference read as source, without scanning its surrounding folder or running remote scripts. Its header/style and representative task/copy/completion/footer markup guide this layout. Fingerprint unchanged. All 103 checked v0.1/Mac source/pack/reference files preserved byte-for-byte. Protected ORIGINALS/SOURCE_CHECKS contain actual local evidence; do not upload them. HTML remains the master. Complete canonical instructions are unchanged: six paragraphs, 1,335 Unicode characters/UTF-16 units/UTF-8 bytes, no trailing newline. Pair edition 0.2 is distinct from the unchanged instruction identity. Shared JSON retains all previous facts except pair ID/version. No new owner, permission, limit, save or behaviour result invented.
+
+## Presentation choices
+
+Self-contained CSS adapts the chosen dark header/opening, wordmark treatment, Inter Tight and JetBrains Mono local preference stacks, readable width/spacing, index/section numbering, thin rule-dot dividers, dark labelled copy blocks, pale blue result/help and footer. Existing permitted logo bytes retained; reference mark is not substituted. Custom fonts are not bundled/downloaded or proven loaded; Arial and system monospace are fallbacks. No Tailwind, remote fonts, new framework, installation or network resources. CSS is newly authored for this sample; source/asset rights remain excluded from routine remote saving. No organisation-wide brand standard is approved.
+
+One H1 and logical headings per file; focus/skip/index/return links, mobile wrapping and A4 print rules implemented in source. Small units have keep rules; long sections and complete companion may flow; no forced page count, generated page numbers or blanket whole-section keeps. Reference canonical paragraphs are separately retained with a six-paragraph end label. No automatic progress storage or copy-to-account feature. Copy text uses normal selection; print control requests the browser print dialogue. Actual native copy/keyboard/print function not tested. Companion is exact TXT, with no installation summary substituted.
+
+## Product evidence
+
+[Official Anthropic personalisation help](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features), rechecked 25 October 2026, supports the account-wide menu route and older label alternative. Only that small route is used. It does not establish this selected account’s capacity or saving method. New page separates documentation, retained screenshots and observed selected-account behaviour. Current actual route/capacity/save/reopen/reply remain unobserved. Written guidance cannot enforce tool restrictions. No reference agents, schedules, connectors, interviews or broader procedures were imported.
+
+## Checks and limits
+
+278 source checks PASS: full canonical TXT/HTML reconstruction, prepared shared-state consistency, links/anchors, version/identity, source preservation, permitted logo, no remote resources and primary text contrast calculations. See CHECKS.json for four independent layout entries. Source checks do not prove rendered design, usability, accessibility or print quality. Existing local-HTML viewing restriction prevents screen/keyboard/zoom/mobile checks. No alternate browser, server, headless renderer, tool bypass or PDF repair used. No normal export of any new layout exists: every-page print/page-break/continuation/link-annotation checks remain NOT RUN / UNFINISHED. Physical print, screen-reader, participant and live account checks also NOT RUN. Old S282/S283 findings remain unfinished in CARRY_FORWARD, not silently fixed by this pair.
+
+S285 METHOD_AND_SKILL_NOTES records exact user direction, author corrections and a smallest-method proposal. No skill files changed; no unrelated validator/test rerun warranted. Existing local skill v0.2 remains Review, unfinished under S278’s exact completed-approved-guide/reconciliation/retest condition. S276/S279 downstream trial and full rewrite/account/client/publication gates retained.
+
+## Delivery and saving
+
+Brad reviews the exact v0.2 pair via REVIEW.md. Routine CE-130 saving includes reviewed neutral original check/review/retention/carry-forward/method/handovers and bounded new shared additions only, using an owned lock, isolated branch/index, exact path review and finite content/receipt commits. All actual HTML/TXT/shared client record, source assets/uncertain rights, exact external locator/fingerprints, protected evidence/helpers, packs/PDF/client/private/raw/runtime/form/website/unrelated/full mixed histories stay local-only. Scoped saving is not complete backup; separate private recovery remains unresolved. SAVE_RECEIPT and REMOTE_VERIFICATION own the actual remote outcome.

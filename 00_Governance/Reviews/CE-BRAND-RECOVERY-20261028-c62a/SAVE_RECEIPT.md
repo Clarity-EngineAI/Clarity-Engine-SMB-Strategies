@@ -1,0 +1,9 @@
+# Brand recovery supporting-record save
+
+28 October 2026, CE-BRAND-RECOVERY-20261028-c62a. Content 893baced0c63af65121582faf846e88937108791 on codex/brand-recovery-20261028-c62a. Destination Clarity-EngineAI/Clarity-Engine-SMB-Strategies checked private. Draft PR https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/178 targets the previous current-guide record branch; no merge.
+
+Seventeen explicit neutral paths in INCLUSION.json saved using an isolated worktree/index. Exact remote commit checked; all 17 files fetched back from GitHub at that commit, read and compared byte-for-byte and by SHA-256. Current-pointer/history/library/practical pages are eligible neutral source; only bounded diffs are saved for full mixed-history context/scope/menu/register/saving files. Existing dirty main manifest/session-pointer/index, root README, form and website work are excluded and preserved. Prepared session additions are in SHARED_UPDATES_PENDING.md.
+
+The separate private Drive backup is COMPLETE and recovery-tested: archive SHA-256 5079fccb89ab73a3d64838abe4a6eb10c4f0192ca669f68921786113cd0f9c27; 156 source files restored and matched; current PDF has 9 pages; 21 images reopened. Folder and archive each Restricted to the owner. RECOVERY_RESULT.md gives the exact archive name/location and scope. The ZIP/PDF/images/fonts/website snapshot and restored/private UI evidence are excluded from GitHub. They are backed up in this exact Drive snapshot, not a complete project backup.
+
+Receipt plus REMOTE_VERIFICATION are the final record commit of this finite sequence; identifier reported in chat, not inserted into itself. No third receipt commit, merge, publication, installation, account/access change, skill/agent/schedule or website/logo implementation. The bounded consolidation proposal awaits review. Original source, guide PDF and all working website/quarantined-logo files unchanged.

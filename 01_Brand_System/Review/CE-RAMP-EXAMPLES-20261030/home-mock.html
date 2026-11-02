@@ -1,0 +1,29 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home first screen, two ways</title>
+<style>*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,sans-serif;background:#e9e9e9;color:#051C1F;padding:18px}h1{font-size:18px;margin:0 0 4px}.note{max-width:900px;font-size:13px;margin-bottom:14px}
+.row{display:flex;gap:18px;flex-wrap:wrap}.p{width:640px;background:#fff;border:1px solid #999}.cap{background:#444;color:#fff;font-size:11px;padding:4px 8px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 28px;font-size:12px}.logo{font-weight:800;letter-spacing:.02em}
+.hero{padding:26px 28px 22px}.hero h2{font-size:34px;line-height:1.1;margin:0 0 10px;max-width:520px}.hero p{margin:0 0 12px;max-width:480px;font-size:15px}
+.logos{display:flex;gap:10px;margin:8px 0 14px}.logos i{width:44px;height:44px;border-radius:50%;background:#fff;border:2px solid #051C1F;display:flex;align-items:center;justify-content:center;font:700 11px system-ui;font-style:normal}
+.btn{display:inline-block;background:#FCBB20;color:#051C1F;font-weight:700;padding:9px 16px;border-radius:4px;font-size:13px}
+canvas{display:block;width:100%;height:auto}.pad{padding:0 28px 26px}
+.A .hero{background:#fff}.B .hero{background:#FCBB20}.B .logos i{border-color:#051C1F}.B .btn{background:#051C1F;color:#fff}.B .nav{background:#FCBB20}
+.small{font-size:11px;color:#555;padding:6px 28px 10px}</style></head><body>
+<h1>Home first screen, two ways</h1>
+<p class="note">Same words and same photo, different colour rules. Left: today's kit (white page, ink text, gold only on the button, picture in ink and Tide). Right: a Kōwhai band behind the heading, ink text on gold, a bright Sky and sun picture, and the button turned ink so there is still one clear action. A layout mock only: system font, placeholder logos, grey boxes for logos. Nothing is approved. The right side breaks the rule "Kōwhai is for buttons only"; that is for Brad to decide.</p>
+<div class="row">
+<div class="p A"><div class="cap">A. Today's rules</div><div class="nav"><span class="logo">Clarity Engine</span><span>Services · Pricing · Free cheat sheets · About · Contact <span class="btn" style="margin-left:8px;padding:6px 10px">Let's talk</span></span></div>
+<div class="hero"><h2>AI setup and training for your business.</h2><p>Get AI set up safely around your business, and teach your team to use it well.</p><p><b>Which AI does your team use?</b></p><div class="logos"><i>GPT</i><i>Cl</i><i>Gem</i><i>Co</i><i>Gr</i></div></div>
+<div class="pad"><canvas id="ca" width="624" height="260"></canvas></div><div class="small">People lead. AI helps.</div></div>
+<div class="p B"><div class="cap">B. Lighter and brighter</div><div class="nav"><span class="logo">Clarity Engine</span><span>Services · Pricing · Free cheat sheets · About · Contact <span class="btn" style="margin-left:8px;padding:6px 10px">Let's talk</span></span></div>
+<div class="hero"><h2>AI setup and training for your business.</h2><p>Get AI set up safely around your business, and teach your team to use it well.</p><p><b>Which AI does your team use?</b></p><div class="logos"><i>GPT</i><i>Cl</i><i>Gem</i><i>Co</i><i>Gr</i></div></div>
+<div class="pad" style="padding-top:22px"><canvas id="cb" width="624" height="260"></canvas></div><div class="small">People lead. AI helps.</div></div>
+</div>
+<script>
+const hex=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));const lerp=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
+const ramp=st=>y=>{const t=Math.min(Math.max(y,0),1)*(st.length-1),i=Math.min(Math.floor(t),st.length-2);return lerp(st[i],st[i+1],t-i)};
+const im=new Image();im.onload=()=>{[['ca',['#051C1F','#005860'],1,1],['cb',['#1E4FA0','#4FB0F0','#FFD34D','#FFFFFF'],.75,0]].forEach(([id,st,gam,stretch])=>{
+ const c=document.getElementById(id),x=c.getContext('2d');const sw=im.width,sh=Math.round(sw*260/624);x.drawImage(im,0,Math.max(0,(im.height-sh)*.3),sw,sh,0,0,624,260);
+ const d=x.getImageData(0,0,624,260),p=d.data,r=ramp(st.map(hex));let ys=[];for(let i=0;i<p.length;i+=16)ys.push((.2126*p[i]+.7152*p[i+1]+.0722*p[i+2])/255);ys.sort((a,b)=>a-b);const lo=ys[Math.floor(ys.length*.02)],hi=ys[Math.floor(ys.length*.98)];
+ for(let i=0;i<p.length;i+=4){let y=(.2126*p[i]+.7152*p[i+1]+.0722*p[i+2])/255;if(stretch)y=(y-lo)/(hi-lo);y=Math.pow(Math.min(Math.max(y,0),1),gam);const o=r(y);p[i]=o[0];p[i+1]=o[1];p[i+2]=o[2]}x.putImageData(d,0,0)})};
+im.src='../../Website_v8_1_TypeUI_Working_Copy/assets/team-learning.webp';
+</script></body></html>

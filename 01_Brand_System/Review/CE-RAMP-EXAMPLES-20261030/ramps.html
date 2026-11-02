@@ -1,0 +1,28 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Colour ramp examples</title>
+<style>body{margin:0;font:14px/1.4 system-ui,sans-serif;background:#fff;color:#051C1F;padding:20px}h1{font-size:20px;margin:0 0 6px}p{max-width:820px;margin:4px 0 14px}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}figure{margin:0}canvas,img{width:100%;height:auto;display:block}figcaption{font-size:12px;margin-top:4px}
+.sw{display:flex;height:22px;margin:4px 0 14px;max-width:520px}.sw i{flex:1}</style></head><body>
+<h1>Colour ramp examples</h1>
+<p>The same three untreated photos, shown three ways. Left: natural. Middle: the full Kōwhai ramp (ink, Tide, Slate, gold, white). Right: ink and Tide only (a two-colour version I made for comparison; brightness is stretched so faces stay readable). Examples only: nothing here is approved or used on the site.</p>
+<div>Full ramp colours, dark to light:</div><div class="sw" id="s1"></div><div>Ink and Tide colours, dark to light:</div><div class="sw" id="s2"></div>
+<div class="g" id="out"></div>
+<script>
+const hex=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
+const FULL=['#051C1F','#051C1F','#005860','#445D60','#E5A700','#FCBB20','#FFFFFF'].map(hex);
+const DUO=['#051C1F','#005860'].map(hex);
+function ramp(st){return y=>{const t=Math.min(Math.max(y,0),1)*(st.length-1),i=Math.min(Math.floor(t),st.length-2),f=t-i;return st[i].map((a,c)=>a+(st[i+1][c]-a)*f)}}
+const fullR=ramp(FULL),duoR=ramp(DUO);
+const sw=(id,st)=>{document.getElementById(id).innerHTML=Array.from({length:12},(_,k)=>{const c=st(k/11).map(Math.round);return `<i style="background:rgb(${c})"></i>`}).join('')};sw('s1',fullR);sw('s2',duoR);
+const A='../../Website_v8_1_TypeUI_Working_Copy/assets/';
+const FILES=[['team-learning.webp','team-learning (untreated)'],['people-checking.webp','people-checking (untreated)'],['business-work.webp','business-work (untreated)']];
+const out=document.getElementById('out');
+FILES.forEach(([f,n])=>{const im=new Image();im.onload=()=>{
+ const w=Math.min(im.width,640),h=Math.round(im.height*w/im.width);
+ const mk=(fn,cap)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.drawImage(im,0,0,w,h);if(fn){const d=x.getImageData(0,0,w,h),p=d.data;for(let i=0;i<p.length;i+=4){const y=(.2126*p[i]+.7152*p[i+1]+.0722*p[i+2])/255;const o=fn(y);p[i]=o[0];p[i+1]=o[1];p[i+2]=o[2]}x.putImageData(d,0,0)}
+  const fg=document.createElement('figure');fg.appendChild(c);fg.insertAdjacentHTML('beforeend',`<figcaption>${cap}</figcaption>`);out.appendChild(fg)};
+ mk(null,n);mk(fullR,'Full Kōwhai ramp');
+ // ink and Tide: stretch brightness so the image uses the whole range
+ const c0=document.createElement('canvas');c0.width=w;c0.height=h;const x0=c0.getContext('2d');x0.drawImage(im,0,0,w,h);const p0=x0.getImageData(0,0,w,h).data;const ys=[];for(let i=0;i<p0.length;i+=16)ys.push((.2126*p0[i]+.7152*p0[i+1]+.0722*p0[i+2])/255);ys.sort((a,b)=>a-b);const lo=ys[Math.floor(ys.length*.02)],hi=ys[Math.floor(ys.length*.98)];
+ mk(y=>duoR((y-lo)/(hi-lo)),'Ink and Tide only');
+};im.src=A+f});
+</script></body></html>

@@ -1,0 +1,41 @@
+/* CE-S100-HERO: isolated composition on the preserved v7 homepage. */
+.home-v7 .hero-example-row{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:36px;align-items:start;margin-top:38px}
+.home-v7 .hero-example-row .v6-hero-copy{width:auto;max-width:none;padding:0}
+.home-v7 .hero-example-row .v6-hero-copy .button{margin-top:40px}
+.enquiry-story{margin:0;min-width:0;color:#1c1b1f;font-size:16px;line-height:1.4}
+.enquiry-story figcaption{display:flex;align-items:center;gap:10px;color:#dedbdf;font-size:14px;letter-spacing:.015em;margin:0 0 20px 12px}
+.story-dot{width:8px;height:8px;background:#ffd64e;border-radius:50%;flex-shrink:0}
+.story-panels{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1.12fr 1fr;gap:22px 18px;align-items:start}
+.story-panel{position:relative;border-radius:14px;padding:20px;background:#fff;min-width:0;box-shadow:0 12px 28px #0002}
+.panel-heading{display:flex;align-items:center;gap:9px;margin-bottom:20px}
+.home-v7 .panel-heading h2{font-family:'CE Instrument',Arial,sans-serif;font-size:16px;font-weight:500;line-height:1.25;margin:0;letter-spacing:-.02em}
+.step-badge{display:flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:50%;font-size:13px;flex-shrink:0;background:#ece9e3}
+.brief-panel{transform:rotate(-2deg);z-index:1}
+.brief-panel .step-badge{background:#bbcbf4}
+.document-symbol{margin-left:auto;border:1.5px solid #9a9794;border-radius:2px;width:15px;height:19px;flex-shrink:0;background:repeating-linear-gradient(to bottom,transparent 0 4px,#9a9794 4px 5px,transparent 5px 7px);background-size:8px 13px;background-position:center;background-repeat:no-repeat}
+.business-details{margin:0;font-size:14px;line-height:1.35}
+.business-details>div{display:grid;grid-template-columns:57px 1fr;gap:9px;padding:10px 0;border-top:1px solid #e9e6e0}
+.business-details dt{font-weight:500;color:#555057}
+.business-details dd{margin:0}
+.business-details>div:last-child dd{background:#fff0ac;padding:3px 6px;margin:-3px -6px;border-radius:4px}
+.enquiry-panel{margin-top:36px;background:#bbcbf4;transform:rotate(2deg);padding-bottom:25px}
+.enquiry-panel .step-badge{background:#ffffff80}
+.enquiry-panel blockquote{font-size:clamp(20px,1.65vw,25px);line-height:1.25;letter-spacing:-.025em;margin:0;border:0;padding:0;color:#1c1b1f}
+.message-tail{position:absolute;bottom:-11px;left:29px;width:23px;height:23px;background:#bbcbf4;clip-path:polygon(0 0,100% 0,0 100%)}
+.reply-panel{margin-left:20px;margin-top:-2px;z-index:2}
+.reply-panel .step-badge{background:#bfecc7}
+.reply-symbol{font-size:26px;margin-left:auto;color:#666267;line-height:1}
+.reply-panel p{font-size:16px;line-height:1.65;margin:0;color:#1c1b1f}
+.home-v7 .reply-panel mark{color:#1c1b1f;background:#fff0ac;border-radius:3px;padding:1px 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.reply-note{display:flex;gap:7px;align-items:baseline;border-top:1px solid #e9e6e0;margin-top:16px;padding-top:12px;color:#555057;font-size:12px;line-height:1.4}
+.reply-note>span{font-size:17px}
+.check-panel{background:#ffd64e;margin-top:28px;transform:rotate(2deg);z-index:3}
+.check-panel .step-badge{background:#1c1b1f;color:#ffd64e}
+.check-action{display:flex;align-items:center;gap:12px;padding:4px 0 20px}
+.check-mark{display:flex;align-items:center;justify-content:center;border:1.5px solid #1c1b1f;width:32px;height:32px;border-radius:50%;flex-shrink:0;font-size:21px}
+.check-action p{font-size:19px;line-height:1.3;margin:0;letter-spacing:-.02em}
+.check-footer{border-top:1px solid #1c1b1f40;padding-top:12px;font-size:14px}
+@media(min-width:1600px){.home-v7 .hero-example-row{gap:50px}.story-panel{padding:24px}.panel-heading{margin-bottom:22px}.home-v7 .panel-heading h2{font-size:18px}.business-details{font-size:16px}.business-details>div{grid-template-columns:64px 1fr}.reply-panel p{font-size:18px}.reply-note{font-size:14px}.check-action p{font-size:23px}.check-footer{font-size:16px}}
+@media(max-width:1199px){.home-v7 .hero-example-row{grid-template-columns:minmax(0,1fr);gap:36px}.home-v7 .hero-example-row .v6-hero-copy{max-width:580px}.enquiry-story{width:780px;max-width:100%;margin-left:auto}.story-panels{gap:24px}.home-v7 .panel-heading h2{font-size:18px}.reply-panel p{font-size:18px}.business-details{font-size:16px}.business-details>div{grid-template-columns:64px 1fr}.enquiry-panel blockquote{font-size:26px}.check-action p{font-size:22px}}
+@media(max-width:599px){.home-v7 .hero-example-row{margin-top:32px;gap:40px}.home-v7 .hero-example-row .v6-hero-copy .button{margin-top:28px}.enquiry-story figcaption{font-size:13px;line-height:1.5;margin-left:0;max-width:240px;align-items:baseline}.story-panels{display:flex;flex-direction:column;gap:20px;padding:0 3px 8px}.story-panel{padding:20px;width:100%;box-sizing:border-box;border-radius:13px}.brief-panel{width:94%;transform:rotate(-1deg)}.enquiry-panel{width:88%;margin:0 0 0 auto;transform:rotate(1deg)}.reply-panel{width:96%;margin:6px 0 0}.check-panel{width:92%;margin:0 0 0 auto;transform:rotate(1deg)}.home-v7 .panel-heading h2{font-size:16px}.panel-heading{margin-bottom:16px}.business-details{font-size:14px}.business-details>div{grid-template-columns:57px 1fr}.enquiry-panel blockquote{font-size:24px}.reply-panel p{font-size:16px;line-height:1.6}.check-action p{font-size:21px}.desktop-break{display:none}}
+@media(prefers-reduced-motion:reduce){.story-panel{scroll-behavior:auto}}
