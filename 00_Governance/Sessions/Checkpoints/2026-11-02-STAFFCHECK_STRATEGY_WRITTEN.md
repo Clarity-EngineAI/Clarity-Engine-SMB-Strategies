@@ -11,3 +11,5 @@ In plain words: the strategy for a 5-minute staff skills check is written and wa
 - Shared records (PROJECT_MANIFEST, NEXT_SESSION, NEXT_SESSION_MANIFEST, FIND_IT) held: the main checkout has another session's unsaved edits in them.
 - Next: Brad reviews the strategy, then the outputs plan with output 4 changed to use the check.
 - Approval gate: approving the strategy does not approve building the check, sending to staff, hosting or email.
+
+Update, same day: Brad confirmed the recommended path in chat ("Confirm path"). Recorded as D-STAFFCHECK-20261102 at the end of the strategy, now APPROVED as a strategy. Output 4 of OUTPUTS_PLAN.md changed to use the check. Next prompt: `00_Governance/Sessions/Prompts/2026-11-02-OUTPUTS_PLAN_BRAD_APPROVAL.md`. Shared records still held.

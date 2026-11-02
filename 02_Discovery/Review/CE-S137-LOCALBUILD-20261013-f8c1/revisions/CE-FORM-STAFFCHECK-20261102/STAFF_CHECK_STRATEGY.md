@@ -1,6 +1,6 @@
 # Staff skills check: strategy
 
-CE-FORM-STAFFCHECK. 2 November 2026, Pacific/Auckland. Status: REVIEW. A strategy only. Nothing is built. Approving it does not approve building the check, sending anything to staff, hosting or email.
+CE-FORM-STAFFCHECK. 2 November 2026, Pacific/Auckland. Status: APPROVED as a strategy (see Approval record at the end). A strategy only. Nothing is built. Approving it does not approve building the check, sending anything to staff, hosting or email.
 
 Follows Brad's brief of 30 October 2026, recorded in `00_Governance/Sessions/Prompts/2026-10-30-STAFF_SKILLS_CHECK_STRATEGY.md`. Feeds output 4 (and part of output 2) in the [outputs plan](../CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md).
 
@@ -269,3 +269,17 @@ Recommended path first in each.
 - The scoring cut points and group rule are untested guesses.
 - Look-and-check answers are what the person says they see. Nothing checks the account itself.
 - No hosting, email, building or sending was looked at beyond naming it as a decision.
+
+## Approval record
+
+D-STAFFCHECK-20261102. 2 November 2026, Pacific/Auckland. Brad Friis, in chat: "Confirm path", in answer to "Confirm the recommended path for the staff check?"
+
+Approved, as recommended:
+
+1. Who sees what: as set out under Privacy.
+2. The check replaces the comfort question in output 4 of the outputs plan.
+3. Group rule: half or more, 5 or more people, privacy always in the group.
+4. Build the check inside the existing form. Hosting and sending stay undecided.
+5. Answers kept for the support period, then deleted, with the owner told at the start. The exact period is set per client in the support agreement.
+
+Scope: the strategy only. Still waits for its own approval: the outputs plan as a whole, building the check, the full question bank, sending to staff, hosting, email and any client use.

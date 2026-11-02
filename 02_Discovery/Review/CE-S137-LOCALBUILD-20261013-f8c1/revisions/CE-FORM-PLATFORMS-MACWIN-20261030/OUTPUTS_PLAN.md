@@ -49,13 +49,16 @@ Note: `outputs.py` already makes the diagrams, gaps and recommended plan. This o
 
 What it holds: one short page per person. Their role, the work they do, what frustrates them, where they start, two or three things to focus on, and their first lesson from the training plan.
 
-Fed by: `people` (name, role), `staff.*` answers, workflow contributions for that person; card features.
+Fed by: `people` (name, role), `staff.*` answers, workflow contributions for that person, that person's staff skills check answers; card features.
 
-Missing, needs Brad's decision before building:
+Changed 2 November 2026 under D-STAFFCHECK-20261102: each person's level comes from the staff skills check, not a single comfort question. See the [staff check strategy](../CE-FORM-STAFFCHECK-20261102/STAFF_CHECK_STRATEGY.md). Its group rule also adds a group training list to output 2, and its setup problems feed output 1.
 
-- The form has no skill-level question for each person. Only the owner is asked about AI experience (`ai.personal`). Proposed new staff question: "How comfortable are you using AI?" with Never used it, Tried it a few times, Use it most weeks, I don't know yet.
-- A person's skill level is personal information. Proposed: each page is seen only by the owner and that person, and people are never compared or ranked.
-- How a staff member's own short form links to their entry in `people` was not checked.
+Settled by that decision:
+
+- No single "How comfortable are you using AI?" question. The check replaces it.
+- Privacy: the person sees their own levels and plan; the owner sees focus topics and setup problems, never answers or levels; nobody is compared or ranked.
+
+Still open: whether the check can reuse the form's assigned link for each person on the `people` list (found in `collaboration.py`, not tested).
 
 Checks: no level is ever guessed; I don't know yet prints "start at the beginning"; a page names one person only; the privacy rule holds in a test.
 
@@ -68,7 +71,7 @@ The one button comes last. It runs the four outputs one after another, saves the
 1. Setup plan: the smallest step, as it extends the pack that already works.
 2. Workflow sequences: reuses `outputs.py`.
 3. Training plan: needs the teaching gate before client use.
-4. Focus areas: needs the new question and the privacy decision first.
+4. Focus areas: needs the staff skills check built first.
 5. The button.
 
 Each step is its own session, with tests, then Brad's review.
