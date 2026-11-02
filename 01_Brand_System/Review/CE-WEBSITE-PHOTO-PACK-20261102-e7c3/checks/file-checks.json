@@ -1,0 +1,344 @@
+{
+  "sources": [
+    {
+      "id": "trades",
+      "source_unchanged": true,
+      "original_copy_exact": true,
+      "master_dimensions": true,
+      "master_sha256_match": true
+    },
+    {
+      "id": "automotive",
+      "source_unchanged": true,
+      "original_copy_exact": true,
+      "master_dimensions": true,
+      "master_sha256_match": true
+    },
+    {
+      "id": "healthcare",
+      "source_unchanged": true,
+      "original_copy_exact": true,
+      "master_dimensions": true,
+      "master_sha256_match": true
+    },
+    {
+      "id": "tourism",
+      "source_unchanged": true,
+      "original_copy_exact": true,
+      "master_dimensions": true,
+      "master_sha256_match": true
+    },
+    {
+      "id": "floristry",
+      "source_unchanged": true,
+      "original_copy_exact": true,
+      "master_dimensions": true,
+      "master_sha256_match": true
+    },
+    {
+      "id": "hospitality",
+      "source_unchanged": true,
+      "original_copy_exact": true,
+      "master_dimensions": true,
+      "master_sha256_match": true
+    },
+    {
+      "id": "professional",
+      "source_unchanged": true,
+      "original_copy_exact": true,
+      "master_dimensions": true,
+      "master_sha256_match": true
+    },
+    {
+      "id": "learning",
+      "source_unchanged": true,
+      "original_copy_exact": true,
+      "master_dimensions": true,
+      "master_sha256_match": true
+    }
+  ],
+  "exports": [
+    {
+      "file": "web/home-hero-desktop.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 39.66
+    },
+    {
+      "file": "web/home-hero-tablet.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 40.48
+    },
+    {
+      "file": "web/home-hero-phone.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 39.46
+    },
+    {
+      "file": "web/services-banner-desktop.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 39.41
+    },
+    {
+      "file": "web/services-banner-phone.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 38.63
+    },
+    {
+      "file": "web/training-desktop.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 42.06
+    },
+    {
+      "file": "web/training-phone.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 40.46
+    },
+    {
+      "file": "web/industry-trades.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 40.9
+    },
+    {
+      "file": "web/industry-trades-small.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 37.3
+    },
+    {
+      "file": "web/industry-automotive.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 40.55
+    },
+    {
+      "file": "web/industry-automotive-small.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 36.89
+    },
+    {
+      "file": "web/industry-healthcare.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 40.79
+    },
+    {
+      "file": "web/industry-healthcare-small.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 36.99
+    },
+    {
+      "file": "web/industry-tourism.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 39.86
+    },
+    {
+      "file": "web/industry-tourism-small.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 36.33
+    },
+    {
+      "file": "web/industry-floristry.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 38.37
+    },
+    {
+      "file": "web/industry-floristry-small.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 33.9
+    },
+    {
+      "file": "web/industry-hospitality.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 39.85
+    },
+    {
+      "file": "web/industry-hospitality-small.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 36.49
+    },
+    {
+      "file": "web/home-cafe.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 40.04
+    },
+    {
+      "file": "web/home-cafe-phone.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 37.58
+    },
+    {
+      "file": "web/advice.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 40.08
+    },
+    {
+      "file": "web/advice-phone.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 38.16
+    },
+    {
+      "file": "web/advice-card.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 39.11
+    },
+    {
+      "file": "web/site-planning.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 40.97
+    },
+    {
+      "file": "web/site-planning-phone.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 38.26
+    },
+    {
+      "file": "web/site-planning-card.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 39.34
+    },
+    {
+      "file": "web/team-learning.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 44.09
+    },
+    {
+      "file": "web/team-learning-phone.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 39.68
+    },
+    {
+      "file": "web/team-learning-card.webp",
+      "decode": "PASS",
+      "dimensions_match": true,
+      "sha256_match": true,
+      "within_source": true,
+      "not_enlarged": true,
+      "compression_psnr_db": 40.85
+    }
+  ],
+  "all_compared_library_files_unchanged": true,
+  "compared_file_count": 45,
+  "compared_groups": {
+    "latest": 12,
+    "earlier": 10,
+    "attempts": 17,
+    "historical": 6
+  },
+  "export_total_bytes": 2330778,
+  "minimum_compression_psnr_db": 33.9,
+  "acceptance": "Pending Brad review",
+  "website_changed": false
+}
