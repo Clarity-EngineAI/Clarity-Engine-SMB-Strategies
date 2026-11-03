@@ -1,3 +1,20 @@
+# Website mockup version choice
+
+In plain words: three website mockups are built (Balanced, Light, Bold). Brad opens the comparison page and picks one, or a mix. The live website is not touched.
+
+4 November 2026. CE-WEB-MOCKUP-V9-THREE built, in Review. Comparison: `01_Brand_System/Website_Mockup_v9_Compare/index.html`. Not run yet: design assessment skills (audit, distill, polish, harden) and a manual click-through.
+
+Website mockup version choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V9_CHOOSE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_MOCKUP_V9_THREE_BUILT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: restyling the remaining pages in the chosen look, with visual checks.
+
+Previous version of this block, kept below.
+
+
 # Three website mockup versions
 
 In plain words: Brad likes the direction of the v9 mockup (white and dark sections, yellow on dark, lilac and mint swatches on white) and wants three different versions to choose from. The live website is not touched.

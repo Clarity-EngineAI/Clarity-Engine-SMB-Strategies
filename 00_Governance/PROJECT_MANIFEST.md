@@ -1,5 +1,11 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website mockup, three versions | 4 November 2026 | CE-WEB-MOCKUP-V9-THREE
+
+- Built `v9a_Balanced`, `v9b_Light` and `v9c_Bold` under `01_Brand_System/` (mockups, not the live site; Review) and a comparison page, `01_Brand_System/Website_Mockup_v9_Compare/index.html`. Same words and order; colour and block layout differ in `v9.css` only. v9 base left untouched.
+- Checks: scripted contrast of all visible text on both pages of each version, home and services, at 1280 and 375 px: no pair under 4.5 to 1 after fixing one light-grey number on white (also fixed in a and b). No sideways scroll at 375 px. Images load, local links return 200. Not done: design assessment skills (audit, distill, polish, harden), manual click-through, external links.
+- Next: Brad picks a version or a mix. Picking approves the look for the mockup only; the other pages then follow (separate task). Model: Claude Sonnet 5.5, high.
+
 ## Website mockup v9 | 4 November 2026 | CE-WEB-MOCKUP-V9-COLOUR
 
 - Brad approved the plan in chat and asked to see the mockup. Built `01_Brand_System/Website_Mockup_v9/` (a mockup, not the live site): home and services restyled in `v9.css`; revised after Brad's feedback (less solid lilac and mint, more like the setup plan: white and dark sections, yellow on dark, swatches on white); other pages are unrestyled copies. Status: Review. Brad has not yet reviewed the two pages.
