@@ -1,5 +1,9 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website strategy v2 queued | 4 November 2026 | CE-WEBSTRATEGY-V2
+
+- Status: Not started. Brad wants a full review of the website strategy: the site does not show the real service stages (understanding, alignment, hands-on training, embedding, then bigger automation), safety, the form's ranked workflow sequences, or a worked example. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_FULL_REVIEW.md`. The v10 mockup choice waits for this. Model: Claude Opus 5.5, high.
+
 ## Three website mockup approaches built | 4 November 2026 | CE-WEB-MOCKUP-V10-THREE
 
 - Status: Review. Editorial, Rail and Tiles mockups, each with its own layout and copy approach (Brad's change, 4 November 2026). Fixed words D-FIRSTWORDS-336-9d2c kept. Comparison: `01_Brand_System/Website_Mockup_v10_Compare/index.html`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_MOCKUP_V10_THREE_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V10_CHOOSE.md`. Checks: 0 contrast fails, no sideways scroll, links 200, impeccable run. Not checked: screen readers, real phones, other pages. Next: Brad chooses. Model: Claude Sonnet 5.5, high.

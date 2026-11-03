@@ -1,3 +1,20 @@
+# Website and marketing strategy deep dive
+
+In plain words: Brad is not happy that the website shows what Clarity Engine really does or the stages customers go through. Next is a full strategy review (v2) by a senior website and sales strategist, before any more page work. The v10 mockup choice waits for this.
+
+4 November 2026. CE-WEBSTRATEGY-V2, not started.
+
+Website and marketing strategy deep dive: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_FULL_REVIEW.md.
+
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_FULL_REVIEW.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: business strategy and journey across website, socials and email, from many sources.
+
+Previous version of this block, kept below.
+
+
 # Website mockup v10 choice
 
 In plain words: three new website mockups are built (Editorial, Rail, Tiles), each with its own layout and way of writing. Brad opens the comparison page and picks one, or a mix. The live website is not touched.
