@@ -118,6 +118,21 @@ class SetupPlanTests(unittest.TestCase):
             doc, _, _ = self.build(f'CE-PLAN-{n}', record('Moa Joinery', 'Claude (Anthropic)', plan))
             self.assertNotIn('Workspace admin', doc)
 
+    def test_chatgpt_business_puts_workspace_admin_first(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business')
+        rec['answers']['platform.account_type'] = answer('Business')
+        doc, warnings, _ = self.build('CE-PLAN-41', rec)
+        steps = doc.split('<h2>Setup steps for the facilitator</h2>')[1].split('<section class="page">')[0]
+        self.assertLess(steps.index('1. Protect first'), steps.index('<h3>Workspace admin</h3>'))
+        self.assertLess(steps.index('<h3>Workspace admin</h3>'), steps.index('<h3>Training on your chats</h3>'))
+        admin = steps.split('<h3>Workspace admin</h3>')[1].split('</section>')[0]
+        self.assertIn('Workspace settings, then Members', admin)
+        self.assertIn('Change nothing yet.', admin)
+        self.assertFalse(any('account types' in w or 'is for' in w for w in warnings))
+        for n, plan in enumerate(['Free', 'Plus', 'Enterprise'], 42):
+            doc, _, _ = self.build(f'CE-PLAN-{n}', record('Moa Joinery', 'ChatGPT (OpenAI)', plan))
+            self.assertNotIn('Workspace admin', doc)
+
     def test_admin_without_steps_or_with_unknown_source_is_refused(self):
         card = json.loads(CLAUDE.read_text(encoding='utf-8'))
         for broken in [dict(name='Workspace admin', plain='', steps=[], sources=[]),
