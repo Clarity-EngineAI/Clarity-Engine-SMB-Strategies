@@ -1,0 +1,3 @@
+# Approved-library Drive copy manual access confirmation
+
+25 October 2026. CE-S255-DRIVE-COPY-20261025-f2c7. Brad replied to the exact manual setting request: “Done, the setting is enabled”. Existing D-FILEACCESS-254-e9a1 and D-DRIVE-253-d8f4 authority persist. No repeated approval request needed. User-reported manual completion is recorded separately from actual supported upload/restore evidence. Do not revisit or automate the blocked internal-settings URL. All eleven source hashes match S253 inventory before uploading. The selected Edge browser reconnected as id5 after old id1 became unavailable; same Profile1 verified in current inventory.

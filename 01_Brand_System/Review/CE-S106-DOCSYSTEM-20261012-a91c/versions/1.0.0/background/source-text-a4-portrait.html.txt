@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document title</title>
+<!--
+  Clarity Engine document shell, A4 portrait. Brand kit v1.0.0. Every value is a --doc-* token copied from
+  Web Presence/tokens.css lines 275 to 318; add none here. Source layout: the_business_brain_security_specification_v1.0_source.html
+  (portrait) and the_business_brain_explainer_v2.0_source.html (landscape sheet size and @page). Lockup rules: brand-kit/lockups/lockup-rules.md.
+  Rebuild the PDF (needs an internet connection for the font):
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu \
+      --no-pdf-header-footer --virtual-time-budget=25000 --print-to-pdf=out.pdf "file://$PWD/this-file.html"
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  .mk{background:url("[embedded image omitted in text-only read]") center/contain no-repeat;display:block;flex:none}
+</style>
+<style>
+  :root{
+  --doc-color-text: #1A1E23;
+  --doc-color-canvas: #FBFBFD;
+  --doc-color-surface: #FFFFFF;
+  --doc-color-fill-subtle: #EBEBEF;
+  --doc-color-rule: #DEDEE3;
+  --doc-color-text-secondary: #515154;
+  --doc-color-text-muted: #6E6E73;
+  --doc-color-accent-deep: #1A3340;
+  --doc-color-wash: #EDF5FA;
+  --doc-color-band: #1D1D1F;
+  --doc-color-text-on-band: #F5F5F7;
+  --doc-color-text-on-band-muted: #9A9AA0;
+  --doc-color-text-on-band-body: #C9C9CE;
+  --doc-color-powder: #C5DFED;
+  --doc-color-bronze: #94876A;
+  --doc-color-bronze-soft: rgba(148, 135, 106, .18);
+  --doc-color-tag-rule-text: #5E5541;
+  --doc-color-preview-bg: #E9E9EC;
+  --doc-font: "Inter Tight", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --doc-font-mono: "SF Mono", Menlo, Consolas, monospace;
+  --doc-text-lockup: 15.5pt;
+  --doc-weight-lockup: 500;
+  --doc-tracking-lockup: -0.015em;
+  --doc-text-h1: 22pt;
+  --doc-weight-h1: 500;
+  --doc-leading-h1: 1.08;
+  --doc-tracking-h1: -0.02em;
+  --doc-text-h2: 12.5pt;
+  --doc-weight-h2: 500;
+  --doc-leading-h2: 1.2;
+  --doc-text-h3: 10pt;
+  --doc-weight-strong: 600;
+  --doc-text-lede: 9.8pt;
+  --doc-text-body: 8.5pt;
+  --doc-leading-body: 1.45;
+  --doc-text-small: 8pt;
+  --doc-text-eyebrow: 7pt;
+  --doc-tracking-eyebrow: 0.14em;
+  --doc-page-width: 210mm;
+  --doc-page-height: 297mm;
+  --doc-margin-x: 16mm;
+  --doc-margin-top: 8mm;
+  --doc-margin-bottom: 8mm;
+  --doc-radius: 12px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:var(--doc-font);background:var(--doc-color-preview-bg);color:var(--doc-color-text);line-height:1.4;
+    -webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{width:var(--doc-page-width);height:var(--doc-page-height);margin:24px auto;background:var(--doc-color-canvas);
+    box-shadow:0 2px 18px rgba(0,0,0,.12);position:relative;overflow:hidden;display:flex;flex-direction:column}
+  .found{display:flex;align-items:center}
+  .found .line{flex:1;height:1px;background:var(--doc-color-rule)}
+  .found .dot{width:7px;height:7px;border-radius:50%;background:var(--doc-color-text);margin-left:9px;flex:none}
+  .lockup{display:flex;align-items:center;gap:3.2mm}
+  .lockup .mk{width:10mm;height:10.3mm}
+  .lockup span{font-size:var(--doc-text-lockup);font-weight:var(--doc-weight-lockup);letter-spacing:var(--doc-tracking-lockup);white-space:nowrap}
+  .doc-head{position:relative;padding:var(--doc-margin-top) var(--doc-margin-x) 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .doc-head .doc-title{font-size:9pt;color:var(--doc-color-text-muted)}
+  .head-rule{position:relative;padding:3.5mm var(--doc-margin-x) 0}
+  .doc-body{position:relative;flex:1;min-height:0;padding:4.5mm var(--doc-margin-x) 0;display:flex;flex-direction:column}
+  .doc-foot{position:relative;padding:0 var(--doc-margin-x) var(--doc-margin-bottom)}
+  .doc-foot .found{margin-bottom:2.5mm}
+  .foot-row{display:flex;justify-content:space-between;font-size:var(--doc-text-small);color:var(--doc-color-text-muted)}
+  .foot-row .pg{font-weight:var(--doc-weight-strong);color:var(--doc-color-text)}
+  .eyebrow{display:inline-block;align-self:flex-start;font-size:var(--doc-text-eyebrow);font-weight:var(--doc-weight-strong);letter-spacing:var(--doc-tracking-eyebrow);
+    text-transform:uppercase;color:var(--doc-color-accent-deep);background:var(--doc-color-wash);padding:2px 9px;border-radius:999px}
+  h1{font-size:var(--doc-text-h1);font-weight:var(--doc-weight-h1);letter-spacing:var(--doc-tracking-h1);line-height:var(--doc-leading-h1);margin-top:3mm}
+  .lede{font-size:var(--doc-text-lede);color:var(--doc-color-text-secondary);margin-top:2.5mm;line-height:var(--doc-leading-body)}
+  h2{font-size:var(--doc-text-h2);font-weight:var(--doc-weight-h2);line-height:var(--doc-leading-h2);margin-top:4.5mm;margin-bottom:2mm}
+  p, li{font-size:var(--doc-text-body);color:var(--doc-color-text-secondary);line-height:var(--doc-leading-body)}
+  b, strong{font-weight:var(--doc-weight-strong);color:var(--doc-color-text)}
+  .panel{background:var(--doc-color-surface);border:1px solid var(--doc-color-fill-subtle);border-radius:var(--doc-radius);padding:3.2mm 4mm}
+  .panel h3{font-size:var(--doc-text-h3);font-weight:var(--doc-weight-strong);margin-bottom:1.6mm;color:var(--doc-color-text)}
+  @page{size:A4;margin:0}
+  @media print{
+    body{background:#fff}
+    .sheet{margin:0;box-shadow:none;break-after:page;page-break-after:always}
+    .sheet:last-child{break-after:auto;page-break-after:auto}
+  }
+</style>
+</head>
+<body>
+<section class="sheet">
+  <div class="doc-head">
+    <span class="lockup"><i class="mk"></i><span>Clarity Engine</span></span>
+    <span class="doc-title">Document type · Audience</span>
+  </div>
+  <div class="head-rule"><div class="found"><span class="line"></span><span class="dot"></span></div></div>
+  <div class="doc-body">
+    <span class="eyebrow">Eyebrow</span>
+    <h1>Document title</h1>
+    <p class="lede">One or two sentences that say what this document is for.</p>
+    <h2>Section heading</h2>
+    <p>Body text.</p>
+  </div>
+  <div class="doc-foot">
+    <div class="found"><span class="line"></span><span class="dot"></span></div>
+    <div class="foot-row"><span>Clarity Engine</span><span class="pg">1</span></div>
+  </div>
+</section>
+</body>
+</html>

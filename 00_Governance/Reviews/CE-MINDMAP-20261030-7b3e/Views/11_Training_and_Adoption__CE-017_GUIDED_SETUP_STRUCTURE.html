@@ -1,0 +1,23 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ce-017 Guided Setup Structure</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md</code>, found in the main folder.</p>
+<h1 id="ce-017--guided-setup-structure">CE-017 | Guided setup structure</h1>
+<p><strong>Version:</strong> 0.1 <strong>Status:</strong> Draft, for future development <strong>Purpose:</strong> Give a person a clear, checkable path through a client setup task. This is a design note, not an approved procedure or an installed skill. <strong>Location:</strong> <code>11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md</code> <strong>Source of truth:</strong> The approved Clarity Engine method and the client's verified systems at the time of use. <strong>Idea source:</strong> <a href="https://www.aihero.dev/skills-wizard">AI Hero's <code>/wizard</code> skill</a>, reviewed 8 October 2026. The structure below is adapted for Clarity Engine; the skill's Bash script and credential handling are not adopted. <strong>Inputs and dependencies:</strong> CE-010 integration controls, CE-014 client handover materials, CE-015 acceptance checks and CE-017 training design. These tasks remain subject to their own approval gates. <strong>Approval evidence:</strong> None. Brad Friis must approve any master template before client use.</p>
+<h2 id="structure-to-develop">Structure to develop</h2>
+<ol type="1">
+<li><strong>Define the outcome.</strong> Name the setup task, responsible person, system of record, prerequisites and what completion will prove. Identify decisions that need human approval.</li>
+<li><strong>Map the stages before starting.</strong> Put actions in dependency order. Show each stage's input, destination, permission needed, expected output and stop condition. Have a human review the stage map.</li>
+<li><strong>Guide one focused action at a time.</strong> For each stage use: <strong>Do this → Check this → Expected result</strong>. Link to the verified product screen or current official instructions. Keep the step short enough to follow without losing place.</li>
+<li><strong>Pause at consequential actions.</strong> Require explicit human authorisation before sending, spending, changing external client records, expanding access, making commitments or deleting anything irreversibly. Start with minimum access and read-only checks where possible.</li>
+<li><strong>Record progress safely.</strong> Capture stage status, date, owner, evidence and any blocker. Record where a secret is stored, never the secret itself. Make it clear how to resume or recover from a failed step.</li>
+<li><strong>Close with a handover.</strong> List completed, skipped and blocked stages; outstanding human actions; access granted; verification results; rollback or revocation steps; and the owner of each follow-up.</li>
+</ol>
+<h2 id="development-path">Development path</h2>
+<ul>
+<li><strong>CE-010:</strong> Check the structure on one bounded integration procedure, including permission and revocation checks.</li>
+<li><strong>CE-014:</strong> Place the approved step format and evidence fields in the Setup Workbook or Configuration Pack where they belong.</li>
+<li><strong>CE-015:</strong> Verify that following the guide produces the expected result and that stop gates work.</li>
+<li><strong>CE-017:</strong> Turn the checked procedure into a client-facing quick guide and training exercise.</li>
+</ul>
+<p>Do not assume the AI Hero skill, an executable wizard or a universal client setup sequence has been approved. Confirm current product behaviour and each client's systems before writing operational steps.</p>
+</main></body></html>

@@ -1,0 +1,13 @@
+# Clarity Engine | Claude v0.4 review save receipt
+
+CE-S270-CLAUDE-DESIGN-20261025-f3a9. 25 October 2026, Pacific/Auckland. D-SAVE-130-3f82.
+
+Content commit: b7e3dfe6ad67fae2ca96976eaf3f8595495df1b8. Exact fresh network verification: 2026-10-25T05:36:28.732580+00:00. Nineteen named neutral files restored separately, read back and matched by full bytes, SHA-256 and Git blob. Shared remote versions contain bounded additions onto the previous eligible versions, not full mixed root histories.
+
+[Private draft PR 149](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/149). Branch codex/claude-guide-editorial-v04-20261025-f3a9 from verified prior 80ea1066826b730e06c0d0f43ed59127cd75c3ac; isolated checkout/index reused, authoritative root remains main, unrelated work untouched. Exclusive session writer/saver lock held. Private destination, Pages disabled, zero hooks/workflows/deployments and matching prior remote tip checked. Explicit staged content matched reviewed payloads; supporting credential-pattern scan clean. A trailing blank-line whitespace warning on the checkpoint was non-blocking and does not change content; no history rewritten.
+
+Saved: neutral review/background/full and starter continuations, scope snapshot/checks/inclusion/preflight, matching checkpoint/prompt and bounded manifest/pointer/context/scope/index/user-guide/saving/CE-136 additions. This receipt and REMOTE_VERIFICATION.json are the one final record commit; its identifier is reported outside itself. No merge/publication/deployment.
+
+Local-only exclusions: both v0.4 guides and all earlier guide versions, prepared pack, screens/capture originals, added Clarity Engine logo/artwork and source derivatives; private/local-evidence/helpers/exact routes/assets/fonts/uncertain rights/client/raw/runtime/form/website/unrelated and full mixed local histories. Thirty v0.3 source example files and 28 companion files verified preserved. Scoped neutral saving is not complete backup; excluded-file recovery remains unresolved.
+
+Design application and local logo correction complete; finished guide still Review. Static content/style/links/labels/preservation/syntax checks and 32 VM progress/storage assertions pass. Print margins/page breaks NOT VERIFIED: browser security rejected local file observation. No alternate browser/renderer/server or indirect bypass used. Next Brad exports the revised Mac PDF; assistant checks every page and resolves logo/layout feedback before physical printing or live form connection. No live form/provider/account/skill/agent/schedule action or client/master/publication approval inferred.

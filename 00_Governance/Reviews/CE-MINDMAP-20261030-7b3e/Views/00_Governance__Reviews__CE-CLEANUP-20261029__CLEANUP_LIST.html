@@ -1,0 +1,87 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cleanup List</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>00_Governance/Reviews/CE-CLEANUP-20261029/CLEANUP_LIST.md</code>, found in the main folder.</p>
+<h1 id="clean-up-list-29-october-2026">Clean-up list, 29 October 2026</h1>
+<p>In plain words: nothing has been removed. The project folder is about 6.4 GB. Almost all of it is old review folders that GitHub does not hold, so those are the only copy. Only about 25 MB is safe to remove today.</p>
+<p>Status: Review. Brad approves anything before it is removed. Removal means moving to the Mac Trash, so it can be restored.</p>
+<h2 id="safe-to-remove-now-about-25-mb">Safe to remove now (about 25 MB)</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Size</th>
+<th>Why</th>
+<th>Other copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>119 <code>__pycache__</code> folders</td>
+<td>24 MB</td>
+<td>Python rebuilds them by itself</td>
+<td>Not needed</td>
+</tr>
+<tr>
+<td><code>Clarity_Engine_Transfer 2</code></td>
+<td>0.9 MB</td>
+<td><code>diff -r</code> against <code>Clarity_Engine_Transfer</code> found no difference</td>
+<td><code>Clarity_Engine_Transfer</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="big-but-only-copy-move-to-an-external-drive-do-not-delete-about-15-gb">Big, but only copy: move to an external drive, do not delete (about 1.5 GB)</h2>
+<p>None of these is in GitHub (0 files tracked in each, checked with <code>git ls-files</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Size</th>
+<th>What it is</th>
+<th>Recommendation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>01_Brand_System/the-pangram-...bbbf1553150a72f8/</code> (folder)</td>
+<td>793 MB</td>
+<td>Unzipped font starter pack, 4,933 files</td>
+<td>Move to external drive once you check the original zip below can recreate it</td>
+</tr>
+<tr>
+<td><code>01_Brand_System/the-pangram-...bbbf1553150a72f8.zip</code></td>
+<td>365 MB</td>
+<td>The original download: a PDF and two inner zips</td>
+<td>Keep (it is the original)</td>
+</tr>
+<tr>
+<td><code>02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations</code></td>
+<td>362 MB</td>
+<td>Old session snapshots</td>
+<td>Move to external drive</td>
+</tr>
+<tr>
+<td><code>02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions</code></td>
+<td>352 MB</td>
+<td>35 old build snapshots, 6,408 files</td>
+<td>Move to external drive</td>
+</tr>
+</tbody>
+</table>
+<p>Also large and not yet opened: <code>03_Security/Internal</code> (966 MB; for example S196 at 166 MB), <code>01_Brand_System/Review/*/local-evidence</code> (about 46 MB to 60 MB per folder, many folders) and <code>00_Governance/Sessions/Checkpoints</code> (206 MB). Their totals are not measured.</p>
+<h2 id="not-changed-and-why">Not changed, and why</h2>
+<ul>
+<li><code>Archive/</code> (8 MB): ignored by git, so it is the only copy of the original documents. Keep.</li>
+<li><code>LIve files/</code> (20 KB): holds one file, <code>PROJECT_MANIFEST.md</code>. Not compared with the live manifest yet. Keep.</li>
+<li>The two root zips (780 KB and 776 KB): their contents were not compared with <code>Clarity_Engine_Transfer</code>. Keep until compared.</li>
+<li>Never touched: <code>.git</code>, <code>.local</code>, client material, keys, <code>01_Brand_System/Current/</code>, files named in <code>AGENTS.md</code> or <code>NEXT_SESSION.md</code>.</li>
+</ul>
+<h2 id="not-checked">Not checked</h2>
+<p>Whether the pangram folder is fully recreated from the zip. Whether any other file links into the folders above.</p>
+<h2 id="approval-and-what-was-removed">Approval and what was removed</h2>
+<p>Brad approved the plan in chat on 29 October 2026 ("Confirm: go ahead with the recommended path"). Done the same day, by moving to the Mac Trash (folder <code>~/.Trash/CE-cleanup-20261029</code>, so each can be restored):</p>
+<ul>
+<li>119 <code>__pycache__</code> folders, now in <code>pycache/</code> there, numbered 1 to 119 (they have no other use, so they were not mapped back to their original places).</li>
+<li><code>Clarity_Engine_Transfer 2</code>.</li>
+</ul>
+<p>Nothing else was touched. The large folders above stay where they are until Brad has an external drive and decides. README.md says legacy root files should not be moved until CE-002; the removed duplicate was identical to the one kept, and Brad approved it.</p>
+</main></body></html>

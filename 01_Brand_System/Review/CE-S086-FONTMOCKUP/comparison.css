@@ -1,0 +1,23 @@
+@font-face{font-family:'Clash Display';src:url('review-fonts/clash-display-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;}
+@font-face{font-family:'Cabinet Grotesk';src:url('review-fonts/cabinet-grotesk-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;}
+@font-face{font-family:'Satoshi';src:url('review-fonts/satoshi-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;}
+@font-face{font-family:'CE Instrument';src:url('../CE-S084-TYPE500/review-fonts/InstrumentSans-variable.ttf') format('truetype');font-weight:400 700;font-style:normal;font-display:block;}
+
+body.home-v6{font-family:'CE Instrument',Arial,sans-serif;font-synthesis:none}
+.home-v6 h1,.home-v6 h2,.home-v6 h3{font-family:var(--review-heading);font-weight:500;font-synthesis:none}
+.home-v6 .brand,.home-v6 .button,.home-v6 #main-nav,.home-v6 .how-label,.home-v6 .process-tag,.home-v6 .number-disc{font-family:'CE Instrument',Arial,sans-serif}
+.home-v6 .process-card h3 span,.home-v6 .process-tag{font-family:var(--review-heading);font-weight:500}
+.home-v6 .number-disc{font-weight:400}
+/* Review chrome is outside the page and has no bearing on the proposed site. */
+.review-toolbar{position:relative;z-index:60;display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:18px 24px;background:#f9f6f0;color:#1c1b1f;font:400 14px/1.4 'CE Instrument',Arial,sans-serif;border-bottom:1px solid #d4d0c8}
+.review-toolbar label{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.review-toolbar select{padding:8px;font:inherit;max-width:100%;background:#fff;color:#1c1b1f;border:1px solid #676367;border-radius:5px}
+.review-toolbar small{font-size:13px}.review-toolbar a{text-decoration:underline}.review-toolbar input{accent-color:#1c1b1f;width:18px;height:18px}
+.review-toolbar button{font:inherit;padding:8px 12px;background:#1c1b1f;color:#fff;border:0;border-radius:5px}
+.review-mode .header{top:110px}.review-mode:before{display:none}
+.type-note{display:none;background:#ffd64e;color:#1c1b1f;padding:4px 7px;border-radius:4px;font:400 12px/1.4 'CE Instrument',Arial,sans-serif;letter-spacing:0;white-space:normal;max-width:100%}
+.show-type .type-note{display:block;width:fit-content;margin-bottom:10px}.show-type .process-card h3{flex-wrap:wrap}.show-type .v6-process h2{flex-wrap:wrap;gap:8px}.show-type .v6-process h2 .type-note{flex-basis:100%}
+.review-mode .menu-toggle{font:400 14px/1.2 'CE Instrument',Arial,sans-serif!important}
+@media(max-width:991px){.review-mode .header{top:170px}.review-mode .hero-inner{padding-top:150px}.review-toolbar{padding:16px;gap:12px}}
+
+.review-mode .header{top:calc(var(--review-bar-height,100px) + 8px)}

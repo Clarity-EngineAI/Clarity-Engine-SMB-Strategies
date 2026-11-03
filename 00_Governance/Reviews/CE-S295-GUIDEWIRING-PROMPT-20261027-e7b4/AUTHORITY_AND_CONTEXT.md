@@ -1,0 +1,11 @@
+# Clarity Engine | Guide wiring test prompt authority
+
+CE-S295-GUIDEWIRING-PROMPT-20261027-e7b4. 27 October 2026, Pacific/Auckland. D-TESTPROMPT-295-e7b4 records Brad's direct request for a new-session prompt to test “both prompts”, check all wiring, find holes/gaps and report required fixes. Context: the latest client and Brad full guides. Working interpretation includes both guides and their embedded prompts plus form/file/companion/outcome connections, not rerunning old build prompts. No acceptance is inferred.
+
+Current unit: full execution prompt/launcher/handover only, COMPLETE; testing NOT RUN. Future next action: assistant executes the named prompt, performs independent available testing and reports evidence and minimal fixes. This advances testing ahead of the pending content decision without falsely clearing it. Genuine S276/S279 guide-review/form/receipt prerequisites still hold dependent normal-route full-flow execution; other independent testing continues. Existing S279 bounded isolated scope remains; no repeat approval question for that same scope when its real prerequisites hold.
+
+Testing/reporting does not approve implementing fixes, operational/shared application changes, provider/account/Project actions, upload, sending, publication, dependency installation, agents, schedule or skill work. Preserve all guides/source versions and S278/S285 completion conditions. Visual refinement remains deferred; functional usability inspection is included where available. Historical queued opening is not proof of current display or permanent failure; normal supported inspection only, no bypass.
+
+S294 has 1,144 same-author saved-source assertions, not a complete functioning integration test. Known S292 restriction/receipt/bridge/target/whole-merge gaps must be rechecked, not assumed resolved. Source-led authored output never proves upstream transfer. Fresh evidence, purpose-specific cases, independent expected answers and PASS/FAIL/BLOCKED/NOT RUN are required. No audit performed in this prompt-only unit.
+
+Sources checked: current startup headers/scope, relevant CE-136, CE-130, S294 authority/review/check summary/map/scenarios/receipt, S292 correction spec, S279/S276 authority and prior complete test direction. Existing case/assets/guides unchanged; no runtime, skill or account action.

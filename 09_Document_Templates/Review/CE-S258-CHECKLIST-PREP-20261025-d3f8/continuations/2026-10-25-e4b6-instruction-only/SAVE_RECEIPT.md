@@ -1,0 +1,13 @@
+# Clarity Engine | Instruction-only correction save receipt
+
+25 October 2026, Pacific/Auckland. CE-S258-INSTRUCTION-ONLY-20261025-e4b6. D-SAVE-130-3f82. Content commit `55711f3c0c9aca540a38ae6774c3915ddffa5d1d` verified at 2026-10-25T01:36:18.277747+00:00 on codex/checklist-instruction-only-20261025-e4b6 in private Clarity-EngineAI/Clarity-Engine-SMB-Strategies. [Draft PR 137](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/137) open, no merge/publication.
+
+Fourteen explicit neutral content/handovers/shared-addition files restored/read from a fresh network clone and compared byte-for-byte with the isolated committed group. SHA-256 evidence REMOTE_VERIFICATION.json. Current additions replayed on exact S258 final c622dfbc3c1e215267d506c4cebb7c8e70e7be4e; full mixed root histories not copied. Root main/index and earlier proposal/source/S252 files preserved. Sole owned-lock writer/saver.
+
+Included: confirmed primary-form source/instructional-guide output correction, revised six instructional elements, four proposed bounded adaptations, handoff requirements, checks/inclusion/preflight, matched checkpoint/full review-only prompt and bounded current manifest/context/pointer/index/remainder/opportunity additions. Preparation correction COMPLETE; CE-CHECKLIST-PREP-258 v0.2 Review. Additions/adaptations pending. No original guide edits, design, complete design-session prompt, form changes, upload system or actual client attachments/account changes.
+
+Checks: source/S252/parent-v0.1 hashes unchanged; document read-through for instruction-only output, missing inputs returned upstream, explicit adaptation approval, no invented files/destinations and all ten original checkbox requirements; JSON/whitespace/current handover/path consistency. Earlier browser findings are previous evidence only; no new render, participant, physical-print, native accessibility or actual tool/file-compatibility/integration trial.
+
+Local-only exclusions: supplied client HTML, extracts/exact protected source route, all client assets/records/populated outputs, screenshots/profile/helpers/before/restore/final proof; private recovery/runtime/website/binaries/fonts/licensed/uncertain/unrelated work and full mixed histories. No client-source upload. Earlier S258 save/S256 scoped recovery remain intact. Scoped neutral-text recovery is not complete client/workspace backup. No eligible save/restore failure occurred.
+
+One final two-file receipt/verification record commit follows. Its identifier and fresh remote proof belong in chat and protected local-evidence/FINAL_REMOTE_VERIFICATION.json. Stop after two commits, with no recursive receipt or dependent design.

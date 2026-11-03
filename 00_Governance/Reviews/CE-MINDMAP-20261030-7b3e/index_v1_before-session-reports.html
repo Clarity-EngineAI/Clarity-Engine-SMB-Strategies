@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whole Product Map</title>
+<style>
+@font-face{font-family:'PP Frama';src:url('../../../01_Brand_System/Current/fonts/web/PPFrama-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('../../../01_Brand_System/Current/fonts/web/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('../../../01_Brand_System/Current/fonts/web/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+:root{
+  --white:#FFFFFF;--rule:#D0D9DD;--ink:#051C1F;--slate:#445D60;--kowhai:#FCBB20;--tide:#005860;--red:#8D1B19;--leaf:#276438;
+  --bg:var(--white);--fg:var(--ink);--muted:var(--slate);--line:var(--rule);
+  --s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--radius:4px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#051C1F;--fg:#FFFFFF;--muted:#A9BCBF;--line:#24403F;--tide:#5FB8BF;--leaf:#6FBF84;--red:#E07A77}}
+:root[data-theme="dark"]{--bg:#051C1F;--fg:#FFFFFF;--muted:#A9BCBF;--line:#24403F;--tide:#5FB8BF;--leaf:#6FBF84;--red:#E07A77}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 'PP Neue Montreal',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--tide);text-underline-offset:3px}
+h1,h2,h3{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;letter-spacing:-.015em;line-height:1.1;margin:0}
+h1{font-size:clamp(36px,6vw,60px);margin-bottom:var(--s4)}
+h2{font-size:clamp(26px,3.5vw,36px);margin-bottom:var(--s4)}
+h3{font-size:21px;margin-bottom:var(--s2)}
+p{margin:0 0 var(--s3);max-width:66ch}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+@media(min-width:768px){.wrap{padding:0 48px}}
+header.bar{border-bottom:1px solid var(--line)}
+header.bar .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:var(--s4);padding-bottom:var(--s4)}
+.logo{height:32px;width:auto}
+.label{font-weight:500;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 var(--s3)}
+.lede{font-size:20px;color:var(--muted);max-width:56ch}
+section{padding:var(--s7) 0;border-bottom:1px solid var(--line)}
+.counts{display:flex;flex-wrap:wrap;gap:var(--s3);margin:var(--s5) 0 0;padding:0;list-style:none}
+.counts li{display:flex;align-items:center;gap:var(--s2);font-size:15px}
+.counts b{font-family:'PP Frama',sans-serif;font-weight:400;font-size:28px}
+.phase{padding:var(--s6) 0;border-top:1px solid var(--line)}
+.phase h3{font-size:24px}
+.phase .why{color:var(--muted);font-size:15px}
+.steps{list-style:none;margin:var(--s4) 0 0;padding:0;display:grid;gap:var(--s4)}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:var(--s3)}
+.steps .n{font-family:'PP Frama',sans-serif;font-size:28px;line-height:1}
+.steps .who{display:inline-block;font:500 12px/1 'PP Neue Montreal',sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:var(--radius);margin-right:var(--s2);vertical-align:2px}
+.who-you{background:var(--fg);color:var(--bg)}
+.who-claude{border:1.5px solid var(--tide);color:var(--tide)}
+.who-codex{border:1.5px solid var(--muted);color:var(--muted)}
+.steps .meta{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.steps code{display:block;font:14px/1.45 ui-monospace,Menlo,monospace;background:transparent;border:1px solid var(--line);border-radius:var(--radius);padding:8px 10px;margin-top:6px;overflow-wrap:anywhere;color:var(--fg)}
+.blockers{counter-reset:b;list-style:none;padding:0;margin:0;display:grid;gap:var(--s5)}
+@media(min-width:900px){.blockers{grid-template-columns:repeat(3,1fr)}}
+.blockers li{counter-increment:b;border-top:3px solid var(--red);padding-top:var(--s3)}
+.blockers li::before{content:counter(b);font-family:'PP Frama',sans-serif;font-size:32px;display:block;color:var(--red)}
+.blockers p{font-size:15px;color:var(--muted)}
+/* Mind map overview */
+.map{width:100%;height:auto;display:block;margin-top:var(--s5)}
+.map text{font-family:'PP Neue Montreal',sans-serif;fill:var(--fg)}
+.map .hub{fill:var(--bg)}
+.on-dark{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .on-light{display:none}:root:not([data-theme="light"]) .on-dark{display:inline}}
+:root[data-theme="dark"] .on-light{display:none}:root[data-theme="dark"] .on-dark{display:inline}
+.map .spoke{stroke:var(--line);stroke-width:2}
+.map .node{fill:var(--bg);stroke:var(--fg);stroke-width:1.5}
+.map a:hover .node,.map a:focus .node{stroke:var(--tide);stroke-width:3}
+.maplist{display:none}
+@media(max-width:640px){.map{display:none}.maplist{display:block;columns:2;padding-left:18px;font-size:15px}}
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:var(--s2);margin:0 0 var(--s5)}
+.filters button{font:500 14px 'PP Neue Montreal',sans-serif;min-height:44px;padding:0 var(--s4);border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);color:var(--fg);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+/* Branches */
+.branch{display:grid;gap:var(--s4);padding:var(--s6) 0;border-top:1px solid var(--line)}
+@media(min-width:900px){.branch{grid-template-columns:240px 1fr;gap:var(--s6)}}
+.branch .tally{font-size:14px;color:var(--muted)}
+.items{list-style:none;margin:0;padding:0 0 0 var(--s4);border-left:2px solid var(--line)}
+.items li{position:relative;padding:var(--s3) 0 var(--s3) var(--s3)}
+.items li::before{content:"";position:absolute;left:calc(-1 * var(--s4) - 1px);top:24px;width:var(--s4);height:2px;background:var(--line)}
+.items .t{font-weight:500}
+.items .d{display:block;font-size:15px;color:var(--muted);max-width:70ch}
+.items .f{display:block;font-size:14px;margin-top:2px;overflow-wrap:anywhere}
+.items li[hidden]{display:none}
+.pill{display:inline-block;font:500 12px/1 'PP Neue Montreal',sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:var(--radius);margin-right:var(--s2);vertical-align:2px;white-space:nowrap}
+.s-done{background:var(--leaf);color:#fff}
+.s-wait{background:var(--tide);color:#fff}
+.s-prog{border:1.5px solid var(--tide);color:var(--tide)}
+.s-not{border:1.5px solid var(--muted);color:var(--muted)}
+.s-stuck{background:var(--red);color:#fff}
+.s-unclear{border:1.5px dashed var(--fg);color:var(--fg)}
+:root[data-theme="dark"] .s-done,:root[data-theme="dark"] .s-wait,:root[data-theme="dark"] .s-stuck{color:#051C1F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .s-done,:root:not([data-theme="light"]) .s-wait,:root:not([data-theme="light"]) .s-stuck{color:#051C1F}}
+details{margin-top:var(--s4)}
+summary{cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center}
+.bg{font-size:14px;color:var(--muted)}
+.bg table{border-collapse:collapse;width:100%;font-size:14px}
+.bg td,.bg th{border-bottom:1px solid var(--line);padding:6px 8px 6px 0;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+footer{padding:var(--s7) 0;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <span><img class="logo on-light" src="../../../01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/svg/ce-lockup-black.svg" alt="Clarity Engine"><img class="logo on-dark" src="../../../01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/svg/ce-lockup-white.svg" alt="Clarity Engine"></span>
+  <span class="label" style="margin:0">30 October 2026</span>
+</div></header>
+
+<main>
+<section><div class="wrap">
+  <p class="label">Whole product map</p>
+  <h1>Where everything is at</h1>
+  <p class="lede">Every piece of Clarity Engine work, in one place, with its real state. Nothing was changed to make this map. Check it for missing or wrong items.</p>
+  <ul class="counts" id="counts"></ul>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+  <p class="label">Your roadmap</p>
+  <h2>What to do, in order</h2>
+  <p>Work down this list. Each step is either something you do yourself, or one new session. Open a new session for each session step, paste the line shown, and use the model shown. Finish one step before starting the next in the same track.</p>
+  <p>Two tracks can run side by side once Phase 2 is done: <strong>the product</strong> (what a client gets) and <strong>the shop window</strong> (brand and website). Run at most one session per track at a time. No dates or prices are set here; the order is what matters.</p>
+  <p class="small" style="color:var(--muted)">The critical path, the chain that decides when you can take a first client: save everything, then decide the offer, then the staff check strategy, then the setup plan, then the form release fixes, then a first real client.</p>
+  <div id="phases"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>The three things holding up the most work</h2>
+  <ol class="blockers">
+    <li><h3>Work that is not saved or joined up</h3><p>About 1,200 files in the main project folder are changed or new and not saved to GitHub, including the whole Business folder (sales, pricing, website strategy). The ChatGPT and Mac and Windows work sits on its own branch, not joined to the rest. Until this is tidied, any new work risks building on the wrong copy.</p></li>
+    <li><h3>Your review of the step 3 pictures</h3><p>The recoloured photos wait for your yes. That holds up palette steps 4 to 6, the free cheat sheet PDFs, putting new pictures on the site, and locking the brand.</p></li>
+    <li><h3>The staff skills check strategy</h3><p>You said you will not approve the one-button outputs plan without it. That holds up the setup plan, the group and personal training plans, and the "what a client receives" part of the offer.</p></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2>The map</h2>
+  <p>Tap a branch to jump to it.</p>
+  <svg class="map" id="map" viewBox="0 0 1000 640" role="img" aria-label="Mind map of the ten work areas"></svg>
+  <ol class="maplist" id="maplist"></ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Every item</h2>
+  <div class="filters" id="filters" role="group" aria-label="Show items by state"></div>
+  <div id="branches"></div>
+</div></section>
+
+<section><div class="wrap bg">
+  <h2>Background</h2>
+  <p>Tracking codes, sources and how this map was checked. You do not need this to review the map.</p>
+  <details><summary>How it was checked, and its limits</summary>
+    <ul>
+      <li>Read: the next-session file, the project manifest, the scope summary, the recent session list, the find-it page, the skill register, the one-page map (last updated 27 October), and the newest prompts on the ChatGPT branch.</li>
+      <li>Checked in Git: 195 branches not joined to main; 1,203 changed or new files in the main folder; the ChatGPT branch is now on GitHub (the prompt said it was not; it was pushed later on 30 October).</li>
+      <li>Searched every note file (outside old session logs) for client agreements, insurance, NZBN, payment tools and invoices. No business-setup record found, only template wording. That is why those items show as Not started.</li>
+      <li>The save lock could not be read: a permission rule blocks it. So no shared record was changed.</li>
+      <li>Not done: opening every review folder, or every one of the 195 branches. Older Codex branches are counted, not mapped item by item.</li>
+    </ul>
+  </details>
+  <details><summary>Codes and sources for each item</summary>
+    <table id="codes"><thead><tr><th>Item</th><th>Codes</th><th>Sources</th></tr></thead><tbody></tbody></table>
+  </details>
+</div></section>
+</main>
+
+<footer><div class="wrap">Clarity Engine. Made by Claude on 30 October 2026 for Brad's review. Reviewing this map approves nothing else.</div></footer>
+
+<script>
+const R='../../../';
+const STATES={done:['Done','s-done'],wait:['Waiting for Brad','s-wait'],prog:['In progress','s-prog'],not:['Not started','s-not'],stuck:['Stuck','s-stuck'],unclear:['Unclear','s-unclear']};
+const B=[
+{id:'brand',name:'Brand',items:[
+ ['Brand kit (colours, fonts, logo, movement)','prog','The one current brand. Not locked until palette step 6 is signed off.','01_Brand_System/CURRENT_DESIGN_GUIDE.md','D-ONEBRAND-325-9d2c','PROJECT_SCOPE_SUMMARY.md, D1'],
+ ['Palette steps 1 and 2 (colour record, kit makers)','done','You approved both. No pale tints anywhere.','01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md','D-COLOURREC-338-5e1b, D-KITMAKERS-338-5e1b','PROJECT_MANIFEST.md'],
+ ['Palette step 3 (recoloured photos)','wait','Five photos recoloured. Two bright ones turn into big gold areas. Recommended: ink and Tide only for those two.','01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html','CE-S338-PALETTETEST-20261029-5e1b','NEXT_SESSION.md, PROJECT_MANIFEST.md'],
+ ['Palette steps 4 to 6 (PDFs, site, sign-off)','not','Prompt for step 4 is ready. Each step waits for your yes on the one before.','00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP4_CHEAT_SHEET_PDFS.md','D-REDOLIST-338-5e1b','REDO_LIST.md'],
+ ['Animated logo','done','Sweep is the moving logo. Pulse and Burst kept as history.','01_Brand_System/Current/LOGO_BRAND_KIT/MOTION/','D-ANIMMARK-325-9d2c','PROJECT_SCOPE_SUMMARY.md, D3'],
+ ['Font and logo licences','done','You hold and settle these yourself.','01_Brand_System/Current/FONT_DECISION.md','D-LOGOLICENCE-325-9d2c, D-FONTLICENCE-325-9d2c','PROJECT_SCOPE_SUMMARY.md, D2 and D4'],
+ ['Email signature and newsletter','prog','Built and checked on screen. No test email has been sent yet.','01_Brand_System/Current/LOGO_BRAND_KIT/EMAIL_SIGNATURE/','S328 F3b','PROJECT_MANIFEST.md S328'],
+ ['Codex photo sets (trades office, manual work, daylight series)','wait','Several sets made for you to pick keepers. The newest daylight set is on a Codex branch, not joined in.','01_Brand_System/Review/CE-IMAGES-20261029-b7e2/README.md','CE-IMAGES-20261029-f4c8, CE-IMAGES-20261029-b7e2, codex/daylight-photo-series-v2-20261030-b2a9','NEXT_SESSION.md; git branch'],
+]},
+{id:'web',name:'Website',items:[
+ ['Website strategy','done','Approved with your answers. Pages change one at a time, each shown to you first.','12_Business/Marketing/WEBSITE_STRATEGY.md','D-WEBSTRATEGY-20261029-4200','PROJECT_MANIFEST.md'],
+ ['Picture slot map','done','Approved for picture sizes. The "decide later" list is still yours (your photo, testimonials, hero choice).','12_Business/Marketing/Website/SLOT_MAP.md','D-IMAGESLOTS-30-c9e5','PROJECT_MANIFEST.md'],
+ ['Wireframes, version 2 (26 pages)','done','Approved as a starting point. Not checked on tablet or in print.','12_Business/Marketing/Website/Wireframes_v2/index.html','D-WIREFRAMES-V2-30-c9e5','NEXT_SESSION.md; manifest still also says "open for Brad"'],
+ ['Picture prompts rework (13 prompts)','not','Prompts need new shapes for the wireframes. Prompt ready.','00_Governance/Sessions/Prompts/2026-10-30-IMAGE-PROMPTS_REWORK.md','','NEXT_SESSION.md'],
+ ['Make the website pictures','not','Waits for the prompts rework.','12_Business/Marketing/Website/SLOT_MAP.md','D-IMAGESLOTS-30-c9e5','NEXT_SESSION.md'],
+ ['Home page first screen words and "works with" AI logos','not','Plan agreed (white page, gold for buttons). Words not written. Logo files already in the site folder.','00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_PLAN_AND_PALETTE.md','D-HOMEPLAN-335-9d2c','NEXT_SESSION.md S335'],
+ ['Build the pages from the wireframes','not','The current site is the working copy. Nothing rebuilt yet.','01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html','','FIND_IT.md'],
+ ['Positioning and About story','not','Planned after pricing.','12_Business/Marketing/WEBSITE_STRATEGY.md','','WEBSITE_STRATEGY.md next steps'],
+ ['Email sign-up service','not','Shortlist three services (consent, unsubscribe, NZ privacy). Nothing collects emails yet.','12_Business/Marketing/WEBSITE_STRATEGY.md','R9, decision 6','WEBSITE_STRATEGY.md'],
+ ['Privacy notice and contact form','not','Needed before any email is collected.','12_Business/Marketing/WEBSITE_STRATEGY.md','R9','WEBSITE_STRATEGY.md; S331 not done list'],
+ ['Testimonials with permission','wait','You gather these from real clients.','12_Business/Marketing/WEBSITE_STRATEGY.md','','NEXT_SESSION.md'],
+ ['Small audit fixes (P3 items 9 to 14)','wait','Not approved yet. Items 1 to 8 are done.','00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_AUDIT.md','D-AUDITFIX-333-9d2c','PROJECT_MANIFEST.md S334'],
+ ['Going live (hosting and domain)','not','Not approved. No hosting record found.','12_Business/Marketing/WEBSITE_STRATEGY.md','','WEBSITE_STRATEGY.md "does not approve going live"'],
+]},
+{id:'form',name:'Discovery form and platform cards',items:[
+ ['Discovery form, steps 1 to 5','done','Saved answers protected, works for a solo owner, linked to the guides.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md','Steps 1 to 5, CE-S298 to CE-S302','WHERE-WE-ARE.md'],
+ ['Discovery form, step 6 release check','prog','Runs on your Mac only. Owner trials found F1 to F24; most fixed. F21 to F24 and a form style pass were next.','00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md','CE-S303-RELEASE-20261027-f1a3, D-F1-F20-DECIDED-303-f1a3','PROJECT_MANIFEST.md'],
+ ['Owner answers reaching your record','stuck','An owner\'s answers do not reach your copy (finding T7). A bigger change, waiting on your call.','00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md','T7','NEXT_SESSION.md S303'],
+ ['Clients running the form themselves','not','Not decided. Mac-only for now.','WHERE-WE-ARE.md','D-DELIVERY-303-f1a3','WHERE-WE-ARE.md'],
+ ['ChatGPT platform card and sample pack','wait','Built and tested. Your review is open.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md','D-PLATFORMCARDS-20261030','PROJECT_MANIFEST.md'],
+ ['Mac and Windows steps on the cards','wait','ChatGPT and Claude cards now show only the steps that differ. 166 tests pass. On a branch, not joined in.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/REVIEW.md','CE-FORM-PLATFORMS-MACWIN, commit 2db1b629','branch claude/form-platforms-chatgpt-20261030'],
+ ['Claude platform card','prog','Version 0.2. Each plan still marked Not checked.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/platform_cards/claude.json','','PROJECT_MANIFEST.md'],
+ ['Cards for Gemini, Copilot and Grok','not','Wait for their own approval after ChatGPT.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md','D-PLATFORMCARDS-20261030','PROJECT_SCOPE_SUMMARY.md'],
+ ['Test 7: your own test account','not','The one test only you can run.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md','','PROJECT_MANIFEST.md'],
+]},
+{id:'staff',name:'Staff skills check',items:[
+ ['Skills check strategy and sample questions','not','A 5-minute phone check per staff member, scored by topic. Prompt ready.','00_Governance/Sessions/Prompts/2026-10-30-STAFF_SKILLS_CHECK_STRATEGY.md','','branch claude/form-platforms-chatgpt-20261030'],
+ ['Who sees each person\'s results','wait','Proposed: the owner and that person only, no side-by-side scores.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/REVIEW.md','','MACWIN review prompt, decision 3'],
+ ['New staff question "How comfortable are you using AI?"','wait','Feeds the personal focus areas.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/REVIEW.md','','MACWIN review prompt, decision 2'],
+ ['Sending the check to staff','not','Needs hosting and email. A separate decision.','00_Governance/Sessions/Prompts/2026-10-30-STAFF_SKILLS_CHECK_STRATEGY.md','','STAFF_SKILLS_CHECK_STRATEGY.md'],
+]},
+{id:'train',name:'Training and outputs',items:[
+ ['One-button outputs plan (four outputs)','stuck','Written. You are holding approval until the staff skills check has a strategy.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md','','MACWIN review prompt'],
+ ['Output 1: setup plan','not','First to build once the plan is approved.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md','','OUTPUTS_PLAN.md section 1'],
+ ['Outputs 2 to 4: training plan, workflow steps, personal focus','not','Each waits for its own approval.','02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md','','OUTPUTS_PLAN.md'],
+ ['ChatGPT and Claude setup guides','unclear','The one-page map says "in review". The step 4 record says "accepted". Needs your word on which is true.','WHERE-WE-ARE.md','Step 4, CE-S301','WHERE-WE-ARE.md vs NEXT_SESSION.md step 4 entry'],
+ ['Lessons and training material','not','A list of training pieces and a draft setup structure exist. No lessons written.','11_Training_and_Adoption/TRAINING_ELEMENTS.md','CE-017 (Draft 0.1)','11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md'],
+ ['Monthly training (8 hours a month)','not','Priced in the framework. What happens in each month is not designed.','12_Business/Sales/OFFER_AND_PRICING_FRAMEWORK.md','','OFFER_AND_PRICING_FRAMEWORK.md'],
+]},
+{id:'docs',name:'Documents and templates',items:[
+ ['Letter, setup plan, cheat sheet and slide templates','prog','Rebuilt in palette step 2. Nobody has opened them by eye since.','01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/FIELD_GUIDE.md','D-KITMAKERS-338-5e1b','PROJECT_MANIFEST.md'],
+ ['Free cheat sheet PDFs (five AI tools)','not','Shelved until the website is done; also palette step 4.','01_Brand_System/Website_Mockup_v3/downloads/','F4b','PROJECT_MANIFEST.md S332'],
+ ['AI policy for each client','not','Your idea from 29 October. Not designed or priced.','12_Business/Sales/OFFER_AND_PRICING_FRAMEWORK.md','','PROJECT_SCOPE_SUMMARY.md'],
+ ['Written quote wording','not','Legal wording for the quote not checked.','12_Business/Sales/OFFER_AND_PRICING_FRAMEWORK.md','','OFFER_AND_PRICING_FRAMEWORK.md "Not checked"'],
+]},
+{id:'sec',name:'Security and setup',items:[
+ ['Security baseline','done','Approved, but only as the plan for checking a client. Not a full security guide.','03_Security/CE-004_SECURITY_BASELINE.md','CE-004 v0.2','CE-004 status line'],
+ ['Client privacy and discovery handling','prog','Both still drafts.','03_Security/CE-005_CLIENT_PRIVACY_DRAFT.md','CE-005','file names'],
+ ['Guided setup structure','prog','Draft 0.1, "for future development".','11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md','CE-017','CE-017 status line'],
+ ['IP protection plan','wait','Advice only. Your review is open. On its own branch.','WHERE-WE-ARE.md','claude/magical-wu-ae9b18, commit 3914fb8d','WHERE-WE-ARE.md'],
+]},
+{id:'price',name:'Pricing and sales',items:[
+ ['Offer and pricing framework','wait','$6,000 setup, $1,000 a month training, 50% up front. Not approved. No price on the site.','12_Business/Sales/OFFER_AND_PRICING_FRAMEWORK.md','CE-OFFERPRICING-20261029-4200','framework status line'],
+ ['10 new clients a month goal','wait','Needs about 806 hours a month once retainers build. Your call on what is realistic.','12_Business/Sales/QUOTE_WORKSHEET.html','','PROJECT_SCOPE_SUMMARY.md'],
+ ['Costings and rates','prog','Summary and spreadsheet exist. Saved only on a side branch.','12_Business/Finance/COSTINGS_AND_RATES_SUMMARY.md','claude/overnight-organise-prep-20261029','git log'],
+ ['Is 30 hours per client right?','unclear','No client has been through the full form and setup yet, so nobody knows.','12_Business/Sales/OFFER_AND_PRICING_FRAMEWORK.md','','framework "Not checked"'],
+]},
+{id:'biz',name:'Business setup',items:[
+ ['Public contact details','done','One mobile and one email.','00_Governance/PROJECT_SCOPE_SUMMARY.md','D-CONTACT-325-9d2c','PROJECT_SCOPE_SUMMARY.md, D5'],
+ ['How clients pay','prog','Split decided (half before the form, half at plan sign-off). No invoicing or payment tool chosen.','12_Business/Sales/OFFER_AND_PRICING_FRAMEWORK.md','','framework section 5; search found no payment tool record'],
+ ['GST registration','unclear','The framework says it was "not checked".','12_Business/Sales/OFFER_AND_PRICING_FRAMEWORK.md','','framework "Not checked"'],
+ ['Client agreement (terms)','not','No record found.','12_Business/Operations/README.md','','search of all note files'],
+ ['Insurance and legal check','not','No record found. The strategy suggests a lawyer checks email rules.','12_Business/Marketing/WEBSITE_STRATEGY.md','','search of all note files'],
+ ['Company AI policy for Clarity Engine','not','Operations folder is empty; "AI policy still to be written".','12_Business/Operations/README.md','','FIND_IT.md'],
+]},
+{id:'gov',name:'Governance and saving',items:[
+ ['Unsaved changes in the main folder','stuck','About 1,200 changed or new files, including the Business folder. Not on GitHub from here.','FIND_IT.md','','git status, 30 October'],
+ ['Branches not joined up','stuck','195 branches not joined to main. Key ones: ChatGPT and Mac/Windows cards, website strategy, overnight tidy-up, IP plan, daylight photos.','00_Governance/CE-130_ROUTINE_SAVING_POLICY.md','claude/form-platforms-chatgpt-20261030, claude/website-strategy-20261029-4200, claude/overnight-organise-prep-20261029','git branch --no-merged main'],
+ ['Save lock cannot be read','stuck','A permission rule blocks the check. So shared records are held, not saved.','00_Governance/CE-130_ROUTINE_SAVING_POLICY.md','.git/clarity-engine-save.lock','MACWIN prompt; this session'],
+ ['Shared records out of date','prog','The manifest and next-session file do not yet list the Mac and Windows work or the staff check.','00_Governance/NEXT_SESSION.md','','MACWIN prompt'],
+ ['One-page map (Where we are)','not','Last updated 27 October. Says step 6 is waiting for Codex.','WHERE-WE-ARE.md','','file header'],
+ ['Separate private backup','stuck','"Remains unresolved". GitHub saves are not a full backup.','00_Governance/CE-130_ROUTINE_SAVING_POLICY.md','D-SAVE-130-3f82','AGENTS.md routine saving'],
+ ['Clean-up list','wait','What could be tidied or moved. Nothing deleted.','00_Governance/Reviews/CE-CLEANUP-20261029/CLEANUP_LIST.md','','FIND_IT.md'],
+]},
+];
+// Roadmap. who: you | claude | codex. paste: the line to paste into a new session, or ''.
+const NEXTP='Prompt written by the session before.';
+const PH=[
+{t:'Phase 1. Make it safe to build',why:'Everything else builds on this. Right now work is spread across unsaved files and separate branches.',s:[
+ ['you','Allow the save lock to be read','A permission rule stops Claude checking whether another session is saving. Allow it, or tell the session no one else is saving.','','','',''],
+ ['claude','Save and join up','Save the 1,200 unsaved files to GitHub and join the key branches, with your yes for each.','Sonnet, medium','Save and join up: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-10-30-SAVE_AND_JOIN_UP.md','Step 1','Every later step'],
+]},
+{t:'Phase 2. Clear your desk',why:'Quick reviews only you can do. About an hour in total, no session needed. Each yes unblocks a session below.',s:[
+ ['you','Look at the step 3 photos and say yes or what to change','Recommended: ink and Tide only for the two bright photos.','','','','Palette steps 4 to 6'],
+ ['you','Check the ChatGPT card and sample pack, and the Mac and Windows steps','Look for steps that read wrong or confuse a beginner.','','','','Other platform cards'],
+ ['you','Settle the three unclear items','Are the ChatGPT and Claude guides accepted? Are you GST registered? Is 30 hours per client a fair guess for now?','','','',''],
+ ['you','Read the IP protection plan','Advice only. Say keep, change or park.','','','',''],
+]},
+{t:'Phase 3. Decide what you sell',why:'The offer sets what the setup plan, training and website all say. Decide it before building them.',s:[
+ ['claude','Pricing review and the 10-clients question','Walk through the framework, settle what is realistic for your hours, and approve or change it.','Opus, high','Offer and pricing review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-10-29-OFFERPRICING-4200_REVIEW_AND_SAVE.md','Phase 1','Quote, payments, website pricing, setup plan'],
+ ['claude','Staff skills check strategy','Topics, sample questions, scoring, privacy. Plan only.','Opus, high','Staff skills check strategy: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-10-30-STAFF_SKILLS_CHECK_STRATEGY.md','Phase 1','Outputs plan approval'],
+ ['you','Approve the outputs plan, and answer the two staff questions','Who sees each person\'s results; the "how comfortable are you with AI" question.','','','',''],
+]},
+{t:'Phase 4A. Build what the client gets (the product track)',why:'One session per step, in this order. This is the critical path to a first client.',s:[
+ ['claude','Build output 1: the setup plan','One button turns a finished form into a setup plan.','Opus, high','Setup plan output: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/REVIEW.md','Phase 3','Outputs 2 to 4'],
+ ['claude','Form release fixes','Owner answers reaching your record (T7), and findings F21 to F24.','Opus, high',NEXTP,'Phase 1','A first real client'],
+ ['claude','Build the staff skills check','The short phone check, once the strategy is approved. Sending it to staff is a separate decision.','Opus, high',NEXTP,'Phase 3','Output 4'],
+ ['claude','Outputs 2 to 4, one session each','Training plan, workflow steps, personal focus pages.','Opus, high',NEXTP,'Setup plan output',''],
+ ['claude','Lessons and the monthly training plan','What happens in the 8 hours a month.','Opus, high',NEXTP,'Outputs 2 to 4',''],
+ ['claude','Client AI policy','Design what it covers and where it sits in the offer.','Opus, high',NEXTP,'Phase 3',''],
+]},
+{t:'Phase 4B. The shop window (brand and website track)',why:'Runs alongside 4A. Pages change one at a time, each shown to you first.',s:[
+ ['claude','Palette step 4: cheat sheet PDFs','Then steps 5 and 6, one session each, each after your yes.','Sonnet, medium','Palette step 4, cheat sheet PDFs: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP4_CHEAT_SHEET_PDFS.md','Your yes on step 3','Brand locked'],
+ ['claude','Rework the 13 picture prompts','New shapes to fit the wireframes.','Sonnet, medium','Image prompts rework: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-10-30-IMAGE-PROMPTS_REWORK.md','Phase 1','Making the pictures'],
+ ['codex','Make the website pictures','You paste each prompt into Codex and pick keepers.','','','Prompts rework',''],
+ ['claude','Positioning and About story','Who you are and why you, in plain words.','Opus, high',NEXTP,'Pricing review',''],
+ ['claude','Email sign-up service shortlist','Three options; you pick one.','Sonnet, medium',NEXTP,'Phase 1','Privacy notice, free PDFs by email'],
+ ['claude','Home page, then the other pages one at a time','From the wireframes, with your pictures.','Opus, high for home; Sonnet after',NEXTP,'Pictures, positioning',''],
+ ['claude','Privacy notice and contact form','Needed before any email is collected.','Sonnet, medium',NEXTP,'Email service',''],
+]},
+{t:'Phase 5. Business basics',why:'Mostly yours. Start any time after Phase 3; finish before the first paying client.',s:[
+ ['you','Check GST registration and talk to a lawyer about a client agreement and email rules','Claude can draft an outline for the lawyer to check.','','','',''],
+ ['you','Sort insurance','For example professional indemnity. Your call with a broker.','','','',''],
+ ['claude','Choose how clients pay','Invoice and payment tool shortlist for the 50/50 split.','Sonnet, medium',NEXTP,'Pricing review',''],
+ ['you','Choose hosting and go live','Only after the pages and privacy notice are approved.','','','Phase 4B',''],
+]},
+{t:'Phase 6. First real client',why:'The finish line. Proves the 30 hours and the whole journey.',s:[
+ ['you','Run the full journey with one friendly business','Form, setup plan, setup, first training. Note what took longer than planned.','','','Phases 4A and 5',''],
+ ['claude','Review the trial and fix what it found','Then decide on taking paying clients.','Opus, high',NEXTP,'The trial',''],
+]},
+];
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const all=B.flatMap(b=>b.items.map(i=>({b,i})));
+// Roadmap render
+const WHO={you:['You','who-you'],claude:['Claude session','who-claude'],codex:['Codex','who-codex']};
+let sn=0;
+document.getElementById('phases').innerHTML=PH.map(p=>`<div class="phase"><h3>${esc(p.t)}</h3><p class="why">${esc(p.why)}</p><ol class="steps">${p.s.map(s=>{sn++;const meta=[s[3]&&('Model: '+s[3]),s[5]&&('Needs first: '+s[5]),s[6]&&('Unlocks: '+s[6])].filter(Boolean).join(' · ');return `<li><span class="n">${sn}</span><div><span class="who ${WHO[s[0]][1]}">${WHO[s[0]][0]}</span><span class="t" style="font-weight:500">${esc(s[1])}</span><span class="d" style="display:block;font-size:15px;color:var(--muted)">${esc(s[2])}</span>${meta?`<span class="meta">${esc(meta)}</span>`:''}${s[4]&&s[4]!==NEXTP?`<code>${esc(s[4])}</code>`:s[4]?`<span class="meta">${esc(s[4])}</span>`:''}</div></li>`}).join('')}</ol></div>`).join('');
+// Counts
+const c={};all.forEach(({i})=>c[i[1]]=(c[i[1]]||0)+1);
+document.getElementById('counts').innerHTML=Object.keys(STATES).map(k=>`<li><b>${c[k]||0}</b><span class="pill ${STATES[k][1]}">${STATES[k][0]}</span></li>`).join('')+`<li><span>of ${all.length} items</span></li>`;
+// Mind map
+// Two columns of five, the real logo in the middle (master file, never redrawn).
+const svg=document.getElementById('map'),cx=500,cy=320,W=270,H=84;
+const SHORT={stuck:'stuck',wait:'waiting on Brad',prog:'in progress',not:'not started',unclear:'unclear',done:'done'};
+const LOGO=R+'01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/svg/ce-lockup-',LW=260,LH=Math.round(260*314/1293);
+let spokes='',nodes='';
+B.forEach((b,n)=>{const right=n<5,row=right?n:9-n,x=right?850:150,y=80+row*120;
+ const k={};b.items.forEach(i=>k[i[1]]=(k[i[1]]||0)+1);
+ const sub=['stuck','wait','prog','not','unclear','done'].filter(s=>k[s]).slice(0,2).map(s=>`${k[s]} ${SHORT[s]}`).join(' · ');
+ spokes+=`<line class="spoke" x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"/>`;
+ nodes+=`<a href="#${b.id}"><rect class="node" x="${x-W/2}" y="${y-H/2}" width="${W}" height="${H}" rx="4"/><text x="${x}" y="${y-14}" text-anchor="middle" font-size="16" font-weight="500">${esc(b.name)}</text><text x="${x}" y="${y+7}" text-anchor="middle" font-size="13" style="fill:var(--muted)">${b.items.length} items</text><text x="${x}" y="${y+26}" text-anchor="middle" font-size="13" style="fill:var(--muted)">${sub}</text></a>`;});
+svg.innerHTML=spokes+`<rect class="hub" x="${cx-LW/2-32}" y="${cy-LH/2-32}" width="${LW+64}" height="${LH+64}"/><image class="on-light" href="${LOGO}black.svg" x="${cx-LW/2}" y="${cy-LH/2}" width="${LW}" height="${LH}"><title>Clarity Engine</title></image><image class="on-dark" href="${LOGO}white.svg" x="${cx-LW/2}" y="${cy-LH/2}" width="${LW}" height="${LH}"><title>Clarity Engine</title></image>`+nodes;
+document.getElementById('maplist').innerHTML=B.map(b=>`<li><a href="#${b.id}">${esc(b.name)}</a></li>`).join('');
+// Branch lists
+document.getElementById('branches').innerHTML=B.map(b=>{
+ const k={};b.items.forEach(i=>k[i[1]]=(k[i[1]]||0)+1);
+ return `<div class="branch" id="${b.id}"><div><h3>${esc(b.name)}</h3><div class="tally">${Object.keys(STATES).filter(s=>k[s]).map(s=>k[s]+' '+STATES[s][0].toLowerCase()).join('<br>')}</div></div><ul class="items">${b.items.map(i=>`<li data-s="${i[1]}"><span class="pill ${STATES[i[1]][1]}">${STATES[i[1]][0]}</span><span class="t">${esc(i[0])}</span><span class="d">${esc(i[2])}</span>${i[3].includes('PLATFORMS-MACWIN')?`<a class="f" href="file:///private/tmp/ce-platforms-macwin-save/${encodeURI(i[3])}">${esc(i[3])}</a><span class="d">This file is only in the branch copy at /private/tmp/ce-platforms-macwin-save until it is joined in.</span>`:`<a class="f" href="${R+i[3]}">${esc(i[3])}</a>`}</li>`).join('')}</ul></div>`;}).join('');
+// Codes table
+document.querySelector('#codes tbody').innerHTML=all.map(({i})=>`<tr><td>${esc(i[0])}</td><td>${esc(i[4]||'None')}</td><td>${esc(i[5])}</td></tr>`).join('');
+// Filters
+const f=document.getElementById('filters');
+f.innerHTML=`<button aria-pressed="true" data-k="all">All</button>`+Object.keys(STATES).map(k=>`<button aria-pressed="false" data-k="${k}">${STATES[k][0]}</button>`).join('');
+f.addEventListener('click',e=>{const k=e.target.dataset.k;if(!k)return;f.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===e.target));document.querySelectorAll('.items li').forEach(li=>li.hidden=!(k==='all'||li.dataset.s===k));document.querySelectorAll('.branch').forEach(br=>br.hidden=![...br.querySelectorAll('li')].some(li=>!li.hidden));});
+</script>
+</body>
+</html>

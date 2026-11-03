@@ -1,0 +1,28 @@
+--- S124/LINKED_STRUCTURE_REVIEW.md
++++ S126/LINKED_STRUCTURE_REVIEW.md
+@@ -8,7 +8,7 @@
+ 
+ | Record | Information to keep | Links |
+ | --- | --- | --- |
+-| Workflow | Name, purpose, starting event, intended finish, normal performer-count answer, scope, respondent statements and coverage gaps | Tasks, people, starting points, path finishes, variations and separate proposed improvements |
++| Workflow | Name, purpose, starting event, intended finish, normal performer answer (One person / More than one person / Software only / I don't know yet), scope, respondent statements and coverage gaps | Tasks, people, starting points, path finishes, variations and separate proposed improvements |
+ | Task | Short name, extra description only if needed, inputs, outputs, current practice and display position | One workflow; zero or one parent task; contributions, tools, assets, connections, checks and required approvals |
+ | Person or team | Role or team name; personal name only when needed; distinctions that make selection clear | Contributions, received handovers, separate responsibility and authority records |
+ | Contribution | What one person, team or software does within a task; human/manual/automatic/mixed as reported | Task or subtask, performer if known, task-specific inputs/outputs, relevant tool uses and asset uses |
+@@ -26,13 +26,15 @@
+ | Proposal | Possible improvement and reason, with its own decision state | Current workflow/task as context; never replaces reported practice |
+ | Output snapshot | Source answer version, allowed inputs/readers/purpose, output version, generation/export state and missing information | Workflow set, diagram/text/report views, handling decisions and change impacts |
+ 
++Software only records known automatic performance with no human performer. Keep a checker, responsible person or approver in a separate role. An unknown software identity is a tool gap, not an unknown human performer. Mixed work keeps its human performer answer and automatic contributions. If task details disagree with the workflow answer, retain the statements and ask for clarification; do not silently change either. Historical otherInvolvement answers retain their broader meaning and cannot supply this new choice automatically.
++
+ One task may have many contributors, tool uses, asset uses, connections and checks. A handover can have many recipients, represented separately. A shared software or asset entry can support many tasks in many workflows. A task belongs to one workflow; another workflow links to it rather than creating a second authoritative copy. A displayed reference is not evidence of permission.
+ 
+ ## Task and subtask boundaries
+ 
+ The workflow contains top-level tasks. A subtask is a task with one parent task in that workflow. Keep at most that one level below a task. Several subtasks may run in order or alongside each other inside the parent. Record their own connections where needed.
+ 
+-External connections meet the parent task unless the respondent explicitly identifies a particular subtask. When an external connection names a subtask, preserve the parent context in every view. Parent completion depends on the recorded subtask readiness rule; do not assume all subtasks must finish if that is unknown. Unknown subtask entry or exit remains a gap. Parent-level inputs and checks can be reused only where they actually apply; they do not automatically cover every subtask.
++External connections meet the parent task unless the respondent explicitly identifies a particular subtask. When an external connection names a subtask, preserve the parent context in every view. Parent completion depends on the recorded subtask readiness rule. After subtasks are added, use the [completion question](WORKFLOW_QUESTIONS_REVIEW.md): All subtasks / Any one / A particular combination / I don't know yet. Ask only if no matching current rule exists; for a combination, record the required subtask identities or results. This applies with one subtask and without a join. Recheck the rule if subtasks change. Do not assume all subtasks must finish if unknown. Keep all recorded subtasks and internal connections even when any one is enough. A parent completion rule does not create an onward connection, prove a result was checked or override a separate required approval. Unknown subtask entry or exit remains a gap. Parent-level inputs and checks can be reused only where they actually apply; they do not automatically cover every subtask.
+ 
+ ## A sequence needs connections
+ 

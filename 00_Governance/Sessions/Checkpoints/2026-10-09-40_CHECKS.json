@@ -1,0 +1,36 @@
+{
+  "session": "CE-S040",
+  "date": "2026-10-09",
+  "topic_counts": {
+    "B": 6,
+    "I": 6,
+    "A": 6,
+    "S": 4
+  },
+  "checks": {
+    "six_skills_each_core_level": true,
+    "four_specialist_skills": true,
+    "earlier_six_AD_items_unchanged": true,
+    "earlier_36_question_bank_unchanged": true,
+    "eight_exercises_unchanged": true,
+    "five_originals_preserved": true,
+    "12_protected_files_unchanged": true,
+    "all_seven_outputs_read_back": true,
+    "matching_handover_paths": true,
+    "local_proposal_links": true,
+    "proposal_v04_review": true,
+    "manifest_v136_review": true,
+    "context_v037": true,
+    "authority_and_selection_pending": true,
+    "evidence_types_distinct": true,
+    "no_em_dash_in_new_section": true,
+    "no_competing_master_form_change": true
+  },
+  "local_link_errors": [],
+  "limits": [
+    "Document checks only; no participant or interface trial.",
+    "No live AI/API/MCP skill or operational-control tests.",
+    "Proposed tiers, six-question sufficiency, timing, reliability, fairness and learning outcomes unvalidated.",
+    "No commit/push or verified remote backup."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "session": "CE-S041",
+  "date": "2026-10-09",
+  "question_counts": {
+    "Safety": 3,
+    "Basic": 6,
+    "Intermediate": 6,
+    "Advanced": 6,
+    "Specialist": 4
+  },
+  "key_count": 25,
+  "checks": {
+    "question_counts_3_6_6_6_4": true,
+    "25_unique_keys_match_question_bank": true,
+    "every_question_has_uncertainty_skip_and_answer_space": true,
+    "new_question_key_copy_no_em_dash": true,
+    "no_real_credential_values": true,
+    "six_earlier_choice_items_unchanged": true,
+    "36_experience_questions_unchanged": true,
+    "eight_practical_checks_unchanged": true,
+    "five_originals_match_fingerprints": true,
+    "12_protected_files_unchanged": true,
+    "all_local_proposal_links_and_anchors_exist": true,
+    "all_seven_outputs_read_back": true,
+    "versions_and_review_status": true,
+    "D48_recorded_and_ce005_review": true,
+    "consistent_latest_handover_ids": true,
+    "prompt_checkpoint_pointer_index_paths_match": true,
+    "model_recommendation_matches_available_catalogue": true,
+    "lesson_and_evidence_fields_in_all_key_rows": true,
+    "no_overall_score_and_explicit_live_limits": true,
+    "known_time_comparison_correct": true
+  },
+  "failed_checks": [],
+  "local_link_errors": [],
+  "manual_desk_review": [
+    "Choice keys: safety QS1 A/A/B/B/B/C, QS2 C, QS3 B; B1 D, B6 A. Other options contradict stated scenario facts or authority.",
+    "B2/B3 request features; B4 09:00 and unsupported lunch; I1 four changed facts; I2 partial pages; I3 current authorised source; I4 three actions and unknown owners/dates; I5 ordered checks; I6 stale lookup/no edits.",
+    "A1 40 versus 60 minutes/week; A2 pre-use authority; A3 normal/missing/conflict/excluded-action expected tests; A4 wrong job plus unchecked answer, root cause remains uncertain; A5 uncertain save; A6 stale instructions and retest.",
+    "Specialist S1-S4 planning and reviewer requirements, no operational claims or authority.",
+    "Beginner desk read: purpose/facts/action/space, uncertainty/skips, help route and first-attempt/teaching distinction. Not participant validation."
+  ],
+  "limits": [
+    "No participant/interface/live AI/API/MCP/control/recovery/automation tests.",
+    "Timing, comprehension in use, fairness, reliability, facilitator agreement and learning outcomes unverified.",
+    "No commit/push or verified remote/ignored backup coverage."
+  ]
+}

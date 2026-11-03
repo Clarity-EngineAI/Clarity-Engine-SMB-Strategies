@@ -1,0 +1,39 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Designed photo treatments</title>
+<style>body{margin:0;font:14px/1.4 system-ui,sans-serif;background:#fff;color:#051C1F;padding:20px}h1{font-size:20px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px}p{max-width:900px;margin:4px 0 12px}
+.g{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}figure{margin:0}canvas{width:100%;height:auto;display:block;border:1px solid #D0D9DD}figcaption{font-size:11.5px;margin-top:4px}figcaption b{font-size:13px}</style></head><body>
+<h1>Designed photo treatments</h1>
+<p>Round three. These are no longer colour swaps. Each one changes how the picture is made: printed dots, overlapping inks, flat posterised shapes, layered cut paper, a light-leak glow, and a photo set in an arch with a colour echo. Colours are proposals (only Kōwhai gold is in the style guide). Examples only: nothing is approved.</p>
+<div id="out"></div>
+<script>
+const W=480,H=320;
+const hex=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
+const mk=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c};
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+function prep(im){const s=mk(),x=s.getContext('2d');const r=Math.max(W/im.width,H/im.height),dw=im.width*r,dh=im.height*r;x.drawImage(im,(W-dw)/2,(H-dh)*.3,dw,dh);
+ const b=mk(),bx=b.getContext('2d');bx.filter='blur(1.6px)';bx.drawImage(s,0,0);bx.filter='none';
+ return {s,b,d:x.getImageData(0,0,W,H).data,bd:bx.getImageData(0,0,W,H).data}}
+const px=(d,x,y)=>{x=clamp(Math.round(x),0,W-1);y=clamp(Math.round(y),0,H-1);const i=(y*W+x)*4;return [d[i],d[i+1],d[i+2],(.2126*d[i]+.7152*d[i+1]+.0722*d[i+2])/255]};
+function dots(ctx,d,o){const{cell,angle,color,mode,gain,ox=0,oy=0,fromPhoto=false}=o;const a=angle*Math.PI/180,cs=Math.cos(a),sn=Math.sin(a),R=Math.hypot(W,H);
+ for(let gy=-R;gy<R;gy+=cell)for(let gx=-R;gx<R;gx+=cell){const x=W/2+gx*cs-gy*sn+ox,y=H/2+gx*sn+gy*cs+oy;if(x<-cell||y<-cell||x>W+cell||y>H+cell)continue;
+  const p=px(d,x,y);const v=mode==='dark'?1-p[3]:p[3];const r=cell*.62*Math.sqrt(clamp(v*gain));if(r<.4)continue;
+  ctx.fillStyle=fromPhoto?`rgb(${[0,1,2].map(k=>clamp((p[k]-p[3]*255)*1.5+p[3]*255+20,0,255)|0)})`:color;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill()}}
+function grain(ctx,amt){const id=ctx.getImageData(0,0,W,H),p=id.data;for(let i=0;i<p.length;i+=4){const n=(Math.random()-.5)*amt;p[i]+=n;p[i+1]+=n;p[i+2]+=n}ctx.putImageData(id,0,0)}
+function levels(src,cols,th,blurred){const c=mk(),x=c.getContext('2d');const id=x.createImageData(W,H);const d=blurred?src.bd:src.d;
+ for(let i=0;i<d.length;i+=4){const y=(.2126*d[i]+.7152*d[i+1]+.0722*d[i+2])/255;let k=0;while(k<th.length&&y>th[k])k++;const c2=hex(cols[k]);id.data[i]=c2[0];id.data[i+1]=c2[1];id.data[i+2]=c2[2];id.data[i+3]=255}x.putImageData(id,0,0);return c}
+const T=[
+ {n:'A. Natural',d:'As taken.',f:(c,x,s)=>x.drawImage(s.s,0,0)},
+ {n:'1. Two-ink overprint',d:'Coral and blue dots on white, slightly out of register, with paper grain. Where inks overlap they mix.',f:(c,x,s)=>{x.fillStyle='#fff';x.fillRect(0,0,W,H);x.globalCompositeOperation='multiply';dots(x,s.d,{cell:6,angle:15,color:'#FF5A5F',mode:'dark',gain:1.5});dots(x,s.d,{cell:6,angle:75,color:'#2F6FD6',mode:'dark',gain:1.25,ox:3,oy:2});x.globalCompositeOperation='source-over';grain(x,16)}},
+ {n:'2. Colour halftone',d:'Dots take the photo\'s own colour, on white. Light, airy, printed.',f:(c,x,s)=>{x.fillStyle='#fff';x.fillRect(0,0,W,H);dots(x,s.d,{cell:7,angle:45,mode:'dark',gain:1.7,fromPhoto:true})}},
+ {n:'3. White dots on sky',d:'Flat bright blue ground; the picture is built from white dots.',f:(c,x,s)=>{x.fillStyle='#2F86CC';x.fillRect(0,0,W,H);dots(x,s.d,{cell:6,angle:45,color:'#fff',mode:'light',gain:1.5});dots(x,s.d,{cell:12,angle:15,color:'#FCBB20',mode:'light',gain:.5,ox:3,oy:3})}},
+ {n:'4. Screenprint, four flat colours',d:'Photo reduced to clean flat shapes: ink, coral, gold, white.',f:(c,x,s)=>{x.drawImage(levels(s,['#051C1F','#E5484D','#FCBB20','#FFFFFF'],[.26,.5,.74],true),0,0);grain(x,10)}},
+ {n:'5. Screenprint, cool',d:'Same idea in blue, aqua, sky and white.',f:(c,x,s)=>{x.drawImage(levels(s,['#12306E','#1E78D2','#5CC8F0','#FFFFFF'],[.26,.5,.74],true),0,0);grain(x,10)}},
+ {n:'6. Cut paper',d:'Four stacked layers of paper with soft shadows between them.',f:(c,x,s)=>{x.fillStyle='#00606B';x.fillRect(0,0,W,H);const cols=['#17A9A8','#FF7A59','#FCBB20','#FFFFFF'],th=[.3,.5,.72,.88];th.forEach((t,k)=>{const l=mk(),lx=l.getContext('2d'),id=lx.createImageData(W,H),c2=hex(cols[k]);for(let i=0;i<s.bd.length;i+=4){const y=(.2126*s.bd[i]+.7152*s.bd[i+1]+.0722*s.bd[i+2])/255;if(y>t){id.data[i]=c2[0];id.data[i+1]=c2[1];id.data[i+2]=c2[2];id.data[i+3]=255}}lx.putImageData(id,0,0);x.save();x.shadowColor='rgba(5,28,31,.5)';x.shadowBlur=7;x.shadowOffsetY=3;x.drawImage(l,0,0);x.restore()})}},
+ {n:'7. Light leak',d:'Natural photo, lifted, with coral, gold and blue light washing across it.',f:(c,x,s)=>{x.filter='brightness(1.12) saturate(.8)';x.drawImage(s.s,0,0);x.filter='none';let g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#FF6B5E');g.addColorStop(.5,'#FCBB20');g.addColorStop(1,'#2F86CC');x.globalCompositeOperation='soft-light';x.fillStyle=g;x.fillRect(0,0,W,H);x.globalCompositeOperation='screen';let r=x.createRadialGradient(W*.85,H*.1,0,W*.85,H*.1,W*.6);r.addColorStop(0,'rgba(255,200,90,.55)');r.addColorStop(1,'rgba(255,200,90,0)');x.fillStyle=r;x.fillRect(0,0,W,H);x.globalCompositeOperation='source-over'}},
+ {n:'8. Arch and echo',d:'Natural photo set in an arch on a gold field, with a coral echo and a sky circle.',f:(c,x,s)=>{x.fillStyle='#FCBB20';x.fillRect(0,0,W,H);const aw=W*.5,ah=H*.88,x0=W*.27,y0=H*.08,r=aw/2;const arch=(dx)=>{x.beginPath();x.moveTo(x0+dx,y0+ah);x.lineTo(x0+dx,y0+r);x.arc(x0+dx+r,y0+r,r,Math.PI,0);x.lineTo(x0+aw+dx,y0+ah);x.closePath()};x.fillStyle='#FF6B5E';arch(-16);x.fill();x.fillStyle='#2F86CC';x.beginPath();x.arc(W*.86,H*.22,W*.075,0,7);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(W*.1,H*.78,W*.04,0,7);x.fill();x.save();arch(0);x.clip();x.filter='brightness(1.08) saturate(1.1)';x.drawImage(s.s,x0-W*.1,0,aw+W*.2,H);x.restore();x.filter='none';x.lineWidth=3;x.strokeStyle='#fff';arch(0);x.stroke()}}
+];
+const A='../../Website_v8_1_TypeUI_Working_Copy/assets/';
+const FILES=[['team-learning.webp','Two people at a desk'],['business-work.webp','One person at work']];
+const out=document.getElementById('out');
+FILES.forEach(([f,t])=>{const sec=document.createElement('div');sec.innerHTML=`<h2>${t}</h2>`;const g=document.createElement('div');g.className='g';sec.appendChild(g);out.appendChild(sec);
+ const im=new Image();im.onload=()=>{const s=prep(im);T.forEach(v=>{const c=mk(),x=c.getContext('2d');v.f(c,x,s);const fg=document.createElement('figure');fg.appendChild(c);fg.insertAdjacentHTML('beforeend',`<figcaption><b>${v.n}</b><br>${v.d}</figcaption>`);g.appendChild(fg)})};im.src=A+f});
+</script></body></html>

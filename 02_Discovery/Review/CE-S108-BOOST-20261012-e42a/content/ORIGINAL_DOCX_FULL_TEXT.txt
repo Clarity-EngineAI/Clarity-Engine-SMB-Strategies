@@ -1,0 +1,180 @@
+Business Systems & AI Readiness Assessment
+Discovery approach for a solo promotional-products business
+Purpose: assess the current operating model before deciding what should move into ChatGPT Work, Claude, a structured business system, or a durable knowledge layer.
+1. Core recommendation
+Treat this first as a business-process discovery and information-architecture project, not a migration project. The first objective is to understand how the business actually operates today, including the informal system that exists in the owner's head.
+Do not begin by giving an AI agent unrestricted access to the entire Apple Mail environment. Use a staged process: understand the workflow, identify authoritative data sources, analyse a representative sample, then design the future state.
+2. Map the real business workflow
+Reconstruct the lifecycle of actual jobs rather than assuming the process.
+Typical flow:
+Enquiry -> Customer requirements -> Product/supplier search -> Pricing and margin -> Quote -> Customer approval -> Artwork/logo -> Proof approval -> Supplier order -> Production -> Delivery -> Invoice/payment -> Follow-up/reorder
+During discovery, walk through approximately:
+3 recent completed orders
+2 current orders
+2 difficult/problem orders
+2 repeat customers
+1 lost quote or enquiry
+This exposes exceptions, workarounds, hidden knowledge and dependencies that a generic process interview may miss.
+3. Audit more than Apple Mail
+Apple Mail may be acting as a de facto CRM, but the business knowledge is likely distributed.
+Review:
+Email: mailboxes, folders, flags, search habits, customer and supplier threads.
+Files: quotes, artwork, PDFs, price lists, order forms and proofs.
+Website: catalogue, suppliers, SKUs, pricing and enquiry process.
+Contacts: customer, company and contact information.
+Accounting: customers, invoices, payments and historical sales.
+Human memory: information the owner knows but does not systematically record.
+The human-memory category is particularly important because it represents both business value and operational risk.
+4. Establish the authoritative email source
+Before automating Apple Mail, determine where the authoritative mailbox actually lives. Apple Mail may simply be the desktop client for Gmail, Microsoft, another IMAP provider, or a mixture of server-based and local mail.
+If the underlying mailbox is Gmail, analyse it through the Gmail service rather than automating the Apple Mail user interface. If important mail exists only locally, that requires a different extraction and preservation approach.
+Keep the existing external-drive backup intact throughout discovery. Do not restructure or delete the source data during the assessment.
+5. Run a discovery interview
+Allow roughly 60-90 minutes for the first structured interview.
+Customers:
+How does a new customer enter the business?
+How are repeat customers identified?
+Where are contact details stored?
+How are previous orders found?
+Sales:
+How are enquiries handled?
+How are products selected?
+How are quotes created?
+How are quotes followed up?
+Is pipeline value visible anywhere?
+Orders:
+How does an accepted quote become an order?
+How are suppliers contacted?
+How are deadlines tracked?
+How are artwork approvals tracked?
+Knowledge:
+Where are supplier price lists?
+Where are product specifications?
+Where are customer preferences?
+Where are previous designs and artwork?
+Administration:
+Invoicing and payments
+Freight
+Supplier bills
+Accounting
+Tax records
+Critical question: 'What do you have to remember yourself for the business to work?'
+6. Perform an evidence-based audit
+After the interview, analyse a controlled representative sample rather than ingesting the entire mailbox immediately. A useful starting point could be 100-300 email threads covering approximately 20-30 jobs.
+For each job, extract or identify:
+Customer and contacts
+Order/enquiry
+Products and quantities
+Supplier
+Key dates
+Attached files
+Commercial information
+Decisions and changes
+Customer preferences and relationship knowledge
+The purpose is to discover the data model currently hidden inside email, files and the owner's memory.
+7. Reverse-engineer the operating model
+From the evidence, identify the main business entities and their relationships.
+Likely entities:
+Customer -> Contacts -> Enquiries -> Quotes -> Products/Suppliers -> Artwork -> Orders -> Production/Delivery/Invoice
+Also identify the real processes, exceptions and failure points.
+Potential issues to test for, rather than assume:
+No central customer history
+Quotes not systematically followed up
+Supplier information buried in email
+Artwork difficult to locate
+Deadlines dependent on memory
+Limited pipeline visibility
+Previous pricing difficult to recover
+Customer preferences not structured
+Repeat-order opportunities not surfaced
+No systematic supplier-performance record
+Single-person operational dependency
+8. Do not simply recreate the Apple Mail folder structure
+A direct folder-for-folder migration risks creating a more sophisticated filing cabinet without improving the operating model.
+Instead, design a business knowledge model around concepts such as:
+01 Customers
+02 Contacts
+03 Opportunities
+04 Quotes
+05 Active Orders
+06 Products
+07 Suppliers
+08 Artwork
+09 Completed Orders
+10 Finance References
+11 Procedures
+12 Business Intelligence
+Not all of these should necessarily be literal folders. Customer, quote, order, product and supplier information may be better represented as structured records with relationships.
+9. Define the future user experience
+The target should be operational visibility, not merely AI-powered email search.
+Examples of useful future questions:
+What's happening today?
+Which quotes are awaiting a response?
+Which artwork approvals are outstanding?
+Which orders are in production?
+Which deliveries may be late?
+What is the open quote value?
+Who needs to be contacted?
+Show me everything about Acme Ltd.
+What did this customer order previously?
+What products, colours and branding methods do they prefer?
+What is the next action?
+This turns fragmented historical information into an active operating system.
+10. Separate the system of record from the AI layer
+Do not make ChatGPT Work or Claude the sole system of record.
+A stronger architecture separates durable structured business data from the AI intelligence layer.
+Current sources:Apple Mail + Files + Website + Accounting + Owner knowledge
+Structured data layer:Customers + Contacts + Products + Suppliers + Quotes + Orders + Artwork + Activities + Tasks
+Business knowledge:Customer history + Supplier intelligence + Pricing history + Order history + Preferences + Decisions
+AI layer:Search + Summarisation + Drafting + Follow-ups + Recommendations + Alerts + Reporting + Automation
+This reduces dependence on any single AI vendor and makes the business information more portable.
+11. Report 1 - Current State Assessment
+The first deliverable should document:
+Business overview
+Current workflow
+Systems currently used
+Information architecture
+Manual processes
+Owner-held knowledge
+Observed pain points
+Business and continuity risks
+Privacy/security and backup considerations
+AI readiness
+Areas requiring further investigation
+Findings should distinguish observed evidence from assumptions.
+12. Report 2 - Future State Blueprint
+The second deliverable should describe:
+Proposed information architecture
+Structured data model
+Systems of record
+AI workspace/layer
+Search and retrieval model
+Customer and supplier knowledge model
+Quote/order workflow
+Task and follow-up model
+Automation opportunities
+Security and access model
+Backup and recovery
+Migration stages
+Implementation priorities
+What should remain human-controlled
+13. Recommended first engagement
+Do not migrate anything initially.
+Run a 2-3 hour discovery session with the owner. With permission, record/transcribe the walkthrough. Inspect the systems actually used and trace approximately 10 representative jobs end-to-end.
+Create a current-state process map from that session. Then conduct controlled email/file analysis to verify the described process against how the business actually operates.
+The resulting engagement should produce:1. Current State Business Systems & AI Readiness Assessment2. Future State AI Operating System Blueprint
+Before detailed technical design, confirm:
+Accounting/invoicing platform
+Actual host/provider behind Apple Mail
+Location of files and artwork
+Approximate years/volume of email
+Website/e-commerce platform
+Any existing CRM, spreadsheet or order-tracking tools
+Who besides the owner requires access now or may require access later
+Immediate next-step information to collect
+Accounting and invoicing software.
+Underlying email provider used by Apple Mail.
+Where artwork, quotes, supplier files and other documents are stored.
+Approximate age and volume of the email archive.
+Website platform and how website enquiries/orders enter the business.
+Any existing spreadsheets, databases or informal tracking systems.

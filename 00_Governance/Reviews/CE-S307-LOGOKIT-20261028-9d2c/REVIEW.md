@@ -130,3 +130,18 @@ Status: REVIEW, not approved. Detail: `01_Brand_System/Current/LOGO_BRAND_KIT/IC
 - 24 icons, a register, a sprite file, a build script and an Icons chapter page built and added to the kit navigation and the kit check.
 - Close-out was cut short by a usage limit in S312 and finished in a follow-on session the same day.
 - Not checked: real phone, Safari, Firefox, print, Office apps with the SVGs, email apps, screen reader, a person reading it.
+
+## Animated mark options built, Part B4 (S314, 29 October 2026)
+
+Status: REVIEW, not approved. Detail: `01_Brand_System/Current/LOGO_BRAND_KIT/MOTION/README.md`.
+- Three options (Sweep, Pulse, Burst) as signature GIFs, preview GIFs and social MP4s. Only ray opacity moves; first and last GIF frames equal the master pixel for pixel. Recommendation: Sweep.
+- Fault found and fixed: the S313 waiting state dimmed the centre ring. The motion check now catches it.
+- The signature draft still uses the old draft GIF; swap after Brad picks. Gmail hosting waits for Brad.
+- Not checked: Gmail, Outlook, Apple Mail, phones, Safari, Firefox, real social posting.
+
+## Image plan written, Part B2 (S315, 29 October 2026)
+
+Status: REVIEW, not approved. Files: `01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/`.
+- One-page style guide, four ChatGPT prompts, a register with a 10-point brand check, an inbox folder, and an OpenAI terms record (dated quotes).
+- Picture rule proposed: places and things only, no people for now. Brad decides at review.
+- Not checked: no prompt run in ChatGPT yet, NZ copyright law on AI pictures, which ChatGPT plan Brad uses.

@@ -1,0 +1,118 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>F4 Website Audit</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_AUDIT.md</code>, found in the main folder.</p>
+<h1 id="website-audit-with-impeccable-s333">Website audit with impeccable (S333)</h1>
+<p>Task CE-S307-LOGOKIT-20261028-9d2c. 29 October 2026. Claude Opus 5.5. Report only: nothing on the site was changed.</p>
+<p>In plain words: the site is in good shape (15 out of 20). Nothing blocks a visitor. The main fixes are small: some links are too small to tap easily, the home page step numbers are tiny, the two menu buttons do not match, and a few kit rules are not met yet.</p>
+<p>Site checked: <code>01_Brand_System/Website_v8_1_TypeUI_Working_Copy/</code>, all 22 pages, at desktop (1280 px) and phone (375 px) width.</p>
+<h2 id="score">Score</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Area</th>
+<th>Score</th>
+<th>Main finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Accessibility</td>
+<td>3</td>
+<td>Desktop menu links are 38 to 41 px tall (kit rule 44 px)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Speed</td>
+<td>3</td>
+<td>One logo image is 10 times bigger than it shows</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Phone and screen sizes</td>
+<td>3</td>
+<td>No sideways scroll on any page; some small tap areas</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Colours and tokens</td>
+<td>3</td>
+<td>Colours come from one list; old colour names still in use</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Fit with the brand kit</td>
+<td>3</td>
+<td>Two menu button styles; button and corner sizes off the kit</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Total</strong></td>
+<td><strong>15/20</strong></td>
+<td><strong>Good</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="does-it-hang-together">Does it hang together?</h2>
+<p>Yes. Every page loads the kit fonts (PP Frama and PP Neue Montreal, both checked as loaded), the same header logo (<code>assets/brand/ce-lockup-black.svg</code>), one menu with Blog, and colours from the one list at the top of <code>style.css</code>. No page scrolls sideways at 375 px. No broken images. Every page has one main heading and a main area. Every form field has a label.</p>
+<h2 id="fix-list-for-brad-to-approve">Fix list (for Brad to approve)</h2>
+<p>Priority: P1 fix before going live, P2 fix in the next pass, P3 nice to have.</p>
+<h3 id="p1">P1</h3>
+<ol type="1">
+<li><strong>Small tap areas.</strong> Desktop menu links are 38 px tall on inner pages and 41 px on the home page. Footer "Let's talk business." is 26 px. Cheat sheet jump links ("First useful task", "Prompting" and so on) are 28 px. Pricing questions are 31 px. Home "Explore the setup" is 38 px and "Or start with a free guide" is 14 to 16 px. Kit rule: 44 px. Command: <code>/impeccable harden</code>.</li>
+<li><strong>Home step numbers are tiny.</strong> "01" to "04" are 11 px on desktop and 10 px on a phone. Kit rule since F6: 12 px or more. Command: <code>/impeccable polish</code>.</li>
+</ol>
+<h3 id="p2">P2</h3>
+<ol start="3" type="1">
+<li><strong>Two different menu buttons.</strong> Home shows an icon (☰) with a spoken label; the other 21 pages show the word "Menu". Pick one and use it everywhere. Command: <code>/impeccable distill</code>.</li>
+<li><strong>Small buttons are 46 px tall.</strong> <code>.button.small</code> in <code>style.css</code> sets 46 px; kit rule is 48 px. Command: <code>/impeccable polish</code>.</li>
+<li><strong>Header notch corners are 24 px.</strong> Kit corners are 4 px. This is a look choice, so it needs Brad's eye: keep the curved notch as the one exception, or square it to 4 px. Recommended: keep it and write it into the kit as the one exception, because the curve is what makes the header recognisable. Command: <code>/impeccable polish</code>.</li>
+<li><strong>Two gold blocks can show together on the home page.</strong> The "Quick Guide" cover and the closing gold section sit about 150 px apart. On an 800 px tall screen they just miss each other; on a taller screen both show at once, which breaks the one-gold-moment rule (D-GOLDMOMENT-330-9d2c). Command: <code>/impeccable distill</code>.</li>
+<li><strong>Version label shown to readers.</strong> All five cheat sheets show "Online field guide 01 / v0.2 10 October 2026" at the top. Project rule: no version or draft labels on reader pages. Suggest "Online field guide, October 2026". Command: <code>/impeccable clarify</code>.</li>
+<li><strong>Heavy images.</strong> <code>microsoft-365.png</code> is 2446 px wide but shows at 200 to 230 px. <code>people-together.webp</code> is 1660 px wide and shows at about 330 px on a phone with no smaller copy. Command: <code>/impeccable optimize</code>.</li>
+</ol>
+<h3 id="p3">P3</h3>
+<ol start="9" type="1">
+<li>Images below the first screen do not wait to load (1 to 5 per page). Command: <code>/impeccable optimize</code>.</li>
+<li>Old colour names (<code>--lime</code>, <code>--blue</code>, <code>--coral</code>) now hold kit colours. They work, but are confusing to anyone editing. Rename in one sweep. Command: <code>/impeccable polish</code>.</li>
+<li>The arrow after "Explore the setup ↗" suggests a new window; it opens on the same site. Command: <code>/impeccable clarify</code>.</li>
+<li>Long labels in capitals. Some top labels run 31 to 44 letters in capitals (about, privacy, cheat sheets, setup pages), which is slower to read. Keep capitals for short labels only. Command: <code>/impeccable typeset</code>.</li>
+<li>Blog list titles that run to two lines are packed tight (line spacing 1.08). Give them a little more room. Command: <code>/impeccable typeset</code>.</li>
+<li>Small capital labels above most headings, plus "01 / 02 / 03" labels on the services page. This is a common, generic web pattern and it repeats a lot. Keep it where it helps people find their way and remove it elsewhere. Command: <code>/impeccable distill</code>.</li>
+</ol>
+<h2 id="full-scanner-results-added-after-the-install">Full scanner results (added after the install)</h2>
+<p>Brad approved the scanner's missing parts in chat. They are installed in the impeccable skill folder (<code>~/.claude/skills/impeccable/node_modules</code>), not in the project. The full scanner then ran on all 22 pages (desktop and 375 px) and on the source files.</p>
+<ul>
+<li>Agrees with item 2, and adds more: the home page labels "01 / Discover" to "04 / Use" and the words on the pictured books are also 10 px. The book words are part of a picture, so they are a lower priority than the step labels.</li>
+<li>New items 12, 13 and 14 above came from the scanner.</li>
+<li>False alarms, checked and set aside: "text touching the screen edge" (no paragraph on any page sits closer than 16 px to the edge at 375 or 1280 px); "cramped padding" on 6 coloured sections (text sits 20 to 52 px in from the section edge).</li>
+</ul>
+<h2 id="already-known-not-new">Already known, not new</h2>
+<ul>
+<li>Contact and guide forms are preview only (<code>config.js</code>: <code>enquiryMode: "preview"</code>). Sending is a later, separate decision.</li>
+<li>Copy suggestions in <code>F4_WEBSITE_REVIEW.md</code> are still waiting for Brad's picks.</li>
+</ul>
+<h2 id="what-works-well">What works well</h2>
+<ul>
+<li>One font pair and one colour list across all 22 pages.</li>
+<li>Skip link, clear focus ring (3 px), labelled menu toggle, labelled form fields.</li>
+<li>Movement turns off for people who ask their device for less motion.</li>
+<li>No sideways scroll at phone width on any page.</li>
+<li>Only one gold moment in the first screen on every page.</li>
+</ul>
+<h2 id="how-the-four-commands-apply">How the four commands apply</h2>
+<ul>
+<li><strong>audit:</strong> this report.</li>
+<li><strong>distill:</strong> items 3, 6 and 14 (one menu button, one gold block per screen, fewer small labels).</li>
+<li><strong>polish:</strong> items 2, 4, 5 and 10 (sizes and names that drift from the kit).</li>
+<li><strong>harden:</strong> item 1 (tap areas), then a check at 200% text size, which this audit did not run.</li>
+</ul>
+<h2 id="how-it-was-checked-and-limits">How it was checked, and limits</h2>
+<ul>
+<li>impeccable's automatic scanner first ran in reduced mode and found nothing; after Brad approved the install it ran in full mode (see above). A script also measured every page in the browser: tap sizes, text size, contrast, gold blocks, headings, labels, images, sideways scroll, fonts loaded. Screenshots taken of home, services, a cheat sheet, a blog post (desktop) and home, a cheat sheet, contact (phone).</li>
+<li>One false alarm: the script flagged the home step numbers as low contrast. They sit on the dark hero (<code>#D7F4F3</code> on <code>#051C1F</code>), which is fine; only their size is a problem.</li>
+<li>Not checked: 200% text size, keyboard-only walk-through, screen reader, real phone, other browsers, page speed scores.</li>
+<li>TypeUI: connected and signed in this session (0 requests used). Nothing uploaded.</li>
+</ul>
+</main></body></html>

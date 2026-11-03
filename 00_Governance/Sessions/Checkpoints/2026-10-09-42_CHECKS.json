@@ -1,0 +1,50 @@
+{
+  "session": "CE-S042",
+  "date": "2026-10-09",
+  "question_counts": {
+    "Safety": 3,
+    "Beginner": 6,
+    "Intermediate": 6,
+    "Advanced": 6,
+    "Specialist": 4
+  },
+  "key_count": 25,
+  "checks": {
+    "question_counts_3_6_6_6_4": true,
+    "25_unique_keys_match_bank": true,
+    "all_questions_have_answer_space_uncertainty_and_skip": true,
+    "current_level_is_Beginner": true,
+    "flagged_formal_phrases_removed_from_current_copy_and_key": true,
+    "no_em_dash_in_revised_copy": true,
+    "choice_key_logic_retained": true,
+    "support_action_qualified": true,
+    "permission_before_upload_and_send": true,
+    "v03_choice_items_preserved": true,
+    "36_experience_questions_preserved": true,
+    "eight_practical_checks_preserved": true,
+    "historical_choice_keys_preserved": true,
+    "five_originals_match_fingerprints": true,
+    "12_protected_files_unchanged": true,
+    "asset_version_review": true,
+    "manifest_and_context_versions": true,
+    "ce005_review_ce006_backlog_d49_recorded": true,
+    "all_local_proposal_links_and_anchors_exist": true,
+    "seven_outputs_saved_and_read_back": true,
+    "matching_prompt_checkpoint_pointer_index_paths": true,
+    "model_recommendation_consistent": true
+  },
+  "failed_checks": [],
+  "local_link_errors": [],
+  "manual_read_through": [
+    "QS1 actions distinguish allowed information, permission first and excluded sign-in secrets under stated scenario.",
+    "QS2 C requires staff-information manager and tech support checks, not name removal or paid-account assumption.",
+    "QS3 B gives support actions without promising complete removal, with no forwarding or unauthorised deletion.",
+    "B1 D and B6 A separate writing/checking from permission to send.",
+    "Other question facts, expected answers and skills retained; current copy and keys read back."
+  ],
+  "limits": [
+    "Document inspection only; no participant/interface/live-skill/control/recovery trial.",
+    "Comprehension, duration, fairness, reliability and outcomes unverified.",
+    "No provider-specific procedure, fresh external verification, commit/push or verified remote backup."
+  ]
+}

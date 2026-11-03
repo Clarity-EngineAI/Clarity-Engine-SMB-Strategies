@@ -1,0 +1,15 @@
+python: /Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3
+.../Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/server.py:223: ResourceWarning: unclosed <socket.socket [closed] fd=6, family=2, type=1, proto=6>
+  return self.send(200,dict(instruction_fields=[dict(key=k,label=v['label'],rule=v['binding_rule']) for k,v in instructions.specs().items()] if not a else [],secure_rehearsal=app.secure,collaborative=bool(a and app.collaboration.enabled(a['id'])),role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.................../Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py:104: ResourceWarning: unclosed <socket.socket [closed] fd=6, family=2, type=1, proto=6>
+  if not isinstance(value,list) or len(value)>200 or not all(isinstance(x,str) and len(x)<=160 for x in value): raise ValueError('A selection list is invalid.')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......................................................................./Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py:354: ResourceWarning: unclosed <socket.socket [closed] fd=6, family=2, type=1, proto=6>
+  obj, end = self.scan_once(s, idx)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..............................................
+----------------------------------------------------------------------
+Ran 139 tests in 65.171s
+
+OK

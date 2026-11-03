@@ -1,0 +1,55 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Where-We-Are</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>WHERE-WE-ARE.md</code>, found in the main folder.</p>
+<h1 id="where-we-are">Where we are</h1>
+<p>Updated 27 October 2026, after fixing release blockers B1 and B2.</p>
+<h2 id="what-this-project-is">What this project is</h2>
+<p>Clarity Engine helps New Zealand small businesses set up and use AI tools such as ChatGPT and Claude safely. This folder holds the reusable parts of that service: a discovery form the owner fills in, setup guides built from the answers, training material, governance records and the website mock-up.</p>
+<p>Client material stays separate from the reusable master files.</p>
+<h2 id="who-does-what">Who does what</h2>
+<ul>
+<li>Claude leads the design and builds the judgement work: form, guides, code and wording.</li>
+<li>Codex does simple, repeatable jobs and checks Claude's finished steps.</li>
+<li>Brad approves each finished step.</li>
+<li>Decision: <code>00_Governance/Reviews/CE-S298-CLEAN-HANDOVER-20261027-dfe8/ROLE_DECISION.md</code>.</li>
+</ul>
+<h2 id="the-six-steps-to-client-ready">The six steps to client-ready</h2>
+<ol type="1">
+<li>Clean handover. <strong>Finished 27 October 2026.</strong></li>
+<li>Protect saved answers, so the form never loses or overwrites what an owner typed. <strong>Approved 27 October 2026.</strong></li>
+<li>Make the form work for an owner filling it in alone. <strong>Approved 27 October 2026.</strong></li>
+<li>Make the guides use the approved reply styles and commands. <strong>Accepted 27 October 2026.</strong></li>
+<li>Connect the form to the guides, so the chosen reply style is saved. <strong>Approved 27 October 2026.</strong></li>
+<li>Release check before anything goes to a client. <strong>Run 27 October 2026. Blockers fixed for Mac-only use; waiting for Codex check and Brad.</strong></li>
+</ol>
+<h2 id="what-is-finished">What is finished</h2>
+<ul>
+<li>Discovery form and two full guides exist, in review.</li>
+<li>Full form and guides review, with findings: <code>00_Governance/Reviews/CE-REVIEW-FORM-GUIDES-20261027-61dj/</code>.</li>
+<li>Project brief for Claude: <code>CLAUDE_HANDOVER.md</code>.</li>
+<li>Roles recorded; the saving rule now lets Claude save (<code>00_Governance/CE-130_ROUTINE_SAVING_POLICY.md</code> v1.1).</li>
+<li>Start files cut from 2.6 MB to about 20 KB. Old entries are moved, unchanged, to <code>00_Governance/Archive/2026-10-27_S298/</code>, with hash proof.</li>
+</ul>
+<h2 id="known-problems-still-open">Known problems still open</h2>
+<p>Brad decided (D-DELIVERY-303-f1a3): the form runs on his Mac first, bugs get fixed, client-run use comes later.</p>
+<ul>
+<li>Fixed, in review: owners now use their own owner view; the form has its own private Python (<code>SET_UP_PYTHON.command</code>).</li>
+<li>The form still lives inside this project folder. Fine for Mac-only use.</li>
+<li>Clients cannot run the form themselves yet. Not decided.</li>
+<li>IP protection plan written, not approved, on branch <code>claude/magical-wu-ae9b18</code>.</li>
+<li>Not run: screen reader, beginner read-through, real owner trial.</li>
+</ul>
+<h2 id="next-three-steps">Next three steps</h2>
+<ol type="1">
+<li>Codex checks the fix (block in <code>00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md</code>) and Brad approves it.</li>
+<li>Claude runs a bug hunt through Brad's and the owner's steps on a throwaway copy.</li>
+<li>Brad reviews the IP protection plan.</li>
+</ol>
+<h2 id="where-to-start-reading">Where to start reading</h2>
+<p>Lost a file? <a href="FIND_IT.md">FIND_IT.md</a> lists the current copy of everything.</p>
+<ol type="1">
+<li>This file.</li>
+<li><code>00_Governance/NEXT_SESSION.md</code>.</li>
+<li>The prompt for the current step.</li>
+</ol>
+</main></body></html>

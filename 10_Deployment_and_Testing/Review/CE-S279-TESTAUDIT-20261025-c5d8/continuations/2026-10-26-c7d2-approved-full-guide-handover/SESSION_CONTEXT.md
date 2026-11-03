@@ -1,0 +1,11 @@
+# Clarity Engine | Approved execution context
+
+CE-S293-FULLGUIDEPROMPT-20261026-c7d2. Prompt-only handover COMPLETE, 26 October 2026. Manifest v4.13; context v3.10; scope v0.31. Direct approval authorises new full local client reference and Brad setup content using the main form map, accepted v0.3 checklist approach and existing full source. Visual refinement deferred, versions preserved. No guide authored in this handover.
+
+New authority: D-FULLPAIR-293-c7d2, exact words in APPROVAL_RECORD.md. It resolves the pending authoring decision in S292. Exact finished-guide acceptance, operational changes and dependent test prerequisites remain separate. No repeated authoring approval question.
+
+S292 prepared 201-definition inventory, 191 main/seven staff candidate answers, 19 repeated/preparation structures, 21 instruction details, six emails, two people/accounts/Projects, local asset inventory, voice/visual/merge/task candidates and failure fixtures. Its 22 checks are local preparation only. All actual case files remain there unchanged. Genuine whole-guide/receipt/bridge route is not complete. Both exact v0.3 opening calls queued; no rendered check. S292 remote final bdafb3974933607638652f3ee4b122a71cd96884, private draft PR 171 verified in prior turn; preserve its two-commit sequence.
+
+Execution output planned at `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.1`, unused at handover; verify again. Full prompt `00_Governance/Sessions/Prompts/2026-10-26-293-c7d2_CLAUDE_FULL_GUIDE_CONTENT.md`. Short launcher START_HERE.md. Source routes, reader responsibilities, retention/content mapping, exact instruction/fit rules, truthful holds, limits, checks and later review are fully stated in that prompt. Existing S278/S285 local authority/completion conditions, Mac/Windows distinctions and CE-136/CE-130 retained.
+
+No new workflow-skill evidence from prompt-only recording, so CE-136 unchanged. Canonical Skill Creator available in current catalogue; not loaded for skill work, no skill proposal/build. Writing skill already read in this conversation applied to plain prose. No agents, runtime, account, configuration, installation, schedule or publication.

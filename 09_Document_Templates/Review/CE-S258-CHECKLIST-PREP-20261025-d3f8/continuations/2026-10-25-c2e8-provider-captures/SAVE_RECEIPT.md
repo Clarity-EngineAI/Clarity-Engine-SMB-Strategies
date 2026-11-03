@@ -1,0 +1,11 @@
+# Clarity Engine | Claude screenshot and instruction-source save
+
+25 October 2026, Pacific/Auckland. CE-S266-CLAUDE-SCREENS-20261025-c2e8. D-SAVE-130-3f82. Review states and product/form gates remain unchanged by saving.
+
+Content commit `e8e7ca5eeda6f5b9f6e499da9b6f8678479bb5b2` on `codex/claude-guide-screens-20261025-c2e8` was verified at 2026-10-25T04:40:18.669900+00:00. All 21 included paths were restored in a fresh network clone, read as UTF-8 and compared by full bytes, SHA-256 and Git blob. Exact paths/results: REMOTE_VERIFICATION.json. Private draft [PR 145](https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/145), based on S265 final fae8e6b29f0381cbb6f18282b1b87896a0745ef6. No merge, deployment or publication.
+
+Saved: original neutral review, source/limit rules, extended field contract, step/screen map, checks, scope snapshot, full continuation/checkpoint and bounded shared/practical-guide additions. Current private repository, account, no Pages/hooks/workflows/deployments and owned exclusive lock were checked. An isolated named worktree/index preserved the dirty authoritative root. Shared changes were applied to the verified eligible base; full mixed local histories were not copied.
+
+Local-only: v0.1/v0.2 HTML, prepared pack, all screenshots/originals/crops, source derivatives, helpers, exact private paths and all local-evidence/QA; actual client/raw/private records, assets/fonts/logos/uncertain rights/runtime/form/website/unrelated work and mixed histories. Current Mac Pro app evidence and static/crop checks do not establish Windows/Max, exact provider character capacities, revised rendered/print layout, live form connection or participant success. No setting, permission, instruction or external client record changed. This scoped save is not complete backup of the guide/screens/workspace.
+
+One final record commit saves this receipt and content-verification proof. Its identifier is reported separately and in protected final verification, avoiding self-reference. The finite sequence ends after that second commit. One next task remains Brad's revised Mac guide review, then resolution of feedback and checks before the existing live-connection gate.

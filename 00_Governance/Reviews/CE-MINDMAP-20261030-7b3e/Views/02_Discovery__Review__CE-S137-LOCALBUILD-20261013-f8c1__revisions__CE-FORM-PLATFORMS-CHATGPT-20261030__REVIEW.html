@@ -1,0 +1,45 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Review</title><link rel="stylesheet" href="view.css"></head><body>
+<div class="top"><a href="../index.html">Back to the map</a></div><main>
+<p class="note">Reading copy made 30 October 2026. The working file is <code>02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md</code>, found in the main folder.</p>
+<h1 id="chatgpt-form-to-guide-example-review">ChatGPT form-to-guide example: review</h1>
+<p>CE-FORM-PLATFORMS-CHATGPT. 30 October 2026, Pacific/Auckland. Status: REVIEW. Built under D-PLATFORMCARDS-20261030. Nothing here approves release, client use, or any change to a real account.</p>
+<h2 id="in-plain-words">In plain words</h2>
+<p>The form now asks which AI service, plan and account a client has. A small builder joins one client's answers with the matching platform card and prints a setup pack. ChatGPT has a full card. Claude has a starting card where every plan is still "Check before setting up".</p>
+<h2 id="what-brad-reviews">What Brad reviews</h2>
+<ol type="1">
+<li><a href="../../platform_cards/chatgpt.json">ChatGPT card</a> and its plain <a href="RESEARCH_CHATGPT.md">research note</a>. Look for: a plan you sell that is missing, a step that reads wrong, a limit that looks off.</li>
+<li><a href="sample/CE-DEMO-01/pack/CE-DEMO-01_chatgpt-1.0_pack.html">Sample pack for a made-up client</a> (Kererū Lane Framing, ChatGPT Plus, personal account). Look for: anything a beginner owner could not follow, and whether the five parts are the right ones.</li>
+</ol>
+<p>Approving these does not approve release, client use, or Gemini, Copilot or Grok cards.</p>
+<h2 id="what-changed">What changed</h2>
+<ul>
+<li><code>model.py</code>: nine new questions in the "Tools and materials" section: AI service, other service, ChatGPT plan, Claude plan, other plan, whose account, where it is used, who can change settings, date the plan was seen. Every pick-list has "I don't know yet". Original kept in <code>originals/model.py</code>.</li>
+<li><code>test_first_corrections.py</code>: one old test assumed every follow-up question takes typed text. It now gives a pick-list follow-up a listed answer, and its count went from 84 to 112 (four new follow-ups, seven checks each). Original kept in <code>originals/</code>.</li>
+<li>New: <code>pack.py</code> (builder), <code>test_pack.py</code> (10 tests), <code>platform_cards/chatgpt.json</code>, <code>platform_cards/claude.json</code>.</li>
+</ul>
+<h2 id="how-the-builder-keeps-clients-and-platforms-apart">How the builder keeps clients and platforms apart</h2>
+<ul>
+<li>It reads one client folder, named by its client code (like CE-DEMO-01), and the one card whose provider matches the record exactly.</li>
+<li>It refuses, and saves nothing, if the provider or plan does not match the card, the plan is unknown, there is no card, the code is malformed, or another client's business name appears in the pack.</li>
+<li>A feature marked Not on this plan prints "Not available on this plan". Not checked prints "Check before setting up". Neither prints steps.</li>
+<li>Every page carries the client code, card name, version and checked date. A card past its recheck date, or a Business plan on a personal account, prints a warning.</li>
+</ul>
+<h2 id="checks-run">Checks run</h2>
+<ul>
+<li>Full test suite with the form's own Python: "Ran 161 tests ... OK" (151 earlier plus 10 new).</li>
+<li>Tests 1 to 6 from the platforms review, section 7, are in <code>test_pack.py</code>. Test 1 uses stand-in cards for Gemini, Copilot and Grok, made only in a temporary folder and marked Not checked.</li>
+<li>Sample pack opened in the browser pane: it renders, no sideways scroll. The brand font file path was checked on disk, but the pane could not load local fonts, so the fonts were not seen rendering.</li>
+</ul>
+<h2 id="not-done-or-not-checked">Not done or not checked</h2>
+<ul>
+<li>Test 7, Brad following the ChatGPT steps on his own test account. Every ChatGPT fact is from OpenAI's help pages, not a real account.</li>
+<li>NZ prices, Go's training default, Business workspace-wide instruction limit, Enterprise file storage and Enterprise sharing are marked Not checked.</li>
+<li>The Claude card only holds what the Claude guide recorded. No Claude plan was checked, so every Claude feature prints "Check before setting up".</li>
+<li>The pack does not yet print the account instruction text itself, training lessons, or project, file and memory proposals. It shows the instruction fit limit and the chosen reply style only.</li>
+<li>The new questions were not opened in the form's browser view. The form draws questions from the same list, so they should appear, but that was not seen.</li>
+<li>One platform profile per client record. A client with two AI accounts needs a second profile; not built.</li>
+<li>Shared records (NEXT_SESSION.md, PROJECT_MANIFEST.md, NEXT_SESSION_MANIFEST.md, FIND_IT.md) were held by another session's unsaved edits and were not updated. The FIND_IT.md line 42 fix also waits.</li>
+</ul>
+<h2 id="how-to-rebuild-the-sample">How to rebuild the sample</h2>
+<p>From the form folder: <code>.venv/bin/python -c "import pack; print(pack.build('revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/sample/CE-DEMO-01'))"</code></p>
+</main></body></html>
