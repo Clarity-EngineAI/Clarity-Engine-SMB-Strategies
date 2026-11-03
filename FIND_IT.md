@@ -42,6 +42,7 @@ If a session changes where something lives, it updates this page before it finis
 - [Discovery form, start here](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md): the current form. It runs on Brad's Mac.
 - [ChatGPT platform card and sample pack](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md): review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
 - [Setup plan from a finished form](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-SETUPPLAN-20261103/REVIEW.md): replaces the setup pack; review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
+- [Claude Team card entry](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md): Team plan and workspace admin steps; review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
 - [Practical user guide](USER_GUIDE.md): Brad's step-by-step guides. The topics are in `11_Training_and_Adoption/User_Guide/`.
 - [Project brief for Claude](CLAUDE_HANDOVER.md).
 

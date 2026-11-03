@@ -1,3 +1,19 @@
+# Claude Team card review (form outputs track)
+
+In plain words: the Claude card now has the Team plan, with a Workspace admin part printed first in the setup plan. It waits for Brad's review. Nothing is used with a client.
+
+3 November 2026. CE-CARD-CLAUDE-TEAM, Review, on branch `claude/form-platforms-chatgpt-20261030` (commit caf102b9). Setup plan format approved the same day (dd13c1be). Open the sample linked from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md`. Look for: an admin step an owner could not follow, a workspace setting that is missing, anything that reads as permission to change the account. Recommendation: approve, and keep "Check before setting up" on files and phone app until a real Team account is seen. Next after approval: ChatGPT Business admin steps.
+
+Claude Team card review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-03-CLAUDE_TEAM_CARD_BUILT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-11-03-CLAUDE_TEAM_CARD_BRAD_REVIEW.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: small corrections, then the same admin pattern for ChatGPT Business.
+
+Other active tracks below are preserved.
+
 # Setup plan review (form outputs track)
 
 In plain words: output 1 of the approved outputs plan, the setup plan, is built and tested, and waits for Brad's review. Nothing is used with a client.
