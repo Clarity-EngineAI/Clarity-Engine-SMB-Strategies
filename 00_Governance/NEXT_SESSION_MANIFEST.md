@@ -2279,3 +2279,4 @@ ChatGPT Business admin review. Checkpoint: `00_Governance/Sessions/Checkpoints/2
 ## 4 November 2026 | CE-WEB-MOCKUP-V9-COLOUR | Not started
 
 Website mockup in the lively colours. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-GUIDE_STYLE_APPROVED.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V9_LIVELY_COLOURS.md`. Snippet: "Website mockup in the lively colours: resume Clarity Engine from 00_Governance/NEXT_SESSION.md." Follows Brad's approval of the ChatGPT Business admin steps and the guide style (D-GUIDESTYLE-20261104). Model Claude Sonnet 5.5, high.
+CE-WEB-MOCKUP-V10-THREE | 2026-11-04 | Three approaches built, Review. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V10_CHOOSE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_MOCKUP_V10_THREE_BUILT.md`. Snippet: Website mockup v10 choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.

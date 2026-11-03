@@ -1,3 +1,20 @@
+# Website mockup v10 choice
+
+In plain words: three new website mockups are built (Editorial, Rail, Tiles), each with its own layout and way of writing. Brad opens the comparison page and picks one, or a mix. The live website is not touched.
+
+4 November 2026. CE-WEB-MOCKUP-V10-THREE built, in Review. Comparison: `01_Brand_System/Website_Mockup_v10_Compare/index.html`.
+
+Website mockup v10 choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V10_CHOOSE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_MOCKUP_V10_THREE_BUILT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: applying the chosen version to the remaining pages, with visual checks.
+
+Previous version of this block, kept below.
+
+
 # Three new website mockup approaches
 
 In plain words: Brad rejected the three v9 mockups (Balanced, Light, Bold) on 4 November 2026 and wants three fresh approaches that differ in layout, not only colour: Editorial (one reading column), Rail (sticky chapter index) and Tiles. The live website is not touched.

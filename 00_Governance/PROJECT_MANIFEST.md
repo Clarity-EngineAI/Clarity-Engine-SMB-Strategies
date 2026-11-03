@@ -1,5 +1,9 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Three website mockup approaches built | 4 November 2026 | CE-WEB-MOCKUP-V10-THREE
+
+- Status: Review. Editorial, Rail and Tiles mockups, each with its own layout and copy approach (Brad's change, 4 November 2026). Fixed words D-FIRSTWORDS-336-9d2c kept. Comparison: `01_Brand_System/Website_Mockup_v10_Compare/index.html`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_MOCKUP_V10_THREE_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V10_CHOOSE.md`. Checks: 0 contrast fails, no sideways scroll, links 200, impeccable run. Not checked: screen readers, real phones, other pages. Next: Brad chooses. Model: Claude Sonnet 5.5, high.
+
 ## v9 mockups rejected | 4 November 2026 | CE-WEB-MOCKUP-V9-THREE
 
 - Brad reviewed v9a Balanced, v9b Light and v9c Bold and chose none (no reason given). They stay as history. Next: CE-WEB-MOCKUP-V10-THREE, three layouts that differ in structure (Editorial, Rail, Tiles). Prompt above. Model: Claude Sonnet 5.5, high.
