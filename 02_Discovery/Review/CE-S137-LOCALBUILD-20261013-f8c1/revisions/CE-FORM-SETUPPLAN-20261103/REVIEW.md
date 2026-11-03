@@ -21,7 +21,7 @@ Look for: anything in the wrong order, a protection question that should be ther
 ## Files
 
 - `pack.py`: the builder (file name kept so nothing else breaks). Saves to `<client>/outputs/<code>_<card>-<version>_setup-plan.html`.
-- `test_setup_plan.py`: 8 new tests. `test_pack.py`: 2 lines changed (six pages now, new folder name).
+- `test_setup_plan.py`: 8 new tests. `test_pack.py`: 3 lines changed (six pages now, new folder name).
 - The old pack samples in `CE-FORM-PLATFORMS-CHATGPT-20261030/sample/` are kept as history.
 
 ## Checks
