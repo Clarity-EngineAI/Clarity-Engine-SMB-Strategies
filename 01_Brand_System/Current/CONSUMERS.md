@@ -18,3 +18,4 @@ The brand to switch to is the kit in `01_Brand_System/Current/` (D-ONEBRAND-325-
 | 10 | Project instructions | `AGENTS.md` (design section), `01_Brand_System/CURRENT_DESIGN_GUIDE.md`, `DESIGN_GUIDE_HISTORY.md` | Done 29 October 2026 (S326): pointer chain now leads to `Current/`. |
 | 11 | Context and menu files | `04_Memory_and_Knowledge/PROJECT_CONTEXT.md`, library menu, manifest routes | Add one route to `Current/`. Some are held by another writer; check the lock first. |
 | 12 | Training and user guides | `11_Training_and_Adoption/User_Guide/` | Check each guide's colours and fonts against the specification when next edited. |
+| 13 | Guides, checklists, setup plans and documents | Every existing guide and document, including the rows above | Read [guide and document style](GUIDE_AND_DOCUMENT_STYLE.md) (D-GUIDESTYLE-20261104). It wins over the no-pale-tints rule for these uses. Only the setup plan builder is done; move the others one task each. |

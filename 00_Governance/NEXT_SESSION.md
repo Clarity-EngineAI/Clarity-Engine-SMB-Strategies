@@ -1,3 +1,21 @@
+# Website mockup in the lively colours
+
+In plain words: Brad approved a lighter, livelier colour style on 4 November 2026 and wants a website mockup that uses it. The live website is not touched. Plan first, then two pages, then the rest.
+
+4 November 2026. CE-WEB-MOCKUP-V9-COLOUR, not started. Style: `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`. Brad approves the plan, then two pages.
+
+Website mockup in the lively colours: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V9_LIVELY_COLOURS.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-GUIDE_STYLE_APPROVED.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: restyling an existing structure with careful visual checks.
+
+Also done 4 November 2026: ChatGPT Business admin steps approved (commit 4a6c267d). Next on that track: typing boxes for the other topics on both platform cards (Sonnet, medium).
+
+Other active tracks below are preserved.
+
 # Setup plan review (form outputs track)
 
 In plain words: output 1 of the approved outputs plan, the setup plan, is built and tested, and waits for Brad's review. Nothing is used with a client.

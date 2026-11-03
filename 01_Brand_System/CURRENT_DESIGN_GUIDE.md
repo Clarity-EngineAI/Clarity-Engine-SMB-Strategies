@@ -12,6 +12,7 @@ Use these records for all design work. Where an older guide, mockup or template 
 - Movement: [movement rules](Current/LOGO_BRAND_KIT/MOVEMENT_RULES.md). The animated mark is Sweep (D-ANIMMARK-325-9d2c).
 - Web pages and email: [HTML and email standard](Current/LOGO_BRAND_KIT/HTML_EMAIL_STANDARD.md).
 - Type sizes, print page and web widths: [BS1 draft 2](Current/BS1-draft-2/BRAND_SYSTEM.md), sections 2d and 4 (starting rules).
+- Guides, checklists, setup plans and documents: [guide and document style](Current/GUIDE_AND_DOCUMENT_STYLE.md) (Approved, D-GUIDESTYLE-20261104). Light lilac, mint and yellow, one instruction per line. An approved exception to the no-pale-tints rule for these uses and a website mockup.
 - Public contact: m +64 22 854 9696, e brad@clarityengine.co.nz (D-CONTACT-325-9d2c).
 
 Things that still use the older style and must switch, one task each: [consumers list](Current/CONSUMERS.md). Implementation, release and publication permissions stay separate.

@@ -2259,3 +2259,19 @@ Photo treatment review. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-
 ## 3 November 2026 | CE-FORM-SETUPPLAN | Review
 
 Setup plan review. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-03-SETUPPLAN_OUTPUT1_BUILT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-11-03-SETUPPLAN_BRAD_REVIEW.md` (on branch `claude/form-platforms-chatgpt-20261030`). Snippet: "Setup plan review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-SETUPPLAN-20261103/REVIEW.md." Also caught up: D-STAFFCHECK-20261102 and D-OUTPUTSPLAN-20261103.
+
+## 3 November 2026 | CE-CARD-CLAUDE-TEAM | Review
+
+Claude Team card review. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-03-CLAUDE_TEAM_CARD_BUILT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-11-03-CLAUDE_TEAM_CARD_BRAD_REVIEW.md`. Snippet: "Claude Team card review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md." Setup plan format approved (dd13c1be). Work on branch `claude/form-platforms-chatgpt-20261030`, commit caf102b9. Model Claude Sonnet 5.5, medium.
+
+## 3 November 2026 | CE-CARD-CHATGPT-BUSINESS | Not started
+
+ChatGPT Business admin steps. Full prompt: `00_Governance/Sessions/Prompts/2026-11-03-CHATGPT_BUSINESS_ADMIN_BUILD.md`. Snippet: "ChatGPT Business admin steps: resume Clarity Engine from 00_Governance/NEXT_SESSION.md." Follows Brad's approval of the Claude Team entry (f7c67b11). Model Claude Sonnet 5.5, medium.
+
+## 4 November 2026 | CE-CARD-CHATGPT-BUSINESS | Review
+
+ChatGPT Business admin review. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-CHATGPT_BUSINESS_ADMIN_BUILT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-CHATGPT_BUSINESS_BRAD_REVIEW.md`. Snippet: "ChatGPT Business admin review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/REVIEW.md." Work on branch `claude/form-platforms-chatgpt-20261030`, commit 379c0270. Model Claude Sonnet 5.5, medium.
+
+## 4 November 2026 | CE-WEB-MOCKUP-V9-COLOUR | Not started
+
+Website mockup in the lively colours. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-GUIDE_STYLE_APPROVED.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V9_LIVELY_COLOURS.md`. Snippet: "Website mockup in the lively colours: resume Clarity Engine from 00_Governance/NEXT_SESSION.md." Follows Brad's approval of the ChatGPT Business admin steps and the guide style (D-GUIDESTYLE-20261104). Model Claude Sonnet 5.5, high.
