@@ -1,3 +1,20 @@
+# Review website strategy v2
+
+In plain words: the new website strategy is written. Brad reads it and answers six short decisions at the end. After that, a fresh design of the home page starts.
+
+4 November 2026. CE-WEBSTRATEGY-V2 written, in Review. File: `12_Business/Marketing/WEBSITE_STRATEGY_V2.md`. Pictures: `12_Business/Marketing/WEBSITE_STRATEGY_V2_DIAGRAMS.html`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_STRATEGY_V2_WRITTEN.md`.
+
+Next action: Brad reviews v2 (section 14, decisions D1 to D6). Before the design task, authorise TypeUI via `/mcp` in a `claude` terminal.
+
+Website design rethink: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: high-end visual design from scratch in three directions, with TypeUI generation and impeccable judging.
+
+Previous version of this block, kept below.
+
+
 # Website and marketing strategy deep dive
 
 In plain words: Brad is not happy that the website shows what Clarity Engine really does or the stages customers go through. Next is a full strategy review (v2) by a senior website and sales strategist, before any more page work. The v10 mockup choice waits for this.

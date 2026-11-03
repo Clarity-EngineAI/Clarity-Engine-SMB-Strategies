@@ -1,5 +1,9 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website strategy v2 written | 4 November 2026 | CE-WEBSTRATEGY-V2
+
+- Status: Review. `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` and `WEBSITE_STRATEGY_V2_DIAGRAMS.html`: five stages (Understanding, Alignment, Hands-on training, Settling in, Bigger AI work), building-company walkthrough with AI-fit rated workflow, quiz as first free step, floating "Book a free intro" button, How we quote page (no prices), blog renamed AI Insights, Google-styled review strip (real reviews only), design-stage brief. Brad's answers of 4 Nov 2026 recorded in the checkpoint, including TypeUI authorised for design exploration in mockups only. v1 unchanged and still in force. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_STRATEGY_V2_WRITTEN.md`. Next: Brad reviews v2 (decisions D1 to D6). Then `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md`. Blocked items before launch: AI policy, workflow output and AI-fit rating, quiz, email tool, privacy page, real reviews, Brad's photos and story, MBIE check, stage 4 name. Model: Claude Opus 5.5, high.
+
 ## Website strategy v2 queued | 4 November 2026 | CE-WEBSTRATEGY-V2
 
 - Status: Not started. Brad wants a full review of the website strategy: the site does not show the real service stages (understanding, alignment, hands-on training, embedding, then bigger automation), safety, the form's ranked workflow sequences, or a worked example. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_FULL_REVIEW.md`. The v10 mockup choice waits for this. Model: Claude Opus 5.5, high.

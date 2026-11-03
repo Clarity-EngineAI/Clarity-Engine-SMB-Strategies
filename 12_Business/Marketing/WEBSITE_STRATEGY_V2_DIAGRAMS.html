@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website strategy v2 in pictures</title>
+<style>
+  :root {
+    --ink: #051C1F; --slate: #445D60; --rule: #D0D9DD; --paper: #FFFFFF;
+    --lilac: #cec8f4; --mint: #c5e5cb; --yellow: #ffd64e; --grey: #ebe9ef; --tide: #005860;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+    font: 16px/1.5 "PP Neue Montreal", "Helvetica Neue", system-ui, sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1, h2 { font-family: "PP Frama", Georgia, serif; font-weight: 400; }
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  h2 { font-size: 1.4rem; margin: 48px 0 12px; border-top: 1px solid var(--rule); padding-top: 24px; }
+  p.lede { color: var(--slate); margin: 0 0 8px; }
+  .stages { display: grid; gap: 8px; }
+  .stage { display: grid; grid-template-columns: 180px 1fr 120px; gap: 12px; align-items: start;
+    padding: 12px 14px; border-radius: 4px; }
+  .stage b { font-size: 1.05rem; }
+  .s1 { background: var(--lilac); } .s2 { background: var(--mint); } .s3 { background: var(--yellow); }
+  .s4 { background: var(--grey); } .s5 { background: var(--ink); color: #fff; }
+  .tag { font-size: .8rem; font-weight: 500; text-align: right; }
+  .flow { display: grid; gap: 6px; }
+  .screen { display: grid; grid-template-columns: 220px 1fr; gap: 12px; padding: 10px 14px;
+    border: 1px solid var(--rule); border-radius: 4px; }
+  .screen span { color: var(--slate); }
+  .ladder { display: grid; gap: 6px; }
+  .rung { padding: 10px 14px; border-left: 6px solid var(--tide); background: #f6f8f9; }
+  .rung.free { border-color: var(--yellow); }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .good { background: var(--mint); } .checks { background: var(--yellow); }
+  .human { background: var(--grey); } .tool { background: var(--lilac); }
+  .pill { padding: 2px 8px; border-radius: 4px; white-space: nowrap; font-size: .85rem; }
+  footer { margin-top: 48px; color: var(--slate); font-size: .9rem; }
+  @media (max-width: 640px) {
+    .stage, .screen { grid-template-columns: 1fr; }
+    .tag { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Website strategy v2 in pictures</h1>
+  <p class="lede">Status: Review. Goes with WEBSITE_STRATEGY_V2.md. Colours here are only for telling things apart; they are not a design choice.</p>
+
+  <h2>The five stages, and what exists today</h2>
+  <div class="stages">
+    <div class="stage s1"><b>Understanding</b><div>Owner form and staff forms, then a conversation. You get a setup plan.</div><div class="tag">Exists</div></div>
+    <div class="stage s2"><b>Alignment</b><div>Safe, tuned setup of your AI tools. A recommended AI policy.</div><div class="tag">Setup exists. Policy missing</div></div>
+    <div class="stage s3"><b>Hands-on training</b><div>Groups or one to one, on your real work. A guide for each task. Skills check.</div><div class="tag">Planned</div></div>
+    <div class="stage s4"><b>Settling in</b><div>Weekly check-ins, written how-we-do-it steps, recheck at six weeks. Working name.</div><div class="tag">Missing, new</div></div>
+    <div class="stage s5"><b>Bigger AI work</b><div>Workflow map rated for AI fit, then scoped and quoted bigger jobs.</div><div class="tag">Planned</div></div>
+  </div>
+
+  <h2>Home page, top to bottom</h2>
+  <p class="lede">A "Book a free intro" button floats on screen the whole way down.</p>
+  <div class="flow">
+    <div class="screen"><b>1. Who it's for</b><span>Approved first words, hero visual (direction A, B or C), "Works with" logos.</span></div>
+    <div class="screen"><b>2. The difference</b><span>A generic AI email next to the builder's tuned one.</span></div>
+    <div class="screen"><b>3. How we work</b><span>The five stages, each with a real document. No numbered strip.</span></div>
+    <div class="screen"><b>4. For a building company</b><span>Enquiry to invoice, each step rated for AI fit. Tap for detail.</span></div>
+    <div class="screen"><b>5. What you receive</b><span>Setup plan, workflow map, AI policy, staff guide, skills check.</span></div>
+    <div class="screen"><b>6. Safe before clever</b><span>What stays private, who decides.</span></div>
+    <div class="screen"><b>7. What people say</b><span>Google-styled review cards, gold stars. Real reviews only.</span></div>
+    <div class="screen"><b>8. Where do you stand?</b><span>Invitation to the quiz.</span></div>
+    <div class="screen"><b>9. You work with Brad</b><span>Photo, Auckland in person, NZ by video.</span></div>
+    <div class="screen"><b>10. Close</b><span>Book a free intro, or start with a cheat sheet.</span></div>
+  </div>
+
+  <h2>The ladder of asks</h2>
+  <div class="ladder">
+    <div class="rung free"><b>Quiz</b>: free result; email gets the full report and tells Brad who is a good fit.</div>
+    <div class="rung free"><b>Cheat sheet</b>: offered in the quiz result, tool pages and AI Insights posts.</div>
+    <div class="rung free"><b>Free intro call</b>: floating button and the end of every page.</div>
+    <div class="rung"><b>Understanding</b>: paid start, fixed quote after the intro.</div>
+    <div class="rung"><b>Alignment, training, Settling in</b>: setup, education, then support.</div>
+    <div class="rung"><b>Bigger AI work</b>: scoped and quoted per job.</div>
+  </div>
+
+  <h2>The building company walkthrough</h2>
+  <table>
+    <tr><th>Step</th><th>Who</th><th>AI fit</th></tr>
+    <tr><td>Enquiry comes in</td><td>Office</td><td><span class="pill checks">Fit with checks</span></td></tr>
+    <tr><td>Site visit and measure</td><td>Builder</td><td><span class="pill human">Keep human</span></td></tr>
+    <tr><td>Site notes into a tidy job note</td><td>Builder</td><td><span class="pill good">Good fit</span></td></tr>
+    <tr><td>Price the job</td><td>Owner</td><td><span class="pill human">Keep human</span></td></tr>
+    <tr><td>Quote letter and scope</td><td>Office</td><td><span class="pill checks">Fit with checks</span></td></tr>
+    <tr><td>Follow up quiet quotes</td><td>Office</td><td><span class="pill good">Good fit</span></td></tr>
+    <tr><td>Variations during the job</td><td>Builder, office</td><td><span class="pill checks">Fit with checks</span></td></tr>
+    <tr><td>Invoice and reminders</td><td>Office</td><td><span class="pill tool">Existing tool first</span></td></tr>
+  </table>
+
+  <footer>CE-WEBSTRATEGY-V2, 4 November 2026. Sources are cited in WEBSITE_STRATEGY_V2.md.</footer>
+</main>
+</body>
+</html>
