@@ -1,5 +1,11 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website mockup v9 | 4 November 2026 | CE-WEB-MOCKUP-V9-COLOUR
+
+- Brad approved the plan in chat and asked to see the mockup. Built `01_Brand_System/Website_Mockup_v9/` (a mockup, not the live site): home and services restyled in `v9.css`; other pages are unrestyled copies. Status: Review. Brad has not yet reviewed the two pages.
+- Checks: ink on lilac, mint, yellow, pale grey, white, kōwhai all pass AA (10.29 to 17.61); home viewed at desktop and 375 px, no sideways scroll; services viewed at desktop only. Not done: design assessment skills, every link and button clicked, services at phone width.
+- Next: Brad reviews the two pages; if approved, restyle the remaining pages. Model: Claude Sonnet 5.5, high.
+
 ## Guide style approved | 4 November 2026 | D-GUIDESTYLE-20261104
 
 - ChatGPT Business admin steps: APPROVED by Brad, 4 November 2026 (not for client use). Saved: commit 4a6c267d on `claude/form-platforms-chatgpt-20261030`, pushed. Layout changed after his review: one action per line, coloured bands, typing boxes and a What we found page (Workspace admin only so far). 27 tests pass.

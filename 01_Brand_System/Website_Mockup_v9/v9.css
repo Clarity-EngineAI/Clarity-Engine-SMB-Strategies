@@ -1,0 +1,71 @@
+/* Website mockup v9: lively colours from GUIDE_AND_DOCUMENT_STYLE.md (D-GUIDESTYLE-20261104).
+   Colour and block layout only. Loaded last so it overrides v8.1. Dark text on every light fill. */
+:root{--lilac:#cec8f4;--mint:#c5e5cb;--sun:#ffd64e;--grey:#ebe9ef;--rule:#D0D9DD}
+body{background:#fff}
+
+/* Headings get a short yellow line, as in the guides */
+.home-v8 .chapter h2::after,.home-v8 .closing-chapter h2::after,.services-page h2::after{content:'';display:block;width:72px;height:6px;background:var(--sun);margin-top:22px}
+
+/* Section labels: lilac tile, dark text */
+.home-v8 .chapter-kicker>span,.services-page .eyebrow{background:var(--lilac);border-color:var(--lilac);color:var(--ink)}
+.services-page .eyebrow{display:inline-block;padding:8px 13px;border-radius:var(--r);letter-spacing:.065em;text-transform:uppercase}
+.home-v8 .chapter-kicker{color:var(--ink)}
+.home-v8 .discover-chapter .chapter-kicker>span,.home-v8 .create-chapter .chapter-kicker>span,.home-v8 .check-chapter .chapter-kicker>span,.services-page .service-start .eyebrow,.services-page .service-connections .eyebrow,.services-page .service-scope .eyebrow{background:#fff;border-color:var(--ink);color:var(--ink)}
+
+/* Home: Discover = lilac band */
+.home-v8 .discover-chapter{width:calc(100% - 32px);max-width:1500px;background:var(--lilac);padding:64px 50px;border-radius:var(--r);margin-bottom:32px}
+.home-v8 .discover-chapter .section-intro,.home-v8 .discover-chapter .discover-intro>div>p+p{color:var(--ink)}
+.home-v8 .discover-chapter .mini-label,.home-v8 .discover-chapter .task-nav>.mini-label{color:var(--ink)}
+.home-v8 .task-tabs button{background:#fff;border-color:var(--ink);color:var(--ink)}
+.home-v8 .task-tabs button[aria-selected="true"]{background:var(--mint);border-color:var(--ink)}
+.home-v8 .task-before{background:var(--grey);border-bottom-color:var(--rule)}
+.home-v8 .working-rule{background:var(--sun)}
+
+/* Home: Create = mint band */
+.home-v8 .create-chapter{background:var(--mint)}
+.home-v8 .create-chapter .section-intro+p{color:var(--ink)}
+.home-v8 .brief-input{background:#fff;border:1px solid var(--rule)}
+.home-v8 .input-dot,.home-v8 .input-voice .input-dot,.home-v8 .input-rules .input-dot{background:var(--lilac);border:1px solid var(--ink)}
+.home-v8 .brief-machine:before{background:var(--ink)}
+.home-v8 .output-line{background:var(--grey)}
+
+/* Home: Check = pale grey band, dark text, white working box */
+.home-v8 .check-chapter{background:var(--grey);color:var(--ink)}
+.home-v8 .check-chapter .chapter-kicker,.home-v8 .check-chapter .section-intro,.home-v8 .check-intro>div>p+p,.home-v8 .check-chapter h2>span{color:var(--ink)}
+.home-v8 .check-stage{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+.home-v8 .review-top,.home-v8 .review-top .mini-label,.home-v8 .review-bottom,.home-v8 .review-bottom>span{color:var(--ink)}
+.home-v8 .review-reveal{border-color:var(--ink);color:var(--ink);background:#fff}
+.home-v8 .review-reveal:hover{background:var(--lilac)}
+.home-v8 .review-work.is-revealed #promise-line{color:var(--ink);background:var(--sun);text-decoration:none;padding:0 4px}
+.home-v8 .review-finding{background:var(--sun)}
+.home-v8 .check-chapter :focus-visible{outline-color:var(--ink)}
+
+/* Home: Use = white page, books in lilac, mint, yellow */
+.home-v8 .book-back{background:var(--lilac)}.home-v8 .book-mid{background:var(--mint)}.home-v8 .book-front{background:var(--sun)}
+.home-v8 .use-copy>.section-intro+p{color:var(--ink)}
+.home-v8 .handover-picker button[aria-pressed="true"]{background:var(--mint);color:var(--ink);border-color:var(--ink)}
+
+/* Home: closing block = white box with a Rule border, no gold field */
+.home-v8 .closing-chapter{background:#fff;border:1px solid var(--rule)}
+.home-v8 .closing-bottom{border-top-color:var(--rule)}
+
+/* Services */
+.services-page .service-start{background:var(--lilac)}
+.services-page .service-start p:not(.eyebrow){color:var(--ink)}
+.services-page .service-route{border-top-color:var(--ink)}
+.services-page .service-connections{background:var(--mint);color:var(--ink)}
+.services-page .service-connections h2,.services-page .service-control,.services-page .service-control strong{color:var(--ink)}
+.services-page .service-connections :focus-visible{outline-color:var(--ink)}
+.services-page .tool-tabs button{border-color:var(--ink);color:var(--ink);background:#fff}
+.services-page .tool-tabs button[aria-selected=true]{background:var(--lilac);border-color:var(--ink)}
+.services-page .tool-panel{background:#fff;border:1px solid var(--rule)}
+.services-page .service-connections .underlink:hover{color:var(--tide)}
+.services-page .cover-workbook{background:var(--lilac)}.services-page .cover-config{background:var(--mint)}.services-page .cover-guide{background:var(--sun)}
+.services-page .service-scope{background:var(--grey)}
+.services-page .service-scope p:not(.eyebrow){color:var(--ink)}
+.services-page .brief-title span:last-child,.services-page dd,.services-page .handover-intro p,.services-page .support-note{color:var(--ink)}
+@media print{.home-v8 .check-chapter,.services-page .service-connections{background:#fff}}
+
+/* Kōwhai on buttons only */
+.v6-hero .button,.closing-chapter .button,.service-hero .button,.service-cta .button{background:#FCBB20;border-color:#FCBB20;color:#051C1F}
+.v6-hero .button:hover,.closing-chapter .button:hover,.service-hero .button:hover,.service-cta .button:hover{background:#E5A700;border-color:#E5A700}

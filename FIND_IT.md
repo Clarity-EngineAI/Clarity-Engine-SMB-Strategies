@@ -37,6 +37,7 @@ If a session changes where something lives, it updates this page before it finis
 
 ## Website
 - [Current website](01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html): the working copy.
+- [Website mockup, lively colours](01_Brand_System/Website_Mockup_v9/index.html): home and services restyled; for Brad to review, not the live site.
 - [First-screen words copy](01_Brand_System/Website_v8_2_First_Screen_Copy/README.md): a copy for Brad's review, not yet the current site.
 
 ## Client setup (form and guides)
