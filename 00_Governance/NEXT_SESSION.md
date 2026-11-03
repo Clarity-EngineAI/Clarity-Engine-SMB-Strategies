@@ -1,16 +1,16 @@
-# Claude Team card review (form outputs track)
+# ChatGPT Business admin steps (form outputs track)
 
-In plain words: the Claude card now has the Team plan, with a Workspace admin part printed first in the setup plan. It waits for Brad's review. Nothing is used with a client.
+In plain words: Brad approved the Claude Team entry and its Workspace admin steps on 3 November 2026. Next, ChatGPT Business gets the same Workspace admin part. Nothing is used with a client.
 
-3 November 2026. CE-CARD-CLAUDE-TEAM, Review, on branch `claude/form-platforms-chatgpt-20261030` (commit caf102b9). Setup plan format approved the same day (dd13c1be). Open the sample linked from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md`. Look for: an admin step an owner could not follow, a workspace setting that is missing, anything that reads as permission to change the account. Recommendation: approve, and keep "Check before setting up" on files and phone app until a real Team account is seen. Next after approval: ChatGPT Business admin steps.
+Approval recorded in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md` (branch `claude/form-platforms-chatgpt-20261030`, commit f7c67b11). Files and phone app stay "Check before setting up" for Team until a real Team account is seen.
 
-Claude Team card review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md.
+ChatGPT Business admin steps: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-03-CLAUDE_TEAM_CARD_BUILT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-11-03-CLAUDE_TEAM_CARD_BRAD_REVIEW.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-03-CHATGPT_BUSINESS_ADMIN_BUILD.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-03-CLAUDE_TEAM_CARD_BUILT.md`.
 
 Recommended next-session model: Claude Sonnet 5.5.
 Reasoning level: medium.
-Reason: small corrections, then the same admin pattern for ChatGPT Business.
+Reason: same pattern as the approved Claude Team entry, plus desk research.
 
 Other active tracks below are preserved.
 

@@ -3,10 +3,10 @@
 ## Claude Team card | 3 November 2026 | CE-CARD-CLAUDE-TEAM
 
 - Setup plan format (output 1): APPROVED by Brad, 3 November 2026, recorded in `CE-FORM-SETUPPLAN-20261103/REVIEW.md` (commit dd13c1be). Format only. Missing-privacy warning stays until the button is built.
-- Claude card 0.3: Team plan entry with Workspace admin steps, Review. Branch `claude/form-platforms-chatgpt-20261030`, commit caf102b9. Files: `platform_cards/claude.json`, `pack.py`, `model.py`, `test_setup_plan.py`, `revisions/CE-CARD-CLAUDE-TEAM-20261103/`.
+- Claude card 0.3: Team plan entry with Workspace admin steps, APPROVED by Brad, 3 November 2026 (f7c67b11). Not approved for client use. Branch `claude/form-platforms-chatgpt-20261030`, commit caf102b9. Files: `platform_cards/claude.json`, `pack.py`, `model.py`, `test_setup_plan.py`, `revisions/CE-CARD-CLAUDE-TEAM-20261103/`.
 - Checks: 25 pack and setup plan tests pass; full suite 171 of 176 (5 need ReportLab and Pillow). Not tried in a real Team account.
 - Open: Anthropic's memory page contradicts itself on a Team workspace memory switch.
-- Next: Brad reviews `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md`. Approval needed: Brad's yes on the Team entry. Then ChatGPT Business admin steps. Model: Claude Sonnet 5.5, medium.
+- Next: ChatGPT Business admin steps, prompt `00_Governance/Sessions/Prompts/2026-11-03-CHATGPT_BUSINESS_ADMIN_BUILD.md`. Model: Claude Sonnet 5.5, medium.
 
 ## Form outputs track catch-up | 30 October to 3 November 2026 | CE-FORM-PLATFORMS-MACWIN, CE-FORM-STAFFCHECK, CE-FORM-SETUPPLAN
 
