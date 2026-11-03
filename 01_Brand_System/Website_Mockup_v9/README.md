@@ -8,9 +8,8 @@ Copied from `Website_v8_1_TypeUI_Working_Copy` (left untouched). Only `v9.css` i
 - `index.html` (home) and `services.html`. The other pages are copies, not yet restyled; they wait for Brad's yes.
 
 ## What changed
-- Colour and block layout only, in `v9.css`: lilac, mint, yellow and pale grey bands, short yellow line under headings, kōwhai on buttons only, white page.
-- Closing block: white with a Rule border instead of the large gold field.
-- Dark "Looks right" section and the services tools section now light, with dark text.
+- Colour and block layout only, in `v9.css`. Revised after Brad's review, 4 November 2026: laid out like the setup plan. White sections and dark ink sections; yellow on the dark (headings, lines, finding box); lilac, mint and yellow as small swatches on the white (labels, card edges, books). No large lilac or mint fields.
+- Dark sections: "Looks right", the closing block and the services tools section. Gold only on buttons.
 
 ## What did not change
 - Words, page order, links, buttons, photos, fonts, logo, header, hero and footer.

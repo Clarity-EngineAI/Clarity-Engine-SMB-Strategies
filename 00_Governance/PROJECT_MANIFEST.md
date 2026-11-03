@@ -2,7 +2,7 @@
 
 ## Website mockup v9 | 4 November 2026 | CE-WEB-MOCKUP-V9-COLOUR
 
-- Brad approved the plan in chat and asked to see the mockup. Built `01_Brand_System/Website_Mockup_v9/` (a mockup, not the live site): home and services restyled in `v9.css`; other pages are unrestyled copies. Status: Review. Brad has not yet reviewed the two pages.
+- Brad approved the plan in chat and asked to see the mockup. Built `01_Brand_System/Website_Mockup_v9/` (a mockup, not the live site): home and services restyled in `v9.css`; revised after Brad's feedback (less solid lilac and mint, more like the setup plan: white and dark sections, yellow on dark, swatches on white); other pages are unrestyled copies. Status: Review. Brad has not yet reviewed the two pages.
 - Checks: ink on lilac, mint, yellow, pale grey, white, kōwhai all pass AA (10.29 to 17.61); home viewed at desktop and 375 px, no sideways scroll; services viewed at desktop only. Not done: design assessment skills, every link and button clicked, services at phone width.
 - Next: Brad reviews the two pages; if approved, restyle the remaining pages. Model: Claude Sonnet 5.5, high.
 
