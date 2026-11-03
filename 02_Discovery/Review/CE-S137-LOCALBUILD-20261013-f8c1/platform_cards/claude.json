@@ -156,12 +156,31 @@
         "name": "Workspace admin",
         "plain": "A Team plan is a shared workspace. One person runs it, and some settings apply to everyone in it.",
         "steps": [
-          "Find out who runs the workspace. In Claude, select your initials, then Settings, then Account. It names the Primary Owner. There is only one.",
-          "Open Organization settings, then Members. Write down each person's role: Primary Owner, Owner, Admin or User.",
-          "Only an Owner or the Primary Owner can change workspace-wide settings and billing. An Admin can add and remove people but not change those settings.",
-          "Open Organization settings, then Data and privacy. Write down whether Share projects, Public projects and Rate chats are on.",
-          "Open Organization settings, then Organization and access. Write down whether there are organisation instructions, and whether the invite link is on.",
-          "Change nothing yet. Each workspace setting is changed later, by an Owner, once the owner of the business agrees."
+          "Select your initials, then Settings, then Account.",
+          "Find the Primary Owner. There is only one.",
+          "Open Organization settings, then Members.",
+          "Look at each person's role: Primary Owner, Owner, Admin or User.",
+          "Open Organization settings, then Data and privacy.",
+          "Check whether Share projects is on.",
+          "Check whether Public projects is on.",
+          "Check whether Rate chats is on.",
+          "Open Organization settings, then Organization and access.",
+          "Check whether there are organisation instructions.",
+          "Check whether the invite link is on.",
+          "Change nothing yet. Settings are changed later, by an Owner, once the owner of the business agrees."
+        ],
+        "know": [
+          "Only an Owner or the Primary Owner can change workspace-wide settings and billing.",
+          "An Admin can add and remove people but not change those settings."
+        ],
+        "write": [
+          "Who is the Primary Owner:",
+          "Each other person and their role:",
+          "Share projects: on / off",
+          "Public projects: on / off",
+          "Rate chats: on / off",
+          "Organisation instructions: yes / no",
+          "Invite link: on / off"
         ],
         "sources": ["T2", "T3", "T4", "T5", "T9"]
       },

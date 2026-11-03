@@ -151,13 +151,22 @@ def _feature_block(card, plan, name, computers=(), agree='The owner.'):
         parts.append(f'<p class="state on"><strong>Available on this plan.</strong>{note}</p>')
         parts.append(f'<p class="label">Who must agree</p><p>{_e(agree)}</p>')
         parts.append('<p class="label">Ask this</p><p>Does the owner agree to set this up now? Who may change it later?</p>')
-        parts.append('<p class="label">Do this</p><ol>' + ''.join(f'<li>{_e(s)}</li>' for s in steps) + '</ol>')
+        parts.append('<p class="label">Do this</p><ol class="steps">' + ''.join(f'<li><label><input type="checkbox"> <span>{_e(s)}</span></label></li>' for s in steps) + '</ol>')
         for e in extra:
-            parts.append(f'<p class="label">On a {_e(e["name"])}</p><ol>' + ''.join(f'<li>{_e(s)}</li>' for s in e['features'][name]['steps']) + '</ol>')
+            parts.append(f'<p class="label">On a {_e(e["name"])}</p><ol class="steps">' + ''.join(f'<li>{_e(s)}</li>' for s in e['features'][name]['steps']) + '</ol>')
         parts.append('<p class="label">Write down this</p><p>What it was before, what it is now, who agreed and the date. Use the change record at the end.</p>')
     if codes:
         parts.append(f'<p class="source">Help: {_links(card, codes)}</p>')
     return '<section class="feature">' + ''.join(parts) + '</section>'
+
+
+def _admin_fields(admin):
+    """The things the facilitator writes down, as (id, label, choices). Choices is empty for a typed answer."""
+    out = []
+    for i, s in enumerate(admin.get('write') or []):
+        m = re.match(r'^(.*?):? (\w+) / (\w+)$', s)
+        out.append((f'admin-{i}', (m.group(1) if m else s.rstrip(':')), [m.group(2), m.group(3)] if m else []))
+    return out
 
 
 def _admin_block(card, admin, agree):
@@ -165,16 +174,48 @@ def _admin_block(card, admin, agree):
     parts = [f'<h3>{_e(admin["name"])}</h3>', f'<p>{_e(admin["plain"])}</p>',
              f'<p class="label">Who must agree before anything changes</p><p>{_e(agree)}</p>',
              '<p class="label">Ask this</p><p>Who runs the workspace? Who else can change its settings?</p>',
-             '<p class="label">Do this</p><ol>' + ''.join(f'<li>{_e(s)}</li>' for s in admin['steps']) + '</ol>',
-             '<p class="label">Write down this</p><p>Who runs the workspace, each person\'s role, and what each workspace setting is now. Use the change record at the end for anything changed later.</p>']
+             '<p class="label">Do this</p><ol class="steps">' + ''.join(f'<li><label><input type="checkbox"> <span>{_e(s)}</span></label></li>' for s in admin['steps']) + '</ol>']
+    if admin.get('know'):
+        parts.append('<p class="label">Good to know</p><ul class="know">' + ''.join(f'<li>{_e(s)}</li>' for s in admin['know']) + '</ul>')
+    if admin.get('write'):
+        rows = []
+        for fid, label, choices in _admin_fields(admin):
+            if choices:
+                box = ''.join(f'<label class="pick"><input type="radio" name="{fid}" value="{_e(c)}" data-f="{fid}"> {_e(c)}</label>' for c in choices)
+            else:
+                box = f'<textarea id="{fid}" rows="2" data-f="{fid}" aria-label="{_e(label)}"></textarea>'
+            rows.append(f'<li><span class="q">{_e(label)}</span>{box}</li>')
+        parts.append('<p class="label">Write down this</p><ul class="write">' + ''.join(rows) + '</ul>')
+        parts.append('<p class="saved">What you type is kept in this browser and collected under What we found, at the end of the steps.</p>')
+    else:
+        parts.append('<p class="label">Write down this</p><p>Who runs the workspace, each person\'s role, and what each workspace setting is now. Use the change record at the end for anything changed later.</p>')
     if admin.get('sources'):
         parts.append(f'<p class="source">Help: {_links(card, admin["sources"])}</p>')
     return '<section class="feature">' + ''.join(parts) + '</section>'
 
 
+def _kind(text):
+    for key, kind in [('Ask', 'ask'), ('Do this', 'do'), ('On a', 'do'), ('Good to know', 'know'), ('Write down', 'write'), ('Who must agree', 'agree'), ('Still to find', 'gap')]:
+        if text.startswith(key):
+            return kind
+    return 'other'
+
+
 def _page(code, card, title, body):
     stamp = f'{_e(code)} · {_e(card["provider"])} card {_e(card["version"])}, checked {_date(card["checked_on"])}'
     return f'<section class="page"><p class="stamp">Clarity Engine · {stamp}</p><h2>{_e(title)}</h2>{body}</section>'
+
+
+SCRIPT = """<script>
+(function(){var key='ce-plan-CODE',data={};
+try{data=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+function show(){document.querySelectorAll('[data-for]').forEach(function(td){td.textContent=data[td.dataset.for]||'Not found out yet'})}
+document.querySelectorAll('[data-f]').forEach(function(el){var id=el.dataset.f;
+if(el.type==='radio'){el.checked=data[id]===el.value}else if(data[id]){el.value=data[id]}
+el.addEventListener('input',function(){if(el.type==='radio'){if(!el.checked)return;data[id]=el.value}else{data[id]=el.value.trim()}
+try{localStorage.setItem(key,JSON.stringify(data))}catch(e){}show()})});
+show()})();
+</script>"""
 
 
 STYLE = """@font-face{font-family:'PP Frama';src:url('FONTS/PPFrama-Regular.woff2') format('woff2')}
@@ -194,6 +235,41 @@ h1{font-size:2.4rem;margin:.5rem 0 1rem}h2{font-size:1.8rem;margin:.25rem 0 1rem
 .warn{border:2px solid var(--red);padding:.75rem}
 .source{font-size:.85rem;color:var(--slate)}a{color:var(--tide)}
 table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid var(--rule);padding:.4rem;text-align:left;vertical-align:top}
+.group{background:#cec8f4;color:var(--ink);padding:.7rem 1rem;margin:2.5rem 0 0;border-left:10px solid var(--ink)}
+.feature{counter-increment:f;border:1px solid var(--rule);margin:1.25rem 0;padding:0 0 1rem}
+.page{counter-reset:f}
+.feature>h3{display:flex;align-items:center;gap:.75rem;margin:0;padding:.9rem 1rem;border-bottom:4px solid #ffd64e;font-size:1.5rem}
+.feature>h3::before{content:counter(f);display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;background:#c5e5cb;color:var(--ink);font:600 1.1rem 'PP Neue Montreal',sans-serif;flex-shrink:0}
+.feature:nth-of-type(even)>h3::before{background:#cec8f4}
+.feature>*:not(h3){margin-left:1rem;margin-right:1rem}
+.feature>h3+p{margin-top:.75rem;color:var(--slate)}
+.label{font-weight:600;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;padding:.4rem .75rem;margin:1.25rem 1rem 0;background:#cec8f4;color:var(--ink)}
+.label.do{background:#c5e5cb}.label.agree,.label.gap{background:#ebe9ef}.label.know{background:#ffd64e}.label.write{background:#cec8f4}
+.label+p,.label+ol,.label+ul,.label+table{border:1px solid var(--rule);border-top:0;padding:.75rem;margin-top:0;margin-bottom:0}
+
+.label.ask+p{font-size:1.1rem;border-left:4px solid #cec8f4}
+.label.know+ul{border-color:#ffd64e;padding:.75rem .75rem .75rem 2rem}.know li{margin:.35rem 0}
+.steps{list-style:none;counter-reset:s;padding:0!important}
+.steps li{counter-increment:s;position:relative;padding:.7rem .5rem .7rem 6.2rem;border-bottom:1px solid var(--rule);min-height:2.2rem}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(s);position:absolute;left:.5rem;top:.6rem;width:2rem;height:2rem;background:#c5e5cb;color:var(--ink);text-align:center;line-height:2rem;font-weight:600}
+.steps label{cursor:pointer;display:block}
+.steps input{position:absolute;left:3rem;top:.85rem;width:1.5rem;height:1.5rem;accent-color:var(--ink)}
+.steps li:has(input:checked) span{color:var(--leaf)}
+.steps li:has(input:checked) span::after{content:" Done";font-weight:500}
+.write{list-style:none;padding:0 .75rem!important;margin:0}.write li{border-bottom:2px solid #cec8f4;padding:1rem 0 .2rem;min-height:2.4rem}
+.feature>.source{margin-top:1rem}
+textarea{width:100%;font:inherit;padding:.5rem;border:2px solid #cec8f4;background:var(--white);resize:vertical;box-sizing:border-box}
+textarea:focus{outline:3px solid var(--ink);border-color:var(--ink)}
+.write li{border-bottom:0;padding:.8rem 0}.q{display:block;font-weight:500;margin-bottom:.35rem}
+.pick{display:inline-flex;align-items:center;gap:.4rem;margin-right:1.5rem;padding:.4rem .9rem;border:2px solid #cec8f4;cursor:pointer}
+.pick:has(input:checked){background:#c5e5cb;border-color:var(--ink)}
+.pick input{width:1.2rem;height:1.2rem;accent-color:var(--ink)}
+.saved{font-size:.85rem;color:var(--slate)}
+.found th{width:45%;background:#cec8f4;color:var(--ink)}.found td:empty,.found td{min-height:2rem}
+button{font:500 1rem 'PP Neue Montreal',sans-serif;background:var(--kowhai);border:0;padding:.7rem 1.4rem;min-height:44px;cursor:pointer}
+@media print{button{display:none}}
+@media print{.steps li{break-inside:avoid}.feature{break-inside:auto}}
 @media print{.page{break-before:page;margin-top:0}}"""
 
 
@@ -242,6 +318,12 @@ def render(code, record, card, today, out_dir):
             guide += _admin_block(card, entry['admin'], agree)
         guide += ''.join(_feature_block(card, plan, f, computers, agree) for f in group)
 
+    found = ''
+    if entry.get('admin') and entry['admin'].get('write'):
+        found = ('<p>Everything written down in the steps appears here. Print or save this page as a PDF for the owner. A line that says Not found out yet still needs an answer.</p>'
+                 '<table class="found">' + ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in _admin_fields(entry['admin'])) + '</table>'
+                 '<p><button type="button" onclick="window.print()">Print this page</button></p>')
+
     ci = entry['features']['custom_instructions']
     style = _value(record, 'reply.style')
     instr = ('<p>The account instruction text is prepared on the Instruction setup screen of the form. It is not printed here until it has been reviewed.</p>'
@@ -266,11 +348,14 @@ def render(code, record, card, today, out_dir):
             + _page(code, card, 'Account profile', profile_body)
             + _page(code, card, 'What needs protecting', protect)
             + _page(code, card, 'Setup steps for the facilitator', guide)
+            + (_page(code, card, 'What we found', found) if found else '')
             + _page(code, card, 'Account instructions', instr)
             + _page(code, card, 'Your setup in short', client)
             + _page(code, card, 'Change record', changes))
+    doc = re.sub(r'<p class="label">([^<]*)</p>', lambda m: f'<p class="label {_kind(m.group(1))}">{m.group(1)}</p>', f'{body}')
+    body = doc
     doc = (f'<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-           f'<title>{_e(code)} AI setup plan</title><style>{STYLE.replace("FONTS", fonts)}</style></head><body><main>{body}</main></body></html>')
+           f'<title>{_e(code)} AI setup plan</title><style>{STYLE.replace("FONTS", fonts)}</style></head><body><main>{body}</main>{SCRIPT.replace("CODE", code)}</body></html>')
     return doc, warnings
 
 

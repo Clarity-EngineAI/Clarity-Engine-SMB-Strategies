@@ -1,6 +1,6 @@
 # ChatGPT Business admin steps: review
 
-CE-CARD-CHATGPT-BUSINESS. 4 November 2026, Pacific/Auckland. Status: Review. Built from the prompt `00_Governance/Sessions/Prompts/2026-11-03-CHATGPT_BUSINESS_ADMIN_BUILD.md`, the next task Brad set when he approved the Claude Team entry (f7c67b11, [Team review](../CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md)).
+CE-CARD-CHATGPT-BUSINESS. 4 November 2026, Pacific/Auckland. Status: Approved by Brad in chat on 4 November 2026 (layout, colours, typing boxes and summary page). Built from the prompt `00_Governance/Sessions/Prompts/2026-11-03-CHATGPT_BUSINESS_ADMIN_BUILD.md`, the next task Brad set when he approved the Claude Team entry (f7c67b11, [Team review](../CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md)).
 
 ## In plain words
 
@@ -43,3 +43,14 @@ Also changed on the Business plan: the Sharing note now says Business has no swi
 ## Open
 
 - Approving this permits using the ChatGPT Business admin steps in setup plans. It does not approve use with a client.
+
+## Layout change after Brad's first look (4 November 2026)
+
+- Admin steps are one action per numbered line with a tick box. Facts sit in "Good to know"; findings sit in "Write down this" lines. Claude Team admin steps changed the same way.
+- Every topic in the setup plan has a numbered heading and a coloured band per content type (Ask, Do, Good to know, Write down, Who must agree).
+- Colours: Brad approved light lilac, mint and yellow with dark text on 4 November 2026, as an exception to the no-pale-tints rule, for guides and checklists only. The exception is not for the website.
+- Built after Brad confirmed: the admin write-down lines are typing boxes and on/off choices, saved in the browser. A "What we found" page after the steps gathers them, with a print button. Only Workspace admin has boxes so far; the other topics still print a plain write-down line. 27 tests pass. Tried in the preview by typing and choosing; not tried after closing and reopening the browser.
+
+## Approval (4 November 2026)
+
+Brad approved the ChatGPT Business admin steps in this layout. Permits: using them in setup plans. Does not permit: use with a client, or boxes for the other topics (next task).

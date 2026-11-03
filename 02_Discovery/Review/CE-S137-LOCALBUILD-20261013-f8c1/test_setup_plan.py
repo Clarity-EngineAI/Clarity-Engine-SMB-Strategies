@@ -133,6 +133,19 @@ class SetupPlanTests(unittest.TestCase):
             doc, _, _ = self.build(f'CE-PLAN-{n}', record('Moa Joinery', 'ChatGPT (OpenAI)', plan))
             self.assertNotIn('Workspace admin', doc)
 
+    def test_admin_findings_have_boxes_and_a_summary_page(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business')
+        rec['answers']['platform.account_type'] = answer('Business')
+        doc, _, _ = self.build('CE-PLAN-45', rec)
+        admin = doc.split('<h3>Workspace admin</h3>')[1].split('</section>')[0]
+        self.assertIn('<textarea id="admin-0"', admin)
+        self.assertIn('type="radio" name="admin-3" value="on"', admin)
+        found = doc.split('<h2>What we found</h2>')[1].split('<section class="page">')[0]
+        self.assertEqual(found.count('data-for="admin-'), 5)
+        self.assertIn('Not found out yet', found)
+        free, _, _ = self.build('CE-PLAN-46', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Free'))
+        self.assertNotIn('What we found', free)
+
     def test_admin_without_steps_or_with_unknown_source_is_refused(self):
         card = json.loads(CLAUDE.read_text(encoding='utf-8'))
         for broken in [dict(name='Workspace admin', plain='', steps=[], sources=[]),
