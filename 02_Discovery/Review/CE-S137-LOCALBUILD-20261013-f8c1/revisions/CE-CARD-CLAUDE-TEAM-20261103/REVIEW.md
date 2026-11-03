@@ -1,6 +1,6 @@
 # Claude Team card entry: review
 
-CE-CARD-CLAUDE-TEAM. 3 November 2026, Pacific/Auckland. Status: Review. Built under Brad's instruction of 3 November 2026: "Build the Claude Team plan entry in the Claude platform card, with admin steps". This was the separate task recorded when Brad approved the setup plan format (commit dd13c1be, [setup plan review](../CE-FORM-SETUPPLAN-20261103/REVIEW.md)).
+CE-CARD-CLAUDE-TEAM. 3 November 2026, Pacific/Auckland. Status: Approved (see end). Built under Brad's instruction of 3 November 2026: "Build the Claude Team plan entry in the Claude platform card, with admin steps". This was the separate task recorded when Brad approved the setup plan format (commit dd13c1be, [setup plan review](../CE-FORM-SETUPPLAN-20261103/REVIEW.md)).
 
 ## In plain words
 
@@ -46,3 +46,9 @@ Anthropic's memory page says both "owners control whether memory is available" o
 
 - Approving this permits using the Team entry and its admin steps in setup plans. It does not approve use with a client.
 - Next in the same task line: ChatGPT Business admin steps (workspace owner, workspace-wide settings), using the same `admin` part.
+
+## Brad's decision, 3 November 2026
+
+Brad approved the Team entry and its Workspace admin steps in chat ("Approve Team entry"), as recommended. "Check before setting up" stays on files and phone app until a real Team account is seen. Approval covers using the Team entry and admin steps in setup plans. Not approved: use with a client.
+
+Next task: ChatGPT Business admin steps, using the same `admin` part.
