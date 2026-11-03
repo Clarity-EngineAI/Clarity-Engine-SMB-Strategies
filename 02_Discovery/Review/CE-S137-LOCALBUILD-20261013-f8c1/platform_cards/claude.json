@@ -1,10 +1,10 @@
 {
   "card": "claude",
   "provider": "Claude (Anthropic)",
-  "version": "0.2",
+  "version": "0.3",
   "status": "Review",
-  "checked_on": "2026-10-30",
-  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. Only the desktop app was checked by plan. Not yet checked in a real account or on a real computer.",
+  "checked_on": "2026-11-03",
+  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. On 3 November 2026 Claude read Anthropic's Team plan and admin help pages and added the Team plan with its workspace admin steps. Pro and Max were not rechecked, so the recheck date stays at theirs. Not yet checked in a real account or on a real computer.",
   "recheck_by": "2027-01-28",
   "research_note": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/Brad_Claude_setup_v0.2_Review.html",
   "sources": {
@@ -12,7 +12,16 @@
     "A2": {"title": "How can I create and manage projects?", "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"},
     "A3": {"title": "Claude Cowork and Chat are one Claude", "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude"},
     "A4": {"title": "Install Claude Desktop", "url": "https://support.claude.com/en/articles/10065433-installing-claude-desktop"},
-    "A5": {"title": "Use quick entry with Claude Desktop on Mac", "url": "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac"}
+    "A5": {"title": "Use quick entry with Claude Desktop on Mac", "url": "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac"},
+    "T1": {"title": "What is the Team plan?", "url": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan"},
+    "T2": {"title": "Roles and permissions", "url": "https://support.claude.com/en/articles/9267276-roles-and-permissions"},
+    "T3": {"title": "Manage members on Team and Enterprise plans", "url": "https://support.claude.com/en/articles/13133750-manage-members-on-team-and-enterprise-plans"},
+    "T4": {"title": "Set organization instructions", "url": "https://support.claude.com/en/articles/14546867-set-organization-instructions"},
+    "T5": {"title": "Control project sharing for your organization", "url": "https://support.claude.com/en/articles/9927533-control-project-sharing-for-your-organization"},
+    "T6": {"title": "Manage project visibility and sharing", "url": "https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing"},
+    "T7": {"title": "Use Claude's chat search and memory to build on previous context", "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"},
+    "T8": {"title": "Is my data used for model training? (commercial plans)", "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training"},
+    "T9": {"title": "Manage user feedback settings on Team and Enterprise plans", "url": "https://support.claude.com/en/articles/10504844-manage-user-feedback-settings-on-team-and-enterprise-plans"}
   },
   "features": {
     "custom_instructions": {
@@ -137,6 +146,32 @@
         "files": {"state": "Not checked", "note": "", "sources": []},
         "data_use": {"state": "Not checked", "note": "", "sources": []},
         "sharing": {"state": "Not checked", "note": "", "sources": []},
+        "desktop_app": {"state": "Available", "note": "Anthropic's install page lists chat in the desktop app on this plan.", "sources": ["A4"]},
+        "phone_app": {"state": "Not checked", "note": "", "sources": []}
+      }
+    },
+    "Team": {
+      "account_types": ["Business", "Managed by work or school"],
+      "admin": {
+        "name": "Workspace admin",
+        "plain": "A Team plan is a shared workspace. One person runs it, and some settings apply to everyone in it.",
+        "steps": [
+          "Find out who runs the workspace. In Claude, select your initials, then Settings, then Account. It names the Primary Owner. There is only one.",
+          "Open Organization settings, then Members. Write down each person's role: Primary Owner, Owner, Admin or User.",
+          "Only an Owner or the Primary Owner can change workspace-wide settings and billing. An Admin can add and remove people but not change those settings.",
+          "Open Organization settings, then Data and privacy. Write down whether Share projects, Public projects and Rate chats are on.",
+          "Open Organization settings, then Organization and access. Write down whether there are organisation instructions, and whether the invite link is on.",
+          "Change nothing yet. Each workspace setting is changed later, by an Owner, once the owner of the business agrees."
+        ],
+        "sources": ["T2", "T3", "T4", "T5", "T9"]
+      },
+      "features": {
+        "custom_instructions": {"state": "Available", "note": "Each person sets their own. An Owner can also set organisation instructions that apply to everyone, up to 3,000 characters. They can take up to an hour to show.", "sources": ["A1", "T4"]},
+        "projects": {"state": "Available", "note": "A project can be private or shared with everyone in the workspace. An Owner controls whether sharing is allowed.", "sources": ["A2", "T6"]},
+        "memory": {"state": "Available", "note": "Off for each person until they turn it on. Anthropic's memory page is not clear on whether an Owner can turn it off for the whole workspace. Check Organization settings, then Capabilities, and write down what shows.", "steps": ["Each person opens Settings, then Memory.", "Write down whether Generate memory from chats is on or off.", "Turn it on only after the owner agrees. Memory is context, not a record of the business."], "sources": ["T7"]},
+        "files": {"state": "Not checked", "note": "", "sources": []},
+        "data_use": {"state": "Available", "note": "Anthropic does not train on Team workspace chats by default. A thumbs up or down rating sends that whole chat to Anthropic.", "steps": ["There is no training switch to change. Write down that the account is a Team workspace and the date you checked.", "Ask the owner whether staff may rate chats. If not, an Owner turns off Rate chats in Organization settings, then Data and privacy."], "sources": ["T8", "T9"]},
+        "sharing": {"state": "Available", "note": "Projects can be shared only with people in the same workspace. Share projects and Public projects are both on when a workspace starts.", "steps": ["Open Organization settings, then Data and privacy, and find the Sharing section.", "Write down whether Share projects and Public projects are on.", "Turning Share projects off keeps existing shares but makes public projects private. An Owner changes it only after the owner of the business agrees."], "sources": ["T5", "T6"]},
         "desktop_app": {"state": "Available", "note": "Anthropic's install page lists chat in the desktop app on this plan.", "sources": ["A4"]},
         "phone_app": {"state": "Not checked", "note": "", "sources": []}
       }

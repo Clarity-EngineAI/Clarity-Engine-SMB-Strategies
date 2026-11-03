@@ -43,7 +43,7 @@ field('people.outside','people','Who helps from outside the business?','A role o
 field('tools.overview','tools','Which accounts and tools do you already use?','List names only. Never enter passwords, sign-in codes or private account links. Add shared software below for task links.')
 # Platform profile (CE-FORM-PLATFORMS-CHATGPT). Plan choices match the plan names in platform_cards/; a provider without a card keeps a written answer.
 PROVIDERS=['ChatGPT (OpenAI)','Claude (Anthropic)','Gemini (Google)','Copilot (Microsoft)','Grok (xAI)','Something else','None yet']
-PLANS={'ChatGPT (OpenAI)':['Free','Go','Plus','Pro','Business','Enterprise'],'Claude (Anthropic)':['Pro','Max']}
+PLANS={'ChatGPT (OpenAI)':['Free','Go','Plus','Pro','Business','Enterprise'],'Claude (Anthropic)':['Pro','Max','Team']}
 field('platform.provider','tools','Which AI service will this setup use?','Pick the one the business uses most. You can add others later.',type='select',options=[*PROVIDERS,UNKNOWN])
 field('platform.provider_other','tools','Which other AI service?',when={'id':'platform.provider','values':['Something else']})
 field('platform.plan_chatgpt','tools','Which ChatGPT plan is it?','The plan name shows in ChatGPT under Settings. No sign-in needed now.',type='select',options=[*PLANS['ChatGPT (OpenAI)'],UNKNOWN],when={'id':'platform.provider','values':['ChatGPT (OpenAI)']})

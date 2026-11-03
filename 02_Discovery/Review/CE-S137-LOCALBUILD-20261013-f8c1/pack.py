@@ -51,6 +51,13 @@ def load_card(path):
             for code in item.get('sources', []) + card['features'][name].get('sources', []):
                 if code not in card['sources']:
                     raise PackRefused(f'{card["card"]} {plan}: source {code} is not listed.')
+        admin = entry.get('admin')
+        if admin is not None:
+            if not admin.get('name') or not admin.get('steps'):
+                raise PackRefused(f'{card["card"]} {plan}: workspace admin needs a name and steps.')
+            for code in admin.get('sources', []):
+                if code not in card['sources']:
+                    raise PackRefused(f'{card["card"]} {plan} admin: source {code} is not listed.')
     for computer, entry in card.get('computers', {}).items():
         if computer not in COMPUTERS:
             raise PackRefused(f'{card["card"]}: "{computer}" is not one of {", ".join(COMPUTERS)}.')
@@ -153,6 +160,18 @@ def _feature_block(card, plan, name, computers=(), agree='The owner.'):
     return '<section class="feature">' + ''.join(parts) + '</section>'
 
 
+def _admin_block(card, admin, agree):
+    """Workspace admin for shared-workspace plans such as Claude Team. Comes first because its settings apply to everyone."""
+    parts = [f'<h3>{_e(admin["name"])}</h3>', f'<p>{_e(admin["plain"])}</p>',
+             f'<p class="label">Who must agree before anything changes</p><p>{_e(agree)}</p>',
+             '<p class="label">Ask this</p><p>Who runs the workspace? Who else can change its settings?</p>',
+             '<p class="label">Do this</p><ol>' + ''.join(f'<li>{_e(s)}</li>' for s in admin['steps']) + '</ol>',
+             '<p class="label">Write down this</p><p>Who runs the workspace, each person\'s role, and what each workspace setting is now. Use the change record at the end for anything changed later.</p>']
+    if admin.get('sources'):
+        parts.append(f'<p class="source">Help: {_links(card, admin["sources"])}</p>')
+    return '<section class="feature">' + ''.join(parts) + '</section>'
+
+
 def _page(code, card, title, body):
     stamp = f'{_e(code)} · {_e(card["provider"])} card {_e(card["version"])}, checked {_date(card["checked_on"])}'
     return f'<section class="page"><p class="stamp">Clarity Engine · {stamp}</p><h2>{_e(title)}</h2>{body}</section>'
@@ -218,7 +237,10 @@ def render(code, record, card, today, out_dir):
     computers = computers_for(prof, card)
     guide += ''.join(f'<p class="state check"><strong>{_e(card["computers"][c]["name"])}.</strong> {_e(card["computers"][c]["not_checked"])}</p>' for c in computers)
     for n, (heading, group) in enumerate(SETUP_ORDER, 1):
-        guide += f'<p class="group">{n}. {_e(heading)}</p>' + ''.join(_feature_block(card, plan, f, computers, agree) for f in group)
+        guide += f'<p class="group">{n}. {_e(heading)}</p>'
+        if n == 1 and entry.get('admin'):
+            guide += _admin_block(card, entry['admin'], agree)
+        guide += ''.join(_feature_block(card, plan, f, computers, agree) for f in group)
 
     ci = entry['features']['custom_instructions']
     style = _value(record, 'reply.style')
