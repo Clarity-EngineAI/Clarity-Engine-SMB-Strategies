@@ -1,4 +1,5 @@
-"""Client pack builder (CE-FORM-PLATFORMS-CHATGPT). Joins one client record with the one platform card that matches its profile.
+"""Setup plan builder, output 1 of the outputs plan (CE-FORM-SETUPPLAN, D-OUTPUTSPLAN-20261103). Replaces the CE-FORM-PLATFORMS-CHATGPT pack.
+Joins one client record with the one platform card that matches its profile, and lists the setup items in a fixed safe order: protection first, apps last.
 No model calls, no network, no account changes. A feature marked Not on this plan or Not checked never prints as steps."""
 import datetime
 import html
@@ -18,6 +19,14 @@ CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
 PLAN_FIELDS = {'ChatGPT (OpenAI)': 'platform.plan_chatgpt', 'Claude (Anthropic)': 'platform.plan_claude'}
 PROFILE_FIELDS = ['platform.provider', 'platform.account_type', 'platform.devices', 'platform.settings_control', 'platform.seen_date']
 COMPUTERS = ['Mac app', 'Windows app']
+SETUP_ORDER = [('Protect first', ['data_use', 'sharing', 'memory']),
+               ('Then set up how it works', ['custom_instructions', 'projects', 'files']),
+               ('Apps last', ['desktop_app', 'phone_app'])]
+ORDER = [f for _, group in SETUP_ORDER for f in group]
+assert sorted(ORDER) == sorted(FEATURES), 'SETUP_ORDER must list every feature once.'
+PROTECTION_FIELDS = ['protection.information', 'protection.backup_help', 'protection.signin_help', 'protection.setup', 'people.outside']
+CONSENT_FIELDS = ['consent.terms', 'consent.notes', 'consent.recording', 'consent.ai', 'consent.sharing']
+OUT = 'outputs'
 
 
 class PackRefused(Exception):
@@ -68,14 +77,17 @@ def _value(record, key):
     return a.get('value') if a.get('state') == 'answered' and a.get('value') not in ('', [], None) else None
 
 
+def _label(key):
+    return next(d['label'] for d in model.FIELDS if d['id'] == key)
+
+
 def profile(record):
     provider = _value(record, 'platform.provider')
     plan_field = PLAN_FIELDS.get(provider, 'platform.plan_other')
     out = dict(provider=provider, plan=_value(record, plan_field), plan_field=plan_field)
     for key in PROFILE_FIELDS[1:]:
         out[key.split('.')[1]] = _value(record, key)
-    out['gaps'] = [next(d['label'] for d in model.FIELDS if d['id'] == key) for key in [PROFILE_FIELDS[0], plan_field, *PROFILE_FIELDS[1:]]
-                   if _value(record, key) is None]
+    out['gaps'] = [_label(key) for key in [PROFILE_FIELDS[0], plan_field, *PROFILE_FIELDS[1:]] if _value(record, key) is None]
     return out
 
 
@@ -107,7 +119,16 @@ def computers_for(prof, card):
     return [c for c in card.get('computers', {}) if c in devices]
 
 
-def _feature_block(card, plan, name, computers=()):
+def who_agrees(prof):
+    control = prof['settings_control']
+    if control == 'The owner':
+        return 'The owner.'
+    if control in (None, model.UNKNOWN):
+        return 'The owner. Who else can change the settings is still to find out.'
+    return f'The owner, and {control[0].lower() + control[1:]}, who can change the settings.'
+
+
+def _feature_block(card, plan, name, computers=(), agree='The owner.'):
     feature, item = card['features'][name], card['plans'][plan]['features'][name]
     extra = [card['computers'][c] for c in computers if name in card['computers'][c]['features']]
     codes = list(dict.fromkeys(item.get('sources', []) + feature.get('sources', []) + [s for e in extra for s in e['features'][name].get('sources', [])]))
@@ -117,9 +138,11 @@ def _feature_block(card, plan, name, computers=()):
         parts.append(f'<p class="state off"><strong>Not available on this plan.</strong>{note} Do not set this up. Tell the owner what this plan does not include.</p>')
     elif item['state'] == 'Not checked':
         parts.append(f'<p class="state check"><strong>Check before setting up.</strong>{note} Clarity Engine has not confirmed this for the {_e(plan)} plan. Look in the account and on the help page first, and write down what you find.</p>')
+        parts.append(f'<p class="label">Who must agree before it is set up</p><p>{_e(agree)}</p>')
     else:
         steps = item.get('steps') or feature['steps']
         parts.append(f'<p class="state on"><strong>Available on this plan.</strong>{note}</p>')
+        parts.append(f'<p class="label">Who must agree</p><p>{_e(agree)}</p>')
         parts.append('<p class="label">Ask this</p><p>Does the owner agree to set this up now? Who may change it later?</p>')
         parts.append('<p class="label">Do this</p><ol>' + ''.join(f'<li>{_e(s)}</li>' for s in steps) + '</ol>')
         for e in extra:
@@ -146,6 +169,7 @@ h1{font-size:2.4rem;margin:.5rem 0 1rem}h2{font-size:1.8rem;margin:.25rem 0 1rem
 .page{border-top:2px solid var(--ink);padding-top:1rem;margin-top:3rem}
 .stamp{font-size:.8rem;color:var(--slate);margin:0}
 .label{font-weight:500;margin:.75rem 0 0}
+.group{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-size:1.5rem;margin:2rem 0 0}
 .state{border-left:4px solid var(--rule);padding-left:.75rem}
 .on{border-color:var(--leaf)}.check{border-color:var(--kowhai)}.off{border-color:var(--red)}
 .warn{border:2px solid var(--red);padding:.75rem}
@@ -167,6 +191,8 @@ def render(code, record, card, today, out_dir):
         warnings.append(f'The record says the account is {prof["account_type"]}, but the {plan} plan is for {" or ".join(entry["account_types"])} accounts. Check the account before setting anything up.')
     if not entry.get('account_types'):
         warnings.append(f'Which account types the {plan} plan covers has not been checked.')
+    if _value(record, 'consent.terms') != 'Yes' or _value(record, 'consent.notes') != 'Yes':
+        warnings.append('The owner has not yet agreed the privacy terms and saved notes. Do not act on these answers until they have.')
     warn = ''.join(f'<p class="warn">{_e(w)}</p>' for w in warnings)
 
     shown = lambda v: ', '.join(v) if isinstance(v, list) else v
@@ -176,10 +202,23 @@ def render(code, record, card, today, out_dir):
     if prof['gaps']:
         profile_body += '<p class="label">Still to find out</p><ul>' + ''.join(f'<li>{_e(g)}</li>' for g in prof['gaps']) + '</ul>'
 
-    guide = '<p>Work through each part with the owner. Setting something up needs the owner\'s agreement first. Reviewing this pack does not give permission to change the account.</p>'
+    protect_rows = [(_label(k), _value(record, k)) for k in PROTECTION_FIELDS]
+    protect = ('<p>Read this before changing anything. It says what must stay safe and who can help.</p><table>'
+               + ''.join(f'<tr><th>{_e(k)}</th><td>{_e(v) if v else "I don\'t know yet"}</td></tr>' for k, v in protect_rows) + '</table>')
+    if any(v is None for _, v in protect_rows):
+        protect += '<p class="label">Still to find out</p><ul>' + ''.join(f'<li>{_e(k)}</li>' for k, v in protect_rows if v is None) + '</ul>'
+    if _value(record, 'people.outside'):
+        protect += '<p>Outside helpers change settings only when the owner agrees.</p>'
+    protect += ('<p class="label">Permissions the owner gave Clarity Engine</p><table>'
+                + ''.join(f'<tr><th>{_e(_label(k))}</th><td>{_e(_value(record, k) or "Not answered")}</td></tr>' for k in CONSENT_FIELDS) + '</table>'
+                '<p>A blank answer or Discuss first means that use waits.</p>')
+
+    agree = who_agrees(prof)
+    guide = '<p>Work through each part with the owner, in this order. Protection comes first and the apps come last. Setting something up needs agreement first. Reviewing this plan does not give permission to change the account.</p>'
     computers = computers_for(prof, card)
     guide += ''.join(f'<p class="state check"><strong>{_e(card["computers"][c]["name"])}.</strong> {_e(card["computers"][c]["not_checked"])}</p>' for c in computers)
-    guide += ''.join(_feature_block(card, plan, f, computers) for f in FEATURES)
+    for n, (heading, group) in enumerate(SETUP_ORDER, 1):
+        guide += f'<p class="group">{n}. {_e(heading)}</p>' + ''.join(_feature_block(card, plan, f, computers, agree) for f in group)
 
     ci = entry['features']['custom_instructions']
     style = _value(record, 'reply.style')
@@ -189,8 +228,8 @@ def render(code, record, card, today, out_dir):
     if ci['state'] != 'Available':
         instr += '<p class="state check"><strong>Check before setting up.</strong> Account instructions are not confirmed for this plan.</p>'
 
-    available = [f for f in FEATURES if entry['features'][f]['state'] == 'Available']
-    waiting = [f for f in FEATURES if f not in available]
+    available = [f for f in ORDER if entry['features'][f]['state'] == 'Available']
+    waiting = [f for f in ORDER if f not in available]
     client = '<p>This is what your AI setup covers. Brad goes through each part with you.</p><ul>'
     client += ''.join(f'<li><strong>{_e(card["features"][f]["name"])}.</strong> {_e(card["features"][f]["plain"])}</li>' for f in available) + '</ul>'
     if waiting:
@@ -201,20 +240,21 @@ def render(code, record, card, today, out_dir):
     changes += ''.join(f'<tr><td>{_e(card["features"][f]["name"])}</td><td>Proposed</td><td></td><td></td><td></td></tr>' for f in available) + '</table>'
 
     fonts = os.path.relpath(FONTS, out_dir)
-    body = (f'<p class="stamp">Clarity Engine</p><h1>AI setup pack for {_e(name)}</h1>{warn}'
+    body = (f'<p class="stamp">Clarity Engine</p><h1>AI setup plan for {_e(name)}</h1>{warn}'
             + _page(code, card, 'Account profile', profile_body)
-            + _page(code, card, 'Setup guide for the facilitator', guide)
+            + _page(code, card, 'What needs protecting', protect)
+            + _page(code, card, 'Setup steps for the facilitator', guide)
             + _page(code, card, 'Account instructions', instr)
             + _page(code, card, 'Your setup in short', client)
             + _page(code, card, 'Change record', changes))
     doc = (f'<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-           f'<title>{_e(code)} AI setup pack</title><style>{STYLE.replace("FONTS", fonts)}</style></head><body><main>{body}</main></body></html>')
+           f'<title>{_e(code)} AI setup plan</title><style>{STYLE.replace("FONTS", fonts)}</style></head><body><main>{body}</main></body></html>')
     return doc, warnings
 
 
 def build(client_dir, card_path=None, today=None, other_clients=()):
-    """Build one client's pack into client_dir/pack/. client_dir is named by the client code and holds record.json.
-    other_clients: business names of every other client, which must not appear anywhere in this pack."""
+    """Build one client's setup plan into client_dir/outputs/. client_dir is named by the client code and holds record.json.
+    other_clients: business names of every other client, which must not appear anywhere in this plan."""
     client_dir = Path(client_dir)
     code = client_dir.name
     if not CODE.match(code):
@@ -225,12 +265,12 @@ def build(client_dir, card_path=None, today=None, other_clients=()):
     if card_path is None:
         raise PackRefused(f'There is no platform card for {prof["provider"] or "an unanswered AI service"} yet. Nothing was built.')
     card = load_card(card_path)
-    out_dir = client_dir / 'pack'
+    out_dir = client_dir / OUT
     doc, warnings = render(code, record, card, today or datetime.date.today(), out_dir)
     for other in other_clients:
         if other and other.casefold() in doc.casefold():
-            raise PackRefused('Another client\'s name was found in this pack. Nothing was saved.')
+            raise PackRefused('Another client\'s name was found in this setup plan. Nothing was saved.')
     out_dir.mkdir(exist_ok=True)
-    path = out_dir / f'{code}_{card["card"]}-{card["version"]}_pack.html'
+    path = out_dir / f'{code}_{card["card"]}-{card["version"]}_setup-plan.html'
     path.write_text(doc, encoding='utf-8')
     return path, warnings

@@ -83,13 +83,13 @@ class PackTests(unittest.TestCase):
                     self.assertNotIn(other_name, doc)
                     self.assertNotIn(other_code, doc)
                     self.assertNotIn(other_card['provider'], doc)
-            self.assertEqual(doc.count(f'<p class="stamp">Clarity Engine · {code}'), 5)
+            self.assertEqual(doc.count(f'<p class="stamp">Clarity Engine · {code}'), 6)
 
     def test_1b_builder_refuses_a_pack_holding_another_clients_name(self):
         d = self.client('CE-TEST-06', record('Tūī Cafe', 'ChatGPT (OpenAI)', 'Plus'))
         with self.assertRaises(pack.PackRefused):
             pack.build(d, CHATGPT, TODAY, ['Tūī Cafe'])
-        self.assertFalse((d / 'pack').exists())
+        self.assertFalse((d / pack.OUT).exists())
 
     def test_2_plan_without_projects_gives_no_steps(self):
         card = json.loads(CHATGPT.read_text(encoding='utf-8'))
@@ -144,7 +144,7 @@ class PackTests(unittest.TestCase):
         with self.assertRaises(pack.PackRefused):
             pack.build(nocard, None, TODAY)
         for d in [claude_client, chatgpt_client, unknown, nocard]:
-            self.assertFalse((d / 'pack').exists())
+            self.assertFalse((d / pack.OUT).exists())
 
     def test_bad_client_code_is_refused(self):
         d = self.root / 'kereru'

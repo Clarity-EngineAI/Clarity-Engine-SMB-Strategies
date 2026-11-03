@@ -1,0 +1,91 @@
+{
+ "schema": "ce-managed-1",
+ "revision": 0,
+ "answers": {
+  "business.name": {
+   "state": "answered",
+   "value": "Kererū Lane Framing"
+  },
+  "business.work": {
+   "state": "answered",
+   "value": "We frame pictures and sell art supplies."
+  },
+  "reply.style": {
+   "state": "answered",
+   "value": "Plain explanation"
+  },
+  "platform.provider": {
+   "state": "answered",
+   "value": "ChatGPT (OpenAI)"
+  },
+  "platform.plan_chatgpt": {
+   "state": "answered",
+   "value": "Plus"
+  },
+  "platform.account_type": {
+   "state": "answered",
+   "value": "Personal"
+  },
+  "platform.devices": {
+   "state": "answered",
+   "value": [
+    "Web browser",
+    "iPhone or iPad app"
+   ]
+  },
+  "platform.settings_control": {
+   "state": "answered",
+   "value": "The owner"
+  },
+  "platform.seen_date": {
+   "state": "unknown",
+   "value": ""
+  },
+  "protection.information": {
+   "state": "answered",
+   "value": "Customer names, addresses and job prices"
+  },
+  "protection.signin_help": {
+   "state": "answered",
+   "value": "The owner"
+  },
+  "protection.setup": {
+   "state": "answered",
+   "value": "Confirm who can see shared chats"
+  },
+  "people.outside": {
+   "state": "answered",
+   "value": "Our bookkeeper"
+  },
+  "consent.terms": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.notes": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.recording": {
+   "state": "answered",
+   "value": "No"
+  },
+  "consent.ai": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.sharing": {
+   "state": "answered",
+   "value": "Discuss first"
+  }
+ },
+ "people": [],
+ "tools": [],
+ "materials": [],
+ "workflows": [],
+ "improvements": [],
+ "review": {
+  "corrections": "",
+  "limits": "",
+  "next": ""
+ }
+}
