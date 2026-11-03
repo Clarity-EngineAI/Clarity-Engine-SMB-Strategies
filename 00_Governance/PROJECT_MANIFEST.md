@@ -1,5 +1,15 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Form outputs track catch-up | 30 October to 3 November 2026 | CE-FORM-PLATFORMS-MACWIN, CE-FORM-STAFFCHECK, CE-FORM-SETUPPLAN
+
+Recorded 3 November 2026 from branch `claude/form-platforms-chatgpt-20261030` (commits a7cf4eb8 to c4976d8a), where these steps were saved while the shared records were held.
+
+- Mac and Windows card differences: both platform cards hold the steps that differ on each computer; only the client's computers print. Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/REVIEW.md`.
+- Staff skills check strategy: APPROVED as a strategy, D-STAFFCHECK-20261102 (Brad, 2 November 2026). Nothing built. `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-STAFFCHECK-20261102/STAFF_CHECK_STRATEGY.md`.
+- One-button outputs plan: APPROVED as a plan, D-OUTPUTSPLAN-20261103 (Brad, 3 November 2026). Four outputs, then the button; the button only makes drafts, Brad sends. `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md`.
+- Setup plan, output 1: built, Review. The setup pack is now the setup plan: protection first, apps last, a What needs protecting page, who must agree on each item. 23 pack and setup plan tests pass; full suite 167 of 174 in the worktree (7 PDF and picture tests need a font kept outside git). Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-SETUPPLAN-20261103/REVIEW.md`.
+- Next: Brad reviews the setup plan sample. Approval needed: Brad's yes on the setup plan format. Then output 2, workflow sequences. Model: Claude Sonnet 5.5, medium.
+
 ## Brad's replies to the five quick reviews | 30 October 2026 | CE-MINDMAP-20261030-7b3e
 
 - Step 3 photos: no images are accepted; work continues. Palette steps 4 to 6 stay held. All nine graphic photo treatments rejected. Natural photos: none accepted yet; numbers to keep or redo still needed.
