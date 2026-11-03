@@ -34,3 +34,9 @@ Look for: anything in the wrong order, a protection question that should be ther
 
 - Should a missing privacy agreement stop the plan being built, rather than warn? Recommendation: keep the warning for now and make it a hard stop when the button is built, because the button is where drafts go to people.
 - Approving this permits using the setup plan format as the template for output 1. It does not approve use with a client, the other outputs or the button.
+
+## Brad's decision, 3 November 2026
+
+Brad confirmed the recommended path in chat: approve the setup plan format (output 1) as the template, and keep the missing-privacy warning until the button is built. Approval covers the format only. Not approved: use with a client, outputs 2 onward, the button.
+
+Separate task, not started: add the Business and Team admin steps (who runs the workspace, workspace-wide limits, who can change settings). Claude Team card first, because the Claude card has only Pro and Max and nearly every item is "Not checked". ChatGPT Business is second.
