@@ -1,16 +1,18 @@
-# ChatGPT Business admin review (form outputs track)
+# Website mockup in the lively colours
 
-In plain words: the ChatGPT Business plan now has Workspace admin steps, like Claude Team. They wait for Brad's review. Nothing is used with a client.
+In plain words: Brad approved a lighter, livelier colour style on 4 November 2026 and wants a website mockup that uses it. The live website is not touched. Plan first, then two pages, then the rest.
 
-4 November 2026. CE-CARD-CHATGPT-BUSINESS, Review, branch `claude/form-platforms-chatgpt-20261030`, commit 379c0270. Open the sample linked from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/REVIEW.md`. Look for: a step an owner could not follow, a workspace setting missing, anything that reads as permission to change the account. Recommendation: approve. Approval permits the Business admin steps in setup plans, not client use.
+4 November 2026. CE-WEB-MOCKUP-V9-COLOUR, not started. Style: `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`. Brad approves the plan, then two pages.
 
-ChatGPT Business admin review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/REVIEW.md.
+Website mockup in the lively colours: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-CHATGPT_BUSINESS_BRAD_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-CHATGPT_BUSINESS_ADMIN_BUILT.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V9_LIVELY_COLOURS.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-GUIDE_STYLE_APPROVED.md`.
 
 Recommended next-session model: Claude Sonnet 5.5.
-Reasoning level: medium.
-Reason: recording a decision and small card edits.
+Reasoning level: high.
+Reason: restyling an existing structure with careful visual checks.
+
+Also done 4 November 2026: ChatGPT Business admin steps approved (commit 4a6c267d). Next on that track: typing boxes for the other topics on both platform cards (Sonnet, medium).
 
 Other active tracks below are preserved.
 

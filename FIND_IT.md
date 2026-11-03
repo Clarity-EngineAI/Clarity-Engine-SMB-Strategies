@@ -28,6 +28,7 @@ If a session changes where something lives, it updates this page before it finis
 
 ## Brand
 - [Current design guide](01_Brand_System/CURRENT_DESIGN_GUIDE.md): start here for colours, fonts, logo and movement.
+- [Guide and document style](01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md): lively colours and one-instruction-per-line layout for guides, checklists and documents.
 - [Brand kit pages](01_Brand_System/Current/LOGO_BRAND_KIT/KIT/index.html): open in a browser.
 - [Word and slide templates](01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/FIELD_GUIDE.md): what goes in each gap.
 - [Logo files](01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/), [email signature](01_Brand_System/Current/LOGO_BRAND_KIT/EMAIL_SIGNATURE/), [animated logo](01_Brand_System/Current/LOGO_BRAND_KIT/MOTION/), [picture prompts](01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/).

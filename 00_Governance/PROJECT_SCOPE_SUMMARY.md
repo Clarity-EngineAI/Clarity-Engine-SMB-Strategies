@@ -65,3 +65,5 @@ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 ## Preserved earlier records
 
 Earlier entries were moved unchanged on 27 October 2026 to `00_Governance/Archive/2026-10-27_S298/PROJECT_SCOPE_SUMMARY_before_S297.md` (D-ARCHIVE-298-dfe8). SHA-256 of the moved text: 9d50bdad54432a4083a0f337fac429ee585369a28e4af261051db644de1e8298. Proof: `00_Governance/Archive/2026-10-27_S298/HASH_PROOF.json`.
+
+D-GUIDESTYLE-20261104 (Brad, chat, 4 November 2026): light lilac, mint and yellow with dark text, one instruction per line, approved for guides, checklists, setup plans, documents and a website mockup; an exception to the colour record's no-pale-tints rule. Source `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`; snapshot checkpoint `00_Governance/Sessions/Checkpoints/2026-11-04-GUIDE_STYLE_APPROVED.md`. Waits: restyling existing documents, any website page change, release. Next gate: Brad's yes on the website mockup plan.

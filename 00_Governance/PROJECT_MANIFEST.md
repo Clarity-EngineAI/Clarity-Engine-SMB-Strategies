@@ -1,5 +1,11 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Guide style approved | 4 November 2026 | D-GUIDESTYLE-20261104
+
+- ChatGPT Business admin steps: APPROVED by Brad, 4 November 2026 (not for client use). Saved: commit 4a6c267d on `claude/form-platforms-chatgpt-20261030`, pushed. Layout changed after his review: one action per line, coloured bands, typing boxes and a What we found page (Workspace admin only so far). 27 tests pass.
+- Guide and document style: APPROVED by Brad in chat, 4 November 2026. Lilac, mint, yellow with dark text for guides, documents and a website mockup; an exception to the no-pale-tints rule. `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`. Linked from `01_Brand_System/CURRENT_DESIGN_GUIDE.md`, `Current/CONSUMERS.md` (row 13) and `FIND_IT.md`. Colour record `values.md` not edited. Not applied to existing documents yet. Contrast ratios not checked.
+- Next: website mockup, new session, prompt `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V9_LIVELY_COLOURS.md`. Approval needed: Brad's yes on a plan, then on two pages. Model: Claude Sonnet 5.5, high. After that: typing boxes for the other topics on both platform cards.
+
 ## ChatGPT Business admin | 4 November 2026 | CE-CARD-CHATGPT-BUSINESS
 
 - ChatGPT card 1.2: Business plan Workspace admin steps, Review. Branch `claude/form-platforms-chatgpt-20261030`, commit 379c0270. Files: `platform_cards/chatgpt.json`, `test_setup_plan.py`, `revisions/CE-CARD-CHATGPT-BUSINESS-20261104/`.
