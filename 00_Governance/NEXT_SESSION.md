@@ -1,3 +1,19 @@
+# Setup plan review (form outputs track)
+
+In plain words: output 1 of the approved outputs plan, the setup plan, is built and tested, and waits for Brad's review. Nothing is used with a client.
+
+3 November 2026. CE-FORM-SETUPPLAN, Review, on branch `claude/form-platforms-chatgpt-20261030`. Open the sample linked from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-SETUPPLAN-20261103/REVIEW.md`. Look for: anything in the wrong order, a missing protection question, wording an owner would not follow. Recommendation: approve the format, keep the missing-privacy warning until the button is built. Approval permits the setup plan format only; output 2 (workflow sequences) is its own session.
+
+Setup plan review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-SETUPPLAN-20261103/REVIEW.md.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-03-SETUPPLAN_OUTPUT1_BUILT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-11-03-SETUPPLAN_BRAD_REVIEW.md` (both on the branch above).
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: applying review corrections to a known builder and its tests.
+
+Other active tracks below are preserved.
+
 # Photo treatment review (separate website image task)
 
 30 October 2026. Six finished treatments and three Open Arch colourways are ready in [the review set](../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md). All nine images are 1536 × 1024. Brad reviews and chooses a treatment/colourway or gives a focused correction. Recommendation: Open Arch, Cobalt and Gold for a brighter alternative; Colour Echo second. No website or current brand file changed. Generated details may differ from the original photo; exact preservation requires original photo layers. Direction choice only, with rollout and website permission separate.

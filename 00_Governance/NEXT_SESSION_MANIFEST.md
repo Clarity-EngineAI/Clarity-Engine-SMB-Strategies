@@ -2255,3 +2255,7 @@ Six prompt assets Review at `01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6
 ## 30 October 2026 | CE-PHOTO-TREATMENTS-20261030-f7d2 | Review
 
 Photo treatment review. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-TREATMENTS-f7d2_COMPLETE.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-30-PHOTO-TREATMENTS-f7d2_REVIEW.md`. Snippet: "Photo treatment review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md." Six designs plus three colourways complete; Brad chooses a direction; no site or brand implementation approval. Model gpt-6.1-sol, medium. Exact save result in `01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/SAVE_RECEIPT.md`.
+
+## 3 November 2026 | CE-FORM-SETUPPLAN | Review
+
+Setup plan review. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-03-SETUPPLAN_OUTPUT1_BUILT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-11-03-SETUPPLAN_BRAD_REVIEW.md` (on branch `claude/form-platforms-chatgpt-20261030`). Snippet: "Setup plan review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-SETUPPLAN-20261103/REVIEW.md." Also caught up: D-STAFFCHECK-20261102 and D-OUTPUTSPLAN-20261103.
