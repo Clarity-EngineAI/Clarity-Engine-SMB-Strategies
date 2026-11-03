@@ -1,3 +1,20 @@
+# Revise website strategy v2
+
+In plain words: Brad reviewed v2 and wants three changes. Present stage 1 as a consultation or business assessment, never as form-driven. Build a register of every name still to decide ("Settling in" is rejected). Reuse useful content from the v2 wireframes and v1 diagrams without copying their design. Then the design rethink.
+
+4 November 2026. CE-WEBSTRATEGY-V2-REVISE, not started.
+
+Website strategy v2 revision: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_V2_REVISE.md.
+
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_V2_REVISE.md` (also lists all next steps in order).
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: positioning and naming judgement across the strategy, with source checks.
+
+Previous version of this block, kept below.
+
+
 # Review website strategy v2
 
 In plain words: the new website strategy is written. Brad reads it and answers six short decisions at the end. After that, a fresh design of the home page starts.
