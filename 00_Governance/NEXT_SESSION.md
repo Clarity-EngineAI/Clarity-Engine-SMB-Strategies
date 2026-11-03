@@ -1,3 +1,20 @@
+# Three website mockup versions
+
+In plain words: Brad likes the direction of the v9 mockup (white and dark sections, yellow on dark, lilac and mint swatches on white) and wants three different versions to choose from. The live website is not touched.
+
+4 November 2026. CE-WEB-MOCKUP-V9-THREE, not started. Builds on CE-WEB-MOCKUP-V9-COLOUR (home and services mockup in `01_Brand_System/Website_Mockup_v9/`, Review, local commits 428c308e and be39c94f, not pushed).
+
+Three website mockup versions: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V9_THREE_VERSIONS.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: three careful visual variations of an existing structure.
+
+Previous version of this block, kept below.
+
+
 # Website mockup in the lively colours
 
 In plain words: Brad approved a lighter, livelier colour style on 4 November 2026 and wants a website mockup that uses it. The live website is not touched. Plan first, then two pages, then the rest.
