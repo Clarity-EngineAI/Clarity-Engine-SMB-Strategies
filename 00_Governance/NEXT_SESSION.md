@@ -1,3 +1,20 @@
+# Review revised website strategy v2 and the names
+
+In plain words: the strategy now calls the first stage a business assessment (never a form), and every name still to decide sits in one list with a recommendation. Brad reviews both. Then the fresh home page design starts.
+
+4 November 2026. CE-WEBSTRATEGY-V2-REVISE done, in Review. Files: `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` (section 14, D1 to D8), `12_Business/Marketing/TERMS_TO_DECIDE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_STRATEGY_V2_REVISED.md`.
+
+Next action: Brad reviews and confirms the recommended names. Before the design task, authorise TypeUI via `/mcp` in a `claude` terminal.
+
+Website design rethink: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: high-end visual design from scratch in three directions, with TypeUI generation and impeccable judging.
+
+Previous version of this block, kept below.
+
+
 # Revise website strategy v2
 
 In plain words: Brad reviewed v2 and wants three changes. Present stage 1 as a consultation or business assessment, never as form-driven. Build a register of every name still to decide ("Settling in" is rejected). Reuse useful content from the v2 wireframes and v1 diagrams without copying their design. Then the design rethink.
