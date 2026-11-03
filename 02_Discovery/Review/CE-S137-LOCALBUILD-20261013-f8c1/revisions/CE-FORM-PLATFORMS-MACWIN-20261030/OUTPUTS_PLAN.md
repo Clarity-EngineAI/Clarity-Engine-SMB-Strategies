@@ -1,6 +1,6 @@
 # One-button outputs from a finished form: plan
 
-CE-FORM-PLATFORMS-MACWIN. 30 October 2026, Pacific/Auckland. Status: REVIEW. A plan only. Nothing here is built, and approving it does not approve building.
+CE-FORM-PLATFORMS-MACWIN. 30 October 2026, Pacific/Auckland. Status: APPROVED as a plan (Brad, 3 November 2026, D-OUTPUTSPLAN-20261103). A plan only. Nothing here is built, and approving it does not approve building.
 
 ## In plain words
 
@@ -58,13 +58,24 @@ Settled by that decision:
 - No single "How comfortable are you using AI?" question. The check replaces it.
 - Privacy: the person sees their own levels and plan; the owner sees focus topics and setup problems, never answers or levels; nobody is compared or ranked.
 
-Still open: whether the check can reuse the form's assigned link for each person on the `people` list (found in `collaboration.py`, not tested).
+Still open: each person needs their own private way into the skills check. The form already gives each person on the `people` list a personal link (`collaboration.py`, line 101). We have not yet tested whether the check can use that same link. If it cannot, we make a new personal link for the check.
 
-Checks: no level is ever guessed; I don't know yet prints "start at the beginning"; a page names one person only; the privacy rule holds in a test.
+Checks:
 
-## The button
+- No level is ever guessed. If a person answers "I don't know yet", their page says "start at the beginning".
+- Each page names one person only, so no one reads another person's page by mistake.
+- The privacy rule is tested: a test checks the owner's copy shows focus topics and setup problems but never a person's answers or levels.
 
-The one button comes last. It runs the four outputs one after another, saves them in the client's folder, and lists any it held back and why. Each output must work on its own first.
+## The button, and Brad's control (added 2 November 2026 at Brad's request)
+
+The button comes last. Nothing it makes leaves Brad's Mac until Brad says so.
+
+1. The button runs the four outputs one after another. It saves them on Brad's Mac, in that client's folder. It lists any it held back and why.
+2. Brad reads each piece and can correct it. Nothing is final until he approves it.
+3. Approving a piece prepares an email draft for each person it concerns: a set email body (the same wording each time), with that person's name and details put in, and their own card attached. Only the owner's pages go to the owner.
+4. The drafts wait in Brad's drafts folder. Brad sends each one himself. The button never sends.
+
+Each output must work on its own first. Not yet decided: which email program holds the drafts (Gmail drafts or Apple Mail). That is checked when the button is planned.
 
 ## Recommended build order
 
@@ -75,3 +86,7 @@ The one button comes last. It runs the four outputs one after another, saves the
 5. The button.
 
 Each step is its own session, with tests, then Brad's review.
+
+## Approval record
+
+Brad approved this plan on 3 November 2026 (D-OUTPUTSPLAN-20261103), with the build order as written and the review-and-release rule for the button. Scope: the plan only. It does not approve building any output, the staff check, sending, hosting or client use. Next: setup plan build (output 1), its own session.
