@@ -1,5 +1,11 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## ChatGPT Business admin | 4 November 2026 | CE-CARD-CHATGPT-BUSINESS
+
+- ChatGPT card 1.2: Business plan Workspace admin steps, Review. Branch `claude/form-platforms-chatgpt-20261030`, commit 379c0270. Files: `platform_cards/chatgpt.json`, `test_setup_plan.py`, `revisions/CE-CARD-CHATGPT-BUSINESS-20261104/`.
+- Checks: 26 pack and setup plan tests pass. Not tried in a real Business account.
+- Next: Brad reviews `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/REVIEW.md`. Approval needed: Brad's yes on the Business admin steps. Model: Claude Sonnet 5.5, medium.
+
 ## Claude Team card | 3 November 2026 | CE-CARD-CLAUDE-TEAM
 
 - Setup plan format (output 1): APPROVED by Brad, 3 November 2026, recorded in `CE-FORM-SETUPPLAN-20261103/REVIEW.md` (commit dd13c1be). Format only. Missing-privacy warning stays until the button is built.

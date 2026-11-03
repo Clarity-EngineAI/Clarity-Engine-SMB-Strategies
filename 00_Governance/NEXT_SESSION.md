@@ -1,16 +1,16 @@
-# ChatGPT Business admin steps (form outputs track)
+# ChatGPT Business admin review (form outputs track)
 
-In plain words: Brad approved the Claude Team entry and its Workspace admin steps on 3 November 2026. Next, ChatGPT Business gets the same Workspace admin part. Nothing is used with a client.
+In plain words: the ChatGPT Business plan now has Workspace admin steps, like Claude Team. They wait for Brad's review. Nothing is used with a client.
 
-Approval recorded in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md` (branch `claude/form-platforms-chatgpt-20261030`, commit f7c67b11). Files and phone app stay "Check before setting up" for Team until a real Team account is seen.
+4 November 2026. CE-CARD-CHATGPT-BUSINESS, Review, branch `claude/form-platforms-chatgpt-20261030`, commit 379c0270. Open the sample linked from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/REVIEW.md`. Look for: a step an owner could not follow, a workspace setting missing, anything that reads as permission to change the account. Recommendation: approve. Approval permits the Business admin steps in setup plans, not client use.
 
-ChatGPT Business admin steps: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+ChatGPT Business admin review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/REVIEW.md.
 
-Full prompt: `00_Governance/Sessions/Prompts/2026-11-03-CHATGPT_BUSINESS_ADMIN_BUILD.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-03-CLAUDE_TEAM_CARD_BUILT.md`.
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-CHATGPT_BUSINESS_BRAD_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-CHATGPT_BUSINESS_ADMIN_BUILT.md`.
 
 Recommended next-session model: Claude Sonnet 5.5.
 Reasoning level: medium.
-Reason: same pattern as the approved Claude Team entry, plus desk research.
+Reason: recording a decision and small card edits.
 
 Other active tracks below are preserved.
 
