@@ -4,6 +4,8 @@ Introductory side-offer content save VERIFIED: 9921380030874d3bae97a1a3deac5583b
 
 # Next-session prompt manifest
 
+CE-WEB-MOCKUP-V10-THREE | 2026-11-04 | v9 mockups rejected by Brad; three new layout approaches queued. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V10_THREE_NEW_APPROACHES.md`. Snippet: Three new website mockup approaches: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
 CE-WEB-MOCKUP-V9-THREE | 2026-11-04 | Three website mockup versions built; waiting for Brad to choose. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V9_CHOOSE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_MOCKUP_V9_THREE_BUILT.md`. Snippet: Website mockup version choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 S195 two-commit save COMPLETE: content d54715c5e1055459f1c25b7a6a7ad09c2ff9618c; final 4c21445e184d9c47f0636057967091569a0c2f30; exact remote/network-fetched final verified 2026-10-16T02:50:41.346595+00:00. Thirteen explicit eligible changed paths fully matched/read back; both unchanged adopted files also match accepted fingerprints. Private draft PR 65 open/no merge. D-ADOPT-195-a6d1 approves both exact v1.0 files for bounded S194 content scope only. Existing approvals and all Holds retained; implementation NOT CONFIRMED. Receipt `02_Discovery/Review/CE-S191-MODULE6-20261016-b8d2/continuations/2026-10-16-f3a9/adoption-review/2026-10-16-e5b4/decision/2026-10-16-a6d1/SAVE_RECEIPT.md`; protected final proof. Historical/source/raw/private/runtime/uncertain-rights/unrelated/mixed exclusions local; scoped saving is not complete backup.

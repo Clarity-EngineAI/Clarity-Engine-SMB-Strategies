@@ -1,5 +1,9 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## v9 mockups rejected | 4 November 2026 | CE-WEB-MOCKUP-V9-THREE
+
+- Brad reviewed v9a Balanced, v9b Light and v9c Bold and chose none (no reason given). They stay as history. Next: CE-WEB-MOCKUP-V10-THREE, three layouts that differ in structure (Editorial, Rail, Tiles). Prompt above. Model: Claude Sonnet 5.5, high.
+
 ## Website mockup, three versions | 4 November 2026 | CE-WEB-MOCKUP-V9-THREE
 
 - Built `v9a_Balanced`, `v9b_Light` and `v9c_Bold` under `01_Brand_System/` (mockups, not the live site; Review) and a comparison page, `01_Brand_System/Website_Mockup_v9_Compare/index.html`. Same words and order; colour and block layout differ in `v9.css` only. v9 base left untouched.

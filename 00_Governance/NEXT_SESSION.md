@@ -1,3 +1,20 @@
+# Three new website mockup approaches
+
+In plain words: Brad rejected the three v9 mockups (Balanced, Light, Bold) on 4 November 2026 and wants three fresh approaches that differ in layout, not only colour: Editorial (one reading column), Rail (sticky chapter index) and Tiles. The live website is not touched.
+
+CE-WEB-MOCKUP-V10-THREE, not started. v9a, v9b and v9c are kept as history.
+
+Three new website mockup approaches: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Full prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V10_THREE_NEW_APPROACHES.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: high.
+Reason: three structurally different layouts with visual checks.
+
+Previous version of this block, kept below.
+
+
 # Website mockup version choice
 
 In plain words: three website mockups are built (Balanced, Light, Bold). Brad opens the comparison page and picks one, or a mix. The live website is not touched.
