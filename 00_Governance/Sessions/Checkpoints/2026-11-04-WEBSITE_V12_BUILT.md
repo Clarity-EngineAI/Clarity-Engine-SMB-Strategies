@@ -31,3 +31,9 @@ Date: 4 November 2026. Status: Waiting on Brad. Branch `claude/exciting-meitner-
 
 ## Launch checklist
 New file: `12_Business/Marketing/WEBSITE_LAUNCH_CHECKLIST.md` (reviews, McKinsey at source, Privacy Act and personal-account lines, deliverables, forms).
+
+## Brad's verdict (chat, 4 November 2026)
+- v12 not accepted: "your design offerings are poor at best and completely unusable."
+- Remove TypeUI and impeccable. Next session builds a 1:1 replica of brilliantnoise.com (font hierarchy and style) for Brad to edit from.
+- Done here: `.claude/skills/impeccable` removed; measured spec `12_Business/Marketing/BRILLIANT_NOISE_STYLE_SPEC.md` and script `bn-measure.js` written; new prompt `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_V13_BN_REPLICA.md`.
+- TypeUI is a claude.ai connector, not a repo file: Brad disconnects it in claude.ai Settings, Connectors.

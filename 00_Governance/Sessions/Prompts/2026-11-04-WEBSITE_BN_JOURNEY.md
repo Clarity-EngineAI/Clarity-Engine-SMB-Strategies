@@ -1,6 +1,6 @@
 Website rethink v12: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_BN_JOURNEY.md (branch claude/website-rethink-20261104).
 
-Task: CE-WEB-DESIGN-RETHINK, v12. Status: v12 built and published privately. Waiting on Brad's review.
+Task: CE-WEB-DESIGN-RETHINK, v12. Status: superseded. Brad rejected v12 (4 Nov 2026). Resume from `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_V13_BN_REPLICA.md`.
 Updated 4 November 2026 (after the build).
 
 ## Latest
