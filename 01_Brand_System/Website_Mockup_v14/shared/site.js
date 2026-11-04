@@ -84,6 +84,36 @@
     }));
   }
 
+  // Demo panel. Version A: tiles step through the four businesses until someone touches the panel.
+  // Version B: the dropdown picks the business and the switch flips between the two answers.
+  const demo = document.querySelector('[data-demo-panel]');
+  if (demo) {
+    const tabs = Array.from(demo.querySelectorAll('[role="tab"]'));
+    const sel = demo.querySelector('[data-demo-select]');
+    const isB = () => document.documentElement.dataset.demo === 'b';
+    let timer = null;
+    const stop = () => { clearInterval(timer); timer = null; demo.classList.remove('is-cycling'); };
+    const start = () => {
+      if (isB() || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      demo.classList.add('is-cycling');
+      timer = setInterval(() => {
+        const i = tabs.findIndex((t) => t.getAttribute('aria-selected') === 'true');
+        tabs[(i + 1) % tabs.length].click();
+      }, 7000);
+    };
+    ['pointerdown', 'keydown', 'focusin'].forEach((ev) => demo.addEventListener(ev, (e) => { if (e.isTrusted) stop(); }));
+    if (sel) {
+      sel.addEventListener('change', () => { const t = document.getElementById(sel.value); if (t) t.click(); });
+      tabs.forEach((t) => t.addEventListener('click', () => { sel.value = t.id; }));
+    }
+    demo.querySelectorAll('.flip button').forEach((b) => b.addEventListener('click', () => {
+      demo.dataset.view = b.dataset.view;
+      demo.querySelectorAll('.flip button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    }));
+    document.addEventListener('ce:demo', () => { stop(); start(); });
+    start();
+  }
+
   // Mockup forms and booking links never send anything
   document.querySelectorAll('[data-booking]').forEach((a) => a.addEventListener('click', (e) => e.preventDefault()));
   document.querySelectorAll('form[data-mock]').forEach((form) => {

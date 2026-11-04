@@ -31,3 +31,12 @@ https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5 (same preview, now v14). Montr
 1. Edit the copy. The BN copy layer is their writing and must not ship; use it only as a reference.
 2. Check the six setup items against what you actually set up for clients.
 3. Still open from v13: McKinsey figures at source, the six deliverables, the staff-confidentiality answer, real reviews.
+
+## Round 3 (same day): hero demo
+- Brad: the site felt bland, and the real problem was the hero demo. It didn't say what it was for, and the industry pills didn't look clickable. Colours stay as they are (Tidal) if the demo is fixed.
+- Rebuilt the demo with a heading ("Try it. Same request. Two answers."), one line on how to use it, and labelled steps ("Your business", "The request", "Without setup", "With setup").
+- Two versions behind the preview bar's "Demo" switch:
+  - A: four labelled tiles with icons (hammer, briefcase, coffee, wrench) that look like buttons. They step through the businesses every 7 seconds, with a fill bar, until someone touches the panel.
+  - B: a dropdown for the business and a "Without setup / With setup" switch showing one answer at a time.
+- New Phosphor bold icons: hammer, briefcase, coffee, wrench, check, caret-down.
+- Checks: word limits pass, overflow 0 at 1440 and 390, no console errors.
