@@ -369,9 +369,6 @@ mark { color: var(--ink); padding: 1px 2px; border-radius: 2px; -webkit-box-deco
 @media (max-width: 899px) { .close-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s6); } }
 @media (max-width: 379px) { .close-row .btn { width: 100%; } }
 
-/* Footer columns sit at the top of their row (shared grid stretches them) */
-.site-footer ul { align-content: start; }
-
 @media (prefers-reduced-motion: reduce) {
   .frag { transition: none !important; }
   .js .page.is-in { animation: none; }

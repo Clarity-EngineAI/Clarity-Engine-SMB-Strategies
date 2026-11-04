@@ -297,9 +297,6 @@ mark.ok { background: var(--mint); }
 .close-row .btn { flex-shrink: 0; }
 .close-price { min-height: 44px; }
 
-/* Footer lists sit at the top of their column */
-.site-footer ul { align-content: start; }
-
 /* ---------- 1024 and below ---------- */
 @media (max-width: 1100px) {
   .doc { --w: 290px; left: 50%; }
