@@ -107,8 +107,7 @@
     });
   }
 
-  // Mockup forms and booking links never send anything
-  document.querySelectorAll('[data-booking]').forEach((a) => a.addEventListener('click', (e) => e.preventDefault()));
+  // Mockup forms never send anything (booking links go to Cal.com)
   document.querySelectorAll('form[data-mock]').forEach((form) => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();

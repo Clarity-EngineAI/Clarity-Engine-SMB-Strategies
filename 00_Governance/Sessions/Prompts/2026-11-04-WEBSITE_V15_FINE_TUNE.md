@@ -74,8 +74,11 @@ Folder `01_Brand_System/Website_Mockup_v14/`:
 3. **About:** confirm or replace the four draft principles. The strategy's "values from v1" were not found in the repo.
 4. **Pricing:** confirm the promises "You can stop after any stage" and "no contract that locks you in".
 5. **Strategy doc:** update `WEBSITE_STRATEGY_V2.md` stage 2 to add email and calendar (on the site since v14 round 5).
-6. **For launch:**
-   - a booking link and a form service (Contact page)
+6. **Booking (done 4 Nov 2026):** every "Book a free chat" and "Book online" link goes to https://cal.com/clarity-engine/ai-intro-chat-clarity-engine in a new tab.
+   - Styling is set in Brad's Cal.com account, not on the site: Settings > My account > Appearance. Recommended: booking page theme Light; custom brand colours on; light #005860 (tide), dark #FCBB20 (kōwhai); corner style Sharp.
+   - Later option: embed the booking calendar inline on the Contact page, styled with Cal("ui", { theme, cssVarsPerTheme }). Copy the snippet from Cal.com (booking link, three-dot menu, Embed) rather than writing it by hand. The private preview may block Cal.com's script, so test it on the real host.
+7. **For launch:**
+   - a form service (the Contact note form)
    - McKinsey figures checked at source
    - the six deliverables
    - the staff-confidentiality answer

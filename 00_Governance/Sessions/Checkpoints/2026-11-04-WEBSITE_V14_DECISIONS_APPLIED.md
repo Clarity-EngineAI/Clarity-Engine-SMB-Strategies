@@ -66,3 +66,8 @@ https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5 (same preview, now v14). Montr
 - Cause: the image's own height (1181px) beat the layout because the CSS set no `height: auto`. Fixed. The photo is now 260px wide on desktop. On phones it is 96px, sitting beside the name above the heading.
 - Added `12_Business/Marketing/site-publish-prep.py` (the publish recipe as a script). `site-check.js` now checks all five pages by default.
 - Next session: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_V15_FINE_TUNE.md`.
+
+## Round 8 (same day): booking link
+- Brad's Cal.com link (https://cal.com/clarity-engine/ai-intro-chat-clarity-engine) now sits behind all seven "Book a free chat" and "Book online" links, opening in a new tab. The JS that blocked booking links in the mockup is removed. The forms are still mock only.
+- Styling lives in Cal.com: Settings > My account > Appearance. Recommended settings are in the v15 prompt.
+- Cal.com's docs don't confirm a theme parameter in the link URL, so none is used.
