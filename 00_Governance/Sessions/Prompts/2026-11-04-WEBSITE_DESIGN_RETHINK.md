@@ -21,7 +21,8 @@ Earlier website designs were not good enough. Build a fresh home page design to 
 3. Three home-page directions (strategy section 7; called Design A, B and C, per T12), each carrying the builder walkthrough, slop versus tuned email, five stages without a numbered strip, review strip, quiz invite, floating button (T10). Stage, section, menu and label names come from the register. Home screen 3 must make clear what happens first: a free chat, then a business assessment with Brad.
 4. Colour: the existing palette first (Kōwhai kit plus lilac, mint, yellow). Propose changes only if it still fails, shown side by side.
 5. Judge: impeccable audit, distill, polish, harden; contrast; 375 px phone; nervous-owner read.
-6. Show Brad a comparison page. He chooses.
+6. Serve the mockups on localhost (preview server from `.claude/launch.json`). Then stop and prompt Brad: "The designs are on localhost. Ready to try /impeccable live for your feedback?" Brad asked for this on 4 November 2026: he wants to give feedback using /impeccable live once the design is on localhost. Run it with him and record his feedback in the checkpoint.
+7. Show Brad a comparison page. He chooses.
 
 ## Rules
 - Mockup folders only. No live site changes.

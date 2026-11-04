@@ -4,7 +4,7 @@ In plain words: the website strategy and all its names are approved. Next is a f
 
 4 November 2026. Strategy v2 approved (D-WEBSTRATEGY-V2-20261104). Files: `12_Business/Marketing/WEBSITE_STRATEGY_V2.md`, `12_Business/Marketing/TERMS_TO_DECIDE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_STRATEGY_V2_REVISED.md`.
 
-Next action: authorise TypeUI via `/mcp` in a `claude` terminal, then start the design task.
+Next action: authorise TypeUI via `/mcp` in a `claude` terminal, then start the design task. Once the designs are on localhost, the session prompts Brad to try /impeccable live for feedback (Brad, 4 Nov 2026).
 
 Website design rethink: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md.
 
