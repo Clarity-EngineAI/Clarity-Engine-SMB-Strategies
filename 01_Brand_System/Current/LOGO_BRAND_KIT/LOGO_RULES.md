@@ -59,10 +59,8 @@ Only two colours of logo exist: black (#000000) and white (#FFFFFF). Backgrounds
 
 **Black logo on:**
 - White #FFFFFF (21.00)
-- Chalk #F8FAFD (20.08)
-- Mist #EBF1F4 (18.42)
-- Foam #D7F4F3 (18.12)
-- Kōwhai #FCBB20 (12.27)
+
+Chalk, Mist and Foam are retired (29 October 2026). Kōwhai is for buttons only, so the logo is not placed on a Kōwhai ground.
 
 **White logo on:**
 - Tidal ink #051C1F (17.61)
@@ -139,12 +137,12 @@ Rules 5 (see-through) and 7 (cropping) in section 8 apply to the logo. The backg
 2. **Large.** At least 60 percent of the height of the page, slide or panel it sits in.
 3. **Cropped only by the page edge.** Let it run off one edge (right is the default) or one corner. Never cropped by a box inside the page. At least half the mark stays visible, including the centre dot.
 4. **Faded to one fixed strength:**
-   - Light grounds (white, chalk, mist, foam): black mark at 6 percent opacity.
+   - White ground: black mark at 6 percent opacity.
    - Tidal ink: white mark at 8 percent opacity.
    - Not on Kōwhai, Tide or a photo.
 5. **Text stays readable.** Measured over the darkest part of the faded mark (the solid rays), every approved text pair still passes 4.5 to 1:
-   - 6 percent on chalk gives ground #E9EBEE: Tidal ink 14.75, Slate 5.90, Tide 6.86.
-   - 8 percent on Tidal ink gives ground #192E31: Chalk 13.60, Kōwhai 8.31.
+   - 6 percent on white gives ground #F0F0F0: Tidal ink 15.45, Slate 6.18, Tide 7.18 (worked out 29 October 2026; the earlier figures were for Chalk).
+   - 8 percent on Tidal ink gives ground #192E31: White 14.22 (worked out 29 October 2026).
    Stronger than this is not allowed, even though 10 percent still passes, so that it never competes with the content.
 6. **One per page or view.** Never two, and never on every page of a long document: the cover and the end page only.
 7. **Never behind small text** (under 16 px or 11 pt), form fields, tables or charts. Put it behind a heading, a large number or empty space.

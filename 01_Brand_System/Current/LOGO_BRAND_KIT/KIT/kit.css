@@ -7,14 +7,16 @@
 @font-face{font-family:'PP Neue Montreal';src:url('../../fonts/web/PPNeueMontreal-Italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
 
 :root{
-  --white:#FFFFFF;--chalk:#F8FAFD;--mist:#EBF1F4;--rule:#D0D9DD;--foam:#D7F4F3;
+  --white:#FFFFFF;--rule:#D0D9DD;
   --ink:#051C1F;--slate:#445D60;--kowhai:#FCBB20;--kowhai-pressed:#E5A700;--tide:#005860;--red:#8D1B19;--leaf:#276438;
   --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;
+  /* Chalk, Mist and Foam are retired (D-REDOLIST-338-5e1b). These names stay as plain White only so older kit pages still open; step 2 removes them. */
+  --chalk:var(--white);--mist:var(--white);--foam:var(--white);
   --radius:4px;--measure:66ch;--page:1120px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--chalk);color:var(--ink);font:400 17px/1.55 'PP Neue Montreal',sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--white);color:var(--ink);font:400 17px/1.55 'PP Neue Montreal',sans-serif;-webkit-font-smoothing:antialiased}
 b,strong{font-weight:500}
 img{display:block}
 a{color:var(--tide);text-underline-offset:3px}
@@ -43,7 +45,7 @@ h1,h2,h3,h4,.display{text-wrap:balance}
 /* Side padding 24 px on phones, 48 px from 768 px: the clear space for a lockup up to 48 px (phone) or 96 px (wider) tall. */
 
 /* Kit bar: black lockup 32 px tall (132 x 32), clear space 16 px (0.5 H) above, below and to the left of the nav. */
-.kitbar{background:var(--chalk);border-bottom:1px solid var(--rule)}
+.kitbar{background:var(--white);border-bottom:1px solid var(--rule)}
 .kitbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);flex-wrap:wrap;padding-top:var(--s4);padding-bottom:var(--s4)}
 .kitbar nav{display:flex;flex-wrap:wrap;gap:0 var(--s2);font-size:14px}
 .kitbar nav a{color:var(--slate);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s2)}
@@ -76,30 +78,30 @@ th{font-weight:500;color:var(--slate)}
 .linklist{list-style:none;margin:0 0 var(--s4);padding:0}
 .linklist a{display:inline-flex;align-items:center;min-height:44px}
 .pager a{display:inline-flex;align-items:center;min-height:44px}
-footer.kitfoot{background:var(--ink);color:var(--chalk);padding:var(--s7) 0}
+footer.kitfoot{background:var(--ink);color:var(--white);padding:var(--s7) 0}
 footer.kitfoot .wrap{display:flex;justify-content:space-between;align-items:center;gap:var(--s5);flex-wrap:wrap}
-footer.kitfoot p{margin:0;font-size:14px;color:var(--chalk)}
-footer.kitfoot a{color:var(--chalk)}
+footer.kitfoot p{margin:0;font-size:14px;color:var(--white)}
+footer.kitfoot a{color:var(--white)}
 
 /* Buttons. Kōwhai is the one solid button per view. */
 .btn{font:500 16px/1 'PP Neue Montreal',sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 var(--s5);border-radius:var(--radius);border:1px solid transparent;background:var(--kowhai);color:var(--ink);text-decoration:none;cursor:pointer}
 .btn:hover,.btn.is-hover{background:var(--kowhai-pressed)}
 .btn:focus-visible,.btn.is-focus{outline:3px solid var(--tide);outline-offset:3px}
 .btn.secondary{background:transparent;border-color:var(--slate);color:var(--ink)}
-.btn.secondary:hover,.btn.secondary.is-hover{background:var(--mist)}
+.btn.secondary:hover,.btn.secondary.is-hover{border-color:var(--tide);color:var(--tide)}
 .btn.on-dark{background:var(--kowhai);color:var(--ink)}
 .btn.on-dark.is-focus,.btn.on-dark:focus-visible{outline-color:var(--kowhai)}
-.btn.secondary.on-dark{background:transparent;border-color:var(--chalk);color:var(--chalk)}
-.btn.secondary.on-dark:hover,.btn.secondary.on-dark.is-hover{background:var(--chalk);color:var(--ink)}
-.btn.ink{background:var(--ink);color:var(--chalk)}
+.btn.secondary.on-dark{background:transparent;border-color:var(--white);color:var(--white)}
+.btn.secondary.on-dark:hover,.btn.secondary.on-dark.is-hover{background:var(--white);color:var(--ink)}
+.btn.ink{background:var(--ink);color:var(--white)}
 .btn.ink:hover,.btn.ink.is-hover{background:var(--slate)}
-.btn[disabled],.btn.is-disabled{background:var(--mist);color:var(--slate);border:1px dashed var(--slate);cursor:not-allowed}
+.btn[disabled],.btn.is-disabled{background:var(--white);color:var(--slate);border:1px dashed var(--slate);cursor:not-allowed}
 .textlink{color:var(--tide);text-decoration:underline;font-weight:400}
 
 .notice{border-radius:var(--radius);padding:var(--s4);font-size:16px;max-width:560px}
 .notice .label{margin:0 0 var(--s1);color:inherit}
-.notice.info{background:var(--foam)}
-.notice.check{background:var(--kowhai)}
+.notice.info{background:var(--white);border:1px solid var(--rule);border-left:4px solid var(--tide)}
+.notice.check{background:var(--white);border:1px solid var(--slate);border-left:4px solid var(--ink)}
 .notice.done{background:var(--white);border:1px solid var(--leaf)}.notice.done .label{color:var(--leaf)}
 .notice.problem{background:var(--white);border:2px solid var(--red)}.notice.problem .label{color:var(--red)}
 
@@ -109,7 +111,7 @@ footer.kitfoot a{color:var(--chalk)}
 .input{display:block;width:100%;font:400 16px/1.4 'PP Neue Montreal',sans-serif;color:var(--ink);background:var(--white);border:1px solid var(--slate);border-radius:var(--radius);padding:var(--s3)}
 .input.is-focus,.input:focus{outline:3px solid var(--tide);outline-offset:2px}
 .input.is-error{border:2px solid var(--red)}
-.input[disabled]{background:var(--mist);color:var(--slate);border-style:dashed}
+.input[disabled]{background:var(--white);color:var(--slate);border-style:dashed}
 .err{color:var(--red);font-size:14px;margin:var(--s2) 0 0}
 
 .state-row{display:flex;flex-wrap:wrap;gap:var(--s5);align-items:flex-start}
@@ -134,14 +136,14 @@ footer.kitfoot a{color:var(--chalk)}
    follow or remember something. No gradients, glows or shadows. The logo and the background mark never move. */
 :root{--t-quick:150ms;--t-reveal:400ms;--rise:16px;--ease-out:cubic-bezier(.2,.7,.2,1)}
 
-/* Section bands: a full-width ground that holds one idea. Never two of the same colour in a row; one Kōwhai band per page. */
-.band-mist,.band-foam,.band-ink,.band-kowhai{border-top:0}
-.band-mist{background:var(--mist)}
-.band-foam{background:var(--foam)}
-.band-ink{background:var(--ink);color:var(--chalk)}
-.band-ink .label,.band-ink .lede,.band-ink .small{color:var(--chalk)}
-.band-ink a{color:var(--chalk)}
-.band-kowhai{background:var(--kowhai)}
+/* Section bands: a full-width ground that holds one idea. Never two of the same colour in a row; Kōwhai is for buttons only, so there is no Kōwhai band. */
+.band-ink,.band-tide{border-top:0}
+.band-mist,.band-foam,.band-kowhai{background:var(--white);border-top:1px solid var(--rule)}
+.band-tide{background:var(--tide);color:var(--white)}
+.band-tide .label,.band-tide .lede,.band-tide .small,.band-tide a{color:var(--white)}
+.band-ink{background:var(--ink);color:var(--white)}
+.band-ink .label,.band-ink .lede,.band-ink .small{color:var(--white)}
+.band-ink a{color:var(--white)}
 .band-kowhai .label,.band-kowhai .lede,.band-kowhai .small{color:var(--ink)}
 
 /* Numbered steps: for an order people follow, three to six steps. The number is the only large thing in each step. */
@@ -150,27 +152,27 @@ footer.kitfoot a{color:var(--chalk)}
 .numsteps li{border-top:1px solid var(--ink);padding-top:var(--s4)}
 .numsteps .n{display:block;font-family:'PP Frama','PP Neue Montreal',sans-serif;font-size:48px;line-height:1;color:var(--tide);margin-bottom:var(--s4);font-variant-numeric:tabular-nums}
 .numsteps p{margin:0;color:var(--slate)}
-.band-ink .numsteps li{border-color:var(--chalk)}
-.band-ink .numsteps .n{color:var(--kowhai)}
-.band-ink .numsteps p{color:var(--chalk)}
+.band-ink .numsteps li{border-color:var(--white)}
+.band-ink .numsteps .n{color:var(--white)}
+.band-ink .numsteps p{color:var(--white)}
 
 /* Large figures: one real number and the words that say what it counts. One to three per view. */
 .figures{display:grid;gap:var(--s6) var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
 .figure .big{display:block;font-family:'PP Frama','PP Neue Montreal',sans-serif;font-size:clamp(56px,9vw,88px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .figure .what{display:block;margin-top:var(--s3);max-width:24ch}
-.band-ink .figure .big{color:var(--kowhai)}
+.band-ink .figure .big{color:var(--white)}
 
 /* Pull quote: one line repeated from the same page, or a real person's words used with their permission. */
 .pullquote{margin:0;padding:0;max-width:30ch}
 .pullquote p{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-size:clamp(30px,4.4vw,44px);line-height:1.15;letter-spacing:-.01em;margin:0}
 .pullquote footer{margin-top:var(--s3);font-size:15px;color:var(--slate)}
-.band-ink .pullquote footer{color:var(--chalk)}
+.band-ink .pullquote footer{color:var(--white)}
 
 /* Split layout: words on one side, one picture or one large element on the other. Words come first on a phone. */
 .split{display:grid;gap:var(--s6);align-items:center}
 @media(min-width:768px){.split{grid-template-columns:1fr 1fr;gap:var(--s7)}.split.flip .split-media{order:-1}}
 .split-media{margin:0}
-.split-media .frame{aspect-ratio:4/3;background:var(--mist);border-radius:var(--radius);display:flex;align-items:flex-end;padding:var(--s4)}
+.split-media .frame{aspect-ratio:4/3;background:var(--white);border:1px solid var(--rule);border-radius:var(--radius);display:flex;align-items:flex-end;padding:var(--s4)}
 
 /* Fade and rise. Content is visible by default: motion.js adds .mv-ready only when JavaScript runs and the
    person has not asked for less motion. Each block moves once, the first time it comes into view. */

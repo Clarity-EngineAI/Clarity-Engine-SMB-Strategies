@@ -15,7 +15,7 @@ const px = (v) => v / 144;      // px to inches
 const pt = (v) => v / 2;        // px to points
 
 const HEX = {
-  white: "FFFFFF", chalk: "F8FAFD", mist: "EBF1F4", foam: "D7F4F3",
+  white: "FFFFFF", rule: "D0D9DD",
   ink: "051C1F", slate: "445D60", kowhai: "FCBB20", tide: "005860",
   leaf: "276438", red: "8D1B19",
 };
@@ -24,8 +24,8 @@ const THEME = {
   headFontFace: "PP Frama",
   bodyFontFace: "PP Neue Montreal",
   colors: {
-    dk1: HEX.ink, lt1: HEX.white, dk2: HEX.slate, lt2: HEX.chalk,
-    accent1: HEX.tide, accent2: HEX.kowhai, accent3: HEX.mist, accent4: HEX.foam,
+    dk1: HEX.ink, lt1: HEX.white, dk2: HEX.slate, lt2: HEX.white,
+    accent1: HEX.tide, accent2: HEX.kowhai, accent3: HEX.rule, accent4: HEX.slate,
     accent5: HEX.leaf, accent6: HEX.red, hlink: HEX.tide, folHlink: HEX.slate,
   },
 };
@@ -85,7 +85,7 @@ pres.defineSlideMaster({
 cur = "CE Section"; REG[cur] = [];
 pres.defineSlideMaster({
   title: "CE Section",
-  background: { color: HEX.mist },
+  background: { color: HEX.white },
   objects: [
     ph("number", "body", L, 2.9, 6, 1.6, { fontSize: pt(200), lineSpacingMultiple: 0.85, color: C.text1, valign: "bottom", prompt: "02" }),
     ph("title", "title", L, 4.65, W, 1.6, { fontSize: pt(64), lineSpacingMultiple: 0.95, color: C.text1, prompt: "Section name" }),

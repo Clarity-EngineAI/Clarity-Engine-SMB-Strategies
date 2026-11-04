@@ -13,7 +13,7 @@ In plain words: one linked brand kit in seven chapters. Open `index.html` from t
 - `04-type.html` type and the wordmark
 - `05-layout.html` layout and spacing
 - `06-buttons.html` buttons, text boxes, notices
-- `07-applications.html` website, document, form, email, social
+- `07-applications.html` how the parts combine, with links to the examples
 - `kit.css` shared styles
 
 ## Where each part comes from
@@ -26,7 +26,7 @@ In plain words: one linked brand kit in seven chapters. Open `index.html` from t
 ## Proposals in this kit (Brad decides)
 
 - The one-line idea "Clear light on everyday work" and the three qualities Plain, Warm, Careful. Voice rules are a summary of AGENTS.md, not new rules.
-- Spacing steps 64 and 96 px; 4 px corners on screen, square in print; 48 px control height.
+- Spacing steps 64 and 96 px; 4 px corners on screen, square in print; 48 px control height. One written exception (D-AUDITFIX-333-9d2c, Brad, 29 October 2026): the website's desktop header notch keeps its 24 px curved lower corners. Nothing else may use them.
 - Second-choice button outline in Slate; ink main button on a kōwhai band; disabled style (Mist, dashed Slate).
 - Social tile and avatar layouts.
 
@@ -95,3 +95,19 @@ Real phone, Safari, Firefox, print on paper, email apps and email dark mode, scr
 - `../IMAGES/`: one-page style guide, four "Paste into ChatGPT" prompts (website hero, article header, social post background, slide image), register with a 10-point brand check, `INBOX/` for Brad's pictures, and the OpenAI terms check with dated quotes.
 - Split layout note in `10-movement.html` now points to the image plan. The frame stays empty until a picture is approved.
 - No pictures made yet. Not checked: any prompt in ChatGPT, NZ copyright law on AI pictures.
+
+## Review fixes (S317, 29 October 2026). Status: Review, not approved
+
+Done after Brad asked for the critique and the second opinion fixes (`../../../../00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/DESIGN_CRITIQUE.md`, `IMPECCABLE_SECOND_OPINION.md`):
+
+- `07-applications.html` is now a short "how the parts combine" page that links to the examples. The duplicate samples were removed.
+- `08-examples.html` has a small picture beside each example (`examples/thumbs/`, made from the examples with headless Chrome).
+- Phones: the top menu is one sideways-scrolling row with 44 px tap targets (`kit.css`); the cover contents text sits under each title; A4, slide, video and banner examples keep a readable size inside a box that scrolls sideways (`examples/ex.css`).
+- The kit now follows its own two-panel rule on `01-idea.html`, `04-type.html` and the animated mark section of `10-movement.html` (plain ruled rows instead of boxes).
+- `09-icons.html`: the 24 icons are in six groups of four.
+- `10-movement.html`: the animated mark section no longer asks the reader to choose. The choice stays open in the review record (`00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/FIXES_RECORD.md`).
+- `examples/signature.html` previews `examples/signature-preview.html`, which shows fields ({{clarity.phone}}, {{clarity.email}}) until Brad confirms the real details. `../EMAIL_SIGNATURE/signature.html` is unchanged.
+- Build notes moved out of reader pages: type page "Wrong" heading and file names, signature status line.
+- Setup plan "What we heard" figures now use the large figure style; the flyer and the LinkedIn banner no longer repeat the website headline; the colour-in-use seventh card spans its row.
+
+Background files for the line-end rule and the mark rules: `../SENTENCE_WRAP_RULE.md`, `../LOGO_RULES.md` section 11.
