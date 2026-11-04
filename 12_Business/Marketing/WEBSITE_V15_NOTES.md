@@ -195,6 +195,11 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
   "That's the idea behind Clarity Engine, applied to AI."
 - Brad: "what this misses is the knowledge gained around what makes businesses operate, where their opportunitites for buildgn the busiens lie, opportunities for expansion and/or consolidatong and focusing on the real value their customers are drawn to - you havent really captured either, that the work has been across all industries from wineries to manufacturing, retail, hospitality, tourism, trades, professional services and more. a career spent helping busiensses in these industries define their market, the ir offer and where the opportunities sit."
 - Agreed direction: lead with business understanding (market, offer, what customers value, grow or consolidate) and breadth of industries; tools come second. Drafts E and F given in chat. Draft D is superseded.
+- Brad: "F - though capture the breadth of industries better - also need to add 'online businesses'"
+- Agreed story (draft F, final; replaces the placeholder, no "I"):
+  "Clarity Engine is built on 25 years alongside New Zealand businesses of almost every kind. Wineries and manufacturers. Shops, cafés and online businesses. Tourism operators, tradies and professional firms."
+  "Across all of them, the questions were the same. Who are your customers, and what are they really buying from you? Where's the next opportunity: to grow, or to narrow down and do it better? The websites, SEO, advertising, email marketing and brand work all followed from the answers."
+  "AI belongs in the same place, set up around what makes your business work."
 
 
 ## Open item B: the four principles
@@ -227,7 +232,7 @@ Pricing
 10. Step 2: "A fixed price for the AI Clarity Check, within two working days."
 
 About
-11. Story placeholder replaced with draft D (agreed wording above).
+11. Story placeholder replaced with draft F (final wording above).
 12. Intro line: "...the conversations, the setup and the training. In person anywhere in New Zealand, or by video."
 13. "Where we work" rebuilt as the one-statement layout (option 4).
 
