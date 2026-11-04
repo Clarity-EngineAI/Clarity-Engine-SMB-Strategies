@@ -188,6 +188,12 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 - Two drafts given in chat (plain; warmer, opening with the failed venture). Waiting on Brad's pick and answers to the remaining story questions.
 - Brad: "no I think an approach is more like \"Behind Clarity Engine sits a career in supporting businesses to reach their goals whether that be via website development, SEO, advertising, learning tools to upskill staff, marketing strategy etc etc etc.. try coming from that area so its not so much a bio of me."
 - Agreed direction: the story is about the experience behind Clarity Engine, not a bio. Two new drafts given in chat (C and D). SEO to be confirmed, as it isn't on the CV.
+- Brad: "D, SEO is fine, keep it, also email marketing, brand and business identity development"
+- Agreed story (replaces the placeholder, no "I"):
+  "Clarity Engine didn't start with AI. It started with 25 years of helping businesses reach their goals: websites and SEO, advertising and email marketing, brand and business identity, marketing plans, and the learning tools that train their staff."
+  "Every one of those tools promised a lot. The ones that delivered were set up around how the business actually worked, and the people using them were shown how."
+  "That's the idea behind Clarity Engine, applied to AI."
+
 
 ## Open item B: the four principles
 
@@ -201,3 +207,36 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 - Agreed: both promises stay as written ("You can stop after any stage." on the quote page; FAQ "No. Each stage is quoted and agreed on its own. You can stop after any of them."). Brad's written terms must match before launch.
 
 ## Agreed change list (played back before applying)
+
+Home
+1. Demo: Building tab becomes Insurance (shield-check icon), Kevin, Sam's first-house enquiry and reply, follow-up Tuesday 9:00.
+2. Demo names: Mere to Molly, Wiremu to Kyle; customers Tom Hira to Tom Harris, Ana Ngata to Anna Collins; Kyle opens "Hi Anna". Aroha unchanged.
+3. Setup record: "Insurance advisers, 8 staff", Kevin's voice, projects "Quotes, renewals, claims", "Signed by 8", caption "A made-up insurance adviser."
+4. AI tools row: remove Grok.
+
+AI Clarity Check
+5. Every building example (fan, before/after email, captions, form hint) becomes Kyle's plumbing company, 9 staff.
+6. McKinsey stats: "9 in 10", corrected 37% and 6% wording, full source line. Stays [VERIFY].
+7. "Let's start." form replaced by the shared "Get in touch" form (design A): "How can we help?" (A free chat / A question / I'm a client / Something else), Your name, Email, Phone (optional), then chat fields or "Your message". Button "Send". "I'll reply by email." No reply time.
+
+Pricing
+8. Quote page header: "Insurance advisers, 8 staff".
+9. "What changes the quote": add "How many people take part" (Check, Setup and training, Good habits), "Which AI tools you use" (Setup and training), "Travel outside Auckland" (Check, Setup and training).
+10. Step 2: "A fixed price for the AI Clarity Check, within two working days."
+
+About
+11. Story placeholder replaced with draft D (agreed wording above).
+12. Intro line: "...the conversations, the setup and the training. In person anywhere in New Zealand, or by video."
+13. "Where we work" rebuilt as the one-statement layout (option 4).
+
+Contact
+14. "Rather send a note?" form replaced by the shared "Get in touch" form, nothing preselected.
+15. Contact line: "Based in Auckland. In person anywhere in NZ, or by video."
+
+Launch list (not this mockup)
+- Build the quiz or the Home quiz button is a dead link.
+- Form sending: Cloudflare Worker with send_email and Turnstile (recommended) or Formspree.
+- Open the McKinsey PDF and confirm the three figures.
+- Hide the made-up reviews band.
+- Written terms must match "stop after any stage" and "no lock-in".
+- bradfriis.com: remove "Available for commercial roles"; align the Clarity Engine description.
