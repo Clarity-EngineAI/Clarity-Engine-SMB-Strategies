@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Website Rethink v11</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="shared/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+/* Layout: an intro row, then one wide row per design (picture left, choice notes right), then what Brad decides. */
+:root { --frame: #E2E9EC; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --chalk: #071a1d; --ink: #e8eff0; --slate: #9fb3b6; --rule: #24393d; --mist: #0d2427; --tide: #6cc3c9; --frame: #13292c; color-scheme: dark; } }
+:root[data-theme="dark"] { --chalk: #071a1d; --ink: #e8eff0; --slate: #9fb3b6; --rule: #24393d; --mist: #0d2427; --tide: #6cc3c9; --frame: #13292c; color-scheme: dark; }
+body { background: var(--chalk); color: var(--ink); }
+.intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--s6) var(--s8); align-items: end; padding-block: var(--s9) var(--s7); border-bottom: 1px solid var(--ink); }
+.intro .label { color: var(--slate); margin-bottom: var(--s4); display: block; }
+.intro p { font-size: 18px; max-width: 48ch; }
+.intro p + p { margin-top: var(--s3); color: var(--slate); font-size: 16px; }
+.design { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: var(--s6) var(--s8); padding-block: var(--s8); border-bottom: 1px solid var(--rule); }
+.shot { display: block; background: var(--frame); border-radius: var(--r); padding: var(--s4); line-height: 0; }
+.shot img { width: 100%; height: auto; border-radius: 2px; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.shot:focus-visible { outline: 3px solid var(--tide); outline-offset: 3px; }
+.letter { font: 400 15px/1 var(--text); color: var(--slate); letter-spacing: .02em; }
+.design h2 { font-size: clamp(30px, 3vw, 42px); margin: var(--s3) 0 var(--s4); }
+.design .lead { font-size: 18px; max-width: 42ch; }
+.design dl { margin: var(--s5) 0 0; display: grid; gap: var(--s4); }
+.design dt { font: 500 12px/1 var(--text); letter-spacing: .09em; text-transform: uppercase; color: var(--slate); margin-bottom: 6px; }
+.design dd { margin: 0; font-size: 16px; line-height: 1.5; max-width: 46ch; }
+.open { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s5); margin-top: var(--s6); align-items: center; }
+.open a { font-weight: 500; }
+.decide { padding-block: var(--s9) var(--s10); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s6) var(--s8); }
+.decide ol { margin: 0; padding-left: 1.2em; display: grid; gap: var(--s3); font-size: 17px; max-width: 52ch; }
+.decide .note { color: var(--slate); font-size: 15px; margin-top: var(--s5); max-width: 52ch; }
+@media (max-width: 860px) { .intro, .design, .decide { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <span class="label">Website rethink · 4 November 2026</span>
+      <h1>Three home pages. Pick one.</h1>
+    </div>
+    <div>
+      <p>Same words, same order, same rules. They differ in the first screen and in how each carries its idea down the page.</p>
+      <p>Each one also has your second header, with the question as the main heading. Open both and compare.</p>
+    </div>
+  </section>
+
+  <article class="design">
+    <a class="shot" href="a-emails/index.html" aria-label="Open Design A"><img src="shared/shots/a.jpg" alt="Design A first screen: the heading beside two printed replies, the untuned one marked with yellow highlighter and margin notes" width="1440" height="900"></a>
+    <div>
+      <span class="letter">Design A</span>
+      <h2>Marked up</h2>
+      <p class="lead">The two emails lead. The generic AI reply sits on the desk marked up like a proof. One tap swaps it for the builder's own reply.</p>
+      <dl>
+        <div><dt>Strongest at</dt><dd>Showing the difference in five seconds. Calm, editorial and very readable.</dd></div>
+        <div><dt>Watch for</dt><dd>It shows writing only. The method and the documents come later down the page.</dd></div>
+      </dl>
+      <div class="open"><a href="a-emails/index.html">Open Design A</a><a href="a-emails/index.html#header-2">Second header</a></div>
+    </div>
+  </article>
+
+  <article class="design">
+    <a class="shot" href="b-documents/index.html" aria-label="Open Design B"><img src="shared/shots/b.jpg" alt="Design B first screen: white heading on deep ink, six client documents fanned beside it in lilac, mint and yellow" width="1440" height="900"></a>
+    <div>
+      <span class="letter">Design B</span>
+      <h2>What you get</h2>
+      <p class="lead">The documents lead. Six real first pages fanned on deep ink, in the same lilac, mint and yellow as your guides. The documents come back as proof all the way down.</p>
+      <dl>
+        <div><dt>Strongest at</dt><dd>Showing there's real work behind the price. The guide colours finally make sense on the site, because they're on the documents.</dd></div>
+        <div><dt>Watch for</dt><dd>Moves least. Inside the documents the colours mean Do this and Good to know; elsewhere they mean the AI-fit ratings.</dd></div>
+      </dl>
+      <div class="open"><a href="b-documents/index.html">Open Design B</a><a href="b-documents/index.html#header-2">Second header</a></div>
+    </div>
+  </article>
+
+  <article class="design">
+    <a class="shot" href="c-builders-day/index.html" aria-label="Open Design C"><img src="shared/shots/c.jpg" alt="Design C first screen: the heading beside a pile of a builder's day, an enquiry, a site sketch, a voice memo, a quote and an invoice reminder" width="1440" height="900"></a>
+    <div>
+      <span class="letter">Design C</span>
+      <h2>A builder's day</h2>
+      <p class="lead">The method leads. A builder's day as a pile of real work. One switch maps it into a row of rated steps, and each step opens further down.</p>
+      <dl>
+        <div><dt>Strongest at</dt><dd>Showing how we think about the work, and where AI stays out. The most lively of the three.</dd></div>
+        <div><dt>Watch for</dt><dd>Most effort to keep honest. The pile has to keep looking like real work, never a stock "chaos to order" picture.</dd></div>
+      </dl>
+      <div class="open"><a href="c-builders-day/index.html">Open Design C</a><a href="c-builders-day/index.html#header-2">Second header</a></div>
+    </div>
+  </article>
+
+  <section class="decide">
+    <h2>What you're choosing</h2>
+    <div>
+      <ol>
+        <li>One design, or a mix: name the parts you want from each.</li>
+        <li>Header version 1 (approved heading first) or version 2 (the question first).</li>
+        <li>Anything that feels off, in your own words. One line each is plenty.</li>
+      </ol>
+      <p class="note">Choosing approves the look for mockups only. Not going live, and not a final palette. Reviews on these pages are empty slots until real clients give permission.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

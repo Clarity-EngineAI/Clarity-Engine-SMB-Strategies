@@ -60,7 +60,7 @@ Marks on the untuned email (each a tag on the text it points at):
 **Their setup**
 > Hi Sarah,
 >
-> Thanks for waiting. Mike measured up on Tuesday and I'm pricing the timber now. You'll have the quote by Thursday.
+> Thanks for waiting. Mike measured up on Tuesday and I'm finalising the timber price now. You'll have the quote by Thursday.
 >
 > If the hardwood price moves again before then, I'll ring you first.
 >
@@ -68,7 +68,7 @@ Marks on the untuned email (each a tag on the text it points at):
 > Dave
 
 Marks on the tuned email:
-- NZ spelling and Dave's own sign-off
+- "finalising": NZ spelling, and Dave's own sign-off
 - "by Thursday": the date from the job note
 - "I'll ring you first": how Dave works with customers
 - Nothing promised that Dave hasn't agreed to
