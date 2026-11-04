@@ -96,12 +96,34 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 - Brad on fields: "add phone - but see my previous message - this is fine if its focus is booking a chat. if a person is just wantign to email and get in touch with something else we are not providing the vehicle for them to do that.."
 - Brad on wording: "As drafted (Recommended)" (button "Send"; note "Only used to reply to you. Never shared.")
 - Proposed: one "Get in touch" form used on both the AI Clarity Check page and Contact. First question "What's it about?": A free chat / A question / I'm a client / Something else. Always: name, email, phone (optional). "A free chat" adds business name, team size, what AI should help with (optional). Anything else shows "Your message" with "Leave out passwords and private client details." Starts on "A free chat" on the Check page, nothing picked on Contact. Topic goes in the email subject. Waiting on Brad's approval.
+- Brad: "not 'What's it about' instead 'How can we help?'" (form approved otherwise)
+- Brad on email label: "Just \"Email\" (Recommended)"
+- Brad on the close's left side: "Keep it (Recommended)"
+- Agreed: one "Get in touch" form (design A, white card) on the Check page and Contact, replacing Contact's "Rather send a note?" form. First question "How can we help?". Fields: Your name, Email, Phone (optional), then the chat or message fields. Works with no JavaScript (all fields show). Left side copy unchanged.
 
 **McKinsey wording**
 - Brad: "Apply corrections (Recommended)"
 - Agreed: "9 in 10 use AI regularly in at least one part of the business." / "say AI has added to their profit." / "are high performers: 5%+ of profit from AI, and real value." Source line updated to the full report title. Stays [VERIFY] until the PDF is opened.
 
 ## 3. Pricing (`pricing.html`)
+
+**Hero**
+- Brad: "Keep it (Recommended)"
+- Agreed: "No surprise bills." and the lead stay. Brad confirms quotes are fixed, never hourly.
+
+**What changes the quote**
+- Brad: "Add team size + tools (Recommended)"
+- Agreed: add "How many people take part" to the AI Clarity Check, Setup and training, and Building good habits; add "Which AI tools you use" to Setup and training.
+
+**When the quote arrives**
+- Brad: "Within two working days"
+- Agreed: step 2 text becomes "A fixed price for the AI Clarity Check, within two working days." This is now a promise.
+
+**Money questions**
+- Brad: "Keep the four"
+- Agreed: no new questions. The lock-in answer is settled under open item C.
+
+**Proposed for consistency (in the change list):** quote page header "Building company, 12 staff" becomes "Insurance advisers, 8 staff", matching Home.
 
 ## 4. About (`about.html`)
 
