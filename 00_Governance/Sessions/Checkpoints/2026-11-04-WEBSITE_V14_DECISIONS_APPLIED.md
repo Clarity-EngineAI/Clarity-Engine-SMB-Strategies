@@ -40,3 +40,9 @@ https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5 (same preview, now v14). Montr
   - B: a dropdown for the business and a "Without setup / With setup" switch showing one answer at a time.
 - New Phosphor bold icons: hammer, briefcase, coffee, wrench, check, caret-down.
 - Checks: word limits pass, overflow 0 at 1440 and 390, no console errors.
+
+## Round 4 (same day): demo rebuilt around the real service
+- Brad: the before/after chat examples were off track. The service builds a business voice plus each person's own voice. An agent picks up an incoming complaint or enquiry, drafts the reply, tells the person a draft is waiting, adds the action to the CRM and books the follow-up in the calendar.
+- The demo is now "A message comes in. Here's what happens." Pick one of four businesses (tiles, which step through on their own until touched). Five steps then appear in turn: Comes in (complaint or enquiry), Reply drafted in your voices (business voice and the person's own voice, marked in the draft with a key), You're told (in Drafts, nothing sent without you), CRM updated, Follow-up booked. A Replay button runs it again.
+- The A/B demo switch is removed. The setup list's voice row now reads "Your voices: a voice for the business, and one for each person."
+- Open: CRM and calendar actions are not in the approved stage 2 setup list (`WEBSITE_STRATEGY_V2.md`). Brad to say whether they are part of Tailored setup or Bigger AI projects, so the site doesn't promise more than the setup includes.

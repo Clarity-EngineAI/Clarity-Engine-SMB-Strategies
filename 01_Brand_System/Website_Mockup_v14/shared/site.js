@@ -84,34 +84,27 @@
     }));
   }
 
-  // Demo panel. Version A: tiles step through the four businesses until someone touches the panel.
-  // Version B: the dropdown picks the business and the switch flips between the two answers.
+  // Demo panel: the tiles step through the four businesses until someone touches the panel.
+  // Each flow replays its steps when shown (CSS animation); Replay restarts the one on screen.
   const demo = document.querySelector('[data-demo-panel]');
   if (demo) {
     const tabs = Array.from(demo.querySelectorAll('[role="tab"]'));
-    const sel = demo.querySelector('[data-demo-select]');
-    const isB = () => document.documentElement.dataset.demo === 'b';
     let timer = null;
     const stop = () => { clearInterval(timer); timer = null; demo.classList.remove('is-cycling'); };
-    const start = () => {
-      if (isB() || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       demo.classList.add('is-cycling');
       timer = setInterval(() => {
         const i = tabs.findIndex((t) => t.getAttribute('aria-selected') === 'true');
         tabs[(i + 1) % tabs.length].click();
-      }, 7000);
-    };
-    ['pointerdown', 'keydown', 'focusin'].forEach((ev) => demo.addEventListener(ev, (e) => { if (e.isTrusted) stop(); }));
-    if (sel) {
-      sel.addEventListener('change', () => { const t = document.getElementById(sel.value); if (t) t.click(); });
-      tabs.forEach((t) => t.addEventListener('click', () => { sel.value = t.id; }));
+      }, 11000);
     }
-    demo.querySelectorAll('.flip button').forEach((b) => b.addEventListener('click', () => {
-      demo.dataset.view = b.dataset.view;
-      demo.querySelectorAll('.flip button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    }));
-    document.addEventListener('ce:demo', () => { stop(); start(); });
-    start();
+    ['pointerdown', 'keydown'].forEach((ev) => demo.addEventListener(ev, (e) => { if (e.isTrusted) stop(); }));
+    const replay = demo.querySelector('[data-replay]');
+    if (replay) replay.addEventListener('click', () => {
+      const flow = demo.querySelector('.flow:not([hidden])');
+      if (!flow) return;
+      flow.hidden = true; void flow.offsetWidth; flow.hidden = false;
+    });
   }
 
   // Mockup forms and booking links never send anything

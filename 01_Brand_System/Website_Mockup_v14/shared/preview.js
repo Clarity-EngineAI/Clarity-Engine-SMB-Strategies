@@ -1,11 +1,10 @@
 // Preview bar for Brad's v14 copy edit. Mockup tooling only: delete this file (and copy-bn.js) before launch.
-// Switches: copy ours | bn (bn swaps in shared/copy-bn.js); demo a | b (two versions of the hero demo). Fonts, colours and phone hero were decided
+// One switch: copy ours | bn (bn swaps in shared/copy-bn.js). Fonts, colours and phone hero were decided
 // on 4 Nov 2026 (Archivo, Tidal ink and kowhai, headline first), so those switches are gone.
 // Set by the bar, by URL (?copy=bn, bar=0 hides the bar) or remembered in this browser.
 (function () {
   const OPTIONS = {
-    copy: { label: 'Copy', values: [['ours', 'Ours'], ['bn', 'BN copy']] },
-    demo: { label: 'Demo', values: [['a', 'A: tiles'], ['b', 'B: switch']] }
+    copy: { label: 'Copy', values: [['ours', 'Ours'], ['bn', 'BN copy']] }
   };
   const KEY = 'ce-v14-copy';
   const root = document.documentElement;
@@ -91,7 +90,6 @@
           root.dataset[k] = val;
           seg.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
           if (k === 'copy') applyCopy();
-          if (k === 'demo') document.dispatchEvent(new Event('ce:demo'));
           save();
         });
         seg.appendChild(b);
