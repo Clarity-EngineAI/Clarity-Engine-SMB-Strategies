@@ -54,6 +54,44 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 
 ## 2. AI Clarity Check (`business-assessment.html`)
 
+**Hero and document fan**
+- Brad: "Keep both (Recommended)"
+- Agreed: no change to the headline or fan layout.
+
+**Examples on this page** (fan, before/after email, setup plan: currently a building company, Dave, Sarah's deck quote)
+- Brad: "Switch to trades (Kyle)"
+- Agreed: every building example on this page becomes Kyle's plumbing business. Fan headers "Plumbing company, 9 staff". Email: "Re: Bathroom quote, To: Priya"; after version: "Measured up on Tuesday. I'm finalising the fittings price." / "You'll have the quote by Thursday." / "If copper prices move again, I'll ring you first." (note "How Kyle works") / "Cheers, Kyle" (note "His own sign-off"). Captions say "A made-up plumbing company." Workflow map, staff guide and roadmap keep their steps with trade wording (e.g. "Site notes to job note" stays). Form placeholder "plumbing company, 9 people".
+
+**Problem stats (McKinsey)**
+- Brad: "Keep, verify before launch (Recommended)"
+- Agreed: checking at source this session. Figures that don't match come off or get corrected.
+- Check result (4 Nov 2026): the 2026 edition exists ("The state of AI in 2026: On the road to ROI", McKinsey/QuantumBlack, August 2026; 1,719 participants, 97 countries, 4 May to 8 June 2026). mckinsey.com returned 503 to the checker, so this is from search snippets of McKinsey's own pages, not the PDF. Still [VERIFY] until opened in a browser.
+  - 89%: not seen at source. McKinsey says "nearly nine in ten". Proposed: show "9 in 10" or keep 89% only once seen in the PDF.
+  - 37%: matches. Wording fix: "say AI has added to their organisation's profit (EBIT)." Site's "made any difference to profit" is loose.
+  - 6%: matches, but the definition also needs "significant value". Proposed: "are high performers: 5%+ of profit from AI, and significant value."
+  - Source line: "Source: McKinsey, The state of AI in 2026: On the road to ROI, August 2026. Survey of 1,719 participants in 97 countries."
+  - PDF to open: https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf
+
+**How it works**
+- Brad: "Yes, accurate (Recommended)"
+- Agreed: no change. Free chat is 15 minutes.
+
+**What you get (six deliverables)**
+- Brad ticked all four groups: "01 Setup plan + 02 note each, 03 Skills check, 04 Workflow map, 05 AI policy + 06 Roadmap"
+- Agreed: all six stay. Duration "2 weeks" stays.
+
+**Reviews**
+- Brad: "Hide until real (Recommended)"
+- Agreed: band stays in the mockup with the made-up marker; removed for launch unless real reviews with permission arrive.
+
+**FAQ: staff confidentiality**
+- Brad: "Yes, keep it (Recommended)"
+- Agreed: "It stays with us. You see the patterns across the team, not who said what." stays. Brad stands behind it.
+
+**"Let's start." form**
+- Brad: "keep both, but we need to look at the structure of the form and also the design and fonts used - currently it is poorly designed with the fonts and suggested text in the form field being so large - doesnt look clean and proffessional. I want to assess the best practice approach for the form quesitons and then approve the design of it."
+- Agreed so far: keep the form and the Book online link. Form questions and design to be redesigned and approved by Brad before applying (see follow-up).
+
 ## 3. Pricing (`pricing.html`)
 
 ## 4. About (`about.html`)
