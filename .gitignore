@@ -36,7 +36,12 @@ tmp/
 /Clarity_Engine_Knowledge_Transfer_Report_*.md
 
 # Local AI tool state
-.claude/
+.claude/*
+# Shared skills every session loads (impeccable, stop-slop)
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/impeccable/
+!.claude/skills/stop-slop/
 .codex/
 .cursor/
 
