@@ -201,3 +201,4 @@ Folder `01_Brand_System/Website_Mockup_v14/`:
 
 ## Status
 - 4 Nov 2026: interview done and applied. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_V15_INTERVIEW_APPLIED.md`. Preview v15 published.
+- 4 Nov 2026: Brad asked for a visual rethink (hero demo confused 5 testers; photo off About; site lacks a designer's touch). Next session: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_V16_VISUAL_RETHINK.md`.
