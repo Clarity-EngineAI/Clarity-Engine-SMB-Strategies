@@ -2,7 +2,7 @@ Website design rethink: resume Clarity Engine from 00_Governance/Sessions/Prompt
 
 Model: Claude Opus 5.5, high reasoning. Reason: high-end visual design from scratch, three directions, with TypeUI generation and impeccable judging.
 Machine: Mac.
-Task: CE-WEB-DESIGN-RETHINK. Status: Not started. Waits for Brad's approval of the revised `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` (decision D1) and the recommended names in `12_Business/Marketing/TERMS_TO_DECIDE.md` (decision D7). If either is not approved, stop and ask.
+Task: CE-WEB-DESIGN-RETHINK. Status: Not started. Unblocked: Brad approved strategy v2 and the terms register on 4 November 2026 (D-WEBSTRATEGY-V2-20261104).
 Updated 4 November 2026 by CE-WEBSTRATEGY-V2-REVISE.
 Manifest version: entry "Website strategy v2 revised | 4 November 2026".
 

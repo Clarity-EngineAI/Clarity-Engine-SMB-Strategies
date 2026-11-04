@@ -1,5 +1,10 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website strategy v2 approved | 4 November 2026 | CE-WEBSTRATEGY-V2-REVISE
+
+- Status: Approved. D-WEBSTRATEGY-V2-20261104: Brad, chat, 4 November 2026, "Approve as recommended" (D1 to D9 in v2 section 14). `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` replaces v1 (kept as history); `12_Business/Marketing/TERMS_TO_DECIDE.md` approved except T16 (screen headings, design stage). Allows mockups and build tasks B1 to B10 as their own tasks; no prices, going live, palette, paid tools or live site changes.
+- Next: CE-WEB-DESIGN-RETHINK, prompt `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md`. TypeUI must be authorised via `/mcp` first. Model: Claude Opus 5.5, high.
+
 ## Website strategy v2 revised | 4 November 2026 | CE-WEBSTRATEGY-V2-REVISE
 
 - Status: Review. Stage 1 presented as a business assessment (conversations and short questions for each person), never as a form; copy rule 10 added. New `12_Business/Marketing/TERMS_TO_DECIDE.md` (T01 to T18, recommendations for each; AI Insights Decided). "Settling in" replaced by "Stage 4, name to decide" (recommended "Making it stick"). Reused content from wireframes v2, slot map and v1 diagrams recorded in v2 section 15; form and tool citations moved to section 16 (internal use only). Diagrams page and design rethink prompt updated. v1 untouched. No website page changed.

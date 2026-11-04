@@ -1,3 +1,20 @@
+# Website design rethink
+
+In plain words: the website strategy and all its names are approved. Next is a fresh design of the home page, in three tries (Design A, B and C), for Brad to choose from.
+
+4 November 2026. Strategy v2 approved (D-WEBSTRATEGY-V2-20261104). Files: `12_Business/Marketing/WEBSITE_STRATEGY_V2.md`, `12_Business/Marketing/TERMS_TO_DECIDE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_STRATEGY_V2_REVISED.md`.
+
+Next action: authorise TypeUI via `/mcp` in a `claude` terminal, then start the design task.
+
+Website design rethink: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: high-end visual design from scratch in three directions, with TypeUI generation and impeccable judging.
+
+Previous version of this block, kept below.
+
+
 # Review revised website strategy v2 and the names
 
 In plain words: the strategy now calls the first stage a business assessment (never a form), and every name still to decide sits in one list with a recommendation. Brad reviews both. Then the fresh home page design starts.

@@ -1,5 +1,9 @@
 # Clarity Engine | Clean handover and roles scope v0.36
 
+## Website and marketing strategy v2 | 4 November 2026
+
+D-WEBSTRATEGY-V2-20261104: Brad approved `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` ("Approve as recommended") and the names in `12_Business/Marketing/TERMS_TO_DECIDE.md`. Five stages: Business assessment, Tailored setup, Hands-on training, Building good habits, Bigger AI projects. Stage 1 is never described as a form. Menu How we work, Pricing, AI Insights, About, Contact; "Book a free chat". Next gate: CE-WEB-DESIGN-RETHINK (mockups only). Snapshot: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_STRATEGY_V2_REVISED.md`.
+
 ## Platform cards and one-button outputs | 30 October 2026
 
 D-PLATFORMCARDS-20261030: one common form, a platform profile per client account, a dated platform card per provider and plan, ChatGPT first. Built in Review (CE-FORM-PLATFORMS-CHATGPT, branch `claude/form-platforms-chatgpt-20261030`). Carried next step, Brad's confirmation relayed by a side-fork session on 30 October 2026: add Mac and Windows differences to each card (only the steps that differ, Not checked where unknown), then plan one-button outputs from a completed form: setup plan, training plan, workflow sequences, per-person focus areas with skill level. One template per output joined with the cards. Building the outputs, release, client use and other providers' cards wait for their own approval. Source: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md`.

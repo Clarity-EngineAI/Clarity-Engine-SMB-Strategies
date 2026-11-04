@@ -1,8 +1,8 @@
 # Clarity Engine website and marketing strategy, version 2
 
-**Status:** Review. Not approved. Task CE-WEBSTRATEGY-V2, written 4 November 2026. Revised the same day (CE-WEBSTRATEGY-V2-REVISE) from Brad's feedback: the first stage is now presented as a business assessment, "Settling in" is withdrawn, the open names are listed in a terms register, and reusable content from older files is recorded.
-**Replaces nothing yet.** The approved v1 (`WEBSITE_STRATEGY.md`, D-WEBSTRATEGY-20261029-4200) stays in force until Brad approves this version. Where this file is silent, v1 still applies.
-**What approval would allow:** design exploration (mockups) built on this strategy, and the build tasks listed in section 12. It would not approve any price, going live, a new paid tool, an email service or a colour palette.
+**Status:** Approved by Brad in chat, 4 November 2026 (D-WEBSTRATEGY-V2-20261104): "Approve as recommended", covering D1 to D9 in section 14 as recommended, with the names in `TERMS_TO_DECIDE.md`. Task CE-WEBSTRATEGY-V2, written 4 November 2026 and revised the same day (CE-WEBSTRATEGY-V2-REVISE).
+**Replaces:** the approved v1 (`WEBSITE_STRATEGY.md`, D-WEBSTRATEGY-20261029-4200), which stays unchanged as history. Where this file is silent, v1 still applies.
+**What approval allows:** design exploration (mockups) built on this strategy, and the build tasks in section 12, each as its own task. It does not approve any price, going live, a new paid tool, an email service, a colour palette, or any change to the live website.
 **Pictures:** `WEBSITE_STRATEGY_V2_DIAGRAMS.html` (same folder).
 **Names:** `TERMS_TO_DECIDE.md` (same folder). Codes such as T04 point to an entry there. Brad decided most names on 4 Nov 2026.
 
@@ -22,7 +22,7 @@ Where a line says "Brad, 4 Nov 2026", it is Brad's answer in chat on that date. 
 ## 1. What Clarity Engine is
 
 **For a business owner, in one paragraph:**
-Clarity Engine helps NZ businesses use AI properly. We start with a business assessment: we talk with you and your team, and each person answers a few short questions about the work they really do. Then we set up the AI tools you already use (ChatGPT, Claude, Gemini or Copilot) so they know your business, sound like you and keep private information private. We train your people hands-on, in groups or one to one, on the work they actually do. We check in every week while new habits settle, and we write down the steps so they stick. Once everyone is confident, we help with bigger jobs. You work with Brad, in person in Auckland or by video anywhere in NZ.
+Clarity Engine helps NZ businesses use AI properly. We start with a business assessment: we talk with you and your team, and each person answers a few short questions about the work they really do. Then we set up the AI tools you already use (ChatGPT, Claude, Gemini, Grok or Copilot) so they know your business, sound like you and keep private information private. We train your people hands-on, in groups or one to one, on the work they actually do. We check in every week while new habits settle, and we write down the steps so they stick. Once everyone is confident, we help with bigger jobs. You work with Brad, in person in Auckland or by video anywhere in NZ.
 
 Sources: the stages (Brad, 4 Nov 2026, prompt `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_FULL_REVIEW.md`); group or one-to-one, weekly check-ins, in person or video (Brad, 4 Nov 2026); how the assessment works behind the scenes (section 16).
 
@@ -178,7 +178,7 @@ Each idea notes what it proves to a nervous owner, what it costs, and the risk o
    - Cost: low.
    - Slop risk: low if the marks are specific. High if it becomes a generic "before/after" card.
    - Research: no consultancy site found with a hands-on "your voice" demo, so it can set us apart (web research, 4 Nov 2026, Jasper and Grammarly cited as product examples).
-2. **Built-in chat screens, typed out.** A tool-neutral chat window built in the page (not a screenshot), showing a real task being asked and checked. "Works with" logos sit beside it (Brad, 4 Nov 2026).
+2. **Built-in chat screens, typed out.** A tool-neutral chat window built in the page (not a screenshot), showing a real task being asked and checked. "Works with" logos sit beside it (ChatGPT, Claude, Gemini, Grok, Copilot) (Brad, 4 Nov 2026).
    - Proves: this is everyday and simple.
    - Cost: medium.
    - Slop risk: medium. Avoid a blinking cursor and sparkle icons, which are known AI tells.
@@ -430,7 +430,7 @@ The design stage can start before these exist. It uses placeholders in mockups o
 
 ## 14. Decisions for Brad
 
-Each has a recommendation. Brad confirms or changes.
+All approved as recommended by Brad, 4 November 2026 (D-WEBSTRATEGY-V2-20261104).
 
 - **D1. Approve this strategy.** It allows the design stage and tasks B1 to B10. Prices, go-live, colours and new tools stay unapproved.
   *Recommended: approve.*

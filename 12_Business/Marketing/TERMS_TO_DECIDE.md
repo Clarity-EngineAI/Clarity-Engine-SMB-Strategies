@@ -1,6 +1,6 @@
 # Terms to decide: website and marketing
 
-**Status:** Review. Task CE-WEBSTRATEGY-V2-REVISE, written 4 November 2026. Updated the same day with Brad's answers.
+**Status:** Approved with strategy v2 (D-WEBSTRATEGY-V2-20261104), except T16 (screen headings, written in the design stage). Task CE-WEBSTRATEGY-V2-REVISE, written 4 November 2026. Updated the same day with Brad's answers.
 **What this is:** every name or phrase in `WEBSITE_STRATEGY_V2.md` that is still a working term, not a decision. Each one has options and a recommendation. Brad confirms or changes them.
 **What approval would allow:** the design stage uses the confirmed names in mockups. It does not approve any page going live. Brad's decisions here can be changed later (Brad, 4 Nov 2026).
 
