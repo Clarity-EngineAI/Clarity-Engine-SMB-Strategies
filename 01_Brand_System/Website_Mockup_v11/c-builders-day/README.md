@@ -109,6 +109,86 @@ The focus ring is Tide on light surfaces and ink inside the kōwhai quiz band (1
 
 ## Shared files
 
-No shared file edited. Requests:
-- `base.css` footer: `.site-footer ul` is a grid that stretches to the row height, which spreads the "More" links apart. I added `.site-footer ul { align-content: start; }` in `design.css`; it would be better in `base.css`.
-- The snippet order puts the floating button in the tab order straight after the menu. That is fine, but it could move to just before the footer so keyboard users meet the hero first.
+No shared file edited. The two earlier requests are done: `base.css` now has `.site-footer ul { align-content: start; }` (my local copy is removed), and the floating button now sits just before the footer in `index.html`.
+
+## Step 5 review (4 November 2026)
+
+Run with impeccable audit, distill, polish and harden on `index.html`, `design.css` and `design.js`. Checked in Chromium (Playwright, `file://`) at 1440, 1024, 768, 375 and 320.
+
+### Brief fixes applied
+
+- Tuned email: "finalising" now has the mint mark. The notes now read "finalising": NZ spelling, and "Cheers, Dave": Dave's own sign-off, so each note points at one thing. The tuned notes now follow the order of the email.
+- The floating "Book a free chat" link moved to just before `<footer>`. Tab order is now skip link, menu, tool picker, hero switch, then the page. On screen it has not moved.
+- Removed my local `.site-footer ul` rule.
+
+### Audit (technical)
+
+- Accessibility: landmarks, one H1, button and ARIA states were sound. The hero step links on phones had a 32 px minimum height. Changed: they now keep the 44 px minimum.
+- Performance: no layout thrash. The paper move is transform-only. The `will-change` on five papers is fine at this size. No change.
+- Theming: all colours come from tokens except `--pencil` and the memo grey (both listed in the contrast table). No change.
+- Responsive: no sideways scroll at any width, in either hero state, or at 200% zoom. The phone pile hid most of the quote letter and half the voice memo. Changed: see Polish.
+- Detector (`impeccable detect`): it flags "cramped padding" on ruled lists, the full-bleed bands and the hero row, and "tight leading" on the display headings. These are false positives: the rules are the editorial pattern, and the bands are padded by `.wrap`. No change.
+
+### Distill
+
+- Findings: the page already makes one move per section. The tool picker was the only crowded spot. It had five small inline links, a 14 px line and a 16 px line, all under a 17 px question.
+- Changed: nothing removed. The picker became one ruled strip of five equal cells instead of a run-on row (see Polish).
+
+### Polish
+
+- Tool picker: the question is now set in PP Frama at 22 to 26 px. The five tools sit in one white ruled strip of equal cells, with 32 px logos (28 px on phones) above the names, and 88 px cells (76 px on phones). It reads as a picker, it holds weight beside the large H1, and it never leaves one tool alone on a second row. The hover is a Mist fill. The line under it is body size (17 px).
+- Hero pile at 1440: the sketch covered the end of the quote letter, including "Includes:" and "Excludes:". Changed: the quote moved right and the sketch moved left and down, so the half-written letter reads in full. The reminder sits a little lower so the sketch's "3 steps" shows.
+- Hero pile at 1024 and 768: positions are now tied to the paper widths, so the quote letter stays clear of the right edge and the sketch overlaps it less.
+- Hero pile on phones: the pile is now a loose cascade. Each paper overlaps only the foot of the one above it, so every header and the first lines of every paper show. The cost is a taller hero on phones, with a desk about 990 px high instead of 750 px.
+- Mapped row on phones: thumbnails are bigger (up to 140 × 152 px), so the row fills the same field and the papers read as the same papers. The row is centred in the field.
+- Hero motion was checked end to end at 1440 and 375, including a mid-move reversal. Both states are readable, nothing overlaps the switch or the captions, and no paper is clipped at any width.
+
+### Harden
+
+- No JavaScript: the pile shows with the mapped row under it, the switch is hidden, and all eight details and six pages show.
+- Reduced motion: the paper move is 0 s and the page swap has no animation.
+- 320 px: the tool names drop to 13 px so "ChatGPT" fits its cell. No sideways scroll.
+- 200% zoom (1280 × 800 window at 2×): the phone layout applies, there is no sideways scroll, and both hero states fit.
+- Keyboard: the switch works with Enter, Space, Left and Right. From the mapped row, Tab reaches "Enquiry comes in", and Enter opens and focuses that step.
+- `#header-2`: the four-line H1 sits well at 1440 and 375.
+- Phones: tapping a document in What you get now brings its page into view, because on phones the page sits under the list of six. This happens on click only, never on arrow keys, and is instant under reduced motion.
+
+### Contrast for pairs touched (computed)
+
+| Pair | Ratio |
+|---|---|
+| Ink on White (tool cells) | 17.61 |
+| Ink on Mist (tool cell hover) | 15.45 |
+| Ink on Chalk (picker question) | 16.84 |
+| Slate on Chalk ("Works with the tools you already pay for.") | 6.74 |
+| Ink on Mint ("finalising" mark) | 12.95 |
+| Rule #D0D9DD on White (cell borders; decorative, the names identify each cell) | 1.43 |
+
+The gold count did not change (at most 1 in any view, and 0 in the hero).
+
+### Nervous-owner read (12-person building company, wary of AI)
+
+1. "Mapped with us" does not say what will happen until it is pressed. The motion explains it, but the label alone is vague.
+2. The five tool names look like buttons and go nowhere (`#`). An owner who taps "ChatGPT" expects something specific to ChatGPT.
+3. The first thing that happens (a free 15-minute chat) is about five screens down on a phone, after the emails, the photo and the five stages. The page order is fixed by the brief, so this is not changed. The floating button covers it.
+4. "Untuned AI" and "Their setup" are insider words. A wary reader may not know what "tuned" means.
+5. "Bigger AI projects" and "Roadmap" read like the upsell is already planned.
+6. "What people say" shows three empty slots ("The client's own words go here"). Until it is filled, a wary reader sees an unfinished site.
+7. "How much does it cost?" gives no figure or range. A wary owner reads that as "expensive".
+
+### Copy issues for Brad (not changed)
+
+- Items 1, 4, 5 and 7 above.
+- COPY.md has "finalising": NZ spelling, and Dave's own sign-off as one note. Here it is split per the judging brief. COPY.md may want the same split.
+- Tool picker links: they need a destination or a defined behaviour (a page per tool, or a note that it works with that tool).
+- Grok logo: `shared/assets/logos/grok.svg` contains a `foreignObject` with `backdrop-filter: blur(16px)` (a Figma export). In Chromium it renders cleanly as a black rounded square. Firefox and Safari often do not render `foreignObject` inside an `<img>` SVG, and support for the backdrop blur there is uneven. Expect a visual difference at worst; the blur sits over the dark tile. Brad should get a flat SVG export. I did not replace it.
+
+### Labels added in step 5
+
+None.
+
+### What I could not check
+
+- Safari, Firefox and real touch devices, including how the Grok SVG renders there. Only Chromium was used.
+- A real screen reader.
+- Long translated text: the page is NZ English only.

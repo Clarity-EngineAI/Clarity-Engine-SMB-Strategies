@@ -130,20 +130,25 @@
   .tools-list img { width: 28px; height: 28px; }
   .day { padding-top: var(--s4); padding-bottom: var(--s5); }
   /* Each paper overlaps only the foot of the one above, so every header and first lines stay readable. */
-  .pile { height: 868px; }
-  .js .day-field { min-height: 868px; }
+  .pile { height: 878px; }
+  .js .day-field { min-height: 878px; }
   .f-email { --x: 0px; --y: 4px; --r: -1.5deg; --z: 1; width: min(306px, 100%); padding: var(--s3) var(--s4) var(--s4); }
-  .f-quote { --x: calc(100% - min(296px, 100%)); --y: 190px; --r: 1.5deg; --z: 2; width: min(296px, 100%); min-height: 0; padding: var(--s3) var(--s4) var(--s5); }
-  .f-note { --x: 6px; --y: 418px; --r: -2.5deg; --z: 3; width: 196px; }
-  .f-memo { --x: calc(100% - min(300px, 100%)); --y: 596px; --r: 1.5deg; --z: 4; width: min(300px, 100%); padding: var(--s3); }
-  .f-remind { --x: 0px; --y: 748px; --r: 2deg; --z: 5; width: min(276px, 100%); }
+  .f-quote { --x: calc(100% - min(296px, 100%)); --y: 200px; --r: 1.5deg; --z: 2; width: min(296px, 100%); min-height: 0; padding: var(--s3) var(--s4) var(--s5); }
+  .f-note { --x: 6px; --y: 428px; --r: -2.5deg; --z: 3; width: 196px; }
+  .f-memo { --x: calc(100% - min(300px, 100%)); --y: 606px; --r: 1.5deg; --z: 4; width: min(300px, 100%); padding: var(--s3); }
+  .f-remind { --x: 0px; --y: 758px; --r: 2deg; --z: 5; width: min(276px, 100%); }
   .mapped { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
   .mapped li { flex-direction: row; align-items: stretch; gap: var(--s4); }
   .js .mapped .thumb { width: clamp(96px, calc(100% - 200px), 140px); height: 152px; flex: none; }
   .cap { flex: 1; border-top: 0; border-left: 2px solid var(--ink); padding: 0 0 0 var(--s3); justify-content: center; gap: 4px; }
   .cap-name { align-items: center; }
 }
-@media (max-width: 359px) { .tools-list a { font-size: 13px; padding-inline: 0; } }
+@media (max-width: 359px) {
+  .tools-list a { font-size: 13px; padding-inline: 0; }
+  .pile { height: 902px; }
+  .js .day-field { min-height: 902px; }
+  .f-remind { --y: 782px; }
+}
 
 /* ============ Screen 2: the question ============ */
 .question { padding-block: var(--s10); }

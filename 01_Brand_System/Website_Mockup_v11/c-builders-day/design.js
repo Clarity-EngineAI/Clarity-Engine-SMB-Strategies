@@ -107,6 +107,7 @@
 
   /* ---------- What you get: vertical tabs ---------- */
   const tabs = Array.from(document.querySelectorAll('.doc-list [role="tab"]'));
+  const stacked = window.matchMedia('(max-width: 1023px)');
   function select(tab, focus) {
     tabs.forEach((t) => {
       const on = t === tab;
@@ -119,7 +120,11 @@
     if (focus) tab.focus();
   }
   tabs.forEach((t, i) => {
-    t.addEventListener('click', () => select(t));
+    t.addEventListener('click', () => {
+      select(t);
+      // Stacked layout: the page sits under the list, so bring it into view.
+      if (stacked.matches) document.getElementById(t.getAttribute('aria-controls')).scrollIntoView({ behavior: reduce.matches ? 'auto' : 'smooth', block: 'nearest' });
+    });
     t.addEventListener('keydown', (e) => {
       let n = null;
       if (e.key === 'ArrowDown' || e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];

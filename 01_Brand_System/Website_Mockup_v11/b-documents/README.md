@@ -157,7 +157,7 @@ On phones, the fan pages are pictures of documents. Nothing a reader needs is on
 
 - The first screen says what Clarity Engine does, but the first step (a free 15-minute chat) is not named until "What happens first", about five screens down on a phone. The floating button says "Book a free chat" but does not say what happens in it.
 - Six documents fanned in the hero could read as "a lot of paperwork" before the owner knows what the work involves.
-- "Tap a step to see what we record": "record" can sound like recording calls or staff.
+- "Tap a step to see what we write down": "record" can sound like recording calls or staff.
 - The page mixes "we" (How we work, Fitted) and "I" (What happens first, Brad). It is clear by the Brad section that it is one person, but not before.
 - Price: "fixed quote after the free chat" is only in the FAQ. An owner looking for cost will not find it before then.
 - The three "What people say" slots read as unfinished until real quotes go in.
@@ -165,7 +165,7 @@ On phones, the fan pages are pictures of documents. Nothing a reader needs is on
 ### Copy issues for Brad (not changed)
 
 - Consider naming the free chat as the first step near the top (deck line, not mine to write).
-- "Tap a step to see what we record": maybe "what we write down".
+- "Tap a step to see what we write down": maybe "what we write down".
 - The "How we work" text link at the end of the How we work section repeats the section's own name; it may read as a link to the same place.
 - Skills check preview row "Week six: Not found out yet" reads oddly. It is document text written in step 3, not from the deck. Suggest "Week six: to come", or a deck line.
 - "I" and "we" voice: decide one for the stage lines and timeline.

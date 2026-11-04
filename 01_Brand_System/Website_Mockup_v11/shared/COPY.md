@@ -68,7 +68,8 @@ Marks on the untuned email (each a tag on the text it points at):
 > Dave
 
 Marks on the tuned email:
-- "finalising": NZ spelling, and Dave's own sign-off
+- "finalising": NZ spelling
+- "Cheers, Dave": Dave's own sign-off
 - "by Thursday": the date from the job note
 - "I'll ring you first": how Dave works with customers
 - Nothing promised that Dave hasn't agreed to
@@ -112,7 +113,7 @@ Timeline (four moments, never numbered):
 ## For a building company
 
 - H2 [T16; working term "For a building company, it looks like this"]: **A building company, from enquiry to paid invoice**
-- Lead: We map your work with you, step by step, and rate where AI helps and where it stays out. Tap a step to see what we record.
+- Lead: We map your work with you, step by step, and rate where AI helps and where it stays out. Tap a step to see what we write down.
 - Rating key [Decided, T07]: **Good fit** (AI drafts, a person checks quickly) · **Fit with checks** (a named person checks facts, money and promises) · **Keep it human** (judgement, money and promises stay with people) · **Use your software** (software you already pay for does this)
 
 | Step | Who | Rating | Opens to |
