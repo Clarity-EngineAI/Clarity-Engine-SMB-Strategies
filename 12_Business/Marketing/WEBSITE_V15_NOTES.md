@@ -149,6 +149,34 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 
 ## 5. Contact (`contact.html`)
 
+## 5. Contact (`contact.html`)
+
+**Booking wording**
+- Brad: "keep it."
+- Agreed: no change.
+
+**"Where we work" design (About), raised here**
+- Brad: "the previous question about video calls and New Zealand travels etc - the design of that section is too messy - there are too many fonts and colours fighting for heirarchy - it needs attention and to be more uniformed and professionally designed."
+- Agreed: redesign the section with fewer fonts and colours. Options shown for approval.
+- Round 1 shown: ruled list; calmer dark panel. Brad: "I think neither have quite nailed it yet. There is also a conflict in the heading being 'We' and the text below is 'I'. Remove the I and reword it."
+- Agreed: no "I" in this section. Copy: "Training works best in the room, so we come to you. Travel costs are in the quote, agreed up front." Round 2 options shown.
+
+**Reply time**
+- Brad: "No promise (Recommended)"
+- Agreed: form card says "I'll reply by email." No time stated.
+
+**Form service**
+- Brad: "the site is going on Cloudflare - not sure if they provide forms. there must be opensource alternatives on github I can access? need to investigate this."
+- Agreed: researching Cloudflare-native options and open-source repos this session. Decision goes on the launch list, not this mockup.
+- Research (4 Nov 2026, Cloudflare docs):
+  - Cloudflare has no built-in form inbox like Netlify Forms. The Pages "Static Forms" plugin only hands submissions to your own code. https://developers.cloudflare.com/pages/functions/plugins/static-forms/
+  - A Worker can email Brad's own verified address with the `send_email` binding (Email Routing). Free on every plan for verified addresses. Not available to Pages Functions, so the site would be served as Worker static assets. Email Sending is labelled beta. https://developers.cloudflare.com/email-service/platform/pricing/
+  - Spam: Turnstile is free; the Worker checks the token server side. https://developers.cloudflare.com/turnstile/plans/
+  - Starting points: Cloudflare's official `email-sending-template` (a Worker with fixed from and to addresses, adapt for the form) https://github.com/cloudflare/templates/tree/main/email-sending-template. No well-maintained community contact-form repo found (all 0 to 2 stars).
+  - MailChannels' free Workers sending ended in 2024. Not an option.
+  - Formspree: no code, free plan 50 submissions a month, paid from US$10 a month billed yearly. https://formspree.io/plans
+- Recommendation: a small Cloudflare Worker (static pages + Turnstile + `send_email` to Brad's address). Free, all in one account, no third party holding enquiries. Trade-off: it's code to build and keep working, and the email feature is beta. Formspree is the fallback if no one will maintain code. Brad to decide before launch.
+
 ## Open item A: Brad's story for About
 
 ## Open item B: the four principles
