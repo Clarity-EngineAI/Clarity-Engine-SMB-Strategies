@@ -67,3 +67,7 @@ Cut v12 copy to fit. Cut sentences; never shrink the font to fit more.
 ## Decisions waiting on Brad (ask at the end, do not decide)
 - Swap their fonts for PP Neue Montreal, and their blue, acid and black for Tidal ink and kōwhai? (Both are single token changes once the replica matches.)
 - Product name "Business Clarity Assessment" confirmed?
+
+## Status (4 Nov 2026, session on branch claude/nice-johnson-m107d1)
+- Done: steps 1 to 6. Build in `01_Brand_System/Website_Mockup_v13/`; preview https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5; checkpoint `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_V13_BN_REPLICA_BUILT.md` (what matched, what differs and why).
+- Waiting on Brad: fonts and colour swap, product name, phone hero order, FAQ accordion or not, plus the v12 launch-checklist items.
