@@ -1,0 +1,50 @@
+test_a_chosen_style_saves_and_reopens (test_reply_style.ReplyStyle.test_a_chosen_style_saves_and_reopens) ... ERROR
+test_an_unlisted_style_is_refused (test_reply_style.ReplyStyle.test_an_unlisted_style_is_refused) ... ok
+test_instruction_setup_shows_the_saved_style (test_reply_style.ReplyStyle.test_instruction_setup_shows_the_saved_style) ... FAIL
+test_style_names_match_the_client_reference (test_reply_style.ReplyStyle.test_style_names_match_the_client_reference) ... ok
+test_style_question_offers_the_four_approved_styles_and_unknown (test_reply_style.ReplyStyle.test_style_question_offers_the_four_approved_styles_and_unknown) ... FAIL
+test_tried_question_follows_a_chosen_style (test_reply_style.ReplyStyle.test_tried_question_follows_a_chosen_style) ... FAIL
+
+======================================================================
+ERROR: test_a_chosen_style_saves_and_reopens (test_reply_style.ReplyStyle.test_a_chosen_style_saves_and_reopens)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_reply_style.py", line 44, in test_a_chosen_style_saves_and_reopens
+    saved = model.validate(record({
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py", line 200, in validate
+    try:return _validate(input,allowed_fields,assigned)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/model.py", line 212, in _validate
+    if k not in allowed or k not in descs or not isinstance(a,dict) or set(a)-{'state','value'}: raise ValueError('This question is outside the assigned form.')
+                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: This question is outside the assigned form.
+
+======================================================================
+FAIL: test_instruction_setup_shows_the_saved_style (test_reply_style.ReplyStyle.test_instruction_setup_shows_the_saved_style)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_reply_style.py", line 58, in test_instruction_setup_shows_the_saved_style
+    self.assertRegex(body[:body.index('const targetBox')], re.compile(r"answer\('reply\.style'\)"))
+AssertionError: Regex didn't match: "answer\\('reply\\.style'\\)" not found in "function renderInstructions(main){\n    main.append(E('p','Prepare instructions here for one account and project. Use the business, people and tools already recorded. Keep private examples out.','lead'));\n    if(!record.instruction_setup){\n      main.append(action('Start instruction setup',()=>{record.instruction_setup={version:1,target:{tool_id:'',account_id:'',account_label:'',user:'',project:''},bindings:{},preparation:{},review:{}};markDirty();render();},false));return;\n    }\n    const setup=record.instruction_setup,target=setup.target;\n    const savedSources=instructionSourceView?.revision===record.revision?instructionSourceView:null;\n    "
+
+======================================================================
+FAIL: test_style_question_offers_the_four_approved_styles_and_unknown (test_reply_style.ReplyStyle.test_style_question_offers_the_four_approved_styles_and_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_reply_style.py", line 26, in test_style_question_offers_the_four_approved_styles_and_unknown
+    self.assertIsNotNone(d)
+AssertionError: unexpectedly None
+
+======================================================================
+FAIL: test_tried_question_follows_a_chosen_style (test_reply_style.ReplyStyle.test_tried_question_follows_a_chosen_style)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/admin/Developer/____Clarity Engine Business Setup/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/test_reply_style.py", line 40, in test_tried_question_follows_a_chosen_style
+    self.assertIsNotNone(d)
+AssertionError: unexpectedly None
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+FAILED (failures=3, errors=1)

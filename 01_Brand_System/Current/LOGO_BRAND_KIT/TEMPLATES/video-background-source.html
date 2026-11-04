@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><title>Video call background, 1920 x 1080</title>
+<!-- F6 (findings 5.7, 5.11). Source for clarity-engine-video-background.png. Same layout as KIT/examples/video-background.html:
+Tidal ink ground, white mark at 8% kept left of x 640 (the middle third stays clear for the person), white lockup 56 px tall, top right.
+Export: Chrome headless, window 1920 x 1080, see TEMPLATES/FIELD_GUIDE.md. -->
+<style>
+html,body{margin:0;width:1920px;height:1080px;background:#051C1F;overflow:hidden}
+.m{position:absolute;left:0;top:50%;height:1188px;aspect-ratio:305/314;opacity:.08;transform:translate(-46%,-50%)}
+.l{position:absolute;right:96px;top:80px;height:56px}
+</style>
+<img class="m" src="../MASTER_FILES/svg/ce-mark-white.svg" alt="">
+<img class="l" src="../MASTER_FILES/svg/ce-lockup-white.svg" alt="Clarity Engine">

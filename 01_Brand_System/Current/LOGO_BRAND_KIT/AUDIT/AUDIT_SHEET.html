@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logo Audit Sheet</title>
+<!-- CE-S307 Stage 1 (Review). Part 1: sharpness of every logo file at 16 to 128 px, 1x/2x/3x screens.
+     Part 2: one before and after picture per cause. Pictures are crops of ../TESTS/results/render_*x.png
+     enlarged so each screen pixel shows as a square. Numbers come from ../TESTS/results/sharpness.js. -->
+<style>
+@font-face{font-family:'PP Neue Montreal';src:url('../../fonts/web/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal';src:url('../../fonts/web/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'PP Frama';src:url('../../fonts/web/PPFrama-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'T Instrument';src:url('../../../Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf') format('truetype');font-weight:400 700}
+@font-face{font-family:'T DM Sans';src:url('../../../Website_v8_1_TypeUI_Working_Copy/assets/dm-sans.ttf') format('truetype');font-weight:100 1000}
+:root{--ink:#051c1f;--text2:#4a5a5c;--rule:#d9dcd8;--page:#f7f7f4;--ok:#1d6b3a;--warn:#8a5a00;--bad:#9b2226}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16px/1.5 'PP Neue Montreal',Arial,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 24px}
+h1,h2{font-family:'PP Frama',Arial,sans-serif;font-weight:400;line-height:1.1;margin:0 0 10px}
+h1{font-size:2.2rem}h2{font-size:1.6rem;margin-top:8px}
+h3{font-size:1rem;font-weight:500;margin:18px 0 6px}
+p{margin:0 0 10px;max-width:70ch}.small{font-size:.85rem;color:var(--text2)}
+section{background:#fff;border:1px solid var(--rule);padding:22px;margin:0 0 20px}
+table{border-collapse:collapse;font-size:.8rem;margin:6px 0 14px}
+th,td{border:1px solid var(--rule);padding:4px 7px;text-align:center;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td.ok{background:#e6f2ea}td.warn{background:#fbf0d9}td.bad{background:#f7dfe0}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:10px}
+.ba>div{border:1px solid var(--rule);padding:12px}
+.ba .t{font-weight:500;margin-bottom:6px}.ba .t.b{color:var(--bad)}.ba .t.a{color:var(--ok)}
+canvas{display:block;image-rendering:pixelated;margin:4px 0}
+.crops{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.crops figure{margin:0;font-size:.75rem;color:var(--text2)}
+.dark{background:#051c1f}
+.nm{display:flex;flex-direction:column;gap:10px}
+.nm div{display:flex;align-items:baseline;gap:16px}.nm span.l{font-size:.75rem;color:var(--text2);width:300px;flex-shrink:0}
+.hd{display:flex;align-items:center;gap:12px;font-size:17px}
+.hd img{width:34px}
+@media (max-width:760px){.ba{grid-template-columns:1fr}.nm div{flex-direction:column}}
+body.one section{display:none}body.one section.show{display:block}body.one .intro{display:none}
+</style></head><body>
+<div class="wrap">
+<div class="intro">
+<h1>Clarity Engine logo audit</h1>
+<p class="small">Stage 1 of CE-S307. Review copy, 28 October 2026. Nothing here is approved. Tests ran in Google Chrome (headless) on Brad's Mac, not on a real phone or in print.</p>
+</div>
+
+<section id="s1"><h2>1. How sharp is each logo file?</h2>
+<p>Each file was drawn the way a web page draws it, at seven sizes, on ordinary screens (1x), most laptops and phones (2x) and newer phones (3x). Each result was compared with a perfect drawing of the same shape.</p>
+<p class="small"><b>Error</b>: how far the screen result is from perfect, in percent. Under 1.2 is as good as the screen allows. <b>Edge</b>: 1.00 is a perfect edge. Above 1.15 the edge is blurred, below 0.88 it is jagged.</p>
+<div id="tables"></div>
+<h3>What a perfect drawing can show: do the rays stay apart?</h3>
+<p class="small">Even a perfect drawing cannot keep the many thin rays apart when there are too few screen pixels. This is a limit of the mark's detail, not of any file.</p>
+<div id="rays"></div>
+<h3>Every result at 2x, enlarged so each screen pixel is a square</h3>
+<div id="grid"></div>
+</section>
+
+<section id="c1"><h2>Cause 1. The website, form and client pages shrink a huge picture file</h2>
+<p>The black PNG is 1987 x 2048 pixels. Pages show it at 22 to 39 pixels wide, so the browser shrinks it 25 to 90 times on the fly. Depending on the size, the result comes out blurred or jagged. Fix: use the SVG, or a PNG made at the exact size needed (1x, 2x and 3x copies).</p>
+<div class="ba"><div><div class="t b">Before: big PNG shrunk by the browser</div><div class="crops" id="c1b"></div></div>
+<div><div class="t a">After: PNG made at the exact size (test copy)</div><div class="crops" id="c1a"></div></div></div></section>
+
+<section id="c2"><h2>Cause 2. The mark is shown smaller than its detail allows</h2>
+<p>Below about 64 screen pixels the rays start to merge into a grey ring, whatever the file. On an ordinary screen that is 64 px wide; on a laptop or phone it is 32 px wide. The colour pages show it at 28 px. Fix: a minimum size rule, and a decision on whether a small-size version is ever wanted (that would change the mark, so it is Brad's call).</p>
+<div class="ba"><div><div class="t b">Before: perfect SVG at 24 px on an ordinary screen</div><div class="crops" id="c2b"></div></div>
+<div><div class="t a">After: perfect SVG at 32 px on a 2x screen (64 screen pixels)</div><div class="crops" id="c2a"></div></div></div></section>
+
+<section id="c3"><h2>Cause 3. The name is drawn with a fake bold</h2>
+<p>In the document sample on the colour pages the name is wrapped in bold tags (<code>&lt;b&gt;Clarity Engine&lt;/b&gt;</code>, built by <code>COLOUR_IDENTITY/TESTS/build_kits.py</code> line 208). Bold asks for weight 700. Only Regular (400) and Medium (500) of PP Neue Montreal are loaded, so the browser smears the Medium letters sideways to fake a bold. Fix: never use bold tags for the name; set the weight to a weight that is actually loaded.</p>
+<div class="ba"><div><div class="t b">Before: bold tag, fake bold</div><div class="hd"><img src="../../assets/ce-logomark-black.svg" alt=""><div><b>Clarity Engine</b><br><small>Setup plan for your business</small></div></div>
+<p style="font:700 54px/1.1 'PP Neue Montreal';margin-top:14px">Clarity Engine</p></div>
+<div><div class="t a">After: real Medium 500, name level with the mark (test only)</div><div class="hd"><img src="../../assets/ce-logomark-black.svg" alt=""><span style="font-weight:500">Clarity Engine</span></div><p class="small" style="margin:4px 0 0 46px">Setup plan for your business</p>
+<p style="font:500 54px/1.1 'PP Neue Montreal';margin-top:14px">Clarity Engine</p></div></div></section>
+
+<section id="c4"><h2>Cause 4. The mark can land between two screen pixels</h2>
+<p>The mark's height is not a whole number (32 px wide makes it 32.98 px tall), and centring it next to text can put it half a pixel off. Chrome then redraws a picture file across two pixels, which softens it. Fix: give every logo a whole-pixel width and height in the code.</p>
+<div class="ba"><div><div class="t b">Before: black PNG half a pixel off, 32 px, ordinary screen</div><div class="crops" id="c4b"></div></div>
+<div><div class="t a">After: same file on a whole pixel</div><div class="crops" id="c4a"></div></div></div></section>
+
+<section id="c5"><h2>Cause 5. The white logo is a different, softer drawing</h2>
+<p>The white PNG (913 x 941) does not match the black mark: 3.6% of the shape differs, against 0.3% between the black SVG and black PNG. It also measures softer (edge up to 1.31). The website does not use it: its footer turns the black PNG white with a CSS filter. Fix: make the white file from the same vector as the black one.</p>
+<div class="ba"><div><div class="t b">Before: where the white PNG and black SVG disagree (shown in black)</div><canvas id="c5x" width="480" height="495"></canvas></div>
+<div><div class="t a">After: white made from the same vector, 48 px at 2x (test only)</div><div class="crops" id="c5a"></div></div></div></section>
+
+<section id="c6"><h2>Cause 6. The SVG is an automatic trace, not a clean drawing</h2>
+<p>The SVG has 29 shapes drawn with 1212 curve pieces. A clean drawing of straight rays and true circles needs far fewer. Edges are mostly straight, but corners are uneven and some edges have small bumps. The black PNG has the same shape (they match within 0.3%), so this is in the artwork itself. It is not a cause of blur on screen; it matters for print and large sizes. Fix: use the original vector. Brad has supplied it (his own mark, turned 90 degrees); copies are in LOGO_BRAND_KIT/SOURCE_VECTOR/, awaiting his approval as master.</p>
+<div class="ba"><div><div class="t b">Before: two rays at 2000 px: uneven corners</div><canvas id="c6b" width="480" height="300"></canvas></div>
+<div><div class="t a">After: original vector found</div><p class="small">Rotated copies of Brad's original file are in SOURCE_VECTOR/. They become the master mark only when Brad approves them in Stage 3.</p></div></div></section>
+
+<section id="c7"><h2>Cause 7. The browser tab icon is a picture hidden inside an SVG</h2>
+<p><code>favicon.svg</code> looks like a vector file but holds the full 1987 x 2048 PNG inside it. It weighs 799 KB (a clean vector icon is usually a few KB) and its square uses the old paper colour #fafbf8. Fix: a real favicon set made from the vector, including a 16 px and 32 px PNG.</p>
+<div class="ba"><div><div class="t b">Before: favicon at 16 and 32 px, 2x screen</div><div class="crops" id="c7b"></div></div>
+<div><div class="t a">After: mark made at the exact size (test copy, no square)</div><div class="crops" id="c7a"></div></div></div></section>
+
+<section id="c8"><h2>Cause 8. The name is typed in a different font in every place</h2>
+<p>No wordmark exists, so each page types the name in its own font and weight. These are the real settings read from each page's code.</p>
+<div class="nm" style="margin-top:10px">
+<div><span class="l">Homepage header: Instrument Sans 500</span><span style="font:500 26px 'T Instrument';letter-spacing:-.06em">Clarity Engine</span></div>
+<div><span class="l">Other website pages: DM Sans 500</span><span style="font:500 25px 'T DM Sans';letter-spacing:-1px">Clarity Engine</span></div>
+<div><span class="l">Discovery form: Helvetica Neue 650 (shows as Bold)</span><span style="font:650 21px 'Helvetica Neue',Arial;letter-spacing:-.8px">Clarity Engine</span></div>
+<div><span class="l">Client START_HERE pages: system font 600</span><span style="font:600 20px -apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial;letter-spacing:-.5px">Clarity Engine</span></div>
+<div><span class="l">Brand review sheet: PP Frama asked for 500 (only 400 loaded)</span><span style="font:500 21px 'PP Frama';letter-spacing:-.02em">Clarity Engine</span></div>
+<div><span class="l">Colour pages, website sample: PP Neue Montreal 500</span><span style="font:500 17px 'PP Neue Montreal'">Clarity Engine</span></div>
+<div><span class="l">Colour pages, document sample: PP Neue Montreal fake bold</span><span style="font:700 17px 'PP Neue Montreal'">Clarity Engine</span></div>
+</div>
+<p class="small" style="margin-top:12px">After: one wordmark drawn once and used everywhere as a file. That is Stage 2.</p></section>
+</div>
+<script src="../TESTS/results/sharpness.js"></script>
+<script>
+const R=window.RESULTS, SIZES=[16,24,32,48,64,96,128];
+const ROWI={svg_supplied:0,svg_viewbox:1,png_black:2,png_black_halfpx:3,png_white:4,png_invert:5,png_rightsized:6,favicon_svg:7};
+const NAME={svg_supplied:'Black SVG as supplied',svg_viewbox:'Black SVG, viewBox added',png_black:'Black PNG 1987 px (website, form)',png_black_halfpx:'Black PNG, half a pixel off',png_white:'White PNG 913 px',png_invert:'Black PNG turned white by CSS (footer)',png_rightsized:'After: PNG at exact size'};
+const cls=c=>(c.errorPct>2.5||c.softness>1.2||c.softness<.85)?'bad':(c.errorPct>1.2||c.softness>1.1||c.softness<.9)?'warn':'ok';
+let h='';for(const d of [1,2,3]){h+=`<h3>${d}x screen${d===1?' (ordinary monitor)':d===2?' (most laptops and phones)':' (newer phones)'}</h3><table><tr><th>File</th>${SIZES.map(s=>`<th>${s} px</th>`).join('')}</tr>`;
+ for(const k in NAME){h+=`<tr><td>${NAME[k]}</td>`+SIZES.map(s=>{const c=R.cells.find(x=>x.row===k&&x.dpr===d&&x.size===s);return `<td class="${cls(c)}">${c.errorPct.toFixed(1)}% · ${c.softness.toFixed(2)}</td>`;}).join('')+'</tr>';}h+='</table>';}
+document.getElementById('tables').innerHTML=h;
+let r='<table><tr><th>Screen</th>'+SIZES.map(s=>`<th>${s} px</th>`).join('')+'</tr>';
+for(const d of [1,2,3]){r+=`<tr><td>${d}x</td>`+SIZES.map(s=>{const v=R.cells.find(x=>x.row==='png_rightsized'&&x.dpr===d&&x.size===s).raysPerfect;return `<td class="${v<.5?'bad':v<.75?'warn':'ok'}">${v<.5?'merged':v<.75?'weak':'clear'} ${v.toFixed(2)}</td>`;}).join('')+'</tr>';}
+document.getElementById('rays').innerHTML=r+'</table>';
+const shots={};const need=[1,2,3].map(d=>new Promise(ok=>{const i=new Image();i.onload=()=>{shots[d]=i;ok();};i.src=`../TESTS/results/render_${d}x.png`;}));
+function crop(el,row,size,d,label,scale,dark){const ri=ROWI[row],ci=SIZES.indexOf(size),W=size*d,H=Math.ceil(size*(row==='favicon_svg'?1:1.031)*d)+(row==='png_black_halfpx'?1:0);
+ const z=scale||Math.max(2,Math.floor(192/W));const c=document.createElement('canvas');c.width=W*z;c.height=H*z;const x=c.getContext('2d');x.imageSmoothingEnabled=false;
+ x.drawImage(shots[d],(20+ci*150)*d,(40+ri*170+30)*d,W,H,0,0,W*z,H*z);const f=document.createElement('figure');f.appendChild(c);
+ const cap=document.createElement('figcaption');cap.textContent=label||`${size} px at ${d}x`;f.appendChild(cap);document.getElementById(el).appendChild(f);}
+function stat(row,size,d){const c=R.cells.find(x=>x.row===row&&x.dpr===d&&x.size===size);return `error ${c.errorPct.toFixed(1)}%, edge ${c.softness.toFixed(2)}`;}
+Promise.all(need).then(()=>{
+ const g=document.getElementById('grid');for(const k of Object.keys(NAME)){const id='g_'+k;g.insertAdjacentHTML('beforeend',`<h3>${NAME[k]}</h3><div class="crops${k==='png_white'||k==='png_invert'?' dark':''}" id="${id}"></div>`);for(const s of [16,24,32,48,64])crop(id,k,s,2,`${s} px`,s<=24?4:2);}
+ crop('c1b','png_black',32,2,'32 px, 2x: '+stat('png_black',32,2),4);crop('c1b','png_black',24,2,'24 px, 2x: '+stat('png_black',24,2),4);
+ crop('c1a','png_rightsized',32,2,'32 px, 2x: '+stat('png_rightsized',32,2),4);crop('c1a','png_rightsized',24,2,'24 px, 2x: '+stat('png_rightsized',24,2),4);
+ crop('c2b','svg_supplied',24,1,'24 px, 1x: rays merge',8);crop('c2a','svg_supplied',32,2,'32 px, 2x: rays clear',4);
+ crop('c4b','png_black_halfpx',32,1,'32 px, 1x, half pixel off: '+stat('png_black_halfpx',32,1),8);crop('c4a','png_black',32,1,'32 px, 1x, whole pixel: '+stat('png_black',32,1),8);
+ crop('c7b','favicon_svg',16,2,'16 px, 2x',8);crop('c7b','favicon_svg',32,2,'32 px, 2x',4);crop('c7a','png_rightsized',16,2,'16 px, 2x',8);crop('c7a','png_rightsized',32,2,'32 px, 2x',4);
+});
+// Cause 5: XOR of the black SVG and the white PNG (drawn black) shows where the two drawings disagree.
+const sv=new Image(),wp=new Image();let n=0;const both=()=>{if(++n<2)return;const c=document.getElementById('c5x').getContext('2d');
+ const t=document.createElement('canvas');t.width=480;t.height=495;const tx=t.getContext('2d');tx.drawImage(wp,0,0,480,495);tx.globalCompositeOperation='source-in';tx.fillStyle='#000';tx.fillRect(0,0,480,495);
+ c.drawImage(sv,0,0,480,495);c.globalCompositeOperation='xor';c.drawImage(t,0,0);
+ const a=document.createElement('canvas');a.width=96;a.height=99;const ax=a.getContext('2d');ax.drawImage(sv,0,0,96,99);ax.globalCompositeOperation='source-in';ax.fillStyle='#fff';ax.fillRect(0,0,96,99);
+ const box=document.createElement('div');box.className='dark';box.style.cssText='padding:12px;display:inline-block';a.style.width='48px';a.style.imageRendering='auto';box.appendChild(a);document.getElementById('c5a').appendChild(box);
+ const b6=document.getElementById('c6b').getContext('2d');b6.fillStyle='#fff';b6.fillRect(0,0,480,300);b6.drawImage(sv,-0.04*2000,-0.45*2061,2000,2061);};
+sv.onload=both;wp.onload=both;sv.src='../../assets/ce-logomark-black.svg';wp.src='../../assets/ce-logomark-white.png';
+if(location.search.includes('only=')){const id=new URLSearchParams(location.search).get('only');document.body.classList.add('one');document.getElementById(id).classList.add('show');}
+</script></body></html>

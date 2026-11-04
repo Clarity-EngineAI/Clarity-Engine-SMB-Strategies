@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarity Engine brand kit</title>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Stage 4. Status: Review. Sources and status: README.md in this folder. -->
+<link rel="icon" href="../MASTER_FILES/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kit.css">
+<style>
+.cover{padding-top:var(--s9);padding-bottom:var(--s8)}
+.cover .lockup{margin:0 0 var(--s8)}
+.cover .lk-sm,.band .mk-sm{display:none}
+@media(max-width:767px){.band .mk-lg{display:none}.band .mk-sm{display:block}}
+@media(max-width:767px){.cover .lk-lg{display:none}.cover .lk-sm{display:block}.cover{padding-top:var(--s7);padding-bottom:var(--s7)}}
+.cover h1{margin-bottom:var(--s4)}
+.band{background:var(--kowhai);color:var(--ink)}
+.band .wrap{display:flex;align-items:center;gap:var(--s7);padding-top:var(--s8);padding-bottom:var(--s8);flex-wrap:wrap}
+.band p.display{font-size:clamp(28px,4.4vw,44px);line-height:1.12;max-width:20ch;margin:0}
+.contents{list-style:none;margin:0;padding:0;counter-reset:ch}
+.contents li{border-top:1px solid var(--rule)}
+.contents li:last-child{border-bottom:1px solid var(--rule)}
+.contents a{display:grid;grid-template-columns:56px 1fr;gap:var(--s2) var(--s4);padding:var(--s5) 0;text-decoration:none;color:var(--ink)}
+.contents a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.contents .num{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-size:21px;color:var(--slate)}
+.contents p{margin:0;color:var(--slate);font-size:16px;grid-column:2}
+@media(min-width:768px){.contents a{grid-template-columns:72px 280px 1fr;align-items:baseline}.contents p{grid-column:auto}}
+</style>
+</head>
+<body>
+<main>
+<header class="wrap cover">
+  <!-- Lockup 96 px tall (396 x 96), clear space 48 px. Below 768 px wide: 48 px (198 x 48), clear space 24 px. -->
+  <div class="lockup">
+    <img class="lk-lg" src="../MASTER_FILES/svg/ce-lockup-black.svg" width="396" height="96" alt="Clarity Engine">
+    <img class="lk-sm" src="../MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine">
+  </div>
+  <p class="label">Brand kit · October&nbsp;2026</p>
+  <h1>How Clarity Engine looks and&nbsp;sounds</h1>
+  <p class="lede"><span class="sent">Everything needed to make a page, a document, a form or an email look like it came from&nbsp;us.</span> <span class="sent">Start with the idea, then use the&nbsp;parts.</span></p>
+</header>
+
+<div class="band">
+  <div class="wrap">
+    <img class="mk-lg" src="../MASTER_FILES/svg/ce-mark-black.svg" width="93" height="96" alt="">
+    <img class="mk-sm" src="../MASTER_FILES/svg/ce-mark-black.svg" width="47" height="48" alt="">
+    <p class="display">Clear light on everyday&nbsp;work.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <p class="label">Contents</p>
+    <nav aria-label="Brand kit chapters"><ol class="contents">
+      <li><a href="01-idea.html"><span class="num">01</span><h3>Idea and&nbsp;voice</h3><p>What we stand for and how we&nbsp;write.</p></a></li>
+      <li><a href="../LOGO_CHAPTER.html"><span class="num">02</span><h3>Logo</h3><p>The parts, clear space, sizes, colours, and what never to&nbsp;do.</p></a></li>
+      <li><a href="03-colour.html"><span class="num">03</span><h3>Colour</h3><p><span class="sent">Kōwhai gold on a cool, clean&nbsp;page.</span> <span class="sent">Twelve colours, each with one&nbsp;job.</span></p></a></li>
+      <li><a href="04-type.html"><span class="num">04</span><h3>Type</h3><p>Two typefaces, four styles, and the sizes for each&nbsp;place.</p></a></li>
+      <li><a href="05-layout.html"><span class="num">05</span><h3>Layout and&nbsp;spacing</h3><p>The spacing steps, page widths and the A4&nbsp;page.</p></a></li>
+      <li><a href="06-buttons.html"><span class="num">06</span><h3>Buttons and&nbsp;states</h3><p>Buttons, text boxes and notices, in every&nbsp;state.</p></a></li>
+      <li><a href="07-applications.html"><span class="num">07</span><h3>In&nbsp;use</h3><p>Website, document, form, email and social, put&nbsp;together.</p></a></li>
+      <li><a href="08-examples.html"><span class="num">08</span><h3>Examples</h3><p>Real, finished examples of every common item, ready to&nbsp;copy.</p></a></li>
+      <li><a href="09-icons.html"><span class="num">09</span><h3>Icons</h3><p>24 line icons, what each one means and where it&nbsp;goes.</p></a></li>
+      <li><a href="10-movement.html"><span class="num">10</span><h3>Movement</h3><p>Steps, figures, quotes, bands and gentle motion that each do a&nbsp;job.</p></a></li>
+    </ol></nav>
+  </div>
+</section>
+</main>
+<footer class="kitfoot">
+  <div class="wrap">
+    <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+    <p>Brand kit, 28&nbsp;October&nbsp;2026</p>
+  </div>
+</footer>
+</body>
+</html>

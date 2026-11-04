@@ -36,6 +36,17 @@ tmp/
 /Clarity_Engine_Knowledge_Transfer_Report_*.md
 
 # Local AI tool state
-.claude/
+.claude/*
+# Shared skills every session loads (impeccable, stop-slop)
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/impeccable/
+!.claude/skills/stop-slop/
 .codex/
 .cursor/
+
+# Licensed font files: the licences do not allow passing them on, so they stay on this Mac only
+/01_Brand_System/Current/fonts/
+/01_Brand_System/Current/fonts-local
+__pycache__/
+*.pyc

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Background options sheet</title>
+<style>
+@font-face{font-family:'PP Frama';src:url('../../fonts-local/Frama/web/PPFrama-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('../../fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('../../fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+:root{--head:'PP Frama',Arial,sans-serif;--body:'PP Neue Montreal',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1c1b1f;font:400 16px/1.5 var(--body);padding:16px}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.15;margin:0 0 10px}
+h1{font-size:30px}h2{font-size:22px;margin-top:40px}
+.top{max-width:1500px;margin:0 auto}
+.small{font-size:14px;color:#55525b}
+.note{background:#fff;border:1px solid #d4d0c8;border-radius:6px;padding:14px;margin-top:12px;font-size:15px}
+.bar{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #d4d0c8;z-index:5}
+.bar .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.bar button{font:500 14px var(--body);padding:7px 13px;border-radius:99px;border:1px solid #55525b;background:#fff;color:#1c1b1f;cursor:pointer}
+.bar button[aria-pressed=true]{background:#1c1b1f;color:#fff}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:12px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1150px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card .tag{font:500 14px var(--body);margin-bottom:2px}
+.card .tag b{display:inline-block;min-width:26px;text-align:center;background:#1c1b1f;color:#fff;border-radius:99px;padding:0 8px;margin-right:6px}
+.card .hex{font-size:12px;color:#55525b;margin-bottom:6px}
+.stage{border:1px solid #c9c5cc;border-radius:6px;overflow:hidden}
+#view{transition:filter .15s}
+.s{padding:16px;background:var(--canvas);color:var(--fg)}
+.sw{display:flex;gap:6px;flex-wrap:wrap}.sw i{display:block;width:52px;height:52px;border-radius:4px;border:1px solid #0002}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.nav span.l{display:flex;align-items:center;font:500 16px var(--body)}.nav img{height:26px;margin-right:8px}
+.nav a{color:var(--fg);font-size:15px;margin-left:14px;text-decoration:none}
+.btn{display:inline-block;border-radius:99px;padding:12px 22px;font:500 16px var(--body);border:1px solid transparent;text-decoration:none;color:#1c1b1f}
+.btn.p{background:var(--yellow)}.btn.p.hover{background:var(--press)}
+.btn.o{border-color:var(--inputb);background:transparent;color:var(--fg)}
+.btn.dis{background:var(--quiet);color:var(--fg2);border:1px dashed var(--fg2)}
+.hero h1{font-size:32px;letter-spacing:-.03em;margin:22px 0 10px;max-width:440px}
+.hero p{color:var(--fg2);max-width:400px;margin:0 0 16px}
+.band{background:var(--yellow);color:#1c1b1f;padding:16px;margin-top:18px;border-radius:4px}
+.band b{font-family:var(--head);font-weight:400;font-size:21px;display:block;margin-bottom:6px}
+.btn.dk{background:#1c1b1f;color:#fff}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{font:500 12px var(--body);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:99px;color:#1c1b1f}
+.tabs{display:flex;gap:6px;margin:6px 0 12px}.tab{padding:8px 12px;border-radius:6px;font-size:14px;border:1px solid transparent;border-left:3px solid transparent}
+.tab.sel{background:var(--quiet);border-left-color:var(--bar)}
+.docwrap{background:#fff;color:#1c1b1f;padding:16px}
+.dochead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d4d0c8;padding-bottom:10px;margin-bottom:12px}
+.dochead img{height:22px;margin-right:8px;vertical-align:middle}.dochead .m{font-size:13px;color:#55525b}
+.refhead{background:#cec8f4;padding:10px 14px;font-family:var(--head);font-size:19px;border-radius:2px}
+.panel{padding:11px 14px;margin:10px 0;color:#1c1b1f;border-radius:2px}
+.panel b{display:block;font:500 12px var(--body);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.panel.y{background:var(--yellow)}.panel.m{background:#c5e5cb}.panel.p{background:#cec8f4}
+.panel.src{background:var(--docnote);border:1px solid #d4d0c8}
+.panel.err{background:#fff;border-left:3px solid #8b2828}.panel.err b{color:#8b2828}
+.cap{color:#55525b;font-size:13px;margin:6px 0}
+.form label{display:block;font:500 15px var(--body);margin:10px 0 4px}
+.form input{width:100%;font:16px var(--body);padding:10px 12px;border:1px solid var(--inputb);border-radius:6px;background:#fff;color:#1c1b1f}
+.form input.focus{outline:3px solid var(--ring);outline-offset:3px}
+.form input.bad{border:2px solid #8b2828}
+.form .help{font-size:14px;color:var(--fg2);margin:4px 0 0}
+.form .errtxt{font-size:14px;margin:4px 0 0;font-weight:500;color:var(--errtext)}
+.mailwrap{background:var(--canvas);padding:16px}
+.mail{background:#fff;color:#1c1b1f;padding:16px;border-radius:4px}
+.mail .hd{border-bottom:3px solid #ffd64e;padding-bottom:10px;margin-bottom:12px;display:flex;align-items:center}.mail .hd img{height:22px;margin-right:8px}
+.mail .foot{border-top:1px solid #d4d0c8;margin-top:14px;padding-top:8px;font-size:13px;color:#55525b}
+.facts{font-size:12px;color:#55525b;margin-top:6px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<filter id="protan"><feColorMatrix type="matrix" values="0.152286 1.052583 -0.204868 0 0  0.114503 0.786281 0.099216 0 0  -0.003882 -0.048116 1.051998 0 0  0 0 0 1 0"/></filter>
+<filter id="deutan"><feColorMatrix type="matrix" values="0.367322 0.860646 -0.227968 0 0  0.280085 0.672501 0.047413 0 0  -0.011820 0.042940 0.968881 0 0  0 0 0 1 0"/></filter>
+<filter id="tritan"><feColorMatrix type="matrix" values="1.255528 -0.076749 -0.178779 0 0  -0.078411 0.930809 0.147602 0 0  0.004733 0.691367 0.303900 0 0  0 0 0 1 0"/></filter>
+<filter id="grey"><feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0"/></filter>
+</svg>
+<div class="top">
+<h1>Background options sheet</h1>
+<p class="small">Task CE-S304-COLOUR-20261028-9d2c, second pass. 28 October 2026. For Brad to judge by looking. The current palette comes first. Each other card changes only the background greys (or, in G, only the yellow). Same samples on every card. Fonts are the locked PP pair, read in place through the <code>fonts-local</code> link; nothing is copied.</p>
+<div class="note"><b>How to use this.</b> 1. Look at the current card (0), then scroll through A to H. 2. Use the Show buttons to put just two or three cards side by side. 3. Use the View buttons to see how each looks to colour-blind readers or in greyscale. 4. Tell us the letter you like best. The numbers under each card are the page text contrast and how clearly yellow stands off the page (1.00 is invisible, higher is clearer).</div>
+<div class="bar">
+<div class="row" id="show"><span class="small">Show:</span></div>
+<div class="row" id="viewbtns"><span class="small">View as:</span>
+<button data-f="" aria-pressed="true">Normal</button><button data-f="protan" aria-pressed="false">Red-blind</button><button data-f="deutan" aria-pressed="false">Green-blind</button><button data-f="tritan" aria-pressed="false">Blue-blind</button><button data-f="grey" aria-pressed="false">Greyscale print</button></div>
+</div>
+<div id="view">
+<h2>1. The colours</h2><div class="grid" id="g0"></div>
+<h2>2. Website header and hero</h2><div class="grid" id="g1"></div>
+<h2>3. Document header and panels</h2><div class="grid" id="g2"></div>
+<h2>4. Form screen: notice, error and main button</h2><div class="grid" id="g3"></div>
+<h2>5. Email</h2><div class="grid" id="g4"></div>
+</div>
+</div>
+<script>
+const OPTS=[{"id": "0", "name": "Current", "rule": "As in BS1 draft 2: warm white #f9f6f0 canvas, sand #eae7e1 quiet fill.", "canvas": "#f9f6f0", "quiet": "#eae7e1", "yellow": "#ffd64e", "pressed": "#eac13c", "dark": false, "facts": {"edge": 1.3, "text": 15.88, "support": 7.09, "L": 0.974, "C": 0.009, "H": 85}}, {"id": "A", "name": "Cool white", "rule": "Hue of charcoal (297), lightness 0.985, chroma 0.004. Quiet fill: same hue, lightness 0.955.", "canvas": "#fafafc", "quiet": "#f0eff4", "yellow": "#ffd64e", "pressed": "#eac13c", "dark": false, "facts": {"edge": 1.34, "text": 16.43, "support": 7.34, "L": 0.986, "C": 0.003, "H": 286}}, {"id": "B", "name": "Neutral paper", "rule": "Chroma 0.002, hue 90, lightness 0.975. Quiet fill: lightness 0.940. No tint at all.", "canvas": "#f7f7f5", "quiet": "#ecebea", "yellow": "#ffd64e", "pressed": "#eac13c", "dark": false, "facts": {"edge": 1.31, "text": 15.97, "support": 7.13, "L": 0.976, "C": 0.003, "H": 106}}, {"id": "C", "name": "Violet mist", "rule": "Hue of pale purple (291), the opposite of yellow (199 degrees away), chroma 0.012, lightness 0.972. Quiet fill: chroma 0.016, lightness 0.935.", "canvas": "#f5f5fe", "quiet": "#e9e8f4", "yellow": "#ffd64e", "pressed": "#eac13c", "dark": false, "facts": {"edge": 1.29, "text": 15.8, "support": 7.06, "L": 0.973, "C": 0.012, "H": 286}}, {"id": "D", "name": "Mint mist", "rule": "Hue of mint (151), the bridge colour between yellow and violet, chroma 0.010, lightness 0.975. Quiet fill: chroma 0.014, lightness 0.940.", "canvas": "#f2f9f3", "quiet": "#e5eee6", "yellow": "#ffd64e", "pressed": "#eac13c", "dark": false, "facts": {"edge": 1.31, "text": 16.0, "support": 7.15, "L": 0.975, "C": 0.011, "H": 150}}, {"id": "E", "name": "Greige stone", "rule": "Deeper warm stone: hue 80, chroma 0.014, lightness 0.915. Quiet fill: lightness 0.880. Inputs and print stay white.", "canvas": "#e8e2d9", "quiet": "#dcd7cd", "yellow": "#ffd64e", "pressed": "#eac13c", "dark": false, "facts": {"edge": 1.09, "text": 13.31, "support": 5.94, "L": 0.915, "C": 0.014, "H": 78}}, {"id": "F", "name": "Charcoal canvas", "rule": "Charcoal #1c1b1f is the page. Quiet fill: charcoal lifted to lightness 0.30, same hue. Supporting text on dark: rule colour #d4d0c8. Warm white stays as the light reading surface.", "canvas": "#1c1b1f", "quiet": "#2e2d32", "yellow": "#ffd64e", "pressed": "#eac13c", "dark": true, "facts": {"edge": 12.22, "text": 17.13, "support": 11.14, "L": 0.225, "C": 0.008, "H": 297}}, {"id": "G", "name": "Yellow nudged", "rule": "Smallest change to the yellow only: hue 92 to 100, lightness 0.888 and near-equal chroma (0.158). Canvas and sand unchanged. Pressed derived by the same rule (lightness minus 0.063).", "canvas": "#f9f6f0", "quiet": "#eae7e1", "yellow": "#f3dc4e", "pressed": "#dec733", "dark": false, "facts": {"edge": 1.28, "text": 15.88, "support": 7.09, "L": 0.974, "C": 0.009, "H": 85}}, {"id": "H", "name": "White canvas", "rule": "Canvas is pure white. Warm white #f9f6f0 is demoted to the quiet fill; sand stays for hover only.", "canvas": "#ffffff", "quiet": "#f9f6f0", "yellow": "#ffd64e", "pressed": "#eac13c", "dark": false, "facts": {"edge": 1.4, "text": 17.13, "support": 7.65, "L": 1.0, "C": 0.0, "H": 90}}];
+const LD='../../assets/ce-logomark-black.png',LW='../../assets/ce-logomark-white.png';
+const logo=o=>o.dark?LW:LD;
+const vars=o=>`--canvas:${o.canvas};--quiet:${o.quiet};--yellow:${o.yellow};--press:${o.pressed};--fg:${o.dark?'#fff':'#1c1b1f'};--fg2:${o.dark?'#d4d0c8':'#55525b'};--bar:${o.dark?o.yellow:'#1c1b1f'};--inputb:${o.dark?'#d4d0c8':'#55525b'};--ring:${o.dark?o.yellow:'#916600'};--errtext:${o.dark?'#fff':'#8b2828'};--docnote:${o.dark?'#f9f6f0':o.canvas}`;
+const S={
+0:o=>`<div class="stage s"><div class="sw"><i style="background:${o.canvas}" title="canvas"></i><i style="background:${o.quiet}" title="quiet fill"></i><i style="background:${o.yellow}"></i><i style="background:#c5e5cb"></i><i style="background:#cec8f4"></i><i style="background:#1c1b1f"></i></div><p class="cap" style="color:var(--fg2)">Canvas ${o.canvas}, quiet fill ${o.quiet}, yellow ${o.yellow}, then mint, pale purple, charcoal.</p></div>`,
+1:o=>`<div class="stage s"><div class="nav"><span class="l"><img src="${logo(o)}" alt="">Clarity Engine</span><span><a href="#">Services</a><a href="#">Guides</a><a href="#">Pricing</a></span></div>
+<div class="hero"><h1>Set up AI in your business without the jargon.</h1><p>We start with your people, your tools and what must stay private. Then we pick one job that eats your week.</p><a class="btn p" href="#">Book a free chat</a> &nbsp; <a class="btn o" href="#">See how it works</a>
+<div class="chips"><span class="chip" style="background:var(--yellow)">Check this</span><span class="chip" style="background:#c5e5cb">Done</span><span class="chip" style="background:#cec8f4">Reference</span></div></div>
+<div class="band"><b>Not sure where to start?</b>Most owners begin with email. We show you how.<br><br><a class="btn dk" href="#">Book a free chat</a></div>
+<p class="cap" style="color:var(--fg2);margin-top:14px">Hover, outline, disabled:</p><a class="btn p hover" href="#">Hover</a> <a class="btn o" href="#">Outline</a> <span class="btn dis">Not available yet</span></div>`,
+2:o=>`<div class="stage"><div class="docwrap"><div class="dochead"><span style="display:flex;align-items:center;font:500 15px var(--body)"><img src="${LD}" alt="">Clarity Engine</span><span class="m">Setup plan for Harbour Plumbing</span></div>
+<div class="refhead">Your accounts and tools</div><p class="cap">Last checked 28 October.</p>
+<div class="panel y"><b>Check this</b>Does everyone who needs it have their own login?</div><div class="panel m"><b>Done</b>Business email is set up.</div><div class="panel p"><b>Reference</b>What each plan includes.</div>
+<div class="panel src"><b>Source</b>Supplier price page, read on 27 October.</div><div class="panel err"><b>Needs fixing</b>The owner's phone number is missing.</div></div></div>`,
+3:o=>`<div class="stage s form" style="padding:16px"><div class="tabs"><span class="tab sel">About the business</span><span class="tab">People</span><span class="tab">Tools</span></div>
+<div class="panel y" style="margin-top:0"><b>Check this</b>Two answers are blank. You can skip them and come back.</div>
+<label>Business name</label><input value="Harbour Plumbing"><label>Owner's phone</label><input class="bad" value="">
+<p class="errtxt">Needs fixing: add a phone number we can ring.</p>
+<label>Best email</label><input class="focus" value="sam@harbour.example"><p class="help">We only use this to send your plan.</p>
+<div class="panel m"><b>Done</b>Saved on this computer at 2:14 pm.</div><a class="btn p" href="#">Save and carry on</a> &nbsp; <span class="btn dis">Send (finish first)</span></div>`,
+4:o=>`<div class="stage mailwrap"><div class="mail"><div class="hd"><img src="${LD}" alt=""><b>Clarity Engine</b></div><p>Kia ora Sam,</p><p>Here is your one-page plan. Two things to check before we start.</p>
+<div class="panel y"><b>Check this</b>Please confirm who needs a login.</div><div class="panel m"><b>Done</b>Business email is ready.</div><p><a class="btn p" href="#">Open your plan</a></p><div class="foot">Clarity Engine. Supporting footer text.</div></div></div>`};
+for(let i=0;i<5;i++){const g=document.getElementById('g'+i);
+ OPTS.forEach(o=>{const d=document.createElement('div');d.className='card';d.dataset.id=o.id;d.setAttribute('style',vars(o));
+  d.innerHTML=`<div class="tag"><b>${o.id}</b>${o.name}</div><div class="hex">${o.canvas} / ${o.quiet} / ${o.yellow}</div>${S[i](o)}`+(i===0?`<div class="facts">Text contrast ${o.facts.text}. Yellow stands off the page by ${o.facts.edge}.<br>${o.rule}</div>`:'');
+  g.appendChild(d)})}
+const show=document.getElementById('show');
+OPTS.forEach(o=>{const b=document.createElement('button');b.textContent=o.id==='0'?'0 Current':o.id+' '+o.name;b.setAttribute('aria-pressed','true');b.dataset.id=o.id;
+ b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+  document.querySelectorAll(`.card[data-id="${o.id}"]`).forEach(c=>c.classList.toggle('hidden',!on))});show.appendChild(b)});
+const v=document.getElementById('view');
+document.querySelectorAll('#viewbtns button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('#viewbtns button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+ v.style.filter=b.dataset.f?`url(#${b.dataset.f})`:'none'}));
+</script>
+</body>
+</html>

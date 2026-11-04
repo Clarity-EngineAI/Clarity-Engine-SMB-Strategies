@@ -1,0 +1,65 @@
+# Find it
+
+In plain words: one page that says where the current copy of each thing lives. Old copies are left out on purpose. Updated 29 October 2026.
+
+If a session changes where something lives, it updates this page before it finishes.
+
+## Sales
+- [Offer and pricing framework](12_Business/Sales/OFFER_AND_PRICING_FRAMEWORK.md): what Clarity Engine offers and how it is priced.
+- [Quote worksheet](12_Business/Sales/QUOTE_WORKSHEET.html): open in a browser to work out a quote.
+- [Pricing plan](12_Business/Sales/OFFER_AND_PRICING_PLAN.md): how the framework was planned.
+
+## Marketing
+### Website
+- [Website strategy](12_Business/Marketing/WEBSITE_STRATEGY.md): the approved plan for the website, with Brad's answers.
+- [Website strategy in pictures](12_Business/Marketing/WEBSITE_STRATEGY_DIAGRAMS.html): the same plan as diagrams.
+- [Website strategy, version 2](12_Business/Marketing/WEBSITE_STRATEGY_V2.md): the new plan, five stages and the builder walkthrough, approved 4 Nov 2026 ([pictures](12_Business/Marketing/WEBSITE_STRATEGY_V2_DIAGRAMS.html)).
+- [Website names to decide](12_Business/Marketing/TERMS_TO_DECIDE.md): every website name still open (stages, quiz, buttons, menu), with a recommendation for each.
+- [Website wireframes, version 2](12_Business/Marketing/Website/Wireframes_v2/index.html): a layout drawing for each of the 26 pages, with every picture's size and ratio (in review; [version 1](12_Business/Marketing/Website/Wireframes/index.html) kept).
+- [Website picture slot map](12_Business/Marketing/Website/SLOT_MAP.md): every place a picture goes on the website, its size, and which picture fills it (approved for sizes).
+- [Website folder](12_Business/Marketing/Website/README.md): what belongs here.
+
+## Operations
+- [Operations folder](12_Business/Operations/README.md): empty. The AI policy is still to be written.
+
+## Finance
+- [Costings and hourly rate summary](12_Business/Finance/COSTINGS_AND_RATES_SUMMARY.md): every rate, price and cost figure in one place.
+- [Costings and rates spreadsheet](12_Business/Finance/COSTINGS_AND_RATES.xlsx): the editable version. Change the blue numbers.
+- [Quote worksheet, Finance copy](12_Business/Finance/QUOTE_WORKSHEET.html): a copy of the Sales one.
+- [Finance folder](12_Business/Finance/README.md): what belongs here.
+
+## Brand
+- [Current design guide](01_Brand_System/CURRENT_DESIGN_GUIDE.md): start here for colours, fonts, logo and movement.
+- [Guide and document style](01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md): lively colours and one-instruction-per-line layout for guides, checklists and documents.
+- [Brand kit pages](01_Brand_System/Current/LOGO_BRAND_KIT/KIT/index.html): open in a browser.
+- [Word and slide templates](01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/FIELD_GUIDE.md): what goes in each gap.
+- [Logo files](01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/), [email signature](01_Brand_System/Current/LOGO_BRAND_KIT/EMAIL_SIGNATURE/), [animated logo](01_Brand_System/Current/LOGO_BRAND_KIT/MOTION/), [picture prompts](01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/).
+- [Palette redo list](01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md): the six palette steps (in progress).
+- [Step 3 recoloured pictures](01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html): old and new website photos side by side (review).
+
+## Website
+- [Current website](01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html): the working copy.
+- [Website mockup, lively colours](01_Brand_System/Website_Mockup_v9/index.html): home and services restyled; for Brad to review, not the live site.
+- [Website mockup, three approaches side by side](01_Brand_System/Website_Mockup_v10_Compare/index.html): Editorial, Rail and Tiles; pick one. Not the live site.
+- [First-screen words copy](01_Brand_System/Website_v8_2_First_Screen_Copy/README.md): a copy for Brad's review, not yet the current site.
+
+## Client setup (form and guides)
+- [Discovery form, start here](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md): the current form. It runs on Brad's Mac.
+- [ChatGPT platform card and sample pack](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md): review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
+- [Setup plan from a finished form](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-SETUPPLAN-20261103/REVIEW.md): replaces the setup pack; review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
+- [Claude Team card entry](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md): Team plan and workspace admin steps; review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
+- [ChatGPT Business admin steps](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/REVIEW.md): Business workspace admin steps; review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
+- [Practical user guide](USER_GUIDE.md): Brad's step-by-step guides. The topics are in `11_Training_and_Adoption/User_Guide/`.
+- [Project brief for Claude](CLAUDE_HANDOVER.md).
+
+## Project records
+- [What to do next](00_Governance/NEXT_SESSION.md)
+- [Where we are](WHERE-WE-ARE.md) (last updated 27 October; the next-session file is newer)
+- [Project map](PROJECT_MAP.md)
+- [Rules every session follows](AGENTS.md)
+- [Full list of what was built](00_Governance/PROJECT_MANIFEST.md)
+- [Why decisions were made](00_Governance/PROJECT_SCOPE_SUMMARY.md)
+- [Saving policy](00_Governance/CE-130_ROUTINE_SAVING_POLICY.md)
+- [Clean-up list](00_Governance/Reviews/CE-CLEANUP-20261029/CLEANUP_LIST.md): what could be tidied or moved, and what was.
+
+- [Photo treatment choices](01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md): six finished designs, three colourways and the recipes for repeating them.

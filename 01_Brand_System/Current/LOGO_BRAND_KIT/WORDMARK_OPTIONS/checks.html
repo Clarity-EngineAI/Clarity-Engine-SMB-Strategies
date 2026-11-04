@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<title>Wordmark checks</title>
+<!-- CE-S307 Stage 2. Measures each option against the mark on a canvas. Needs a local server
+     (canvas pixel reading is blocked on file:// pages). Run: run_checks.sh. Output: <pre id="out">. -->
+<script src="options.js"></script>
+<style>
+@font-face{font-family:CEframa;src:url('../../fonts-local/Frama/web/PPFrama-Regular.woff2');font-weight:400}
+@font-face{font-family:CEnm;src:url('../../fonts-local/Neue%20Montreal%20v3.0%20NEWLY%20ADDED/web/PPNeueMontreal-Medium.woff2');font-weight:500}
+@font-face{font-family:CEed;src:url('../../fonts-local/Editorial%20New/PPEditorialNew-Regular.woff2');font-weight:400}
+</style>
+</head>
+<body>
+<pre id="out">running</pre>
+<script>
+const H = 400; // mark height used for measuring, in canvas pixels
+const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+const pct = v => Math.round(v * 1000) / 10;
+function canvas(w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; return c.getContext('2d', { willReadFrequently: true }); }
+function inkCount(ctx, w, h) { const d = ctx.getImageData(0, 0, w, h).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i] > 127) n++; return n; }
+function longestRun(ctx, x0, y0, dx, dy, len) {
+  const d = ctx.getImageData(0, 0, ctx.canvas.width, ctx.canvas.height).data, W = ctx.canvas.width;
+  let best = 0, run = 0;
+  for (let k = 0; k < len; k++) { const x = x0 + k * dx, y = y0 + k * dy; const a = d[(y * W + x) * 4 + 3]; if (a > 127) { run++; best = Math.max(best, run); } else run = 0; }
+  return best;
+}
+function firstRun(ctx, x, y0, len) {
+  const d = ctx.getImageData(0, 0, ctx.canvas.width, ctx.canvas.height).data, W = ctx.canvas.width;
+  let run = 0, started = false;
+  for (let y = y0; y < y0 + len; y++) { const a = d[(y * W + x) * 4 + 3]; if (a > 127) { run++; started = true; } else if (started) break; }
+  return run;
+}
+async function run() {
+  await Promise.all(['400 20px CEframa', '500 20px CEnm', '400 20px CEed'].map(f => document.fonts.load(f, 'Clarity Engine')));
+  const G = CE_GEOM, mh = CE_MARK.h;
+  const res = { task: 'CE-S307-LOGOKIT-20261028-9d2c stage 2', measuredAtMarkHeight: H, mark: {}, options: {} };
+  res.mark.rayInnerPct = pct(dist(...G.rayInner) / mh);
+  res.mark.rayOuterPct = pct(dist(...G.rayOuter) / mh);
+  res.mark.gapInnerPct = pct(dist(...G.gapInner) / mh);
+  res.mark.gapOuterPct = pct(dist(...G.gapOuter) / mh);
+  res.mark.dotPct = pct((G.dotX[1] - G.dotX[0]) / mh);
+  res.mark.gapInnerScreenPxAtMark64 = Math.round(dist(...G.gapInner) / mh * 64 * 100) / 100;
+  // Mark ink and centre disc, from the real SVG drawn on a canvas.
+  const img = new Image(); img.src = CE_MARK.black; await img.decode();
+  const mw = Math.round(H * CE_MARK.w / mh), m = canvas(mw, H); m.drawImage(img, 0, 0, mw, H);
+  res.mark.inkPct = pct(inkCount(m, mw, H) / (mw * H));
+  const dotRow = Math.round(157.3 / mh * H); // small dot centre after rotation, y = 314 - 156.7
+  res.mark.discPct = pct(longestRun(m, 0, dotRow, 1, 0, mw) / H);
+  for (const o of CE_OPTIONS) {
+    const fs = H * o.size, font = o.weight + ' ' + fs + 'px ' + o.family;
+    const W = Math.ceil(fs * 10), Ht = Math.ceil(fs * 2), base = Math.round(fs * 1.4);
+    const t = canvas(W, Ht); t.font = font; t.fillStyle = '#000';
+    const capH = t.measureText('H').actualBoundingBoxAscent, xH = t.measureText('x').actualBoundingBoxAscent;
+    // Stem: middle row through a lowercase l.
+    t.clearRect(0, 0, W, Ht); t.fillText('l', 10, base);
+    const stem = longestRun(t, 0, Math.round(base - xH / 2), 1, 0, W);
+    // Thinnest stroke: top of a lowercase o, centre column.
+    t.clearRect(0, 0, W, Ht); t.fillText('o', 10, base);
+    const ow = t.measureText('o').width;
+    const hair = firstRun(t, Math.round(10 + ow / 2), 0, Ht);
+    // Ink of the whole name in its box (cap height by advance width).
+    t.clearRect(0, 0, W, Ht); t.letterSpacing = o.track * fs + 'px'; t.fillText(o.text, 10, base);
+    const wm = t.measureText(o.text), boxW = wm.actualBoundingBoxRight + wm.actualBoundingBoxLeft;
+    const ink = inkCount(t, W, Ht) / (boxW * (wm.actualBoundingBoxAscent + wm.actualBoundingBoxDescent));
+    t.letterSpacing = '0px';
+    const r = {
+      stemPctH: pct(stem / H), hairPctH: pct(hair / H), capPctH: pct(capH / H), xPctH: pct(xH / H), inkPct: pct(ink),
+      nameWidthPctH: pct(boxW / H),
+      stem16: Math.round(stem / fs * 16 * 100) / 100, hair16: Math.round(hair / fs * 16 * 100) / 100
+    };
+    const s = stem / H, ri = dist(...G.rayInner) / mh, ro = dist(...G.rayOuter) / mh;
+    r.stemVerdict = s < ri ? 'Lighter than the thinnest part of a ray, so the name reads lighter than the mark.' : s > ro ? 'Heavier than the rays.' : 'Inside the ray range, so the strokes match the mark.';
+    r.weightVerdict = 'The name is ' + Math.round(ink / (res.mark.inkPct / 100) * 100) + '% as dark as the mark. Higher means the name and mark look more like one weight.';
+    r.smallVerdict = (r.stem16 >= 1.3 ? 'Main strokes hold up on ordinary screens.' : r.stem16 >= 1 ? 'Main strokes just hold on ordinary screens.' : 'Main strokes fall below one pixel and go grey on ordinary screens.') +
+      ' Thinnest stroke ' + r.hair16 + ' px' + (r.hair16 < 1 ? ', which fades on ordinary screens.' : '.');
+    res.options[o.id] = r;
+  }
+  document.getElementById('out').textContent = JSON.stringify(res);
+}
+run().catch(e => { document.getElementById('out').textContent = JSON.stringify({ error: String(e) }); });
+</script>
+</body>
+</html>

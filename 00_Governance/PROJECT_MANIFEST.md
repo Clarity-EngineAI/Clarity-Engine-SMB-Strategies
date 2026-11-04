@@ -1,109 +1,504 @@
-# CLARITY ENGINE — MASTER BUILD MANIFEST
+# CLARITY ENGINE - MASTER BUILD MANIFEST
 
-**Document ID:** CE-GOV-001
-**Version:** 0.2 REVIEW
-**Updated:** 2026-10-08
-**Approval authority:** Brad Friis
-**Status:** REVIEW — CE-001 setup is complete and awaits Brad's approval
-**Authoritative location:** `/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/PROJECT_MANIFEST.md`
-**Working copy:** Clarity Engine ChatGPT Project source file
+## Website strategy v2 approved | 4 November 2026 | CE-WEBSTRATEGY-V2-REVISE
 
-## 1. Purpose and operating rules
+- Status: Approved. D-WEBSTRATEGY-V2-20261104: Brad, chat, 4 November 2026, "Approve as recommended" (D1 to D9 in v2 section 14). `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` replaces v1 (kept as history); `12_Business/Marketing/TERMS_TO_DECIDE.md` approved except T16 (screen headings, design stage). Allows mockups and build tasks B1 to B10 as their own tasks; no prices, going live, palette, paid tools or live site changes.
+- Next: CE-WEB-DESIGN-RETHINK, prompt `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md`. TypeUI must be authorised via `/mcp` first. Model: Claude Opus 5.5, high.
 
-This is the single index of the Clarity Engine master-system build: what has happened, what is active, what is next, and what remains unresolved. Do not use chats as the only record of project decisions or progress.
+## Website strategy v2 revised | 4 November 2026 | CE-WEBSTRATEGY-V2-REVISE
 
-- One active main build task at a time; downstream tasks remain queued unless Brad authorises parallel work.
-- Each task must have an ID, destination, dependency, outcome, status, owner, evidence or artefact, and approval gate.
-- Status vocabulary: BACKLOG, READY, IN PROGRESS, BLOCKED, REVIEW, APPROVED, SUPERSEDED.
-- Draft content is not an approved standard. Completed drafting does not equal approval.
-- At each meaningful session close, update this manifest, create a short checkpoint, and supply the exact next-session prompt. Never claim to have updated a local file or a Project attachment without confirmation.
-- Local folder is authoritative; the Project is the development workspace. Detect and flag version divergence.
-- Client operational files and BOOST confidential material are not part of reusable master IP.
+- Status: Review. Stage 1 presented as a business assessment (conversations and short questions for each person), never as a form; copy rule 10 added. New `12_Business/Marketing/TERMS_TO_DECIDE.md` (T01 to T18, recommendations for each; AI Insights Decided). "Settling in" replaced by "Stage 4, name to decide" (recommended "Making it stick"). Reused content from wireframes v2, slot map and v1 diagrams recorded in v2 section 15; form and tool citations moved to section 16 (internal use only). Diagrams page and design rethink prompt updated. v1 untouched. No website page changed.
+- Checks: 0 em dashes; all T codes resolve; all cited paths exist or are explained; quotes rechecked; one section citation and one what-happens-first gap fixed. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_STRATEGY_V2_REVISED.md`.
+- Update, same day: Brad decided most names (menu How we work, Pricing, AI Insights, About, Contact; "Book a free chat"; "AI policy (staff agreement)"). Open with recommendations: T02 Tailored setup, T04 Building good habits, T08 core message, T12, T17. New copy rule 12 (plain, not too simple) and D9 (our part and your part).
+- Approval needed: Brad confirms the remaining recommendations (D2, D5, D7, D8, D9) and approves revised v2 (D1).
+- Next: CE-WEB-DESIGN-RETHINK, prompt `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md`, after approval. Model: Claude Opus 5.5, high.
 
-## 2. Current position
+## Website strategy v2 revision queued | 4 November 2026 | CE-WEBSTRATEGY-V2-REVISE
 
-**Last event:** CE-001 established the authoritative local library structure, connected it to the existing GitHub repository without replacing its history, and added repository controls.
+- Status: Not started. Brad's feedback on v2: present stage 1 as a consultation or business assessment, not form-driven; "Settling in" rejected; a terms register was promised and is missing; reuse content from `12_Business/Marketing/Website/Wireframes_v2/index.html` and `WEBSITE_STRATEGY_DIAGRAMS.html` without copying design. v2 not approved. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_V2_REVISE.md`. Model: Claude Opus 5.5, high.
 
-**Current active task:** CE-001 — Brad reviews and approves the project-control rules, manifest and repository setup.
+## Website strategy v2 written | 4 November 2026 | CE-WEBSTRATEGY-V2
 
-**Next task after approval:** CE-002 — Reconcile original source inventory and execution-prompt provenance.
+- Status: Review. `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` and `WEBSITE_STRATEGY_V2_DIAGRAMS.html`: five stages (Understanding, Alignment, Hands-on training, Settling in, Bigger AI work), building-company walkthrough with AI-fit rated workflow, quiz as first free step, floating "Book a free intro" button, How we quote page (no prices), blog renamed AI Insights, Google-styled review strip (real reviews only), design-stage brief. Brad's answers of 4 Nov 2026 recorded in the checkpoint, including TypeUI authorised for design exploration in mockups only. v1 unchanged and still in force. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_STRATEGY_V2_WRITTEN.md`. Next: Brad reviews v2 (decisions D1 to D6). Then `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md`. Blocked items before launch: AI policy, workflow output and AI-fit rating, quiz, email tool, privacy page, real reviews, Brad's photos and story, MBIE check, stage 4 name. Model: Claude Opus 5.5, high.
 
-**Current blocking issue:** CE-001 requires Brad's approval before CE-002 begins. GitHub backup is manual; no automatic sync is approved. D05 minimum assessment definition awaits Brad's approval.
+## Website strategy v2 queued | 4 November 2026 | CE-WEBSTRATEGY-V2
 
-## 3. Decision register
+- Status: Not started. Brad wants a full review of the website strategy: the site does not show the real service stages (understanding, alignment, hands-on training, embedding, then bigger automation), safety, the form's ranked workflow sequences, or a worked example. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_FULL_REVIEW.md`. The v10 mockup choice waits for this. Model: Claude Opus 5.5, high.
 
-| ID | Decision | State | Evidence/notes |
-|---|---|---|---|
-| D01 | Local `admin/developer/____Clarity Engine Business Setup` is authoritative version-controlled master; this Project is development and review | CONFIRMED by Brad | No automatic sync established |
-| D02 | Brad Friis is the master-asset approval authority | CONFIRMED by Brad | |
-| D03 | Fixed core controls with flexible client-specific implementation | CONFIRMED direction | Detailed module/gate specification pending |
-| D04 | Standard three-part client package: Setup Workbook, AI Configuration Pack, Quick Guide | APPROVED by Brad | |
-| D05 | Mandatory discovery/security baseline and conditional higher-risk checks | PROPOSED — awaiting approval | Discussed in previous chat; not yet an approved policy |
-| D06 | Develop visual design and client-branding rules within the build | CONFIRMED direction | Design standards not approved |
-| D07 | Standardise an end-of-implementation acceptance test | CONFIRMED requirement | Actual procedure/thresholds to develop |
-| D08 | Standardise scheduled post-implementation assurance and retainer value evidence | CONFIRMED requirement | Actual cadence, test set, scope and pricing not approved |
-| D09 | Maintain manifest and give end-of-session restart prompts | REQUESTED by Brad | Instruction settings not yet confirmed updated |
-| D10 | Use the approved `00_Governance` to `11_Training_and_Adoption` library at the local master root | IMPLEMENTED — awaiting approval | Empty areas use `.gitkeep` so GitHub preserves the structure |
-| D11 | Preserve the existing GitHub commit and add local work as a later commit | IMPLEMENTED — awaiting approval | Repository `Clarity-EngineAI/Clarity-Engine-SMB-Strategies`, branch `main` |
-| D12 | Leave root source files, `Archive` and `LIve files` unchanged until CE-002 | IMPLEMENTED — awaiting approval | Avoids guessing destinations or deleting duplicate source material |
+## Three website mockup approaches built | 4 November 2026 | CE-WEB-MOCKUP-V10-THREE
 
-## 4. Ordered build tasks
+- Status: Review. Editorial, Rail and Tiles mockups, each with its own layout and copy approach (Brad's change, 4 November 2026). Fixed words D-FIRSTWORDS-336-9d2c kept. Comparison: `01_Brand_System/Website_Mockup_v10_Compare/index.html`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_MOCKUP_V10_THREE_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V10_CHOOSE.md`. Checks: 0 contrast fails, no sideways scroll, links 200, impeccable run. Not checked: screen readers, real phones, other pages. Next: Brad chooses. Model: Claude Sonnet 5.5, high.
 
-| ID | Deliverable / task | Master library area | Dependency | Status | Approval gate |
-|---|---|---|---|---|---|
-| CE-001 | Governance operating rules, manifest, update/restart process | 00_Governance | None | REVIEW | Brad approves control mechanism and repository setup |
-| CE-002 | Original source inventory, duplicates, provenance and 12-/17-stage reconciliation record | 00_Governance | CE-001 | BACKLOG | Brad accepts provenance register and unresolved conflicts |
-| CE-003 | Fixed-core versus configurable/optional-module architecture | 00_Governance / 10_Deployment_and_Testing | CE-002 | BACKLOG | Brad approves stage adaptation rules |
-| CE-004 | Minimum discovery and security assessment (D05) | 02_Discovery / 03_Security | CE-003 | BACKLOG | Brad approves scope, risk triggers, stop gates |
-| CE-005 | Business profile, current-state mapping and evidence worksheets | 02_Discovery | CE-004 | BACKLOG | Usable with a non-BOOST example |
-| CE-006 | Source authority, knowledge/memory review and placement rules | 04_Memory_and_Knowledge | CE-005 | BACKLOG | Reliable source precedence and privacy checks |
-| CE-007 | Account/Project instruction generators and tests | 05_Instruction_Generators | CE-006 | BACKLOG | Outputs trace to approved evidence |
-| CE-008 | Project selection/boundary matrix and tests | 06_Project_Architecture | CE-007 | BACKLOG | Justified minimal Project design |
-| CE-009 | Facilitator programme and controlled master execution prompt | 00_Governance / 10_Deployment_and_Testing | CE-003 to CE-008 | BACKLOG | Stage gates, source preservation and explicit sign-off |
-| CE-010 | Integration intake, permissions and revocation procedures | 07_Integrations | CE-004 / CE-006 | BACKLOG | Least privilege, human actions, rollback tested |
-| CE-011 | Core prompting model and sample verified workflows | 08_Workflows_and_Prompts | CE-010 | BACKLOG | Functional sample tests |
-| CE-012 | Clarity Engine brand and client-branding rules | 01_Brand_System | CE-001 | BACKLOG | Brad approves visual/system specification |
-| CE-013 | Essential master document layouts/templates | 09_Document_Templates | CE-012 | BACKLOG | Source-safe, reusable, consistent |
-| CE-014 | Client setup workbook and configuration pack shells | 10_Deployment_and_Testing | CE-009 / CE-013 | BACKLOG | Reproducible client handover |
-| CE-015 | End-of-implementation acceptance testing (D07) | 10_Deployment_and_Testing | CE-014 | BACKLOG | Critical safety tests pass, results logged |
-| CE-016 | 30-/90-day and recurring assurance/regression tests (D08) | 10_Deployment_and_Testing / 00_Governance | CE-015 | BACKLOG | Repeatable evidence, measurable client value |
-| CE-017 | Training, quick guide and adoption evaluation | 11_Training_and_Adoption | CE-014 | BACKLOG | Client can use solution independently |
-| CE-018 | Cross-library QA and first controlled release | 00_Governance | CE-001 through CE-017 as applicable | BACKLOG | Brad final approval and local publication |
+## v9 mockups rejected | 4 November 2026 | CE-WEB-MOCKUP-V9-THREE
 
-**Sequence rule:** This is a dependency-aware sequence, not proof all tasks must be performed without overlap. Parallel work requires an explicit recorded decision.
+- Brad reviewed v9a Balanced, v9b Light and v9c Bold and chose none (no reason given). They stay as history. Next: CE-WEB-MOCKUP-V10-THREE, three layouts that differ in structure (Editorial, Rail, Tiles). Prompt above. Model: Claude Sonnet 5.5, high.
 
-## 5. Sources and source constraints
+## Website mockup, three versions | 4 November 2026 | CE-WEB-MOCKUP-V9-THREE
 
-Current source families include: conversation handover, complete handover ZIP, OpenAI Setup Systems knowledge transfer report, Business AI Setup and BOOST Pilot knowledge transfer report, original BOOST readiness assessment, setup playbook, brand HTML/image references, facilitator guide and the 17-stage prompt preserved in the Business AI transfer appendix. The original prompt's independent verbatim fidelity and brand specification conflicts require review at CE-002 and CE-012. The prior audit identified overlap among these reports; source status must not be upgraded silently.
+- Built `v9a_Balanced`, `v9b_Light` and `v9c_Bold` under `01_Brand_System/` (mockups, not the live site; Review) and a comparison page, `01_Brand_System/Website_Mockup_v9_Compare/index.html`. Same words and order; colour and block layout differ in `v9.css` only. v9 base left untouched.
+- Checks: scripted contrast of all visible text on both pages of each version, home and services, at 1280 and 375 px: no pair under 4.5 to 1 after fixing one light-grey number on white (also fixed in a and b). No sideways scroll at 375 px. Images load, local links return 200. Not done: design assessment skills (audit, distill, polish, harden), manual click-through, external links.
+- Next: Brad picks a version or a mix. Picking approves the look for the mockup only; the other pages then follow (separate task). Model: Claude Sonnet 5.5, high.
 
-## 6. Risks and open questions
+## Website mockup v9 | 4 November 2026 | CE-WEB-MOCKUP-V9-COLOUR
 
-| ID | Risk / question | Owner | Next action |
-|---|---|---|---|
-| R01 | Local master and Project reference become out of sync | Brad / facilitator | Use the manifest version and commit ID when publishing changes |
-| R02 | GitHub backup is manual, so uncommitted local changes are not protected | Brad / facilitator | Check Git status and push approved work at each meaningful checkpoint |
-| R03 | Drafts inadvertently represented as approved | Facilitator | Check asset headers and decision log |
-| R04 | BOOST confidential information enters reusable master | Facilitator | Sanitise and review every derivative |
-| R05 | Unverified current OpenAI feature behavior | Facilitator | Verify at actual client deployment |
-| Q01 | Approve D05 proposed mandatory/conditional assessment? | Brad | Address under CE-004 |
-| Q02 | Exact ongoing retainer cadence and inclusions? | Brad | Address under CE-016 |
-| Q03 | How will Project working-copy changes be reflected in local authoritative folder? | Brad | Address CE-001 |
+- Brad approved the plan in chat and asked to see the mockup. Built `01_Brand_System/Website_Mockup_v9/` (a mockup, not the live site): home and services restyled in `v9.css`; revised after Brad's feedback (less solid lilac and mint, more like the setup plan: white and dark sections, yellow on dark, swatches on white); other pages are unrestyled copies. Status: Review. Brad has not yet reviewed the two pages.
+- Checks: ink on lilac, mint, yellow, pale grey, white, kōwhai all pass AA (10.29 to 17.61); home viewed at desktop and 375 px, no sideways scroll; services viewed at desktop only. Not done: design assessment skills, every link and button clicked, services at phone width.
+- Next: Brad reviews the two pages; if approved, restyle the remaining pages. Model: Claude Sonnet 5.5, high.
 
-## 7. Session close-out (living section)
+## Guide style approved | 4 November 2026 | D-GUIDESTYLE-20261104
 
-**Session:** 2026-10-08 — CE-001 local master and GitHub setup.
-**Completed:** Created the approved 12-area library; placed the living manifest at `00_Governance/PROJECT_MANIFEST.md`; added `.gitignore` and a repository README; preserved the existing remote commit; connected local `main` to `origin/main`; recorded the setup in a versioned commit.
-**File locations:** Authoritative manifest at `00_Governance/PROJECT_MANIFEST.md`; repository controls at `.gitignore` and `README.md`; legacy source material remains unchanged at the master root, `LIve files` and `Archive`.
-**Repository:** `https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies`; default branch `main`; remote began with commit `a75a311f8ce3430e4764aec46941f3fb35b76afc`.
-**Decisions:** Preserve original sources; defer duplicates and final destinations to CE-002; use manual, reviewed Git commits as the backup method; do not commit ZIP transfer archives or local system files.
-**Blockers:** None for setup. CE-001 remains at REVIEW until Brad approves it. GitHub command-line login reports an invalid token, although Git transport is available through the computer's stored credentials.
-**Approval needed:** Brad approves CE-001 controls, structure and backup method.
-**Next:** After approval, begin CE-002 to inventory source files, compare duplicate content and record provenance without altering originals.
+- ChatGPT Business admin steps: APPROVED by Brad, 4 November 2026 (not for client use). Saved: commit 4a6c267d on `claude/form-platforms-chatgpt-20261030`, pushed. Layout changed after his review: one action per line, coloured bands, typing boxes and a What we found page (Workspace admin only so far). 27 tests pass.
+- Guide and document style: APPROVED by Brad in chat, 4 November 2026. Lilac, mint, yellow with dark text for guides, documents and a website mockup; an exception to the no-pale-tints rule. `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`. Linked from `01_Brand_System/CURRENT_DESIGN_GUIDE.md`, `Current/CONSUMERS.md` (row 13) and `FIND_IT.md`. Colour record `values.md` not edited. Not applied to existing documents yet. Contrast ratios not checked.
+- Next: website mockup, new session, prompt `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_MOCKUP_V9_LIVELY_COLOURS.md`. Approval needed: Brad's yes on a plan, then on two pages. Model: Claude Sonnet 5.5, high. After that: typing boxes for the other topics on both platform cards.
 
-### Copy-ready next-session prompt
+## ChatGPT Business admin | 4 November 2026 | CE-CARD-CHATGPT-BUSINESS
 
-> Continue the Clarity Engine master-system build using `/Users/admin/Developer/____Clarity Engine Business Setup/00_Governance/PROJECT_MANIFEST.md`, version 0.2 REVIEW. First confirm Brad has approved CE-001. If approved, start CE-002 only: inventory the unchanged root source files, both ZIP archives, `LIve files` and `Archive`; compare duplicates and provenance; identify the approved destination for each item; and record unresolved conflicts without moving or deleting originals. Follow decisions D01 to D12, keep BOOST client evidence separate from reusable master IP, and update the manifest. Expected output: a review-ready source and provenance register in `00_Governance`, with an explicit approval gate before any source migration.
+- ChatGPT card 1.2: Business plan Workspace admin steps, Review. Branch `claude/form-platforms-chatgpt-20261030`, commit 379c0270. Files: `platform_cards/chatgpt.json`, `test_setup_plan.py`, `revisions/CE-CARD-CHATGPT-BUSINESS-20261104/`.
+- Checks: 26 pack and setup plan tests pass. Not tried in a real Business account.
+- Next: Brad reviews `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/REVIEW.md`. Approval needed: Brad's yes on the Business admin steps. Model: Claude Sonnet 5.5, medium.
 
-## 8. Required update protocol
+## Claude Team card | 3 November 2026 | CE-CARD-CLAUDE-TEAM
 
-At the start of a session: read the latest manifest, check version, state active task and next approval gate. During work: update proposed changes without claiming approval. At close: update task status and decisions, note new artefacts with version/location, record blockers, set next single task, and provide a restart prompt. If the connected/local file is not writable, produce an updated downloadable manifest and explicitly say the user must replace the older working/source copy. Never pretend a generated chat file automatically overwrites Project attachments or local master files.
+- Setup plan format (output 1): APPROVED by Brad, 3 November 2026, recorded in `CE-FORM-SETUPPLAN-20261103/REVIEW.md` (commit dd13c1be). Format only. Missing-privacy warning stays until the button is built.
+- Claude card 0.3: Team plan entry with Workspace admin steps, APPROVED by Brad, 3 November 2026 (f7c67b11). Not approved for client use. Branch `claude/form-platforms-chatgpt-20261030`, commit caf102b9. Files: `platform_cards/claude.json`, `pack.py`, `model.py`, `test_setup_plan.py`, `revisions/CE-CARD-CLAUDE-TEAM-20261103/`.
+- Checks: 25 pack and setup plan tests pass; full suite 171 of 176 (5 need ReportLab and Pillow). Not tried in a real Team account.
+- Open: Anthropic's memory page contradicts itself on a Team workspace memory switch.
+- Next: ChatGPT Business admin steps, prompt `00_Governance/Sessions/Prompts/2026-11-03-CHATGPT_BUSINESS_ADMIN_BUILD.md`. Model: Claude Sonnet 5.5, medium.
+
+## Form outputs track catch-up | 30 October to 3 November 2026 | CE-FORM-PLATFORMS-MACWIN, CE-FORM-STAFFCHECK, CE-FORM-SETUPPLAN
+
+Recorded 3 November 2026 from branch `claude/form-platforms-chatgpt-20261030` (commits a7cf4eb8 to c4976d8a), where these steps were saved while the shared records were held.
+
+- Mac and Windows card differences: both platform cards hold the steps that differ on each computer; only the client's computers print. Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/REVIEW.md`.
+- Staff skills check strategy: APPROVED as a strategy, D-STAFFCHECK-20261102 (Brad, 2 November 2026). Nothing built. `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-STAFFCHECK-20261102/STAFF_CHECK_STRATEGY.md`.
+- One-button outputs plan: APPROVED as a plan, D-OUTPUTSPLAN-20261103 (Brad, 3 November 2026). Four outputs, then the button; the button only makes drafts, Brad sends. `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md`.
+- Setup plan, output 1: built, Review. The setup pack is now the setup plan: protection first, apps last, a What needs protecting page, who must agree on each item. 23 pack and setup plan tests pass; full suite 167 of 174 in the worktree (7 PDF and picture tests need a font kept outside git). Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-SETUPPLAN-20261103/REVIEW.md`.
+- Next: Brad reviews the setup plan sample. Approval needed: Brad's yes on the setup plan format. Then output 2, workflow sequences. Model: Claude Sonnet 5.5, medium.
+
+## Brad's replies to the five quick reviews | 30 October 2026 | CE-MINDMAP-20261030-7b3e
+
+- Step 3 photos: no images are accepted; work continues. Palette steps 4 to 6 stay held. All nine graphic photo treatments rejected. Natural photos: none accepted yet; numbers to keep or redo still needed.
+- Not yet answered: ChatGPT card and Mac and Windows steps; guides accepted, GST, 30 hours per client; IP protection plan.
+- Mind map rebuilt end to end and review files now open as web pages: `00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/index.html`. Answers table: `00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/BRAD_ANSWERS_2026-10-30.md`.
+- Next: Brad answers the open reviews; colour-only photo wash session in Codex. Approval needed: Brad's yes on each open review. Model: Claude Sonnet 5.5, medium.
+
+## Photo treatments | 30 October 2026 | CE-PHOTO-TREATMENTS-20261030-f7d2
+
+Done, Review v1.0: six distinct finished treatments and three Open Arch colourways, all 1536 × 1024; recipes, colour rationale, source/prompt and checks in `01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md`. Source photos and website unchanged. Built-in image generation can redraw photographic details; exact preservation/editable repeatability needs original photo layers. Site/mobile/user/12-photo checks not run. Next: Brad chooses a treatment and colourway or asks for a focused correction. Recommendation: Open Arch, Cobalt and Gold for brighter colour; Colour Echo second. Choice does not approve brand standards, rollout or website use. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-TREATMENTS-f7d2_COMPLETE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-30-PHOTO-TREATMENTS-f7d2_REVIEW.md`. Save: review folder SAVE_RECEIPT.md; unrelated history excluded. Model: gpt-6.1-sol, medium, for focused review/correction.
+
+
+## ChatGPT form-to-guide example | 30 October 2026
+
+- Done (Review): ChatGPT platform card v1.0 with OpenAI help links dated 30 October 2026; Claude starting card v0.1 (every plan Not checked); nine platform profile questions in the form; record-plus-card pack builder; sample pack for a made-up client. 161 tests pass, including the platforms review tests 1 to 6. Decision in force: D-PLATFORMCARDS-20261030.
+- Files: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/` `model.py`, `test_first_corrections.py` (changed); `pack.py`, `test_pack.py`, `platform_cards/` (new). Review and sample: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md`. On branch `claude/form-platforms-chatgpt-20261030`, not merged.
+- Not done: test 7 (Brad's own test account); pack does not yet print instruction text or lessons; new questions not seen in the form's browser view. Originals kept locally only (ignored by Git).
+- Next: Mac and Windows card differences and the one-button outputs plan (Brad's relayed confirmation, 30 October 2026). Model: Claude Opus 5.5, high. Approval needed: Brad reviews the ChatGPT card and sample pack.
+
+## Website wireframes | 30 October 2026
+
+Status: Approved as a starting point (D-WIREFRAMES-V2-30-c9e5, Brad in chat, 30 October 2026). Version 2 (Home screens 2 to 4 landscape, Brad confirmed 30 October 2026): 26 wireframes and an index in `12_Business/Marketing/Website/Wireframes_v2/`; version 1 kept in `Wireframes/`; slot map current copy in `12_Business/Marketing/Website/`. Slot map corrected (row S33 added: 33 rows, 112 placements). Live site untouched. Not checked: tablet, dark mode, print; only home page opened in a browser. Open for Brad: review the layouts.
+- Checkpoint: `Sessions/Checkpoints/2026-10-30-WIREFRAMES_READY.md`. Prompt: `Sessions/Prompts/2026-10-30-WIREFRAMES_BRAD_REVIEW.md`. Not saved to GitHub from this record.
+
+## Website picture slot map | 30 October 2026
+
+Status: Approved for picture sizes only (D-IMAGESLOTS-30-c9e5, Brad in chat, 30 October 2026; yes to proposed additions, no to picture 13). `01_Brand_System/Review/CE-IMAGE-SLOTS-20261030-c9e5/` holds SLOT_MAP.md (32 rows, 107 placements), SIZES_SUMMARY.md, README.md and slots.json. Live site, stylesheets, pictures and prompt files untouched. Open for Brad: the Decide later list (Brad's photo, testimonials, Who we help, hero choice, natural or recoloured). Not checked: real browser sizes, tablet, dark mode, print.
+- Checkpoint: `Sessions/Checkpoints/2026-10-30-IMAGE-SLOTS-c9e5_SLOT_MAP_READY.md`. Prompt: `Sessions/Prompts/2026-10-30-IMAGE-SLOTS-c9e5_BRAD_REVIEW.md`. Not saved to GitHub from this record.
+
+## Palette step 3, website pictures | 29 October 2026
+
+Status: Review. Five photos and the sun icon recoloured into real files in `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/`; live site untouched. Purple share 0.0000 on all five. Open for Brad: the two bright photos become large gold areas; recommendation is ink and Tide only for those two.
+- Checkpoint: `Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_STEP3_PICTURES_DONE.md`. Step 4 prompt: `Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP4_CHEAT_SHEET_PDFS.md`. Not tested: the pictures inside a real page. Not saved to GitHub from this record.
+
+## Palette step 2, kit makers, email and discovery form | 29 October 2026
+
+D-KITMAKERS-338-5e1b: Brad in chat, 29 October 2026, approved step 2. He also allowed one exception to "gold is buttons only": the gold band on the setup plan cover (`build_word.js`) and the full gold background on the slide master (`build_slides.js`) stay as they are. The exception covers those two places only. Step 3 may start.
+Status: Approved (step 2). Chalk, Mist and Foam removed from the Word and slide makers, icon checker, newsletter, signature files and the discovery form stylesheet; the four Word and slide templates were rebuilt. Tint search of all of these returned nothing.
+- Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_STEP2_KIT_MAKERS_DONE.md`. Step 3 prompt: `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP3_WEBSITE_PICTURES.md`.
+- Not tested: the templates and the discovery form were not looked at (LibreOffice cannot open even the old files). Open points: a gold band on the setup plan cover and a gold slide background still break "gold is buttons only". Not saved to GitHub from this record.
+
+## Palette step 1, colour record approved | 29 October 2026
+
+D-COLOURREC-338-5e1b: Brad in chat, 29 October 2026, approved the rewritten Kōwhai colour record and accepted both open points (Tide cap to be raised at step 5; logo no longer on a gold ground). Chalk, Mist and Foam are retired; page is White; gold is for buttons only. Not locked until step 6.
+- Five files changed under `01_Brand_System/Current/` (`values.md`, `kit.html`, `03-colour.html`, `kit.css`, `LOGO_RULES.md`); before-copies in `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP1_BEFORE_20261029/`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_STEP1_COLOUR_RECORD_DONE.md`.
+- Not tested: `run_tests.py` still tests the old 12-colour set; kit pages 04 to 10 still use the old names (step 2 removes them). Permits step 2 only (kit makers, email, discovery form). Not saved to GitHub from this record.
+
+## Palette redo list approved | 29 October 2026
+
+D-REDOLIST-338-5e1b: Brad in chat, "Approved: the redo list, with no pale tints anywhere (website, documents, email)." Chalk, Mist and Foam leave every role. Permits step 1 only (colour record); each later step needs its own session and Brad's approval of the step before.
+- Redo list: `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_REDO_LIST_READY.md`. Step 1 prompt: `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_STEP1_COLOUR_RECORD.md`.
+- Status: step 1 started in a separate session. Nothing else changed. Not saved to GitHub from this record.
+
+## Palette chosen: Kōwhai, pictures matched | 29 October 2026
+
+D-PALETTE-338-5e1b: Brad confirmed in chat "Yes, option 1 Kōwhai with pictures matched is the proposed palette." Permits the redo list only (prompt `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_REDO_PLAN.md`). Recolouring, picture files, guides, PDFs, templates and kit changes wait for Brad to approve that list.
+
+Manifest v4.64. CE-S338-PALETTETEST-20261029-5e1b (Claude, Opus 5.5). Status: Review. Three palettes on the home first screen beside today's page: 1 Kōwhai with pale tints removed (D-HOMEPLAN-335-9d2c) and photo matched, 2 Bush, 3 Ironsand (new proposal). Output `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/` (compare.html, option pages, screenshots, palettes.py, results.txt, REVIEW.md). No change to `Website_v8_2_First_Screen_Copy` or `Current/`.
+- Found: the pale blue is Foam, Chalk and Mist; the purple is in the heatmap photo. The old-colour SVGs are not on the home page.
+- Checks: all first-screen text pairs pass, lowest 5.83 to 1; colour-blind weakest 4.92; five logos visible; 390 px no sideways scroll. Not checked: print, email, other pages, other photos, readers.
+- One next action: Brad reviews compare.html and confirms an option (recommended: 1). Approval gate: a yes makes it the proposed palette and permits the redo list only.
+- Changed: new review folder; `.claude/launch.json` gained `palette-test`; this manifest, `NEXT_SESSION.md`, `NEXT_SESSION_MANIFEST.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-PALETTE-5e1b_PALETTE_TEST_READY.md`; prompt `00_Governance/Sessions/Prompts/2026-10-29-PALETTE-5e1b_REDO_PLAN.md`.
+- Saving: review folder, checkpoint and prompts saved; shared records local only, because they also carry the unsaved website-strategy edits.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the redo list is planning from known records.
+
+## Website strategy approved; offer and pricing planned | 29 October 2026
+
+Manifest v4.65. CE-WEBSTRATEGY-20261029-4200 and CE-OFFERPRICING-20261029-4200 (Claude). D-WEBSTRATEGY-20261029-4200: Brad approved the website strategy with his answers in section 11 ("Approved: the strategy with my answers in section 11."). Permits page changes one at a time in the R13 order, each shown first. Does not approve prices, an email service, going live, new ideas N1 to N7 or a rating line in the home first screen. Planned next: offer and pricing framework, `Reviews/CE-OFFERPRICING-20261029-4200/OFFER_AND_PRICING_PLAN.md`. Nothing on the website changed. Not on GitHub yet since the first strategy save: Brad's answers, this approval and the plan.
+- One next action for this thread: offer and pricing framework (Brad supplies five inputs). Gate: Brad approves it before any number appears on the site. The palette redo list (S338) runs separately.
+- Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-WEBSTRATEGY-4200_APPROVED.md`; prompt `00_Governance/Sessions/Prompts/2026-10-29-OFFERPRICING-4200_FRAMEWORK.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: pricing structure is design and judgement.
+
+## Website strategy written, waiting for Brad | 29 October 2026
+
+Manifest v4.63. CE-WEBSTRATEGY-20261029-4200 (Claude). Status: Review. The website strategy and its diagrams are written; no website file, kit or picture was changed. Strategy: `00_Governance/Reviews/CE-WEBSTRATEGY-20261029-4200/WEBSITE_STRATEGY.md` (purpose, visitors, angle, ladder of six asks, all 21 live pages, after-the-website steps, 9 approved / 13 recommended / 7 new-idea decisions, 7 open questions). Diagrams: `WEBSITE_STRATEGY_DIAGRAMS.html` in the same folder, private Artifact https://claude.ai/artifact/KvyFW3qRdB2cSSQZmzDnmg. Checked: 21 live pages counted by `find`; NZ email consent rules read from the DIA page; MBIE AI pilot read from the Beehive release; six NZ/AU peer sites read briefly. Not checked: real visitors, peer results, whether the MBIE pilot is open, the penalty figure against the Act, the diagrams at every width. Not saved to GitHub (routine save not run).
+- Later 29 October 2026: Brad answered the seven questions (section 11 of the strategy). New: testimonials with a 5 out of 5 rating on the home page. Not yet approved. Local edits after the GitHub save (`claude/website-strategy-20261029-4200`) are not saved.
+- One next action: Brad reviews the strategy and answers the seven open questions. Approval gate: Brad approves before any page changes; page work then follows one page at a time (R13).
+- Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-WEBSTRATEGY-4200_STRATEGY_READY.md`; prompt `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_REVIEW_AND_NEXT.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: editing the strategy from Brad's answers and recording the approval; the later home page build should use Claude Opus 5.5, high.
+
+
+## Six industry image prompts prepared | 29 October 2026
+
+Manifest v4.61. CE-IMAGE-PROMPTS-20261029-c6d4. Prompt preparation COMPLETE; six text assets Review; image generation NOT RUN. Brad requested six full prompts for a new session. Consultant/builder, dentist/patient, mechanic and two distinct tourism scenes supplied five; florist added as Codex's stated sixth-scene assumption. Saved: `01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/`, individual full prompts and a combined copy-ready TXT, use notes and checks. Each repeats the heatmap/reference/photographic rules and asks for actual file verification at exact 2048 × 1152, disclosing any enlargement. Counts, full wording and matching collection checked. No image, website, master-standard or publication change. S337 home-page review and prior image selection remain independent. One next action for this pack: Brad uploads a reference and pastes his chosen prompt into a new session. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGE-PROMPTS-c6d4_PROMPTS_READY.md`; prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGE-PROMPTS-c6d4_NEW_SESSION.md`. Remote scope/exclusions: task SAVE_RECEIPT.md after verification.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: generate a chosen scene, then check style and actual output dimensions.
+
+
+## Website strategy comes first | 29 October 2026
+
+Manifest v4.62 (renumbered from a duplicate v4.61). CE-WEBSTRATEGY-20261029-4200 (Claude). Brad rejected the S337 home page copy (text-only screens, more change than asked) and said there is no website strategy, so changes are guesses. The S337 copy `01_Brand_System/Website_v8_2_First_Screen_Copy/` is history only; do not build from it. Working copy unchanged.
+- One next action: write the website strategy (purpose, drivers, values, marketing angle, page-by-page elements and copy, ladder of asks, sitemap, flow and journey diagrams). Build nothing.
+- Fact for the strategy: guide and contact forms are in preview mode, so no email is collected yet.
+- Approval gate: Brad approves the strategy before any page changes.
+- Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-337-9d2c_COPY_REJECTED_STRATEGY_NEXT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-WEBSTRATEGY-4200_WEBSITE_STRATEGY.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: marketing strategy and linked journey decisions across the whole site, not a page edit.
+
+## Home first screen on a copy | 29 October 2026
+
+Manifest v4.60. CE-S307-LOGOKIT-20261028-9d2c, S336 and S337 (Claude).
+- S336: Brad approved the home first-screen words (D-FIRSTWORDS-336-9d2c): no button in the first screen, the five AI logos are the one choice ("Which AI does your team use?"), cheat sheets move to a screen near the end, one intro ask last. File: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_FIRST_SCREEN_WORDS.md`. Checkpoint: `Sessions/Checkpoints/2026-10-29-336-9d2c_FIRST_SCREEN_WORDS_APPROVED.md`.
+- S337: words built on a copy, `01_Brand_System/Website_v8_2_First_Screen_Copy/` (Review). Only `index.html`, `README.md` and new `first-screen.css` differ from v8.1. Working copy, other pages and kit unchanged. Note for Brad: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_FIRST_SCREEN_COPY_NOTE.md`.
+- Checks: browser 1440 × 900 and 375 × 812; links resolve; no in-page jump links; impeccable audit one inherited warning. Picture is a stand-in; chapter pale tints unchanged (palette step separate); no visitor testing.
+- Approval needed: Brad reviews the copy. Approval allows moving it into the working copy only.
+- One next action: Brad reviews the copy. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-337-9d2c_FIRST_SCREEN_COPY_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-337-9d2c_FIRST_SCREEN_REVIEW.md`.
+- Codex image review (CE-IMAGES-20261029-b7e2 and -f4c8) stays open in parallel; the picture choice feeds the copy.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: small, bounded edits on one page once Brad gives his verdict.
+
+## Hero and manual-work images complete | 29 October 2026
+
+Manifest v4.59. CE-IMAGES-20261029-b7e2. Four exports COMPLETE, assets Review. Brad requested the same hero enlarged plus two construction-window handwriting scenes and a van handwriting/phone-call scene. Follow-up: laptop on woman's desk, mobile on man's desk, both still writing on pads. All four final PNGs are exactly 2048 × 1152, verified from headers, clearing the 1920-pixel minimum and exact 16:9 request. Hero directly enlarged from previous image, no scene regeneration; new scenes/corrections used built-in image_gen, all sized using macOS sips. Native 1672 × 941 sources are retained; enlargement adds no genuine fine detail. Saved: `01_Brand_System/Review/CE-IMAGES-20261029-b7e2/` (images, prompts/export method, preview, checks, registers). Website unchanged. No current image-size blocker. Approval pending: image selection only; website/publication separate. One next action: Brad reviews the four images and names keepers/corrections. Prior wider Claude website gates retained. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_COMPLETE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_REVIEW.md`. Routine save scope/exclusions: `01_Brand_System/Review/CE-IMAGES-20261029-b7e2/SAVE_RECEIPT.md` after verification.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: review the final scenes against Brad's brief and make only focused image corrections.
+
+
+## Image series ready for Brad's review | 29 October 2026
+
+Manifest v4.58, task CE-IMAGES-20261029-f4c8. Generation COMPLETE; five assets Review, not approved. Brad directly handed Codex the image step: trades-office scene matching supplied heatmap references, plus other workers/tasks. Saved: `01_Brand_System/Review/CE-IMAGES-20261029-f4c8/` (five original PNGs, README preview, full prompts, asset register and checks). Native 1672 × 941, approximately 16:9; below the recorded 1920-pixel full-width hero minimum. Visually checked all five; copied files match generated source bytes. Website and source pictures unchanged. Blocked for hero use: larger file required. Acceptance pending. One next task: Brad reviews the five pictures and selects keepers/corrections. Prior Claude website flow/first-screen gates remain independent. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-f4c8_IMAGES_COMPLETE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-IMAGES-f4c8_IMAGE_REVIEW.md`. Save scope/exclusions: `01_Brand_System/Review/CE-IMAGES-20261029-f4c8/SAVE_RECEIPT.md` when complete.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: medium.
+Reason: compare finished images with Brad's visual brief and record focused corrections.
+
+
+
+## Brand kit review fixes done; Impeccable full audit next
+
+29 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 (S317). Manifest v4.57. Status: REVIEW, not approved. Done: fixes from `DESIGN_CRITIQUE.md` and `IMPECCABLE_SECOND_OPINION.md` applied to the kit (pages 01, 04, 07, 08, 09, 10, cover, `kit.css`, `examples/ex.css`, setup plan, flyer, social, signature, colour in use, newsletter); record and held items in `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/FIXES_RECORD.md`. Held for Brad: logo chapter changes, image slots, signature real details, animated mark choice. Checks: kit check and wrap check clean; not looked at by eye after edits: pages 04, signature, colour in use, newsletter. Next: Impeccable full audit, 7 sessions, read-only, with a coverage ledger: `00_Governance/Sessions/Prompts/2026-10-29-317-9d2c_IMPECCABLE_FULL_AUDIT.md`. Approval needed: none for the audit; Brad approves the kit as a whole later. Not committed.
+
+## Brand kit design critique done; Brad reviews next
+
+29 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 close (S316). Manifest v4.56. Status: REVIEW, not approved. Done: one impeccable design critique over the whole kit, findings only, `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/DESIGN_CRITIQUE.md` (12 ranked findings; top: examples index has no previews, picture slots empty, signature preview shows real contact details, cover contents squeeze at 375 px). No kit file changed. Next: Brad reviews the kit and the critique, picks fixes, approves the image plan, picks the animated mark (recommended Sweep), confirms signature details. Then a fixes session (Claude Sonnet 5.5). Not checked: most pages by eye at 375 px, Safari, Firefox, real phone, print, email apps, screen reader. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-316-9d2c_DESIGN_CRITIQUE_DONE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-316-9d2c_BRAND_KIT_REVIEW_FIXES.md`.
+
+## Part B2 image plan written; one design critique next
+
+29 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part B2. Manifest v4.55. Status: REVIEW, not approved. Built: `01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/` (`IMAGE_STYLE_GUIDE.md`, `CHATGPT_IMAGE_PROMPTS.md` with four "Paste into ChatGPT" prompts: website hero, article header, social post background, slide image; `IMAGE_REGISTER.md` with naming and a 10-point brand check; `OPENAI_TERMS_CHECK.md`; `INBOX/README.md`). OpenAI terms read 29 October 2026: Terms of Use effective 1 January 2026 and Services Agreement section 4 both say we own Output and OpenAI assigns its rights "if any"; Output "may not be unique". Changed: split layout note in `KIT/10-movement.html` and `MOVEMENT_RULES.md` item 6. Checks: kit check fails 0 on every chapter and example at 375 and 1200 (logo chapter's deliberate bad examples only, as before); wrap check TOTAL fails 0, negative control PASS; motion check 8 of 8 PASS with forced less motion (normal mode not re-run, only text changed). Not checked: no prompt run in ChatGPT, NZ copyright law on AI pictures, usage-policy likeness text, which ChatGPT plan Brad uses. Next: one impeccable design critique over the kit (own Sonnet session, findings only), then Brad reviews all of Part A and B. Approval needed: Brad approves the image plan at review. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-315-9d2c_IMAGE_PLAN_WRITTEN.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-315-9d2c_DESIGN_CRITIQUE.md`.
+
+## Part B4 animated mark options built; B2 image plan next
+
+29 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part B4. Manifest v4.54. Status: REVIEW, not approved. Built: `01_Brand_System/Current/LOGO_BRAND_KIT/MOTION/` (`make_animated_mark.html`, `build_animated_mark.sh`, `check_results.txt`, `README.md` with Gmail hosting steps; `signature/` 3 GIFs at 96 px, `preview/` 3 GIFs at 240 px, `social/` 6 MP4s at 1080 px), "Animated mark" section in `KIT/10-movement.html`. Fixed: `KIT/motion.js` waiting state dimmed the centre ring; `TESTS/motion_check.html` now checks 27 rays and 4 fixed shapes; `MOVEMENT_RULES.md` corrected. Checks: GIF first and last frames equal the master (maxdiff 0); signature GIFs 47.1, 95.7, 66.8 KB; kit check fails 0 on 10-movement; wrap check TOTAL fails 0; motion check 8 of 8 PASS in both modes. Not checked: Gmail, Outlook, Apple Mail, phones, Safari, Firefox, real social posting. Next: Part B2 image plan (Claude). Approval needed: Brad picks the option at review (recommended Sweep); hosting waits for his go. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-29-314-9d2c_ANIMATED_MARK_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-29-314-9d2c_PART_B2_IMAGE_PLAN.md`.
+
+## Part B3 movement built; B4 animated mark next
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part B3. Manifest v4.53. Status: REVIEW, not approved. Built: `01_Brand_System/Current/LOGO_BRAND_KIT/KIT/10-movement.html` (background mark, numbered steps, large figures, pull quote, section bands, split layout, fade and rise, waiting state, timing, less motion), `MOVEMENT_RULES.md`, `KIT/motion.js`, "Movement and interest" in `KIT/kit.css`, `TESTS/motion_check.html`; Movement in the kit navigation and `KIT_PAGES`. Checks: kit check fails 0 on 10-movement at 375 and 1200 px; wrap check TOTAL fails 0; motion check 7 of 7 PASS in normal and less-motion modes; one fault found and fixed (skipped blocks stayed hidden). Not checked: real phone, Safari, Firefox, print, screen reader, real Reduce motion settings, a person reading it. Next: Part B4 animated mark (Claude). Approval needed: none until Part B is finished and critiqued. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-313-9d2c_MOVEMENT_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-313-9d2c_PART_B4_ANIMATED_MARK.md`.
+
+## Part B1 icons built; B3 movement next
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part B1. Manifest v4.52. Status: REVIEW, not approved. Built: `01_Brand_System/Current/LOGO_BRAND_KIT/ICONS/` (24 Lucide 1.56.0 icons under ISC, originals and LICENSE in `lucide/`, our 1.75 line copies in `svg/`, sprite `ce-icons.svg`, `build_icons.py`, `ICON_REGISTER.md`), new chapter `KIT/09-icons.html`, `.ico` styles in `KIT/kit.css`, Icons in the kit navigation, `09-icons.html` in `TESTS/kit_check.js`. Brad said yes in chat to the download. Checks: see `KIT/README.md` section "Icons, Part B1" and the S312 checkpoint. Not checked: real phone, Safari, Firefox, print, Office apps with the SVGs, email apps (need PNG copies, not built), screen reader, a person reading it. S312 close-out was cut short by a usage limit and finished the same day. Next: Part B3 movement (Claude). Approval needed: none until Part B is finished and critiqued. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-312-9d2c_ICONS_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-312-9d2c_PART_B3_MOVEMENT.md`.
+
+## Word templates built; Part B icons next
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 5, Word templates. Manifest v4.51. Status: REVIEW, not approved. Built: `01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/clarity-engine-letter.docx`, `clarity-engine-setup-plan.docx`, `clarity-engine-cheat-sheet.docx` and `TEMPLATES/build_word.js`; each linked from its example page. Checks: docx validator passed on all three; Word for Mac PDFs looked at page by page; no bold, italic, off-brand colours or PP fonts; kit check fails 0 on the three pages; wrap check TOTAL fails 0. Not done: Part B (moved to the next session at about 200,000 tokens). Not checked: Word on Windows, Google Docs, print, screen reader, a person using them. Next: Part B icons (Claude). Approval needed: none until Part B is finished and critiqued. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-311-9d2c_WORD_TEMPLATES_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-311-9d2c_PART_B_ICONS.md`.
+
+## Brand kit version 2, Part A finished; Part B design next
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part A finish. Manifest v4.50. Status: REVIEW, not approved. Built: PowerPoint template `LOGO_BRAND_KIT/TEMPLATES/clarity-engine-slides.pptx` (nine layouts, validated, checked slide by slide in PowerPoint for Mac; script `TEMPLATES/build_slides.js`; pptxgenjs installed in the scratchpad only with Brad's yes). Ten remaining pages looked at at 375 and 1200 px; six faults fixed (list numbers, signature preview, pager margins, wrong pager links, Slate on kōwhai 4.12 to 1, index footer). Checks: wrap "TOTAL fails 0"; kit check 44 runs clean apart from the logo chapter's deliberate examples. Brad's order: Part B design next, then one impeccable critique over everything, then his review. Brand kit files saved to git; the shared records are held because they carry other sessions' unsaved entries. Next: Word templates for letter, setup plan and cheat sheet (Brad said yes), then Part B design (Claude). Decision needed: confirm signature contact details. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-28-310-9d2c_PART_A_FINISHED.md`; prompt `00_Governance/Sessions/Prompts/2026-10-28-310-9d2c_PART_B_DESIGN.md`.
+
+## Brand kit version 2, Part A built; PowerPoint waits on an install yes
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part A. Manifest v4.49. Status: REVIEW, not approved. Built: sentence wrap rule (`LOGO_BRAND_KIT/SENTENCE_WRAP_RULE.md`, `TESTS/wrap_sentences.py`, `TESTS/wrap_check.html`, 0 fails over 66 runs), do and do not grouped, background mark proposal (`LOGO_RULES.md` section 11), Examples chapter (`KIT/08-examples.html`) and 14 example pages in `KIT/examples/`. Kit check clean on 21 pages at 375 and 1200 px. Not built: the .pptx (pptxgenjs not installed; install needs Brad's yes). Not looked at by eye: 10 pages, listed in the checkpoint. Not saved to git (folder untracked, holds fonts). Next: Part A finish, PowerPoint file (Claude). Decision needed: Brad's yes to install pptxgenjs locally; confirm the contact details in the signature draft. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-28-309-9d2c_PART_A_BUILT.md`; prompt `00_Governance/Sessions/Prompts/2026-10-28-309-9d2c_PART_A_FINISH_PPTX.md`.
+
+## Brand kit version 2 asked for; real examples next
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 4 review. Manifest v4.48. Status: kit REVIEW, not approved. Brad approved and Claude made the `LOGO_CHAPTER.html` whole-pixel fix and back links (recheck: only deliberate "do not" examples fail). Brad asked for version 2 with real examples of every common media type, a sentence wrap rule, grouped do and do not, PowerPoint, email signature, icons, images, movement, a background mark device and an animated mark. Next: Stage 5 Part A (Claude, Opus 5.5 high). Prompt: `00_Governance/Sessions/Prompts/2026-10-28-308-9d2c_BRAND_KIT_V2.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-308-9d2c_BRAND_KIT_FEEDBACK.md`. Not saved to git (untracked folder holds fonts).
+
+## Brand kit built; Brad reviews
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 4. Manifest v4.47. Status REVIEW. Created `01_Brand_System/Current/LOGO_BRAND_KIT/KIT/` (index, 01-idea, 03-colour, 04-type, 05-layout, 06-buttons, 07-applications, kit.css, README.md) and `LOGO_BRAND_KIT/TESTS/kit_check.js`, `kit_check.html`. Logo chapter is the approved `LOGO_CHAPTER.html`, linked. Checks: headless Chrome at 375 and 1200 px, cover and six chapters 0 broken images, 0 heavy text, 0 sideways scroll, 0 logo faults. Found: approved `LOGO_CHAPTER.html` renders part-pixel logos; fix needs Brad's yes. Licence warning kept off visual pages at Brad's request; lockup still not for public use. Not checked: phone, Safari, print, email apps, screen reader, a person reading it. Not saved to git (untracked folder holds fonts). Next: Brad reviews the kit. Record: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-308-9d2c_BRAND_KIT_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-308-9d2c_BRAND_KIT_BUILT.md`.
+
+## Logo rules approved; Stage 4 brand kit next
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 3 complete. Manifest v4.46. Status APPROVED by Brad in chat (D-LOGORULES-307-9d2c): lockup measurements, rules, logo chapter, web and email standard, master files. Public use of the lockup still waits on a licence. Created in `01_Brand_System/Current/LOGO_BRAND_KIT/`: `MASTER_FILES/LOCKUP_REVIEW.html`, `LOGO_RULES.md`, `LOGO_CHAPTER.html`, `HTML_EMAIL_STANDARD.md`; updated `MASTER_FILES/README.md`. Licence: Brad confirmed no PP Neue Gstaad Logo Licence exists and said to move on; lockup not for public use. Checks: measurements recomputed from BUILD_REPORT, pages loaded with 0 broken images, no sideways scroll at 375 px. Not checked: phone, Safari, print, email apps, a reader. Not saved to git (`01_Brand_System/Current/` untracked, holds fonts). Next: Stage 4 (`00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE4_BRAND_KIT.md`). Record `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`.
+
+## Master logo files built; lockup measurements wait on Brad
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 3 first half. Manifest v4.45. Status REVIEW, NOT SAFE TO USE (licence). Brad approved Title case (D-CASE-307-9d2c) and the SOURCE_VECTOR mark as master (D-MARKMASTER-307-9d2c). Created `01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/` (4 SVGs, 48 PNGs, favicon set, scripts, README); script check 54 checked, 0 failed. Licence: Pangram EULA 2.8 needs a Logo Licence; the Starter Pack (PPF-#125085) does not appear to include one; not confirmed with Pangram. Open: lockup review and Brad's approval of the measurements, LOGO_RULES.md, the logo chapter, the HTML and email standard. Not checked: phone, Safari, print, email, a person reading it. Record: `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-307-9d2c_MASTER_FILES_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE3B_LOCKUP_AND_RULES.md`.
+
+## Wordmark locked: PP Neue Gstaad Regular
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 2b closed. Status: wordmark font ACCEPTED by Brad in chat (D-WORDMARK-307-9d2c); no dot treatment. Created in `01_Brand_System/Current/LOGO_BRAND_KIT/WORDMARK_OPTIONS/`: `ROUND2B_FONTS.html`, `ALL_FONTS.html`. Not approved: master files, logo rules, licence (unknown). Next: Stage 3, `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE3_MASTER_FILES.md`.
+
+## Wordmark options ready; Brad picks one
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c, Stage 2. Manifest v4.45. Status REVIEW, approval pending. Created in `01_Brand_System/Current/LOGO_BRAND_KIT/WORDMARK_OPTIONS/`: `OPTIONS.html`, `RECOMMENDATION.md`, `options.js`, `checks.html`, `run_checks.sh`, `results/checks.json`, `results/checks.js`, `pictures/options_1x.png`, `pictures/options_2x.png`. Four options beside the real mark: A Heading voice (PP Frama Regular), B Quiet lowercase (PP Neue Montreal Medium), C Editorial (PP Editorial New, not in the locked set), D Echo dot (PP Neue Montreal Medium with the i dots matching the mark's small dot). Recommendation: D; runner-up A. Checks by script: strokes inside the ray width for all four; ink against the mark A 56%, B 64%, C 51%, D 65%; C's thinnest stroke 0.8 px at a 16 px name. Minimum lockup: mark 32 px in code. Not checked: phone, Safari, print, email, a reader, font licences. Not changed: mark, website, form, pointer files. Not saved to git: `01_Brand_System/Current/` is untracked and the task said commit nothing. Next: Brad picks; then Stage 3, prompt `00_Governance/Sessions/Prompts/2026-10-28-307-9d2c_STAGE3_MASTER_FILES.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-28-307-9d2c_WORDMARK_OPTIONS_DONE.md`.
+
+## Logo audit done; Brad reviews Stage 1
+
+28 October 2026 Pacific/Auckland. CE-S307-LOGOKIT-20261028-9d2c. Manifest v4.44. Status: Stage 1 ACCEPTED by Brad in chat 28 October 2026 (D-LOGOAUDIT-307-9d2c); this accepts the audit only, not any logo file. Stage 2 next. Created in `01_Brand_System/Current/LOGO_BRAND_KIT/`: `AUDIT/DEFECTS.md`, `AUDIT/AUDIT_SHEET.html`, `AUDIT/pictures/` (sharpness sheet and 8 before and after pictures), `TESTS/` (render, analyse, run script, fixture, results). Record `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`. Finding: the black SVG renders sharp at every size; blur comes from pages shrinking the 1987 px PNG, showing the mark below about 64 screen pixels, and typing the name in six fonts (fake bold in the colour pages, `build_kits.py` line 208). Next: Stage 2 wordmark options after Brad accepts Stage 1. Update: Brad supplied the original vector and owns the mark (rotated copies in `LOGO_BRAND_KIT/SOURCE_VECTOR/`, Review), so no redraw is needed. Not changed: website, form, pointer files, mark. Not saved to git: `01_Brand_System/Current/` is untracked.
+
+## Colour identity built; Brad picks a direction
+
+28 October 2026 Pacific/Auckland. CE-S306-COLOURIDENTITY-20261028-9d2c. Manifest v4.43. Status DRAFT, approval pending. Created in `01_Brand_System/Current/COLOUR_IDENTITY/`: `STRATEGY.md`, `RECOMMENDATION.md`, `COMPARE.html`, `DIRECTION_A/`, `DIRECTION_B/`, `DIRECTION_C/` (each `kit.html`, `values.md`), `TESTS/` (scripts, `results.txt`, `results.json`). Review record: `00_Governance/Reviews/CE-S306-COLOURIDENTITY-20261028-9d2c/REVIEW.md`. Checks: 0 approved text pairs under 4.5 in all three; 0 mud flags; pages no overflow at 375 px. Not checked: print, email dark mode, a reader, screen reader. Recommendation: A Kōwhai; runner-up C Bush. Replaces the second background pass of S304. Next: Brad picks. Nothing committed; fonts folder is not git-ignored, never add it.
+
+## Colour review done; Brad decides next
+
+28 October 2026 Pacific/Auckland. CE-S304-COLOUR-20261028-9d2c. Manifest v4.42. Status DRAFT, approval pending. Created in `01_Brand_System/Current/COLOUR_REVIEW/`: `ANALYSIS.md`, `PALETTE_RECOMMENDED.md`, `PROPOSED_BS1_DRAFT_3_COLOUR_CHANGES.md`, `COMPARISON_SHEET.html`, `results.txt`, `scripts/palette_tests.py`. Record `00_Governance/Reviews/CE-S304-BRANDBASICS-20261028-9d2c/COLOUR_REVIEW.md`. Recommendation: keep main colours, merge two greys and two rules (12 values). Checks: script run, sheet seen in the browser pane (greyscale view); not tested: real print, email dark mode, human readers. BS1-draft-2, logo, fonts, website, form and pointers unchanged. Not saved to git. Next: Brad confirms the palette or names changes. Prompt `00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_COLOUR_DECISION_APPLY.md`.
+
+## Fonts locked; colour review next
+
+28 October 2026 Pacific/Auckland. CE-S304-BRANDBASICS-20261028-9d2c. Manifest v4.41. Status REVIEW. Brad confirmed in chat: PP Frama Regular headings, PP Neue Montreal Regular reading text (Medium emphasis, Italic) are locked (D-FONTS-LOCKED-304-9d2c; `01_Brand_System/Current/FONT_DECISION.md`). Selection only: production use of the PP files stays unpermitted until Brad supplies the Pangram order number, plan and licence terms; nothing copied or installed. The specification as a whole is not accepted: Brad wants the colour palette examined as a high-end graphic designer would, in a new session, before sign-off (CE-S304-COLOUR-20261028-9d2c). Draft 2 `01_Brand_System/Current/BS1-draft-2/BRAND_SYSTEM.md` carries the lock; pointer changes wait. Not saved to git. Prompt `00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_COLOUR_REVIEW.md`.
+
+## Brand basics drafted; Brad reviews next
+
+28 October 2026 Pacific/Auckland. CE-S304-BRANDBASICS-20261028-9d2c. Manifest v4.40. Status REVIEW (draft, not accepted). Created in `01_Brand_System/Current/`: `BS1-draft-1/BRAND_SYSTEM.md`, `ASSET_REGISTER.md`, `CONFLICTS.md`, `CONSUMERS.md`, `REVIEW_SHEET.html`, and four copied logo files in `assets/` (SHA-256 match to originals). Seven conflicts have recommendations. Checks: 28 contrast pairs by script; sheet seen in a browser at 1280 px and 375 px, brand fonts loaded, no sideways scroll; no source file changed. Not tested: screen reader, print proof, Word, Google Docs, email. Checker script not built. Not approved: the specification, pointer changes, logo change, website, templates, form restyle, release, publication. Not saved to git; save lock unreadable, held. Record `00_Governance/Reviews/CE-S304-BRANDBASICS-20261028-9d2c/REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-28-304-9d2c_BRAND_BASICS_DRAFTED.md`; next `00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_BRAND_ACCEPT.md`.
+
+## Brand basics planned before the form pass
+
+28 October 2026 Pacific/Auckland. CE-S304-BRANDBASICS-20261028-9d2c. Manifest v4.39. Status REVIEW. Changed: prompts and checkpoint only; no brand or form files changed. Brad confirmed (chat): settle the brand basics first in a new session, then the form pass (now CE-S305-FORMSTYLE-20261028-4e7a). Aim: one locked source of truth for inbound and outbound visual media. Draft authority covers creating `01_Brand_System/Current/` as Review; logo change, website work, templates, deletion, publication and pointer changes wait for Brad's acceptance of the exact versioned specification. Not tested: nothing built yet. Not saved to git. Next: `00_Governance/Sessions/Prompts/2026-10-28-304-9d2c_BRAND_BASICS.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-28-304-9d2c_BRAND_BASICS_PLANNED.md`.
+
+## F1 to F20 decided; style guide application to the form next
+
+28 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.38. Status REVIEW. Changed: RELEASE_CHECK.md (sections "Approval walk-through" and "Decision"); no form code changed. Brad passed three Mac checks. Decision D-F1-F20-DECIDED-303-f1a3: F1 to F9 and F11 to F20 approved, F10 rejected. New findings F21 to F24 (wording, quick up and down, Assigned sections layout, owner heading) and no visual hierarchy. Brad directed (chat) that the current design guide be applied to the discovery form's look and wording in one pass; this covers the form only, not the website, logo choice, release, client-run delivery, account instruction text or publication. Not tested: phone width, screen reader, a real owner who is not Brad. Not approved: release, client-run delivery, account instruction text, publication, B1, B2, T7. Not saved to git. Next: Claude applies the style guide; prompt `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_APPLY_STYLE_GUIDE_TO_FORM.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_F1_F20_DECIDED.md`.
+
+## View confusion F18 to F20 fixed; Brad checks on his Mac next
+
+28 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.37. Status REVIEW. Changed: discovery form `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js` and `web/style.css` (originals with hashes in `revisions/CE-S303-RELEASE-20261027-f1a3/originals_f18_f20/`); RELEASE_CHECK.md section "View confusion fixes". Brad confirmed the recommended path. F19 band on Brad's view, F20 sign-in change notice, F18 explaining line; F1 and Back to top tested. 151 Python tests OK, 16 save and 8 retention checks; seen in a browser on a throwaway copy. Not tested: phone width of the band, screen reader, real focus event on Brad's Mac. Not approved: F1 to F20, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad. Next: Brad checks the form on his Mac and approves or rejects F1 to F20. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_VIEW_CONFUSION_FIXED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_APPROVE_F1_TO_F20.md`.
+
+## Second repeat owner trial done; view confusion fixes F18 to F20 next
+
+28 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.36. Status REVIEW. Changed: RELEASE_CHECK.md section "Second repeat owner trial". No code changed. Brad ran steps 2 to 5 on his Mac: step 2 (F3, F6, F15 to F17), step 4 (F2) and step 5 worked; step 5 first failed because the owner link was opened in the same browser (F20). Step 3 (F1) not run. New: F18 owner boxes do not take Brad's answers (unexplained), F19 Brad's and client views look alike, F20 silent sign-out. Not approved: F1 to F20, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad. Next: Brad confirms the recommended path, then fix F19, F20, explain F18, test F1. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_SECOND_REPEAT_TRIAL_DONE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_FIX_VIEW_CONFUSION.md`.
+
+## Small owner trial fixes F4 to F17 made; Brad repeats the owner part next
+
+28 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.35. Status REVIEW. Changed: discovery form `web/app.js`, `web/index.html`, `web/style.css`, `server.py` (one message), `START_HERE.html`, `test_save_feedback.cjs` (one expected text); RELEASE_CHECK.md section "Small fixes made". F4 to F17 fixed or checked (F14 needed no change). Checks: 151 Python OK, 16 save, 8 retention, browser on a throwaway copy. Not tested: phone width, screen reader, save feedback browser test, the owner part on Brad's Mac. Not approved: F1 to F17, release, client-run delivery, account instruction text, publication. B1, B2, T7 wait for Brad. Next: Brad repeats the owner part from step 2. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_SMALL_FIXES_MADE.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-28-303-f1a3_REPEAT_OWNER_FROM_STEP2.md`.
+
+## Repeat owner trial stopped at step 2; small fixes F4 to F17 next
+
+28 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.34. Status REVIEW. Changed: RELEASE_CHECK.md only (section "Repeat owner trial"). Found: setup survives a save in the same tab; "Create assigned view" fails on blank terms (F6); new F15 to F17. Not tested: F3 server check, F1, F2, reading returned answers. Decision: Brad confirmed stop, fix F4 to F17 (F6 first) in a new session, then repeat from step 2. Not approved: F1 to F3, release, client-run delivery, account instruction text, publication. Next: Claude fixes F4 to F17. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-28-303-f1a3_REPEAT_TRIAL_STOPPED.md`.
+
+## Owner trial fixes F1 to F3 made; Brad repeats the owner part next
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.33. Status REVIEW. Changed: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/web/app.js` (F1 limits warning and errors beside buttons, F2 finished message, F3 setup version), `test_save_concurrency.cjs` (set-up plus 2 checks), RELEASE_CHECK.md (section "Fixes after the real owner trial"). Checks: 151 Python OK, 16 save checks, 8 retention checks. Not tested: the fixes in a browser. Not approved: the fixes, release, client-run delivery, account instruction text, publication. Next: Brad repeats the owner part. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_FIXES_MADE.md`.
+
+## Real owner trial part 1 done; fixes needed before release
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.32. Status REVIEW. Changed: RELEASE_CHECK.md only (new section). Brad ran a real owner trial: 3 blocking findings (F1 limits box blocks sharing silently, F2 owner dead end, F3 setup breaks after a save), 11 small fixes, 3 bigger decisions. Not tested: Brad reading the owner's answers. Not approved: release, client-run delivery, account instruction text, publication. Next: Claude fixes F1 to F3. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_OWNER_TRIAL_PART1.md`.
+
+## Remaining release checks run; owner trial recommended
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.31. Status REVIEW. Start page checked in a browser and at 375 px; labels match `web/app.js`. Not run: screen reader, beginner read, real owner, client link repeat. No file other than RELEASE_CHECK.md changed in the form. Not approved: release, client-run delivery, publication. Next: Brad confirms the owner trial. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_RELEASE_CHECKS_DONE.md`.
+
+## B1 and B2 closed for Mac-only use; remaining release checks next
+
+27 October 2026 Pacific/Auckland. CE-S303-RELEASE-20261027-f1a3. Manifest v4.30. Status REVIEW. Changed: START_HERE.html wording, RELEASE_CHECK.md. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.
+
+- Done: Brad approved the start page fix (D-BLOCKERFIX-APPROVED-303-f1a3). B1, B2 and B3 are closed. Codex: 3 PASS, 1 FAIL, fixed. 151 tests OK.
+- Not run: start page in a browser and at phone width, screen reader, beginner read, real owner, client link route.
+- Not approved: release check result, account instruction text, client release, publication, client-run delivery. IP plan in review on branch `claude/magical-wu-ae9b18`.
+
+One next action: Claude runs the remaining checks and gives Brad one release recommendation. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-303-f1a3_REMAINING_RELEASE_CHECKS.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-303-f1a3_BLOCKERS_CLOSED.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: run small checks and write a recommendation.
+
+Remaining release checks: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+## Release blockers B1 and B2 fixed for Mac-only use (REVIEW)
+
+27 October 2026 Pacific/Auckland. Manifest v4.29. CE-S303-RELEASE-20261027-f1a3, status REVIEW. Decision D-DELIVERY-303-f1a3 (Brad: "get it working on my mac to start with, iron out all the bugs"; fix plan: "Yes, go."). Changed: form folder `SET_UP_PYTHON.command` (new), three launchers, `outputs.py` `_fonts()`, `.gitignore`, `START_HERE.html`; `11_Training_and_Adoption/User_Guide/discovery-form.md`; `WHERE-WE-ARE.md`; `DELIVERY_DECISION.md` and `RELEASE_CHECK.md` in the S303 review folder. Checks: 151 Python tests OK with `.venv`; Node 8 and 14 passed; owner view on throwaway copy shows no admin heading or handling-terms link. Not run: start page phone width, screen reader, beginner read, real owner. IP plan on branch `claude/magical-wu-ae9b18`, Review. Next: Codex checks the fix, Brad approves. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
+
+## Preserved earlier records
+
+## Step 6 release check run: not ready, three blockers (REVIEW)
+
+27 October 2026 Pacific/Auckland. Manifest v4.28. CE-S303-RELEASE-20261027-f1a3, status REVIEW. Brad agreed the check list in chat ("Agreed, run the release check list."). Passed: 151 Python tests (launcher Python), Node retention 8 and concurrency 14, blank start, 0 facilitator, guide searches and 217 links, reply style save and reload, 375 px width, secrets scan. Blockers: B1 owner sees Brad admin view and handling-terms edit link; B2 form depends on S232 files three folders up and Codex Python; B3 form code untracked (0 files in git); then saved on Brad's yes, commit `30dde143`, 68 files, `.local/`, revisions and Tests left out. Changed: `test_save_concurrency.cjs` (harness fix, original in `revisions/CE-S303-RELEASE-20261027-f1a3/originals/`), `WHERE-WE-ARE.md`, this record set. Next: Brad's delivery decision. Record: `00_Governance/Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`.
+
+Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: a delivery design choice with privacy effects across several files.
+
+## Preserved earlier records
+
+## Step 5 APPROVED; step 6 release check next
+
+27 October 2026 Pacific/Auckland. Manifest v4.27. CE-S302-CONNECT-20261027-e5a9: step 5 APPROVED. Brad in chat: "I approve step 5" (D-STEP5-APPROVED-302-e5a9), after Codex five PASS (151 tests OK). Covers the form's reply.style and reply.tried questions, the Instruction setup line and two guide lines. Open: save concurrency Node test fails on the original too, cause unknown. Not run: screen reader, beginner read, real owner. Not approved: account instruction text, release, publication. Record: `00_Governance/Reviews/CE-S302-CONNECT-20261027-e5a9/CODEX_RESULT_AND_APPROVAL.md`. Next: step 6, release check. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-302-e5a9_STEP5_APPROVED.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-302-e5a9_STEP6_RELEASE_CHECK.md`.
+
+Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: a release check weighs several risks across the whole build.
+
+## Preserved earlier records
+
+## Step 5 built: form saves the reply style (REVIEW)
+
+27 October 2026 Pacific/Auckland. Manifest v4.26. CE-S302-CONNECT-20261027-e5a9, status REVIEW. Brad agreed the plan in chat ("Yes, build step 5 as planned."). Form (local-only): new reply.style and reply.tried questions in Experience with AI; Instruction setup shows the saved style. Guide pair 0.2: two lines changed with reason recorded. Tests 145 before, 151 after, OK; browser save and reopen seen on a throwaway copy. Save concurrency Node test fails on the original too (not fixed). Not run: screen reader, beginner, real owner. Not approved: step 5, account text, release, publication. Review: `00_Governance/Reviews/CE-S302-CONNECT-20261027-e5a9/REVIEW.md`. Next: Codex checks, then Brad approves. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-27-302-e5a9_STEP5_BUILT.md`. Prompt: `00_Governance/Sessions/Prompts/2026-10-27-302-e5a9_STEP5_CHECK.md`.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
+
+## Step 4 accepted; step 5 next
+
+27 October 2026 Pacific/Auckland. Manifest v4.25. CE-S301-GUIDES-20261027-c4f1: step 4 APPROVED. Brad in chat: "I accept guide pair 0.2." (D-STEP4-ACCEPTED-301-c4f1), covering pair 0.2 guide content at commit `3708c5b7`. Codex checks: first five PASS; recheck seven PASS, two FAIL, fixed. Not run: screen reader, beginner, real owner, account route. Not approved: step 5, account text changes, release, publication. Next: step 5 connect form to guides, `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP5_CONNECT.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STEP4_ACCEPTED.md`.
+
+Recommended next-session model: Claude Opus 5.5. Reasoning level: high. Reason: form and guide wiring across several files.
+
+## Step 4 guides: Codex recheck fixed (REVIEW)
+
+27 October 2026 Pacific/Auckland. Manifest v4.24. CE-S301-GUIDES-20261027-c4f1, status REVIEW. Codex recheck (`00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CODEX_RECHECK.md`): seven PASS, two FAIL. Three slips fixed with source wording in client section 4 (two samples) and Brad section 12 (link label); response `00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CLAUDE_RECHECK_RESPONSE.md`. After fixes: 214 links, 0 broken; 0 em dashes. Not run: screen reader, beginner, real owner, account route. Approval needed: Brad accepts pair 0.2. Next: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_BRAD_ACCEPT.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_RECHECK_FIXED.md`. Acceptance does not approve step 5, account text changes, release or publication.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: record an approval and close a step.
+
+## Step 4 guides: reply-style additions (REVIEW)
+
+27 October 2026 Pacific/Auckland. Manifest v4.23. CE-S301-GUIDES-20261027-c4f1, status REVIEW. Codex first check (`00_Governance/Reviews/CE-S301-GUIDES-20261027-c4f1/CODEX_RESULT.md`): five PASS, before Brad's additions. Additions built in pair 0.2: client section 4 samples, new client section 5 "Change your reply style" (old 5 to 18 now 6 to 19), Brad sections 6 and 8, setup record style line, RETENTION_MAP section numbers. Checks in pair `REVIEW.md`. Not run: screen reader, beginner, real owner, account route, Codex recheck. Next: Brad review and Codex recheck, `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_RECHECK.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STYLE_ADDITIONS.md`. Acceptance does not approve step 5, account text changes, release or publication.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
+
+## Step 4 guides built (REVIEW)
+
+27 October 2026 Pacific/Auckland. Manifest v4.22. CE-S301-GUIDES-20261027-c4f1, status REVIEW. Guide pair 0.2 at `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/`: four reply styles (D-STYLEMENU-263-e6c4) and six commands (D-COMMANDMENU-264-f8b2) replace the eight shortcuts; F07 and F08 fixed; pair 0.1 unchanged. Not run: browser look, beginner read, Codex check. Approval needed: Brad accepts pair 0.2 (does not cover step 5, account text changes, release or publication). Next: `00_Governance/Sessions/Prompts/2026-10-27-301-c4f1_STEP4_ACCEPT.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-301-c4f1_STEP4_GUIDES.md`. Saved on `claude/step4-guides-301`.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: assess a check and record an approval.
+
+## Step 3 closed; step 4 guides next
+
+27 October 2026 Pacific/Auckland. Manifest v4.21. CE-S300-SOLOOWNER-20261027-b7e2: step 3 APPROVED (D-STEP3-APPROVED-300-b7e2) and Codex-checked (five PASS; record wording on `CODEX_FAIL_FIX.md` line 24 corrected). Not run: browser look at blank form, access-link browser tests, owner trial. Form code local-only. Next: step 4 guides, `00_Governance/Sessions/Prompts/2026-10-27-300-b7e2_STEP4_GUIDES.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-300-b7e2_STEP3_CLOSE.md`.
+
+Recommended next-session model: Claude Sonnet 5.5. Reasoning level: medium. Reason: guide writing from approved styles.
+
+## Form fit for a solo owner (step 3 of 6)
+
+27 October 2026 Pacific/Auckland. Manifest v4.20 REVIEW. CE-S300-SOLOOWNER-20261027-b7e2, status REVIEW. Step 2 approved earlier (D-STEP2-APPROVED-299-a3c6). Step 3: 30 facilitator lines reworded in `full-questions.json` (local form code), new `test_solo_owner.py`, full set 143 OK, tick box seen in a browser. Held: launcher and Open form button still use the sample record because the blank record has no handling terms (Finding 1, needs Brad). Not run: four browser tests needing access-link config. Next: Codex check, then Brad's approval. Review: `00_Governance/Reviews/CE-S300-SOLOOWNER-20261027-b7e2/REVIEW.md`.
+
+## Protect saved answers (step 2 of 6)
+
+27 October 2026 Pacific/Auckland. Manifest v4.19 REVIEW; context v3.15; scope v0.36. CE-S299-PROTECTANSWERS-20261027-a3c6. Step 2 of 6 APPROVED: Codex check done (repairs PASS, two record gaps answered). Brad approved step 2 in chat on 27 October 2026: "I approve step 2". D-STEP2-APPROVED-299-a3c6 covers the F06 and F01 local repairs only. Response: `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/CODEX_RESULT_AND_RESPONSE.md`.
+
+Brad's go in chat on 27 October 2026 authorised the S296 F06 and F01 local repairs, including one new "No extra limits" tick box. Review folder: `00_Governance/Reviews/CE-S299-PROTECTANSWERS-20261027-a3c6/`.
+
+- F06 fixed: a failed save now rolls back, so the form shows the last confirmed version and the caller's copy is not advanced.
+- F01 fixed: only the separate "No extra limits" tick, with no written limit, lets outputs and sharing go ahead. Typed "None" and a blank answer now wait.
+- Tests: new `test_protect_answers.py` 6 of 12 failed before the fix, 12 of 12 pass after. Full set after the fix: 139 run, 134 pass, 5 fail from missing PDF and picture tools (F09). No full-set run was saved before the fix; the earlier "same 5 before and after" claim is withdrawn (Codex FAIL 1).
+- Not tested: browser tests; the tick box has not been seen in a browser. Existing records with a blank limits answer now wait until the owner ticks; nothing migrates them.
+- Form code stays local-only: the saved branch copy is older than this computer's copy, so saving it would mix in earlier unchecked changes (unclear inclusion under CE-130). Brad or Codex decides that separately. Originals with SHA-256 are in its `revisions/CE-S299-PROTECTANSWERS-20261027-a3c6/originals/`.
+
+One next action: step 3, form fit for a solo owner, from `00_Governance/Sessions/Prompts/2026-10-27-299-a3c6_STEP3_SOLO_OWNER_FORM.md`. Step 2 approval does not cover guide acceptance, other form changes, client release or publication.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-299-a3c6_PROTECT_ANSWERS.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-27-299-a3c6_STEP3_SOLO_OWNER_FORM.md`.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: form wording and flow fixes for a solo owner are standard build work once step 2 is checked.
+
+Form fit for a solo owner (step 3 of 6): resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+# CLARITY ENGINE - MASTER BUILD MANIFEST
+
+## Clean handover and roles (step 1 of 6)
+
+27 October 2026 Pacific/Auckland. Manifest v4.18 REVIEW; context v3.15; scope v0.36. CE-S298-CLEAN-HANDOVER-20261027-dfe8. Step 1 of 6 COMPLETE.
+
+D-ROLES-298-dfe8 (`00_Governance/Reviews/CE-S298-CLEAN-HANDOVER-20261027-dfe8/ROLE_DECISION.md`): Claude is lead architect, main builder and default saver/shared-record writer, without per-write review; Codex does simple jobs and checks finished steps; Brad approves each finished step. This replaces "Codex sole shared writer/saver" and the per-write review in SHARED_RECORD_AUTHORITY.md, both preserved. AGENTS.md ROLES section added; CE-130 v1.1 allows `claude/` branches.
+
+D-ARCHIVE-298-dfe8: the four start files kept their top entry; older entries moved unchanged to `00_Governance/Archive/2026-10-27_S298/` with hash proof (PASS, all four). One-page map: `WHERE-WE-ARE.md`.
+
+One next action: step 2, protect saved answers (S296 F06 and F01), from `00_Governance/Reviews/CE-S298-CLEAN-HANDOVER-20261027-dfe8/NEXT_PROMPT_STEP2_PROTECT_ANSWERS.md`. Brad's go at the start of that session authorises those two local repairs only. Guide acceptance, form changes, client release and publication still wait.
+
+Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-27-298-dfe8_CLEAN_HANDOVER.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-27-298-dfe8_STEP2_PROTECT_ANSWERS.md`.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: save-integrity code must be changed without losing any answer.
+
+Protect saved answers (step 2 of 6): resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+## Preserved earlier records
+
+The S297 entry was moved unchanged on 27 October 2026 to `00_Governance/Archive/2026-10-27_S299/PROJECT_MANIFEST_S297_entry.md`. SHA-256: b2c62482ac41a36d5619ac9af05e7b689353439952ce218be28a507c5ec1b9bb. Proof: `00_Governance/Archive/2026-10-27_S299/HASH_PROOF.json`.
+
+Earlier entries were moved unchanged on 27 October 2026 to `00_Governance/Archive/2026-10-27_S298/PROJECT_MANIFEST_before_S297.md` (D-ARCHIVE-298-dfe8). SHA-256 of the moved text: 24454e26ee57ce71d261c7bf77ee4a394ed33dc7e2926b84ea9ffcb26190c8fb. Proof: `00_Governance/Archive/2026-10-27_S298/HASH_PROOF.json`.
+
+29 October 2026, S318: audit session 1 (kit web pages) done, findings `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S1_KIT_PAGES.md`, ledger `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_LEDGER.md`. Next: audit session 2 (public website), prompt `00_Governance/Sessions/Prompts/2026-10-29-318-9d2c_AUDIT_S2_WEBSITE.md`. Nothing approved, nothing in the kit changed.
+
+29 October 2026, S319: audit session 2 (public website, `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/`) done, 21 findings `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S2_WEBSITE.md`; ledger rows 43 to 109 (67 listed, 58 looked at, 46 with findings, 9 not checked). Top: brand not applied to the site; `01_Brand_System/Current/CONSUMERS.md` line 10 understates this; build labels on reader pages; contact form sends nothing; privacy page not a real policy. The website folder is untracked in git and was not named in this manifest until now. Next: audit session 3 (discovery form and web apps), prompt `00_Governance/Sessions/Prompts/2026-10-29-319-9d2c_AUDIT_S3_FORM.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-319-9d2c_AUDIT_S2_DONE.md`. Nothing approved, nothing in the website changed.
+
+29 October 2026, S320: audit session 3 (discovery form, `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`) done, 16 findings `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S3_FORM.md`; ledger rows 110 to 147 (38 listed, 29 looked at, 19 with findings, 9 not checked). Top: brand not applied (scheduled CE-S305 form style pass never run); reports show internal codes and use Helvetica and Liberation Sans; wrong-link page shows Brad's steps to owners; "Which other part?" condition fault. The form's S303 F18 to F20 edits in `web/app.js` and `web/style.css` are still uncommitted. Older Client-facing forms and the pack tool were listed, not checked: not named as current. Next: audit session 4 (print and office documents), prompt `00_Governance/Sessions/Prompts/2026-10-29-320-9d2c_AUDIT_S4_PRINT.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-320-9d2c_AUDIT_S3_DONE.md`. Nothing approved, nothing in the form changed.
+
+29 October 2026, S321: audit session 4 (print and office documents) done, 14 findings `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S4_PRINT.md`; ledger rows 148 to 166 (19 listed, 18 looked at, 17 with findings, 1 not checked: paper print needs Brad's yes). Top: kit A4 pages print onto extra sheets (phone hint in `ex.css` prints); the five website cheat sheet PDFs are in the old brand with internal codes and staff notes; the setup plan has no section 2 (Word and HTML); brand fonts are not inside the Office files, so other computers swap fonts, and embedding waits on the font licence. Next: audit session 5 (email, social and screen backgrounds), prompt `00_Governance/Sessions/Prompts/2026-10-29-321-9d2c_AUDIT_S5_EMAIL_SOCIAL.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-321-9d2c_AUDIT_S4_DONE.md`. Nothing approved, no kit, template, website or form file changed.
+
+29 October 2026, S322: audit session 5 (email, social and screen backgrounds) done, 12 findings `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S5_EMAIL_SOCIAL.md`; ledger rows 167 to 186 (20 listed, 20 looked at, 15 with findings, 4 clean). Top: the email signature uses the old looping draft GIF that `MOTION/README.md` says not to use; almost every reader sees Arial, not the brand fonts; the master signature carries contact details Brad has not confirmed; the email standard covers only the logo; no usable social, banner, video or card files exist. Not checked: Gmail, Outlook, phone mail, real posting, a real call (each needs Brad's yes). Next: audit session 6, movement and pictures (Claude). Prompt `00_Governance/Sessions/Prompts/2026-10-29-322-9d2c_AUDIT_S6_MOVEMENT_PICTURES.md`. Nothing changed outside the audit and handoff files.
+
+29 October 2026, S323: audit session 6 (movement and pictures) done, 14 findings `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S6_MOVEMENT_PICTURES.md`; ledger rows 187 to 224 (38 listed, 38 looked at, 29 with findings, 9 clean). Top: every Burst moving-mark file has an unplanned second flicker (the build script reuses old Pulse frames); the lockup, not yet cleared for public use (no Logo Licence), sits in the signature, newsletter, Word and slide templates; ChatGPT pictures (1672 px) are smaller than the 1920 px hero and slide sizes; the slide prompt asks for the banned "pointing at the screen"; the 16 px favicon is a grey blob. Icons and logo PNGs clean. Not checked: Safari, Firefox, real phones, a real dark tab bar, real social posting, Reduce motion in a full browser (headless Chrome only). Next: audit session 7, across all media (Claude, Opus 5.5). Prompt `00_Governance/Sessions/Prompts/2026-10-29-323-9d2c_AUDIT_S7_ACROSS_MEDIA.md`. Nothing changed outside the audit and handoff files.
+
+29 October 2026, S324: audit session 7 (across all media) done, the last; 12 findings `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/AUDIT_S7_ACROSS_MEDIA.md`; ranked fix list for all 105 findings `AUDIT_SUMMARY.md`; ledger rows 225 to 249 (25 listed, 25 looked at, 17 with findings, 5 clean, 3 confirming). Top: two brands both called current (AGENTS.md design pointer leads to the v1.0 guide with Satoshi, Instrument Sans and #ffd64e, while the kit uses PP fonts and Kowhai; `values.md` still "Proposal only", `CONFLICTS.md` still recommends #ffd64e); `LOGO_RULES.md` forbids the lockup in public (line 15) and prescribes it for website, email and documents (lines 29, 30, 135); movement, fonts, contact details and the business description each differ by medium. Next: Brad answers decisions D1 to D5, then Claude runs F1. Brad confirmed the recommended path in chat on 29 October 2026 (D-AUDITORDER-324-9d2c): decisions D1 to D5 first, then fix sessions F1 to F6 in order. This permits F1 only after D1 to D5 are answered; each later fix session still needs his review of the one before. Nothing fixed, nothing approved. Not checked this session: no new screen, print or app checks (text and rule comparison only).
+
+29 October 2026, S325: Brad answered D1 to D5 in chat. D-ONEBRAND-325-9d2c (D1): the kit in `01_Brand_System/Current/` is the one current brand; the v1.0 style guide is retired. Permits F2 to update AGENTS.md, `CURRENT_DESIGN_GUIDE.md` and `DESIGN_GUIDE_HISTORY.md` to match, after Brad reviews F1. D-LOGOLICENCE-325-9d2c (D2): Brad holds and settles the logo licence himself; the logo with the name stays in the templates as designed, and licence matters are not raised again. D-ANIMMARK-325-9d2c (D3): Sweep is the animated mark; Pulse and Burst kept as history. D-FONTLICENCE-325-9d2c (D4): Brad bought the fonts and settles any terms himself; giving clients PDFs is fine; no licence notes go on pages or assets. D-CONTACT-325-9d2c (D5): one public contact, m +64 22 854 9696, e brad@clarityengine.co.nz. F1 (safety) done: email signature Version 2 now uses the new Sweep logo with the name (`EMAIL_SIGNATURE/ce-lockup-anim-sweep-96.gif`, 61.7 KB, 205 frames, shown at 198 x 48) in place of the old looping draft (finding 5.1), in `signature.html` and `KIT/examples/signature-preview.html`; Burst build fault fixed (6.1): `MOTION/build_animated_mark.sh` empties its frame folder and stops on a wrong frame count, Burst now 191 frames (GIF) and 151 (video) with one fade; `make_animated_mark.html` gained `logo=lockup`; `MOTION/README.md` updated. Findings 4.4, 6.2 and 7.2 closed by D2 and D4, no change. Finding 6.7 was already fixed in commit c4331247. Findings 2.20 and 3.15: current website `01_Brand_System/Website_v8_1_TypeUI_Working_Copy` (working copy, not approved or published) and the discovery form's S303 fixes, `Tests/` and `originals_accept_fix/` saved to git with Brad's yes; the form's `revisions/` (352 MB, nested repository copies) left out and stays on this Mac. Checks: build check passed every file; name area identical in all 205 frames; signature opened in the browser pane, both images load. Later in S325, at Brad's request: signature details now come first, then the logo, then a confidentiality line and a print line with a leaf icon (`EMAIL_SIGNATURE/ce-icon-leaf-16px@2x.png`, from Lucide 'leaf', ISC); phone, email and website share one size (14 px) and colour (#005860). Checked in the browser pane at desktop and 375 px: all images load, no sideways scroll. Not checked: Gmail, Outlook, phone mail, a real sent email. Next: Brad reviews the signature, then Claude runs F2 brand records. Prompt `00_Governance/Sessions/Prompts/2026-10-29-325-9d2c_F2_BRAND_RECORDS.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-325-9d2c_F1_SAFETY_DONE.md`.
+
+29 October 2026, S326: F2 brand records done after Brad confirmed F1 in chat. The pointer chain now leads every session to the kit in `01_Brand_System/Current/` (D-ONEBRAND-325-9d2c); v1.0 retired, kept unchanged. Colour decision: Direction A, Kōwhai, Approved. Licence-hold wording removed from logo and font rules and file comments (D-LOGOLICENCE-325-9d2c, D-FONTLICENCE-325-9d2c). Changed: `AGENTS.md` (design section line 205); `01_Brand_System/CURRENT_DESIGN_GUIDE.md` (rewritten: kit is current, v1.0 retired); `01_Brand_System/DESIGN_GUIDE_HISTORY.md` (new 29 October row; v1.0 and v8.1 rows marked retired); `01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md` (Approved, colour decision written); `CONFLICTS.md` (superseded); `CONSUMERS.md` (2.2 line fixed, pointer row done); `FONT_DECISION.md` (7.4 fallback line fixed, hold wording removed); `BS1-draft-2/BRAND_SYSTEM.md` (note: kit wins); `LOGO_BRAND_KIT/LOGO_RULES.md` (section 0 removed), `HTML_EMAIL_STANDARD.md`, `KIT/README.md`, `MASTER_FILES/README.md`, `MASTER_FILES/LOCKUP_REVIEW.html`, `MASTER_FILES/svg/ce-*.svg` (4 file comments), `MASTER_FILES/scripts/build_svg.py` (notice text); `04_Memory_and_Knowledge/PROJECT_CONTEXT.md`, `11_Training_and_Adoption/User_Guide/design-guide.md`, `USER_GUIDE.md` (pointers). Checks: old-brand grep over AGENTS.md and pointer files, only retired lines left; 59 links in changed files resolve, 0 missing; 4 SVGs parse; build_svg.py compiles. Not done: website, form and PDFs still in the old brand (F4); `WORDMARK_OPTIONS/RECOMMENDATION.md` and `BS1-draft-1` left as history; user guide section "Give Claude the approved preparation task" is stale. Next: Brad reviews F2, then Claude runs F3. Checkpoint `Sessions/Checkpoints/2026-10-29-326-9d2c_F2_RECORDS_DONE.md`; prompt `Sessions/Prompts/2026-10-29-326-9d2c_F3_KIT_TEMPLATES.md`.
+
+29 October 2026, S327: F3a done (Claude Sonnet 5.5, no helpers; Brad confirmed the F3a/F3b split). Fixed: 4.1 print (1, 1, 1, 5 pages), 4.3 setup plan section 2 and a Word contents field, 4.8 field guide, 1.1 to 1.6 kit pages, movement words for Sweep (7.3, 6.9, 6.10, 6.6); 6.3, 6.4, 6.8 were already fixed. Checks: kit_check and wrap_check pass; Word for Mac 5 pages. Left for F3b: 4.5 to 4.7, 4.9 to 4.13, 5.4 to 5.9. Checkpoint `Sessions/Checkpoints/2026-10-29-327-9d2c_F3A_KIT_DONE.md`, prompt `Sessions/Prompts/2026-10-29-327-9d2c_F3B_TEMPLATES.md`. Review state unchanged: nothing approved.
+
+29 October 2026, S328: F3b done (Claude Sonnet 5.5, no helpers; Brad approved the size estimate). Fixed and re-checked: 4.5, 4.6, 4.7, 4.12, 4.13 (slides, PowerPoint for Mac PDF, 9 slides, brand fonts only), 4.9, 4.10, 4.11 (Word for Mac PDF: letter 1, cheat sheet 1, setup plan 5 pages), 5.4 (email rules section, status Review), 5.8 (newsletter), 5.5, 5.6, 5.9 (social, measured at real size), and the signature page's Still logo and Moving rows. Kit check 0 faults, wrap check 0 fails. Not done: 5.2 wording, 1.7 sender line, 5.10 (F6); no test email sent. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-29-328-9d2c_F3B_DONE.md`. Next: Brad reviews F3b, then F5 discovery form (prompt `00_Governance/Sessions/Prompts/2026-10-29-328-9d2c_F5_FORM.md`); F4 website restyle waits for Brad's website scope.
+
+29 October 2026, S329: F5 done (Claude Sonnet 5.5, no helpers; Brad approved the size estimate). Fixed and re-checked in the browser: 3.1 to 3.7, 3.9 to 3.14, 7.7 on the form; 151 tests pass. Not done: 3.12 AI wording shown twice; JavaScript-off page and PDF pages by eye not checked. Next: F4 (Opus, needs website scope) or F6. Checkpoint: `Sessions/Checkpoints/2026-10-29-329-9d2c_F5_DONE.md`.
+
+29 October 2026, S330: F6 done (Claude Sonnet 5.5, no helpers; Brad said go in chat). Fixed: 1.8, 1.10 to 1.16, 2.14, 3.8 and 7.10 on the form, 4.10 (already met), 5.7, 5.10 to 5.12, 6.5, 6.11 to 6.14, 7.8, 7.10 to 7.12. Checks: wrap_check 0 fails, kit_check clean, 151 form tests, tap sizes measured at 375 px, videos and favicon read back. Not done: 3.12; website bars and blanks (F4); real tab, phone, email apps. Next: F4 (Opus 5.5, needs website scope). Checkpoint: `Sessions/Checkpoints/2026-10-29-330-9d2c_F6_DONE.md`.
+29 October 2026, S331: F4a website frame restyle done (Claude Opus 5.5, no helpers; Brad gave scope and said go in chat). Kit colours, fonts, logo and 4 px corners on 5 stylesheets and 21 pages; one menu with Blog; one gold moment per view; blog list rebuilt and article template added; side bars removed. Review and copy suggestions: `Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_REVIEW.md` (Review). Checks: browser at desktop and 375 px on 4 pages, 0 broken local references. Not done: copy picks, PDFs (F4b), privacy, contact form, other pages by eye. Next: Brad reviews the site; then F4b (Sonnet 5.5). Checkpoint: `Sessions/Checkpoints/2026-10-29-331-9d2c_F4A_FRAME_DONE.md`.
+29 October 2026, S332: TypeUI package moved to the current kit (Claude Opus 5.5, no helpers; Brad asked in chat). 13 files in `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/` now describe Kōwhai colours, PP Frama and PP Neue Montreal, kit logo, 4 px corners, one menu and the one-gold-moment rule (Review). v8.1 package kept in `01_Brand_System/TypeUI_v8_1_Design_Package_Review/`. Online TypeUI copy unchanged; upload waits for Brad. TypeUI MCP pending project approval. F4b shelved until website work is done (Brad). Brad rule: design reviews use impeccable audit, distill, polish, harden. Next: website audit with impeccable (Opus 5.5). Checkpoint: `Sessions/Checkpoints/2026-10-29-332-9d2c_TYPEUI_PACKAGE_DONE.md`.
+29 October 2026, S333: website audit with impeccable done (Claude Opus 5.5, no helpers; Brad asked in chat). TypeUI MCP now connected and signed in; nothing uploaded. Score 15/20 (Good); 14 fix items (2 P1, 6 P2, 6 P3) in `Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_AUDIT.md` (Review). Site unchanged. Checks: in-browser measure on 22 pages at 1280 and 375 px, 7 screenshots. Not checked: 200% text, keyboard, screen reader, real phone; impeccable scanner add-ons installed in the skill folder (Brad approved) and full scan run. Next: Brad approves fix list, then fixes (Sonnet 5.5). Checkpoint: `Sessions/Checkpoints/2026-10-29-333-9d2c_WEBSITE_AUDIT_DONE.md`.
+29 October 2026, S333 decision D-AUDITFIX-333-9d2c: Brad approved in chat all P1 and P2 website audit items (1 to 8) and keeping the curved header notch as a written exception to 4 px corners. P3 items not approved. Next: fixes in a new session (Sonnet 5.5).
+
+29 October 2026, S334: website audit fixes done (Claude Sonnet 5.5, no helpers). Items 1 to 8 of `Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_AUDIT.md` applied to the website working copy; notch exception written into the kit README and the TypeUI package. Measured on 22 pages at 1280 and 375 px: taps 44 px or more, text 12 px or more, one gold block at 800 and 1080 px tall. Score 17/20. Record: `Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_WEBSITE_FIX_RECORD.md`. P3 items 9 to 14, copy picks, F4b PDFs and TypeUI upload still wait for Brad. Next: Brad reviews the fixed site (Sonnet 5.5).29 October 2026, S335: website proof v1 and visitor journey written (Claude Opus 5.5, no helpers; Brad said "make the proof" in chat). Journey: `Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_JOURNEY_STRATEGY.md` (Review). Proof: `01_Brand_System/Website_Proof_v1/` (Review): ink hero with the mark's rays sweeping gold, the four steps in the first screen, a Kōwhai task section, the 15-minute ask moved to the end. Working copy unchanged. Checked: 1280x800 first screen holds promise, action and four steps; 375 px has no sideways scroll; reduced motion shows everything; taps 44 px or more; text 12 px or more. Breaks the 78 percent pale rule, the one-gold rule and the no-loop movement rule; Brad decides. Not checked: Safari, Firefox, real phone, no-script view by eye. Next: Brad compares older, current and proof and confirms the direction (Opus 5.5).
+29 October 2026, S335 (update): Brad rejected the proof (giant mark, too much orange, his picture removed, numbered steps). Proof kept as history only. Next: flow and calls-to-action fix on the current site, keeping his pictures; palette is a separate later choice. Feedback saved to Claude memory.
+29 October 2026, S335 (later): home page plan, palette check and what-still-holds answer written (`Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_PLAN_AND_PALETTE.md`). Checked: website colours sit in one settings line (style.css line 7) plus 9 values in two files; logo black and white only; icons take any colour; fonts locked. Nothing built. Next: Brad confirms the page plan and palette path.
+29 October 2026, S335 decision D-HOMEPLAN-335-9d2c: Brad confirmed in chat the home page plan and palette fix (white page, no pale tints, Tide as whole sections, gold for buttons only), from `Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_PLAN_AND_PALETTE.md`. Kit colour rules not yet rewritten. One-screen picture: `01_Brand_System/Website_Picture_v1/`. Next: Brad picks white or ink first screen.
+29 October 2026, S335 (final): Brad rejected the one-screen pictures (button repeated the next heading). Keep the full-width people picture, redrawn as an NZ trades office; prompt in `01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/CHATGPT_IMAGE_PROMPTS.md` section 5. Next: first-screen copy architecture as words, then Brad's new image.
+29 October 2026, S335: Brad's requirement: Claude, Gemini, ChatGPT, Grok and Copilot logos in the home first screen for credibility. Logo files exist in the working copy assets. Planned, not built.

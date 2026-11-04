@@ -1,0 +1,2785 @@
+{
+ "baseline": {
+  "warm_white": {
+   "neutral": "#f9f6f0",
+   "contrast": 1.299578001710162,
+   "dE": 16.995226732310268,
+   "hue_gap": 7.2819475989271325,
+   "neutral_chroma": 0.008575632207803217,
+   "mud": true
+  },
+  "sand": {
+   "neutral": "#eae7e1",
+   "contrast": 1.1358727487231075,
+   "dE": 15.20707538705788,
+   "hue_gap": 7.280856755702118,
+   "neutral_chroma": 0.00867649802506114,
+   "mud": true
+  },
+  "white": {
+   "neutral": "#ffffff",
+   "contrast": 1.401809398753607,
+   "dE": 19.142214827534115,
+   "hue_gap": 1.9789659790971967,
+   "neutral_chroma": 3.727399553519285e-08,
+   "mud": false
+  },
+  "charcoal": {
+   "neutral": "#1c1b1f",
+   "contrast": 12.219773203059551,
+   "dE": 68.23938145674327,
+   "hue_gap": 154.64720560755666,
+   "neutral_chroma": 0.0077989334472120695,
+   "mud": false
+  }
+ },
+ "A": {
+  "name": "K\u014dwhai",
+  "palette": {
+   "white": {
+    "name": "White",
+    "hex": "#ffffff",
+    "L": 0.9999999934735462,
+    "C": 3.727399553519285e-08,
+    "H": 89.87556309590244,
+    "role": "Print page, inputs, white logo text-free zones",
+    "kind": "surface",
+    "rule": "Fixed pure white.",
+    "rgb": [
+     255,
+     255,
+     255
+    ],
+    "hsl": [
+     0,
+     0,
+     100
+    ]
+   },
+   "chalk": {
+    "name": "Chalk",
+    "hex": "#f8fafd",
+    "L": 0.9844350773940602,
+    "C": 0.004523851352531767,
+    "H": 258.32439908392655,
+    "role": "Web and form page",
+    "kind": "surface",
+    "rule": "Near-white, hue 240 (cool). Never hue 60 to 110: that is what turned gold into mud.",
+    "rgb": [
+     248,
+     250,
+     253
+    ],
+    "hsl": [
+     216,
+     56,
+     98
+    ]
+   },
+   "mist": {
+    "name": "Mist",
+    "hex": "#ebf1f4",
+    "L": 0.9544646472912732,
+    "C": 0.00758691758812416,
+    "H": 228.854484745735,
+    "role": "Quiet fill, hover, selected row",
+    "kind": "surface",
+    "rule": "Chalk lightness minus 0.03, hue 225.",
+    "rgb": [
+     235,
+     241,
+     244
+    ],
+    "hsl": [
+     200,
+     29,
+     94
+    ]
+   },
+   "rule": {
+    "name": "Rule",
+    "hex": "#d0d9dd",
+    "L": 0.879589202908825,
+    "C": 0.011231099261773255,
+    "H": 225.99780078734582,
+    "role": "Lines and dividers (decoration only)",
+    "kind": "surface",
+    "rule": "Mist lightness minus 0.075.",
+    "rgb": [
+     208,
+     217,
+     221
+    ],
+    "hsl": [
+     198,
+     16,
+     84
+    ]
+   },
+   "foam": {
+    "name": "Foam",
+    "hex": "#d7f4f3",
+    "L": 0.9459433075436701,
+    "C": 0.030263370029116027,
+    "H": 194.11460916504225,
+    "role": "Quiet notice panel (tint of Tide)",
+    "kind": "surface",
+    "rule": "Tide hue 195, lightness 0.945, chroma 0.03.",
+    "rgb": [
+     215,
+     244,
+     243
+    ],
+    "hsl": [
+     178,
+     57,
+     90
+    ]
+   },
+   "ink": {
+    "name": "Tidal ink",
+    "hex": "#051c1f",
+    "L": 0.20960734977491932,
+    "C": 0.02961072552775686,
+    "H": 206.74045084036115,
+    "role": "Text, headings, dark panels, black logo ground inverse",
+    "kind": "ink",
+    "rule": "Hue 205, lightness 0.21, chroma 0.03. A deep sea-green black, not neutral black.",
+    "rgb": [
+     5,
+     28,
+     31
+    ],
+    "hsl": [
+     187,
+     72,
+     7
+    ]
+   },
+   "slate": {
+    "name": "Slate",
+    "hex": "#445d60",
+    "L": 0.4593867607903714,
+    "C": 0.030314667737459593,
+    "H": 205.357933017967,
+    "role": "Supporting text, text-box borders, disabled text",
+    "kind": "ink",
+    "rule": "Ink hue, lightness 0.46.",
+    "rgb": [
+     68,
+     93,
+     96
+    ],
+    "hsl": [
+     186,
+     17,
+     32
+    ]
+   },
+   "kowhai": {
+    "name": "K\u014dwhai",
+    "hex": "#fcbb20",
+    "L": 0.8301909960640205,
+    "C": 0.1649484873933338,
+    "H": 82.13581815622534,
+    "role": "The signature: one button, one band, one mark per view",
+    "kind": "signature",
+    "rule": "Hue 82 (gold, not lemon at 95+), lightness 0.83, chroma 0.165. Lower and warmer than #ffd64e.",
+    "rgb": [
+     252,
+     187,
+     32
+    ],
+    "hsl": [
+     42,
+     97,
+     56
+    ]
+   },
+   "kowhai_press": {
+    "name": "K\u014dwhai pressed",
+    "hex": "#e5a700",
+    "L": 0.7666303781419712,
+    "C": 0.15806528332439476,
+    "H": 81.73551532390145,
+    "role": "Primary button hover and pressed",
+    "kind": "state",
+    "rule": "Signature lightness minus 0.063.",
+    "rgb": [
+     229,
+     167,
+     0
+    ],
+    "hsl": [
+     44,
+     100,
+     45
+    ]
+   },
+   "tide": {
+    "name": "Tide",
+    "hex": "#005860",
+    "L": 0.42024782581162634,
+    "C": 0.0718272434969532,
+    "H": 205.49598455228875,
+    "role": "Links, secondary actions, focus ring on light",
+    "kind": "state",
+    "rule": "Hue 205, lightness 0.42.",
+    "rgb": [
+     0,
+     88,
+     96
+    ],
+    "hsl": [
+     185,
+     100,
+     19
+    ]
+   },
+   "error": {
+    "name": "Deep red",
+    "hex": "#8d1b19",
+    "L": 0.4203917493311565,
+    "C": 0.14973331143972057,
+    "H": 27.26914383046979,
+    "role": "Problem: red words plus a 2 px red border plus the word Problem",
+    "kind": "state",
+    "rule": "Hue 27, lightness 0.42.",
+    "rgb": [
+     141,
+     27,
+     25
+    ],
+    "hsl": [
+     1,
+     70,
+     33
+    ]
+   },
+   "success": {
+    "name": "Leaf",
+    "hex": "#276438",
+    "L": 0.45108123512000975,
+    "C": 0.0952514142355891,
+    "H": 150.06226991200904,
+    "role": "Done: green words plus the word Done",
+    "kind": "state",
+    "rule": "Hue 150, lightness 0.45.",
+    "rgb": [
+     39,
+     100,
+     56
+    ],
+    "hsl": [
+     137,
+     44,
+     27
+    ]
+   }
+  },
+  "count": 12,
+  "edge": {
+   "white": {
+    "contrast": 1.7117598768654523,
+    "dE": 23.67342115327266,
+    "hue_gap": 7.739744939677095,
+    "neutral_chroma": 3.727399553519285e-08,
+    "mud": false
+   },
+   "chalk": {
+    "contrast": 1.6370867451928743,
+    "dE": 22.91480075933964,
+    "hue_gap": 176.1885809277012,
+    "neutral_chroma": 0.004523851352531767,
+    "mud": false
+   },
+   "mist": {
+    "contrast": 1.5015299259451222,
+    "dE": 21.1664583701939,
+    "hue_gap": 146.71866658950967,
+    "neutral_chroma": 0.00758691758812416,
+    "mud": false
+   },
+   "foam": {
+    "contrast": 1.4773222135843487,
+    "dE": 21.2741723677818,
+    "hue_gap": 111.97879100881691,
+    "neutral_chroma": 0.030263370029116027,
+    "mud": false
+   },
+   "tide": {
+    "contrast": 4.783257753541389,
+    "dE": 46.2007325757065,
+    "hue_gap": 123.3601663960634,
+    "neutral_chroma": 0.0718272434969532,
+    "mud": false
+   },
+   "ink": {
+    "contrast": 10.28907214356405,
+    "dE": 64.71139667591495,
+    "hue_gap": 124.60463268413581,
+    "neutral_chroma": 0.02961072552775686,
+    "mud": false
+   }
+  },
+  "matrix": {
+   "white|white": 1.0,
+   "white|chalk": 1.045613423901847,
+   "white|mist": 1.1400104968191047,
+   "white|rule": 1.433328458179654,
+   "white|foam": 1.1586909484778543,
+   "white|ink": 17.612420865526953,
+   "white|slate": 7.045952186718254,
+   "white|kowhai": 1.7117598768654523,
+   "white|kowhai_press": 2.1300141766361214,
+   "white|tide": 8.187788703217729,
+   "white|error": 9.117137025603329,
+   "white|success": 7.079669133739548,
+   "chalk|white": 1.045613423901847,
+   "chalk|chalk": 1.0,
+   "chalk|mist": 1.0902791325736831,
+   "chalk|rule": 1.3708015079138867,
+   "chalk|foam": 1.1081446756431677,
+   "chalk|ink": 16.844103626561942,
+   "chalk|slate": 6.738582372465472,
+   "chalk|kowhai": 1.6370867451928743,
+   "chalk|kowhai_press": 2.0370952858348805,
+   "chalk|tide": 7.830607867163653,
+   "chalk|error": 8.71941466816819,
+   "chalk|success": 6.770828464807587,
+   "mist|white": 1.1400104968191047,
+   "mist|chalk": 1.0902791325736831,
+   "mist|mist": 1.0,
+   "mist|rule": 1.2572940882377617,
+   "mist|foam": 1.0163862102242676,
+   "mist|ink": 15.449349733769749,
+   "mist|slate": 6.180602903550541,
+   "mist|kowhai": 1.5015299259451222,
+   "mist|kowhai_press": 1.8684162843933085,
+   "mist|tide": 7.182204660451434,
+   "mist|error": 7.997414980864009,
+   "mist|success": 6.210178900539493,
+   "rule|white": 1.433328458179654,
+   "rule|chalk": 1.3708015079138867,
+   "rule|mist": 1.2572940882377617,
+   "rule|rule": 1.0,
+   "rule|foam": 1.2370239536803016,
+   "rule|ink": 12.287777281625289,
+   "rule|slate": 4.915797315338807,
+   "rule|kowhai": 1.1942551388670604,
+   "rule|kowhai_press": 1.486061456800535,
+   "rule|tide": 5.712430152692516,
+   "rule|error": 6.360814908525722,
+   "rule|success": 4.939320846758894,
+   "foam|white": 1.1586909484778543,
+   "foam|chalk": 1.1081446756431677,
+   "foam|mist": 1.0163862102242676,
+   "foam|rule": 1.2370239536803016,
+   "foam|foam": 1.0,
+   "foam|ink": 15.200274834859103,
+   "foam|slate": 6.080959030511424,
+   "foam|kowhai": 1.4773222135843487,
+   "foam|kowhai_press": 1.8382936187033065,
+   "foam|tide": 7.066412932606265,
+   "foam|error": 7.868480406773094,
+   "foam|success": 6.110058202353223,
+   "ink|white": 17.612420865526953,
+   "ink|chalk": 16.844103626561942,
+   "ink|mist": 15.449349733769749,
+   "ink|rule": 12.287777281625289,
+   "ink|foam": 15.200274834859103,
+   "ink|ink": 1.0,
+   "ink|slate": 2.499650919960354,
+   "ink|kowhai": 10.28907214356405,
+   "ink|kowhai_press": 8.268687156506072,
+   "ink|tide": 2.1510595233857743,
+   "ink|error": 1.9317929319331961,
+   "ink|success": 2.4877463244138793,
+   "slate|white": 7.045952186718254,
+   "slate|chalk": 6.738582372465472,
+   "slate|mist": 6.180602903550541,
+   "slate|rule": 4.915797315338807,
+   "slate|foam": 6.080959030511424,
+   "slate|ink": 2.499650919960354,
+   "slate|slate": 1.0,
+   "slate|kowhai": 4.11620361123354,
+   "slate|kowhai_press": 3.307936756480068,
+   "slate|tide": 1.1620556720001387,
+   "slate|error": 1.2939538594640616,
+   "slate|success": 1.0047852931907275,
+   "kowhai|white": 1.7117598768654523,
+   "kowhai|chalk": 1.6370867451928743,
+   "kowhai|mist": 1.5015299259451222,
+   "kowhai|rule": 1.1942551388670604,
+   "kowhai|foam": 1.4773222135843487,
+   "kowhai|ink": 10.28907214356405,
+   "kowhai|slate": 4.11620361123354,
+   "kowhai|kowhai": 1.0,
+   "kowhai|kowhai_press": 1.2443416891722978,
+   "kowhai|tide": 4.783257753541389,
+   "kowhai|error": 5.326177549095546,
+   "kowhai|success": 4.1359008523460234,
+   "kowhai_press|white": 2.1300141766361214,
+   "kowhai_press|chalk": 2.0370952858348805,
+   "kowhai_press|mist": 1.8684162843933085,
+   "kowhai_press|rule": 1.486061456800535,
+   "kowhai_press|foam": 1.8382936187033065,
+   "kowhai_press|ink": 8.268687156506072,
+   "kowhai_press|slate": 3.307936756480068,
+   "kowhai_press|kowhai": 1.2443416891722978,
+   "kowhai_press|kowhai_press": 1.0,
+   "kowhai_press|tide": 3.8440066704854052,
+   "kowhai_press|error": 4.280317532910414,
+   "kowhai_press|success": 3.3237662037162092,
+   "tide|white": 8.187788703217729,
+   "tide|chalk": 7.830607867163653,
+   "tide|mist": 7.182204660451434,
+   "tide|rule": 5.712430152692516,
+   "tide|foam": 7.066412932606265,
+   "tide|ink": 2.1510595233857743,
+   "tide|slate": 1.1620556720001387,
+   "tide|kowhai": 4.783257753541389,
+   "tide|kowhai_press": 3.8440066704854052,
+   "tide|tide": 1.0,
+   "tide|error": 1.1135041897234568,
+   "tide|success": 1.156521378124469,
+   "error|white": 9.117137025603329,
+   "error|chalk": 8.71941466816819,
+   "error|mist": 7.997414980864009,
+   "error|rule": 6.360814908525722,
+   "error|foam": 7.868480406773094,
+   "error|ink": 1.9317929319331961,
+   "error|slate": 1.2939538594640616,
+   "error|kowhai": 5.326177549095546,
+   "error|kowhai_press": 4.280317532910414,
+   "error|tide": 1.1135041897234568,
+   "error|error": 1.0,
+   "error|success": 1.2877914000463424,
+   "success|white": 7.079669133739548,
+   "success|chalk": 6.770828464807587,
+   "success|mist": 6.210178900539493,
+   "success|rule": 4.939320846758894,
+   "success|foam": 6.110058202353223,
+   "success|ink": 2.4877463244138793,
+   "success|slate": 1.0047852931907275,
+   "success|kowhai": 4.1359008523460234,
+   "success|kowhai_press": 3.3237662037162092,
+   "success|tide": 1.156521378124469,
+   "success|error": 1.2877914000463424,
+   "success|success": 1.0
+  },
+  "approved": [
+   {
+    "fg": "ink",
+    "bg": "white",
+    "contrast": 17.612420865526953,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "ink",
+    "bg": "chalk",
+    "contrast": 16.844103626561942,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "ink",
+    "bg": "mist",
+    "contrast": 15.449349733769749,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "ink",
+    "bg": "foam",
+    "contrast": 15.200274834859103,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "ink",
+    "bg": "kowhai",
+    "contrast": 10.28907214356405,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "slate",
+    "bg": "chalk",
+    "contrast": 6.738582372465472,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "slate",
+    "bg": "white",
+    "contrast": 7.045952186718254,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "slate",
+    "bg": "foam",
+    "contrast": 6.080959030511424,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "tide",
+    "bg": "white",
+    "contrast": 8.187788703217729,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "tide",
+    "bg": "chalk",
+    "contrast": 7.830607867163653,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "chalk",
+    "bg": "ink",
+    "contrast": 16.844103626561942,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "kowhai",
+    "bg": "ink",
+    "contrast": 10.28907214356405,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "error",
+    "bg": "white",
+    "contrast": 9.117137025603329,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "error",
+    "bg": "chalk",
+    "contrast": 8.71941466816819,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "success",
+    "bg": "white",
+    "contrast": 7.079669133739548,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "white",
+    "bg": "tide",
+    "contrast": 8.187788703217729,
+    "ok": true,
+    "verdict": "AAA"
+   }
+  ],
+  "forbidden": [
+   {
+    "fg": "kowhai",
+    "bg": "white",
+    "contrast": 1.7117598768654523,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "kowhai",
+    "bg": "chalk",
+    "contrast": 1.6370867451928743,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "white",
+    "bg": "kowhai",
+    "contrast": 1.7117598768654523,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "slate",
+    "bg": "kowhai",
+    "contrast": 4.11620361123354,
+    "verdict": "large/graphic only"
+   },
+   {
+    "fg": "tide",
+    "bg": "ink",
+    "contrast": 2.1510595233857743,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "slate",
+    "bg": "ink",
+    "contrast": 2.499650919960354,
+    "verdict": "FAIL"
+   }
+  ],
+  "logo": {
+   "white": {
+    "black": 21.0,
+    "white": 1.0,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "chalk": {
+    "black": 20.08390435696175,
+    "white": 1.045613423901847,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "mist": {
+    "black": 18.420883016950196,
+    "white": 1.1400104968191047,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "foam": {
+    "black": 18.123900965643358,
+    "white": 1.1586909484778543,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "kowhai": {
+    "black": 12.2680758462775,
+    "white": 1.7117598768654523,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "tide": {
+    "black": 2.56479505776049,
+    "white": 8.187788703217729,
+    "black_ok": false,
+    "white_ok": true
+   },
+   "ink": {
+    "black": 1.1923403466415912,
+    "white": 17.612420865526953,
+    "black_ok": false,
+    "white_ok": true
+   }
+  },
+  "cvd": {
+   "protan": {
+    "sims": {
+     "white": "#ffffff",
+     "chalk": "#f9fafd",
+     "mist": "#eff1f4",
+     "rule": "#d7d8dd",
+     "foam": "#f0f1f3",
+     "ink": "#191b1f",
+     "slate": "#595b60",
+     "kowhai": "#d5bc00",
+     "kowhai_press": "#c0a800",
+     "tide": "#4f5461",
+     "error": "#3f3817",
+     "success": "#655c35"
+    },
+    "worst_text": {
+     "contrast": 6.013180553852994,
+     "fg": "slate",
+     "bg": "foam"
+    },
+    "pairs": [
+     {
+      "a": "kowhai",
+      "b": "chalk",
+      "dE": 25.62299682934011,
+      "contrast": 1.8254055996554073
+     },
+     {
+      "a": "error",
+      "b": "ink",
+      "dE": 13.190401241046814,
+      "contrast": 1.4692531668355597
+     },
+     {
+      "a": "error",
+      "b": "success",
+      "dE": 13.398729711010732,
+      "contrast": 1.7523289952351764
+     },
+     {
+      "a": "kowhai",
+      "b": "error",
+      "dE": 46.65538797401684,
+      "contrast": 6.1599147159588235
+     },
+     {
+      "a": "tide",
+      "b": "ink",
+      "dE": 22.496716548393884,
+      "contrast": 2.2770428337096393
+     },
+     {
+      "a": "foam",
+      "b": "chalk",
+      "dE": 2.7271927824638964,
+      "contrast": 1.0828342643041968
+     }
+    ]
+   },
+   "deutan": {
+    "sims": {
+     "white": "#ffffff",
+     "chalk": "#f9fafd",
+     "mist": "#eeeff4",
+     "rule": "#d5d7dd",
+     "foam": "#eaecf3",
+     "ink": "#15181f",
+     "slate": "#545760",
+     "kowhai": "#e5cd2b",
+     "kowhai_press": "#ceb815",
+     "tide": "#444b60",
+     "error": "#5b5113",
+     "success": "#5c563b"
+    },
+    "worst_text": {
+     "contrast": 6.115496334804756,
+     "fg": "slate",
+     "bg": "foam"
+    },
+    "pairs": [
+     {
+      "a": "kowhai",
+      "b": "chalk",
+      "dE": 22.121879767777447,
+      "contrast": 1.5360361143074592
+     },
+     {
+      "a": "error",
+      "b": "ink",
+      "dE": 24.249396369766483,
+      "contrast": 2.2254490061278767
+     },
+     {
+      "a": "error",
+      "b": "success",
+      "dE": 4.282035558453076,
+      "contrast": 1.082899835713208
+     },
+     {
+      "a": "kowhai",
+      "b": "error",
+      "dE": 41.96591802376864,
+      "contrast": 4.978333875772687
+     },
+     {
+      "a": "tide",
+      "b": "ink",
+      "dE": 20.710956585317934,
+      "contrast": 2.047765710592878
+     },
+     {
+      "a": "foam",
+      "b": "chalk",
+      "dE": 4.198058819103739,
+      "contrast": 1.130948054386734
+     }
+    ]
+   },
+   "tritan": {
+    "sims": {
+     "white": "#ffffff",
+     "chalk": "#f7fbfb",
+     "mist": "#e9f2f2",
+     "rule": "#cddada",
+     "foam": "#cff6f4",
+     "ink": "#001e1d",
+     "slate": "#3b5f5e",
+     "kowhai": "#ffa7a0",
+     "kowhai_press": "#fa948e",
+     "tide": "#005c5a",
+     "error": "#9c001c",
+     "success": "#176259"
+    },
+    "worst_text": {
+     "contrast": 6.078695589937052,
+     "fg": "slate",
+     "bg": "foam"
+    },
+    "pairs": [
+     {
+      "a": "kowhai",
+      "b": "chalk",
+      "dE": 20.373424069586108,
+      "contrast": 1.7849324402927922
+     },
+     {
+      "a": "error",
+      "b": "ink",
+      "dE": 30.91526184173038,
+      "contrast": 2.0194856685310185
+     },
+     {
+      "a": "error",
+      "b": "success",
+      "dE": 24.568329035523792,
+      "contrast": 1.2046643507281494
+     },
+     {
+      "a": "kowhai",
+      "b": "error",
+      "dE": 38.29596707838343,
+      "contrast": 4.644224222186547
+     },
+     {
+      "a": "tide",
+      "b": "ink",
+      "dE": 21.990578953396053,
+      "contrast": 2.22567895461841
+     },
+     {
+      "a": "foam",
+      "b": "chalk",
+      "dE": 5.387852626101295,
+      "contrast": 1.1105183807500085
+     }
+    ]
+   }
+  },
+  "grey": {
+   "swatches": {
+    "white": "#ffffff",
+    "chalk": "#fafafa",
+    "mist": "#f0f0f0",
+    "rule": "#d7d7d7",
+    "foam": "#eeeeee",
+    "ink": "#191919",
+    "slate": "#595959",
+    "kowhai": "#c6c6c6",
+    "kowhai_press": "#b2b2b2",
+    "tide": "#4f4f4f",
+    "error": "#484848",
+    "success": "#585858"
+   },
+   "pairs": [
+    {
+     "a": "kowhai",
+     "b": "chalk",
+     "contrast": 1.6370867451928743
+    },
+    {
+     "a": "foam",
+     "b": "chalk",
+     "contrast": 1.1081446756431677
+    },
+    {
+     "a": "mist",
+     "b": "chalk",
+     "contrast": 1.0902791325736831
+    },
+    {
+     "a": "kowhai",
+     "b": "foam",
+     "contrast": 1.4773222135843487
+    },
+    {
+     "a": "error",
+     "b": "ink",
+     "contrast": 1.9317929319331961
+    },
+    {
+     "a": "tide",
+     "b": "ink",
+     "contrast": 2.1510595233857743
+    }
+   ]
+  },
+  "dark": {
+   "white": 17.612420865526953,
+   "chalk": 16.844103626561942,
+   "mist": 15.449349733769749,
+   "rule": 12.287777281625289,
+   "foam": 15.200274834859103,
+   "slate": 2.499650919960354,
+   "kowhai": 10.28907214356405,
+   "kowhai_press": 8.268687156506072,
+   "tide": 2.1510595233857743,
+   "error": 1.9317929319331961,
+   "success": 2.4877463244138793
+  },
+  "projector": [
+   {
+    "fg": "ink",
+    "bg": "white",
+    "projector": 5.194254133563613,
+    "glare": 3.4227538622170193
+   },
+   {
+    "fg": "ink",
+    "bg": "chalk",
+    "projector": 4.991356129278365,
+    "glare": 3.307818148727111
+   },
+   {
+    "fg": "ink",
+    "bg": "mist",
+    "projector": 4.661609013872035,
+    "glare": 3.114558703460574
+   },
+   {
+    "fg": "ink",
+    "bg": "foam",
+    "projector": 4.595849507425515,
+    "glare": 3.0753965197949698
+   },
+   {
+    "fg": "ink",
+    "bg": "kowhai",
+    "projector": 3.35773198524019,
+    "glare": 2.360127121368339
+   },
+   {
+    "fg": "slate",
+    "bg": "chalk",
+    "projector": 3.600805425483846,
+    "glare": 2.712174576653322
+   },
+   {
+    "fg": "slate",
+    "bg": "white",
+    "projector": 3.74717771704698,
+    "glare": 2.806413650889248
+   },
+   {
+    "fg": "slate",
+    "bg": "foam",
+    "projector": 3.3154836906894136,
+    "glare": 2.5216054447629612
+   },
+   {
+    "fg": "tide",
+    "bg": "white",
+    "projector": 4.0315825124110845,
+    "glare": 2.9277360503937295
+   },
+   {
+    "fg": "tide",
+    "bg": "chalk",
+    "projector": 3.874100798030984,
+    "glare": 2.8294229827856
+   },
+   {
+    "fg": "chalk",
+    "bg": "ink",
+    "projector": 4.991356129278365,
+    "glare": 3.307818148727111
+   },
+   {
+    "fg": "kowhai",
+    "bg": "ink",
+    "projector": 3.35773198524019,
+    "glare": 2.360127121368339
+   },
+   {
+    "fg": "error",
+    "bg": "white",
+    "projector": 4.194839845186155,
+    "glare": 3.0074736939590614
+   },
+   {
+    "fg": "error",
+    "bg": "chalk",
+    "projector": 4.030980971323049,
+    "glare": 2.9064830446947245
+   },
+   {
+    "fg": "success",
+    "bg": "white",
+    "projector": 3.78693066758652,
+    "glare": 2.8020465512189774
+   },
+   {
+    "fg": "white",
+    "bg": "tide",
+    "projector": 4.0315825124110845,
+    "glare": 2.9277360503937295
+   }
+  ]
+ },
+ "B": {
+  "name": "The Dot",
+  "palette": {
+   "white": {
+    "name": "White",
+    "hex": "#ffffff",
+    "L": 0.9999999934735462,
+    "C": 3.727399553519285e-08,
+    "H": 89.87556309590244,
+    "role": "Page, print page, inputs",
+    "kind": "surface",
+    "rule": "Fixed pure white.",
+    "rgb": [
+     255,
+     255,
+     255
+    ],
+    "hsl": [
+     0,
+     0,
+     100
+    ]
+   },
+   "paper": {
+    "name": "Paper",
+    "hex": "#f7f7f7",
+    "L": 0.9761387842948419,
+    "C": 3.638459288405695e-08,
+    "H": 89.87556333989413,
+    "role": "Web and form page",
+    "kind": "surface",
+    "rule": "Neutral, chroma 0, lightness 0.975.",
+    "rgb": [
+     247,
+     247,
+     247
+    ],
+    "hsl": [
+     0,
+     0,
+     97
+    ]
+   },
+   "fog": {
+    "name": "Fog",
+    "hex": "#ebebeb",
+    "L": 0.9400701096450296,
+    "C": 3.5040169249310105e-08,
+    "H": 89.87556347977512,
+    "role": "Quiet fill, hover, selected row",
+    "kind": "surface",
+    "rule": "Neutral, lightness 0.94.",
+    "rgb": [
+     235,
+     235,
+     235
+    ],
+    "hsl": [
+     0,
+     0,
+     92
+    ]
+   },
+   "rule": {
+    "name": "Rule",
+    "hex": "#d4d4d4",
+    "L": 0.8699435399079858,
+    "C": 3.242627175934116e-08,
+    "H": 89.87556323897512,
+    "role": "Lines and dividers (decoration only)",
+    "kind": "surface",
+    "rule": "Neutral, lightness 0.87.",
+    "rgb": [
+     212,
+     212,
+     212
+    ],
+    "hsl": [
+     0,
+     0,
+     83
+    ]
+   },
+   "ink": {
+    "name": "Ink",
+    "hex": "#0f0f0f",
+    "L": 0.16841612390071822,
+    "C": 6.277541886588799e-09,
+    "H": 89.87556327220757,
+    "role": "Text, headings, dark panels, primary button",
+    "kind": "ink",
+    "rule": "Neutral, lightness 0.17. Matches the black mark.",
+    "rgb": [
+     15,
+     15,
+     15
+    ],
+    "hsl": [
+     0,
+     0,
+     6
+    ]
+   },
+   "graphite": {
+    "name": "Graphite",
+    "hex": "#555555",
+    "L": 0.44953319396027897,
+    "C": 1.6755898384449513e-08,
+    "H": 89.87556345722108,
+    "role": "Supporting text, text-box borders, disabled text",
+    "kind": "ink",
+    "rule": "Neutral, lightness 0.45.",
+    "rgb": [
+     85,
+     85,
+     85
+    ],
+    "hsl": [
+     0,
+     0,
+     33
+    ]
+   },
+   "ember": {
+    "name": "Ember",
+    "hex": "#e84e10",
+    "L": 0.631289277419784,
+    "C": 0.20006600181874193,
+    "H": 38.07354936431226,
+    "role": "The signature: the dot. Marker, bullet, one underline. Never a fill larger than a coin.",
+    "kind": "signature",
+    "rule": "Hue 38 (flame, between red and orange), lightness 0.63, chroma 0.20.",
+    "rgb": [
+     232,
+     78,
+     16
+    ],
+    "hsl": [
+     17,
+     87,
+     49
+    ]
+   },
+   "ember_press": {
+    "name": "Ember pressed",
+    "hex": "#cc3f00",
+    "L": 0.5677367215922705,
+    "C": 0.1863882208746143,
+    "H": 37.868313216989286,
+    "role": "Dot hover or pressed",
+    "kind": "state",
+    "rule": "Signature lightness minus 0.063.",
+    "rgb": [
+     204,
+     63,
+     0
+    ],
+    "hsl": [
+     19,
+     100,
+     40
+    ]
+   },
+   "ember_text": {
+    "name": "Ember deep",
+    "hex": "#af2f02",
+    "L": 0.5004979495397556,
+    "C": 0.170670868496173,
+    "H": 35.879514963631316,
+    "role": "Links on white or paper (text version of Ember)",
+    "kind": "state",
+    "rule": "Hue 36, lightness 0.50, chosen to clear 4.5 on white.",
+    "rgb": [
+     175,
+     47,
+     2
+    ],
+    "hsl": [
+     16,
+     98,
+     35
+    ]
+   },
+   "error": {
+    "name": "Deep red",
+    "hex": "#8d1925",
+    "L": 0.42042649702922613,
+    "C": 0.14999410358292353,
+    "H": 21.82725515487924,
+    "role": "Problem: red words plus a 2 px red border plus the word Problem",
+    "kind": "state",
+    "rule": "Hue 22, lightness 0.42. Must always carry the word.",
+    "rgb": [
+     141,
+     25,
+     37
+    ],
+    "hsl": [
+     354,
+     70,
+     33
+    ]
+   },
+   "success": {
+    "name": "Leaf",
+    "hex": "#236436",
+    "L": 0.4491924667921443,
+    "C": 0.09940348676466502,
+    "H": 150.06702575576327,
+    "role": "Done: green words plus the word Done",
+    "kind": "state",
+    "rule": "Hue 150, lightness 0.45.",
+    "rgb": [
+     35,
+     100,
+     54
+    ],
+    "hsl": [
+     138,
+     48,
+     26
+    ]
+   }
+  },
+  "count": 11,
+  "edge": {
+   "white": {
+    "contrast": 3.7985682175371758,
+    "dE": 41.94925362789721,
+    "hue_gap": 51.80201373159018,
+    "neutral_chroma": 3.727399553519285e-08,
+    "mud": false
+   },
+   "paper": {
+    "contrast": 3.545731386940919,
+    "dE": 39.868230268338436,
+    "hue_gap": 51.80201397558187,
+    "neutral_chroma": 3.638459288405695e-08,
+    "mud": false
+   },
+   "fog": {
+    "contrast": 3.1863471056003214,
+    "dE": 36.79293393619572,
+    "hue_gap": 51.80201411546287,
+    "neutral_chroma": 3.5040169249310105e-08,
+    "mud": false
+   },
+   "ink": {
+    "contrast": 5.046281743639649,
+    "dE": 50.425981376582506,
+    "hue_gap": 51.802013907895315,
+    "neutral_chroma": 6.277541886588799e-09,
+    "mud": false
+   }
+  },
+  "matrix": {
+   "white|white": 1.0,
+   "white|paper": 1.07130738428959,
+   "white|fog": 1.192138863609936,
+   "white|rule": 1.482266131414131,
+   "white|ink": 19.168645448127652,
+   "white|graphite": 7.455177810447525,
+   "white|ember": 3.7985682175371758,
+   "white|ember_press": 4.908289126440179,
+   "white|ember_text": 6.500995208593184,
+   "white|error": 9.13714604801999,
+   "white|success": 7.124435608367716,
+   "paper|white": 1.07130738428959,
+   "paper|paper": 1.0,
+   "paper|fog": 1.112788804681368,
+   "paper|rule": 1.3836048860963073,
+   "paper|ink": 17.89275956577005,
+   "paper|graphite": 6.95895306965632,
+   "paper|ember": 3.545731386940919,
+   "paper|ember_press": 4.581588065590516,
+   "paper|ember_text": 6.068281899227412,
+   "paper|error": 8.52896767259665,
+   "paper|success": 6.650225428150207,
+   "fog|white": 1.192138863609936,
+   "fog|paper": 1.112788804681368,
+   "fog|fog": 1.0,
+   "fog|rule": 1.2433670075360648,
+   "fog|ink": 16.079205227889936,
+   "fog|graphite": 6.253615277562862,
+   "fog|ember": 3.1863471056003214,
+   "fog|ember_press": 4.117212580065803,
+   "fog|ember_text": 5.453219760747846,
+   "fog|error": 7.664498094082464,
+   "fog|success": 5.976179307496185,
+   "rule|white": 1.482266131414131,
+   "rule|paper": 1.3836048860963073,
+   "rule|fog": 1.2433670075360648,
+   "rule|rule": 1.0,
+   "rule|ink": 12.931986396963769,
+   "rule|graphite": 5.02958116120149,
+   "rule|ember": 2.5626762543061115,
+   "rule|ember_press": 3.311341345806443,
+   "rule|ember_text": 4.385848850496921,
+   "rule|error": 6.164308725925518,
+   "rule|success": 4.806448354568264,
+   "ink|white": 19.168645448127652,
+   "ink|paper": 17.89275956577005,
+   "ink|fog": 16.079205227889936,
+   "ink|rule": 12.931986396963769,
+   "ink|ink": 1.0,
+   "ink|graphite": 2.571185548554607,
+   "ink|ember": 5.046281743639649,
+   "ink|ember_press": 3.9053619202807726,
+   "ink|ember_text": 2.948570923847173,
+   "ink|error": 2.097881039373501,
+   "ink|success": 2.690549329355142,
+   "graphite|white": 7.455177810447525,
+   "graphite|paper": 6.95895306965632,
+   "graphite|fog": 6.253615277562862,
+   "graphite|rule": 5.02958116120149,
+   "graphite|ink": 2.571185548554607,
+   "graphite|graphite": 1.0,
+   "graphite|ember": 1.9626283861452234,
+   "graphite|ember_press": 1.5188954070141587,
+   "graphite|ember_text": 1.1467748508094695,
+   "graphite|error": 1.2256107473674724,
+   "graphite|success": 1.0464236355356134,
+   "ember|white": 3.7985682175371758,
+   "ember|paper": 3.545731386940919,
+   "ember|fog": 3.1863471056003214,
+   "ember|rule": 2.5626762543061115,
+   "ember|ink": 5.046281743639649,
+   "ember|graphite": 1.9626283861452234,
+   "ember|ember": 1.0,
+   "ember|ember_press": 1.2921418927741404,
+   "ember|ember_text": 1.71143305484932,
+   "ember|error": 2.4054184431480636,
+   "ember|success": 1.8755581578015956,
+   "ember_press|white": 4.908289126440179,
+   "ember_press|paper": 4.581588065590516,
+   "ember_press|fog": 4.117212580065803,
+   "ember_press|rule": 3.311341345806443,
+   "ember_press|ink": 3.9053619202807726,
+   "ember_press|graphite": 1.5188954070141587,
+   "ember_press|ember": 1.2921418927741404,
+   "ember_press|ember_press": 1.0,
+   "ember_press|ember_text": 1.3244931260412818,
+   "ember_press|error": 1.8615745349636446,
+   "ember_press|success": 1.451510989845628,
+   "ember_text|white": 6.500995208593184,
+   "ember_text|paper": 6.068281899227412,
+   "ember_text|fog": 5.453219760747846,
+   "ember_text|rule": 4.385848850496921,
+   "ember_text|ink": 2.948570923847173,
+   "ember_text|graphite": 1.1467748508094695,
+   "ember_text|ember": 1.71143305484932,
+   "ember_text|ember_press": 1.3244931260412818,
+   "ember_text|ember_text": 1.0,
+   "ember_text|error": 1.4054995819628158,
+   "ember_text|success": 1.0958992246218628,
+   "error|white": 9.13714604801999,
+   "error|paper": 8.52896767259665,
+   "error|fog": 7.664498094082464,
+   "error|rule": 6.164308725925518,
+   "error|ink": 2.097881039373501,
+   "error|graphite": 1.2256107473674724,
+   "error|ember": 2.4054184431480636,
+   "error|ember_press": 1.8615745349636446,
+   "error|ember_text": 1.4054995819628158,
+   "error|error": 1.0,
+   "error|success": 1.2825080540117908,
+   "success|white": 7.124435608367716,
+   "success|paper": 6.650225428150207,
+   "success|fog": 5.976179307496185,
+   "success|rule": 4.806448354568264,
+   "success|ink": 2.690549329355142,
+   "success|graphite": 1.0464236355356134,
+   "success|ember": 1.8755581578015956,
+   "success|ember_press": 1.451510989845628,
+   "success|ember_text": 1.0958992246218628,
+   "success|error": 1.2825080540117908,
+   "success|success": 1.0
+  },
+  "approved": [
+   {
+    "fg": "ink",
+    "bg": "white",
+    "contrast": 19.168645448127652,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "ink",
+    "bg": "paper",
+    "contrast": 17.89275956577005,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "ink",
+    "bg": "fog",
+    "contrast": 16.079205227889936,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "graphite",
+    "bg": "white",
+    "contrast": 7.455177810447525,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "graphite",
+    "bg": "paper",
+    "contrast": 6.95895306965632,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "graphite",
+    "bg": "fog",
+    "contrast": 6.253615277562862,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "white",
+    "bg": "ink",
+    "contrast": 19.168645448127652,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "ember_text",
+    "bg": "white",
+    "contrast": 6.500995208593184,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "ember_text",
+    "bg": "paper",
+    "contrast": 6.068281899227412,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "error",
+    "bg": "white",
+    "contrast": 9.13714604801999,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "error",
+    "bg": "paper",
+    "contrast": 8.52896767259665,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "success",
+    "bg": "white",
+    "contrast": 7.124435608367716,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "ink",
+    "bg": "ember",
+    "contrast": 5.046281743639649,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "ember",
+    "bg": "ink",
+    "contrast": 5.046281743639649,
+    "ok": true,
+    "verdict": "AA text"
+   }
+  ],
+  "forbidden": [
+   {
+    "fg": "ember",
+    "bg": "white",
+    "contrast": 3.7985682175371758,
+    "verdict": "large/graphic only"
+   },
+   {
+    "fg": "ember",
+    "bg": "paper",
+    "contrast": 3.545731386940919,
+    "verdict": "large/graphic only"
+   },
+   {
+    "fg": "white",
+    "bg": "ember",
+    "contrast": 3.7985682175371758,
+    "verdict": "large/graphic only"
+   },
+   {
+    "fg": "graphite",
+    "bg": "ember",
+    "contrast": 1.9626283861452234,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "graphite",
+    "bg": "ink",
+    "contrast": 2.571185548554607,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "error",
+    "bg": "ember",
+    "contrast": 2.4054184431480636,
+    "verdict": "FAIL"
+   }
+  ],
+  "logo": {
+   "white": {
+    "black": 21.0,
+    "white": 1.0,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "paper": {
+    "black": 19.602217167508474,
+    "white": 1.07130738428959,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "fog": {
+    "black": 17.61539753549309,
+    "white": 1.192138863609936,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "ember": {
+    "black": 5.528398806436462,
+    "white": 3.7985682175371758,
+    "black_ok": true,
+    "white_ok": true
+   },
+   "ink": {
+    "black": 1.0955390696138745,
+    "white": 19.168645448127652,
+    "black_ok": false,
+    "white_ok": true
+   }
+  },
+  "cvd": {
+   "protan": {
+    "sims": {
+     "white": "#ffffff",
+     "paper": "#f7f7f7",
+     "fog": "#ebebeb",
+     "rule": "#d4d4d4",
+     "ink": "#0f0f0f",
+     "graphite": "#555555",
+     "ember": "#7c6d00",
+     "ember_press": "#6a5c00",
+     "ember_text": "#574c00",
+     "error": "#3d3824",
+     "success": "#655b33"
+    },
+    "worst_text": {
+     "contrast": 3.691765069329926,
+     "fg": "ember",
+     "bg": "ink"
+    },
+    "pairs": [
+     {
+      "a": "ember",
+      "b": "paper",
+      "dE": 45.72125344140818,
+      "contrast": 4.846667983945597
+     },
+     {
+      "a": "error",
+      "b": "ink",
+      "dE": 17.477475137912908,
+      "contrast": 1.633501103173585
+     },
+     {
+      "a": "error",
+      "b": "success",
+      "dE": 13.343216509276209,
+      "contrast": 1.7309117124083875
+     },
+     {
+      "a": "ember",
+      "b": "error",
+      "dE": 20.753643125899966,
+      "contrast": 2.2600321861782167
+     },
+     {
+      "a": "ember_text",
+      "b": "ink",
+      "dE": 26.102997384710797,
+      "contrast": 2.226323065898846
+     },
+     {
+      "a": "fog",
+      "b": "paper",
+      "dE": 3.606867464981236,
+      "contrast": 1.112788804681368
+     }
+    ]
+   },
+   "deutan": {
+    "sims": {
+     "white": "#ffffff",
+     "paper": "#f7f7f7",
+     "fog": "#ebebeb",
+     "rule": "#d4d4d4",
+     "ink": "#0f0f0f",
+     "graphite": "#555555",
+     "ember": "#a29000",
+     "ember_press": "#8d7c00",
+     "ember_text": "#766800",
+     "error": "#5a5121",
+     "success": "#5c5639"
+    },
+    "worst_text": {
+     "contrast": 5.226649964172448,
+     "fg": "ember_text",
+     "bg": "paper"
+    },
+    "pairs": [
+     {
+      "a": "ember",
+      "b": "paper",
+      "dE": 35.36511508513474,
+      "contrast": 3.0039042124042385
+     },
+     {
+      "a": "error",
+      "b": "ink",
+      "dE": 27.301172617047076,
+      "contrast": 2.4039898345482147
+     },
+     {
+      "a": "error",
+      "b": "success",
+      "dE": 2.967492647501118,
+      "contrast": 1.080342189758667
+     },
+     {
+      "a": "ember",
+      "b": "error",
+      "dE": 22.673482457117522,
+      "contrast": 2.4777564727905306
+     },
+     {
+      "a": "ember_text",
+      "b": "ink",
+      "dE": 36.24629389412881,
+      "contrast": 3.423370550624403
+     },
+     {
+      "a": "fog",
+      "b": "paper",
+      "dE": 3.606867464981236,
+      "contrast": 1.112788804681368
+     }
+    ]
+   },
+   "tritan": {
+    "sims": {
+     "white": "#ffffff",
+     "paper": "#f7f7f7",
+     "fog": "#ebebeb",
+     "rule": "#d4d4d4",
+     "ink": "#0f0f0f",
+     "graphite": "#555555",
+     "ember": "#ff1744",
+     "ember_press": "#e10036",
+     "ember_text": "#c10029",
+     "error": "#9c001f",
+     "success": "#0f6259"
+    },
+    "worst_text": {
+     "contrast": 4.9820491677767915,
+     "fg": "ember",
+     "bg": "ink"
+    },
+    "pairs": [
+     {
+      "a": "ember",
+      "b": "paper",
+      "dE": 42.03166585632182,
+      "contrast": 3.5914458013577937
+     },
+     {
+      "a": "error",
+      "b": "ink",
+      "dE": 32.15767647517923,
+      "contrast": 2.2211619904362587
+     },
+     {
+      "a": "error",
+      "b": "success",
+      "dE": 24.874856890996845,
+      "contrast": 1.1965458102579518
+     },
+     {
+      "a": "ember",
+      "b": "error",
+      "dE": 21.297186186107837,
+      "contrast": 2.242992266763158
+     },
+     {
+      "a": "ember_text",
+      "b": "ink",
+      "dE": 40.0790359504044,
+      "contrast": 3.0117687730271823
+     },
+     {
+      "a": "fog",
+      "b": "paper",
+      "dE": 3.606867464981236,
+      "contrast": 1.112788804681368
+     }
+    ]
+   }
+  },
+  "grey": {
+   "swatches": {
+    "white": "#ffffff",
+    "paper": "#f7f7f7",
+    "fog": "#ebebeb",
+    "rule": "#d4d4d4",
+    "ink": "#0f0f0f",
+    "graphite": "#555555",
+    "ember": "#838383",
+    "ember_press": "#717171",
+    "ember_text": "#5e5e5e",
+    "error": "#484848",
+    "success": "#585858"
+   },
+   "pairs": [
+    {
+     "a": "ember",
+     "b": "paper",
+     "contrast": 3.545731386940919
+    },
+    {
+     "a": "fog",
+     "b": "paper",
+     "contrast": 1.112788804681368
+    },
+    {
+     "a": "fog",
+     "b": "paper",
+     "contrast": 1.112788804681368
+    },
+    {
+     "a": "ember",
+     "b": "fog",
+     "contrast": 3.1863471056003214
+    },
+    {
+     "a": "error",
+     "b": "ink",
+     "contrast": 2.097881039373501
+    },
+    {
+     "a": "ember_text",
+     "b": "ink",
+     "contrast": 2.948570923847173
+    }
+   ]
+  },
+  "dark": {
+   "white": 19.168645448127652,
+   "paper": 17.89275956577005,
+   "fog": 16.079205227889936,
+   "rule": 12.931986396963769,
+   "graphite": 2.571185548554607,
+   "ember": 5.046281743639649,
+   "ember_press": 3.9053619202807726,
+   "ember_text": 2.948570923847173,
+   "error": 2.097881039373501,
+   "success": 2.690549329355142
+  },
+  "projector": [
+   {
+    "fg": "ink",
+    "bg": "white",
+    "projector": 5.313059013121801,
+    "glare": 3.4522201871078138
+   },
+   {
+    "fg": "ink",
+    "bg": "paper",
+    "projector": 5.008667162816221,
+    "glare": 3.2789731036618406
+   },
+   {
+    "fg": "ink",
+    "bg": "fog",
+    "projector": 4.5730463148041585,
+    "glare": 3.0292973034623416
+   },
+   {
+    "fg": "graphite",
+    "bg": "white",
+    "projector": 3.8516816689880757,
+    "glare": 2.849027755287037
+   },
+   {
+    "fg": "graphite",
+    "bg": "paper",
+    "projector": 3.631013969435745,
+    "glare": 2.7060514320781683
+   },
+   {
+    "fg": "graphite",
+    "bg": "fog",
+    "projector": 3.3152123134079807,
+    "glare": 2.50000047181546
+   },
+   {
+    "fg": "white",
+    "bg": "ink",
+    "projector": 5.313059013121801,
+    "glare": 3.4522201871078138
+   },
+   {
+    "fg": "ember_text",
+    "bg": "white",
+    "projector": 3.64588077879898,
+    "glare": 2.7419253839897646
+   },
+   {
+    "fg": "ember_text",
+    "bg": "paper",
+    "projector": 3.437003671747971,
+    "glare": 2.6043239130358864
+   },
+   {
+    "fg": "error",
+    "bg": "white",
+    "projector": 4.187044749530294,
+    "glare": 3.0049458720522413
+   },
+   {
+    "fg": "error",
+    "bg": "paper",
+    "projector": 3.947163676221279,
+    "glare": 2.854144914978234
+   },
+   {
+    "fg": "success",
+    "bg": "white",
+    "projector": 3.7963898039726236,
+    "glare": 2.808587561902871
+   },
+   {
+    "fg": "ink",
+    "bg": "ember",
+    "projector": 1.96782187402825,
+    "glare": 1.5395196858692881
+   },
+   {
+    "fg": "ember",
+    "bg": "ink",
+    "projector": 1.96782187402825,
+    "glare": 1.5395196858692881
+   }
+  ]
+ },
+ "C": {
+  "name": "Bush",
+  "palette": {
+   "white": {
+    "name": "White",
+    "hex": "#ffffff",
+    "L": 0.9999999934735462,
+    "C": 3.727399553519285e-08,
+    "H": 89.87556309590244,
+    "role": "Print page, inputs",
+    "kind": "surface",
+    "rule": "Fixed pure white.",
+    "rgb": [
+     255,
+     255,
+     255
+    ],
+    "hsl": [
+     0,
+     0,
+     100
+    ]
+   },
+   "ivory": {
+    "name": "Ivory",
+    "hex": "#f6f8f2",
+    "L": 0.9759553328497647,
+    "C": 0.008180097872767014,
+    "H": 121.62772571507314,
+    "role": "Web and form page",
+    "kind": "surface",
+    "rule": "Lightness 0.975, chroma 0.008, hue 120 (green side of neutral, never yellow-brown).",
+    "rgb": [
+     246,
+     248,
+     242
+    ],
+    "hsl": [
+     80,
+     30,
+     96
+    ]
+   },
+   "sage": {
+    "name": "Sage",
+    "hex": "#d6ebdc",
+    "L": 0.9203837597144241,
+    "C": 0.029970016344094838,
+    "H": 154.67300571222216,
+    "role": "Quiet fill, hover, selected row, notice panel",
+    "kind": "surface",
+    "rule": "Bush hue shifted to 155, lightness 0.92.",
+    "rgb": [
+     214,
+     235,
+     220
+    ],
+    "hsl": [
+     137,
+     34,
+     88
+    ]
+   },
+   "rule": {
+    "name": "Rule",
+    "hex": "#cbd8cf",
+    "L": 0.8697892939906763,
+    "C": 0.018604465388333682,
+    "H": 155.76675424882524,
+    "role": "Lines and dividers (decoration only)",
+    "kind": "surface",
+    "rule": "Sage lightness minus 0.05.",
+    "rgb": [
+     203,
+     216,
+     207
+    ],
+    "hsl": [
+     138,
+     14,
+     82
+    ]
+   },
+   "night": {
+    "name": "Night bush",
+    "hex": "#031b13",
+    "L": 0.1996887320820468,
+    "C": 0.03535336562141842,
+    "H": 168.5511871293719,
+    "role": "Text, headings",
+    "kind": "ink",
+    "rule": "Bush hue 168, lightness 0.20.",
+    "rgb": [
+     3,
+     27,
+     19
+    ],
+    "hsl": [
+     160,
+     80,
+     6
+    ]
+   },
+   "slate": {
+    "name": "Moss grey",
+    "hex": "#3c5a4e",
+    "L": 0.44005227986846046,
+    "C": 0.040843696988305034,
+    "H": 167.6037075432542,
+    "role": "Supporting text, text-box borders, disabled text",
+    "kind": "ink",
+    "rule": "Bush hue, lightness 0.44.",
+    "rgb": [
+     60,
+     90,
+     78
+    ],
+    "hsl": [
+     156,
+     20,
+     29
+    ]
+   },
+   "bush": {
+    "name": "Bush",
+    "hex": "#004633",
+    "L": 0.3499690572471435,
+    "C": 0.07116746549505801,
+    "H": 167.64267026806866,
+    "role": "The signature: header band, primary button, one dark section",
+    "kind": "signature",
+    "rule": "Hue 168 (sea-green, between bush and harbour), lightness 0.35, chroma 0.075.",
+    "rgb": [
+     0,
+     70,
+     51
+    ],
+    "hsl": [
+     164,
+     100,
+     14
+    ]
+   },
+   "bush_hover": {
+    "name": "Bush hover",
+    "hex": "#145843",
+    "L": 0.41298608195888425,
+    "C": 0.07516009552866722,
+    "H": 167.70783633511988,
+    "role": "Primary button hover",
+    "kind": "state",
+    "rule": "Signature lightness plus 0.063 (it is a dark colour, so hover goes lighter).",
+    "rgb": [
+     20,
+     88,
+     67
+    ],
+    "hsl": [
+     161,
+     63,
+     21
+    ]
+   },
+   "fern": {
+    "name": "Fern",
+    "hex": "#29734e",
+    "L": 0.4990077941859351,
+    "C": 0.0946250929352099,
+    "H": 158.17615571798072,
+    "role": "Links, secondary actions, focus ring on light, Done",
+    "kind": "state",
+    "rule": "Hue 158, lightness 0.50.",
+    "rgb": [
+     41,
+     115,
+     78
+    ],
+    "hsl": [
+     150,
+     47,
+     31
+    ]
+   },
+   "butter": {
+    "name": "Butter",
+    "hex": "#eae59f",
+    "L": 0.9096652473924498,
+    "C": 0.08942320861101186,
+    "H": 104.56413277384598,
+    "role": "Light on Bush: highlight text, the dot, focus ring on dark",
+    "kind": "state",
+    "rule": "Hue 105, lightness 0.91. Used only on Bush or Night bush.",
+    "rgb": [
+     234,
+     229,
+     159
+    ],
+    "hsl": [
+     56,
+     64,
+     77
+    ]
+   },
+   "error": {
+    "name": "Deep red",
+    "hex": "#8d1b19",
+    "L": 0.4203917493311565,
+    "C": 0.14973331143972057,
+    "H": 27.26914383046979,
+    "role": "Problem: red words plus a 2 px red border plus the word Problem",
+    "kind": "state",
+    "rule": "Hue 27, lightness 0.42.",
+    "rgb": [
+     141,
+     27,
+     25
+    ],
+    "hsl": [
+     1,
+     70,
+     33
+    ]
+   }
+  },
+  "count": 11,
+  "edge": {
+   "white": {
+    "contrast": 10.91551636234498,
+    "dE": 65.39151512789925,
+    "hue_gap": 77.76710717216622,
+    "neutral_chroma": 3.727399553519285e-08,
+    "mud": false
+   },
+   "ivory": {
+    "contrast": 10.202206961404217,
+    "dE": 62.9429867132692,
+    "hue_gap": 46.014944552995516,
+    "neutral_chroma": 0.008180097872767014,
+    "mud": false
+   },
+   "sage": {
+    "contrast": 8.719949667788633,
+    "dE": 57.199561781647525,
+    "hue_gap": 12.969664555846492,
+    "neutral_chroma": 0.029970016344094838,
+    "mud": false
+   },
+   "night": {
+    "contrast": 1.6442625679355092,
+    "dE": 15.449096567035934,
+    "hue_gap": 0.9085168613032408,
+    "neutral_chroma": 0.03535336562141842,
+    "mud": false
+   },
+   "butter": {
+    "contrast": 8.424101863865998,
+    "dE": 56.61786663491735,
+    "hue_gap": 63.07853749422267,
+    "neutral_chroma": 0.08942320861101186,
+    "mud": false
+   }
+  },
+  "matrix": {
+   "white|white": 1.0,
+   "white|ivory": 1.0699171663189415,
+   "white|sage": 1.2517866247171974,
+   "white|rule": 1.4723774090577688,
+   "white|night": 17.947974964291422,
+   "white|slate": 7.596010364407023,
+   "white|bush": 10.91551636234498,
+   "white|bush_hover": 8.377603524963693,
+   "white|fern": 5.743057959775359,
+   "white|butter": 1.2957483822893399,
+   "white|error": 9.117137025603329,
+   "ivory|white": 1.0699171663189415,
+   "ivory|ivory": 1.0,
+   "ivory|sage": 1.1699846157473845,
+   "ivory|rule": 1.3761601882914871,
+   "ivory|night": 16.775107016968025,
+   "ivory|slate": 7.099624721922312,
+   "ivory|bush": 10.202206961404217,
+   "ivory|bush_hover": 7.830142172395368,
+   "ivory|fern": 5.367759430886033,
+   "ivory|butter": 1.2110735513734885,
+   "ivory|error": 8.52134848622993,
+   "sage|white": 1.2517866247171974,
+   "sage|ivory": 1.1699846157473845,
+   "sage|sage": 1.0,
+   "sage|rule": 1.1762207551869373,
+   "sage|night": 14.337886833026529,
+   "sage|slate": 6.0681351073894945,
+   "sage|bush": 8.719949667788633,
+   "sage|bush_hover": 6.692517206641631,
+   "sage|fern": 4.587888899254557,
+   "sage|butter": 1.0351192101785514,
+   "sage|error": 7.283299602009301,
+   "rule|white": 1.4723774090577688,
+   "rule|ivory": 1.3761601882914871,
+   "rule|sage": 1.1762207551869373,
+   "rule|rule": 1.0,
+   "rule|night": 12.189792409119496,
+   "rule|slate": 5.159010398881359,
+   "rule|bush": 7.413531541026726,
+   "rule|bush_hover": 5.689847910886411,
+   "rule|fern": 3.900533874294202,
+   "rule|butter": 1.1363142946444271,
+   "rule|error": 6.192119608407832,
+   "night|white": 17.947974964291422,
+   "night|ivory": 16.775107016968025,
+   "night|sage": 14.337886833026529,
+   "night|rule": 12.189792409119496,
+   "night|night": 1.0,
+   "night|slate": 2.3628160183128606,
+   "night|bush": 1.6442625679355092,
+   "night|bush_hover": 2.1423757893065494,
+   "night|fern": 3.125159991419182,
+   "night|butter": 13.851435363230614,
+   "night|error": 1.9685976983661393,
+   "slate|white": 7.596010364407023,
+   "slate|ivory": 7.099624721922312,
+   "slate|sage": 6.0681351073894945,
+   "slate|rule": 5.159010398881359,
+   "slate|night": 2.3628160183128606,
+   "slate|slate": 1.0,
+   "slate|bush": 1.4370065124571603,
+   "slate|bush_hover": 1.1028952203934603,
+   "slate|fern": 1.3226421216031299,
+   "slate|butter": 5.8622572624681375,
+   "slate|error": 1.2002533683108068,
+   "bush|white": 10.91551636234498,
+   "bush|ivory": 10.202206961404217,
+   "bush|sage": 8.719949667788633,
+   "bush|rule": 7.413531541026726,
+   "bush|night": 1.6442625679355092,
+   "bush|slate": 1.4370065124571603,
+   "bush|bush": 1.0,
+   "bush|bush_hover": 1.3029401940326706,
+   "bush|fern": 1.900645342393853,
+   "bush|butter": 8.424101863865998,
+   "bush|error": 1.1972526388153788,
+   "bush_hover|white": 8.377603524963693,
+   "bush_hover|ivory": 7.830142172395368,
+   "bush_hover|sage": 6.692517206641631,
+   "bush_hover|rule": 5.689847910886411,
+   "bush_hover|night": 2.1423757893065494,
+   "bush_hover|slate": 1.1028952203934603,
+   "bush_hover|bush": 1.3029401940326706,
+   "bush_hover|bush_hover": 1.0,
+   "bush_hover|fern": 1.458735674207158,
+   "bush_hover|butter": 6.46545551549296,
+   "bush_hover|error": 1.0882750655883826,
+   "fern|white": 5.743057959775359,
+   "fern|ivory": 5.367759430886033,
+   "fern|sage": 4.587888899254557,
+   "fern|rule": 3.900533874294202,
+   "fern|night": 3.125159991419182,
+   "fern|slate": 1.3226421216031299,
+   "fern|bush": 1.900645342393853,
+   "fern|bush_hover": 1.458735674207158,
+   "fern|fern": 1.0,
+   "fern|butter": 4.432232398105311,
+   "fern|error": 1.5875056615239085,
+   "butter|white": 1.2957483822893399,
+   "butter|ivory": 1.2110735513734885,
+   "butter|sage": 1.0351192101785514,
+   "butter|rule": 1.1363142946444271,
+   "butter|night": 13.851435363230614,
+   "butter|slate": 5.8622572624681375,
+   "butter|bush": 8.424101863865998,
+   "butter|bush_hover": 6.46545551549296,
+   "butter|fern": 4.432232398105311,
+   "butter|butter": 1.0,
+   "butter|error": 7.036194025181872,
+   "error|white": 9.117137025603329,
+   "error|ivory": 8.52134848622993,
+   "error|sage": 7.283299602009301,
+   "error|rule": 6.192119608407832,
+   "error|night": 1.9685976983661393,
+   "error|slate": 1.2002533683108068,
+   "error|bush": 1.1972526388153788,
+   "error|bush_hover": 1.0882750655883826,
+   "error|fern": 1.5875056615239085,
+   "error|butter": 7.036194025181872,
+   "error|error": 1.0
+  },
+  "approved": [
+   {
+    "fg": "night",
+    "bg": "white",
+    "contrast": 17.947974964291422,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "night",
+    "bg": "ivory",
+    "contrast": 16.775107016968025,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "night",
+    "bg": "sage",
+    "contrast": 14.337886833026529,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "night",
+    "bg": "butter",
+    "contrast": 13.851435363230614,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "slate",
+    "bg": "ivory",
+    "contrast": 7.099624721922312,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "slate",
+    "bg": "white",
+    "contrast": 7.596010364407023,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "slate",
+    "bg": "sage",
+    "contrast": 6.0681351073894945,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "ivory",
+    "bg": "bush",
+    "contrast": 10.202206961404217,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "white",
+    "bg": "bush",
+    "contrast": 10.91551636234498,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "butter",
+    "bg": "bush",
+    "contrast": 8.424101863865998,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "butter",
+    "bg": "night",
+    "contrast": 13.851435363230614,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "fern",
+    "bg": "white",
+    "contrast": 5.743057959775359,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "fern",
+    "bg": "ivory",
+    "contrast": 5.367759430886033,
+    "ok": true,
+    "verdict": "AA text"
+   },
+   {
+    "fg": "error",
+    "bg": "white",
+    "contrast": 9.117137025603329,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "error",
+    "bg": "ivory",
+    "contrast": 8.52134848622993,
+    "ok": true,
+    "verdict": "AAA"
+   },
+   {
+    "fg": "ivory",
+    "bg": "night",
+    "contrast": 16.775107016968025,
+    "ok": true,
+    "verdict": "AAA"
+   }
+  ],
+  "forbidden": [
+   {
+    "fg": "butter",
+    "bg": "white",
+    "contrast": 1.2957483822893399,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "butter",
+    "bg": "ivory",
+    "contrast": 1.2110735513734885,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "bush",
+    "bg": "night",
+    "contrast": 1.6442625679355092,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "slate",
+    "bg": "bush",
+    "contrast": 1.4370065124571603,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "fern",
+    "bg": "bush",
+    "contrast": 1.900645342393853,
+    "verdict": "FAIL"
+   },
+   {
+    "fg": "error",
+    "bg": "bush",
+    "contrast": 1.1972526388153788,
+    "verdict": "FAIL"
+   }
+  ],
+  "logo": {
+   "white": {
+    "black": 21.0,
+    "white": 1.0,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "ivory": {
+    "black": 19.627687694974245,
+    "white": 1.0699171663189415,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "sage": {
+    "black": 16.7760220355001,
+    "white": 1.2517866247171974,
+    "black_ok": true,
+    "white_ok": false
+   },
+   "bush": {
+    "black": 1.9238668426574161,
+    "white": 10.91551636234498,
+    "black_ok": false,
+    "white_ok": true
+   },
+   "night": {
+    "black": 1.170048433975463,
+    "white": 17.947974964291422,
+    "black_ok": false,
+    "white_ok": true
+   },
+   "butter": {
+    "black": 16.20685025506033,
+    "white": 1.2957483822893399,
+    "black_ok": true,
+    "white_ok": false
+   }
+  },
+  "cvd": {
+   "protan": {
+    "sims": {
+     "white": "#ffffff",
+     "ivory": "#f9f7f2",
+     "sage": "#ebe7db",
+     "rule": "#d8d6cf",
+     "night": "#1a1813",
+     "slate": "#59564d",
+     "bush": "#444032",
+     "bush_hover": "#565142",
+     "fern": "#726a4c",
+     "butter": "#f1e09a",
+     "error": "#3f3817"
+    },
+    "worst_text": {
+     "contrast": 5.053365454992825,
+     "fg": "fern",
+     "bg": "ivory"
+    },
+    "pairs": [
+     {
+      "a": "bush",
+      "b": "ivory",
+      "dE": 60.53845546109016,
+      "contrast": 9.685150454380633
+     },
+     {
+      "a": "error",
+      "b": "night",
+      "dE": 13.652857327404611,
+      "contrast": 1.5113387761823842
+     },
+     {
+      "a": "error",
+      "b": "fern",
+      "dE": 18.389307222481204,
+      "contrast": 2.169145308098521
+     },
+     {
+      "a": "bush",
+      "b": "error",
+      "dE": 4.148564981236599,
+      "contrast": 1.1317825178283016
+     },
+     {
+      "a": "fern",
+      "b": "night",
+      "dE": 31.609306170185143,
+      "contrast": 3.278313415303379
+     },
+     {
+      "a": "sage",
+      "b": "ivory",
+      "dE": 4.94339572245962,
+      "contrast": 1.154760849525875
+     }
+    ]
+   },
+   "deutan": {
+    "sims": {
+     "white": "#ffffff",
+     "ivory": "#f9f7f2",
+     "sage": "#e7e5dd",
+     "rule": "#d5d4cf",
+     "night": "#161614",
+     "slate": "#53524f",
+     "bush": "#3c3a34",
+     "bush_hover": "#4d4b44",
+     "fern": "#686350",
+     "butter": "#f3e4a2",
+     "error": "#5b5113"
+    },
+    "worst_text": {
+     "contrast": 5.621489154245004,
+     "fg": "fern",
+     "bg": "ivory"
+    },
+    "pairs": [
+     {
+      "a": "bush",
+      "b": "ivory",
+      "dE": 62.787923520609745,
+      "contrast": 10.619947143983477
+     },
+     {
+      "a": "error",
+      "b": "night",
+      "dE": 24.521128484558353,
+      "contrast": 2.2702766048233087
+     },
+     {
+      "a": "error",
+      "b": "fern",
+      "dE": 8.341806205976903,
+      "contrast": 1.326078837171379
+     },
+     {
+      "a": "bush",
+      "b": "error",
+      "dE": 10.915589680148665,
+      "contrast": 1.4246285185913394
+     },
+     {
+      "a": "fern",
+      "b": "night",
+      "dE": 30.048890689232653,
+      "contrast": 3.0105657601814793
+     },
+     {
+      "a": "sage",
+      "b": "ivory",
+      "dE": 5.520064430420321,
+      "contrast": 1.1780711185320647
+     }
+    ]
+   },
+   "tritan": {
+    "sims": {
+     "white": "#ffffff",
+     "ivory": "#f7f7f6",
+     "sage": "#d3eae6",
+     "rule": "#c9d8d5",
+     "night": "#001b19",
+     "slate": "#355a56",
+     "bush": "#004641",
+     "bush_hover": "#005852",
+     "fern": "#037269",
+     "butter": "#f5dcd3",
+     "error": "#9c001c"
+    },
+    "worst_text": {
+     "contrast": 5.419387418307544,
+     "fg": "fern",
+     "bg": "ivory"
+    },
+    "pairs": [
+     {
+      "a": "bush",
+      "b": "ivory",
+      "dE": 62.40772721562294,
+      "contrast": 10.033783107758415
+     },
+     {
+      "a": "error",
+      "b": "night",
+      "dE": 31.67070585751526,
+      "contrast": 2.0757857572535103
+     },
+     {
+      "a": "error",
+      "b": "fern",
+      "dE": 26.715071586968207,
+      "contrast": 1.4873489359694716
+     },
+     {
+      "a": "bush",
+      "b": "error",
+      "dE": 25.046659386415392,
+      "contrast": 1.244805914574786
+     },
+     {
+      "a": "fern",
+      "b": "night",
+      "dE": 30.118834091324608,
+      "contrast": 3.0874177373515925
+     },
+     {
+      "a": "sage",
+      "b": "ivory",
+      "dE": 6.196691472777608,
+      "contrast": 1.1743462015908366
+     }
+    ]
+   }
+  },
+  "grey": {
+   "swatches": {
+    "white": "#ffffff",
+    "ivory": "#f7f7f7",
+    "sage": "#e6e6e6",
+    "rule": "#d5d5d5",
+    "night": "#171717",
+    "slate": "#545454",
+    "bush": "#3d3d3d",
+    "bush_hover": "#4e4e4e",
+    "fern": "#666666",
+    "butter": "#e2e2e2",
+    "error": "#484848"
+   },
+   "pairs": [
+    {
+     "a": "bush",
+     "b": "ivory",
+     "contrast": 10.202206961404217
+    },
+    {
+     "a": "sage",
+     "b": "ivory",
+     "contrast": 1.1699846157473845
+    },
+    {
+     "a": "sage",
+     "b": "ivory",
+     "contrast": 1.1699846157473845
+    },
+    {
+     "a": "bush",
+     "b": "sage",
+     "contrast": 8.719949667788633
+    },
+    {
+     "a": "error",
+     "b": "night",
+     "contrast": 1.9685976983661393
+    },
+    {
+     "a": "fern",
+     "b": "night",
+     "contrast": 3.125159991419182
+    }
+   ]
+  },
+  "dark": {
+   "white": 10.91551636234498,
+   "ivory": 10.202206961404217,
+   "sage": 8.719949667788633,
+   "rule": 7.413531541026726,
+   "night": 1.6442625679355092,
+   "slate": 1.4370065124571603,
+   "bush_hover": 1.3029401940326706,
+   "fern": 1.900645342393853,
+   "butter": 8.424101863865998,
+   "error": 1.1972526388153788
+  },
+  "projector": [
+   {
+    "fg": "night",
+    "bg": "white",
+    "projector": 5.206089588451349,
+    "glare": 3.4292902195164645
+   },
+   {
+    "fg": "night",
+    "bg": "ivory",
+    "projector": 4.918575199629826,
+    "glare": 3.263385896909065
+   },
+   {
+    "fg": "night",
+    "bg": "sage",
+    "projector": 4.305875787270196,
+    "glare": 2.9062375899336206
+   },
+   {
+    "fg": "night",
+    "bg": "butter",
+    "projector": 4.19421052805168,
+    "glare": 2.841926316298824
+   },
+   {
+    "fg": "slate",
+    "bg": "ivory",
+    "projector": 3.6810641718604775,
+    "glare": 2.7252630757893592
+   },
+   {
+    "fg": "slate",
+    "bg": "white",
+    "projector": 3.8962400861506405,
+    "glare": 2.8638102592358625
+   },
+   {
+    "fg": "slate",
+    "bg": "sage",
+    "projector": 3.2225196211688982,
+    "glare": 2.427007483490958
+   },
+   {
+    "fg": "ivory",
+    "bg": "bush",
+    "projector": 4.257647714763426,
+    "glare": 2.984355816859125
+   },
+   {
+    "fg": "white",
+    "bg": "bush",
+    "projector": 4.506527711681982,
+    "glare": 3.1360747817184205
+   },
+   {
+    "fg": "butter",
+    "bg": "bush",
+    "projector": 3.630618653820703,
+    "glare": 2.5989323975336633
+   },
+   {
+    "fg": "butter",
+    "bg": "night",
+    "projector": 4.19421052805168,
+    "glare": 2.841926316298824
+   },
+   {
+    "fg": "fern",
+    "bg": "white",
+    "projector": 3.4238797228702795,
+    "glare": 2.6398494433702013
+   },
+   {
+    "fg": "fern",
+    "bg": "ivory",
+    "projector": 3.2347906437842844,
+    "glare": 2.512137174751068
+   },
+   {
+    "fg": "error",
+    "bg": "white",
+    "projector": 4.194839845186155,
+    "glare": 3.0074736939590614
+   },
+   {
+    "fg": "error",
+    "bg": "ivory",
+    "projector": 3.9631732951198044,
+    "glare": 2.861976272038847
+   },
+   {
+    "fg": "ivory",
+    "bg": "night",
+    "projector": 4.918575199629826,
+    "glare": 3.263385896909065
+   }
+  ]
+ }
+}

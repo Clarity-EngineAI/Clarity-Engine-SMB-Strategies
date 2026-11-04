@@ -1,0 +1,6 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><title>Kit check</title></head>
+<body><pre id="out">running</pre>
+<!-- Runs kit_check.js on every kit page. Headless: chrome --headless=new --virtual-time-budget=30000 --dump-dom http://127.0.0.1:18309/LOGO_BRAND_KIT/TESTS/kit_check.html -->
+<script src="kit_check.js"></script>
+<script>kitCheck().then(r=>{document.getElementById('out').textContent=r.map(x=>`${x.page} @${x.width}: broken ${x.broken.length?x.broken.join('|'):0}; heavy ${x.heavy.length?x.heavy.join('|'):0}; overflow ${x.overflow}; logos ${x.logos}; bgmarks ${x.bgmarks||0}; fails ${x.logoFails.length?x.logoFails.join(' | '):0}; fonts ${x.fonts.join(', ')}`).join('\n');}).catch(e=>{document.getElementById('out').textContent='ERROR '+e;});</script>
+</body></html>

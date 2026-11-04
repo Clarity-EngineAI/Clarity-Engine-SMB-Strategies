@@ -1,0 +1,8 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><title>Sentence wrap check</title></head>
+<body><pre id="out">running</pre>
+<!-- Runs wrap_check.js on every kit page at 375, 768 and 1200 px. Headless, with the server on port 18309 from 01_Brand_System/Current:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --virtual-time-budget=120000 --dump-dom http://127.0.0.1:18309/LOGO_BRAND_KIT/TESTS/wrap_check.html -->
+<script src="kit_check.js"></script>
+<script src="wrap_check.js"></script>
+<script>(async()=>{const neg=await wrapFrame('/LOGO_BRAND_KIT/TESTS/fixtures/wrap_bad.html',500);return wrapCheck().then(r=>[neg,r]);})().then(([neg,r])=>{const tot=r.reduce((a,x)=>a+x.fails.length,0);document.getElementById('out').textContent=`TOTAL fails ${tot}\nNEGATIVE CONTROL fixtures/wrap_bad.html: ${neg.fails.length} fails (must be above 0) ${neg.fails.length?'PASS':'CHECKER BROKEN'}; kinds: ${[...new Set(neg.fails.map(f=>f.split(' ')[1]))].join(', ')}\n`+r.map(x=>`${x.page} @${x.width}: blocks ${x.blocks}; sentences ${x.sentences}; fails ${x.fails.length}${x.fails.length?'\n    '+x.fails.slice(0,12).join('\n    '):''}`).join('\n');}).catch(e=>{document.getElementById('out').textContent='ERROR '+e;});</script>
+</body></html>

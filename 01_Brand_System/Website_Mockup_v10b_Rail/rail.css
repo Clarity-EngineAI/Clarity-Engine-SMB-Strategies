@@ -1,0 +1,155 @@
+/* Website v10b Rail: a sticky side rail lists the chapters and follows the reader.
+   Each chapter answers one question: heading and question on the left, the answer on the right.
+   Pale grey for the rail and quiet panels. Lilac: questions and labels. Mint: chosen, do this.
+   Yellow: the one thing worth knowing per chapter. Dark only in the Check chapter and the footer.
+   Loaded after v9.css. */
+
+/* ---------- Shared rail pieces (home and services) ---------- */
+.rail-wrap{display:grid;grid-template-columns:232px minmax(0,1fr);gap:56px;width:calc(100% - 104px);max-width:1340px;margin:56px auto 0;align-items:start}
+.rail{position:sticky;top:24px;background:var(--grey);border-radius:var(--r);padding:20px 14px}
+.rail-title{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--ink);padding:0 10px 12px}
+.rail-nav{display:flex;flex-direction:column;gap:4px}
+.rail-nav a{display:flex;flex-direction:column;gap:2px;padding:12px 12px;border-radius:var(--r);color:var(--ink);min-height:44px;border:1px solid transparent;transition:background-color .2s ease}
+.rail-nav a strong{font-weight:500;font-size:16px;line-height:1.35}
+.rail-nav a span{font-size:14px;line-height:1.4;color:var(--muted)}
+.rail-nav a:hover{border-color:var(--ink)}
+.rail-nav a.is-active{background:var(--lilac)}
+.rail-nav a.is-active span{color:var(--ink)}
+.rail-nav a:focus-visible{outline:3px solid var(--tide);outline-offset:2px}
+
+/* The question a chapter answers: a lilac label */
+.chapter-question{display:inline-block;background:var(--lilac);color:var(--ink);font-size:15px;font-weight:500;line-height:1.4;padding:6px 12px;border-radius:var(--r);margin:14px 0 18px}
+
+/* The one thing worth knowing: a yellow label band, words on white inside a rule border */
+.worth-knowing{background:#fff;border:1px solid var(--rule);border-radius:var(--r);padding:16px 18px;margin-top:24px;font-size:16px;line-height:1.5;max-width:640px}
+.worth-knowing .mini-label{display:table;background:var(--sun);color:var(--ink);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;line-height:1.4;padding:4px 9px;border-radius:var(--r);margin-bottom:10px}
+
+/* ---------- Home ---------- */
+.home-v8 .rail-chapters{min-width:0}
+.home-v8 .rail-chapters .chapter{width:auto;max-width:none;margin:0;padding:72px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.6fr);gap:48px;align-items:start;scroll-margin-top:24px;background:transparent;border-radius:0}
+.home-v8 .rail-chapters .chapter:first-child{border-top:0;padding-top:24px}
+.home-v8 .chapter-head{position:sticky;top:24px}
+.home-v8 .chapter-question{margin-top:0}
+.home-v8 .chapter-kicker{display:block}
+.home-v8 .chapter-kicker>span{background:transparent;border:0;padding:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--ink)}
+.home-v8 .rail-chapters .chapter h2{font-size:clamp(34px,3vw,46px);line-height:1.12}
+.home-v8 .chapter h2::after{display:none}
+.home-v8 .chapter-body>.section-intro{font-size:22px;line-height:1.45;max-width:640px}
+.home-v8 .chapter-body>.section-intro+p{margin-top:14px;font-size:17px;line-height:1.6;color:var(--muted);max-width:640px}
+.home-v8 .chapter-body .task-explorer,.home-v8 .chapter-body .check-stage,.home-v8 .chapter-body .handover-showcase{margin-top:40px}
+.home-v8 .chapter-body .brief-machine{margin-top:48px}
+
+/* Hero: quiet grey panel, ink text. The rail takes over the chapter list. */
+.home-v7 .v6-hero{background:var(--grey);color:var(--ink)}
+.home-v7 mark{color:var(--ink)}
+.home-v7 .v6-hero-copy p{color:var(--ink)}
+.home-v8 .v6-hero :focus-visible{outline-color:var(--tide)}
+
+/* Discover: the chosen task is mint; the house rule is a "do this", so mint too */
+.home-v8 .task-nav>.mini-label{display:inline-block;background:var(--lilac);color:var(--ink);padding:5px 10px;border-radius:var(--r)}
+.home-v8 .task-before{background:var(--grey);border-bottom:1px solid var(--rule)}
+.home-v8 .task-before>.mini-label{background:transparent;padding:0;color:var(--ink);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.home-v8 .working-rule{border:1px solid var(--rule);border-radius:var(--r)}
+.home-v8 .working-rule>.mini-label{display:table;background:var(--mint);color:var(--ink);padding:4px 9px;border-radius:var(--r);margin-bottom:8px}
+.home-v8 .task-after{max-width:none}
+
+/* Create: plain column, the brief cards carry lilac label edges only */
+.home-v8 .rail-chapters .create-chapter{border:0;border-top:1px solid var(--rule)}
+.home-v8 .brief-input,.home-v8 .input-voice,.home-v8 .input-rules{border:1px solid var(--rule);border-radius:var(--r)}
+.home-v8 .brief-input>span:nth-child(2){font-size:20px}
+.home-v8 .brief-output strong{font-size:26px}
+.home-v8 .brief-output{padding:22px}
+
+/* Check: the one dark chapter. White text, yellow accents. */
+.home-v8 .rail-chapters .check-chapter{background:var(--ink);color:#fff;border-radius:var(--r);padding:56px 44px;border-top:0;margin:8px 0}
+.home-v8 .check-chapter .chapter-kicker>span{color:#fff;background:transparent}
+.home-v8 .check-chapter .chapter-body>.section-intro{color:#fff}
+.home-v8 .check-chapter .chapter-body>.section-intro+p{color:var(--on-dark)}
+.home-v8 .check-chapter .worth-knowing{background:transparent;border-color:var(--muted);color:#fff}
+@media (min-width:768px){.home-v8 .check-stage{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.home-v8 .review-scene{min-height:420px}}
+.home-v8 .review-work{padding:28px}
+.home-v8 .review-work blockquote{font-size:clamp(22px,1.8vw,28px)}
+.home-v8 .rail-chapters .check-chapter + .use-chapter{border-top:0}
+
+/* Use: covers in lilac, grey and mint; the chosen cover button is mint */
+.home-v8 .book-back{background:var(--lilac)}.home-v8 .book-mid{background:var(--grey)}.home-v8 .book-front{background:var(--mint)}
+.home-v8 .handover-showcase{max-width:none}
+.home-v8 .handover-desk{height:460px}
+.home-v8 .book{width:44%;height:320px}
+.home-v8 .book-back{left:2%}.home-v8 .book-mid{left:26%}.home-v8 .book-front{left:52%}
+.home-v8 .handover-desk.has-picked .book.is-picked{left:28%}
+.home-v8 .book h3{font-size:28px}
+.home-v8 .chapter-body>.text-link{margin-top:32px}
+
+/* Closing: a quiet grey panel, gold only on the button */
+.home-v8 .closing-chapter{background:var(--grey);color:var(--ink);margin:72px 16px 0}
+.home-v8 .closing-chapter h2::after{display:none}
+.home-v8 .closing-chapter h2>span{color:var(--ink)}
+.home-v8 .closing-bottom{border-top-color:var(--rule);color:var(--ink)}
+.home-v8 .closing-chapter :focus-visible{outline-color:var(--tide)}
+
+/* Footer: dark ink, white words */
+.home-v8 .v6-footer{background:var(--ink);color:#fff;margin:16px 16px 0;border-radius:var(--r)}
+.home-v8 .v6-footer :focus-visible{outline-color:var(--sun)}
+
+/* ---------- Services ---------- */
+.services-page .service-route{display:none}
+.services-page .rail-chapters>section{width:auto;max-width:none;margin:0;padding:64px 0;border-top:1px solid var(--rule);scroll-margin-top:24px}
+.services-page .rail-chapters>section:first-child{border-top:0;padding-top:16px}
+.services-page .rail-chapters>section>.service-width,.services-page .rail-chapters .service-width{width:auto;max-width:none;margin:0;padding:0}
+.services-page .chapter-question{margin-top:4px}
+.services-page .rail-chapters h2{font-size:clamp(34px,3vw,46px);line-height:1.12}
+.services-page h2::after{display:none}
+.services-page .service-connections{background:var(--grey);color:var(--ink);border-radius:var(--r);padding:56px 44px!important;border-top:0!important}
+.services-page .service-connections h2{color:var(--ink)}
+.services-page .service-connections .service-lead,.services-page .service-connections .service-control,.services-page .service-connections p{color:var(--ink)}
+.services-page .service-connections .underlink{color:var(--ink)}
+.services-page .service-connections .underlink:hover{color:var(--tide)}
+.services-page .tool-tabs button{color:var(--ink);border-color:var(--ink);background:#fff}
+.services-page .tool-tabs button[aria-selected=true]{background:var(--mint);border-color:var(--ink);color:var(--ink)}
+.services-page .service-connections :focus-visible{outline-color:var(--tide)}
+.services-page .service-tools>p{display:inline-block;background:var(--lilac);color:var(--ink);padding:5px 10px;border-radius:var(--r)}
+.services-page .service-scope{border:0;border-left:0;background:transparent}
+.services-page .cover-workbook{background:var(--lilac)}.services-page .cover-config{background:var(--grey)}.services-page .cover-guide{background:var(--mint)}
+.services-page .support-note{margin-top:28px}
+
+/* ---------- Narrower screens ---------- */
+@media (max-width:1199px){
+ .home-v8 .rail-chapters .chapter{grid-template-columns:1fr;gap:20px}
+ .home-v8 .chapter-head{position:static}
+}
+@media (max-width:991px){
+ .rail-wrap{display:block;width:calc(100% - 48px);margin-top:32px}
+ .rail{top:0;z-index:20;margin:0 -8px;padding:8px;display:block;box-shadow:0 1px 0 var(--rule)}
+ .rail-title{display:none}
+ .rail-nav{flex-direction:row;gap:4px;overflow-x:auto}
+ .rail-nav a{flex:1 0 auto;align-items:center;justify-content:center;padding:10px 12px}
+ .rail-nav a span{display:none}
+ .rail-nav a strong{font-size:15px}
+ .home-v8 .rail-chapters .chapter,.services-page .rail-chapters>section{scroll-margin-top:80px}
+ .home-v8 .rail-chapters .check-chapter{padding:40px 24px}
+ .services-page .service-connections{padding:40px 24px!important}
+}
+@media (max-width:600px){
+ .rail-wrap{width:calc(100% - 32px)}
+ .rail{margin:0 -4px}
+ .rail-nav a{padding:10px 8px}
+ .rail-nav a strong{font-size:14px}
+ .home-v8 .rail-chapters .chapter{padding:48px 0}
+ .home-v8 .rail-chapters .check-chapter{padding:32px 18px;margin:0 -8px}
+ .home-v8 .rail-chapters .chapter h2,.services-page .rail-chapters h2{font-size:32px}
+ .home-v8 .chapter-body>.section-intro{font-size:19px}
+ .home-v8 .handover-desk{height:400px}
+ .home-v8 .book{width:56%;height:270px;padding:18px}
+ .home-v8 .book h3{font-size:22px}
+ .home-v8 .book-back{left:0}.home-v8 .book-mid{left:20%}.home-v8 .book-front{left:42%}
+ .home-v8 .handover-desk.has-picked .book.is-picked{left:20%}
+ .home-v8 .closing-chapter{margin:48px 8px 0}
+ .home-v8 .v6-footer{margin:12px 8px 0}
+ .services-page .service-connections{padding:32px 18px!important;margin:0 -8px}
+}
+@media (prefers-reduced-motion:reduce){.rail-nav a{transition:none}}
+@media print{.rail{display:none}.rail-wrap{display:block}.home-v8 .rail-chapters .check-chapter,.home-v8 .v6-footer{background:#fff;color:#000}}
+/* Services: inside the rail the section name is plain small text; the question carries the lilac */
+.services-page .rail-chapters .eyebrow{display:block;background:transparent;border:0;padding:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--ink)}
+.services-page .rail-chapters .chapter-question{display:table;margin:0 0 18px}

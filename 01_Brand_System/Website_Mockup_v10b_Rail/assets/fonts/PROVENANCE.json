@@ -1,0 +1,52 @@
+{
+  "asset": "CE-WEB-001 v7 homepage font supply",
+  "date_nz": "2026-10-11",
+  "authority": "D103 local implementation/checks",
+  "scope": "Unmodified existing official assets for private local review. Public redistribution/release checks remain separate. No system installation or external font requests.",
+  "records": [
+    {
+      "copied_from": "01_Brand_System/Review/CE-S086-FONTMOCKUP/review-fonts/satoshi-500.woff2",
+      "file": "satoshi-500.woff2",
+      "sha256": "af02a72246f53ad49c44a591921edbd39ec8258a03d8cc2e0532aa1e497e85b4",
+      "bytes": 25596
+    },
+    {
+      "copied_from": "01_Brand_System/Review/CE-S084-TYPE500/review-fonts/InstrumentSans-variable.ttf",
+      "file": "instrument-sans.ttf",
+      "sha256": "b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1",
+      "bytes": 194336
+    },
+    {
+      "copied_from": "01_Brand_System/Review/CE-S084-TYPE500/review-fonts/InstrumentSans-OFL.txt",
+      "file": "InstrumentSans-OFL.txt",
+      "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966",
+      "bytes": 4403
+    },
+    {
+      "copied_from": "01_Brand_System/Review/CE-S086-FONTMOCKUP/sources/ITF_FFL_RENDERED.txt",
+      "file": "Satoshi-ITF-FFL.txt",
+      "sha256": "a325a22570687d24d4f0595dbee35c2635c90b0a75c8dd1798e48d5897b0601f",
+      "bytes": 14015
+    }
+  ],
+  "source_records": [
+    "01_Brand_System/Review/CE-S086-FONTMOCKUP/FONT_SOURCES.json",
+    "01_Brand_System/Review/CE-S083-OUTFIT/FONT_SOURCE_INDEX.json"
+  ],
+  "notices": [
+    "Satoshi-ITF-FFL.txt",
+    "InstrumentSans-OFL.txt"
+  ],
+  "instrument_axes": {
+    "wght": [
+      400,
+      700
+    ],
+    "wdth": [
+      75,
+      100
+    ],
+    "chosen_width": 100
+  },
+  "satoshi": "Static supplied Medium 500; no variable range declared"
+}

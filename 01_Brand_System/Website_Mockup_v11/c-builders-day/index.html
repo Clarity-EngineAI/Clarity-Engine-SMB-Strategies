@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clarity Engine: AI setup and training for your business</title>
+<meta name="description" content="AI fitted to your business and your people, set up safely and taught by a real person. Auckland and NZ-wide.">
+<link rel="icon" href="../shared/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Cloud stand-ins only. On the Mac the PP brand fonts in shared/brand-fonts load first. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;1,400&family=Schibsted+Grotesk:wght@400&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="design.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="Clarity Engine home"><img src="../shared/assets/brand/ce-lockup-black.svg" alt="Clarity Engine" width="165" height="40"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#how">How we work</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">AI Insights</a></li>
+        <li><a href="#brad">About</a></li>
+        <li><a href="#close">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Screen 1: hero. A builder's day, then the same day mapped. -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1 id="hero-h" data-v1="AI setup and training for your business." data-v2="Someone on your team is already using AI. Do you know what they're putting in?">AI setup and training for your business.</h1>
+      <p class="lead hero-sub" data-v1="Get AI set up safely around your business, and teach your team to use it well." data-v2="We set it up around your business and teach your people to use it well.">Get AI set up safely around your business, and teach your team to use it well.</p>
+
+      <div class="tools">
+        <p class="tools-q" id="tools-q">Which AI does your team use?</p>
+        <ul class="tools-list" aria-labelledby="tools-q">
+          <li><a href="#"><img src="../shared/assets/logos/chatgpt.webp" alt="" width="28" height="28"><span>ChatGPT</span></a></li>
+          <li><a href="#"><img src="../shared/assets/logos/claude.png" alt="" width="28" height="28"><span>Claude</span></a></li>
+          <li><a href="#"><img src="../shared/assets/logos/gemini.png" alt="" width="28" height="28"><span>Gemini</span></a></li>
+          <li><a href="#"><img src="../shared/assets/logos/grok.svg" alt="" width="28" height="28"><span>Grok</span></a></li>
+          <li><a href="#"><img src="../shared/assets/logos/copilot.svg" alt="" width="28" height="28"><span>Copilot</span></a></li>
+        </ul>
+        <p class="tools-small">Works with the tools you already pay for.</p>
+        <p class="tools-under">Using more than one, or not sure yet? That's fine. We start there.</p>
+      </div>
+    </div>
+
+    <div class="day" data-state="pile" role="group" aria-label="A builder's day">
+      <div class="day-bar">
+        <div class="switch" role="group" aria-label="View">
+          <button type="button" class="switch-btn" data-to="pile" aria-pressed="true">Their day</button>
+          <button type="button" class="switch-btn" data-to="mapped" aria-pressed="false">Mapped with us</button>
+        </div>
+      </div>
+
+      <div class="day-field">
+        <div class="pile">
+          <!-- Enquiry email -->
+          <article class="frag f-email" data-step="0" aria-label="Email, 7.12 am">
+            <div class="mail-head">
+              <span class="mail-from"><b>Sarah</b></span>
+              <span class="mail-time">7.12 am</span>
+            </div>
+            <p class="mail-subj">Deck quote?</p>
+            <p>Hi there, we're after a new deck off the back of the house, about 6&nbsp;&times;&nbsp;4&nbsp;m. Kwila if it's not crazy money. Could someone come and have a look this week?</p>
+            <p>Thanks, Sarah</p>
+          </article>
+
+          <!-- Site measure sketch -->
+          <article class="frag f-note" data-step="1" aria-label="Measurement note from site">
+            <svg viewBox="0 0 240 220" role="img" aria-label="Pencil sketch of a deck, 6000 by 4000 millimetres, ground falls 300 to the back fence, three steps down to the lawn">
+              <defs>
+                <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+                  <path d="M12 0H0V12" fill="none" stroke="#c9dbe2" stroke-width="0.8"/>
+                </pattern>
+              </defs>
+              <rect width="240" height="220" fill="#fff"/>
+              <rect width="240" height="220" fill="url(#grid)"/>
+              <g fill="none" stroke="#3a4b4d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M46 58 L196 57 L197 158 L47 159 Z"/>
+                <path d="M46 66 L196 65 M46 94 L196 93 M46 122 L197 121 M47 150 L197 149" stroke-width="0.9" opacity=".7"/>
+                <path d="M46 40 L196 40 M46 34 L46 46 M196 34 L196 46" stroke-width="1.1"/>
+                <path d="M214 57 L214 158 M208 57 L220 57 M208 158 L220 158" stroke-width="1.1"/>
+                <path d="M96 159 L96 186 L146 186 L146 159 M96 168 L146 168 M96 177 L146 177" stroke-width="1.2"/>
+              </g>
+              <g fill="#3a4b4d" font-family="PP Neue Montreal, Hanken Grotesk, Arial, sans-serif" font-style="italic">
+                <text x="104" y="30" font-size="15">6000</text>
+                <text x="222" y="114" font-size="15" transform="rotate(90 222 114)" text-anchor="middle">4000</text>
+                <text x="12" y="208" font-size="14">3 steps</text>
+                <text x="150" y="208" font-size="14">fall 300</text>
+                <text x="10" y="22" font-size="13">Tue</text>
+              </g>
+              <path d="M188 200 L226 200 M220 195 L226 200 L220 205" fill="none" stroke="#3a4b4d" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </article>
+
+          <!-- Voice memo -->
+          <article class="frag f-memo" data-step="2" aria-label="Voice memo from site, 11.40 am">
+            <div class="memo-head">
+              <span><b>Voice memo</b> &middot; Mike</span>
+              <span>11.40 am</span>
+            </div>
+            <div class="memo-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span>0:48</span></div>
+            <p>&ldquo;Six by four. Ground falls about 300 mil to the back fence, so bearers on piles. Three steps down to the lawn. Check the hardwood price.&rdquo;</p>
+          </article>
+
+          <!-- Quote letter, half written -->
+          <article class="frag f-quote" data-step="3" aria-label="Quote letter, saved 9.05 pm">
+            <div class="doc-head"><span>Quote Q-0412</span><span>Saved 9.05 pm</span></div>
+            <p>Dear Sarah,</p>
+            <p>Thank you for having Mike out on Tuesday. We are pleased to quote for a new kwila deck, 6.0&nbsp;&times;&nbsp;4.0&nbsp;m, on timber piles, with three steps down to the lawn.</p>
+            <p class="doc-k">Includes:</p>
+            <p class="doc-k">Excludes:</p>
+          </article>
+
+          <!-- Invoice reminder -->
+          <article class="frag f-remind" data-step="4" aria-label="Payment reminder">
+            <div class="rem-head"><span><b>Payment reminder</b></span><span>8.00 am</span></div>
+            <p>Invoice 0398 &middot; bathroom, Glen Eden</p>
+            <p class="rem-amt"><b>$4,820.00</b> <span>7 days overdue</span></p>
+          </article>
+        </div>
+
+        <ol class="mapped">
+          <li><span class="thumb" aria-hidden="true"></span><span class="cap"><span class="who">Office</span><a class="cap-name" href="#step-enquiry">Enquiry comes in</a><span class="rate rate-checks">Fit with checks</span></span></li>
+          <li><span class="thumb" aria-hidden="true"></span><span class="cap"><span class="who">Builder</span><a class="cap-name" href="#step-visit">Site visit and measure</a><span class="rate rate-human">Keep it human</span></span></li>
+          <li><span class="thumb" aria-hidden="true"></span><span class="cap"><span class="who">Builder</span><a class="cap-name" href="#step-notes">Site notes to job note</a><span class="rate rate-good">Good fit</span></span></li>
+          <li><span class="thumb" aria-hidden="true"></span><span class="cap"><span class="who">Office</span><a class="cap-name" href="#step-quote">Quote letter and scope</a><span class="rate rate-checks">Fit with checks</span></span></li>
+          <li><span class="thumb" aria-hidden="true"></span><span class="cap"><span class="who">Office</span><a class="cap-name" href="#step-invoice">Invoice and reminders</a><span class="rate rate-software">Use your software</span></span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Screen 2: the question -->
+<section class="question band-foam" aria-labelledby="q-h">
+  <div class="wrap q-grid">
+    <h2 id="q-h" data-v1="Someone on your team is already using AI. Do you know what they're putting in?" data-v2="AI setup and training for your business.">Someone on your team is already using AI. Do you know what they're putting in?</h2>
+    <p class="lead q-line" data-v1="Client names. Prices. The quote you haven't sent yet. And what comes back out often reads like nobody at your business wrote it." data-v2="Get AI set up safely around your business, and teach your team to use it well.">Client names. Prices. The quote you haven't sent yet. And what comes back out often reads like nobody at your business wrote it.</p>
+  </div>
+</section>
+
+<!-- The difference: two emails -->
+<section class="section diff" aria-labelledby="diff-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="diff-h">Same builder. Same question. Two replies.</h2>
+      <p class="lead muted-ink">A customer asks when their deck quote will be ready.</p>
+    </div>
+
+    <div class="sheets">
+      <div class="sheet-col">
+        <p class="sheet-label">Untuned AI</p>
+        <div class="sheet">
+          <p>Dear Valued Customer,</p>
+          <p><mark class="hl-y">I hope this message finds you well!</mark> We are thrilled that you reached out regarding your deck project. Our team is working diligently to <mark class="hl-y">finalize</mark> your <mark class="hl-y">customized</mark> quote, and you can expect it <mark class="hl-y">within 24 hours</mark>.</p>
+          <p>Please don't hesitate to reach out with any further questions!</p>
+          <p>Best regards,<br><mark class="hl-y">[Your Name]</mark></p>
+        </div>
+        <ul class="marks">
+          <li><mark class="hl-y">finalize, customized</mark><span>American spelling</span></li>
+          <li><mark class="hl-y">I hope this message finds you well</mark><span>says nothing</span></li>
+          <li><mark class="hl-y">within 24 hours</mark><span>a promise nobody made</span></li>
+          <li><mark class="hl-y">[Your Name]</mark><span>nobody signed it</span></li>
+        </ul>
+      </div>
+
+      <div class="sheet-col">
+        <p class="sheet-label">Their setup</p>
+        <div class="sheet">
+          <p>Hi Sarah,</p>
+          <p>Thanks for waiting. Mike measured up on Tuesday and I'm <mark class="hl-m">finalising</mark> the timber price now. You'll have the quote <mark class="hl-m">by Thursday</mark>.</p>
+          <p>If the hardwood price moves again before then, <mark class="hl-m">I'll ring you first</mark>.</p>
+          <p><mark class="hl-m">Cheers,<br>Dave</mark></p>
+        </div>
+        <ul class="marks">
+          <li><mark class="hl-m">finalising</mark><span>NZ spelling</span></li>
+          <li><mark class="hl-m">by Thursday</mark><span>the date from the job note</span></li>
+          <li><mark class="hl-m">I'll ring you first</mark><span>how Dave works with customers</span></li>
+          <li><mark class="hl-m">Cheers, Dave</mark><span>Dave's own sign-off</span></li>
+          <li><span class="mark-none">Nothing promised that Dave hasn't agreed to</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="diff-foot">
+      <p class="lead">We set your AI up with your business details, your voice and your rules. Then it writes like you.</p>
+      <p class="fine">(Made-up emails for a type of business. No real client.)</p>
+    </div>
+  </div>
+</section>
+
+<!-- People picture -->
+<figure class="people">
+  <img src="../shared/assets/people-together.webp" width="1660" height="948" alt="Three people working through a document together at a meeting table">
+</figure>
+
+<!-- How we work -->
+<section class="section how" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h" class="h-big">First safe. Then useful.</h2>
+    <ol class="stages">
+      <li>
+        <h3>See where you are.</h3>
+        <div><p class="stage-name">Business assessment</p><p>We talk with you, and with your team where it helps. Each person answers a few short questions about their own work. You get a setup plan.</p></div>
+      </li>
+      <li>
+        <h3>Fit it to your business and your people, safely.</h3>
+        <div><p class="stage-name">Tailored setup</p><p>We set up the AI accounts you already have: privacy settings, business instructions, your voice. You get an AI policy (staff agreement) and a record of every change.</p></div>
+      </li>
+      <li>
+        <h3>Train your people on their real work.</h3>
+        <div><p class="stage-name">Hands-on training</p><p>Group sessions or one to one, on the tasks each person does. Everyone gets a staff guide and a skills check.</p></div>
+      </li>
+      <li>
+        <h3>Build good habits that last.</h3>
+        <div><p class="stage-name">Building good habits</p><p>Weekly check-ins while the habits settle. We write down how-we-do-it steps for each task, so the team keeps going without us.</p></div>
+      </li>
+      <li>
+        <h3>Then, take on bigger jobs.</h3>
+        <div><p class="stage-name">Bigger AI projects</p><p>Once everyone is confident, we map your work and scope the bigger projects worth doing. Each one is quoted on its own.</p></div>
+      </li>
+    </ol>
+    <div class="owner">
+      <p class="lead">Your part is small: answer a few questions, say yes or no to each change, and give your people time to learn.</p>
+      <a class="textlink arrowlink" href="#">How we work <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- What happens first -->
+<section class="section first band-mist" aria-labelledby="first-h">
+  <div class="wrap first-grid">
+    <div class="first-intro">
+      <h2 id="first-h">What happens first</h2>
+      <p class="lead">About two weeks from our first conversation to your setup plan. Nothing changes in your business until you've read it.</p>
+      <a class="btn btn-gold" href="https://cal.com/" data-booking>Book a free chat <span class="arrow" aria-hidden="true">&rarr;</span></a>
+    </div>
+    <ol class="timeline">
+      <li><p class="when">Free chat</p><p>15 minutes. You tell me about the business and where AI keeps coming up. If I can't help, I'll say so.</p></li>
+      <li><p class="when">Week one</p><p>I talk with you, and with your team where it helps. Each person answers a few short questions about their own work, in their own time.</p></li>
+      <li><p class="when">Week two</p><p>I read every answer and write your setup plan: what to set up, in what order, and who says yes to each step.</p></li>
+      <li><p class="when">Then</p><p>We go through the plan together. Each person who answered gets a short note from me: what they're doing well, and one thing to try.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- A building company: the rated workflow -->
+<section class="section walk" id="walk" aria-labelledby="walk-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="walk-h">A building company, from enquiry to paid invoice</h2>
+      <p class="lead">We map your work with you, step by step, and rate where AI helps and where it stays out. Tap a step to see what we write down.</p>
+    </div>
+
+    <ul class="key" aria-label="Ratings">
+      <li><span class="rate rate-good">Good fit</span><span>AI drafts, a person checks quickly</span></li>
+      <li><span class="rate rate-checks">Fit with checks</span><span>a named person checks facts, money and promises</span></li>
+      <li><span class="rate rate-human">Keep it human</span><span>judgement, money and promises stay with people</span></li>
+      <li><span class="rate rate-software">Use your software</span><span>software you already pay for does this</span></li>
+    </ul>
+
+    <ol class="steps">
+      <li class="step r-checks" id="step-enquiry">
+        <h3><button type="button" class="step-btn" aria-expanded="true" aria-controls="d-enquiry"><span class="who">Office</span><span class="name">Enquiry comes in</span><span class="rate rate-checks">Fit with checks</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="detail" id="d-enquiry">
+          <div class="side"><p class="side-h">AI does this</p><dl><div><dt>In</dt><dd>the customer's email or web form.</dd></div><div><dt>Out</dt><dd>a friendly reply in the company's voice.</dd></div></dl></div>
+          <div class="side"><p class="side-h">A person does this</p><dl><div><dt>Who checks</dt><dd>whoever's on the office desk, before it goes.</dd></div><div><dt>Stays private</dt><dd>nothing sensitive needed.</dd></div><div><dt>If it's wrong</dt><dd>a person reads every reply before it's sent.</dd></div></dl></div>
+        </div>
+      </li>
+      <li class="step r-human" id="step-visit">
+        <h3><button type="button" class="step-btn" aria-expanded="true" aria-controls="d-visit"><span class="who">Builder</span><span class="name">Site visit and measure</span><span class="rate rate-human">Keep it human</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="detail one" id="d-visit">
+          <div class="side"><p class="side-h">A person does this</p><dl><div><dt>Why</dt><dd>this is the builder's judgement on site. AI has no part here.</dd></div></dl></div>
+        </div>
+      </li>
+      <li class="step r-good" id="step-notes">
+        <h3><button type="button" class="step-btn" aria-expanded="true" aria-controls="d-notes"><span class="who">Builder</span><span class="name">Site notes to job note</span><span class="rate rate-good">Good fit</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="detail" id="d-notes">
+          <div class="side"><p class="side-h">AI does this</p><dl><div><dt>In</dt><dd>a voice memo or rough notes.</dd></div><div><dt>Out</dt><dd>a tidy job note.</dd></div></dl></div>
+          <div class="side"><p class="side-h">A person does this</p><dl><div><dt>Who checks</dt><dd>the builder, especially the measurements.</dd></div><div><dt>Stays private</dt><dd>the client's address stays in the job system.</dd></div><div><dt>If it's wrong</dt><dd>the builder corrects it before pricing.</dd></div></dl></div>
+        </div>
+      </li>
+      <li class="step r-human" id="step-price">
+        <h3><button type="button" class="step-btn" aria-expanded="true" aria-controls="d-price"><span class="who">Owner</span><span class="name">Price the job</span><span class="rate rate-human">Keep it human</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="detail one" id="d-price">
+          <div class="side"><p class="side-h">A person does this</p><dl><div><dt>Why</dt><dd>pricing is a business decision. Use your estimating spreadsheet or software.</dd></div></dl></div>
+        </div>
+      </li>
+      <li class="step r-checks" id="step-quote">
+        <h3><button type="button" class="step-btn" aria-expanded="true" aria-controls="d-quote"><span class="who">Office</span><span class="name">Quote letter and scope</span><span class="rate rate-checks">Fit with checks</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="detail" id="d-quote">
+          <div class="side"><p class="side-h">AI does this</p><dl><div><dt>In</dt><dd>the job note.</dd></div><div><dt>Out</dt><dd>scope wording for the quote.</dd></div></dl></div>
+          <div class="side"><p class="side-h">A person does this</p><dl><div><dt>Who checks</dt><dd>the owner, for inclusions, exclusions and price.</dd></div><div><dt>Stays private</dt><dd>margins never go into AI.</dd></div><div><dt>If it's wrong</dt><dd>the owner signs off every quote.</dd></div></dl></div>
+        </div>
+      </li>
+      <li class="step r-good" id="step-follow">
+        <h3><button type="button" class="step-btn" aria-expanded="true" aria-controls="d-follow"><span class="who">Office</span><span class="name">Follow up quiet quotes</span><span class="rate rate-good">Good fit</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="detail" id="d-follow">
+          <div class="side"><p class="side-h">AI does this</p><dl><div><dt>In</dt><dd>the quote and the date it went out.</dd></div><div><dt>Out</dt><dd>a short follow-up.</dd></div></dl></div>
+          <div class="side"><p class="side-h">A person does this</p><dl><div><dt>Who checks</dt><dd>the person who sends it.</dd></div></dl></div>
+        </div>
+      </li>
+      <li class="step r-checks" id="step-variations">
+        <h3><button type="button" class="step-btn" aria-expanded="true" aria-controls="d-variations"><span class="who">Builder and office</span><span class="name">Variations</span><span class="rate rate-checks">Fit with checks</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="detail" id="d-variations">
+          <div class="side"><p class="side-h">AI does this</p><dl><div><dt>In</dt><dd>what changed on site.</dd></div><div><dt>Out</dt><dd>a variation note.</dd></div></dl></div>
+          <div class="side"><p class="side-h">A person does this</p><dl><div><dt>Who checks</dt><dd>the builder. Client sign-off stays with people.</dd></div></dl></div>
+        </div>
+      </li>
+      <li class="step r-software" id="step-invoice">
+        <h3><button type="button" class="step-btn" aria-expanded="true" aria-controls="d-invoice"><span class="who">Office</span><span class="name">Invoice and reminders</span><span class="rate rate-software">Use your software</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="detail one" id="d-invoice">
+          <div class="side"><dl><div><dt>Why</dt><dd>your accounting software already does this. No AI needed.</dd></div></dl></div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- What you get -->
+<section class="section get band-foam" aria-labelledby="get-h">
+  <div class="wrap">
+    <div class="get-intro">
+      <h2 id="get-h">What you get</h2>
+      <p class="lead">Real documents, written for your business. Tap one to read the first page.</p>
+    </div>
+    <div class="get-grid">
+      <div class="doc-list" role="tablist" aria-label="Documents" aria-orientation="vertical">
+        <button type="button" role="tab" id="t-plan" aria-controls="p-plan" aria-selected="true"><span class="dt">Setup plan</span><span class="dd">What we'll set up, in what order, and who approves each step.</span></button>
+        <button type="button" role="tab" id="t-policy" aria-controls="p-policy" aria-selected="false" tabindex="-1"><span class="dt">AI policy (staff agreement)</span><span class="dd">What goes in, what stays out, and who checks. Your team reads it and agrees to it.</span></button>
+        <button type="button" role="tab" id="t-guide" aria-controls="p-guide" aria-selected="false" tabindex="-1"><span class="dt">Staff guide</span><span class="dd">One page for each task, on the tool your team uses.</span></button>
+        <button type="button" role="tab" id="t-skills" aria-controls="p-skills" aria-selected="false" tabindex="-1"><span class="dt">Skills check</span><span class="dd">Where each person is now, and again at about six weeks.</span></button>
+        <button type="button" role="tab" id="t-map" aria-controls="p-map" aria-selected="false" tabindex="-1"><span class="dt">Workflow map</span><span class="dd">Your main work, step by step, rated for AI.</span></button>
+        <button type="button" role="tab" id="t-road" aria-controls="p-road" aria-selected="false" tabindex="-1"><span class="dt">Roadmap</span><span class="dd">The bigger projects worth doing, and what each one involves.</span></button>
+      </div>
+
+      <div class="desk">
+        <div class="page" role="tabpanel" id="p-plan" aria-labelledby="t-plan" tabindex="0">
+          <div class="page-top"><img src="../shared/assets/brand/ce-mark-black.svg" alt="" width="22" height="23"><span>Clarity Engine</span></div>
+          <p class="page-title">Setup plan</p>
+          <p class="page-desc">What we'll set up, in what order, and who approves each step.</p>
+          <ul class="ticks">
+            <li>See where you are.</li>
+            <li>Fit it to your business and your people, safely.</li>
+            <li>Train your people on their real work.</li>
+            <li>Build good habits that last.</li>
+            <li>Then, take on bigger jobs.</li>
+          </ul>
+        </div>
+        <div class="page" role="tabpanel" id="p-policy" aria-labelledby="t-policy" tabindex="0">
+          <div class="page-top"><img src="../shared/assets/brand/ce-mark-black.svg" alt="" width="22" height="23"><span>Clarity Engine</span></div>
+          <p class="page-title">AI policy (staff agreement)</p>
+          <p class="page-desc">What goes in, what stays out, and who checks. Your team reads it and agrees to it.</p>
+          <ul class="ticks paras">
+            <li><b>Your clients' details stay out.</b> We set the privacy and training settings on every account, and write down what never goes in.</li>
+            <li><b>People decide.</b> AI drafts. A named person checks anything with money, promises or a client's name in it.</li>
+            <li><b>Your tools, your voice.</b> We start with the AI you already pay for and teach it how your business talks.</li>
+          </ul>
+        </div>
+        <div class="page" role="tabpanel" id="p-guide" aria-labelledby="t-guide" tabindex="0">
+          <div class="page-top"><img src="../shared/assets/brand/ce-mark-black.svg" alt="" width="22" height="23"><span>Clarity Engine</span></div>
+          <p class="page-title">Staff guide</p>
+          <p class="page-desc">One page for each task, on the tool your team uses.</p>
+          <div class="page-task"><b>Site notes to job note</b><span class="rate rate-good">Good fit</span></div>
+          <dl class="page-dl">
+            <div><dt>In</dt><dd>a voice memo or rough notes.</dd></div>
+            <div><dt>Out</dt><dd>a tidy job note.</dd></div>
+            <div><dt>Who checks</dt><dd>the builder, especially the measurements.</dd></div>
+            <div><dt>Stays private</dt><dd>the client's address stays in the job system.</dd></div>
+            <div><dt>If it's wrong</dt><dd>the builder corrects it before pricing.</dd></div>
+          </dl>
+        </div>
+        <div class="page" role="tabpanel" id="p-skills" aria-labelledby="t-skills" tabindex="0">
+          <div class="page-top"><img src="../shared/assets/brand/ce-mark-black.svg" alt="" width="22" height="23"><span>Clarity Engine</span></div>
+          <p class="page-title">Skills check</p>
+          <p class="page-desc">Where each person is now, and again at about six weeks.</p>
+          <div class="page-two">
+            <div><p class="pl">What they're doing well</p><span class="line"></span><span class="line"></span><span class="line"></span></div>
+            <div><p class="pl">One thing to try</p><span class="line"></span><span class="line"></span><span class="line"></span></div>
+          </div>
+        </div>
+        <div class="page" role="tabpanel" id="p-map" aria-labelledby="t-map" tabindex="0">
+          <div class="page-top"><img src="../shared/assets/brand/ce-mark-black.svg" alt="" width="22" height="23"><span>Clarity Engine</span></div>
+          <p class="page-title">Workflow map</p>
+          <p class="page-desc">Your main work, step by step, rated for AI.</p>
+          <ul class="page-map">
+            <li><span>Enquiry comes in</span><span class="rate rate-checks">Fit with checks</span></li>
+            <li><span>Site visit and measure</span><span class="rate rate-human">Keep it human</span></li>
+            <li><span>Site notes to job note</span><span class="rate rate-good">Good fit</span></li>
+            <li><span>Price the job</span><span class="rate rate-human">Keep it human</span></li>
+            <li><span>Quote letter and scope</span><span class="rate rate-checks">Fit with checks</span></li>
+            <li><span>Follow up quiet quotes</span><span class="rate rate-good">Good fit</span></li>
+            <li><span>Variations</span><span class="rate rate-checks">Fit with checks</span></li>
+            <li><span>Invoice and reminders</span><span class="rate rate-software">Use your software</span></li>
+          </ul>
+        </div>
+        <div class="page" role="tabpanel" id="p-road" aria-labelledby="t-road" tabindex="0">
+          <div class="page-top"><img src="../shared/assets/brand/ce-mark-black.svg" alt="" width="22" height="23"><span>Clarity Engine</span></div>
+          <p class="page-title">Roadmap</p>
+          <p class="page-desc">The bigger projects worth doing, and what each one involves.</p>
+          <p class="page-body">Once everyone is confident, we map your work and scope the bigger projects worth doing. Each one is quoted on its own.</p>
+          <span class="line"></span><span class="line"></span><span class="line"></span><span class="line short"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Fitted and careful -->
+<section class="section fitted" aria-labelledby="fit-h">
+  <div class="wrap">
+    <h2 id="fit-h" class="fit-h">Fitted to your business. Careful with your clients.</h2>
+    <ul class="points">
+      <li><h3>Your clients' details stay out.</h3><p>We set the privacy and training settings on every account, and write down what never goes in.</p></li>
+      <li><h3>People decide.</h3><p>AI drafts. A named person checks anything with money, promises or a client's name in it.</p></li>
+      <li><h3>Your tools, your voice.</h3><p>We start with the AI you already pay for and teach it how your business talks.</p></li>
+      <li><h3>We're independent.</h3><p>We don't sell AI licences or take commission from AI companies.</p></li>
+    </ul>
+    <p class="fine law">The Privacy Act 2020 applies when staff put client details into an AI tool. The Privacy Commissioner's guidance on AI says so.</p>
+  </div>
+</section>
+
+<!-- What people say -->
+<section class="section say band-mist" aria-labelledby="say-h">
+  <div class="wrap">
+    <h2 id="say-h">What people say</h2>
+    <div class="quotes">
+      <figure class="q q-main">
+        <blockquote><p>&ldquo;The client's own words go here, exactly as they wrote them.&rdquo;</p></blockquote>
+        <figcaption><span class="slot face" aria-hidden="true"></span>Client name, business, town</figcaption>
+      </figure>
+      <figure class="q">
+        <blockquote><p>&ldquo;The client's own words go here, exactly as they wrote them.&rdquo;</p></blockquote>
+        <figcaption><span class="slot face" aria-hidden="true"></span>Client name, business, town</figcaption>
+      </figure>
+      <figure class="q">
+        <blockquote><p>&ldquo;The client's own words go here, exactly as they wrote them.&rdquo;</p></blockquote>
+        <figcaption><span class="slot face" aria-hidden="true"></span>Client name, business, town</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Quiz invite -->
+<section class="quiz-wrap" id="quiz" aria-labelledby="quiz-h">
+  <div class="wrap">
+    <div class="quiz">
+      <h2 id="quiz-h">Where do you stand with AI?</h2>
+      <div class="quiz-act">
+        <p class="lead">A few quick taps. You see your result straight away, before you talk to anyone.</p>
+        <a class="btn btn-ink" href="#">Take the quiz <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Brad -->
+<section class="section brad" id="brad" aria-labelledby="brad-h">
+  <div class="wrap brad-grid">
+    <div class="brad-photo">
+      <img src="../shared/assets/brad-friis.webp" width="945" height="1181" alt="Brad Friis, smiling, in an olive jacket and white shirt">
+    </div>
+    <div class="brad-text">
+      <h2 id="brad-h" class="h-big">You work with Brad</h2>
+      <p class="brad-body">I'm Brad Friis. I run Clarity Engine and do the work myself: the conversations, the setup and the training. In person around Auckland, or by video anywhere in New Zealand.</p>
+      <a class="textlink arrowlink" href="#">About Brad <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq band-mist" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <h2 id="faq-h">Questions people ask</h2>
+    <div class="faq-list">
+      <div class="qa"><h3>Our team already uses ChatGPT. Isn't that enough?</h3><p>A subscription gives everyone a blank box. Each person uses it differently, it doesn't know your business, and nobody has agreed what stays out of it. We fix those three things.</p></div>
+      <div class="qa"><h3>Is the business assessment a form we fill in?</h3><p>No. It's conversations with you, and with your team where it helps, plus a few short questions for each person about their own work. I read every answer myself.</p></div>
+      <div class="qa"><h3>Who sees what my staff say?</h3><p>I read every answer. You see the patterns across the team and the plan. Staff answer more honestly when they know that.</p></div>
+      <div class="qa"><h3>Do we have to change the tools we use?</h3><p>No. We start with the AI you already have, and the software you already pay for.</p></div>
+      <div class="qa"><h3>How much does it cost?</h3><p>You get a fixed quote after the free chat, before the business assessment starts. <a href="#">How pricing works</a></p></div>
+      <div class="qa"><h3>What happens after the setup plan?</h3><p>You decide. The plan stands on its own. If you want help with the next stage, we'll quote it.</p></div>
+      <div class="faq-bar"><a class="textlink arrowlink" href="#close">Ask Brad <span aria-hidden="true">&rarr;</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Close -->
+<section class="section close band-foam" id="close" aria-labelledby="close-h">
+  <div class="wrap close-grid">
+    <h2 id="close-h">Let's start with your business.</h2>
+    <div class="close-act">
+      <p class="lead">A 15-minute conversation about your work and where AI might help.</p>
+      <div class="close-row">
+        <a class="btn btn-gold" href="https://cal.com/" data-booking>Book a free 15-min chat <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a class="textlink" href="#">Or start with a free cheat sheet</a>
+      </div>
+      <a class="textlink small-link" href="#">How pricing works</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<a class="float-cta" href="https://cal.com/" data-booking><span class="dot" aria-hidden="true"></span>Book a free chat</a>
+
+<footer class="site-footer on-dark">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="logo" href="./" aria-label="Clarity Engine home"><img src="../shared/assets/brand/ce-lockup-white.svg" alt="Clarity Engine" width="165" height="40"></a>
+        <div class="contact">
+          <span>m +64 22 854 9696</span>
+          <span>e brad@clarityengine.co.nz</span>
+        </div>
+      </div>
+      <ul aria-label="Pages">
+        <li><a href="#how">How we work</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">AI Insights</a></li>
+        <li><a href="#brad">About</a></li>
+        <li><a href="#close">Contact</a></li>
+      </ul>
+      <ul aria-label="More">
+        <li><a href="#quiz">Where do you stand with AI?</a></li>
+        <li><a href="#">Free cheat sheets</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>Clarity Engine is independent. Product names and logos belong to their owners.</span>
+      <span>Auckland, New Zealand</span>
+    </div>
+  </div>
+</footer>
+<script src="../shared/base.js"></script>
+<script src="design.js"></script>
+</body>
+</html>

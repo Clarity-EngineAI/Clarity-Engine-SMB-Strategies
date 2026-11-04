@@ -1,0 +1,92 @@
+[
+ {
+  "id": "0",
+  "name": "Current",
+  "rule": "As in BS1 draft 2: warm white #f9f6f0 canvas, sand #eae7e1 quiet fill.",
+  "canvas": "#f9f6f0",
+  "quiet": "#eae7e1",
+  "yellow": "#ffd64e",
+  "pressed": "#eac13c",
+  "dark": false
+ },
+ {
+  "id": "A",
+  "name": "Cool white",
+  "rule": "Hue of charcoal (297), lightness 0.985, chroma 0.004. Quiet fill: same hue, lightness 0.955.",
+  "canvas": "#fafafc",
+  "quiet": "#f0eff4",
+  "yellow": "#ffd64e",
+  "pressed": "#eac13c",
+  "dark": false
+ },
+ {
+  "id": "B",
+  "name": "Neutral paper",
+  "rule": "Chroma 0.002, hue 90, lightness 0.975. Quiet fill: lightness 0.940. No tint at all.",
+  "canvas": "#f7f7f5",
+  "quiet": "#ecebea",
+  "yellow": "#ffd64e",
+  "pressed": "#eac13c",
+  "dark": false
+ },
+ {
+  "id": "C",
+  "name": "Violet mist",
+  "rule": "Hue of pale purple (291), the opposite of yellow (199 degrees away), chroma 0.012, lightness 0.972. Quiet fill: chroma 0.016, lightness 0.935.",
+  "canvas": "#f5f5fe",
+  "quiet": "#e9e8f4",
+  "yellow": "#ffd64e",
+  "pressed": "#eac13c",
+  "dark": false
+ },
+ {
+  "id": "D",
+  "name": "Mint mist",
+  "rule": "Hue of mint (151), the bridge colour between yellow and violet, chroma 0.010, lightness 0.975. Quiet fill: chroma 0.014, lightness 0.940.",
+  "canvas": "#f2f9f3",
+  "quiet": "#e5eee6",
+  "yellow": "#ffd64e",
+  "pressed": "#eac13c",
+  "dark": false
+ },
+ {
+  "id": "E",
+  "name": "Greige stone",
+  "rule": "Deeper warm stone: hue 80, chroma 0.014, lightness 0.915. Quiet fill: lightness 0.880. Inputs and print stay white.",
+  "canvas": "#e8e2d9",
+  "quiet": "#dcd7cd",
+  "yellow": "#ffd64e",
+  "pressed": "#eac13c",
+  "dark": false
+ },
+ {
+  "id": "F",
+  "name": "Charcoal canvas",
+  "rule": "Charcoal #1c1b1f is the page. Quiet fill: charcoal lifted to lightness 0.30, same hue. Supporting text on dark: rule colour #d4d0c8. Warm white stays as the light reading surface.",
+  "canvas": "#1c1b1f",
+  "quiet": "#2e2d32",
+  "yellow": "#ffd64e",
+  "pressed": "#eac13c",
+  "dark": true
+ },
+ {
+  "id": "G",
+  "name": "Yellow nudged",
+  "rule": "Smallest change to the yellow only: hue 92 to 100, lightness 0.888 and near-equal chroma (0.158). Canvas and sand unchanged. Pressed derived by the same rule (lightness minus 0.063).",
+  "canvas": "#f9f6f0",
+  "quiet": "#eae7e1",
+  "yellow": "#f3dc4e",
+  "pressed": "#dec733",
+  "dark": false
+ },
+ {
+  "id": "H",
+  "name": "White canvas",
+  "rule": "Canvas is pure white. Warm white #f9f6f0 is demoted to the quiet fill; sand stays for hover only.",
+  "canvas": "#ffffff",
+  "quiet": "#f9f6f0",
+  "yellow": "#ffd64e",
+  "pressed": "#eac13c",
+  "dark": false
+ }
+]

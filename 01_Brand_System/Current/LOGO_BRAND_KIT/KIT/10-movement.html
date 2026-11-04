@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movement · Clarity Engine brand kit</title>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part B3. Status: Review, not approved. Rules and timing: ../MOVEMENT_RULES.md (proposal). Styles: kit.css "Movement and interest". Script: motion.js. Background mark: ../LOGO_RULES.md section 11 (proposal). -->
+<link rel="icon" href="../MASTER_FILES/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kit.css">
+<style>
+.demo-head{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4);flex-wrap:wrap;margin-bottom:var(--s5)}
+.demo-head p{margin:0}
+.revealset{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.mk{border-top:1px solid var(--ink);padding-top:var(--s4)}
+.mk .label{margin-bottom:var(--s3)}
+.revealset .panel h3{margin-bottom:var(--s2)}
+.revealset .panel p{margin:0;color:var(--slate)}
+.timing td:first-child{white-space:nowrap}
+/* Phones: each row stacks as three short lines, so no column is cut off. */
+@media(max-width:767px){
+  .timing thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .timing,.timing tbody,.timing tr,.timing td{display:block}
+  .timing tr{padding:var(--s3) 0;border-bottom:1px solid var(--rule)}
+  .timing td{border:0;padding:var(--s1) 0}
+  .timing td:first-child{white-space:normal;font-weight:500}
+  .timing td[data-label]::before{content:attr(data-label) ": ";color:var(--slate)}
+}
+.loadrow{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.never{border:2px solid var(--red)}
+.never > .label{color:var(--red)}
+.bgdemo{padding:var(--s8) 0}
+.bgdemo h2{max-width:14ch;margin-bottom:var(--s4)}
+.bgdemo p{max-width:40ch}
+.split-media .frame p{margin:0;font-size:14px;color:var(--slate)}
+</style>
+</head>
+<body>
+<header class="kitbar"><div class="wrap">
+  <a href="index.html"><img src="../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine brand kit home"></a>
+  <nav aria-label="Brand kit chapters"><a href="01-idea.html">Idea</a><a href="../LOGO_CHAPTER.html">Logo</a><a href="03-colour.html">Colour</a><a href="04-type.html">Type</a><a href="05-layout.html">Layout</a><a href="06-buttons.html">Buttons</a><a href="07-applications.html">In&nbsp;use</a><a href="08-examples.html">Examples</a><a href="09-icons.html">Icons</a><a href="10-movement.html" aria-current="page">Movement</a></nav>
+</div></header>
+
+<main>
+<div class="wrap chapter-head">
+  <p class="label">10 ·&nbsp;Movement</p>
+  <h1>Life on the page, with a job to&nbsp;do</h1>
+  <p class="lede"><span class="sent">Each of these helps people find, follow or remember&nbsp;something.</span> <span class="sent">If it does none of those, leave it&nbsp;out.</span></p>
+</div>
+
+<section class="band-ink has-bgmark bgdemo">
+  <img class="bgmark on-ink" src="../MASTER_FILES/svg/ce-mark-white.svg" alt="" aria-hidden="true">
+  <div class="wrap">
+    <p class="label">Background&nbsp;mark</p>
+    <h2>Clear light on everyday&nbsp;work</h2>
+    <p><span class="sent">The mark, very large and faint, cropped by the&nbsp;edge.</span> <span class="sent">It sits behind a heading or empty space, once per page, and it never&nbsp;moves.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Numbered&nbsp;steps</h2>
+    <p><span class="sent">For things people do in&nbsp;order.</span> <span class="sent">Three to six steps, each with a short heading and one or two&nbsp;sentences.</span></p>
+    <ol class="numsteps reveal">
+      <li><span class="n" aria-hidden="true">1</span><h3>Talk about the&nbsp;business</h3><p>Who works here, which tools you use, and what must stay&nbsp;private.</p></li>
+      <li><span class="n" aria-hidden="true">2</span><h3>Set up the&nbsp;account</h3><p>One business account, with the privacy settings checked&nbsp;together.</p></li>
+      <li><span class="n" aria-hidden="true">3</span><h3>Learn on real&nbsp;work</h3><p>Short lessons using jobs your team already does each&nbsp;week.</p></li>
+      <li><span class="n" aria-hidden="true">4</span><h3>Check in and&nbsp;adjust</h3><p>We look at what worked and what to learn&nbsp;next.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band-mist">
+  <div class="wrap">
+    <h2>Large&nbsp;figures</h2>
+    <p><span class="sent">One real number, big, with the words that say what it&nbsp;counts.</span> <span class="sent">One to three in a&nbsp;view.</span></p>
+    <div class="figures reveal">
+      <p class="figure"><span class="big">60</span><span class="what">minutes for the first setup&nbsp;session</span></p>
+      <p class="figure"><span class="big">4</span><span class="what">steps from first chat to everyday&nbsp;use</span></p>
+      <p class="figure"><span class="big">0</span><span class="what">changes made without your&nbsp;yes</span></p>
+    </div>
+    <p class="small" style="margin-top:var(--s6)"><span class="sent">These three are examples to show the style, not promises&nbsp;to a client.</span> <span class="sent">Every number you really show must be true and&nbsp;checkable.</span> <span class="sent">Never round up, and never show a number without its&nbsp;words.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Pull&nbsp;quote</h2>
+    <p><span class="sent">One line repeated from the same page, to slow the reader down at the point that&nbsp;matters.</span> <span class="sent">Or a real person's words, used with their permission and their&nbsp;name.</span></p>
+    <div class="grid g2" style="align-items:start">
+      <blockquote class="pullquote reveal">
+        <p>A person always checks the price before a quote goes&nbsp;out.</p>
+        <footer>From this setup plan, step 3</footer>
+      </blockquote>
+      <div class="panel never">
+        <p class="label">Never</p>
+        <p style="margin:0"><span class="sent">A made-up customer saying how great we&nbsp;are.</span> <span class="sent">If no real person said it, it is not a&nbsp;quote.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band-foam">
+  <div class="wrap">
+    <h2>Section&nbsp;bands</h2>
+    <p><span class="sent">A full-width ground that holds one&nbsp;idea.</span> <span class="sent">Bands give a long page a beat, so people can tell where one part&nbsp;ends.</span></p>
+    <div class="grid g2">
+      <div>
+        <h3>Do</h3>
+        <ul>
+          <li>Use Mist or Foam for quiet parts, Tidal&nbsp;ink for a strong&nbsp;one.</li>
+          <li>Put plain Chalk between two bands of the same&nbsp;colour.</li>
+          <li>Keep Kōwhai for the one band that asks people to&nbsp;act.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Do&nbsp;not</h3>
+        <ul>
+          <li>Stack every section in a band: then none stands&nbsp;out.</li>
+          <li>Use Tide as a band ground, or more than one Kōwhai band per&nbsp;page.</li>
+          <li>Fade one band into the&nbsp;next.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band-kowhai">
+  <div class="wrap">
+    <h2>Ready when you&nbsp;are</h2>
+    <p>The one Kōwhai band on a page, with one dark&nbsp;button.</p>
+    <p style="margin:0"><span class="btn ink">Book a&nbsp;chat</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Split&nbsp;layout</h2>
+    <p><span class="sent">Words on one side, one picture or one large element on the&nbsp;other.</span> <span class="sent">On a phone the words come&nbsp;first.</span></p>
+    <div class="split reveal">
+      <div>
+        <p class="label">Setup</p>
+        <h3>An AI setup that fits how you already&nbsp;work</h3>
+        <p><span class="sent">We start with your business and your people, not with the&nbsp;tool.</span> <span class="sent">Then we set up the account and check what must stay&nbsp;private.</span></p>
+      </div>
+      <figure class="split-media"><div class="frame"><p><span class="sent">A real working moment goes&nbsp;here.</span> <span class="sent">No posed&nbsp;smiles.</span></p></div></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="demo-head">
+      <div>
+        <h2>Fade and&nbsp;rise</h2>
+        <p>Blocks rise 16&nbsp;px and fade in as they come into view,&nbsp;once.</p>
+      </div>
+      <button class="btn secondary" type="button" id="replay">Show&nbsp;again</button>
+    </div>
+    <div class="revealset" id="revealset">
+      <div class="panel reveal"><h3>Whole blocks&nbsp;only</h3><p><span class="sent">A section, a card or a list moves as&nbsp;one.</span> <span class="sent">Never single lines or&nbsp;words.</span></p></div>
+      <div class="panel reveal"><h3>Once</h3><p>It moves the first time it comes into view, then stays&nbsp;put.</p></div>
+      <div class="panel reveal"><h3>Never in the&nbsp;way</h3><p><span class="sent">Nothing waits on&nbsp;it.</span> <span class="sent">If the script does not run, everything simply&nbsp;shows.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Waiting</h2>
+    <p><span class="sent">When something takes more than a second, such as sending a form, the rays of the mark dim one after&nbsp;another.</span> <span class="sent">Only their brightness changes: the drawing stays exactly the&nbsp;same.</span></p>
+    <div class="loadrow">
+      <div class="panel"><p class="label">Moving</p><div class="rayload" data-rayload="../MASTER_FILES/svg/ce-mark-black.svg" role="status"><span>Sending your answers</span></div></div>
+      <div class="panel"><p class="label">With less motion turned&nbsp;on</p><div class="rayload"><img src="../MASTER_FILES/svg/ce-mark-black.svg" width="40" height="41" alt=""><span>Sending your answers</span></div></div>
+    </div>
+    <p class="small" style="margin-top:var(--s4)"><span class="sent">It moves the same way as the animated mark further down this page, at the same&nbsp;speed.</span></p>
+  </div>
+</section>
+
+<section class="band-mist" id="animated-mark">
+  <div class="wrap">
+    <h2>The animated&nbsp;mark</h2>
+    <p><span class="sent">For an email signature and social posts, the mark can come to life for a&nbsp;moment.</span> <span class="sent">Only the brightness of the rays changes: the drawing, the centre ring, the small dot and the colours never&nbsp;do.</span> <span class="sent">It starts and ends as the exact master mark, so an email app that shows only the first picture still shows the whole&nbsp;logo.</span></p>
+    <div class="mk">
+      <picture><source srcset="../MASTER_FILES/svg/ce-mark-black.svg" media="(prefers-reduced-motion: reduce)"><img src="../MOTION/preview/ce-mark-anim-sweep-240.gif" width="240" height="240" alt="Clarity Engine mark, rays dimming one after another around the circle"></picture>
+      <p><span class="sent">A soft shadow passes once around the rays, starting at the&nbsp;top.</span> <span class="sent">The waiting state moves the same way.</span></p>
+      <p class="small"><span class="sent">Signature file: 47&nbsp;KB.</span> <picture><source srcset="../MASTER_FILES/svg/ce-mark-black.svg" media="(prefers-reduced-motion: reduce)"><img src="../MOTION/signature/ce-mark-anim-sweep-96.gif" width="48" height="48" alt="" style="vertical-align:middle"></picture></p>
+    </div>
+    <p style="margin-top:var(--s5)"><span class="sent">In the signature it plays three times, with a long rest on the full mark, then&nbsp;stops.</span> <span class="sent">The small mark beside the file size is the real signature&nbsp;size.</span> <span class="sent">The large picture above repeats so you can watch it, which a real post never&nbsp;does.</span></p>
+    <p class="small"><span class="sent">Social video, 1080 by 1080:</span></p>
+    <ul class="linklist"><li><a href="../MOTION/social/ce-mark-anim-sweep-1080-white-ground.mp4">On&nbsp;white</a></li><li><a href="../MOTION/social/ce-mark-anim-sweep-1080-ink-ground.mp4">On Tidal&nbsp;ink</a></li></ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Timing</h2>
+    <p><span class="sent">Movement is short and&nbsp;calm.</span> <span class="sent">These are the only speeds we&nbsp;use.</span></p>
+    <div class="tablewrap">
+      <table class="timing">
+        <thead><tr><th>What&nbsp;moves</th><th>How</th><th>How&nbsp;long</th></tr></thead>
+        <tbody>
+          <tr><td>Buttons and&nbsp;links</td><td data-label="How">Colour changes on&nbsp;hover</td><td data-label="How&nbsp;long">150&nbsp;ms</td></tr>
+          <tr><td>Blocks coming into&nbsp;view</td><td data-label="How">Fade in and rise 16&nbsp;px</td><td data-label="How&nbsp;long">400 ms,&nbsp;once</td></tr>
+          <tr><td>Waiting</td><td data-label="How">Rays dim one after&nbsp;another</td><td data-label="How&nbsp;long">2.2&nbsp;seconds a&nbsp;round</td></tr>
+          <tr><td>Animated mark (signature and social&nbsp;only)</td><td data-label="How">Rays dim and&nbsp;relight</td><td data-label="How&nbsp;long">2.2&nbsp;seconds, then a long&nbsp;rest</td></tr>
+          <tr><td>The logo and the background&nbsp;mark</td><td data-label="How">Never&nbsp;move</td><td data-label="How&nbsp;long">None</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Less&nbsp;motion</h2>
+    <p><span class="sent">Some people feel sick or lose their place when things&nbsp;move.</span> <span class="sent">Phones and computers have a setting to ask for less motion, and we always follow&nbsp;it.</span></p>
+    <p><span class="sent">With it on, blocks simply appear, the rays stay still and colours change at&nbsp;once.</span> <span class="sent">Nothing is lost: every word and button is still&nbsp;there.</span></p>
+    <p><span class="sent">An email picture or a social video cannot read that setting, so keep it short: three plays at most, ending on the whole&nbsp;mark.</span></p>
+    <p class="small"><span class="sent">To try it on a Mac: System Settings, Accessibility, Display, Reduce&nbsp;motion.</span> <span class="sent">On an iPhone: Settings, Accessibility, Motion, Reduce&nbsp;Motion.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Rules for&nbsp;movement</h2>
+    <div class="grid g2">
+      <div>
+        <h3>Do</h3>
+        <ul>
+          <li>Give every element a job: find, follow or&nbsp;remember.</li>
+          <li>Use one large thing per view: a figure, a quote or a&nbsp;number.</li>
+          <li>Follow the less motion setting, every&nbsp;time.</li>
+          <li>Make the page work in full before any movement is&nbsp;added.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Do&nbsp;not</h3>
+        <ul>
+          <li>Move the logo, the background mark or the&nbsp;navigation.</li>
+          <li>Use gradients, glows, shadows, bounces or&nbsp;parallax.</li>
+          <li>Move text while someone is reading it, or make people wait for&nbsp;it.</li>
+          <li>Loop anything except the waiting state and the animated mark&#8217;s three&nbsp;plays.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap pager"><a href="09-icons.html">Back:&nbsp;Icons</a><a href="index.html">Back to&nbsp;contents</a></div>
+</main>
+<footer class="kitfoot"><div class="wrap">
+  <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+  <p>Brand kit · 10&nbsp;Movement</p>
+</div></footer>
+<script src="motion.js"></script>
+<script>document.getElementById('replay').addEventListener('click',()=>{if(window.ceReplay)window.ceReplay(document.getElementById('revealset'));});</script>
+<script src="nav.js"></script>
+</body>
+</html>

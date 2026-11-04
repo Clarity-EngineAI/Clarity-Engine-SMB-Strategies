@@ -1,0 +1,70 @@
+<!doctype html><meta charset="utf-8"><title>Animated mark frames</title>
+<!-- CE-S307 Part B4. Draws the master mark as PNG frames for three animation options.
+     Only each ray's opacity changes. The centre ring, the side dot and the drawing never change.
+     The first and last frames are the master SVG with nothing added, and the page checks them pixel for pixel.
+     Query: ?opt=sweep|pulse|burst&size=96&mark=0.8&fg=black|white&bg=%23ffffff&fps=25&logo=mark|lockup
+     logo=lockup draws the mark with the name (ce-lockup-*.svg): size is the height, the width follows the logo, and the name never changes.
+     Holds before and after are added by build_animated_mark.sh, not here. -->
+<pre id="out"></pre>
+<script>
+(async()=>{
+const q=new URLSearchParams(location.search);
+const OPT=q.get('opt')||'sweep',S=+(q.get('size')||96),MARK=+(q.get('mark')||0.8),
+      FG=q.get('fg')||'black',BG=q.get('bg')||'#ffffff',FPS=+(q.get('fps')||25),
+      LOGO=q.get('logo')==='lockup'?'lockup':'mark',VW=LOGO==='lockup'?1293:305,VH=314,
+      H=S,W=LOGO==='lockup'?Math.ceil(S*VW/VH):S;
+const src=await (await fetch('../MASTER_FILES/svg/ce-'+LOGO+'-'+FG+'.svg')).text();
+const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+const host=document.body.appendChild(document.importNode(doc.documentElement,true));
+const paths=[...host.querySelectorAll('g path')];  // the mark only; the lockup's name sits outside the group
+const hb=host.getBoundingClientRect();
+const pts=paths.map(p=>{const b=p.getBoundingClientRect();return {x:b.x-hb.x+b.width/2,y:b.y-hb.y+b.height/2};});
+// Parts that never change: the centre ring (the largest shape) and the small side dot.
+// The master file draws the side dot three times on top of itself, so every shape centred on the smallest one is kept still.
+const area=paths.map(p=>{const b=p.getBoundingClientRect();return b.width*b.height;});
+const ring=area.indexOf(Math.max(...area)),small=area.indexOf(Math.min(...area));
+const still=new Set(pts.map((p,i)=>i).filter(i=>i===ring||Math.hypot(pts[i].x-pts[small].x,pts[i].y-pts[small].y)<3));
+const C=pts[ring];
+const info=paths.map((p,i)=>({p,i,d:Math.hypot(pts[i].x-C.x,pts[i].y-C.y),
+  a:(Math.atan2(pts[i].x-C.x,-(pts[i].y-C.y))+2*Math.PI)%(2*Math.PI)}));
+const rays=info.filter(r=>!still.has(r.i)).sort((a,b)=>a.a-b.a);
+const dmin=Math.min(...rays.map(r=>r.d)),dmax=Math.max(...rays.map(r=>r.d));
+const n=rays.length;
+const clamp=x=>x<0?0:x>1?1:x;
+const inout=t=>{t=clamp(t);return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;};
+// Same dip shape as the kit waiting state (kit.css ray-sweep): full, down to .25 at 35 percent, back to full.
+const dip=(t,low)=>{t=clamp(t);return t<.35?1-(1-low)*inout(t/.35):low+(1-low)*inout((t-.35)/.65);};
+const OPTS={
+ // 1. Clockwise sweep: a soft shadow passes round the rays once, from 12 o'clock.
+ sweep:{dur:2.2,o:(r,k,t)=>dip((t-k*(1.4/n))/0.8,.25)},
+ // 2. Pulse: all rays dim together and relight, inner ends first (centre outward), like one slow breath.
+ pulse:{dur:2.2,o:(r,k,t)=>dip((t-0.25*(r.d-dmin)/((dmax-dmin)||1))/1.95,.2)},
+ // 3. Burst: rays fade out to leave the centre ring and side dot, short rest, then all return quickly.
+ burst:{dur:1.5,o:(r,k,t)=>t<.6?1-inout(t/.45):inout((t-.85)/.4)}
+};
+const spec=OPTS[OPT];
+const N=Math.round(spec.dur*FPS)+1;
+async function frame(ops){
+ rays.forEach((r,k)=>{if(ops===null)r.p.removeAttribute('opacity');else r.p.setAttribute('opacity',ops[k].toFixed(3));});
+ const svg=new XMLSerializer().serializeToString(host);
+ const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await img.decode();
+ const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
+ g.fillStyle=BG;g.fillRect(0,0,W,H);
+ const h=H*MARK,w=h*VW/VH;g.drawImage(img,(W-w)/2,(H-h)/2,w,h);
+ return c;
+}
+const master=await frame(null),mdata=master.getContext('2d').getImageData(0,0,W,H).data;
+const same=c=>{const d=c.getContext('2d').getImageData(0,0,W,H).data;let m=0;for(let i=0;i<d.length;i++)m=Math.max(m,Math.abs(d[i]-mdata[i]));return m;};
+const frames=[];let first=-1,last=-1;
+for(let f=0;f<N;f++){
+ const t=f/FPS;
+ const ops=(f===0||f===N-1)?null:rays.map((r,k)=>clamp(spec.o(r,k,t)));
+ const c=await frame(ops);
+ if(f===0)first=same(c);if(f===N-1)last=same(c);
+ frames.push(c.toDataURL('image/png'));
+}
+document.getElementById('out').textContent=JSON.stringify({opt:OPT,logo:LOGO,width:W,size:S,fg:FG,bg:BG,fps:FPS,rays:n,total:paths.length,
+ frames:N,firstMaxDiff:first,lastMaxDiff:last,master:master.toDataURL('image/png'),pngs:frames});
+document.title='done';
+})();
+</script>

@@ -1,0 +1,68 @@
+/* S337 (29 October 2026): approved first-screen words (D-FIRSTWORDS-336-9d2c) on a copy.
+   Palette rule D-HOMEPLAN-335-9d2c: white page, no new pale tints, Tide as whole sections, gold for buttons only. */
+
+/* Screen 1: the logo row is the one choice. */
+.home-v8 .tool-pick { display:flex;flex-direction:column;gap:14px; }
+.home-v8 .tool-pick-label { font-size:20px;line-height:1.35;color:#fff; }
+.home-v8 .tool-list { list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px; }
+.home-v8 .tool-list a { display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 18px 10px 12px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:var(--r);font-size:16px;line-height:1.2;transition:border-color .15s ease; }
+.home-v8 .tool-list a:hover { border-color:var(--ink); }
+.home-v8 .tool-list img { width:28px;height:28px;object-fit:contain;flex-shrink:0; }
+.home-v8 .tool-pick-note { font-size:15px;line-height:1.45;color:var(--line); }
+.home-v8 .v6-hero .tool-list a:hover { border-color:var(--yellow); }
+
+/* Screen 2: the order, in words only. */
+.home-v8 .order-screen { width:calc(100% - 104px);max-width:1340px;margin:auto;padding:88px 0 24px; }
+.home-v8 .order-screen h2 { font-size:clamp(40px,4vw,60px);line-height:1.12; }
+.home-v8 .order-list { list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px; }
+.home-v8 .order-list li { border-top:2px solid var(--tide);padding-top:18px;font-size:22px;line-height:1.3;letter-spacing:-.015em; }
+
+/* Chapter lists. */
+.home-v8 .look-list,.home-v8 .safe-list,.home-v8 .check-answers { list-style:none;padding:0;margin:0; }
+.home-v8 .look-list { display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px;margin-top:40px;max-width:1100px; }
+.home-v8 .look-list li { border-top:1px solid var(--line);padding:20px 0;font-size:17px;line-height:1.55;color:var(--muted); }
+.home-v8 .look-list strong,.home-v8 .safe-list strong,.home-v8 .check-answers strong { display:block;font-weight:500;color:var(--ink);margin-bottom:4px; }
+.home-v8 .safe-list { margin-top:24px;max-width:640px; }
+.home-v8 .safe-list li { border-top:1px solid #051c1f30;padding:14px 0;font-size:16px;line-height:1.5; }
+.home-v8 .check-answers li { padding:8px 0;font-size:16px;line-height:1.45; }
+.home-v8 .check-answers li+li { border-top:1px solid var(--line); }
+.home-v8 .check-chapter .check-intro>div>p+p { color:var(--on-dark); }
+
+/* Cheat sheets: one per tool, near the end. */
+.home-v8 .cheat-screen { width:calc(100% - 104px);max-width:1340px;margin:auto;padding:72px 0 88px; }
+.home-v8 .cheat-screen h2 { font-size:clamp(40px,4vw,60px);line-height:1.12; }
+.home-v8 .cheat-screen>p { font-size:22px;line-height:1.45;margin:14px 0 28px; }
+
+/* The one ask: Tide section, gold button. */
+.home-v8 .closing-chapter { background:var(--tide);color:#fff;padding-bottom:64px; }
+.home-v8 .closing-chapter h2 span { color:var(--foam); }
+.home-v8 .closing-chapter .button { background:var(--yellow);color:var(--ink);border-color:var(--yellow); }
+.home-v8 .closing-chapter .button:hover { background:var(--kowhai-pressed);border-color:var(--kowhai-pressed); }
+.home-v8 .closing-chapter :focus-visible { outline-color:var(--yellow); }
+
+/* Desktop: words and logos side by side, so the whole people picture fits in the first screen. */
+@media (min-width:1051px) {
+  .home-v8 .hero-inner { display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:48px;align-items:start; }
+  .home-v8 #hero-heading { grid-column:1;grid-row:1 / 3; }
+  .home-v8 .hero-story { display:contents; }
+  .home-v8 .v6-hero-copy { grid-column:2;grid-row:1;padding-top:8px;width:auto; }
+  .home-v8 .tool-pick { grid-column:2;grid-row:2;margin-top:20px; }
+  .home-v8 .tool-list { gap:8px; }
+  .home-v8 .tool-list a { min-height:48px;padding:8px 12px 8px 10px;gap:8px;font-size:15px; }
+  .home-v8 .tool-list img { width:24px;height:24px; }
+  .home-v8 .human-scene { grid-column:1 / -1;grid-row:3;margin-top:36px; }
+  .home-v8 .human-scene>img { aspect-ratio:2.9; }
+}
+
+@media (max-width:1050px) {
+  .home-v8 .order-screen,.home-v8 .cheat-screen { width:calc(100% - 64px); }
+  .home-v8 .order-list { grid-template-columns:repeat(2,1fr); }
+}
+@media (max-width:767px) {
+  .home-v8 .order-screen,.home-v8 .cheat-screen { width:calc(100% - 40px);padding-top:56px; }
+  .home-v8 .order-list,.home-v8 .look-list { grid-template-columns:1fr; }
+  .home-v8 .order-list li { font-size:20px; }
+  .home-v8 .tool-pick-label { font-size:18px; }
+  .home-v8 .tool-list a { font-size:15px;padding-right:14px; }
+  .home-v8 .closing-chapter { padding-bottom:48px; }
+}

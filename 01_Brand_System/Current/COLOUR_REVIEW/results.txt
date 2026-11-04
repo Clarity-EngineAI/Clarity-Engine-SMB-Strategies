@@ -1,0 +1,230 @@
+
+=== CURRENT (BS1 draft 2) ===
+
+-- OKLCH (L lightness 0-1, C chroma, H hue degrees)
+charcoal       #1c1b1f  L=0.225 C=0.008 H=  297  luminance=0.011
+white          #ffffff  L=1.000 C=0.000 H=   90  luminance=1.000
+warm_white     #f9f6f0  L=0.974 C=0.009 H=   85  luminance=0.923
+yellow         #ffd64e  L=0.888 C=0.155 H=   92  luminance=0.699
+mint           #c5e5cb  L=0.892 C=0.049 H=  151  luminance=0.722
+purple         #cec8f4  L=0.852 C=0.061 H=  291  luminance=0.610
+text2          #55525b  L=0.445 C=0.015 H=  301  luminance=0.087
+rule_doc       #d5d1d6  L=0.865 C=0.008 H=  319  luminance=0.646
+muted_web      #676367  L=0.505 C=0.008 H=  326  luminance=0.128
+sand           #eae7e1  L=0.929 C=0.009 H=   85  luminance=0.801
+rule_web       #d4d0c8  L=0.859 C=0.012 H=   85  luminance=0.633
+yellow_pressed #eac13c  L=0.825 C=0.150 H=   91  luminance=0.560
+focus_amber    #916600  L=0.541 C=0.112 H=   80  luminance=0.155
+error_red      #8b2828  L=0.431 C=0.134 H=   25  luminance=0.072
+
+-- Fills that sit side by side: distance apart (OKLab x100; under 3 = hard to tell apart)
+charcoal   white       apart= 77.5  contrast=17.13
+charcoal   warm_white  apart= 74.9  contrast=15.88
+charcoal   yellow      apart= 68.2  contrast=12.22
+charcoal   mint        apart= 66.9  contrast=12.60
+charcoal   purple      apart= 62.9  contrast=10.76
+charcoal   sand        apart= 70.4  contrast=13.88
+white      warm_white  apart=  2.8  contrast= 1.08
+white      yellow      apart= 19.1  contrast= 1.40
+white      mint        apart= 11.9  contrast= 1.36
+white      purple      apart= 16.0  contrast= 1.59
+white      sand        apart=  7.2  contrast= 1.23
+warm_white yellow      apart= 17.0  contrast= 1.30
+warm_white mint        apart=  9.4  contrast= 1.26
+warm_white purple      apart= 14.0  contrast= 1.48
+warm_white sand        apart=  4.5  contrast= 1.14
+yellow     mint        apart= 13.6  contrast= 1.03
+yellow     purple      apart= 21.7  contrast= 1.14
+yellow     sand        apart= 15.2  contrast= 1.14
+mint       purple      apart= 11.1  contrast= 1.17
+mint       sand        apart=  5.9  contrast= 1.10
+purple     sand        apart= 10.3  contrast= 1.29
+
+-- Colour-blind and greyscale: contrast of the three pastel + yellow fills against the page (white) and each other
+[protan]
+  yellow/mint: distance 14.0, contrast 1.13
+  yellow/purple: distance 22.1, contrast 1.05
+  mint/purple: distance 10.1, contrast 1.18
+  yellow on warm white: contrast 1.39
+  mint on warm white: contrast 1.23
+  purple on warm white: contrast 1.46
+  charcoal on yellow/mint/purple: 11.4, 12.8, 10.9
+  error_red vs charcoal text (is red still told from black?): distance 14.5
+  focus_amber on warm white: 5.22 (needs 3)
+[deutan]
+  yellow/mint: distance 13.5, contrast 1.03
+  yellow/purple: distance 21.8, contrast 1.19
+  mint/purple: distance 8.9, contrast 1.16
+  yellow on warm white: contrast 1.25
+  mint on warm white: contrast 1.29
+  purple on warm white: contrast 1.49
+  charcoal on yellow/mint/purple: 12.8, 12.4, 10.8
+  error_red vs charcoal text (is red still told from black?): distance 23.3
+  focus_amber on warm white: 4.50 (needs 3)
+[tritan]
+  yellow/mint: distance 10.5, contrast 1.10
+  yellow/purple: distance 8.3, contrast 1.05
+  mint/purple: distance 5.4, contrast 1.16
+  yellow on warm white: contrast 1.40
+  mint on warm white: contrast 1.26
+  purple on warm white: contrast 1.46
+  charcoal on yellow/mint/purple: 11.3, 12.5, 10.8
+  error_red vs charcoal text (is red still told from black?): distance 27.0
+  focus_amber on warm white: 4.78 (needs 3)
+[grey]
+  yellow/mint: distance 0.9, contrast 1.03
+  yellow/purple: distance 4.0, contrast 1.14
+  mint/purple: distance 4.9, contrast 1.17
+  yellow on warm white: contrast 1.29
+  mint on warm white: contrast 1.26
+  purple on warm white: contrast 1.47
+  charcoal on yellow/mint/purple: 12.2, 12.5, 10.7
+  error_red vs charcoal text (is red still told from black?): distance 19.0
+  focus_amber on warm white: 4.72 (needs 3)
+
+-- Pairing matrix: text on background (WCAG)
+               charcoal      white warm_white     yellow       mint     purple       sand
+charcoal              -    17.13*     15.88*     12.22*     12.60*     10.76*     13.88* 
+white           17.13*           -     1.08       1.40       1.36       1.59       1.23  
+text2            2.24       7.65*      7.09*      5.46*      5.63*      4.81*      6.20* 
+muted_web        2.90       5.90*      5.47*      4.21       4.34       3.71       4.78* 
+focus_amber      3.35       5.12*      4.74*      3.65       3.76       3.21       4.15  
+error_red        1.98       8.64*      8.01*      6.16*      6.35*      5.42*      7.00* 
+(* = passes 4.5)
+
+-- Graphics and borders (need 3)
+rule_doc        on white 1.51  on warm white 1.40
+sand            on white 1.23  on warm white 1.14
+rule_web        on white 1.54  on warm white 1.43
+yellow_pressed  on white 1.72  on warm white 1.60
+text2           as input border on white 7.65
+muted_web       as input border on white 5.90
+yellow on white (as a shape edge) 1.40; mint on white 1.36; purple on white 1.59
+white logo mark on charcoal 17.13; yellow on charcoal 12.22
+
+-- Low-contrast displays and projectors: lightness steps lost if display is washed out (contrast reduced 40%)
+  charcoal on yellow: normal 12.22 -> washed 2.38
+  charcoal on mint: normal 12.60 -> washed 2.45
+  charcoal on purple: normal 10.76 -> washed 2.33
+  text2 on purple: normal 4.81 -> washed 1.65
+  text2 on warm_white: normal 7.09 -> washed 1.86
+
+=== RECOMMENDED ===
+
+-- OKLCH (L lightness 0-1, C chroma, H hue degrees)
+charcoal       #1c1b1f  L=0.225 C=0.008 H=  297  luminance=0.011
+white          #ffffff  L=1.000 C=0.000 H=   90  luminance=1.000
+warm_white     #f9f6f0  L=0.974 C=0.009 H=   85  luminance=0.923
+yellow         #ffd64e  L=0.888 C=0.155 H=   92  luminance=0.699
+mint           #c5e5cb  L=0.892 C=0.049 H=  151  luminance=0.722
+purple         #cec8f4  L=0.852 C=0.061 H=  291  luminance=0.610
+text2          #55525b  L=0.445 C=0.015 H=  301  luminance=0.087
+rule           #d4d0c8  L=0.859 C=0.012 H=   85  luminance=0.633
+sand           #eae7e1  L=0.929 C=0.009 H=   85  luminance=0.801
+yellow_pressed #eac13c  L=0.825 C=0.150 H=   91  luminance=0.560
+focus_amber    #916600  L=0.541 C=0.112 H=   80  luminance=0.155
+error_red      #8b2828  L=0.431 C=0.134 H=   25  luminance=0.072
+
+-- Fills that sit side by side: distance apart (OKLab x100; under 3 = hard to tell apart)
+charcoal   white       apart= 77.5  contrast=17.13
+charcoal   warm_white  apart= 74.9  contrast=15.88
+charcoal   yellow      apart= 68.2  contrast=12.22
+charcoal   mint        apart= 66.9  contrast=12.60
+charcoal   purple      apart= 62.9  contrast=10.76
+charcoal   sand        apart= 70.4  contrast=13.88
+white      warm_white  apart=  2.8  contrast= 1.08
+white      yellow      apart= 19.1  contrast= 1.40
+white      mint        apart= 11.9  contrast= 1.36
+white      purple      apart= 16.0  contrast= 1.59
+white      sand        apart=  7.2  contrast= 1.23
+warm_white yellow      apart= 17.0  contrast= 1.30
+warm_white mint        apart=  9.4  contrast= 1.26
+warm_white purple      apart= 14.0  contrast= 1.48
+warm_white sand        apart=  4.5  contrast= 1.14
+yellow     mint        apart= 13.6  contrast= 1.03
+yellow     purple      apart= 21.7  contrast= 1.14
+yellow     sand        apart= 15.2  contrast= 1.14
+mint       purple      apart= 11.1  contrast= 1.17
+mint       sand        apart=  5.9  contrast= 1.10
+purple     sand        apart= 10.3  contrast= 1.29
+
+-- Colour-blind and greyscale: contrast of the three pastel + yellow fills against the page (white) and each other
+[protan]
+  yellow/mint: distance 14.0, contrast 1.13
+  yellow/purple: distance 22.1, contrast 1.05
+  mint/purple: distance 10.1, contrast 1.18
+  yellow on warm white: contrast 1.39
+  mint on warm white: contrast 1.23
+  purple on warm white: contrast 1.46
+  charcoal on yellow/mint/purple: 11.4, 12.8, 10.9
+  error_red vs charcoal text (is red still told from black?): distance 14.5
+  focus_amber on warm white: 5.22 (needs 3)
+[deutan]
+  yellow/mint: distance 13.5, contrast 1.03
+  yellow/purple: distance 21.8, contrast 1.19
+  mint/purple: distance 8.9, contrast 1.16
+  yellow on warm white: contrast 1.25
+  mint on warm white: contrast 1.29
+  purple on warm white: contrast 1.49
+  charcoal on yellow/mint/purple: 12.8, 12.4, 10.8
+  error_red vs charcoal text (is red still told from black?): distance 23.3
+  focus_amber on warm white: 4.50 (needs 3)
+[tritan]
+  yellow/mint: distance 10.5, contrast 1.10
+  yellow/purple: distance 8.3, contrast 1.05
+  mint/purple: distance 5.4, contrast 1.16
+  yellow on warm white: contrast 1.40
+  mint on warm white: contrast 1.26
+  purple on warm white: contrast 1.46
+  charcoal on yellow/mint/purple: 11.3, 12.5, 10.8
+  error_red vs charcoal text (is red still told from black?): distance 27.0
+  focus_amber on warm white: 4.78 (needs 3)
+[grey]
+  yellow/mint: distance 0.9, contrast 1.03
+  yellow/purple: distance 4.0, contrast 1.14
+  mint/purple: distance 4.9, contrast 1.17
+  yellow on warm white: contrast 1.29
+  mint on warm white: contrast 1.26
+  purple on warm white: contrast 1.47
+  charcoal on yellow/mint/purple: 12.2, 12.5, 10.7
+  error_red vs charcoal text (is red still told from black?): distance 19.0
+  focus_amber on warm white: 4.72 (needs 3)
+
+-- Pairing matrix: text on background (WCAG)
+               charcoal      white warm_white     yellow       mint     purple       sand
+charcoal              -    17.13*     15.88*     12.22*     12.60*     10.76*     13.88* 
+white           17.13*           -     1.08       1.40       1.36       1.59       1.23  
+text2            2.24       7.65*      7.09*      5.46*      5.63*      4.81*      6.20* 
+focus_amber      3.35       5.12*      4.74*      3.65       3.76       3.21       4.15  
+error_red        1.98       8.64*      8.01*      6.16*      6.35*      5.42*      7.00* 
+(* = passes 4.5)
+
+-- Graphics and borders (need 3)
+rule            on white 1.54  on warm white 1.43
+sand            on white 1.23  on warm white 1.14
+yellow_pressed  on white 1.72  on warm white 1.60
+text2           as input border on white 7.65
+yellow on white (as a shape edge) 1.40; mint on white 1.36; purple on white 1.59
+white logo mark on charcoal 17.13; yellow on charcoal 12.22
+
+-- Low-contrast displays and projectors: lightness steps lost if display is washed out (contrast reduced 40%)
+  charcoal on yellow: normal 12.22 -> washed 2.38
+  charcoal on mint: normal 12.60 -> washed 2.45
+  charcoal on purple: normal 10.76 -> washed 2.33
+  text2 on purple: normal 4.81 -> washed 1.65
+  text2 on warm_white: normal 7.09 -> washed 1.86
+
+=== Derived states (rule: move toward charcoal in OKLCH lightness, keep hue and chroma) ===
+yellow #ffd64e L 0.888 C 0.155 H 92
+mint #c5e5cb L 0.892 C 0.049 H 151
+purple #cec8f4 L 0.852 C 0.061 H 291
+
+Rule check: pressed = same hue and chroma, lightness minus 0.063
+  yellow pressed by rule: #eac133 (website value #eac13c)
+
+Rule check: disabled = element at 50% over its background (disabled controls are exempt from 4.5, still must be visible and carry a word)
+  charcoal 50% on #f9f6f0: #c3c1c1 contrast 1.66
+  charcoal 50% on #ffd64e: #c4b77f contrast 1.44
+
+Selected state: sand fill plus 3 px charcoal bar (shape, not colour alone). Hover on sand-filled rows: next step is rule colour.
+  rule #d4d0c8 on sand 1.25  sand on warm white 1.14

@@ -1,0 +1,225 @@
+/* Website mockup v10c Tiles (task CE-WEB-MOCKUP-V10-THREE). Colours from D-GUIDESTYLE-20261104.
+   Each chapter is a 12-column grid of tiles with equal gutters. One lead tile per chapter.
+   Fills: white with a border, pale grey, ink; a few small lilac, mint or yellow tiles (a third of a row at most).
+   Dark text on every light fill; white text and yellow accents on ink. Kowhai on buttons only.
+   Loaded last so it overrides v8.1. */
+:root{--lilac:#cec8f4;--mint:#c5e5cb;--sun:#ffd64e;--grey:#ebe9ef;--rule:#D0D9DD;--gap:16px;--pad:32px}
+body{background:#fff}
+
+/* The grid */
+.tchap{width:calc(100% - 48px);max-width:1280px;margin:0 auto;padding-top:96px;scroll-margin-top:24px}
+.services-page .tchap.service-width{width:calc(100% - 48px);max-width:1280px}
+.tiles{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);grid-auto-flow:row dense}
+.tile{position:relative;margin:0;border-radius:var(--r);padding:var(--pad);display:flex;flex-direction:column;gap:12px;min-width:0}
+.span-3{grid-column:span 3}.span-4{grid-column:span 4}.span-5{grid-column:span 5}.span-6{grid-column:span 6}.span-7{grid-column:span 7}.span-8{grid-column:span 8}.span-12{grid-column:span 12}
+.rows-2{grid-row:span 2}
+.tile-end{justify-content:flex-end}
+
+/* Fills */
+.tile.line,.tile.lead{background:#fff;border:1px solid var(--rule)}
+.tile.grey{background:var(--grey);color:var(--ink)}
+.tile.ink{background:var(--ink);color:#fff}
+.tile.lilac{background:var(--lilac);color:var(--ink)}
+.tile.mint{background:var(--mint);color:var(--ink)}
+.tile.sun{background:var(--sun);color:var(--ink)}
+.tile.ink :focus-visible{outline-color:var(--sun)}
+
+/* Type inside tiles: short heading, one or two short lines */
+.tile h3{font-family:'PP Frama',Arial,sans-serif;font-weight:400;font-size:26px;line-height:1.15;letter-spacing:-.015em}
+.tile>p{font-size:17px;line-height:1.5;max-width:46ch}
+.tile p+p{margin-top:0}
+.tile.lead{justify-content:flex-end;min-height:300px;padding:40px}
+.tile.lead h2,.home-v8 .tile.lead h2{font-size:clamp(40px,4.4vw,64px);line-height:1.06;letter-spacing:-.02em;max-width:none}
+.tile.lead h2>span{box-shadow:inset 0 -.18em 0 var(--sun)}
+.tile-line{font-size:21px!important;line-height:1.4!important;margin-top:8px}
+.big-line{font-family:'PP Frama',Arial,sans-serif;font-size:24px!important;line-height:1.3!important}
+.tile.ink>p:not(.tag){color:var(--on-dark)}
+.tile.ink>.big-line{color:#fff}
+
+/* Labels: small capitals on a small swatch. Lilac labels a chapter; on colour tiles the label is plain. */
+.tag{align-self:flex-start;font-size:12px!important;line-height:1.4!important;letter-spacing:.07em;text-transform:uppercase;margin-bottom:auto;padding-bottom:20px}
+.tag-lilac{background:var(--lilac);color:var(--ink);padding:5px 10px;border-radius:var(--r);margin-bottom:auto}
+.tile.lead .tag-lilac{margin-bottom:28px}
+.tag-sun{color:var(--sun)}
+.tile.ink .tag-sun{color:var(--sun)}
+.swatch{display:block;width:40px;height:8px;border-radius:2px;margin-bottom:auto;padding-bottom:0}
+.swatch-lilac{background:var(--lilac)}.swatch-mint{background:var(--mint)}.swatch-sun{background:var(--sun)}
+.input-tile{min-height:190px;justify-content:space-between}
+.input-tile .swatch{margin-bottom:28px}
+.text-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:underline;text-underline-offset:5px;align-self:flex-start;margin-top:4px}
+.text-link:hover,.underlink:hover{color:var(--tide)}
+.tile.ink .underlink:hover{color:var(--sun)}
+.tile .underlink{margin-top:4px;min-height:44px;display:inline-flex;align-items:center;align-self:flex-start}
+
+/* Hero: unchanged, chapter links without numbers */
+.home-v8 .story-index a{gap:0}
+
+/* Home: Discover explorer inside a tile */
+.home-v8 .tile-explorer{padding:28px}
+.home-v8 .tile-explorer .task-explorer{margin:0;max-width:none}
+.home-v8 .task-nav>.mini-label{color:var(--muted)}
+.home-v8 .task-tabs button{background:#fff;border-color:var(--rule);color:var(--ink)}
+.home-v8 .task-tabs button:hover{border-color:var(--ink)}
+.home-v8 .task-tabs button[aria-selected="true"]{background:var(--mint);border-color:var(--ink)}
+.home-v8 .task-panel{border-color:var(--rule)}
+.home-v8 .task-before{background:var(--grey);border-bottom:0;padding:20px 28px}
+.home-v8 .task-before>.mini-label{color:var(--ink)}
+.home-v8 .task-before>p{font-size:23px}
+.home-v8 .task-after{padding:24px 28px 28px}
+.home-v8 .sheet-heading{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.home-v8 .task-after .reply-line{font-size:20px}
+.home-v8 .notes-example,.home-v8 .steps-example{margin:14px 0 0;padding:0;list-style:none}
+.home-v8 .notes-example li,.home-v8 .steps-example li{padding:8px 0;border-top:1px solid var(--rule)}
+.home-v8 .notes-example li>span{display:inline-block;min-width:64px;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.home-v8 .working-rule{margin-top:20px;background:#fff;border:1px solid var(--rule);border-left:1px solid var(--rule);padding:14px 16px}
+.home-v8 .working-rule:before{content:'';display:block;width:40px;height:6px;border-radius:2px;background:var(--sun);margin-bottom:10px}
+.home-v8 .working-rule>.mini-label{color:var(--muted)}
+.home-v8 .working-rule strong{font-weight:500}
+
+/* Home: Create */
+.brief-tile{justify-content:flex-end;min-height:300px;padding:40px}
+.brief-tile>img{position:absolute;top:36px;right:36px;width:31px;height:32px}
+.brief-tile .tag{margin-bottom:0;padding-bottom:4px}
+.brief-tile h3{font-size:clamp(30px,2.6vw,40px)}
+
+/* Home: Check */
+.home-v8 .review-scene{min-height:0;padding:0;overflow:hidden}
+.home-v8 .review-scene>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.home-v8 .review-scene:after{content:'';position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#051c1fe6);pointer-events:none}
+.home-v8 .review-scene figcaption{position:absolute;z-index:1;left:24px;right:24px;bottom:24px;font-size:19px;line-height:1.4;color:#fff}
+.home-v8 .review-work{padding:var(--pad) 36px;display:flex;flex-direction:column;gap:0}
+.home-v8 .review-top .mini-label{color:var(--sun)}
+.home-v8 .review-question{margin-top:20px;color:var(--on-dark)}
+.home-v8 .review-work blockquote{margin:12px 0 24px;font-size:clamp(24px,2.1vw,30px)}
+.home-v8 .review-reveal{align-self:flex-start;min-width:280px;min-height:48px;color:#fff}
+.home-v8 .review-work.is-revealed #promise-line{color:var(--sun)}
+.home-v8 .review-finding{background:var(--sun);color:var(--ink)}
+
+/* Home: Use, books on a grey tile */
+.home-v8 .handover-tile{padding:28px;justify-content:center}
+.home-v8 .handover-tile .handover-showcase{margin:0 auto;width:100%;max-width:560px}
+.home-v8 .handover-desk{height:430px}
+.home-v8 .book{height:300px;width:44%;padding:22px}
+.home-v8 .book h3{font-size:28px;margin-top:28px}
+.home-v8 .book-footer{padding-right:0}
+.home-v8 .book-back{background:var(--lilac);left:4%}.home-v8 .book-mid{background:var(--mint);left:27%}.home-v8 .book-front{background:var(--sun);left:52%;top:95px}
+.home-v8 .handover-desk.has-picked .book.is-picked{left:27%;top:55px}
+.home-v8 .handover-picker button{background:#fff;border-color:var(--rule)}
+.home-v8 .handover-picker button[aria-pressed="true"]{background:var(--mint);color:var(--ink);border-color:var(--ink)}
+
+/* Home: closing tiles */
+.closing-tiles{padding-bottom:16px}
+.home-v8 .closing-chapter{margin:0;padding:48px 40px;background:var(--ink);color:#fff;gap:0}
+.home-v8 .closing-chapter .mini-label{align-self:flex-start;background:var(--lilac);color:var(--ink);padding:5px 10px;border-radius:var(--r)}
+.home-v8 .closing-chapter h2{margin-top:24px;font-size:clamp(42px,4.8vw,72px)}
+.home-v8 .closing-chapter h2>span{color:var(--sun)}
+.home-v8 .closing-chapter h2+p{color:var(--on-dark)}
+.home-v8 .closing-chapter .button{align-self:flex-start}
+.guide-tile{justify-content:flex-end}
+
+/* Services */
+.services-page .service-hero{padding-bottom:0}
+.services-page .service-hero .eyebrow{display:inline-block;background:var(--lilac);color:var(--ink);padding:5px 10px;border-radius:var(--r);letter-spacing:.07em;text-transform:uppercase}
+.services-page .tile.lead h2{font-weight:400}
+.services-page .tile h3{font-weight:400}
+.route-tile{justify-content:flex-end;gap:0}
+.route-tile .mini-label{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.route-tile a{display:flex;align-items:center;min-height:44px;border-top:1px solid var(--rule);font-size:18px}
+.route-tile a:after{content:'↓';margin-left:auto;color:var(--muted)}
+.route-tile a:hover{text-decoration:underline;text-underline-offset:5px}
+.tools-tile{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding-block:20px}
+.tools-tile .mini-label{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
+.tools-tile>div{display:flex;flex-wrap:wrap;gap:4px 28px}
+.tools-tile a{display:inline-flex;align-items:center;min-height:44px;font-size:18px;text-decoration:underline;text-underline-offset:5px}
+.tools-tile a:hover{color:var(--tide)}
+.services-page .tool-tile{padding:28px}
+.services-page .tool-explorer{margin:0;max-width:none}
+.services-page .tool-tabs{flex-wrap:wrap}
+.services-page .tool-tabs button{border-color:var(--rule);color:var(--ink);background:#fff}
+.services-page .tool-tabs button:hover{border-color:var(--ink)}
+.services-page .tool-tabs button[aria-selected=true]{background:var(--mint);border-color:var(--ink);color:var(--ink)}
+.services-page .tool-panel{background:var(--grey);min-height:250px;padding:28px}
+.services-page .tool-panel h3{font-size:26px;margin-bottom:10px}
+.services-page .service-people{border-radius:var(--r);overflow:hidden;padding:0}
+.services-page .service-people img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center 45%}
+.services-page .service-people figcaption{background:#fff;color:var(--ink)}
+.cover-tile{padding:16px 16px 24px}
+.cover-tile>p{padding-inline:8px;font-size:16px}
+.services-page .service-cover{height:240px;border-left:5px solid #051c1f20;border-radius:2px}
+.services-page .service-cover h3{font-size:28px;margin-top:28px}
+.services-page .cover-workbook{background:var(--lilac)}.services-page .cover-config{background:var(--mint)}.services-page .cover-guide{background:var(--sun)}
+.services-page .service-cta{padding-block:96px 72px}
+.cta-tile{padding:56px 40px;gap:14px}
+.cta-tile h2{color:#fff;font-size:clamp(40px,4.4vw,64px)}
+.cta-tile .tag{margin-bottom:8px;padding-bottom:0}
+.cta-tile .button{align-self:flex-start;margin-top:12px}
+
+/* Kowhai on buttons only */
+.v6-hero .button,.closing-chapter .button,.service-hero .button,.cta-tile .button{background:#FCBB20;border-color:#FCBB20;color:#051C1F}
+.v6-hero .button:hover,.closing-chapter .button:hover,.service-hero .button:hover,.cta-tile .button:hover{background:#E5A700;border-color:#E5A700}
+
+/* Tablet: two columns of tiles */
+@media (max-width:991px){
+ .tiles{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .span-3{grid-column:span 3}.span-4,.span-5{grid-column:span 3}.span-6,.span-7,.span-8,.span-12{grid-column:span 6}
+ .rows-2{grid-row:span 1}
+ .photo{min-height:420px}
+ .tile.lead{min-height:0}
+ .home-v8 .handover-tile .handover-showcase{max-width:520px}
+}
+/* Phone: one column, same order */
+@media (max-width:600px){
+ :root{--gap:12px;--pad:24px}
+ .tchap,.services-page .tchap.service-width{width:calc(100% - 8px);padding-top:56px}
+ .tiles{grid-template-columns:minmax(0,1fr)}
+ .span-3,.span-4,.span-5,.span-6,.span-7,.span-8,.span-12{grid-column:1/-1}
+ .tile.lead,.brief-tile{padding:28px 24px;min-height:0}
+ .tile.lead h2,.home-v8 .tile.lead h2{font-size:38px}
+ .tile-line{font-size:18px!important}
+ .tile h3{font-size:23px}
+ .input-tile{min-height:0}
+ .photo{min-height:340px}
+ .home-v8 .tile-explorer,.services-page .tool-tile{padding:16px}
+ .home-v8 .task-before{padding:16px 18px}
+ .home-v8 .task-after{padding:18px}
+ .home-v8 .review-work{padding:24px 20px;min-height:0}
+ .home-v8 .review-reveal{min-width:0;width:100%}
+ .home-v8 .handover-tile{padding:16px}
+ .home-v8 .handover-desk{height:380px}
+ .home-v8 .book{width:54%;height:260px;padding:18px 16px}
+ .home-v8 .book h3{font-size:23px}
+ .home-v8 .book-back{left:3%}.home-v8 .book-mid{left:21%}.home-v8 .book-front{left:39%}
+ .home-v8 .handover-desk.has-picked .book.is-picked{left:20%}
+ .home-v8 .closing-chapter{padding:32px 24px}
+ .home-v8 .closing-chapter h2{font-size:40px}
+ .cta-tile{padding:32px 24px}
+ .tools-tile{flex-direction:column;align-items:flex-start}
+ .services-page .tool-panel{padding:20px;min-height:0}
+}
+@media print{.tile.ink,.home-v8 .closing-chapter{background:#fff;color:#000}.tile.ink>p:not(.tag){color:#000}}
+.tile.lead.lead-wide{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26ch);align-items:end;gap:0 48px}
+.lead-wide .tag-lilac{grid-column:1/-1;justify-self:start;margin-bottom:28px}
+.lead-wide .tile-line{margin-bottom:6px}
+@media (max-width:767px){.tile.lead.lead-wide{grid-template-columns:minmax(0,1fr)}}
+.home-v8 .closing-tiles .tile.closing-chapter>.mini-label{color:var(--ink)}
+.services-page .service-hero.service-width{width:calc(100% - 48px);max-width:1280px;padding-left:40px;padding-right:40px}
+.services-page .tile.service-people{margin:0}
+@media (max-width:600px){.services-page .service-hero.service-width{width:calc(100% - 8px);padding-left:24px;padding-right:24px}}
+@media (max-width:600px){
+ .cover-tile{flex-direction:row;align-items:center;gap:16px;padding:12px}
+ .services-page .service-cover{flex:0 0 116px;height:160px;padding:12px}
+ .services-page .service-cover h3{font-size:18px;margin-top:14px}
+ .services-page .service-cover>span,.services-page .service-cover small{font-size:12px}
+ .cover-tile>p{padding:0;font-size:15px}
+}
+/* Distill: no card inside a card. The task example sits flat inside its tile. */
+.home-v8 .tile-explorer .task-panel{border:0;border-radius:0;background:transparent}
+.home-v8 .tile-explorer .task-before{border-radius:var(--r)}
+.home-v8 .tile-explorer .task-after{padding-inline:4px;padding-bottom:0}
+.tile.line.guide-tile{background:var(--grey);border-color:var(--grey)}
+/* Polish: one alignment rule for small tiles. Label, heading, line from the top. */
+.tile>.tag:not(.tag-lilac){margin-bottom:6px;padding-bottom:0}
+.swatch{margin-bottom:20px}
+.input-tile{justify-content:flex-start;min-height:0}
+.tile.lead .tag-lilac,.lead-wide .tag-lilac{margin-bottom:auto}
+.tile.lead h2{margin-top:28px}

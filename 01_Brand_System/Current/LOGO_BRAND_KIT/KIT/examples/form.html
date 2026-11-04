@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Form · Clarity Engine brand kit</title>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part A4. Status: Review. The example business is invented; contact details are template fields until real ones exist. -->
+<link rel="icon" href="../../MASTER_FILES/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../kit.css">
+<link rel="stylesheet" href="ex.css">
+<style>
+.fs{background:var(--white);border:1px solid var(--rule);border-radius:var(--radius);max-width:720px;margin:0 auto}
+.fs .top{display:flex;justify-content:space-between;align-items:center;gap:var(--s4);padding:var(--s4) var(--s5);border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.fs .prog{font-size:14px;color:var(--slate);margin:0}
+.fs .bar{height:6px;background:var(--mist)}
+.fs .bar i{display:block;height:100%;width:33%;background:var(--tide)}
+.fs .body{padding:var(--s6) var(--s5)}
+@media(min-width:768px){.fs .body{padding:var(--s7)}}
+.fs h2{font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0 0 var(--s3)}
+.fs fieldset{border:0;padding:0;margin:0 0 var(--s6)}
+.fs legend{font-weight:500;font-size:17px;margin-bottom:var(--s2);padding:0}
+.fs .opts{display:grid;gap:var(--s2);margin-top:var(--s3)}
+.fs .opt{display:flex;gap:var(--s3);align-items:center;min-height:48px;padding:var(--s2) var(--s4);border:1px solid var(--slate);border-radius:var(--radius);cursor:pointer;font-size:16px}
+.fs .opt input{width:20px;height:20px;accent-color:var(--tide);margin:0}
+.fs .opt:has(input:checked){background:var(--mist);border-color:var(--ink)}
+.fs .acts{display:flex;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;margin-top:var(--s6)}
+</style>
+</head>
+<body>
+<header class="kitbar"><div class="wrap">
+  <a href="../index.html"><img src="../../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine brand kit home"></a>
+  <nav aria-label="Brand kit chapters"><a href="../01-idea.html">Idea</a><a href="../../LOGO_CHAPTER.html">Logo</a><a href="../03-colour.html">Colour</a><a href="../04-type.html">Type</a><a href="../05-layout.html">Layout</a><a href="../06-buttons.html">Buttons</a><a href="../07-applications.html">In&nbsp;use</a><a href="../08-examples.html" aria-current="page">Examples</a><a href="../09-icons.html">Icons</a><a href="../10-movement.html">Movement</a></nav>
+</div></header>
+<main>
+<div class="wrap chapter-head">
+  <p class="label">Examples ·&nbsp;Form</p>
+  <h1>A full form&nbsp;step</h1>
+  <p class="lede"><span class="sent">One step of a client discovery form, built from the Buttons&nbsp;chapter.</span> <span class="sent">Everything a step needs, in&nbsp;order.</span></p>
+</div>
+<section>
+<div class="wrap">
+<div class="stagebox">
+<form class="fs" onsubmit="return false">
+  <div class="top">
+    <img src="../../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine">
+    <p class="prog">Step&nbsp;2 of 6 · About your&nbsp;team</p>
+  </div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <div class="body">
+    <h2>How much has your team used AI so&nbsp;far?</h2>
+    <p style="color:var(--slate)"><span class="sent">There is no right&nbsp;answer.</span> <span class="sent">This helps us start in the right&nbsp;place.</span></p>
+    <fieldset>
+      <legend>Pick the closest one</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="use">Nobody has tried it&nbsp;yet</label>
+        <label class="opt"><input type="radio" name="use" checked>One or two people try it now and&nbsp;then</label>
+        <label class="opt"><input type="radio" name="use">Most of the team uses it each&nbsp;week</label>
+        <label class="opt"><input type="radio" name="use">I don't know&nbsp;yet</label>
+      </div>
+    </fieldset>
+    <div class="field" style="max-width:none">
+      <label for="tools">Which AI tools have people&nbsp;used? <span style="color:var(--slate);font-weight:400">(optional)</span></label>
+      <p class="hint"><span class="sent">For example: ChatGPT, Copilot,&nbsp;Gemini.</span> <span class="sent">Free or paid is&nbsp;fine.</span></p>
+      <input class="input" id="tools">
+    </div>
+    <div class="notice info" style="margin-top:var(--s5)"><p class="label">Why we&nbsp;ask</p><p style="margin:0">If people already use free accounts, we check what has gone into them before anything&nbsp;else.</p></div>
+    <div class="acts"><button class="btn secondary" type="button">Back</button><button class="btn" type="submit">Next: your&nbsp;tools</button></div>
+  </div>
+</form>
+</div>
+</div>
+</section>
+<section class="copy">
+<div class="wrap">
+  <h2>Copy&nbsp;this</h2>
+  <dl><dt>Top&nbsp;bar</dt><dd><span class="sent">Lockup 32 tall, then where you are in words: Step&nbsp;2 of 6, and the step&nbsp;name.</span> <span class="sent">A thin Tide progress&nbsp;bar.</span></dd><dt>Question</dt><dd><span class="sent">One question per step, as a&nbsp;heading.</span> <span class="sent">One line of reassurance under it in&nbsp;Slate.</span></dd><dt>Answers</dt><dd><span class="sent">Whole-row choices at least 48 tall, always with an "I don't know yet"&nbsp;choice.</span> <span class="sent">The chosen one turns Mist with an ink border, so colour is not the only&nbsp;signal.</span></dd><dt>Optional&nbsp;fields</dt><dd>Say "optional" in the label, with a hint and an&nbsp;example.</dd><dt>Why we&nbsp;ask</dt><dd>One Foam notice saying why the question&nbsp;matters.</dd><dt>Buttons</dt><dd><span class="sent">Back as an outline button on the&nbsp;left.</span> <span class="sent">Next as the one kōwhai button, saying what comes&nbsp;next.</span></dd></dl>
+</div>
+</section>
+<div class="wrap pager"><a href="website.html">Back:&nbsp;Website</a><a href="social.html">Next:&nbsp;Social</a></div>
+</main>
+<footer class="kitfoot"><div class="wrap">
+  <img src="../../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+  <p>Brand kit ·&nbsp;Examples</p>
+</div></footer>
+<script src="../nav.js"></script>
+</body>
+</html>

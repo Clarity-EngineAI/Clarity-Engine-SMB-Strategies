@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8><!-- CE-S307 Stage 3 checks for every master PNG. Reads files.json (written by check.sh).
+For each PNG: size, colour, clipping (ink lost against the vector drawn with room to spare; only a loss means clipping, pass under 0.5%), sharpness
+(mean alpha difference against the vector drawn at the same whole-pixel size, as a share of what a half-pixel misplacement scores; pass under 0.25). -->
+<pre id=out>running</pre><script>
+const load=s=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(s);i.src=s;});
+const px=(img,w,h,x=0,y=0,dw,dh)=>{const c=new OffscreenCanvas(w,h).getContext('2d');c.drawImage(img,x,y,dw??img.naturalWidth,dh??img.naturalHeight);return c.getImageData(0,0,w,h).data;};
+(async()=>{const files=await (await fetch('files.json')).json();const res=[];
+for(const f of files){const m=f.match(/(ce-(mark|lockup)-(black|white))-(\d+)px@(\d)x/);
+ const png=await load('../'+f);const W=png.naturalWidth,H=png.naturalHeight;const r={f,W,H};
+ const P=px(png,W,H);
+ if(m){const svg=await load('../svg/'+m[1]+'.svg');const h=+m[4]*+m[5];const w=h*svg.naturalWidth/svg.naturalHeight;
+  r.expectH=h;r.sizeOK=(H===h&&W===Math.ceil(Math.ceil(+m[4]*svg.naturalWidth/314)*+m[5]));
+  const S=px(svg,W,H,0,0,w,h);const B=px(svg,W,H,0.5,0.5,w,h);const pad=8;const Big=px(svg,W+2*pad,H+2*pad,pad,pad,w,h);
+  let a=0,s=0,big=0,d=0,hb=0,rgbBad=0;const want=m[3]==='black'?0:255;
+  for(let p=3;p<P.length;p+=4){a+=P[p];s+=S[p];d+=Math.abs(P[p]-S[p]);hb+=Math.abs(B[p]-S[p]);if(P[p]>32&&Math.abs(P[p-3]-want)>8)rgbBad++;}
+  for(let p=3;p<Big.length;p+=4)big+=Big[p];
+  r.clipLoss=+(1-a/big).toFixed(4);r.sharpDiff=+(d/(W*H)).toFixed(3);r.halfPixelBlur=+(hb/(W*H)).toFixed(3);r.sharpRatio=+(d/hb).toFixed(3);r.colourOK=rgbBad===0;
+  r.pass=r.sizeOK&&r.colourOK&&r.clipLoss<0.005&&r.sharpRatio<0.25;}
+ else {let edge=0;for(let x=0;x<W;x++)for(const y of [0,H-1]){if(P[(y*W+x)*4+3]>0)edge++;}r.edgeInk=edge;r.pass=true;}
+ res.push(r);}
+document.getElementById('out').textContent=JSON.stringify({total:res.length,failed:res.filter(r=>!r.pass).length,results:res});})();
+</script>

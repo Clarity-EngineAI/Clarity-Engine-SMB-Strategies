@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Type · Clarity Engine brand kit</title>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Stage 4. Status: Review. Fonts: FONT_DECISION.md (D-FONTS-LOCKED-304-9d2c). Wordmark: D-WORDMARK-307-9d2c, shown only as the outlined master file. Size table: BS1-draft-2/BRAND_SYSTEM.md section 2d (guide sizes are starting rules; email and app sizes are proposals). -->
+<link rel="icon" href="../MASTER_FILES/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kit.css">
+<style>
+.face{padding:var(--s6) 0;border-top:1px solid var(--rule)}
+.face:first-of-type{border-top:0;padding-top:0}
+.face .big{font-size:clamp(44px,13vw,152px);line-height:.95;margin:0 0 var(--s4);overflow-wrap:anywhere}
+.face .alpha{font-size:clamp(20px,3vw,28px);line-height:1.35;margin:0 0 var(--s4);overflow-wrap:anywhere}
+.face dl{display:grid;grid-template-columns:auto 1fr;gap:var(--s1) var(--s4);margin:0;font-size:15px}
+.face dt{color:var(--slate)}.face dd{margin:0}
+.f-frama{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;letter-spacing:-.015em}
+.f-mont{font-family:'PP Neue Montreal',sans-serif;font-weight:400}
+.f-mont-m{font-family:'PP Neue Montreal',sans-serif;font-weight:500}
+.f-mont-i{font-family:'PP Neue Montreal',sans-serif;font-weight:400;font-style:italic}
+.styles{display:grid;gap:var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.styles .st{border-top:1px solid var(--rule);padding-top:var(--s4)}
+.styles .st p.sample{font-size:28px;line-height:1.2;margin:0 0 var(--s3)}
+.ladder > div{display:grid;grid-template-columns:1fr;gap:var(--s1);padding:var(--s4) 0;border-top:1px solid var(--rule)}
+@media(min-width:768px){.ladder > div{grid-template-columns:200px 1fr;align-items:baseline}}
+.ladder .spec{font-size:14px;color:var(--slate)}
+.ladder .s{margin:0;max-width:none;overflow-wrap:anywhere}
+.wm{background:var(--white);border:1px solid var(--rule);border-radius:var(--radius);padding:var(--s7)}
+.wm .lk-sm{display:none}
+@media(max-width:767px){.wm .lk-lg{display:none}.wm .lk-sm{display:block}}
+.ends{display:grid;gap:var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:var(--s5) 0}
+.ends .panel{max-width:340px}
+.ends .panel p{font-size:17px}
+.ends .head{font-weight:500;font-size:15px;margin:0 0 var(--s3)}
+.ends .wrong .head{color:var(--red)}.ends .right .head{color:var(--leaf)}
+.ends .wrong{border:2px solid var(--red)}.ends .right{border:1px solid var(--leaf)}
+.ends mark{background:var(--mist);color:inherit;padding:0 2px}
+pre.code{background:var(--mist);border-radius:var(--radius);padding:var(--s4);font-size:14px;overflow-x:auto;max-width:640px}
+</style>
+</head>
+<body>
+<header class="kitbar"><div class="wrap">
+  <a href="index.html"><img src="../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine brand kit home"></a>
+  <nav aria-label="Brand kit chapters"><a href="01-idea.html">Idea</a><a href="../LOGO_CHAPTER.html">Logo</a><a href="03-colour.html">Colour</a><a href="04-type.html" aria-current="page">Type</a><a href="05-layout.html">Layout</a><a href="06-buttons.html">Buttons</a><a href="07-applications.html">In&nbsp;use</a><a href="08-examples.html">Examples</a><a href="09-icons.html">Icons</a><a href="10-movement.html">Movement</a></nav>
+</div></header>
+
+<main>
+<div class="wrap chapter-head">
+  <p class="label">04 ·&nbsp;Type</p>
+  <h1>Two typefaces, four&nbsp;styles</h1>
+  <p class="lede"><span class="sent">A characterful face for headings, a calm one for&nbsp;reading.</span> <span class="sent">Nothing else, and never&nbsp;bold.</span></p>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="face">
+      <p class="label">Headings</p>
+      <p class="big f-frama">PP&nbsp;Frama</p>
+      <p class="alpha f-frama">ABCDEFGHIJKLM<wbr>NOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789 ā ē ī ō&nbsp;ū</p>
+      <dl><dt>Weight</dt><dd>Regular (400)&nbsp;only</dd><dt>Use</dt><dd>Headings and large display&nbsp;lines</dd><dt>Spacing</dt><dd>Letter spacing -0.015&nbsp;em, line height 1.05&nbsp;to&nbsp;1.2</dd></dl>
+    </div>
+    <div class="face">
+      <p class="label">Reading&nbsp;text</p>
+      <p class="big f-mont">Neue&nbsp;Montreal</p>
+      <p class="alpha f-mont">ABCDEFGHIJKLM<wbr>NOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789 ā ē ī ō&nbsp;ū</p>
+      <dl><dt>Weights</dt><dd>Regular (400), Medium (500), Italic&nbsp;(400)</dd><dt>Use</dt><dd>Everything people read, plus labels and&nbsp;buttons</dd><dt>Spacing</dt><dd>Line height 1.5&nbsp;to&nbsp;1.55, lines no longer than about 66&nbsp;characters</dd></dl>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The four&nbsp;styles</h2>
+    <p><span class="sent">These are the only&nbsp;styles.</span> <span class="sent">A browser asked for anything heavier will fake a bold, which looks heavy and&nbsp;blurry.</span></p>
+    <div class="styles">
+      <div class="st"><p class="sample f-frama">Frama&nbsp;Regular</p><p class="small"><span class="sent">Headings.</span> <span class="sent">400&nbsp;only.</span></p></div>
+      <div class="st"><p class="sample f-mont">Montreal&nbsp;Regular</p><p class="small">Reading&nbsp;text.</p></div>
+      <div class="st"><p class="sample f-mont-m">Montreal&nbsp;Medium</p><p class="small">Labels, buttons, a word that needs&nbsp;weight.</p></div>
+      <div class="st"><p class="sample f-mont-i">Montreal&nbsp;Italic</p><p class="small">Titles of works and terms being&nbsp;defined.</p></div>
+    </div>
+    <p class="cap"><span class="sent">Email apps and Google Docs show only fonts on the reader's&nbsp;computer.</span> <span class="sent">Email lists Arial as a hidden backup; Word and PowerPoint name the fonts but do not carry&nbsp;them.</span> <span class="sent">Sentence case for every heading: only the first word and names take a&nbsp;capital.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The size ladder, on&nbsp;screen</h2>
+    <p><span class="sent">For web pages, apps and&nbsp;forms.</span> <span class="sent">Headings scale down on&nbsp;phones.</span></p>
+    <div class="ladder">
+      <div><span class="spec">Display · Frama · 48 to 72 px</span><p class="s f-frama" style="font-size:clamp(40px,7vw,72px);line-height:1.05">Clear&nbsp;light</p></div>
+      <div><span class="spec">Heading 1 · Frama · 32 to 48 px</span><p class="s f-frama" style="font-size:clamp(32px,5vw,48px);line-height:1.1">Set up your AI&nbsp;properly</p></div>
+      <div><span class="spec">Heading 2 · Frama · 24 px</span><p class="s f-frama" style="font-size:24px;line-height:1.2">What happens in the first&nbsp;week</p></div>
+      <div><span class="spec">Lead · Montreal · 20 px</span><p class="s f-mont" style="font-size:20px;line-height:1.5;color:var(--slate)">We start with your business and the work you already&nbsp;do.</p></div>
+      <div><span class="spec">Body · Montreal · 16 to 17 px</span><p class="s f-mont" style="font-size:17px;line-height:1.55"><span class="sent">Tell us about the jobs that take too&nbsp;long.</span> <span class="sent">We will show you where AI can help and where it&nbsp;cannot.</span></p></div>
+      <div><span class="spec">Label · Montreal Medium · 13 px, capitals</span><p class="s label" style="margin:0">Check&nbsp;this</p></div>
+      <div><span class="spec">Small · Montreal · 13 to 14 px</span><p class="s f-mont" style="font-size:14px;color:var(--slate)">Never smaller than 12&nbsp;px.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Sizes for each&nbsp;place</h2>
+    <div class="tablewrap">
+      <table>
+        <tr><th>Place</th><th>Heading&nbsp;1</th><th>Heading&nbsp;2</th><th>Body</th><th>Small</th></tr>
+        <tr><td>Website</td><td>40 to 79&nbsp;px</td><td>40 to 60&nbsp;px</td><td>17&nbsp;px, line&nbsp;1.55</td><td>13 to 14&nbsp;px</td></tr>
+        <tr><td>App and&nbsp;form</td><td>32 to 48&nbsp;px</td><td>24&nbsp;px</td><td>16&nbsp;px, line&nbsp;1.5</td><td>13&nbsp;px</td></tr>
+        <tr><td>Email</td><td>24&nbsp;px</td><td>20&nbsp;px</td><td>16&nbsp;px, line&nbsp;1.5</td><td>13&nbsp;px</td></tr>
+        <tr><td>Document</td><td>33 to 37&nbsp;pt</td><td>19 to 21&nbsp;pt</td><td>15&nbsp;pt, line 23&nbsp;pt</td><td>9&nbsp;pt</td></tr>
+      </table>
+    </div>
+    <p class="cap"><span class="sent">Website and document sizes come from the current style&nbsp;guide.</span> <span class="sent">Check them in the finished page, because Frama is a different width from the font they were first set&nbsp;for.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The name in the&nbsp;logo</h2>
+    <p><span class="sent">The name is drawn in a third typeface, PP Neue Gstaad Regular, in Title&nbsp;case.</span> <span class="sent">It only ever appears inside the logo files, already turned into&nbsp;shapes.</span> <span class="sent">It is never typed, and it is never used for anything&nbsp;else.</span></p>
+    <div class="wm">
+      <img class="lk-lg" src="../MASTER_FILES/svg/ce-lockup-black.svg" width="264" height="64" alt="Clarity Engine">
+      <img class="lk-sm" src="../MASTER_FILES/svg/ce-lockup-black.svg" width="198" height="48" alt="Clarity Engine">
+    </div>
+    <p class="cap">In a sentence, write Clarity&nbsp;Engine in the reading font, like any other&nbsp;word.</p>
+  </div>
+</section>
+
+<section id="line-endings">
+  <div class="wrap">
+    <h2>Line&nbsp;endings</h2>
+    <p><span class="sent">Every line ends at a natural&nbsp;place.</span> <span class="sent">Three rules, checked by a script on every web page and by eye everywhere&nbsp;else.</span> <span class="sent">The full rule is in the kit&rsquo;s background&nbsp;notes.</span></p>
+    <ol>
+      <li>A sentence that does not fit on the rest of a line starts on a new&nbsp;line.</li>
+      <li><span class="sent">A number never loses its&nbsp;unit.</span> <span class="sent">The same for Step&nbsp;2, 28&nbsp;October&nbsp;2026 and Kia&nbsp;ora.</span></li>
+      <li>No word sits alone on the last&nbsp;line.</li>
+    </ol>
+    <div class="ends">
+      <div class="panel wrong">
+        <p class="head" data-wrapcheck="skip">Wrong: three line breaks that spoil a line</p>
+        <p data-wrapcheck="skip">Print: <mark>10<br>mm</mark> (print a proof first).</p>
+        <p data-wrapcheck="skip">Only these seven backgrounds. <mark>The logo<br>itself</mark> is only ever black or white.</p>
+        <p data-wrapcheck="skip">Email: the 2x PNG shown at half size, <mark>48<br>px</mark> tall.</p>
+      </div>
+      <div class="panel right">
+        <p class="head">Right: the same words,&nbsp;fixed</p>
+        <p>Print: 10&nbsp;mm (print a proof&nbsp;first).</p>
+        <p><span class="sent">Only these seven&nbsp;backgrounds.</span> <span class="sent">The logo itself is only ever black or&nbsp;white.</span></p>
+        <p>Email: the 2x PNG shown at half size, 48&nbsp;px tall.</p>
+      </div>
+    </div>
+    <p class="cap"><span class="sent">The second panel is narrow on&nbsp;purpose.</span> <span class="sent">Make the window smaller and watch: the second sentence moves down whole, and 10&nbsp;mm and 48&nbsp;px stay&nbsp;together.</span></p>
+    <h3>On a web&nbsp;page</h3>
+    <p><span class="sent">Run the wrap tool on the finished page, then run the&nbsp;checker.</span> <span class="sent">The tool adds these, and the stylesheet does the&nbsp;rest:</span></p>
+    <pre class="code">&lt;p&gt;&lt;span class="sent"&gt;Only these seven backgrounds.&lt;/span&gt; &lt;span class="sent"&gt;The logo itself is only ever black or&amp;nbsp;white.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;Print: 10&amp;nbsp;mm (print a proof&amp;nbsp;first).&lt;/p&gt;
+
+.sent{display:inline-block;max-width:100%}
+p,li{text-wrap:pretty}  h1,h2,h3{text-wrap:balance}</pre>
+    <h3>In a document, slide or&nbsp;email</h3>
+    <p><span class="sent">Read the last few words of every&nbsp;line.</span> <span class="sent">Reword, or join the pair with a no-break space: Ctrl+Shift+Space in Word and PowerPoint on Windows, Option+Space on a&nbsp;Mac.</span></p>
+  </div>
+</section>
+
+<div class="wrap pager"><a href="03-colour.html">Back:&nbsp;Colour</a><a href="05-layout.html">Next: Layout and&nbsp;spacing</a></div>
+</main>
+<footer class="kitfoot"><div class="wrap">
+  <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+  <p>Brand kit · 04&nbsp;Type</p>
+</div></footer>
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+/* Clarity Engine brand kit, real examples. CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part A4. Status: Review.
+   Builds on ../kit.css. Every example is drawn in its own real units, so it scales on screen and keeps its proportions:
+   .art sets the container and --w (the real width: 210 for A4 in mm, 1920 for a slide in px, 1080 for a social post).
+   Inside, --u is one real unit, so calc(24 * var(--u)) is 24 mm on A4 or 24 px on a slide.
+   Documents, slides and cards use PP Frama and PP Neue Montreal (D-DOCFONTS-316-9d2c in FONT_DECISION.md). Email keeps a backup font. */
+
+.art{container-type:inline-size;width:100%;margin:0 auto}
+.art > *{--u:calc(100cqw / var(--w))}
+.art.a4{--w:210;max-width:794px}
+.art.slide{--w:1920;max-width:960px}
+.art.sq{--w:1080;max-width:540px}
+.art.card{--w:90;max-width:510px}
+.art.vid{--w:1920;max-width:1120px}
+.art.banner{--w:1584;max-width:1120px}
+
+.stagebox{background:var(--mist);border-radius:var(--radius);padding:var(--s5) var(--s4)}
+@media(min-width:768px){.stagebox{padding:var(--s7)}}
+.stack{display:grid;gap:var(--s5)}
+/* Phones: a pictured item first shows whole, shrunk to the screen. The "Enlarge to read" button (nav.js) draws it at a
+   readable size inside a box that scrolls sideways. Small items (cards, posts) already fit and get no button. */
+.enlarge{display:none}
+@media(max-width:767px){
+  .stagebox{overflow-x:auto}
+  .enlarge{display:inline-flex;align-items:center;min-height:44px;margin-bottom:var(--s3);padding:0 var(--s4);font:inherit;font-size:14px;color:var(--ink);background:var(--white);border:1px solid var(--ink);border-radius:var(--radius);cursor:pointer}
+  .stagebox.zoomed:has(.art.a4,.art.slide,.art.vid,.art.banner)::before{content:"Swipe sideways to see the whole thing at a readable size.";display:block;font-size:14px;color:var(--slate);margin-bottom:var(--s3)}
+  .stagebox.zoomed .art.a4{min-width:720px}
+  .stagebox.zoomed .art.slide,.stagebox.zoomed .art.vid,.stagebox.zoomed .art.banner{min-width:960px}
+}
+.shadowless{border:1px solid var(--rule)}
+
+/* Copy this: the spec list under each example */
+.copy dl{display:grid;grid-template-columns:1fr;gap:var(--s1) var(--s5);margin:0;font-size:15px}
+@media(min-width:768px){.copy dl{grid-template-columns:220px 1fr}}
+.copy dt{color:var(--slate)}
+.copy dd{margin:0 0 var(--s2)}
+.copy code{font-size:14px;background:var(--mist);padding:1px 4px;border-radius:2px}
+
+/* ---------- A4 documents (PP pair) ---------- */
+.a4 .pg{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:210/297;background:var(--white);color:var(--ink);
+  font:400 calc(3.7 * var(--u))/1.5 'PP Neue Montreal',sans-serif;padding:calc(20 * var(--u)) calc(20 * var(--u)) calc(16 * var(--u));
+  display:flex;flex-direction:column;border:1px solid var(--rule)}
+.a4 .pg + .pg{margin-top:var(--s5)}
+.a4 .pg h1,.a4 .pg h2,.a4 .pg h3{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;letter-spacing:-.01em;color:inherit}
+.a4 .pg h1{font-size:calc(12.5 * var(--u));line-height:1.05;margin:0 0 calc(5 * var(--u))}
+.a4 .pg h2{font-size:calc(7 * var(--u));line-height:1.15;margin:0 0 calc(4 * var(--u))}
+.a4 .pg h3{font-size:calc(4.6 * var(--u));line-height:1.25;margin:calc(6 * var(--u)) 0 calc(2 * var(--u))}
+.a4 .pg p,.a4 .pg li{font-size:calc(3.7 * var(--u));max-width:none;margin:0 0 calc(2.6 * var(--u))}
+.a4 .pg ul,.a4 .pg ol{margin:0 0 calc(3 * var(--u));padding-left:calc(5 * var(--u))}
+.a4 .pg .kicker{font-size:calc(2.9 * var(--u));letter-spacing:.08em;text-transform:uppercase;color:var(--slate);margin:0 0 calc(3 * var(--u))}
+.a4 .pg .lede{font-size:calc(5 * var(--u));line-height:1.4;color:var(--slate);max-width:none}
+.a4 .pg .small{font-size:calc(3 * var(--u));color:var(--slate)}
+.a4 .pg .logo{height:calc(11 * var(--u));width:auto;align-self:flex-start;margin-bottom:calc(5.5 * var(--u))}
+.a4 .pg .foot{margin-top:auto;display:flex;justify-content:space-between;gap:calc(4 * var(--u));font-size:calc(2.9 * var(--u));color:var(--slate);
+  border-top:1px solid var(--rule);padding-top:calc(3 * var(--u))}
+.a4 .pg .foot p{font-size:inherit;margin:0}
+.a4 .pg table{font-size:calc(3.3 * var(--u));margin:calc(2 * var(--u)) 0 calc(5 * var(--u))}
+.a4 .pg th,.a4 .pg td{padding:calc(2 * var(--u)) calc(3 * var(--u)) calc(2 * var(--u)) 0;font-size:inherit}
+.a4 .pg thead th{border-bottom:2px solid var(--ink);color:var(--ink)}
+.a4 .pg .ink{background:var(--ink);color:var(--chalk)}
+.a4 .pg.ink{background:var(--ink);color:var(--chalk);border-color:var(--ink)}
+.a4 .pg.ink .small,.a4 .pg.ink .kicker{color:var(--chalk)}
+.a4 .pg .note{border-radius:calc(1 * var(--u));padding:calc(4 * var(--u));margin:calc(3 * var(--u)) 0}
+.a4 .pg .note p{margin:0}
+.a4 .pg .note .lab{font-weight:400;font-size:calc(2.9 * var(--u));letter-spacing:.06em;text-transform:uppercase;margin:0 0 calc(1 * var(--u))}
+.a4 .pg .foam{background:var(--foam)}
+.a4 .pg .gold{background:var(--kowhai)}
+.a4 .pg .mistbox{background:var(--mist)}
+.a4 .pg .num{font-size:calc(16 * var(--u));line-height:1;letter-spacing:-.02em}
+.a4 .pg .cols{display:grid;grid-template-columns:1fr 1fr;gap:calc(8 * var(--u))}
+
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff}
+  .kitbar,.chapter-head,.copy,.pager,.kitfoot,.noprint{display:none !important}
+  .stagebox{background:none;padding:0}
+  section,.wrap{padding:0;border:0;max-width:none;margin:0}
+  main{display:block}
+  .art.a4{max-width:none;width:210mm}
+  .a4 .pg{border:0;break-after:page;width:210mm;height:296.5mm;overflow:hidden}
+  .a4 .pg + .pg{margin-top:0}
+  .a4 .pg:last-child{break-after:auto}
+  .stagebox::before,.enlarge{display:none !important}
+  .stagebox{overflow:visible}
+  .art.a4{min-width:0}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+/* ---------- Slides, 1920 x 1080 (PP pair, as in PowerPoint) ---------- */
+.slide .sl{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:16/9;background:var(--white);color:var(--ink);
+  font:400 calc(30 * var(--u))/1.4 'PP Neue Montreal',sans-serif;padding:calc(96 * var(--u)) calc(120 * var(--u)) calc(168 * var(--u));display:flex;flex-direction:column;border:1px solid var(--rule)}
+/* Bottom padding 168 = logo 48 tall at 72 from the edge, plus 48 clear space above it. */
+.slide .sl h1,.slide .sl h2,.slide .sl h3{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;letter-spacing:-.015em;color:inherit;margin:0}
+.slide .sl h1{font-size:calc(104 * var(--u));line-height:1.02}
+.slide .sl h2{font-size:calc(64 * var(--u));line-height:1.08;margin-bottom:calc(40 * var(--u))}
+.slide .sl h3{font-size:calc(36 * var(--u));line-height:1.2;margin-bottom:calc(14 * var(--u))}
+.slide .sl p,.slide .sl li{font-size:calc(30 * var(--u));max-width:none;margin:0 0 calc(18 * var(--u))}
+.slide .sl ul{margin:0;padding-left:calc(36 * var(--u))}
+.slide .sl .kicker{font-size:calc(22 * var(--u));letter-spacing:.08em;text-transform:uppercase;color:var(--slate);margin-bottom:calc(28 * var(--u))}
+.slide .sl.ink{background:var(--ink);color:var(--chalk);border-color:var(--ink)}
+.slide .sl.ink .kicker{color:var(--chalk)}
+.slide .sl.gold{background:var(--kowhai);border-color:var(--kowhai)}
+.slide .sl.mist{background:var(--mist)}
+.slide .sl .logo{position:absolute;left:calc(120 * var(--u));bottom:calc(72 * var(--u));height:calc(48 * var(--u));width:auto}
+.slide .sl .pgno{position:absolute;right:calc(120 * var(--u));bottom:calc(80 * var(--u));font-size:calc(20 * var(--u));color:var(--slate)}
+.slide .sl.ink .pgno{color:var(--chalk)}
+.slide .sl .big{font-size:calc(280 * var(--u));line-height:.9;letter-spacing:-.03em;margin:0 0 calc(24 * var(--u))}
+.slide .grid-s{display:grid;grid-template-columns:1fr 1fr;gap:calc(80 * var(--u))}

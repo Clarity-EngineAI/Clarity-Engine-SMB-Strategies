@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layout and spacing · Clarity Engine brand kit</title>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Stage 4. Status: Review. Print page and web widths: BS1-draft-2/BRAND_SYSTEM.md sections 2d and 4 (from the current style guide, starting rules). Screen spacing steps 4 to 48 px: BS1 proposal; 64 and 96 px added here as proposals. Corner radius 4 px: COLOUR_IDENTITY/DIRECTION_A kit, proposal. Logo placement: LOGO_RULES.md section 10. -->
+<link rel="icon" href="../MASTER_FILES/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kit.css">
+<style>
+.steps > div{display:grid;grid-template-columns:72px 1fr;gap:var(--s4);align-items:center;padding:var(--s2) 0;border-top:1px solid var(--rule)}
+.steps .n{font-variant-numeric:tabular-nums;font-size:15px}
+.steps .b{height:16px;background:var(--tide);border-radius:2px}
+.steps .u{font-size:14px;color:var(--slate)}
+.steps .row{display:flex;gap:var(--s4);align-items:center;flex-wrap:wrap}
+.widths > div{margin-bottom:var(--s4)}
+.widths .track{background:var(--mist);border-radius:var(--radius);height:40px;position:relative;overflow:hidden}
+.widths .fill{position:absolute;inset:0 auto 0 0;background:var(--foam);border-right:2px solid var(--tide)}
+.widths .t{display:flex;justify-content:space-between;gap:var(--s3);font-size:14px;margin-top:var(--s1)}
+.a4wrap{display:grid;gap:var(--s6);grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start}
+.a4{position:relative;width:100%;max-width:360px;aspect-ratio:210/297;background:var(--white);border:1px solid var(--rule)}
+.a4 .m{position:absolute;border:1px dashed var(--tide)}
+.a4 .logo{position:absolute;left:7.14%;top:4.04%;height:3.7%;width:25%;background:var(--mist);border:1px solid var(--slate);font-size:12px;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.a4 .content{position:absolute;left:7.14%;right:7.14%;top:12%;bottom:9.43%;background:repeating-linear-gradient(to bottom,var(--mist) 0 6px,transparent 6px 14px)}
+.a4 .foot{position:absolute;left:7.14%;right:7.14%;top:92.59%;border-top:1px solid var(--ink)}
+.a4 .lbl{position:absolute;font-size:12px;color:var(--slate);background:var(--white);padding:0 2px}
+.rules-list li{margin-bottom:var(--s2)}
+.corner{display:flex;gap:var(--s5);flex-wrap:wrap}
+.corner div{width:120px;height:80px;background:var(--white);border:1px solid var(--rule);display:flex;align-items:flex-end;padding:var(--s2);font-size:13px;color:var(--slate)}
+</style>
+</head>
+<body>
+<header class="kitbar"><div class="wrap">
+  <a href="index.html"><img src="../MASTER_FILES/svg/ce-lockup-black.svg" width="132" height="32" alt="Clarity Engine brand kit home"></a>
+  <nav aria-label="Brand kit chapters"><a href="01-idea.html">Idea</a><a href="../LOGO_CHAPTER.html">Logo</a><a href="03-colour.html">Colour</a><a href="04-type.html">Type</a><a href="05-layout.html" aria-current="page">Layout</a><a href="06-buttons.html">Buttons</a><a href="07-applications.html">In&nbsp;use</a><a href="08-examples.html">Examples</a><a href="09-icons.html">Icons</a><a href="10-movement.html">Movement</a></nav>
+</div></header>
+
+<main>
+<div class="wrap chapter-head">
+  <p class="label">05 · Layout and&nbsp;spacing</p>
+  <h1>Room to&nbsp;breathe</h1>
+  <p class="lede"><span class="sent">Generous space, short lines and a few fixed&nbsp;steps.</span> <span class="sent">Space does the work that boxes, shadows and colour would otherwise&nbsp;do.</span></p>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Spacing steps, on&nbsp;screen</h2>
+    <p><span class="sent">Use only these&nbsp;gaps.</span> <span class="sent">Small steps inside a part, large steps between&nbsp;parts.</span></p>
+    <div class="steps">
+      <div><span class="n">4 px</span><div class="row"><div class="b" style="width:4px"></div><span class="u">Icon to its label</span></div></div>
+      <div><span class="n">8 px</span><div class="row"><div class="b" style="width:8px"></div><span class="u">Label to its text box</span></div></div>
+      <div><span class="n">12 px</span><div class="row"><div class="b" style="width:12px"></div><span class="u">Between paragraphs</span></div></div>
+      <div><span class="n">16 px</span><div class="row"><div class="b" style="width:16px"></div><span class="u">Inside a panel, between cards</span></div></div>
+      <div><span class="n">24 px</span><div class="row"><div class="b" style="width:24px"></div><span class="u">Page side margin on phones, between form questions</span></div></div>
+      <div><span class="n">32 px</span><div class="row"><div class="b" style="width:32px"></div><span class="u">Heading to the part it starts</span></div></div>
+      <div><span class="n">48 px</span><div class="row"><div class="b" style="width:48px"></div><span class="u">Page side margin on wider screens, between sections</span></div></div>
+      <div><span class="n">64 px</span><div class="row"><div class="b" style="width:64px"></div><span class="u">Top of a page to its first heading</span></div></div>
+      <div><span class="n">96 px</span><div class="row"><div class="b" style="width:96px"></div><span class="u">Cover and large hero spaces only</span></div></div>
+    </div>
+    <p class="cap">Print uses 2, 4, 6, 8 and 12&nbsp;mm.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How wide things&nbsp;get</h2>
+    <p><span class="sent">Long lines are hard to&nbsp;read.</span> <span class="sent">Text stays narrow even on a wide&nbsp;screen.</span></p>
+    <div class="widths">
+      <div><div class="track"><div class="fill" style="width:47.5%"></div></div><div class="t"><span>Reading column for articles</span><span>up to 760 px</span></div></div>
+      <div><div class="track"><div class="fill" style="width:50%"></div></div><div class="t"><span>Form reading width</span><span>up to 800 px</span></div></div>
+      <div><div class="track"><div class="fill" style="width:70%"></div></div><div class="t"><span>Page content, this kit</span><span>up to 1120 px</span></div></div>
+      <div><div class="track"><div class="fill" style="width:90%"></div></div><div class="t"><span>App and form, with a 270 px side menu</span><span>up to 1440 px</span></div></div>
+    </div>
+    <p class="cap">Bars drawn to scale against 1600&nbsp;px.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The A4&nbsp;page</h2>
+    <p>For documents, reports and&nbsp;guides.</p>
+    <div class="a4wrap">
+      <div class="a4" role="img" aria-label="A4 page diagram: 15 mm side margins, logo at top left, content area, footer line near the bottom">
+        <div class="logo">Logo, 10 to 12 mm</div>
+        <div class="content"></div>
+        <div class="foot"></div>
+        <span class="lbl" style="left:7.14%;top:93.5%">Footer line 275 mm</span>
+      </div>
+      <table>
+        <tr><th>Paper</th><td>A4 portrait, 210&nbsp;x&nbsp;297&nbsp;mm</td></tr>
+        <tr><th>Side&nbsp;margins</th><td>15&nbsp;mm, leaving 180&nbsp;mm for&nbsp;text</td></tr>
+        <tr><th>Header</th><td><span class="sent">12 to 23&nbsp;mm from the&nbsp;top.</span> <span class="sent">Logo top left, 10 to 12&nbsp;mm tall</span></td></tr>
+        <tr><th>Text&nbsp;ends</th><td>By 269&nbsp;mm from the&nbsp;top</td></tr>
+        <tr><th>Footer&nbsp;line</th><td>275&nbsp;mm from the&nbsp;top</td></tr>
+        <tr><th>Body&nbsp;text</th><td>Neue Montreal 15&nbsp;pt on 23&nbsp;pt lines</td></tr>
+      </table>
+    </div>
+    <p class="cap"><span class="sent">Measurements come from the current style guide and are starting&nbsp;rules.</span> <span class="sent">Print a proof before relying on&nbsp;them.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Edges and&nbsp;surfaces</h2>
+    <div class="corner" style="margin-bottom:var(--s5)">
+      <div style="border-radius:4px">4 px corners</div>
+      <div style="border-radius:0">Square, for print</div>
+    </div>
+    <ul class="rules-list">
+      <li><span class="sent">Corners are 4&nbsp;px on screen, on buttons, text boxes, panels and&nbsp;cards.</span> <span class="sent">Square in&nbsp;print.</span></li>
+      <li><span class="sent">Lines are 1&nbsp;px in Rule&nbsp;colour.</span> <span class="sent">They separate; they never&nbsp;decorate.</span> <span class="sent">No thick bar down the side of a box or&nbsp;quote.</span></li>
+      <li><span class="sent">No shadows, glows, blurs, glass effects or decorative&nbsp;gradients.</span> <span class="sent">Depth comes from space and a change of&nbsp;fill.</span></li>
+      <li><span class="sent">No more than two panels on a screen or&nbsp;page.</span> <span class="sent">If everything is in a box, nothing stands&nbsp;out.</span></li>
+      <li>The logo sits top left and keeps half its own height clear on every&nbsp;side.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="wrap pager"><a href="04-type.html">Back:&nbsp;Type</a><a href="06-buttons.html">Next: Buttons and&nbsp;states</a></div>
+</main>
+<footer class="kitfoot"><div class="wrap">
+  <img src="../MASTER_FILES/svg/ce-lockup-white.svg" width="132" height="32" alt="Clarity Engine">
+  <p>Brand kit · 05 Layout and&nbsp;spacing</p>
+</div></footer>
+<script src="nav.js"></script>
+</body>
+</html>

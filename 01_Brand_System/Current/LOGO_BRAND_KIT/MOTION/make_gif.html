@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><title>Mark motion frames</title>
+<!-- CE-S307. Draws the master mark with rays appearing clockwise, as PNG frames. The drawing itself is unchanged; only opacity moves. -->
+<pre id="out"></pre>
+<script>
+(async()=>{
+const src=await (await fetch('../MASTER_FILES/svg/ce-mark-black.svg')).text();
+const doc=new DOMParser().parseFromString(src,'image/svg+xml');
+const host=document.body.appendChild(document.importNode(doc.documentElement,true));
+const paths=[...host.querySelectorAll('path')];
+const C=[152.5,157];
+const info=paths.map(p=>{const b=p.getBoundingClientRect(),h=host.getBoundingClientRect();
+ const x=b.x-h.x+b.width/2,y=b.y-h.y+b.height/2,d=Math.hypot(x-C[0],y-C[1]);
+ return {p,d,a:(Math.atan2(x-C[0],-(y-C[1]))+2*Math.PI)%(2*Math.PI)};});
+const rays=info.filter(i=>i.d>60).sort((a,b)=>a.a-b.a);
+const FPS=20,N=FPS*4,S=240,PAD=24,K=4;
+const ease=t=>t<=0?0:t>=1?1:1-Math.pow(1-t,3);
+const out=[];
+for(let f=0;f<N;f++){
+ const t=f/FPS; // 0-1.6 sweep in, 1.6-3.2 hold, 3.2-4 fade out
+ rays.forEach((r,i)=>{let o=ease((t-i*(1.4/rays.length))/0.3);
+  if(t>3.2)o*=1-ease((t-3.2)/0.6); r.p.setAttribute('opacity',o.toFixed(3));});
+ const svg=new XMLSerializer().serializeToString(host);
+ const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await img.decode();
+ const big=document.createElement('canvas');big.width=big.height=S*K;const g=big.getContext('2d');
+ g.fillStyle='#fff';g.fillRect(0,0,S*K,S*K);
+ const h=(S-2*PAD)*K,w=h*305/314;g.drawImage(img,(S*K-w)/2,PAD*K,w,h);
+ const c=document.createElement('canvas');c.width=c.height=S;const cg=c.getContext('2d');cg.imageSmoothingQuality='high';cg.drawImage(big,0,0,S,S);
+ out.push(c.toDataURL('image/png'));}
+document.getElementById('out').textContent=JSON.stringify({rays:rays.length,total:paths.length,frames:out});
+})();
+</script>

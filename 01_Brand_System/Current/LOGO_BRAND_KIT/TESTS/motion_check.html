@@ -1,0 +1,50 @@
+<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><title>Motion check</title></head>
+<body><pre id="out">running</pre>
+<!-- CE-S307-LOGOKIT-20261028-9d2c, Part B3. Checks KIT/motion.js and the movement styles on 10-movement.html at 375 px.
+     Normal: open http://127.0.0.1:18309/LOGO_BRAND_KIT/TESTS/motion_check.html in a browser window that is on screen,
+       wait about 6 seconds. Headless Chrome does not run scroll events or fades inside the frame, so it reports false fails.
+     Less motion: chrome --headless=new --force-prefers-reduced-motion --virtual-time-budget=20000 --dump-dom (same address).
+       Nothing moves in this mode, so headless is fine. Expect "mode reduced". Every line should say PASS in both runs. -->
+<script>
+(async () => {
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  const f = document.createElement('iframe');
+  f.style.cssText = 'width:375px;height:812px;border:0';
+  document.body.append(f);
+  await new Promise(r => { f.onload = r; f.src = '../KIT/10-movement.html'; });
+  const w = f.contentWindow, d = f.contentDocument;
+  await wait(800);
+  const calm = w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reveals = [...d.querySelectorAll('.reveal')];
+  const op = el => +w.getComputedStyle(el).opacity;
+  const lines = [`mode ${calm ? 'reduced' : 'normal'}; reveal blocks ${reveals.length}`];
+  const ok = (name, pass, detail) => lines.push(`${pass ? 'PASS' : 'FAIL'} ${name}${detail ? ': ' + detail : ''}`);
+  const below = reveals.filter(el => el.getBoundingClientRect().top > w.innerHeight);
+  if (calm){
+    ok('no motion class', !d.documentElement.classList.contains('mv-ready'));
+    ok('every block shows at once', reveals.every(el => op(el) === 1), reveals.map(op).join(','));
+  } else {
+    ok('motion class set', d.documentElement.classList.contains('mv-ready'));
+    ok('blocks below the screen wait', below.length > 0 && below.every(el => op(el) === 0), `${below.length} waiting`);
+  }
+  // Jump straight to the end, past every block, as a link or the End key would.
+  w.scrollTo(0, d.documentElement.scrollHeight);
+  await wait(2600);
+  ok('every block shows after a jump to the end', reveals.every(el => op(el) === 1), reveals.map(op).join(','));
+  const rays = [...d.querySelectorAll('.rayload .ray')];
+  const anim = rays.map(r => w.getComputedStyle(r).animationName);
+  // The master has 27 rays, a centre ring and a side dot drawn three times (31 shapes). Only the rays may move.
+  ok('waiting state has 27 rays', rays.length === 27, String(rays.length));
+  const fixed = [...d.querySelectorAll('.rayload svg path:not(.ray)')];
+  ok('centre ring and side dot never change', fixed.length === 4 && fixed.every(p => w.getComputedStyle(p).animationName === 'none'), `${fixed.length} shapes`);
+  ok(calm ? 'rays stay still' : 'rays move', calm ? anim.every(a => a === 'none') : anim.every(a => a === 'ray-sweep'), [...new Set(anim)].join(','));
+  const still = [...d.querySelectorAll('.kitbar img, footer img, .bgmark')];
+  ok('logo and background mark never move', still.every(el => el.getAnimations().length === 0 && w.getComputedStyle(el).transitionDuration === '0s'), `${still.length} checked`);
+  d.getElementById('replay').click(); await wait(100);
+  const set = [...d.querySelectorAll('#revealset .reveal')];
+  await wait(1200);
+  ok('Show again ends with every block showing', set.every(el => op(el) === 1));
+  document.getElementById('out').textContent = lines.join('\n');
+})().catch(e => { document.getElementById('out').textContent = 'ERROR ' + e; });
+</script>
+</body></html>

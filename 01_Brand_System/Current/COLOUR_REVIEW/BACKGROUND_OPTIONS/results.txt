@@ -1,0 +1,173 @@
+=== A. DIAGNOSIS: yellow against each neutral ===
+yellow #ffd64e L 0.888 C 0.155 H  92
+warm white (website canvas)   #f9f6f0  L 0.974 C 0.009 H  85  hue gap  7.3  chroma ratio yellow:neutral  18.1  lightness gap -0.086  edge contrast 1.30  distance 17.0
+sand (tab and hover fill)     #eae7e1  L 0.929 C 0.009 H  85  hue gap  7.3  chroma ratio yellow:neutral  17.9  lightness gap -0.041  edge contrast 1.14  distance 15.2
+form page #f8f7f3             #f8f7f3  L 0.976 C 0.005 H  95  hue gap  3.2  chroma ratio yellow:neutral  28.7  lightness gap -0.088  edge contrast 1.31  distance 17.4
+form panel #f1f0eb            #f1f0eb  L 0.955 C 0.007 H  97  hue gap  5.5  chroma ratio yellow:neutral  23.0  lightness gap -0.067  edge contrast 1.23  distance 16.3
+form page override #f6f5f1    #f6f5f1  L 0.970 C 0.005 H  95  hue gap  3.2  chroma ratio yellow:neutral  28.7  lightness gap -0.082  edge contrast 1.28  distance 17.1
+
+How much of the neutral's own warmth is the yellow's warmth: neutral hue minus yellow hue (a small gap means the neutral is a pale copy of the yellow).
+
+=== B. THE OPTIONS ===
+[0] Current: canvas #f9f6f0 (L 0.974 C 0.009 H  85), quiet #eae7e1 (L 0.929 C 0.009 H  85), yellow #ffd64e (L 0.888 C 0.155 H  92), pressed #eac13c
+    rule: As in BS1 draft 2: warm white #f9f6f0 canvas, sand #eae7e1 quiet fill.
+[A] Cool white: canvas #fafafc (L 0.986 C 0.003 H 286), quiet #f0eff4 (L 0.954 C 0.007 H 295), yellow #ffd64e (L 0.888 C 0.155 H  92), pressed #eac13c
+    rule: Hue of charcoal (297), lightness 0.985, chroma 0.004. Quiet fill: same hue, lightness 0.955.
+[B] Neutral paper: canvas #f7f7f5 (L 0.976 C 0.003 H 106), quiet #ecebea (L 0.941 C 0.002 H  68), yellow #ffd64e (L 0.888 C 0.155 H  92), pressed #eac13c
+    rule: Chroma 0.002, hue 90, lightness 0.975. Quiet fill: lightness 0.940. No tint at all.
+[C] Violet mist: canvas #f5f5fe (L 0.973 C 0.012 H 286), quiet #e9e8f4 (L 0.935 C 0.016 H 290), yellow #ffd64e (L 0.888 C 0.155 H  92), pressed #eac13c
+    rule: Hue of pale purple (291), the opposite of yellow (199 degrees away), chroma 0.012, lightness 0.972. Quiet fill: chroma 0.016, lightness 0.935.
+[D] Mint mist: canvas #f2f9f3 (L 0.975 C 0.011 H 150), quiet #e5eee6 (L 0.940 C 0.014 H 149), yellow #ffd64e (L 0.888 C 0.155 H  92), pressed #eac13c
+    rule: Hue of mint (151), the bridge colour between yellow and violet, chroma 0.010, lightness 0.975. Quiet fill: chroma 0.014, lightness 0.940.
+[E] Greige stone: canvas #e8e2d9 (L 0.915 C 0.014 H  78), quiet #dcd7cd (L 0.880 C 0.015 H  85), yellow #ffd64e (L 0.888 C 0.155 H  92), pressed #eac13c
+    rule: Deeper warm stone: hue 80, chroma 0.014, lightness 0.915. Quiet fill: lightness 0.880. Inputs and print stay white.
+[F] Charcoal canvas: canvas #1c1b1f (L 0.225 C 0.008 H 297), quiet #2e2d32 (L 0.300 C 0.009 H 295), yellow #ffd64e (L 0.888 C 0.155 H  92), pressed #eac13c
+    rule: Charcoal #1c1b1f is the page. Quiet fill: charcoal lifted to lightness 0.30, same hue. Supporting text on dark: rule colour #d4d0c8. Warm white stays as the light reading surface.
+[G] Yellow nudged: canvas #f9f6f0 (L 0.974 C 0.009 H  85), quiet #eae7e1 (L 0.929 C 0.009 H  85), yellow #f3dc4e (L 0.889 C 0.158 H 100), pressed #dec733
+    rule: Smallest change to the yellow only: hue 92 to 100, lightness 0.888 and near-equal chroma (0.158). Canvas and sand unchanged. Pressed derived by the same rule (lightness minus 0.063).
+[H] White canvas: canvas #ffffff (L 1.000 C 0.000 H  90), quiet #f9f6f0 (L 0.974 C 0.009 H  85), yellow #ffd64e (L 0.888 C 0.155 H  92), pressed #eac13c
+    rule: Canvas is pure white. Warm white #f9f6f0 is demoted to the quiet fill; sand stays for hover only.
+
+=== C. CHECKS PER OPTION ===
+
+--- [0] Current  canvas #f9f6f0  quiet #eae7e1
+  charcoal on canvas 15.88, on quiet 13.88
+  supporting #55525b on canvas 7.09, on quiet 6.20
+  amber #916600 focus on canvas 4.74, on quiet 4.15 (needs 3)
+  charcoal on yellow 12.22
+  edge contrast against canvas: yellow 1.30, mint 1.26, purple 1.48, quiet 1.14
+  hue gap yellow to canvas 7 deg, chroma ratio 18.1, distance yellow-canvas 17.0
+  panel tell-apart on canvas (distance from canvas; under 3 means the panel melts in):  yellow 17.0, mint 9.4, purple 14.0, quiet 4.5
+  [protan] yellow vs canvas distance 18.9, contrast 1.39; weakest panel is mint at 7.3; yellow vs mint 14.0, yellow vs purple 22.1
+  [deutan] yellow vs canvas distance 16.5, contrast 1.25; weakest panel is mint at 8.5; yellow vs mint 13.5, yellow vs purple 21.8
+  [tritan] yellow vs canvas distance 11.9, contrast 1.40; weakest panel is mint at 9.4; yellow vs mint 10.5, yellow vs purple 8.3
+  [grey] yellow vs canvas distance 8.5, contrast 1.29; weakest panel is mint at 7.6; yellow vs mint 0.9, yellow vs purple 4.0
+  logo: black mark on canvas 19.47, on quiet 17.02; white mark on charcoal sections 17.13; black mark on yellow 14.98
+  pressed #eac13c: charcoal on pressed 9.94; pressed vs yellow distance 6.3
+
+--- [A] Cool white  canvas #fafafc  quiet #f0eff4
+  charcoal on canvas 16.43, on quiet 14.97
+  supporting #55525b on canvas 7.34, on quiet 6.69
+  amber #916600 focus on canvas 4.91, on quiet 4.47 (needs 3)
+  charcoal on yellow 12.22
+  edge contrast against canvas: yellow 1.34, mint 1.30, purple 1.53, quiet 1.10
+  hue gap yellow to canvas 194 deg, chroma ratio 58.7, distance yellow-canvas 18.6
+  panel tell-apart on canvas (distance from canvas; under 3 means the panel melts in):  yellow 18.6, mint 10.7, purple 14.6, quiet 3.2
+  [protan] yellow vs canvas distance 20.5, contrast 1.44; weakest panel is mint at 8.8; yellow vs mint 14.0, yellow vs purple 22.1
+  [deutan] yellow vs canvas distance 18.0, contrast 1.29; weakest panel is mint at 9.7; yellow vs mint 13.5, yellow vs purple 21.8
+  [tritan] yellow vs canvas distance 13.2, contrast 1.44; weakest panel is mint at 10.1; yellow vs mint 10.5, yellow vs purple 8.3
+  [grey] yellow vs canvas distance 9.7, contrast 1.34; weakest panel is mint at 8.8; yellow vs mint 0.9, yellow vs purple 4.0
+  logo: black mark on canvas 20.14, on quiet 18.36; white mark on charcoal sections 17.13; black mark on yellow 14.98
+  pressed #eac13c: charcoal on pressed 9.94; pressed vs yellow distance 6.3
+
+--- [B] Neutral paper  canvas #f7f7f5  quiet #ecebea
+  charcoal on canvas 15.97, on quiet 14.39
+  supporting #55525b on canvas 7.13, on quiet 6.43
+  amber #916600 focus on canvas 4.77, on quiet 4.30 (needs 3)
+  charcoal on yellow 12.22
+  edge contrast against canvas: yellow 1.31, mint 1.27, purple 1.48, quiet 1.11
+  hue gap yellow to canvas 15 deg, chroma ratio 58.7, distance yellow-canvas 17.6
+  panel tell-apart on canvas (distance from canvas; under 3 means the panel melts in):  yellow 17.6, mint 9.6, purple 13.9, quiet 3.5
+  [protan] yellow vs canvas distance 19.5, contrast 1.40; weakest panel is mint at 7.7; yellow vs mint 14.0, yellow vs purple 22.1
+  [deutan] yellow vs canvas distance 17.1, contrast 1.25; weakest panel is mint at 8.6; yellow vs mint 13.5, yellow vs purple 21.8
+  [tritan] yellow vs canvas distance 12.4, contrast 1.40; weakest panel is mint at 9.2; yellow vs mint 10.5, yellow vs purple 8.3
+  [grey] yellow vs canvas distance 8.8, contrast 1.30; weakest panel is mint at 7.9; yellow vs mint 0.9, yellow vs purple 4.0
+  logo: black mark on canvas 19.58, on quiet 17.64; white mark on charcoal sections 17.13; black mark on yellow 14.98
+  pressed #eac13c: charcoal on pressed 9.94; pressed vs yellow distance 6.3
+
+--- [C] Violet mist  canvas #f5f5fe  quiet #e9e8f4
+  charcoal on canvas 15.80, on quiet 14.12
+  supporting #55525b on canvas 7.06, on quiet 6.31
+  amber #916600 focus on canvas 4.72, on quiet 4.22 (needs 3)
+  charcoal on yellow 12.22
+  edge contrast against canvas: yellow 1.29, mint 1.25, purple 1.47, quiet 1.12
+  hue gap yellow to canvas 194 deg, chroma ratio 13.0, distance yellow-canvas 18.7
+  panel tell-apart on canvas (distance from canvas; under 3 means the panel melts in):  yellow 18.7, mint 10.0, purple 13.0, quiet 3.8
+  [protan] yellow vs canvas distance 20.5, contrast 1.39; weakest panel is mint at 8.0; yellow vs mint 14.0, yellow vs purple 22.1
+  [deutan] yellow vs canvas distance 18.3, contrast 1.23; weakest panel is mint at 8.6; yellow vs mint 13.5, yellow vs purple 21.8
+  [tritan] yellow vs canvas distance 12.3, contrast 1.39; weakest panel is mint at 8.7; yellow vs mint 10.5, yellow vs purple 8.3
+  [grey] yellow vs canvas distance 8.5, contrast 1.29; weakest panel is mint at 7.6; yellow vs mint 0.9, yellow vs purple 4.0
+  logo: black mark on canvas 19.37, on quiet 17.31; white mark on charcoal sections 17.13; black mark on yellow 14.98
+  pressed #eac13c: charcoal on pressed 9.94; pressed vs yellow distance 6.3
+
+--- [D] Mint mist  canvas #f2f9f3  quiet #e5eee6
+  charcoal on canvas 16.00, on quiet 14.44
+  supporting #55525b on canvas 7.15, on quiet 6.45
+  amber #916600 focus on canvas 4.78, on quiet 4.31 (needs 3)
+  charcoal on yellow 12.22
+  edge contrast against canvas: yellow 1.31, mint 1.27, purple 1.49, quiet 1.11
+  hue gap yellow to canvas 58 deg, chroma ratio 14.3, distance yellow-canvas 17.3
+  panel tell-apart on canvas (distance from canvas; under 3 means the panel melts in):  yellow 17.3, mint 9.2, purple 14.2, quiet 3.5
+  [protan] yellow vs canvas distance 19.4, contrast 1.41; weakest panel is mint at 7.8; yellow vs mint 14.0, yellow vs purple 22.1
+  [deutan] yellow vs canvas distance 16.9, contrast 1.25; weakest panel is mint at 8.6; yellow vs mint 13.5, yellow vs purple 21.8
+  [tritan] yellow vs canvas distance 12.8, contrast 1.41; weakest panel is mint at 8.9; yellow vs mint 10.5, yellow vs purple 8.3
+  [grey] yellow vs canvas distance 8.8, contrast 1.30; weakest panel is mint at 7.9; yellow vs mint 0.9, yellow vs purple 4.0
+  logo: black mark on canvas 19.62, on quiet 17.70; white mark on charcoal sections 17.13; black mark on yellow 14.98
+  pressed #eac13c: charcoal on pressed 9.94; pressed vs yellow distance 6.3
+
+--- [E] Greige stone  canvas #e8e2d9  quiet #dcd7cd
+  charcoal on canvas 13.31, on quiet 11.95
+  supporting #55525b on canvas 5.94, on quiet 5.34
+  amber #916600 focus on canvas 3.97, on quiet 3.57 (needs 3)
+  charcoal on yellow 12.22
+  edge contrast against canvas: yellow 1.09, mint 1.06, purple 1.24, quiet 1.11
+  hue gap yellow to canvas 14 deg, chroma ratio 11.3, distance yellow-canvas 14.4
+  panel tell-apart on canvas (distance from canvas; under 3 means the panel melts in):  yellow 14.4, mint 5.2, purple 9.6, quiet 3.5
+  [protan] yellow vs canvas distance 15.7, contrast 1.16; weakest panel is mint at 1.8; yellow vs mint 14.0, yellow vs purple 22.1
+  [deutan] yellow vs canvas distance 14.3, contrast 1.05; weakest panel is mint at 2.5; yellow vs mint 13.5, yellow vs purple 21.8
+  [tritan] yellow vs canvas distance 7.1, contrast 1.17; weakest panel is mint at 5.5; yellow vs mint 10.5, yellow vs purple 8.3
+  [grey] yellow vs canvas distance 2.7, contrast 1.09; weakest panel is mint at 1.8; yellow vs mint 0.9, yellow vs purple 4.0
+  logo: black mark on canvas 16.31, on quiet 14.64; white mark on charcoal sections 17.13; black mark on yellow 14.98
+  pressed #eac13c: charcoal on pressed 9.94; pressed vs yellow distance 6.3
+
+--- [F] Charcoal canvas  canvas #1c1b1f  quiet #2e2d32
+  text: white on canvas 17.13; supporting (#d4d0c8) on canvas 11.14; supporting on quiet 8.88
+  yellow focus ring on canvas 12.22; amber focus on canvas 3.35 (amber not used on dark)
+  charcoal text on yellow 12.22, mint 12.60, purple 10.76
+  edge contrast against canvas: yellow 12.22, mint 12.60, purple 10.76, quiet 1.25
+  hue gap yellow to canvas 205 deg, chroma ratio 19.9, distance yellow-canvas 68.2
+  panel tell-apart on canvas (distance from canvas; under 3 means the panel melts in):  yellow 68.2, mint 66.9, purple 62.9, quiet 7.5
+  [protan] yellow vs canvas distance 66.0, contrast 11.37; weakest panel is purple at 62.9; yellow vs mint 14.0, yellow vs purple 22.1
+  [deutan] yellow vs canvas distance 69.6, contrast 12.82; weakest panel is purple at 62.7; yellow vs mint 13.5, yellow vs purple 21.8
+  [tritan] yellow vs canvas distance 65.0, contrast 11.32; weakest panel is purple at 62.4; yellow vs mint 10.5, yellow vs purple 8.3
+  [grey] yellow vs canvas distance 66.2, contrast 12.19; weakest panel is purple at 62.2; yellow vs mint 0.9, yellow vs purple 4.0
+  logo: white mark on canvas 17.13; black mark not used on this canvas (on yellow button 14.98)
+  pressed #eac13c: charcoal on pressed 9.94; pressed vs yellow distance 6.3
+
+--- [G] Yellow nudged  canvas #f9f6f0  quiet #eae7e1
+  charcoal on canvas 15.88, on quiet 13.88
+  supporting #55525b on canvas 7.09, on quiet 6.20
+  amber #916600 focus on canvas 4.74, on quiet 4.15 (needs 3)
+  charcoal on yellow 12.36
+  edge contrast against canvas: yellow 1.28, mint 1.26, purple 1.48, quiet 1.14
+  hue gap yellow to canvas 15 deg, chroma ratio 18.4, distance yellow-canvas 17.2
+  panel tell-apart on canvas (distance from canvas; under 3 means the panel melts in):  yellow 17.2, mint 9.4, purple 14.0, quiet 4.5
+  [protan] yellow vs canvas distance 18.7, contrast 1.35; weakest panel is mint at 7.3; yellow vs mint 14.0, yellow vs purple 22.4
+  [deutan] yellow vs canvas distance 16.4, contrast 1.25; weakest panel is mint at 8.5; yellow vs mint 13.4, yellow vs purple 21.7
+  [tritan] yellow vs canvas distance 10.4, contrast 1.33; weakest panel is mint at 9.4; yellow vs mint 9.5, yellow vs purple 8.1
+  [grey] yellow vs canvas distance 8.2, contrast 1.28; weakest panel is mint at 7.6; yellow vs mint 0.6, yellow vs purple 4.3
+  logo: black mark on canvas 19.47, on quiet 17.02; white mark on charcoal sections 17.13; black mark on yellow 15.16
+  pressed #dec733: charcoal on pressed 10.05; pressed vs yellow distance 6.4
+
+--- [H] White canvas  canvas #ffffff  quiet #f9f6f0
+  charcoal on canvas 17.13, on quiet 15.88
+  supporting #55525b on canvas 7.65, on quiet 7.09
+  amber #916600 focus on canvas 5.12, on quiet 4.74 (needs 3)
+  charcoal on yellow 12.22
+  edge contrast against canvas: yellow 1.40, mint 1.36, purple 1.59, quiet 1.08
+  hue gap yellow to canvas 2 deg, chroma ratio 155.1, distance yellow-canvas 19.1
+  panel tell-apart on canvas (distance from canvas; under 3 means the panel melts in):  yellow 19.1, mint 11.9, purple 16.0, quiet 2.8
+  [protan] yellow vs canvas distance 21.2, contrast 1.50; weakest panel is mint at 10.1; yellow vs mint 14.0, yellow vs purple 22.1
+  [deutan] yellow vs canvas distance 18.6, contrast 1.34; weakest panel is mint at 11.1; yellow vs mint 13.5, yellow vs purple 21.8
+  [tritan] yellow vs canvas distance 14.5, contrast 1.51; weakest panel is mint at 11.5; yellow vs mint 10.5, yellow vs purple 8.3
+  [grey] yellow vs canvas distance 11.2, contrast 1.40; weakest panel is mint at 10.2; yellow vs mint 0.9, yellow vs purple 4.0
+  logo: black mark on canvas 21.00, on quiet 19.47; white mark on charcoal sections 17.13; black mark on yellow 14.98
+  pressed #eac13c: charcoal on pressed 9.94; pressed vs yellow distance 6.3
+
+=== D. RECOMMENDED OPTION A: matching rule colour and value count ===
+cool rule #d1d0d5 (lightness 0.859 like today, hue of charcoal): on canvas 1.47, on white 1.53; today warm rule #d4d0c8 on canvas A 1.48
+
+Value count per option (colours in the whole system):
+  0, A, B, C, D, E, G: 12 (canvas and quiet fill replace warm white and sand)
+  H: 12 (white is the canvas; warm white becomes the quiet fill; sand stays for hover)
+  F: 13 if sand is kept; 12 only if sand is dropped and hover on light surfaces uses warm white (contrast 1.08 against white, weak)

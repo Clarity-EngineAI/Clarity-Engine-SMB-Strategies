@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "source": "workspace-visual-schema",
+  "name": "Clarity Engine Imported",
+  "slug": "untitled-design-system-3",
+  "project": {
+    "name": "Untitled Design System 3",
+    "logoUrl": null
+  },
+  "importSource": {
+    "type": "manual",
+    "fileKey": null,
+    "fileUrl": null,
+    "fileName": null,
+    "importedAt": "2026-10-21T00:50:32.333Z",
+    "sourceName": "Markdown ZIP"
+  },
+  "components": [
+    "color",
+    "typography",
+    "layout",
+    "button",
+    "content"
+  ]
+}

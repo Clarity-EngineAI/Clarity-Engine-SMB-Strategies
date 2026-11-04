@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "api_model_tests": 18,
+  "export_tests": 9,
+  "browser": {
+    "status": "PASS",
+    "sourceRevision": 2,
+    "uiScriptErrors": [],
+    "externalRequests": [],
+    "diagramPanels": 9,
+    "limitsEmpty": true,
+    "desktop": [
+      1440,
+      1000
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "mobileNoOverflow": true,
+    "keyboardQuestionAndScrollableDiagram": true,
+    "actualDownloadedFiles": [
+      "selected-Clarity-Engine-workflows-r2.pdf",
+      "selected-Clarity-Engine-workflows-r2-png.zip",
+      "selected-Clarity-Engine-workflows-r2-svg.zip",
+      "all-Clarity-Engine-workflows-r2-pdf.zip",
+      "all-Clarity-Engine-workflows-r2-png.zip",
+      "all-Clarity-Engine-workflows-r2-svg.zip",
+      "Clarity-Engine-discovery-r2.pdf",
+      "Clarity-Engine-discovery-r2.html"
+    ],
+    "limits": "Neutral walkthrough only. Chrome desktop and emulated mobile sizes; no physical device, screen-reader or participant trial."
+  },
+  "download_readback": [
+    {
+      "file": "selected-Clarity-Engine-workflows-r2.pdf",
+      "bytes": 93174,
+      "sha256": "eb93559f87417f4ac6e4500cf4a5ed274a36dc13363392e79b09d67b7ffd1a01",
+      "pages": 25
+    },
+    {
+      "file": "selected-Clarity-Engine-workflows-r2-png.zip",
+      "bytes": 513174,
+      "sha256": "122c8ae7afc8d71c626ffa27e5b8ae8153d6bf1343274f957a5dd61bbef79310",
+      "complete_workflows": 1,
+      "complete_panels": 8
+    },
+    {
+      "file": "selected-Clarity-Engine-workflows-r2-svg.zip",
+      "bytes": 13973,
+      "sha256": "797c26082a0da3315f22aae184fc3ea707d5e7d875c9ddb3b5c8025a9866dbf4",
+      "complete_workflows": 1,
+      "complete_panels": 8
+    },
+    {
+      "file": "all-Clarity-Engine-workflows-r2-pdf.zip",
+      "bytes": 136042,
+      "sha256": "ab63d054bcc36171d93469d111399e34e654a3af325357a26336bbcc2b5c0e41",
+      "complete_workflows": 2,
+      "complete_panels": 2
+    },
+    {
+      "file": "all-Clarity-Engine-workflows-r2-png.zip",
+      "bytes": 553630,
+      "sha256": "01e3c7b7baf30dc1d002c7bcd7b8fbd3abc84c8b44676754c596d97f0ef56639",
+      "complete_workflows": 2,
+      "complete_panels": 9
+    },
+    {
+      "file": "all-Clarity-Engine-workflows-r2-svg.zip",
+      "bytes": 16079,
+      "sha256": "a5c5262de685c5145133eb04f6d76d4588d025998d4464fd6d37105e45fec288",
+      "complete_workflows": 2,
+      "complete_panels": 9
+    },
+    {
+      "file": "Clarity-Engine-discovery-r2.pdf",
+      "bytes": 110166,
+      "sha256": "99989b865c43d864cfa84e2249aa8cc4b05d49a5e39eac87fdb546e1f11c438b",
+      "pages": 38
+    },
+    {
+      "file": "Clarity-Engine-discovery-r2.html",
+      "bytes": 121661,
+      "sha256": "60a03a61f5dc5813ab2b24e91c07b635599a49b9b9de2b01f53f5c372d7cea84"
+    }
+  ],
+  "baseline_unchanged": 17,
+  "pdf_layout": {
+    "files": {
+      "Clarity-Engine-workflows-r7.pdf": {
+        "pages": 21,
+        "text_within_bounds": true,
+        "violations": []
+      },
+      "Clarity-Engine-discovery-r7.pdf": {
+        "pages": 29,
+        "text_within_bounds": true,
+        "violations": []
+      }
+    },
+    "current_contact_sheets": [
+      "Tests/exports/Clarity-Engine-workflows-r7-pages-001.png",
+      "Tests/exports/Clarity-Engine-workflows-r7-pages-017.png",
+      "Tests/exports/Clarity-Engine-discovery-r7-pages-001.png",
+      "Tests/exports/Clarity-Engine-discovery-r7-pages-017.png"
+    ],
+    "limits": "Every page rendered and text bounds checked; contact sheets require visual review. Not a physical-print or PDF accessibility certification."
+  },
+  "visual_review": "All current PDF pages checked in contact sheets; selected diagram detail plus desktop/mobile UI inspected.",
+  "limitations": [
+    "Local review only; no remote client access or live data",
+    "No participant, physical device, screen-reader, full accessibility/PDF-UA or independent security audit",
+    "Legacy HTML imports unsupported; source formats preserved",
+    "Free-text restrictions hold preparation; permission not inferred",
+    "Runtime records/access keys and legacy image-bearing forms remain local; recovery scope is partial"
+  ],
+  "assigned_owner_browser": {
+    "status": "PASS",
+    "explicitWorkflowOnly": true,
+    "privateBusinessAnswersAbsent": true,
+    "ownConsentAndVersions": true,
+    "workflowEditedThroughUI": true,
+    "masterUnchanged": true,
+    "separateReturnedStatement": true,
+    "pageErrors": [],
+    "limits": "Neutral local owner copy; no remote identity or participant trial."
+  },
+  "source_hashes": {
+    "server.py": "f98767b297f42c03334288225c0eb16e1c2a8389be6fe41792037a0864a43f4c",
+    "model.py": "76a867ebd161105aa34089c5895f5ff408557505564bf7e294440b88fedd75cd",
+    "outputs.py": "faf9723d8c29158d4bca0637a3acd6cf8245174014364d78b371474e0f2067e2",
+    "walkthrough.py": "d79f38534a3c5dff0d2fd4c91b591e81cbe12aabc44ba3014f79bb2165cdfa98",
+    "web/app.js": "adc386f33fa75f690b38a9bf5ee17fc8223c2c95a4ab861ca1e70868ca20cd95",
+    "web/index.html": "3efe066c99f0ca4b296489a06f47ff23498241fb4d687cd23dde4d033bdd30a4",
+    "web/style.css": "f2e335992962fd9768d02e02bdf904766a7f52c9eb430571df92cd1bf9310bc2"
+  }
+}

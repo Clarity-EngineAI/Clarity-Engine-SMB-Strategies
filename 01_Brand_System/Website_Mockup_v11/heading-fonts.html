@@ -1,0 +1,97 @@
+<title>Heading Font Test</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: one band per option, each showing the same three real headings with body text under them. */
+@font-face { font-family: "PP Frama"; src: url("shared/brand-fonts/PPFrama-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "PP Neue Montreal"; src: url("shared/brand-fonts/PPNeueMontreal-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "PP Neue Montreal"; src: url("shared/brand-fonts/PPNeueMontreal-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+:root {
+  --ink: #051C1F; --chalk: #F8FAFD; --mist: #EBF1F4; --rule: #D0D9DD; --slate: #445D60; --kowhai: #FCBB20; --white: #FFFFFF;
+  --text: "PP Neue Montreal", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink: #E8EFF0; --chalk: #071A1D; --mist: #0D2427; --rule: #24393D; --slate: #9FB3B6; --white: #0D2427; color-scheme: dark; } }
+:root[data-theme="dark"] { --ink: #E8EFF0; --chalk: #071A1D; --mist: #0D2427; --rule: #24393D; --slate: #9FB3B6; --white: #0D2427; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--chalk); color: var(--ink); font: 400 17px/1.55 var(--text); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1280px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); padding-block: 72px 112px; }
+.top { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px 64px; align-items: end; padding-bottom: 40px; border-bottom: 1px solid var(--ink); }
+.top h1 { font: 500 clamp(36px, 4.4vw, 56px)/1.02 var(--text); letter-spacing: -0.03em; margin: 0; }
+.top p { margin: 0; max-width: 48ch; }
+.top p + p { margin-top: 10px; color: var(--slate); font-size: 15px; }
+.opt { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px 56px; padding-block: 56px; border-bottom: 1px solid var(--rule); }
+.tag { font: 500 13px/1.3 var(--text); letter-spacing: .08em; text-transform: uppercase; color: var(--slate); }
+.name { font: 500 22px/1.2 var(--text); margin: 10px 0 8px; }
+.why { font-size: 15px; color: var(--slate); margin: 0; }
+.spec { min-width: 0; }
+.spec .h1 { font-size: clamp(40px, 5.4vw, 76px); line-height: 1.02; margin: 0 0 20px; text-wrap: balance; max-width: 14ch; }
+.spec .sub { font-size: 20px; line-height: 1.45; max-width: 44ch; margin: 0 0 40px; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 48px; padding-top: 28px; border-top: 1px solid var(--rule); }
+.row .h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.08; margin: 0 0 12px; text-wrap: balance; }
+.row p { margin: 0; max-width: 46ch; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: 13px 23px; margin-top: 20px; border-radius: 4px; background: var(--kowhai); color: #051C1F; font: 500 16px/1.2 var(--text); text-decoration: none; }
+.frama { font-family: "PP Frama", Arial, sans-serif; font-weight: 400; letter-spacing: -0.015em; }
+.nm-med { font-family: var(--text); font-weight: 500; letter-spacing: -0.03em; }
+.nm-reg { font-family: var(--text); font-weight: 400; letter-spacing: -0.03em; }
+.nm-tight { font-family: var(--text); font-weight: 500; letter-spacing: -0.045em; line-height: .98 !important; }
+.current { background: var(--mist); }
+.current, .opt:not(.current) { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); }
+@media (max-width: 860px) { .top, .opt, .row { grid-template-columns: minmax(0, 1fr); } }
+</style>
+
+<div class="wrap">
+  <div class="top">
+    <h1>Which headings feel solid?</h1>
+    <div>
+      <p>Same words, same layout, same body text. Only the heading font changes.</p>
+      <p>All four use fonts you already own. Body text is PP Neue Montreal throughout.</p>
+    </div>
+  </div>
+
+  <section class="opt current">
+    <div><span class="tag">Now</span><p class="name">PP Frama</p><p class="why">The locked heading font. Distinctive details, a lighter editorial feel.</p></div>
+    <div class="spec">
+      <p class="h1 frama">AI setup and training for your business.</p>
+      <p class="sub">Get AI set up safely around your business, and teach your team to use it well.</p>
+      <div class="row">
+        <div><p class="h2 frama">First safe. Then useful.</p><p>We talk with you, and with your team where it helps. Each person answers a few short questions about their own work.</p></div>
+        <div><p class="h2 frama">Let's start with your business.</p><p>A 15-minute conversation about your work and where AI might help.</p><a class="btn" href="#">Book a free 15-min chat</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="opt">
+    <div><span class="tag">Option 1, recommended</span><p class="name">Neue Montreal Medium</p><p class="why">One family for the whole site. Firm, plain and confident. Tight spacing keeps it from looking like body text.</p></div>
+    <div class="spec">
+      <p class="h1 nm-med">AI setup and training for your business.</p>
+      <p class="sub">Get AI set up safely around your business, and teach your team to use it well.</p>
+      <div class="row">
+        <div><p class="h2 nm-med">First safe. Then useful.</p><p>We talk with you, and with your team where it helps. Each person answers a few short questions about their own work.</p></div>
+        <div><p class="h2 nm-med">Let's start with your business.</p><p>A 15-minute conversation about your work and where AI might help.</p><a class="btn" href="#">Book a free 15-min chat</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="opt">
+    <div><span class="tag">Option 2</span><p class="name">Neue Montreal Regular</p><p class="why">Same family, lighter. Calmer and more refined, a little less punch.</p></div>
+    <div class="spec">
+      <p class="h1 nm-reg">AI setup and training for your business.</p>
+      <p class="sub">Get AI set up safely around your business, and teach your team to use it well.</p>
+      <div class="row">
+        <div><p class="h2 nm-reg">First safe. Then useful.</p><p>We talk with you, and with your team where it helps. Each person answers a few short questions about their own work.</p></div>
+        <div><p class="h2 nm-reg">Let's start with your business.</p><p>A 15-minute conversation about your work and where AI might help.</p><a class="btn" href="#">Book a free 15-min chat</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="opt">
+    <div><span class="tag">Option 3</span><p class="name">Neue Montreal Medium, tighter</p><p class="why">Option 1 pulled in hard. The most graphic and poster-like of the four.</p></div>
+    <div class="spec">
+      <p class="h1 nm-tight">AI setup and training for your business.</p>
+      <p class="sub">Get AI set up safely around your business, and teach your team to use it well.</p>
+      <div class="row">
+        <div><p class="h2 nm-tight">First safe. Then useful.</p><p>We talk with you, and with your team where it helps. Each person answers a few short questions about their own work.</p></div>
+        <div><p class="h2 nm-tight">Let's start with your business.</p><p>A 15-minute conversation about your work and where AI might help.</p><a class="btn" href="#">Book a free 15-min chat</a></div>
+      </div>
+    </div>
+  </section>
+</div>

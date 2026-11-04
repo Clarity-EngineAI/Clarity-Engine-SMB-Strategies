@@ -1,0 +1,269 @@
+<title>AI Consultancy References</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one long reading column of site rows, each row = notes left, screenshots right; rules between rows, no cards. */
+:root{
+  --bg:#ffffff; --fg:#051C1F; --muted:#4a5d61; --rule:#D0D9DD; --tide:#005860; --gold:#FCBB20; --wash:#f3f6f6; --warn:#8D1B19;
+  --sans:"Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#071a1d;--fg:#e8eff0;--muted:#9fb3b6;--rule:#24393d;--tide:#6cc3c9;--wash:#0d2427;--warn:#f08a86;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#071a1d;--fg:#e8eff0;--muted:#9fb3b6;--rule:#24393d;--tide:#6cc3c9;--wash:#0d2427;--warn:#f08a86;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:56px 96px}
+header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;padding-bottom:40px;border-bottom:1px solid var(--fg)}
+.kicker{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+h1{font-weight:600;font-size:clamp(34px,5vw,60px);line-height:1.02;letter-spacing:-.025em;margin:0;text-wrap:balance}
+.ask{margin:0;font-size:18px;line-height:1.5;max-width:46ch}
+.ask strong{font-weight:600}
+.ask .how{display:block;margin-top:14px;color:var(--muted);font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 28px;margin:28px 0 0;font-size:14px;color:var(--muted)}
+.legend b{color:var(--fg);font-weight:600}
+.site{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px 56px;padding-block:48px;border-bottom:1px solid var(--rule)}
+.num{font:500 13px/1 var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
+h2{font-weight:600;font-size:28px;line-height:1.1;letter-spacing:-.015em;margin:10px 0 6px}
+.url{font:400 13px/1.4 var(--mono);color:var(--tide);text-decoration:none;word-break:break-all}
+.url:hover,.url:focus-visible{text-decoration:underline}
+.who{margin:10px 0 0;font-size:14px;color:var(--muted)}
+dl{margin:24px 0 0;display:grid;gap:16px}
+dt{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+dd{margin:0;font-size:15.5px;line-height:1.5}
+dd.take{border-left:3px solid var(--gold);padding-left:12px}
+.shots{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:10px;align-content:start;min-width:0}
+.shots a{display:block;border:1px solid var(--rule);line-height:0;background:var(--wash)}
+.shots a:focus-visible{outline:2px solid var(--tide);outline-offset:2px}
+.shots img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.shots a:first-child{grid-row:1 / span 2}
+.shots a:first-child img{aspect-ratio:auto;height:100%}
+.tag{display:inline-block;margin-left:8px;font:500 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--tide);vertical-align:middle}
+section.avoid{margin-top:72px}
+.avoid h2{font-size:32px;margin:0 0 8px}
+.avoid > p{margin:0 0 28px;color:var(--muted);max-width:60ch}
+.avoid-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.avoid figure{margin:0}
+.avoid figure img{border:1px solid var(--rule);aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%}
+.avoid figcaption{margin-top:12px;font-size:15px;line-height:1.5}
+.avoid figcaption b{display:block;font-weight:600;margin-bottom:2px}
+.avoid figcaption span{color:var(--warn)}
+footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted);display:grid;gap:6px}
+@media (max-width:860px){
+  header,.site{grid-template-columns:minmax(0,1fr)}
+  .site{padding-block:36px}
+  .avoid-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+  .shots{grid-template-columns:minmax(0,1fr)}
+  .shots a:first-child{grid-row:auto}
+  .shots a:first-child img{aspect-ratio:16/10;height:auto}
+}
+</style>
+
+<div class="wrap">
+<header>
+  <div>
+    <p class="kicker">Website rethink · step 1 · 4 November 2026</p>
+    <h1>Ten AI consultancies, side by side</h1>
+  </div>
+  <p class="ask"><strong>Pick two or three that feel right.</strong> For each one, tell me one thing you like and one you don't. That steers the three home page designs.
+    <span class="how">Reply in chat with the numbers, or leave a comment on this page. Tap any screenshot to see it full size.</span></p>
+</header>
+<div class="legend"><span><b>1 to 6</b> design-led firms overseas</span><span><b>7 to 10</b> who you're up against in NZ and Australia</span><span><b>Gold line</b> is what we could borrow</span></div>
+
+<article class="site">
+  <div>
+    <span class="num">01</span>
+    <h2>Brilliant Noise</h2>
+    <a class="url" href="https://brilliantnoise.com" target="_blank" rel="noopener">brilliantnoise.com</a>
+    <p class="who">UK. AI literacy and adoption for teams.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">The closest offer to yours. Their headline is a question an owner can't dodge: "Your people are already using AI. Do you know how well?" One blue, a serif headline, lots of white.</dd></div>
+      <div><dt>Leave behind</dt><dd>Their stages (Assess, Learn, Apply, Embed) sit in four equal boxes. That's the numbered strip we've ruled out.</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/brilliantnoise-1.jpg" target="_blank"><img src="shots/brilliantnoise-1.jpg" alt="Brilliant Noise home page, first screen" loading="lazy"></a>
+    <a href="shots/brilliantnoise-2.jpg" target="_blank"><img src="shots/brilliantnoise-2.jpg" alt="Brilliant Noise, stages section" loading="lazy"></a>
+    <a href="shots/brilliantnoise-3.jpg" target="_blank"><img src="shots/brilliantnoise-3.jpg" alt="Brilliant Noise, whitepaper section" loading="lazy"></a>
+  </div>
+</article>
+
+<article class="site">
+  <div>
+    <span class="num">02</span>
+    <h2>Section</h2>
+    <a class="url" href="https://www.sectionai.com" target="_blank" rel="noopener">sectionai.com</a>
+    <p class="who">US. AI training and adoption for companies.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">"You bought AI. That was the easy part." Eight words that sell training. The painted landscape is bright and warm without a single robot or circuit board.</dd></div>
+      <div><dt>Leave behind</dt><dd>Further down it turns into a generic enterprise site, with a stack diagram, chat pop-up and event banner.</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/section-1.jpg" target="_blank"><img src="shots/section-1.jpg" alt="Section home page, first screen" loading="lazy"></a>
+    <a href="shots/section-2.jpg" target="_blank"><img src="shots/section-2.jpg" alt="Section, second screen" loading="lazy"></a>
+    <a href="shots/section-3.jpg" target="_blank"><img src="shots/section-3.jpg" alt="Section, third screen" loading="lazy"></a>
+  </div>
+</article>
+
+<article class="site">
+  <div>
+    <span class="num">03</span>
+    <h2>GEN8</h2>
+    <a class="url" href="https://www.gen8.io" target="_blank" rel="noopener">gen8.io</a>
+    <p class="who">Australia and Asia. AI strategy, upskilling and governance.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">It opens on the real things clients get: a spread of printed workflow cards. That's Design B (the documents) done with confidence. Mint and lime panels feel lively but still professional.</dd></div>
+      <div><dt>Leave behind</dt><dd>Small, dense type in the hero and an abstract governance diagram.</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/gen8-1.jpg" target="_blank"><img src="shots/gen8-1.jpg" alt="GEN8 home page, first screen" loading="lazy"></a>
+    <a href="shots/gen8-2.jpg" target="_blank"><img src="shots/gen8-2.jpg" alt="GEN8, strategy section" loading="lazy"></a>
+    <a href="shots/gen8-3.jpg" target="_blank"><img src="shots/gen8-3.jpg" alt="GEN8, governance section" loading="lazy"></a>
+  </div>
+</article>
+
+<article class="site">
+  <div>
+    <span class="num">04</span>
+    <h2>Faculty</h2>
+    <a class="url" href="https://faculty.ai" target="_blank" rel="noopener">faculty.ai</a>
+    <p class="who">UK. Applied AI for large organisations.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">Real people at real work, filmed like a documentary. That suits your photos and the full-width people picture. Their clients speak under their own names and faces.</dd></div>
+      <div><dt>Leave behind</dt><dd>The giant wordmark over the photo. It's about them, not the visitor.</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/faculty-1.jpg" target="_blank"><img src="shots/faculty-1.jpg" alt="Faculty home page, first screen" loading="lazy"></a>
+    <a href="shots/faculty-2.jpg" target="_blank"><img src="shots/faculty-2.jpg" alt="Faculty, customer portraits" loading="lazy"></a>
+    <a href="shots/faculty-3.jpg" target="_blank"><img src="shots/faculty-3.jpg" alt="Faculty, insights section" loading="lazy"></a>
+  </div>
+</article>
+
+<article class="site">
+  <div>
+    <span class="num">05</span>
+    <h2>Tribe AI</h2>
+    <a class="url" href="https://www.tribe.ai" target="_blank" rel="noopener">tribe.ai</a>
+    <p class="who">US. Builds AI inside large companies.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">A lot of restraint with one bright moment: a smear of colour under the headline. Short statements, one per screen: "We embed. We build. We don't stop until it's in production."</dd></div>
+      <div><dt>Leave behind</dt><dd>The faint globe lines and dot diagrams look clever but say nothing.</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/tribe-1.jpg" target="_blank"><img src="shots/tribe-1.jpg" alt="Tribe AI home page, first screen" loading="lazy"></a>
+    <a href="shots/tribe-2.jpg" target="_blank"><img src="shots/tribe-2.jpg" alt="Tribe AI, second screen" loading="lazy"></a>
+    <a href="shots/tribe-3.jpg" target="_blank"><img src="shots/tribe-3.jpg" alt="Tribe AI, third screen" loading="lazy"></a>
+  </div>
+</article>
+
+<article class="site">
+  <div>
+    <span class="num">06</span>
+    <h2>Distyl</h2>
+    <a class="url" href="https://distyl.ai" target="_blank" rel="noopener">distyl.ai</a>
+    <p class="who">US. AI systems for large companies.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">Calm and expensive-looking. A slow scroll where one sentence fills the screen and the words light up as you read.</dd></div>
+      <div><dt>Leave behind</dt><dd>Warm paper colour with a serif heading is now an overused AI look. Too quiet for "lively and vibrant".</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/distyl-1.jpg" target="_blank"><img src="shots/distyl-1.jpg" alt="Distyl home page, first screen" loading="lazy"></a>
+    <a href="shots/distyl-2.jpg" target="_blank"><img src="shots/distyl-2.jpg" alt="Distyl, scrolling statement" loading="lazy"></a>
+    <a href="shots/distyl-3.jpg" target="_blank"><img src="shots/distyl-3.jpg" alt="Distyl, third screen" loading="lazy"></a>
+  </div>
+</article>
+
+<article class="site">
+  <div>
+    <span class="num">07</span>
+    <h2>AI Native <span class="tag">NZ</span></h2>
+    <a class="url" href="https://ainative.nz" target="_blank" rel="noopener">ainative.nz</a>
+    <p class="who">NZ. AI strategy, coaching and tools for businesses.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">The founders are front and centre, drawn as sketches. A three-minute "clarity check" sits near the top, much like your "Where do you stand with AI?" quiz.</dd></div>
+      <div><dt>Leave behind</dt><dd>A small badge above the headline, three equal cards for the steps, then a dark dashboard screen that feels like a different site.</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/ainative-1.jpg" target="_blank"><img src="shots/ainative-1.jpg" alt="AI Native home page, first screen" loading="lazy"></a>
+    <a href="shots/ainative-2.jpg" target="_blank"><img src="shots/ainative-2.jpg" alt="AI Native, clarity check and pathway" loading="lazy"></a>
+    <a href="shots/ainative-3.jpg" target="_blank"><img src="shots/ainative-3.jpg" alt="AI Native, platform screen" loading="lazy"></a>
+  </div>
+</article>
+
+<article class="site">
+  <div>
+    <span class="num">08</span>
+    <h2>AI New Zealand <span class="tag">NZ</span></h2>
+    <a class="url" href="https://www.newzealand.ai" target="_blank" rel="noopener">newzealand.ai</a>
+    <p class="who">NZ. AI advice, training and an online academy.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">"Everyone has AI. The difference is you." Clear and local. A free NZ benchmark is offered in a bar under the hero.</dd></div>
+      <div><dt>Leave behind</dt><dd>A stock office photo, yellow highlighted words and a member count. It's the standard NZ look, and the one to beat.</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/newzealandai-1.jpg" target="_blank"><img src="shots/newzealandai-1.jpg" alt="AI New Zealand home page, first screen" loading="lazy"></a>
+    <a href="shots/newzealandai-2.jpg" target="_blank"><img src="shots/newzealandai-2.jpg" alt="AI New Zealand, second screen" loading="lazy"></a>
+    <a href="shots/newzealandai-3.jpg" target="_blank"><img src="shots/newzealandai-3.jpg" alt="AI New Zealand, third screen" loading="lazy"></a>
+  </div>
+</article>
+
+<article class="site">
+  <div>
+    <span class="num">09</span>
+    <h2>Free Me Up <span class="tag">AU</span></h2>
+    <a class="url" href="https://freemeupai.com.au/ai-consulting-australia" target="_blank" rel="noopener">freemeupai.com.au</a>
+    <p class="who">Melbourne. AI for small businesses and not-for-profits.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">Speaks straight to a small-business owner: "You know you need AI. You just don't know where to start." The first step is free and small, with a one-page answer in 24 hours.</dd></div>
+      <div><dt>Leave behind</dt><dd>A stock desk photo and template layout. Good words in a forgettable frame.</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/freemeup-1.jpg" target="_blank"><img src="shots/freemeup-1.jpg" alt="Free Me Up home page, first screen" loading="lazy"></a>
+    <a href="shots/freemeup-2.jpg" target="_blank"><img src="shots/freemeup-2.jpg" alt="Free Me Up, second screen" loading="lazy"></a>
+    <a href="shots/freemeup-3.jpg" target="_blank"><img src="shots/freemeup-3.jpg" alt="Free Me Up, third screen" loading="lazy"></a>
+  </div>
+</article>
+
+<article class="site">
+  <div>
+    <span class="num">10</span>
+    <h2>Mantel <span class="tag">AU · NZ</span></h2>
+    <a class="url" href="https://mantelgroup.com.au" target="_blank" rel="noopener">mantelgroup.com.au</a>
+    <p class="who">Australia and NZ. Large tech and AI consultancy.</p>
+    <dl>
+      <div><dt>Worth taking</dt><dd class="take">Big, local landscape photography that feels proudly of this part of the world, not Silicon Valley.</dd></div>
+      <div><dt>Leave behind</dt><dd>A rotating slideshow, stat boxes and a news grid. Built for corporates, not a nervous owner.</dd></div>
+    </dl>
+  </div>
+  <div class="shots">
+    <a href="shots/mantel-1.jpg" target="_blank"><img src="shots/mantel-1.jpg" alt="Mantel home page, first screen" loading="lazy"></a>
+    <a href="shots/mantel-2.jpg" target="_blank"><img src="shots/mantel-2.jpg" alt="Mantel, stats and news" loading="lazy"></a>
+    <a href="shots/mantel-3.jpg" target="_blank"><img src="shots/mantel-3.jpg" alt="Mantel, third screen" loading="lazy"></a>
+  </div>
+</article>
+
+<section class="avoid">
+  <h2>What we won't do</h2>
+  <p>Three more AI consultancies I looked at. Each one has a pattern from the slop list in strategy v2. Seeing them next to the ten above makes the gap obvious.</p>
+  <div class="avoid-grid">
+    <figure><img src="shots/harkness-1.jpg" alt="Harkness AI home page, first screen" loading="lazy"><figcaption><b>Harkness AI, NZ</b><span>Purple gradient, a badge pill above the headline, gradient text and stat counters.</span></figcaption></figure>
+    <figure><img src="shots/fractional-1.jpg" alt="Fractional AI home page, first screen" loading="lazy"><figcaption><b>Fractional AI, US</b><span>A dark glowing hero with "AI Transformation" in gradient blue, over a wall of logos.</span></figcaption></figure>
+    <figure><img src="shots/matrix-1.jpg" alt="Matrix AI home page, first screen" loading="lazy"><figcaption><b>Matrix AI, NZ and AU</b><span>Navy and teal, a tiny label above the headline, and a video box doing the selling.</span></figcaption></figure>
+  </div>
+</section>
+
+<footer>
+  <span>Captured 4 November 2026 at 1440 px wide: the first screen and two scrolls down. Sites change, so open the live link before deciding.</span>
+  <span>Shortlisted from 16 AI consultancies found by web search. Faculty, Tribe AI and Distyl sell to large companies and are here for their craft. Their offers don't match ours.</span>
+</footer>
+</div>

@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf-8><!-- CE-S307 Stage 3. Draws every master PNG straight from the SVG: the vector is drawn 8 times larger,
+then each 8 x 8 block is averaged into one pixel (exact ink coverage, no screenshot, no resampling of a bitmap).
+The image starts at whole pixel 0,0; width is rounded up so nothing is cut off. Output: JSON {file: dataURL} in #out. -->
+<pre id=out>running</pre><script>
+const K=8,load=s=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(s);i.src=s;});
+function cover(img,W,H,x,y,h){const w=h*img.naturalWidth/img.naturalHeight;const c=new OffscreenCanvas(W*K,H*K).getContext('2d');
+ c.drawImage(img,x*K,y*K,w*K,h*K);const d=c.getImageData(0,0,W*K,H*K).data,A=new Float64Array(W*H);
+ for(let yy=0;yy<H*K;yy++){const row=((yy/K)|0)*W;for(let xx=0;xx<W*K;xx++)A[row+((xx/K)|0)]+=d[(yy*W*K+xx)*4+3];}
+ for(let i=0;i<A.length;i++)A[i]/=K*K;return A;}
+async function png(W,H,A,rgb,bg){const c=new OffscreenCanvas(W,H),x=c.getContext('2d'),o=x.createImageData(W,H);
+ for(let i=0;i<W*H;i++){const a=A[i]/255;if(bg!==undefined){const v=Math.round(bg*(1-a)+rgb*a);o.data.set([v,v,v,255],i*4);}
+  else o.data.set([rgb,rgb,rgb,Math.round(A[i])],i*4);}
+ x.putImageData(o,0,0);const b=await c.convertToBlob({type:'image/png'});
+ return await new Promise(ok=>{const r=new FileReader();r.onload=()=>ok(r.result);r.readAsDataURL(b);});}
+(async()=>{const out={};
+for(const colour of ['black','white'])for(const form of ['mark','lockup']){const img=await load(`../svg/ce-${form}-${colour}.svg`);
+ for(const h of form==='mark'?[32,64,128,256]:[32,48,64,96])for(const d of [1,2,3]){
+  const W=Math.ceil(h*img.naturalWidth/img.naturalHeight)*d,H=h*d;
+  out[`png/ce-${form}-${colour}-${h}px@${d}x.png`]=await png(W,H,cover(img,W,H,0,0,H),colour==='black'?0:255);}}
+const m=await load('../svg/ce-mark-black.svg'),mw=s=>s*m.naturalWidth/m.naturalHeight;
+for(const s of [16,32,48])out[`favicon/favicon-${s}.png`]=await png(s,s,cover(m,s,s,Math.round((s-mw(s))/2),0,s),0);
+for(const [n,s] of [['apple-touch-icon',180],['icon-192',192],['icon-512',512]]){const h=Math.round(s*0.7);
+ out[`favicon/${n}.png`]=await png(s,s,cover(m,s,s,Math.round((s-mw(h))/2),Math.round((s-h)/2),h),0,255);}
+document.getElementById('out').textContent=JSON.stringify(out);})();
+</script>
