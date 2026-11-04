@@ -127,6 +127,26 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 
 ## 4. About (`about.html`)
 
+**Photo size**
+- Brad answered the travel point instead (below). Asked again.
+
+**Title**
+- Brad: "Founder (Recommended)"
+- Agreed: "Founder, Clarity Engine" stays.
+
+**Where we work / travel**
+- Brad: "on the New Zealand part I don't want to exclude travel to see people in person. So it needs to communicate that travel is possible, perhaps an asterisk and then in fine print below a few conditions e.g. travel costs are agreed/covered arranged... not sure hwo to write that part, but I don 't want to exclude this as onsite work after the intial call is neccessary for training (not essetnial but preferred...) - consider this and how best to position it please"
+- Brad on "Where we work": "see previous comment on New Zealand clients"
+- Brad on photo (asked again): "Right as is (Recommended)"
+- Brad asked to see both travel options visually. Shown A (plain note) and B (asterisk).
+- Brad: "A: plain note (Recommended)"
+- Agreed: panel "Auckland / In person" and "Rest of New Zealand / In person or by video". Note under the contact list, kowhai rule: "Training works best in the room, so I travel. Travel costs are in your quote, agreed up front." About intro becomes "I do the work myself: the conversations, the setup and the training. In person anywhere in New Zealand, or by video." Contact line becomes "Based in Auckland. In person anywhere in NZ, or by video." Pricing: add "Travel outside Auckland" to the AI Clarity Check and Setup and training quote factors. Meta description "Auckland and NZ-wide" is fine as is.
+- Advice given: avoid an asterisk. Fine print reads as a catch, which works against "No surprise bills." Say it plainly and put travel in the quote. Options asked below.
+
+**Principles (open item B)**
+- Brad: "Keep all four (Recommended)"
+- Agreed: no change. No v1 values supplied.
+
 ## 5. Contact (`contact.html`)
 
 ## Open item A: Brad's story for About
