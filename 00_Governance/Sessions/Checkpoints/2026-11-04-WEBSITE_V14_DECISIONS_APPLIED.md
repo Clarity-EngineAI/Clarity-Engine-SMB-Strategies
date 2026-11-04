@@ -46,3 +46,8 @@ https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5 (same preview, now v14). Montr
 - The demo is now "A message comes in. Here's what happens." Pick one of four businesses (tiles, which step through on their own until touched). Five steps then appear in turn: Comes in (complaint or enquiry), Reply drafted in your voices (business voice and the person's own voice, marked in the draft with a key), You're told (in Drafts, nothing sent without you), CRM updated, Follow-up booked. A Replay button runs it again.
 - The A/B demo switch is removed. The setup list's voice row now reads "Your voices: a voice for the business, and one for each person."
 - Open: CRM and calendar actions are not in the approved stage 2 setup list (`WEBSITE_STRATEGY_V2.md`). Brad to say whether they are part of Tailored setup or Bigger AI projects, so the site doesn't promise more than the setup includes.
+
+## Round 5 (same day)
+- Brad: calendar yes, CRM no. The CRM step is removed from the demo (four steps now). "Email and calendar" is added to the setup list as item 06 and as a row in the setup record. This was added on Brad's word; `WEBSITE_STRATEGY_V2.md` stage 2 should be updated to match.
+- Every example is now an emailed message. The café is an emailed complaint from Jess Patel, not a public review.
+- Brad asked whether replying to public reviews is easy. The answer was given in chat. It isn't part of the site.
