@@ -36,3 +36,12 @@ This replaced the earlier Arial fallback rule for documents, templates, slides, 
 Still true:
 - Email apps only show fonts already on the reader's computer. Email keeps a hidden backup font in its font list; the design is drawn in the PP pair.
 - Web and print style guide v1.0 (which names Satoshi and Instrument Sans) is retired and kept unchanged as history (D-ONEBRAND-325-9d2c).
+
+## Headings change to PP Neue Montreal Medium (added 4 November 2026)
+
+Decision D-HEADFONT-20261104. Brad Friis in chat, 4 November 2026, after comparing PP Frama with three PP Neue Montreal settings on the same headings (`01_Brand_System/Website_Mockup_v11/heading-fonts.html`): PP Frama "feels off, too fancy and not solid enough"; chose "Neue Montreal Medium".
+
+- Headings: PP Neue Montreal Medium (500), letter-spacing about -0.03 em at display sizes.
+- Reading text, labels, buttons and italic: unchanged (PP Neue Montreal Regular, Medium, Italic).
+- PP Frama is no longer the heading font. Existing documents and the kit keep Frama until each is moved, one task each.
+- Scope confirmed so far: website mockups. Whether documents and the brand kit follow is still Brad's call.
