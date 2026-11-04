@@ -104,10 +104,8 @@ Every line is drawn from what each stage already needs. No hours or time figures
 
 ## 4. Messaging
 
-**Core message (Open, T08: Brad says it still needs work; recommended replacement below):**
-> AI that knows your business, set up safely and taught by a real person.
-
-Recommended replacement (T08, option 1): "AI fitted to your business and your people, set up safely and taught by a real person."
+**Core message (Decided, T08, Brad 4 Nov 2026):**
+> AI fitted to your business and your people, set up safely and taught by a real person.
 
 **Supporting points:**
 1. **We start with your business, not the tool.** We talk with you and your team about how work really gets done.
@@ -436,8 +434,7 @@ Each has a recommendation. Brad confirms or changes.
 
 - **D1. Approve this strategy.** It allows the design stage and tasks B1 to B10. Prices, go-live, colours and new tools stay unapproved.
   *Recommended: approve.*
-- **D2. Core message** (T08). Brad: still needs work.
-  *Recommended: "AI fitted to your business and your people, set up safely and taught by a real person."* Con: long for a headline; it is the message behind the site, not the heading.
+- **D2. Core message** (T08). Decided: "AI fitted to your business and your people, set up safely and taught by a real person." (Brad, 4 Nov 2026.)
 - **D3. Weekly, then monthly.** Weekly check-ins during stage 4, then the approved monthly support.
   *Recommended: approve.* Con: weekly time is costed in the quote, and the length of the weekly period still needs setting.
 - **D4. AI-fit ratings** (T07): Decided, Good fit, Fit with checks, Keep it human, Use your software.
@@ -445,8 +442,7 @@ Each has a recommendation. Brad confirms or changes.
 - **D6. Build order:** design stage next, with B1 (AI policy) and B2 (workflow map) in parallel as their own tasks.
   *Recommended: approve.*
 - **D7. Names still open.** Everything else in `TERMS_TO_DECIDE.md` was accepted by Brad on 4 Nov 2026 ("they can always be altered later").
-  - T17 home screen 2: *Recommended five lines, with line 2 "Fit it to your business and your people, safely."* This reopens D-FIRSTWORDS-336-9d2c for screen 2.
-  - T12 design names: *Recommended Design A, B and C* (internal only).
+  - Decided 4 Nov 2026: T17 home screen 2 five lines (line 2 "Fit it to your business and your people, safely."), replacing the four approved lines; T12 Design A, B and C (internal only).
   - T16 screen headings: open until the design stage.
 - **D8. What the assessment promises.** Do we talk with every staff member, or with the owner and only those staff where it helps?
   *Recommended default: "we talk with you, and with your team where it helps"; every person answers a few short questions.* It is true today and does not promise a meeting with every person.

@@ -7,7 +7,7 @@
 ## In plain words
 
 - The strategy uses about 18 names. Brad has now decided most of them.
-- Still open: the core message (T08), the design test names (T12), the home screen 2 lines (T17) and the screen headings (T16).
+- Only the screen headings (T16) are still open. They are written in the design stage.
 - Status words: **Open** means no recommendation yet, or it waits for another task. **Recommended** means a recommendation is ready for Brad. **Decided** means Brad has chosen.
 
 ## The balance rule: plain, but not too simple
@@ -68,18 +68,8 @@ Menu: How we work, Pricing, AI Insights, About, Contact (Decided). Floating butt
 
 ## T08. Core message
 
-- **Working term:** "AI that knows your business, set up safely and taught by a real person."
-- **Why it is open:** Brad says it still needs work (4 Nov 2026). Under the balance rule it misses the people side: AI fitted to how this team works.
-- **Options:**
-  1. AI fitted to your business and your people, set up safely and taught by a real person.
-  2. AI that fits how your business works and how your people work.
-  3. Your business, your people, your way of working. AI set up to fit all three.
-  4. AI that works the way your business does, with a real person to set it up and teach your team.
-  5. Not more AI. AI that fits your business.
-- **Recommended: option 1.** It keeps what worked (safe, a real person) and adds the two things Brad says are missing: the business and its people.
-- **Con:** it is long for a headline. It is the message behind the site, not the home heading, so length matters less. The design stage can split it into two lines. Option 5 is the strongest line but needs the rest of the page to explain it.
-- **Status:** Open. Brad to pick or redirect.
-- Note: the approved home heading stays "AI setup and training for your business." (D-FIRSTWORDS-336-9d2c).
+- **Decided:** "AI fitted to your business and your people, set up safely and taught by a real person." (Brad, 4 Nov 2026.)
+- It is the message behind the site, not the home heading. The design stage may split it into two lines. The approved home heading stays "AI setup and training for your business." (D-FIRSTWORDS-336-9d2c).
 
 ## T09. Pricing page name
 
@@ -97,14 +87,10 @@ Menu: How we work, Pricing, AI Insights, About, Contact (Decided). Floating butt
 
 ## T12. Design test names (internal only)
 
-**In plain words:** the next design task tries three different ideas for the top of the home page, then you pick one. These are just the nicknames we use to talk about the three tries. They never appear on the website.
-
-- Design A: the top of the page shows a generic AI email next to one written in the builder's own voice.
-- Design B: the top shows the real documents a client gets.
-- Design C: the top shows a builder's busy day turning into a clear, rated list of work.
-
-- **Recommended: call them Design A, B and C** with the one-line descriptions above. The earlier nicknames ("Sounds like you", "What you receive", "From busy to clear") are dropped, because they looked like page wording.
-- **Status:** Recommended. Nothing for Brad to decide beyond a yes.
+- **Decided: Design A, B and C** (Brad, 4 Nov 2026). They never appear on the website.
+  - Design A: the top of the home page shows a generic AI email next to one written in the builder's own voice.
+  - Design B: the top shows the real documents a client gets.
+  - Design C: the top shows a builder's busy day turning into a clear, rated list of work.
 
 ## T13. Header menu
 
@@ -133,22 +119,15 @@ Menu: How we work, Pricing, AI Insights, About, Contact (Decided). Floating butt
 - **Working terms:** "The difference", "Safe before clever", "What people say", "You work with Brad", "For a building company, it looks like this".
 - **Status:** Open. Written in the design stage, following the balance rule. "Safe before clever" should become a heading that covers fit as well as safety.
 
-## T17. The approved lines on home screen 2
+## T17. The lines on home screen 2
 
-- **Working term:** "First safe. Then useful." with four lines: See where you are. Make it safe and steady. Train your people. Then, put it to work. (D-FIRSTWORDS-336-9d2c.)
-- **Why it is open:** two problems. There are five stages now, and Brad says "Make it safe and steady" misses that the setup is aligned to the business and its people (4 Nov 2026).
-- **Options:**
-  1. Keep the heading. Five lines:
-     - See where you are.
-     - Fit it to your business and your people, safely.
-     - Train your people on their real work.
-     - Build good habits that last.
-     - Then, take on bigger jobs.
-  2. Same five lines with the line 2 wording Brad suggested: "Fine-tune it to your business, safely."
-  3. Change the heading too: "First, fit it to you. Then, make it useful."
-- **Recommended: option 1.** Each line matches a stage, and line 2 now carries the main selling point. "First safe. Then useful." is kept because it is approved and still true.
-- **Con:** this reopens D-FIRSTWORDS-336-9d2c for screen 2. Five lines take a little longer to read than four. "Fine-tune" (option 2) is good but reads as slightly technical.
-- **Status:** Recommended.
+- **Decided** (Brad, 4 Nov 2026). Heading "First safe. Then useful." kept, with five lines:
+  - See where you are.
+  - Fit it to your business and your people, safely.
+  - Train your people on their real work.
+  - Build good habits that last.
+  - Then, take on bigger jobs.
+- This replaces the four approved lines of D-FIRSTWORDS-336-9d2c on screen 2.
 
 ## T18. Blog name
 
