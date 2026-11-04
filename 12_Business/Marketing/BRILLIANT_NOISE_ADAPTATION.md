@@ -1,6 +1,6 @@
 # Brilliant Noise strategy, adapted for Clarity Engine
 
-**Status:** Proposal, partly decided by Brad on 4 November 2026 (see "Brad's answers" at the end). D1, D5, D6 and D7 still open. Task CE-WEB-DESIGN-RETHINK, step 1 follow-up, 4 November 2026.
+**Status:** Proposal, partly decided by Brad on 4 November 2026 (see "Brad's answers" at the end). D5, D6 and D7 still open. Task CE-WEB-DESIGN-RETHINK, step 1 follow-up, 4 November 2026.
 **Why:** Brad picked Brilliant Noise as the closest match and asked to "take the bulk of their strategy and weave Clarity Engine into it" (chat, 4 Nov 2026).
 **Source:** brilliantnoise.com home, services, MakeSense, about, work and FAQ pages, read 4 November 2026. Screenshots in `01_Brand_System/Website_Mockup_v11_References/`.
 **What approval would allow:** the v11 mockups follow the structure below. It changes strategy v2 only where a decision says so. No prices, go-live or new tools are approved by this file.
@@ -72,6 +72,7 @@ So: same strategic moves, translated into our offer, our words and our look.
 ## Brad's answers (chat, 4 November 2026)
 
 - **D2. Price:** length only. The assessment page shows how long it takes and what you get, with no price. Strategy v2's "no figures" rule stands for money. D1 (the length itself) is still needed.
+- **D1. Length:** about two weeks, from the first conversation to the setup plan (Brad's estimate; check after the first real assessment).
 - **D4. Personal note:** yes, short. Each person who answers gets a few lines from Brad: what they do well, and one thing to try.
 - **D5. Who sees answers:** Brad asked why this needs mentioning. Open. Proposed: leave it off the home page and answer it once in the objections section, because staff asked about their own work tend to worry the boss will read it.
 - **D3. Question headline:** build two header mockups to compare. Version 1: approved heading on screen 1, the question on screen 2. Version 2: the two swapped. Brad chooses from the mockups.
