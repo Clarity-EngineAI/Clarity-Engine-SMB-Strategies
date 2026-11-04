@@ -67,3 +67,12 @@
 2. **Contact: form or booking link?** They end on a form with one smart question. Recommended: form on the assessment page (it qualifies leads), booking link everywhere else.
 3. **Stats.** Their page leans on three numbers. Recommended: I research three sourced figures (NZ first) during the build and list sources; nothing goes in without one.
 4. **Reviews band.** Recommended: keep the bold band with honest empty slots, so the layout is ready the day you have permission.
+
+## Brad's answers (chat, 4 November 2026)
+
+1. **Product name:** "Business Clarity Assessment" (Brad proposed it with a question mark; use it in v12 and confirm with Brad on review). Replaces "Business assessment" (T01) on the site.
+2. **Contact:** form on the assessment page (name, email, business and team size, one smart question); booking link everywhere else.
+3. **Stats:** use Brilliant Noise's figures where they are universal, for example the McKinsey State of AI figures. Before use, check each figure against McKinsey's own report and cite McKinsey directly, not Brilliant Noise.
+4. **Reviews band:** dummy quotes with made-up names and businesses, not tagged as fictional, for Brad to swap out. Two limits:
+   - They stay in the mockup files only. The claude.ai preview must not show made-up reviews as if genuine, so the published preview carries a visible marker on that band (the local files do not).
+   - Before anything goes live, every made-up review must be replaced with a real one given with permission (Fair Trading Act 1986; strategy copy rule 6). Add this to the launch checklist.

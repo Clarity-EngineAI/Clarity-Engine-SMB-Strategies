@@ -1,6 +1,6 @@
 Website rethink v12: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_BN_JOURNEY.md (branch claude/website-rethink-20261104).
 
-Task: CE-WEB-DESIGN-RETHINK, v12. Status: journey map written, waiting on Brad's four decisions, then build.
+Task: CE-WEB-DESIGN-RETHINK, v12. Status: journey map written and Brad's four decisions recorded at its end. Ready to build.
 Updated 4 November 2026.
 
 ## Where things stand
@@ -13,7 +13,7 @@ Updated 4 November 2026.
 - Keep from v11: marked-up email desk (`01_Brand_System/Website_Mockup_v11/a-emails/`), document fan on ink (`b-documents/`), builder's day idea (`c-builders-day/`) rebuilt as a clear industry picker: Building, Professional services, Retail and hospitality, Trades.
 
 ## Steps
-1. Get Brad's answers to the four decisions at the end of the journey map (if not already in the map).
+1. Read Brad's answers at the end of the journey map (product name "Business Clarity Assessment", form on the assessment page, McKinsey stats checked at source, dummy reviews in files with a visible marker in the published preview only).
 2. Build v12 in `01_Brand_System/Website_Mockup_v12/`: `index.html` (home, the hook) and `business-assessment.html` (the closer), sharing `shared/` (copy v11's shared assets and fonts folder; fonts are gitignored, Brad supplies them).
 3. Build it yourself end to end (no helper agents for the design), from a short positive brief: the journey map's "Visual language" and "Voice" sections.
 4. Research three sourced stats for the problem section (NZ first). Nothing without a source.
