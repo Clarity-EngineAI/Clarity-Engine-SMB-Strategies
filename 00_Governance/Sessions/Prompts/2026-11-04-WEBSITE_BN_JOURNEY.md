@@ -16,7 +16,7 @@ Updated 4 November 2026.
 1. Read Brad's answers at the end of the journey map (product name "Business Clarity Assessment", form on the assessment page, McKinsey stats checked at source, dummy reviews in files with a visible marker in the published preview only).
 2. Build v12 in `01_Brand_System/Website_Mockup_v12/`: `index.html` (home, the hook) and `business-assessment.html` (the closer), sharing `shared/` (copy v11's shared assets and fonts folder; fonts are gitignored, Brad supplies them).
 3. Build it yourself end to end (no helper agents for the design), from a short positive brief: the journey map's "Visual language" and "Voice" sections.
-4. Research three sourced stats for the problem section (NZ first). Nothing without a source.
+4. Problem section stats: use the universal McKinsey State of AI figures Brilliant Noise cites, checked against McKinsey's own report and cited to McKinsey. Nothing without a source.
 5. One impeccable pass at the end as a technical check only. Not TypeUI.
 6. Publish both pages as one private Artifact with the fonts (Brad confirmed the licence covers it). Commit and push. Write a checkpoint and update this prompt.
 
