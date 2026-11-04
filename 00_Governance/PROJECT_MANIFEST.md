@@ -4,7 +4,8 @@
 
 - Status: Review. Stage 1 presented as a business assessment (conversations and short questions for each person), never as a form; copy rule 10 added. New `12_Business/Marketing/TERMS_TO_DECIDE.md` (T01 to T18, recommendations for each; AI Insights Decided). "Settling in" replaced by "Stage 4, name to decide" (recommended "Making it stick"). Reused content from wireframes v2, slot map and v1 diagrams recorded in v2 section 15; form and tool citations moved to section 16 (internal use only). Diagrams page and design rethink prompt updated. v1 untouched. No website page changed.
 - Checks: 0 em dashes; all T codes resolve; all cited paths exist or are explained; quotes rechecked; one section citation and one what-happens-first gap fixed. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_STRATEGY_V2_REVISED.md`.
-- Approval needed: Brad approves revised v2 (D1 to D8) and the register's recommended names.
+- Update, same day: Brad decided most names (menu How we work, Pricing, AI Insights, About, Contact; "Book a free chat"; "AI policy (staff agreement)"). Open with recommendations: T02 Tailored setup, T04 Building good habits, T08 core message, T12, T17. New copy rule 12 (plain, not too simple) and D9 (our part and your part).
+- Approval needed: Brad confirms the remaining recommendations (D2, D5, D7, D8, D9) and approves revised v2 (D1).
 - Next: CE-WEB-DESIGN-RETHINK, prompt `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md`, after approval. Model: Claude Opus 5.5, high.
 
 ## Website strategy v2 revision queued | 4 November 2026 | CE-WEBSTRATEGY-V2-REVISE

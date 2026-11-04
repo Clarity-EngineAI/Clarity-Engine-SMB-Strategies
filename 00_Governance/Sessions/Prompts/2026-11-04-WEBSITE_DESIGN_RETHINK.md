@@ -18,7 +18,7 @@ Earlier website designs were not good enough. Build a fresh home page design to 
 ## Steps (one checkpoint each)
 1. Reference shortlist: 8 to 10 live high-end agency and service sites, with screenshots. Brad picks what feels right. Wait for his pick.
 2. TypeUI exploration (authorised by Brad 4 Nov 2026, mockups only): section catalogue, design-system tools, generation workflow, components for UI examples and sequences, motion, buttons, drop-downs. Record what was generated and what was kept.
-3. Three home-page directions (strategy section 7; internal labels per T12, recommended Your voice, Real documents, Busy to clear), each carrying the builder walkthrough, slop versus tuned email, five stages without a numbered strip, review strip, quiz invite, floating button (T10). Stage, section, menu and label names come from the register. Home screen 3 must make clear what happens first: a free intro, then a business assessment with Brad.
+3. Three home-page directions (strategy section 7; called Design A, B and C, per T12), each carrying the builder walkthrough, slop versus tuned email, five stages without a numbered strip, review strip, quiz invite, floating button (T10). Stage, section, menu and label names come from the register. Home screen 3 must make clear what happens first: a free chat, then a business assessment with Brad.
 4. Colour: the existing palette first (Kōwhai kit plus lilac, mint, yellow). Propose changes only if it still fails, shown side by side.
 5. Judge: impeccable audit, distill, polish, harden; contrast; 375 px phone; nervous-owner read.
 6. Show Brad a comparison page. He chooses.
@@ -29,6 +29,8 @@ Earlier website designs were not good enough. Build a fresh home page design to 
 - Keep Brad's photos and the full-width people picture. No sun or logo backgrounds, no big orange fields, no numbered step strips.
 - NZ English, no em dashes, no emojis. Copy checked with stop-slop.
 - Blog is "AI Insights", never "Field notes".
+- Plain, but not too simple (strategy copy rule 12): every line keeps the selling point, AI fitted to the business and its people.
+- Menu: How we work, Pricing, AI Insights, About, Contact. No tool drop-down; tool choice happens on the page.
 - Never show the business assessment as a form, a tool or anything automatic. It is conversations with the owner and team and a few short questions for each person (strategy copy rule 10).
 - Reuse picture sizes, the page list and visitor questions from strategy section 15. Do not reuse old layouts or section order.
 

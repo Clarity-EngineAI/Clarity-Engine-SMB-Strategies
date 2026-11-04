@@ -30,3 +30,10 @@ Business assessment, Safe setup, Hands-on training, Making it stick, Bigger AI p
 
 ## Next
 Brad reviews the revised v2 (section 14, D1 to D8) and the register's recommendations. Then the design rethink: "Website design rethink: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_DESIGN_RETHINK.md." TypeUI must be authorised via `/mcp` first.
+
+## Update, same day: Brad's answers on the register
+- Decided: T01, T03, T05, T06, T07, T09 (menu label "Pricing"), T10 ("Book a free chat" on the floating button), T11, T13 (menu How we work, Pricing, AI Insights, About, Contact; tool choice on the page, not the menu), T14, T15 ("AI policy (staff agreement)"), T18. Brad: the others are fine for now and can be changed later.
+- Still open, with recommendations: T02 "Tailored setup" (replaces "Safe setup", which Brad's balance rule shows is too simple), T04 "Building good habits" (Brad's own idea, over "Embed good habits"), T08 core message (Brad: still needs work; option 1 recommended), T10 last screen "Book a free 15-minute chat", T12 "Design A, B and C" (explained in plain words), T17 five lines with "Fit it to your business and your people, safely." T16 open for the design stage.
+- New copy rule 12 (Brad): plain, but not too simple. Every line keeps the selling point, AI fitted to the business and its people.
+- New D9: "Our part and your part" per stage, recommended briefly on the site and in full in the assessment.
+- Checks: 0 em dashes in all edited files; no old names left in client-facing text (only the history notes); every T code resolves.

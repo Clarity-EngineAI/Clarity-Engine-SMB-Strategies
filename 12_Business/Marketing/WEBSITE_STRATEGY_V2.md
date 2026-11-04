@@ -4,7 +4,7 @@
 **Replaces nothing yet.** The approved v1 (`WEBSITE_STRATEGY.md`, D-WEBSTRATEGY-20261029-4200) stays in force until Brad approves this version. Where this file is silent, v1 still applies.
 **What approval would allow:** design exploration (mockups) built on this strategy, and the build tasks listed in section 12. It would not approve any price, going live, a new paid tool, an email service or a colour palette.
 **Pictures:** `WEBSITE_STRATEGY_V2_DIAGRAMS.html` (same folder).
-**Names still to decide:** `TERMS_TO_DECIDE.md` (same folder). Codes such as T04 point to an entry there.
+**Names:** `TERMS_TO_DECIDE.md` (same folder). Codes such as T04 point to an entry there. Brad decided most names on 4 Nov 2026.
 
 ## In plain words
 
@@ -12,7 +12,7 @@
 - The site's job is to show five things a nervous owner cannot see today: how we get to know the business, what gets set up, how people are trained, how we stay until it sticks, and what bigger work comes later.
 - It starts with a business assessment. We talk with the owner and the team, and each person answers a few short questions about their own work. Nothing changes until the owner has seen the plan.
 - It proves the value with one walkthrough for a building company. The visitor sees a generic AI email next to one written in the builder's voice, the builder's quote-to-invoice work rated step by step for how well AI fits, and the documents the builder gets.
-- The first free step is a short quiz that tells visitors where they stand and tells Brad who is a good fit. A "Book a free intro" button stays on screen the whole way down.
+- The first free step is a short quiz that tells visitors where they stand and tells Brad who is a good fit. A "Book a free chat" button stays on screen the whole way down.
 - The look has to be rethought from scratch to a high-end agency standard. This file sets what the site must say and prove. The next task works out how it looks.
 
 Where a line says "Brad, 4 Nov 2026", it is Brad's answer in chat on that date. Everything else cites a file. File paths about how the work is done behind the scenes are in section 16, which is for internal use only.
@@ -49,7 +49,7 @@ Sources: the stages (Brad, 4 Nov 2026, prompt `00_Governance/Sessions/Prompts/20
 3. They can tell what happens first (a business assessment with a real person), and that nothing changes without their say-so.
 4. They see a real person and a real place.
 5. They see that other owners rate it (the review strip, once real reviews exist).
-6. There is a small first step that costs nothing: the quiz, a cheat sheet or a free intro.
+6. There is a small first step that costs nothing: the quiz, a cheat sheet or a free chat.
 
 **Who is a poor fit** (the quiz should notice): large firms needing enterprise IT projects, anyone wanting only an automation build with no training, and anyone wanting AI to make customer, financial or staffing decisions without a person checking.
 
@@ -57,42 +57,57 @@ Sources: the stages (Brad, 4 Nov 2026, prompt `00_Governance/Sessions/Prompts/20
 
 The site shows five stages. They hold the approved order (assess, make safe, train, then workflows: `WEBSITE_STRATEGY.md` section 8 "Already approved", A3) and add one new stage, stage 4.
 
-Stage names are working names. Each heading below gives the name used today and the recommended name from the terms register. With every recommendation accepted, the stages read: Business assessment, Safe setup, Hands-on training, Making it stick, Bigger AI projects.
+Stage names are working names. Each heading below gives the name used today and the recommended name from the terms register. The stages are: Business assessment, Tailored setup, Hands-on training, Building good habits, Bigger AI projects. Stages 2 and 4 are recommended names; the others are decided.
 
 **Conflict check:** none breaks an approval. "Assess" becomes the business assessment. "Make safe" sits inside stage 2, which also covers tuning the setup and the AI policy. "Train" is stage 3. "Workflows" becomes stage 5, still scoped and quoted separately (`AGENTS.md`, Stage One direction). Stage 4 is new. It takes over the "monthly support across at least six months" already in Stage One and gives it a shape. **Weekly versus monthly:** Brad says weekly check-ins (4 Nov 2026), while Stage One says monthly support. Recommended: weekly check-ins during stage 4 (first weeks), then the approved monthly support after that. Brad to confirm (section 14, D3).
 
 The stages must not appear as a numbered 1-2-3-4-5 strip (fixed rule, prompt). How to show them is in section 6. Readiness of each stage (what exists, what is planned, what is missing) is in section 16.
 
-### Stage 1. Business assessment (recommended name, T01; was "Understanding")
+### Stage 1. Business assessment (Decided, T01; was "Understanding")
 - **What happens:** we get to know the business. We talk with the owner, and each person in the team answers a few short questions about their own work, in their own time. Where it helps, we talk with staff too. We learn the business, the people, the accounts and tools, what must stay private, how AI is used today, and where work is slow or repetitive.
 - **Client gets:** a clear picture of where they stand, and a written setup plan.
 - **Afterwards they can:** see exactly what will be set up and why, before anything changes.
 
-### Stage 2. Alignment (working name; recommended "Safe setup", T02)
+### Stage 2. Tailored setup (recommended, T02; was "Alignment")
+- **In one line:** fitted to your business and your people, and safe.
 - **What happens:** we agree what to set up and why, and who must approve each step. Then we set up the AI accounts safely: privacy and training settings, sharing, memory, business instructions, projects with the right files. The setup is tuned to the business's voice and work. We recommend an AI policy: what goes in, what stays out, who checks.
-- **Client gets:** a safe, tuned AI setup, a recommended AI policy, and a record of what was changed.
+- **Client gets:** an AI setup fitted to the business and its people, an AI policy (staff agreement), and a record of what was changed.
 - **Afterwards they can:** use one setup the same safe way across the team, with AI that knows the business and writes like it.
 
-### Stage 3. Hands-on training (working name; recommended to keep, T03)
+### Stage 3. Hands-on training (Decided, T03)
 - **What happens:** training on the business's own tasks and its chosen tool, in group sessions or one to one, whichever the business assessment shows is needed (Brad, 4 Nov 2026). Training is matched to each role and to where people are struggling. Every staff member gets a short staff guide.
 - **Client gets:** trained staff, staff guides for each task, and a skills check showing who needs what.
 - **Afterwards they can:** use AI for real daily work and check what it writes.
 
-### Stage 4, name to decide (T04; "Settling in" withdrawn)
+### Stage 4. Building good habits (recommended, T04; "Settling in" withdrawn)
 - **What happens:** weekly check-ins while new habits form. What works gets written down as short how-we-do-it steps for each task (T14), so it becomes the normal way of working. The staff skills check is repeated at about six weeks to show progress.
 - **Client gets:** weekly support, written how-we-do-it steps, and a progress check.
 - **Afterwards they can:** keep going without us, because the steps are written and the team is confident.
-- **Name:** "Settling in" was rejected by Brad. His direction, "Onboarding and Training", clashes with stage 3. Options and a recommendation ("Making it stick") are in T04. The design of the weekly check-ins is task B8.
+- **Name:** "Settling in" was rejected by Brad. He then suggested "Building good habits" or "Embed good habits" (4 Nov 2026). Recommended: "Building good habits" (T04). The design of the weekly check-ins is task B8.
 
-### Stage 5. Bigger AI work (working name; recommended "Bigger AI projects", T05)
+### Stage 5. Bigger AI projects (Decided, T05; was "Bigger AI work")
 - **What happens:** once everyone uses AI with confidence, we look at larger jobs: connecting AI to other business tools, automating repeated work and managing workflows. Each is scoped and quoted on its own.
 - **Client gets:** a workflow map of their main work, rated for how well AI fits each step, and a roadmap of bigger jobs worth doing.
 - **Afterwards they can:** pick the next job knowing what it involves and what stays with people.
 
+### Our part and your part (recommended, D9)
+
+Brad asked whether to tell owners what is expected of them (4 Nov 2026). Recommended: yes, briefly, on the How we work page and in one line on home screen 3. Full detail stays in the business assessment and the setup plan.
+
+- **Stage 1.** Our part: talk with you, send each person a few short questions, write the setup plan. Your part: answer the questions, and get your team to answer theirs.
+- **Stage 2.** Our part: set up and tune the accounts, and draft the AI policy (staff agreement). Your part: say yes or no to each change, and agree the policy with your team.
+- **Stage 3.** Our part: run the training on your real work and write the staff guides. Your part: give people the time to attend and to try it.
+- **Stage 4.** Our part: weekly check-ins and the written steps. Your part: keep using it, and tell us what isn't working.
+- **Stage 5.** Our part: map the work and scope each project. Your part: choose which project, if any, is worth doing.
+
+Every line is drawn from what each stage already needs. No hours or time figures are given, because none have been measured.
+
 ## 4. Messaging
 
-**Core message (Recommended, T08):**
+**Core message (Open, T08: Brad says it still needs work; recommended replacement below):**
 > AI that knows your business, set up safely and taught by a real person.
+
+Recommended replacement (T08, option 1): "AI fitted to your business and your people, set up safely and taught by a real person."
 
 **Supporting points:**
 1. **We start with your business, not the tool.** We talk with you and your team about how work really gets done.
@@ -115,6 +130,7 @@ The stages must not appear as a numbered 1-2-3-4-5 strip (fixed rule, prompt). H
 9. Check copy against the AI-tells list (section 13) before it goes out. Our own words must never read like AI wrote them.
 10. **Never mention the form, the tool or automatic generation** when describing the business assessment or anything a client gets. Describe stage 1 as a business assessment with the owner and the team: conversations, and a few short questions for each person. Say "we give you a setup plan", never that a form or tool produces it (Brad, 4 Nov 2026). The contact page's enquiry form and the quiz may be named as what they are.
 11. Use the names in `TERMS_TO_DECIDE.md`: the decided name where there is one, otherwise the recommended one, until Brad decides.
+12. **Plain, but not too simple** (Brad, 4 Nov 2026). Avoid tech-speak, but never drop the main selling point: AI fitted to this business, its work and its people. Safety is part of the offer, never the whole of it. If a plain line loses that, rewrite it.
 
 ## 5. The worked example: a building company
 
@@ -125,26 +141,24 @@ The stages must not appear as a numbered 1-2-3-4-5 strip (fixed rule, prompt). H
 - No "sample" or "mock" badge, and no client name, client quote or results that suggest a real client. It describes how the service works for that kind of business, so it reads as genuine without claiming a client that doesn't exist. This keeps it within the Fair Trading Act (section 9).
 - Client-facing words say "we map your work with you". They never say the map comes from a form (copy rule 10).
 
-**The workflow to show: from enquiry to paid invoice.** Builders recognise every step. Steps, each with an AI-fit rating (labels are working labels, T07):
+**The workflow to show: from enquiry to paid invoice.** Builders recognise every step. Steps, each with an AI-fit rating (labels Decided, T07):
 
 | Step | Who | Rating | Why |
 |---|---|---|---|
 | Enquiry comes in (phone, email, web) | Office | Fit with checks | AI drafts a friendly reply in the company's voice; a person reads it before it goes. |
-| Site visit and measure | Builder | Keep human | Judgement on site. AI has no part here. |
+| Site visit and measure | Builder | Keep it human | Judgement on site. AI has no part here. |
 | Turn site notes into a tidy job note | Builder | Good fit | AI turns a voice memo or rough notes into a clear note. Builder checks measurements. |
-| Price the job | Owner | Keep human | Pricing is a business decision. Use the estimating spreadsheet or software first. |
+| Price the job | Owner | Keep it human | Pricing is a business decision. Use the estimating spreadsheet or software first. |
 | Write the quote letter and scope | Office | Fit with checks | AI drafts scope wording from the job note. Owner checks inclusions, exclusions and price. |
 | Follow up quotes with no reply | Office | Good fit | AI drafts the follow-up; a person sends it. |
 | Variations during the job | Builder, office | Fit with checks | AI drafts the variation note; client sign-off stays with people. |
-| Invoice and payment reminders | Office | Existing tool first | The accounting software already does this. No AI needed. |
+| Invoice and payment reminders | Office | Use your software | The accounting software already does this. No AI needed. |
 
-**The ratings** (working labels for Brad to approve, T07). There are four, not three: "Existing tool first" is a rating in all but name.
+**The ratings** (Decided, T07). There are four.
 - **Good fit:** AI drafts, a person checks quickly.
 - **Fit with checks:** AI drafts, a named person checks facts, money and promises before anything is sent.
-- **Keep human:** judgement, money decisions or client commitments. AI stays out.
-- **Existing tool first:** software the business already pays for already does the job.
-
-Recommended labels (T07): Good fit, Fit with checks, Keep it human, Use your software.
+- **Keep it human:** judgement, money decisions or client commitments. AI stays out.
+- **Use your software:** software the business already pays for already does the job.
 
 How the rating is worked out is in section 16.
 
@@ -155,7 +169,7 @@ How the rating is worked out is in section 16.
 - *Their tuned setup:* short, plain Kiwi tone, the builder's own sign-off, an honest timeframe taken from the job note, and nothing promised that wasn't agreed.
 - Final wording is written in the design stage, from a voice guide built for the walkthrough builder, then checked with the stop-slop skill. These are made-up emails for a type of business, not a client's.
 
-The walkthrough's "What you receive" (recommended "What you get", T11) shows the setup plan, workflow map, AI policy, staff guide and skills check as page previews (Brad, 4 Nov 2026). None can go live until it exists in its real form. What each is built from is in section 16.
+The walkthrough's "What you get" (T11) shows the setup plan, workflow map, AI policy, staff guide and skills check as page previews (Brad, 4 Nov 2026). None can go live until it exists in its real form. What each is built from is in section 16.
 
 ## 6. Ways to present it (toolbox for the design stage)
 
@@ -174,7 +188,7 @@ Each idea notes what it proves to a nervous owner, what it costs, and the risk o
    - Proves: depth and judgement, and that we know when AI should stay out.
    - Cost: medium to high.
    - Slop risk: low. It's specific content.
-4. **"What you receive" document fan** (recommended name "What you get", T11). Real page previews of the setup plan, workflow map, AI policy and a staff guide. Each opens to a readable page.
+4. **"What you get" document fan** (T11). Real page previews of the setup plan, workflow map, AI policy and a staff guide. Each opens to a readable page.
    - Proves: there's real work behind the price.
    - Cost: medium. Needs the real documents.
    - Slop risk: low.
@@ -196,25 +210,25 @@ Each idea notes what it proves to a nervous owner, what it costs, and the risk o
 
 ## 7. Showing what Clarity Engine does, visually: three directions to test
 
-Brad has not chosen a first screen (4 Nov 2026). These go into the design stage as three mockup directions, judged side by side. Their names are internal labels only (T12; recommended: Your voice, Real documents, Busy to clear).
+Brad has not chosen a first screen (4 Nov 2026). These go into the design stage as three mockup directions, judged side by side. They are called Design A, B and C (T12). These names are internal only.
 
-- **A. "Sounds like you."** The first screen leads with the slop versus tuned contrast. Fastest to understand, and it shows writing only.
-- **B. "What you receive."** It leads with the real documents fanned out under the headline. It shows depth and value, and moves less.
-- **C. "From busy to clear."** It leads with the builder's day turning into a rated workflow. It shows the method. Highest effort and highest cliché risk.
+- **Design A.** The first screen leads with the slop versus tuned contrast. Fastest to understand, and it shows writing only.
+- **Design B.** It leads with the real documents fanned out under the headline. It shows depth and value, and moves less.
+- **Design C.** It leads with the builder's day turning into a rated workflow. It shows the method. Highest effort and highest cliché risk.
 
 Each direction still carries the other two further down the page. The design stage tests each with the existing palette first: the Kōwhai kit, plus the guide colours lilac `#cec8f4`, mint `#c5e5cb` and yellow `#ffd64e` from `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`. Brad's verdict: these colours worked in the client documents and guides but "never translated well to the website" (4 Nov 2026). Colour is therefore not fixed, and the palette may change after trying new ideas.
 
 ## 8. Site map and journey
 
 **Fixed site-wide elements:**
-- **Floating "Book a free intro" button** (T10), always on screen as people scroll (Brad, 4 Nov 2026). Hidden on the booking page. On phones it sits at the bottom edge and never covers text.
-- **Header** (T13): How we work, For your AI tool (drop-down: ChatGPT, Claude, Gemini, Copilot, Grok), AI Insights, How we quote, About, then a "Where do you stand?" quiz link. Recommended labels: How we work, Your AI tool, AI Insights, How pricing works, About, Where do you stand?
+- **Floating "Book a free chat" button** (T10), always on screen as people scroll (Brad, 4 Nov 2026). Hidden on the booking page. On phones it sits at the bottom edge and never covers text.
+- **Header** (Decided, T13): How we work, Pricing, AI Insights, About, Contact. No tool drop-down: visitors pick their AI tool on the page, from the home logos and How we work (Brad, 4 Nov 2026). The quiz is linked from the home page, posts and cheat sheets.
 
 **The ladder of asks** (replaces v1 section 4 order):
 1. **Quiz** (main free step, new; name T06). Visitor gets a short result. Leaving an email gets the full report and a cheat sheet, and sends Brad their answers.
 2. **Cheat sheet** (kept, now offered in the quiz result, tool pages and AI Insights posts) (Brad, 4 Nov 2026).
-3. **Free intro call** (approved, v1 rung 2). Floating button plus the end of every page.
-4. **Business assessment** (stage 1, T01: the paid start, fixed quote after the intro).
+3. **Free chat** (approved in v1 as the 15-minute intro, rung 2; now "Book a free chat", T10). Floating button plus the end of every page.
+4. **Business assessment** (stage 1, T01: the paid start, fixed quote after the free chat).
 5. **Stages 2 to 4** (Stage One setup and education, then support).
 6. **Stage 5, bigger AI work** (separately scoped).
 
@@ -226,25 +240,25 @@ Each direction still carries the other two further down the page. The design sta
    - Screens, in order. Each answers one question a visitor is asking at that point (questions reused from v1 where marked, section 15). Screen headings are placeholders (T16).
      1. **Who it's for and what we do.** Visitor asks: "Is this for me, and can I trust it?" (v1). The approved first words (D-FIRSTWORDS-336-9d2c) are the starting point, with the hero visual from section 7. "Works with" logos.
      2. **The difference:** slop versus tuned. Visitor asks: "Will it sound like us, or like a robot?" (new).
-     3. **How we work:** the five stages (section 6, ideas 5 and 8). Visitor asks: "What happens first, and in what order?" (v1). It must say plainly what happens first: a free 15-minute intro, then a business assessment with Brad (a talk with the owner and a few short questions for each person). Nothing changes until the owner has seen the plan. This also answers v1's "Will they push tools on me?": we start with the tools you already use.
+     3. **How we work:** the five stages (section 6, ideas 5 and 8). Visitor asks: "What happens first, and in what order?" (v1). It must say plainly what happens first: a free 15-minute chat, then a business assessment with Brad (a talk with the owner and a few short questions for each person). Nothing changes until the owner has seen the plan. One line says what the owner's part is (D9). This also answers v1's "Will they push tools on me?": we start with the tools you already use.
      4. **"For a building company, it looks like this":** the workflow map. Visitor asks: "What does everyday use look like?" (v1).
-     5. **What you receive** (T11): the document fan. Visitor asks: "What do I actually get?" (new).
+     5. **What you get** (T11): the document fan. Visitor asks: "What do I actually get?" (new).
      6. **Safe before clever:** what stays private, the AI policy, people decide. Visitor asks: "Will my accounts and customer details be safe?" (v1).
      7. **What people say:** the review strip. Visitor asks: "Do real clients say it works?" (v1).
      8. **Where do you stand?** The quiz invitation (T06). Visitor asks: "Can I try it before I talk to anyone?" (v1).
      9. **You work with Brad:** photo, Auckland or video. Visitor asks: "Who is this person?" (v1).
-     10. **Close:** book a free intro, or start with a cheat sheet. Visitor asks: "Ready to talk?" (v1). Approved words for this screen are listed in section 15.
+     10. **Close:** book a free chat, or start with a cheat sheet. Visitor asks: "Ready to talk?" (v1). Approved words for this screen are listed in section 15.
    - One ask: the quiz (early), then book (late). The floating button is always there.
    - Kept from v1: the people picture full width, Brad's photos, no text-only screens, no button that repeats the next heading.
 2. **How we work** (rewrite of `services.html`).
    - Job: explain the five stages in more depth.
-   - Each stage covers: what happens, what you get, what you can do afterwards, and one real document preview. The business assessment is explained as conversations and short questions for each person. Group or one-to-one training explained. Bigger AI work explained as later and separately quoted.
+   - Each stage covers: what happens, our part and your part (D9), what you get, what you can do afterwards, and one real document preview. The business assessment is explained as conversations and short questions for each person. Group or one-to-one training explained. Bigger AI projects explained as later and separately quoted.
    - Visitor asks: "Can my staff use it without getting it wrong?" (v1). Answered by the training and stage 4 sections.
-   - Ask: book a free intro.
-3. **How we quote** (replaces `pricing.html`, Brad, 4 Nov 2026; name T09, recommended "How pricing works").
+   - Ask: book a free chat.
+3. **Pricing** (menu label Decided, T09; the page explains how we quote, with no prices, Brad, 4 Nov 2026).
    - Job: remove price worry without numbers.
    - Covers: a fixed quote after the business assessment; what changes the quote (team size, tools, how many tasks); stage 4 and monthly support agreed separately; bigger work quoted per job. No figures.
-   - Ask: book a free intro.
+   - Ask: book a free chat.
 4. **Quiz** (new; name T06).
    - Job: help the visitor see where they stand, and flag good-fit prospects to Brad.
    - Ask: email for the full report.
@@ -254,10 +268,10 @@ Each direction still carries the other two further down the page. The design sta
      - **Result:** a short, kind, specific summary. The full report needs an email.
      - **Privacy:** answers are stored only with consent. Needs the privacy page and email tool first (v1 section 7).
      - The quiz is a free taster. It is never presented as the business assessment, and the result never claims to be a setup plan.
-5. **For your AI tool** (five pages, `setups/*.html`, kept from v1; menu label T13).
+5. **Tool pages** (five pages, `setups/*.html`, kept from v1). Reached from the home logos and How we work, not the menu (T13).
    - Job: meet visitors who search by tool.
    - Each shows a built-in screen for that tool's task, what we set up for it, and its cheat sheet.
-   - Ask: cheat sheet, then intro.
+   - Ask: cheat sheet, then a free chat.
 6. **AI Insights** (blog, renamed from Field Notes, Brad, 4 Nov 2026; Decided, T18).
    - Job: answer the questions owners search for and give LinkedIn something to link to.
    - Keep the three existing articles.
@@ -268,7 +282,7 @@ Each direction still carries the other two further down the page. The design sta
    - Job: put a trusted face on the service.
    - Covers: Brad's photo (from bradfriis.com for now, Brad, 4 Nov 2026), Auckland in person and NZ by video, why Clarity Engine exists, the values from v1.
    - Brad's background is a placeholder until a short story session (Brad, 4 Nov 2026).
-   - Ask: book a free intro.
+   - Ask: book a free chat.
 9. **Contact.**
    - Job: the booking link and a short enquiry form for people who won't book.
 10. **Privacy.**
@@ -276,7 +290,7 @@ Each direction still carries the other two further down the page. The design sta
 11. **Email pages** (Check your email, Confirmed, Unsubscribed), **Page not found** and **Safety checklist**: kept from the v1 page list (section 15).
 
 **Visitor routes** (reused from v1 picture 4, section 15, updated for the quiz and the floating button):
-- **The owner** of a small trades business searches Google, lands on an AI Insights post, takes the quiz, gets the result by email, and books a free intro. Might leave: no price anywhere. Brings them back: "How we quote" (T09) says a fixed quote follows the business assessment.
+- **The owner** of a small trades business searches Google, lands on an AI Insights post, takes the quiz, gets the result by email, and books a free chat. Might leave: no price anywhere. Brings them back: the Pricing page (T09) says a fixed quote follows the business assessment.
 - **The IT or office manager** is sent the link by the owner and checks it is safe. Reads "Safe before clever", How we work (stage 2), Privacy and About. Might leave: no real privacy page or no photo of Brad. Brings them back: both exist before launch.
 - **The staff member** is sent a cheat sheet by a colleague, tries one task, then sees "Want this set up around your business?" at the end. Might leave: it's not their decision. Brings them back: a link to forward to the owner, or the quiz.
 
@@ -330,7 +344,7 @@ Each direction still carries the other two further down the page. The design sta
 **Email.**
 - Email starts when someone takes the quiz or downloads a cheat sheet and agrees to hear from us.
 - First email: their full quiz report or cheat sheet.
-- Then, only with their consent, a few short emails: one useful tip each, the builder walkthrough, and one invitation to a free intro.
+- Then, only with their consent, a few short emails: one useful tip each, the builder walkthrough, and one invitation to a free chat.
 - Same voice and rules as section 4, including copy rule 10.
 - Needs the email tool and the privacy page (v1 section 7).
 - Detail is a later task.
@@ -355,8 +369,8 @@ Each direction still carries the other two further down the page. The design sta
 2. **The first stage is presented as a business assessment,** a conversation with the owner and team, never as a form (Brad, 4 Nov 2026).
 3. **A building-company walkthrough with a rated workflow map.** v1 had no worked example of the method's depth. This was Brad's main complaint.
 4. **The quiz becomes the main free step.** Cheat sheets move into its result. The quiz also qualifies prospects (Brad, 4 Nov 2026).
-5. **A floating "Book a free intro" button.** Brad found asking for a call on the first screen pushy. A quiet, always-there button keeps the call one tap away without pushing (Brad, 4 Nov 2026).
-6. **The Pricing page becomes How we quote** (name T09). No prices on the site (Brad, 4 Nov 2026).
+5. **A floating "Book a free chat" button.** Brad found asking for a call on the first screen pushy. A quiet, always-there button keeps the call one tap away without pushing (Brad, 4 Nov 2026).
+6. **The Pricing page explains how we quote** (T09). No prices on the site (Brad, 4 Nov 2026).
 7. **The blog is renamed AI Insights** (Brad, 4 Nov 2026).
 8. **Reviews become Google-styled cards with gold stars.** This reopens v1's star colour rule (Brad, 4 Nov 2026).
 9. **The look is fully rethought to a high-end agency standard,** with TypeUI used actively (section 13). v9 and v10 kept the same structure and changed only colour or layout (`00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_MOCKUP_V10_THREE_BUILT.md`).
@@ -422,45 +436,37 @@ Each has a recommendation. Brad confirms or changes.
 
 - **D1. Approve this strategy.** It allows the design stage and tasks B1 to B10. Prices, go-live, colours and new tools stay unapproved.
   *Recommended: approve.*
-- **D2. Core message** (T08): "AI that knows your business, set up safely and taught by a real person."
-  *Recommended: approve as the working line.* The design stage may tighten the words.
+- **D2. Core message** (T08). Brad: still needs work.
+  *Recommended: "AI fitted to your business and your people, set up safely and taught by a real person."* Con: long for a headline; it is the message behind the site, not the heading.
 - **D3. Weekly, then monthly.** Weekly check-ins during stage 4, then the approved monthly support.
   *Recommended: approve.* Con: weekly time is costed in the quote, and the length of the weekly period still needs setting.
-- **D4. AI-fit ratings** (T07): four labels, not three.
-  *Recommended: Good fit, Fit with checks, Keep it human, Use your software, for the walkthrough and B2.*
-- **D5. Floating button wording** (T10). The approved last-screen words are "Book a 15-minute intro" (D-FIRSTWORDS-336-9d2c). Brad called it "Book a free intro".
-  *Recommended: "Book a free intro" on the floating button, the approved words on the last screen.* Con: the floating button doesn't say how long the call is.
+- **D4. AI-fit ratings** (T07): Decided, Good fit, Fit with checks, Keep it human, Use your software.
+- **D5. Free call wording** (T10). Decided: "Book a free chat" on the floating button.
+  *Recommended: the last home screen becomes "Book a free 15-minute chat",* so the call has one name. This reopens D-FIRSTWORDS-336-9d2c for that button only.
 - **D6. Build order:** design stage next, with B1 (AI policy) and B2 (workflow map) in parallel as their own tasks.
   *Recommended: approve.*
-- **D7. Names.** Each links to its register entry in `TERMS_TO_DECIDE.md`.
-  - T01 first stage: *Recommended "Business assessment".*
-  - T02 stage 2: *Recommended "Safe setup".*
-  - T03 stage 3: *Recommended keep "Hands-on training".*
-  - T04 stage 4: *Recommended "Making it stick".*
-  - T05 stage 5: *Recommended "Bigger AI projects".*
-  - T06 quiz: *Recommended "Where do you stand with AI?"*, final in B3.
-  - T09 pricing page: *Recommended "How pricing works"*, which keeps the approved link words. Con: Brad chose "How we quote".
-  - T11 documents section: *Recommended "What you get".*
-  - T12 hero direction labels (internal): *Recommended Your voice, Real documents, Busy to clear.*
-  - T13 header: *Recommended How we work, Your AI tool, AI Insights, How pricing works, About, Where do you stand?*
-  - T14 stage 4 steps: *Recommended "How-we-do-it steps".*
-  - T15 document names: *Recommended setup plan, AI policy, staff guide, skills check, workflow map, roadmap.*
-  - T17 home screen 2: *Recommended keep the four approved lines and add one for stage 4.* This reopens D-FIRSTWORDS-336-9d2c for that one line only.
-  - T16 screen headings: open until the design stage. T18 AI Insights: decided.
+- **D7. Names still open.** Everything else in `TERMS_TO_DECIDE.md` was accepted by Brad on 4 Nov 2026 ("they can always be altered later").
+  - T02 stage 2: *Recommended "Tailored setup", with the line "Fitted to your business and your people, and safe."*
+  - T04 stage 4: *Recommended "Building good habits"* (Brad's own idea, over "Embed good habits").
+  - T17 home screen 2: *Recommended five lines, with line 2 "Fit it to your business and your people, safely."* This reopens D-FIRSTWORDS-336-9d2c for screen 2.
+  - T12 design names: *Recommended Design A, B and C* (internal only).
+  - T16 screen headings: open until the design stage.
 - **D8. What the assessment promises.** Do we talk with every staff member, or with the owner and only those staff where it helps?
-  *Recommended default: "we talk with you, and with your team where it helps"; every person answers a few short questions.* It is true today and does not promise a meeting with every person. Change it only if every staff member always gets a conversation.
+  *Recommended default: "we talk with you, and with your team where it helps"; every person answers a few short questions.* It is true today and does not promise a meeting with every person.
+- **D9. Our part and your part** (section 3). Brad asked whether to tell owners their commitments up front.
+  *Recommended: yes, briefly on the site, in full in the assessment.* Reasons: owners worry about time, so saying their part is small and clear calms that worry; it puts off poor-fit clients before a call; and it explains why results depend on both sides. Con: a few owners may hesitate before talking to Brad. Keep it to one line per stage and never give hours that haven't been measured.
 
 ## 15. Reused from earlier work
 
 These older files saved time. Only their content was reused. Their layouts, section order and grey-box look were deliberately not reused, because this is a fresh take on the site.
 
-- **Page list.** 26 pages: 7 main, 5 tool pages, 5 cheat sheets, 4 blog, 5 new (email pages, page not found, safety checklist). Source: `12_Business/Marketing/Website/Wireframes_v2/index.html`. Changes in v2: Services becomes How we work, Pricing becomes How we quote, the blog becomes AI Insights, and a quiz page is added.
+- **Page list.** 26 pages: 7 main, 5 tool pages, 5 cheat sheets, 4 blog, 5 new (email pages, page not found, safety checklist). Source: `12_Business/Marketing/Website/Wireframes_v2/index.html`. Changes in v2: Services becomes How we work, Pricing explains how we quote, the blog becomes AI Insights, and a quiz page is added.
 - **Picture sizes and ratios.** Source: `12_Business/Marketing/Website/SLOT_MAP.md` (approved D-IMAGESLOTS-30-c9e5, for making pictures at the listed sizes only). Reuse:
   - full-width people picture (S01): make at 1920 x 1280, keep faces in the middle band
   - Brad's portrait (S11, S18): 4:5, made at 1024 x 1536
   - review portraits, if used (S10): square, 144 x 144, supplied by the person; generated pictures must never be used here
   - AI logos (S19, S20, S33): 116 x 116 minimum; `claude.png` needs a larger copy
-  - document previews for "What you receive" (pattern of S04, S05): landscape 3:2 crop of the top half of a real page, 1120 x 746, full page on click
+  - document previews for "What you get" (pattern of S04, S05): landscape 3:2 crop of the top half of a real page, 1120 x 746, full page on click
   - cheat sheet first pages (S21, S22): A4 portrait, capture at 480 x 680
   - blog cards and headers (S12, S23, S24): 3:2, 960 x 640 and 1536 x 1024
   - email pages (S26) and page not found (S28)
