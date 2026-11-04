@@ -200,3 +200,4 @@ Folder `01_Brand_System/Website_Mockup_v14/`:
 - delete `preview.js` and `copy-bn.js`
 
 ## Status
+- 4 Nov 2026: interview done and applied. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_V15_INTERVIEW_APPLIED.md`. Preview v15 published.

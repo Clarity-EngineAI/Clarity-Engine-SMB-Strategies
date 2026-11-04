@@ -107,6 +107,24 @@
     });
   }
 
+  // "Get in touch" form: the first answer picks which questions follow.
+  // Without JS every field shows; with it, the other group is hidden and disabled so it isn't required or sent.
+  document.querySelectorAll('[data-gt]').forEach((form) => {
+    form.classList.add('js-gt');
+    const groups = Array.from(form.querySelectorAll('.gt-group'));
+    const apply = () => {
+      const picked = form.querySelector('input[name="topic"]:checked');
+      const topic = picked ? picked.dataset.group : '';
+      form.dataset.topic = topic;
+      groups.forEach((g) => {
+        const on = g.dataset.for === topic;
+        g.querySelectorAll('input, textarea').forEach((el) => { el.disabled = !on; });
+      });
+    };
+    form.querySelectorAll('input[name="topic"]').forEach((r) => r.addEventListener('change', apply));
+    apply();
+  });
+
   // Mockup forms never send anything (booking links go to Cal.com)
   document.querySelectorAll('form[data-mock]').forEach((form) => {
     form.addEventListener('submit', (e) => {
