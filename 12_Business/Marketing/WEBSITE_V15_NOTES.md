@@ -183,6 +183,13 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 
 ## Open item B: the four principles
 
+- Brad: "Keep all four (Recommended)" (recorded under About). No v1 values supplied.
+
 ## Open item C: the two Pricing promises
+
+- Each stage agreed and paid separately? Brad: "Yes, each on its own"
+- Monthly support minimum or notice? Brad: "No minimum, stop any time"
+- Anything carries over (hours, deposit)? Brad: "Nothing carries over"
+- Agreed: both promises stay as written ("You can stop after any stage." on the quote page; FAQ "No. Each stage is quoted and agreed on its own. You can stop after any of them."). Brad's written terms must match before launch.
 
 ## Agreed change list (played back before applying)
