@@ -91,6 +91,15 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 **"Let's start." form**
 - Brad: "keep both, but we need to look at the structure of the form and also the design and fonts used - currently it is poorly designed with the fonts and suggested text in the form field being so large - doesnt look clean and proffessional. I want to assess the best practice approach for the form quesitons and then approve the design of it."
 - Agreed so far: keep the form and the Book online link. Form questions and design to be redesigned and approved by Brad before applying (see follow-up).
+- Shown: two designs. A, a clean white card (sentence-case labels at 15px, hints below labels instead of placeholders, inputs 16px so iPhones don't zoom, team size as four buttons, "(optional)" marks). B, an open form on the teal band.
+- Brad on design: "this form allows nobody to make contact for a reason other than having a chat - what if they want to ask a question before committing to a chat, or are a cleint with a question and a team member tries to get in touch this way - is there a way to make the form be a 'Contact' from and also a lets talk form - or do we need two forms?"
+- Brad on fields: "add phone - but see my previous message - this is fine if its focus is booking a chat. if a person is just wantign to email and get in touch with something else we are not providing the vehicle for them to do that.."
+- Brad on wording: "As drafted (Recommended)" (button "Send"; note "Only used to reply to you. Never shared.")
+- Proposed: one "Get in touch" form used on both the AI Clarity Check page and Contact. First question "What's it about?": A free chat / A question / I'm a client / Something else. Always: name, email, phone (optional). "A free chat" adds business name, team size, what AI should help with (optional). Anything else shows "Your message" with "Leave out passwords and private client details." Starts on "A free chat" on the Check page, nothing picked on Contact. Topic goes in the email subject. Waiting on Brad's approval.
+
+**McKinsey wording**
+- Brad: "Apply corrections (Recommended)"
+- Agreed: "9 in 10 use AI regularly in at least one part of the business." / "say AI has added to their profit." / "are high performers: 5%+ of profit from AI, and real value." Source line updated to the full report title. Stays [VERIFY] until the PDF is opened.
 
 ## 3. Pricing (`pricing.html`)
 
