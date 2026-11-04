@@ -51,3 +51,12 @@ https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5 (same preview, now v14). Montr
 - Brad: calendar yes, CRM no. The CRM step is removed from the demo (four steps now). "Email and calendar" is added to the setup list as item 06 and as a row in the setup record. This was added on Brad's word; `WEBSITE_STRATEGY_V2.md` stage 2 should be updated to match.
 - Every example is now an emailed message. The café is an emailed complaint from Jess Patel, not a public review.
 - Brad asked whether replying to public reviews is easy. The answer was given in chat. It isn't part of the site.
+
+## Round 6 (same day): Pricing, About, Contact
+- Built `pricing.html`, `about.html` and `contact.html`, with the layouts of Brilliant Noise's services, about and contact pages in our styling. Menu and footer links on every page now point to them. All five pages pass the checks: word limits, no sideways scroll at 1440 or 390, no console errors.
+- The content comes from `WEBSITE_STRATEGY_V2.md` section 8 and the v2 wireframes: no prices; a fixed quote after the free chat; what changes the quote for each stage; monthly support agreed separately; bigger work quoted per job.
+- For Brad to check:
+  - About has a visible placeholder for his story (from the story session).
+  - The four principles are drafts drawn from existing rules: safe before clever, people decide, your tools not ours, plain English. The "values from v1" were not found in the repo.
+  - The photo is `brad-friis.webp` from v11.
+  - The contact booking link and form are previews only.

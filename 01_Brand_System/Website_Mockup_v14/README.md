@@ -10,6 +10,12 @@ v13 (the Brilliant Noise layout replica) with Brad's 4 November decisions applie
 - New home section "What gets set up": six setup items and a setup record, from `WEBSITE_STRATEGY_V2.md`, stage 2.
 - FAQ as Brilliant Noise: every answer open, hairline between, no plus marks.
 
+## Pages
+- `index.html`, `business-assessment.html` (AI Clarity Check).
+- `pricing.html`: layout from Brilliant Noise's services page. Hero with a quote page (no figures), one pillar per stage with "what changes the quote", how a quote works, money questions, close.
+- `about.html`: layout from Brilliant Noise's about page. Hero with Brad's photo, a marked placeholder for Brad's story, "What we stand by" (four draft principles), where we work, close.
+- `contact.html`: layout from Brilliant Noise's contact page. Booking first, details, a short note form (preview only).
+
 ## Copy switch (mockup tooling, delete before launch)
 `shared/preview.js` adds a small bar with one switch: our copy, or `shared/copy-bn.js` (Brilliant Noise's own copy with the names swapped, DRAFT ONLY, never to ship). `?copy=bn` in the URL does the same; `?bar=0` hides the bar. Before launch, delete both files and their two script tags in each page.
 

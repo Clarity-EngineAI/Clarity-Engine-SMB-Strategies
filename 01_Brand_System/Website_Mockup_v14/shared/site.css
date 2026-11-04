@@ -498,4 +498,88 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
   .btn-caps { white-space: normal; height: auto; min-height: 51px; padding: 12px 24px; text-align: center; line-height: 1.4; }
   .lockup .by { flex-basis: 100%; border-left: 0; padding-left: 0; margin: 4px 0 0; }
 }
+/* ---------- Pricing, About, Contact (v14). Layouts from Brilliant Noise's services, about and contact pages. ---------- */
+.p-hero .wrap { display: grid; grid-template-columns: 568px 568px; justify-content: space-between; align-items: center; }
+.p-hero h1 { margin-top: 16px; font: 700 var(--h1)/1.02 var(--font-head); letter-spacing: var(--track-head); }
+.p-hero h1 .beat { display: block; }
+.p-hero .p-strong { margin-top: 28px; }
+.p-hero p + p { margin-top: 16px; }
+.p-hero .btn-row, .p-hero > .wrap > div > .btn { margin-top: 40px; }
+.p-visual { width: 100%; }
+.quote-page { background: #fff; border-radius: 4px; }
+.quote-page .pg-table th { width: 50%; }
+
+.pillar .wrap-in { display: grid; grid-template-columns: minmax(0, 1fr) 568px; gap: 64px; align-items: start; }
+.pillar-soft { background: var(--bg-soft); }
+.pillar-num { font: 600 var(--mono-s)/1.4 var(--font-mono); letter-spacing: .1em; color: var(--text); }
+.pillar h2 { margin-top: 8px; font: 700 var(--h2)/1.05 var(--font-head); letter-spacing: var(--track-head); color: var(--accent); }
+.pillar-tag { margin-top: 12px; font: 500 18px/1.4 var(--font-body); }
+.price-card { margin-top: 32px; background: #fff; border: 1px solid var(--border); border-radius: var(--r-card); padding: 28px; }
+.price-card h3 { font: 600 var(--h3)/1.2 var(--font-head); }
+.price-sub { margin-top: 4px; font: 600 var(--mono-s)/1.4 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.price-card > p[data-max] { margin-top: 14px; }
+.price-label { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); font: 600 11px/1.3 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.price-changes li { display: flex; gap: 10px; align-items: baseline; margin-top: 8px; }
+.price-changes .ico { font-size: 15px; color: var(--accent); position: relative; top: 2px; }
+.p-quote .track .node { background: #fff; }
+.p-close { text-align: center; }
+.p-close .wrap-in { max-width: 760px; }
+.p-close h2 { font: 700 var(--h2-home)/1.2 var(--font-head); letter-spacing: var(--track-head); }
+.p-close .lead { margin-top: 16px; }
+.p-close .btn { margin-top: 32px; }
+
+.placeholder-note { margin-top: 20px; padding: 14px 16px; border: 1px dashed var(--muted); border-radius: var(--r-btn); color: var(--muted); }
+.placeholder-note span { display: block; margin-bottom: 4px; font: 600 11px/1.3 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.ab-hero .btn { margin-top: 32px; }
+.ab-photo { justify-self: end; width: 100%; max-width: 400px; }
+.ab-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-frame); background: var(--bg-soft); }
+.ab-photo figcaption { margin-top: 14px; }
+.ab-values { background: var(--bg-soft); }
+.ab-values .wrap-in { display: grid; grid-template-columns: minmax(0, 1fr) 792px; gap: 64px; align-items: start; }
+.ab-values h2 { font: 700 var(--h2)/1.05 var(--font-head); letter-spacing: var(--track-head); }
+.values { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+.values li { border-top: 1px solid var(--border); padding: 28px 0 36px; }
+.values li:nth-child(-n+2) { border-top: 0; padding-top: 0; }
+.values .ico { font-size: 32px; color: var(--accent); }
+.values h3 { margin-top: 16px; font: 600 var(--h3)/1.2 var(--font-head); }
+.values p { margin-top: 8px; }
+.ab-home .wrap-in { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.home-panel { background: var(--ink); color: #fff; border-radius: var(--r-frame); padding: 44px 40px 20px; }
+.home-big { font: 700 44px/1 var(--font-head); letter-spacing: var(--track-head); }
+.home-sub { display: flex; align-items: center; gap: 8px; margin: 10px 0 32px; font: 600 var(--mono-s)/1.3 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--on-ink-muted); }
+.home-sub .ico { font-size: 16px; color: var(--acid); }
+.home-text h2 { font: 700 var(--h2-home)/1.2 var(--font-head); letter-spacing: var(--track-head); padding-bottom: 20px; border-bottom: 2px solid var(--accent); display: inline-block; }
+.contact-list { margin-top: 24px; border-top: 1px solid var(--border); }
+.contact-list li { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--border); font: 500 18px/1.4 var(--font-body); }
+.contact-list .ico { font-size: 20px; color: var(--accent); }
+.contact-list a { text-decoration: none; color: var(--accent); }
+.contact-list a:hover { text-decoration: underline; }
+.ab-home .caption { margin-top: 20px; }
+
+.ct-hero .wrap { align-items: start; }
+.ct-hero .btn-lg { margin-top: 32px; }
+.ct-hero .btn-lg .ico { font-size: 18px; }
+.ct-hero .contact-list { margin-top: 48px; }
+.ct-form { border: 1px solid var(--border); }
+.ct-form h2 { font: 600 var(--h3-lead)/1.2 var(--font-head); }
+.ct-form-sub { margin-top: 4px; color: var(--muted); }
+.ct-warn { font: 400 var(--mono-s)/1.5 var(--font-mono); color: var(--muted); }
+
+@media (max-width: 1263px) {
+  .p-hero .wrap, .ab-values .wrap-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; }
+  .pillar .wrap-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+}
+@media (max-width: 899px) {
+  .p-hero .wrap, .pillar .wrap-in, .ab-values .wrap-in, .ab-home .wrap-in { grid-template-columns: 1fr; gap: 40px; }
+  .ab-photo { justify-self: start; max-width: 360px; }
+  .values { grid-template-columns: 1fr; }
+  .values li:nth-child(2) { border-top: 1px solid var(--border); padding-top: 28px; }
+  .home-big { font-size: 34px; }
+}
+@media (max-width: 767px) {
+  .p-hero h1 { font-size: var(--h1); }
+  .price-card { padding: 20px; }
+  .p-close { text-align: left; }
+}
+
 @media (prefers-reduced-motion: reduce) { .doc { transition: none; } .demo.is-cycling .ind-tabs button[aria-selected="true"]::after, .flow li { animation: none; } }
