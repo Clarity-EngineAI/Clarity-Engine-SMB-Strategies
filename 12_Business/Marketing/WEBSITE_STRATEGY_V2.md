@@ -57,7 +57,7 @@ Sources: the stages (Brad, 4 Nov 2026, prompt `00_Governance/Sessions/Prompts/20
 
 The site shows five stages. They hold the approved order (assess, make safe, train, then workflows: `WEBSITE_STRATEGY.md` section 8 "Already approved", A3) and add one new stage, stage 4.
 
-Stage names are working names. Each heading below gives the name used today and the recommended name from the terms register. The stages are: Business assessment, Tailored setup, Hands-on training, Building good habits, Bigger AI projects. Stages 2 and 4 are recommended names; the others are decided.
+Stage names are working names. Each heading below gives the name used today and the recommended name from the terms register. The stages are: Business assessment, Tailored setup, Hands-on training, Building good habits, Bigger AI projects. All five names are decided (Brad, 4 Nov 2026).
 
 **Conflict check:** none breaks an approval. "Assess" becomes the business assessment. "Make safe" sits inside stage 2, which also covers tuning the setup and the AI policy. "Train" is stage 3. "Workflows" becomes stage 5, still scoped and quoted separately (`AGENTS.md`, Stage One direction). Stage 4 is new. It takes over the "monthly support across at least six months" already in Stage One and gives it a shape. **Weekly versus monthly:** Brad says weekly check-ins (4 Nov 2026), while Stage One says monthly support. Recommended: weekly check-ins during stage 4 (first weeks), then the approved monthly support after that. Brad to confirm (section 14, D3).
 
@@ -68,8 +68,8 @@ The stages must not appear as a numbered 1-2-3-4-5 strip (fixed rule, prompt). H
 - **Client gets:** a clear picture of where they stand, and a written setup plan.
 - **Afterwards they can:** see exactly what will be set up and why, before anything changes.
 
-### Stage 2. Tailored setup (recommended, T02; was "Alignment")
-- **In one line:** fitted to your business and your people, and safe.
+### Stage 2. Tailored setup (Decided, T02; was "Alignment")
+- **In one line:** fitted to your business and your people, and made safe.
 - **What happens:** we agree what to set up and why, and who must approve each step. Then we set up the AI accounts safely: privacy and training settings, sharing, memory, business instructions, projects with the right files. The setup is tuned to the business's voice and work. We recommend an AI policy: what goes in, what stays out, who checks.
 - **Client gets:** an AI setup fitted to the business and its people, an AI policy (staff agreement), and a record of what was changed.
 - **Afterwards they can:** use one setup the same safe way across the team, with AI that knows the business and writes like it.
@@ -79,11 +79,11 @@ The stages must not appear as a numbered 1-2-3-4-5 strip (fixed rule, prompt). H
 - **Client gets:** trained staff, staff guides for each task, and a skills check showing who needs what.
 - **Afterwards they can:** use AI for real daily work and check what it writes.
 
-### Stage 4. Building good habits (recommended, T04; "Settling in" withdrawn)
+### Stage 4. Building good habits (Decided, T04; "Settling in" withdrawn)
 - **What happens:** weekly check-ins while new habits form. What works gets written down as short how-we-do-it steps for each task (T14), so it becomes the normal way of working. The staff skills check is repeated at about six weeks to show progress.
 - **Client gets:** weekly support, written how-we-do-it steps, and a progress check.
 - **Afterwards they can:** keep going without us, because the steps are written and the team is confident.
-- **Name:** "Settling in" was rejected by Brad. He then suggested "Building good habits" or "Embed good habits" (4 Nov 2026). Recommended: "Building good habits" (T04). The design of the weekly check-ins is task B8.
+- **Name:** "Settling in" was rejected by Brad. He then suggested "Building good habits" or "Embed good habits" (4 Nov 2026). Brad chose "Building good habits" (T04). The design of the weekly check-ins is task B8.
 
 ### Stage 5. Bigger AI projects (Decided, T05; was "Bigger AI work")
 - **What happens:** once everyone uses AI with confidence, we look at larger jobs: connecting AI to other business tools, automating repeated work and managing workflows. Each is scoped and quoted on its own.
@@ -441,13 +441,10 @@ Each has a recommendation. Brad confirms or changes.
 - **D3. Weekly, then monthly.** Weekly check-ins during stage 4, then the approved monthly support.
   *Recommended: approve.* Con: weekly time is costed in the quote, and the length of the weekly period still needs setting.
 - **D4. AI-fit ratings** (T07): Decided, Good fit, Fit with checks, Keep it human, Use your software.
-- **D5. Free call wording** (T10). Decided: "Book a free chat" on the floating button.
-  *Recommended: the last home screen becomes "Book a free 15-minute chat",* so the call has one name. This reopens D-FIRSTWORDS-336-9d2c for that button only.
+- **D5. Free call wording** (T10). Decided: "Book a free chat" on the floating button and "Book a free 15-min chat" on the last home screen (Brad, 4 Nov 2026). This replaces the approved "Book a 15-minute intro" for that button only.
 - **D6. Build order:** design stage next, with B1 (AI policy) and B2 (workflow map) in parallel as their own tasks.
   *Recommended: approve.*
 - **D7. Names still open.** Everything else in `TERMS_TO_DECIDE.md` was accepted by Brad on 4 Nov 2026 ("they can always be altered later").
-  - T02 stage 2: *Recommended "Tailored setup", with the line "Fitted to your business and your people, and safe."*
-  - T04 stage 4: *Recommended "Building good habits"* (Brad's own idea, over "Embed good habits").
   - T17 home screen 2: *Recommended five lines, with line 2 "Fit it to your business and your people, safely."* This reopens D-FIRSTWORDS-336-9d2c for screen 2.
   - T12 design names: *Recommended Design A, B and C* (internal only).
   - T16 screen headings: open until the design stage.

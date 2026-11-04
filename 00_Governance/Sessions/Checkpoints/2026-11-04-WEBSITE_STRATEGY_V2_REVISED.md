@@ -37,3 +37,4 @@ Brad reviews the revised v2 (section 14, D1 to D8) and the register's recommenda
 - New copy rule 12 (Brad): plain, but not too simple. Every line keeps the selling point, AI fitted to the business and its people.
 - New D9: "Our part and your part" per stage, recommended briefly on the site and in full in the assessment.
 - Checks: 0 em dashes in all edited files; no old names left in client-facing text (only the history notes); every T code resolves.
+- Second update, same day: Brad decided T02 "Tailored setup" with the line "Fitted to your business and your people, and made safe.", T04 "Building good habits", and the last home screen button "Book a free 15-min chat". Still open: T08 core message, T12 design names, T17 home screen 2 lines, T16 headings.

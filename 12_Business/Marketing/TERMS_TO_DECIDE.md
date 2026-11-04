@@ -7,7 +7,7 @@
 ## In plain words
 
 - The strategy uses about 18 names. Brad has now decided most of them.
-- Still open: the core message (T08), the stage 4 choice between Brad's two ideas (T04), the stage 2 name (T02), the home screen lines (T17) and the screen headings (T16).
+- Still open: the core message (T08), the design test names (T12), the home screen 2 lines (T17) and the screen headings (T16).
 - Status words: **Open** means no recommendation yet, or it waits for another task. **Recommended** means a recommendation is ready for Brad. **Decided** means Brad has chosen.
 
 ## The balance rule: plain, but not too simple
@@ -23,9 +23,9 @@ If a plain word drops that selling point, it is too simple.
 ## The set as it stands
 
 1. Business assessment (Decided)
-2. Tailored setup (Recommended, T02)
+2. Tailored setup (Decided)
 3. Hands-on training (Decided)
-4. Building good habits (Recommended, T04)
+4. Building good habits (Decided)
 5. Bigger AI projects (Decided)
 
 Menu: How we work, Pricing, AI Insights, About, Contact (Decided). Floating button: "Book a free chat" (Decided). Quiz: "Where do you stand with AI?" (Decided).
@@ -40,17 +40,9 @@ Menu: How we work, Pricing, AI Insights, About, Contact (Decided). Floating butt
 
 ## T02. Second stage name
 
-- **Working term:** Alignment. Earlier recommendation "Safe setup" withdrawn: Brad's balance rule above shows it is too simple. It says nothing about fitting the AI to the business and its people.
-- **Why it is open:** the name has to carry the main selling point without jargon.
-- **Options:**
-  1. Tailored setup
-  2. Fitted to your business
-  3. Business-fit setup
-  4. Alignment
-  5. Set up around your business
-- **Recommended: Tailored setup,** always with the line "Fitted to your business and your people, and safe." "Tailored" is an everyday word for something made to fit you, which is exactly the selling point. The line underneath carries the people and the safety.
-- **Con:** "tailored" is a common marketing word, so the page must show the tailoring (the slop versus tuned email, the builder's workflow), not just claim it. "Alignment" is accurate but sounds like consultant talk.
-- **Status:** Recommended.
+- **Decided: Tailored setup** (Brad, 4 Nov 2026), always with the line "Fitted to your business and your people, and made safe."
+- Was "Alignment". "Safe setup" was withdrawn as too simple under the balance rule.
+- Note for copy: the page must show the tailoring (the slop versus tuned email, the builder's workflow), not just claim it.
 
 ## T03. Third stage name
 
@@ -58,15 +50,8 @@ Menu: How we work, Pricing, AI Insights, About, Contact (Decided). Floating butt
 
 ## T04. Fourth stage name
 
-- **Working term:** "Stage 4, name to decide". "Settling in" rejected by Brad. "Making it stick" replaced by Brad's two ideas (4 Nov 2026): "Building good habits" or "Embed good habits".
-- **Why it is open:** Brad offered two and has not picked.
-- **Options:**
-  1. Building good habits
-  2. Embedding good habits
-  3. Good habits that last
-- **Recommended: Building good habits.** "Building" is an everyday word and says the work is done together over weeks. "Embed" is a little technical, and close to the old "Embedding" that was replaced.
-- **Con:** it doesn't say "support". The stage description must say weekly check-ins and written how-we-do-it steps.
-- **Status:** Recommended.
+- **Decided: Building good habits** (Brad, 4 Nov 2026).
+- Replaces "Settling in" (rejected) and "Embed good habits". The stage description must say weekly check-ins and written how-we-do-it steps.
 
 ## T05. Fifth stage name
 
@@ -104,9 +89,7 @@ Menu: How we work, Pricing, AI Insights, About, Contact (Decided). Floating butt
 ## T10. Free call button
 
 - **Decided: Book a free chat** (Brad, 4 Nov 2026), on the floating button.
-- **Still to confirm:** the approved last home screen says "Book a 15-minute intro" (D-FIRSTWORDS-336-9d2c). Two names for one call would confuse people.
-- **Recommended:** change the last screen to "Book a free 15-minute chat" so the site uses one word for the call. This reopens D-FIRSTWORDS-336-9d2c for that one button only.
-- **Status:** Decided (floating button); Recommended (last screen).
+- **Decided: "Book a free 15-min chat"** on the last home screen (Brad, 4 Nov 2026). This replaces the approved "Book a 15-minute intro" (D-FIRSTWORDS-336-9d2c) for that one button only, so the call has one name everywhere.
 
 ## T11. Documents section name
 
@@ -177,6 +160,6 @@ Menu: How we work, Pricing, AI Insights, About, Contact (Decided). Floating butt
 
 - Source for every working term: `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` (revised 4 November 2026).
 - Approved words referred to: D-FIRSTWORDS-336-9d2c, quoted in `12_Business/Marketing/WEBSITE_STRATEGY.md` section 5, screens 1, 2 and 10.
-- Brad's answers on this register: chat, 4 November 2026 (T04, T08, T10, T12, T13, T15, T17, the balance rule, and "okay with the other terms at this stage, they can always be altered later").
+- Brad's answers on this register: chat, 4 November 2026 (T02, T04, T08, T10, T12, T13, T15, T17, the balance rule, and "okay with the other terms at this stage, they can always be altered later").
 - Brad's rejection of "Settling in" and the request for this register: prompt `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_STRATEGY_V2_REVISE.md`.
 - Not checked: how any of these names read to a real owner. No reader trial has been done.
