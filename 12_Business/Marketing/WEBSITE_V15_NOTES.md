@@ -193,6 +193,8 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
   "Clarity Engine didn't start with AI. It started with 25 years of helping businesses reach their goals: websites and SEO, advertising and email marketing, brand and business identity, marketing plans, and the learning tools that train their staff."
   "Every one of those tools promised a lot. The ones that delivered were set up around how the business actually worked, and the people using them were shown how."
   "That's the idea behind Clarity Engine, applied to AI."
+- Brad: "what this misses is the knowledge gained around what makes businesses operate, where their opportunitites for buildgn the busiens lie, opportunities for expansion and/or consolidatong and focusing on the real value their customers are drawn to - you havent really captured either, that the work has been across all industries from wineries to manufacturing, retail, hospitality, tourism, trades, professional services and more. a career spent helping busiensses in these industries define their market, the ir offer and where the opportunities sit."
+- Agreed direction: lead with business understanding (market, offer, what customers value, grow or consolidate) and breadth of industries; tools come second. Drafts E and F given in chat. Draft D is superseded.
 
 
 ## Open item B: the four principles
