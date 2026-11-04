@@ -186,6 +186,8 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 - Summary: about 25 years in sales and account work across software, media, advertising and tourism. 2015 to 2025, Sales and Marketing Manager then General Manager NZ and Australia at a PowerSchool channel partner (education software); licensed users grew from 2,800 to 29,784. Earlier: 99 Corporation (2013 to 2015), Xplore web agency (2009 to 2013), founder of MySimpleSiteMan site builder (2006 to 2009, closed; "The one venture of mine that failed"), Canwest Media/RadioWorks (2003 to 2006), Adplus Advertising (2001 to 2003). Boards: Foodbank Hawke's Bay, Volunteering New Zealand. Lives in Auckland. Own words: "Knowing how to use a tool isn't the same as the tool working for the customer."
 - Flags raised with Brad: bradfriis.com says "Available for commercial roles" and the CV seeks an account management role; the CV describes Clarity Engine as positioning and UX work for early-stage software companies, which doesn't match this site. Prospects will look him up.
 - Two drafts given in chat (plain; warmer, opening with the failed venture). Waiting on Brad's pick and answers to the remaining story questions.
+- Brad: "no I think an approach is more like \"Behind Clarity Engine sits a career in supporting businesses to reach their goals whether that be via website development, SEO, advertising, learning tools to upskill staff, marketing strategy etc etc etc.. try coming from that area so its not so much a bio of me."
+- Agreed direction: the story is about the experience behind Clarity Engine, not a bio. Two new drafts given in chat (C and D). SEO to be confirmed, as it isn't on the CV.
 
 ## Open item B: the four principles
 
