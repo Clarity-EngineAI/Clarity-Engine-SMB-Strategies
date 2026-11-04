@@ -75,7 +75,10 @@ Folder `01_Brand_System/Website_Mockup_v14/`:
 4. **Pricing:** confirm the promises "You can stop after any stage" and "no contract that locks you in".
 5. **Strategy doc:** update `WEBSITE_STRATEGY_V2.md` stage 2 to add email and calendar (on the site since v14 round 5).
 6. **Booking (done 4 Nov 2026):** every "Book a free chat" and "Book online" link goes to https://cal.com/clarity-engine/ai-intro-chat-clarity-engine in a new tab.
-   - Styling is set in Brad's Cal.com account, not on the site: Settings > My account > Appearance. Recommended: booking page theme Light; custom brand colours on; light #005860 (tide), dark #FCBB20 (kōwhai); corner style Sharp.
+   - Styling is set in Brad's Cal.com account, not on the site: Settings > My account > Appearance. Booking page theme is set to Light.
+   - Brand colours and corner style need Cal.com's paid Teams plan (Brad's screenshot, 4 Nov 2026). On the free plan, buttons stay near-black (#292929). That sits well with Tidal ink, so no upgrade is needed for launch.
+   - If Brad upgrades: light #005860 (tide), dark #FCBB20 (kōwhai), corner style Sharp.
+   - The per-link "Link color" only colour-codes links inside Brad's Cal.com dashboard. Bookers never see it.
    - Later option: embed the booking calendar inline on the Contact page, styled with Cal("ui", { theme, cssVarsPerTheme }). Copy the snippet from Cal.com (booking link, three-dot menu, Embed) rather than writing it by hand. The private preview may block Cal.com's script, so test it on the real host.
 7. **For launch:**
    - a form service (the Contact note form)
