@@ -35,3 +35,6 @@ Task: CE-WEB-DESIGN-RETHINK, v14. Written 4 November 2026. Continues v13.
 
 ## Still open for launch (not this session unless Brad says)
 McKinsey figures at source, which six deliverables come with the assessment, the staff-confidentiality answer, real reviews.
+
+## Status
+4 Nov 2026: done as `01_Brand_System/Website_Mockup_v14/` with a preview bar for Brad's comparisons. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_V14_DECISIONS_APPLIED.md`. Brad's answers: compare both fonts, show Tidal and kōwhai, name AI Clarity Check, show both phone hero orders, FAQ as Brilliant Noise, copy mirrored plus a Brilliant Noise copy draft (names swapped, never to ship).
