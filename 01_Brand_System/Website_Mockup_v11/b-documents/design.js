@@ -1,5 +1,7 @@
 // Design B behaviour: header version 2, document fan, tool picker, reader, walkthrough steps.
 (function () {
+  document.documentElement.classList.add('js');
+
   // Header version 2: swap H1, sub and screen 2 heading when the hash is #header-2
   function applyHeader() {
     const v = location.hash === '#header-2' ? 'v2' : 'v1';
@@ -13,6 +15,16 @@
   const fan = document.querySelector('.fan');
   const docs = Array.from(fan.querySelectorAll('.doc'));
   const picks = docs.map((d) => d.querySelector('.doc-pick'));
+  // Phones: the back pages are thin slivers, so a caption names the front page and steps through
+  const fanCap = document.querySelector('.fan-cap');
+  const fanName = fanCap.querySelector('.fan-name');
+  fanCap.hidden = false;
+  fanCap.querySelectorAll('.fan-step').forEach((b) => b.addEventListener('click', () => {
+    const order = ['plan', 'policy', 'guide', 'skills', 'map', 'roadmap'];
+    const front = docs.find((d) => d.dataset.rank === '0').dataset.doc;
+    const next = order[(order.indexOf(front) + Number(b.dataset.step) + order.length) % order.length];
+    bringToFront(fan.querySelector('[data-doc="' + next + '"]'));
+  }));
 
   function bringToFront(doc) {
     const front = docs.find((d) => d.dataset.rank === '0');
@@ -22,13 +34,16 @@
     doc.dataset.rank = '0';
     front.dataset.rank = oldRank;
     setTimeout(() => doc.classList.remove('is-rising'), 260);
+    fanName.textContent = doc.querySelector('.doc-pick').textContent;
     docs.forEach((d) => {
       const isFront = d === doc;
       d.querySelector('.doc-pick').setAttribute('aria-pressed', String(isFront));
+      d.querySelector('.doc-pick').tabIndex = isFront ? 0 : -1; // one tab stop; arrows move along the fan
       d.querySelector('.page').setAttribute('aria-hidden', String(!isFront));
       if (isFront) d.querySelector('.page').removeAttribute('aria-hidden');
     });
   }
+  picks.forEach((btn, i) => { btn.tabIndex = i === 0 ? 0 : -1; });
   picks.forEach((btn, i) => {
     btn.addEventListener('click', () => bringToFront(docs[i]));
     btn.addEventListener('keydown', (e) => {
@@ -113,6 +128,8 @@
     btn.setAttribute('aria-expanded', String(open));
     document.getElementById(btn.getAttribute('aria-controls')).hidden = !open;
   }
+  // Without JavaScript every step stays open; with it, only the first
+  stepBtns.forEach((b, i) => setStep(b, i === 0));
   stepBtns.forEach((btn, i) => {
     btn.addEventListener('click', () => {
       const open = btn.getAttribute('aria-expanded') !== 'true';

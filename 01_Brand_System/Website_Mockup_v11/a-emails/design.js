@@ -70,6 +70,7 @@
     const stage = desk.querySelector('.stage');
     const roomy = desk.clientWidth >= 660;
     desk.classList.toggle('is-margin', roomy);
+    desk.querySelector('.desk-tabs').setAttribute('aria-orientation', desk.clientWidth >= 880 ? 'vertical' : 'horizontal');
     sheets.forEach((s) => {
       const svg = s.querySelector('.leaders');
       while (svg.firstChild) svg.removeChild(svg.firstChild);
@@ -135,8 +136,10 @@
   }
 
   /* ---------- Walkthrough steps ---------- */
-  document.querySelectorAll('.step-btn').forEach((btn) => {
+  // Every step is open in the markup (readable without JS); JS closes all but the first.
+  document.querySelectorAll('.step-btn').forEach((btn, i) => {
     const panel = document.getElementById(btn.getAttribute('aria-controls'));
+    if (i > 0) { btn.setAttribute('aria-expanded', 'false'); panel.hidden = true; }
     btn.addEventListener('click', () => {
       const open = btn.getAttribute('aria-expanded') !== 'true';
       btn.setAttribute('aria-expanded', String(open));
@@ -147,9 +150,16 @@
   /* ---------- What you get ---------- */
   const docList = document.querySelector('.doc-list');
   if (docList) {
-    tabGroup(docList, (tab) => {
-      const id = tab.getAttribute('aria-controls');
-      document.querySelectorAll('.doc-stage [role="tabpanel"]').forEach((p) => { p.hidden = p.id !== id; });
+    const stage = document.querySelector('.doc-stage');
+    const panels = Array.from(stage.querySelectorAll('[role="tabpanel"]'));
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const showDoc = (id) => panels.forEach((p) => { p.hidden = p.id !== id; });
+    showDoc(docList.querySelector('[aria-selected="true"]').getAttribute('aria-controls'));
+    tabGroup(docList, (tab) => showDoc(tab.getAttribute('aria-controls')));
+    // Stacked layout: the page sits under the list, so bring it into view after a tap.
+    docList.addEventListener('click', () => {
+      const r = stage.getBoundingClientRect();
+      if (r.top > window.innerHeight - 120) stage.scrollIntoView({ block: 'start', behavior: reduce.matches ? 'auto' : 'smooth' });
     });
   }
 

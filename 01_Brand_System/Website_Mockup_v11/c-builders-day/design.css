@@ -29,14 +29,21 @@
 .hero h1.is-long { font-size: clamp(34px, 3.3vw, 48px); line-height: 1.04; max-width: 15ch; }
 .hero-sub { max-width: 30ch; margin-bottom: var(--s8); }
 
-.tools { border-top: 1px solid var(--rule); padding-top: var(--s5); max-width: 520px; }
-.tools-q { font-weight: 500; margin-bottom: var(--s3); }
-.tools-list { list-style: none; margin: 0 0 var(--s3); padding: 0; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s5); }
-.tools-list a { display: inline-flex; align-items: center; gap: var(--s2); min-height: 44px; color: var(--ink); text-decoration: none; font-size: 16px; border-bottom: 1px solid transparent; transition: border-color var(--fast) var(--ease); }
-.tools-list a:hover { border-bottom-color: currentColor; }
-.tools-list img { width: 24px; height: 24px; border-radius: 4px; }
-.tools-small { font-size: var(--small); color: var(--slate); margin-bottom: var(--s4); }
-.tools-under { font-size: 16px; max-width: 48ch; }
+.tools { border-top: 1px solid var(--rule); padding-top: var(--s6); max-width: 540px; }
+.tools-q { font-family: var(--display); font-size: clamp(22px, 1.8vw, 26px); line-height: 1.15; letter-spacing: -0.01em; margin-bottom: var(--s4); }
+.tools-list { list-style: none; margin: 0 0 var(--s4); padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); background: var(--white); border: 1px solid var(--rule); border-radius: var(--r); }
+.tools-list li + li { border-left: 1px solid var(--rule); }
+.tools-list a {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 88px; padding: var(--s3) 2px;
+  color: var(--ink); text-decoration: none; font-size: 16px; line-height: 1.1; text-align: center;
+  transition: background-color var(--fast) var(--ease);
+}
+.tools-list a:hover { background: var(--mist); }
+.tools-list li:first-child a { border-radius: 3px 0 0 3px; }
+.tools-list li:last-child a { border-radius: 0 3px 3px 0; }
+.tools-list img { width: 32px; height: 32px; border-radius: 4px; flex: none; }
+.tools-small { font-size: var(--small); color: var(--slate); margin-bottom: var(--s3); }
+.tools-under { font-size: var(--body); max-width: 48ch; }
 
 /* The day: a Mist surface that bleeds to the right page edge */
 .day { position: relative; background: var(--mist); border-radius: var(--r) 0 0 var(--r); margin-right: calc(-1 * var(--gutter) - max(0px, (100vw - var(--max) - 2 * var(--gutter)) / 2)); padding: var(--s5) var(--s6) var(--s6); }
@@ -63,7 +70,7 @@
 .mail-head b { color: var(--ink); font-weight: 500; }
 .mail-subj { font-weight: 500; }
 
-.f-note { --x: 36%; --y: 30%; --r: -5deg; --z: 3; width: 236px; padding: 0; overflow: hidden; }
+.f-note { --x: 31%; --y: 35%; --r: -5deg; --z: 3; width: 236px; padding: 0; overflow: hidden; }
 .f-note svg { width: 100%; height: auto; }
 
 .f-memo { --x: 55%; --y: 60%; --r: 2deg; --z: 5; width: 290px; padding: var(--s4); background: var(--ink); color: var(--white); }
@@ -75,11 +82,11 @@
 .memo-wave span { margin-left: auto; font-size: 14px; color: #c3d0d3; font-variant-numeric: tabular-nums; }
 .f-memo p { font-style: italic; }
 
-.f-quote { --x: 59%; --y: 0%; --r: 3deg; --z: 2; width: 270px; min-height: 340px; padding: var(--s4) var(--s5) var(--s6); }
+.f-quote { --x: 64%; --y: 0%; --r: 3deg; --z: 2; width: 270px; min-height: 340px; padding: var(--s4) var(--s5) var(--s6); }
 .doc-head { display: flex; justify-content: space-between; gap: var(--s3); font-size: 14px; color: var(--slate); padding-bottom: var(--s2); border-bottom: 1px solid var(--rule); margin-bottom: var(--s4); }
 .doc-k { font-weight: 500; }
 
-.f-remind { --x: 6%; --y: 66%; --r: 3.5deg; --z: 6; width: 268px; padding: var(--s3) var(--s4) var(--s4); border-top: 4px solid var(--grey); }
+.f-remind { --x: 2%; --y: 69%; --r: 3.5deg; --z: 6; width: 268px; padding: var(--s3) var(--s4) var(--s4); border-top: 4px solid var(--grey); }
 .rem-head { display: flex; justify-content: space-between; gap: var(--s3); font-size: 14px; color: var(--slate); margin-bottom: var(--s2); }
 .rem-head b { color: var(--ink); font-weight: 500; }
 .rem-amt { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s3); font-variant-numeric: tabular-nums; }
@@ -111,34 +118,32 @@
   .hero h1 { max-width: 14ch; }
   .tools { max-width: 560px; }
   .day { margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gutter)); border-radius: 0; padding-inline: var(--gutter); }
-  .f-email { --x: 2%; --y: 2%; } .f-quote { --x: 62%; --y: 0%; } .f-note { --x: 36%; --y: 32%; } .f-memo { --x: 56%; --y: 56%; } .f-remind { --x: 5%; --y: 64%; }
+  .f-email { --x: 2%; --y: 2%; } .f-quote { --x: min(calc(100% - 300px), 62%); --y: 0%; } .f-note { --x: calc(50% - 170px); --y: 35%; } .f-memo { --x: min(calc(100% - 320px), 56%); --y: 60%; } .f-remind { --x: 2%; --y: 72%; }
 }
 
-/* Phones: the pile stacks tighter; the mapped row becomes a column */
+/* Phones: the pile becomes a loose cascade; the mapped row becomes a column */
 @media (max-width: 699px) {
   .hero { padding-bottom: var(--s8); }
   .hero-text { padding-top: var(--s6); }
   .hero-sub { margin-bottom: var(--s7); }
+  .tools-list a { min-height: 76px; gap: var(--s2); font-size: 14px; }
+  .tools-list img { width: 28px; height: 28px; }
   .day { padding-top: var(--s4); padding-bottom: var(--s5); }
-  .pile { height: 640px; }
-  .js .day-field { min-height: 640px; }
-  .f-email { --x: 0%; --y: 0%; --r: -2deg; width: 260px; padding: var(--s3) var(--s4) var(--s4); }
-  .f-quote { --x: calc(100% - 226px); --y: 22%; --r: 3deg; width: 226px; min-height: 280px; padding: var(--s3) var(--s4) var(--s4); }
-  .f-note { --x: 0%; --y: 37%; --r: -4deg; width: 190px; }
-  .f-memo { --x: calc(100% - 262px); --y: 63%; --r: 2deg; width: 262px; padding: var(--s3); }
-  .f-remind { --x: 2%; --y: 80%; --r: 2.5deg; width: 246px; }
+  /* Each paper overlaps only the foot of the one above, so every header and first lines stay readable. */
+  .pile { height: 868px; }
+  .js .day-field { min-height: 868px; }
+  .f-email { --x: 0px; --y: 4px; --r: -1.5deg; --z: 1; width: min(306px, 100%); padding: var(--s3) var(--s4) var(--s4); }
+  .f-quote { --x: calc(100% - min(296px, 100%)); --y: 190px; --r: 1.5deg; --z: 2; width: min(296px, 100%); min-height: 0; padding: var(--s3) var(--s4) var(--s5); }
+  .f-note { --x: 6px; --y: 418px; --r: -2.5deg; --z: 3; width: 196px; }
+  .f-memo { --x: calc(100% - min(300px, 100%)); --y: 596px; --r: 1.5deg; --z: 4; width: min(300px, 100%); padding: var(--s3); }
+  .f-remind { --x: 0px; --y: 748px; --r: 2deg; --z: 5; width: min(276px, 100%); }
   .mapped { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
   .mapped li { flex-direction: row; align-items: stretch; gap: var(--s4); }
-  .js .mapped { top: 0; transform: none; }
-  .js .mapped .thumb { width: 104px; height: 112px; flex: none; }
+  .js .mapped .thumb { width: clamp(96px, calc(100% - 200px), 140px); height: 152px; flex: none; }
   .cap { flex: 1; border-top: 0; border-left: 2px solid var(--ink); padding: 0 0 0 var(--s3); justify-content: center; gap: 4px; }
-  .cap-name { min-height: 32px; align-items: center; }
+  .cap-name { align-items: center; }
 }
-@media (max-width: 359px) {
-  .f-email { width: 240px; }
-  .f-memo { --x: calc(100% - 240px); width: 240px; }
-  .f-remind { width: 226px; }
-}
+@media (max-width: 359px) { .tools-list a { font-size: 13px; padding-inline: 0; } }
 
 /* ============ Screen 2: the question ============ */
 .question { padding-block: var(--s10); }

@@ -101,5 +101,77 @@ This also covers the "not checked" note in `GUIDE_AND_DOCUMENT_STYLE.md`: dark t
 
 ## Shared-file changes I would like
 
-- `base.css` footer: the footer link lists stretch to the tallest column, so "More" links spread out. I added `.site-footer ul { align-content: start; }` in `design.css`. Please move it into `base.css` so all three designs get it.
-- Nothing else.
+- Done in step 5: `base.css` now carries `.site-footer ul { align-content: start; }` and the local copy is gone.
+- Footer links are 40 px tall in `base.css` (`.site-footer li a { min-height: 40px; }`). The brief asks for 44 px targets. Please raise it to 44 px.
+
+## Step 5 review
+
+Run 4 November 2026 with impeccable audit, distill, polish and harden, then a Playwright pass (file:// path, PP fonts loaded) at 1440, 1024, 768, 375 and 320, 200% zoom emulated (720 and 640 px at 2x), no JavaScript and reduced motion. Screenshots are in a private scratch folder, not the repo.
+
+### Fixes every design had to apply
+
+- Tuned email: "finalising" now carries the mint mark with its own note "NZ spelling"; the sign-off note now reads only "Dave's own sign-off".
+- The floating "Book a free chat" link now sits just before the footer in the source, so keyboard users reach the hero first. It still shows in the same place on screen.
+- Removed my local `.site-footer ul` rule (now in `base.css`).
+
+### Audit (technical)
+
+- Accessibility: the six fan pages were six tab stops in a row. Changed them to one tab stop (roving tabindex); arrow keys still move along the fan.
+- Accessibility: on phones the back pages of the fan were slivers about 20 px wide, so they failed as tap targets. Added a caption row under the fan (phones only): the front page's name plus 48 px previous and next buttons.
+- Accessibility: in the "What you get" reader the labels inside the page dropped to 9 to 11 px on phones and at 1024. Set a 12 px floor for the reader's header, band labels and rating chips. On phones the reader page now grows to fit its text, so nothing is clipped.
+- Walkthrough sheets: every sheet had a yellow rule under its header, but yellow means "Fit with checks". That gave "Keep it human" steps a yellow page. Fixed under Distill (life lower down).
+- Contrast, performance, theming: no new problems. A scripted scan finds no visible text under 12 px outside the decorative pages (fan, small mini pages, the AI policy copy), and no horizontal scroll at any width.
+- Detector (`impeccable detect`): only static-source false positives. "Cramped padding" fires on ruled rows and sections whose padding sits on their children or `.wrap`. "Tight leading" fires on display headings. The one "side-tab" hit is the 3 px ink bar on a mini page's group band. That bar copies the guide's own group heading, so I kept it on purpose.
+
+### Distill
+
+- The full-size AI policy copy beside "Fitted to your business" was the third time that page appears. It is now hidden on phones, where it was a long run of tiny text right after the readable version. It stays on wider screens, where it sits beside the four points.
+- Fan: six tab stops became one (see Audit).
+- Life lower down, using the documents' own colours with their meanings (the design note asked for one or two places):
+  1. The document thumbnails in How we work and What happens first are now small pages drawn with each guide's real band order. For example, the setup plan shows lilac group, grey "Who must agree", mint "Do this" and yellow "Good to know"; the workflow map shows its eight rows with their rating colours in step order. Before, each was a grey page with a single band. Sizes went from 64 x 90 to 80 x 112.
+  2. In the walkthrough, each open step's sheet now has a full-width header band in that step's own rating colour (mint, yellow, lilac or grey), like a page of the workflow map. The rating word stays in the chip on the row above, so colour is never the only signal.
+  Neither adds gold. The most gold in any one screen is still 1 at 1440 and 375 (rechecked by script).
+
+### Polish
+
+- Email marks: on screens wider than 600 px, a highlighted phrase stays on the same line as its note and the full stop after it, so no note starts a line alone. On phones they wrap as before, because some phrases plus their notes are wider than the sheet.
+- FAQ: the row rules now run the full width of the list, matching the top rule and the "Ask Brad" bar. The text keeps its 68ch measure.
+- Timeline note card: text went from 11 px to 12 px and the card is slightly wider.
+
+### Harden
+
+- No JavaScript: every walkthrough step is open (the markup ships open, and the script closes all but the first). The empty reader and the empty AI policy slot are hidden. The phone caption under the fan stays hidden. The page reads top to bottom without gaps.
+- 320 px, 200% zoom (720 and 640 px wide), reduced motion: no sideways scroll, no clipped headings, buttons or tool names. The tool picker and fan still work, with no console errors.
+- Keyboard: the tab order is skip link, logo, menu, then the fan (one stop), then the tool picker, thumbnails and so on. Arrows and Enter work on the fan. Arrows, Home and End work on the document tabs. Enter and Space work on the walkthrough steps.
+- Long content: the longest document name, "AI policy (staff agreement)", wraps cleanly in the phone caption.
+
+### Hero text on phones (about 10 px)
+
+On phones, the fan pages are pictures of documents. Nothing a reader needs is only in them: the six names and lines are in "What you get" as a list at 16 px, beside a reading page with a 12 px floor. The front page's name now also shows at 17 px in the caption under the fan.
+
+### Labels added in step 5
+
+- Hidden labels for screen readers: "Previous document", "Next document" (the caption buttons). The visible caption only shows the deck's document names.
+
+### Nervous-owner read (12-person building company, wary of AI)
+
+- The first screen says what Clarity Engine does, but the first step (a free 15-minute chat) is not named until "What happens first", about five screens down on a phone. The floating button says "Book a free chat" but does not say what happens in it.
+- Six documents fanned in the hero could read as "a lot of paperwork" before the owner knows what the work involves.
+- "Tap a step to see what we record": "record" can sound like recording calls or staff.
+- The page mixes "we" (How we work, Fitted) and "I" (What happens first, Brad). It is clear by the Brad section that it is one person, but not before.
+- Price: "fixed quote after the free chat" is only in the FAQ. An owner looking for cost will not find it before then.
+- The three "What people say" slots read as unfinished until real quotes go in.
+
+### Copy issues for Brad (not changed)
+
+- Consider naming the free chat as the first step near the top (deck line, not mine to write).
+- "Tap a step to see what we record": maybe "what we write down".
+- The "How we work" text link at the end of the How we work section repeats the section's own name; it may read as a link to the same place.
+- Skills check preview row "Week six: Not found out yet" reads oddly. It is document text written in step 3, not from the deck. Suggest "Week six: to come", or a deck line.
+- "I" and "we" voice: decide one for the stage lines and timeline.
+
+### What I could not check
+
+- Screen readers (VoiceOver, NVDA), Safari and Firefox. The walkthrough band colour uses `:has()`, which current versions of all three support. An older browser falls back to a grey band.
+- Real touch devices: tap targets were measured by script and the phone caption buttons were clicked in emulation only.
+- Colour-blind simulation (every band and chip still carries its word).
