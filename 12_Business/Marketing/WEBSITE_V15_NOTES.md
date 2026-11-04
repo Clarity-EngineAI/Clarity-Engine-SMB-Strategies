@@ -160,6 +160,8 @@ Each answer is recorded word for word, then the agreed change. Nothing is applie
 - Agreed: redesign the section with fewer fonts and colours. Options shown for approval.
 - Round 1 shown: ruled list; calmer dark panel. Brad: "I think neither have quite nailed it yet. There is also a conflict in the heading being 'We' and the text below is 'I'. Remove the I and reword it."
 - Agreed: no "I" in this section. Copy: "Training works best in the room, so we come to you. Travel costs are in the quote, agreed up front." Round 2 options shown.
+- Brad: "Option 4: one statement (Recommended)"
+- Agreed: About "Where we work" becomes: small label "Where we work" left; right, statement "In person in Auckland." (ink) "Anywhere else in New Zealand, in person or by video." (slate), Archivo 600 36px (28px on phones); sub "Training works best in the room, so we come to you. Travel costs are in the quote, agreed up front."; one rule, then email and phone side by side. No dark panel, no mono, no teal or kowhai, no "Independent" caption (Home has it). This replaces the travel note agreed under About.
 
 **Reply time**
 - Brad: "No promise (Recommended)"
