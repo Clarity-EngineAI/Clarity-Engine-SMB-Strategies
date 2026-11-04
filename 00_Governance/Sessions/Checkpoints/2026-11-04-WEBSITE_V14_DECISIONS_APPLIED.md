@@ -21,8 +21,13 @@ Date: 4 November 2026. Status: Waiting on Brad. Branch `claude/vibrant-feynman-h
 ## Published
 https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5 (same preview, now v14). Montreal files copied server side from the v12 artifact, never committed.
 
+## Round 2 (same day)
+- Brad picked Archivo, Tidal ink and kōwhai, headline first. Tidal is now the `:root` palette; the Montreal, blue palette and picker-first code is removed; the bar keeps only the copy switch. Montreal files removed from the folder and the preview.
+- Brad: the site does not say what gets set up. Added a home section "What gets set up" after the stages: six ruled items (business accounts, privacy settings, business instructions, your voice, projects with the right files, AI policy) and a "Setup record" page in a frame showing before and after. Contents from `WEBSITE_STRATEGY_V2.md`, stage 2.
+- Restored decided terms that round 1 had changed to mirror Brilliant Noise: stage names (Tailored setup, Hands-on training, Building good habits, Bigger AI projects), menu (How we work, Pricing, AI Insights, About, Contact) and "Book a free chat".
+- Checks: word limits pass, overflow 0 at 1440 and 390, no console errors.
+
 ## For Brad
-1. Pick Type, Colour and Phone hero from the bar. Then the losers and the bar get deleted.
-2. Edit the copy. The BN copy layer is their writing and must not ship; use it only as a reference.
-3. If Montreal wins, supply `PPNeueMontreal-Bold.woff2`.
-4. Still open from v13: McKinsey figures at source, the six deliverables, the staff-confidentiality answer, real reviews.
+1. Edit the copy. The BN copy layer is their writing and must not ship; use it only as a reference.
+2. Check the six setup items against what you actually set up for clients.
+3. Still open from v13: McKinsey figures at source, the six deliverables, the staff-confidentiality answer, real reviews.

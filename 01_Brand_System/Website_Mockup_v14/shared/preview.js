@@ -1,18 +1,12 @@
-// Preview bar for Brad's v14 comparisons. Mockup tooling only: delete this file (and copy-bn.js) before launch.
-// Four switches, each one attribute on <html> that site.css reads:
-//   copy    ours | bn          (bn swaps in shared/copy-bn.js)
-//   font    archivo | montreal
-//   palette blue | tidal
-//   hero    headline | picker  (phone and tablet only)
-// Set by the bar, by URL (?copy=bn&font=montreal&palette=tidal&hero=picker) or remembered in this browser.
+// Preview bar for Brad's v14 copy edit. Mockup tooling only: delete this file (and copy-bn.js) before launch.
+// One switch: copy ours | bn (bn swaps in shared/copy-bn.js). Fonts, colours and phone hero were decided
+// on 4 Nov 2026 (Archivo, Tidal ink and kowhai, headline first), so those switches are gone.
+// Set by the bar, by URL (?copy=bn, bar=0 hides the bar) or remembered in this browser.
 (function () {
   const OPTIONS = {
-    copy: { label: 'Copy', values: [['ours', 'Ours'], ['bn', 'BN copy']] },
-    font: { label: 'Type', values: [['archivo', 'Archivo'], ['montreal', 'Neue Montreal']] },
-    palette: { label: 'Colour', values: [['blue', 'Blue, acid'], ['tidal', 'Tidal, kōwhai']] },
-    hero: { label: 'Phone hero', values: [['headline', 'Headline first'], ['picker', 'Picker first']] }
+    copy: { label: 'Copy', values: [['ours', 'Ours'], ['bn', 'BN copy']] }
   };
-  const KEY = 'ce-v14-preview';
+  const KEY = 'ce-v14-copy';
   const root = document.documentElement;
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { saved = {}; }
@@ -59,7 +53,6 @@
   :root[data-copy="bn"] .pv-warn { display: block; }
   .pv.is-min .pv-grp { display: none; }
   .pv.is-min { left: auto; right: 16px; transform: none; }
-  @media (min-width: 900px) { .pv-phone-only { opacity: .55; } }
   @media (max-width: 899px) { .pv { left: 8px; right: 8px; bottom: 8px; transform: none; max-width: none; } .pv-row { flex-wrap: wrap; gap: 8px 12px; padding: 8px 10px; } .pv-grp { gap: 6px; } .pv-seg button { padding: 0 8px; } }
   @media print { .pv { display: none; } }`;
 
@@ -79,7 +72,7 @@
     row.appendChild(tag);
     Object.keys(OPTIONS).forEach((k) => {
       const grp = document.createElement('div');
-      grp.className = 'pv-grp' + (k === 'hero' ? ' pv-phone-only' : '');
+      grp.className = 'pv-grp';
       const lab = document.createElement('span');
       lab.className = 'pv-tag';
       lab.textContent = OPTIONS[k].label;
