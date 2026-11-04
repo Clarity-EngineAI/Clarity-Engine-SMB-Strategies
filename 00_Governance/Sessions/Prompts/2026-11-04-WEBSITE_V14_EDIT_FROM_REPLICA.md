@@ -38,3 +38,4 @@ McKinsey figures at source, which six deliverables come with the assessment, the
 
 ## Status
 4 Nov 2026: done as `01_Brand_System/Website_Mockup_v14/` with a preview bar for Brad's comparisons. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_V14_DECISIONS_APPLIED.md`. Brad's answers: compare both fonts, show Tidal and kōwhai, name AI Clarity Check, show both phone hero orders, FAQ as Brilliant Noise, copy mirrored plus a Brilliant Noise copy draft (names swapped, never to ship).
+Continued in `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_V15_FINE_TUNE.md` (v14 rounds 2 to 7: Tidal palette, new hero demo, What gets set up, Pricing, About, Contact).

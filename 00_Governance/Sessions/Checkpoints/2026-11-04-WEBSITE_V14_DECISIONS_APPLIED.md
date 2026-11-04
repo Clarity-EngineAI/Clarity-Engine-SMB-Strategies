@@ -60,3 +60,9 @@ https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5 (same preview, now v14). Montr
   - The four principles are drafts drawn from existing rules: safe before clever, people decide, your tools not ours, plain English. The "values from v1" were not found in the repo.
   - The photo is `brad-friis.webp` from v11.
   - The contact booking link and form are previews only.
+
+## Round 7 (same day): photo fix and handoff
+- Brad: "starting to look very good, some fine tuning still required". The photo of Brad was far too large everywhere and broken on phones.
+- Cause: the image's own height (1181px) beat the layout because the CSS set no `height: auto`. Fixed. The photo is now 260px wide on desktop. On phones it is 96px, sitting beside the name above the heading.
+- Added `12_Business/Marketing/site-publish-prep.py` (the publish recipe as a script). `site-check.js` now checks all five pages by default.
+- Next session: `00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_V15_FINE_TUNE.md`.

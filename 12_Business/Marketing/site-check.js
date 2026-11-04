@@ -1,4 +1,4 @@
-// Checks the v13+ mockup: full-page screenshots at 1440 and 390, word limits (data-max), sideways overflow,
+// Checks the v13+ mockup (v14: all five pages by default; set PAGES=index,about to narrow): full-page screenshots at 1440 and 390, word limits (data-max), sideways overflow,
 // loaded fonts, console errors and section positions. Usage: serve the mockup folder, then
 // node site-check.js <scratchpad-output-folder> http://localhost:8813
 const { chromium } = require('playwright');
@@ -10,7 +10,7 @@ const out = process.argv[2], base = process.argv[3];
     const ctx = await b.newContext({ viewport: { width: w, height: h }, ignoreHTTPSErrors: true });
     const p = await ctx.newPage();
     const errs = []; p.on('console', m => m.type() === 'error' && errs.push(m.text())); p.on('pageerror', e => errs.push(e.message));
-    for (const name of ['index', 'business-assessment']) {
+    for (const name of (process.env.PAGES || 'index,business-assessment,pricing,about,contact').split(',')) {
       await p.goto(`${base}/${name}.html`, { waitUntil: 'networkidle' });
       await p.evaluate(() => document.fonts.ready);
       await p.waitForTimeout(400);
