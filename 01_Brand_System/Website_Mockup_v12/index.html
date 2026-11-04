@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clarity Engine: AI set up for your business</title>
+<meta name="description" content="The Business Clarity Assessment shows how your team uses AI now and what to set up first. About two weeks, with a written plan. Auckland and NZ-wide.">
+<link rel="icon" href="shared/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="shared/base.css">
+<link rel="stylesheet" href="shared/home.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Clarity Engine home"><img src="shared/assets/brand/ce-lockup-black.svg" alt="Clarity Engine" width="165" height="40"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#how">How we work</a></li>
+        <li><a href="business-assessment.html">Assessment</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">AI Insights</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="business-assessment.html#start">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- H1. The hook: name the worry, sell the front-door product -->
+  <section class="hero" aria-labelledby="hero-h1" data-hide-float>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">New: the Business Clarity Assessment</p>
+        <h1 id="hero-h1">Your team already uses AI. <span class="beat">Is it set up for your business?</span></h1>
+        <p class="lead">The Business Clarity Assessment shows how your people use AI now, where it helps, and where it puts client details at risk. About two weeks. Everyone on the team. A written setup plan.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="business-assessment.html">See how it works <svg class="arrow" viewBox="0 0 14 10" aria-hidden="true"><path d="M0 5h12M8 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+          <a class="btn btn-line" href="#" data-booking>Book a free chat</a>
+        </div>
+      </div>
+
+      <!-- Industry picker: one real task, before and after setup -->
+      <div class="picker" data-tabs>
+        <div class="picker-top">
+          <p class="picker-q" id="picker-q">Same request. Before and after setup.</p>
+          <div class="ind-tabs" role="tablist" aria-labelledby="picker-q">
+            <button type="button" role="tab" id="t-build" aria-controls="p-build" aria-selected="true">Building</button>
+            <button type="button" role="tab" id="t-pro" aria-controls="p-pro" aria-selected="false" tabindex="-1">Professional services</button>
+            <button type="button" role="tab" id="t-retail" aria-controls="p-retail" aria-selected="false" tabindex="-1">Retail and hospitality</button>
+            <button type="button" role="tab" id="t-trades" aria-controls="p-trades" aria-selected="false" tabindex="-1">Trades</button>
+          </div>
+        </div>
+
+        <!-- Building -->
+        <div class="ind-panel" role="tabpanel" id="p-build" aria-labelledby="t-build" tabindex="0">
+          <p class="ask"><span class="ask-label">The request</span>“A customer wants to know when their deck quote will be ready. Write the reply.”</p>
+          <div class="ba">
+            <div class="ba-col before">
+              <p class="ba-label">Without setup</p>
+              <div class="ba-text">
+                <p>Dear Valued Customer,</p>
+                <p><mark data-n="1">I hope this message finds you well!</mark> Your <mark data-n="2">customized</mark> quote will be ready <mark data-n="3">within 24 hours</mark>.</p>
+                <p>Best regards,<br><mark data-n="4">[Your Name]</mark></p>
+              </div>
+              <ol class="ba-notes"><li>Says nothing</li><li>American spelling</li><li>A promise nobody made</li><li>Nobody signed it</li></ol>
+            </div>
+            <div class="ba-col after">
+              <p class="ba-label">After setup</p>
+              <div class="ba-text">
+                <p>Hi Sarah,</p>
+                <p>Mike measured up on Tuesday and I’m <mark data-n="1">finalising</mark> the timber price now. You’ll have the quote <mark data-n="2">by Thursday</mark>.</p>
+                <p><mark data-n="3">Cheers,<br>Dave</mark></p>
+              </div>
+              <ol class="ba-notes"><li>NZ spelling</li><li>The date from the job note</li><li>Dave’s own sign-off</li></ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Professional services -->
+        <div class="ind-panel" role="tabpanel" id="p-pro" aria-labelledby="t-pro" tabindex="0" hidden>
+          <p class="ask"><span class="ask-label">The request</span>“Set up a meeting with Hana next week and attach my notes from our last call.”</p>
+          <div class="ba">
+            <div class="ba-col before">
+              <p class="ba-label">Without setup</p>
+              <div class="ba-text">
+                <p><mark data-n="1">I can’t access your calendar or files.</mark> Here’s an email you could send:</p>
+                <p>“Dear Hana, <mark data-n="2">would you be available for a meeting next week?</mark> Kind regards.”</p>
+              </div>
+              <ol class="ba-notes"><li>Not connected to your tools</li><li>You still do the booking, and the notes</li></ol>
+            </div>
+            <div class="ba-col after">
+              <p class="ba-label">After setup</p>
+              <div class="ba-text">
+                <p><mark data-n="1">Invite drafted for you to send.</mark></p>
+                <p>Hana Walker, <mark data-n="2">Tuesday, 10:00 to 10:45</mark>, video call.</p>
+                <p>Attached: <mark data-n="3">Call notes, 28 October</mark>, from the Walker client folder.</p>
+              </div>
+              <ol class="ba-notes"><li>Nothing goes out until you say</li><li>A gap in your own calendar</li><li>The right file, from the right folder</li></ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Retail and hospitality -->
+        <div class="ind-panel" role="tabpanel" id="p-retail" aria-labelledby="t-retail" tabindex="0" hidden>
+          <p class="ask"><span class="ask-label">The request</span>“Reply to this review: ‘Waited 40 minutes for two flat whites on Saturday. Won’t be back.’”</p>
+          <div class="ba">
+            <div class="ba-col before">
+              <p class="ba-label">Without setup</p>
+              <div class="ba-text">
+                <p>We sincerely <mark data-n="1">apologize</mark> for <mark data-n="2">any inconvenience you may have experienced</mark>. Your feedback is valuable to us.</p>
+                <p><mark data-n="3">The Management</mark></p>
+              </div>
+              <ol class="ba-notes"><li>American spelling</li><li>Ignores the actual wait</li><li>Nobody signed it</li></ol>
+            </div>
+            <div class="ba-col after">
+              <p class="ba-label">After setup</p>
+              <div class="ba-text">
+                <p><mark data-n="1">Forty minutes is far too long</mark>, and I’m sorry. The machine broke mid-rush on Saturday. It’s fixed.</p>
+                <p><mark data-n="2">Your next two are on us</mark>. Give your name at the counter.</p>
+                <p><mark data-n="3">Mere, owner</mark></p>
+              </div>
+              <ol class="ba-notes"><li>Answers the real complaint</li><li>The offer the owner set</li><li>A real person signs it</li></ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trades -->
+        <div class="ind-panel" role="tabpanel" id="p-trades" aria-labelledby="t-trades" tabindex="0" hidden>
+          <p class="ask"><span class="ask-label">The request</span>“Turn my site voice memo into a job note and a quote line.”</p>
+          <div class="ba">
+            <div class="ba-col before">
+              <p class="ba-label">Without setup</p>
+              <div class="ba-text">
+                <p>Job summary: the customer’s hot water system has a leak.</p>
+                <p>Next step: <mark data-n="1">contact a licensed professional</mark> to assess it. Estimated cost <mark data-n="2">$150 to $300</mark>.</p>
+              </div>
+              <ol class="ba-notes"><li>You are the professional</li><li>A price nobody set</li></ol>
+            </div>
+            <div class="ba-col after">
+              <p class="ba-label">After setup</p>
+              <div class="ba-text">
+                <p>Ngata job. Hot water cylinder. Pressure valve leaking. Replace valve and fittings, <mark data-n="1">about an hour</mark>.</p>
+                <p>Quote line: replace cylinder pressure valve, parts and labour. <mark data-n="2">Price: you set this.</mark></p>
+              </div>
+              <ol class="ba-notes"><li>From the memo, nothing added</li><li>Pricing stays with you</li></ol>
+            </div>
+          </div>
+        </div>
+
+        <p class="caption picker-cap">Made-up examples for each kind of business.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- H2. How we work: a path after the first step, and step one is the product -->
+  <section class="section how" id="how" aria-labelledby="how-h2">
+    <div class="wrap">
+      <div class="sec-top sec-head">
+        <p class="eyebrow">How we work</p>
+        <h2 id="how-h2">Five stages. <span class="beat">Each one leaves you better set up.</span></h2>
+        <p class="lead muted">Most businesses start with the assessment. What comes next is your call, and each stage is quoted on its own.</p>
+      </div>
+
+      <ol class="stages">
+        <li class="stage stage-first">
+          <p class="stage-mark"><img src="shared/assets/brand/ce-mark-white.svg" alt="" width="28" height="28">Business Clarity Assessment</p>
+          <h3>See where you are.</h3>
+          <p>We talk with you and your people about their real work. You get a setup plan, in writing.</p>
+        </li>
+        <li class="stage">
+          <p class="stage-name">Tailored setup</p>
+          <h3>Fit it to your business, safely.</h3>
+          <p>Privacy settings, business instructions and your voice, on the AI you already pay for.</p>
+        </li>
+        <li class="stage">
+          <p class="stage-name">Hands-on training</p>
+          <h3>Train people on their real work.</h3>
+          <p>Group sessions or one to one. Everyone gets a staff guide and a skills check.</p>
+        </li>
+        <li class="stage">
+          <p class="stage-name">Good habits</p>
+          <h3>Make it stick.</h3>
+          <p>Weekly check-ins while habits settle, and written steps so the team keeps going.</p>
+        </li>
+        <li class="stage">
+          <p class="stage-name">Bigger AI projects</p>
+          <h3>Then take on bigger jobs.</h3>
+          <p>Once people are confident, we scope the projects worth doing. Each one quoted on its own.</p>
+        </li>
+      </ol>
+
+      <div class="how-foot">
+        <a class="btn btn-ink" href="business-assessment.html">See how the assessment works <svg class="arrow" viewBox="0 0 14 10" aria-hidden="true"><path d="M0 5h12M8 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- H3. Trust: no client logos yet, so the tools and what we can honestly claim -->
+  <section class="trust" aria-label="Works with">
+    <div class="wrap trust-grid">
+      <p class="eyebrow">Works with the AI you already pay for</p>
+      <ul class="tools">
+        <li><img src="shared/assets/logos/chatgpt.webp" alt="" width="24" height="24">ChatGPT</li>
+        <li><img src="shared/assets/logos/claude.png" alt="" width="24" height="24">Claude</li>
+        <li><img src="shared/assets/logos/gemini.png" alt="" width="24" height="24">Gemini</li>
+        <li><img src="shared/assets/logos/copilot.svg" alt="" width="24" height="24">Copilot</li>
+        <li><img src="shared/assets/logos/grok.svg" alt="" width="24" height="24">Grok</li>
+      </ul>
+      <ul class="claims">
+        <li><strong>Independent.</strong> We don’t sell AI licences or take commission from AI companies.</li>
+        <li><strong>Privacy first.</strong> Set up in line with the Privacy Commissioner’s guidance on AI.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- H4. Lead magnet for people not ready to talk -->
+  <section class="section quiz" id="quiz" aria-labelledby="quiz-h2">
+    <div class="wrap quiz-grid">
+      <div class="quiz-visual">
+        <div class="page quiz-page frame">
+          <div class="page-in">
+            <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>Free quiz</span></div>
+            <p class="pg-title">Where do you stand with AI?</p>
+            <p class="pg-meta">A few quick taps. Your result straight away.</p>
+            <p class="pg-group">Checking</p>
+            <div class="pg-topic">
+              <p class="pg-topic-h"><span class="tile">3</span>Before it goes to a client</p>
+              <p class="pg-label">Ask this</p>
+              <p class="pg-box">Does anyone read what AI writes before it goes out?</p>
+              <p class="pg-label do">Pick one</p>
+              <p class="pg-box pg-choice"><span class="pick"><span class="tick" aria-hidden="true"></span>Always</span><span class="pick on"><span class="tick" aria-hidden="true"></span>Sometimes</span><span class="pick"><span class="tick" aria-hidden="true"></span>Not really</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="quiz-text">
+        <p class="eyebrow">Free quiz</p>
+        <h2 id="quiz-h2">Not ready to talk? <span class="beat">Start with the quiz.</span></h2>
+        <p class="lead muted">A few questions about how your business uses AI today. You see your result straight away, before you talk to anyone.</p>
+        <a class="btn btn-gold" href="#">Take the quiz <svg class="arrow" viewBox="0 0 14 10" aria-hidden="true"><path d="M0 5h12M8 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- H5. Footer: the sign-up first, then links -->
+<footer class="site-footer on-dark">
+  <div class="wrap">
+    <div class="signup">
+      <h2>Short, useful notes on AI at work.</h2>
+      <div class="signup-side">
+        <p>AI Insights, by email. What changed, what it means for a small business, and what to do about it.</p>
+        <form data-mock aria-label="Sign up to AI Insights">
+          <label class="visually-hidden" for="su-email">Email</label>
+          <input class="field-dark" id="su-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+          <button class="btn btn-line" type="submit">Sign up</button>
+          <p class="form-status" data-status="This preview doesn’t send anything." aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="foot-links">
+      <div class="brand">
+        <a href="index.html" aria-label="Clarity Engine home"><img src="shared/assets/brand/ce-lockup-white.svg" alt="Clarity Engine" width="165" height="40"></a>
+        <div class="contact">
+          <span>m +64 22 854 9696</span>
+          <span>e brad@clarityengine.co.nz</span>
+        </div>
+      </div>
+      <ul aria-label="Pages">
+        <li><a href="#how">How we work</a></li>
+        <li><a href="business-assessment.html">Assessment</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+      <ul aria-label="More">
+        <li><a href="#">AI Insights</a></li>
+        <li><a href="#quiz">Where do you stand with AI?</a></li>
+        <li><a href="#">Free cheat sheets</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>Clarity Engine is independent. Product names and logos belong to their owners.</span>
+      <span>Auckland, New Zealand</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float-cta" href="#" data-booking><span class="dot" aria-hidden="true"></span>Book a free chat</a>
+<script src="shared/site.js" defer></script>
+</body>
+</html>

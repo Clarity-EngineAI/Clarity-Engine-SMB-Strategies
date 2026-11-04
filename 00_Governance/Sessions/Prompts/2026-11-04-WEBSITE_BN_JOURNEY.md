@@ -1,7 +1,15 @@
 Website rethink v12: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-04-WEBSITE_BN_JOURNEY.md (branch claude/website-rethink-20261104).
 
-Task: CE-WEB-DESIGN-RETHINK, v12. Status: journey map written and Brad's four decisions recorded at its end. Ready to build.
-Updated 4 November 2026.
+Task: CE-WEB-DESIGN-RETHINK, v12. Status: v12 built and published privately. Waiting on Brad's review.
+Updated 4 November 2026 (after the build).
+
+## Latest
+- Built: `01_Brand_System/Website_Mockup_v12/` (index.html, business-assessment.html). Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_V12_BUILT.md`.
+- Preview: https://claude.ai/artifact/88oRJtugur41h67Wb8G6X8
+- Work continues on branch `claude/exciting-meitner-tafv0g`.
+- Next: apply Brad's verdict and copy rewrite; check the McKinsey figures on mckinsey.com (blocked on 4 Nov); work through `12_Business/Marketing/WEBSITE_LAUNCH_CHECKLIST.md`.
+
+Steps 1 to 6 below are done (kept for history).
 
 ## Where things stand
 - v11 (three designs) was not accepted. Brad's verdict: `00_Governance/Sessions/Checkpoints/2026-11-04-WEBSITE_RETHINK_V11_BRAD_FEEDBACK.md`.
