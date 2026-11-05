@@ -25,6 +25,12 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
 | F | You decide | It drafts. It books. You decide. | People stay in charge. | Becomes a second headline under the first. | Three lines 1.2 s apart, then the caption. | Very low | Low | It's only type, so it competes with the headline and isn't really a visual. |
 
 - My recommendation for the 5-second test: A, B and C. E as a wildcard if Brad wants a fourth.
+- Brad on A to F: "try again. none of these are working as expected. definitely no underline pleae - this is typical AI slop. Im surprised you dont have btter ideas. is there antoher tool I should be putting this into instead of you?"
+- Agreed: A to F dropped. No highlight underlines anywhere. Round 2 starts from an idea owners already know, not from a layout.
+- Round 2 (5 Nov 2026), three concepts:
+  - G. Inducted: a new-starter lanyard badge reading "AI", stamped "Inducted". Caption: "Like any new starter, your AI needs an induction." Idea: you wouldn't let a new hire start without an induction. Trade-off: a metaphor, so it needs the caption.
+  - H. The Saturday question: "Do you work Saturdays?" Out of the box: "Sorry, I can't see your calendar." Set up for you: "Yes, 8 till 12. Kyle's on." Idea: set-up AI knows your business. Trade-off: about 20 words; closest to the dropped A.
+  - I. The setup docket: a printed docket. Email, calendar, knowledge base, team trained: done. "Sent without you: 0." Idea: the basics done, and nothing goes out without you. Trade-off: no prices on it, but a docket can suggest a bill.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).
