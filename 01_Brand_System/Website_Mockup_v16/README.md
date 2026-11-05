@@ -17,7 +17,7 @@ v13 (the Brilliant Noise layout replica) with Brad's 4 November decisions applie
 - `contact.html`: layout from Brilliant Noise's contact page. Booking first, details, a short note form (preview only).
 
 ## Copy switch (mockup tooling, delete before launch)
-`shared/preview.js` adds a small bar with one switch: our copy, or `shared/copy-bn.js` (Brilliant Noise's own copy with the names swapped, DRAFT ONLY, never to ship). `?copy=bn` in the URL does the same; `?bar=0` hides the bar. Before launch, delete both files and their two script tags in each page.
+The preview bar and the Brilliant Noise wording swap were deleted on 6 November 2026 (Brad: no options; the swap is where the menu showed "Work").
 
 ## Still true from v13
 Reviews are made up (marker shown in the published preview only). McKinsey figures are [VERIFY]. See `12_Business/Marketing/WEBSITE_LAUNCH_CHECKLIST.md`.
