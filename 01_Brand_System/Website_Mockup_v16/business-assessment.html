@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Clarity Check: Clarity Engine</title>
+<meta name="description" content="AI Clarity Check shows where your team really stands with AI, and what to fix first. Two weeks, in writing.">
+<link rel="icon" href="shared/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="shared/site.css">
+<script src="shared/copy-bn.js"></script>
+<script src="shared/preview.js"></script>
+</head>
+<body>
+<!-- Icons: Phosphor Icons 2.1.1, bold weight, MIT licence (phosphoricons.com). -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-archive" viewBox="0 0 256 256"><path d="M224,44H32A20,20,0,0,0,12,64V88a20,20,0,0,0,16,19.6V192a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V107.6A20,20,0,0,0,244,88V64A20,20,0,0,0,224,44ZM36,68H220V84H36ZM52,188V108H204v80Zm112-52a12,12,0,0,1-12,12H104a12,12,0,0,1,0-24h48A12,12,0,0,1,164,136Z"/></symbol><symbol id="i-caret-left" viewBox="0 0 256 256"><path d="M168.49,199.51a12,12,0,0,1-17,17l-80-80a12,12,0,0,1,0-17l80-80a12,12,0,0,1,17,17L97,128Z"/></symbol><symbol id="i-caret-right" viewBox="0 0 256 256"><path d="M184.49,136.49l-80,80a12,12,0,0,1-17-17L159,128,87.51,56.49a12,12,0,1,1,17-17l80,80A12,12,0,0,1,184.49,136.49Z"/></symbol><symbol id="i-chat-circle-text" viewBox="0 0 256 256"><path d="M172,108a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,108Zm-12,28H96a12,12,0,0,0,0,24h64a12,12,0,0,0,0-24Zm76-8A108,108,0,0,1,78.77,224.15L46.34,235A20,20,0,0,1,21,209.66l10.81-32.43A108,108,0,1,1,236,128Zm-24,0A84,84,0,1,0,55.27,170.06a12,12,0,0,1,1,9.81l-9.93,29.79,29.79-9.93a12.1,12.1,0,0,1,3.8-.62,12,12,0,0,1,6,1.62A84,84,0,0,0,212,128Z"/></symbol><symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,192a84,84,0,1,1,84-84A84.09,84.09,0,0,1,128,212Zm68-84a12,12,0,0,1-12,12H128a12,12,0,0,1-12-12V72a12,12,0,0,1,24,0v44h44A12,12,0,0,1,196,128Z"/></symbol><symbol id="i-file-text" viewBox="0 0 256 256"><path d="M216.49,79.52l-56-56A12,12,0,0,0,152,20H56A20,20,0,0,0,36,40V216a20,20,0,0,0,20,20H200a20,20,0,0,0,20-20V88A12,12,0,0,0,216.49,79.52ZM160,57l23,23H160ZM60,212V44h76V92a12,12,0,0,0,12,12h48V212Zm112-80a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,132Zm0,40a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,172Z"/></symbol><symbol id="i-gauge" viewBox="0 0 256 256"><path d="M209.88,69.83A115.19,115.19,0,0,0,128,36h-.41C63.85,36.22,12,88.76,12,153.13V176a20,20,0,0,0,20,20H224a20,20,0,0,0,20-20V152A115.25,115.25,0,0,0,209.88,69.83ZM220,172H127.32l46.44-65A12,12,0,1,0,154.24,93L97.82,172H36V153.13c0-1.72,0-3.43.14-5.13H56a12,12,0,0,0,0-24H40.62c10.91-33.39,40-58.52,75.38-63.21V80a12,12,0,0,0,24,0V60.8A92,92,0,0,1,215.66,124H200a12,12,0,0,0,0,24h19.9c.06,1.33.1,2.66.1,4Z"/></symbol><symbol id="i-hand-palm" viewBox="0 0 256 256"><path d="M188,84a32,32,0,0,0-8,1V60a32,32,0,0,0-43.21-30A32,32,0,0,0,76,44v1A32,32,0,0,0,36,76v76a92,92,0,0,0,184,0V116A32,32,0,0,0,188,84Zm8,68a68,68,0,0,1-136,0V76a8,8,0,0,1,16,0v40a12,12,0,0,0,24,0V44a8,8,0,0,1,16,0v64a12,12,0,0,0,24,0V60a8,8,0,0,1,16,0v65.4A52.09,52.09,0,0,0,116,176a12,12,0,0,0,24,0,28,28,0,0,1,28-28,12,12,0,0,0,12-12V116a8,8,0,0,1,16,0Z"/></symbol><symbol id="i-handshake" viewBox="0 0 256 256"><path d="M253.88,108.11l-25.53-51a20,20,0,0,0-26.83-9L178.34,59.7,131.7,44.58a12.14,12.14,0,0,0-7.4,0L77.66,59.7,54.48,48.11a20,20,0,0,0-26.83,9L2.12,108.11a20,20,0,0,0,9,26.83l26.67,13.34,51.18,37.41A12.15,12.15,0,0,0,93,187.62l62,16a12.27,12.27,0,0,0,3,.38,12,12,0,0,0,8.48-3.52l52.62-52.62,25.83-12.92a20,20,0,0,0,8.95-26.83Zm-58.12,29.15-27.52-26a12,12,0,0,0-16.76.26c-9.66,9.74-25.06,16.81-40.81,9.55l38.19-37h22.72l25.81,51.63ZM47.32,71.37,60.59,78l-22,43.9-13.27-6.63Zm107,107.3L101.23,165l-42-30.66L85.17,82.5,128,68.61l1.69.55L90,107.68l-.13.12a20,20,0,0,0,3.4,31c20.95,13.39,46,12.07,66.33-2.73l19.2,18.15Zm63-56.77-22-43.9,13.27-6.63,21.95,43.9ZM118.55,219a12,12,0,0,1-14.62,8.62l-26.6-6.87a12,12,0,0,1-4.08-1.93L48.92,201a12,12,0,0,1,14.16-19.37l22.47,16.42,24.38,6.29A12,12,0,0,1,118.55,219Z"/></symbol><symbol id="i-list" viewBox="0 0 256 256"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128ZM40,76H216a12,12,0,0,0,0-24H40a12,12,0,0,0,0,24ZM216,180H40a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24Z"/></symbol><symbol id="i-lock" viewBox="0 0 256 256"><path d="M208,76H180V56A52,52,0,0,0,76,56V76H48A20,20,0,0,0,28,96V208a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V96A20,20,0,0,0,208,76ZM100,56a28,28,0,0,1,56,0V76H100ZM204,204H52V100H204Zm-60-52a16,16,0,1,1-16-16A16,16,0,0,1,144,152Z"/></symbol><symbol id="i-quotes" viewBox="0 0 256 256"><path d="M100,52H40A20,20,0,0,0,20,72v64a20,20,0,0,0,20,20H96v4a28,28,0,0,1-28,28,12,12,0,0,0,0,24,52.06,52.06,0,0,0,52-52V72A20,20,0,0,0,100,52Zm-4,80H44V76H96ZM216,52H156a20,20,0,0,0-20,20v64a20,20,0,0,0,20,20h56v4a28,28,0,0,1-28,28,12,12,0,0,0,0,24,52.06,52.06,0,0,0,52-52V72A20,20,0,0,0,216,52Zm-4,80H160V76h52Z"/></symbol><symbol id="i-users" viewBox="0 0 256 256"><path d="M125.18,156.94a64,64,0,1,0-82.36,0,100.23,100.23,0,0,0-39.49,32,12,12,0,0,0,19.35,14.2,76,76,0,0,1,122.64,0,12,12,0,0,0,19.36-14.2A100.33,100.33,0,0,0,125.18,156.94ZM44,108a40,40,0,1,1,40,40A40,40,0,0,1,44,108Zm206.1,97.67a12,12,0,0,1-16.78-2.57A76.31,76.31,0,0,0,172,172a12,12,0,0,1,0-24,40,40,0,1,0-10.3-78.67,12,12,0,1,1-6.16-23.19,64,64,0,0,1,57.64,110.8,100.23,100.23,0,0,1,39.49,32A12,12,0,0,1,250.1,205.67Z"/></symbol><symbol id="i-x" viewBox="0 0 256 256"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap-in">
+    <a class="logo" href="index.html" aria-label="Clarity Engine home"><img src="shared/assets/brand/ce-lockup-black.svg" alt="Clarity Engine" width="165" height="40"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="ico ico-open" aria-hidden="true"><use href="#i-list"/></svg><svg class="ico ico-close" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html#how" data-c="nav.1">How we work</a></li>
+        <li><a href="business-assessment.html" aria-current="page" data-c="nav.2">AI Clarity Check</a></li>
+        <li><a href="pricing.html" data-c="nav.3">Pricing</a></li>
+        <li><a href="#" data-c="nav.4">AI Insights</a></li>
+        <li><a href="about.html" data-c="nav.5">About</a></li>
+        <li><a href="contact.html" data-c="nav.6">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Black hero, document fan in the right-hand panel -->
+  <section class="a-hero on-ink" aria-labelledby="hero-h1">
+    <div class="wrap two-col">
+      <div>
+        <p class="lockup"><img src="shared/assets/brand/ce-mark-white.svg" alt="" width="30" height="30"><span>AI Clarity <strong>Check</strong></span><span class="by">By Clarity Engine</span></p>
+        <h1 id="hero-h1" data-c="a.h1">Everyone’s got AI. Hardly anyone has it set up.</h1>
+        <p class="lead" data-max="25" data-c="a.sub">AI Clarity Check shows where your team really stands with AI, and what to fix first. In two weeks. <span class="hl">In writing.</span></p>
+        <a class="btn btn-primary btn-lg" href="https://cal.com/clarity-engine/ai-intro-chat-clarity-engine" data-c="a.btn" target="_blank" rel="noopener">Book a free chat</a>
+      </div>
+
+      <div class="fan-panel">
+        <div class="fan" role="group" aria-label="What you get: pick a page">
+          <div class="doc page" data-rank="0">
+            <button class="doc-pick" type="button" aria-pressed="true"><span class="visually-hidden">Setup plan</span></button>
+            <div class="page-in">
+              <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>Plumbing company, 9 staff</span></div>
+              <p class="pg-title">Setup plan</p>
+              <p class="pg-meta">Approved by the owner, step by step</p>
+              <p class="pg-group">1. Protect first</p>
+              <div class="pg-topic">
+                <p class="pg-topic-h"><span class="tile">1</span>Business accounts for the office</p>
+                <p class="pg-label">Who must agree</p>
+                <p class="pg-box">The owner</p>
+                <p class="pg-label">Do this</p>
+                <ol class="pg-steps">
+                  <li class="done"><span class="tile">1</span><span class="tick" aria-hidden="true"></span><span>Move three people to ChatGPT business accounts <em>Done</em></span></li>
+                  <li><span class="tile">2</span><span class="tick" aria-hidden="true"></span><span>Turn off training on company chats</span></li>
+                </ol>
+                <p class="pg-label know">Good to know</p>
+                <p class="pg-box">Nothing moves until the owner says yes.</p>
+              </div>
+            </div>
+          </div>
+          <div class="doc page" data-rank="1">
+            <button class="doc-pick" type="button" aria-pressed="false"><span class="visually-hidden">AI policy</span></button>
+            <div class="page-in" aria-hidden="true">
+              <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>Plumbing company, 9 staff</span></div>
+              <p class="pg-title">AI policy</p>
+              <p class="pg-meta">Staff agreement, read and signed by each person</p>
+              <p class="pg-group">1. What stays out</p>
+              <div class="pg-topic">
+                <p class="pg-topic-h"><span class="tile">1</span>Client details</p>
+                <p class="pg-label">Do this</p>
+                <ol class="pg-steps">
+                  <li><span class="tile">1</span><span class="tick" aria-hidden="true"></span><span>Write “the client”, never their name</span></li>
+                  <li><span class="tile">2</span><span class="tick" aria-hidden="true"></span><span>Keep site addresses in the job system</span></li>
+                </ol>
+                <p class="pg-label know">Good to know</p>
+                <p class="pg-box">Margins and prices never go into AI.</p>
+              </div>
+            </div>
+          </div>
+          <div class="doc page" data-rank="2">
+            <button class="doc-pick" type="button" aria-pressed="false"><span class="visually-hidden">Staff guide</span></button>
+            <div class="page-in" aria-hidden="true">
+              <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>Office team</span></div>
+              <p class="pg-title">Staff guide</p>
+              <p class="pg-meta">One page for one task</p>
+              <p class="pg-group">Quotes</p>
+              <div class="pg-topic">
+                <p class="pg-topic-h"><span class="tile">1</span>Follow up a quiet quote</p>
+                <p class="pg-label">Do this</p>
+                <ol class="pg-steps">
+                  <li><span class="tile">1</span><span class="tick" aria-hidden="true"></span><span>Open the Quotes project</span></li>
+                  <li><span class="tile">2</span><span class="tick" aria-hidden="true"></span><span>Paste the job name and the date it went out</span></li>
+                  <li><span class="tile">3</span><span class="tick" aria-hidden="true"></span><span>Read it before you send it</span></li>
+                </ol>
+              </div>
+            </div>
+          </div>
+          <div class="doc page" data-rank="3">
+            <button class="doc-pick" type="button" aria-pressed="false"><span class="visually-hidden">Skills check</span></button>
+            <div class="page-in" aria-hidden="true">
+              <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>Office lead</span></div>
+              <p class="pg-title">Skills check</p>
+              <p class="pg-meta">Week one, and again at week six</p>
+              <p class="pg-group">Checking what AI writes</p>
+              <div class="pg-topic">
+                <p class="pg-topic-h"><span class="tile">1</span>Promises and prices</p>
+                <p class="pg-label">Ask this</p>
+                <p class="pg-box">How sure are you that an AI reply promises nothing you haven’t agreed?</p>
+                <p class="pg-box pg-choice"><span class="pick"><span class="tick" aria-hidden="true"></span>Not yet</span><span class="pick on"><span class="tick" aria-hidden="true"></span>Getting there</span><span class="pick"><span class="tick" aria-hidden="true"></span>Sure</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="doc page" data-rank="4">
+            <button class="doc-pick" type="button" aria-pressed="false"><span class="visually-hidden">Workflow map</span></button>
+            <div class="page-in" aria-hidden="true">
+              <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>Plumbing company, 9 staff</span></div>
+              <p class="pg-title">Workflow map</p>
+              <p class="pg-meta">From enquiry to paid invoice</p>
+              <ol class="pg-map">
+                <li><span class="tile">1</span><span>Enquiry comes in</span><span class="rate">With checks</span></li>
+                <li><span class="tile">2</span><span>Site visit</span><span class="rate rate-human">Human</span></li>
+                <li><span class="tile">3</span><span>Site notes to job note</span><span class="rate rate-good">Good fit</span></li>
+                <li><span class="tile">4</span><span>Price the job</span><span class="rate rate-human">Human</span></li>
+                <li><span class="tile">5</span><span>Quote letter</span><span class="rate">With checks</span></li>
+                <li><span class="tile">6</span><span>Follow up quotes</span><span class="rate rate-good">Good fit</span></li>
+              </ol>
+            </div>
+          </div>
+          <div class="doc page" data-rank="5">
+            <button class="doc-pick" type="button" aria-pressed="false"><span class="visually-hidden">Roadmap</span></button>
+            <div class="page-in" aria-hidden="true">
+              <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>Plumbing company, 9 staff</span></div>
+              <p class="pg-title">Roadmap</p>
+              <p class="pg-meta">Bigger projects worth doing</p>
+              <p class="pg-group">Next six months</p>
+              <div class="pg-topic">
+                <p class="pg-topic-h"><span class="tile">1</span>Job notes from site voice memos</p>
+                <p class="pg-box">About three weeks. Plumbers and office.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="fan-cap">
+          <p class="fan-name" aria-live="polite">Page <b data-fan-name>Setup plan</b></p>
+          <div class="fan-steps">
+            <button type="button" class="fan-step" data-step="-1" aria-label="Previous page"><svg class="ico" aria-hidden="true"><use href="#i-caret-left"/></svg></button>
+            <button type="button" class="fan-step" data-step="1" aria-label="Next page"><svg class="ico" aria-hidden="true"><use href="#i-caret-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The problem: three numbers, each with a bar out of 100.
+       [VERIFY] McKinsey's own page could not be opened on 4 Nov 2026. Check all three at source before launch
+       (12_Business/Marketing/WEBSITE_LAUNCH_CHECKLIST.md). -->
+  <section class="a-sec a-problem" aria-labelledby="problem-h2">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow" data-c="p.eyebrow">The problem</p>
+        <h2 class="a-h2" id="problem-h2" data-c="p.h2">Paying for AI isn’t the same as using it well.</h2>
+      </div>
+      <ul class="stats">
+        <li><p class="stat">9<span class="stat-in">in</span>10</p><div class="bar" aria-hidden="true"><span style="width:90%"></span></div><p class="stat-label" data-max="12" data-c="p.s1">– use AI regularly in at least one part of the business.</p></li>
+        <li><p class="stat">37%</p><div class="bar" aria-hidden="true"><span style="width:37%"></span></div><p class="stat-label" data-max="12" data-c="p.s2">– say AI has added to their profit.</p></li>
+        <li class="key"><p class="stat">6%</p><div class="bar" aria-hidden="true"><span style="width:6%"></span></div><p class="stat-label" data-max="12" data-c="p.s3">– are high performers: 5%+ of profit from AI, and real value.</p></li>
+      </ul>
+      <p class="caption" data-c="p.src">Source: McKinsey, The state of AI in 2026: On the road to ROI, August 2026. Survey of 1,719 participants in 97 countries.</p>
+    </div>
+  </section>
+
+  <!-- How it works: soft band, email desk in the product panel, horizontal track -->
+  <section class="a-sec a-how" id="how" aria-labelledby="how-h2">
+    <div class="wrap">
+      <div class="two-col">
+        <div class="sec-head">
+          <p class="eyebrow" data-c="h.eyebrow">How it works</p>
+          <h2 class="a-h2" id="how-h2" data-c="h.h2">Hear from everyone. Then write the plan.</h2>
+        </div>
+        <figure>
+          <div class="frame-ink" data-tabs>
+            <div class="desk-top">
+              <p class="panel-cap" id="desk-q">One reply, one inbox</p>
+              <div class="desk-tabs" role="tablist" aria-labelledby="desk-q">
+                <button type="button" role="tab" id="d-before" aria-controls="s-before" aria-selected="false" tabindex="-1">Before</button>
+                <button type="button" role="tab" id="d-after" aria-controls="s-after" aria-selected="true">After</button>
+              </div>
+            </div>
+            <article class="sheet" id="s-before" role="tabpanel" aria-labelledby="d-before" tabindex="0" hidden>
+              <p class="sheet-meta"><span>Re: Bathroom quote</span><span>To: Priya</span></p>
+              <div class="row"><p><mark>I hope this message finds you well!</mark></p><p class="note">Says nothing</p></div>
+              <div class="row"><p>We’re working to <mark>finalize</mark> your <mark>customized</mark> quote.</p><p class="note">US spelling</p></div>
+              <div class="row"><p>Expect it <mark>within 24 hours</mark>.</p><p class="note">A promise nobody made</p></div>
+              <div class="row"><p>Best regards, <mark>[Your Name]</mark></p><p class="note">Unsigned</p></div>
+            </article>
+            <article class="sheet" id="s-after" role="tabpanel" aria-labelledby="d-after" tabindex="0">
+              <p class="sheet-meta"><span>Re: Bathroom quote</span><span>To: Priya</span></p>
+              <div class="row"><p>Measured up on Tuesday. I’m <mark>finalising</mark> the fittings price.</p><p class="note">NZ spelling</p></div>
+              <div class="row"><p>You’ll have the quote <mark>by Thursday</mark>.</p><p class="note">From the job note</p></div>
+              <div class="row"><p>If copper prices move again, <mark>I’ll ring you first</mark>.</p><p class="note">How Kyle works</p></div>
+              <div class="row"><p><mark>Cheers, Kyle</mark></p><p class="note">His own sign-off</p></div>
+            </article>
+          </div>
+          <figcaption class="caption fig-cap" data-c="h.cap">What one person’s email looks like once their AI knows the business. A made-up plumbing company.</figcaption>
+        </figure>
+      </div>
+
+      <ol class="track">
+        <li><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-chat-circle-text"/></svg></span><p class="when" data-c="t.1.when">Free chat ·</p><h3 data-c="t.1.h">Your priorities.</h3><p data-max="15" data-c="t.1.p">Fifteen minutes. You tell us what’s worrying you, and who’s involved.</p></li>
+        <li><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span><p class="when" data-c="t.2.when">Week 1 ·</p><h3 data-c="t.2.h">Your team shows us how they really use AI.</h3><p data-max="15" data-c="t.2.p">Each person answers a few short questions, with examples from their own work.</p></li>
+        <li><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-file-text"/></svg></span><p class="when" data-c="t.3.when">Week 2 ·</p><h3 data-c="t.3.h">We read every answer.</h3><p data-max="15" data-c="t.3.p">Then we write your plan, step by step, in plain English.</p></li>
+        <li><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-handshake"/></svg></span><p class="when" data-c="t.4.when">Then ·</p><h3 data-c="t.4.h">We go through it with you.</h3><p data-max="15" data-c="t.4.p">Nothing changes until you’ve read the plan. Each person gets a short note.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- What you get: six document thumbnails, then duration only (Brad: no price) -->
+  <section class="a-sec a-get" id="get" aria-labelledby="get-h2">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head">
+          <p class="eyebrow" data-c="g.eyebrow">What you get</p>
+          <h2 class="a-h2" id="get-h2" data-c="g.h2">A plan for the business. And a note for each person.</h2>
+        </div>
+        <p class="lead" data-max="18" data-c="g.lead">A plan for the business, agreed with you. And a note for each person who took part.</p>
+        <ol class="thumbs">
+          <li>
+            <div class="thumb-page" aria-hidden="true"><div class="thumb-sheet"><div class="t-head"><img src="shared/assets/brand/ce-mark-black.svg" alt=""><span class="ln" style="width:40%"></span></div><p class="t-title">Setup plan</p><span class="ln b"></span><span class="ln"></span><span class="ln" style="width:80%"></span><span class="ln a" style="width:60%"></span><span class="ln"></span></div></div>
+            <span class="num">01</span><h3 data-c="g.1.h">Setup plan</h3><p data-max="10" data-c="g.1.p">What to set up, in what order, who approves.</p>
+          </li>
+          <li>
+            <div class="thumb-page" aria-hidden="true"><div class="thumb-sheet"><div class="t-head"><img src="shared/assets/brand/ce-mark-black.svg" alt=""><span class="ln" style="width:40%"></span></div><p class="t-title">Your note</p><span class="ln b"></span><span class="ln" style="width:90%"></span><span class="ln a" style="width:70%"></span><span class="ln b"></span><span class="ln" style="width:75%"></span></div></div>
+            <span class="num">02</span><h3 data-c="g.2.h">A note for each person</h3><p data-max="10" data-c="g.2.p">What they do well, and one thing to try.</p>
+          </li>
+          <li>
+            <div class="thumb-page" aria-hidden="true"><div class="thumb-sheet"><div class="t-head"><img src="shared/assets/brand/ce-mark-black.svg" alt=""><span class="ln" style="width:40%"></span></div><p class="t-title">Skills check</p><span class="ln k"></span><span class="ln a" style="width:35%"></span><span class="ln" style="width:85%"></span><span class="ln a" style="width:65%"></span><span class="ln" style="width:70%"></span></div></div>
+            <span class="num">03</span><h3 data-c="g.3.h">Skills check</h3><p data-max="10" data-c="g.3.p">Where each person is now, checked again at six weeks.</p>
+          </li>
+          <li>
+            <div class="thumb-page" aria-hidden="true"><div class="thumb-sheet"><div class="t-head"><img src="shared/assets/brand/ce-mark-black.svg" alt=""><span class="ln" style="width:40%"></span></div><p class="t-title">Workflow map</p><span class="ln" style="width:100%"></span><span class="ln a" style="width:100%"></span><span class="ln k" style="width:100%"></span><span class="ln a" style="width:100%"></span><span class="ln" style="width:100%"></span></div></div>
+            <span class="num">04</span><h3 data-c="g.4.h">Workflow map</h3><p data-max="10" data-c="g.4.p">Your main work, rated for where AI helps.</p>
+          </li>
+          <li>
+            <div class="thumb-page" aria-hidden="true"><div class="thumb-sheet"><div class="t-head"><img src="shared/assets/brand/ce-mark-black.svg" alt=""><span class="ln" style="width:40%"></span></div><p class="t-title">AI policy</p><span class="ln b"></span><span class="ln"></span><span class="ln" style="width:85%"></span><span class="ln" style="width:90%"></span><span class="ln a" style="width:40%"></span></div></div>
+            <span class="num">05</span><h3 data-c="g.5.h">AI policy, first draft</h3><p data-max="10" data-c="g.5.p">What goes in, what stays out, who checks.</p>
+          </li>
+          <li>
+            <div class="thumb-page" aria-hidden="true"><div class="thumb-sheet"><div class="t-head"><img src="shared/assets/brand/ce-mark-black.svg" alt=""><span class="ln" style="width:40%"></span></div><p class="t-title">Roadmap</p><span class="ln b"></span><span class="ln k" style="width:30%"></span><span class="ln" style="width:80%"></span><span class="ln k" style="width:50%"></span><span class="ln" style="width:70%"></span></div></div>
+            <span class="num">06</span><h3 data-c="g.6.h">Roadmap</h3><p data-max="10" data-c="g.6.p">The bigger projects worth doing later.</p>
+          </li>
+        </ol>
+        <dl class="terms" data-c="g.terms">
+          <div><dt>Duration –</dt><dd>2 weeks<small>About, from first chat to written plan</small></dd></div>
+        </dl>
+      </div>
+      <figure class="get-visual">
+        <div class="frame-soft">
+          <div class="frame-ink">
+            <div class="page get-page">
+              <div class="page-in">
+                <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>For Aroha, office lead</span></div>
+                <p class="pg-title">Your note</p>
+                <p class="pg-meta">From your AI Clarity Check</p>
+                <p class="pg-group">What you already do well</p>
+                <div class="pg-topic">
+                  <p class="pg-topic-h"><span class="tile">1</span>You check every reply</p>
+                  <p class="pg-box">You read each AI draft before it goes out. Keep doing that.</p>
+                </div>
+                <p class="pg-group">One thing to try</p>
+                <div class="pg-topic">
+                  <p class="pg-topic-h"><span class="tile">2</span>Follow up quiet quotes</p>
+                  <p class="pg-label">Do this</p>
+                  <ol class="pg-steps">
+                    <li><span class="tile">1</span><span class="tick" aria-hidden="true"></span><span>Open the Quotes project</span></li>
+                    <li><span class="tile">2</span><span class="tick" aria-hidden="true"></span><span>Paste the job name and the date it went out</span></li>
+                  </ol>
+                  <p class="pg-label know">Good to know</p>
+                  <p class="pg-box">Leave the price out. The quote already has it.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="caption fig-cap" data-c="g.cap">What each person gets: their real work, and one thing to try.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Why now: black band, 2 by 2, an icon per reason -->
+  <section class="a-sec on-ink" aria-labelledby="reasons-h2">
+    <div class="wrap">
+      <h2 class="a-h2" id="reasons-h2" data-c="r.h2">Four reasons to sort it this quarter.</h2>
+      <ul class="reasons">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg><div><h3 data-c="r.1.h">Client details are going in.</h3><p data-max="12" data-c="r.1.p">Names and prices get pasted in. The Privacy Act 2020 applies.</p></div></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-archive"/></svg><div><h3 data-c="r.2.h">Personal accounts keep the chats.</h3><p data-max="12" data-c="r.2.p">Many personal plans can train on chats unless someone turns it off.</p></div></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg><div><h3 data-c="r.3.h">Confidence is ahead of skill.</h3><p data-max="12" data-c="r.3.p">A fluent answer can still promise a date nobody agreed.</p></div></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-hand-palm"/></svg><div><h3 data-c="r.4.h">Some people are holding back.</h3><p data-max="12" data-c="r.4.p">They need to hear what AI is for, or they opt out.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Reviews: acid band.
+       MADE-UP REVIEWS for layout only (Brad's decision, 4 Nov 2026). Replace every one with a real review
+       given with permission before anything goes live (Fair Trading Act 1986; launch checklist). -->
+  <section class="voices" aria-labelledby="voices-h">
+    <div class="wrap">
+      <p class="eyebrow" id="voices-h" data-c="v.eyebrow">What our clients say</p>
+      <div class="quotes">
+        <figure class="quote">
+          <svg class="ico" aria-hidden="true"><use href="#i-quotes"/></svg>
+          <blockquote><p data-c="v.1.q">The plan found three of us pasting client emails into personal accounts. Fixed in week one.</p></blockquote>
+          <figcaption><span class="portrait" aria-hidden="true">RT</span><span><span class="q-name" data-c="v.1.n">Rachel Tane</span><span class="q-role" data-c="v.1.r">– Director, Tane Build, Hamilton</span></span></figcaption>
+        </figure>
+        <figure class="quote">
+          <svg class="ico" aria-hidden="true"><use href="#i-quotes"/></svg>
+          <blockquote><p data-c="v.2.q">Our office manager read her note twice and used the steps the next morning.</p></blockquote>
+          <figcaption><span class="portrait" aria-hidden="true">SP</span><span><span class="q-name" data-c="v.2.n">Sam Patel</span><span class="q-role" data-c="v.2.r">– Owner, Patel and Co Accountants, Tauranga</span></span></figcaption>
+        </figure>
+      </div>
+      <p class="caption v-note" data-c="v.note">From Clarity Engine’s AI setup work.</p>
+      <!--PREVIEW-MARKER-->
+    </div>
+  </section>
+
+  <!-- FAQ: as Brilliant Noise. Heading left, questions right, every answer open, no markers (Brad, v14). -->
+  <section class="a-sec" id="faq" aria-labelledby="faq-h2">
+    <div class="wrap faq-grid">
+      <h2 class="a-h2" id="faq-h2" data-c="f.h2">What about…?</h2>
+      <div class="faq-list">
+        <article><h3 data-c="f.1.q">We’ve already got ChatGPT.</h3><p data-max="30" data-c="f.1.a">That’s the starting point, not the fix. A subscription gives everyone a blank box that doesn’t know your business.</p></article>
+        <article><h3 data-c="f.2.q">Isn’t this just a survey?</h3><p data-max="30" data-c="f.2.a">No. The questions are short. The work is in the conversations, and you get a written plan, not a score.</p></article>
+        <article><h3 data-c="f.3.q">Are we buying software or advice?</h3><p data-max="30" data-c="f.3.a">Advice and setup, on the AI you already pay for. We don’t sell licences or take commission.</p></article>
+        <article><h3 data-c="f.4.q">What happens to what our staff tell you?</h3><p data-max="30" data-c="f.4.a">It stays with us. You see the patterns across the team, not who said what.</p></article>
+        <article><h3 data-c="f.5.q">What happens after?</h3><p data-max="30" data-c="f.5.a">You decide. The plan stands on its own. If you want help with the next stage, we quote it first.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Let's start: blue close, white form card -->
+  <section class="a-start" id="start" aria-labelledby="start-h2">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="start-h2">Let’s start.</h2>
+        <p class="badge" data-bn-hide><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>15 minutes, free</p>
+        <p class="lead" data-max="18" data-c="s.lead">Two weeks to know where you stand. Tell us about the business and we’ll book a call.</p>
+        <p class="alt" data-bn-hide>Rather pick a time yourself? <a href="https://cal.com/clarity-engine/ai-intro-chat-clarity-engine" target="_blank" rel="noopener">Book online</a></p>
+      </div>
+      <form class="form-card gt-form" data-mock data-gt data-topic="chat" aria-labelledby="gt-h">
+        <div class="gt-head"><h3 id="gt-h">Get in touch</h3><p>A free chat, a question, or anything else. I’ll reply by email.</p></div>
+        <fieldset class="gt-set"><legend>How can we help?</legend>
+          <div class="gt-chips">
+            <label><input type="radio" name="topic" value="A free chat" data-group="chat" required checked>A free chat</label>
+            <label><input type="radio" name="topic" value="A question" data-group="other">A question</label>
+            <label><input type="radio" name="topic" value="I’m a client" data-group="other">I’m a client</label>
+            <label><input type="radio" name="topic" value="Something else" data-group="other">Something else</label>
+          </div>
+        </fieldset>
+        <div class="gt-row2">
+          <div class="gt-field"><label for="gt-name">Your name</label><input id="gt-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="gt-field"><label for="gt-email">Email</label><input id="gt-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="gt-field"><label for="gt-phone">Phone <span class="gt-opt">(optional)</span></label><input id="gt-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="gt-group" data-for="chat">
+          <div class="gt-field"><label for="gt-biz">Business name</label><input id="gt-biz" name="business" type="text" autocomplete="organization" required></div>
+          <fieldset class="gt-set"><legend>How many people work there?</legend>
+            <div class="gt-chips">
+              <label><input type="radio" name="team" value="1 to 5" required>1 to 5</label>
+              <label><input type="radio" name="team" value="6 to 20">6 to 20</label>
+              <label><input type="radio" name="team" value="21 to 50">21 to 50</label>
+              <label><input type="radio" name="team" value="51 or more">51 or more</label>
+            </div>
+          </fieldset>
+          <div class="gt-field"><label for="gt-ai">What would you most like AI to help with? <span class="gt-opt">(optional)</span></label><p class="gt-hint" id="gt-ai-hint">For example: quote follow-ups, rosters, replying to enquiries.</p><textarea id="gt-ai" name="ai_help" rows="4" aria-describedby="gt-ai-hint"></textarea></div>
+        </div>
+        <div class="gt-group" data-for="other">
+          <div class="gt-field"><label for="gt-msg">Your message</label><p class="gt-hint" id="gt-msg-hint">Leave out passwords and private client details.</p><textarea id="gt-msg" name="message" rows="5" aria-describedby="gt-msg-hint" required></textarea></div>
+        </div>
+        <div class="gt-send">
+          <button class="btn btn-ink" type="submit">Send</button>
+          <p>Only used to reply to you. Never shared.</p>
+          <p class="form-status" data-status="This preview doesn’t send anything." aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap-in foot-grid">
+    <div class="foot-sign">
+      <h2 data-c="foot.h">Sign up to AI Insights</h2>
+      <p data-c="foot.p">Short notes for NZ business owners on AI: what changed, and what to do about it.</p>
+      <a class="btn btn-outline" href="#">Subscribe</a>
+      <p class="contact"><a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a><br><a href="tel:+64228549696">+64 22 854 9696</a></p>
+    </div>
+    <div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="contact.html" data-c="foot.l1">Contact</a>
+        <a href="index.html#how" data-c="foot.l2">How we work</a>
+        <a href="business-assessment.html" data-c="foot.l3">AI Clarity Check</a>
+        <a href="pricing.html" data-c="foot.l4">Pricing</a>
+        <a href="#" data-c="foot.l5">AI Insights</a>
+        <a href="about.html" data-c="foot.l6">About</a>
+      </nav>
+      <div class="foot-small">
+        <a href="index.html#quiz" data-c="foot.s1">Where do you stand with AI?</a>
+        <a href="#" data-c="foot.s2">Privacy</a>
+      </div>
+    </div>
+  </div>
+  <div class="legal"><div class="wrap-in"><p data-c="foot.legal">Clarity Engine is independent, based in Auckland, New Zealand. Product names and logos belong to their owners.</p></div></div>
+</footer>
+
+<script src="shared/site.js" defer></script>
+</body>
+</html>
