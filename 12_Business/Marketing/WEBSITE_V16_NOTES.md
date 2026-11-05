@@ -25,6 +25,19 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
 - Mock-up. Brad: "Yes, mock it up (Recommended)"
 - Mock-up shown (lab only): industry index replaces the photo; story paragraph 1 trimmed to its first sentence because the index now lists the industries; "How we work with you" on ink (values A with kowhai mono numerals, plus "What we won't do": Lock you into a contract. / Replace your staff. / Put client details into AI before the rules are agreed.); "What to expect" in four lines (A free chat / The AI Clarity Check / You decide / Your information stays yours). Waiting on Brad.
 
+### How the business actually works (Brad, 5 Nov 2026, word for word)
+- Brad on the About mock-up: "you have completely misunderstood the business offefr. 15 minute chat. then a proposal and quote. then a full diagnostic of their business, including tests for staff on AI competency. the diagnostic then produces the training guides, setup strategy (custom instructions, security settings, projects set up, memory extraction from the overall tool they use and segregated to each relevant project etc). this setup is done by me alongside them, and is based on the results from the initial form. It also includes connecting their calendar, email etc. I set up their 'voice' for their email responses and test things. Over a longer period of time that two weeks (this steup is for the owner and the overall tool they use) - then once that is completed, I start to work my way around their team, providing 1-1 setup and then group training. also derived from the major diagnostic are the workflows that underpin the businesses operations and recommendations on which parts to begins using AI to automate, make more efficient etc.
+
+  the initial setup has a fixed price. the ongoing training and support is a monthly investment on top of the intial setup.
+
+  THATS how the busienss rolls.
+
+  If they want to develop any of the bigger workflow automations the from generates they are priced on request. I will likely bring in external developers to produce this work, with me project managing it and adding a margin."
+- Brad on his name: "I do not want to say 'I do the work myself'. I do not want to make it obvious I am a one man band. In addition, in the future I will collaborate with other contract developers and even bring in more sales people to expand the busienss."
+- Brad on the index caption: "Cut the caption (Recommended)"
+- Brad on the privacy line: "Yes, keep it"
+- Consequence: the offer described across the site (two-week Check, stage-by-stage quotes, "I" voice) does not match. Impact list and new offer structure put to Brad before any more design work.
+
 ## Part D: visual language
 
 ## Agreed change list
