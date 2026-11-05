@@ -11,3 +11,8 @@ Every change from the v11 words (`Website_Mockup_v11/shared/COPY.md`). Approved 
 7. Screen 2 splits "Client names. Prices. The quote you haven't sent yet." into three lines, one per item. Same words.
 
 stop-slop check on these lines: no em dashes, no "really / just / simply / actually", no new claims, no numbers, no prices.
+
+## Brad's changes, 6 November 2026 (after Gate 1)
+8. The tuned email's switch label "Their setup" is now "Clarity Engine". The launch list (3.1) said keep "Their setup"; Brad changed it in chat.
+9. The example's heading "Same builder. Same question. Two replies." is now "Same business, same question." with the line "Two automated emails put in your drafts, ready to send. Pick one..." under it (Brad's words).
+10. The first-screen title is now PP Frama Bold (brand fonts version only). The font decision locks Frama Regular only, so Bold needs Brad to confirm it as a brand change before it goes past this mockup.
