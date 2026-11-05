@@ -31,6 +31,12 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
   - G. Inducted: a new-starter lanyard badge reading "AI", stamped "Inducted". Caption: "Like any new starter, your AI needs an induction." Idea: you wouldn't let a new hire start without an induction. Trade-off: a metaphor, so it needs the caption.
   - H. The Saturday question: "Do you work Saturdays?" Out of the box: "Sorry, I can't see your calendar." Set up for you: "Yes, 8 till 12. Kyle's on." Idea: set-up AI knows your business. Trade-off: about 20 words; closest to the dropped A.
   - I. The setup docket: a printed docket. Email, calendar, knowledge base, team trained: done. "Sent without you: 0." Idea: the basics done, and nothing goes out without you. Trade-off: no prices on it, but a docket can suggest a bill.
+- Brad on G, H, I: "none of these. what about an animation using the clarity engine logo?"
+- Brad on the logo rules: "its my logo and I own it so youcan do as you're instructed". Agreed: the hero animation may move and rearrange the mark's rays. The final frame is always the exact master mark. LOGO_RULES.md is unchanged for every other use.
+- Round 3 (5 Nov 2026), two logo animations, white master mark on Tidal ink, lab `logo.html?c=L1|L2`:
+  - L1. Into place. The 27 rays start scattered and faded around the centre ring: "Everyone's using AI their own way." They glide into the mark over about 2 seconds, then: "We set it up around your business." Plays once, about 4.5 seconds, holds.
+  - L2. Lights on. Opacity only, like Sweep. The mark starts dim and lights a quarter at a time: Email, Calendar, Knowledge base, Your team, trained (with "1 of 4" to "4 of 4"). Ends: "Basics first. Set up for your business." Plays once, about 6.6 seconds, holds.
+  - Recommendation: L1. Its picture is the whole idea (scattered to clear, which is the brand name). L2 explains more, but it's a progress bar made from the logo.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).
