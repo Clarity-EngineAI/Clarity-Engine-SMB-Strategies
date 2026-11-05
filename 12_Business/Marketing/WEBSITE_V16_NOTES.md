@@ -42,6 +42,7 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
   - Trade-off: nine items means more text than the testers wanted. It stays light because the words are read as a pattern first, then as a tidy list, not as sentences.
 - Brad on L3: "run a new prompt to continue developing the animation - a slower sequence, better font use and overall quality"
 - Agreed: L3 saved to `01_Brand_System/Hero_Animation_Lab/`. Polish prompt: `00_Governance/Sessions/Prompts/2026-11-05-WEBSITE_V16_HERO_ANIMATION_POLISH.md`.
+- L3 v2 (5 Nov 2026, part 3, lab only). Starting point: caption 1 at 0 s, settle 2.6 to 4.2 s, caption 2 at 4.5 s, about 6 s. v2 is about 9 s: arrive 0 to 0.8 s, caption 1 at 1 s and held to 4 s, rays clockwise from 12 on arcs from 4.35 s, words a beat behind on curves outside the mark, mark alone about 7 to 8 s, caption 2 at 8 s. Words in Archivo sentence case at three sizes (24, 19, 16 px; voice, what never to say, prices and quotes largest). End list: two columns with a hairline. Caption moved above the mark in a smaller, lighter size than the H1. Figure centred on the hero text at 1440 (219 to 676 vs 216 to 679). Phone: starts when scrolled into view, figure 335 px tall. 60 fps in Chromium, no overlaps at rest. Sent to Brad as recordings with four questions.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).

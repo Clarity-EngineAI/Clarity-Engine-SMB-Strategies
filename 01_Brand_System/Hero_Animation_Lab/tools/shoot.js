@@ -1,6 +1,6 @@
-// Screenshots (start and end frame, 1440 and iPhone 13) and real-speed recordings of hero-l3.html.
+// Screenshots at deviceScaleFactor 2 (start and end frame, 1440 and iPhone 13) and real-speed recordings of hero-l3.html.
 // Serve 01_Brand_System on 8821 first: cd 01_Brand_System && python3 -m http.server 8821
-// Run: mkdir -p <out>/shots && node tools/shoot.js <out>   (recordings land in <out>/vid3-desk and <out>/vid3-phone as .webm)
+// Run: mkdir -p <out>/shots && node tools/shoot.js <out> [1.25]   (recordings land in <out>/vid-<desk|phone>-<pace> as .webm)
 const { chromium, devices } = require('playwright');
 const S = process.argv[2];
 (async () => {
@@ -19,17 +19,22 @@ const S = process.argv[2];
     }
     await ctx.close();
   }
+  // Recordings at real speed. Pace 1 at both sizes, plus desktop at the extra paces given as argv[3] (e.g. 1.25).
   const HIDE = '.lab-bar,.site-header{display:none!important}';
-  for (const dev of ['desk', 'phone']) {
+  const runs = [['desk', 1], ['phone', 1], ...(process.argv[3] || '').split(',').filter(Boolean).map((x) => ['desk', Number(x)])];
+  for (const [dev, pace] of runs) {
     const opts = dev === 'desk' ? { viewport: { width: 1280, height: 760 } } : { ...devices['iPhone 13'] };
     const size = dev === 'desk' ? { width: 1280, height: 760 } : { width: 390, height: 844 };
-    const v = await b.newContext({ ...opts, recordVideo: { dir: `${S}/vid3-${dev}`, size } }); const vp = await v.newPage();
-    await vp.goto(`http://localhost:8821/Hero_Animation_Lab/hero-l3.html?tag=0`, { waitUntil: 'networkidle' });
+    const v = await b.newContext({ ...opts, recordVideo: { dir: `${S}/vid-${dev}-${pace}`, size } }); const vp = await v.newPage();
+    await vp.addInitScript(() => { const d = []; let l = 0; const f = (t) => { if (l) d.push(t - l); l = t; requestAnimationFrame(f); }; requestAnimationFrame(f); window.__frames = d; });
+    await vp.goto(`http://localhost:8821/Hero_Animation_Lab/hero-l3.html?tag=0&pace=${pace}`, { waitUntil: 'networkidle' });
     await vp.addStyleTag({ content: HIDE });
-    if (dev === 'phone') await vp.evaluate(() => document.querySelector('.hero-vis').scrollIntoView({ block: 'center' }));
-    await vp.reload({ waitUntil: 'networkidle' }); await vp.addStyleTag({ content: HIDE });
-    if (dev === 'phone') await vp.evaluate(() => document.querySelector('.hero-vis').scrollIntoView({ block: 'center' }));
-    await vp.waitForTimeout(7500); await v.close();
+    await vp.waitForTimeout(1200);
+    if (dev === 'phone') await vp.evaluate(() => scrollTo({ top: document.querySelector('.lw').getBoundingClientRect().top + scrollY - 140, behavior: 'smooth' }));
+    await vp.waitForTimeout(9000 * pace + 3000);
+    const fr = await vp.evaluate(() => { const d = window.__frames.slice(30); d.sort((a, b) => a - b); return { n: d.length, p50: d[d.length >> 1].toFixed(1), p99: d[Math.floor(d.length * 0.99)].toFixed(1), over33: d.filter((x) => x > 33).length }; });
+    console.log('frames', dev, pace, JSON.stringify(fr));
+    await v.close();
   }
   await b.close();
 })();
