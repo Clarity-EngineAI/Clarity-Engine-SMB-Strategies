@@ -17,6 +17,9 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
 - Tools list. Brad: "Im not sure about this now - what else could this page present to generate confidence and trust?"
 - Tools style. Brad: "again, need more possible approaches for this page"
 - Next: two value sets drafted, and a menu of trust-building blocks for About, given in chat.
+- Values set. Brad: "Set A (Recommended)". Agreed: Your business first. / Straight answers. / People stay in charge. / Leave you stronger. (lines as drafted in chat)
+- Blocks. Brad: "I'd like to say the first three - but that coudl be a lot of informaiton??" (Values + What we won't do; Breadth index as the graphic; What to expect + your information)
+- What we won't do. Brad ticked: "Lock you into a contract, Replace your staff, Put client data in AI without rules". Not ticked: "Sell licences or take commission". Flagged: the site says in four places that we don't sell licences or take commission. Asked whether that is still true.
 
 ## Part D: visual language
 
