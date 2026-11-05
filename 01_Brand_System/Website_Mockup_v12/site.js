@@ -1,0 +1,79 @@
+/* Clarity Engine website v12. Vanilla JS, no build step. The page reads fully without it. */
+(function () {
+  'use strict';
+  var doc = document.documentElement;
+
+  /* Header version switch (#header-2) without a reload. */
+  window.addEventListener('hashchange', function () {
+    doc.classList.toggle('v2', location.hash === '#header-2');
+  });
+
+  /* Reply switch: Untuned AI / Their setup. */
+  var tablist = document.querySelector('.switch');
+  if (tablist) {
+    var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+    tablist.hidden = false;
+
+    var indexItems = function (panel) {
+      panel.querySelectorAll('mark').forEach(function (m, i) { m.style.setProperty('--i', i); });
+      panel.querySelectorAll('.notes li').forEach(function (li, i) { li.style.setProperty('--i', i); });
+    };
+
+    var select = function (tab, animate) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        var panel = document.getElementById(t.getAttribute('aria-controls'));
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        panel.hidden = !on;
+        panel.classList.remove('is-entering');
+        if (on && animate) {
+          void panel.offsetWidth; /* restart the animation */
+          panel.classList.add('is-entering');
+        }
+      });
+    };
+
+    tabs.forEach(function (tab, i) {
+      indexItems(document.getElementById(tab.getAttribute('aria-controls')));
+      tab.addEventListener('click', function () {
+        if (tab.getAttribute('aria-selected') !== 'true') select(tab, true);
+      });
+      tab.addEventListener('keydown', function (e) {
+        var next = null;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = tabs[(i + 1) % tabs.length];
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (e.key === 'Home') next = tabs[0];
+        if (e.key === 'End') next = tabs[tabs.length - 1];
+        if (next) { e.preventDefault(); next.focus(); select(next, true); }
+      });
+    });
+    select(tabs[0], false);
+  }
+
+  /* One gold button per view: the header button turns gold once the hero's has gone. */
+  var header = document.getElementById('site-header');
+  var heroCta = document.getElementById('hero-cta');
+  if (header && heroCta && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var gone = !en.isIntersecting && en.boundingClientRect.top < 0;
+        header.classList.toggle('is-past', gone);
+      });
+    }, { threshold: 0 }).observe(heroCta);
+  }
+
+  /* Phone menu. */
+  var btn = document.getElementById('menu-btn');
+  var nav = document.getElementById('nav');
+  if (btn && nav) {
+    var close = function () { nav.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); };
+    btn.addEventListener('click', function () {
+      var open = !nav.classList.contains('is-open');
+      nav.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close(); } });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) close(); });
+  }
+})();
