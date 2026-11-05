@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Contact: Clarity Engine</title>
-<meta name="description" content="Book a free 15-minute chat with Brad Friis at Clarity Engine, or send a note. Auckland in person, NZ-wide by video.">
+<meta name="description" content="Book a free 15-minute chat with Brad Friis at Clarity Engine, or send a note. Auckland-based, in person anywhere in NZ or by video.">
 <link rel="icon" href="shared/assets/favicon/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,18 +47,42 @@
         <ul class="contact-list">
           <li><svg class="ico" aria-hidden="true"><use href="#i-envelope-simple"/></svg><a href="mailto:brad@clarityengine.co.nz">brad@clarityengine.co.nz</a></li>
           <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+64228549696">+64 22 854 9696</a></li>
-          <li><svg class="ico" aria-hidden="true"><use href="#i-map-pin"/></svg><span>Auckland in person. NZ-wide by video.</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-map-pin"/></svg><span>Based in Auckland. In person anywhere in NZ, or by video.</span></li>
         </ul>
       </div>
-      <form class="form-card ct-form" data-mock aria-labelledby="note-h">
-        <div><h2 id="note-h">Rather send a note?</h2><p class="ct-form-sub">It comes straight to me.</p></div>
-        <div><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-        <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        <div><label for="f-biz">Business and team size</label><input id="f-biz" name="business" type="text" autocomplete="organization" placeholder="For example: café, 8 people"></div>
-        <div><label for="f-msg">What’s on your mind?</label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
-        <p class="ct-warn">Leave out passwords and private client details.</p>
-        <div>
+      <form class="form-card gt-form" data-mock data-gt data-topic="" aria-labelledby="ct-h">
+        <div class="gt-head"><h2 id="ct-h">Get in touch</h2><p>A free chat, a question, or anything else. I’ll reply by email.</p></div>
+        <fieldset class="gt-set"><legend>How can we help?</legend>
+          <div class="gt-chips">
+            <label><input type="radio" name="topic" value="A free chat" data-group="chat" required>A free chat</label>
+            <label><input type="radio" name="topic" value="A question" data-group="other">A question</label>
+            <label><input type="radio" name="topic" value="I’m a client" data-group="other">I’m a client</label>
+            <label><input type="radio" name="topic" value="Something else" data-group="other">Something else</label>
+          </div>
+        </fieldset>
+        <div class="gt-row2">
+          <div class="gt-field"><label for="ct-name">Your name</label><input id="ct-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="gt-field"><label for="ct-email">Email</label><input id="ct-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="gt-field"><label for="ct-phone">Phone <span class="gt-opt">(optional)</span></label><input id="ct-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="gt-group" data-for="chat">
+          <div class="gt-field"><label for="ct-biz">Business name</label><input id="ct-biz" name="business" type="text" autocomplete="organization" required></div>
+          <fieldset class="gt-set"><legend>How many people work there?</legend>
+            <div class="gt-chips">
+              <label><input type="radio" name="team" value="1 to 5" required>1 to 5</label>
+              <label><input type="radio" name="team" value="6 to 20">6 to 20</label>
+              <label><input type="radio" name="team" value="21 to 50">21 to 50</label>
+              <label><input type="radio" name="team" value="51 or more">51 or more</label>
+            </div>
+          </fieldset>
+          <div class="gt-field"><label for="ct-ai">What would you most like AI to help with? <span class="gt-opt">(optional)</span></label><p class="gt-hint" id="ct-ai-hint">For example: quote follow-ups, rosters, replying to enquiries.</p><textarea id="ct-ai" name="ai_help" rows="4" aria-describedby="ct-ai-hint"></textarea></div>
+        </div>
+        <div class="gt-group" data-for="other">
+          <div class="gt-field"><label for="ct-msg">Your message</label><p class="gt-hint" id="ct-msg-hint">Leave out passwords and private client details.</p><textarea id="ct-msg" name="message" rows="5" aria-describedby="ct-msg-hint" required></textarea></div>
+        </div>
+        <div class="gt-send">
           <button class="btn btn-ink" type="submit">Send</button>
+          <p>Only used to reply to you. Never shared.</p>
           <p class="form-status" data-status="This preview doesn’t send anything." aria-live="polite"></p>
         </div>
       </form>
