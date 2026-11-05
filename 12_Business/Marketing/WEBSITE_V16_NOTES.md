@@ -13,7 +13,18 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
 ## Part B: hero visual
 Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSITE_V16_HERO_CONCEPTS.md`. Branch `claude/sweet-shannon-g621v3`, started from `claude/trusting-turing-0tt67t` (PR #196 still open, not merged).
 - References. Asked once (optional). Brad: "the purpose here is for you to create innovative approaches to imparting the setup and value it offers to users. I want to see what you have first."
-- Next: six concepts built as lab mock-ups in the session scratchpad, screenshots sent.
+- Six concepts built as lab mock-ups (scratchpad `lab/hero.html?c=A..F`, real header, headline and tokens). Each plays once and holds; `prefers-reduced-motion` shows the last frame. Screenshots at 1440 and iPhone 13, key frames and one recording sent 5 Nov 2026.
+
+| | Concept | 5-second idea | Proves to a nervous owner | Phone | Motion | Build | Slop risk | Main trade-off |
+|---|---|---|---|---|---|---|---|---|
+| A | The clear reply | A bland AI email turns into one that sounds like this business. | The setup makes a visible difference. | Works; panel sits under the buttons. | Generic line holds 1.8 s, blurs out as the real reply sharpens, caption at 3.4 s. Two moments. | Low | Low to medium (blur can read as a filter) | Shows writing only, not calendar, knowledge base or training. About 16 words, over the 12 target. |
+| B | The box that knows you | An empty AI box gets your voice, prices, rules and files, then knows your business. | It isn't a blank tool; it's set up around them. | Tags go 2 by 2, lines dropped. | Four tags arrive 0.6 s apart, then the box fills. | Low | Medium (reads as product UI) | Most literal of the six; least ownable. |
+| C | Basics first | Email, calendar, one knowledge base and the team are sorted first; bigger projects later. | We start small and sensible, nothing scary. | Strong; a list reads well narrow. | Four ticks 0.7 s apart, then "Later". | Low | Low to medium (to-do list look) | Says what we do, not why it's better. Doesn't show AI. |
+| D | Your business at the centre | Your AI draws on your voice, files, rules, calendar and team. | One setup that knows the whole business. | Labels shrink to about 13 px. | Short rays draw out, then five long ones with labels. | Medium | Medium to high (hub-and-spoke diagram) | Abstract; echoes the mark without being it. Must not be mistaken for the logo. |
+| E | Fitted | A garment label: AI fitted to your business. | Made to measure, not off the rack. | Works; label scales down. | None, or a gentle settle. | Low | Low (original metaphor) | The metaphor needs a beat to land; some may not get it in 5 seconds. |
+| F | You decide | It drafts. It books. You decide. | People stay in charge. | Becomes a second headline under the first. | Three lines 1.2 s apart, then the caption. | Very low | Low | It's only type, so it competes with the headline and isn't really a visual. |
+
+- My recommendation for the 5-second test: A, B and C. E as a wildcard if Brad wants a fourth.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).
