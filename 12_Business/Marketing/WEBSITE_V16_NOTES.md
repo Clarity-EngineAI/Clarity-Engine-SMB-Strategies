@@ -121,4 +121,5 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
 - 6 Nov 2026: style sheet (`WEBSITE_V16_STYLE_SHEET.md`) and short Pricing words (`WEBSITE_V16_PRICING_COPY.md`) written and sent to Brad for one yes. Flagged: the reference itself uses numbers, lines and boxed stage cards; the style sheet drops all three on Brad's say. Nothing built yet.
 
 - 6 Nov 2026: Brad "Yes, build it". Steps 2 to 8 done and published (version 13). Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V16_BACK_TO_REFERENCE_DONE.md`.
+- 6 Nov 2026: Brad "Yes, use the plan". Home hero right side is now a still setup plan in a product frame, no numbers inside. Published (version 14).
 ## Agreed change list

@@ -1,10 +1,10 @@
-# Website v16: Home hero right side
+# Website v16: launch list
 
-In plain words: the v16 site now matches the Brilliant Noise layout on all five pages; one choice is left before the launch list, what sits beside the Home headline.
+In plain words: the v16 site now matches the Brilliant Noise layout on all five pages, with a still setup plan beside the Home headline; next is the launch list.
 
-6 November 2026. Branch `claude/sweet-shannon-g621v3`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V16_BACK_TO_REFERENCE_DONE.md`. Preview: https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5 (version 13).
+6 November 2026. Branch `claude/sweet-shannon-g621v3`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V16_BACK_TO_REFERENCE_DONE.md`. Preview: https://claude.ai/artifact/R366VTz1kWbLCvfHvEJ7E5 (version 14). Brad chose the still setup plan for the Home hero on 6 Nov 2026.
 
-Next action: Brad answers the Home hero question, then the launch list in `00_Governance/Sessions/Prompts/2026-11-05-WEBSITE_V16_HERO_CONCEPTS.md`.
+Next action: work through the launch list in `00_Governance/Sessions/Prompts/2026-11-05-WEBSITE_V16_HERO_CONCEPTS.md`.
 
 Recommended next-session model: Claude Sonnet 5.5.
 Reasoning level: medium.
