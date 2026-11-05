@@ -37,6 +37,9 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
   - L1. Into place. The 27 rays start scattered and faded around the centre ring: "Everyone's using AI their own way." They glide into the mark over about 2 seconds, then: "We set it up around your business." Plays once, about 4.5 seconds, holds.
   - L2. Lights on. Opacity only, like Sweep. The mark starts dim and lights a quarter at a time: Email, Calendar, Knowledge base, Your team, trained (with "1 of 4" to "4 of 4"). Ends: "Basics first. Set up for your business." Plays once, about 6.6 seconds, holds.
   - Recommendation: L1. Its picture is the whole idea (scattered to clear, which is the brand name). L2 explains more, but it's a progress bar made from the logo.
+- Brad on L1 and L2: "thats better, but its missing many of the things we do - business voice, brand rules, how to respond, what to never say, pricing and quotes etc.. also it shouldnt be in a box - why not use the black logo so there's no box?"
+- L3 (5 Nov 2026), lab `logo3.html`: L1 rebuilt on white with the black master mark, no panel. Nine words scatter with the rays: Your voice, Brand rules, How to reply, What never to say, Prices and quotes, Email, Calendar, Knowledge base, Your team. They're hand-placed round the mark, tilted and in slate. As the rays settle into the mark, the words settle into a three-column index under the caption (two columns on phones). Captions: "Everyone's using AI their own way." then "We set it up around your business." Plays once, about 6 seconds, holds.
+  - Trade-off: nine items means more text than the testers wanted. It stays light because the words are read as a pattern first, then as a tidy list, not as sentences.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).
