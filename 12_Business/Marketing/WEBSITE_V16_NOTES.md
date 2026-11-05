@@ -56,6 +56,8 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
 - About: lab version applied (industry index, no photo, no "I do the work myself", caption cut, values set A, what we won't do, what to expect rewritten for the real offer).
 - Checks: word limits pass, overflow 0, no console errors.
 
+- Email. Brad: "hello@clarityengine.co.nz". Applied: all seven brad@ addresses on the five pages now hello@clarityengine.co.nz. Launch list: the mailbox must exist and reach Brad.
+
 ## Part D: visual language
 
 ## Agreed change list
