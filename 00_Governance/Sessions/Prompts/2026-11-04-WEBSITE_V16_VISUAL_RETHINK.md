@@ -209,3 +209,4 @@ Do this before proposing anything, and show Brad the short result.
 
 ## Status
 - 4 Nov 2026: prompt written. Not started.
+- 5 Nov 2026: part 1 done (offer rewrite, About). Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-05-WEBSITE_V16_OFFER_REWRITE.md`. Hero work continues in `00_Governance/Sessions/Prompts/2026-11-05-WEBSITE_V16_HERO_CONCEPTS.md`.
