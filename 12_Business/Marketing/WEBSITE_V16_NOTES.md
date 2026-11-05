@@ -105,5 +105,12 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
 - Email. Brad: "hello@clarityengine.co.nz". Applied: all seven brad@ addresses on the five pages now hello@clarityengine.co.nz. Launch list: the mailbox must exist and reach Brad.
 
 ## Part D: visual language
+- Brad: "delete the alt branch - is this needed?" Not needed (his pick was the branch version and its two useful parts are ported). Deleted locally; this session can't delete GitHub branches, so `claude/sweet-shannon-l3-alt` needs deleting by hand.
+- Brad: "just lkeep going with the next task of hte build". Started Part D.
+- Proposal A (5 Nov 2026, lab `01_Brand_System/Visual_Language_Lab/vl-a.css`, CSS only, nothing live). Two signature elements, both from the new hero:
+  - Ruled index: sets sit on hairline rules, never in boxes (the hero's end list). Home stages lose their cards, icons and connecting line. The Pricing panel and the Contact form lose their boxes.
+  - Large numerals: numbered content opens with a large Geist Mono numeral (56 px stages, 72 px pricing pillars), the one size jump in a section. Stage 01 in tide, the rest in ink.
+  - Trade-off: removing the stage icons loses a quick visual cue per stage; the numerals carry the order instead. No new colours.
+  - Sent: before-and-after pairs for Home stages, Pricing pillar, Contact.
 
 ## Agreed change list
