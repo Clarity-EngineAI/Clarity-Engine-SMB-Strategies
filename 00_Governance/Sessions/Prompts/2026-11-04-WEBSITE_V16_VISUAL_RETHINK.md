@@ -14,7 +14,7 @@ Task: CE-WEB-DESIGN-RETHINK, v16. Written 4 November 2026. Continues v15 (`00_Go
 - **Sell the value, not the mechanism.** The visual shows the result for the owner, not a system at work. If it looks like software doing something, it fails.
 - **One thing to look at.** One focal point, so the eye knows where to go first. No panels of parts, no labels the viewer has to decode, no legend.
 - **Very little text.** At most about 12 words inside the visual. It should read without anyone reading every word.
-- **Nothing changes while people look.** No auto-advance or rotation. Movement, if any, happens once, finishes quickly and then stays still. "By the time they thought they knew it had changed" ruled out cycling.
+- **Motion and sequence are welcome when they deliver the idea better** (Brad, 5 Nov 2026: banning them "is a huge limitation on the delivery of ideas - the issue is to deliver them in a way that works!"). The demo's problem was pace and clarity, not movement itself: "by the time they thought they knew it had changed." Any concept that moves or steps through ideas must let people understand each moment before the next one comes. How is the design problem to solve: pace, a visible sense of progress, people being able to take it at their own speed, or fewer, bigger steps.
 - **Light, not heavy.** More space, fewer elements and fewer boxes than the demo.
 - **The 5-second test** (Part B) is the pass mark. Someone who has never seen the site says what Clarity Engine does, in their own words.
 
@@ -73,7 +73,7 @@ Do this before proposing anything, and show Brad the short result.
   - the one idea a viewer takes away in 5 seconds
   - what it proves to a nervous owner
   - how it works on a phone
-  - motion, if any (follow `MOVEMENT_RULES.md`: nothing loops, nothing moves while people read, and `prefers-reduced-motion` stops all of it)
+  - motion and sequence: what moves, when, and how a first-time viewer keeps up. `MOVEMENT_RULES.md` is a proposal, not approved; use it as a reference, not a limit. Respect `prefers-reduced-motion` (show a still version that still makes the idea clear).
   - build cost
   - risk of AI-slop clichés
   - the main trade-off
