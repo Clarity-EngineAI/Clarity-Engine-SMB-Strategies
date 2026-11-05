@@ -49,6 +49,7 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
   - Composition: caption moved above the mark (my call, to free the space under the mark for the scattered words and close the gap). Visual centred on the hero text at 1440. Phone hero 1640 to 1309 px tall; mark 132 px; starts when 60% in view.
   - Checks: 60 fps, no dropped frames over 11 s (headless Chrome); layout shift 0.004; no overlaps; overflow 0; reduced motion shows the end frame.
   - Sent: desktop and phone recordings, start and end frames. Questions asked: size scale, end list, Replay, pace.
+  - A second session ran the same prompt at the same time and built a 9-second version (no Sweep, words curve round the outside of the mark). It's parked on branch `claude/sweet-shannon-l3-alt`, not merged. Brad, asked which goes forward: "Branch version (Recommended)". Agreed: this build continues. The alternative is only there for reference.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).
