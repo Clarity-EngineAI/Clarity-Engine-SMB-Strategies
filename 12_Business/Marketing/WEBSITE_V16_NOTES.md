@@ -112,5 +112,8 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
   - Large numerals: numbered content opens with a large Geist Mono numeral (56 px stages, 72 px pricing pillars), the one size jump in a section. Stage 01 in tide, the rest in ink.
   - Trade-off: removing the stage icons loses a quick visual cue per stage; the numerals carry the order instead. No new colours.
   - Sent: before-and-after pairs for Home stages, Pricing pillar, Contact.
+- Brad on proposal A: "no, Im not willing to number throughout the site. link me to the html I can open to see the site as it is atm." On the stage icons: "no numerals". On numeral colour: "no numerals".
+  - Agreed: no large numerals anywhere. Proposal A is not applied. The ruled-index half (no boxes) is not yet decided. Brad is reviewing the live preview first.
+  - Open point: Pricing already shows small "01", "02", "03" above each pillar (live since v15). Not changed; flagged to Brad.
 
 ## Agreed change list
