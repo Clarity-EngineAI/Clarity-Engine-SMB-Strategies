@@ -197,12 +197,13 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .quiz .btn { margin-top: 48px; }
 
 /* ---------- Footer ---------- */
-.site-footer { border-top: 1px solid var(--border); }
-.foot-grid { display: grid; grid-template-columns: 450px auto; justify-content: space-between; padding-top: 64px; padding-bottom: 64px; }
+/* Footer: reference layout, no lines (Brad, 6 Nov 2026). Sign-up, contact, links, legal. */
+.site-footer { background: #fff; }
+.site-footer .foot-grid { display: grid; grid-template-columns: 450px auto; justify-content: space-between; gap: 64px 128px; padding: 96px 32px 64px; }
 .foot-sign h2 { font: 600 17.6px/1.4 var(--font-head); }
-.foot-sign p { margin-top: 16px; }
+.foot-sign p { margin-top: 16px; font: 400 15.2px/1.6 var(--font-body); }
 .foot-sign .btn { margin-top: 32px; border-radius: var(--r-pill); height: 52px; padding: 0 32px; }
-.foot-sign .contact { margin-top: 24px; font: 400 var(--link-caps)/1.7 var(--font-body); }
+.foot-sign .contact { margin-top: 40px; font: 500 15.2px/1.8 var(--font-body); }
 .foot-sign .contact a { text-decoration: none; }
 .foot-links { text-align: right; display: grid; gap: 8px; align-content: start; }
 .foot-links a { font: 600 var(--link-caps)/1.7 var(--font-body); letter-spacing: .02em; text-transform: uppercase; text-decoration: none; }
@@ -210,7 +211,7 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .foot-small { margin-top: 32px; display: grid; gap: 8px; text-align: right; }
 .foot-small a { font: 400 12.8px/1.7 var(--font-body); text-decoration: none; }
 .legal { background: var(--bg-soft); }
-.legal p { padding: 20px 0; font: 400 var(--legal)/1.7 var(--font-body); }
+.legal p { padding: 16px 0; font: 400 var(--legal)/1.7 var(--font-body); }
 .form-status { font: 400 var(--mono-s)/1.5 var(--font-mono); margin-top: 8px; min-height: 18px; }
 
 /* ---------- Assessment page ---------- */
@@ -441,7 +442,8 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
   .track li { display: grid; grid-template-columns: 64px 1fr; column-gap: 20px; }
   .track .node { grid-row: span 3; }
   .track .when { margin-top: 2px; }
-  .foot-links, .foot-small { text-align: left; margin-top: 48px; }
+  .site-footer .foot-grid { grid-template-columns: 1fr; padding: 72px 16px 48px; gap: 40px; }
+  .foot-links, .foot-small { text-align: left; }
   .foot-small { margin-top: 24px; }
 }
 @media (max-width: 767px) {
