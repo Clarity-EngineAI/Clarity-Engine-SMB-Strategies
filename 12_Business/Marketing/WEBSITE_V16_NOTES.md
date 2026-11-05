@@ -42,6 +42,13 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
   - Trade-off: nine items means more text than the testers wanted. It stays light because the words are read as a pattern first, then as a tidy list, not as sentences.
 - Brad on L3: "run a new prompt to continue developing the animation - a slower sequence, better font use and overall quality"
 - Agreed: L3 saved to `01_Brand_System/Hero_Animation_Lab/`. Polish prompt: `00_Governance/Sessions/Prompts/2026-11-05-WEBSITE_V16_HERO_ANIMATION_POLISH.md`.
+- L3 v2 (5 Nov 2026, part 3, lab `Hero_Animation_Lab/hero-l3.html`; v1 kept as `hero-l3-v1.*`). Started from: about 6 s, 2.6 s hold, 1.6 s settle, caption 2 at 4.5 s, 96 px mark-to-caption gap.
+  - Beats, about 11.5 s, plays once: arrive 0 to 0.8 s; caption 1 at 1 s, held to 4 s; rays arc in clockwise from 12, 4.4 to 7.3 s; words follow from 5 s; mark alone to 8.3 s; caption 2 at 8.3 s; one Sweep pass at 9.5 s.
+  - Rays: one shared 24 degree arc, three alternating radii, small tilts, fixed pattern. Nothing over a word or the side dot. Fade as one group.
+  - Type: services in Archivo, sentence case, three sizes (larger: Your voice, What never to say, Prices and quotes, pending Brad), no tilt. End list: two-column ruled list (voice, rules, reply, never say, prices | email, calendar, knowledge base, team). Captions 20 px Archivo 500, caption 1 slate, caption 2 ink.
+  - Composition: caption moved above the mark (my call, to free the space under the mark for the scattered words and close the gap). Visual centred on the hero text at 1440. Phone hero 1640 to 1309 px tall; mark 132 px; starts when 60% in view.
+  - Checks: 60 fps, no dropped frames over 11 s (headless Chrome); layout shift 0.004; no overlaps; overflow 0; reduced motion shows the end frame.
+  - Sent: desktop and phone recordings, start and end frames. Questions asked: size scale, end list, Replay, pace.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).
