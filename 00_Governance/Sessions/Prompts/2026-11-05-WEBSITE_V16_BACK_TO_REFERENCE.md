@@ -80,4 +80,5 @@ NZ English, "we" voice, no em dashes, no emojis, headings are statements with a 
 
 ## Status
 
-- 5 Nov 2026: prompt written. Not started.
+- 5 Nov 2026: prompt written.
+- 6 Nov 2026: done. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V16_BACK_TO_REFERENCE_DONE.md`.

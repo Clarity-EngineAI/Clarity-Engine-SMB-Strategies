@@ -120,4 +120,5 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
 - Part 4, back to the reference (5 Nov 2026). Brad's answers, word for word: "1 - yes brilliant noise, diagnostic page, remove the lines too", "2 - How we work - you have called it Work", "3 - delete the aniumation entirely - its shit", "4 - remove any references to 'made up busienss' etc.", "Do not deviate from the original refrence site." Full message in `00_Governance/Sessions/Prompts/2026-11-05-WEBSITE_V16_BACK_TO_REFERENCE.md`.
 - 6 Nov 2026: style sheet (`WEBSITE_V16_STYLE_SHEET.md`) and short Pricing words (`WEBSITE_V16_PRICING_COPY.md`) written and sent to Brad for one yes. Flagged: the reference itself uses numbers, lines and boxed stage cards; the style sheet drops all three on Brad's say. Nothing built yet.
 
+- 6 Nov 2026: Brad "Yes, build it". Steps 2 to 8 done and published (version 13). Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V16_BACK_TO_REFERENCE_DONE.md`.
 ## Agreed change list
