@@ -7,6 +7,17 @@ Task: CE-WEB-DESIGN-RETHINK, v16. Written 4 November 2026. Continues v15 (`00_Go
 >
 > In addition, the example on the home page of communication happening for the tredes, professional services etc - feedback has come back from 5 people I showed it to and they siad they didnt understand it and it felt way too busy - this too needs a major rethink. its not gettign the ideas across well enough and is confiusing people - the opposite of what we claim to do. I want you to remove the attachment to this as the way we delvier the concpet of what clarity engine does and prepare a fresh and new set of poptions for hwo we can delvier this info - and when I say 'this in' I simply mean to delvier an idea using visual of what clarity engine does.
 
+## What the five testers said (Brad, 5 Nov 2026, word for word)
+> there was too much text and they couldnt really understand what was being done. the design was confusing and they really didnt understand what each part was doing. it felt heavy and they didnt know what they were supposed to look at. by the time they thought they knew it had changed. they felt it should have been much much simpler and should have been selling the value and idea more - they said it just felt like a piece of complicated software dong something.
+
+**What this means for every new concept.** Each concept is judged against these rules:
+- **Sell the value, not the mechanism.** The visual shows the result for the owner, not a system at work. If it looks like software doing something, it fails.
+- **One thing to look at.** One focal point, so the eye knows where to go first. No panels of parts, no labels the viewer has to decode, no legend.
+- **Very little text.** At most about 12 words inside the visual. It should read without anyone reading every word.
+- **Nothing changes while people look.** No auto-advance or rotation. Movement, if any, happens once, finishes quickly and then stays still. "By the time they thought they knew it had changed" ruled out cycling.
+- **Light, not heavy.** More space, fewer elements and fewer boxes than the demo.
+- **The 5-second test** (Part B) is the pass mark. Someone who has never seen the site says what Clarity Engine does, in their own words.
+
 ## What this session must deliver, in plain words
 1. **The main visual:** a fresh set of options for one visual that shows what Clarity Engine does. It replaces the Home hero demo ("A message comes in. Here's what happens."). The demo is no longer the starting point: don't refine it, don't reuse its four-business picker, and don't fall back on email flows.
 2. **The About graphic:** options for a graphic that replaces Brad's photo on About and shows the work we do. The photo comes off About for good.
