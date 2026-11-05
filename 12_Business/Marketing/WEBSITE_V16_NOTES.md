@@ -20,6 +20,10 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
 - Values set. Brad: "Set A (Recommended)". Agreed: Your business first. / Straight answers. / People stay in charge. / Leave you stronger. (lines as drafted in chat)
 - Blocks. Brad: "I'd like to say the first three - but that coudl be a lot of informaiton??" (Values + What we won't do; Breadth index as the graphic; What to expect + your information)
 - What we won't do. Brad ticked: "Lock you into a contract, Replace your staff, Put client data in AI without rules". Not ticked: "Sell licences or take commission". Flagged: the site says in four places that we don't sell licences or take commission. Asked whether that is still true.
+- Brad: "I can't guarantee I wont ever have an affiliate connection with a company and offer great deals to customers..."
+- Agreed: soften all four mentions to a disclosure promise ("If we ever earn a referral fee, we tell you first"). "Clarity Engine is independent, based in Auckland" in the footer stays (ownership, not commission). Exact wording in the change list.
+- Mock-up. Brad: "Yes, mock it up (Recommended)"
+- Mock-up shown (lab only): industry index replaces the photo; story paragraph 1 trimmed to its first sentence because the index now lists the industries; "How we work with you" on ink (values A with kowhai mono numerals, plus "What we won't do": Lock you into a contract. / Replace your staff. / Put client details into AI before the rules are agreed.); "What to expect" in four lines (A free chat / The AI Clarity Check / You decide / Your information stays yours). Waiting on Brad.
 
 ## Part D: visual language
 
