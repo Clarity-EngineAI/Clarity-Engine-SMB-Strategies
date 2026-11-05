@@ -8,10 +8,15 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
 - Working on branch `claude/trusting-turing-0tt67t` (PR #196 unmerged). Folder `Website_Mockup_v16` copied from v14 (which holds v15).
 
 ## Part A: audit
+- Given in chat (5 Nov 2026): frames inside frames (five framed document pages), the same section formula everywhere (mono eyebrow, heading, lead, text left, box right), one type voice with no size jumps, no imagery, the 27-ray mark used only in the header.
 
 ## Part B: hero visual
 
 ## Part C: About
+- Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).
+- Tools list. Brad: "Im not sure about this now - what else could this page present to generate confidence and trust?"
+- Tools style. Brad: "again, need more possible approaches for this page"
+- Next: two value sets drafted, and a menu of trust-building blocks for About, given in chat.
 
 ## Part D: visual language
 
