@@ -36,6 +36,11 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
 - Brad on his name: "I do not want to say 'I do the work myself'. I do not want to make it obvious I am a one man band. In addition, in the future I will collaborate with other contract developers and even bring in more sales people to expand the busienss."
 - Brad on the index caption: "Cut the caption (Recommended)"
 - Brad on the privacy line: "Yes, keep it"
+- Offer table shown in chat (free chat, proposal, Check, setup, team monthly, projects on request). Answers:
+  - Stage names. Brad: "I think there needs to be some mention of the need to 'stabiolise and upskill the team on the best practice use of AI in the workplace before larger AI slutions are considered. that the first step is get the basics workign well - automated emails, calendar integration, unified knowledge base etc"
+  - Fixed price. Brad: "I'm wondering if the 'Clarity Check' carries enough weight. the diagnostic is a major piece of work - over 150 questions and gathering of information is included in this. it spits out multiple guides and documents as a result.. everything needed to set the business up and map future workflows"
+  - Timing. Brad: "No time stated (Recommended)". Agreed: remove every "two weeks"; no durations on the site.
+  - Voice. Brad: "'We' everywhere (Recommended)". Agreed: no "I" anywhere in site copy (customer demo voices excepted). Overrides the earlier "I for Brad" rule.
 - Consequence: the offer described across the site (two-week Check, stage-by-stage quotes, "I" voice) does not match. Impact list and new offer structure put to Brad before any more design work.
 
 ## Part D: visual language
