@@ -1,0 +1,37 @@
+/* Visual language proposal A (v16, Part D). Two signature elements, taken from the Home hero animation:
+   1. Ruled index: sets sit on hairline rules, never in boxes (the hero's end list).
+   2. Large numerals: numbered content opens with a large Geist Mono numeral, the one size jump in a section.
+   CSS only: loaded on top of shared/site.css for before-and-after shots. Nothing here is live. */
+
+/* Home: stages. Boxes, icons and the connecting line go; a ruled column with a numeral comes in. */
+.stages { counter-reset: st; gap: 40px; margin-top: 72px; }
+.stages::before { display: none; }
+.stage, .stage-first { counter-increment: st; background: none; border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: 20px 0 0; }
+.stage-first { border-top: 2px solid var(--accent); padding-top: 19px; }
+.stage::before { content: counter(st, decimal-leading-zero); display: block; font: 400 56px/1 var(--font-mono); letter-spacing: -0.02em; color: var(--ink); }
+.stage-first::before { color: var(--accent); }
+.stage .ico { display: none; }
+.stage-name { margin-top: 28px; }
+.stage h3 { color: var(--ink); }
+.stage-first h3 { color: var(--accent); }
+
+/* Pricing: the pillar number becomes the size jump; the price panel loses its box and becomes ruled rows. */
+.pillar-num { font: 400 72px/1 var(--font-mono); letter-spacing: -0.02em; color: var(--accent); }
+.pillar h2 { margin-top: 24px; }
+.price-card { background: none; border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: 24px 0 0; }
+.price-label { border-top: 0; padding-top: 0; margin-top: 28px; }
+.price-changes { margin-top: 8px; border-top: 1px solid var(--border); }
+.price-changes li { margin-top: 0; padding: 12px 0; border-bottom: 1px solid var(--border); }
+.price-changes .ico { display: none; }
+
+/* Contact: the form loses its box and sits under a single rule, matching the ruled contact list beside it. */
+.ct-hero .gt-form { border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: 28px 0 0; background: none; }
+.ct-hero .gt-head { border-bottom: 0; padding-bottom: 0; }
+.ct-hero .contact-list { border-top-color: var(--ink); }
+
+@media (max-width: 767px) {
+  .stages { gap: 40px; }
+  .stage::before { font-size: 44px; }
+  .pillar-num { font-size: 56px; }
+  .ct-hero .gt-form { padding: 24px 0 0; }
+}

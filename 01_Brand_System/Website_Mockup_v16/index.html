@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clarity Engine: AI set up for your business</title>
+<meta name="description" content="The AI Clarity Diagnostic shows how your business and team really use AI, and what to set up first. Auckland and NZ-wide.">
+<link rel="icon" href="shared/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="shared/site.css">
+</head>
+<body>
+<!-- Icons: Phosphor Icons 2.1.1, bold weight, MIT licence (phosphoricons.com). -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></symbol><symbol id="i-arrows-clockwise" viewBox="0 0 256 256"><path d="M228,48V96a12,12,0,0,1-12,12H168a12,12,0,0,1,0-24h19l-7.8-7.8a75.55,75.55,0,0,0-53.32-22.26h-.43A75.49,75.49,0,0,0,72.39,75.57,12,12,0,1,1,55.61,58.41a99.38,99.38,0,0,1,69.87-28.47H126A99.42,99.42,0,0,1,196.2,59.23L204,67V48a12,12,0,0,1,24,0ZM183.61,180.43a75.49,75.49,0,0,1-53.09,21.63h-.43A75.55,75.55,0,0,1,76.77,179.8L69,172H88a12,12,0,0,0,0-24H40a12,12,0,0,0-12,12v48a12,12,0,0,0,24,0V189l7.8,7.8A99.42,99.42,0,0,0,130,226.06h.56a99.38,99.38,0,0,0,69.87-28.47,12,12,0,0,0-16.78-17.16Z"/></symbol><symbol id="i-chalkboard-teacher" viewBox="0 0 256 256"><path d="M56,84A12,12,0,0,1,68,72H188a12,12,0,0,1,12,12v88a12,12,0,0,1-24,0V96H68A12,12,0,0,1,56,84ZM236,56V200a20,20,0,0,1-20,20H149.26a12,12,0,0,1-11.4-8.26,36,36,0,0,0-67.74,0A12,12,0,0,1,58.74,220H40a20,20,0,0,1-20-20V56A20,20,0,0,1,40,36H216A20,20,0,0,1,236,56ZM104,164a16,16,0,1,0-16-16A16,16,0,0,0,104,164ZM212,60H44V196h6.92a60.18,60.18,0,0,1,21.76-23.16,40,40,0,1,1,62.64,0A60.18,60.18,0,0,1,157.08,196H212Z"/></symbol><symbol id="i-list" viewBox="0 0 256 256"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128ZM40,76H216a12,12,0,0,0,0-24H40a12,12,0,0,0,0,24ZM216,180H40a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24Z"/></symbol><symbol id="i-magnifying-glass" viewBox="0 0 256 256"><path d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"/></symbol><symbol id="i-sliders-horizontal" viewBox="0 0 256 256"><path d="M40,92H70.06a36,36,0,0,0,67.88,0H216a12,12,0,0,0,0-24H137.94a36,36,0,0,0-67.88,0H40a12,12,0,0,0,0,24Zm64-24A12,12,0,1,1,92,80,12,12,0,0,1,104,68Zm112,96H201.94a36,36,0,0,0-67.88,0H40a12,12,0,0,0,0,24h94.06a36,36,0,0,0,67.88,0H216a12,12,0,0,0,0-24Zm-48,24a12,12,0,1,1,12-12A12,12,0,0,1,168,188Z"/></symbol><symbol id="i-stack" viewBox="0 0 256 256"><path d="M234.36,170A12,12,0,0,1,230,186.37l-96,56a12,12,0,0,1-12.1,0l-96-56a12,12,0,0,1,12.09-20.74l90,52.48L218,165.63A12,12,0,0,1,234.36,170ZM218,117.63,128,170.11,38.05,117.63A12,12,0,0,0,26,138.37l96,56a12,12,0,0,0,12.1,0l96-56A12,12,0,0,0,218,117.63ZM20,80a12,12,0,0,1,6-10.37l96-56a12.06,12.06,0,0,1,12.1,0l96,56a12,12,0,0,1,0,20.74l-96,56a12,12,0,0,1-12.1,0l-96-56A12,12,0,0,1,20,80Zm35.82,0L128,122.11,200.18,80,128,37.89Z"/></symbol><symbol id="i-x" viewBox="0 0 256 256"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap-in">
+    <a class="logo" href="index.html" aria-label="Clarity Engine home"><img src="shared/assets/brand/ce-lockup-black.svg" alt="Clarity Engine" width="165" height="40"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="ico ico-open" aria-hidden="true"><use href="#i-list"/></svg><svg class="ico ico-close" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#how" data-c="nav.1">How we work</a></li>
+        <li><a href="business-assessment.html" data-c="nav.2">AI Clarity Diagnostic</a></li>
+        <li><a href="pricing.html" data-c="nav.3">Pricing</a></li>
+        <li><a href="#" data-c="nav.4">AI Insights</a></li>
+        <li><a href="about.html" data-c="nav.5">About</a></li>
+        <li><a href="contact.html" data-c="nav.6">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero: mono eyebrow, two-beat H1, sub, two buttons, a still setup plan right -->
+  <section class="h-sec hero" aria-labelledby="hero-h1">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow"><span data-c="home.eyebrow">New from Clarity Engine: AI Clarity Diagnostic</span></p>
+        <h1 id="hero-h1" data-c="home.h1">Your team already uses AI. <span class="beat">Is it set up for your business?</span></h1>
+        <p class="lead" data-max="25" data-c="home.sub">The AI Clarity Diagnostic shows how your business and team really use AI, and what to set up first.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="business-assessment.html"><span data-c="home.btn1">See how the diagnostic works</span> <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="btn btn-outline" href="https://cal.com/clarity-engine/ai-intro-chat-clarity-engine" data-c="home.btn2" target="_blank" rel="noopener">Book a free chat</a>
+        </div>
+      </div>
+      <!-- Hero right: a still setup plan, where the reference shows its product (Brad, 6 Nov 2026) -->
+      <figure class="p-visual" aria-label="A setup plan from the AI Clarity Diagnostic">
+        <div class="frame-soft">
+          <div class="frame-ink">
+            <div class="page plan-page">
+              <div class="page-in">
+                <div class="pg-head"><span class="pg-brand">Clarity Engine</span></div>
+                <p class="pg-title">Setup plan</p>
+                <p class="pg-meta">Approved by the owner, step by step</p>
+                <p class="pg-group">Protect first</p>
+                <div class="pg-topic">
+                  <p class="pg-topic-h">Business accounts for the office</p>
+                  <p class="pg-label">Who must agree</p>
+                  <p class="pg-box">The owner</p>
+                  <p class="pg-label">Do this</p>
+                  <ol class="pg-steps">
+                    <li class="done"><span class="tick" aria-hidden="true"></span><span>Move three people to ChatGPT business accounts <em>Done</em></span></li>
+                    <li><span class="tick" aria-hidden="true"></span><span>Turn off training on company chats</span></li>
+                  </ol>
+                  <p class="pg-label know">Good to know</p>
+                  <p class="pg-box">Nothing moves until the owner says yes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- How we work: four stages, plain text -->
+  <section class="h-sec how" id="how" aria-labelledby="how-h2">
+    <div class="wrap-in">
+      <div class="sec-head">
+        <p class="eyebrow-sans" data-c="how.eyebrow">How we work</p>
+        <h2 id="how-h2" data-c="how.h2">Basics first. Then bigger things.</h2>
+        <p class="lead" data-max="18" data-c="how.lead">Get email, calendar and your business knowledge working, and your team trained. Then go bigger.</p>
+      </div>
+      <ol class="stages stages-4">
+        <li class="stage">
+          <div class="stage-name"><h3 data-c="stage.1.name">AI Clarity Diagnostic</h3></div>
+          <p data-max="12" data-c="stage.1.text"><strong>Know where you stand.</strong> 150+ questions. Your setup plan and guides.</p>
+        </li>
+        <li class="stage">
+          <div class="stage-name"><h3 data-c="stage.2.name">Tailored setup</h3></div>
+          <p data-max="12" data-c="stage.2.text"><strong>The basics, working.</strong> Email, calendar, one knowledge base, your voice.</p>
+        </li>
+        <li class="stage">
+          <div class="stage-name"><h3 data-c="stage.3.name">Team training and support</h3></div>
+          <p data-max="12" data-c="stage.3.text"><strong>Everyone up to speed.</strong> One-to-one setup, group training, monthly support.</p>
+        </li>
+        <li class="stage">
+          <div class="stage-name"><h3 data-c="stage.4.name">Bigger AI projects</h3></div>
+          <p data-max="12" data-c="stage.4.text"><strong>Then go further.</strong> Automations from your workflow map, priced on request.</p>
+        </li>
+      </ol>
+      <div class="how-foot">
+        <a class="btn btn-outline btn-caps" href="business-assessment.html"><span data-c="how.btn">See how it works</span> <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- What gets set up: from WEBSITE_STRATEGY_V2.md, stage 2 (Tailored setup) -->
+  <section class="h-sec setup" id="setup" aria-labelledby="setup-h2">
+    <div class="wrap-in">
+      <div>
+        <div class="sec-head">
+          <p class="eyebrow">Tailored setup</p>
+          <h2 id="setup-h2">What gets set up.</h2>
+          <p class="lead" data-max="18">Fitted to your business and your people, and made safe. On the AI you already pay for.</p>
+        </div>
+        <ol class="setup-list">
+          <li><div><h3>Business accounts</h3><p data-max="10">Staff off personal accounts, onto ones the business controls.</p></div></li>
+          <li><div><h3>Privacy settings</h3><p data-max="10">Training on company chats off. Sharing and memory set.</p></div></li>
+          <li><div><h3>Business instructions</h3><p data-max="10">AI knows what you do, who for, and how.</p></div></li>
+          <li><div><h3>Your voices</h3><p data-max="10">A voice for the business, and one for each person.</p></div></li>
+          <li><div><h3>One knowledge base</h3><p data-max="10">What the business knows, sorted into projects by job.</p></div></li>
+          <li><div><h3>Email and calendar</h3><p data-max="10">Drafts wait in your inbox. Follow-ups land in your calendar.</p></div></li>
+          <li><div><h3>AI policy</h3><p data-max="10">What goes in, what stays out, who checks.</p></div></li>
+        </ol>
+        <p class="caption">Nothing changes until you approve it. You keep a record of every change.</p>
+      </div>
+      <figure>
+        <div class="frame-soft">
+          <div class="frame-ink">
+            <div class="page setup-page">
+              <div class="page-in">
+                <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>Insurance advisers, 8 staff</span></div>
+                <p class="pg-title">Setup record</p>
+                <p class="pg-meta">Every change, approved by the owner</p>
+                <table class="pg-table">
+                  <tr><th>Accounts</th><td><span class="was">3 personal</span> Business</td></tr>
+                  <tr><th>Training on chats</th><td><span class="was">On</span> Off</td></tr>
+                  <tr><th>Memory</th><td><span class="was">Anything</span> Work only</td></tr>
+                  <tr><th>Instructions</th><td><span class="was">None</span> Your business</td></tr>
+                  <tr><th>Voice</th><td><span class="was">US, generic</span> Business, plus Kevin’s</td></tr>
+                  <tr><th>Projects</th><td><span class="was">None</span> Quotes, renewals, claims</td></tr>
+                  <tr><th>Email and calendar</th><td><span class="was">Not connected</span> Drafts and follow-ups</td></tr>
+                  <tr><th>AI policy</th><td><span class="was">None</span> Signed by 8</td></tr>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Trust row: the AI tools, until there are client logos -->
+  <section class="h-sec trust" aria-labelledby="trust-h">
+    <div class="wrap-in">
+      <p class="eyebrow-sans" id="trust-h">Works with the AI you already pay for</p>
+      <ul class="tools">
+        <li><img src="shared/assets/logos/chatgpt.webp" alt="" width="32" height="32">ChatGPT</li>
+        <li><img src="shared/assets/logos/claude.png" alt="" width="32" height="32">Claude</li>
+        <li><img src="shared/assets/logos/gemini.png" alt="" width="32" height="32">Gemini</li>
+        <li><img src="shared/assets/logos/copilot.svg" alt="" width="32" height="32">Copilot</li>
+      </ul>
+      <p class="caption">We recommend what fits your business. If we ever earn a referral fee, we tell you first.</p>
+    </div>
+  </section>
+
+  <!-- Lead magnet: the quiz -->
+  <section class="h-sec quiz" id="quiz" aria-labelledby="quiz-h2">
+    <div class="wrap-in">
+      <div class="quiz-visual">
+        <div class="page quiz-page">
+          <div class="page-in">
+            <div class="pg-head"><span class="pg-brand">Clarity Engine</span><span>Free quiz</span></div>
+            <p class="pg-title">Where do you stand with AI?</p>
+            <p class="pg-meta">A few quick taps. Your result straight away.</p>
+            <p class="pg-group">Checking</p>
+            <div class="pg-topic">
+              <p class="pg-topic-h"><span class="tile">3</span>Before it goes to a client</p>
+              <p class="pg-label">Ask this</p>
+              <p class="pg-box">Does anyone read what AI writes before it goes out?</p>
+              <p class="pg-label">Pick one</p>
+              <p class="pg-box pg-choice"><span class="pick"><span class="tick" aria-hidden="true"></span>Always</span><span class="pick on"><span class="tick" aria-hidden="true"></span>Sometimes</span><span class="pick"><span class="tick" aria-hidden="true"></span>Not really</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="quiz-text">
+        <p class="eyebrow" data-c="quiz.eyebrow">Free quiz</p>
+        <h2 id="quiz-h2" data-c="quiz.h2">Find out where your business stands.</h2>
+        <p class="body" data-max="18" data-c="quiz.body">A short quiz on how your business uses AI. Your result straight away, no sales call.</p>
+        <a class="btn btn-outline btn-caps" href="#"><span data-c="quiz.btn">Take the quiz</span> <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap-in foot-grid">
+    <div class="foot-sign">
+      <h2 data-c="foot.h">Sign up to AI Insights</h2>
+      <p data-c="foot.p">Short notes for NZ business owners on AI: what changed, and what to do about it.</p>
+      <a class="btn btn-outline" href="#">Subscribe</a>
+      <p class="contact"><a href="mailto:hello@clarityengine.co.nz">hello@clarityengine.co.nz</a><br><a href="tel:+64228549696">+64 22 854 9696</a></p>
+    </div>
+    <div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="contact.html" data-c="foot.l1">Contact</a>
+        <a href="#how" data-c="foot.l2">How we work</a>
+        <a href="business-assessment.html" data-c="foot.l3">AI Clarity Diagnostic</a>
+        <a href="pricing.html" data-c="foot.l4">Pricing</a>
+        <a href="#" data-c="foot.l5">AI Insights</a>
+        <a href="about.html" data-c="foot.l6">About</a>
+      </nav>
+      <div class="foot-small">
+        <a href="#quiz" data-c="foot.s1">Where do you stand with AI?</a>
+        <a href="#" data-c="foot.s2">Privacy</a>
+      </div>
+    </div>
+  </div>
+  <div class="legal"><div class="wrap-in"><p data-c="foot.legal">Clarity Engine is independent, based in Auckland, New Zealand. Product names and logos belong to their owners.</p></div></div>
+</footer>
+
+<script src="shared/site.js" defer></script>
+</body>
+</html>
