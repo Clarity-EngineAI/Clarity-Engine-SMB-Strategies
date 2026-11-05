@@ -119,7 +119,7 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 16px; }
 
 /* ---------- Header (88px, white 95%, hairline) ---------- */
-.site-header { position: sticky; top: 0; z-index: 50; height: var(--header-h); background: rgba(255, 255, 255, .95); border-bottom: 1px solid var(--border); }
+.site-header { position: sticky; top: 0; z-index: 50; height: var(--header-h); background: rgba(255, 255, 255, .95); }
 .site-header .wrap-in { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 .logo img { height: 40px; width: auto; }
 .site-nav ul { display: flex; gap: 32px; }
@@ -131,15 +131,14 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .menu-toggle[aria-expanded="true"] .ico-close { display: block; }
 @media (max-width: 899px) {
   .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
-  .site-nav { display: none; position: absolute; top: var(--header-h); left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--border); padding: 8px var(--pad-x) 24px; }
+  .site-nav { display: none; position: absolute; top: var(--header-h); left: 0; right: 0; background: #fff; padding: 8px var(--pad-x) 24px; }
   .site-nav.open { display: block; }
   .site-nav ul { flex-direction: column; gap: 0; }
-  .site-nav a { display: block; padding: 12px 0; font-size: 17px; border-bottom: 1px solid var(--border); }
+  .site-nav a { display: block; padding: 12px 0; font-size: 17px; }
 }
 
-/* ---------- Home: sections and the 4px blue section rule ---------- */
+/* ---------- Sections: told apart by background and space, never lines (Brad, 5 Nov 2026) ---------- */
 .h-sec { padding: var(--sec-home) 32px; }
-.h-rule { border-top: 4px solid var(--accent); }
 .h-sec .wrap-in, .site-header .wrap-in, .site-footer .wrap-in { padding: 0 32px; }
 .h-sec .wrap { padding: 0; }
 
@@ -155,29 +154,23 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .panel-cap { font: 600 var(--mono-s)/1.45 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--on-ink-muted); }
 
 
-/* How we work: five stage cards, one connecting line */
+/* How we work: four stages as plain text, no boxes, icons or lines (Brad, 5 Nov 2026) */
 .sec-head { max-width: 700px; }
 .sec-head h2 { margin-top: 16px; font: 700 var(--h2-home)/1.2 var(--font-head); letter-spacing: var(--track-head); }
 .sec-head .lead { margin-top: 16px; }
-.stages { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; margin-top: 64px; }
+.stages { display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px; margin-top: 64px; }
 .stages-4 { grid-template-columns: repeat(4, 1fr); }
-.stages::before { content: ""; position: absolute; left: 0; right: 0; top: 46px; height: 2px; background: var(--accent); }
-.stage { position: relative; background: #fff; border: 1px solid var(--border); border-radius: var(--r-card); padding: 26px 24px 28px; }
-.stage-first { border: 2px solid var(--accent); padding: 25px 23px 27px; }
-.stage .ico { font-size: 40px; color: var(--accent); }
-.stage h3 { margin-top: 20px; font: 700 var(--stage)/1.1 var(--font-head); letter-spacing: var(--track-head); color: var(--accent); }
-.stage-name { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin-top: 20px; }
+.stage h3 { margin-top: 0; font: 700 var(--stage)/1.1 var(--font-head); letter-spacing: var(--track-head); color: var(--accent); }
+.stage-name { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin-top: 0; }
 .stage-name h3 { margin-top: 0; }
 .stage-tag { font: 600 11px/1.3 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--text); }
 .stage p { margin-top: 12px; }
 .stage p strong { display: block; font-weight: 600; color: var(--text); }
 .how-foot { margin-top: 64px; }
 
-/* What gets set up: ruled list left, the setup record in a frame right */
+/* What gets set up: plain list left, the setup record in a frame right */
 .setup .wrap-in { display: grid; grid-template-columns: 568px 568px; justify-content: space-between; align-items: start; }
-.setup-list { margin-top: 48px; border-top: 1px solid var(--border); }
-.setup-list li { display: grid; grid-template-columns: 48px 1fr; padding: 18px 0; border-bottom: 1px solid var(--border); }
-.setup-list .num { font: 600 13px/1.5 var(--font-mono); color: var(--accent); }
+.setup-list { margin-top: 48px; display: grid; gap: 24px; }
 .setup-list h3 { font: 600 var(--body)/1.35 var(--font-head); }
 .setup-list p { margin-top: 2px; }
 .setup .caption { margin-top: 24px; }
@@ -262,8 +255,6 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 
 /* Problem: three stats, each with a bar out of 100 */
 .stats { display: grid; grid-template-columns: repeat(3, 300px); gap: 20px; margin-top: 52px; }
-.stats li { border-top: 2px solid var(--ink); padding-top: 18px; }
-.stats li.key { border-top-color: var(--accent); }
 .stat { font: 600 var(--stat)/1 var(--font-mono); letter-spacing: -0.04em; color: var(--ink); }
 .stat-in { margin: 0 .22em; font: 500 .34em/1 var(--font-body); letter-spacing: 0; vertical-align: .9em; color: var(--muted); }
 .stats li.key .stat, .stats li.key .stat-label { color: var(--accent); }
@@ -275,7 +266,6 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 /* How it works: soft band, product panel, horizontal track */
 .a-how { background: var(--bg-soft); }
 .a-how .two-col { align-items: start; }
-.a-how .sec-head { padding-bottom: 32px; border-bottom: 2px solid var(--accent); }
 .frame-ink { background: var(--frame); border: 1px solid var(--frame-edge); border-radius: var(--r-frame); padding: 28px; }
 .desk-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
 .desk-tabs { display: flex; gap: 8px; }
@@ -312,7 +302,7 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .ln.b { background: var(--accent); width: 40%; }
 .ln.a { background: var(--acid); }
 .ln.k { background: var(--ink); width: 55%; }
-.thumbs .num { display: block; margin-top: 14px; font: 600 13px/1.4 var(--font-mono); color: var(--accent); }
+.thumbs h3 { margin-top: 14px; }
 .thumbs h3 { margin-top: 2px; font: 600 var(--body)/1.3 var(--font-head); }
 .thumbs p { margin-top: 4px; }
 .terms { display: flex; gap: 40px; margin-top: 48px; }
@@ -325,8 +315,8 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .a-get .get-visual { padding-top: 120px; }
 
 /* Why now: black band, 2 by 2, an icon per reason */
-.reasons { display: grid; grid-template-columns: repeat(2, 580px); justify-content: space-between; gap: 0 40px; margin-top: 48px; }
-.reasons li { display: grid; grid-template-columns: 40px 1fr; gap: 20px; align-items: start; border-top: 1px solid var(--ink-line-2); padding: 32px 0 40px; }
+.reasons { display: grid; grid-template-columns: repeat(2, 580px); justify-content: space-between; gap: 48px 40px; margin-top: 48px; }
+.reasons li { display: grid; grid-template-columns: 40px 1fr; gap: 20px; align-items: start; }
 .reasons .ico { font-size: 40px; color: #fff; }
 .reasons h3 { font: 600 var(--h3)/1.2 var(--font-head); }
 .reasons p { margin-top: 8px; color: var(--on-ink); }
@@ -347,8 +337,7 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 /* FAQ: as Brilliant Noise, every answer open, hairline between */
 .faq-grid { display: grid; grid-template-columns: 1fr 722px; gap: 40px; }
 .faq-grid .a-h2 { margin-top: 0; }
-.faq-list > article { padding: 0 0 24px; }
-.faq-list > article + article { border-top: 1px solid var(--border); padding-top: 24px; }
+.faq-list { display: grid; gap: 32px; }
 .faq-list h3 { font: 600 var(--h3)/1.2 var(--font-head); }
 .faq-list p { margin-top: 8px; }
 
@@ -364,7 +353,7 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 /* "Get in touch" form, shared by the AI Clarity Check close and Contact (Brad, v15).
    Sentence-case labels, hints under labels (no placeholders), 16px inputs so iPhones don't zoom. */
 .form-card { background: #fff; color: var(--text); border-radius: var(--r-btn); padding: 40px; display: grid; gap: 28px; }
-.gt-head { padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+.gt-head { padding-bottom: 8px; }
 .gt-head h2, .gt-head h3 { font: 700 22px/1.2 var(--font-head); letter-spacing: var(--track-head); }
 .gt-head p { margin-top: 6px; font: 400 15px/1.5 var(--font-body); color: var(--muted); }
 .gt-field { display: grid; gap: 8px; }
@@ -521,32 +510,27 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 /* About v16: industry index, how we work with you, what to expect (Brad, v16) */
 .ab-hero .wrap { align-items: start; }
 .ab-index { margin: 40px 0 0; }
-.ix-label { font: 500 var(--mono-s)/1.3 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-bottom: 14px; border-bottom: 2px solid var(--text); }
-.ix-list li { display: flex; align-items: baseline; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--border); font: 600 30px/1.15 var(--font-head); letter-spacing: var(--track-head); color: var(--text); }
-.ix-list li span { width: 24px; font: 500 12px/1 var(--font-mono); letter-spacing: .04em; color: var(--muted); }
+.ix-label { font: 600 var(--body)/1.4 var(--font-body); color: var(--muted); }
+.ix-list { margin-top: 16px; }
+.ix-list li { padding: 6px 0; font: 600 30px/1.15 var(--font-head); letter-spacing: var(--track-head); color: var(--text); }
 .ab-index figcaption { margin-top: 20px; font: 400 15px/1.5 var(--font-body); color: var(--muted); max-width: 40ch; }
 .ab-how { background: var(--ink); color: #fff; padding: var(--sec) 0; }
 .ab-how h2 { font: 700 var(--h2)/1.05 var(--font-head); letter-spacing: var(--track-head); }
 .how-grid { margin-top: 56px; display: grid; grid-template-columns: 2fr 1fr; gap: 64px; align-items: start; }
 .how-vals { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 48px; }
-.how-vals li { border-top: 1px solid var(--on-ink-rule); padding-top: 20px; }
-.how-vals .n { display: block; font: 600 44px/1 var(--font-mono); letter-spacing: -.02em; color: var(--acid); }
-.how-vals h3 { margin-top: 20px; font: 600 var(--h3)/1.25 var(--font-head); }
+.how-vals h3 { margin-top: 0; font: 600 var(--h3)/1.25 var(--font-head); }
 .how-vals p { margin-top: 8px; color: var(--on-ink); }
-.how-wont { border-top: 1px solid var(--on-ink-rule); padding-top: 20px; }
 .how-wont h3 { font: 600 var(--h3)/1.25 var(--font-head); }
-.how-wont ul { margin-top: 16px; }
-.how-wont li { display: flex; gap: 0; padding: 14px 0; border-bottom: 1px solid var(--on-ink-rule); color: var(--on-ink); }
-.how-wont li::before { content: "No."; flex: 0 0 44px; padding-top: 5px; font: 600 12px/1 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--on-ink-muted); }
+.how-wont ul { margin-top: 16px; display: grid; gap: 12px; }
+.how-wont li { color: var(--on-ink); }
 .ab-expect h2 { font: 700 var(--h2-home)/1.15 var(--font-head); letter-spacing: var(--track-head); }
 .exp { margin-top: 40px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
-.exp li { border-top: 2px solid var(--text); padding-top: 16px; }
 .exp .when { font: 500 var(--mono-s)/1.3 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .exp h3 { margin-top: 12px; font: 600 var(--h3)/1.25 var(--font-head); }
 .exp p:last-child { margin-top: 8px; }
 @media (max-width: 767px) {
   .ab-index { margin-top: 8px; }
-  .ix-list li { font-size: 24px; padding: 10px 0; }
+  .ix-list li { font-size: 24px; }
   .how-grid { grid-template-columns: 1fr; gap: 48px; margin-top: 40px; }
   .how-vals { grid-template-columns: 1fr; gap: 32px; }
   .exp { grid-template-columns: 1fr; gap: 28px; }
@@ -558,11 +542,11 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .home-stmt { font: 600 36px/1.2 var(--font-head); letter-spacing: var(--track-head); color: var(--text); max-width: 28ch; }
 .home-stmt span { color: var(--muted); }
 .home-note { margin-top: 20px; font: 400 var(--body)/1.55 var(--font-body); color: var(--muted); max-width: 52ch; }
-.home-reach { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 12px 40px; font: 500 var(--body)/1.4 var(--font-body); }
+.home-reach { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px 40px; font: 500 var(--body)/1.4 var(--font-body); }
 .home-reach a { color: var(--text); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 4px; }
 .home-reach a:hover { text-decoration-color: currentColor; }
-.contact-list { margin-top: 24px; border-top: 1px solid var(--border); }
-.contact-list li { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--border); font: 500 18px/1.4 var(--font-body); }
+.contact-list { margin-top: 24px; display: grid; gap: 12px; }
+.contact-list li { display: flex; align-items: center; gap: 14px; font: 500 18px/1.4 var(--font-body); }
 .contact-list .ico { font-size: 20px; color: var(--accent); }
 .contact-list a { text-decoration: none; color: var(--accent); }
 .contact-list a:hover { text-decoration: underline; }
@@ -571,7 +555,6 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .ct-hero .btn-lg { margin-top: 32px; }
 .ct-hero .btn-lg .ico { font-size: 18px; }
 .ct-hero .contact-list { margin-top: 48px; }
-.ct-hero .gt-form { border: 1px solid var(--border); }
 
 @media (max-width: 1263px) {
   .p-hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; }
