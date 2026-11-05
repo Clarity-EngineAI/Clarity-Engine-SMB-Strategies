@@ -9,7 +9,7 @@ Status: Draft, for Brad's review. Written 6 November 2026. Choosing a design app
 2. Pick Design A, B, C or a mix, and header version 1 or 2 (step 7).
 
 ## 2. Must exist before launch (from strategy section 12)
-Each is its own task and Brad reviews each one.
+Each is its own task and Brad reviews each one. These items are work in progress and do not hold up the website. 
 - B1. AI policy template. Missing. Stage 2 depends on it.
 - B2. Workflow map and AI-fit rating.
 - B3. Quiz name, questions, scoring.
@@ -23,20 +23,21 @@ Each is its own task and Brad reviews each one.
 
 ## 3. Fix in the chosen design
 From the checkpoint's "Copy flags" and "Not checked" lists.
-1. Reword insider phrases: "Untuned AI", "Their setup", "Mapped with us".
+1. Keep insider phrases: "Untuned AI", "Mapped with us".
 2. Move the free chat closer to the top. It sits about five screens down on a phone.
-3. Soften "Bigger AI projects" and "Roadmap" so they do not read as an upsell.
+3. Soften "Bigger AI projects" to "Larger AI projects" and use "AI Clarity Roadmap".
 4. Make "Business assessment" clear that it looks at the business, not at staff.
-5. Decide whether price shows anywhere other than the FAQ. The Pricing page explains how quotes work and shows no prices (strategy decision, 4 Nov).
-6. Reviews: show none until real ones exist (B5). A made-up review on a live site could mislead under the Fair Trading Act.
-7. Make a flat export of the Grok logo (it may not draw outside Chromium).
-8. Fonts: brand fonts sit in a gitignored folder. Confirm how they reach the live site.
+5. No pricing is to be shown. The Pricing page explains how quotes work and shows no prices (strategy decision, 4 Nov).
+6. Reviews: show none until real ones exist (B5). A made-up review on a live site could mislead under the Fair Trading Act - approved
+7. Leave Grok out - do not reference or include it in the design or copy.
+8. Fonts: brand fonts sit in a gitignored folder. Confirm how they reach the live site. Provide a design with CLarity Engine brand fonts and the fonts closest to the reference website.
+9. This is the last pass at this version of the website. If the session fails to deliver a satisfactory result, the design is to be dropped and the previous Version 11 will be reinstated as the direction. Do not reference this site until I say so.
 
 ## 4. Not tested yet
-Safari, Firefox, real phones, screen readers and colour-blind checks. Only Chromium was used.
+Safari, Firefox, real phones, screen readers and colour-blind checks. Only Chromium was used. Primary browsers to test on are Chrome, Safari and Edge - test these first.
 
 ## 5. Not decided here
-Hosting, domain and the actual go-live date. No file I read covers them. Existing site application needs its own scope (AGENTS.md).
+Hosting, domain and the actual go-live date. No file I read covers them. Existing site application needs its own scope (AGENTS.md). Hosting will be through Cloudflare. Domain is www.clarityengine.co.nz and has been purchased.
 
 ## Suggested order
 1. Brad: steps 6 and 7.

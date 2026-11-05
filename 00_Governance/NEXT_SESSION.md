@@ -1,3 +1,20 @@
+# Website v12, last attempt
+
+In plain words: Brad approved the v11 launch list and gave one last attempt at a single, tighter home page (v12). If it fails, v11 stays as the direction.
+
+6 November 2026. Prompt: `00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_LAST_ATTEMPT.md`. Binding list: `12_Business/Marketing/WEBSITE_V11_LAUNCH_LIST.md` (section 3).
+
+Next action: start a new session with the prompt. Claude builds the hero first and stops for Brad at Gate 1.
+
+Website v12, last attempt: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_LAST_ATTEMPT.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: one high-end design built to a tight spec with screenshot checks.
+
+Previous version of this block, kept below.
+
+
 # Website design rethink
 
 In plain words: the website strategy and all its names are approved. Next is a fresh design of the home page, in three tries (Design A, B and C), for Brad to choose from.
