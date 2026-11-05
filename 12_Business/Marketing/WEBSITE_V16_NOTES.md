@@ -115,5 +115,6 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
 - Brad on proposal A: "no, Im not willing to number throughout the site. link me to the html I can open to see the site as it is atm." On the stage icons: "no numerals". On numeral colour: "no numerals".
   - Agreed: no large numerals anywhere. Proposal A is not applied. The ruled-index half (no boxes) is not yet decided. Brad is reviewing the live preview first.
   - Open point: Pricing already shows small "01", "02", "03" above each pillar (live since v15). Not changed; flagged to Brad.
+  - Brad: "show me the proicing umbers" (screenshot sent). Asked keep or remove. Brad: "Take them out (Recommended)". Applied: the three `pillar-num` lines removed from `pricing.html`, the `.pillar-num` rule removed and `.pillar h2` top margin set to 0 in `shared/site.css`. Checks pass. Published (version 12). The site now has no section numbers.
 
 ## Agreed change list

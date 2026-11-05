@@ -520,8 +520,7 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 
 .pillar .wrap-in { display: grid; grid-template-columns: minmax(0, 1fr) 568px; gap: 64px; align-items: start; }
 .pillar-soft { background: var(--bg-soft); }
-.pillar-num { font: 600 var(--mono-s)/1.4 var(--font-mono); letter-spacing: .1em; color: var(--text); }
-.pillar h2 { margin-top: 8px; font: 700 var(--h2)/1.05 var(--font-head); letter-spacing: var(--track-head); color: var(--accent); }
+.pillar h2 { margin-top: 0; font: 700 var(--h2)/1.05 var(--font-head); letter-spacing: var(--track-head); color: var(--accent); }
 .pillar-tag { margin-top: 12px; font: 500 18px/1.4 var(--font-body); }
 .price-card { margin-top: 32px; background: #fff; border: 1px solid var(--border); border-radius: var(--r-card); padding: 28px; }
 .price-card h3 { font: 600 var(--h3)/1.2 var(--font-head); }
