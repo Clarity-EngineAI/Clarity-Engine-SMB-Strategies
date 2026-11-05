@@ -1,0 +1,16 @@
+{
+  "task": "CE-WEBSITE-PHOTO-PACK-20261102-e7c3",
+  "date": "2026-11-02",
+  "remote": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "private": true,
+  "has_pages": false,
+  "workflows": 0,
+  "root_branch_preserved": "claude/step5-connect-302",
+  "save_branch": "codex/website-photo-pack-20261102-e7c3",
+  "isolated_worktree": "/tmp/ce-photo-pack-save-20261102-e7c3",
+  "root_shared_files": "pre-existing dirty/untracked, excluded; hashes preserved",
+  "lock_owner": "codex/website-photo-pack-20261102-e7c3",
+  "hooks": "local tracked sample hooks only; no configured hooksPath",
+  "deployment": "No .github workflows in fetched main, no GitHub Pages; external app connections not independently audited",
+  "authority": "User handed bounded photo preparation step; CE-130 scoped routine saving"
+}

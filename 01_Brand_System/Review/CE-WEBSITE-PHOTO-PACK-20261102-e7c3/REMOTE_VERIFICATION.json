@@ -1,0 +1,811 @@
+{
+  "content_commit": "dcdf92215b62d20813fb5e3c83cbbcc4430ae0f4",
+  "checked_at_utc": "2026-11-02T03:28:16.672308+00:00",
+  "remote_tip_matches": true,
+  "fresh_clone_head_matches": true,
+  "file_count": 133,
+  "all_paths_exact_bytes": true,
+  "files": [
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-11-02-PHOTO-PACK-e7c3_COMPLETE.md",
+      "sha256": "5365c4506e81f2a014042c57ddf29b3a8b9e1cdac062a236e41289d7ca1c1af7",
+      "bytes": 2520,
+      "restored_exact": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-11-02-PHOTO-PACK-e7c3_REVIEW.md",
+      "sha256": "52859ceddc86e41f00c3a3d7ddf035878a3425b9fa61de9a2dc46091d108e411",
+      "bytes": 2795,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/AUTHORITY_BRIEF.txt",
+      "sha256": "7d0fae0e82bddcf44985ae2d77b37d422819a09a976cb7aa374c1d7a755c7f6b",
+      "bytes": 7694,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/BUILD_NOTES.md",
+      "sha256": "8dbc5a5163c4618dbfbca1662595ad1063a59d04d720baf6a5e140e38b665496",
+      "bytes": 1437,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/CHECKS.md",
+      "sha256": "3a73229d57f8e6f96d57c9e862776a423fd3f7a14706a413fafcce19f5272ee6",
+      "bytes": 5641,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/GAPS.md",
+      "sha256": "c9cd58adf157b6cb1032d95fe1c4d5f16444735d738d05174984ef2595e8bcca",
+      "bytes": 2584,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/HANDOFF_CLAUDE.md",
+      "sha256": "69411eb9fff67181238705b5701aeb843381081e1d93b824a469d05ae948e060",
+      "bytes": 5358,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/INCLUSION.json",
+      "sha256": "2963c3abe4606dc09947f6b082d6e9388b6031870b4d39b8e2e5d4454447298c",
+      "bytes": 13396,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/OVERVIEW.jpg",
+      "sha256": "efa0744fcd48c55efd4468c28723b62ddcc1cd672ddef67ca7e76a0eb2f977c4",
+      "bytes": 399306,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/PLACEMENTS.csv",
+      "sha256": "4eb8e792b4173acbca6c9914d9524310c6b87b3e876f7cbcb2be6df5266dc868",
+      "bytes": 8976,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/PLACEMENTS.md",
+      "sha256": "0cec4f5d864d2f7a029f1d6eb42b1f0c3a89bf3055b20e41d8f5c1201498acae",
+      "bytes": 4530,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/PREFLIGHT.json",
+      "sha256": "7216b8f27ec0f063757429204ba509cf91eee7712846b56a665870358f630141",
+      "bytes": 803,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/REBUILD.py",
+      "sha256": "5114cb5834ec9943664cc333cdc9b38e7962f13e68042b2c7ab591d25d6dea46",
+      "bytes": 2059,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/SELECTION_NOTES.md",
+      "sha256": "4da9475465629ac423ed6e003f4fe9826570b887bb0096b8cb35f1276e2da706",
+      "bytes": 3839,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/SHARED_UPDATES_PENDING.md",
+      "sha256": "4638ca6fd2a6ae49ff8cdcb6bc5af0c81d6e43e1998eafe1f38a95e020ea2eb6",
+      "bytes": 5530,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/TASK_RECORD.json",
+      "sha256": "ad102c0f70cec0d675db2b93e061948f03ddc30d949a1d7aca509a47fda72c8c",
+      "bytes": 728,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/ce-lockup-black.svg",
+      "sha256": "71b38ece4c832d2ca089b9f73002952f0bc27e467d70fa63df8c8a99d85542d8",
+      "bytes": 12067,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/DESIGN_CRITIQUE.md",
+      "sha256": "454208483efecb262377c1aa14f7ec952522ecef38507b630af01688e0423d69",
+      "bytes": 2046,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/desktop-fold.jpg",
+      "sha256": "48837fb12a3834156d4ff477358f251482e0a70936ccee6891d06838fc16896c",
+      "bytes": 117515,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/desktop-page-01.jpg",
+      "sha256": "29c798b91eec40efda570edf71710bbe25c4616101b5c0199e05a9997a6d058b",
+      "bytes": 182780,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/desktop-page-02.jpg",
+      "sha256": "ff5679f57aa86c9d1d1e18fc1702e9dcba1e1e1881520aab177310ea3e755d6f",
+      "bytes": 190969,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/desktop-page-03.jpg",
+      "sha256": "8cc9ecdd383c223907edfb52fbd8d6b5e91f0367c801a589f71b02ae06019594",
+      "bytes": 188043,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/mobile-fold.jpg",
+      "sha256": "3249515636552c7452bd1f8a50a6b3fc8a603e61048d9a79a5d0963813d40d90",
+      "bytes": 56731,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/mobile-page-01.jpg",
+      "sha256": "57bc6217180c6a908e02bce722702f50b3527b745c47315e588c11e9b697afb4",
+      "bytes": 407955,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/mobile-page-02.jpg",
+      "sha256": "756e7c0645f08b8b3ab88ee8e5654caf73397d2b9b2cf5a9dfd9040b3b766f99",
+      "bytes": 196498,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/report.json",
+      "sha256": "3b9e80e9fead0206ce93f2b90923779319ce0667c06a70fc460407fb92a1b0d1",
+      "bytes": 57836,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/tablet-fold.jpg",
+      "sha256": "85fa2ed64818d11a965ab5d2065e48cb1782bedc26074331aec614b1e6da740a",
+      "bytes": 117605,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/tablet-page-01.jpg",
+      "sha256": "0b4b3cb30f5dfe007f92187c3923ca40b9115d344a9afd04076d972fc74efcfa",
+      "bytes": 307641,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-final/tablet-page-02.jpg",
+      "sha256": "d5c0ec8f3e8f8689a45c4cc34ea15c7d54bfae3c439cde8f2c7fd7deadf17742",
+      "bytes": 278343,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/desktop-fold.jpg",
+      "sha256": "48837fb12a3834156d4ff477358f251482e0a70936ccee6891d06838fc16896c",
+      "bytes": 117515,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/desktop-page-01.jpg",
+      "sha256": "29c798b91eec40efda570edf71710bbe25c4616101b5c0199e05a9997a6d058b",
+      "bytes": 182780,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/desktop-page-02.jpg",
+      "sha256": "cad60169b2a01d97efe8cf9a92175844fedf6cc89f142a1893338ef5bc0dcda7",
+      "bytes": 188989,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/desktop-page-03.jpg",
+      "sha256": "6d38aedf089c6edcff2feaac1185ffa7dbe47b20f02cb5a4fe6583ae68afb7d3",
+      "bytes": 160027,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/mobile-fold.jpg",
+      "sha256": "3249515636552c7452bd1f8a50a6b3fc8a603e61048d9a79a5d0963813d40d90",
+      "bytes": 56731,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/mobile-page-01.jpg",
+      "sha256": "6cd0d0788d8d6915ebc10a7293319f90522dc77735fc410d8b5edeb5a10da590",
+      "bytes": 409357,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/mobile-page-02.jpg",
+      "sha256": "5fec39c3572a5aca7af51b78cea1981348b905982acaeed89e045dafc9de346e",
+      "bytes": 200071,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/report.json",
+      "sha256": "12a9b3f276a831ebf8eacfc8b5e5529e1a69b57b21bd64c66ca06b6ee3fbe07e",
+      "bytes": 57914,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/tablet-fold.jpg",
+      "sha256": "85fa2ed64818d11a965ab5d2065e48cb1782bedc26074331aec614b1e6da740a",
+      "bytes": 117605,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/tablet-page-01.jpg",
+      "sha256": "0b4b3cb30f5dfe007f92187c3923ca40b9115d344a9afd04076d972fc74efcfa",
+      "bytes": 307641,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser-verified/tablet-page-02.jpg",
+      "sha256": "62fe2a22950effa8167f11997f73c8a384d70125cabf7811f20a04290642f379",
+      "bytes": 268163,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/desktop-fold.jpg",
+      "sha256": "9ca8aaf2942e561d4ff010abf472985d07cec75d5dc6150109207bc78ff11c24",
+      "bytes": 117481,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/desktop-page-01.jpg",
+      "sha256": "337757cfa90ac5a52c2643b51f32aec98fac850aa6c1ef6d508618d26fb53b96",
+      "bytes": 182775,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/desktop-page-02.jpg",
+      "sha256": "dd9c8f657c992c5b2be4cf4b3bf5b032f5dad9d2d455c7a3541f270cced35346",
+      "bytes": 190943,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/desktop-page-03.jpg",
+      "sha256": "bb9efd072ef0e1551a12dbfd6d8631ce15c6f0701e9319ac54ea93b8483a3743",
+      "bytes": 188135,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/mobile-fold.jpg",
+      "sha256": "3249515636552c7452bd1f8a50a6b3fc8a603e61048d9a79a5d0963813d40d90",
+      "bytes": 56731,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/mobile-page-01.jpg",
+      "sha256": "57bc6217180c6a908e02bce722702f50b3527b745c47315e588c11e9b697afb4",
+      "bytes": 407955,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/mobile-page-02.jpg",
+      "sha256": "756e7c0645f08b8b3ab88ee8e5654caf73397d2b9b2cf5a9dfd9040b3b766f99",
+      "bytes": 196498,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/report.json",
+      "sha256": "f6788ba88bb95e19448775004ae0b0ad3283ace2a0f1f19bce13abc0e058c701",
+      "bytes": 58465,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/tablet-fold.jpg",
+      "sha256": "68c155d32c6ad186cf0e1eea911d61550474518b51720bc93370307b64a1b398",
+      "bytes": 117436,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/tablet-page-01.jpg",
+      "sha256": "6401c748eafaefc5694dbda0e8f6079516cfe3bc2151ff2ec6d17b3939628df4",
+      "bytes": 309776,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/browser/tablet-page-02.jpg",
+      "sha256": "f3cdb20e07d1f9f50cfd77b2f3c43356232acb374132fc6078dead7ffeccf4c3",
+      "bytes": 280264,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/comparison-1440.jpg",
+      "sha256": "2c83025de82c41b5257697c1cdee4df678873b7a64decdb245903606c9919720",
+      "bytes": 146653,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/comparison-390.jpg",
+      "sha256": "ef346248bb979f65fe167d2787f6459775b4d99b4dafb2d8e8115a4080bee610",
+      "bytes": 70950,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/exports-1.jpg",
+      "sha256": "b388ca019bd2d72d50dbadc0cfc0a101606706142d843b5fa2f3e891ec52d7d3",
+      "bytes": 342626,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/exports-2.jpg",
+      "sha256": "c5bff1c9faa8bbcfed76c605dabc7d5ec904702cd6cc9b57b658de33c60b1f4d",
+      "bytes": 433048,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/exports-3.jpg",
+      "sha256": "66157860a2e77d467081bd90fa201ce995534cd1d2c08b097a89e8b84d495c53",
+      "bytes": 420357,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/exports-4.jpg",
+      "sha256": "cf320da202c98f1dc1bf57c14a37ca13f96b6f78c689ad879c3694b6803e035e",
+      "bytes": 265993,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/file-1440.png",
+      "sha256": "b53882af1fddc1e5a843cbbaefd838952efce42f7dcbea110315b6b9539eb5f5",
+      "bytes": 470773,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/file-390.png",
+      "sha256": "1e9327b181efe2c31fef09e9f4a164104dc522b9313824ea0433d85ba54dc599",
+      "bytes": 138904,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/file-768.png",
+      "sha256": "4831d991cbae0a111d9362da0bd2bb95ed0f441462494c723895713be3e683d2",
+      "bytes": 334060,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/file-browser-checks.json",
+      "sha256": "afd37399dc7e4a1711a11ce8c3eec34b80aedd17a843df30c10b878863888d4e",
+      "bytes": 37402,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/file-checks.json",
+      "sha256": "62c0cd6a2f02d2b75766f99ef10d6d569fc70e35ff04f271bccb858a91506a73",
+      "bytes": 8741,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/files-1440.jpg",
+      "sha256": "60cd2e6a43883d200b146fcd8fe06783859ed066ce84e3811ae9dbe5b23a45f6",
+      "bytes": 216839,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/files-390.jpg",
+      "sha256": "55b45ba7bd148e117dd0143f2dabb1844698a0753fafef92abb0c2b339a0c123",
+      "bytes": 73203,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/interaction-checks.json",
+      "sha256": "b003916b0b86798c59d9efdbe8b4a23c257a3445560f566683c375a93a4d25da",
+      "bytes": 209,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/library-attempts.jpg",
+      "sha256": "c508a122a833f45ce2f04c7baa7b3d6a442d8bc2c4b26f141557c55caf77c342",
+      "bytes": 555000,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/library-earlier.jpg",
+      "sha256": "c745385f8a87bbe74f630df3c7783861a8048edb8cc46b6450f92f17f496586d",
+      "bytes": 324961,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/library-historical.jpg",
+      "sha256": "e42f83b32543bc926dc06aeab4ff4d390f59810b200d005d5ddf569f82230235",
+      "bytes": 167522,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/library-inventory.json",
+      "sha256": "6f49e21aa0d2c659d8682c6c77ff479b94d724b29dd3a83f9d4423a33aa9c77b",
+      "bytes": 16235,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/library-latest.jpg",
+      "sha256": "869b12d87b570b149c3b8e7829920f1b7b7cbf32dec9df617150a001db40d381",
+      "bytes": 389012,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/placements-1440.jpg",
+      "sha256": "d0a33160245decf0d8f07891bc35f60538c4f9cc3021f35b245ff9cdaad828f9",
+      "bytes": 135949,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/placements-390.jpg",
+      "sha256": "ba1afd9e0d88a5d2a1a0863e53a605c7f1b55cd90dbb5b67d51cee76e2fa4d30",
+      "bytes": 61184,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/rebuild-checks.json",
+      "sha256": "55615cd0152347e23fca1f778721cc998b6c0530311bc3c9d46a12c3ada50186",
+      "bytes": 2601,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/requirements-source-hashes.json",
+      "sha256": "751c07716344f2bb4f61750271fe9e8588b48087cc5fb828adcd9966a57b97e2",
+      "bytes": 832,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/review-1440.jpg",
+      "sha256": "7e0c8dc88ff64bfd5102fae38f478ac4066397d3b58ddccdf60dd3ccb8b6e410",
+      "bytes": 111679,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/review-390.jpg",
+      "sha256": "74a02674d213434e00205abb2c031c7787b7587fbf71b57bc192eadb97f25d27",
+      "bytes": 68858,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/checks/shared-pre-closeout-sha256.json",
+      "sha256": "c5d91e2bdc2b38f413ed9582c618c86549f1725cae7d07f56acdd9f36d6bf841",
+      "bytes": 854,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/comparisons/automotive.jpg",
+      "sha256": "f44185f4880ff3cfa02778fb8c5cdb79d3ebc75ad890aa941f1c6a16d795e793",
+      "bytes": 154400,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/comparisons/floristry.jpg",
+      "sha256": "5b784b29365894ee6271c2c416c543e6b03d223bcfcc9b2d7b9d8f8c81c486b5",
+      "bytes": 199246,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/comparisons/healthcare.jpg",
+      "sha256": "de8a9b36117d1a4de3917515c93090df3931bc20386e0af905239be8dd3a7453",
+      "bytes": 145505,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/comparisons/hospitality.jpg",
+      "sha256": "621008a93621af87519bb55f3573a7229df8068eb32f88ff4f7a0be14a4ced0a",
+      "bytes": 214840,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/comparisons/learning.jpg",
+      "sha256": "be50f4c0d0e86f6eed25fd10e5d879d49e8cdcaedb5b961e16257f53e66a2389",
+      "bytes": 159156,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/comparisons/professional.jpg",
+      "sha256": "0d489b322bb7caf4046de14ebb13811ed44c63c70a6e2d3e72e0def4db5f8a00",
+      "bytes": 189194,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/comparisons/tourism.jpg",
+      "sha256": "b0a94fae96911bb07d3d04943709b4d5814e600dca262135c4ec1af35dbcc657",
+      "bytes": 171920,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/comparisons/trades.jpg",
+      "sha256": "0886d09e6b44f91d5bb63ef5d0212c123bf8f87662602849200074ee81c36ee1",
+      "bytes": 186816,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/image-manifest.json",
+      "sha256": "98126a10ba24421b6f0a672894e9610d4d73186fed84befa1c34d8e848b23046",
+      "bytes": 33669,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/index.html",
+      "sha256": "ca22b076a1da6b7f0cdd6874974f54c136068bdf4db2a8e8756cea773273b135",
+      "bytes": 24138,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/masters/automotive.png",
+      "sha256": "d5b2203568d3cdf34f5fd7db4675f71c3f83c20cd1fa441c3946be2782f69e6b",
+      "bytes": 1370044,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/masters/floristry.png",
+      "sha256": "f4a196a6de0a4ffaddd53119f5544a967cba59ae6e348cb72c308a843b6bf29b",
+      "bytes": 1643166,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/masters/healthcare.png",
+      "sha256": "97055c53c74b49760e8ffd45ba5c583b1b185a5e13c29c7ea359c25bb9f0ce70",
+      "bytes": 1356552,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/masters/hospitality.png",
+      "sha256": "03d5ce09b4ef48ae19c321ce778fc738f2d9f057cf11a275a01ff4eb8e3b0410",
+      "bytes": 2208865,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/masters/learning.png",
+      "sha256": "bff0ea7b54fb79d1333a9f9faf8eee82017b7c2a740b473dba94ac3d9d4e2d89",
+      "bytes": 1363680,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/masters/professional.png",
+      "sha256": "3faff72e6bb15492793b76f81cc94db983c590b68db3374052275ce5639a0898",
+      "bytes": 2131102,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/masters/tourism.png",
+      "sha256": "6a01d04ac3aa677e1760e0fed283e1c4094fe616daacaefbb157c822a2991537",
+      "bytes": 1567240,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/masters/trades.png",
+      "sha256": "2e1358bdf3bf8de8a4903d5415eaeede18ed98db7e3f30dfaa216dfad6b2244d",
+      "bytes": 1901895,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/originals/automotive.png",
+      "sha256": "4d35f6a52ffd36d7902bbdb1c83e304d13ffae39517a2f9c3d12e9ac57b2d25c",
+      "bytes": 1484843,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/originals/floristry.png",
+      "sha256": "fd32677f87f4e6e97254595a2f7a80f71309ade3f776fc5264543c41f4c6550c",
+      "bytes": 1746072,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/originals/healthcare.png",
+      "sha256": "0b64fde28c2d79782ee8b426fabf5c5ac9f3911539a746aedbb9456c647c2baa",
+      "bytes": 1485501,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/originals/hospitality.png",
+      "sha256": "b16da0245381155b1fe6c5002120269d11ac61b727780fb472f837b0c060019a",
+      "bytes": 2308876,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/originals/learning.webp",
+      "sha256": "50bb0e0b0c24ef90031c07a244e29784e97c75b59437895be3bc5daa16a5b986",
+      "bytes": 136842,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/originals/professional.png",
+      "sha256": "b8b4044bbc4753af5b29b1d67ab144a59ea0c749de56c3ab2e78b13284657f2f",
+      "bytes": 2289113,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/originals/tourism.png",
+      "sha256": "d0b82f4d8414483a3c9c2abdd951a1d4d959afde87f5333830376a727b464733",
+      "bytes": 1623515,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/originals/trades.png",
+      "sha256": "cc8b632e8e2e78f9ad7de07438bfef30ed2d72f94491db3926e9d967172bf44c",
+      "bytes": 2021434,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/advice-card.webp",
+      "sha256": "34b4fc4d991591a341035982a2f3422957c8569c614b826a16db00391956e9ae",
+      "bytes": 82458,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/advice-phone.webp",
+      "sha256": "0430df73ee0fbb367da73a34544eb8a6de5933791882a927719d754eba9b1ee5",
+      "bytes": 50976,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/advice.webp",
+      "sha256": "63014fda3eb14ee1b3379a708d963cef8161845fe3e2e527ea6d63d54050f783",
+      "bytes": 164280,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/home-cafe-phone.webp",
+      "sha256": "be0a0c66516fd8f51f07a54908e932da45b008d508bc65c79dfe7b797201fa14",
+      "bytes": 62650,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/home-cafe.webp",
+      "sha256": "a1e387a42305ab54876465f969485643a9080cb9a4805bafa34b8a96986a447a",
+      "bytes": 175496,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/home-hero-desktop.webp",
+      "sha256": "ca84b4a3167e37f18d0ec1b927b3bf19e3dd608759bd208e4cc359884365ff28",
+      "bytes": 81196,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/home-hero-phone.webp",
+      "sha256": "49f1fa6ba65c786ad2eabc0c65a757f9b1ac0f5b6c0447f907497ebbe1b08d0d",
+      "bytes": 61528,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/home-hero-tablet.webp",
+      "sha256": "37e34515fe397e4b29130d7fa86041bfa22a60aa37184f0d822334522d735644",
+      "bytes": 109446,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-automotive-small.webp",
+      "sha256": "f0e2efd7586203ae7e3d57f0d1943b4a66116063dcf0fcac46edbaae99d2a7a0",
+      "bytes": 24422,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-automotive.webp",
+      "sha256": "b766ea08da94ad75e90156c6f2bbed895c5b453a2283a67be1c3a13751dcd2cd",
+      "bytes": 100786,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-floristry-small.webp",
+      "sha256": "dcb4fab6f26d7c2aa2014c672f8239aee6b68e42b9841c74dd842455e49431b2",
+      "bytes": 35688,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-floristry.webp",
+      "sha256": "bd29982342c82df5d4e605739a7bb9274d2d4a94ad762d3a414c01566816a568",
+      "bytes": 160718,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-healthcare-small.webp",
+      "sha256": "947267cfd8f6b926127ce2bc250ceb608c86341c3d85fb3ebc1c58e854b7e27b",
+      "bytes": 21834,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-healthcare.webp",
+      "sha256": "92621195c8743b725d1c22ee6afb744a53223b71b90364a4bc0bf5a8238de255",
+      "bytes": 90584,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-hospitality-small.webp",
+      "sha256": "5e98069c87833e62ff08efa5ce61f54b0569852cb3afa7ef6accf783b9593a56",
+      "bytes": 25994,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-hospitality.webp",
+      "sha256": "7885afe43c9da2a440409aab2f1e4fdfbf602c2753d46742d2662956798861ae",
+      "bytes": 125532,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-tourism-small.webp",
+      "sha256": "876281d85ded7f02e732615b7846c71c5361eeb43e70fbe85bc361a09b76ebbe",
+      "bytes": 27698,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-tourism.webp",
+      "sha256": "53bb80bee69703496f11c7e17c00eca4272ff88d84ff267b026c4cea5e35d431",
+      "bytes": 127536,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-trades-small.webp",
+      "sha256": "3cbeda64293c1472193ed1783ef008cb1e7f8619461b9b9a08b73c9b72adc728",
+      "bytes": 20362,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/industry-trades.webp",
+      "sha256": "fd5ee485e70164da4af14f0b60fbb4cfb80d79beb4290a0f794dde9b336e6d1e",
+      "bytes": 88980,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/services-banner-desktop.webp",
+      "sha256": "d1f3794f98fb3a6216f16fb916977aa98ede8778911563cc482e904b4087cc60",
+      "bytes": 66744,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/services-banner-phone.webp",
+      "sha256": "a771d0ba9129e182abd4ce0e7d4c8ecf89a31c4639a544b0e42f064d266708a5",
+      "bytes": 48180,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/site-planning-card.webp",
+      "sha256": "b6f1c72029ee84621ac530cd9b1f427d13634f6ad601f0f3596d546bc7b409d0",
+      "bytes": 71866,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/site-planning-phone.webp",
+      "sha256": "955dec1226c402fa9700e79f81e2e43dc80dc4d828e90db70c8fa42c4d23d832",
+      "bytes": 49308,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/site-planning.webp",
+      "sha256": "9c05d141daa37040651328c47c3cb95a88d570948b4265985e414fb3c91f5bd5",
+      "bytes": 130196,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/team-learning-card.webp",
+      "sha256": "8ca07b29d2bed56958cbf167909531987264e4b9c0d067f90df243520abfa9dc",
+      "bytes": 54950,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/team-learning-phone.webp",
+      "sha256": "aeb10d86858cb282024720c7db756cf5e8ddcca5a8300e394c273aa2d0cf0072",
+      "bytes": 36226,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/team-learning.webp",
+      "sha256": "7811dad2abfe06a50a5f005ce9e15e1e85b99e615ccf0cfd9b2be2068ba70109",
+      "bytes": 112714,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/training-desktop.webp",
+      "sha256": "5eeb1cffdcb0fe34af0e299b2234bb75632d8bf971efe4e34558b92bef2a26dc",
+      "bytes": 81666,
+      "restored_exact": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3/web/training-phone.webp",
+      "sha256": "0fada672c6b073e042fd392ca8c58c0e440d0db944d50defc5d59f4b7f06a282",
+      "bytes": 40764,
+      "restored_exact": true
+    }
+  ],
+  "scope": "133 explicit photo package and unique handover files, not whole workspace",
+  "branch": "codex/website-photo-pack-20261102-e7c3",
+  "draft_pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/190"
+}
