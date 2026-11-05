@@ -11,6 +11,9 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
 - Given in chat (5 Nov 2026): frames inside frames (five framed document pages), the same section formula everywhere (mono eyebrow, heading, lead, text left, box right), one type voice with no size jumps, no imagery, the 27-ray mark used only in the header.
 
 ## Part B: hero visual
+Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSITE_V16_HERO_CONCEPTS.md`. Branch `claude/sweet-shannon-g621v3`, started from `claude/trusting-turing-0tt67t` (PR #196 still open, not merged).
+- References. Asked once (optional). Brad: "the purpose here is for you to create innovative approaches to imparting the setup and value it offers to users. I want to see what you have first."
+- Next: six concepts built as lab mock-ups in the session scratchpad, screenshots sent.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).
