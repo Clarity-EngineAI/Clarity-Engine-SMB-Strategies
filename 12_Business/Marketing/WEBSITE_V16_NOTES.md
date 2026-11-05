@@ -41,6 +41,10 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
   - Fixed price. Brad: "I'm wondering if the 'Clarity Check' carries enough weight. the diagnostic is a major piece of work - over 150 questions and gathering of information is included in this. it spits out multiple guides and documents as a result.. everything needed to set the business up and map future workflows"
   - Timing. Brad: "No time stated (Recommended)". Agreed: remove every "two weeks"; no durations on the site.
   - Voice. Brad: "'We' everywhere (Recommended)". Agreed: no "I" anywhere in site copy (customer demo voices excepted). Overrides the earlier "I for Brad" rule.
+- Name. Brad: "AI Clarity Diagnostic (Recommended)". Agreed: "AI Clarity Check" becomes "AI Clarity Diagnostic" everywhere.
+- Stages. Brad: "Yes, these four (Recommended)". Agreed: 1 AI Clarity Diagnostic / 2 Tailored setup / 3 Team training and support (monthly) / 4 Bigger AI projects (priced on request), framed as "basics first".
+- Fixed price. Brad: "One fixed price for both". Agreed: one fixed price covers the diagnostic and Tailored setup; team training and support is monthly.
+- Depth. Brad: "Yes, say 150+ (Recommended)".
 - Consequence: the offer described across the site (two-week Check, stage-by-stage quotes, "I" voice) does not match. Impact list and new offer structure put to Brad before any more design work.
 
 ## Part D: visual language
