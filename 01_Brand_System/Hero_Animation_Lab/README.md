@@ -12,3 +12,4 @@ Working copy of the Home hero animation for website v16. Lab only: nothing here 
 - `tools/shoot2.js`: frames 1 to 3 at 1440 and iPhone 13, an overlap report (words on rays, caption or each other, out of column), centring against the hero text, and real-speed recordings. `tools/shoot.js` is the v1 shooter.
 
 The history is in `12_Business/Marketing/WEBSITE_V16_NOTES.md`, Part B (rounds 1 to 3, then L3).
+- Word paths and frame freeze (5 Nov 2026, brought across from the parallel build): the words travel on a curve, down first and then across, so they pass outside the mark. The lowest leaves first and each column starts on its own side, so no two words cross. Every frame is now a function of time, so `?t=5.2` freezes any moment and `?t=3.5&check=1` logs any word touching a ray or another word, at rest and every 50 ms of the flight.

@@ -54,6 +54,7 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
   - End list. Brad: "Two ruled columns (Recommended)".
   - Replay. Brad: "No Replay (Recommended)".
   - Pace. Brad: "As is (Recommended)". Agreed: about 11.5 s with one Sweep pass at the end.
+  - Brad: "bring the word paths and ?t= freeze across". Applied to `hero-l3.js`: words curve down then across, outside the mark, lowest first. Start positions reassigned so left-column words start left and right-column words start right, which stops paths crossing. Sizes unchanged. Timeline, Sweep and pace unchanged. `?t=` and `?check=1` added. Check: no overlaps at rest or in flight at 1440 or 390; 60 fps on both. Brad asked for the four questions again in a new session; they were already answered above, so not re-asked.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).

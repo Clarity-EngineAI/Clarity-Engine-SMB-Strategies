@@ -5,6 +5,7 @@
   const bar = document.getElementById('lab-bar');
   if (p.get('tag') === '0') bar.hidden = true; else bar.textContent = 'L3 · Into place · finished build';
   const freeze = p.get('s');                       // 1 start frame, 2 the mark alone, 3 end frame
+  const at = p.get('t');                           // freeze any moment, in seconds (?t=5.2); ?check=1 logs overlaps
   const K = Number(p.get('k')) || 1;               // pace multiplier, for comparing speeds
   const sweepOn = p.get('sweep') !== '0';
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -56,12 +57,14 @@
   const words = items.map((li) => li.firstElementChild);
   const phone = innerWidth < 768;
   const TIER = { L: phone ? 1.2 : 1.35, M: 1, S: phone ? .84 : .82 };
+  // Left-column words start left of the mark and right-column words right of it, each column in list order top to bottom,
+  // so on the way down no two words cross. Sizes are Brad's (5 Nov): larger for voice, never say, prices.
   const SLOTS = phone ? [
-    [-0.06, 0.92, 'r', 'L'], [0.72, -0.40, 'l', 'M'], [0.74, 0.26, 'l', 'M'], [0.10, 1.26, 'l', 'L'], [-0.12, 1.62, 'r', 'L'],
-    [-0.70, 0.18, 'r', 'S'], [-0.70, -0.20, 'r', 'S'], [0.12, 0.92, 'l', 'S'], [0.22, 1.90, 'l', 'M']
+    [-0.62, -0.58, 'r', 'L'], [-0.56, 0.72, 'r', 'M'], [-0.06, 0.92, 'r', 'M'], [-0.30, 1.26, 'r', 'L'], [-0.12, 1.62, 'r', 'L'],
+    [0.72, -0.40, 'l', 'S'], [0.74, 0.26, 'l', 'S'], [0.12, 0.92, 'l', 'S'], [0.22, 1.90, 'l', 'M']
   ] : [
-    [-0.70, -0.30, 'r', 'L'], [0.72, -0.36, 'l', 'M'], [0.72, 0.12, 'l', 'M'], [-0.12, 0.84, 'r', 'L'], [0.16, 1.12, 'l', 'L'],
-    [-0.74, 0.30, 'r', 'S'], [-0.80, 0.06, 'r', 'S'], [0.74, 0.54, 'l', 'S'], [-0.40, 1.40, 'r', 'M']
+    [-0.70, -0.30, 'r', 'L'], [-0.80, 0.06, 'r', 'M'], [-0.74, 0.30, 'r', 'M'], [-0.12, 0.84, 'r', 'L'], [-0.40, 1.40, 'r', 'L'],
+    [0.72, -0.36, 'l', 'S'], [0.72, 0.12, 'l', 'S'], [0.74, 0.54, 'l', 'S'], [0.16, 1.12, 'l', 'M']
   ];
   const F = fig.getBoundingClientRect(); const M = host.getBoundingClientRect();
   const mc = { x: M.left + M.width / 2, y: M.top + M.height / 2 };
@@ -72,11 +75,13 @@
     let left = an === 'l' ? x : an === 'r' ? x - ww : x - ww / 2;
     left = Math.max(F.left, Math.min(F.right - ww, left));
     w.tx = left + ww / 2 - (home.left + home.width / 2); w.ty = y - (home.top + home.height / 2); w.s = s;
-    w.op = tier === 'S' ? .56 : tier === 'M' ? .66 : .85;
+    w.op = tier === 'S' ? .56 : tier === 'M' ? .66 : .85; w.y0 = y;
   });
-  const wordAt = (w, t) => { const u = 1 - t;   // a gentle arc: bow sideways a little at mid-flight
-    const bow = Math.sin(Math.PI * t) * 0.10; const nx = -w.ty, ny = w.tx;
-    return `translate(${w.tx * u + nx * bow}px,${w.ty * u + ny * bow}px) scale(${1 + (w.s - 1) * u})`; };
+  // The lowest word leaves first, so none catches up with another.
+  [...words].sort((a, b) => b.y0 - a.y0).forEach((w, n) => { w.order = n; });
+  // A curve, not a straight line: down first, then across (x keeps 1 - t^2, y keeps (1 - t)^2), so words pass outside the mark.
+  const wordAt = (w, t) => { const u = 1 - t;
+    return `translate(${w.tx * (1 - t * t)}px,${w.ty * u * u}px) scale(${1 + (w.s - 1) * u})`; };
 
   // States.
   const startState = () => {
@@ -89,50 +94,70 @@
     words.forEach((w) => { w.style.transform = ''; w.style.opacity = ''; });
     fig.classList.add('ruled');
   };
-  const show = (el, on, ms, delay = 0) => el.animate([{ opacity: on ? 0 : 1 }, { opacity: on ? 1 : 0 }], { duration: ms, delay, fill: 'forwards', easing: 'ease' });
-
-  // Timeline (ms, before the pace multiplier).
-  const EASE = 'cubic-bezier(.25,.1,.2,1)';   // ease out, no overshoot
+  // Timeline (ms, before the pace multiplier). Every frame is a function of time, render(ms), so any moment can be frozen.
   const T = { arrive: 800, cap1: 1000, cap1Out: 4000, rays: 4400, rayDur: 1900, rayStep: 42, words: 5000, wordDur: 1700, wordStep: 70, rules: 7000, cap2: 8300, sweep: 9500 };
-  const t = (ms) => ms * K;
+  const END = (T.sweep + 1300 + 900) * K;
+  const bez = (x1, y1, x2, y2) => (x) => {
+    if (x <= 0) return 0; if (x >= 1) return 1;
+    let s = x; for (let i = 0; i < 8; i++) { const e = 3 * x1 * s * (1 - s) ** 2 + 3 * x2 * s * s * (1 - s) + s ** 3 - x; const d = 3 * x1 * (1 - s) ** 2 + 6 * (x2 - x1) * s * (1 - s) + 3 * (1 - x2) * s * s; if (Math.abs(e) < 1e-5 || !d) break; s -= e / d; }
+    return 3 * y1 * s * (1 - s) ** 2 + 3 * y2 * s * s * (1 - s) + s ** 3;
+  };
+  const EASE = bez(.25, .1, .2, 1), CSS_EASE = bez(.25, .1, .25, 1), OUT = bez(0, 0, .58, 1);   // ease out, no overshoot
+  const pr = (ms, a, d) => Math.min(1, Math.max(0, (ms - a * K) / (d * K)));
+  const sweepOp = (x) => (x <= 0 || x >= 1 ? 1 : x < .35 ? 1 - .75 * x / .35 : .25 + .75 * (x - .35) / .65);
+  let ruled = null;
+
+  function render(ms) {
+    fig.style.opacity = OUT(pr(ms, 0, T.arrive));
+    rays.forEach((r, n) => {
+      const e = EASE(pr(ms, T.rays + n * T.rayStep, T.rayDur));
+      r.q.style.transform = e >= 1 ? '' : r.fn(e);
+      r.q.style.opacity = sweepOn && ms > T.sweep * K ? sweepOp(pr(ms, T.sweep + n * 1300 / rays.length, 900)) : '';
+    });
+    rg.style.opacity = RAY_OP + (1 - RAY_OP) * EASE(pr(ms, T.rays, T.rayDur + rays.length * T.rayStep));
+    words.forEach((w) => {
+      const e = EASE(pr(ms, T.words + w.order * T.wordStep, T.wordDur));
+      w.style.transform = e >= 1 ? '' : wordAt(w, e); w.style.opacity = e >= 1 ? '' : w.op + (1 - w.op) * e;
+    });
+    const on = ms >= T.rules * K; if (on !== ruled) { fig.classList.toggle('ruled', on); ruled = on; }
+    caps[0].style.opacity = CSS_EASE(pr(ms, T.cap1, 700)) * (1 - CSS_EASE(pr(ms, T.cap1Out, 400)));
+    caps[1].style.opacity = CSS_EASE(pr(ms, T.cap2, 800));
+  }
+  fig.style.setProperty('--rule-ms', 700 * K + 'ms');
+
+  if (at !== null) {
+    fig.style.setProperty('--rule-ms', '0ms');
+    render(Number(at) * 1000);
+    if (p.get('check') === '1') {   // words on rays or on each other, at rest and every 50 ms of the flight
+      const hit = (a, b, m) => !(a.right + m < b.left || a.left - m > b.right || a.bottom + m < b.top || a.top - m > b.bottom);
+      const out = new Set();
+      for (let ms = 3500; ms <= 7500 * K; ms += 50) {
+        render(ms); const bx = words.map((w) => w.getBoundingClientRect());
+        bx.forEach((a, i) => bx.forEach((b, k) => { if (k > i && hit(a, b, ms < 4400 ? 4 : 0) && ms < T.words * K + 1600 * K) out.add(`${words[i].textContent} / ${words[k].textContent} at ${ms} ms`); }));
+        if (ms === 3500) rays.forEach((r, n) => { const rr = r.q.getBoundingClientRect(); bx.forEach((b, i) => { if (hit(rr, b, 4)) out.add(`ray ${n} on ${words[i].textContent}`); }); });
+        if (ms < T.words * K + T.wordDur * K) rays.forEach((r, n) => { if (ms >= T.words * K) { const rr = r.q.getBoundingClientRect(); bx.forEach((b, i) => { if (hit(rr, b, 0)) out.add(`flight: ray ${n} under ${words[i].textContent}`); }); } });
+      }
+      console.log('CHECK', out.size ? [...out].slice(0, 12).join(' | ') + (out.size > 12 ? ` (+${out.size - 12})` : '') : 'clear');
+      render(Number(at) * 1000);
+    }
+    return;
+  }
 
   const play = () => {
-    startState(); fig.style.opacity = 1; fig.style.setProperty('--rule-ms', t(700) + 'ms');
-    fig.animate([{ opacity: 0 }, { opacity: 1 }], { duration: t(T.arrive), easing: 'ease-out', fill: 'backwards' });
-    caps.forEach((cp) => (cp.style.opacity = 0));
-    show(caps[0], true, t(700), t(T.cap1));
-    setTimeout(() => show(caps[0], false, t(400)), t(T.cap1Out));
-    setTimeout(() => {
-      rays.forEach((r, n) => {
-        const kf = [0, .25, .5, .75, 1].map((x) => ({ offset: x, transform: r.fn(x) }));
-        r.q.style.transform = '';
-        r.q.animate(kf, { duration: t(T.rayDur), delay: t(n * T.rayStep), easing: EASE, fill: 'backwards' });
-      });
-      rg.style.opacity = '';
-      rg.animate([{ opacity: RAY_OP }, { opacity: 1 }], { duration: t(T.rayDur + rays.length * T.rayStep), easing: EASE });
-    }, t(T.rays));
-    setTimeout(() => {
-      words.forEach((w, n) => {
-        const kf = [0, .25, .5, .75, 1].map((x) => ({ offset: x, transform: wordAt(w, x), opacity: w.op + (1 - w.op) * x }));
-        w.style.transform = ''; w.style.opacity = '';
-        w.animate(kf, { duration: t(T.wordDur), delay: t(n * T.wordStep), easing: EASE, fill: 'backwards' });
-      });
-    }, t(T.words));
-    setTimeout(() => fig.classList.add('ruled'), t(T.rules));
-    setTimeout(() => show(caps[1], true, t(800)), t(T.cap2));
-    if (sweepOn) setTimeout(() => rays.forEach((r, n) => r.q.animate([{ opacity: 1 }, { opacity: .25, offset: .35 }, { opacity: 1 }],
-      { duration: t(900), delay: t(n * 1300 / rays.length), easing: 'linear' })), t(T.sweep));
+    const t0 = performance.now();
+    const tick = (now) => { const ms = now - t0; render(Math.min(ms, END)); if (ms < END) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
   };
 
   if (freeze !== null || reduce) {
     const s = reduce ? 3 : Number(freeze);
-    fig.style.opacity = 1;
+    fig.style.opacity = 1; fig.style.setProperty('--rule-ms', '0ms');
     if (s === 1) { startState(); caps[0].style.opacity = 1; caps[1].style.opacity = 0; }
     else { endState(); caps[0].style.opacity = 0; caps[1].style.opacity = s === 3 ? 1 : 0; }
     return;
   }
   // Start when the visual is mostly in view, so phone visitors see it from the beginning.
-  startState();
+  render(0);
   const io = new IntersectionObserver((es) => { if (es.some((e) => e.intersectionRatio >= .6)) { io.disconnect(); play(); } }, { threshold: [0, .6, 1] });
   io.observe(fig);
 })();
