@@ -47,6 +47,15 @@ Brad's answers are recorded word for word, then the agreed change. Nothing chang
 - Depth. Brad: "Yes, say 150+ (Recommended)".
 - Consequence: the offer described across the site (two-week Check, stage-by-stage quotes, "I" voice) does not match. Impact list and new offer structure put to Brad before any more design work.
 
+### Applied to Website_Mockup_v16 (5 Nov 2026, for Brad's review, not published)
+- AI Clarity Check renamed AI Clarity Diagnostic everywhere (nav, titles, lockup, footer, copy).
+- Every "two weeks" removed. Every site "I" changed to "we" (customer demo voices unchanged).
+- Home: hero sub; stages now four ("Basics first. Then bigger things."); setup item 05 "One knowledge base"; tools caption now a referral-fee disclosure.
+- Diagnostic page: track (free chat, proposal and fixed quote, 150+ questions, plan and guides); deliverables (skills check tested at the start, workflow map with what to automate first, training guides replace roadmap); "150+ questions" replaces the duration; FAQs on survey, licences and what happens after.
+- Pricing: three pillars (Diagnostic and setup, one fixed price; Team training and support, monthly, no minimum; Bigger AI projects, priced on request, specialist developers managed by us); quote page table; track; lock-in and licence FAQs; "Can we stop after the setup?" replaces "Can we just do the Check?".
+- About: lab version applied (industry index, no photo, no "I do the work myself", caption cut, values set A, what we won't do, what to expect rewritten for the real offer).
+- Checks: word limits pass, overflow 0, no console errors.
+
 ## Part D: visual language
 
 ## Agreed change list

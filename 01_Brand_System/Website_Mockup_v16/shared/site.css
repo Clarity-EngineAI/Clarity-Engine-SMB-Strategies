@@ -198,6 +198,7 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .sec-head h2 { margin-top: 16px; font: 700 var(--h2-home)/1.2 var(--font-head); letter-spacing: var(--track-head); }
 .sec-head .lead { margin-top: 16px; }
 .stages { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; margin-top: 64px; }
+.stages-4 { grid-template-columns: repeat(4, 1fr); }
 .stages::before { content: ""; position: absolute; left: 0; right: 0; top: 46px; height: 2px; background: var(--accent); }
 .stage { position: relative; background: #fff; border: 1px solid var(--border); border-radius: var(--r-card); padding: 26px 24px 28px; }
 .stage-first { border: 2px solid var(--accent); padding: 25px 23px 27px; }
@@ -556,18 +557,40 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .ab-story + p { margin-top: 16px; }
 .ab-story p { font: 400 var(--body)/1.6 var(--font-body); color: var(--text); }
 .ab-hero .btn { margin-top: 32px; }
-.ab-photo { justify-self: end; align-self: start; width: 100%; max-width: 260px; margin-top: 40px; }
-.ab-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-frame); background: var(--bg-soft); }
-.ab-photo figcaption { margin-top: 14px; }
-.ab-values { background: var(--bg-soft); }
-.ab-values .wrap-in { display: grid; grid-template-columns: minmax(0, 1fr) 792px; gap: 64px; align-items: start; }
-.ab-values h2 { font: 700 var(--h2)/1.05 var(--font-head); letter-spacing: var(--track-head); }
-.values { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
-.values li { border-top: 1px solid var(--border); padding: 28px 0 36px; }
-.values li:nth-child(-n+2) { border-top: 0; padding-top: 0; }
-.values .ico { font-size: 32px; color: var(--accent); }
-.values h3 { margin-top: 16px; font: 600 var(--h3)/1.2 var(--font-head); }
-.values p { margin-top: 8px; }
+/* About v16: industry index, how we work with you, what to expect (Brad, v16) */
+.ab-hero .wrap { align-items: start; }
+.ab-index { margin: 40px 0 0; }
+.ix-label { font: 500 var(--mono-s)/1.3 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-bottom: 14px; border-bottom: 2px solid var(--text); }
+.ix-list li { display: flex; align-items: baseline; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--border); font: 600 30px/1.15 var(--font-head); letter-spacing: var(--track-head); color: var(--text); }
+.ix-list li span { width: 24px; font: 500 12px/1 var(--font-mono); letter-spacing: .04em; color: var(--muted); }
+.ab-index figcaption { margin-top: 20px; font: 400 15px/1.5 var(--font-body); color: var(--muted); max-width: 40ch; }
+.ab-how { background: var(--ink); color: #fff; padding: var(--sec) 0; }
+.ab-how h2 { font: 700 var(--h2)/1.05 var(--font-head); letter-spacing: var(--track-head); }
+.how-grid { margin-top: 56px; display: grid; grid-template-columns: 2fr 1fr; gap: 64px; align-items: start; }
+.how-vals { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 48px; }
+.how-vals li { border-top: 1px solid var(--on-ink-rule); padding-top: 20px; }
+.how-vals .n { display: block; font: 600 44px/1 var(--font-mono); letter-spacing: -.02em; color: var(--acid); }
+.how-vals h3 { margin-top: 20px; font: 600 var(--h3)/1.25 var(--font-head); }
+.how-vals p { margin-top: 8px; color: var(--on-ink); }
+.how-wont { border-top: 1px solid var(--on-ink-rule); padding-top: 20px; }
+.how-wont h3 { font: 600 var(--h3)/1.25 var(--font-head); }
+.how-wont ul { margin-top: 16px; }
+.how-wont li { display: flex; gap: 0; padding: 14px 0; border-bottom: 1px solid var(--on-ink-rule); color: var(--on-ink); }
+.how-wont li::before { content: "No."; flex: 0 0 44px; padding-top: 5px; font: 600 12px/1 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--on-ink-muted); }
+.ab-expect h2 { font: 700 var(--h2-home)/1.15 var(--font-head); letter-spacing: var(--track-head); }
+.exp { margin-top: 40px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.exp li { border-top: 2px solid var(--text); padding-top: 16px; }
+.exp .when { font: 500 var(--mono-s)/1.3 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.exp h3 { margin-top: 12px; font: 600 var(--h3)/1.25 var(--font-head); }
+.exp p:last-child { margin-top: 8px; }
+@media (max-width: 767px) {
+  .ab-index { margin-top: 8px; }
+  .ix-list li { font-size: 24px; padding: 10px 0; }
+  .how-grid { grid-template-columns: 1fr; gap: 48px; margin-top: 40px; }
+  .how-vals { grid-template-columns: 1fr; gap: 32px; }
+  .exp { grid-template-columns: 1fr; gap: 28px; }
+}
+
 /* Where we work (About): one statement, one typeface, ink and slate only (Brad, v15). */
 .ab-home .wrap-in { display: grid; grid-template-columns: 4fr 8fr; gap: 64px; align-items: start; }
 .home-label { font: 600 var(--body)/1.4 var(--font-body); color: var(--text); padding-top: 10px; }
@@ -590,19 +613,14 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .ct-hero .gt-form { border: 1px solid var(--border); }
 
 @media (max-width: 1263px) {
-  .p-hero .wrap, .ab-values .wrap-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; }
+  .p-hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; }
   .pillar .wrap-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
 }
 @media (max-width: 899px) {
-  .p-hero .wrap, .pillar .wrap-in, .ab-values .wrap-in { grid-template-columns: 1fr; gap: 40px; }
+  .p-hero .wrap, .pillar .wrap-in { grid-template-columns: 1fr; gap: 40px; }
   .ab-home .wrap-in { grid-template-columns: 1fr; gap: 16px; }
   .home-stmt { font-size: 28px; }
   .home-reach { flex-direction: column; }
-  .ab-photo { grid-row: 1; justify-self: start; max-width: none; margin-top: 0; display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: center; }
-  .ab-photo img { width: 96px; border-radius: var(--r-card); }
-  .ab-photo figcaption { margin-top: 0; }
-  .values { grid-template-columns: 1fr; }
-  .values li:nth-child(2) { border-top: 1px solid var(--border); padding-top: 28px; }
 }
 @media (max-width: 767px) {
   .p-hero h1 { font-size: var(--h1); }
