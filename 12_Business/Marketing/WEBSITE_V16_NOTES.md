@@ -40,6 +40,8 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
 - Brad on L1 and L2: "thats better, but its missing many of the things we do - business voice, brand rules, how to respond, what to never say, pricing and quotes etc.. also it shouldnt be in a box - why not use the black logo so there's no box?"
 - L3 (5 Nov 2026), lab `logo3.html`: L1 rebuilt on white with the black master mark, no panel. Nine words scatter with the rays: Your voice, Brand rules, How to reply, What never to say, Prices and quotes, Email, Calendar, Knowledge base, Your team. They're hand-placed round the mark, tilted and in slate. As the rays settle into the mark, the words settle into a three-column index under the caption (two columns on phones). Captions: "Everyone's using AI their own way." then "We set it up around your business." Plays once, about 6 seconds, holds.
   - Trade-off: nine items means more text than the testers wanted. It stays light because the words are read as a pattern first, then as a tidy list, not as sentences.
+- Brad on L3: "run a new prompt to continue developing the animation - a slower sequence, better font use and overall quality"
+- Agreed: L3 saved to `01_Brand_System/Hero_Animation_Lab/`. Polish prompt: `00_Governance/Sessions/Prompts/2026-11-05-WEBSITE_V16_HERO_ANIMATION_POLISH.md`.
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).
