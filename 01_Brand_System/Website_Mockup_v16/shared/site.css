@@ -225,10 +225,10 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .lockup { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font: 400 20px/1.7 var(--font-body); letter-spacing: -0.01em; }
 .lockup img { width: 30px; height: 30px; }
 .lockup strong { font-weight: 600; }
-.lockup .by { padding-left: 10px; margin-left: 2px; border-left: 1px solid var(--ink-line); font: 600 var(--mono-s)/1.2 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--on-ink-muted); }
+.lockup .by { margin-left: 8px; font: 600 var(--mono-s)/1.2 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .a-hero h1 { margin-top: 36px; font: 700 var(--h1)/1.02 var(--font-head); letter-spacing: var(--track-head); }
-.a-hero .lead { margin-top: 28px; font-size: var(--lead-ink); line-height: 1.45; color: var(--on-ink); max-width: 520px; }
-.a-hero .lead .hl { color: var(--acid); }
+.a-hero .lead { margin-top: 28px; font-size: var(--lead-ink); line-height: 1.45; color: var(--text); max-width: 520px; }
+.a-hero .lead .hl { color: var(--accent); font-weight: 600; }
 .a-hero .btn { margin-top: 32px; }
 
 /* Document fan, restyled into the black panel */
@@ -317,9 +317,10 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 /* Why now: black band, 2 by 2, an icon per reason */
 .reasons { display: grid; grid-template-columns: repeat(2, 580px); justify-content: space-between; gap: 48px 40px; margin-top: 48px; }
 .reasons li { display: grid; grid-template-columns: 40px 1fr; gap: 20px; align-items: start; }
-.reasons .ico { font-size: 40px; color: #fff; }
+.a-reasons { background: var(--bg-soft); }
+.reasons .ico { font-size: 40px; color: var(--accent); }
 .reasons h3 { font: 600 var(--h3)/1.2 var(--font-head); }
-.reasons p { margin-top: 8px; color: var(--on-ink); }
+.reasons p { margin-top: 8px; color: var(--text); }
 
 /* Reviews: acid band */
 .voices { background: var(--acid); color: var(--ink); padding: 88px 0; }
