@@ -15,7 +15,7 @@
     });
   }
 
-  // Tabs (industry picker, email desk). Arrow keys move along the row; Home and End jump.
+  // Tabs (email desk). Arrow keys move along the row; Home and End jump.
   document.querySelectorAll('[data-tabs]').forEach((group) => {
     const tabs = Array.from(group.querySelectorAll('[role="tab"]'));
     const select = (tab, focus) => {
@@ -82,29 +82,6 @@
       const next = (docs.indexOf(front()) + Number(b.dataset.step) + docs.length) % docs.length;
       bringToFront(docs[next]);
     }));
-  }
-
-  // Demo panel: the tiles step through the four businesses until someone touches the panel.
-  // Each flow replays its steps when shown (CSS animation); Replay restarts the one on screen.
-  const demo = document.querySelector('[data-demo-panel]');
-  if (demo) {
-    const tabs = Array.from(demo.querySelectorAll('[role="tab"]'));
-    let timer = null;
-    const stop = () => { clearInterval(timer); timer = null; demo.classList.remove('is-cycling'); };
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      demo.classList.add('is-cycling');
-      timer = setInterval(() => {
-        const i = tabs.findIndex((t) => t.getAttribute('aria-selected') === 'true');
-        tabs[(i + 1) % tabs.length].click();
-      }, 11000);
-    }
-    ['pointerdown', 'keydown'].forEach((ev) => demo.addEventListener(ev, (e) => { if (e.isTrusted) stop(); }));
-    const replay = demo.querySelector('[data-replay]');
-    if (replay) replay.addEventListener('click', () => {
-      const flow = demo.querySelector('.flow:not([hidden])');
-      if (!flow) return;
-      flow.hidden = true; void flow.offsetWidth; flow.hidden = false;
-    });
   }
 
   // "Get in touch" form: the first answer picks which questions follow.

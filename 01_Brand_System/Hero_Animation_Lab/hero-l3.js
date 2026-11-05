@@ -50,7 +50,7 @@
   const RAY_OP = .3;
 
   // Words: hand-placed round the mark. dx, dy in mark widths from its centre; anchor l, r or c; size tier.
-  // Order matches the list: voice, rules, reply, never say, prices | email, calendar, knowledge base, team.
+  // Order matches the list: voice, rules, reply, never say, prices | email, calendar, knowledge base, team, AI policy.
   const fig = document.getElementById('lw');
   const caps = [...document.querySelectorAll('#cap > p')];
   const items = [...document.querySelectorAll('#list li')];
@@ -61,10 +61,10 @@
   // so on the way down no two words cross. Sizes are Brad's (5 Nov): larger for voice, never say, prices.
   const SLOTS = phone ? [
     [-0.62, -0.58, 'r', 'L'], [-0.56, 0.72, 'r', 'M'], [-0.06, 0.92, 'r', 'M'], [-0.30, 1.26, 'r', 'L'], [-0.12, 1.62, 'r', 'L'],
-    [0.72, -0.40, 'l', 'S'], [0.74, 0.26, 'l', 'S'], [0.12, 0.92, 'l', 'S'], [0.22, 1.90, 'l', 'M']
+    [0.72, -0.40, 'l', 'S'], [0.74, 0.26, 'l', 'S'], [0.12, 0.92, 'l', 'S'], [0.22, 1.42, 'l', 'M'], [0.30, 1.90, 'l', 'S']
   ] : [
     [-0.70, -0.30, 'r', 'L'], [-0.80, 0.06, 'r', 'M'], [-0.74, 0.30, 'r', 'M'], [-0.12, 0.84, 'r', 'L'], [-0.40, 1.40, 'r', 'L'],
-    [0.72, -0.36, 'l', 'S'], [0.72, 0.12, 'l', 'S'], [0.74, 0.54, 'l', 'S'], [0.16, 1.12, 'l', 'M']
+    [0.72, -0.36, 'l', 'S'], [0.72, 0.12, 'l', 'S'], [0.74, 0.54, 'l', 'S'], [0.16, 1.12, 'l', 'M'], [0.30, 1.44, 'l', 'S']
   ];
   const F = fig.getBoundingClientRect(); const M = host.getBoundingClientRect();
   const mc = { x: M.left + M.width / 2, y: M.top + M.height / 2 };

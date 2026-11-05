@@ -55,6 +55,8 @@ Session 2 (5 Nov 2026), prompt `00_Governance/Sessions/Prompts/2026-11-05-WEBSIT
   - Replay. Brad: "No Replay (Recommended)".
   - Pace. Brad: "As is (Recommended)". Agreed: about 11.5 s with one Sweep pass at the end.
   - Brad: "bring the word paths and ?t= freeze across". Applied to `hero-l3.js`: words curve down then across, outside the mark, lowest first. Start positions reassigned so left-column words start left and right-column words start right, which stops paths crossing. Sizes unchanged. Timeline, Sweep and pace unchanged. `?t=` and `?check=1` added. Check: no overlaps at rest or in flight at 1440 or 390; 60 fps on both. Brad asked for the four questions again in a new session; they were already answered above, so not re-asked.
+  - Brad: "Add AI Policy to the animation in the last text slot bottom right". Applied: "AI policy" (sentence case, like the other nine) is the tenth item, right column row 5. Small size, starts low on the right. Both columns now hold five. No overlaps at 1440 or 390.
+  - Brad: "approved, build it into v16 and publish". Applied: L3 replaces the four-business demo in `Website_Mockup_v16/index.html` (mark inline, no fetch). CSS in `shared/site.css`, script in `shared/hero.js`. Removed: the demo markup, `.panel`, `.demo-*`, `.ind-tabs`, `.flow*`, `.chip`, `.voices-key`, `.replay` rules, the demo block in `shared/site.js`, and nine demo-only icons. `.panel-cap` and the tabs script stay (the diagnostic page uses them). The demo lives on only in v14. Checks: word limits pass, overflow 0, no console errors, five pages at 1440 and 390. Published to the private preview (version 11).
 
 ## Part C: About
 - Values. Brad: "Rewrite as values" (the four v15 principles are reopened as values).

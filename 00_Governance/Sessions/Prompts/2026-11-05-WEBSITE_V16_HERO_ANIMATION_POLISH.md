@@ -137,3 +137,4 @@ Rules:
 ## Status
 - 5 Nov 2026: prompt written. L3 saved to `01_Brand_System/Hero_Animation_Lab/`. Not started.
 - 5 Nov 2026: L3 v2 built in the lab, recordings sent, four questions put to Brad. Next: his answers, then build into `Website_Mockup_v16`.
+- 5 Nov 2026: Brad's answers in. Curved word paths and `?t=` freeze added. "AI policy" added as a tenth item. Built into `Website_Mockup_v16` and published to the preview. Done.

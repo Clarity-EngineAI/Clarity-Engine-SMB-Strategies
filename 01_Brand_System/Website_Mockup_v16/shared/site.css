@@ -152,46 +152,30 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
 .hero .lead { margin-top: 32px; max-width: 480px; }
 .hero .btn-row { margin-top: 48px; }
 
-/* Demo panel: one request, the answer before and after setup (v14: says what it is and looks clickable) */
-.panel { background: var(--ink); color: #fff; border: 1px solid var(--on-ink-rule); border-radius: 8px; padding: 24px 24px 20px; }
 .panel-cap { font: 600 var(--mono-s)/1.45 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--on-ink-muted); }
-.demo-kicker { font: 600 var(--mono-s)/1.4 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--acid); }
-.demo-title { margin-top: 6px; font: 700 22px/1.2 var(--font-head); letter-spacing: var(--track-head); }
-.demo-sub { margin-top: 6px; font: 400 14px/1.5 var(--font-body); color: var(--on-ink); }
-.demo-step { display: block; margin-top: 18px; font: 600 11px/1.3 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--on-ink-muted); }
-.ind-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
-.ind-tabs button { position: relative; overflow: hidden; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 12px; text-align: left; border: 1px solid var(--ink-line); border-radius: var(--r-btn); background: var(--ink-raised); color: #fff; font: 600 14px/1.25 var(--font-body); cursor: pointer; transition: background-color .15s, border-color .15s, color .15s; }
-.ind-tabs button .ico { font-size: 18px; color: var(--acid); }
-.ind-tabs button:hover { border-color: #fff; }
-.ind-tabs button[aria-selected="true"] { background: var(--acid); border-color: var(--acid); color: var(--ink); }
-.ind-tabs button[aria-selected="true"] .ico { color: var(--ink); }
-.demo.is-cycling .ind-tabs button[aria-selected="true"]::after { content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: var(--ink); transform-origin: left; animation: demo-fill 11s linear forwards; }
-@keyframes demo-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
-/* The flow: five steps, each one appears in turn when a business is picked */
-.flow { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--on-ink-rule); display: grid; position: relative; }
-.flow[hidden] { display: none; }
-.flow::before { content: ""; position: absolute; left: 15px; top: 32px; bottom: 18px; width: 2px; background: var(--ink-line); }
-.flow li { position: relative; display: grid; grid-template-columns: 32px 1fr; gap: 12px; padding: 4px 0 8px; animation: step-in .45s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i) * .9s); }
-.flow-ico { width: 32px; height: 32px; border-radius: 50%; background: var(--ink-raised); border: 1px solid var(--ink-line); display: flex; align-items: center; justify-content: center; color: var(--acid); font-size: 15px; }
-.flow-step { display: flex; align-items: center; gap: 8px; min-height: 32px; font: 600 11px/1.3 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--on-ink-muted); }
-.chip { padding: 3px 7px; border-radius: 3px; background: var(--acid); color: var(--ink); letter-spacing: .06em; }
-.flow-from { font: 600 14px/1.35 var(--font-body); color: #fff; }
-.flow-msg { margin-top: 2px; font: 400 14px/1.45 var(--font-body); color: var(--on-ink); }
-.flow-draft { padding: 10px 12px; background: #fff; color: var(--text); border-radius: 6px; font: 400 14px/1.5 var(--font-body); }
-.flow-draft mark { color: inherit; padding: 0 2px; border-radius: 2px; }
-.flow-draft .v-biz, .voices-key .k-biz::before { background: #D7F4F3; box-shadow: inset 0 -2px 0 var(--accent); }
-.flow-draft .v-own, .voices-key .k-own::before { background: var(--acid); }
-.voices-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; font: 400 11px/1.4 var(--font-mono); color: var(--on-ink); }
-.voices-key span { display: inline-flex; align-items: center; gap: 6px; }
-.voices-key span::before { content: ""; width: 12px; height: 12px; border-radius: 2px; }
-.flow-line { font: 400 14px/1.45 var(--font-body); color: #fff; }
-@keyframes step-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-.demo-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--on-ink-rule); }
-.picker-cap { color: var(--on-ink-muted); }
-.replay { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border: 1px solid var(--ink-line); border-radius: var(--r-btn); background: transparent; color: #fff; font: 600 var(--mono-s)/1 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; cursor: pointer; flex: none; }
-.replay:hover { border-color: #fff; }
-.replay .ico { font-size: 14px; color: var(--acid); }
+/* Hero animation (L3). The layout is the end frame; the scattered start is transforms and opacity only, so nothing shifts.
+   Script: shared/hero.js. Black master mark on white, no panel. */
+.lw { --mark: 192px; --row: 40px; position: relative; display: flex; flex-direction: column; align-items: center; }
+.js .lw { opacity: 0; }
+.lw-cap { display: grid; width: 100%; text-align: center; }
+.lw-cap > p { grid-area: 1 / 1; font: 500 20px/1.3 var(--font-body); letter-spacing: -0.005em; text-wrap: balance; color: var(--ink); opacity: 0; }
+.lw-cap > p:first-child { color: var(--muted); }
+.lw-host { width: var(--mark); aspect-ratio: 305 / 314; margin-top: 40px; }
+.lw-mark { display: block; width: 100%; height: auto; overflow: visible; }
+.lw-list { list-style: none; padding: 0; margin: 48px 0 0; display: grid; grid-auto-flow: column; grid-template-rows: repeat(5, var(--row)); grid-template-columns: repeat(2, 200px); column-gap: 40px; }
+.lw-list li { position: relative; display: flex; align-items: center; }
+.lw-list li::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--border); transition: opacity var(--rule-ms, .7s) ease; }
+.lw-list li:nth-child(5)::after, .lw-list li:nth-child(10)::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--border); transition: opacity var(--rule-ms, .7s) ease; }
+.lw:not(.ruled) .lw-list li::before, .lw:not(.ruled) .lw-list li::after { opacity: 0; }
+.lw-list span { display: inline-block; font: 400 17px/1.2 var(--font-body); color: var(--ink); white-space: nowrap; }
+@media (max-width: 767px) {
+  .lw { --mark: 132px; --row: 34px; }
+  .lw-cap > p { font-size: 17px; }
+  .lw-host { margin-top: 28px; }
+  .lw-list { margin-top: 32px; grid-template-columns: repeat(2, minmax(0, 158px)); column-gap: 24px; }
+  .lw-list span { font-size: 15px; }
+}
 
 /* How we work: five stage cards, one connecting line */
 .sec-head { max-width: 700px; }
@@ -506,7 +490,7 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
   .h-sec.trust .wrap-in { padding: 0 20px; }
   .h-sec.quiz { padding: 32px 32px 128px; }
   .tools { gap: 24px 32px; }
-  .panel, .fan-panel, .frame-ink { padding: 20px; }
+  .fan-panel, .frame-ink { padding: 20px; }
   .form-card { padding: 24px; }
   .gt-row2 { grid-template-columns: 1fr; gap: 28px; }
   .frame-soft { padding: 16px; }
@@ -628,4 +612,4 @@ h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
   .p-close { text-align: left; }
 }
 
-@media (prefers-reduced-motion: reduce) { .doc { transition: none; } .demo.is-cycling .ind-tabs button[aria-selected="true"]::after, .flow li { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .doc { transition: none; } }

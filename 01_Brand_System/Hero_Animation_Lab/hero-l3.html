@@ -24,7 +24,7 @@
 .lw-list { list-style: none; padding: 0; margin: 48px 0 0; display: grid; grid-auto-flow: column; grid-template-rows: repeat(5, var(--row)); grid-template-columns: repeat(2, 200px); column-gap: 40px; }
 .lw-list li { position: relative; display: flex; align-items: center; }
 .lw-list li::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--border); transition: opacity var(--rule-ms, .7s) ease; }
-.lw-list li:nth-child(5)::after, .lw-list li:nth-child(9)::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--border); transition: opacity var(--rule-ms, .7s) ease; }
+.lw-list li:nth-child(5)::after, .lw-list li:nth-child(10)::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--border); transition: opacity var(--rule-ms, .7s) ease; }
 .lw:not(.ruled) .lw-list li::before, .lw:not(.ruled) .lw-list li::after { opacity: 0; }
 .lw-list span { display: inline-block; font: 400 17px/1.2 var(--font-body); color: var(--ink); white-space: nowrap; }
 @media (max-width: 767px) {
@@ -71,12 +71,12 @@
       </div>
 
       <div class="hero-vis">
-        <figure class="lw" id="lw" role="img" aria-label="Scattered rays and nine parts of a business settle into the Clarity Engine mark. Everyone's using AI their own way. We set it up around your business: your voice, brand rules, how to reply, what never to say, prices and quotes, email, calendar, knowledge base and your team.">
+        <figure class="lw" id="lw" role="img" aria-label="Scattered rays and nine parts of a business settle into the Clarity Engine mark. Everyone's using AI their own way. We set it up around your business: your voice, brand rules, how to reply, what never to say, prices and quotes, email, calendar, knowledge base, your team and your AI policy.">
           <div class="lw-cap" id="cap" aria-hidden="true"><p>Everyone’s using AI their own way.</p><p>We set it up around your business.</p></div>
           <div class="lw-host" id="mark-host"></div>
           <ul class="lw-list" id="list" aria-hidden="true">
             <li><span>Your voice</span></li><li><span>Brand rules</span></li><li><span>How to reply</span></li><li><span>What never to say</span></li><li><span>Prices and quotes</span></li>
-            <li><span>Email</span></li><li><span>Calendar</span></li><li><span>Knowledge base</span></li><li><span>Your team</span></li>
+            <li><span>Email</span></li><li><span>Calendar</span></li><li><span>Knowledge base</span></li><li><span>Your team</span></li><li><span>AI policy</span></li>
           </ul>
         </figure>
       </div>
