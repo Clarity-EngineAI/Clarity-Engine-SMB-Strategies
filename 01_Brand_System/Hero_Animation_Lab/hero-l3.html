@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hero concepts</title>
+<title>Hero animation L3</title>
 <link rel="icon" href="../Website_Mockup_v16/shared/assets/favicon/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,25 +13,29 @@
 .lab-bar { background: var(--bg-soft); border-bottom: 1px solid var(--border); font: 600 12px/1 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); padding: 12px var(--pad-x); }
 .lab-bar[hidden] { display: none; }
 .hero .wrap { align-items: center; }
-.lw { position: relative; display: flex; flex-direction: column; align-items: center; padding: 72px 0 8px; }
-.lw-mark { width: 232px; height: auto; overflow: visible; }
-.lw-mark path { transform-box: fill-box; transform-origin: center; }
-.lw-cap { display: grid; width: 100%; margin-top: 96px; text-align: center; }
-.lw-cap > p { grid-area: 1 / 1; font: 600 26px/1.25 var(--font-head); letter-spacing: var(--track-head); color: var(--ink); opacity: 0; transition: opacity .5s; }
-.lw-cap > p.on { opacity: 1; }
-.lw-list { display: grid; grid-template-columns: repeat(3, auto); justify-content: center; gap: 12px 36px; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); width: 100%; }
-.lw-list li { font: 600 12px/1.4 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink); white-space: nowrap; transform-origin: center; }
-.lw-rule-off .lw-list { border-top-color: transparent; }
-.lw-list { transition: border-color .6s; }
+/* L3, finished. Layout is the end frame; the scattered start is transforms and opacity only, so nothing shifts. */
+.lw { --mark: 192px; --row: 40px; position: relative; display: flex; flex-direction: column; align-items: center; }
+.js .lw { opacity: 0; }
+.lw-cap { display: grid; width: 100%; text-align: center; }
+.lw-cap > p { grid-area: 1 / 1; font: 500 20px/1.3 var(--font-body); letter-spacing: -0.005em; text-wrap: balance; color: var(--ink); opacity: 0; }
+.lw-cap > p:first-child { color: var(--muted); }
+.lw-host { width: var(--mark); aspect-ratio: 305 / 314; margin-top: 40px; }
+.lw-mark { display: block; width: 100%; height: auto; overflow: visible; }
+.lw-list { list-style: none; padding: 0; margin: 48px 0 0; display: grid; grid-auto-flow: column; grid-template-rows: repeat(5, var(--row)); grid-template-columns: repeat(2, 200px); column-gap: 40px; }
+.lw-list li { position: relative; display: flex; align-items: center; }
+.lw-list li::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--border); transition: opacity var(--rule-ms, .7s) ease; }
+.lw-list li:nth-child(5)::after, .lw-list li:nth-child(9)::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--border); transition: opacity var(--rule-ms, .7s) ease; }
+.lw:not(.ruled) .lw-list li::before, .lw:not(.ruled) .lw-list li::after { opacity: 0; }
+.lw-list span { display: inline-block; font: 400 17px/1.2 var(--font-body); color: var(--ink); white-space: nowrap; }
 @media (max-width: 767px) {
-  .lw { padding-top: 150px; }
-  .lw-mark { width: 170px; }
-  .lw-cap { margin-top: 120px; }
-  .lw-cap > p { font-size: 22px; }
-  .lw-list { grid-template-columns: repeat(2, auto); gap: 10px 28px; }
-  .lw-list li { font-size: 11px; }
+  .lw { --mark: 132px; --row: 34px; }
+  .lw-cap > p { font-size: 17px; }
+  .lw-host { margin-top: 28px; }
+  .lw-list { margin-top: 32px; grid-template-columns: repeat(2, minmax(0, 158px)); column-gap: 24px; }
+  .lw-list span { font-size: 15px; }
 }
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"/></symbol><symbol id="i-list" viewBox="0 0 256 256"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128ZM40,76H216a12,12,0,0,0,0-24H40a12,12,0,0,0,0,24ZM216,180H40a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24Z"/></symbol></svg>
@@ -67,13 +71,12 @@
       </div>
 
       <div class="hero-vis">
-        <figure class="lw lw-rule-off" id="lw" aria-label="Scattered rays and words settle into the Clarity Engine mark: your voice, brand rules, how to reply, what never to say, prices and quotes, email, calendar, knowledge base and your team. We set it up around your business.">
-          <div id="mark-host"></div>
-          <div class="lw-cap" id="cap"><p>Everyone’s using AI their own way.</p><p>We set it up around your business.</p></div>
-          <ul class="lw-list" id="list">
-            <li>Your voice</li><li>Brand rules</li><li>How to reply</li>
-            <li>What never to say</li><li>Prices and quotes</li><li>Email</li>
-            <li>Calendar</li><li>Knowledge base</li><li>Your team</li>
+        <figure class="lw" id="lw" role="img" aria-label="Scattered rays and nine parts of a business settle into the Clarity Engine mark. Everyone's using AI their own way. We set it up around your business: your voice, brand rules, how to reply, what never to say, prices and quotes, email, calendar, knowledge base and your team.">
+          <div class="lw-cap" id="cap" aria-hidden="true"><p>Everyone’s using AI their own way.</p><p>We set it up around your business.</p></div>
+          <div class="lw-host" id="mark-host"></div>
+          <ul class="lw-list" id="list" aria-hidden="true">
+            <li><span>Your voice</span></li><li><span>Brand rules</span></li><li><span>How to reply</span></li><li><span>What never to say</span></li><li><span>Prices and quotes</span></li>
+            <li><span>Email</span></li><li><span>Calendar</span></li><li><span>Knowledge base</span></li><li><span>Your team</span></li>
           </ul>
         </figure>
       </div>
