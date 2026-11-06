@@ -1,0 +1,11 @@
+--- S124/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md
++++ S126/DIAGRAM_DESIGN_REQUIREMENTS_REVIEW.md
+@@ -13,7 +13,7 @@
+ ## Shapes and connections
+ 
+ - Use rounded start/end shapes only for known starts and confirmed ends of recorded paths. Keep an intended finish separate.
+-- Use rectangles for tasks. Keep subtasks inside a clearly labelled parent detail panel.
++- Use rectangles for tasks. Keep subtasks inside a clearly labelled parent detail panel, with the parent completion rule or gap beside it or in its referenced key. Do not infer that rule from layout or a join.
+ - Use a decision diamond for a real recorded choice, with a label on every outgoing path. Keep parallel splits distinct from choices.
+ - Use a clearly labelled join with its recorded readiness rule. A small merge marker alone cannot express all-versus-any readiness.
+ - Use a labelled open marker for unknown next work. Do not give an unknown the same shape as a finish.

@@ -1,0 +1,20 @@
+--- S124/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md
++++ S126/REPORT_AND_DIAGRAM_REQUIREMENTS_REVIEW.md
+@@ -9,7 +9,7 @@
+ The report must list every recorded workflow, including name-only and partial records. Within permitted scope, each workflow section must contain:
+ 
+ - Purpose, starting point and intended finish, with unknown answers visible.
+-- Tasks in recorded sequence, and relevant subtasks inside their parent task.
++- Tasks in recorded sequence, relevant subtasks inside their parent task, and the recorded parent completion rule or its gap.
+ - People or teams and each contribution; manual, automatic or mixed work where reported.
+ - Relevant software at each task or contribution, using the shared software reference and its local use.
+ - Templates, files and other assets used, created or updated, with relevant versions and known locations or references.
+@@ -55,7 +55,7 @@
+ 
+ ## Text equivalent
+ 
+-Give the workflow name, purpose, start/finish or gaps, then describe each task once with its performers, tool/asset references and inputs/outputs. State every outgoing connection, branch condition, parallel dependency, join rule, return and each handover's recipients and received information. Nest subtasks under the parent. Include checks, required approvals and unresolved gaps directly or by an exact accompanying-report reference. Use task references to describe cycles without endless repetition. A list of task names alone is insufficient.
++Give the workflow name, purpose, start/finish or gaps, then describe each task once with its performers, tool/asset references and inputs/outputs. State every outgoing connection, branch condition, parallel dependency, join rule, return and each handover's recipients and received information. Nest subtasks under the parent and state its completion rule or gap. Keep this separate from join readiness, onward connections and actual checking. Include checks, required approvals and unresolved gaps directly or by an exact accompanying-report reference. Use task references to describe cycles without endless repetition. A list of task names alone is insufficient.
+ 
+ ## Permitted inputs and readers
+ 

@@ -1,0 +1,43 @@
+--- S124/WORKFLOW_QUESTIONS_REVIEW.md
++++ S126/WORKFLOW_QUESTIONS_REVIEW.md
+@@ -48,7 +48,7 @@
+ 
+ **Who normally carries out the work?**
+ 
+-One person / More than one person / I don't know yet
++One person / More than one person / Software only / I don't know yet
+ 
+ Your choice: ____________________
+ 
+@@ -58,7 +58,9 @@
+ 
+ Your answer: ____________________
+ 
+-This question is about doing the work. Someone else may check or approve it. Record an outside checker only where checking is discussed. If the workflow is wholly automatic, leave this people question unresolved with a note that no human performer has been identified; record automatic tasks below without inventing a person.
++If Software only: record that software carries out the work without a human performer. Ask **Which software does it, if you know?** only where that answer is missing. Keep known automatic work even if the software's name is unknown.
++
++This question is about doing the work. Someone else may check or approve it. Record that checking or approval separately. If a person also carries out part of the work, choose One person or More than one person and keep the automatic contributions at the relevant tasks. If who does the work is unknown, choose I don't know yet.
+ 
+ ## Add the first task
+ 
+@@ -139,6 +141,20 @@
+ A blank template and a completed record are different items. Link a record to its template where known. Naming a material does not request a copy or permission to use its contents.
+ 
+ Offer **Add a subtask** only if smaller parts help explain the task. A subtask stays inside its parent task and uses the same short questions for missing detail. Do not add a further level below it.
++
++After adding subtasks, ask only if the answer is missing or no longer fits:
++
++**What must be finished before this task is complete?**
++
++All subtasks / Any one / A particular combination / I don't know yet
++
++Your choice: ____________________
++
++If a particular combination: **Which subtasks or results are needed?**
++
++Your answer: ____________________
++
++Reuse a clear completion rule already recorded for this task. Ask even if there is only one subtask or no joining paths. If subtasks change, check whether the rule still fits. Keep an unknown answer open. Keep every recorded subtask and its connections, even when any one is enough. This rule does not confirm a result was checked or say what happens next.
+ 
+ ## Connect the next work
+ 
