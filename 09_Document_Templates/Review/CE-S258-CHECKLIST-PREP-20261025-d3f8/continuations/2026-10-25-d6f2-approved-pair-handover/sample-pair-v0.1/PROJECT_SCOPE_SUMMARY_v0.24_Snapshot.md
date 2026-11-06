@@ -1,0 +1,7 @@
+# Clarity Engine | Matching account-instructions sample scope v0.24
+
+CE-S286-PAIR-20261025-e8c1. 25 October 2026, Pacific/Auckland. S285 D-PAIR-285-d6f2 plus current preservation/carry-forward instruction executed as one account-instructions pair only. Pair 0.1 and local guide skill 0.2 remain Review. Original source/companions/assets/earlier versions preserved. Full canonical account text unchanged; shared prepared-only status and real unknowns retained. Scope does not include full rewrite or live operations.
+
+One next action: Brad reviews exact client/Brad pair in `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/`, using REVIEW.md and `00_Governance/Sessions/Prompts/2026-10-25-286-e8c1_CLAUDE_PAIR_REVIEW.md`. Acceptance is limited to this sample's content/responsibilities; missing visual/print/participant/provider checks and full rewrite/finished master/skill/client/publication gates stay separate. Source assertions/local tests cannot clear them. Full carry-forward table and S285 working log preserve decisions and unfinished S282/S283 defects. S278 conditional completion and S276/S279 downstream prerequisites unchanged.
+
+Current immutable snapshot: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-d6f2-approved-pair-handover/sample-pair-v0.1/PROJECT_SCOPE_SUMMARY_v0.24_Snapshot.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-286-e8c1_CLAUDE_PAIR.md`. Prior records and approvals remain recoverable below.
