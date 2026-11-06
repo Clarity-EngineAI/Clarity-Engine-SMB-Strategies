@@ -15,7 +15,7 @@ If a session changes where something lives, it updates this page before it finis
 - [Website strategy in pictures](12_Business/Marketing/WEBSITE_STRATEGY_DIAGRAMS.html): the same plan as diagrams.
 - [Website strategy, version 2](12_Business/Marketing/WEBSITE_STRATEGY_V2.md): the new plan, five stages and the builder walkthrough, approved 4 Nov 2026 ([pictures](12_Business/Marketing/WEBSITE_STRATEGY_V2_DIAGRAMS.html)).
 - [Website names to decide](12_Business/Marketing/TERMS_TO_DECIDE.md): every website name still open (stages, quiz, buttons, menu), with a recommendation for each.
-- [Website v12 home page](01_Brand_System/Website_Mockup_v12/index.html): the last-attempt design, whole home page built and checked (in review, Brad to decide keep or drop).
+- [Website v12 home page](01_Brand_System/Website_Mockup_v12/index.html): the chosen website direction (Brad kept it, 6 Nov 2026). Mockup only, not live.
 - [Website v11 launch list](12_Business/Marketing/WEBSITE_V11_LAUNCH_LIST.md): what must be true before the new home page goes live (approved by Brad, 6 Nov 2026).
 - [Website wireframes, version 2](12_Business/Marketing/Website/Wireframes_v2/index.html): a layout drawing for each of the 26 pages, with every picture's size and ratio (in review; [version 1](12_Business/Marketing/Website/Wireframes/index.html) kept).
 - [Website picture slot map](12_Business/Marketing/Website/SLOT_MAP.md): every place a picture goes on the website, its size, and which picture fills it (approved for sizes).

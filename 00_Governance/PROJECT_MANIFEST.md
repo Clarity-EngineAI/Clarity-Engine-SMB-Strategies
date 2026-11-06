@@ -1,5 +1,29 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v12 kept | 6 November 2026, 10:17 PM | CE-WEB-V12-LAST-ATTEMPT
+
+- Status: Decided. Brad, chat: "Keep v12" as the website direction (v11 stays as history). Mockup only; going live, hosting and the remaining pages are separate decisions. Brad also said save today's work to GitHub (CE-130).
+- Next task: B1 AI policy template, prompt `00_Governance/Sessions/Prompts/2026-11-06-AI_POLICY_TEMPLATE_B1.md` (launch list suggested order step 3; B5 reviews and B6 photos wait on Brad). Model: Claude Opus 5.5, high.
+- Still open: Pangram web licence; team photo; PRODUCT.md and DESIGN.md as standards; cross-browser and phone testing.
+
+## Website heading font decided | 6 November 2026, 10:12 PM | CE-WEB-V12-LAST-ATTEMPT
+
+- Status: Decided (font); v12 still Review. D-HEADFONT-OBJECT-20261106: Brad, chat, PP Object Sans Bold for all website headings. Documents unchanged. Recorded in `01_Brand_System/Current/FONT_DECISION.md`, `fonts/README.md`, `CURRENT_DESIGN_GUIDE.md`, `DESIGN.md`. North Star "Plain Paper, Real Work".
+- v12: Object Sans is the default; comparison switches removed. Checks passed (widths, fonts, gold, no-JS, detector false positives only).
+- Approval needed: keep v12 or v11; save to GitHub; Pangram web licence; team photo; PRODUCT.md and DESIGN.md as standards.
+- Next: `00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_KEEP_OR_DROP.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_FONT_DECIDED.md`. Not saved to git. Model: Claude Sonnet 5.5, medium.
+
+## Website v12 Impeccable review | 6 November 2026, 9:15 PM | CE-WEB-V12-LAST-ATTEMPT
+
+- Status: Review. Mockup only. Impeccable context loaded PRODUCT.md and DESIGN.md cleanly. Critique 17/24 (Good), 3 P1: people picture off-brand, first screen generic, proof panel opening line promises automation. Reduced run (no helper agents, per AGENTS.md). Snapshot in `.impeccable/critique/`.
+- Brad, chat: work to PRODUCT.md and DESIGN.md and suggest improvements (not approved as standards); wants a heading font comparison including a new font. Built on the v12 page: Frama (default), `?type=montreal`, `?type=mori` (PP Mori, comparison only). One fix: `.proof-sub` weight.
+- Changed: `DESIGN.md`, `PRODUCT.md`, v12 `site.css`, `index.html`, `README.md`, `shots/fonts-*.png`.
+- 9:45 PM: Brad chose all five fixes; applied (COPY_CHANGES 24 to 29) and rechecked. Builder rating count added. PRODUCT.md corrected (people picture is AI-made, not a photo).
+- 9:55 PM: Brad kept COPY_CHANGES 25 and 26; chose North Star "Plain Paper, Real Work" (DESIGN.md). Font: the Mac had dropped the font setting when opening the Chrome tabs, so all three showed Frama; tabs corrected.
+- 10:05 PM: Brad finds Neue Montreal "a little fancy" for the website, good for documents. New one-page comparison of seven heading fonts: v12 `heading-fonts.html`. 10:15 PM: Brad shortlisted PP Object Sans Bold; on the full page as `index.html?type=object`.
+- Approval needed: heading font; keep v12 or v11.
+- Next: `00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_FONT_AND_FIXES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_IMPECCABLE_REVIEW.md`. Not yet saved to git (no push without Brad's go). Model: Claude Sonnet 5.5, medium.
+
 ## Website v12 built and checked | 6 November 2026 | CE-WEB-V12-LAST-ATTEMPT
 
 - Status: Review. Mockup only, nothing approved or live. `01_Brand_System/Website_Mockup_v12/`: full home page (hero, question, how we work, what happens first, builder walkthrough, safe and fitted, what you get, Brad, questions, close, footer). Copy changes 1 to 23 in `COPY_CHANGES.md`.

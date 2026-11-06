@@ -2,6 +2,8 @@
 
 Decision D-FONTS-LOCKED-304-9d2c. Locked by Brad Friis in chat on 28 October 2026. Task CE-S304-BRANDBASICS-20261028-9d2c.
 
+Updated 6 November 2026, 10:10 PM: website headings are now PP Object Sans Bold (last section, D-HEADFONT-OBJECT-20261106).
+
 Brad's words: "I accept and confirm the fonts are PP Frama Regular for headings, PP Neue Montreal Regular for reading text - lock this in."
 
 ## What is locked
@@ -45,3 +47,13 @@ Decision D-HEADFONT-20261104. Brad Friis in chat, 4 November 2026, after compari
 - Reading text, labels, buttons and italic: unchanged (PP Neue Montreal Regular, Medium, Italic).
 - PP Frama is no longer the heading font. Existing documents and the kit keep Frama until each is moved, one task each.
 - Scope confirmed so far: website mockups. Whether documents and the brand kit follow is still Brad's call.
+
+## Website headings change to PP Object Sans Bold (added 6 November 2026, 10:10 PM)
+
+Decision D-HEADFONT-OBJECT-20261106. Brad Friis in chat, 6 November 2026, after comparing seven heading fonts on the v12 home page (`01_Brand_System/Website_Mockup_v12/heading-fonts.html`, then the full page). On PP Neue Montreal Medium: "a little 'fancy' and not as relatable as another font might provide. for docs this font works well". He shortlisted PP Object Sans Bold, viewed it across the whole page, and chose "Yes, Object Sans Bold for all website headings".
+
+- Website headings: PP Object Sans Bold (700), letter-spacing about -0.025 em at display sizes. Replaces D-HEADFONT-20261104 for the website.
+- Website reading text, labels, buttons and italic: unchanged (PP Neue Montreal Regular, Medium, Italic). Paragraphs set large stay in PP Neue Montreal.
+- Documents: not changed by this decision. Brad said Neue Montreal "works well" for documents; the document heading font is still his call (documents and the kit keep Frama until each is moved).
+- Added to the working copy: `fonts/web/PPObjectSans-Bold.woff2` only (SHA-256 matches the pack original). This is a fifth web face, an exception to the "four web faces only" rule in `fonts/README.md`, made by this decision.
+- Licence: same open item as the other fonts. Check the Pangram licence covers website use before anything goes live.

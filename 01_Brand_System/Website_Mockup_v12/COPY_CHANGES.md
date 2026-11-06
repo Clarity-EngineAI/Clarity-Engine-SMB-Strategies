@@ -33,3 +33,15 @@ stop-slop check on these lines: no em dashes, no "really / just / simply / actua
 23. Removed: "What people say" (no reviews until real ones exist, launch list 3.6).
 
 stop-slop check on the new lines: no em dashes (grep count 0), no "really / just / simply / actually", no prices, no Grok, no new claims.
+
+## Impeccable review fixes, 6 November 2026, 9:40 PM (Brad chose "all five")
+24. First screen: added "You work with Brad Friis. In person around Auckland, or by video anywhere in New Zealand." with a small photo, linking to the Brad section. Words reused from that section.
+25. The line under "Same business, same question." (item 12) is now: "AI can help with email, quotes and enquiries in your voice, ready for you to check and send. Compare the two replies below." Shorter, says "can help", keeps your approval step. Claude's wording; Brad to confirm or change.
+26. Builder walkthrough lead now ends: "For this builder: 2 good fits, 3 with checks, 2 kept human and 1 left to their software." Counts come from the eight steps on the page. Claude's wording; Brad to confirm.
+27. The people picture is removed and the frame left empty until a picture is approved (DESIGN.md, Pictures). The heat-map scenes were retired by the 2 November photo pack.
+28. The close now has the booking button and the quiz only. "Or start with a free cheat sheet" and "How pricing works" removed there; pricing stays in the questions, and "Free cheat sheet" moved to the footer so the still-exploring route remains.
+29. Rating chips: white with a 2 px coloured border and the word (Leaf, Tide, Tidal ink, Slate) instead of the document pastels. No word change.
+
+Brad kept items 25 and 26 as written (chat, 6 November 2026, "Keep both").
+
+stop-slop check on 24 to 28: no em dashes, no "really / just / simply / actually", no prices, no Grok. Item 26's numbers are counts of the page's own example, not results.

@@ -7,7 +7,7 @@
 Use these records for all design work. Where an older guide, mockup or template disagrees, these win.
 
 - Colours: [Direction A, Kōwhai](Current/COLOUR_IDENTITY/DIRECTION_A/values.md) (Approved).
-- Fonts: [PP Frama and PP Neue Montreal](Current/FONT_DECISION.md) (locked, D-FONTS-LOCKED-304-9d2c and D-DOCFONTS-316-9d2c).
+- Fonts: [PP Frama and PP Neue Montreal](Current/FONT_DECISION.md) (locked, D-FONTS-LOCKED-304-9d2c and D-DOCFONTS-316-9d2c). Website headings: PP Object Sans Bold (D-HEADFONT-OBJECT-20261106, 6 November 2026).
 - Logo: [logo rules](Current/LOGO_BRAND_KIT/LOGO_RULES.md) and [master files](Current/LOGO_BRAND_KIT/MASTER_FILES/README.md) (Approved, D-LOGORULES-307-9d2c).
 - Movement: [movement rules](Current/LOGO_BRAND_KIT/MOVEMENT_RULES.md). The animated mark is Sweep (D-ANIMMARK-325-9d2c).
 - Web pages and email: [HTML and email standard](Current/LOGO_BRAND_KIT/HTML_EMAIL_STANDARD.md).

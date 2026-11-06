@@ -1,3 +1,50 @@
+# AI policy template (B1)
+
+In plain words: Brad kept v12 as the website direction. The next build task is the AI policy (staff agreement) the website promises every client; it does not exist yet and the setup stage depends on it.
+
+6 November 2026, 10:17 PM. Prompt: `00_Governance/Sessions/Prompts/2026-11-06-AI_POLICY_TEMPLATE_B1.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_FONT_DECIDED.md`.
+
+AI policy template (B1): resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-06-AI_POLICY_TEMPLATE_B1.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: a new reusable client document touching privacy and staff rules; needs research, careful wording and checks.
+
+Other options: B6 photos and story session (needs Brad's time; also fills the empty picture frame), or cross-browser and phone testing of v12. B1 is recommended because it blocks the setup stage and needs nothing from Brad to start.
+
+Previous version of this block, kept below.
+
+
+# Website v12 keep or drop
+
+In plain words: the v12 home page has its fixes, a new North Star and a new heading font (PP Object Sans Bold). Next, Brad decides keep v12 or stay on v11, and whether to save the work to GitHub.
+
+6 November 2026, 10:12 PM. Prompt: `00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_KEEP_OR_DROP.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_FONT_DECIDED.md`.
+
+Website v12 keep or drop: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_KEEP_OR_DROP.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: one decision to record and a scoped save; no new design.
+
+Previous version of this block, kept below.
+
+
+# Website v12 font and fixes
+
+In plain words: the Impeccable review of v12 is done, its five fixes are applied, and three heading fonts sit side by side on the page. Wording and the North Star name are settled. Next, Brad picks the heading font and decides keep v12 or stay on v11.
+
+6 November 2026, 9:15 PM. Prompt: `00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_FONT_AND_FIXES.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_IMPECCABLE_REVIEW.md`.
+
+Website v12 font and fixes: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_FONT_AND_FIXES.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: record Brad's choices and apply small agreed fixes; no new design.
+
+Previous version of this block, kept below.
+
+
 # Website to Impeccable
 
 In plain words: PRODUCT.md and DESIGN.md now exist for Impeccable. Next is to settle their open points (heading font, North Star name, approval), then Brad reviews the v12 page with Impeccable.

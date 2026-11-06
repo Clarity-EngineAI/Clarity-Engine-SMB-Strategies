@@ -3,12 +3,12 @@
 Task CE-WEB-V12-LAST-ATTEMPT. Status: Review, Gate 1 (header, screen 1, screen 2 only). Mockup folder only. Nothing live.
 
 ## Open it (double-click works, no server needed)
-- Brand fonts, header 1: `index.html`
-- Brand fonts, header 2: `index.html#header-2`
-- Reference fonts, header 1: `index.html?type=reference`
-- Reference fonts, header 2: `index.html?type=reference#header-2`
+- Header 1: `index.html`
+- Header 2: `index.html#header-2`
 
-Brand fonts load from `../Current/fonts/web/` (kept out of git, so they show on this Mac only). Reference fonts load from Google Fonts and need the internet.
+Headings are PP Object Sans Bold (Brad, 6 Nov 2026, D-HEADFONT-OBJECT-20261106); reading text PP Neue Montreal. The font switches used for comparing (`?type=`) were removed. The comparison Brad chose from: `heading-fonts.html` (screenshots `shots/heading-font-1.png` to `-7.png`, older `shots/fonts-*.png`).
+
+Fonts load from `../Current/fonts/web/` (kept out of git, so they show on this Mac only).
 
 ## Files
 - `SPEC.md`: grid, type scale, spacing, colour budget, the five section layouts, section order.

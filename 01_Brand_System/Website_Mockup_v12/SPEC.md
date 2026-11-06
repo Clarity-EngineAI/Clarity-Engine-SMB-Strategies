@@ -18,16 +18,16 @@ In plain words: one home page, one grid, one type scale, five section layouts. E
 ## Type scale (one scale, two fonts sets)
 | Role | 1440 | 375 | Line height | Font (brand set / reference set) |
 |---|---|---|---|---|
-| Display (H1) | 88 px | 44 px | 1.0 | PP Frama 400 / Abril Fatface |
-| Heading (H2) | 56 px | 34 px | 1.06 | PP Frama 400 / Abril Fatface |
-| Statement (big lines) | 32 px | 24 px | 1.2 | PP Frama 400 / Abril Fatface |
+| Display (H1) | 88 px | 44 px | 1.0 | PP Object Sans 700 (was PP Frama) / Abril Fatface |
+| Heading (H2) | 56 px | 34 px | 1.06 | PP Object Sans 700 (was PP Frama) / Abril Fatface |
+| Statement (big lines) | 32 px | 24 px | 1.2 | PP Object Sans 700 (was PP Frama) / Abril Fatface |
 | Sub-heading (H3) | 22 px | 20 px | 1.3 | PP Neue Montreal 500 / Archivo 600 |
 | Lead | 21 px | 18 px | 1.5 | PP Neue Montreal 400 / Archivo 400 |
 | Body | 18 px | 17 px | 1.55 | PP Neue Montreal 400 / Archivo 400 |
 | Small, labels, buttons | 15 px | 15 px | 1.4 | PP Neue Montreal 500 / Archivo 500 |
 
 Sizes between 375 and 1440 scale smoothly (CSS clamp). Body measure 60 to 70 characters.
-Font sets switch with `?type=reference`. Same layout, only the type changes. Brand fonts load from `../Current/fonts/web/` (kept out of git). Reference fonts load from Google Fonts.
+6 November 2026: headings are PP Object Sans Bold (D-HEADFONT-OBJECT-20261106) and the `?type=` switches, including the reference set, were removed. Before that: font sets switched with `?type=reference`. Same layout, only the type changes. Brand fonts load from `../Current/fonts/web/` (kept out of git). Reference fonts load from Google Fonts.
 
 ## Spacing scale
 4, 8, 12, 16, 24, 32, 48, 64, 96, 144 px. Section padding: 144 px top and bottom at 1440, 64 px at 375. More space above a heading than below it.

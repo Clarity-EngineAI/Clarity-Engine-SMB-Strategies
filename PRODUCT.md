@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-Status: Review. Drafted 6 November 2026 from approved project records, then restructured to Impeccable's PRODUCT.md layout. Brad has not yet approved this file itself. Every fact points to its source.
+Status: Review. Drafted 6 November 2026 from approved project records, then restructured to Impeccable's PRODUCT.md layout. Brad has not yet approved this file itself. On 6 November 2026 he said to "adhere to them but also be innovative and suggest any ideas that will improve it", so work to it and bring suggestions to him. Every fact points to its source.
 
 Source of truth: [WEBSITE_STRATEGY_V2.md](12_Business/Marketing/WEBSITE_STRATEGY_V2.md), approved by Brad in chat on 4 November 2026 (D-WEBSTRATEGY-V2-20261104). It replaces v1 ([WEBSITE_STRATEGY.md](12_Business/Marketing/WEBSITE_STRATEGY.md)), which stays as history; where v2 is silent, v1 applies. Names: [TERMS_TO_DECIDE.md](12_Business/Marketing/TERMS_TO_DECIDE.md). Rules of work: [AGENTS.md](AGENTS.md).
 
@@ -88,7 +88,7 @@ Gates:
 
 ## Evidence on Hand
 
-- Brad's photos: `brad-friis.webp` and `people-together.webp` in [Website_Mockup_v12/assets](01_Brand_System/Website_Mockup_v12/assets), with a photo pack in `01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3`.
+- Brad's photo: `brad-friis.webp` in [Website_Mockup_v12/assets](01_Brand_System/Website_Mockup_v12/assets). `people-together.webp` there is an AI-made heat-map scene, not a photograph; the 2 November photo pack retired that style and it was taken off the v12 page on 6 November 2026. Photo pack (Review, AI-made scenes): `01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3`.
 - Logo masters: `01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/`.
 - Strategy, names and launch list: [WEBSITE_STRATEGY_V2.md](12_Business/Marketing/WEBSITE_STRATEGY_V2.md), [TERMS_TO_DECIDE.md](12_Business/Marketing/TERMS_TO_DECIDE.md), [WEBSITE_V11_LAUNCH_LIST.md](12_Business/Marketing/WEBSITE_V11_LAUNCH_LIST.md).
 - Absent, so never fabricate: client testimonials, client names, case studies with results, published prices, a live booking link, a working enquiry form, a quiz.
