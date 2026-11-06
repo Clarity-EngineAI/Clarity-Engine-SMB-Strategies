@@ -1,0 +1,75 @@
+{
+  "session": "CE-S132-NAVREVIEW-20261013-7c42",
+  "remote": {
+    "checked_at": "2026-10-13T15:11:28.740082+13:00",
+    "repo": {
+      "full_name": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+      "private": true,
+      "has_pages": false,
+      "default_branch": "main",
+      "archived": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
+    "user": {
+      "login": "Clarity-EngineAI"
+    },
+    "refs": [
+      {
+        "ref": "refs/heads/codex/routine-saving-20261013-3f82",
+        "sha": "3fae89fb166f5c122854332ba06d58166d977d8c"
+      },
+      {
+        "ref": "refs/heads/codex/the-machine-diagram-20261010",
+        "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1"
+      },
+      {
+        "ref": "refs/heads/main",
+        "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+      }
+    ],
+    "prs": [
+      {
+        "number": 2,
+        "state": "open",
+        "draft": true,
+        "html_url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/2",
+        "title": "Save reviewed governance and verify scoped recovery",
+        "branch": "codex/routine-saving-20261013-3f82",
+        "head": "3fae89fb166f5c122854332ba06d58166d977d8c",
+        "base": "main"
+      },
+      {
+        "number": 1,
+        "state": "open",
+        "draft": true,
+        "html_url": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/1",
+        "title": "Map Clarity Engine as a linked beginner-friendly diagram",
+        "branch": "codex/the-machine-diagram-20261010",
+        "head": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+        "base": "main"
+      }
+    ],
+    "workflows": 0,
+    "runs": 0,
+    "hooks_count": 0,
+    "deployments_count": 0,
+    "active_local_hooks": [],
+    "custom_hooks_path": false,
+    "apps_review": {
+      "current_ui": "Unavailable: browser request-header policy errors; native app returned Computer Use permissions are not granted. No permission change requested or made.",
+      "previous_record": "S131 dated repository Apps list: Codex and Claude; SonarCloud absent. Not reverified this session.",
+      "limit": "External OAuth, app event subscriptions and hosting remain incompletely mapped. Only newly authored non-sensitive governance prose/JSON eligible."
+    }
+  },
+  "limits": [
+    "No complete historical privacy or rights clearance.",
+    "Local-only exact metadata passages and original copies excluded.",
+    "No workflow, executable, website, client-response or binary changes."
+  ]
+}

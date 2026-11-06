@@ -1,0 +1,22 @@
+{
+  "session": "CE-S134-INTEGRATION-20261013-a6d2",
+  "status": "PASS",
+  "source_files_unchanged": 30,
+  "earlier_decision_rows_preserved": 143,
+  "starting_library_files_unchanged_except_named_shared_updates": 5273,
+  "root_head_index_preserved": true,
+  "all_named_local_links_resolve": true,
+  "json_readable": true,
+  "credential_pattern_matches": 0,
+  "new_prose_em_dashes": 0,
+  "content_paths": 30,
+  "distinct_sequence_paths": 32,
+  "not_tested": [
+    "runtime",
+    "rendered interface",
+    "participant trial",
+    "actual form exports",
+    "full-workspace recovery"
+  ],
+  "remote_save": "pending"
+}

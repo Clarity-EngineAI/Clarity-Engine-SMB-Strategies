@@ -1,0 +1,34 @@
+# Clarity Engine | Internal inventory and authority
+
+CE-FORMDELIVERY-220-e7b2 v1.0 Review. Task CE-S220-FORMDELIVERY-20261022-e7b2. 22 October 2026, Pacific/Auckland. Review complete; findings and proposed correction await Brad's review. Current request authorises examination and isolated neutral tests only. No operational repair, installation, account change, client information, spend, sending, schedule or publication. Sole agent; no delegation.
+
+State words are separate claims: **proposed** describes an idea; **present** means files or code exist; **tested locally** names a particular check; **accepted** requires recorded approval; **ready for the named use** also needs the intended operating and participant checks. None means universally complete.
+
+## Sources and current identity
+
+Startup confirmed manifest v3.37, context v2.34. Current records are the top S219 sections, not older headings labelled Current. S202's sequence/document set is accepted by D-BRANDSTART-203-a7c4 in `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md`. D-PROTOTYPE-219-d4b8 permits one manual example ahead of unfinished brand work. Exact S219 content acceptance remains pending. This broader review is the active task by Brad's current request. Website remains paused; no earlier acceptance or rejection inferred.
+
+| Item and root-relative location | Actual status and named use |
+| --- | --- |
+| `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/` | Current guided local discovery source. README calls it v1.3 Review; health reports 1.1; schema is ce-managed-1; policy is CE-DISCOVERY-POLICIES-139-v1.0. Later collaboration changes are present. No single unified release number proves the combined version. Exact tested bytes are in SOURCE_HASHES.json. Present and tested locally; real-client release unconfirmed. |
+| `server.py`, `model.py`, `collaboration.py`, `policies.py`, `web/` in that folder | Local HTTP service, validation/storage rules, shared-response behaviour, versioned agreement and interface. Fresh tests below used these exact files, unchanged. No online AI processing. |
+| `launch.py`, `OPEN_FORM.command`, `START_LOCAL.command` | Fixed privacy-review/privacy-blank files, usual ports 8772/8773. Reopen routes, not new-business creation. Written inspection plus fresh separate-file tests. Existing private files were not opened. |
+| `full-questions.json` in that folder | 151 source questions. Runtime inventory is 201 fields: 152 marked follow-up, seven staff fields. These are field counts, not the number an owner must answer. Source after-notes and repeated-question structure are not fully represented by the generic runtime follow-up fields. |
+| `outputs.py` in that folder | Active discovery report/diagrams. Deterministic local formatting and a gap/proposal list, not an AI setup planner. Fresh HTML/JSON/PDF and text/SVG/PNG/PDF/ZIP diagram responses worked. Presentation is legacy, including earlier palette; it is not a newly accepted brand standard. |
+| `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-S196-OUTPUTFIX-20261016-d2f7/ClarityEngineRecovery/outputs.py` | Separate corrected exporter candidate. Historical 15-test and render evidence under `03_Security/Internal/CE-S196-OUTPUTFIX-20261016-d2f7/`. Acceptance/application to targets unresolved. Not substituted into this review's tested source and not freshly retested here. Its recorded baseline hash differs from the active source. |
+| `08_Workflows_and_Prompts/Discovery_Pack_Tool/` | Older owner-v0.4 importer, correction review and document-layout previews. Adapter disabled by default. README explicitly excludes full/staff forms; current full-record-to-S202 integration absent. Earlier live-pack records do not establish this tool's live route. No API test or spend here. |
+| `02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/` | Present manually prepared plan, separate roadmap and Brad instructions. Narrow build/sequence authority accepted; exact content/template acceptance pending. No form-to-document generator proved. |
+| `02_Discovery/Internal/CE-005_PACK_SETUP_CONTENT_REVIEW.md`, `CE-005_PACK_SETUP_SCOPE_AND_DEPENDENCIES.md` | Setup requirements and dependency proposals. D95/D99 routes recorded in S219 distinguish accepted specification from candidate drafting and held P2-P7. S202 controls today's document journey. Older labels are not fresh rejection or implementation approval. |
+| `04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_SOURCE_AND_PLACEMENT.md` | Existing source-selection candidate referenced by the practical guide; does not place files or verify an account. |
+| `05_Instruction_Generators/`, `09_Document_Templates/` | No finished reusable master generator/template established by current startup routes; root placeholders do not erase candidates elsewhere. |
+| `11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md`, `User_Guide/` | Present design/preparation guidance for Brad. Not a complete client learning pack, installed setup procedure or learner pass. Some older first-task wording needs reconciliation with all-workflow discovery in a later authorised revision. |
+| `06_Project_Architecture/Assessments/CE-INTRO-20261016-4f2a/continuations/2026-10-16-rehearsal-a72e/REHEARSAL_RECORD.md` | Prepared small rehearsal; S219 records participant execution pending. Not rerun here. Pro/no-dot rehearsal choice does not settle customer plan. |
+| S164 complete-record recovery and S182 encrypted-copy results | Historical same-Mac restore and matching card/Drive archive evidence. Not lost-Mac/app/account recovery or real-client release. Private locations and credentials were neither read nor copied into this review. |
+
+## Running version observed
+
+Before testing, `/health` was unavailable on 8765, 8770, 8771, 8772, 8773 and 8780. This is a narrow observation of expected local ports, not proof no process exists anywhere. No old running service was adopted or stopped. Fresh tests started the inspected modules on operating-system-assigned loopback ports and separate neutral databases. Access links/configuration stay in local evidence. Test services were closed after checks; closure is recorded in CHECKS.json.
+
+## Supporting evidence routes
+
+S219 journey/background/approval records were read, together with S202 plan, S203 approval, S142 client operations, S196 results/source comparison, S164 and S182 results, current form/tool code and existing tests. The current request is retained locally as authority. SOURCE_HASHES.json identifies initial shared-file and runtime bytes. Some combined reads were truncated; operative server routes, conversion rules, question labels, output filtering and test results were reread narrowly. No claim of a complete historical, legal, security or licensed-asset audit.

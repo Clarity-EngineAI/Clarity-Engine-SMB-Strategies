@@ -1,0 +1,122 @@
+{
+  "session": "CE-S133-NAVREVIEW-20261013-c9e4",
+  "status": "PASS",
+  "verified_at": "2026-10-13T15:46:03.633427+13:00",
+  "content_commit": "615bfb8207b05e5cb69487498e3713c35d55bb2d",
+  "record_commit": "cbfd47fbec1454bc68d8aea60b5214a172e9a489",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "files": [
+    {
+      "path": "00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md",
+      "sha256": "490a8beb3ddd1104ce728ee89d676ac38a6b583aaae4da66075389a7f9aabb09",
+      "github_blob_sha": "833dbf7f3b2b1b9d75fdc0cedb2fb88c0aa57a48",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "00_Governance/CE-133_NAVIGATION_SAVE_REVIEW.md",
+      "sha256": "d1834e0c0323489e35783d30c3810723d978203c4fdcbac48f5c7cbf6d115894",
+      "github_blob_sha": "d420997017048e2bbeb5e252dbb30c19fdde1f8d",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "d0e5d47fcf8ea9fef5c8dd1ab948b4e3c7249064b0f86d81353deac45c9f1701",
+      "github_blob_sha": "37f89a7bbe72b7b5d43296d322a4b9a608e17240",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-132-7c42_NAVIGATION_ELIGIBILITY.md",
+      "sha256": "3d9e80af7a9701ae50135fec106061a0483864de13c869d72d14506b3446859d",
+      "github_blob_sha": "f9a8e868da9de76a353bfdc164fb7d3e2568fe36",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVIGATION_REVIEW.md",
+      "sha256": "825f6d1c9a8def271baa505e3bc1eb5e8a9c83fd072a07c8c4bcd683064ae33a",
+      "github_blob_sha": "2be4a2d0d9c952fef8205ddc21ff036b30e973a1",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/INCLUSION.json",
+      "sha256": "beba98c3341ec06af5752468155fa943d307bbdbff05de30a82883743b85354f",
+      "github_blob_sha": "5faed7dcb47a9aa5d0fd0c0f18d3bf1013fc63bb",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/PREFLIGHT.json",
+      "sha256": "30673f7190971afc320a65b2b077d47746ae16f7999c6784cebce60c4bccefa0",
+      "github_blob_sha": "83fc7d2da3e28f2b9a6720bd85e77b2f53280dee",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/RESTORE.json",
+      "sha256": "b29becd537c9595ebf38e34fd736ab694494b69b7d284bbc1e66894fe115421c",
+      "github_blob_sha": "50853c587abb676b93c5ee1401668bf122582e1d",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-132-7c42_CE-R132-NAVREVIEW.md",
+      "sha256": "869358c90d62bb5ff5fc526642b2ac61481f2cb37ee1b7bdb92e66163ca291dd",
+      "github_blob_sha": "223e083df673aebed82007335bb3b018ed8cd341",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-133-c9e4_CE-R133-NAVREVIEW.md",
+      "sha256": "9d8092808acf90d75e569207e8263669e69938e8ce56fa932072291299a7a20b",
+      "github_blob_sha": "1a0271a9797873b88338fa7d97811c2920b89e0e",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/COVERAGE_CHECKS.json",
+      "sha256": "fb068a7e412916dd4c2bcba56d3d04ae3c69a97e56343e112b2b1d9fc6fa744b",
+      "github_blob_sha": "92ca99a75ea9a3577df54589cd5d86388667353b",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/DISCOVERY_SESSION_ADDITIONS_REVIEW.md",
+      "sha256": "39c874bf6f86284bc958fe38495256bc1c632d2dd96dc7cec5cc3105b713cae8",
+      "github_blob_sha": "a710ae0188c4acd784cac6d12c6d9226598f66cf",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/REUSABLE_WORK_COVERAGE_REVIEW.md",
+      "sha256": "7531df02ae65baaed5fab0103e6f3308c416b9502f1da6341d578dca8f48380e",
+      "github_blob_sha": "ee79a040d8217d98a225e1389c31becfb8a6138b",
+      "restored_readable_matches": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "bf7e63eef4e18c62471af3f5909c42f837d010894c029c4035fab0fe59f50b91",
+      "github_blob_sha": "bb3653c2fa1e185c33578dda82290dc91adfe0c1",
+      "restored_readable_matches": true
+    }
+  ],
+  "fresh_final_network_clone_restore": "PASS",
+  "remote_git_and_api_refs": "PASS",
+  "private": true,
+  "pages": false,
+  "workflow_run_webhook_deployment_counts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "draft_pr_2": "open at final record",
+  "main_and_pr_1": "unchanged",
+  "root_head_branch_index": "unchanged",
+  "earlier_decisions_unchanged": 142,
+  "new_scoped_decisions": 1,
+  "protected_files_unchanged": 5266,
+  "external_client_files_unchanged": 289,
+  "isolated_worktree_clean": true,
+  "commit_sequence": 2,
+  "handover_routes_and_required_model_fields": "PASS",
+  "verification_note": "An initial final-check assertion also demanded the model in PROJECT_CONTEXT; the requirement applies to the prompt and pointer. Corrected the checker scope; no content change or upload failure.",
+  "limitations": [
+    "Scoped fourteen-file restore, not whole-workspace backup",
+    "Three historical navigation files and detailed client evidence/local inventory/originals excluded",
+    "Apps/OAuth/hosting/subscriptions incomplete; installation API403",
+    "No new browser/participant/full historical semantic review or excluded/ignored/external recovery test"
+  ],
+  "saver_lock_released": true
+}

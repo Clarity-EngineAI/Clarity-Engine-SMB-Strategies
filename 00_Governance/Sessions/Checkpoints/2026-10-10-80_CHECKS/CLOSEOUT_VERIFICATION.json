@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-10",
+  "task": "CE-005-PACK-001",
+  "state": "BLOCKED: live AI connection/model/spending approval pending",
+  "assetStatus": "Draft v0.1",
+  "readbackFiles": 30,
+  "protectedFilesUnchanged": 1091,
+  "coreTestsPassed": 12,
+  "browserChecksPassed": 10,
+  "liveAIRequests": 0,
+  "manifestVersion": "1.76",
+  "contextVersion": "0.77",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-10-80_CE-R080.md",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-10-80_DISCOVERY_PACK_LOCAL_BUILD.md",
+  "matchingPointerAndIndex": true,
+  "localServiceAvailable": true,
+  "aiEnabled": false,
+  "visualInspection": [
+    "desktop and phone interface screenshots",
+    "desktop and phone downloaded business-summary screenshots"
+  ],
+  "notVerified": [
+    "Live generation and different-case recommendation quality",
+    "Semantic consistency and factual support from a real model",
+    "Actual provider controls and monetary cap",
+    "Participant/screen-reader/client-device trial",
+    "Remote backup"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "session": "CE-S090-REVIEW",
+  "date_nz": "2026-10-10",
+  "status": "passed",
+  "manifest": "1.87",
+  "context": "0.88",
+  "initial_D97_current_and_original_hashes_matched": 207,
+  "protected_assets_unchanged": true,
+  "original_concurrent_report_restored_exactly": true,
+  "original_concurrent_report_sha256": "dc2c52f7f692427f4f4ebe8abad1864974f3b9c876f780c9816de8f7eec82048",
+  "shared_baseline_guards_passed": true,
+  "saved_paths_match_and_readback_passed": true,
+  "outputs": {
+    "00_Governance/Sessions/Checkpoints/2026-10-10-090-REVIEW_CHECKS/REVIEW.md": {
+      "bytes": 10496,
+      "sha256": "aa0944f8beb6f20d853d8040ec3f52c98145282a90c87f1f404aaffe17353ee0"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-090_SUPPLEMENTAL_MATERIAL_REVIEW.md": {
+      "bytes": 2135,
+      "sha256": "56e90a722476f22bf136e581aa0c2ac71be6f230e964ff02dfaaa53d493b8660"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-090_CE-R090-REVIEW.md": {
+      "bytes": 3424,
+      "sha256": "2b263a115a0f8a3058a033cec339297a9de13f0fd79a7ba97c076fc62ce0b2d7"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 142992,
+      "sha256": "2a20e4abf7a8d6d82f7eb0da62468f4db582eac629209d4f26494bbfe63d1bd2"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 19604,
+      "sha256": "2fe85c1ceb23d10bbde816274c0f3d17d2dfc501a09f01dbd99d75be48935eda"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 8052,
+      "sha256": "8c4112f8a48b5c38e8d158dd9c9d3d5ad8c72c185257d41d148a7a5ace818c75"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 34100,
+      "sha256": "250782f86bd996f7e9ba18242ea8a65994c3c39fd914c30819c9c6e2bee3b7cd"
+    }
+  },
+  "limits": [
+    "No reader asset edits or new scope approval.",
+    "Saved renders only; no fresh browser/runtime/account/legal/product verification.",
+    "Point-in-time guards do not lock later concurrent edits."
+  ]
+}

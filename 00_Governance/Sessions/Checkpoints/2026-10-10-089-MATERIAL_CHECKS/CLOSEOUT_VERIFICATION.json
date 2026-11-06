@@ -1,0 +1,89 @@
+{
+  "session": "CE-S089-MATERIAL",
+  "date_nz": "2026-10-10",
+  "manifest_version": "1.85",
+  "context_version": "0.86",
+  "checks": {
+    "reader_labels_absent": true,
+    "archive_parity": true,
+    "concurrent_P1_and_scope_unchanged": true,
+    "manifest_v1_85": true,
+    "context_v0_86": true,
+    "D95_D96_D97_preserved": true,
+    "P1_latest_review_preserved": true,
+    "handover_paths_match": true,
+    "all_outputs_saved_and_readback": true,
+    "browser_120_pages_no_errors": true,
+    "browser_no_overflow_or_broken_images": true,
+    "owner_save_reopen_correction": true,
+    "script_syntax_pass": true,
+    "no_v7_created": true
+  },
+  "residual": [],
+  "concurrent_drift": [],
+  "changed_count": 207,
+  "changed_categories": {
+    ".md": 14,
+    ".html": 120,
+    ".pdf": 22,
+    ".json": 10,
+    ".mjs": 7,
+    ".txt": 18,
+    ".zip": 2,
+    ".js": 7,
+    ".svg": 6,
+    ".py": 1
+  },
+  "automated_checks": {
+    "pack_core": 12,
+    "interview_core": 10,
+    "passed": 22
+  },
+  "pdf_copies_rebuilt": 22,
+  "pdf_visual_pages_inspected": 20,
+  "visual_scope": "Five unique two-page provider guides, eight-page brand guide, two-page interview PDF; selected current website/pack desktop and phone views.",
+  "outputs": {
+    "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/COPY_CLEANUP.md": {
+      "bytes": 4705,
+      "sha256": "95a3629826a0d033c1040d3039b26436820801b64e5c83a9e76300d9c5fb70db"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/MATERIAL_COPY_REGISTER.json": {
+      "bytes": 108876,
+      "sha256": "fe1a1bff2df002713f9db7ee0b562fd28a3b576416dba1c993fa3c0711e95b5f"
+    },
+    "00_Governance/Sessions/Checkpoints/2026-10-10-089_MATERIAL_PRESENTATION_CLEANUP.md": {
+      "bytes": 3274,
+      "sha256": "971a4b62bc20616196d33292ea8e2761209feba16405fa72a9e80bf012fc8d0d"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-089_CE-R089-MATERIAL.md": {
+      "bytes": 3251,
+      "sha256": "d6d3a547e8692c3e226753d66435c560c95bc6132f303686cfe1e1ed9022b02d"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 136810,
+      "sha256": "4b55e0256f272c1d8705b93c738f98ed9ef9c2c23e4881538421a8c22ea245e7"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 3236,
+      "sha256": "46fa282cc517e6c8c8cc6cdc0adb02fd790e95da75c3a76d15321deaf9b5fdc2"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 33295,
+      "sha256": "27efd69a743f8ab4233d15307995042b9431385d0da01312475782db33d1c161"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 18044,
+      "sha256": "43ae58415e070cf3261ae41a9d92929f623315221ddd0252f4a21c5f09b7c4d7"
+    },
+    "03_Security/Internal/CE-005_PRIVACY_BACKGROUND.md": {
+      "bytes": 6060,
+      "sha256": "b8f6120fb5e214f8566fd79f56a2d6461b4622faf652d83354404d21dbb7a5b5"
+    }
+  },
+  "limits": [
+    "No live API/account/client action or publication.",
+    "No participant/physical-device/full accessibility assessment.",
+    "Background/audit/source status evidence retained accurately.",
+    "No Git mutation or backup claim."
+  ]
+}

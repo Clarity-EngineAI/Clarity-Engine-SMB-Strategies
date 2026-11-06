@@ -1,0 +1,38 @@
+{
+  "session": "CE-S130-SAVING-20261013-3f82",
+  "authority": "Direct user instruction: Save routinely within agreed limits; D-SAVE-130-3f82",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "base": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "content_paths": [
+    "AGENTS.md",
+    "README.md",
+    "00_Governance/CE-130_ROUTINE_SAVING_POLICY.md",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/CE-126_GITHUB_WORKFLOW_PLAN_REVIEW.md",
+    "00_Governance/CE-129_GITHUB_SAVING_STRATEGY_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_ROUTINE_SAVING.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-130-3f82_CE-R130-SAVING.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/PREFLIGHT.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/INCLUSION.json"
+  ],
+  "review": "Full contents reviewed; newly authored project governance or existing reviewed saving reports. No credentials, confidential client responses or licensed binary assets. Existing report links outside this group are evidence routes, not included dependencies.",
+  "excluded_groups": [
+    "Full historical manifest, NEXT_SESSION pointer/index and PROJECT_CONTEXT: full content privacy review incomplete.",
+    "Preserved originals and full path/hash inventory: local internal evidence, not cleared for disclosure.",
+    "Client/pilot sources and expanded transfer folders: separate necessity and authority.",
+    "Font/image/document binaries: rights or privacy review incomplete.",
+    "Other website/discovery/trial/code/assets/evidence: outside this first reviewed group.",
+    "Ignored archives/configuration and external trial: separate private recovery unverified.",
+    "PR #1 diagram files: already saved separately, no duplication."
+  ],
+  "receipt_paths": [
+    "00_Governance/CE-130_GITHUB_SAVE_RECEIPT.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/RESTORE.json",
+    "00_Governance/SAVING_STATUS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_ROUTINE_SAVING.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-130-3f82_CE-R130-SAVING.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/INCLUSION.json"
+  ],
+  "no_complete_backup_claim": true,
+  "receipt_sequence": "Ten-file content commit followed by six explicitly reviewed record paths; twelve distinct changed files overall. The record commit updates four existing content files and adds the receipt and restore evidence."
+}

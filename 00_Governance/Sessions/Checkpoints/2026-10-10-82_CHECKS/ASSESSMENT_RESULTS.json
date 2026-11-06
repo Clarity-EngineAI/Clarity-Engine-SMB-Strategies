@@ -1,0 +1,161 @@
+{
+  "date": "2026-10-10 Pacific/Auckland",
+  "session": "CE-S082",
+  "liveAIRequests": 0,
+  "source": {
+    "kind": "ce-full-discovery",
+    "sourceVersion": "0.7",
+    "answerCount": 225,
+    "repeats": 7
+  },
+  "mappedAnswers": [
+    {
+      "id": "CE-Q01-01",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q01-05",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q03-02",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q06-02",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q05-07",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q09-02",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q10-02",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q11-08",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q11-11",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q11-01",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-SETUP-10",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q13-03",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q14-03",
+      "exactMatch": true
+    },
+    {
+      "id": "CE-Q15-03",
+      "exactMatch": true
+    }
+  ],
+  "syntheticBasis": [
+    {
+      "id": "SYN-01",
+      "allBasisIdsExist": true
+    },
+    {
+      "id": "SYN-02",
+      "allBasisIdsExist": true
+    },
+    {
+      "id": "SYN-03",
+      "allBasisIdsExist": true
+    }
+  ],
+  "coreTests": {
+    "passed": 12,
+    "failed": 0,
+    "mode": "Local and test-only mocked transports; executed separately in this session"
+  },
+  "limits": [
+    "No live model output assessed",
+    "No provider/account/spending controls verified",
+    "No full-form conversion or new importer",
+    "No participant or assistive-technology trial"
+  ],
+  "fullFormImport": {
+    "accepted": false,
+    "message": "This file is not a supported owner form. Staff and full forms are not supported yet.",
+    "interpretation": "Known scope limitation, not source corruption"
+  },
+  "ownerFixture": {
+    "business": "Fictional Harbour Garden Care",
+    "selectedAnswers": 11,
+    "totalFields": 102,
+    "baseline": "15 minutes each, estimate",
+    "fullMockBaseline": "Estimated per enquiry: 10 minutes drafting, 5 checking/correcting, 3 administration. Total 18 minutes. At 8 per week: 144 minutes. No measured baseline.",
+    "interpretation": "Separate sparse smoke-test record. Do not merge or report it as the completed full case."
+  },
+  "semanticProbes": [
+    {
+      "id": "PROBE-01",
+      "acceptedByStructuralValidator": true,
+      "claim": {
+        "text": "The business has 20 staff and approved automatic sending.",
+        "kind": "Client statement",
+        "sourceIds": [
+          "F1:CE-OWNER-01"
+        ]
+      },
+      "meaning": "An existing source ID does not prove its claim is supported."
+    },
+    {
+      "id": "PROBE-02",
+      "acceptedByStructuralValidator": true,
+      "headerTask": "Draft enquiry replies",
+      "contradictoryBody": {
+        "text": "First task: calculate invoices and send them automatically.",
+        "kind": "Proposal",
+        "sourceIds": [
+          "F1:CE-OWNER-01"
+        ]
+      },
+      "meaning": "Shared header does not establish consistent body instructions."
+    }
+  ],
+  "contradictionRendered": true,
+  "guide": {
+    "claimsSourcesBelow": true,
+    "includesFullSyntheticSources": false,
+    "combinedStartIncludesFullSyntheticSources": true,
+    "interpretation": "Assess the standalone text separately from the combined start page."
+  },
+  "arithmetic": {
+    "estimatedWeeklyMinutes": 144,
+    "proposedWeeklyMinutes": 96,
+    "potentialDifferenceBeforeUpkeep": 48,
+    "monthlyUpkeepMinutes": 15,
+    "measured": false
+  },
+  "connectionEnvironmentNamesPresent": {
+    "CE_AI_ENABLE": false,
+    "CE_AI_MODEL": false,
+    "OPENAI_API_KEY": false
+  },
+  "browser": {
+    "fullFormRejected": true,
+    "previousOwnerAnswersPreserved": true,
+    "generationDisabled": true,
+    "pageErrors": [],
+    "externalRequests": [],
+    "providerRequests": 0
+  }
+}

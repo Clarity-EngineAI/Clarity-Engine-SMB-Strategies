@@ -1,0 +1,13 @@
+Brand source reconciliation review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Manifest observed v4.37 Review with unsaved Claude S303 additions. Task CE-BRAND-RECOVERY-20261028-c62a: recovery COMPLETE; brand consolidation proposal REVIEW. Do not overwrite occupied shared files; pending entries are explicit.
+Objective: review the concrete one-source proposal and agree a bounded logo/rule reconciliation, not redo the visual direction or finish the website.
+Sources: 00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/BRAND_SYSTEM_PLAN.md, RECOVERY_RESULT.md, AUTHORITY.md, SESSION_SNAPSHOT.md, BACKUP_CHECKS.json, SHARED_UPDATES_PENDING.md; 01_Brand_System/CURRENT_DESIGN_GUIDE.md and DESIGN_GUIDE_HISTORY.md; exact current PDF; exact Website_v8_1_TypeUI_Working_Copy source and local instructions.
+Authority: Brad’s backup/source clarification and request for advice. Current PDF designated by D-DESIGNCURRENT-20261028-b83e; now tested private backup. No new master rule, logo/website/consumer implementation approval inferred.
+Questions: which exact usable black/white mark, wordmark arrangement and favicon; remaining DM Sans page policy; actual web/print conflicts. Do not treat all unsegregated assets as approved or choose wrong-folder assets.
+Constraints: preserve old versions and snapshot; one editable specification plus explicit asset list; simple file-based method; no new framework/install/permission/skill/agents/schedule/publication; NZ English, no em dashes/emojis. Guide print measures retain starting-rule qualifications. Website unfinished. Browser local URL policy blocked observation; do not bypass.
+Outputs: existing review plan plus exact future reconciled specification/asset register only after bounded authority, proposed 01_Brand_System/Current/. Current task backup package and verified restore evidence remain in its review folder.
+Checks: recover archive from restricted Drive and compare manifest; avoid wrong old tokens/logo sources; verify active source routes and each changed consumer in agreed scope. Existing 156-file recovery already passed, do not repeat without new reason.
+Next action: Brad reviews and approves/corrects the bounded reconciliation scope. Implementation waits. Existing S303 task/gates remain independently preserved.
+Approval gate: exact source/asset reconciliation and specification before applying to active consumers; separate completion/client/publication gates.
+Recommended next-session model: gpt-6.1-sol. Reasoning level: high. Reason: conflicting source evidence and precise asset choices need careful reconciliation.

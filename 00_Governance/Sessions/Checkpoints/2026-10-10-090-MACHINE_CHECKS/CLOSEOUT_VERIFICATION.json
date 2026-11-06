@@ -1,0 +1,55 @@
+{
+  "task": "CE-S090-MACHINE",
+  "date": "2026-10-10",
+  "manifest_version": "1.88",
+  "context_version": "0.89",
+  "decision": "D98",
+  "previous_manifest": "1.87",
+  "previous_context": "0.88",
+  "shared_updates": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+  ],
+  "paths_verified": [
+    "06_Project_Architecture/The_Machine/Clarity_Engine_The_Machine.pdf",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-090_THE_MACHINE_DIAGRAM.md",
+    "00_Governance/Sessions/Prompts/2026-10-10-090_CE-R090-MACHINE.md"
+  ],
+  "precloseout_snapshots": "00_Governance/Sessions/Checkpoints/2026-10-10-090-MACHINE_CHECKS/pre-closeout",
+  "all_writes_read_back": true,
+  "other_sessions_preserved": [
+    "CE-S090-MATERIALREVIEW",
+    "CE-S090-REVIEW",
+    "CE-S088-P1"
+  ],
+  "github": {
+    "date": "2026-10-10",
+    "branch": "codex/the-machine-diagram-20261010",
+    "pull_request": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/1",
+    "asset_commit": "36f427c65efcb99eecf5fa1f1fd0ec5df8a8efd1",
+    "base_main": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+    "github_mergeable": "MERGEABLE",
+    "github_check": "SonarCloud Code Analysis CANCELLED; no successful full CI claim",
+    "scope": "Only diagram folder and uniquely named machine checkpoint/prompt; shared governance and unrelated work excluded",
+    "approval": "Review; no merge performed"
+  },
+  "pdf_verification": "06_Project_Architecture/The_Machine/Review/VERIFICATION.json",
+  "shared_after_sha256": {
+    "00_Governance/PROJECT_MANIFEST.md": "4fd2ae95766857a4a370900002d207d9a5c22ec1f497a09f862e4f7490caddd5",
+    "00_Governance/NEXT_SESSION.md": "e43ea4d67cec70489c982e5f63ed59e431522e978ac7f5e3b06ae6bc328ea008",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "6a563b7d9cbe2a6e6b4999cf5f65d105113a36e87384bb0a36429ed94902ecc3",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "ed980d2ac775e562179f704e782b80259c18db98b9210454fed2900f5db7602b"
+  },
+  "final_github_verification": {
+    "head": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+    "remote_branch_head_matches": true,
+    "main": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+    "mergeable": "MERGEABLE",
+    "merge_state": "CLEAN",
+    "latest_head_status_checks": [],
+    "worktree_clean": true,
+    "merged": false
+  }
+}

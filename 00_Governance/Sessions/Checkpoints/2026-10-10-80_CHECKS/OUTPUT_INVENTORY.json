@@ -1,0 +1,122 @@
+{
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/TEMPLATE_CONTRACT.json": {
+    "bytes": 1284,
+    "sha256": "aae5f936e585ad7ebee109dd69f708fb68e925254f58d5da2757833e48826907"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/BUILD_REVIEW.md": {
+    "bytes": 6758,
+    "sha256": "5a85d39eaca09b500add364ce062c7441a57bb8b06d6b15b3007d9fa39079930"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/Launch.command": {
+    "bytes": 141,
+    "sha256": "b89608277fc3c102a3422c70569c3c432e64ac6fe706a1d67726066459b8879c"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/README.md": {
+    "bytes": 9150,
+    "sha256": "b3362a1ea55ecc2876b6b170b9c49304232fc11b84c6b03e022dea0032a672b1"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/server.mjs": {
+    "bytes": 7751,
+    "sha256": "dff0280f08cc990aede01aee68e4813b60396805240a948821f1b9d65d3ebe39"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/core.test.mjs": {
+    "bytes": 8968,
+    "sha256": "d11a99721b0176d0bf14a30c175130898c0c632f29f2695e706453ce505e8e56"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/browser-check.mjs": {
+    "bytes": 13331,
+    "sha256": "d60e48291fe257a2da523b637650d8047e11385e0128cea954f8104f418ccc84"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/index.html": {
+    "bytes": 5237,
+    "sha256": "0b56552a438d6d0684e9b932ff7bd063c7e233e9db99f5ea52b835e0096a1b1a"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/pack.mjs": {
+    "bytes": 7547,
+    "sha256": "d60bdace4cc69dbbec79ffa977ce9dc3e9cef4a7da1a2fe79def24008743868e"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/document.css": {
+    "bytes": 1363,
+    "sha256": "5b720f9cfd2aa7dcd92ab4caf8929c870ad505655f68e18f8771de11361eb175"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/questions.json": {
+    "bytes": 54064,
+    "sha256": "5539dd9864e58b976fca9a82b2a50e2f3cdfd0abf38baa11ed7b263eb016e17c"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/style.css": {
+    "bytes": 3984,
+    "sha256": "2dc5f2a2166535983c807a132f4a83fcf23d820dff2e071186aa593df0fb960f"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/importer.mjs": {
+    "bytes": 8050,
+    "sha256": "e55efa68075243c415267f9ecc57005774ed1d8ad4528abfd26262276aacd94d"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/app.mjs": {
+    "bytes": 10672,
+    "sha256": "2efefe4ee8544fefbfc1709b2cb92b64bae499cd5a81c9871814e5d994067283"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/public/brand.png": {
+    "bytes": 598811,
+    "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/malformed.html": {
+    "bytes": 61,
+    "sha256": "f1de49c8db0b6259d82020abc196a04f83e645b461f55a4a4000f722aac1f0ee"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/owner-completed.html": {
+    "bytes": 1969102,
+    "sha256": "370d9f1272d13d8c3385221ab32979b143a911da8da75faea8a974f2ee619870"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/different-workflow.html": {
+    "bytes": 2415,
+    "sha256": "48a916b17513eda11bdd1f6e0f8748e983470fcdce146c01a9e9393d495b7a14"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/owner-corrected.html": {
+    "bytes": 843273,
+    "sha256": "583f70d6ab6518ffbadca3f72a95af5e970a43332c7777f4bd086e9e112f3446"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/embedded-instructions.html": {
+    "bytes": 2520,
+    "sha256": "fee1c0a8b84353d306f4332389b95d8c261610568bcb631de28b7aa92ac67564"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/notes-refused.html": {
+    "bytes": 2421,
+    "sha256": "0e8287807f62ca805b145b68e82dbeb340f8c24afe7003a61b97f5f8ac4aa363"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/long-and-repeated.html": {
+    "bytes": 13607,
+    "sha256": "c6cfbd25dcbd6107a4696bac859b3fc1b83f1b879bf13a5022d91f14b4a553ec"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/owner-review.html": {
+    "bytes": 842034,
+    "sha256": "d7221a0c13f1199be829f1e4f964200944dd909c156a5c0df0f51aad05dc5c80"
+  },
+  "08_Workflows_and_Prompts/Discovery_Pack_Tool/tests/fixtures/notes-absent.html": {
+    "bytes": 2419,
+    "sha256": "f45adb139bb7ff7a827354e811f5fcc5c413b6e54f321a7f13be6bd05c29c1ad"
+  },
+  "00_Governance/Sessions/Checkpoints/2026-10-10-80_DISCOVERY_PACK_LOCAL_BUILD.md": {
+    "bytes": 5797,
+    "sha256": "789de696ab0e50362d9234bbb2142b19de8cf961fdd5d4de3b739af405db5f44"
+  },
+  "00_Governance/Sessions/Prompts/2026-10-10-80_CE-R080.md": {
+    "bytes": 4806,
+    "sha256": "565486b917467fb3736a8905bb81bc25d9becd74231d64d53dc0f664b026a16d"
+  },
+  "00_Governance/PROJECT_MANIFEST.md": {
+    "bytes": 111933,
+    "sha256": "f6a3c830a2ecd68a2e97c8b2f91e4407c4fd6c300751fa6434c366e4d6899aa3"
+  },
+  "00_Governance/NEXT_SESSION.md": {
+    "bytes": 2850,
+    "sha256": "4d538a41e6f85c5e78fcc8f7cd3e20b01791c07ea2f1af77decf4b58cdb774a5"
+  },
+  "00_Governance/NEXT_SESSION_MANIFEST.md": {
+    "bytes": 28078,
+    "sha256": "5741eb1206a5c1d5e6a354336ebbb14f71f7d63aaf415a199329275945353e84"
+  },
+  "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+    "bytes": 16035,
+    "sha256": "5505af1e6bdaad50a5dc70aa7d0ac8d44d9a5bf1f0738b5b1fce3180a57c5531"
+  }
+}

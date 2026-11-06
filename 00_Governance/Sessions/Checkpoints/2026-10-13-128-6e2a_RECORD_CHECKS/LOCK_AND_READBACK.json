@@ -1,0 +1,41 @@
+{
+  "lock": {
+    "owner": "CE-S128-RECORDS-20261013-6e2a",
+    "pid": 33958,
+    "createdUTC": "2026-10-13T00:36:34.582330+00:00",
+    "expiresUTC": "2026-10-13T00:38:34.582357+00:00",
+    "scope": [
+      "00_Governance/PROJECT_MANIFEST.md",
+      "00_Governance/NEXT_SESSION.md",
+      "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md"
+    ]
+  },
+  "result": "PASS",
+  "writes": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "beforeSha256": "0f74d5a1ae48819e23e9463fc952c4868c1665c4abeee35f228f775d2045a393",
+      "afterSha256": "6f153772bf88e5f91f4b291c04b173011229ed2a9b49a1ce909aa01b62d7e6bd",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "beforeSha256": "cd8880d941a46fefb4807a2a6b4f9a92a651d68eed23ed683feae5ce16cd02e4",
+      "afterSha256": "2eecfd00c9674476935eab9a3ca58c09453bc44b1b001a6dee9bd5110eea7a2a",
+      "readback": true
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "beforeSha256": "0bce945050370f04c97ace7dcb885bc61fd5f7d5e0394367c08cf3c025e722a6",
+      "afterSha256": "b86b972ee4846ee0be9743cf4f45faba4409b77c8492ba122475388a62fbba08",
+      "readback": true
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "beforeSha256": "46618f0f310318db68e3b6b2708ef4f68c804a66ab2e952b9db51a21ce3597a5",
+      "afterSha256": "2e1c6e9362c3ab66bf0368643482f80871bc2ab35e5b544706c51a68c2d1cf9c",
+      "readback": true
+    }
+  ]
+}

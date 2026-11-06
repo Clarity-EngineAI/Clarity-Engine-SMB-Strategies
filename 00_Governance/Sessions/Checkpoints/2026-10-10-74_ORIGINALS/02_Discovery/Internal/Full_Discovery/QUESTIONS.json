@@ -1,0 +1,991 @@
+{
+  "sourceVersion": "0.7",
+  "sections": [
+    {
+      "index": 0,
+      "title": "Your business, people and tools",
+      "intro": "First, describe your business. Then tell us about your experience, people and tools.\n\n### Your business",
+      "questions": [
+        {
+          "id": "CE-Q01-01",
+          "title": "What does your business do?",
+          "hint": "Example: “We repair garden equipment.”",
+          "after": ""
+        },
+        {
+          "id": "CE-Q01-02",
+          "title": "Who are your customers?",
+          "hint": "Example: “Households and gardening businesses.”",
+          "after": ""
+        },
+        {
+          "id": "CE-Q01-03",
+          "title": "Where do you work?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q01-04",
+          "title": "How many people work in the business?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q01-05",
+          "title": "What does each person do?",
+          "hint": "List roles. Names are only needed where responsibility matters.",
+          "after": "### Your AI experience"
+        },
+        {
+          "id": "CE-Q01-06",
+          "title": "Have you used AI before?",
+          "hint": "Yes / no / I don't know yet. If no, skip the next four questions and go to “What would you like us to explain about AI?”",
+          "after": ""
+        },
+        {
+          "id": "CE-Q01-07",
+          "title": "Which AI tools have you tried?",
+          "hint": "Examples: ChatGPT, Claude or Gemini. If none, skip the next three questions.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q01-08",
+          "title": "What did you use AI for?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q01-09",
+          "title": "What worked well?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q01-10",
+          "title": "What was difficult?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q01-11",
+          "title": "What would you like us to explain about AI?",
+          "hint": "",
+          "after": "### People and help"
+        },
+        {
+          "id": "CE-Q02-01",
+          "title": "Who might use AI in the business?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q02-02",
+          "title": "Who keeps your business information up to date?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q02-03",
+          "title": "Who looks after sign-ins for your business tools?",
+          "hint": "For example, you, a staff member or outside support. We are asking who helps with access, not who does your accounting.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q02-04",
+          "title": "Who checks work before it is used?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q02-05",
+          "title": "Who can agree to this discovery conversation on behalf of the business?",
+          "hint": "Reuse the agreement recorded before starting.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q02-06",
+          "title": "Who can approve changes to your business tools?",
+          "hint": "Naming someone here does not give permission to make a change.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q02-07",
+          "title": "Who could help if you could not sign in?",
+          "hint": "“No support arranged” is a valid answer. The facilitator records help to arrange before the tool is used for the selected work.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q02-08",
+          "title": "Who would you contact if private business information was shared by mistake?",
+          "hint": "If you do not know, record that. The facilitator helps identify a responsible person or suitable adviser before affected information is collected or used.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q02-09",
+          "title": "Who else could help if your sign-in contact was unavailable?",
+          "hint": "If no contact is arranged, record the gap once and skip this follow-up.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q02-10",
+          "title": "Who else could help if your private-information contact was unavailable?",
+          "hint": "If no contact is arranged, record the gap once and skip this follow-up.\n\nThe facilitator records contact methods separately. Never include passwords or recovery codes.",
+          "after": "### Current tools\n\nList your tools first. Then answer the remaining questions for one tool at a time. Skip details already recorded."
+        },
+        {
+          "id": "CE-Q03-01",
+          "title": "Which tools do you use?",
+          "hint": "Think of email, calendars, files, customer records, job records, documents, accounting and AI. Tool names are enough to start. You do not need to choose or buy anything.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q03-02",
+          "title": "What do you use this tool for?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q03-03",
+          "title": "Is this a personal account or a business account?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q03-04",
+          "title": "Who manages this tool?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q03-05",
+          "title": "Who uses this tool?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q03-06",
+          "title": "Which plan or subscription do you have?",
+          "hint": "“I don't know yet” is fine. No sign-in needed now.",
+          "after": "### Information to protect"
+        },
+        {
+          "id": "CE-Q04-01",
+          "title": "What information needs to stay private?",
+          "hint": "Examples: customer details, staff records, contracts or bank details. Name the kind of information, not its contents.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q04-02",
+          "title": "Who is allowed to see it?",
+          "hint": "If this has not been decided, write “not agreed yet”.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q04-03",
+          "title": "Where is it allowed to be stored?",
+          "hint": "If this has not been decided, write “not agreed yet”.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q04-04",
+          "title": "What information do you already know must stay out of AI?",
+          "hint": "If no rules have been agreed, write “not agreed yet”. Never enter passwords or sign-in codes. Leave private information out until its use is agreed and the relevant checks are complete. The facilitator helps identify what needs a decision.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q04-05",
+          "title": "What business information has already been put into AI?",
+          "hint": "“None” or “I don't know yet” are valid answers. Name categories only.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q04-06",
+          "title": "Are you concerned about anything already shared?",
+          "hint": "Describe the concern without copying the private information. The facilitator pauses affected sharing and uses the recorded help contact. If none is known, identify suitable help first.",
+          "after": "The facilitator now works through the [setup checks](CE-005_ASSESSMENT_BACKGROUND.md#3-checking-the-setup). Ask one check at a time. Record what people report separately from what has been observed.\n\n### Setup checks\n\nLook at what is already in place. An answer is a starting point, not proof that a protection works. Unknowns need follow-up before the affected activity begins."
+        },
+        {
+          "id": "CE-SETUP-01",
+          "title": "Does each person have their own sign-in?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-02",
+          "title": "Is a second sign-in check in place, such as a phone code?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-03",
+          "title": "Can you control who gets into the device?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-04",
+          "title": "Is the device kept updated?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-05",
+          "title": "Is account recovery help available?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-06",
+          "title": "Do you know who may read the records?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-07",
+          "title": "Do you know where copies may be shared?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-08",
+          "title": "Do you know how long records may be kept?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-09",
+          "title": "Do you know where additional copies are kept?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-10",
+          "title": "Have you checked what the AI tool does with information you put into it?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-11",
+          "title": "Have you checked what the AI tool may remember for later chats?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-12",
+          "title": "Have you checked whether the provider may use your information to improve its AI?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-13",
+          "title": "Are the original business records still available?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        },
+        {
+          "id": "CE-SETUP-14",
+          "title": "Could the work continue without AI?",
+          "hint": "Yes / no / I don't know yet / does not apply, with a reason. Your facilitator will help check anything unclear. No sign-in or setting change is needed just to answer.",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "title": "Your work, customers and writing",
+      "intro": "Describe what you offer. Then explain how you want your writing to sound.\n\n### Your products and services\n\nList what you offer first. Then work through one product or service at a time.",
+      "questions": [
+        {
+          "id": "CE-Q05-01",
+          "title": "What products or services do you offer?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-02",
+          "title": "Who is this product or service for?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-03",
+          "title": "What do customers value about it?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-04",
+          "title": "What do you promise customers?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-05",
+          "title": "What is excluded?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-06",
+          "title": "What work do you refer elsewhere?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-07",
+          "title": "What would a customer need proof of?",
+          "hint": "Example: a guarantee or a claim that a service saves money.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-08",
+          "title": "How does a job move from enquiry to completion?",
+          "hint": "Describe the steps in order. The facilitator follows up on one step at a time.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-09",
+          "title": "Where do misunderstandings happen?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-10",
+          "title": "Who checks the information you give customers?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q05-11",
+          "title": "Where do they check that information?",
+          "hint": "Keep changing prices and terms in their current business record.",
+          "after": "### Your writing\n\nAnswer for one audience at a time, such as customers or staff."
+        },
+        {
+          "id": "CE-Q06-01",
+          "title": "Who reads your writing?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q06-02",
+          "title": "How should it sound?",
+          "hint": "Example: “Friendly and clear about what happens next.”",
+          "after": ""
+        },
+        {
+          "id": "CE-Q06-03",
+          "title": "What wording should we avoid?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q06-04",
+          "title": "Which existing piece of writing shows this well?",
+          "hint": "Name it here. Use section 3 for a permitted copy.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q06-05",
+          "title": "Who approves the wording?",
+          "hint": "",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Your documents, templates and records",
+      "intro": "Find what you already use. Record how each document is made, then identify the copies needed.\n\n### Start with proposals and invoices",
+      "questions": [
+        {
+          "id": "CE-Q07-01",
+          "title": "What do you use to create proposals or quotes?",
+          "hint": "If you do not use them, write “not used”.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q07-02",
+          "title": "Where do you send proposals or quotes from?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q07-03",
+          "title": "What do you use to create invoices?",
+          "hint": "If you do not use them, write “not used”.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q07-04",
+          "title": "Where do you send invoices from?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q07-05",
+          "title": "Do you have an invoice template?",
+          "hint": "",
+          "after": "### One document at a time\n\nList the document types first. Then copy the remaining questions for each relevant type. Start with proposals and invoices. Reuse the tool answers above."
+        },
+        {
+          "id": "CE-Q08-01",
+          "title": "Which documents do you use?",
+          "hint": "Examples: proposals, quotes, invoices, terms, contracts, job sheets, checklists, reports, messages, staff guides and brand material.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-02",
+          "title": "What is this document called?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-03",
+          "title": "What is it used for?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-04",
+          "title": "Who reads it?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-05",
+          "title": "What do you start with?",
+          "hint": "A blank template / an old document / a system-generated document / a blank page / I don't know yet.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-06",
+          "title": "Who made or supplied the starting document?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-07",
+          "title": "Which tool creates it?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-08",
+          "title": "Which tool sends it?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-09",
+          "title": "Who fills it in?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-10",
+          "title": "Who checks it?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-11",
+          "title": "Who approves it?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-12",
+          "title": "Who sends it?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-13",
+          "title": "Where does the information used in it come from?",
+          "hint": "Name the source for each fact, price, term or calculation. Invoice sources should cover payment details and goods and services tax (GST), where relevant.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-14",
+          "title": "Which fields must be completed?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-15",
+          "title": "Where is the current version kept?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-16",
+          "title": "Who updates it?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-17",
+          "title": "Are there any old or conflicting versions?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q08-18",
+          "title": "Which copies could be provided for this review?",
+          "hint": "A current blank template and a suitable completed example. For system-generated documents, a permitted sample, export or layout view. “Not available”, “withheld” and “I don't know yet” are valid answers.",
+          "after": "**Facilitator:** request only the necessary, permitted copies. Record permission, file links, version/date, receipt, review and missing-copy follow-up in [the collection record](CE-005_ASSESSMENT_BACKGROUND.md#document-collection-record). A promised copy is not a received copy. Client documents stay outside this master library. Preserve originals.\n\n### Reliable information and file habits"
+        },
+        {
+          "id": "CE-Q09-01",
+          "title": "Where do people check the current business facts?",
+          "hint": "For each relevant item, name the place people check: services, prices, job status and working instructions. For example, a current service sheet or job list. Reuse document answers.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q09-02",
+          "title": "What information is missing or out of date?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q09-03",
+          "title": "How do people find the current copy?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q09-04",
+          "title": "What business material is already saved in AI?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q09-05",
+          "title": "Who keeps that material up to date?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q09-06",
+          "title": "What information needs to be kept separate?",
+          "hint": "For example, staff matters or information belonging to different customers.",
+          "after": "AI memory helps with context. Official business records still establish live facts. A folder or workspace name does not prove access is restricted. Moving, merging or deleting files needs a separate decision."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Work that takes too much time",
+      "intro": "Find a useful problem before choosing a tool. Start with everyday work.\n\n### Choose one problem\n\nExamples: repeated replies, finding instructions, shift notes, proposals or explaining the same thing to new staff.",
+      "questions": [
+        {
+          "id": "CE-Q10-01",
+          "title": "What work feels slow, repeated or frustrating?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-02",
+          "title": "Which problem would you like to look at first?",
+          "hint": "You can leave this open. If no problem is chosen, record a follow-up and skip the task walkthrough.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-03",
+          "title": "Who is responsible for getting this work done?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-04",
+          "title": "How is it done now?",
+          "hint": "Describe the steps in order. Reuse the work path and document answers. For any missing detail, the facilitator uses the step questions below.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-05",
+          "title": "What starts this step?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-06",
+          "title": "What information is needed for this step?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-07",
+          "title": "Who does this step?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-08",
+          "title": "Which tool is used for this step?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-09",
+          "title": "What does this step produce?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-10",
+          "title": "Who receives that result?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-11",
+          "title": "Where is the result kept?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-12",
+          "title": "How is the result checked?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-13",
+          "title": "What happens when information is missing?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-14",
+          "title": "What happens in an unusual case?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q10-15",
+          "title": "What situations are missing from the examples we have discussed?",
+          "hint": "",
+          "after": "The step questions repeat only where detail is missing. The first AI candidate remains one drafting task with no connection to another tool and no financial conclusions, using approved references. Discovery may reject it. Record wider needs for later; changing this first route needs separate review.\n\n### Compare ways to solve it\n\nCompare the same problem each time. The facilitator helps explain the options."
+        },
+        {
+          "id": "CE-Q11-01",
+          "title": "What would a useful improvement look like?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-02",
+          "title": "What works well in the current method?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-03",
+          "title": "What could be made simpler in the process?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-04",
+          "title": "Could a tool you already have help?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-05",
+          "title": "Could AI help prepare a first draft?",
+          "hint": "For example, a customer reply, shift note or proposal for a person to check. “I don't know yet” is fine; the facilitator can explain a relevant example.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-06",
+          "title": "What are the limits of each option?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-07",
+          "title": "Who could check a draft against the original facts?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-08",
+          "title": "Which decisions must stay with people?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-09",
+          "title": "How would you do the work if AI was unavailable?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-10",
+          "title": "How often does this task happen?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-11",
+          "title": "How much time does it take now?",
+          "hint": "Include doing the work, checking, correcting and administration. Separate these amounts in your answer. Use minutes or hours per stated period. Mark figures as reported, guessed or measured.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-12",
+          "title": "How much time could you allow to investigate this change?",
+          "hint": "Include the owner's and facilitator's time.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-13",
+          "title": "How much time could you allow for checking the work?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-14",
+          "title": "How much time could you allow for ongoing upkeep?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-15",
+          "title": "What cost would be acceptable?",
+          "hint": "Use NZ dollars per stated period. Include setup and running costs separately. State whether GST is included or unknown.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-16",
+          "title": "How would you measure whether the change helps?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-17",
+          "title": "Who would record that measure?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q11-18",
+          "title": "When would you stop and reconsider?",
+          "hint": "",
+          "after": "Unknowns need a next step. Do not guess savings. The facilitator records the proposed limits of the task and any held work in the background."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Other useful support",
+      "intro": "Record interest in wider help. Interest does not promise delivery or permit access.\n\n### Wider needs\n\nFor each question, choose interested / later / no current need / I don't know yet. Add a short example only if useful.",
+      "questions": [
+        {
+          "id": "CE-Q12-01",
+          "title": "Would help with your business description be useful?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q12-02",
+          "title": "Would help writing in your business voice be useful?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q12-03",
+          "title": "Would step-by-step guides for using AI be useful?",
+          "hint": "These explain how to ask AI for a particular piece of work.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q12-04",
+          "title": "Would a morning report be useful?",
+          "hint": "For example, a summary of known appointments and jobs to prepare for.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q12-05",
+          "title": "Would help with email be useful?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q12-06",
+          "title": "Would help with your calendar be useful?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q12-07",
+          "title": "Would personalised document templates be useful?",
+          "hint": "Reuse the documents listed in section 3.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q12-08",
+          "title": "Would help with accounting information be useful?",
+          "hint": "For example, preparing a summary for your accountant to check. This does not agree to financial advice or changes to records.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q12-09",
+          "title": "Would help with another business tool be useful?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q12-10",
+          "title": "Would a way to prepare notes for review be useful?",
+          "hint": "For example, “log this” could prepare a note. Saving it needs an authorised method.",
+          "after": "For relevant needs, the facilitator uses the [short follow-up questions](CE-005_ASSESSMENT_BACKGROUND.md#wider-support-follow-up). Ask them individually and reuse answers. Review all extra checks in background section 7. No feature, connection or saving method is assumed to work. Reading and changing information are separate permissions. Financial checks also apply to supplied files."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Learning and the next step",
+      "intro": "Use the answers to propose what comes next. Record what is still missing.\n\n### Learning\n\nAnswer for each person who might use a selected task.",
+      "questions": [
+        {
+          "id": "CE-Q13-01",
+          "title": "What has this person tried with AI?",
+          "hint": "Reuse section 1. “Nothing yet” is fine. This is their description, not a skills test.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q13-02",
+          "title": "What would they like help with for this task?",
+          "hint": "For example, making a request, finding the right file or checking a draft. They can say “I don't know yet”. The facilitator records possible lessons separately.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q13-03",
+          "title": "How would they prefer to learn?",
+          "hint": "Examples: practising together, written steps, short demonstrations or accessibility help.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q13-04",
+          "title": "What support would make them comfortable getting started?",
+          "hint": "For example, practising together, having someone check their first drafts or knowing who to ask for help.",
+          "after": "The facilitator records reported experience and support needs. Ability remains “not observed” unless separately permitted observation has taken place. The separate AI skills test is deferred; do not assign a level or ask test questions here. Later independent-use checks for selected work still apply before reliance or handover. Every client receives personalised, indexed instructions for what they are taught. Planned lessons remain planned. Teaching uses **Do this -> Check this -> Expected result**.\n\n### Review the proposed plan\n\nThe facilitator reads back a short plan linked to these answers. It shows suggested outputs, missing information and what must wait."
+        },
+        {
+          "id": "CE-Q14-01",
+          "title": "What needs correcting in the proposed plan?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q14-02",
+          "title": "What would you want in the initial setup?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q14-03",
+          "title": "What would you leave for later?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q14-04",
+          "title": "What should be left out?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q14-05",
+          "title": "Who would keep the business information up to date?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q14-06",
+          "title": "Who would keep the instructions up to date?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q14-07",
+          "title": "Who would provide ongoing help?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q14-08",
+          "title": "Who would cover if that person was unavailable?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q14-09",
+          "title": "When should the plan be reviewed?",
+          "hint": "",
+          "after": "The facilitator updates the [delivery list](CE-005_ASSESSMENT_BACKGROUND.md#9-what-each-answer-changes) and records proposed versus agreed entries. Initial setup followed by an intended six-month retainer is the service direction. Price, inclusions, response arrangements, extra paid work and renewal still need agreement. Later templates or connections do not automatically mean extra fees.\n\n### Choose one next step"
+        },
+        {
+          "id": "CE-Q15-01",
+          "title": "Which next step would you prefer?",
+          "hint": "Keep the method / investigate a simpler process / investigate an existing tool / investigate the first AI candidate / find missing information / stop / I need time.",
+          "after": ""
+        },
+        {
+          "id": "CE-Q15-02",
+          "title": "Why does that step suit you?",
+          "hint": "",
+          "after": ""
+        },
+        {
+          "id": "CE-Q15-03",
+          "title": "Who can approve that next step?",
+          "hint": "",
+          "after": "The facilitator records the exact permitted action, responsible person, review point and what must wait. A preference is not permission. Important customer, financial, commercial and security decisions stay with people. Sending, spending, commitments, irreversible deletion and external client-record changes need explicit authority.\n\n**Master content approval: STATUS: NOT CONFIRMED.** [Versions and sources](CE-005_ASSESSMENT_BACKGROUND.md#1-about-these-documents). No participant trial has occurred."
+        }
+      ]
+    }
+  ],
+  "repeatGroups": [
+    {
+      "code": "CE-Q03",
+      "title": "Another tool",
+      "from": 2,
+      "to": 6
+    },
+    {
+      "code": "CE-Q05",
+      "title": "Another product or service",
+      "from": 2,
+      "to": 11
+    },
+    {
+      "code": "CE-Q06",
+      "title": "Another writing audience",
+      "from": 1,
+      "to": 5
+    },
+    {
+      "code": "CE-Q08",
+      "title": "Another document",
+      "from": 2,
+      "to": 18
+    },
+    {
+      "code": "CE-Q10",
+      "title": "Another work step",
+      "from": 5,
+      "to": 14
+    },
+    {
+      "code": "CE-Q13",
+      "title": "Another person or task",
+      "from": 1,
+      "to": 4
+    }
+  ]
+}

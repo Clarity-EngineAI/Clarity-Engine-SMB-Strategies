@@ -1,0 +1,116 @@
+{
+  "session": "CE-S131-GOVSAVE-20261013-b61e",
+  "result": "PASS",
+  "verified_at": "2026-10-13T15:00:29.101357+13:00",
+  "content_commit": "20b4959540db9361f34fc8f30d9d2ad247a9a292",
+  "record_commit": "3fae89fb166f5c122854332ba06d58166d977d8c",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "pr": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/2",
+  "draft": true,
+  "private": true,
+  "commits_this_session": 2,
+  "final_tree_and_fresh_restore": [
+    {
+      "path": "00_Governance/CE-128_SESSION_RECORD_RECONCILIATION_REVIEW.md",
+      "sha256": "1aef373c41700e8609715c336db132889952d14da72be8df925192225f29bbbd",
+      "github_blob": "50c70928dd2944b70dca0107f2cfd97cc10627e2",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-126_GITHUB_WORKFLOW_PLAN.md",
+      "sha256": "39e5c58fd452d49674000beee3953535f25f1354a4a32062fd1f53fb1b9e7ac0",
+      "github_blob": "66f582410720ba0bf7a41b62a450244b7f44b1cf",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-126_CE-R126-GITHUB.md",
+      "sha256": "87229f0a6376f2687ed0a8b9e110625fa6524ce1db98738d9daab2b9160aa1c9",
+      "github_blob": "da6169f444aa9d1570426748806c3219e28f3368",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-128-6e2a_SESSION_RECORD_RECONCILIATION.md",
+      "sha256": "e96b96ea8b46d748b10aacbf6281f460a39b3d12f236ced114efeb604b838d23",
+      "github_blob": "d7f3e8b675460a12af56128dd17615896424f9f0",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-128-6e2a_CE-R128-RECORDS.md",
+      "sha256": "c759908518dbfd56b5565a1344250fe279fc3e395be90216818a4bfd01d33de3",
+      "github_blob": "b9655d46ba875ec8cb47796f6ca502c09ae262cb",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_REVIEW.md",
+      "sha256": "ef434f862628fb13fd113a1d259c1dee3f4e0a7797874300c99959762accbdfd",
+      "github_blob": "4de5c42e30f9c6addc1e9371eb095b511d8d24df",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-129-9d71_CE-R129-GITHUB-STRATEGY.md",
+      "sha256": "623cbaaffb38698f90058914d80176e29cf309ef1dddbd87f515a399b60454ec",
+      "github_blob": "e360afcf89da9f31f8d767d462915d45a61c1edf",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/CE-131_GOVERNANCE_SAVE_REVIEW.md",
+      "sha256": "e696d3cf29c65eabb182887012011a6a3ecb0ab501f37b336fa98e1a35bdf38a",
+      "github_blob": "699180a75bfc971f8b465ef2552e259e1a75c782",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "ffd41a6ba975ee7676157dd5af8dd1f5d16c7cc53338de21dd10254d14bbbdd1",
+      "github_blob": "be044c21718f87efd625b57b814070948db277a3",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVERNANCE_SAVE.md",
+      "sha256": "7ed3087e20a047e530e0a6c3a9dd070fc3dd8316bb2d2c8242391f15e174f466",
+      "github_blob": "406f1699fa69a26ef0ba8fae7cc3ad2e9270ab5f",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-131-b61e_CE-R131-GOVSAVE.md",
+      "sha256": "57c3fbbe39538f2917b28a03ab9d24802dee0cff0d47306cf5c070018b22dae6",
+      "github_blob": "f15f2b8bc3c86d00189d861524ea746c2f15d3c5",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVSAVE_CHECKS/PREFLIGHT.json",
+      "sha256": "35ff45fdaec81fdcce6d6e864fbdf46c75747ba6f765706c0e42d7bbace0eda3",
+      "github_blob": "066a5ac79c6eec6f1d14b31313d64d8d30bd7d72",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVSAVE_CHECKS/INCLUSION.json",
+      "sha256": "e7a5df0a2832b4e1c7d3ca6a42179475cd7a2d6fdd942f2e059eb152a512decf",
+      "github_blob": "ff32408fe3f14cbd3b67ef3989d528cb469e5d2d",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/CE-131_GITHUB_SAVE_RECEIPT.md",
+      "sha256": "fbe91a4dbea567515a15bcdd94fd7d3ab5a44518458db0816bdaf0569d6ed892",
+      "github_blob": "4d7372e9ba6719c3e770a333ce58dcdbfc86bd09",
+      "final_restore_match": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVSAVE_CHECKS/RESTORE.json",
+      "sha256": "f8d8bb85ae256939274264a381d216c81fd1434b6ee3aba09684425abeeafc62",
+      "github_blob": "5caee4337cf6eeabc10444739d159ba7a2f04d1a",
+      "final_restore_match": true
+    }
+  ],
+  "root_head_branch_index_preserved": true,
+  "original_decision_rows_preserved": 142,
+  "other_preexisting_files_unchanged": 5234,
+  "seven_historical_sources_byte_identical": true,
+  "local_navigation": "manifest 2.33 REVIEW; context 1.31; matching checkpoint/prompt/index/pointer/current route verified",
+  "main_and_pr1_unchanged": true,
+  "workflow_runs_hooks_deployments": 0,
+  "pages": false,
+  "coverage_limits": "Only 15 named paths verified at final record. Full historical navigation, supporting evidence, client/rights exceptions, ignored/configuration/external trial and other backlog remain outside this save. Private off-device recovery unresolved.",
+  "no_whole_workspace_backup_claim": true,
+  "next_task": "Review full historical manifest, NEXT_SESSION pointer/index and PROJECT_CONTEXT for upload eligibility; save only cleared paths, retain exact exceptions.",
+  "lock": "Owned by this session; released after checks."
+}

@@ -1,0 +1,88 @@
+{
+  "session": "CE-S082",
+  "date": "2026-10-10 Pacific/Auckland",
+  "status": "Readback and scoped preservation pass; live generation incomplete",
+  "protectedFiles": 133,
+  "protectedFilesChanged": [],
+  "coreTestsPassed": 12,
+  "newLocalBrowserChecks": {
+    "fullFormRejected": true,
+    "previousOwnerAnswersPreserved": true,
+    "generationDisabled": true,
+    "pageErrors": [],
+    "externalRequests": [],
+    "providerRequests": 0
+  },
+  "mappedQuotationsMatched": 14,
+  "semanticCounterexamplesAccepted": 2,
+  "diagnosticSyntax": "Pass",
+  "pathsMatch": true,
+  "modelRecommendation": "gpt-6.1-sol / high",
+  "readback": [
+    {
+      "path": "00_Governance/PROJECT_MANIFEST.md",
+      "bytes": 114539,
+      "sha256": "a815ca048e87ae0b85e68536df5a9dbdc8d83d616c768079c74bbb1565e5680d"
+    },
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "bytes": 16201,
+      "sha256": "959a098dee3b8a3cc191fcb02e5d827e555bda2ef1f0c8b59bafea0efd65fb1f"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION.md",
+      "bytes": 3295,
+      "sha256": "ccbf75f30e7d90d592d926de9ff7632602c0f3e58035b7c65fcaad9fcd4049cb"
+    },
+    {
+      "path": "00_Governance/NEXT_SESSION_MANIFEST.md",
+      "bytes": 28486,
+      "sha256": "e03f9e1c5684d8c274e83759e8bae013c2f5fb80d9c3bf7f5cc5976c4198c3c9"
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-10-82_CE-R082.md",
+      "bytes": 5929,
+      "sha256": "5fd0ceca0361427325c67df97c09e231166a65e9e8b8c64454eed15c24965561"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-82_MOCK_SOURCE_CONSISTENCY_ASSESSMENT.md",
+      "bytes": 4613,
+      "sha256": "9ba62eac6d5b286fdb8de34256d04c646d750c7db7868acd64b9a6bfdb2c8ff4"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-82_CHECKS/ASSESSMENT.md",
+      "bytes": 10216,
+      "sha256": "dd8ed9d0721766177cc477157bcc62ebaa355cd74ee42ee527fc788af1c68b74"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-82_CHECKS/LIVE_TEST_BRIEF.md",
+      "bytes": 3835,
+      "sha256": "4222682fb480737f288ad29039b3b497e2321c5b2a7fac0f4bba3939faf91e85"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-82_CHECKS/ASSESSMENT_RESULTS.json",
+      "bytes": 3975,
+      "sha256": "5a1b6d74256a83cded49e7923a1331601ad9923df7367464989e0c895d15d2af"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-82_CHECKS/assess.mjs",
+      "bytes": 7126,
+      "sha256": "8114dcbfcb916f72d2c61a975beb1907b495ef0cfd0964e3e61da8ad757cb03d"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-82_CHECKS/full-form-rejected-work-preserved.png",
+      "bytes": 118968,
+      "sha256": "f806ea9686bee9d3ca1e62f533eeb94f34d4a12ab299e6a6110a4e006e2192cb"
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-10-82_CHECKS/AUTHORISED_REQUEST.txt",
+      "bytes": 439,
+      "sha256": "93c2ccfb5681fc742053e81153a187d71bac7324ea6512c7cd0f2230abd349dd"
+    }
+  ],
+  "limitations": [
+    "No live service or materially different live result",
+    "No tool or original-source edits",
+    "No actual account/data-control/cost/participant/backup verification"
+  ]
+}

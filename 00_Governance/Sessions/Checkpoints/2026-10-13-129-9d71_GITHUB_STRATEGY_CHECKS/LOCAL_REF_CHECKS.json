@@ -1,0 +1,698 @@
+{
+  "normal_refs": [
+    {
+      "ref": "refs/heads/codex/the-machine-diagram-20261010",
+      "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+      "type": "commit"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+      "type": "commit"
+    },
+    {
+      "ref": "refs/remotes/origin/codex/the-machine-diagram-20261010",
+      "sha": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+      "type": "commit"
+    },
+    {
+      "ref": "refs/remotes/origin/main",
+      "sha": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+      "type": "commit"
+    }
+  ],
+  "internal_ref_count": 134,
+  "internal_refs": [
+    {
+      "ref": "refs/codex/turn-diffs/captures/1791852042942/0df1b597-daf0-44b0-8382-055bc43f7c9a/base",
+      "sha": "90821a816752dd1825c7a883a844562f5b0cded6",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/010045a54393de33c070ca433c7ec079/8ecb79249ba3a2cd6d8040978f735aa3/1791850463806/98dd58c2-b690-4151-b8cf-38b3885b4df6",
+      "sha": "03178f7f696079f00608e42a66c92bd16b242aab",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/03b9bf3de218705f0e73fb349d34e93b/8b3d5d1b8b20eded5803bd0d9e8487ef/1791431880130/488103c7-da7e-413a-9f25-8995f04fef0c",
+      "sha": "b7859ac7ac9c4cebe0aa23eadc95d0d9cc8f200a",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/03f26217cbdf02cc233fbde15dac12ac/5d3c6256b79c635218626a16e2f7918b/1791758242498/0ca52644-0b62-4e2b-a9a4-da08ecb2a994",
+      "sha": "1c1be044868eef43c9a264ac319891f99c6b9523",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/04a22d544aae2478ef825dc3fb03e3d3/70cc9770bbb9ae5bd27fe4a1ccf3e3e9/1791760428563/1e4ca549-b1e0-4e9a-98c6-517b52802f4e",
+      "sha": "9006c03430fb845687c7910e1fbeb4d2c94c84d3",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/050b43145d336ea1180cbd16e7c10ab2/68af4458c4959c2710c040670b2d73e9/1791439294629/f736cc81-f8e7-438c-97d0-69174931a683",
+      "sha": "8fc4e8480f0ea2200bac500b9103068b500d77c0",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/06c5769e94b2a4fe745e279c6dca7a1f/342c964a51fdd90a313ee1f2d7f0c4c0/1791836098510/e568b4eb-0410-4763-9207-8cff2ffcce07",
+      "sha": "f4db748f3a05a2447589e150ee106fd978968351",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/07b6f79285d614e781bcc744bdeffc01/7cf3f63a75680c76052629d21340f81d/1791429247325/7ce449b4-08d6-46f6-948c-639847677db4",
+      "sha": "cfa625dad94dc9500d0b733caa7cd2e9ad1cc3d9",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/0eb86414274b3e4ec2dba796f4309f2b/8628d27c55f86172fbac7376924088be/1791778929927/3f3b37aa-902c-42a1-a6d2-b0678c54b931",
+      "sha": "1665de08acc9a91d9e3e3cf9cfb13301f79603d8",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/0f19defe0e17154403e00a31f2dfeb99/95d48aa1d2f738cc60f378551258361d/1791555776637/82d28c6c-c359-4da3-8024-3fcd667e22c0",
+      "sha": "ca87027bf16be688a85dc6a1f7e0ed4444128333",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/0fcb41e9416cc9bd95ce56d77ce37f3c/5a933a7b5ba9f0f3fc64cdbbafacdd20/1791791799535/1bc95528-7bc8-46c4-86be-37cf2ffa3baf",
+      "sha": "2a2daac871e2fdf3b4f15bed896852e1b5592124",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/1268f83d6a470c483a5437b01bb7aac2/651bedfc2cd5776594029a33b487111a/1791519831630/f12639f1-90dc-4b01-a11a-f132dd66b9cd",
+      "sha": "e2ed5dde8d92505b287f4486b13ea17eeb9a1eef",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/12a4ca6a4a89fe8a0b6d14e775572845/c8fed63a3ed62072f6fc646005e89195/1791428268036/e5548233-9b4a-44af-88b2-82296f777c0c",
+      "sha": "316f0c39282ee811abdcc3782f5879ddb43bb91b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/13cc583adf73e1c1531d2e92ba3ee45a/9157638b1096fe37e5ac4c9704ea7e97/1791792414957/1a7e6db6-c3c6-4b8d-bb2f-63ea5ae95425",
+      "sha": "b76bb84b8583f2b238d9d99c6bc3358dc0a12904",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/14deeaedb9488ff86fbe9c5162784197/4ed3397a6f86a9145059f91a4c8d212d/1791761176712/6ce6dc10-b9c0-41e5-895b-997fab3c3739",
+      "sha": "0529607c38428f8df0ba207a3d189cc172d0da59",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/159445a0a493be46c135ef50cf8cd226/70192e7b1bb7f2b4dd10fc57caf68792/1791596300260/838895cd-af20-4bfa-bc39-4610e6352540",
+      "sha": "48c332605099ea381a7f9a331b4e53eff151bf55",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/178b5da7a31806bd431eddee2923d257/4ea62ae45b2bdf7df476a2ecb1077ca6/1791499063912/c8282492-97e3-4434-aff5-6c6b6dc211e3",
+      "sha": "64a71af045801712a3d42175aacb767295c86841",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/18ec256bf52af94ea8bf016e58676a4d/6a566bee718d84e1f18c3d36ad8a08be/1791850872504/4165daa0-e69e-49c5-8604-24b3e02c050c",
+      "sha": "190db69d3e98b621d6f58c52af8099d46b55902a",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/18fb1b016f0d2e7cee30a9387ee5f78b/3f07f48beb72f1a47358619a313f478c/1791548746795/a3215960-1978-4235-bbb7-0b51b6aa9538",
+      "sha": "1b3ecf075b6ceb2af884260269e1261b9b3d6805",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/1f52e3f269eb86eb505e188f9f5a9343/c337252dfc16d466d9291828dce90ffd/1791498611125/9ac4b26a-e455-4510-a173-b180ac028506",
+      "sha": "1617fee59bd08163a9e53948a864138fee73797b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/2012c04253df0c7cc1aa6778823c5739/f203ca9acd2d498b1725c30942bf48cd/1791551281165/d8de7426-a49e-4e0a-a66b-97fc865372e8",
+      "sha": "45ffaf0008470c5e9b204b63d040aa06876a4848",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/2201592b0677a2304cdcd59c9ea9239c/b3fc89a01cd273fea0d2aa8d13402179/1791606521767/1bef0f83-efad-4682-8c79-83f2a6d6d1e3",
+      "sha": "0357b25b1a09fffb04423a22f478e99c285ae718",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/23dfa7a4369bac1df8b97186c0c927b7/226871e7322823ff15280fb023be1d51/1791620167697/979f94d2-3534-4792-9095-bab58cab2091",
+      "sha": "4ea322b84f7209b630845332b9146f3e482d887d",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/243bd85e72111ef34df1b872d19ad3d8/e90da387a467b0626614fd4023538b08/1791433366894/3473f718-8426-482b-b869-af04fb34aa50",
+      "sha": "6f16f23d5b8ca01a84a10a89a1fcd2dcfee1006b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/288148a4763b9ce13889007eab212b99/d9f55ea4d79d629074e248542f327ad1/1791430444774/09ca7c3d-3836-47c1-b1cc-77e01b1ef917",
+      "sha": "cd163bafa05d9288ccdd8006166705e4aa1b2c3f",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/2ab3435aa77236dc3713e5f4da8a3bf6/805550bf17e44e6f85a8bd04a8ed48ee/1791587526553/e9780bac-fc22-411f-8feb-d0751f7f67e4",
+      "sha": "dcc85b70ff40d1ea360d664b7e2ab8a6ee0eba38",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/2c1e86af4517047c4789c342f54d3011/152a1b7201672ad99b2ba949c7632614/1791549982970/d554d7e6-6d27-4efa-b323-e241a339c8a3",
+      "sha": "27340d60f0b3471c158b3e3cc11f27719e15bc89",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/2d42d4b47b18e99da15819d28160429f/62df006539dc06793689182329c6225c/1791547923814/0414a5f2-c9d8-45e3-808c-eeb0b160b0a6",
+      "sha": "bf9d5c20a749a16f9020a0f91dcc234b77f6eeac",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/2e3d2605d8832c980c41b76bba332652/fdeabc8bb840df4b93d2559ce7030cd8/1791508149904/0487d8dc-ba37-4a9c-a1ca-f5ccec11be6f",
+      "sha": "463a04d27b67e704d01c98d4dec7cadf61be7791",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/2e641d08834db9d2927bd58980a9b93d/472300fd8cfc29181aaa2e6d82feef59/1791836634869/3a20e094-fb18-4315-9554-fd2cd4b0c045",
+      "sha": "f4db748f3a05a2447589e150ee106fd978968351",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/2ed50c82680eae9a3ae118e5e0445dbc/394105bc69657e48146b9e528d5d3d56/1791520477674/37567789-6793-4e71-b132-e16d780919c3",
+      "sha": "0a22f5ea7fc864878d7e11c8507474b0473eb8db",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/30b645c840d398e2a0d0ac8f7a0b7ceb/87ec6f58fbe4163168ec1141744baae8/1791580995922/3d7ee670-2b13-4dcc-be94-7e67ca8d51d2",
+      "sha": "0ab8892c1b186d062a15b1b1a00542e7890a8ca5",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/3332d97f5e5e6b7666a71704deca410c/ed04872b25bc2bf3f77545457f79b3e3/1791496966494/bad7b61e-3f70-4147-8449-686b9ea04b70",
+      "sha": "e6fa1d4e19e4d0cc50ce294e488addc91e6654ec",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/349309ae5e29dace9d6085a7c6be41c0/4ca44cbd24f185531605ef2d8897ac4b/1791503962280/c682d443-3361-48be-b190-24a22a26fa85",
+      "sha": "cb754db565253f4e7baea5736ef77110889a9031",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/38fcb062fc6a9bf8230a5a2314139776/1018669754beedbde6f8d0c1b1e81cf0/1791719113611/7c4975ce-26ee-43be-b82d-d511e738bb16",
+      "sha": "d5e3eda351ba8597c2e39c96e130f7dcacfda622",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/396470595d5c916df195dd1f9acf66e7/b3f1e785dbf592605248632a21c8f626/1791498247668/1c9e0b87-63f3-4d99-9e0b-3ce6effc80f2",
+      "sha": "ae40a8483b2af4f78c39e24b7c1757b79c6802fd",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/3a9541437c4a349e0bb66eb4de54a1f9/f0f0925307dca7ee495eb3012bd27db0/1791770039014/b86dc29a-32d0-4eca-9f82-deb2f4a1736f",
+      "sha": "0413054ac2d611ae0c1cf77f2720bccd2a9f5ec4",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/3d1b5a9e739eac6635ecefeb2ef70a5f/25b82d60db44f7711ac58627559bb901/1791841638879/aaa0bd18-f72c-4572-959e-7ca78de14013",
+      "sha": "080bcf199d25610390b5644c4d469e16b7f66620",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/3ebf3583bf3f2ee2dcfdf7ae2d2ea75b/6ad47ccfe268d74f839b02f76ebe7cf2/1791575544051/fcf9d22d-6ee3-4747-83fb-333436445fed",
+      "sha": "70e6c3f67ba22a9ee8c97ab3c64f5d6084dc4bfa",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/3f78b1e1ac390900dd689b43d92f35c0/2fa3c25ea630b80dc3492799a5596847/1791444444212/f0ece988-bda1-428f-8d46-274e61772c48",
+      "sha": "9383983e1e6cd484c9c64b24e13b38d9d4057773",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/412b53efef62bc1935c1cd8f07b89ed7/3d3c5b030b103e37792acc58d052afd6/1791500771141/76e40d87-3ca1-44f2-b13a-139799dac82f",
+      "sha": "14a7305e667566c32cf34e4f7f51eb980d6ab8aa",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/426f65fab9fc7924fc1be6faea381e82/ce875d492b2b4f47e9d12ae936b5d630/1791440240327/e20c6eb6-38e5-4e36-9d2e-00a6ef6f85cb",
+      "sha": "d29437420f5ec4136502fd5b5dc39fea429c75b7",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/45a0eea305a8ad30cf4fa5fc87dac0b3/fe409d53117220762fb8e2d6c0c0bd9f/1791506481007/68278d18-c144-4827-9d68-14ae89952df0",
+      "sha": "ebe1c91b3d64904ab4f508e5befda4f11ccb34e7",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/460215e5ca1e600702285fe4d1119d2d/c6d9c53728982dee2fbec70260ec4173/1791544611912/f948b976-f425-4f90-9c11-fe6055203013",
+      "sha": "3d243018a3e9227da3cf3fd5cfcae0fd28869b61",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/4870dde7eda582f8b4f1fdeee6321aed/54fbcda72e279948584245e04148826c/1791430151331/dd9b4fec-17d3-4a29-b25a-c4ffc9bf4514",
+      "sha": "cd163bafa05d9288ccdd8006166705e4aa1b2c3f",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/48f420268e7a68de59ab4ec1c852b831/31df857259ce892398cd533f14c3a89c/1791597087667/012f1343-3000-49a7-9fa6-fb502e25439d",
+      "sha": "fa52b776ed64e3de9116cbf1665118b5a15a349d",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/4aba3227b3339ec5bdf4f29d7f3fdf81/68f6a4d6cd0cd840bc733a5a75b95163/1791576272906/3eb9604d-0cbc-427b-9c56-ebe3a07f2069",
+      "sha": "23ffeba50ae8792baadbeb6d7873376d52499598",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/4b44e85ac616d621c94d9c89b53c9e3a/7ef4ce002906a2ea31ca4e119ae0483a/1791552406994/357462f7-0731-4238-96ab-0fa8ea166fec",
+      "sha": "89100147f8ad71219c8e83d6f5d8c3db9f70906b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/4b46456392daa91de688b5c8a86ed4cd/b2fad6bc7f0dc71bf298d35e101650bb/1791758570414/912cdf2a-c7c3-456a-be7c-e19782b56675",
+      "sha": "9006c03430fb845687c7910e1fbeb4d2c94c84d3",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/4ba632f5d34faa1d4277811d733fb539/3768b4b8d91e4d56fdce58985345143b/1791764679395/a11c6a81-73d3-42a2-b9a1-dc0b20e95744",
+      "sha": "0c51101e2abdcd283c6b97e6719fce4151592582",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/4c4c76c2e1c3b651646bb05cde7ec4bc/10aa7211df4e8625fd628bfc6eac2a41/1791558516240/0142e426-3349-488e-8989-1152a88a69fa",
+      "sha": "d4dafaaf9bf2e958828ed4673da0916ce030281d",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/4d00fd2431610c37aca090b791510b74/53d24ae686d0fe9ae5e8982213c5d2ef/1791500189840/7eb05dc6-9efd-407d-a394-632207648a69",
+      "sha": "e236c08da36f83090af9c0a83a7fdd3ef149bb8f",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/4fb54b29dc37cd1c3fe0a088ae99e57b/cf2b36a586e4f96963e2f66e50551f82/1791722936898/418a3717-6ccb-4630-945d-a8ce9673f52f",
+      "sha": "3a414e0d40873dc6642d8486f6de6349780b5f3a",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/53caccc4a93d3699294911689beb5d46/025a4c6ccfda779d50c8bec2bc1888bf/1791590348309/6ede63e6-b983-443a-a45b-c9c3be8fb125",
+      "sha": "fc7677966a38265d285d57069770bd0b82166448",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/553e3e07ef120d15b5caaa23247ab0d9/020b441b3333a847684ec138c23bbc41/1791773560963/77195a9c-9e31-469f-b852-a4133dfe814f",
+      "sha": "0413054ac2d611ae0c1cf77f2720bccd2a9f5ec4",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/555dfbfb1131e064313d505e52ed578e/b00f79894424db984be841f2ed246926/1791426038752/c95184d5-0d15-4486-9971-a740df2921ba",
+      "sha": "5b3cae670205fa483313f51457a19a30bb122194",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/5604a4adefc7a4b957778603053b0040/ba66fb9c0aa494d2eb9be78d33ae919f/1791429503655/a52fcf67-4e81-4e60-b00b-30c1c10136e9",
+      "sha": "cfa625dad94dc9500d0b733caa7cd2e9ad1cc3d9",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/5613cf55869181db119c6f782e8f8064/9179c2e2356aaa6862b2bf07449081bc/1791791151907/899d9a5c-40aa-4a55-b710-60498b824816",
+      "sha": "e52fd212a6784198085fdac68e20c96baadd1f77",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/5628b46522ffe2437210b2fbf575c1e9/457bff087de8bddc9ec47c6505b47881/1791425662877/6b311c1a-5483-4856-b7d5-bd1ab8ea129f",
+      "sha": "a9dae115e29e1f4f32c610f005c14926c480e9aa",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/56f5e9fdb28f988fb98aa805411e1a01/5a8fa906ffa9045e68e31f713db98268/1791611393561/61e62f4e-a4df-47eb-9e3d-d54989ce0ddf",
+      "sha": "31b6f1a93c76a9aa64198a58c38e5c34241b7e1a",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/5823da32ca38a306a605c670ff6f5cf9/5dbf685f4eefb6722745e856343269fc/1791581249906/15dc338e-b339-44ab-b27b-02a23bb11c57",
+      "sha": "ba04ca1dad571091d8555650d0d55868a7ae6140",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/5b52249ed5a44232e025d8727482b1a1/f512a03c1d739c45e1293dcc8413b60f/1791610727058/431a4a30-ed31-4c6b-8607-3324aa477d56",
+      "sha": "dec56e82f05a144a97fee09998abf9b045dd6d2b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/5d57d6e70dc93a11877c959a4938b4d1/518496a2a0b7a7f85df2844c2ab7ec3d/1791433611841/ee40517c-d8f8-4349-aa62-02a1d9ca9b17",
+      "sha": "6f16f23d5b8ca01a84a10a89a1fcd2dcfee1006b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/5d908397716c1693f494f6a76336af17/5438d0df2d9ae7b7b494d2e05c7456ca/1791847688390/ffb3a4ff-8b00-476d-bcb1-d15fae61583a",
+      "sha": "397205e4fd94b35f46170f5eeeb1e35656df7441",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/631715e4a62610c087676c22166972e8/3ce033992019a95ac3c50c5ea8a626a2/1791720920761/0254f079-bd5f-4c9f-91bd-26ca2f88ed29",
+      "sha": "8bcfffd41a45cebbf591fd24e4a8bfcdf2adbfa0",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/64011e1dd434ecad9ae6cf5e0d6842c0/a2a17c16ff742ffca99a0b740ee716f6/1791604705110/c21d4bf7-f047-4fa0-b898-1494fcd7311a",
+      "sha": "4381195b25c1757010916b0090177bd33607241c",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/671596618f6783e91cd66d56ec5222a5/6efddee745e534f4529d1722f44dabb4/1791420251098/bc0871a7-4c5c-41db-8fa6-2f355658a3d6",
+      "sha": "99b8d66f6f1e181db1e1ae69670fee0fd1ac4016",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/674f433a1500e07e94342fc7ad2316e6/661b1e8bc21f708fddb2e6d9b4b849fe/1791755405852/83135285-6acb-418b-9c47-626c00be9780",
+      "sha": "3a414e0d40873dc6642d8486f6de6349780b5f3a",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/679122e2e1095905d98ac8e5e3135ff7/3e0ed03b6b2447a53d2f17690735b7cb/1791450825866/7c65d326-09a7-4424-84a4-d5d0038a71fc",
+      "sha": "c6206fe2f5e8628e1e6881c6648a67125069de2b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/69b2bab59454806b8e6a0553a40d4515/ec39ea565e83b488b459bf198ffcf878/1791432352570/67b5cc8b-bc35-44b6-b9b0-7b5e7b3efea8",
+      "sha": "52bff3664eade121bf7db0587bbf4cc1ffe0d6fd",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/6a2749658becba54b23c37085d2ca4de/633866e599d740aabead44d663be89d6/1791616838093/dc156454-4fa3-4b74-9bbd-a0d0b6cd5c7e",
+      "sha": "4ea322b84f7209b630845332b9146f3e482d887d",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/6aa3953933040c6e1e3d8adc33429749/27006b02db849759c8596e306d7d3678/1791851465212/12ff7763-1b0d-460e-ae73-6a3dd9a73b45",
+      "sha": "d6d88f295cdf356bc4c403fa33085ceeeb38d257",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/70686e054f243a35e143b09d4807cb75/00273cf3d393ece9b7ff8e5c08e71149/1791508309724/9919afc0-013b-48aa-9059-f7787ed4c702",
+      "sha": "463a04d27b67e704d01c98d4dec7cadf61be7791",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/7698534c3aba345f2a3b154b3ec99436/fbe07860bd0350dca119e5c844d99be4/1791492648495/485783ed-cbb2-4472-a710-a0e74adf9ef4",
+      "sha": "185b8cafe6f66705b6ec330a20e3f143ce253ce7",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/77712c5e6eb93225cbd4dc9e6f769934/32b0b5f19c42b7dfa1c89fcc5a02f6c6/1791425271653/899d2fef-90d2-42bf-8b84-46a98a850ec3",
+      "sha": "994ffff33d877a847661b5811c7847e8e5b9d05b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/7951357727b1731bc7a80cede653c999/f2addae542bac69fd7f9c118b625eee2/1791437738496/af0de18c-5d5b-4d53-9b26-eff1678f5913",
+      "sha": "0ffa8dfead34b3286775903bffeb5bb91ec48284",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/7999b3d200ba464c075edd974ba95641/5d1465aa6df9ca5543eea017e39e00cb/1791559107231/bd969f14-34d8-452d-9a4e-fbe934be85b6",
+      "sha": "d4dafaaf9bf2e958828ed4673da0916ce030281d",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/7b75e80667356fc9119f4a9463d0508e/b22584452bd489cd3d9ee306971ca0e4/1791497708354/41ea04f5-a264-4b5b-888e-8e141796e564",
+      "sha": "ae40a8483b2af4f78c39e24b7c1757b79c6802fd",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/7d0af04acb204d90749f512d16ed2fe4/468dc0ddd5881fd60cb7750bdb4d77a8/1791596540537/23adc633-db58-4f1f-a808-9da91a02436c",
+      "sha": "c7e56996231c80f92c83f861d2b042b695604ff9",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/7f5862db894b6f64c4aae5fc8ef1727f/5999967db73f8946ee5ca8289a998059/1791852016398/ca2900df-9d41-4f53-a8db-b638175edabd",
+      "sha": "90821a816752dd1825c7a883a844562f5b0cded6",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/8100881f4b4aa482e037c862814caac4/6544c70651cc5f45175031b2500fcbbd/1791498307521/b23885c4-9be0-46db-a73c-2d8518b05ef4",
+      "sha": "d9b397704ac45581521edf17a47d4ac351dd199b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/84400e7f894f0375dc30849e53d502e8/d5ba3adf8fd231142eb80103e109f441/1791775619893/91912ec9-c941-4118-b4e0-6be1e41ebacd",
+      "sha": "d19b028b59708c7370a2505bc6fe549f7f9817da",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/8a0fd6e840b3ed2508b8afcfd4bb52a2/5d5f04b33db3337b1267d37a110bf9e8/1791583655058/c104ea6f-910c-4334-8dd3-48a761ea863f",
+      "sha": "ba04ca1dad571091d8555650d0d55868a7ae6140",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/8bd2253be74d21586ab78dc94ac05ff3/9c6a9501e0cab14e15c22bdaf4d674a5/1791608697256/44f7dd54-81bf-4893-a49e-4aa0421bf1e2",
+      "sha": "690153056dac53efd5a1e84c633cf032d4646794",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/8f673349af84d2cc4ec8d6226eaf64eb/9f1f4d87134c9a1b4d97b213f52080ed/1791574485236/78ecedf3-27d5-4978-b578-db99c9192d19",
+      "sha": "5bf899c6047097c4c6f812e8d067c26b881de7a4",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/8f681e84c09f79aa9156032e93a638ca/01f61c019db76edc56c00e5f099d9aee/1791597471589/7ad128b8-bfd5-4b8b-9884-46be868ca0d3",
+      "sha": "a61722e2a50bd22216654524e920a09e1f74e7fb",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/8ff4dc998f9c9993b10aed2e08185218/c2d2997aa73b0442ff42916c7500067c/1791493714897/2fb5c793-4d35-4ca0-8112-64d8ff2cf561",
+      "sha": "9860319035cf7ed0bdeb30e76e89d8a8ae58a4d3",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/93efc783594a8e1b70a0b97b1445e995/08d149c2522a10d98b32acd96bb20493/1791789870809/6475669c-712b-4410-86a3-7c17c7cd7a2e",
+      "sha": "aaf0c0ab1dadd6f85ff2de3a0b983fea1286161d",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/941933073f0865a979c0cfb40bc0472b/69892edba39372c308744a6556d65922/1791595397006/88053a9c-c7e6-458e-a66c-832434ec3f86",
+      "sha": "526c63f2fc134b9cc9af70e55daa9ec24026918b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/96c1ab9809bc7c4a4c47ec88d139ab06/9f681c2047411be3fd08dc982da43f7e/1791438975998/a7cb2324-b922-4e82-81c6-053f47ee57fa",
+      "sha": "d7a14f25f8fbd79fe86f9c052567115674e802bb",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/9a6dd7f8c91ea014585d86f61e2436fe/8e73abb3e95d1fbe3b00ae55fad31c70/1791596991217/48773882-9710-458f-9e5c-66ee5bfb9d99",
+      "sha": "fa52b776ed64e3de9116cbf1665118b5a15a349d",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/9b5a77307881948f9cd7794a8e11ec74/aa0664a943690beba814abc00fb8084e/1791498802807/78064d4d-2429-4f1c-b232-3b1433d43cd4",
+      "sha": "04910a41c256b2a19801553277022f846e1847d2",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/9dedbc28aa6fa3d0c202fa400e23a32f/0253394d50802631364291fad9649cb3/1791784017117/c9b8e1ad-256f-42fc-bd85-19d3bac3f911",
+      "sha": "0b5ac5f8fa05f7ecb8a2153bf7ecf13c6b532310",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/9ee45e9056204fd8856f9902129cbd9f/19b79df8ba3459cda33885fa13570eb8/1791614113910/c929f463-6196-4129-a84e-5dea1b6b3f50",
+      "sha": "4ea322b84f7209b630845332b9146f3e482d887d",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/9f0aa8d777468f6bb831cdd570d9541a/18fa79a9b7b92aa5ec16e045aa694379/1791426256711/587bab36-e976-423c-a85a-8f852f46d927",
+      "sha": "5b3cae670205fa483313f51457a19a30bb122194",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/a37ee53924898469851e8739b1415caf/b96f04a4c138aae444a234cd3b01897d/1791611165358/8084f403-192d-43fd-897e-08750e176b1d",
+      "sha": "3840f13169bc0365e586844f1a30c87eca2201fa",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/a45551dbbd41310b9e0488e40d635191/97cffde40b3c8fefaa78739e6742ecdc/1791509332381/de8bb01f-0eac-424b-b498-ce07624ebfb5",
+      "sha": "d9fabfb4858aaeb6c8585ac1f06f9a6308990337",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/a8f16e2c113575f0c95df5ebd001f0b0/624ac27e4e4fa050771a1e9a27e82717/1791497060685/4e86901e-813c-426a-bcfc-45c29a570928",
+      "sha": "b2a8b08754f53ec7f1fb1ed984b2fc674bb3852f",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/a924c15135aeba331da92f66bbcaf937/200a6f77f67b43e3eb5e24e72b579db5/1791501592132/0baf5f6c-aa8f-4af2-9327-97d8bc865484",
+      "sha": "48e6060ce22681583c7c493855c9561f185b8ffc",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/adfc4c268444ccd40050d35de1192a43/c71fd0d0144d6c073fbab02b72f5aa7c/1791580157845/7c5498cb-e396-41ff-bf57-dc1ee9d686ac",
+      "sha": "af8c0722194d80063413edb346e27cdaba7c126f",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/b221f4a6de7618f0cba3efb7da53fd14/2bc7035f06bfa56d3b9b11a6b5ee7b6e/1791498849447/b57db209-ba86-4974-9e29-9c44e4e2f214",
+      "sha": "a00da789d3f9e5793b47edf7c9e094b6a31abd9c",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/b542fb63b385ede8d7bd94021a22216e/7a7173698b3179a348d26f7e22fb71eb/1791504609997/ce2788be-10c9-4ad9-b7b3-0bc3bcb509ad",
+      "sha": "d1c7d2bfe069dda0c7a6201077461f755b5e6666",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/be96434cb96ee670fab02011c3b73798/8aafa4ecc0ccd659e8538e790e5921c0/1791441378151/20dc962a-cb0e-4d11-b415-bc10e1301be0",
+      "sha": "d29437420f5ec4136502fd5b5dc39fea429c75b7",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/bf3bb69e62d966044b2352de3e04ddcf/ebd1d52d5055b7c51c32334f96f1f674/1791765343008/1bd4733f-7840-4176-b6b5-5e9e88cbc120",
+      "sha": "31f60b0d52812db9a25c06fd403549a6d5aa8b68",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/bf7747e6626a8c9b338705b0ec7db935/b1f83eb3f41d01e333614d32ce253a83/1791510324012/1ca74171-d9da-4954-bcd8-c23606125fb7",
+      "sha": "5a21cc64f011b0cfb6b54a3f2a634bb3eb375d0c",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/c24f25f0cdf262b95bb6c8fa25a4be71/26b83eb98cf82cc655528e50ed77f166/1791435311053/833e1655-b8b0-4420-a679-7463344b2b30",
+      "sha": "64bf66b75e056bd96b657eb028b514904392e4e2",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/c41e1a4fae022f9e2f4172825791c68c/0e995bac4a088058dc0b593665dea882/1791758790078/cc15794c-772a-4a00-82ce-be27393632fa",
+      "sha": "9006c03430fb845687c7910e1fbeb4d2c94c84d3",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/c5eb02c8a9d459ccb0e5cdcee8a46241/f542a7207531dc06ce042c056460aea7/1791604660097/40311399-83b9-4328-9762-1c26265dca3e",
+      "sha": "18f37ca1158dc284979f36cd8a295d0a40e52e8c",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/cb5ff0b70299f7a5c3a31c757a38911e/e056616a382bb1f413f56a57e15f52fb/1791611000279/99ddce22-d7e3-466e-b6fd-33fe8ac0aa4f",
+      "sha": "ab7b83521626e7110fb03d96a0b4fc074426da18",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/cd1bbaa7884b7a6ccb8bd5081044987e/4686e389c40ea415285f41592dcee8b0/1791721760445/e1eb708d-ce20-44b6-a3bf-2e3867cfff56",
+      "sha": "8bcfffd41a45cebbf591fd24e4a8bfcdf2adbfa0",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/ce991b130c3413a355676104c5058cdc/ded17dfe2603f51e242b341ce3db4e15/1791850539253/62227330-c1cd-4347-946b-c007ebf7199e",
+      "sha": "03178f7f696079f00608e42a66c92bd16b242aab",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/cecba80b1d829dea87b7bf1a63e8255c/7c748f32cd8263b73f2288a865330ed8/1791547393798/93facba0-3546-4460-822d-b3e653f80327",
+      "sha": "ea18adc7a1e21c946be017ee4816d2d233ebd736",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/cef98cdca446dc2f93ff98fc29c76a68/1eaa9bc817cc97e90a0639a4562f4ed9/1791453552468/5ff18d38-5729-4c3b-a665-e6dbe9b57e5f",
+      "sha": "0f33a6c42d3d64dc5667af212cc1091c52d7df66",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/cf4cacb3788c1b8c8d5d26233306dfee/bae22211dc79f69206c1c9943cac2e00/1791438550548/b369ca81-df8c-4d4d-b217-5048f038be77",
+      "sha": "d5a804440ba7f3adfca5a69a5fca3cd33e5d3e39",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/d36e3832010c3170dc8aa5f8fe40edf7/107e084bd8de487ebffaa77adcb345db/1791505451037/660bbee2-51a2-4f45-9426-35f295162839",
+      "sha": "8e3f09f010d1cf735655212d9e401ff880a29d68",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/d3a91c0c56c3185d925f3df4ab9b1378/9af1a4066b63d9c65c95a6714ea83bda/1791425029433/165b0481-aef3-49c6-be0d-c3c02f66b111",
+      "sha": "b79d41b495cf81988462d59c56ae37cd7271ed99",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/d42d2c7a9914e2147b3985e88851ce0c/3a151d081d32fab9a9b4aa4fff28859a/1791590490499/631f2e34-e807-49d0-86e1-fa50179158e4",
+      "sha": "fc7677966a38265d285d57069770bd0b82166448",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/d433eacaa8866b818190adecacda987d/542bd40bdbd74fbddd9a519782aab44f/1791489746439/ddad0856-4df8-4c31-88aa-1e07bb551b2d",
+      "sha": "be1d67fcbec2080abcd1292f9bf1b9ebb9646bd8",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/de923a080cc2a65a1478e1478a6b5e74/04abc8ec7784deb160baa46ac72723f2/1791768268178/d7879cb7-06d5-4ec1-aff4-669cf65c59ff",
+      "sha": "69e32f324b42d46dba729eab5def9b28ee55284e",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/df6a19f044bbc1f2511722edf940a76e/43083a8852b4a312dec27907c30aa19b/1791436930420/722d36df-6eda-4a0b-ae5b-b25f5a4c9efc",
+      "sha": "61ea4cb8bfc947fc237268ff2905ed126fe88e86",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/e0611f7a18229aac29afff3db5f3e953/820746cd20ea33b6c061eb794dda0509/1791432525612/ea342717-8a6c-4d1b-a225-e2bf001519b5",
+      "sha": "52bff3664eade121bf7db0587bbf4cc1ffe0d6fd",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/e0afaa6da5725456db21b6e3c375c32e/0f19617e573650f7bca68f88d31e1fbd/1791592973055/f0abdf39-26d0-4d54-ba91-0ff6f71b2c1d",
+      "sha": "c67279bd6f3c46ec4928e856246d83ed58f4fc2f",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/e0daa5ad289e4832f617908be6b88e64/a69602b4d7a0e967df1ee3c2287cfb32/1791496398005/0bfbde83-f269-439a-8b70-a70f222751cf",
+      "sha": "e6fa1d4e19e4d0cc50ce294e488addc91e6654ec",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/e4ba3f15bcffa748d170d32ca177ae43/25e648b94f57b3ff73f6cd1fa449a97e/1791631655052/4fe5066a-3438-4b62-b1eb-2204ccc25ab2",
+      "sha": "4ea322b84f7209b630845332b9146f3e482d887d",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/e50d55f31ab4078da9e8f62c36348cb3/98ab977b9af9ffae040b999693b57a8f/1791785912974/b213f336-c469-4e99-b24b-5f3a1d1fd75c",
+      "sha": "0b5ac5f8fa05f7ecb8a2153bf7ecf13c6b532310",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/e6e2a3c705ff694621b6173a663cd77d/b0dad502b9d7abd4b056ddcd84987fac/1791552715671/cb68b8cd-b363-4f09-8b7f-da637a3c80a6",
+      "sha": "5fc6debffdf7a280550afbfa7e11650b03bdc61a",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/e88a73f76e4e9d95043faff412c42ebd/a09297e2adc38c7823005f0a7b2606fd/1791782636558/b7b828f0-9c21-43bb-9de0-2a21a45c4c23",
+      "sha": "1665de08acc9a91d9e3e3cf9cfb13301f79603d8",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/e90e676c8290bc9915d645d54921086f/fd3314c0f7bb7613b79b6e341e73885a/1791447020678/00385476-382f-4fbc-a824-ab97b01bda3e",
+      "sha": "47b256893ff0019d2e91d967703f67c0b4537542",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/eb64d8e6e49605f87f6dd8b683712dae/95f787a932794da7235e784a3a0863cf/1791693864431/84142c7c-10af-4e23-a7e5-7c86b669d9a1",
+      "sha": "f2f538850fb3accebd90d83d9cb6f38788cf216c",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/f15d61d9f8595d8a9ed6b23ac154dd0e/cfb518e3aee5466cdd190201bf111a58/1791747940103/a444aa8a-b806-4664-93ba-56d688b9df4c",
+      "sha": "3a414e0d40873dc6642d8486f6de6349780b5f3a",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/f908274fd8c968cdb0265eb9f9da4709/917e44430b6b2f836a457aaf235dc583/1791491222795/0f4a92f3-da68-4f97-a6a2-c457e20a1702",
+      "sha": "c1e06da9f30cb183ca338795d18be52ea75c5ed9",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/fb280a5cd214f7f11c5147c598d64720/116714bc300e4a54b60b725e7a165ac3/1791632722574/a8a07b5d-71b9-4e82-94da-e5155d91282c",
+      "sha": "649315228398a91f50e15d370dbfb23b3f8971d9",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/fcd8d1a60dd11390f14fd61c4366130c/ef943f0578de619dbae6f27c2c55731a/1791552444313/3cc3336e-c58a-4c8f-af33-fe8ef0541d56",
+      "sha": "89100147f8ad71219c8e83d6f5d8c3db9f70906b",
+      "type": "tree"
+    },
+    {
+      "ref": "refs/codex/turn-diffs/checkpoints/fe655a4f9716cfc48f1fae0b21fa6109/04a9be29277bc0de28ef14d1cbf879a4/1791608432881/dcf62753-dcbc-412f-b8b9-c3353215a45d",
+      "sha": "9b1e914870e4454b5d0a3b42ed17209638be357b",
+      "type": "tree"
+    }
+  ],
+  "scope": "Local internal refs are not verified off-device backup. A broad local mirror push could include them; only explicit approved branch refspecs should be pushed. No internal content audited or pushed."
+}

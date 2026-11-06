@@ -1,0 +1,25 @@
+{
+  "base_manifest": "1.81",
+  "new_manifest": "1.82",
+  "base_context": "0.82",
+  "new_context": "0.83",
+  "font_chat_idle_before_merge": true,
+  "shared_files": {
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "before": "c8f4ad8656098d4ea89c75c6d1a9354512c78f415f56503a07db87da4bb4f346",
+      "after": "bb0849f1c6ac88605bfbb67457f3ce6edfe5f0462f826dda45df2169cec0b8e7"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "before": "a5487d67784fee6468f2c97e8018c52d046e5e5deb5e000196f612ef9a515bea",
+      "after": "2c4db89663185b1b8a6dbea88508c8a5b31de40bf7b9e9e5de654c3a44825a9a"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "before": "ae78a2dcc014d0ba52a2bfafc38ce1a823085565648a8ee1fcfa6efd91e79938",
+      "after": "28d27dde64a1ddb6921597b86422bcef105db3554a6ca387e357dde8244e3fed"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "before": "b277bbe2d13900f1493b7b3f1f8e83e84c17fd854e32f98cd6afa95cbc0d6ed5",
+      "after": "5f1ef34a3ea0a590868241d4096f2cb91c2b53b2af1821d29be4eb5d7a0b239e"
+    }
+  }
+}

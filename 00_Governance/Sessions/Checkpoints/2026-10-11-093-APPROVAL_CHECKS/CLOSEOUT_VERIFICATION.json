@@ -1,0 +1,33 @@
+{
+  "approved_assets_unchanged": true,
+  "handover_paths_exist": true,
+  "matching_checkpoint_and_prompt_routes": true,
+  "manifest_version": "1.92",
+  "context_version": "0.93",
+  "implementation_performed": false,
+  "next_task": "Bounded local v7 implementation/checks",
+  "p2_authorised": false,
+  "check_repair": "Initial route assertion found continuation prompt missing from new context route. Added exact prompt path and reran checks. Shared record writes had succeeded; no asset change.",
+  "changed_files": [
+    "00_Governance/PROJECT_MANIFEST.md",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+    "00_Governance/NEXT_SESSION.md",
+    "00_Governance/NEXT_SESSION_MANIFEST.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-11-093_APPROVAL_RECORD.md",
+    "00_Governance/Sessions/Prompts/2026-10-11-093_CE-R093-APPROVAL.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-11-093-APPROVAL_CHECKS/AUTHORITY.json"
+  ],
+  "readback_sha256": {
+    "00_Governance/PROJECT_MANIFEST.md": "18d5b6c5d1783e81afa31ed62914f708c13d145b4ac40ebbd8683c25fe1dce8d",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "e3d6158f664d58d86789328d5ef028ab01846a19305c6a38b162e7747747ac0e",
+    "00_Governance/NEXT_SESSION.md": "edf8e014b4610ed4786cb85f308253e372fa3d6a8989cab99abd9280a4b972d5",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "6878d8d7425424784fb5d23e1ae55f18e8c4ad6f26ccde5313e2136bbd5fa4ab",
+    "00_Governance/Sessions/Checkpoints/2026-10-11-093_APPROVAL_RECORD.md": "543514342c49fd9ca1f9568da5ec11bedf075493af355b1619490fd12f3a8d7f",
+    "00_Governance/Sessions/Prompts/2026-10-11-093_CE-R093-APPROVAL.md": "9cf26e897d8af0f160738c588d826f98ea8a47ad1ff2618b8dee14a759b4f5e6"
+  },
+  "approved_asset_sha256": {
+    "04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_SOURCE_AND_PLACEMENT.md": "425c49301340591b3510cb6c1abadbfb10a3ebdc3615ff7ea89fcd5ca407cd39",
+    "04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_EVIDENCE_RECORD.md": "b4f4deab726f05b7e0fb6cd510b11ce5b22ca38591815ce909e3dbfc06127e5c",
+    "01_Brand_System/Review/CE-S087-SATOSHI/REVISION_SCOPE.md": "cf58d13a4647ac2692f507d1c9d5d3dd4141152bc300b13538be517853bf967c"
+  }
+}

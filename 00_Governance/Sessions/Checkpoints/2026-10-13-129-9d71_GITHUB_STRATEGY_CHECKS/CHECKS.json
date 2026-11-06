@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-10-13T14:07:40.807677+13:00",
+  "baseline_files_fingerprinted": 5196,
+  "baseline_files_preserved_outside_four_shared_records": 5192,
+  "unexpected_changes": [],
+  "missing_baseline_files": [],
+  "original_shared_copies_match_starting_hashes": {
+    "00_Governance/PROJECT_MANIFEST.md": true,
+    "00_Governance/NEXT_SESSION.md": true,
+    "00_Governance/NEXT_SESSION_MANIFEST.md": true,
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": true
+  },
+  "prior_decision_rows_preserved": 140,
+  "shared_edits": "Additions, current version/status and previous latest-closeout heading relabelled only. Prior pointer and index content preserved.",
+  "current_routes_exist_and_agree": [
+    "00_Governance/CE-129_GITHUB_SAVING_STRATEGY_REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-13-129-9d71_CE-R129-GITHUB-STRATEGY.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_CHECKS"
+  ],
+  "manifest_version": "2.31 REVIEW",
+  "context_version": "1.29",
+  "ten_findings_present": true,
+  "local_head_unchanged": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "git_index_hash_unchanged": "c84e152f779319190bb8c831abc043235b0b090974e8e4cd7b380d6a7595d59c",
+  "staged_files": 0,
+  "remote_branch_tips_unchanged": {
+    "refs/heads/codex/the-machine-diagram-20261010": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+    "refs/heads/main": "a1b8bd4ff2538917c81be8ed92fa6048b312a909"
+  },
+  "git_diff_check": "Passed",
+  "sonar_scope": {
+    "removed_target": true,
+    "other_current_repositories_retained": 31,
+    "saved_set_verified": true,
+    "future_auto_access": false,
+    "proof": "SONAR_REMOVED.jpg"
+  },
+  "next_task": "Brad reviews CE-129 and records the bounded saving, inclusion and separate recovery decisions before any catch-up upload.",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "limits": "Identity and preservation checks do not prove full content/privacy/licence coverage or recovery. No restore, runtime or push/write test. Other-app/OAuth/hosting access remains partly unverified.",
+  "output_hashes": {
+    "00_Governance/PROJECT_MANIFEST.md": "653002665fabd62b7a1b60319026ba9b7829f7c2b614b811b34d16698045de8c",
+    "00_Governance/NEXT_SESSION.md": "034b75a2f92f2d03f49397eee8b66452c79e8f8309c4f75620306e9bac941e01",
+    "00_Governance/NEXT_SESSION_MANIFEST.md": "172af149c1fcddc584ac9ff38ed29cced226bf2e6bf816ad727b7bbeb5618a67",
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": "636cb28f2bb2f60dfe0ea790755b23b09263de3f81c36ca99986a30fe55026b1",
+    "00_Governance/CE-129_GITHUB_SAVING_STRATEGY_REVIEW.md": "4c61c14f0b28b0c076cacee751b1a34bba13ec0d0b65172c7de57eaba4896eea",
+    "00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_REVIEW.md": "ef434f862628fb13fd113a1d259c1dee3f4e0a7797874300c99959762accbdfd",
+    "00_Governance/Sessions/Prompts/2026-10-13-129-9d71_CE-R129-GITHUB-STRATEGY.md": "623cbaaffb38698f90058914d80176e29cf309ef1dddbd87f515a399b60454ec"
+  }
+}

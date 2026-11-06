@@ -1,0 +1,15 @@
+{
+  "manifest_version": "1.84",
+  "context_version": "0.85",
+  "prior_concurrent_closeout": "CE-S088-SCOPEREVIEW / CE-R088-SCOPEREVIEW",
+  "prior_paths": [
+    "01_Brand_System/Review/CE-S088-SCOPEREVIEW/REVIEW.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-10-088_BOUNDED_WEBSITE_SCOPE_REVIEW.md",
+    "00_Governance/Sessions/Prompts/2026-10-10-088_CE-R088-SCOPEREVIEW.md",
+    "01_Brand_System/Review/CE-S088-SCOPEREVIEW/VERIFICATION.json"
+  ],
+  "main": "04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_SOURCE_AND_PLACEMENT.md",
+  "evidence": "04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_EVIDENCE_RECORD.md",
+  "checkpoint": "00_Governance/Sessions/Checkpoints/2026-10-10-088_P1_SOURCE_AND_PLACEMENT.md",
+  "prompt": "00_Governance/Sessions/Prompts/2026-10-10-088_CE-R088-P1.md"
+}

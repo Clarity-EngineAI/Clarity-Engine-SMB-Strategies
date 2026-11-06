@@ -1,0 +1,22 @@
+{
+  "checked_date": "2026-10-10 Pacific/Auckland",
+  "method": "Official HTML pages opened with web tool; relevant sections located and read",
+  "sources": [
+    {
+      "url": "https://learn.chatgpt.com/docs/personalize",
+      "section": "Add custom instructions",
+      "expectation": "Preferences across chats; controls vary by surface"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/projects",
+      "section": "Choose a project; Work in a project",
+      "expectation": "Shared project instructions and sources; ChatGPT and local project distinction"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/customization/memories",
+      "section": "Opening guidance",
+      "expectation": "Recall layer; required guidance belongs in durable documentation"
+    }
+  ],
+  "actual_account_observation": false
+}

@@ -1,0 +1,24 @@
+{
+  "task": "CE-S088-P1",
+  "method": "Direct source and prose inspection, not a participant or product trial",
+  "checks": {
+    "clarity": "Business, people, existing tools and protected information precede task/source actions. Unknown answers have a named follow-up. Beginner read-through only.",
+    "reuse": "Discovery answers are linked, four evidence records reused, placeholders retained in reusable rules.",
+    "maintainability": "Two small Markdown files in planned library folder; later product steps need exact current references; no framework or generator edit.",
+    "evidence": "Business reports, official feature expectations, permission and actual observations have separate fields and registers. All actual controls Waiting.",
+    "privacy": "Minimum permitted copies, originals retained, audience-checked practice extracts separate from discovery/correction history; secrets excluded.",
+    "human_control": "Data/system owner and Brad responsibilities distinct; exact authority needed before placement/change; no inferred authority from story roles.",
+    "minimum_access": "Unconnected route, no project by default, no transfer of tool/control evidence between products; actual available tools remain unverified.",
+    "intended_use": "P1 only; candidate remains Review; next action review, P2 waits; master tasks unchanged."
+  },
+  "date_correction": "Garden input interviewDate 2026-10-09; library 2026-10-10; generated packs 2026-10-10.",
+  "unrun": [
+    "account observation",
+    "product placement",
+    "visual/print",
+    "participant",
+    "restore/recovery",
+    "security-control",
+    "API"
+  ]
+}

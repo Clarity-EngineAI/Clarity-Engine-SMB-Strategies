@@ -1,0 +1,49 @@
+{
+  "session": "CE-S090-MATERIALREVIEW",
+  "date_nz": "2026-10-10",
+  "manifest_version": "1.86",
+  "context_version": "0.87",
+  "checks": {
+    "all_207_D97_registered_files_matched_before_closeout": true,
+    "registered_html_files_scanned": 120,
+    "five_phrase_scan_hits": [],
+    "protected_reader_P1_scope_files_changed": [],
+    "shared_records_expected_changes_only": true,
+    "previous_D94_D97_task_rows_preserved": true,
+    "handover_paths_match": true,
+    "outputs_saved_and_readback": true
+  },
+  "outputs": {
+    "00_Governance/Sessions/Checkpoints/2026-10-10-090_MATERIAL_AND_SCOPE_REVIEW.md": {
+      "bytes": 9225,
+      "sha256": "dc2c52f7f692427f4f4ebe8abad1864974f3b9c876f780c9816de8f7eec82048"
+    },
+    "00_Governance/Sessions/Prompts/2026-10-10-090_CE-R090-MATERIALREVIEW.md": {
+      "bytes": 3643,
+      "sha256": "8756e047f82f4c1a03d9c32d4729e83cceadbf1ea731c5ef3112ab53e518821f"
+    },
+    "00_Governance/PROJECT_MANIFEST.md": {
+      "bytes": 140180,
+      "sha256": "ee2c8c2b690cd4acbc20f22175c28401111d740822d0e3c5edd1428504dbdc7a"
+    },
+    "00_Governance/NEXT_SESSION.md": {
+      "bytes": 5726,
+      "sha256": "e43688aeca0280eda07d7392fa8429e6f8089bb7b4da6d68afcca67399d1ee48"
+    },
+    "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": {
+      "bytes": 18936,
+      "sha256": "4c97c53bdb298976f93cd42499a7fa2d751d070ed9c37c90433f2e36ad0a818f"
+    },
+    "00_Governance/NEXT_SESSION_MANIFEST.md": {
+      "bytes": 33715,
+      "sha256": "dcf512d8d728c8561c519682ef2d3c0ef4debf687363fb603929dfb470c35549"
+    }
+  },
+  "limits": [
+    "No reader/source/pack/P1/website scope edits.",
+    "Two saved D97 phone captures inspected; no fresh browser or PDF checks.",
+    "No new runtime/account/API/participant/device/full accessibility/legal checks.",
+    "No Git mutation or messaging; active diagram work left alone.",
+    "Shared byte guards protect this save, not future concurrent edits."
+  ]
+}

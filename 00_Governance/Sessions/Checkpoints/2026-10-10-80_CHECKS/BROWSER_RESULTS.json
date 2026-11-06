@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-10",
+  "status": "Local checks passed; actual AI generation incomplete",
+  "checks": [
+    "Actual owner v0.4 UI saved draft and correction with notes.",
+    "Keyboard: file input focus, labelled business field and forward tab order.",
+    "Malformed replacement preserves corrected work.",
+    "Permission stage shows exact selected payload and disabled unavailable AI.",
+    "Six HTML documents and one text download reopened; background link and every source anchor resolved.",
+    "390 px phone and 1360 px desktop layouts: no horizontal overflow.",
+    "Refused and absent original notes choice blocks processing stage.",
+    "Embedded scripts/instructions/resources remain text; no imported script ran or external resource loaded.",
+    "Changed answers reach the selected payload. Different AI recommendations remain untested.",
+    "Simulated provider: no permission means zero calls; failure preserves work; deliberate re-confirmation and retry succeeds. Not a live AI test."
+  ],
+  "pageErrors": [],
+  "liveAIRequests": 0,
+  "limits": [
+    "No live AI generation",
+    "No real client information",
+    "No participant/screen-reader/client-device trial",
+    "No factual quality or different-recommendation evidence from a real model"
+  ]
+}

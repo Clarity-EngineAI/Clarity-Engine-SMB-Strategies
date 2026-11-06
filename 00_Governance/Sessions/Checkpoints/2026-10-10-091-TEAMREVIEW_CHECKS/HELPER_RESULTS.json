@@ -1,0 +1,40 @@
+{
+  "agent_1": {
+    "name": "/root/beginner_review",
+    "completed": true,
+    "latest_file_addendum_received": true,
+    "writes_reported": false,
+    "retained_findings": [
+      "F01",
+      "F02",
+      "F04",
+      "F05"
+    ],
+    "superseded_initial_findings": [
+      "garden unsafe-input ambiguity",
+      "pack production labels",
+      "library repeated word",
+      "staff master-library suggestion",
+      "old full-form read-back example"
+    ],
+    "coverage": "Selective forms/guides/packs/v6 text/source review; see REVIEW.md"
+  },
+  "agent_2": {
+    "name": "/root/source_privacy_review",
+    "completed": true,
+    "latest_file_rechecks_received": true,
+    "writes_reported": false,
+    "confirmed_problem": "F03",
+    "documented_limits": [
+      "E01",
+      "E02"
+    ],
+    "pack_entries": 63,
+    "garden_entries": 35,
+    "garden_source_refs": 177,
+    "library_entries": 28,
+    "library_source_refs": 98,
+    "coverage": "Selective local privacy/permissions/source support/code review; see REVIEW.md"
+  },
+  "lead": "Combined findings after both final completions; latest addendum supersedes stale initial beginner findings. All governance writes by lead."
+}

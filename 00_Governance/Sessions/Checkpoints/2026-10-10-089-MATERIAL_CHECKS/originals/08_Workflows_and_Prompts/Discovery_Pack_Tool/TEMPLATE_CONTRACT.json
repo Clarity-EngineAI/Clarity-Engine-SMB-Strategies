@@ -1,0 +1,21 @@
+{
+  "id": "CE-005-PACK-001",
+  "version": "0.1",
+  "status": "Draft",
+  "date": "2026-10-10",
+  "purpose": "Reusable discovery-to-document workflow; fictional development only",
+  "authority": "Brad Friis; current pasted request authorises local development and fictional testing only",
+  "approvalEvidence": "CE-S080 checkpoint; no master adoption or real-use approval",
+  "location": "08_Workflows_and_Prompts/Discovery_Pack_Tool/",
+  "inputs": ["Current owner form v0.4 saved draft", "Matching v0.4 correction copy", "Explicit answer review and processing confirmation"],
+  "dependencies": ["Existing Node.js", "Modern browser", "Approved AI connection and model for live generation"],
+  "masterPlaceholders": {
+    "business": "{{business.name}}",
+    "owner": "{{business.owner_name}}",
+    "systems": "{{business.systems}}",
+    "project": "{{project.name}}"
+  },
+  "documents": ["Business summary", "Priority report", "Proposed setup workbook", "Draft AI configuration pack", "Quick guide", "Background record"],
+  "sourceMap": "Owner question IDs and file SHA-256 fingerprints; per-entry source references in background record",
+  "limits": ["No live AI test yet", "No real client use", "No master standards adopted", "No installed settings or completed setup represented"]
+}

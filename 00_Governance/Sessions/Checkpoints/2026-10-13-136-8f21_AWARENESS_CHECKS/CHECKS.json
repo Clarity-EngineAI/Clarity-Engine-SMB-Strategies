@@ -1,0 +1,61 @@
+{
+  "session": "CE-S136-AWARENESS-20261013-8f21",
+  "checked_at": "2026-10-13T16:50:16.013742+13:00",
+  "checks": {
+    "saved_readback": true,
+    "local_markdown_links": true,
+    "no_em_dash": true,
+    "shared_files_unchanged": {
+      "AGENTS.md": true,
+      "00_Governance/PROJECT_MANIFEST.md": true,
+      "00_Governance/NEXT_SESSION.md": true,
+      "00_Governance/NEXT_SESSION_MANIFEST.md": true,
+      "04_Memory_and_Knowledge/PROJECT_CONTEXT.md": true,
+      "00_Governance/SAVING_STATUS.md": true
+    },
+    "insertion_anchor_unique": true,
+    "source_backed_candidates": true,
+    "skill_build_unapproved": true
+  },
+  "links": [
+    {
+      "source": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "target": "CE-128_SESSION_RECORD_RECONCILIATION_REVIEW.md",
+      "exists": true
+    },
+    {
+      "source": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "target": "CE-130_ROUTINE_SAVING_POLICY.md",
+      "exists": true
+    },
+    {
+      "source": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "target": "../02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md",
+      "exists": true
+    },
+    {
+      "source": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "target": "../02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/DISCOVERY_SESSION_ADDITIONS_REVIEW.md",
+      "exists": true
+    },
+    {
+      "source": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "target": "../02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md",
+      "exists": true
+    },
+    {
+      "source": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+      "target": "Sessions/Checkpoints/2026-10-13-136-8f21_WORKFLOW_AWARENESS.md",
+      "exists": true
+    }
+  ],
+  "lock": "{\"owner\": \"CE-S135-SIGNOFF-20261013-b72e\", \"time\": \"2026-10-13T16:18:59.676865+13:00\"}",
+  "activation": "prepared only; not inserted",
+  "save": "LOCAL ONLY; other-owner lock blocks shared writer/save",
+  "limits": [
+    "no future-session behaviour trial",
+    "no participant or cross-tool trial",
+    "no remote verification or restore",
+    "shared close-out incomplete"
+  ]
+}

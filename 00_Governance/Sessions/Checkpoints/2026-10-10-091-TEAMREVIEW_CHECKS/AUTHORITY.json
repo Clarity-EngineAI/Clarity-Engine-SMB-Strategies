@@ -1,0 +1,12 @@
+{
+  "session": "CE-S091-TEAMREVIEW",
+  "date_nz": "2026-10-10",
+  "request": "I authorise a one-off Clarity Engine review using two subagents.\n\nKeep the review within the current cleaned material:\n- Agent 1: check beginner clarity and consistency.\n- Agent 2: check source support, privacy wording and approval boundaries.\n\nHelpers must inspect only and return findings with file references. Do not change the reviewed assets, start dependent tasks or take external actions.\n\nWait for both agents. Combine their findings into one prioritised report, distinguish confirmed problems from suggestions, and complete the required project close-out records. Keep shared governance edits with the lead agent.",
+  "agents": [
+    "/root/beginner_review",
+    "/root/source_privacy_review"
+  ],
+  "scope": "Current D97 cleaned material; local support evidence as needed. The_Machine, P1 and future v7 candidate decisions excluded from asset review.",
+  "lead_only_writes": "Review report/evidence and required project close-out records",
+  "approval_scope": "Review and records only; no asset amendments or continuing authority for agents."
+}

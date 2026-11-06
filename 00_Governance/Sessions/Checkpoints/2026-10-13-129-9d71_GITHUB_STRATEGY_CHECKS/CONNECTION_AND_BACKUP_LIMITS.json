@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-13",
+  "connector_account": "Clarity-EngineAI",
+  "connector_installation": {
+    "id": 129308999,
+    "repository_selection": "selected",
+    "account": "Clarity-EngineAI",
+    "scope_limit": "Connector-visible installation, not a complete list of all installed or authorised GitHub Apps."
+  },
+  "repository": {
+    "full_name": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+    "owner_type": "User",
+    "visibility": "private",
+    "default_branch": "main",
+    "has_pages": false,
+    "api_permissions": "admin, maintain, push, triage, pull",
+    "approval_limit": "Technical ability does not grant task authority."
+  },
+  "browser_settings_check": "Initial IAB/Chrome sessions unauthenticated; Edge provided authenticated repository settings. Installed repository apps observed: ChatGPT Codex Connector 129308999, Claude 164299567, SonarQubeCloud 164239300. Sonar config required user passkey check, then showed all-repositories access, read code/metadata, read/write checks/statuses/PRs/security events. Full other app permissions/OAuth connections/external hosting remain unverified.",
+  "time_machine": {
+    "destinationinfo": "No destinations configured; exit 0",
+    "latestbackup": "No path returned; exit 0",
+    "limit": "Does not rule out other backup software; no backup contents or recovery verified."
+  },
+  "sonar_user_steering": "Latest explicit scope: Remove access only to Clarity-Engine-SMB-Strategies. Completed; see SONAR_ACTION.json.",
+  "after_sonar_change": {
+    "repository_apps": [
+      "ChatGPT Codex Connector",
+      "Claude"
+    ],
+    "target_sonar_access_removed": true,
+    "retained_other_current_repositories": 31,
+    "selection": "Only select repositories",
+    "future_auto_access": false,
+    "other_app_permissions": "Unverified"
+  }
+}

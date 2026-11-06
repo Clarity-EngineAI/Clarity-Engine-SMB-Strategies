@@ -1,0 +1,529 @@
+{
+  "firstTask": {
+    "text": "Compare ordinary garden-enquiry reply drafting with a manual checklist, after fixing the service wording.",
+    "sourceIds": [
+      "CE-S049:CE-Q10-02",
+      "CE-S049:CE-Q11-03",
+      "CE-S049:CE-Q14-01"
+    ]
+  },
+  "documents": [
+    {
+      "title": "Business summary",
+      "sections": [
+        {
+          "heading": "Business and people",
+          "entries": [
+            {
+              "text": "Harbour Garden Care is an invented sole-trader business. Alex Morgan provides routine garden care and one-off tidy-ups for household gardens in central and west Auckland, within roughly 15 km of the home base subject to checking each job.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S049:CE-Q01-01",
+                "CE-S049:CE-Q01-02",
+                "CE-S049:CE-Q01-03",
+                "CE-S049:CE-Q01-05"
+              ]
+            },
+            {
+              "text": "Alex does the business work and checks customer writing. There are no staff or shared AI users. The external accountant checks accounting and tax matters.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S049:CE-Q01-04",
+                "CE-S049:CE-Q01-05",
+                "CE-S049:CE-Q02-04"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Tools and AI experience",
+          "entries": [
+            {
+              "text": "Reported tools are a personal free ChatGPT account, Google Workspace and Xero. Exact paid plans, features, access and settings have not been checked.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S049:CE-Q03-01",
+                "CE-S049:CE-Q03-03",
+                "CE-S049:CE-Q03-06",
+                "CE-S049:CE-Q03-06--2",
+                "CE-S049:CE-Q03-06--3"
+              ]
+            },
+            {
+              "text": "Short rewrites and an invented checklist helped. AI also sounded too salesy and added an unoffered service. Alex wants help choosing safe inputs, giving instructions and checking drafts.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S049:CE-Q01-08",
+                "CE-S049:CE-Q01-09",
+                "CE-S049:CE-Q01-10",
+                "CE-S049:CE-Q01-11"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Work and goals",
+          "entries": [
+            {
+              "text": "Older quotes have inconsistent green-waste wording. Alex wants one clearly marked current template and an enquiry checklist before comparing an AI draft.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S049:CE-Q08-17",
+                "CE-S049:CE-Q09-02",
+                "CE-S049:CE-Q09-03",
+                "CE-S049:CE-Q11-03",
+                "CE-S049:CE-Q14-01"
+              ]
+            },
+            {
+              "text": "Ordinary enquiry replies are estimated at eight per week and 18 minutes each. A total of 12 minutes or less is a proposed target, including checking. No baseline or benefit has been measured.",
+              "kind": "Estimate",
+              "sourceIds": [
+                "CE-S049:CE-Q10-01",
+                "CE-S049:CE-Q11-01",
+                "CE-S049:CE-Q11-10",
+                "CE-S049:CE-Q11-11",
+                "CE-S049:CE-Q11-13"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Information to protect",
+          "entries": [
+            {
+              "text": "Customer names, exact addresses, contact details, gate codes, home photographs, individual prices, invoices and bank details need care. Keep identifiable customer records, passwords and recovery codes out of the trial; use invented details.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S049:CE-Q04-01",
+                "CE-S049:CE-Q04-04",
+                "CE-S049:CE-Q10-06"
+              ]
+            },
+            {
+              "text": "Private records are intended for business Drive and Xero. Access, retention, recovery and independent backup are unverified. Fictional answers do not grant actual client authority.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S049:CE-Q04-03",
+                "CE-S049:CE-SETUP-05",
+                "CE-S049:CE-SETUP-06",
+                "CE-S049:CE-SETUP-08",
+                "CE-S049:CE-SETUP-09",
+                "CE-S049:CE-Q15-03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Priority report",
+      "sections": [
+        {
+          "heading": "Opportunities",
+          "entries": [
+            {
+              "text": "First clarify the service and green-waste wording, mark one current template and try the manual enquiry checklist. Saved wording in existing Docs or Gmail may be enough. Quote preparation and tomorrow’s job notes are later candidates.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q09-02",
+                "CE-S049:CE-Q09-03",
+                "CE-S049:CE-Q11-03",
+                "CE-S049:CE-Q11-04",
+                "CE-S049:CE-Q10-01",
+                "CE-S049:CE-Q14-03"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Recommended first task",
+          "entries": [
+            {
+              "text": "Compare ordinary garden-enquiry reply drafting with a manual checklist, after fixing the service wording.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q10-02",
+                "CE-S049:CE-Q11-03",
+                "CE-S049:CE-Q11-05",
+                "CE-S049:CE-Q14-01"
+              ]
+            },
+            {
+              "text": "Limit the comparison to a short reply asking for missing information from an ordinary enquiry. Alex checks it. Pricing, bookings, sending, email/calendar connections and invoice work are outside the task.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q10-02",
+                "CE-S049:CE-Q10-14",
+                "CE-S049:CE-Q10-15",
+                "CE-S049:CE-Q11-08",
+                "CE-S049:CE-Q14-03",
+                "CE-S049:CE-Q14-04"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Reasons and limits",
+          "entries": [
+            {
+              "text": "This addresses repeated enquiry writing while leaving decisions with Alex. AI can invent facts and needs checking and upkeep, so retain the simpler manual option and compare total effort.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q11-04",
+                "CE-S049:CE-Q11-06",
+                "CE-S049:CE-Q11-16",
+                "CE-S049:CE-Q15-02"
+              ]
+            },
+            {
+              "text": "At the reported rate: 8 × 18 = 144 minutes a week. At the proposed target: 8 × 12 = 96 minutes. The potential difference is 48 minutes a week before setup and ongoing review. This is an estimate, not a saving achieved. Monthly source review is separately estimated at 15 minutes.",
+              "kind": "Estimate",
+              "sourceIds": [
+                "CE-S049:CE-Q11-01",
+                "CE-S049:CE-Q11-10",
+                "CE-S049:CE-Q11-11",
+                "CE-S049:CE-Q11-14"
+              ]
+            },
+            {
+              "text": "No subscription, price or support purchase is agreed. Any later cost comparison must separate setup and monthly costs in NZ dollars and state GST.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S049:CE-Q11-15",
+                "CE-S049:CE-Q14-04",
+                "CE-S049:CE-Q14-07"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Missing information",
+          "entries": [
+            {
+              "text": "Which service-sheet wording will Alex confirm as current? Which real source copies can later be supplied and used? None of the live service, price or calendar contents has been received.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S049:CE-Q05-11",
+                "CE-S049:CE-Q08-18",
+                "CE-S049:CE-Q09-01"
+              ]
+            },
+            {
+              "text": "Account protection, data handling, sharing, retention, recovery and backup need checking before real information is used. Incident help and an authorised substitute are not arranged.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S049:CE-SETUP-02",
+                "CE-S049:CE-SETUP-05",
+                "CE-S049:CE-SETUP-06",
+                "CE-S049:CE-SETUP-08",
+                "CE-S049:CE-SETUP-09",
+                "CE-S049:CE-SETUP-10",
+                "CE-S049:CE-SETUP-11",
+                "CE-S049:CE-SETUP-12",
+                "CE-S049:CE-Q02-08",
+                "CE-S049:CE-Q02-09",
+                "CE-S049:CE-Q02-10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Proposed setup workbook",
+      "sections": [
+        {
+          "heading": "Proposed sequence",
+          "entries": [
+            {
+              "text": "1. Alex confirms the service wording and current starting template. 2. Try the enquiry checklist manually. 3. Compare an AI-assisted draft using invented details only if useful. 4. Log drafting, checking and administration time separately and compare with the manual method.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q09-03",
+                "CE-S049:CE-Q11-03",
+                "CE-S049:CE-Q11-04",
+                "CE-S049:CE-Q11-05",
+                "CE-S049:CE-Q11-16",
+                "CE-S049:CE-Q14-01"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Prerequisites",
+          "entries": [
+            {
+              "text": "For this fictional comparison, use the three labelled practice references in the background record. They are invented examples, not approved live business files. Do not connect accounts or upload real customer records.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:SYN-01",
+                "CE-S049:SYN-02",
+                "CE-S049:SYN-03",
+                "CE-S049:CE-Q04-04",
+                "CE-S049:CE-Q14-03",
+                "CE-S049:CE-Q14-04"
+              ]
+            },
+            {
+              "text": "Before any later real use, establish who can authorise the work, permitted information and sources, account protection, sharing, retention, backup/recovery and a suitable help route. The current record does not verify readiness.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q02-05",
+                "CE-S049:CE-Q02-06",
+                "CE-S049:CE-Q02-07",
+                "CE-S049:CE-Q02-08",
+                "CE-S049:CE-SETUP-02",
+                "CE-S049:CE-SETUP-05",
+                "CE-S049:CE-SETUP-06",
+                "CE-S049:CE-SETUP-08",
+                "CE-S049:CE-SETUP-09",
+                "CE-S049:CE-SETUP-10",
+                "CE-S049:CE-Q15-03"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Responsibilities and decisions",
+          "entries": [
+            {
+              "text": "Alex owns business wording and checks replies. Accountant involvement stays with accounting and tax. Alex retains price, discounts, scope, refunds, job acceptance, bookings, sending and security/financial decisions. No facilitator or support service has been booked.",
+              "kind": "Client statement",
+              "sourceIds": [
+                "CE-S049:CE-Q02-02",
+                "CE-S049:CE-Q02-04",
+                "CE-S049:CE-Q11-08",
+                "CE-S049:CE-Q14-06",
+                "CE-S049:CE-Q14-07"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Checks before use",
+          "entries": [
+            {
+              "text": "Check each draft against the enquiry and current service sheet. Stop if it invents a price, date or scope, requests unnecessary private details, misses a material fact or takes longer than the simpler method. Revise the source or use the manual method; do not send an unchecked draft.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q10-12",
+                "CE-S049:CE-Q10-13",
+                "CE-S049:CE-Q11-09",
+                "CE-S049:CE-Q11-18",
+                "CE-S049:CE-Q10-13--3"
+              ]
+            },
+            {
+              "text": "Record the proposed trial results before choosing a method. No training, trial, source repair, account setup or actual benefit is established by generating this workbook.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S049:CE-Q11-17",
+                "CE-S049:CE-Q13-04",
+                "CE-S049:CE-Q14-02",
+                "CE-S049:CE-Q14-09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Draft AI configuration pack",
+      "sections": [
+        {
+          "heading": "Business context",
+          "entries": [
+            {
+              "text": "Draft context: Harbour Garden Care is Alex’s sole-trader household garden-care business. Use the supplied service sheet for scope. Alex checks business decisions; an accountant helps with accounting. This text is a proposed instruction, not an applied setting.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q01-01",
+                "CE-S049:CE-Q01-02",
+                "CE-S049:CE-Q01-04",
+                "CE-S049:CE-Q01-05",
+                "CE-S049:CE-Q02-04",
+                "CE-S049:CE-Q14-02",
+                "CE-S049:SYN-01"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Writing preferences",
+          "entries": [
+            {
+              "text": "Write friendly, practical and brief NZ English. Explain the next step. Avoid best-in-class, guaranteed, cheap, eco-friendly, discounts, unsupported promises, emojis and em dashes.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q06-02",
+                "CE-S049:CE-Q06-03",
+                "CE-S049:SYN-02"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Information boundaries",
+          "entries": [
+            {
+              "text": "Use only supplied invented enquiry details and the checked practice sources. Keep names, exact addresses, contact details, gate codes, banking information and customer records out. Do not invent prices, dates or scope. No account connection, sending, booking or invoice change.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q04-04",
+                "CE-S049:CE-Q10-06",
+                "CE-S049:CE-Q10-06--2",
+                "CE-S049:CE-Q10-13",
+                "CE-S049:CE-Q14-04"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Draft task instructions",
+          "entries": [
+            {
+              "text": "Draft prompt: JOB: Write a short first reply to an ordinary garden enquiry. CONTEXT: Alex will check it. SOURCE: Use only the supplied enquiry, service sheet and writing guide. RULES: Ask about missing work details and green-waste removal; treat dates and prices as unconfirmed. OUTPUT: A draft reply, then a separate list of missing or uncertain details for Alex. CHECK: Match every statement to the supplied sources and remove commitments.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q10-02",
+                "CE-S049:CE-Q10-09--2",
+                "CE-S049:CE-Q10-12--2",
+                "CE-S049:CE-Q10-13",
+                "CE-S049:CE-Q11-03",
+                "CE-S049:SYN-01",
+                "CE-S049:SYN-02"
+              ]
+            },
+            {
+              "text": "Prompt labels mean: JOB is what to do; CONTEXT is who it is for; SOURCE is the information to use; RULES are the limits; OUTPUT is what to produce; CHECK is how Alex reviews it. Complaints, hazards, disputes and non-standard work go to Alex for manual handling.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q01-11",
+                "CE-S049:CE-Q10-14",
+                "CE-S049:CE-Q10-15",
+                "CE-S049:CE-Q13-02"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Provider and account gaps",
+          "entries": [
+            {
+              "text": "Reported business AI is ChatGPT on a personal free account. Features, settings, memory and provider data handling are unverified. No interface-specific setup step is supplied or tested, and this pack has not been installed. The Codex environment drafting it is separate from that reported account.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S049:CE-Q03-03",
+                "CE-S049:CE-Q03-06",
+                "CE-S049:CE-SETUP-10",
+                "CE-S049:CE-SETUP-11",
+                "CE-S049:CE-SETUP-12",
+                "CE-S049:CE-Q14-02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quick guide",
+      "sections": [
+        {
+          "heading": "Do this",
+          "entries": [
+            {
+              "text": "Before practice, confirm the service wording and try the checklist manually. For the invented drafting comparison, the background record’s “Checked answers used” contains Synthetic service sheet, Synthetic writing guide and Made-up enquiry. Read those three practice sources first. Keep 06-background.html beside this guide.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q11-03",
+                "CE-S049:CE-Q14-01",
+                "CE-S049:SYN-01",
+                "CE-S049:SYN-02",
+                "CE-S049:SYN-03"
+              ]
+            },
+            {
+              "text": "Practice enquiry: “I have a small garden in west Auckland that needs tidying. Could you come on Friday? I have not said what work is needed or whether I want waste removed.” Ask for a brief draft using only the practice sources. Do not add real customer details or send it.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:SYN-03",
+                "CE-S049:SYN-01",
+                "CE-S049:SYN-02",
+                "CE-S049:CE-Q04-04",
+                "CE-S049:CE-Q14-04"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Check this",
+          "entries": [
+            {
+              "text": "Check: it asks what work is needed and whether green-waste removal is needed. It does not confirm Friday, price or included waste removal. Alex confirms scope, waste and dates separately. Match each statement to the supplied enquiry/service sheet.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:SYN-01",
+                "CE-S049:SYN-03",
+                "CE-S049:CE-Q05-05--2",
+                "CE-S049:CE-Q10-12",
+                "CE-S049:CE-Q10-13",
+                "CE-S049:CE-Q11-03"
+              ]
+            },
+            {
+              "text": "Time drafting, checking and administration separately. Compare with the checklist-only approach. Stop for invented commitments, unnecessary private detail, a missed material fact or more total effort.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q11-16",
+                "CE-S049:CE-Q11-18"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Expected result",
+          "entries": [
+            {
+              "text": "An acceptable invented example is: “Thanks for getting in touch. Which parts of the garden need tidying, and would you like green-waste removal included in the quote? I will need to check availability before confirming Friday.” Alex still checks it; this is not a booking or an email sent.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:SYN-03",
+                "CE-S049:SYN-01",
+                "CE-S049:SYN-02",
+                "CE-S049:CE-Q05-05--2",
+                "CE-S049:CE-Q06-04",
+                "CE-S049:CE-Q11-08"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Untested steps and future training",
+          "entries": [
+            {
+              "text": "This guide is for an unperformed fictional comparison. No provider-interface steps, participant learning or real setup have been tested. Alex prefers a short demonstration, shared practice and a printed one-page guide. A help route is still to be agreed; no support contract is in place.",
+              "kind": "Unknown",
+              "sourceIds": [
+                "CE-S049:CE-Q11-17",
+                "CE-S049:CE-Q13-03",
+                "CE-S049:CE-Q13-04",
+                "CE-S049:CE-Q14-07"
+              ]
+            },
+            {
+              "text": "If the draft fails, return to the enquiry checklist and write manually in Docs. Hold AI work requiring access or help until Alex is available. Real sending is a separate owner-controlled action.",
+              "kind": "Proposal",
+              "sourceIds": [
+                "CE-S049:CE-Q11-09",
+                "CE-S049:CE-Q02-09",
+                "CE-S049:CE-Q14-08",
+                "CE-S049:CE-Q10-10--3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
