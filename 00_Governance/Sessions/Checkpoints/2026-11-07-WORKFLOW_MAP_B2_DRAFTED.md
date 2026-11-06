@@ -11,4 +11,4 @@
 - Next: Brad reviews B2. Prompt `00_Governance/Sessions/Prompts/2026-11-07-WORKFLOW_MAP_B2_REVIEW.md`.
 
 ## Save
-B2 files and these records saved in one CE-130 commit after this checkpoint; see `git log` on `claude/website-rethink-20261104`.
+Saved (CE-130), 7 November 2026: content commit `a05562e4` on `claude/website-rethink-20261104`; remote tip matches and all 13 files match by fingerprint. Not included: `shots/example-a4.pdf` (embeds the licensed brand fonts; local only), two older unrelated edits (`CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`, `CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`) and the untracked backlog. Lock released after the receipt commit.
