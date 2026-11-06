@@ -1,5 +1,15 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Workflow diagram options (B2) built | 7 November 2026, 12:30 PM | CE-WORKFLOWMAP-20261107-c3a7
+
+- Status: Review. Brad rejected the text-list map (chat, 7 November 2026). Three diagram options were drawn from one form record with the diagram-design skill: swimlane, handovers and stages. Files: `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/options/`.
+- Brad's answers to the three B2 questions are recorded in BACKGROUND.md section 7 and the template. B2 is not approved as a master standard.
+- Source of truth: `options/record_builder.json` (form format, passes `model.validate`). Ratings are in `options/ai_fit_builder.json`, because the form has no rating field.
+- Skill style: profile `clarity-engine` in `~/.diagram-design/profiles/` (outside git) and the project marker `.diagram-design`, approved by Brad.
+- Checks: skill self-check OK on all three; screenshots in `options/shots/`. Not checked: print, other browsers, screen reader, reader test.
+- Next: Brad picks an option. Prompt `00_Governance/Sessions/Prompts/2026-11-07-WORKFLOW_DIAGRAM_CHOICE.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-07-WORKFLOW_DIAGRAM_OPTIONS_BUILT.md`. Model: Claude Opus 5.5, high.
+- Approval needed: the choice, and separate authority before any change to the form's `outputs.py` or record format.
+
 ## Workflow map and AI-fit rating (B2) drafted | 7 November 2026, 1:20 AM | CE-WORKFLOWMAP-20261107-c3a7
 
 - Status: Review. Template (filling guide, four-question rating method, client map), filled Ridgeline Builders example and background note in `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/`. Brad chose B2 in chat, 7 November 2026.

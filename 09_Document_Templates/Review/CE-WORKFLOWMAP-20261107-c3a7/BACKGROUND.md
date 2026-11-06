@@ -79,6 +79,25 @@ Not used: generic "AI readiness" scoring frameworks. They rate whole organisatio
 2. Steps with missing answers show as "Not rated yet" to the owner. Recommended: keep it; it is honest and prompts the answer. Alternative: leave unrated steps off the map until answered.
 3. Chip colours: keep the website's chips (recommended, so preview and document match), or switch to all Tidal ink (stricter to the style guide)?
 
+Brad's answers, 7 November 2026, 1:15 AM ("1 - approved, 2 - yes, 3 - yes"):
+1. The first map is made during the business assessment; stage 5 maps more work with the roadmap. Applied to template Part A. The website's stage 5 line ("Once everyone is confident, we map your work") and strategy v2 section 3 stage 5 still say stage 5 only; changing them is a separate website task, not done.
+2. "Not rated yet" stays visible to the owner. No change needed.
+3. Keep the website's rating chips. No change needed; the Leaf departure in section 5 is accepted.
+
+Approval of B2 as a master standard: not yet given. Brad was asked and skipped the question. Status stays Review.
+
+## 7a. Diagram options (7 November 2026, 12:30 PM)
+
+Brad rejected the text-list map: "absolutely no way is this an effective way to delvier the workflows." He asked for the diagram-design skill, for diagrams generated from the business assessment form ("the outputs need to match"), and for three options mocked up from his picks in `08_Workflows_and_Prompts/Diagram options/`.
+
+- Picked from his ten: swimlane (his full and minimal swimlane examples), role-scoped data flow, and stage cards (his medallion example). The others (charts, trees, layer stacks) do not show a sequence of work between people.
+- One source: `options/record_builder.json` is a form record in the form's own format (`ce-managed-1`) and passes the form's `model.validate`. The three stages are form parent tasks; the eight steps, people, tools, handovers, checks and connections are form fields. Nothing in the diagrams is typed by hand.
+- The AI-fit rating and the two "start here" steps sit in `options/ai_fit_builder.json`, keyed by task id, because the form has no rating field. Adding one is a form change and needs its own authority.
+- `options/build_options.py` reads both files and writes `option-1-swimlane.html`, `option-2-handovers.html` and `option-3-stages.html`. It is a review mock-up, not a change to `outputs.py`.
+- Style: a `clarity-engine` profile saved in the skill's profile folder (`~/.diagram-design/profiles/`, outside git) plus the project marker `.diagram-design` (`profile: clarity-engine`), both approved by Brad in chat. Brand colours and fonts; rating chips copy the website; Tide marks only the two start-here steps. Text contrast 5.4 to 1 or better.
+- Checks: skill `self_check.py` OK on all three; screenshots at 1340 px in `options/shots/`; brand fonts load (browser font check); below about 1000 px the diagram scrolls sideways inside its frame rather than shrinking. Budget: 8 steps and 9 connections, inside the skill's 9 and 12.
+- Not checked: print, Safari and Firefox, a screen reader, a reader test, a second workflow or a record with gaps ("Not rated yet" draws a dashed circle but was not shown).
+
 ## 8. Limits
 
 - No reader test was run. Nobody outside the project has read the map or used the method.

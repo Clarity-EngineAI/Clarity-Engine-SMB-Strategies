@@ -1,0 +1,15 @@
+{
+  "note": "Proposed companion to the form record. The form has no rating field yet. Keys are task ids in record_builder.json.",
+  "workflow": "workflow-quote-to-paid",
+  "start_here": ["task-notes", "task-followup"],
+  "ratings": {
+    "task-enquiry": {"rating": "checks", "why": "Reply goes to a customer"},
+    "task-visit": {"rating": "human", "why": "Builder's judgement on site"},
+    "task-notes": {"rating": "good", "why": "Stays inside, checked straight away"},
+    "task-price": {"rating": "human", "why": "Pricing is a business decision"},
+    "task-quote": {"rating": "checks", "why": "Tells the customer what's included"},
+    "task-followup": {"rating": "good", "why": "Short nudge, no new promises"},
+    "task-variation": {"rating": "checks", "why": "Price and sign-off stay with people"},
+    "task-invoice": {"rating": "software", "why": "Accounting software already does it"}
+  }
+}

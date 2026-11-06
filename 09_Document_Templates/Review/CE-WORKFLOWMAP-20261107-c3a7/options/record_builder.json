@@ -1,0 +1,99 @@
+{
+  "schema": "ce-managed-1",
+  "revision": 1,
+  "answers": {"business.name": {"state": "answered", "value": "Ridgeline Builders"}},
+  "people": [
+    {"id": "person-dave", "name": "Dave", "role": "Owner"},
+    {"id": "person-office", "name": "Office", "role": "Office desk"},
+    {"id": "person-builder", "name": "Builder", "role": "Lead builder on site"}
+  ],
+  "tools": [
+    {"id": "tool-email", "name": "Email and web form", "business_use": "Enquiries and customer replies"},
+    {"id": "tool-memos", "name": "Phone voice memos", "business_use": "Site notes"},
+    {"id": "tool-jobs", "name": "Job system", "business_use": "Job notes and client details"},
+    {"id": "tool-estimate", "name": "Estimating spreadsheet", "business_use": "Pricing"},
+    {"id": "tool-word", "name": "Word quote template", "business_use": "Quote letters"},
+    {"id": "tool-accounts", "name": "Accounting software", "business_use": "Invoices and reminders"}
+  ],
+  "materials": [],
+  "workflows": [
+    {
+      "id": "workflow-quote-to-paid",
+      "name": "From enquiry to paid invoice",
+      "purpose": "Win and deliver a building job",
+      "start": "A customer gets in touch",
+      "finish": "The final invoice is paid",
+      "performer_mode": "More than one person",
+      "review": "Check with Dave",
+      "areas": ["Sales and quotes", "Operations, jobs and service delivery"],
+      "tasks": [
+        {"id": "stage-win", "name": "Win the work", "parent": "", "completion_rule": "All subtasks", "inputs": "", "outputs": "", "contributions": [], "handovers": [], "checks": {}, "approval": {}},
+        {"id": "stage-quote", "name": "Price and quote", "parent": "", "completion_rule": "All subtasks", "inputs": "", "outputs": "", "contributions": [], "handovers": [], "checks": {}, "approval": {}},
+        {"id": "stage-build", "name": "Build and bill", "parent": "", "completion_rule": "All subtasks", "inputs": "", "outputs": "", "contributions": [], "handovers": [], "checks": {}, "approval": {}},
+
+        {"id": "task-enquiry", "name": "Enquiry comes in", "parent": "stage-win",
+         "inputs": "Customer email or web form", "outputs": "A friendly reply",
+         "contributions": [{"id": "c-enquiry", "person": "person-office", "tool": "tool-email", "kind": "human", "work": "Reply to the customer", "continues": "Book a site visit"}],
+         "handovers": [{"id": "h-enquiry", "recipient": "person-builder", "receives": "Visit booking", "next": "Visit the site"}],
+         "checks": {"who": "person-office", "what": "Dates and promises", "when": "Before it goes", "wrong": "A reply could promise a date we can't keep", "methods": ["Read source"]}, "approval": {}},
+
+        {"id": "task-visit", "name": "Site visit and measure", "parent": "stage-win",
+         "inputs": "Visit booking", "outputs": "Measurements and voice memo",
+         "contributions": [{"id": "c-visit", "person": "person-builder", "tool": "", "kind": "human", "work": "Measure and assess the site", "continues": ""}],
+         "handovers": [], "checks": {}, "approval": {}},
+
+        {"id": "task-notes", "name": "Site notes to job note", "parent": "stage-quote",
+         "inputs": "Voice memo or rough notes", "outputs": "A tidy job note",
+         "contributions": [{"id": "c-notes", "person": "person-builder", "tool": "tool-memos", "kind": "mixed", "work": "Turn notes into a job note", "continues": "Save in the job system"}],
+         "handovers": [{"id": "h-notes", "recipient": "person-dave", "receives": "Job note", "next": "Price the job"}],
+         "checks": {"who": "person-builder", "what": "Measurements", "when": "Straight away", "wrong": "A wrong measurement flows into the price", "methods": ["Read source"]}, "approval": {}},
+
+        {"id": "task-price", "name": "Price the job", "parent": "stage-quote",
+         "inputs": "Job note", "outputs": "Price",
+         "contributions": [{"id": "c-price", "person": "person-dave", "tool": "tool-estimate", "kind": "human", "work": "Price from costs and margin", "continues": ""}],
+         "handovers": [{"id": "h-price", "recipient": "person-office", "receives": "Price", "next": "Write the quote"}],
+         "checks": {}, "approval": {"who": "Dave", "action": "Sets the price", "wait": "", "evidence": ""}},
+
+        {"id": "task-quote", "name": "Quote letter and scope", "parent": "stage-quote",
+         "inputs": "Job note and price", "outputs": "Quote with scope",
+         "contributions": [{"id": "c-quote", "person": "person-office", "tool": "tool-word", "kind": "human", "work": "Write the scope and quote letter", "continues": ""}],
+         "handovers": [],
+         "checks": {"who": "person-dave", "what": "Inclusions, exclusions and price", "when": "Before it goes", "wrong": "A missed exclusion becomes work nobody priced", "methods": ["Read source"]},
+         "approval": {"who": "Dave", "action": "Signs off every quote", "wait": "Quote waits for Dave", "evidence": ""}},
+
+        {"id": "task-followup", "name": "Follow up quiet quotes", "parent": "stage-quote",
+         "inputs": "First name, quote number, date sent", "outputs": "A short follow-up",
+         "contributions": [{"id": "c-followup", "person": "person-office", "tool": "tool-email", "kind": "human", "work": "Nudge the customer", "continues": ""}],
+         "handovers": [],
+         "checks": {"who": "person-office", "what": "Tone", "when": "Before sending", "wrong": "An awkward tone", "methods": ["Read source"]}, "approval": {}},
+
+        {"id": "task-variation", "name": "Variations", "parent": "stage-build",
+         "inputs": "What changed on site", "outputs": "A variation note",
+         "contributions": [
+           {"id": "c-variation-b", "person": "person-builder", "tool": "", "kind": "human", "work": "Say what changed", "continues": ""},
+           {"id": "c-variation-o", "person": "person-office", "tool": "tool-word", "kind": "human", "work": "Write the variation note", "continues": ""}],
+         "handovers": [],
+         "checks": {"who": "person-builder", "other": "Dave checks the price", "what": "What changed", "when": "Before the work goes ahead", "wrong": "A dispute over what was agreed", "methods": ["Read source"]},
+         "approval": {"who": "Customer", "action": "Signs off the variation", "wait": "Work waits for sign-off", "evidence": "I don't know yet"}},
+
+        {"id": "task-invoice", "name": "Invoice and reminders", "parent": "stage-build",
+         "inputs": "Job stage reached", "outputs": "Invoice and reminders",
+         "contributions": [{"id": "c-invoice", "person": "person-office", "tool": "tool-accounts", "kind": "software", "work": "Send invoices and reminders", "continues": ""}],
+         "handovers": [], "checks": {}, "approval": {}}
+      ],
+      "connections": [
+        {"id": "k-1", "from": "task-enquiry", "to": "task-visit", "kind": "next"},
+        {"id": "k-2", "from": "task-visit", "to": "task-notes", "kind": "next"},
+        {"id": "k-3", "from": "task-notes", "to": "task-price", "kind": "next"},
+        {"id": "k-4", "from": "task-price", "to": "task-quote", "kind": "next"},
+        {"id": "k-5", "from": "task-quote", "to": "task-price", "kind": "return", "condition": "Dave finds a gap"},
+        {"id": "k-6", "from": "task-quote", "to": "task-followup", "kind": "conditional", "condition": "No reply yet"},
+        {"id": "k-7", "from": "task-followup", "to": "task-variation", "kind": "conditional", "condition": "Accepted"},
+        {"id": "k-8", "from": "task-variation", "to": "task-invoice", "kind": "next"},
+        {"id": "k-9", "from": "task-invoice", "to": "", "kind": "finished"}
+      ]
+    }
+  ],
+  "improvements": [],
+  "review": {"corrections": "", "limits": "", "next": "How long after a quote goes out should the office follow it up? How does the customer sign off a variation?"}
+}

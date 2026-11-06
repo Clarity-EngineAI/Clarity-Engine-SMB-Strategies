@@ -1,3 +1,18 @@
+# Workflow diagram choice (B2)
+
+In plain words: Brad turned down the text-list map. Three diagram options are now drawn straight from a business assessment form record, in Clarity Engine style. Next, Brad picks one; then we plan how the form draws it.
+
+7 November 2026, 12:30 PM. Prompt: `00_Governance/Sessions/Prompts/2026-11-07-WORKFLOW_DIAGRAM_CHOICE.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-07-WORKFLOW_DIAGRAM_OPTIONS_BUILT.md`. Files: `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/options/`.
+
+Workflow diagram choice (B2): resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-WORKFLOW_DIAGRAM_CHOICE.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: building the chosen diagram into the form touches form code, the record format and past records.
+
+Previous version of this block, kept below.
+
+
 # Workflow map review (B2)
 
 In plain words: the workflow map is drafted as a reusable template with a simple four-question way to rate each step for AI, and a filled example for the website's building company. Next, Brad reviews it and answers three short questions; then approve or correct.

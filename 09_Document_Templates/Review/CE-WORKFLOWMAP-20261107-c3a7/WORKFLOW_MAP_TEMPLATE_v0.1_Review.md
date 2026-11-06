@@ -6,6 +6,8 @@ In plain words: the workflow map shows one piece of a client's main work, step b
 
 ## Part A. Making the map
 
+When: make the first map, of the main work, during the business assessment. The AI policy and the setup plan both use it. In stage 5, map more of the work alongside the roadmap.
+
 Make the map with the owner, from the business assessment answers. Do not invent steps, people or tools. If something is not known yet, write it under "Still to find out" and ask.
 
 ### A1. Choose the work to map
