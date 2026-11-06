@@ -56,3 +56,9 @@ local-evidence/
 
 # Pangram Pangram starter font pack: licensed, stays on this Mac only
 /01_Brand_System/the-pangram-pangram-font-starter-pack-*/
+
+# Out of scope for the website project: BOOST pilot material, security internals, third-party training PDFs, test files (kept on this Mac)
+*BOOST*
+/03_Security/Internal/
+/02_Discovery/Test files/
+/08_Workflows_and_Prompts/Trainnig and Workflow ideas/
