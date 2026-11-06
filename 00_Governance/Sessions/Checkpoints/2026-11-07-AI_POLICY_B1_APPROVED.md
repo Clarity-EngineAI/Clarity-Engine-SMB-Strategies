@@ -7,5 +7,5 @@
 - Held: not cleared for a first paying client until Brad confirms his own assessment. Files keep `_Review` names (rename not agreed).
 - Open: reader test; Safari and Firefox print; builder that fills the template into the styled page.
 - Also updated: template header, `FIND_IT.md`, `12_Business/Operations/README.md`.
-- Saved (CE-130), 7 November 2026, 1:06 AM: content commit `9aba8396` on `claude/website-rethink-20261104`; remote tip matches and all nine files match by fingerprint. Not included: two older unrelated edits (`CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`, `CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`) and the untracked backlog, all still local only.
+- Saved (CE-130), 7 November 2026, about 1:00 AM: content commit `9aba8396` on `claude/website-rethink-20261104`; remote tip matches and all nine files match by fingerprint. Not included: two older unrelated edits (`CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`, `CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`) and the untracked backlog, all still local only.
 - Next: Brad chooses B2 workflow map or B6 photos and story.

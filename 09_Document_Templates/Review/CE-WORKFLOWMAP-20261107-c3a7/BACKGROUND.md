@@ -1,0 +1,89 @@
+# Workflow map and AI-fit rating: background
+
+7 November 2026, 1:15 AM NZDT. Task B2 (`12_Business/Marketing/WEBSITE_STRATEGY_V2.md` section 12). ID CE-WORKFLOWMAP-20261107-c3a7. Version 0.1. Status: Review. Brad approves it as a master standard; drafting does not.
+
+In plain words: why the map and the rating work the way they do, where each rule came from, and what was and was not checked. The client never sees this page.
+
+Files:
+- Template, filling guide and rating method: [WORKFLOW_MAP_TEMPLATE_v0.1_Review.md](WORKFLOW_MAP_TEMPLATE_v0.1_Review.md)
+- Filled example (building company from the website): [example/WORKFLOW_MAP_EXAMPLE_BUILDER_v0.1_Review.html](example/WORKFLOW_MAP_EXAMPLE_BUILDER_v0.1_Review.html)
+- Check evidence: `shots/` (A4 print as PDF, desktop 1280 and phone 375 screenshots)
+
+## 1. Purpose
+
+The website promises a "Workflow map: your main work, step by step, rated for AI" (`01_Brand_System/Website_Mockup_v12/index.html` line 300) and shows a builder walkthrough with four ratings (lines 212 to 271). Strategy v2 lists the map as planned and the rating as missing (section 16). The ratings' names and meanings were decided by Brad on 4 November 2026 (T07, D4). This task gives both a reusable form and a method.
+
+## 2. Requirements and acceptance checks
+
+| # | Requirement | Source | Result |
+|---|---|---|---|
+| R1 | Uses the four decided ratings, with their decided meanings | Strategy v2 section 5, D4 | Pass. Same names and one-line meanings as the website key. |
+| R2 | Each step records what goes in, what comes out, who checks, what stays private and what happens if it's wrong | Strategy v2 section 5 "The depth, shown on click" | Pass. Plus who, how often and what's used now. |
+| R3 | The rating method reproduces the website's builder ratings | Website lines 251 to 265 | Pass. All 8 steps rated by the four questions match (2 good fit, 3 with checks, 2 kept human, 1 software). The first ordering failed on two steps and was corrected (section 3). |
+| R4 | Gaps are printed, never filled in; AI suggestions stay proposals | `OUTPUTS_PLAN.md` output 3 checks | Pass. "Not rated yet" rule; "Still to find out" section; agreeing the map sets nothing up. |
+| R5 | Existing tools before AI | `outputs.py` review order (process, existing tool, AI, automation) | Pass. Question 2 rates Use your software before any AI rating. |
+| R6 | Feeds the approved AI policy without contradicting it | `CE-AIPOLICY-20261106-b1e4` Part A, `{{policy.kept_human}}` | Pass. Part A A5 maps ratings to policy fields. Example matches the policy example's checkers, private items and kept-human list. |
+| R7 | People keep consequential decisions; AI never sends, pays, signs or agrees | AGENTS.md core controls | Pass. Rating rule and Part B section 4. |
+| R8 | No promised savings, prices or results | Strategy v2 copy rule 3, 6 | Pass by read-through. "Where to start" says "happen often and are quick to check", not time saved. |
+| R9 | Reusable: client facts are fields | AGENTS.md master and client boundary | Pass. 9 step fields and 10 document fields, each step field with Ask this, Write down this and If it's missing. |
+| R10 | Plain NZ English; no codes, em dashes or draft labels in the reader's copy | AGENTS.md style rules | Pass by search: 0 em dashes; no codes in Part B or the example. |
+| R11 | Brand and document style | `GUIDE_AND_DOCUMENT_STYLE.md` | Pass with one noted departure (section 5). |
+| R12 | Accessible: labelled fields, readable contrast, works on a phone, colour never alone | Design rules; style guide rule 4 | Pass. 3 fields labelled (browser accessibility tree); lowest text contrast 7.0 to 1 (slate chip on white); no sideways scroll at 375 px; chips carry words and a shape; brand fonts load. |
+
+## 3. How the rating works, and why
+
+Four questions in order; the first yes wins:
+1. Is this step where something gets decided (judgement, price, promise, a decision about a person), or does it need information that must stay out of AI? Keep it human.
+2. Does software the business already pays for do it? Use your software.
+3. Will the draft tell someone outside the business facts, prices, dates or promises they will rely on? Fit with checks.
+4. Otherwise: Good fit.
+
+Why this order:
+- Decisions first, because they are the highest cost of error and MBIE says a person "should always be involved" in decisions about money and similar (source below). It also stops a decision step being waved through as "software does it". In the first draft, software came first and "Price the job" became Use your software (the estimating spreadsheet). Moving decisions first fixed it.
+- "Writing up a decision is not making it." Without this line, "Variations" became Keep it human because it records a promise. The website rates it Fit with checks: AI writes the note, people set the price and get sign-off. The rule now asks whether the step itself decides.
+- Software before AI follows the existing review order in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py` (`_plan`, "Review process and existing-tool options before AI and automation") and business.govt.nz's advice not to "force technology into every process".
+- Outside readers decide between the two AI ratings, matching business.govt.nz's tiers: rewriting and turning notes into a checklist are low risk; sending customer messages, changing prices and updating customer records are higher risk.
+- "More careful when unsure", "Not rated yet" and "never sends" carry over from the outputs plan and the AI policy.
+
+The rating does not replace the 13-point risk review in `outputs.py` (`risk_fields`). That review is for each improvement project before any build. The rating is a quick first sort of everyday steps.
+
+## 4. Sources checked (7 November 2026)
+
+| Source | What it says | How it is used |
+|---|---|---|
+| [MBIE, Responsible AI guidance for businesses: use and outputs](https://www.mbie.govt.nz/business-and-employment/business/support-for-business/responsible-ai-guidance-for-businesses/artificial-intelligence-system-specific-considerations/use-and-outputs) | Human review depends on reliability and "tolerance for the impact of inaccuracy". "If an AI system is helping to make big decisions, like those about money, health, or the law, a person should always be involved." Warns of automation bias. | Question 1 order; "If it's wrong" field decides the rating; named checker, not "someone". |
+| [business.govt.nz, How AI can help your business](https://www.business.govt.nz/operations/getting-started-with-ai/how-ai-can-help-your-business) (last reviewed 26 August 2026) | Low risk: rewrite an email, turn notes into a checklist. Higher risk: sending customer messages automatically, changing prices, updating customer records. "Focus on tasks where results can be checked by a person." Quick check: time saved, ease of review, risk, frequency, value. | Question 3; "Where to start" uses frequency and ease of checking (not time saved, which is unmeasured). |
+| [Dell'Acqua and others, "Navigating the jagged technological frontier"](https://pubsonline.informs.org/doi/full/10.1287/orsc.2025.21838), Organization Science | Field experiment, 758 consultants. AI helped on 18 tasks inside its abilities (more tasks, faster, higher quality) and made people 19 percentage points less likely to be right on a task outside them, within the same kind of work. | Why each step is rated separately rather than rating a whole job. Not quoted to clients. |
+| [NIST AI 600-1, Generative AI profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) | Generative AI can "confidently present erroneous or false content"; human roles in oversight should be "clearly defined and differentiated". | "AI can sound sure and still be wrong" (already in the policy); one named checker per AI step. |
+
+Not used: generic "AI readiness" scoring frameworks. They rate whole organisations, not steps, and would add a score nobody asked for.
+
+## 5. Links to existing material
+
+- Field mapping to the form record used by `outputs.py` `_workflow_text`: In = `task.inputs`; Out = `task.outputs`; Who = contribution `person`; Used now = contribution `tool`; Who checks = `checks.who`; If it's wrong = `checks.wrong`. Stays private comes from the protection answers and the AI policy's never list.
+- Not in the form record yet: how often, the rating and its reason. A future builder (outputs plan, output 3) would need these three fields per task. Not built; not authorised.
+- AI policy: Part A A5 says which policy fields the map fills. The policy's own Part A already points to "the keep it human steps from the workflow map".
+- Roadmap format: `02_Discovery/Review/CE-S219-PLAN-EXAMPLE-20261022-d4b8/ROADMAP.md`. Not changed.
+
+## 6. Design notes
+
+- Built to `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`, reusing the AI policy example's styles: numbered topic boxes, yellow heading rule, labels (yellow Good to know, lilac table band, grey for gaps and Who must agree).
+- Departure: the rating chips copy the website's outline chips (`Website_Mockup_v12/site.css` lines 311 to 321) so the document matches its preview on the site. The Good fit chip uses Leaf, which the style guide reserves for Done. It is an outline with its own words and a filled-circle shape, never a fill, so it does not read as Done. Alternative if Brad prefers: all chips in Tidal ink, told apart by shape and words only.
+- Step details show everything, not click-to-open. A document must print complete; the click version belongs to the website.
+- Print: three A4 pages in Chrome. Steps do not split across pages, which leaves some space at the foot of page 1.
+- Fonts load from `01_Brand_System/Current/fonts/web/`, kept out of git under the font licence. A copy saved elsewhere falls back to a plain sans-serif.
+
+## 7. Open questions for Brad
+
+1. When is the map made? The website and strategy put it in stage 5 ("Once everyone is confident, we map your work"). But the approved AI policy (stage 2) takes its "we don't use AI for" list from the map, and the setup plan needs to know which tasks to set up. Recommended: make the first map of the main work during the business assessment, and map more work in stage 5 alongside the roadmap. Trade-off: the website's stage 5 line would later need a small wording change (a separate website task, not done here).
+2. Steps with missing answers show as "Not rated yet" to the owner. Recommended: keep it; it is honest and prompts the answer. Alternative: leave unrated steps off the map until answered.
+3. Chip colours: keep the website's chips (recommended, so preview and document match), or switch to all Tidal ink (stricter to the style guide)?
+
+## 8. Limits
+
+- No reader test was run. Nobody outside the project has read the map or used the method.
+- The method was tested on one workflow only (the website's builder). A second business type would show whether the four questions hold up.
+- The example's "how often" and "used now" answers describe a typical builder, not a real client.
+- The template is Markdown; there is no builder that fills it into the styled HTML yet. The example was made by hand.
+- Print checked in Chrome only (A4, three pages). Not printed on paper. Safari and Firefox not checked.
+- The full-page phone screenshot captured the first screen only; the phone layout was checked by measuring page width (375 of 375 px, no element wider than the screen).

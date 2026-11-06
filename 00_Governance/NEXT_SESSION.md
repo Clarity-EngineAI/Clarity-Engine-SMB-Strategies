@@ -1,3 +1,20 @@
+# Workflow map review (B2)
+
+In plain words: the workflow map is drafted as a reusable template with a simple four-question way to rate each step for AI, and a filled example for the website's building company. Next, Brad reviews it and answers three short questions; then approve or correct.
+
+7 November 2026, 1:20 AM. Prompt: `00_Governance/Sessions/Prompts/2026-11-07-WORKFLOW_MAP_B2_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-07-WORKFLOW_MAP_B2_DRAFTED.md`. Files: `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/`.
+
+Workflow map review (B2): resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-WORKFLOW_MAP_B2_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: record Brad's review and apply his corrections to an existing draft; no new research.
+
+Other options while the review waits: B6 photos and story (needs Brad's time), or B3 quiz. The review is recommended because the walkthrough and the AI policy both draw on the map.
+
+Previous version of this block, kept below.
+
+
 # Next build after the AI policy
 
 In plain words: the AI policy (staff agreement) is approved as a master standard. Next, Brad picks the next task: B2 workflow map (recommended, needs nothing from Brad to start) or B6 photos and story (needs his time). His own check of the policy before first client use is still to come.

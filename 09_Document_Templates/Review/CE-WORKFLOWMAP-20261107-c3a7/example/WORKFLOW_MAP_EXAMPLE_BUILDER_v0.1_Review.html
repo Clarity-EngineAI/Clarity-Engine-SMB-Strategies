@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridgeline Builders workflow map</title>
+<style>
+@font-face{font-family:'PP Frama';src:url('../../../../01_Brand_System/Current/fonts/web/PPFrama-Regular.woff2') format('woff2')}
+@font-face{font-family:'PP Neue Montreal';src:url('../../../../01_Brand_System/Current/fonts/web/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal';src:url('../../../../01_Brand_System/Current/fonts/web/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500}
+:root{--ink:#051C1F;--slate:#445D60;--tide:#005860;--leaf:#276438;--rule:#D0D9DD;--white:#FFFFFF;--lilac:#cec8f4;--mint:#c5e5cb;--yellow:#ffd64e;--grey:#ebe9ef}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.5 'PP Neue Montreal',sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 1rem;counter-reset:t}
+h1,h2,h3{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;line-height:1.1}
+h1{font-size:2.4rem;margin:1.5rem 0 .5rem}
+.stamp{font-size:.85rem;color:var(--slate);margin:0 0 1rem}
+.intro{font-size:1.1rem;margin:0 0 1.5rem}
+a{color:var(--tide)}
+.logo{display:block;height:32px;width:auto}
+.topic{counter-increment:t;border:1px solid var(--rule);margin:1.25rem 0;padding:0 0 1rem}
+.topic>h2{display:flex;align-items:center;gap:.75rem;margin:0;padding:.8rem 1rem;border-bottom:4px solid var(--yellow);font-size:1.45rem}
+.topic>h2::before{content:counter(t);display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;background:var(--mint);font:500 1.05rem 'PP Neue Montreal',sans-serif;flex-shrink:0}
+.topic:nth-of-type(even)>h2::before{background:var(--lilac)}
+.topic>*:not(h2){margin-left:1rem;margin-right:1rem}
+.topic>h2+p{margin-top:.75rem}
+.label{font-weight:500;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;padding:.4rem .75rem;margin:1rem 1rem 0;background:var(--mint)}
+.label.know{background:var(--yellow)}.label.write{background:var(--lilac)}.label.agree,.label.gap{background:var(--grey)}
+.label+ul,.label+ol,.label+p,.label+div{border:1px solid var(--rule);border-top:0;margin-top:0;margin-bottom:0;padding:.6rem .75rem .6rem 2rem}
+.label.know+ul{border-color:var(--yellow)}
+.label+p,.label+div{padding-left:.75rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%}
+.label+div.table{padding:0;border:0}
+th,td{border:1px solid var(--rule);padding:.45rem .6rem;text-align:left;vertical-align:middle}
+thead th{background:var(--lilac);font-weight:500}
+.count{font-size:1.1rem}
+/* Rating chips, as on the website: the shape repeats the meaning for colour-blind readers. */
+.rate{display:inline-flex;align-items:center;gap:8px;padding:2px 9px 2px 7px;border-radius:2px;font:500 .875rem/1.3 'PP Neue Montreal',sans-serif;white-space:nowrap;background:var(--white);border:2px solid currentColor}
+.rate::before{content:"";width:10px;height:10px;flex:none;border:1.5px solid currentColor}
+.rate-good{color:var(--leaf)}.rate-good::before{border-radius:50%;background:currentColor}
+.rate-checks{color:var(--tide)}.rate-checks::before{border-radius:50%;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.rate-human{color:var(--ink)}.rate-human::before{border-radius:50%}
+.rate-software{color:var(--slate)}.rate-software::before{border-radius:1px}
+.key{list-style:none}
+.key li{display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap}
+.label.know+ul.key{padding-left:.75rem}
+.steps{list-style:none;padding:0;margin-top:.75rem}
+.step{border-top:1px solid var(--rule);padding:.9rem 0 .6rem;break-inside:avoid}
+.step:first-child{border-top:0;padding-top:.25rem}
+.step-head{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .75rem;margin:0 0 .35rem}
+.step h3{font-size:1.25rem;margin:0;display:flex;align-items:center;gap:.6rem}
+.step h3 .n{display:inline-flex;align-items:center;justify-content:center;width:1.8rem;height:1.8rem;background:var(--mint);font:500 .95rem 'PP Neue Montreal',sans-serif}
+.why{margin:0 0 .5rem}
+.step dl{display:grid;grid-template-columns:1fr;gap:.3rem 1.5rem;margin:0}
+.step dl div{display:grid;grid-template-columns:7.5rem 1fr;column-gap:.75rem}
+.step dt{font-size:.85rem;font-weight:500;color:var(--tide);padding-top:.1em}
+.step dd{margin:0}
+.fields{display:grid;gap:.75rem}
+.fields label{display:block;font-weight:500;margin-bottom:.25rem}
+.fields input[type=text],.fields input[type=date]{width:100%;font:inherit;padding:.5rem;border:2px solid var(--lilac);background:var(--white);box-sizing:border-box;color:var(--ink)}
+.fields input:focus{outline:3px solid var(--ink);border-color:var(--ink)}
+.tick{display:flex;gap:.6rem;align-items:flex-start;font-weight:400}
+.tick input{width:1.3rem;height:1.3rem;accent-color:var(--ink);margin-top:.15rem;flex-shrink:0}
+footer{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--rule);font-size:.85rem;color:var(--slate)}
+@media (max-width:39.99rem){td .rate{white-space:normal}.step dl div{grid-template-columns:6.5rem 1fr}}
+@media (min-width:40rem){.fields.two{grid-template-columns:2fr 1fr}.step dl{grid-template-columns:1fr 1fr}}
+@media print{
+  @page{size:A4;margin:12mm}
+  body{font-size:9.5pt;line-height:1.28}
+  main{max-width:none;padding:0}
+  h1{font-size:20pt;margin:.4rem 0 .15rem}
+  .intro,.count{font-size:10.5pt;margin-bottom:.6rem}
+  .topic{margin:.45rem 0;padding-bottom:.4rem}
+  .topic>h2,.label{break-after:avoid}
+  .topic>h2{font-size:13pt;padding:.35rem .7rem;border-bottom-width:3px}
+  .topic>h2::before{width:1.5rem;height:1.5rem;font-size:9pt}
+  .label{margin-top:.45rem;padding:.2rem .6rem;font-size:7pt}
+  .label+ul,.label+ol,.label+p,.label+div{padding-top:.3rem;padding-bottom:.3rem}
+  li{margin:.1rem 0;break-inside:avoid}
+  th,td{padding:.2rem .5rem}
+  tr,.fields{break-inside:avoid}
+  .rate{font-size:8pt;padding:0 6px 0 5px}
+  .step{padding:.45rem 0 .3rem}
+  .step h3{font-size:11pt}
+  .step h3 .n{width:1.3rem;height:1.3rem;font-size:8pt}
+  .step dl{grid-template-columns:1fr 1fr;gap:.1rem 1rem}
+  .step dl div{grid-template-columns:5.5rem 1fr}
+  .step dt{font-size:8pt}
+  .fields{gap:.4rem}
+  .fields input[type=text],.fields input[type=date]{padding:.25rem .4rem}
+  footer{display:none}
+  .logo{height:24px}
+}
+</style>
+</head>
+<body>
+<main>
+<img class="logo" src="../../../../01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/svg/ce-lockup-black.svg" alt="Clarity Engine">
+
+<h1>Ridgeline Builders workflow map</h1>
+<p class="stamp">From enquiry to paid invoice. Version 1, 24 November 2026.</p>
+<p class="intro">We mapped this work with Dave, step by step, and rated where AI helps and where it stays out. Nothing changes until you agree.</p>
+
+<section class="topic" aria-labelledby="t1">
+<h2 id="t1">At a glance</h2>
+<p class="count">8 steps: 2 good fits, 3 with checks, 2 kept human and 1 left to your software.</p>
+<p class="label know">What the ratings mean</p>
+<ul class="key">
+<li><span class="rate rate-good">Good fit</span> AI drafts, a person checks quickly.</li>
+<li><span class="rate rate-checks">Fit with checks</span> AI drafts, a named person checks facts, money and promises.</li>
+<li><span class="rate rate-human">Keep it human</span> Judgement, money and promises stay with people.</li>
+<li><span class="rate rate-software">Use your software</span> Software you already pay for does this.</li>
+</ul>
+<p class="label write">The steps</p>
+<div class="table">
+<table>
+<thead><tr><th scope="col">Step</th><th scope="col">Who</th><th scope="col">Rating</th></tr></thead>
+<tbody>
+<tr><td>1. Enquiry comes in</td><td>Office</td><td><span class="rate rate-checks">Fit with checks</span></td></tr>
+<tr><td>2. Site visit and measure</td><td>Builder</td><td><span class="rate rate-human">Keep it human</span></td></tr>
+<tr><td>3. Site notes to job note</td><td>Builder</td><td><span class="rate rate-good">Good fit</span></td></tr>
+<tr><td>4. Price the job</td><td>Owner</td><td><span class="rate rate-human">Keep it human</span></td></tr>
+<tr><td>5. Quote letter and scope</td><td>Office</td><td><span class="rate rate-checks">Fit with checks</span></td></tr>
+<tr><td>6. Follow up quiet quotes</td><td>Office</td><td><span class="rate rate-good">Good fit</span></td></tr>
+<tr><td>7. Variations</td><td>Builder and office</td><td><span class="rate rate-checks">Fit with checks</span></td></tr>
+<tr><td>8. Invoice and reminders</td><td>Office</td><td><span class="rate rate-software">Use your software</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="topic" aria-labelledby="t2">
+<h2 id="t2">Step by step</h2>
+<ol class="steps">
+<li class="step">
+<div class="step-head"><h3><span class="n">1</span>Enquiry comes in</h3><span class="rate rate-checks">Fit with checks</span></div>
+<p class="why">The reply goes to a customer, so dates and promises are checked.</p>
+<dl>
+<div><dt>Who</dt><dd>Office</dd></div>
+<div><dt>How often</dt><dd>Most days</dd></div>
+<div><dt>Used now</dt><dd>Email, phone and the website form</dd></div>
+<div><dt>In</dt><dd>The customer's email or web form</dd></div>
+<div><dt>Out</dt><dd>A friendly reply in our voice</dd></div>
+<div><dt>Who checks</dt><dd>Whoever's on the office desk, before it goes</dd></div>
+<div><dt>Stays private</dt><dd>Nothing sensitive needed</dd></div>
+<div><dt>If it's wrong</dt><dd>A reply could promise a date we can't keep. A person reads every reply before it's sent.</dd></div>
+</dl>
+</li>
+<li class="step">
+<div class="step-head"><h3><span class="n">2</span>Site visit and measure</h3><span class="rate rate-human">Keep it human</span></div>
+<p class="why">This is the builder's judgement on site. AI has no part here.</p>
+<dl>
+<div><dt>Who</dt><dd>Builder</dd></div>
+<div><dt>How often</dt><dd>Each new job</dd></div>
+<div><dt>Used now</dt><dd>Laser measure, tape and notebook</dd></div>
+</dl>
+</li>
+<li class="step">
+<div class="step-head"><h3><span class="n">3</span>Site notes to job note</h3><span class="rate rate-good">Good fit</span></div>
+<p class="why">The note stays inside the business, and the builder checks it straight away.</p>
+<dl>
+<div><dt>Who</dt><dd>Builder</dd></div>
+<div><dt>How often</dt><dd>Each new job</dd></div>
+<div><dt>Used now</dt><dd>Voice memos on the phone</dd></div>
+<div><dt>In</dt><dd>A voice memo or rough notes</dd></div>
+<div><dt>Out</dt><dd>A tidy job note</dd></div>
+<div><dt>Who checks</dt><dd>The builder, especially the measurements</dd></div>
+<div><dt>Stays private</dt><dd>The client's address stays in the job system</dd></div>
+<div><dt>If it's wrong</dt><dd>A wrong measurement flows into the price. The builder corrects it before pricing.</dd></div>
+</dl>
+</li>
+<li class="step">
+<div class="step-head"><h3><span class="n">4</span>Price the job</h3><span class="rate rate-human">Keep it human</span></div>
+<p class="why">Pricing is a business decision. Margins and supplier prices stay out of AI.</p>
+<dl>
+<div><dt>Who</dt><dd>Owner</dd></div>
+<div><dt>How often</dt><dd>Each new job</dd></div>
+<div><dt>Used now</dt><dd>The estimating spreadsheet</dd></div>
+</dl>
+</li>
+<li class="step">
+<div class="step-head"><h3><span class="n">5</span>Quote letter and scope</h3><span class="rate rate-checks">Fit with checks</span></div>
+<p class="why">The scope tells the customer what's included, so Dave checks it.</p>
+<dl>
+<div><dt>Who</dt><dd>Office</dd></div>
+<div><dt>How often</dt><dd>Each new job</dd></div>
+<div><dt>Used now</dt><dd>A Word template</dd></div>
+<div><dt>In</dt><dd>The job note</dd></div>
+<div><dt>Out</dt><dd>Scope wording for the quote</dd></div>
+<div><dt>Who checks</dt><dd>Dave, for inclusions, exclusions and price</dd></div>
+<div><dt>Stays private</dt><dd>Margins never go into AI</dd></div>
+<div><dt>If it's wrong</dt><dd>A missed exclusion becomes work nobody priced. Dave signs off every quote.</dd></div>
+</dl>
+</li>
+<li class="step">
+<div class="step-head"><h3><span class="n">6</span>Follow up quiet quotes</h3><span class="rate rate-good">Good fit</span></div>
+<p class="why">A short nudge with no new prices, dates or promises.</p>
+<dl>
+<div><dt>Who</dt><dd>Office</dd></div>
+<div><dt>How often</dt><dd>Weekly</dd></div>
+<div><dt>Used now</dt><dd>Memory. Some quotes are never chased.</dd></div>
+<div><dt>In</dt><dd>The customer's first name, the quote number and the date it went out</dd></div>
+<div><dt>Out</dt><dd>A short follow-up</dd></div>
+<div><dt>Who checks</dt><dd>The person who sends it</dd></div>
+<div><dt>Stays private</dt><dd>Only the first name and quote number go in</dd></div>
+<div><dt>If it's wrong</dt><dd>An awkward tone. Quick to fix before sending.</dd></div>
+</dl>
+</li>
+<li class="step">
+<div class="step-head"><h3><span class="n">7</span>Variations</h3><span class="rate rate-checks">Fit with checks</span></div>
+<p class="why">AI writes up what changed. The price and the customer's sign-off stay with people.</p>
+<dl>
+<div><dt>Who</dt><dd>Builder and office</dd></div>
+<div><dt>How often</dt><dd>Most jobs</dd></div>
+<div><dt>Used now</dt><dd>Written up later, if at all</dd></div>
+<div><dt>In</dt><dd>What changed on site</dd></div>
+<div><dt>Out</dt><dd>A variation note</dd></div>
+<div><dt>Who checks</dt><dd>The builder for what changed. Dave for the price.</dd></div>
+<div><dt>Stays private</dt><dd>Costs and margins stay out</dd></div>
+<div><dt>If it's wrong</dt><dd>A dispute over what was agreed. The customer signs off before the work goes ahead.</dd></div>
+</dl>
+</li>
+<li class="step">
+<div class="step-head"><h3><span class="n">8</span>Invoice and reminders</h3><span class="rate rate-software">Use your software</span></div>
+<p class="why">Your accounting software already sends invoices and reminders. No AI needed.</p>
+<dl>
+<div><dt>Who</dt><dd>Office</dd></div>
+<div><dt>How often</dt><dd>Each stage of a job</dd></div>
+<div><dt>Used now</dt><dd>The accounting software</dd></div>
+</dl>
+</li>
+</ol>
+</section>
+
+<section class="topic" aria-labelledby="t3">
+<h2 id="t3">Still to find out</h2>
+<p class="label gap">Ask Dave</p>
+<ul>
+<li>How long after a quote goes out should the office follow it up?</li>
+<li>How does the customer sign off a variation: an email reply or a signed form?</li>
+</ul>
+</section>
+
+<section class="topic" aria-labelledby="t4">
+<h2 id="t4">What happens next</h2>
+<p class="label know">Good to know</p>
+<ul>
+<li>Where we suggest starting: site notes to job note, and follow-ups for quiet quotes. Both happen often and are quick to check.</li>
+<li>Agreeing this map doesn't set anything up.</li>
+<li>Each change goes in your setup plan, and you say yes or no to each one.</li>
+<li>AI never sends, pays, signs or agrees to anything for you. A person does.</li>
+</ul>
+<p class="label agree">Who must agree</p>
+<div class="fields">
+<label class="tick"><input type="checkbox" id="agree"> These ratings are right for how we work today.</label>
+<div class="fields two">
+<div><label for="owner-name">Agreed for Ridgeline Builders by</label><input type="text" id="owner-name" value="Dave"></div>
+<div><label for="owner-date">Date</label><input type="date" id="owner-date"></div>
+</div>
+</div>
+</section>
+
+<footer>Prepared with Clarity Engine</footer>
+</main>
+</body>
+</html>

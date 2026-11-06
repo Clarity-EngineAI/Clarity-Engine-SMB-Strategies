@@ -1,5 +1,14 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Workflow map and AI-fit rating (B2) drafted | 7 November 2026, 1:20 AM | CE-WORKFLOWMAP-20261107-c3a7
+
+- Status: Review. Template (filling guide, four-question rating method, client map), filled Ridgeline Builders example and background note in `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/`. Brad chose B2 in chat, 7 November 2026.
+- Sources checked 7 Nov 2026: MBIE Responsible AI guidance (human oversight), business.govt.nz risk tiers, Dell'Acqua and others (jagged frontier), NIST AI 600-1. Existing: `outputs.py` review order and fields, outputs plan output 3, AI policy B1.
+- Checks: method reproduces all 8 website ratings (first ordering failed 2, corrected); 3 A4 pages in Chrome; 375 px no sideways scroll; lowest contrast 7.0 to 1; 0 em dashes. No reader test.
+- Open for Brad: when the map is made (assessment versus stage 5), "Not rated yet" shown to owner, chip colours. Recommendations in BACKGROUND.md section 7.
+- Also: B1 approval saved to GitHub first (`9aba8396`, receipt `200b1cf7`). CE-136 entry added. `FIND_IT.md` updated.
+- Next: Brad reviews B2. Prompt `00_Governance/Sessions/Prompts/2026-11-07-WORKFLOW_MAP_B2_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-07-WORKFLOW_MAP_B2_DRAFTED.md`. Model: Claude Sonnet 5.5, medium.
+
 ## AI policy template (B1) approved | 7 November 2026, 12:58 AM | CE-AIPOLICY-20261106-b1e4
 
 - Status: Approved as master standard. D-AIPOLICY-B1-20261107: Brad, chat, 7 November 2026, "for now approove it and will circle back on this later". Contractors included; customer notices go in the setup plan; no project adviser read, Brad to do his own assessment.

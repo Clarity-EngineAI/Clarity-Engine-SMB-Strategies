@@ -1,5 +1,9 @@
 # Clarity Engine workflow and skill opportunities
 
+## 7 November 2026 rule-check refinement for CE-OPP-136-02
+
+[Workflow map background](../09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/BACKGROUND.md) section 3: the first ordering of the four AI-fit questions gave the wrong rating on 2 of the website's 8 builder steps. Running the rule against the already-decided ratings caught it before the example was filled. Smallest aid: when a template contains a decision rule, test it against any existing agreed answers before writing the example, and record the failures. Same pattern as B1 and B2 (template, filled example, background); the existing template approach is enough, no skill. Benefit: fewer wrong examples reaching Brad, unmeasured. Upkeep: none beyond keeping the agreed answer set current. No skill, agent or monitoring.
+
 ## 28 October 2026 handover refinement for CE-OPP-136-01
 
 [Approved Claude preparation prompt](Sessions/Prompts/2026-10-28-BRAND-d49c_CLAUDE_SPECIFICATION_AND_LOGOS.md) explicitly carries the latest human authority, exact source precedence/hashes, stale-pointer explanation and a future independent-review return path. It distinguishes a prepared check prompt from a completed actual check and preserves one-writer ownership. This extends the existing handover/checklist opportunity; no new skill is justified. Benefit: reduce stale permission requests and premature review/approval claims, unmeasured. Upkeep: refresh exact sources/gates and receiving-assistant output paths. Normal check: start within recorded prep authority. Failure check: do not resume the stale form pointer or claim a checker has run merely because its prompt exists. No agent, watcher or skill built.
