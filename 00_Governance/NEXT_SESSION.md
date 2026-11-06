@@ -1,3 +1,18 @@
+# Website to Impeccable
+
+In plain words: PRODUCT.md and DESIGN.md now exist for Impeccable. Next is to settle their open points (heading font, North Star name, approval), then Brad reviews the v12 page with Impeccable.
+
+6 November 2026. Prompt: `00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_TO_IMPECCABLE.md`.
+
+Website to Impeccable: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_TO_IMPECCABLE.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: confirm two short answers, record them, then apply agreed fixes; no new design.
+
+Previous version of this block, kept below.
+
+
 # Website v12 decision
 
 In plain words: the whole v12 home page is built and passed its checks. Brad critiques it live with impeccable, then decides whether to keep v12 or stay on v11.
