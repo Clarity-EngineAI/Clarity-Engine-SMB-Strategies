@@ -1,0 +1,80 @@
+{
+  "asset": "CE-005-TEST-001",
+  "version": "0.1",
+  "status": "Review",
+  "date_nz": "2026-10-09",
+  "internal_tests": {
+    "passed": 10,
+    "failed": 0,
+    "source": "tests.mjs",
+    "mock_services": true,
+    "minimal_dom_adapter": true
+  },
+  "launcher_syntax": "pass",
+  "real_api_calls": 0,
+  "actual_browser_test": "not run - preview/kernel restrictions",
+  "real_audio_accuracy": "not tested - no key/recording",
+  "client_data_used": false,
+  "files": [
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/EXAMPLE_CLIENT_REVIEW.html",
+      "bytes": 813658,
+      "sha256": "23360fb3c07583de8f63743661763650e689f356dbbbb435ae266735f9334ca4"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/READ_ME_FIRST.md",
+      "bytes": 1140,
+      "sha256": "fa9205fd7592e9da3557838c79350117d605b2b6cc8757f9e467f187427b3044"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/START_HERE.html",
+      "bytes": 836858,
+      "sha256": "799d15d13a6f0ee050599c524f35bd9c4d46e7bee21c807b9b856d84c0675b11"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/START_LOCAL_TEST.command",
+      "bytes": 1489,
+      "sha256": "8919db4816fc29e22cead357a8bc58a2a03956f31c31d813deb9f9ed68f93bfa"
+    },
+    {
+      "path": "02_Discovery/Client-facing/Interview_Test/brand.png",
+      "bytes": 598811,
+      "sha256": "ba0ee63a7d8480f024f3ef05318131ad32d39bbc05aa69be630f31ffccef26da"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/README.md",
+      "bytes": 7491,
+      "sha256": "2317ecf383719db9afa90e7f678e1f3cc43e83638729d9c0a2560e67c726ae55"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/build.mjs",
+      "bytes": 1344,
+      "sha256": "d84a3bd690d0ecfd910c9c04c6b1e9071f5193a15e9fc4e7e8e2c463b00c11bd"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/capture.mjs",
+      "bytes": 14935,
+      "sha256": "373a3fbaae6af002518a5405460f4ed990cfbbdeec9d81059f806bf6227bdc35"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/core.mjs",
+      "bytes": 17474,
+      "sha256": "ae391dd74a66cbcfe5a06c0f0a9f8bb57c4ca4295801a20a55661e75e61456e7"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/openssl.cnf",
+      "bytes": 152,
+      "sha256": "bd43ad2757929217d139d9ab6bf695cc78f6399296fed13aae67f2e532f1ff89"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/server.mjs",
+      "bytes": 9447,
+      "sha256": "51635a15bb906a3e25fa11b2673d4665ae36b9ba8e60280169de004d3f7088ba"
+    },
+    {
+      "path": "02_Discovery/Internal/Interview_Test/tests.mjs",
+      "bytes": 11514,
+      "sha256": "b2cabe98cf98b8552c8976ac698f9f7fb97b1bb78b0725847220e5eaca843d6a"
+    }
+  ]
+}

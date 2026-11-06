@@ -1,0 +1,213 @@
+"""Client pack builder (CE-FORM-PLATFORMS-CHATGPT). Joins one client record with the one platform card that matches its profile.
+No model calls, no network, no account changes. A feature marked Not on this plan or Not checked never prints as steps."""
+import datetime
+import html
+import json
+import os
+import re
+from pathlib import Path
+
+import model
+
+ROOT = Path(__file__).resolve().parent
+CARDS = ROOT / 'platform_cards'
+FONTS = ROOT.parents[2] / '01_Brand_System/Current/fonts/web'
+FEATURES = ['custom_instructions', 'projects', 'memory', 'files', 'data_use', 'sharing', 'desktop_app', 'phone_app']
+STATES = ['Available', 'Not on this plan', 'Not checked']
+CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
+PLAN_FIELDS = {'ChatGPT (OpenAI)': 'platform.plan_chatgpt', 'Claude (Anthropic)': 'platform.plan_claude'}
+PROFILE_FIELDS = ['platform.provider', 'platform.account_type', 'platform.devices', 'platform.settings_control', 'platform.seen_date']
+
+
+class PackRefused(Exception):
+    """The builder stops rather than print a pack that could hold the wrong platform's steps or another client's details."""
+
+
+def load_card(path):
+    card = json.loads(Path(path).read_text(encoding='utf-8'))
+    for key in ['card', 'provider', 'version', 'checked_on', 'recheck_by', 'sources', 'features', 'plans']:
+        if key not in card:
+            raise PackRefused(f'The platform card {Path(path).name} is missing {key}.')
+    for key in ['checked_on', 'recheck_by']:
+        datetime.date.fromisoformat(card[key])
+    for name in FEATURES:
+        if name not in card['features']:
+            raise PackRefused(f'The platform card {card["card"]} does not describe {name}.')
+    for plan, entry in card['plans'].items():
+        for name in FEATURES:
+            item = entry['features'].get(name)
+            if not item or item['state'] not in STATES:
+                raise PackRefused(f'{card["card"]} {plan}: {name} needs one of {", ".join(STATES)}.')
+            for code in item.get('sources', []) + card['features'][name].get('sources', []):
+                if code not in card['sources']:
+                    raise PackRefused(f'{card["card"]} {plan}: source {code} is not listed.')
+    return card
+
+
+def card_for(provider):
+    """The one card whose provider matches, or None. Never a near match."""
+    for path in sorted(CARDS.glob('*.json')):
+        card = load_card(path)
+        if card['provider'] == provider:
+            return path
+    return None
+
+
+def _value(record, key):
+    a = record['answers'].get(key, {})
+    return a.get('value') if a.get('state') == 'answered' and a.get('value') not in ('', [], None) else None
+
+
+def profile(record):
+    provider = _value(record, 'platform.provider')
+    plan_field = PLAN_FIELDS.get(provider, 'platform.plan_other')
+    out = dict(provider=provider, plan=_value(record, plan_field), plan_field=plan_field)
+    for key in PROFILE_FIELDS[1:]:
+        out[key.split('.')[1]] = _value(record, key)
+    out['gaps'] = [next(d['label'] for d in model.FIELDS if d['id'] == key) for key in [PROFILE_FIELDS[0], plan_field, *PROFILE_FIELDS[1:]]
+                   if _value(record, key) is None]
+    return out
+
+
+def check_match(prof, card):
+    if prof['provider'] != card['provider']:
+        raise PackRefused(f'The record says {prof["provider"] or "no AI service"}, but the card is for {card["provider"]}. Nothing was built.')
+    if prof['plan'] not in card['plans']:
+        raise PackRefused(f'The record plan "{prof["plan"] or "not answered"}" is not on the {card["provider"]} card. Nothing was built.')
+
+
+def _e(value):
+    return html.escape(str(value), quote=True)
+
+
+def _date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f'{d.day} {d.strftime("%B %Y")}'
+
+
+def _links(card, codes):
+    return ', '.join(f'<a href="{_e(card["sources"][c]["url"])}">{_e(card["sources"][c]["title"])}</a>' for c in codes)
+
+
+def _feature_block(card, plan, name):
+    feature, item = card['features'][name], card['plans'][plan]['features'][name]
+    codes = list(dict.fromkeys(item.get('sources', []) + feature.get('sources', [])))
+    parts = [f'<h3>{_e(feature["name"])}</h3>', f'<p>{_e(feature["plain"])}</p>']
+    note = f' {_e(item["note"])}' if item.get('note') else ''
+    if item['state'] == 'Not on this plan':
+        parts.append(f'<p class="state off"><strong>Not available on this plan.</strong>{note} Do not set this up. Tell the owner what this plan does not include.</p>')
+    elif item['state'] == 'Not checked':
+        parts.append(f'<p class="state check"><strong>Check before setting up.</strong>{note} Clarity Engine has not confirmed this for the {_e(plan)} plan. Look in the account and on the help page first, and write down what you find.</p>')
+    else:
+        steps = item.get('steps') or feature['steps']
+        parts.append(f'<p class="state on"><strong>Available on this plan.</strong>{note}</p>')
+        parts.append('<p class="label">Ask this</p><p>Does the owner agree to set this up now? Who may change it later?</p>')
+        parts.append('<p class="label">Do this</p><ol>' + ''.join(f'<li>{_e(s)}</li>' for s in steps) + '</ol>')
+        parts.append('<p class="label">Write down this</p><p>What it was before, what it is now, who agreed and the date. Use the change record at the end.</p>')
+    if codes:
+        parts.append(f'<p class="source">Help: {_links(card, codes)}</p>')
+    return '<section class="feature">' + ''.join(parts) + '</section>'
+
+
+def _page(code, card, title, body):
+    stamp = f'{_e(code)} · {_e(card["provider"])} card {_e(card["version"])}, checked {_date(card["checked_on"])}'
+    return f'<section class="page"><p class="stamp">Clarity Engine · {stamp}</p><h2>{_e(title)}</h2>{body}</section>'
+
+
+STYLE = """@font-face{font-family:'PP Frama';src:url('FONTS/PPFrama-Regular.woff2') format('woff2')}
+@font-face{font-family:'PP Neue Montreal';src:url('FONTS/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal';src:url('FONTS/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500}
+:root{--ink:#051C1F;--slate:#445D60;--kowhai:#FCBB20;--tide:#005860;--red:#8D1B19;--leaf:#276438;--rule:#D0D9DD;--white:#FFFFFF}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.55 'PP Neue Montreal',sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 1rem}
+h1,h2,h3{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;line-height:1.1}
+h1{font-size:2.4rem;margin:.5rem 0 1rem}h2{font-size:1.8rem;margin:.25rem 0 1rem}h3{font-size:1.25rem;margin:1.5rem 0 .25rem}
+.page{border-top:2px solid var(--ink);padding-top:1rem;margin-top:3rem}
+.stamp{font-size:.8rem;color:var(--slate);margin:0}
+.label{font-weight:500;margin:.75rem 0 0}
+.state{border-left:4px solid var(--rule);padding-left:.75rem}
+.on{border-color:var(--leaf)}.check{border-color:var(--kowhai)}.off{border-color:var(--red)}
+.warn{border:2px solid var(--red);padding:.75rem}
+.source{font-size:.85rem;color:var(--slate)}a{color:var(--tide)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid var(--rule);padding:.4rem;text-align:left;vertical-align:top}
+@media print{.page{break-before:page;margin-top:0}}"""
+
+
+def render(code, record, card, today, out_dir):
+    prof = profile(record)
+    check_match(prof, card)
+    plan = prof['plan']
+    name = _value(record, 'business.name') or 'Business name not recorded'
+    entry = card['plans'][plan]
+    warnings = []
+    if today > datetime.date.fromisoformat(card['recheck_by']):
+        warnings.append(f'This card was due for a recheck on {_date(card["recheck_by"])}. Check the provider\'s help pages before using these steps.')
+    if prof['account_type'] and entry.get('account_types') and prof['account_type'] not in entry['account_types']:
+        warnings.append(f'The record says the account is {prof["account_type"]}, but the {plan} plan is for {" or ".join(entry["account_types"])} accounts. Check the account before setting anything up.')
+    if not entry.get('account_types'):
+        warnings.append(f'Which account types the {plan} plan covers has not been checked.')
+    warn = ''.join(f'<p class="warn">{_e(w)}</p>' for w in warnings)
+
+    shown = lambda v: ', '.join(v) if isinstance(v, list) else v
+    rows = [('AI service', prof['provider']), ('Plan', plan), ('Whose account', prof['account_type']), ('Where it is used', shown(prof['devices'])),
+            ('Who can change settings', prof['settings_control']), ('Plan last seen in the account', prof['seen_date'])]
+    profile_body = '<table>' + ''.join(f'<tr><th>{_e(k)}</th><td>{_e(v) if v else "I don\'t know yet"}</td></tr>' for k, v in rows) + '</table>'
+    if prof['gaps']:
+        profile_body += '<p class="label">Still to find out</p><ul>' + ''.join(f'<li>{_e(g)}</li>' for g in prof['gaps']) + '</ul>'
+
+    guide = '<p>Work through each part with the owner. Setting something up needs the owner\'s agreement first. Reviewing this pack does not give permission to change the account.</p>'
+    guide += ''.join(_feature_block(card, plan, f) for f in FEATURES)
+
+    ci = entry['features']['custom_instructions']
+    style = _value(record, 'reply.style')
+    instr = ('<p>The account instruction text is prepared on the Instruction setup screen of the form. It is not printed here until it has been reviewed.</p>'
+             f'<p class="label">Fit check</p><p>{_e(ci.get("note") or "Limit not recorded.")} Count the whole final text before pasting.</p>'
+             f'<p class="label">Reply style chosen</p><p>{_e(style or "Not chosen yet")}</p>')
+    if ci['state'] != 'Available':
+        instr += '<p class="state check"><strong>Check before setting up.</strong> Account instructions are not confirmed for this plan.</p>'
+
+    available = [f for f in FEATURES if entry['features'][f]['state'] == 'Available']
+    waiting = [f for f in FEATURES if f not in available]
+    client = '<p>This is what your AI setup covers. Brad goes through each part with you.</p><ul>'
+    client += ''.join(f'<li><strong>{_e(card["features"][f]["name"])}.</strong> {_e(card["features"][f]["plain"])}</li>' for f in available) + '</ul>'
+    if waiting:
+        client += '<p>These parts are still being checked for your plan: ' + _e(', '.join(card['features'][f]['name'] for f in waiting)) + '.</p>'
+    client += '<p>Never type passwords, sign-in codes or bank details into the AI.</p>'
+
+    changes = '<p>One line for each change. A change is only done once someone has checked it worked.</p><table><tr><th>Change</th><th>Proposed</th><th>Approved by and date</th><th>Done</th><th>Checked</th></tr>'
+    changes += ''.join(f'<tr><td>{_e(card["features"][f]["name"])}</td><td>Proposed</td><td></td><td></td><td></td></tr>' for f in available) + '</table>'
+
+    fonts = os.path.relpath(FONTS, out_dir)
+    body = (f'<p class="stamp">Clarity Engine</p><h1>AI setup pack for {_e(name)}</h1>{warn}'
+            + _page(code, card, 'Account profile', profile_body)
+            + _page(code, card, 'Setup guide for the facilitator', guide)
+            + _page(code, card, 'Account instructions', instr)
+            + _page(code, card, 'Your setup in short', client)
+            + _page(code, card, 'Change record', changes))
+    doc = (f'<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+           f'<title>{_e(code)} AI setup pack</title><style>{STYLE.replace("FONTS", fonts)}</style></head><body><main>{body}</main></body></html>')
+    return doc, warnings
+
+
+def build(client_dir, card_path=None, today=None, other_clients=()):
+    """Build one client's pack into client_dir/pack/. client_dir is named by the client code and holds record.json.
+    other_clients: business names of every other client, which must not appear anywhere in this pack."""
+    client_dir = Path(client_dir)
+    code = client_dir.name
+    if not CODE.match(code):
+        raise PackRefused(f'"{code}" is not a client code like CE-DEMO-01. Nothing was built.')
+    record = model.validate(json.loads((client_dir / 'record.json').read_text(encoding='utf-8')))
+    prof = profile(record)
+    card_path = Path(card_path) if card_path else card_for(prof['provider'])
+    if card_path is None:
+        raise PackRefused(f'There is no platform card for {prof["provider"] or "an unanswered AI service"} yet. Nothing was built.')
+    card = load_card(card_path)
+    out_dir = client_dir / 'pack'
+    doc, warnings = render(code, record, card, today or datetime.date.today(), out_dir)
+    for other in other_clients:
+        if other and other.casefold() in doc.casefold():
+            raise PackRefused('Another client\'s name was found in this pack. Nothing was saved.')
+    out_dir.mkdir(exist_ok=True)
+    path = out_dir / f'{code}_{card["card"]}-{card["version"]}_pack.html'
+    path.write_text(doc, encoding='utf-8')
+    return path, warnings

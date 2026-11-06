@@ -1,0 +1,1818 @@
+{
+  "kind": "ce-owner-discovery",
+  "version": "0.4",
+  "sourceVersion": "0.4",
+  "sections": [
+    {
+      "title": "Your business and AI",
+      "intro": "Start with your business, then the AI tools used for work.",
+      "questions": [
+        {
+          "id": "CE-OWNER-01",
+          "title": "What does your business do?",
+          "hint": "For example: I repair garden equipment.",
+          "after": "",
+          "sources": [
+            "CE-Q01-01",
+            "CE-Q05-01"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-02",
+          "title": "Who are your customers?",
+          "hint": "For example: local homeowners or building firms.",
+          "after": "",
+          "sources": [
+            "CE-Q01-02"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-03",
+          "title": "What is your role?",
+          "hint": "Owner, IT manager (computer support) or another role.",
+          "after": "",
+          "sources": [
+            "CE-Q02-05"
+          ],
+          "type": "short",
+          "placeholder": "Your role"
+        },
+        {
+          "id": "CE-OWNER-04",
+          "title": "Does anyone else work in the business?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q01-04",
+            "CE-Q01-05"
+          ],
+          "type": "radio",
+          "options": [
+            "Just me",
+            "Yes, other people",
+            "I don’t know yet"
+          ]
+        },
+        {
+          "id": "CE-OWNER-40",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What roles do they have?",
+          "hint": "Roles are enough, such as office administrator or sales staff.",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-04",
+            "values": [
+              "Yes, other people"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-05",
+          "title": "Do you or other people in the business use AI for work?",
+          "hint": "AI means artificial intelligence, such as ChatGPT, Claude, Gemini or Copilot.",
+          "after": "",
+          "sources": [
+            "CE-Q01-06"
+          ],
+          "type": "radio",
+          "options": [
+            "Yes",
+            "No",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-01",
+          "title": "What is the main AI tool you use for your business?",
+          "hint": "For example: ChatGPT, Claude, Gemini or Copilot.",
+          "after": "",
+          "sources": [
+            "CE-Q01-07"
+          ],
+          "type": "short",
+          "placeholder": "Tool name",
+          "repeatTitle": "What other AI tool or separate account do you use?",
+          "when": {
+            "id": "CE-OWNER-05",
+            "values": [
+              "Yes",
+              "I’m not sure"
+            ]
+          }
+        },
+        {
+          "id": "CE-AI-02",
+          "title": "Who controls this account?",
+          "hint": "Who controls its settings and access? A business account may still have only one user.",
+          "after": "",
+          "sources": [
+            "CE-Q03-03"
+          ],
+          "type": "radio",
+          "options": [
+            "Me personally",
+            "The business",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-03",
+          "title": "Is it free or paid?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q03-06"
+          ],
+          "type": "radio",
+          "options": [
+            "Free",
+            "Paid",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-07",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What is the paid plan called?",
+          "hint": "Leave this blank if you don’t know.",
+          "type": "short",
+          "placeholder": "Plan name, if known",
+          "when": {
+            "id": "CE-AI-03",
+            "values": [
+              "Paid"
+            ]
+          }
+        },
+        {
+          "id": "CE-AI-04",
+          "title": "What business work do you use it for?",
+          "hint": "For example: drafting emails, writing quotes, summarising notes or planning social posts.",
+          "after": "",
+          "sources": [
+            "CE-Q01-08"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-AI-05",
+          "title": "Does someone look after this account?",
+          "hint": "This means checking settings, managing who can use it and handling account problems.",
+          "after": "",
+          "sources": [
+            "CE-Q03-04"
+          ],
+          "type": "radio",
+          "options": [
+            "Yes, I do",
+            "Yes, someone else",
+            "No",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-08",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Who looks after it?",
+          "hint": "A role or company name is enough.",
+          "type": "short",
+          "when": {
+            "id": "CE-AI-05",
+            "values": [
+              "Yes, someone else"
+            ]
+          }
+        },
+        {
+          "id": "CE-AI-06",
+          "title": "Can anyone else use this AI account?",
+          "hint": "Include staff or outside helpers who can sign in or use the business’s AI workspace.",
+          "after": "",
+          "sources": [
+            "CE-Q03-05"
+          ],
+          "type": "radio",
+          "options": [
+            "No, just me",
+            "Yes",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-AI-09",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Who else can use it?",
+          "hint": "List roles, such as administrator or two sales staff. You do not need to repeat the account questions.",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-AI-06",
+            "values": [
+              "Yes"
+            ]
+          }
+        },
+        {
+          "id": "CE-AI-10",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "How do those people sign in?",
+          "hint": "This helps us understand who has access.",
+          "type": "radio",
+          "options": [
+            "Their own sign-ins",
+            "The same sign-in as someone else",
+            "Both",
+            "I’m not sure"
+          ],
+          "when": {
+            "id": "CE-AI-06",
+            "values": [
+              "Yes"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-06",
+          "title": "What do you use AI for that is working well?",
+          "hint": "For example: drafting replies that you check before sending.",
+          "after": "",
+          "sources": [
+            "CE-Q01-09"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-07",
+          "title": "What tasks do you find challenging when using AI?",
+          "hint": "For example: getting accurate answers or making writing sound like you.",
+          "after": "",
+          "sources": [
+            "CE-Q01-10"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-41",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Do other people in the business use AI for work?",
+          "hint": "",
+          "type": "radio",
+          "options": [
+            "Yes",
+            "No",
+            "I’m not sure"
+          ],
+          "when": {
+            "id": "CE-OWNER-04",
+            "values": [
+              "Yes, other people"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-42",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What guidance do staff have about sharing business information with AI?",
+          "hint": "Choose all that apply. Having guidance does not mean it is always followed.",
+          "type": "checkbox",
+          "options": [
+            "Written AI rules or policy",
+            "Verbal guidance",
+            "No guidance yet",
+            "I’m not sure"
+          ],
+          "exclusive": [
+            "No guidance yet",
+            "I’m not sure"
+          ],
+          "when": {
+            "team": true
+          }
+        },
+        {
+          "id": "CE-OWNER-43",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "How much do you know about what staff put into AI?",
+          "hint": "",
+          "type": "radio",
+          "options": [
+            "We check what is shared",
+            "I know some of it, but we don’t check regularly",
+            "I trust staff to take care, but don’t check",
+            "I don’t know what has been shared",
+            "I’m not sure"
+          ],
+          "when": {
+            "team": true
+          }
+        }
+      ],
+      "index": 0
+    },
+    {
+      "title": "Your tools and information",
+      "intro": "Tell us where information is kept and who can help.",
+      "questions": [
+        {
+          "id": "CE-OWNER-08",
+          "title": "What other business software do you use?",
+          "hint": "Choose categories, then name the tools. Reuse a tool already listed if it does more than one job.",
+          "after": "",
+          "sources": [
+            "CE-Q03-01",
+            "CE-Q07-01",
+            "CE-Q07-03"
+          ],
+          "type": "checkbox",
+          "rows": 3,
+          "options": [
+            "Accounting and finance",
+            "Invoicing",
+            "Payroll",
+            "Sales / customer management",
+            "Marketing",
+            "People / HR",
+            "Jobs / projects",
+            "Documents / file storage",
+            "Communication",
+            "Other",
+            "I don’t know"
+          ],
+          "exclusive": [
+            "I don’t know"
+          ]
+        },
+        {
+          "id": "CE-TOOLS-01",
+          "title": "Which tools do you use for accounting and finance?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "Accounting and finance"
+            ]
+          }
+        },
+        {
+          "id": "CE-TOOLS-02",
+          "title": "Which tools do you use for invoicing?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "Invoicing"
+            ]
+          }
+        },
+        {
+          "id": "CE-TOOLS-03",
+          "title": "Which tools do you use for payroll?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "Payroll"
+            ]
+          }
+        },
+        {
+          "id": "CE-TOOLS-04",
+          "title": "Which tools do you use for sales / customer management?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "Sales / customer management"
+            ]
+          }
+        },
+        {
+          "id": "CE-TOOLS-05",
+          "title": "Which tools do you use for marketing?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "Marketing"
+            ]
+          }
+        },
+        {
+          "id": "CE-TOOLS-06",
+          "title": "Which tools do you use for people / hr?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "People / HR"
+            ]
+          }
+        },
+        {
+          "id": "CE-TOOLS-07",
+          "title": "Which tools do you use for jobs / projects?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "Jobs / projects"
+            ]
+          }
+        },
+        {
+          "id": "CE-TOOLS-08",
+          "title": "Which tools do you use for documents / file storage?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "Documents / file storage"
+            ]
+          }
+        },
+        {
+          "id": "CE-TOOLS-09",
+          "title": "Which tools do you use for communication?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "Communication"
+            ]
+          }
+        },
+        {
+          "id": "CE-TOOLS-10",
+          "title": "What other tools do you use?",
+          "type": "short",
+          "hint": "Choose a name already listed or type one. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "toolNames": true,
+          "when": {
+            "id": "CE-OWNER-08",
+            "values": [
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-09",
+          "title": "Where do you keep the business information you use day to day?",
+          "hint": "Choose all that apply, such as where you keep prices, job records and templates.",
+          "after": "",
+          "sources": [
+            "CE-Q09-01",
+            "CE-Q08-15"
+          ],
+          "type": "checkbox",
+          "options": [
+            "Laptop or desktop computer",
+            "Google Drive / Google Workspace",
+            "OneDrive",
+            "SharePoint / Microsoft 365",
+            "Dropbox",
+            "Business server or shared drive",
+            "Paper files",
+            "Another place",
+            "I’m not sure"
+          ],
+          "exclusive": [
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-OWNER-44",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What other place do you use?",
+          "hint": "",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-09",
+            "values": [
+              "Another place"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-45",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Where might backup copies of your files be kept?",
+          "hint": "Storage or syncing is not proof of a recoverable backup. Choose what you know; we will check recovery separately.",
+          "type": "checkbox",
+          "options": [
+            "Google Drive / Google Workspace",
+            "Microsoft 365 / OneDrive / SharePoint",
+            "External drives",
+            "A backup service",
+            "Other",
+            "No backup that I know of",
+            "I don’t know"
+          ],
+          "exclusive": [
+            "No backup that I know of",
+            "I don’t know"
+          ]
+        },
+        {
+          "id": "CE-BACKUP-OTHER",
+          "title": "What other backup arrangement do you know about?",
+          "type": "text",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-45",
+            "values": [
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-BACKUP-RECOVERY",
+          "title": "Could you recover a deleted or damaged file?",
+          "type": "select",
+          "hint": "A file being stored online does not answer this.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Recovery has been checked",
+            "We think so, but it has not been checked",
+            "No",
+            "I don’t know"
+          ]
+        },
+        {
+          "id": "CE-BACKUP-CHECK",
+          "title": "Who checks backups, or can confirm how recovery works?",
+          "type": "short",
+          "hint": "A role or provider is enough. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-10",
+          "title": "What problems do you have with business records?",
+          "hint": "Choose all that apply.",
+          "after": "",
+          "sources": [
+            "CE-Q09-02"
+          ],
+          "type": "checkbox",
+          "rows": 2,
+          "options": [
+            "Missing records",
+            "Hard to find files",
+            "Outdated information",
+            "Duplicates",
+            "Multiple versions with no clear current version",
+            "None that come to mind",
+            "I don’t know"
+          ],
+          "exclusive": [
+            "None that come to mind",
+            "I don’t know"
+          ]
+        },
+        {
+          "id": "CE-RECORD-DETAIL",
+          "title": "Anything to add about those record problems?",
+          "type": "text",
+          "hint": "Optional. Describe the problem, without copying private records.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-11",
+          "title": "What types of information need care?",
+          "hint": "Types only. Leave out passwords, private records and sensitive examples. We will check what can be used and under which conditions.",
+          "after": "",
+          "sources": [
+            "CE-Q04-01",
+            "CE-Q04-04"
+          ],
+          "type": "checkbox",
+          "rows": 2,
+          "options": [
+            "Customer / supplier details",
+            "Staff / pay information",
+            "Prices / financial information",
+            "Contracts / confidential work",
+            "Health / personal information",
+            "Other",
+            "Not sure",
+            "None that come to mind"
+          ],
+          "exclusive": [
+            "Not sure",
+            "None that come to mind"
+          ]
+        },
+        {
+          "id": "CE-PRIVATE-OTHER",
+          "title": "What other type needs care?",
+          "type": "short",
+          "hint": "Name the type only.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-11",
+            "values": [
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-PRIVATE-CHECK",
+          "title": "What needs checking before these types of information can be used?",
+          "type": "text",
+          "hint": "For example: remove names or confirm a customer agreement. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2
+        },
+        {
+          "id": "CE-PRIVATE-OWNER",
+          "title": "Who can decide what is allowed, and under what conditions?",
+          "type": "text",
+          "hint": "A role is enough. If unsure, say who could help check. This answer records a starting point, not approval to use information.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-12",
+          "title": "What kinds of business information have you put into an AI tool?",
+          "hint": "Include past use. For example: public website text, customer emails, quotes or job notes. List types only. Write “None” or “I’m not sure” if needed.",
+          "after": "",
+          "sources": [
+            "CE-Q04-05"
+          ],
+          "type": "text",
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-13",
+          "title": "Are you concerned that private business information may have been shared with AI?",
+          "hint": "Think about your own use and anyone else you know about. Leave private contents out.",
+          "after": "",
+          "sources": [
+            "CE-Q04-06"
+          ],
+          "type": "radio",
+          "options": [
+            "Yes",
+            "No",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-OWNER-46",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What is the concern?",
+          "hint": "Name the type of information or concern. Leave the private details out.",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-13",
+            "values": [
+              "Yes"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-14",
+          "title": "Who manages your AI accounts and computer issues?",
+          "hint": "First choose who manages AI accounts. Computer support can be different.",
+          "after": "",
+          "sources": [
+            "CE-Q02-03",
+            "CE-Q02-07",
+            "CE-Q02-08"
+          ],
+          "type": "select",
+          "rows": 2,
+          "options": [
+            "Me, the owner",
+            "Someone in the business",
+            "An outside provider",
+            "No one arranged",
+            "Other",
+            "I don’t know"
+          ]
+        },
+        {
+          "id": "CE-SUPPORT-AI",
+          "title": "Who is the person or provider for AI accounts?",
+          "type": "short",
+          "hint": "Role or provider name. No sign-in details.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-14",
+            "values": [
+              "Someone in the business",
+              "An outside provider",
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-SUPPORT-PC",
+          "title": "Who manages computer issues?",
+          "type": "select",
+          "hint": "Choose separately, even if it is the same person.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Me, the owner",
+            "Someone in the business",
+            "An outside provider",
+            "No one arranged",
+            "Other",
+            "I don’t know"
+          ]
+        },
+        {
+          "id": "CE-SUPPORT-PC-NAME",
+          "title": "Who is the person or provider for computer issues?",
+          "type": "short",
+          "hint": "Role or provider name.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-SUPPORT-PC",
+            "values": [
+              "Someone in the business",
+              "An outside provider",
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-47",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Do you receive advice about changes to your business’s AI setup?",
+          "hint": "",
+          "type": "radio",
+          "options": [
+            "Yes",
+            "No",
+            "I’m not sure"
+          ]
+        },
+        {
+          "id": "CE-OWNER-48",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "Who gives that advice?",
+          "hint": "A role or company name is enough.",
+          "type": "short",
+          "when": {
+            "id": "CE-OWNER-47",
+            "values": [
+              "Yes"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-15",
+          "title": "Who can approve changes to the AI tools used for your business?",
+          "hint": "This answer does not approve changes. Specific authority must be checked before implementation.",
+          "after": "",
+          "sources": [
+            "CE-Q02-06"
+          ],
+          "type": "select",
+          "options": [
+            "Owner / director",
+            "IT manager / account administrator",
+            "An authorised manager",
+            "Anyone",
+            "Other",
+            "I don’t know"
+          ]
+        },
+        {
+          "id": "CE-AUTH-OTHER",
+          "title": "Who else can approve changes?",
+          "type": "short",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-15",
+            "values": [
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-AUTH-ANYONE",
+          "title": "Does “Anyone” mean anyone in the business?",
+          "type": "select",
+          "hint": "Authority needs confirmation before implementation. This choice cannot authorise sending, spending, commitments or account changes.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes, anyone in the business",
+            "No, a smaller group",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-OWNER-15",
+            "values": [
+              "Anyone"
+            ]
+          }
+        },
+        {
+          "id": "CE-AUTH-CONFIRM",
+          "title": "Who will confirm the approval limits?",
+          "type": "short",
+          "hint": "Name a role and any limits you already know. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-15",
+            "values": [
+              "Anyone"
+            ]
+          }
+        }
+      ],
+      "index": 1
+    },
+    {
+      "title": "Optimising your workflows",
+      "intro": "Start with how one job or project moves from beginning to completion. Choose a representative workflow; we can explore others later.",
+      "questions": [
+        {
+          "id": "CE-OWNER-16",
+          "title": "What jobs or projects would be useful to understand?",
+          "hint": "Start with one, such as a customer enquiry through to completed work. Add more only if useful.",
+          "after": "",
+          "sources": [
+            "CE-Q10-01"
+          ],
+          "type": "tasks"
+        },
+        {
+          "id": "CE-OWNER-17",
+          "title": "Which workflow shall we explore first?",
+          "hint": "Choose one. You do not need to know where AI might help.",
+          "after": "",
+          "sources": [
+            "CE-Q10-02"
+          ],
+          "type": "taskChoice"
+        },
+        {
+          "id": "CE-OWNER-49",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What other workflow would you like to explore?",
+          "hint": "",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-17",
+            "values": [
+              "Another task"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-18",
+          "title": "How does this workflow move from start to finish?",
+          "hint": "Choose an editable example or describe your own. Examples are prompts, not facts about your business. Open each step for details. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "CE-Q10-04"
+          ],
+          "type": "workflow",
+          "rows": 3
+        },
+        {
+          "id": "CE-OWNER-21",
+          "title": "How often do you do this task?",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "CE-Q11-10"
+          ],
+          "type": "short",
+          "placeholder": "For example: 5 times a week"
+        },
+        {
+          "id": "CE-OWNER-22",
+          "title": "How long does it take each time?",
+          "hint": "An estimate in minutes or hours is fine.",
+          "after": "",
+          "sources": [
+            "CE-Q11-11"
+          ],
+          "type": "short",
+          "placeholder": "For example: about 20 minutes"
+        },
+        {
+          "id": "CE-OWNER-23",
+          "title": "How would you like to improve this workflow?",
+          "hint": "Choose useful outcomes. Some steps may be better kept with a person.",
+          "after": "",
+          "sources": [
+            "CE-Q11-01"
+          ],
+          "type": "checkbox",
+          "rows": 2,
+          "options": [
+            "Save time",
+            "Reduce repeated entry",
+            "Improve accuracy",
+            "Keep reliable records",
+            "Clarify responsibility",
+            "Improve reporting",
+            "Automate suitable steps",
+            "Other",
+            "I don’t know"
+          ],
+          "exclusive": [
+            "I don’t know"
+          ]
+        },
+        {
+          "id": "CE-WORK-OTHER",
+          "title": "What other improvement matters?",
+          "type": "text",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-23",
+            "values": [
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-WORK-PROBLEMS",
+          "title": "Where do the current problems occur?",
+          "type": "text",
+          "hint": "Name the steps and what goes wrong. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2
+        },
+        {
+          "id": "CE-OWNER-26",
+          "title": "What needs a person’s approval before this work is used?",
+          "hint": "For example: prices, payments, customer promises or sending a message.",
+          "after": "",
+          "sources": [
+            "CE-Q11-08"
+          ],
+          "type": "text",
+          "rows": 2
+        }
+      ],
+      "index": 2
+    },
+    {
+      "title": "Help and next steps",
+      "intro": "Tell us what support would suit you.",
+      "questions": [
+        {
+          "id": "CE-OWNER-28",
+          "title": "What areas of AI do you want to learn more about?",
+          "hint": "A prompt is a request you give AI. Reusable instructions or skills save guidance for jobs you repeat.",
+          "after": "",
+          "sources": [
+            "CE-Q01-11",
+            "CE-Q13-02"
+          ],
+          "type": "checkbox",
+          "rows": 2,
+          "options": [
+            "Everyday business uses",
+            "Writing effective prompts",
+            "Working with documents and information",
+            "Checking answers",
+            "Creating reusable instructions or skills",
+            "Automating suitable tasks",
+            "Privacy / security",
+            "Other",
+            "Not sure yet",
+            "No training needed at present"
+          ],
+          "exclusive": [
+            "Not sure yet",
+            "No training needed at present"
+          ]
+        },
+        {
+          "id": "CE-LEARN-OTHER",
+          "title": "What else would you like to learn?",
+          "type": "text",
+          "hint": "",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-28",
+            "values": [
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-OWNER-29",
+          "title": "Choose the ways you like to learn.",
+          "hint": "Choose all that suit you. You can choose a first preference below.",
+          "after": "",
+          "sources": [
+            "CE-Q13-03"
+          ],
+          "type": "checkbox",
+          "options": [
+            "Try it with help",
+            "Written steps",
+            "A demonstration",
+            "Short videos",
+            "Other",
+            "Not sure yet"
+          ],
+          "exclusive": [
+            "Not sure yet"
+          ]
+        },
+        {
+          "id": "CE-OWNER-50",
+          "sources": [
+            "D55 / CE-S048: current owner-form feedback"
+          ],
+          "after": "",
+          "title": "What other way helps you learn?",
+          "hint": "",
+          "type": "text",
+          "rows": 2,
+          "when": {
+            "id": "CE-OWNER-29",
+            "values": [
+              "Other",
+              "Another way"
+            ]
+          }
+        },
+        {
+          "id": "CE-LEARN-FIRST",
+          "title": "Which is your first choice?",
+          "type": "learningFirst",
+          "hint": "Optional. The other choices stay unranked.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2
+        },
+        {
+          "id": "CE-MATERIALS",
+          "title": "Which existing materials might help with the agreed setup?",
+          "type": "checkbox",
+          "hint": "Optional. Select only relevant materials you are allowed to share. This form records references only; it does not attach or upload files.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "exclusive": [
+            "None at present",
+            "I don’t know"
+          ],
+          "options": [
+            "Document templates",
+            "Completed example with private details removed",
+            "Logo",
+            "Brand guidelines",
+            "Standard wording",
+            "Other",
+            "None at present",
+            "I don’t know"
+          ]
+        },
+        {
+          "id": "CE-MAT-01-AVAILABLE",
+          "title": "Document templates: is it available?",
+          "type": "select",
+          "hint": "Do not supply a copy yet.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes",
+            "No",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Document templates"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-01-OWNER",
+          "title": "Document templates: who owns it?",
+          "type": "short",
+          "hint": "Role or organisation. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Document templates"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-01-USE",
+          "title": "Document templates: may Clarity Engine use it for the agreed setup?",
+          "type": "select",
+          "hint": "This records your answer. Ownership, handling and any conditions still need checking before use. It does not allow upload to AI.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes, for the agreed setup",
+            "No",
+            "Needs permission",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Document templates"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-01-REF",
+          "title": "Document templates: file name or reference, and any conditions",
+          "type": "text",
+          "hint": "A file name or folder description is enough. Do not paste private contents, access links or passwords. Only this text survives saving; the file stays where it is.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Document templates"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-02-AVAILABLE",
+          "title": "Completed example with private details removed: is it available?",
+          "type": "select",
+          "hint": "Do not supply a copy yet.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes",
+            "No",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Completed example with private details removed"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-02-OWNER",
+          "title": "Completed example with private details removed: who owns it?",
+          "type": "short",
+          "hint": "Role or organisation. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Completed example with private details removed"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-02-USE",
+          "title": "Completed example with private details removed: may Clarity Engine use it for the agreed setup?",
+          "type": "select",
+          "hint": "This records your answer. Ownership, handling and any conditions still need checking before use. It does not allow upload to AI.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes, for the agreed setup",
+            "No",
+            "Needs permission",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Completed example with private details removed"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-02-REF",
+          "title": "Completed example with private details removed: file name or reference, and any conditions",
+          "type": "text",
+          "hint": "A file name or folder description is enough. Do not paste private contents, access links or passwords. Only this text survives saving; the file stays where it is.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Completed example with private details removed"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-03-AVAILABLE",
+          "title": "Logo: is it available?",
+          "type": "select",
+          "hint": "Do not supply a copy yet.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes",
+            "No",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Logo"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-03-OWNER",
+          "title": "Logo: who owns it?",
+          "type": "short",
+          "hint": "Role or organisation. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Logo"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-03-USE",
+          "title": "Logo: may Clarity Engine use it for the agreed setup?",
+          "type": "select",
+          "hint": "This records your answer. Ownership, handling and any conditions still need checking before use. It does not allow upload to AI.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes, for the agreed setup",
+            "No",
+            "Needs permission",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Logo"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-03-REF",
+          "title": "Logo: file name or reference, and any conditions",
+          "type": "text",
+          "hint": "A file name or folder description is enough. Do not paste private contents, access links or passwords. Only this text survives saving; the file stays where it is.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Logo"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-04-AVAILABLE",
+          "title": "Brand guidelines: is it available?",
+          "type": "select",
+          "hint": "Do not supply a copy yet.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes",
+            "No",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Brand guidelines"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-04-OWNER",
+          "title": "Brand guidelines: who owns it?",
+          "type": "short",
+          "hint": "Role or organisation. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Brand guidelines"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-04-USE",
+          "title": "Brand guidelines: may Clarity Engine use it for the agreed setup?",
+          "type": "select",
+          "hint": "This records your answer. Ownership, handling and any conditions still need checking before use. It does not allow upload to AI.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes, for the agreed setup",
+            "No",
+            "Needs permission",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Brand guidelines"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-04-REF",
+          "title": "Brand guidelines: file name or reference, and any conditions",
+          "type": "text",
+          "hint": "A file name or folder description is enough. Do not paste private contents, access links or passwords. Only this text survives saving; the file stays where it is.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Brand guidelines"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-05-AVAILABLE",
+          "title": "Standard wording: is it available?",
+          "type": "select",
+          "hint": "Do not supply a copy yet.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes",
+            "No",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Standard wording"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-05-OWNER",
+          "title": "Standard wording: who owns it?",
+          "type": "short",
+          "hint": "Role or organisation. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Standard wording"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-05-USE",
+          "title": "Standard wording: may Clarity Engine use it for the agreed setup?",
+          "type": "select",
+          "hint": "This records your answer. Ownership, handling and any conditions still need checking before use. It does not allow upload to AI.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes, for the agreed setup",
+            "No",
+            "Needs permission",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Standard wording"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-05-REF",
+          "title": "Standard wording: file name or reference, and any conditions",
+          "type": "text",
+          "hint": "A file name or folder description is enough. Do not paste private contents, access links or passwords. Only this text survives saving; the file stays where it is.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Standard wording"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-06-AVAILABLE",
+          "title": "Other: is it available?",
+          "type": "select",
+          "hint": "Do not supply a copy yet.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes",
+            "No",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-06-OWNER",
+          "title": "Other: who owns it?",
+          "type": "short",
+          "hint": "Role or organisation. “I don’t know” is fine.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-06-USE",
+          "title": "Other: may Clarity Engine use it for the agreed setup?",
+          "type": "select",
+          "hint": "This records your answer. Ownership, handling and any conditions still need checking before use. It does not allow upload to AI.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "options": [
+            "Yes, for the agreed setup",
+            "No",
+            "Needs permission",
+            "I don’t know"
+          ],
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Other"
+            ]
+          }
+        },
+        {
+          "id": "CE-MAT-06-REF",
+          "title": "Other: file name or reference, and any conditions",
+          "type": "text",
+          "hint": "A file name or folder description is enough. Do not paste private contents, access links or passwords. Only this text survives saving; the file stays where it is.",
+          "after": "",
+          "sources": [
+            "D75 / CE-S068: owner discovery revision"
+          ],
+          "rows": 2,
+          "when": {
+            "id": "CE-MATERIALS",
+            "values": [
+              "Other"
+            ]
+          }
+        }
+      ],
+      "index": 3,
+      "after": "Clarity Engine will review your answers and prepare suitable options for discussion. The plan, costs and any changes will be agreed separately."
+    }
+  ],
+  "agreement": [
+    {
+      "id": "CE-PERM-PERSON",
+      "title": "Who is completing this form?",
+      "type": "short",
+      "hint": "Name and role.",
+      "after": "",
+      "sources": [
+        "D75 / CE-S068: owner discovery revision"
+      ],
+      "rows": 2
+    },
+    {
+      "id": "CE-PERM-SCOPE",
+      "title": "What would you like to discuss?",
+      "type": "select",
+      "hint": "Discussing a type of information does not give permission to supply copies or put it into AI.",
+      "after": "",
+      "sources": [
+        "D75 / CE-S068: owner discovery revision"
+      ],
+      "rows": 2,
+      "options": [
+        "Business and tools",
+        "One workflow",
+        "Business, tools and one workflow",
+        "Other",
+        "I don’t know"
+      ]
+    },
+    {
+      "id": "CE-PERM-SCOPE-OTHER",
+      "title": "What else would you like to discuss?",
+      "type": "text",
+      "hint": "",
+      "after": "",
+      "sources": [
+        "D75 / CE-S068: owner discovery revision"
+      ],
+      "rows": 2,
+      "when": {
+        "id": "CE-PERM-SCOPE",
+        "values": [
+          "Other"
+        ]
+      }
+    },
+    {
+      "id": "CE-PERM-NOTES",
+      "title": "May Clarity Engine take written notes to plan your business AI setup?",
+      "type": "radio",
+      "hint": "If No, we can talk without notes. Do not save, print or share answers. Earlier saved copies remain separate.",
+      "after": "",
+      "sources": [
+        "D75 / CE-S068: owner discovery revision"
+      ],
+      "rows": 2,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "id": "CE-PERM-RECORD",
+      "title": "May Clarity Engine record this session to help prepare your business AI setup?",
+      "type": "radio",
+      "hint": "Optional. If No, discovery can continue without recording. Yes does not allow the recording to be sent to an AI service. This form cannot record.",
+      "after": "",
+      "sources": [
+        "D75 / CE-S068: owner discovery revision"
+      ],
+      "rows": 2,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    }
+  ]
+}

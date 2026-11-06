@@ -1,0 +1,50 @@
+{
+  "kind": "ce-client-review",
+  "version": 1,
+  "id": "CE-005-TEXT-TRIAL-029",
+  "business": "Clarity Engine · Fictional interview",
+  "date": "2026-10-09",
+  "answers": {
+    "CE-Q01-01": {
+      "answer": "Provide AI setup services to small to medium businesses in Auckland.",
+      "status": "answered",
+      "note": ""
+    },
+    "CE-Q01-06": {
+      "answer": "Yes, I've used Chat Claude and ChatGPT. I use it to tidy up emails and write reports, also to give me answers to questions in my financial spreadsheets.",
+      "status": "needs_review",
+      "note": "Confirm whether ‘Chat Claude’ means Claude."
+    },
+    "CE-Q02-01": {
+      "answer": "Myself, our office administrator, and our sales team, which is three people.",
+      "status": "answered",
+      "note": ""
+    },
+    "CE-Q03-01": {
+      "answer": "Claude and ChatGPT Zero, Asana CRM. We use Outlook email and calendar, and some staff use Gmail and Google Calendar and Excel for financials.",
+      "status": "needs_review",
+      "note": "Confirm what ‘ChatGPT Zero’ means. Was ‘Zero’ a separate tool name? Confirm whether Asana is the CRM or a separate tool."
+    },
+    "CE-Q04-04": {
+      "answer": "Client and buy prices and supplier contracts. I'm not sure about the security of AI and what we should not put in it or put in it.",
+      "status": "needs_review",
+      "note": "Explain what ‘client and buy prices’ means. Confirm which prices must stay out of AI. The answer also says help is needed with deciding what information to protect."
+    },
+    "CE-Q10-01": {
+      "answer": "Working between customer emails and calendar meetings and the outcomes from the meetings, then turning them into action lists for the team to deliver.",
+      "status": "answered",
+      "note": ""
+    }
+  },
+  "notes": {
+    "CE-Q01-01": "focusing on trades and professional services initially as the busienss gets going.",
+    "CE-Q01-06": "I've also traied to make some promotional advertising flyers but they came out terrible so I stopped doing that. I think we need help with the graphics and document template design.",
+    "CE-Q02-01": "Our sales team is Sean, Eric and Mindy. Sean uses it a lot and Eric just to tidy emails and Mindy doesnt use it much at all. She is a lot older and has her ways of doing things.",
+    "CE-Q03-01": "We also use powerpoint for presentations. It would be grea tto get AI to make our presentaitons.",
+    "CE-Q04-04": "Company financial records, legal documents and employment docuements. We still want to be able to use these but we don't want them stopred in the AI.",
+    "CE-Q10-01": "the process from sales enquiry through to quote and proposal could be much more streamlined."
+  },
+  "reviewer": "Brad",
+  "acknowledgedAt": "2026-10-08T22:09:05.905Z",
+  "savedAt": "2026-10-08T22:09:09.972Z"
+}

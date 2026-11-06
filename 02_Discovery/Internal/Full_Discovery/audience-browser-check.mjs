@@ -1,0 +1,55 @@
+import {chromium} from '/Users/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import {mkdir,writeFile,readFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
+import path from 'node:path';
+const output=path.resolve('00_Governance/Sessions/Checkpoints/2026-10-09-47_CHECKS');await mkdir(output,{recursive:true});
+const browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
+const results={};
+for(const variant of ['owner','staff']){
+ const cfg=JSON.parse(await readFile(new URL(variant+'-questions.json',import.meta.url),'utf8'));
+ const context=await browser.newContext({acceptDownloads:true,viewport:{width:1280,height:1000}});
+ const page=await context.newPage(),errors=[],requests=[];
+ page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url());});
+ page.on('dialog',d=>d.accept());
+ const target=path.resolve('02_Discovery/Client-facing/'+cfg.folder+'/START_HERE.html'),url=pathToFileURL(target).href;
+ await page.goto(url);assert.equal(await page.locator('[data-answer]').count(),cfg.sections.flatMap(s=>s.questions).length+6);
+ assert.equal(await page.locator('.flow').count(),0);
+ await page.screenshot({path:path.join(output,variant+'-desktop.png')});
+ await page.locator('.note-agreement summary').click();await page.locator('[data-answer="CE-NOTES-01"]').fill('Fictional owner, authorised for general discussion only.');
+ await page.locator('.note-agreement summary').click();
+ await page.locator('#business').fill('Fictional solo workshop');await page.locator('#date').fill('2026-10-11');
+ const first=cfg.sections[0].questions[0].id,sample='<script>window.unwanted=1</script> & "fictional"\n'+'Example text. '.repeat(100);
+ await page.locator('[data-answer="'+first+'"]').fill(sample);
+ assert.ok(await page.locator('[data-answer="'+first+'"]').evaluate(el=>el.clientHeight>=el.scrollHeight-3));
+ await page.locator('[data-answer="CE-AI-01"]').fill('ChatGPT');await page.locator('[data-answer="CE-AI-02"]').fill('Personal');
+ await page.locator('[data-repeat="CE-AI"]').click();
+ await page.locator('[data-answer="CE-AI-01--2"]').fill('Claude');await page.locator('[data-answer="CE-AI-02--2"]').fill('Business-managed');
+ const saved=page.waitForEvent('download');await page.locator('#save-draft').click();const draft=path.join(output,variant+'-FICTIONAL_DRAFT.html');await(await saved).saveAs(draft);
+ await page.goto(pathToFileURL(draft).href);assert.equal(await page.locator('[data-answer="'+first+'"]').inputValue(),sample);
+ assert.equal(await page.locator('[data-answer="CE-AI-01--2"]').inputValue(),'Claude');
+ await page.locator('#skip-experience').click();assert.equal(await page.locator('[data-answer="CE-AI-01"]').isVisible(),false);assert.equal(await page.locator('[data-answer="CE-AI-01--2"]').isVisible(),false);
+ await page.locator('#show-experience').click();assert.equal(await page.locator('[data-answer="CE-AI-01--2"]').inputValue(),'Claude');
+ for(let i=1;i<cfg.sections.length;i++){await page.locator('[data-section="'+i+'"]').click();assert.equal(await page.locator('#section-'+i).isVisible(),true);}
+ assert.equal(await page.locator('#next').isVisible(),false);
+ const rd=page.waitForEvent('download');await page.locator('#create-review').click();const review=path.join(output,variant+'-FICTIONAL_REVIEW.html');await(await rd).saveAs(review);
+ const rp=await context.newPage();rp.on('pageerror',e=>errors.push(e.message));await rp.goto(pathToFileURL(review).href);
+ assert.equal(await rp.locator('[data-original="'+first+'"]').textContent(),sample);assert.equal(await rp.locator('[data-original="CE-NOTES-01"]').textContent(),'Fictional owner, authorised for general discussion only.');
+ assert.equal(await rp.evaluate(()=>window.unwanted),undefined);
+ await rp.locator('#note-'+first).fill('Fictional correction <img src=x onerror=window.unwanted=2>');await rp.locator('#reviewer').fill('Fictional reviewer');await rp.locator('#acknowledge').check();
+ await rp.locator('#note-'+first).fill('Updated fictional correction');assert.equal(await rp.locator('#acknowledge').isChecked(),false);await rp.locator('#acknowledge').check();
+ const cd=rp.waitForEvent('download');await rp.locator('#save-review').click();const corrected=path.join(output,variant+'-FICTIONAL_CORRECTED.html');await(await cd).saveAs(corrected);await rp.goto(pathToFileURL(corrected).href);
+ assert.equal(await rp.locator('#note-'+first).inputValue(),'Updated fictional correction');assert.equal(await rp.locator('#acknowledge').isChecked(),true);assert.equal(await rp.locator('[data-original="'+first+'"]').textContent(),sample);
+ // Valid import and incompatible-form rejection must preserve the current record.
+ await page.goto(url);await page.locator('#open-draft').setInputFiles(draft);await page.waitForFunction(()=>document.getElementById('status').textContent==='Saved draft opened.');assert.equal(await page.locator('[data-answer="CE-AI-01--2"]').inputValue(),'Claude');
+ const other=path.resolve('02_Discovery/Client-facing/'+(variant==='owner'?'Staff':'Owner')+'_Discovery/START_HERE.html');await page.locator('#open-draft').setInputFiles(other);await page.waitForFunction(()=>document.getElementById('status').textContent.includes('this type'));assert.equal(await page.locator('[data-answer="'+first+'"]').inputValue(),sample);assert.match(await page.locator('#status').textContent(),/this type/);
+ await page.setViewportSize({width:390,height:844});await page.goto(url);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.screenshot({path:path.join(output,variant+'-mobile.png')});
+ await page.locator('[data-section="1"]').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('#section-1').isVisible(),true);
+ await page.emulateMedia({media:'print'});assert.equal(await page.locator('.panel:visible').count(),cfg.sections.length);
+ await page.pdf({path:path.join(output,variant+'-FICTIONAL_PRINT.pdf'),format:'A4',printBackground:true});
+ assert.deepEqual(errors,[]);assert.deepEqual(requests,[]);
+ results[variant]={status:'PASS',questions:cfg.sections.flatMap(s=>s.questions).length,noteFields:6,sections:cfg.sections.length,multipleProviders:true,accountTypesDistinct:true,skipPreservesAnswers:true,saveReopenImport:true,incompatibleFormRejected:true,correctionsReopen:true,originalAnswersPreserved:true,acknowledgementResets:true,markupInert:true,longAnswerExpands:true,mobileNoOverflow:true,keyboardNavigation:true,allSectionsPrint:true,externalRequests:requests,browserErrors:errors};
+ await context.close();
+}
+results.limits='Fictional browser checks and screenshot inspection only. No participant trial, measured completion time, assistive-technology trial, real client information or account changes.';
+await writeFile(path.join(output,'RESULTS.json'),JSON.stringify(results,null,2)+'\n');console.log(JSON.stringify(results));await browser.close();

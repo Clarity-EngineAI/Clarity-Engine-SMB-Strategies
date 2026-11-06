@@ -1,0 +1,105 @@
+{
+  "family": "CE-005-DEMO-049",
+  "version": "0.1",
+  "status": "Review",
+  "date": "2026-10-09",
+  "approvalAuthority": "Brad Friis",
+  "approvalEvidence": "D56 authorises fictional demonstration only; content adoption STATUS: NOT CONFIRMED",
+  "inputs": [
+    "Full discovery v0.2/source v0.7",
+    "D05/D23 approved assessment specifications",
+    "COMPLETED_RECORD.json",
+    "Official OpenAI Project/personalisation docs checked 2026-10-09"
+  ],
+  "boundary": "No real client facts, permission, accounts or data. Example only; CE-006 to CE-008 remain BACKLOG. Source/Project choices provisional. Instructions do not enforce security.",
+  "assets": [
+    {
+      "id": "CE-005-DEMO-049",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Review the full example and derivation",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/START_HERE.html",
+      "sha256": "1689c61c35e088ea34f55eda1511ed86d145adcf2dbcbf6cda2831f4801b9b5a"
+    },
+    {
+      "id": "CE-005-DEMO-049-FORM",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Editable fictional full form",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/COMPLETED_FULL_FORM.html",
+      "sha256": "8d9ad4c38e2ed2c123bdcf6773e065aab8034e66bdb70927fa47e87b729978e2"
+    },
+    {
+      "id": "CE-005-DEMO-049-ANSWERS",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Original answers with correction fields, unacknowledged",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/CLIENT_REVIEW.html",
+      "sha256": "f4d97555c0825414557cb830bdf4f35c37e72fc9fdfb0aafda1a65f05080bbf1"
+    },
+    {
+      "id": "CE-005-DEMO-049-PROFILE",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Fictional business summary",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/BUSINESS_BRIEF.txt",
+      "sha256": "ef3dae4e110731766e3b5602e47035b3920a00b73399718ad75281bf0fa21443"
+    },
+    {
+      "id": "CE-005-DEMO-049-ACCOUNT",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Proposed general ChatGPT preferences, paste body only",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/ACCOUNT_INSTRUCTIONS.txt",
+      "sha256": "b7a5246331853676c3dd6d90067cc955acaefc4e8b4baef0d71d658f95ffab80"
+    },
+    {
+      "id": "CE-005-DEMO-049-TASK",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Proposed enquiry-drafting instructions, paste body only",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/BUSINESS_TASK_INSTRUCTIONS.txt",
+      "sha256": "5ee94f5c909d76edc8080907c5854d76f7849212dc43e6c30128e0b4133d312f"
+    },
+    {
+      "id": "CE-005-DEMO-049-REPORT",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Prioritised recommendations and limits",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/FOCUS_REPORT.txt",
+      "sha256": "2a042fe81feb437f5e7a64e70aa7010d1e29d8ce2fa723143c3b8e6eedf8b472"
+    },
+    {
+      "id": "CE-005-DEMO-049-GUIDE",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Made-up practice guide and assistant-authored reply",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/QUICK_GUIDE.txt",
+      "sha256": "25831d84c34482a145ae1d180ca58d2270616f6d53dac52cec0906c952808756"
+    },
+    {
+      "id": "CE-005-DEMO-049-DATA",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "All invented answers in form schema",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/COMPLETED_RECORD.json",
+      "sha256": "dc01aab8b2a6e38e714b6e7513ade614bffc7e36b69e904bd11c1d9e6600ca56"
+    },
+    {
+      "id": "CE-005-DEMO-049-MAP",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Checked answer trail",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/ANSWER_TO_OUTPUT_MAP.json",
+      "sha256": "0e987d6d93c15ccb7a8ea0eb023015ab0ed40611103e56a012916bdcaddc69c1"
+    },
+    {
+      "id": "CE-005-DEMO-049-SOURCES",
+      "version": "0.1",
+      "status": "Review",
+      "purpose": "Invented trial references, no client source receipt",
+      "location": "02_Discovery/Internal/Full_Discovery/Trials/CE-S049/SYNTHETIC_REFERENCES.json",
+      "sha256": "e25f95d345a729456521f9bf97ea008d0caafc15050de2b0bb9eeb9538402896"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "kind": "ce-interview-test",
+  "version": 1,
+  "id": "CE-005-TEXT-TRIAL-029",
+  "business": "Clarity Engine · Fictional interview",
+  "date": "2026-10-09",
+  "route": "example",
+  "answers": {
+    "CE-Q01-01": {
+      "answer": "Provide AI setup services to small to medium businesses in Auckland.",
+      "status": "answered",
+      "note": "",
+      "evidence": [
+        {
+          "quote": "Provide AI setup services to small to medium businesses in Auckland.",
+          "speaker": "Unknown (source label)",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "CE-Q01-06": {
+      "answer": "Yes, I've used Chat Claude and ChatGPT. I use it to tidy up emails and write reports, also to give me answers to questions in my financial spreadsheets.",
+      "status": "needs_review",
+      "note": "Confirm whether ‘Chat Claude’ means Claude.",
+      "evidence": [
+        {
+          "quote": "Yes, I've used Chat Claude and ChatGPT. I use it to tidy up emails and write reports, also to give me answers to questions in my financial spreadsheets.",
+          "speaker": "Unknown (source label)",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "CE-Q02-01": {
+      "answer": "Myself, our office administrator, and our sales team, which is three people.",
+      "status": "answered",
+      "note": "",
+      "evidence": [
+        {
+          "quote": "Myself, our office administrator, and our sales team, which is three people.",
+          "speaker": "Unknown (source label)",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "CE-Q03-01": {
+      "answer": "Claude and ChatGPT Zero, Asana CRM. We use Outlook email and calendar, and some staff use Gmail and Google Calendar and Excel for financials.",
+      "status": "needs_review",
+      "note": "Confirm what ‘ChatGPT Zero’ means. Was ‘Zero’ a separate tool name? Confirm whether Asana is the CRM or a separate tool.",
+      "evidence": [
+        {
+          "quote": "Claude and ChatGPT Zero, Asana CRM. We use Outlook email and calendar, and some staff use Gmail and Google Calendar and Excel for financials.",
+          "speaker": "Unknown (source label)",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "CE-Q04-04": {
+      "answer": "Client and buy prices and supplier contracts. I'm not sure about the security of AI and what we should not put in it or put in it.",
+      "status": "needs_review",
+      "note": "Explain what ‘client and buy prices’ means. Confirm which prices must stay out of AI. The answer also says help is needed with deciding what information to protect.",
+      "evidence": [
+        {
+          "quote": "Client and buy prices and supplier contracts. I'm not sure about the security of AI and what we should not put in it or put in it.",
+          "speaker": "Unknown (source label)",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "CE-Q10-01": {
+      "answer": "Working between customer emails and calendar meetings and the outcomes from the meetings, then turning them into action lists for the team to deliver.",
+      "status": "answered",
+      "note": "",
+      "evidence": [
+        {
+          "quote": "Working between customer emails and calendar meetings and the outcomes from the meetings, then turning them into action lists for the team to deliver.",
+          "speaker": "Unknown (source label)",
+          "start": null,
+          "end": null
+        }
+      ]
+    }
+  }
+}

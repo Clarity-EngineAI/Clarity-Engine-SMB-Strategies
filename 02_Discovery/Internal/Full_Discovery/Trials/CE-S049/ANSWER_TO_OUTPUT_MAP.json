@@ -1,0 +1,86 @@
+[
+  {
+    "output": "Business brief",
+    "sourceId": "CE-Q01-01",
+    "answer": "Fictional case: Harbour Garden Care. I provide routine garden care and one-off garden tidy-ups. All people, records and figures in this case are invented.",
+    "derivation": "Summarise supplied business description; label as fictional, not verified."
+  },
+  {
+    "output": "Sole-owner responsibility",
+    "sourceId": "CE-Q01-05",
+    "answer": "Alex Morgan, fictional sole trader: enquiries, site visits, quotes, garden work, invoicing and checking all customer writing. An external accountant checks tax matters.",
+    "derivation": "Keep Alex as reviewer and decision-maker; do not invent a team or manager."
+  },
+  {
+    "output": "Provider selection",
+    "sourceId": "CE-Q03-02",
+    "answer": "ChatGPT: occasional drafting from public or invented information.",
+    "derivation": "Use the reported ChatGPT provider for this example; no evidence justifies several providers."
+  },
+  {
+    "output": "Voice instructions",
+    "sourceId": "CE-Q06-02",
+    "answer": "Friendly, practical and brief. Clear about what I need and what happens next.",
+    "derivation": "Turn the stated tone into short drafting rules."
+  },
+  {
+    "output": "Unsupported-claim rule",
+    "sourceId": "CE-Q05-07",
+    "answer": "Any insurance, qualification, environmental or savings claim would need current supporting evidence. No such claim is supplied in this case.",
+    "derivation": "Require evidence for claims; do not treat absence of evidence as a factual business promise."
+  },
+  {
+    "output": "Source repair first",
+    "sourceId": "CE-Q09-02",
+    "answer": "Green-waste wording conflicts between older quotes; current-template naming is inconsistent. Reported in the fictional case.",
+    "derivation": "Flag conflicting green-waste wording and hold reliance pending owner confirmation."
+  },
+  {
+    "output": "First task boundary",
+    "sourceId": "CE-Q10-02",
+    "answer": "Prepare a first reply to a new enquiry, asking for missing details. No pricing, booking or sending.",
+    "derivation": "Limit to drafting an enquiry reply; exclude quoting, booking and sending."
+  },
+  {
+    "output": "Human decisions",
+    "sourceId": "CE-Q11-08",
+    "answer": "Price, discounts, scope changes, refunds, job acceptance, booking, sending and any security or financial decision.",
+    "derivation": "Keep prices, discounts, scope, sending and bookings with Alex."
+  },
+  {
+    "output": "Estimated baseline",
+    "sourceId": "CE-Q11-11",
+    "answer": "Estimated per enquiry: 10 minutes drafting, 5 checking/correcting, 3 administration. Total 18 minutes. At 8 per week: 144 minutes. No measured baseline.",
+    "derivation": "18 = 10 + 5 + 3 minutes; multiply by estimated 8/week; never report measured saving."
+  },
+  {
+    "output": "Proposed target",
+    "sourceId": "CE-Q11-01",
+    "answer": "A clear checked reply prepared in 12 minutes or less overall, compared with the estimated 18 minutes now. This is a proposed target.",
+    "derivation": "Compare 12-minute target with 18-minute estimate; label 48 minutes/week as arithmetic only."
+  },
+  {
+    "output": "Real-use hold",
+    "sourceId": "CE-SETUP-10",
+    "answer": "No. Check the actual plan and relevant data handling before any real business material enters it.",
+    "derivation": "Unknown provider handling prevents a real-data readiness claim."
+  },
+  {
+    "output": "Learning guide",
+    "sourceId": "CE-Q13-03",
+    "answer": "A short demonstration, then practice together, with a printed one-page guide.",
+    "derivation": "Use demonstration, practice and written steps; no inferred competence."
+  },
+  {
+    "output": "Later features",
+    "sourceId": "CE-Q14-03",
+    "answer": "Morning planning, calendar/email connections and automated note saving.",
+    "derivation": "Defer wider features; interest does not grant access."
+  },
+  {
+    "output": "Authority distinction",
+    "sourceId": "CE-Q15-03",
+    "answer": "Alex would approve business action in the story. Brad reviews this demo; no client action or master adoption is granted by fictional answers.",
+    "derivation": "Fictional owner answers cannot authorise actual work or master adoption."
+  }
+]
