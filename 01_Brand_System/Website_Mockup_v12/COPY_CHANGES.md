@@ -16,3 +16,4 @@ stop-slop check on these lines: no em dashes, no "really / just / simply / actua
 8. The tuned email's switch label "Their setup" is now "Clarity Engine". The launch list (3.1) said keep "Their setup"; Brad changed it in chat.
 9. The example's heading "Same builder. Same question. Two replies." is now "Same business, same question." with the line "Two automated emails put in your drafts, ready to send. Pick one..." under it (Brad's words).
 10. The first-screen title is now PP Frama Bold (brand fonts version only). The font decision locks Frama Regular only, so Bold needs Brad to confirm it as a brand change before it goes past this mockup.
+11. The line under "Same business, same question." is now: "AI can reply to email in your voice, set meetings, quote pricing and more. Automated and waiting for your approval. See the standard AI versus the Clarity Engine response." (Brad's words; "for your for approval" read as "for your approval".)
