@@ -1,0 +1,466 @@
+[
+  {
+    "kind": "text",
+    "text": "Clarity Engine",
+    "x": 73.22635494155153,
+    "top": 25,
+    "width": 97.7735,
+    "bottom": 39.5
+  },
+  {
+    "kind": "text",
+    "text": "AI YOU CAN USE",
+    "x": 73.22635494155153,
+    "top": 43,
+    "width": 54.55440000000001,
+    "bottom": 50.2
+  },
+  {
+    "kind": "paragraph",
+    "text": "ChatGPT, made useful.",
+    "x": 38,
+    "top": 74,
+    "width": 519.276,
+    "bottom": 111
+  },
+  {
+    "kind": "paragraph",
+    "text": "A prompt is your message to AI. Try these small changes in your next chat.",
+    "x": 38,
+    "top": 116,
+    "width": 519.276,
+    "bottom": 129
+  },
+  {
+    "kind": "text",
+    "text": "01",
+    "x": 38,
+    "top": 153,
+    "width": 9.9,
+    "bottom": 162
+  },
+  {
+    "kind": "paragraph",
+    "text": "Give it a useful brief",
+    "x": 62,
+    "top": 150,
+    "width": 278,
+    "bottom": 166
+  },
+  {
+    "kind": "paragraph",
+    "text": "Vague: Write a bike shop post. Better: paste this.",
+    "x": 38,
+    "top": 174,
+    "width": 302,
+    "bottom": 186
+  },
+  {
+    "kind": "text",
+    "text": "PASTE THIS",
+    "x": 38,
+    "top": 193,
+    "width": 38.0134,
+    "bottom": 200.1
+  },
+  {
+    "kind": "paragraph",
+    "text": "Write a Facebook post for an imaginary bike shop, The Wobbly Wheel. Invite locals to our Saturday pop-up for a free 10-minute bike check. Repairs cost extra. Keep it friendly, use NZ English and stay under 60 words. Use only these facts. Don't invent an address, hours or promises.",
+    "x": 49,
+    "top": 206,
+    "width": 291,
+    "bottom": 270.0
+  },
+  {
+    "kind": "paragraph",
+    "text": "Try each in a new chat. Which is clearer? Check added facts.",
+    "x": 38,
+    "top": 278.0,
+    "width": 302,
+    "bottom": 289.5
+  },
+  {
+    "kind": "text",
+    "text": "02",
+    "x": 366,
+    "top": 153,
+    "width": 11.178,
+    "bottom": 162
+  },
+  {
+    "kind": "paragraph",
+    "text": "Three useful habits",
+    "x": 390,
+    "top": 150,
+    "width": 167.27599999999995,
+    "bottom": 166
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ask first",
+    "x": 366,
+    "top": 174,
+    "width": 191.27599999999995,
+    "bottom": 186
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ask me three useful questions before drafting.",
+    "x": 366,
+    "top": 188,
+    "width": 191.27599999999995,
+    "bottom": 212
+  },
+  {
+    "kind": "paragraph",
+    "text": "Show an example",
+    "x": 366,
+    "top": 219,
+    "width": 191.27599999999995,
+    "bottom": 231
+  },
+  {
+    "kind": "paragraph",
+    "text": "Match this example's tone and layout. Use my new facts.",
+    "x": 366,
+    "top": 233,
+    "width": 191.27599999999995,
+    "bottom": 257
+  },
+  {
+    "kind": "paragraph",
+    "text": "Start fresh",
+    "x": 366,
+    "top": 264,
+    "width": 191.27599999999995,
+    "bottom": 276
+  },
+  {
+    "kind": "paragraph",
+    "text": "New topic? New chat. Add the details it needs again.",
+    "x": 366,
+    "top": 278,
+    "width": 191.27599999999995,
+    "bottom": 302
+  },
+  {
+    "kind": "text",
+    "text": "03",
+    "x": 52,
+    "top": 332,
+    "width": 11.304000000000002,
+    "bottom": 341
+  },
+  {
+    "kind": "paragraph",
+    "text": "Make your own /commands",
+    "x": 76,
+    "top": 329,
+    "width": 467.27599999999995,
+    "bottom": 345
+  },
+  {
+    "kind": "paragraph",
+    "text": "These are labels you teach ChatGPT, not built-in buttons. Paste this setup in each new chat:",
+    "x": 52,
+    "top": 352,
+    "width": 491.27599999999995,
+    "bottom": 364
+  },
+  {
+    "kind": "paragraph",
+    "text": "For this chat, when I start a message with one of these labels, follow its instruction:",
+    "x": 52,
+    "top": 368,
+    "width": 491.27599999999995,
+    "bottom": 380
+  },
+  {
+    "kind": "text",
+    "text": "/human",
+    "x": 52.0,
+    "top": 387,
+    "width": 42.182,
+    "bottom": 398.5
+  },
+  {
+    "kind": "paragraph",
+    "text": "Rewrite in everyday NZ English.",
+    "x": 52.0,
+    "top": 406,
+    "width": 112.31899999999999,
+    "bottom": 430
+  },
+  {
+    "kind": "text",
+    "text": "/brief",
+    "x": 178.319,
+    "top": 387,
+    "width": 31.0615,
+    "bottom": 398.5
+  },
+  {
+    "kind": "paragraph",
+    "text": "Give me three short bullets.",
+    "x": 178.319,
+    "top": 406,
+    "width": 112.31899999999999,
+    "bottom": 430
+  },
+  {
+    "kind": "text",
+    "text": "/table",
+    "x": 304.638,
+    "top": 387,
+    "width": 33.3845,
+    "bottom": 398.5
+  },
+  {
+    "kind": "paragraph",
+    "text": "Use a comparison table.",
+    "x": 304.638,
+    "top": 406,
+    "width": 112.31899999999999,
+    "bottom": 418
+  },
+  {
+    "kind": "text",
+    "text": "/check",
+    "x": 430.957,
+    "top": 387,
+    "width": 38.1455,
+    "bottom": 398.5
+  },
+  {
+    "kind": "paragraph",
+    "text": "Flag missing facts and assumptions.",
+    "x": 430.957,
+    "top": 406,
+    "width": 112.31899999999999,
+    "bottom": 430
+  },
+  {
+    "kind": "paragraph",
+    "text": "Then try: /human We wish to advise that our store will be closed on Monday.",
+    "x": 52,
+    "top": 436,
+    "width": 491.27599999999995,
+    "bottom": 448
+  },
+  {
+    "kind": "text",
+    "text": "04",
+    "x": 38,
+    "top": 485,
+    "width": 11.556000000000001,
+    "bottom": 494
+  },
+  {
+    "kind": "paragraph",
+    "text": "Make a checklist",
+    "x": 62,
+    "top": 482,
+    "width": 278,
+    "bottom": 498
+  },
+  {
+    "kind": "paragraph",
+    "text": "Paste this. Then swap the example steps for yours.",
+    "x": 38,
+    "top": 506,
+    "width": 302,
+    "bottom": 518
+  },
+  {
+    "kind": "paragraph",
+    "text": "Turn these notes into a tick-box checklist. Keep the order. One action per line. Don't add jobs. Notes: put stock back; clear the counter; switch off display lights; lock the front door.",
+    "x": 49,
+    "top": 525,
+    "width": 291,
+    "bottom": 563.4
+  },
+  {
+    "kind": "paragraph",
+    "text": "Check all four steps are there, in the right order.",
+    "x": 38,
+    "top": 571.4,
+    "width": 302,
+    "bottom": 582.9
+  },
+  {
+    "kind": "text",
+    "text": "05",
+    "x": 366,
+    "top": 485,
+    "width": 11.232000000000001,
+    "bottom": 494
+  },
+  {
+    "kind": "paragraph",
+    "text": "Fix the answer",
+    "x": 390,
+    "top": 482,
+    "width": 167.27599999999995,
+    "bottom": 498
+  },
+  {
+    "kind": "paragraph",
+    "text": "Stay in the same chat. Say exactly what to change.",
+    "x": 366,
+    "top": 506,
+    "width": 191.27599999999995,
+    "bottom": 530
+  },
+  {
+    "kind": "paragraph",
+    "text": "<font name=\"Space\">Too long?</font> Cut to 50 words. Keep the facts.",
+    "x": 366,
+    "top": 539,
+    "width": 191.27599999999995,
+    "bottom": 550.6
+  },
+  {
+    "kind": "paragraph",
+    "text": "<font name=\"Space\">Too vague?</font> Give one specific example.",
+    "x": 366,
+    "top": 553.6,
+    "width": 191.27599999999995,
+    "bottom": 565.2
+  },
+  {
+    "kind": "paragraph",
+    "text": "<font name=\"Space\">Wrong tone?</font> Rewrite in everyday NZ English.",
+    "x": 366,
+    "top": 568.2,
+    "width": 191.27599999999995,
+    "bottom": 591.4000000000001
+  },
+  {
+    "kind": "paragraph",
+    "text": "<font name=\"Space\">Missing details?</font> Ask me. Don&#x27;t guess.",
+    "x": 366,
+    "top": 594.4000000000001,
+    "width": 191.27599999999995,
+    "bottom": 606.0000000000001
+  },
+  {
+    "kind": "icon",
+    "text": "Lightbulb",
+    "x": 39,
+    "top": 636,
+    "width": 28,
+    "bottom": 668
+  },
+  {
+    "kind": "paragraph",
+    "text": "Did you know? Your sketch can be a prompt.",
+    "x": 80,
+    "top": 633,
+    "width": 477.27599999999995,
+    "bottom": 649
+  },
+  {
+    "kind": "paragraph",
+    "text": "ChatGPT can read a rough sketch from a photo and help you turn it into a clearer plan.",
+    "x": 80,
+    "top": 656,
+    "width": 477.27599999999995,
+    "bottom": 668
+  },
+  {
+    "kind": "paragraph",
+    "text": "Try it: draw Idea > Try it > Result in three linked boxes. Attach a clear photo in ChatGPT. Ask: Explain my sketch. Suggest one question for each box. Check it read your labels correctly.",
+    "x": 80,
+    "top": 672,
+    "width": 477.27599999999995,
+    "bottom": 696
+  },
+  {
+    "kind": "paragraph",
+    "text": "Image access and limits vary. Use public details to practise. Leave out private information.",
+    "x": 80,
+    "top": 701,
+    "width": 477.27599999999995,
+    "bottom": 711
+  },
+  {
+    "kind": "paragraph",
+    "text": "Get the next issue in your inbox.",
+    "x": 50,
+    "top": 735,
+    "width": 441.27599999999995,
+    "bottom": 752
+  },
+  {
+    "kind": "paragraph",
+    "text": "A free monthly PDF with useful prompts, simple how-tos and a new thing to try.",
+    "x": 50,
+    "top": 754,
+    "width": 441.27599999999995,
+    "bottom": 765
+  },
+  {
+    "kind": "text",
+    "text": "Sign up for free",
+    "x": 50,
+    "top": 770,
+    "width": 66.6336,
+    "bottom": 778.8
+  },
+  {
+    "kind": "text",
+    "text": "One email a month. Unsubscribe any time.",
+    "x": 150,
+    "top": 770,
+    "width": 148.3216,
+    "bottom": 777.6
+  },
+  {
+    "kind": "paragraph",
+    "text": "www.ClarityEngine.co.nz/monthly",
+    "x": 38,
+    "top": 789,
+    "width": 244,
+    "bottom": 799
+  },
+  {
+    "kind": "text",
+    "text": "10 Oct 2026",
+    "x": 516.593,
+    "top": 789,
+    "width": 40.683,
+    "bottom": 796.1
+  },
+  {
+    "kind": "text",
+    "text": "Images",
+    "x": 480.52489999999995,
+    "top": 789,
+    "width": 24.0681,
+    "bottom": 796.3
+  },
+  {
+    "kind": "text",
+    "text": "Prompts",
+    "x": 439.66069999999996,
+    "top": 789,
+    "width": 28.8642,
+    "bottom": 796.3
+  },
+  {
+    "kind": "text",
+    "text": "Sources:",
+    "x": 398.75269999999995,
+    "top": 789,
+    "width": 28.908,
+    "bottom": 796.3
+  },
+  {
+    "kind": "text",
+    "text": "Clarity Engine | www.ClarityEngine.co.nz | hello@ClarityEngine.co.nz | Auckland, NZ |  \u00a9 2026",
+    "x": 38,
+    "top": 806,
+    "width": 304.58880000000005,
+    "bottom": 813.2
+  }
+]

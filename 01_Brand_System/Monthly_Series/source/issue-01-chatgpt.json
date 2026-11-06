@@ -1,0 +1,121 @@
+{
+  "asset_id": "CE-MONTHLY-001",
+  "version": "0.3",
+  "status": "Review",
+  "series": "AI you can use",
+  "issue": "01",
+  "date": "OCTOBER 2026",
+  "provider": "ChatGPT",
+  "title": "ChatGPT, made useful.",
+  "intro": "A prompt is your message to AI. Try these small changes in your next chat.",
+  "signup_url": "https://www.ClarityEngine.co.nz/monthly",
+  "signup_state": "proposed address; not activated or delivery-tested",
+  "footer": "Clarity Engine | www.ClarityEngine.co.nz | hello@ClarityEngine.co.nz | Auckland, NZ |  © 2026",
+  "brief": {
+    "title": "Give it a useful brief",
+    "instruction": "Vague: Write a bike shop post. Better: paste this.",
+    "prompt": "Write a Facebook post for an imaginary bike shop, The Wobbly Wheel. Invite locals to our Saturday pop-up for a free 10-minute bike check. Repairs cost extra. Keep it friendly, use NZ English and stay under 60 words. Use only these facts. Don't invent an address, hours or promises.",
+    "check": "Try each in a new chat. Which is clearer? Check added facts."
+  },
+  "habits": {
+    "title": "Three useful habits",
+    "items": [
+      [
+        "Ask first",
+        "Ask me three useful questions before drafting."
+      ],
+      [
+        "Show an example",
+        "Match this example's tone and layout. Use my new facts."
+      ],
+      [
+        "Start fresh",
+        "New topic? New chat. Add the details it needs again."
+      ]
+    ]
+  },
+  "shortcuts": {
+    "title": "Make your own /commands",
+    "note": "These are labels you teach ChatGPT, not built-in buttons. Paste this setup in each new chat:",
+    "prompt": "For this chat, when I start a message with one of these labels, follow its instruction:",
+    "labels": [
+      [
+        "/human",
+        "Rewrite in everyday NZ English."
+      ],
+      [
+        "/brief",
+        "Give me three short bullets."
+      ],
+      [
+        "/table",
+        "Use a comparison table."
+      ],
+      [
+        "/check",
+        "Flag missing facts and assumptions."
+      ]
+    ],
+    "try": "Then try: /human We wish to advise that our store will be closed on Monday.",
+    "scope": "Use a fresh chat for this setup. Paste it again in a new chat. The slash itself adds no special power."
+  },
+  "checklist": {
+    "title": "Make a checklist",
+    "instruction": "Paste this. Then swap the example steps for yours.",
+    "prompt": "Turn these notes into a tick-box checklist. Keep the order. One action per line. Don't add jobs. Notes: put stock back; clear the counter; switch off display lights; lock the front door.",
+    "check": "Check all four steps are there, in the right order."
+  },
+  "followups": {
+    "title": "Fix the answer",
+    "instruction": "Stay in the same chat. Say exactly what to change.",
+    "items": [
+      [
+        "Too long?",
+        "Cut to 50 words. Keep the facts."
+      ],
+      [
+        "Too vague?",
+        "Give one specific example."
+      ],
+      [
+        "Wrong tone?",
+        "Rewrite in everyday NZ English."
+      ],
+      [
+        "Missing details?",
+        "Ask me. Don't guess."
+      ]
+    ]
+  },
+  "fact": {
+    "title": "Did you know? Your sketch can be a prompt.",
+    "body": "ChatGPT can read a rough sketch from a photo and help you turn it into a clearer plan.",
+    "try": "Try it: draw Idea > Try it > Result in three linked boxes. Attach a clear photo in ChatGPT. Ask: Explain my sketch. Suggest one question for each box. Check it read your labels correctly.",
+    "check": "Image access and limits vary. Use public details to practise. Leave out private information."
+  },
+  "cta": {
+    "title": "Get the next issue in your inbox.",
+    "offer": "A free monthly PDF with useful prompts, simple how-tos and a new thing to try.",
+    "button": "Sign up for free",
+    "frequency": "One email a month. Unsubscribe any time.",
+    "print_url": "www.ClarityEngine.co.nz/monthly"
+  },
+  "reader_note": "Use made-up or public details to practise. Leave out private information. Check the result before using it.",
+  "sources": [
+    {
+      "title": "Prompting",
+      "url": "https://learn.chatgpt.com/docs/prompting",
+      "checked": "2026-10-10"
+    },
+    {
+      "title": "Image inputs",
+      "url": "https://learn.chatgpt.com/docs/image-inputs",
+      "checked": "2026-10-10"
+    },
+    {
+      "title": "App slash commands",
+      "url": "https://learn.chatgpt.com/docs/reference/slash-commands",
+      "checked": "2026-10-10"
+    }
+  ]
+}

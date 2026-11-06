@@ -36,7 +36,7 @@ form?.addEventListener('submit', event => {
  fields.forEach(name => { const input = form.elements.namedItem(name); input.setCustomValidity(input.value.trim() ? '' : 'Please fill in this field.'); });
  if (!form.reportValidity()) return;
  const status = form.querySelector('.form-status');
- status.textContent = 'Your enquiry is ready, but has not been sent. This review version has no delivery service connected. Your details have not been saved.';
+ status.textContent = 'Your enquiry has not been sent or saved. Please use the booking link to get in touch.';
  status.classList.add('active'); status.focus();
 });
 form?.addEventListener('input', event => { if (event.target.setCustomValidity) event.target.setCustomValidity(''); });
@@ -58,7 +58,7 @@ if (guideForm) {
   link.href = 'resources/' + slug + '-cheat-sheet.html';
   link.textContent = 'Read the ' + guideNames[slug] + ' guide now';
   const status = guideForm.querySelector('.form-status');
-  status.textContent = 'Try with a made-up email. Nothing is sent or saved.';
+  status.textContent = 'Email delivery is unavailable. You can read and download the guides above.';
   status.classList.remove('active');
  }
  provider.addEventListener('change', updateGuide);
@@ -67,7 +67,7 @@ if (guideForm) {
   event.preventDefault();
   if (!guideForm.reportValidity()) return;
   const status = guideForm.querySelector('.form-status');
-  status.textContent = 'Preview only: your ' + guideNames[provider.value] + ' guide request has not been sent. Your email and newsletter choice have not been saved. Use the reading link below to try the guide.';
+  status.textContent = 'Your ' + guideNames[provider.value] + ' guide request has not been sent. Your email and newsletter choice have not been saved. Use the reading link below to try the guide.';
   status.classList.add('active');
   status.focus();
  });

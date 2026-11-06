@@ -1,0 +1,104 @@
+{
+  "asset": "CE-EDITORIAL-DIRECTION-251 v1.0",
+  "approval_scope": "visual direction only",
+  "approved_on_nz": "2026-10-25",
+  "source_asset": "CE-EDITORIAL-250 v0.3, preserved historical Review package; visual direction accepted through S251",
+  "private_source_save": {
+    "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+    "final_commit": "dfc951007f68fd7c1653433415efb66c55f04893",
+    "pr": 128
+  },
+  "sources": [
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/build_sample.mjs",
+      "sha256": "a5be92451170ce2af556e8b311903fa71624936de02f1d67bf572b55dc9bfb61"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/sample.css",
+      "sha256": "8816522143853321db430ce100493b90e9417c00619efc483a06ab3005a6c21f"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/flowchart_fragment.html",
+      "sha256": "c1d0508fd9e53c4dae228867d1579f097b915edcfa100810ee284b5e3ce5b07c"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/check-flow.html",
+      "sha256": "6d33826b28e646980b3cb0c1ec5599767ad7cddf6d8b6ff6d15e70e37b627429"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/render_sample.mjs",
+      "sha256": "4934ebc68608a3c24811aee87a68a04df6c733d307b49f5c51d53d4864f51fde"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/render_visual_pdf.py",
+      "sha256": "45a40a7b38d8105970cf5d048a6601073f095dbd22d72829ee57e51599dceaf4"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/check_sample.mjs",
+      "sha256": "b2412a3abaf03b281f2b7235c8ec443a885229587216c30c535c087961dce791"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/neutral-harbour.json",
+      "sha256": "b36283e3ff3c12038ca34f49d551781c315c28e280b2278792c17b1d6588fb86"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/neutral-kowhai.json",
+      "sha256": "d516cbac7637145e8d0cb31242f71530d4b4fe60c997a9f429032d7b0b271805"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/mockup-harbour.html",
+      "sha256": "de002b938a5ec80500e7cc92c521abe67debc722b992389cf4e5609f69dd6682"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/mockup-kowhai.html",
+      "sha256": "ba8ff0eba4524c05e3252c99256f1b0ab9768019ca6b5b71c5512a002dde4a20"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/BACKGROUND.md",
+      "sha256": "ec1d9d857d08b4c5ce47687d55a74dc92ece84d2cc677f1e805beecc4fc86dc3"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/CHECKS.json",
+      "sha256": "95e98b60c2d2d46352f86247147d769aaac3928e17c73ee795b03e0f9fb82502"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/ELEMENT_COVERAGE.md",
+      "sha256": "a2713e9da815618aeb04b72666d5d303a6c21fc36aeebbb35786031becdb29cd"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/EDITORIAL_CHECKS.json",
+      "sha256": "804057bdef5563a4df128bf9dbc4badabd394d4ef94ccd7ae3f083520a892cf6"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/RENDER_CHECK.json",
+      "sha256": "647312da1f81980ae4150e33aba3c4d49ebf1474b30fcbe7ce05094c4bd92ee2"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/PDF_CHECKS.json",
+      "sha256": "bddf8ad76ba18ca066c4a45c2e301e32980af46b12702d4bced0c21af75dcc9a"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/APPROVAL_RECORD.md",
+      "sha256": "b765863c8ff5467989e6aed1e95729d8cac4e19fdc36a1c2e37c760ea4646362"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/EDITORIAL_CORRECTION.md",
+      "sha256": "d2668e8e01e10076b60659a676fb31d6f5b5098b72ad5905b96b84c2e2c08872"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/SOURCE_CHECK.json",
+      "sha256": "e1a6bb5dd42c7cedb38d9efddc01ff9db0aa6466feb57cc9d5f02a55cbd49a51"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/SAVE_RECEIPT.md",
+      "sha256": "88eafbdb9605188ccbc1f550ca61fca622bb53b5db9a276ac62d131779673cd5"
+    },
+    {
+      "path": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/REMOTE_VERIFICATION.json",
+      "sha256": "f0f54684ab4ff54cdbdbdd08381cc46634f465e085af9cedb47b63ddeacce2e1"
+    }
+  ],
+  "dependencies": "Original website logo, image and font files remain local dependencies; this clean collection is not a portable renderer. No fonts/assets copied or converted. Original source hashes and provenance in S250 SOURCE_CHECK.json.",
+  "visuals_backup": "Brad designated Google Drive folder 1NHlkPn4HvqxLJ5UwPcNRv4YJp8aTQaTc on 25 October 2026; exact copy and recovery outcome in 00_Governance/Reviews/CE-S253-DRIVE-BACKUP-20261025-d8f4/BACKUP_RESULT.json. Do not infer success from destination alone.",
+  "second_value_case": "01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/output/pdf/Clarity_Engine_Kowhai_Editorial_Specimen_v0.3_Review.pdf"
+}
