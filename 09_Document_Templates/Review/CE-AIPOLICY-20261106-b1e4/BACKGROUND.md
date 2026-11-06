@@ -1,6 +1,6 @@
 # AI policy (staff agreement): background
 
-6 November 2026, 11:58 PM NZDT. Task B1 (`12_Business/Marketing/WEBSITE_STRATEGY_V2.md` section 12). ID CE-AIPOLICY-20261106-b1e4. Version 0.1. Status: Review. Brad approves it as a master standard; drafting does not.
+6 November 2026, 11:58 PM NZDT. Task B1 (`12_Business/Marketing/WEBSITE_STRATEGY_V2.md` section 12). ID CE-AIPOLICY-20261106-b1e4. Version 0.1. Status: Approved as a master standard, 7 November 2026 (D-AIPOLICY-B1-20261107, section 8). Files keep their `_Review` names until a rename is agreed, so links stay valid.
 
 In plain words: why the policy says what it says, where each point came from, and what was and was not checked. The client never sees this page.
 
@@ -73,6 +73,11 @@ What this supports: the one rule every tool shares is that business plans are no
 2. Contractors: the policy applies to "everyone who does work for" the business. Keep that, or staff only?
 3. IPP3A and customer notices (telling customers the business uses AI) are owner-side, not staff rules. Recommended: cover in the setup plan, not this policy.
 
+Brad's answers, 7 November 2026:
+1. Adviser read: "No, I will do my own assessment and confirm it's good to go. For now approve it and will circle back on this later." Recorded: no adviser read required by the project. Brad's own assessment is still to come; until he confirms it, the policy is not cleared for the first paying client.
+2. Contractors: "Staff and contractors." Wording kept as is.
+3. Telling customers: "approved." Covered in the setup plan, not in this policy.
+
 ## 7. Limits
 
 - No reader test was run. Nobody outside the project has read the policy or filled in the template.
@@ -80,3 +85,11 @@ What this supports: the one rule every tool shares is that business plans are no
 - Tool facts are from public pages on 6 November 2026 and will change. Recheck before each client setup.
 - The template is Markdown; there is no builder that fills it into the styled HTML yet. The example was made by hand.
 - Print checked in Chrome only (A4, two pages). Not printed on paper. Safari and Firefox not checked.
+
+## 8. Approval record
+
+- ID: D-AIPOLICY-B1-20261107. Date: 7 November 2026. Approver: Brad Friis, in chat.
+- Words: "for now approove it and will circle back on this later" (answer 1), with answers 2 and 3 above.
+- Scope: the template (v0.1) and the filled builder example as the master AI policy standard. No changes were requested.
+- Not covered: use with a real client before Brad's own assessment is confirmed; legal advice; prices; any client data.
+- Still open: Brad's own assessment; reader test; Safari and Firefox print; a builder that fills the template into the styled page; renaming files from `_Review`.

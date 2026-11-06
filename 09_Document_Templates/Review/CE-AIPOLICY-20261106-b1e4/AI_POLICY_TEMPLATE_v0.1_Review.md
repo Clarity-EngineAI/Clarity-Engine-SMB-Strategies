@@ -1,6 +1,6 @@
 # AI policy (staff agreement): template
 
-6 November 2026, 11:55 PM NZDT. Version 0.1. Status: Review (not yet a master standard; Brad approves).
+6 November 2026, 11:55 PM NZDT. Version 0.1. Status: Approved as a master standard 7 November 2026 (D-AIPOLICY-B1-20261107). Not cleared for a first paying client until Brad confirms his own assessment.
 
 In plain words: this is the reusable AI policy Clarity Engine drafts for each client in stage 2. Part A tells whoever fills it in what to ask and write. Part B is the policy the team reads and signs. Filled example: [example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html](example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html). Sources, requirements and checks: [BACKGROUND.md](BACKGROUND.md).
 

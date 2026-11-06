@@ -1,3 +1,18 @@
+# Next build after the AI policy
+
+In plain words: the AI policy (staff agreement) is approved as a master standard. Next, Brad picks the next task: B2 workflow map (recommended, needs nothing from Brad to start) or B6 photos and story (needs his time). His own check of the policy before first client use is still to come.
+
+7 November 2026, 12:58 AM. Prompt: `00_Governance/Sessions/Prompts/2026-11-07-NEXT_AFTER_B1.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-07-AI_POLICY_B1_APPROVED.md`.
+
+Next build after the AI policy: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-NEXT_AFTER_B1.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: B2 is new research and design; Sonnet 5.5 medium is enough if B6 is chosen.
+
+Previous version of this block, kept below.
+
+
 # AI policy review (B1)
 
 In plain words: the AI policy (staff agreement) is drafted as a reusable template with a filled example for the building company. Next, Brad reviews it and answers three short questions; then approve or correct.

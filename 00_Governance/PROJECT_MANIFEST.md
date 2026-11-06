@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## AI policy template (B1) approved | 7 November 2026, 12:58 AM | CE-AIPOLICY-20261106-b1e4
+
+- Status: Approved as master standard. D-AIPOLICY-B1-20261107: Brad, chat, 7 November 2026, "for now approove it and will circle back on this later". Contractors included; customer notices go in the setup plan; no project adviser read, Brad to do his own assessment.
+- Held: not cleared for first paying client until Brad confirms his own assessment. Files stay in `09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/` with `_Review` names.
+- Changed: BACKGROUND.md (sections 6, 8), template header, `FIND_IT.md`, `12_Business/Operations/README.md`. Not saved to GitHub.
+- Next: Brad chooses B2 workflow map (recommended) or B6 photos. Prompt `00_Governance/Sessions/Prompts/2026-11-07-NEXT_AFTER_B1.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-07-AI_POLICY_B1_APPROVED.md`. Model: Claude Opus 5.5, high.
+
 ## AI policy template (B1) drafted | 7 November 2026, 12:05 AM | CE-AIPOLICY-20261106-b1e4
 
 - Status: Review. Template, filled builder example and background note in `09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/`. Sources checked 6 Nov 2026 (Privacy Commissioner AI guidance, IPP3A, breach reporting; five tools' business and personal data settings).
