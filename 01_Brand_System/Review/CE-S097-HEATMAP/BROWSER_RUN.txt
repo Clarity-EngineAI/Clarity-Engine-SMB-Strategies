@@ -1,0 +1,166 @@
+{
+  "widths": [
+    {
+      "w": 320,
+      "scroll": 320,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 360,
+      "scroll": 360,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 390,
+      "scroll": 390,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 480,
+      "scroll": 480,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 600,
+      "scroll": 600,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 601,
+      "scroll": 601,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 768,
+      "scroll": 768,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 991,
+      "scroll": 991,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 992,
+      "scroll": 992,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 1024,
+      "scroll": 1024,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 1200,
+      "scroll": 1200,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 1440,
+      "scroll": 1440,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 1600,
+      "scroll": 1600,
+      "overflow": 0,
+      "brokenImages": 0
+    },
+    {
+      "w": 1920,
+      "scroll": 1920,
+      "overflow": 0,
+      "brokenImages": 0
+    }
+  ],
+  "interactions": [
+    {
+      "task": "reply",
+      "selected": "true",
+      "panelVisible": true,
+      "visiblePanels": 1
+    },
+    {
+      "task": "notes",
+      "selected": "true",
+      "panelVisible": true,
+      "visiblePanels": 1
+    },
+    {
+      "task": "steps",
+      "selected": "true",
+      "panelVisible": true,
+      "visiblePanels": 1
+    },
+    {
+      "keyboardWrap": true,
+      "selected": "true"
+    },
+    {
+      "keyboardEnd": true
+    },
+    {
+      "keyboardHome": true
+    },
+    {
+      "reviewExpanded": "true",
+      "findingVisible": true,
+      "highlight": true
+    },
+    {
+      "reviewClosed": true
+    },
+    {
+      "cover": "cover-workbook",
+      "pressed": "true",
+      "raised": true
+    },
+    {
+      "cover": "cover-configuration",
+      "pressed": "true",
+      "raised": true
+    },
+    {
+      "cover": "cover-guide",
+      "pressed": "true",
+      "raised": true
+    },
+    {
+      "menuOpen": "true"
+    },
+    {
+      "menuClosed": "false",
+      "focusReturned": true
+    }
+  ],
+  "nojs": {
+    "width": 390,
+    "scrollWidth": 390,
+    "visiblePanels": 3,
+    "findingVisible": true,
+    "navVisible": true
+  },
+  "reducedMotion": {
+    "scrollBehavior": "auto",
+    "animation": "none"
+  },
+  "directFile": {
+    "panelVisible": true,
+    "loadedImages": true
+  },
+  "errors": [],
+  "failed": [],
+  "external": []
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clarity Engine · Document template v1.0 (cover + content page)</title>
+<!--
+  STANDALONE PROPOSAL ARTEFACT · 12 July 2026
+  A4 document system for Clarity Engine: dark cover, light content pages,
+  header and footer, and two abstract elements drawn from the logomark:
+  (1) the iris, bled off the page edge as a quiet field of blades;
+  (2) the "found it" motif: a thin rule ending in the mark's satellite dot,
+      used on every header, footer and section divider.
+  Print to A4 to see the paged result. Touches nothing outside this folder.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1A1E23; --canvas:#FBFBFD; --surface:#FFFFFF;
+    --grey-100:#EBEBEF; --grey-200:#DEDEE3;
+    --text-2:#515154; --text-3:#6E6E73;
+    --deep:#1A3340; --wash:#EDF5FA;
+    --band:#1D1D1F; --band-ink:#F5F5F7; --band-mute:#9A9AA0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter Tight',-apple-system,'Helvetica Neue',Arial,sans-serif;
+    background:#E9E9EC;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+
+  .sheet{width:210mm;min-height:297mm;margin:24px auto;background:var(--canvas);
+    box-shadow:0 2px 18px rgba(0,0,0,.12);position:relative;overflow:hidden;
+    display:flex;flex-direction:column}
+
+  /* The "found it" motif: rule + satellite dot */
+  .found{display:flex;align-items:center}
+  .found .line{flex:1;height:1px;background:var(--grey-200)}
+  .found .dot{width:7px;height:7px;border-radius:50%;background:var(--ink);
+    margin-left:9px;flex:none}
+  .found.inv .line{background:rgba(255,255,255,.25)}
+  .found.inv .dot{background:var(--band-ink)}
+
+  /* ============ COVER ============ */
+  .cover{background:var(--band);color:var(--band-ink)}
+  .cover .iris-field{position:absolute;right:-95mm;top:50%;transform:translateY(-50%);
+    width:190mm;opacity:.08;filter:invert(1);pointer-events:none}
+  .cover-head{position:relative;padding:18mm 18mm 0;display:flex;
+    justify-content:space-between;align-items:center}
+  .lockup{display:flex;align-items:center;gap:10px}
+  .lockup img{width:26px;filter:invert(1)}
+  .lockup span{font-size:17px;font-weight:500;letter-spacing:-.015em}
+  .cover-kind{font-size:11px;font-weight:600;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--band-mute)}
+  .cover-body{position:relative;flex:1;display:flex;flex-direction:column;
+    justify-content:center;padding:0 18mm}
+  .cover-body .found{width:52mm;margin-bottom:10mm}
+  .cover h1{font-size:42pt;font-weight:400;line-height:1.08;letter-spacing:-.02em;
+    max-width:130mm}
+  .cover .sub{font-size:14pt;color:var(--band-mute);margin-top:8mm;max-width:110mm}
+  .cover-foot{position:relative;padding:0 18mm 16mm}
+  .cover-foot .found{margin-bottom:6mm}
+  .cover-meta{display:flex;justify-content:space-between;font-size:10pt;
+    color:var(--band-mute)}
+  .cover-meta b{color:var(--band-ink);font-weight:500}
+
+  /* ============ CONTENT PAGE ============ */
+  .page-iris{position:absolute;left:-58mm;bottom:-58mm;width:120mm;opacity:.045;
+    pointer-events:none}
+  .doc-head{position:relative;padding:12mm 18mm 0;display:flex;align-items:center;
+    justify-content:space-between;gap:12px}
+  .doc-head .lockup img{filter:none}
+  .doc-head .lockup span{color:var(--ink);font-size:15px}
+  .doc-head .doc-title{font-size:10pt;color:var(--text-3)}
+  .head-rule{padding:5mm 18mm 0}
+  .doc-body{position:relative;flex:1;padding:10mm 18mm 0}
+  .eyebrow{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--deep);background:var(--wash);
+    padding:3px 10px;border-radius:999px;margin-bottom:6mm}
+  h2{font-size:22pt;font-weight:400;letter-spacing:-.015em;line-height:1.15;
+    max-width:120mm}
+  .lede{font-size:12.5pt;color:var(--text-2);margin:5mm 0 8mm;max-width:125mm}
+  h3{font-size:12.5pt;font-weight:600;margin:8mm 0 2mm}
+  p{font-size:10.5pt;color:var(--text-2);margin:2.5mm 0;max-width:150mm}
+  .divider{margin:9mm 0 3mm;width:52mm}
+  .pull{border-left:2px solid var(--deep);padding:2mm 0 2mm 6mm;margin:7mm 0;
+    font-size:13pt;line-height:1.45;color:var(--ink);max-width:120mm}
+  table{border-collapse:collapse;width:100%;margin:5mm 0;font-size:9.5pt}
+  th{text-align:left;font-weight:600;padding:2.5mm 3mm;border-bottom:1.5px solid var(--ink)}
+  td{padding:2.5mm 3mm;border-bottom:1px solid var(--grey-200);color:var(--text-2)}
+  .doc-foot{position:relative;padding:0 18mm 12mm;margin-top:8mm}
+  .doc-foot .found{margin-bottom:4mm}
+  .foot-row{display:flex;justify-content:space-between;font-size:8.5pt;color:var(--text-3)}
+  .foot-row .pg{font-weight:600;color:var(--ink)}
+
+  @media print{
+    body{background:#fff}
+    .sheet{margin:0;box-shadow:none;width:auto;min-height:auto;height:297mm;
+      page-break-after:always}
+    @page{size:A4;margin:0}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 · COVER ============ -->
+<div class="sheet cover">
+  <img class="iris-field" src="Logomark_Black_MASTER.png" alt="" aria-hidden="true">
+  <div class="cover-head">
+    <span class="lockup"><img src="Logomark_Black_MASTER.png" alt=""><span>Clarity Engine</span></span>
+    <span class="cover-kind">Proposal</span>
+  </div>
+  <div class="cover-body">
+    <div class="found inv"><span class="line"></span><span class="dot"></span></div>
+    <h1>Document title sits here, set light and large.</h1>
+    <p class="sub">A supporting line that says who this document is for and what it decides.
+    Two sentences at most.</p>
+  </div>
+  <div class="cover-foot">
+    <div class="found inv"><span class="line"></span><span class="dot"></span></div>
+    <div class="cover-meta">
+      <span><b>Prepared for</b> · Recipient name</span>
+      <span><b>Version</b> · v1.0</span>
+      <span><b>Date</b> · 13 July 2026</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PAGE 2 · CONTENT ============ -->
+<div class="sheet">
+  <img class="page-iris" src="Logomark_Black_MASTER.png" alt="" aria-hidden="true">
+  <div class="doc-head">
+    <span class="lockup"><img src="Logomark_Black_MASTER.png" alt=""><span>Clarity Engine</span></span>
+    <span class="doc-title">Document title · v1.0</span>
+  </div>
+  <div class="head-rule"><div class="found"><span class="line"></span><span class="dot"></span></div></div>
+
+  <div class="doc-body">
+    <span class="eyebrow">Section label</span>
+    <h2>A section heading, weight 400, ink.</h2>
+    <p class="lede">The lede paragraph carries the section's one idea in two or three
+    sentences. It is the only oversized text on the page, so it earns attention without
+    shouting.</p>
+
+    <h3>A subheading in semibold</h3>
+    <p>Body copy is Inter Tight at reading size, ink-adjacent grey for comfort, a measure
+    capped near seventy characters. The iris sits quietly in the corner of the page, bled
+    off the edge; it never competes with the content, it just makes the page unmistakably
+    ours.</p>
+    <p>Every rule on the page ends in the satellite dot from the mark: the header rule, the
+    footer rule, the section dividers. The motif reads as a full stop that landed exactly
+    where it should, which is the product's whole promise: the thing you were looking for,
+    found.</p>
+
+    <div class="pull">A pull quote or key number sits against the deep blue rule, the only
+    colour accent the system needs.</div>
+
+    <div class="divider"><div class="found"><span class="line"></span><span class="dot"></span></div></div>
+    <h3>Tables follow the website's table voice</h3>
+    <table>
+      <tr><th>Item</th><th>Detail</th><th>Owner</th></tr>
+      <tr><td>First row</td><td>Ink header rule, hairline body rules</td><td>Name</td></tr>
+      <tr><td>Second row</td><td>Numbers right where they compare</td><td>Name</td></tr>
+      <tr><td>Third row</td><td>No fills, no zebra stripes</td><td>Name</td></tr>
+    </table>
+  </div>
+
+  <div class="doc-foot">
+    <div class="found"><span class="line"></span><span class="dot"></span></div>
+    <div class="foot-row">
+      <span>Clarity Engine · Document title v1.0</span>
+      <span>Commercial in confidence</span>
+      <span class="pg">02</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
