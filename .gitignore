@@ -50,3 +50,9 @@ tmp/
 /01_Brand_System/Current/fonts-local
 __pycache__/
 *.pyc
+
+# Raw evidence copies, nested git copies, keys and databases from past checks: local only (CE-130 policy)
+local-evidence/
+
+# Pangram Pangram starter font pack: licensed, stays on this Mac only
+/01_Brand_System/the-pangram-pangram-font-starter-pack-*/
