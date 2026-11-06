@@ -1,97 +1,240 @@
-# Design: Clarity Engine website
+---
+name: Clarity Engine website
+description: Warm light on a clean white page. Sea-teal ink, one deep gold button, large confident type.
+colors:
+  white: "#FFFFFF"
+  rule: "#D0D9DD"
+  tidal-ink: "#051C1F"
+  slate: "#445D60"
+  kowhai-gold: "#FCBB20"
+  kowhai-pressed: "#E5A700"
+  tide: "#005860"
+  deep-red: "#8D1B19"
+  leaf: "#276438"
+typography:
+  display:
+    fontFamily: "PP Neue Montreal, Helvetica Neue, Arial, sans-serif"
+    fontSize: "5.5rem"
+    fontWeight: 500
+    lineHeight: 1
+    letterSpacing: "-0.03em"
+  headline:
+    fontFamily: "PP Neue Montreal, Helvetica Neue, Arial, sans-serif"
+    fontSize: "3.5rem"
+    fontWeight: 500
+    lineHeight: 1.06
+    letterSpacing: "-0.03em"
+  statement:
+    fontFamily: "PP Neue Montreal, Helvetica Neue, Arial, sans-serif"
+    fontSize: "2rem"
+    fontWeight: 500
+    lineHeight: 1.2
+  title:
+    fontFamily: "PP Neue Montreal, Helvetica Neue, Arial, sans-serif"
+    fontSize: "1.375rem"
+    fontWeight: 500
+    lineHeight: 1.3
+  lead:
+    fontFamily: "PP Neue Montreal, Helvetica Neue, Arial, sans-serif"
+    fontSize: "1.3125rem"
+    fontWeight: 400
+    lineHeight: 1.5
+  body:
+    fontFamily: "PP Neue Montreal, Helvetica Neue, Arial, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 400
+    lineHeight: 1.55
+  label:
+    fontFamily: "PP Neue Montreal, Helvetica Neue, Arial, sans-serif"
+    fontSize: "0.9375rem"
+    fontWeight: 500
+    lineHeight: 1.4
+rounded:
+  sharp: "2px"
+  paper: "3px"
+  panel: "6px"
+spacing:
+  xs: "4px"
+  sm: "8px"
+  md: "16px"
+  lg: "24px"
+  xl: "48px"
+  section: "144px"
+components:
+  button-primary:
+    backgroundColor: "{colors.kowhai-gold}"
+    textColor: "{colors.tidal-ink}"
+    rounded: "{rounded.sharp}"
+    padding: "0 24px"
+    height: "52px"
+  button-primary-hover:
+    backgroundColor: "{colors.kowhai-pressed}"
+  button-header:
+    backgroundColor: "{colors.white}"
+    textColor: "{colors.tidal-ink}"
+    rounded: "{rounded.sharp}"
+    height: "44px"
+  link:
+    textColor: "{colors.tide}"
+---
 
-Status: Review. Drafted 6 November 2026 from the brand kit and the v12 spec. It restates recorded decisions and adds none. Brad has not approved this file as a master standard. Never pick colours, fonts or logos beyond what is written here.
+# Design System: Clarity Engine website
 
-Source of truth: [CURRENT_DESIGN_GUIDE.md](01_Brand_System/CURRENT_DESIGN_GUIDE.md), the kit in `01_Brand_System/Current/` (D-ONEBRAND-325-9d2c). If this file disagrees with the kit, the kit wins. Retired: style guide v1.0 (Satoshi, Instrument Sans, #ffd64e yellow). Do not build from it or from `Website_v8_1_TypeUI_Working_Copy` colours, fonts or logo.
+Status: Review. Drafted 6 November 2026 from the brand kit and the v12 mockup. It restates recorded decisions and adds none. Brad has not approved this file as a master standard. Never pick colours, fonts or logos beyond what is written here.
+
+Source of truth: [CURRENT_DESIGN_GUIDE.md](01_Brand_System/CURRENT_DESIGN_GUIDE.md), the kit in `01_Brand_System/Current/` (D-ONEBRAND-325-9d2c). If this file disagrees with the kit, the kit wins. Retired and never to be built from: style guide v1.0 (Satoshi, Instrument Sans, #ffd64e yellow), the `Website_v8_1_TypeUI_Working_Copy` colours, fonts and logo, and `Brand_Kit_v3/assets/Wrong brand logo`. Product facts and voice are in [PRODUCT.md](PRODUCT.md).
+
+Open conflict for Brad (heading font): the decision of record (D-HEADFONT-20261104, 4 November) is PP Neue Montreal Medium for website headings, which the tokens above follow. The v12 mockup still ships PP Frama Regular, with PP Frama Bold on the first-screen title, which its own notes say Brad has not yet confirmed. See [FONT_DECISION.md](01_Brand_System/Current/FONT_DECISION.md) and [COPY_CHANGES.md](01_Brand_System/Website_Mockup_v12/COPY_CHANGES.md).
 
 ## Overview
 
-Warm light on a clean white page. Sea-teal ink, one deep gold button, generous white space, large confident type. Calm, practical and adult. No pale tints on the website, no decoration for its own sake.
-Source: [colour values](01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md), "Idea".
+**Creative North Star: "Warm Light on a White Page"** (the kit's own idea line, in [values.md](01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md); Brad to confirm it as the named metaphor).
 
-## Colours (Direction A, Kōwhai, Approved)
+A clean white page with large, confident type and a lot of room. Sea-teal ink does the quiet work. One deep gold button per view is the only warm moment. The feel is calm, practical and adult, like a capable friend who knows the tools, never hype. The ownable part is the white page and sea-teal ink around the gold, not the gold alone.
 
-| Name | Hex | Role |
-|---|---|---|
-| White | #FFFFFF | The page, cards, inputs |
-| Rule | #D0D9DD | Lines and dividers only |
-| Tidal ink | #051C1F | Text, headings, dark bands |
-| Slate | #445D60 | Supporting text, borders, disabled |
-| Kōwhai | #FCBB20 | Buttons only. One per view |
-| Kōwhai pressed | #E5A700 | Button hover and pressed |
-| Tide | #005860 | Links, secondary actions, focus ring, whole sections with white text |
-| Deep red | #8D1B19 | Problem: red words, 2 px red border and the word "Problem" |
-| Leaf | #276438 | Done: green words and the word "Done" |
+**Key Characteristics:**
+- White page, no pale tints, no gradients, no glass.
+- Very large headlines that scale smoothly from phone to desktop.
+- Square-cornered buttons and a 4 px Tide rule where a section changes.
+- Gold is rare and always paired with dark ink.
+- Pictures are Brad's own.
 
-- Proportion by area: White 78%, Tidal ink 12%, Kōwhai 7%, Tide and states 3%. Brad accepted that whole Tide sections may need a higher Tide share; the number is not set.
-- Never two Kōwhai buttons in one view. No Kōwhai bands, panels, headings or text. Gold on white is 1.7 to 1, so it always carries dark ink.
-- Maximum 4 colours on a screen: White, Tidal ink, Tide, Kōwhai. Slate and Rule count as ink shades.
-- No pale tints. Hover and selected row: a Tide line (4 px left bar), not a fill. Quiet notice: white, Rule border, 4 px Tide left bar and a written label. Disabled: dashed Slate border and Slate text. Strong panel: a whole Tide section or a Tidal ink band.
-- Retired and never used: Chalk #F8FAFD, Mist #EBF1F4, Foam #D7F4F3, #ffd64e, #1c1b1f, #f9f6f0.
-- Exception: lilac #cec8f4, mint #c5e5cb, yellow #ffd64e and pale grey #ebe9ef are approved only for guides, checklists, setup plans, documents and one website mockup test (D-GUIDESTYLE-20261104). Do not spread them across the live site.
-- Signature: a 4 px Tide rule across the full width where a section changes (v12 spec).
+## Colors
+
+A sea-teal and white palette with a single deep gold accent. Direction A, Kōwhai, is Approved and current (D-COLOURREC-338-5e1b). Nine colours.
+
+### Primary
+- **Tidal Ink** (#051C1F): text, headings and dark bands. A deep sea-green black, never neutral black.
+- **Tide** (#005860): links, secondary actions, the focus ring, and whole sections with white text.
+
+### Secondary
+- **Kōwhai Gold** (#FCBB20): buttons only, one per view. Not a band, panel, heading or text.
+- **Kōwhai Pressed** (#E5A700): primary button hover and pressed.
+
+### Neutral
+- **White** (#FFFFFF): the page, cards, inputs.
+- **Slate** (#445D60): supporting text, text-box borders, disabled text.
+- **Rule** (#D0D9DD): lines and dividers only.
+
+### Status
+- **Deep Red** (#8D1B19): Problem. Red words, a 2 px red border and the word "Problem".
+- **Leaf** (#276438): Done. Green words and the word "Done".
+
+### Named Rules
+**The One Gold Rule.** One Kōwhai button per view. Never two. No Kōwhai bands, panels, text or thin lines. Gold on white is 1.7 to 1, so it always carries Tidal ink.
+**The No Pale Tints Rule.** The web page has no pale fills. Hover and selected row use a Tide line (a 4 px bar on the left), not a fill. A quiet notice is white with a Rule border, a 4 px Tide left bar and a written label. Disabled is a dashed Slate border with Slate text. A panel that must stand out is a whole Tide section or a Tidal ink band.
+**The Four Colour Rule.** At most four colours on a screen: White, Tidal ink, Tide and Kōwhai. Slate and Rule are ink shades. Status colours appear only inside their chips, always with their word.
+**The Proportion Rule.** By area: White 78%, Tidal ink 12%, Kōwhai 7%, Tide and states 3%. Whole Tide sections may need a higher Tide share; the number is not set (open for Brad).
+
+Retired in every role: Chalk #F8FAFD, Mist #EBF1F4, Foam #D7F4F3, and from v1.0 the yellow #ffd64e, charcoal #1c1b1f, warm white #f9f6f0, pale purple #cec8f4.
+
+Exception (documents only): lilac #cec8f4, mint #c5e5cb, yellow #ffd64e and pale grey #ebe9ef are approved for guides, checklists, setup plans and documents, plus one website mockup test (D-GUIDESTYLE-20261104). Do not spread them across the site.
 
 ## Typography
 
-| Role | Font |
-|---|---|
-| Reading text | PP Neue Montreal Regular (400) |
-| Emphasis, labels, buttons | PP Neue Montreal Medium (500) |
-| Italic (titles, terms) | PP Neue Montreal Italic (400) |
-| Headings | PP Neue Montreal Medium (500), letter-spacing about -0.03 em at display sizes (D-HEADFONT-20261104) |
+**Display and Heading Font:** PP Neue Montreal Medium (500), with Helvetica Neue and Arial as the hidden fallback.
+**Body Font:** PP Neue Montreal Regular (400).
+**Label Font:** PP Neue Montreal Medium (500). Italic (400) for titles and terms.
 
-- Fonts are locked and licensed. Files load from `01_Brand_System/Current/fonts/web/`, which is kept out of git. Do not substitute other fonts. Do not mention font licences.
-- Conflict to resolve: the v12 spec (6 November) still lists PP Frama 400 for headings, but D-HEADFONT-20261104 (4 November) moved website headings to PP Neue Montreal Medium. This file follows the recorded decision. Brad confirms which holds. See [FONT_DECISION.md](01_Brand_System/Current/FONT_DECISION.md).
-- Scale (v12): Display 88/44 px, Heading 56/34, Statement 32/24, Sub-heading 22/20, Lead 21/18, Body 18/17, Small and labels 15 (sizes at 1440 / 375, scaled with clamp). Line heights 1.0 to 1.55. Body measure 60 to 70 characters.
+**Character:** One family, two weights, solid and modern. Display type is tight (about -0.03 em) and very large; reading text is generous and easy.
 
-## Layout and spacing
+The fonts are locked and licensed (D-FONTS-LOCKED-304-9d2c). Files load from `01_Brand_System/Current/fonts/web/`, which is kept out of git. Do not substitute other fonts. Do not use the Arial fallback for design. Only Brad changes fonts, by a new recorded decision.
 
-- 12-column grid, content max 1320 px, gutter 24 px. Side margin 20 px at 375, 40 px at 768, 60 px from 1200. Phones use 4 columns and stack in reading order.
-- Spacing scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 144 px. Section padding 144 px at 1440, 64 px at 375. More space above a heading than below.
-- Five section layouts only: Split, Statement band, Ruled list, Switch panel, Picture. Every section uses one.
-- Word budget per section: headline up to 14 words, one paragraph up to 40 words, one action.
-- Square-cornered buttons, a very large headline, lots of white. Take structure from references, never their words, names or colours.
-Source: [v12 SPEC](01_Brand_System/Website_Mockup_v12/SPEC.md).
+### Hierarchy
+Sizes shown at 1440 px / 375 px and scaled with CSS `clamp()`.
+- **Display** (500, 88 / 44 px, line 1.0): the first-screen headline only. Up to 14 words.
+- **Headline** (500, 56 / 34 px, line 1.06): section headings.
+- **Statement** (500, 32 / 24 px, line 1.2): big single lines in bands.
+- **Title** (500, 22 / 20 px, line 1.3): sub-headings.
+- **Lead** (400, 21 / 18 px, line 1.5): the opening paragraph of a section.
+- **Body** (400, 18 / 17 px, line 1.55): reading text, 60 to 70 characters per line.
+- **Label** (500, 15 px, line 1.4): buttons, labels, small text.
+
+### Named Rules
+**The Headline Budget Rule.** Headline up to 14 words, one paragraph up to 40 words, one action per section.
+**The More Space Above Rule.** More space above a heading than below it.
+
+## Layout
+
+A 12-column grid, content maximum 1320 px, gutter 24 px. Side margin is 20 px at 375, 40 px at 768 and 60 px from 1200. Phones use 4 columns and everything stacks in reading order, text first. Check every page at 375, 768 and 1440 px.
+
+Spacing scale: 4, 8, 12, 16, 24, 32, 48, 64, 96, 144 px. Section padding is 144 px top and bottom at 1440 and 64 px at 375. A 4 px full-width Tide rule marks where a section changes.
+
+Five section layouts only; every section uses one:
+1. **Split.** Text in 6 columns, proof in 6.
+2. **Statement band.** Full-width Tide or Tidal ink band. Big heading in 8 columns; a short paragraph and one action in 4.
+3. **Ruled list.** Heading and one paragraph in 4 columns on the left; ruled rows in 8 on the right.
+4. **Switch panel.** Heading above, a two-way or step switch, then one panel that changes.
+5. **Picture.** One wide photo with a short caption line.
+
+The five stages must never appear as a numbered 1-2-3-4-5 strip (strategy v2, section 3). Numbered steps are only for things really done in order, three to six of them.
+
+## Elevation & Depth
+
+Flat by default. Depth comes from white against Tidal ink or Tide bands, Rule lines and the Tide section rule, not from shadows. The one exception in the mockup is a soft drop shadow under a "paper" sample document placed on a dark panel (`0 18px 40px -24px rgba(0,0,0,0.6)`), which makes the sample read as a real sheet. No other shadows, blurs or glass.
+
+## Shapes
+
+Square and restrained. Buttons have a 2 px corner and a 2 px Tidal ink border. Sample paper has a 3 px corner. The large dark proof panel has a 6 px corner. Photographs have a 3 px corner. Status chips have a 2 px corner. No pills, no large rounded cards, no decorative icons.
 
 ## Components
 
-- Buttons: Kōwhai fill with Tidal ink text for the one main action; outlined or Tide for secondary. The header button is outlined while the first-screen gold button is visible, then turns gold once that has scrolled away.
-- Links: Tide. Focus ring: Tide.
-- Ruled list: heading and paragraph in 4 columns on the left, ruled rows in 8 on the right.
-- Numbered steps: only for things done in order, three to six steps, number in the heading font, Tide on light.
-- Large figures: one to three per view, each true, checkable and with its words beside it.
-- Pull quote: only a line repeated from the same page, or a real person's words with permission. Never invented.
-- Status: Problem and Done use colour plus their word, never colour alone.
+### Buttons
+- **Shape:** 2 px corners, 2 px border, 52 px minimum height, 24 px side padding, label text (15 px, Medium).
+- **Primary:** Kōwhai Gold fill, Tidal ink text, with a small arrow that moves 3 px on hover. Only one per view.
+- **Hover:** Kōwhai Pressed. Colour changes only, 150 to 160 ms.
+- **Header button:** outlined (transparent, Tidal ink border, 44 px) while the first-screen gold button is on screen. It turns gold once that button has scrolled out of view, so there is never a second gold button.
+- **Secondary:** Tide or outlined.
 
-## Logo and movement
+### Links
+Tide. Focus ring on every interactive element: 3 px Tide outline with a 3 px offset (white on dark bands).
 
-- Logo: black mark on white; white mark on Tidal ink or Tide. Never on a Kōwhai ground. Rules: [LOGO_RULES.md](01_Brand_System/Current/LOGO_BRAND_KIT/LOGO_RULES.md). Masters: [MASTER_FILES](01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/README.md). Do not use `Brand_Kit_v3/assets/Wrong brand logo`.
-- The animated mark is Sweep (D-ANIMMARK-325-9d2c).
-- Motion: gentle only. Fade and rise 400 ms once, rising 16 px; hover and focus change colour only, 150 ms. A waiting animation only for waits over 1 second. Respect reduced motion. Pages work fully without script. Rules: [MOVEMENT_RULES.md](01_Brand_System/Current/LOGO_BRAND_KIT/MOVEMENT_RULES.md) (Review, not approved).
+### Ruled rows and lists
+Hairline Rule dividers, a short title, one line of description. No card boxes.
 
-## Imagery
+### Status chips
+2 px corner, the status word always shown with the colour, as in Problem and Done. The AI-fit rating chips on the builder walkthrough follow the same rule.
 
-Use Brad's own photographs. Label made-up examples plainly in everyday words. Image rules: `Current/LOGO_BRAND_KIT/IMAGES/IMAGE_STYLE_GUIDE.md`. Until a picture is approved, leave an empty frame.
+### Large figures and pull quotes
+One to three large figures per view, each true and checkable with its words beside it. A pull quote is only a line repeated from the same page, or a real person's words with permission and name. Never invented.
 
-## Do
+### Switch panel
+A two-way switch in a 2 px bordered group on the dark panel, one panel changes below it. Used for the two emails and the builder walkthrough.
 
-- One idea per section, one action per section.
-- Generous white space; type does the work.
-- Dark text on light. Every status has a word.
-- Check at 375, 768 and 1440 px.
+### Logo
+Black mark on white; white mark on Tidal ink or Tide. Never on a Kōwhai ground. Rules: [LOGO_RULES.md](01_Brand_System/Current/LOGO_BRAND_KIT/LOGO_RULES.md). Masters: [MASTER_FILES](01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/README.md). The animated mark is Sweep (D-ANIMMARK-325-9d2c).
 
-## Do not
+### Motion
+Gentle only. Blocks fade and rise 16 px over 400 ms, once. Hover and focus change colour only. A waiting state appears only for waits over 1 second. Honour `prefers-reduced-motion`, and pages must work fully without script. Rules: [MOVEMENT_RULES.md](01_Brand_System/Current/LOGO_BRAND_KIT/MOVEMENT_RULES.md) (Review, not approved).
 
-- Pale tints, gradients, glass effects, glowing orbs, decorative icons or card grids.
-- Two gold buttons, a gold band or gold text.
-- Retired colours, Satoshi, Instrument Sans, or the Arial fallback in documents.
-- Colour alone carrying meaning.
-- A numbered 1-2-3-4-5 strip for the five stages (fixed rule, strategy v2 section 3).
-- Build from the retired v1.0 guide or the old kit colour tokens.
+### Pictures
+Brad's own photographs. Rules: `01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/IMAGE_STYLE_GUIDE.md`. Until a picture is approved, leave an empty frame.
+
+## Do's and Don'ts
+
+### Do:
+- **Do** use one idea and one action per section, and one of the five layouts.
+- **Do** keep text dark on a white or light ground, and pair every status colour with its word.
+- **Do** keep generous white space and let large type do the work.
+- **Do** use the 4 px Tide rule at section changes.
+- **Do** check at 375, 768 and 1440 px, with keyboard focus visible and reduced motion honoured.
+- **Do** take structure from reference sites (white page, one strong colour, big headline, square buttons) and never their words, names or colours.
+
+### Don't:
+- **Don't** use pale tints, gradients, glass effects, glowing orbs, decorative icons or card grids.
+- **Don't** put two gold buttons in a view, or use gold as a band, panel, heading, text or thin line.
+- **Don't** use the retired colours, Satoshi, Instrument Sans, or the Arial fallback in documents.
+- **Don't** let colour alone carry meaning.
+- **Don't** show the five stages as a numbered strip.
+- **Don't** make a trades-brand look with large gold areas or stripes.
+- **Don't** use stock photos of people pointing at screens.
+- **Don't** put the logo on a Kōwhai ground.
+- **Don't** build from the retired v1.0 guide or the old kit's colour tokens.
 
 ## Open for Brad
 
-1. Approve or correct this file; it is a Review draft.
-2. Heading font: Neue Montreal Medium (recorded 4 November) or Frama (v12 spec).
-3. The Tide share cap for whole Tide sections.
-4. Several consumers still use the older style: [CONSUMERS.md](01_Brand_System/Current/CONSUMERS.md).
+1. Approve or correct this file.
+2. Heading font: Neue Montreal Medium (decision of record, 4 November) or Frama Regular with a Bold first-screen title (what v12 ships).
+3. The Tide share for whole Tide sections.
+4. The North Star name, "Warm Light on a White Page".
+5. Older documents and kit pages still use the old style: [CONSUMERS.md](01_Brand_System/Current/CONSUMERS.md).

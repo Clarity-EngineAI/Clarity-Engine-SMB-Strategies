@@ -1,98 +1,110 @@
-# Product: Clarity Engine website
+# Product
 
-Status: Review. Drafted 6 November 2026 from approved project records. Brad has not yet approved this file itself. Every claim points to its source. Nothing here is new strategy.
+<!-- impeccable:product-schema 1 -->
 
-Source of truth: [WEBSITE_STRATEGY_V2.md](12_Business/Marketing/WEBSITE_STRATEGY_V2.md), approved by Brad in chat on 4 November 2026 (D-WEBSTRATEGY-V2-20261104). It replaces v1 ([WEBSITE_STRATEGY.md](12_Business/Marketing/WEBSITE_STRATEGY.md)), which stays as history. Where v2 is silent, v1 applies. Names: [TERMS_TO_DECIDE.md](12_Business/Marketing/TERMS_TO_DECIDE.md).
+Status: Review. Drafted 6 November 2026 from approved project records, then restructured to Impeccable's PRODUCT.md layout. Brad has not yet approved this file itself. Every fact points to its source.
 
-## Register
+Source of truth: [WEBSITE_STRATEGY_V2.md](12_Business/Marketing/WEBSITE_STRATEGY_V2.md), approved by Brad in chat on 4 November 2026 (D-WEBSTRATEGY-V2-20261104). It replaces v1 ([WEBSITE_STRATEGY.md](12_Business/Marketing/WEBSITE_STRATEGY.md)), which stays as history; where v2 is silent, v1 applies. Names: [TERMS_TO_DECIDE.md](12_Business/Marketing/TERMS_TO_DECIDE.md). Rules of work: [AGENTS.md](AGENTS.md).
 
-brand. This is a marketing website. Design is the first impression, so it can lead with confident layout and type. It is not a dashboard or an app screen.
+## Platform
 
-## What Clarity Engine is
+web
 
-A person-led AI setup and training service for NZ businesses of 1 to 30 people. It starts with a business assessment: Brad talks with the owner and the team, and each person answers a few short questions about their own work. Then the AI tools the business already uses (ChatGPT, Claude, Gemini, Grok or Copilot) are set up to know the business, sound like the owner and keep private information private. People are trained hands-on, and Brad stays until it sticks.
-Source: strategy v2, section 1.
+## Stack
+
+Plain HTML, CSS and vanilla JavaScript with no build step, so the site can sit as static files on Cloudflare later. Current working build: [Website_Mockup_v12](01_Brand_System/Website_Mockup_v12/README.md), home page only. Hosting is not approved.
+Source: v12 [SPEC.md](01_Brand_System/Website_Mockup_v12/SPEC.md).
+
+## Users
+
+An owner or manager of a small NZ business (1 to 30 people) who is nervous about AI. They have tried it, get uneven results and have little time to learn by trial and error. Their daily work is quotes, site notes, invoices, rosters and emails. They worry about staff confidence, private information, accuracy and paying for another subscription nobody uses.
+
+- Not technical. Write for a smart adult who has never been taught AI.
+- Reads on a phone as often as on a desktop.
+- Two routes in: ready for help (service page, then a 15-minute chat) and still exploring (article or guide, then a free guide, then a chat when ready).
+Source: strategy v2, sections 1 and 2.
+
+## Product Purpose
+
+Clarity Engine is a person-led AI setup and training service. Brad talks with the owner and the team, and each person answers a few short questions about their own work. The AI tools the business already uses (ChatGPT, Claude, Gemini, Grok or Copilot) are then set up to know the business, sound like the owner and keep private information private. People are trained hands-on, and Brad stays until it sticks.
+
+The website's job is to show five things a nervous owner cannot see today: how we get to know the business, what gets set up, how people are trained, how we stay until it sticks, and what bigger work comes later. Success is a booked "free chat" with someone who is a good fit.
+
+The five stages, in this order: Business assessment, Tailored setup, Hands-on training, Building good habits, Bigger AI projects (scoped and quoted separately). Order of service is assess, make safe, train, then workflows. Never lead with "pick a task for AI".
+Source: strategy v2, "In plain words" and section 3; [AGENTS.md](AGENTS.md).
+
+## Positioning
 
 Core message (decided, T08): "AI fitted to your business and your people, set up safely and taught by a real person."
 
-Five supporting points: we start with your business, not the tool; safe before clever; it sounds like you; hands-on with your people; we stay until it sticks.
+- Against "just buy ChatGPT": a subscription is a blank box that does not know the business.
+- Against generic AI agencies: they sell automation first, or workshops with no follow-up. Clarity Engine starts with people and safety, stays weekly while it beds in, and builds bigger automation only once the basics work.
+- A neighbouring product could not truthfully copy: one named person (Brad) who works with the owner and each team member, and is independent of the AI companies.
+Source: strategy v2, sections 1 and 4.
 
-### The five stages
+## Operating Context
 
-1. Business assessment
-2. Tailored setup
-3. Hands-on training
-4. Building good habits
-5. Bigger AI projects (scoped and quoted separately)
-
-Fixed rule: the stages must never appear as a numbered 1-2-3-4-5 strip. Section 6 of v2 covers how to show them. Order of service is assess, make safe, train, then workflows. Never lead with "pick a task for AI".
-Source: strategy v2, section 3; [AGENTS.md](AGENTS.md).
-
-## Who the site is for
-
-An owner or manager of a small NZ business who is nervous about AI. They have tried it, get uneven results and have little time to learn by trial and error. Examples of their work: quotes, site notes, invoices, rosters, emails. They worry about staff confidence, private information, accuracy and another subscription nobody uses.
-
-- Not technical. Write as for a smart adult who has never been taught AI.
-- Beyond "just buy ChatGPT": a subscription is a blank box that does not know the business.
-- Beyond generic AI agencies: they sell automation or one-off workshops. We start with people and safety and stay on.
-Source: strategy v2, sections 1 and 2.
-
-## The job of the site
-
-Show five things a nervous owner cannot see today: how we get to know the business, what gets set up, how people are trained, how we stay until it sticks, and what bigger work comes later. Prove it with one walkthrough for a building company: a generic AI email beside one written in the builder's voice, the builder's quote-to-invoice work rated step by step for how well AI fits, and the documents the builder gets.
-
+- Register: brand. This is a marketing site, so the design is the first impression and can lead with confident layout and type. It is not a dashboard or app screen.
+- Main action: a "Book a free chat" button stays on screen the whole way down. Every page ends with one clear next step.
 - First free step: a short quiz that tells visitors where they stand and tells Brad who is a good fit.
-- A "Book a free chat" button stays on screen the whole way down. Every page ends with one clear next step.
-Source: strategy v2, "In plain words", sections 4 and 5.
+- Proof: one walkthrough for a building company. A generic AI email sits beside one in the builder's voice, the builder's enquiry-to-paid-invoice work is rated step by step for how well AI fits, and the documents the builder gets are shown.
+- Contact: m +64 22 854 9696, e brad@clarityengine.co.nz (D-CONTACT-325-9d2c).
+- Booking and the enquiry form: strategy v1 recorded that the booking link was missing and the form saved and sent nothing. Treat both as not wired until Brad says otherwise.
+Source: strategy v2, sections 4, 5 and 8.
 
-## Voice and copy rules
+## Capabilities and Constraints
 
-Tone: lively, warm and plain, like a capable friend who knows the tools. Confident without hype. Light humour about everyday work (the 9pm quote, the inbox). Never about privacy, money or staff decisions.
-
-1. One idea per line. Short sentences. NZ English, metric, no em dashes, no emojis.
-2. Say what the reader gets, then how.
-3. AI "can help", never "will". No promised savings or results unless measured and approved.
-4. Use real work words, not "productivity", "leverage" or "transform".
-5. "Works with" next to AI logos, never "partner" or "certified".
-6. Never invent clients, quotes, reviews, prices or numbers. Reviews appear only in the reviewer's exact words, with permission.
+Voice and copy rules (from strategy v2, section 4, and [AGENTS.md](AGENTS.md)):
+1. Tone: lively, warm and plain, like a capable friend who knows the tools. Confident without hype. Light humour about everyday work (the 9pm quote, the inbox). Never about privacy, money or staff decisions.
+2. One idea per line. Short sentences. NZ English, metric, no em dashes, no emojis, no jargon.
+3. Say what the reader gets, then how.
+4. AI "can help", never "will". No promised savings or results unless measured and approved.
+5. Use real work words (quotes, site notes, invoices, rosters), not "productivity", "leverage" or "transform".
+6. "Works with" next to AI logos, never "partner" or "certified".
 7. Name Brad. "We" for Clarity Engine, "You work with Brad" where it is personal.
 8. Never mention the form, the tool or automatic generation when describing the assessment or anything a client gets. Say "we give you a setup plan". The enquiry form and the quiz may be named as what they are.
-9. Plain, but not too simple: never drop the main selling point, AI fitted to this business and its people. Safety is part of the offer, never the whole of it.
-10. Copy must not read like AI wrote it. Check against the AI-tells list in strategy v2, section 13.
-11. Public contact: m +64 22 854 9696, e brad@clarityengine.co.nz (D-CONTACT-325-9d2c).
-Source: strategy v2, section 4; [AGENTS.md](AGENTS.md).
+9. Plain, but not too simple. Never drop the main selling point: AI fitted to this business and its people. Safety is part of the offer, never the whole of it.
+10. Copy must not read as if AI wrote it. Check against the AI-tells list in strategy v2, section 13.
+11. The stages never appear as a numbered 1-2-3-4-5 strip.
+12. No reader-facing labels such as "draft", "test version" or "fictional example". The building-company walkthrough says how the service works for that kind of business, with no "sample" badge, and no client name, client quote or result that suggests a real client.
 
-## What the site must not do
-
-- Invent or publish prices, dates, commitments, benefits or testimonials. Prices stay unpublished until Brad approves them.
+Must not do:
+- Invent or publish prices, dates, commitments, benefits, clients, quotes, reviews or numbers. Prices stay unpublished until Brad approves them.
 - Promise guaranteed savings, growth, security, or equal readiness across the five AI tools.
-- Show reader-facing labels such as "draft", "test version" or "fictional example". Say in everyday words that an example is made up.
 - Use legal, clinical or financial advice examples.
 - Include BOOST pilot material or any client data.
 
-## Anti-references
-
-- Generic AI-startup look: purple gradients, glass effects, glowing orbs, robots.
-- Card soup: grids of identical rounded cards with decorative icons.
-- Trades-brand hazard look: large gold areas or stripes.
-- Stock photos of people pointing at screens. Use Brad's own photographs.
-- Hype. The tone is calm and practical.
-
-## Accessibility and delivery
-
-- Mobile first. Phones use 4 columns and everything stacks in reading order.
-- Dark text on light. Colour never carries meaning alone.
-- Honour reduced motion. Pages work fully without script.
-- Plain HTML, CSS and vanilla JS so the site can sit as static files on Cloudflare later.
-- The enquiry form saves and sends nothing yet.
-
-## Current state and gates
-
-- Working build: [Website_Mockup_v12](01_Brand_System/Website_Mockup_v12/README.md), home page only, mockup, Review status.
+Gates:
 - Strategy v2 approval allows design exploration (mockups) and the build tasks in its section 12, each as its own task. It does not approve any price, going live, a new paid tool, an email service, a colour palette, or any change to the live website.
 - Implementation, release and publication are separate decisions from design approval.
+- Brand identity (colours, fonts, logo) comes only from the kit named in [DESIGN.md](DESIGN.md). Never choose them from scratch.
 
-## Open for Brad
+## Brand Commitments
 
-1. Approve or correct this file.
-2. Confirm the stages' wording in section 6 of v2 still holds for the v12 home page.
+- Name: Clarity Engine. Brand all outbound pages with it.
+- The one current brand is the kit in `01_Brand_System/Current/`, confirmed by Brad on 29 October 2026 (D-ONEBRAND-325-9d2c). Entry point: [CURRENT_DESIGN_GUIDE.md](01_Brand_System/CURRENT_DESIGN_GUIDE.md). Details are in [DESIGN.md](DESIGN.md).
+- Use Brad's own photographs. No stock photos of people at screens.
+- Calm and practical, never hype.
+
+## Evidence on Hand
+
+- Brad's photos: `brad-friis.webp` and `people-together.webp` in [Website_Mockup_v12/assets](01_Brand_System/Website_Mockup_v12/assets), with a photo pack in `01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3`.
+- Logo masters: `01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/`.
+- Strategy, names and launch list: [WEBSITE_STRATEGY_V2.md](12_Business/Marketing/WEBSITE_STRATEGY_V2.md), [TERMS_TO_DECIDE.md](12_Business/Marketing/TERMS_TO_DECIDE.md), [WEBSITE_V11_LAUNCH_LIST.md](12_Business/Marketing/WEBSITE_V11_LAUNCH_LIST.md).
+- Absent, so never fabricate: client testimonials, client names, case studies with results, published prices, a live booking link, a working enquiry form, a quiz.
+
+## Product Principles
+
+1. Start with the business and its people, not the tool.
+2. Safe before clever. Private information stays out, and people check and decide.
+3. Say only what is true and approved. When unsure, leave it out and mark it open.
+4. Less is more: the least text that gets the idea across, one idea and one action per section.
+5. Sound like a capable friend, in plain words an owner uses every day.
+
+## Accessibility & Inclusion
+
+- Mobile first. Phones stack everything in reading order.
+- Dark text on light. Colour never carries meaning alone: every status has its word.
+- Honour reduced motion. Pages work fully without script.
+- Plain language written for someone with no AI knowledge. Keep privacy and permission steps short and clear.
+- A visible keyboard focus ring on every interactive element.
