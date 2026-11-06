@@ -1,3 +1,18 @@
+# Website v12 Gate 2
+
+In plain words: the v12 hero is built and Brad has edited it. Next is the rest of the home page (Gate 2), then final checks.
+
+6 November 2026. Prompt: `00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_GATE2.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_GATE1_DONE.md`.
+
+Website v12 Gate 2: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_GATE2.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: full page build to a tight spec with screenshot checks.
+
+Previous version of this block, kept below.
+
+
 # Website v12, last attempt
 
 In plain words: Brad approved the v11 launch list and gave one last attempt at a single, tighter home page (v12). If it fails, v11 stays as the direction.
