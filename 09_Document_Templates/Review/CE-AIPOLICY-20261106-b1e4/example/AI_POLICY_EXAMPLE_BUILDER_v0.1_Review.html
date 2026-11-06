@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridgeline Builders AI policy</title>
+<style>
+@font-face{font-family:'PP Frama';src:url('../../../../01_Brand_System/Current/fonts/web/PPFrama-Regular.woff2') format('woff2')}
+@font-face{font-family:'PP Neue Montreal';src:url('../../../../01_Brand_System/Current/fonts/web/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal';src:url('../../../../01_Brand_System/Current/fonts/web/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500}
+:root{--ink:#051C1F;--slate:#445D60;--kowhai:#FCBB20;--tide:#005860;--red:#8D1B19;--leaf:#276438;--rule:#D0D9DD;--white:#FFFFFF;--lilac:#cec8f4;--mint:#c5e5cb;--yellow:#ffd64e;--grey:#ebe9ef}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.5 'PP Neue Montreal',sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 1rem}
+h1,h2{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;line-height:1.1}
+h1{font-size:2.4rem;margin:1.5rem 0 .5rem}
+.stamp{font-size:.85rem;color:var(--slate);margin:0 0 1rem}
+.intro{font-size:1.1rem;margin:0 0 1.5rem}
+a{color:var(--tide)}
+.logo{display:block;height:32px;width:auto}
+.topic{counter-increment:t;border:1px solid var(--rule);margin:1.25rem 0;padding:0 0 1rem}
+main{counter-reset:t}
+.topic>h2{display:flex;align-items:center;gap:.75rem;margin:0;padding:.8rem 1rem;border-bottom:4px solid var(--yellow);font-size:1.45rem}
+.topic>h2::before{content:counter(t);display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;background:var(--mint);font:500 1.05rem 'PP Neue Montreal',sans-serif;flex-shrink:0}
+.topic:nth-of-type(even)>h2::before{background:var(--lilac)}
+.topic>*:not(h2){margin-left:1rem;margin-right:1rem}
+.topic>h2+p{margin-top:.75rem}
+.label{font-weight:500;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;padding:.4rem .75rem;margin:1rem 1rem 0;background:var(--mint)}
+.label.know{background:var(--yellow)}.label.write{background:var(--lilac)}.label.agree{background:var(--grey)}
+.label.stop{background:var(--white);border:2px solid var(--red);border-bottom:0;color:var(--red)}
+.label+ul,.label+ol,.label+p,.label+table,.label+div{border:1px solid var(--rule);border-top:0;margin-top:0;margin-bottom:0;padding:.6rem .75rem .6rem 2rem}
+.label.know+p,.label.know+ul{border-color:var(--yellow)}
+.label.stop+ul{border:2px solid var(--red);border-top:0}
+.label+p,.label+table,.label+div{padding-left:.75rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:calc(100% - 2rem)}
+.label+table{padding:0;border:0}
+th,td{border:1px solid var(--rule);padding:.45rem .6rem;text-align:left;vertical-align:top}
+thead th{background:var(--lilac);font-weight:500}
+.fields{display:grid;gap:.75rem}
+.fields label{display:block;font-weight:500;margin-bottom:.25rem}
+.fields input[type=text],.fields input[type=date]{width:100%;font:inherit;padding:.5rem;border:2px solid var(--lilac);background:var(--white);box-sizing:border-box;color:var(--ink)}
+.fields input:focus{outline:3px solid var(--ink);border-color:var(--ink)}
+.tick{display:flex;gap:.6rem;align-items:flex-start;font-weight:400}
+.tick input{width:1.3rem;height:1.3rem;accent-color:var(--ink);margin-top:.15rem;flex-shrink:0}
+footer{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--rule);font-size:.85rem;color:var(--slate);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+@media (min-width:40rem){.fields.two{grid-template-columns:2fr 1fr}}
+@media print{
+  @page{size:A4;margin:12mm}
+  body{font-size:9.5pt;line-height:1.25}
+  main{max-width:none;padding:0}
+  h1{font-size:20pt;margin:.4rem 0 .15rem}
+  .intro{font-size:10.5pt;margin-bottom:.6rem}
+  .topic{margin:.45rem 0;padding-bottom:.4rem}
+  .topic>h2,.label{break-after:avoid}
+  .fields,tr{break-inside:avoid}
+  .topic>h2{font-size:13pt;padding:.35rem .7rem;border-bottom-width:3px}
+  .topic>h2::before{width:1.5rem;height:1.5rem;font-size:9pt}
+  .label{margin-top:.45rem;padding:.2rem .6rem;font-size:7pt}
+  .label+ul,.label+ol,.label+p,.label+div{padding-top:.3rem;padding-bottom:.3rem}
+  li{margin:.1rem 0;break-inside:avoid}
+  .label+ul{columns:2;column-gap:2rem}
+  th,td{padding:.2rem .5rem}
+  .fields{gap:.4rem}
+  .fields input[type=text],.fields input[type=date]{padding:.25rem .4rem}
+  footer{display:none}
+  .logo{height:24px}
+}
+</style>
+</head>
+<body>
+<main>
+<img class="logo" src="../../../../01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/svg/ce-lockup-black.svg" alt="Clarity Engine">
+
+<h1>Ridgeline Builders AI policy</h1>
+<p class="stamp">How we use AI at work. Version 1, from 1 December 2026.</p>
+<p class="intro">AI can save us time on writing and admin. It can also get things wrong, and anything we type into it leaves our hands. This policy says what goes in, what stays out and who checks. It applies to everyone who does work for Ridgeline Builders.</p>
+
+<section class="topic" aria-labelledby="t1">
+<h2 id="t1">Use our work accounts only</h2>
+<p class="label">Do this</p>
+<ul>
+<li>Use AI for work only in our ChatGPT Business account.</li>
+<li>Sign in with your work email.</li>
+<li>Don't use a personal account, a free app or a browser add-on for work.</li>
+<li>Ask Dave before you try a new AI tool.</li>
+<li>Ask Dave before you connect AI to email, files or other software.</li>
+<li>Keep your login to yourself, and use the two-step sign-in.</li>
+</ul>
+<p class="label know">Good to know</p>
+<p>Our work account is set up so our information isn't used to train the AI. Personal and free accounts often are, unless someone has switched it off.</p>
+</section>
+
+<section class="topic" aria-labelledby="t2">
+<h2 id="t2">What goes in</h2>
+<p class="label">Fine to use with AI</p>
+<ul>
+<li>Site notes and voice memos, to tidy into a job note.</li>
+<li>Replies to new enquiries.</li>
+<li>Scope wording for a quote, from the job note.</li>
+<li>Follow-ups for quotes that have gone quiet.</li>
+<li>Variation notes.</li>
+<li>Our own templates, examples and wording.</li>
+<li>Information that is already public, like our website.</li>
+</ul>
+</section>
+
+<section class="topic" aria-labelledby="t3">
+<h2 id="t3">What stays out</h2>
+<p class="label stop">Never put these into AI</p>
+<ul>
+<li>Passwords, login codes and security answers.</li>
+<li>Bank account, card and payment details.</li>
+<li>IRD, driver licence and passport numbers.</li>
+<li>Anyone's health information.</li>
+<li>Staff pay, timesheets, performance or personal matters.</li>
+<li>Our margins, cost prices and supplier pricing.</li>
+<li>The estimating spreadsheet.</li>
+<li>Anything a customer asked us to keep private, or a contract says stays confidential.</li>
+</ul>
+<p class="label know">Good to know</p>
+<ul>
+<li>Customer details: use only what the task needs. A first name, or "the customer", is often enough.</li>
+<li>The customer's address stays in the job system.</li>
+<li>Not sure? Leave it out and ask Dave.</li>
+</ul>
+</section>
+
+<section class="topic" aria-labelledby="t4">
+<h2 id="t4">Who checks</h2>
+<p>AI can sound sure and still be wrong. A person reads everything before it is used.</p>
+<p class="label">Do this</p>
+<ul>
+<li>Check names, numbers, dates, prices and anything we promise.</li>
+<li>AI never sends, pays, signs or agrees to anything for us. A person does.</li>
+<li>Decisions about people are made by people, not AI.</li>
+</ul>
+<p class="label agree">Who must check</p>
+<table>
+<thead><tr><th scope="col">What it's for</th><th scope="col">Who checks</th></tr></thead>
+<tbody>
+<tr><td>Replies to enquiries</td><td>Whoever's on the office desk, before it goes</td></tr>
+<tr><td>Job notes</td><td>The builder who did the visit, especially the measurements</td></tr>
+<tr><td>Quote scope wording</td><td>Dave, for inclusions, exclusions and price</td></tr>
+<tr><td>Quote follow-ups</td><td>The person who sends it</td></tr>
+<tr><td>Variation notes</td><td>The builder. The customer's sign-off stays with people.</td></tr>
+</tbody>
+</table>
+<p class="label know">Good to know</p>
+<p>We don't use AI for measuring on site, pricing jobs, or invoices and reminders. Those stay with people and our accounting software.</p>
+</section>
+
+<section class="topic" aria-labelledby="t5">
+<h2 id="t5">Be honest about it</h2>
+<p class="label">Do this</p>
+<ul>
+<li>If a customer asks whether we use AI, tell them: yes, to help with writing, and a person checks it.</li>
+<li>Don't use AI to make anything that misleads people.</li>
+</ul>
+</section>
+
+<section class="topic" aria-labelledby="t6">
+<h2 id="t6">If something goes wrong</h2>
+<p>Speaking up quickly matters more than the mistake. If something went in that should have stayed out, or AI work caused a problem:</p>
+<p class="label">Do this</p>
+<ol>
+<li>Stop. Don't share it any further.</li>
+<li>Tell Dave the same day.</li>
+<li>Write down what went in, which account, and when.</li>
+</ol>
+<p class="label know">Good to know</p>
+<ul>
+<li>Dave decides what happens next, including whether anyone else must be told.</li>
+<li>If personal information gets out and could cause someone serious harm, the business must tell the Privacy Commissioner and the people affected. See <a href="https://www.privacy.org.nz/responsibilities/privacy-breaches/">privacy.org.nz</a>.</li>
+</ul>
+</section>
+
+<section class="topic" aria-labelledby="t7">
+<h2 id="t7">Agreement</h2>
+<p class="label know">Good to know</p>
+<ul>
+<li>Dave reviews this policy by 1 June 2027.</li>
+<li>We review it sooner if we add an AI tool or change how we use it.</li>
+<li>Questions any time: ask Dave.</li>
+</ul>
+<p class="label write">Write down this</p>
+<div class="fields">
+<label class="tick"><input type="checkbox" id="agree"> I have read this policy, asked about anything I wasn't sure of, and I agree to follow it.</label>
+<div class="fields two">
+<div><label for="staff-name">Your name</label><input type="text" id="staff-name" autocomplete="name"></div>
+<div><label for="staff-date">Date</label><input type="date" id="staff-date"></div>
+</div>
+</div>
+<p class="label agree">Who must agree</p>
+<div class="fields two">
+<div><label for="owner-name">Agreed for Ridgeline Builders by</label><input type="text" id="owner-name" value="Dave"></div>
+<div><label for="owner-date">Date</label><input type="date" id="owner-date"></div>
+</div>
+</section>
+
+<footer>
+<span>Prepared with Clarity Engine</span>
+<span>Privacy questions: <a href="https://www.privacy.org.nz">privacy.org.nz</a></span>
+</footer>
+</main>
+</body>
+</html>

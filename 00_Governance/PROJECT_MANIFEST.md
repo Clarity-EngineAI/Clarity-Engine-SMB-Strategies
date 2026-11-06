@@ -1,5 +1,13 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## AI policy template (B1) drafted | 7 November 2026, 12:05 AM | CE-AIPOLICY-20261106-b1e4
+
+- Status: Review. Template, filled builder example and background note in `09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/`. Sources checked 6 Nov 2026 (Privacy Commissioner AI guidance, IPP3A, breach reporting; five tools' business and personal data settings).
+- Checks: requirements R1 to R12 pass; two A4 pages; no sideways scroll at 375 px; labelled fields; lowest contrast 5.8 to 1; 0 em dashes. Not done: reader test, legal review, Safari and Firefox print.
+- Also changed: `12_Business/Operations/README.md`, `FIND_IT.md`.
+- Approval needed: Brad reviews and approves the template as a standard; three open questions (adviser read before first client use, contractors, IPP3A in setup plan).
+- Next: `00_Governance/Sessions/Prompts/2026-11-07-AI_POLICY_B1_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-07-AI_POLICY_B1_DRAFTED.md`. Model: Claude Sonnet 5.5, medium.
+
 ## Website v12 headline swap and builder switch | 6 November 2026, 11:15 PM | CE-WEB-V12-LAST-ATTEMPT
 
 - Status: Review. Mockup only. Last session's save receipt committed (`1b25a0e1`). Builder switch polished (Impeccable: AI lines at body size, balanced wrap), checked at 1440 and 375, detector unchanged (10 known false positives), saved `92b2108f`.

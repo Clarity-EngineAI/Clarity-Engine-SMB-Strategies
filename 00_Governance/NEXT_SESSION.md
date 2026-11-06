@@ -1,3 +1,20 @@
+# AI policy review (B1)
+
+In plain words: the AI policy (staff agreement) is drafted as a reusable template with a filled example for the building company. Next, Brad reviews it and answers three short questions; then approve or correct.
+
+7 November 2026, 12:05 AM. Prompt: `00_Governance/Sessions/Prompts/2026-11-07-AI_POLICY_B1_REVIEW.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-07-AI_POLICY_B1_DRAFTED.md`. Files: `09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/`.
+
+AI policy review (B1): resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-AI_POLICY_B1_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: record Brad's review and apply his corrections to an existing draft; no new research.
+
+Other options while the review waits: B6 photos and story session (needs Brad's time), or cross-browser and phone testing of v12. The review is recommended because it unblocks the setup stage.
+
+Previous version of this block, kept below.
+
+
 # AI policy template (B1)
 
 In plain words: Brad kept v12 as the website direction. The next build task is the AI policy (staff agreement) the website promises every client; it does not exist yet and the setup stage depends on it.

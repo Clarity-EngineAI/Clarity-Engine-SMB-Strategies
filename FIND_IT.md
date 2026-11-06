@@ -22,7 +22,8 @@ If a session changes where something lives, it updates this page before it finis
 - [Website folder](12_Business/Marketing/Website/README.md): what belongs here.
 
 ## Operations
-- [Operations folder](12_Business/Operations/README.md): empty. The AI policy is still to be written.
+- [AI policy (staff agreement) template](09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/AI_POLICY_TEMPLATE_v0.1_Review.md): the policy each client's team signs, with a [filled builder example](09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html) (in review).
+- [Operations folder](12_Business/Operations/README.md): what belongs here.
 
 ## Finance
 - [Costings and hourly rate summary](12_Business/Finance/COSTINGS_AND_RATES_SUMMARY.md): every rate, price and cost figure in one place.
