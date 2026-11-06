@@ -1,3 +1,18 @@
+# Website v12 decision
+
+In plain words: the whole v12 home page is built and passed its checks. Brad critiques it live with impeccable, then decides whether to keep v12 or stay on v11.
+
+6 November 2026. Prompt: `00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_DECISION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_GATE3_DONE.md`.
+
+Website v12 decision: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_DECISION.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: apply Brad's agreed impeccable fixes and record his decision; no new design.
+
+Previous version of this block, kept below.
+
+
 # Website v12 Gate 2
 
 In plain words: the v12 hero is built and Brad has edited it. Next is the rest of the home page (Gate 2), then final checks.

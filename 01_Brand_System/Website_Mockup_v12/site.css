@@ -474,3 +474,8 @@ a { color: inherit; }
   .btn-header { padding: 0 10px; font-size: 0.875rem; }
   .logo img { width: 100px; }
 }
+
+/* Reduced motion: no movement, and colour changes happen at once. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-delay: 0ms !important; }
+}

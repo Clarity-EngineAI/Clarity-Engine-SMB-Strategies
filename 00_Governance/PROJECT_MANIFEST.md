@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v12 built and checked | 6 November 2026 | CE-WEB-V12-LAST-ATTEMPT
+
+- Status: Review. Mockup only, nothing approved or live. `01_Brand_System/Website_Mockup_v12/`: full home page (hero, question, how we work, what happens first, builder walkthrough, safe and fitted, what you get, Brad, questions, close, footer). Copy changes 1 to 23 in `COPY_CHANGES.md`.
+- Checks: no sideways scroll at 5 widths in Chromium, WebKit and Firefox; contrast AA on 34 pairs; keyboard; no-JS; reduced motion; one gold button per view; 0 em dashes. Not run: impeccable (Brad runs it live), real Safari, real phones, screen reader.
+- Approval needed: Brad keeps v12 or stays on v11; Frama Bold beyond the first title; brand or reference fonts.
+- Next: `00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_V12_DECISION.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_GATE3_DONE.md`. Model: Claude Sonnet 5.5, medium.
+
 ## Website strategy v2 approved | 4 November 2026 | CE-WEBSTRATEGY-V2-REVISE
 
 - Status: Approved. D-WEBSTRATEGY-V2-20261104: Brad, chat, 4 November 2026, "Approve as recommended" (D1 to D9 in v2 section 14). `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` replaces v1 (kept as history); `12_Business/Marketing/TERMS_TO_DECIDE.md` approved except T16 (screen headings, design stage). Allows mockups and build tasks B1 to B10 as their own tasks; no prices, going live, palette, paid tools or live site changes.
