@@ -21,4 +21,4 @@
 AI policy review (B1): `00_Governance/Sessions/Prompts/2026-11-07-AI_POLICY_B1_REVIEW.md`. Model: Claude Sonnet 5.5, medium.
 
 ## Save
-Saved under CE-130 on `claude/website-rethink-20261104` after this checkpoint; see `git log`. Local only: `shots/example-a4.pdf` (embeds subsets of the licensed brand fonts; the page images `a4-1.png` and `a4-2.png` are saved instead).
+Saved under CE-130 on `claude/website-rethink-20261104`: content commit `76a8bbbf` (14 files), remote matched on 7 November 2026. This receipt is the following commit. Local only: `shots/example-a4.pdf` (embeds subsets of the licensed brand fonts; the page images `a4-1.png` and `a4-2.png` are saved instead).
