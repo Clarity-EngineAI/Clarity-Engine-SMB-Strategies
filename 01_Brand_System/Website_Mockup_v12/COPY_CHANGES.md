@@ -45,3 +45,7 @@ stop-slop check on the new lines: no em dashes (grep count 0), no "really / just
 Brad kept items 25 and 26 as written (chat, 6 November 2026, "Keep both").
 
 stop-slop check on 24 to 28: no em dashes, no "really / just / simply / actually", no prices, no Grok. Item 26's numbers are counts of the page's own example, not results.
+
+## Builder switch made clearer, 6 November 2026, 10:25 PM (Brad: "quite unclear")
+30. Switch buttons renamed: "Their day" is now "AI with no setup"; "Mapped with us" is now "Clarity Engine setup". Same pairing as the email switch above ("Untuned AI" / "Clarity Engine").
+31. The first view now shows how AI gets used with no setup, one short line per step (for example "Client's name and address pasted in with the notes"). Each view opens with one line: "Everyone uses AI their own way. No rules on what goes in, and nobody checks what comes out." and "Each step rated, with who checks it and what stays private." These are the page's own example builder, not findings about a real business. Claude's wording; Brad to confirm.

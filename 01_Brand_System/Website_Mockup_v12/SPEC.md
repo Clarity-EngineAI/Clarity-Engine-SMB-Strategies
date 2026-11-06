@@ -54,7 +54,7 @@ Headline up to 14 words, one paragraph up to 40 words, one action. Lists keep on
 2. The question (Statement band).
 3. How we work, five stages (Ruled list).
 4. What happens first, ruled timeline (Ruled list).
-5. Builder walkthrough, rated steps, "Their day" / "Mapped with us" (Switch panel).
+5. Builder walkthrough, rated steps, "AI with no setup" / "Clarity Engine setup" (Switch panel; renamed 6 Nov 2026 from "Their day" / "Mapped with us").
 6. Safe and fitted, folded in with the people picture (Picture).
 7. What you get (Ruled list).
 8. You work with Brad (Split).

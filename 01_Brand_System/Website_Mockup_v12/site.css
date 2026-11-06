@@ -287,7 +287,8 @@ a { color: inherit; }
   display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 3fr) 24px;
   column-gap: var(--s5); align-items: center; min-height: 72px; padding: var(--s3) 0;
 }
-.steps-day li { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.steps-day .step-ai { grid-column: 3 / 5; line-height: 1.4; text-wrap: balance; }
+.panel-note { max-width: 40rem; margin-bottom: var(--s5); color: var(--slate); }
 .steps-mapped summary { cursor: pointer; list-style: none; }
 .steps-mapped summary::-webkit-details-marker { display: none; }
 .steps-mapped summary::after {
@@ -444,7 +445,8 @@ a { color: inherit; }
   .ruled-head .btn { width: 100%; }
   .key { grid-template-columns: 1fr; gap: var(--s3); }
   .key li { gap: 6px; }
-  .steps-day li { grid-template-columns: 1fr auto; }
+  .steps-day li { grid-template-columns: 1fr; row-gap: var(--s2); padding: var(--s4) 0; }
+  .steps-day .step-ai { grid-column: 1; }
   .steps-mapped summary { grid-template-columns: 1fr 24px; row-gap: var(--s2); padding: var(--s4) 0; }
   .steps-mapped .step-name { grid-column: 1; }
   .steps-mapped .step-who { grid-column: 1; grid-row: 2; }

@@ -218,27 +218,29 @@ RISK: the hero carries a lot. If it reads busy, the notes move under the panel o
       </div>
 
       <div class="switch switch-light" role="tablist" aria-label="Which view" hidden>
-        <button type="button" role="tab" id="tab-day" aria-controls="panel-day" aria-selected="true">Their day</button>
-        <button type="button" role="tab" id="tab-mapped" aria-controls="panel-mapped" aria-selected="false" tabindex="-1">Mapped with us</button>
+        <button type="button" role="tab" id="tab-day" aria-controls="panel-day" aria-selected="true">AI with no setup</button>
+        <button type="button" role="tab" id="tab-mapped" aria-controls="panel-mapped" aria-selected="false" tabindex="-1">Clarity Engine setup</button>
       </div>
 
       <div class="walk-panels">
         <div class="walk-panel" id="panel-day" role="tabpanel" aria-labelledby="tab-day">
-          <h3 class="panel-label">Their day</h3>
+          <h3 class="panel-label">AI with no setup</h3>
+          <p class="panel-note">Everyone uses AI their own way. No rules on what goes in, and nobody checks what comes out.</p>
           <ol class="steps steps-day">
-            <li><span class="step-name">Enquiry comes in</span><span class="step-who">Office</span></li>
-            <li><span class="step-name">Site visit and measure</span><span class="step-who">Builder</span></li>
-            <li><span class="step-name">Site notes to job note</span><span class="step-who">Builder</span></li>
-            <li><span class="step-name">Price the job</span><span class="step-who">Owner</span></li>
-            <li><span class="step-name">Quote letter and scope</span><span class="step-who">Office</span></li>
-            <li><span class="step-name">Follow up quiet quotes</span><span class="step-who">Office</span></li>
-            <li><span class="step-name">Variations</span><span class="step-who">Builder and office</span></li>
-            <li><span class="step-name">Invoice and reminders</span><span class="step-who">Office</span></li>
+            <li><span class="step-name">Enquiry comes in</span><span class="step-who">Office</span><span class="step-ai">Pasted into a free AI app. The reply goes out unread.</span></li>
+            <li><span class="step-name">Site visit and measure</span><span class="step-who">Builder</span><span class="step-ai">No AI.</span></li>
+            <li><span class="step-name">Site notes to job note</span><span class="step-who">Builder</span><span class="step-ai">Client's name and address pasted in with the notes.</span></li>
+            <li><span class="step-name">Price the job</span><span class="step-who">Owner</span><span class="step-ai">Costs and margins pasted in to check the price.</span></li>
+            <li><span class="step-name">Quote letter and scope</span><span class="step-who">Office</span><span class="step-ai">AI writes the scope. Nobody checks what's included.</span></li>
+            <li><span class="step-name">Follow up quiet quotes</span><span class="step-who">Office</span><span class="step-ai">Left to memory. Some quotes are never chased.</span></li>
+            <li><span class="step-name">Variations</span><span class="step-who">Builder and office</span><span class="step-ai">Written up later, if at all.</span></li>
+            <li><span class="step-name">Invoice and reminders</span><span class="step-who">Office</span><span class="step-ai">Retyped through AI, though the software already does it.</span></li>
           </ol>
         </div>
 
         <div class="walk-panel" id="panel-mapped" role="tabpanel" aria-labelledby="tab-mapped">
-          <h3 class="panel-label">Mapped with us</h3>
+          <h3 class="panel-label">Clarity Engine setup</h3>
+          <p class="panel-note">Each step rated, with who checks it and what stays private.</p>
           <ul class="key" aria-label="What the ratings mean">
             <li><span class="rate rate-good">Good fit</span> AI drafts, a person checks quickly.</li>
             <li><span class="rate rate-checks">Fit with checks</span> A named person checks facts, money and promises.</li>
