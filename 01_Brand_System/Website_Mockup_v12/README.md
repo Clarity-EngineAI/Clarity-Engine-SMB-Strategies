@@ -3,8 +3,8 @@
 Task CE-WEB-V12-LAST-ATTEMPT. Status: Review, Gate 1 (header, screen 1, screen 2 only). Mockup folder only. Nothing live.
 
 ## Open it (double-click works, no server needed)
-- Header 1: `index.html`
-- Header 2: `index.html#header-2`
+- Header 1: `index.html` (the team question first, from 6 Nov 2026)
+- Header 2: `index.html#header-2` (the earlier order)
 
 Headings are PP Object Sans Bold (Brad, 6 Nov 2026, D-HEADFONT-OBJECT-20261106); reading text PP Neue Montreal. The font switches used for comparing (`?type=`) were removed. The comparison Brad chose from: `heading-fonts.html` (screenshots `shots/heading-font-1.png` to `-7.png`, older `shots/fonts-*.png`).
 

@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v12 headline swap and builder switch | 6 November 2026, 11:15 PM | CE-WEB-V12-LAST-ATTEMPT
+
+- Status: Review. Mockup only. Last session's save receipt committed (`1b25a0e1`). Builder switch polished (Impeccable: AI lines at body size, balanced wrap), checked at 1440 and 375, detector unchanged (10 known false positives), saved `92b2108f`.
+- Brad, chat, 11:04 PM: make the team question the first headline, reworded "Your team is already using AI. Do you know if they're using it well?"; "AI setup and training for your business." moves to screen 2. Done; earlier order kept at `index.html#header-2`. COPY_CHANGES 32 and 33. Shots: v12 `shots/headline-swap-*.png`.
+- Approval needed: Brad confirms the swap on screen; the lead and band both end "use it well", echoing the new headline.
+- Next task unchanged: B1 AI policy template. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_HEADLINE_SWAP.md`.
+
 ## Website v12 kept | 6 November 2026, 10:17 PM | CE-WEB-V12-LAST-ATTEMPT
 
 - Status: Decided. Brad, chat: "Keep v12" as the website direction (v11 stays as history). Mockup only; going live, hosting and the remaining pages are separate decisions. Brad also said save today's work to GitHub (CE-130).

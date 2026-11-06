@@ -132,7 +132,7 @@ a { color: inherit; }
   font-size: var(--fs-display); line-height: 1.0; letter-spacing: var(--display-track);
   text-wrap: balance;
 }
-.v2 .display { font-size: var(--fs-display-long); line-height: 1.04; }
+:root:not(.v2) .display { font-size: var(--fs-display-long); line-height: 1.04; }
 .display .accent { color: var(--tide); display: block; }
 .lead { margin-top: var(--s6); font-size: var(--fs-lead); line-height: 1.5; max-width: 30em; }
 .actions { margin-top: var(--s6); display: flex; align-items: center; gap: var(--s6); flex-wrap: wrap; }

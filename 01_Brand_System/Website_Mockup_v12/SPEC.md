@@ -61,8 +61,8 @@ Headline up to 14 words, one paragraph up to 40 words, one action. Lists keep on
 9. Questions (Ruled list), then the close with the quiz invite folded in (Statement band).
 
 ## Header versions
-- Version 1 (default): the approved heading on screen 1, the question on screen 2.
-- Version 2 (`#header-2`): the two swapped.
+- Version 1 (default, from 6 Nov 2026, 11:10 PM, Brad's request): the question "Your team is already using AI. Do you know if they're using it well?" on screen 1, "AI setup and training for your business." on screen 2.
+- Version 2 (`#header-2`): the earlier order, kept to rewind: the approved heading on screen 1, the old question "Someone on your team is already using AI. Do you know what they're putting in?" on screen 2.
 
 ## Not used, on purpose
 Labels above headings, section numbers, card grids, pills, gradients, glass, glow, logo strips that scroll, numbered stage strips, made-up reviews, prices, Grok.

@@ -49,3 +49,7 @@ stop-slop check on 24 to 28: no em dashes, no "really / just / simply / actually
 ## Builder switch made clearer, 6 November 2026, 10:25 PM (Brad: "quite unclear")
 30. Switch buttons renamed: "Their day" is now "AI with no setup"; "Mapped with us" is now "Clarity Engine setup". Same pairing as the email switch above ("Untuned AI" / "Clarity Engine").
 31. The first view now shows how AI gets used with no setup, one short line per step (for example "Client's name and address pasted in with the notes"). Each view opens with one line: "Everyone uses AI their own way. No rules on what goes in, and nobody checks what comes out." and "Each step rated, with who checks it and what stays private." These are the page's own example builder, not findings about a real business. Claude's wording; Brad to confirm.
+
+## Headlines swapped, 6 November 2026, 11:10 PM (Brad: "the headline needs to be the second heading")
+32. Screen 1 headline is now "Your team is already using AI. Do you know if they're using it well?" (Brad's wording; was "Someone on your team is already using AI. Do you know what they're putting in?" on screen 2). The lead under it: "We set it up around your business and teach your people to use it well."
+33. Screen 2 band is now "AI setup and training for your business." with "Get AI set up safely around your business, and teach your team to use it well." The "Client names. Prices. The quote you haven't sent yet." list goes with the old question and now shows only at `#header-2`.

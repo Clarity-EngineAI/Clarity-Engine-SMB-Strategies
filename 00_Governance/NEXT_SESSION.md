@@ -10,6 +10,8 @@ Recommended next-session model: Claude Opus 5.5.
 Reasoning level: high.
 Reason: a new reusable client document touching privacy and staff rules; needs research, careful wording and checks.
 
+Save step and builder switch: done 6 Nov 2026, 11:15 PM (checkpoint `00_Governance/Sessions/Checkpoints/2026-11-06-WEBSITE_V12_HEADLINE_SWAP.md`). Also done then: Brad's headline swap (team question first). Open from it: Brad to confirm the swap on screen, and the "use it well" echo in the lead and band.
+
 Other options: B6 photos and story session (needs Brad's time; also fills the empty picture frame), or cross-browser and phone testing of v12. B1 is recommended because it blocks the setup stage and needs nothing from Brad to start.
 
 Previous version of this block, kept below.
