@@ -65,3 +65,5 @@ If a session changes where something lives, it updates this page before it finis
 - [Clean-up list](00_Governance/Reviews/CE-CLEANUP-20261029/CLEANUP_LIST.md): what could be tidied or moved, and what was.
 
 - [Photo treatment choices](01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md): six finished designs, three colourways and the recipes for repeating them.
+- [PRODUCT.md](PRODUCT.md): who the website is for, what it says and what it must not do. Impeccable reads it. Review draft.
+- [DESIGN.md](DESIGN.md): the website look in one page (colours, fonts, layout, rules). Impeccable reads it. Review draft.
