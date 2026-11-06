@@ -1,3 +1,18 @@
+# Enquiry to booking workflow diagrams (B2)
+
+In plain words: the three diagram options used the wrong workflow (the builder walkthrough). Next, redraw them with the diagram-design tool for Sam's email enquiry, calendar hold, draft reply and "ready to send" note.
+
+7 November 2026, 12:45 PM. Prompt: `00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_TO_BOOKING_DIAGRAMS.md`.
+
+Enquiry to booking workflow diagrams: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_TO_BOOKING_DIAGRAMS.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: new diagram design against the form's record format, with a sign-off gate that must read clearly.
+
+Previous version of this block, kept below.
+
+
 # Workflow diagram choice (B2)
 
 In plain words: Brad turned down the text-list map. Three diagram options are now drawn straight from a business assessment form record, in Clarity Engine style. Next, Brad picks one; then we plan how the form draws it.

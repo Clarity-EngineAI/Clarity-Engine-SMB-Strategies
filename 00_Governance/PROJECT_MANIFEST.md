@@ -1,5 +1,10 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Workflow diagrams redirected to enquiry to booking | 7 November 2026, 12:45 PM | CE-WORKFLOWMAP-20261107-c3a7
+
+- Brad (chat): the options should show the email enquiry through to the calendar visit and the "ready to send" note (D-ENQUIRYBOOKING-20261106), not the builder walkthrough, and must use the diagram-design tool only. The builder options are kept as history in `options/`.
+- Next: redraw three options. Prompt `00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_TO_BOOKING_DIAGRAMS.md`. Model: Claude Opus 5.5, high.
+
 ## Workflow diagram options (B2) built | 7 November 2026, 12:30 PM | CE-WORKFLOWMAP-20261107-c3a7
 
 - Status: Review. Brad rejected the text-list map (chat, 7 November 2026). Three diagram options were drawn from one form record with the diagram-design skill: swimlane, handovers and stages. Files: `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/options/`.
