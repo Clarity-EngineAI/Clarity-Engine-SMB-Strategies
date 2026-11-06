@@ -19,3 +19,17 @@ stop-slop check on these lines: no em dashes, no "really / just / simply / actua
 11. The line under "Same business, same question." is now: "AI can reply to email in your voice, set meetings, quote pricing and more. Automated and waiting for your approval. See the standard AI versus the Clarity Engine response." (Brad's words; "for your for approval" read as "for your approval".)
 12. Item 11 replaced by Brad: "AI can be automated to reply to email in your voice, manage your calendar, quotes, pricing enquiries, customer service and more. See the untuned AI versus Clarity Engine responses below."
 13. Tool pages (ChatGPT, Claude, Gemini, Copilot), not built in v12 yet. Older versions say: "We start with your people, tools and information to protect. Then we agree on one useful task, what's included and a quote." Brad's new wording (6 Nov 2026), to use when v12 builds these pages: "We start with you, your people, tools and the information to protect. Then we agree on your AI roadmap, how we'll measure success and provide you a quote." Older mockup folders are left unchanged.
+
+## Gate 2 changes, 6 November 2026 (rest of the home page)
+14. Brad's item 13 wording is used as the lead under "First safe. Then useful." (How we work). It still goes on the tool pages when they are built.
+15. Stage 1 (Business assessment) now says it looks at the business, not at staff (launch list 3.4): "We look at the business, not at your staff: how the work moves, which tools you use, and what needs protecting. You get a setup plan." The old line about each person answering questions stays in "What happens first", week one.
+16. Stage 5 is now "Then, take on larger jobs." / "Larger AI projects", and its line names the AI Clarity Roadmap (launch list 3.3). The sixth document "Roadmap" is now "AI Clarity Roadmap".
+17. "What happens first", the Then row: "what they're doing well, and one thing to try" is now "one thing to try in their own work", so the note does not read as a staff review (launch list 3.4).
+18. FAQ "Is the business assessment a form we fill in?": the answer now opens "It's a look at how your business runs:" (launch list 3.4).
+19. Builder walkthrough: the switch "Their day" / "Mapped with us" (launch list 3.1) now sits on the eight-step list. Their day shows the steps and who does them; Mapped with us adds the ratings and the open details. "Tap a step to see what we write down" is dropped (the plus sign shows it).
+20. "What you get": "Tap one to read the first page" dropped. No document pages are built in v12.
+21. "Fitted to your business. Careful with your clients." sits with the people picture, as one section.
+22. The quiz invite is folded into the close, under a rule. Its words are unchanged.
+23. Removed: "What people say" (no reviews until real ones exist, launch list 3.6).
+
+stop-slop check on the new lines: no em dashes (grep count 0), no "really / just / simply / actually", no prices, no Grok, no new claims.

@@ -8,15 +8,15 @@
     doc.classList.toggle('v2', location.hash === '#header-2');
   });
 
-  /* Reply switch: Untuned AI / Their setup. */
-  var tablist = document.querySelector('.switch');
-  if (tablist) {
+  /* Switch panels: the two emails (Untuned AI / Clarity Engine) and the builder walkthrough (Their day / Mapped with us). */
+  document.querySelectorAll('.switch[role="tablist"]').forEach(function (tablist) {
     var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
     tablist.hidden = false;
 
     var indexItems = function (panel) {
-      panel.querySelectorAll('mark').forEach(function (m, i) { m.style.setProperty('--i', i); });
-      panel.querySelectorAll('.notes li').forEach(function (li, i) { li.style.setProperty('--i', i); });
+      ['mark', '.notes li', '.steps > li', '.rate'].forEach(function (sel) {
+        panel.querySelectorAll(sel).forEach(function (el, i) { el.style.setProperty('--i', i); });
+      });
     };
 
     var select = function (tab, animate) {
@@ -49,18 +49,29 @@
       });
     });
     select(tabs[0], false);
-  }
+  });
 
-  /* One gold button per view: the header button turns gold once the hero's has gone. */
+  /* One gold button per view: the header button turns gold only once the hero's gold button
+     has scrolled away and no other gold button on the page is on screen. */
   var header = document.getElementById('site-header');
   var heroCta = document.getElementById('hero-cta');
+  var golds = Array.prototype.slice.call(document.querySelectorAll('main .btn-gold'));
   if (header && heroCta && 'IntersectionObserver' in window) {
+    var visible = new Set();
+    var heroPast = false;
+    var update = function () { header.classList.toggle('is-past', heroPast && visible.size === 0); };
     new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
-        var gone = !en.isIntersecting && en.boundingClientRect.top < 0;
-        header.classList.toggle('is-past', gone);
+        if (en.isIntersecting) visible.add(en.target); else visible.delete(en.target);
+        if (en.target === heroCta) heroPast = !en.isIntersecting && en.boundingClientRect.top < 0;
       });
-    }, { threshold: 0 }).observe(heroCta);
+      update();
+    }, { threshold: 0, rootMargin: '-' + header.offsetHeight + 'px 0px 0px 0px' }).observe(heroCta);
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) visible.add(en.target); else visible.delete(en.target); });
+      update();
+    }, { threshold: 0, rootMargin: '-' + header.offsetHeight + 'px 0px 0px 0px' });
+    golds.forEach(function (g) { if (g !== heroCta) io.observe(g); });
   }
 
   /* Phone menu. */
