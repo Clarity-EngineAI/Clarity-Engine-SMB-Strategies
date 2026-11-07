@@ -30,6 +30,11 @@
 - Rules check and "Message Sam" left out.
 - Sarah's bands lilac.
 
+## Save receipt (CE-130)
+
+- 7 November 2026, 3:20 PM. Commit `55004d945fb3616727c39a2a3169fb3eb882fa99` on `claude/website-rethink-20261104`, pushed; `git ls-remote` matches; repository private. 15 explicit paths.
+- Local only, by design: licensed font files; `shots/example-a4.pdf`. Other untracked files in the folder were not reviewed and are not part of this save.
+
 ## Next
 
 Brad accepts or rejects `enquiry-steps.html`. Acceptance does not approve B2 as a master standard, form changes, website use or client use.
