@@ -145,6 +145,10 @@ Decisions taken without asking Brad (open to overturn):
 
 Checks: 1340 px and 375 px screenshots in `enquiry/shots/` (the 375 px one rendered in a true 375 px frame); at 375 px the page is 375 of 375 px wide with nothing wider; brand fonts load; no price; nothing is sent before Sam approves. Not checked: print, Safari, Firefox, a screen reader, a reader test.
 
+## 7d. Handed to Codex or ChatGPT (7 November 2026, 3:10 PM)
+
+Brad (chat, 7 November 2026): "your efforts are not good enough". `enquiry-steps.html` is rejected and kept as history. He asked for a prompt for Codex or ChatGPT, "much better with visuals": the pictures should look like a mailbox when messages are shown and like the agent's response window when the AI is working, with a link to his examples folder. Prompt: `00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_VISUALS_CODEX.md`. Output folder for Codex: `enquiry/v2/`. Codex does not commit; Claude saves after Brad's review.
+
 ## 8. Limits
 
 - No reader test was run. Nobody outside the project has read the map or used the method.

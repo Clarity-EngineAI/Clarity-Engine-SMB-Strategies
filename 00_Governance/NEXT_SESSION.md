@@ -1,3 +1,20 @@
+# Enquiry pictures: Brad runs the Codex or ChatGPT prompt
+
+In plain words: Brad turned down the simple four-card page. A prompt is ready for Codex or ChatGPT to draw the four pictures as real-looking screens (mailbox, AI agent window, draft with "Approve and send", mailbox). Brad runs it; then the result is reviewed and saved.
+
+7 November 2026, 3:10 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-07-ENQUIRY_VISUALS_HANDOFF.md`.
+
+Main (Brad, in Codex or ChatGPT): Enquiry workflow pictures: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_VISUALS_CODEX.md.
+
+Parallel: Website in the document style: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-WEBSITE_V13_DOCUMENT_STYLE.md.
+
+Recommended next-session model: the strongest GPT model in Codex or ChatGPT for the pictures; Claude Opus 5.5 to review and save afterwards.
+Reasoning level: high.
+Reason: visual design work, then a check against the locked document style.
+
+Previous version of this block, kept below.
+
+
 # Enquiry steps page ready for Brad's verdict
 
 In plain words: the enquiry diagram is now one simple page of four picture cards, with Sam as the human in the loop. Options 2 and 3 are kept only as what not to do. Brad accepts it or asks for small fixes. The website mockup in the document style is still a separate parallel session.

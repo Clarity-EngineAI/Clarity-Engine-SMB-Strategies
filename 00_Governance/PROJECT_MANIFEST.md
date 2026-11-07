@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Enquiry pictures handed to Codex or ChatGPT | 7 November 2026, 3:10 PM | CE-WORKFLOWMAP-20261107-c3a7
+
+- Status: Review. Brad rejected `enquiry/enquiry-steps.html` (kept as history) and asked for a prompt for Codex or ChatGPT, which he finds better with visuals: mailbox screens for the emails, an AI agent window for the AI's work, the draft with "Approve and send" for Sam, "human in the loop" in the intro.
+- New: `00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_VISUALS_CODEX.md` (links Brad's examples folder `01_Brand_System/Website - screenshots/Workflow examples/`), checkpoint `00_Governance/Sessions/Checkpoints/2026-11-07-ENQUIRY_VISUALS_HANDOFF.md`. Changed: `BACKGROUND.md` section 7d.
+- Next: Brad runs the prompt in Codex or ChatGPT. Output goes to `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/v2/`. Codex does not commit; Claude reviews and saves after Brad's verdict.
+- Approval needed: Brad's verdict on the new pictures. B2 not a master standard; no website, form or client use approved.
+
 ## Enquiry steps rebuilt simply (last attempt) | 7 November 2026, 3:15 PM | CE-WORKFLOWMAP-20261107-c3a7
 
 - Status: Review. Brad said the three options were overcomplicated; this is the last attempt. New: `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/enquiry-steps.html`: four picture cards (Sarah emails, AI gets it ready, Sam as human in the loop approves, Sarah gets the reply) with "Next step" between them on phones. "Human in the loop" is in the intro.
