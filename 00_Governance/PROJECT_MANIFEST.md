@@ -1,5 +1,14 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Enquiry steps rebuilt simply (last attempt) | 7 November 2026, 3:15 PM | CE-WORKFLOWMAP-20261107-c3a7
+
+- Status: Review. Brad said the three options were overcomplicated; this is the last attempt. New: `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/enquiry-steps.html`: four picture cards (Sarah emails, AI gets it ready, Sam as human in the loop approves, Sarah gets the reply) with "Next step" between them on phones. "Human in the loop" is in the intro.
+- Options 2 and 3 renamed `NOT-THIS_option-2-handovers.html` and `NOT-THIS_option-3-sequence.html` (examples of what not to do); `build_enquiry.py` writes the new names. Option 1 kept as history. Changed: `BACKGROUND.md` section 7c, `FIND_IT.md`. New screenshots `enquiry/shots/enquiry-steps-1340.png`, `enquiry-steps-375.png`.
+- Checks: 375 px is 375 of 375 px wide; brand fonts load; no price; nothing sent before Sam approves. Not checked: print, Safari, Firefox, screen reader, reader test.
+- Recorded without asking Brad: hand-written HTML rather than diagram-design; rules check and "Message Sam" left out; Sarah's bands lilac.
+- Approval needed: Brad accepts or rejects `enquiry-steps.html`. B2 not a master standard; no form change or client use approved.
+- Next: Enquiry steps review (B2), prompt `00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_STEPS_REVIEW.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-11-07-ENQUIRY_STEPS_SIMPLE.md`. Parallel website v13 task unchanged.
+
 ## Enquiry to booking diagram options built | 7 November 2026, 2:30 PM | CE-WORKFLOWMAP-20261107-c3a7
 
 - Status: Review. Completed: three options of Sam's enquiry to booking workflow in the document style, drawn with diagram-design from one form record: `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/option-1-swimlane.html`, `option-2-handovers.html`, `option-3-sequence.html`.

@@ -654,9 +654,9 @@ PAIRS = [(INK, f) for f in (WHITE, MINT, LILAC, YELLOW, GREY)] + [(SLATE, WHITE)
 OPTIONS = [
     ('option-1-swimlane.html', 'enq-swimlane', 'who does each step', 'Who does each step',
      'Each row is someone. Read left to right.', swimlane),
-    ('option-2-handovers.html', 'enq-handovers', 'what passes between steps', 'What passes from step to step',
+    ('NOT-THIS_option-2-handovers.html', 'enq-handovers', 'what passes between steps', 'What passes from step to step',
      'Each card is a step. The words over each arrow say what passes to the next step.', cards),
-    ('option-3-sequence.html', 'enq-sequence', 'what happens, in order', 'What happens, in order',
+    ('NOT-THIS_option-3-sequence.html', 'enq-sequence', 'what happens, in order', 'What happens, in order',
      'Read from top to bottom. Each arrow is something passing between Sarah, Sam and the software.', sequence),
 ]
 

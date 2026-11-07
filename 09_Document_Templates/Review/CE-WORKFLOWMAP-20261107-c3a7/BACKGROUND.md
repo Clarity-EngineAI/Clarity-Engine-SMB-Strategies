@@ -130,6 +130,21 @@ Checks done:
 
 Not checked: print, Safari and Firefox, a screen reader, a reader test with an owner, and a record with gaps. Choosing an option does not approve form changes, a rating field in the form, or client use.
 
+## 7c. Enquiry steps, simple version (7 November 2026, 3:15 PM)
+
+Brad (chat, 7 November 2026): the options were overcomplicated. Options 2 and 3 are "complete fails", kept only as examples of what not to do (renamed `NOT-THIS_option-2-handovers.html` and `NOT-THIS_option-3-sequence.html`, screenshots likewise; `build_enquiry.py` writes the new names). Option 1 stays as history. He asked for: a simple, obvious layout; a series of pictures with "Next step" between them so it fits a phone; minimal stacked words, not sentences; "human in the loop" in the intro, because nothing goes out before a human in the loop approves it. Its only job is to show an email enquiry through to the business's reply. This is the last attempt on this diagram.
+
+Inspiration: Brad's five screenshots in `01_Brand_System/Website - screenshots/Workflow examples/`. The two closest were the row of picture cards (a small picture of the inbox, the draft and so on, a bold title, one line) and the "1 email, 3 jobs done" image (the email, the AI, then the finished jobs). No further research was needed.
+
+File: `enquiry/enquiry-steps.html`. Four cards: 1 Sarah, emails the business; 2 AI assistant, gets it ready; 3 Sam, human in the loop, checks and approves; 4 Sarah, gets the reply. Each card has a coloured name band, a small picture of the actual thing (the email, three ticked jobs, the draft with "Approve and send", the reply and visit time) and two or three stacked words. Phones: cards stack with "Next step" and a down arrow. Wide screens: one row with arrows. Sam's card is the only one with a heavy border and a yellow band.
+
+Decisions taken without asking Brad (open to overturn):
+- Hand-written HTML in the document style, not the diagram-design skill or the record-driven script. The earlier "diagram-design only" instruction produced the rejected options; this layout is too simple to need it. The record and script stay for the form work later.
+- The rules check and "Message Sam" steps are left out; the AI's jobs follow Brad's example (read, check calendar, draft). The tentative calendar hold shows as "Tue 1:45 pm" and the draft as "Not sent".
+- Sarah's bands are lilac so her cards do not merge into the grey picture area.
+
+Checks: 1340 px and 375 px screenshots in `enquiry/shots/` (the 375 px one rendered in a true 375 px frame); at 375 px the page is 375 of 375 px wide with nothing wider; brand fonts load; no price; nothing is sent before Sam approves. Not checked: print, Safari, Firefox, a screen reader, a reader test.
+
 ## 8. Limits
 
 - No reader test was run. Nobody outside the project has read the map or used the method.

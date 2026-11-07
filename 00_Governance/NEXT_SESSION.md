@@ -1,3 +1,20 @@
+# Enquiry steps page ready for Brad's verdict
+
+In plain words: the enquiry diagram is now one simple page of four picture cards, with Sam as the human in the loop. Options 2 and 3 are kept only as what not to do. Brad accepts it or asks for small fixes. The website mockup in the document style is still a separate parallel session.
+
+7 November 2026, 3:15 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-07-ENQUIRY_STEPS_SIMPLE.md`.
+
+Main: Enquiry steps review (B2): resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_STEPS_REVIEW.md.
+
+Parallel: Website in the document style: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-WEBSITE_V13_DOCUMENT_STYLE.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: any correction is visual work against the locked document style.
+
+Previous version of this block, kept below.
+
+
 # Enquiry diagram options ready for Brad's choice
 
 In plain words: the three diagrams of Sam's enquiry to booking workflow are drawn in the document style. Brad picks one. The website mockup in the document style is still a separate parallel session.

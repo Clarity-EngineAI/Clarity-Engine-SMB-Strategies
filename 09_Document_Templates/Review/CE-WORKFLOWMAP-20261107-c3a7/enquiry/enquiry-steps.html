@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From an email enquiry to a reply</title>
+<!-- 7 November 2026, 3:10 PM NZDT. CE-WORKFLOWMAP-20261107-c3a7, enquiry steps. Background: ../BACKGROUND.md section 7c. -->
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--ink:#051C1F;--slate:#445D60;--rule:#D0D9DD;--white:#FFFFFF;--lilac:#cec8f4;--mint:#c5e5cb;--yellow:#ffd64e;--grey:#ebe9ef}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.5 'PP Neue Montreal',sans-serif}
+main{max-width:72rem;margin:0 auto;padding:2rem 1rem}
+.logo{display:block;height:32px;width:auto}
+h1,h2{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;line-height:1.1}
+h1{font-size:2.4rem;margin:1.5rem 0 .75rem}
+.intro{font-size:1.1rem;margin:0;max-width:40rem}
+.intro b{font-weight:500}
+.flow{display:grid;margin:2rem 0 0}
+.step{display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--white)}
+.who{margin:0;display:flex;align-items:center;gap:.6rem;min-height:2.6rem;padding:.5rem .75rem;background:var(--grey);font-weight:500;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;line-height:1.25}
+.no{display:inline-flex;align-items:center;justify-content:center;width:1.9rem;height:1.9rem;background:var(--white);font-size:1rem;letter-spacing:0;flex-shrink:0}
+.who small{display:block;font-size:inherit;font-weight:400}
+.step.customer .who{background:var(--lilac)}
+.step.ai .who{background:var(--mint)}
+.step.human{border:2px solid var(--ink)}
+.step.human .who{background:var(--yellow)}
+.pic{display:flex;flex-direction:column;justify-content:center;gap:.4rem;padding:1rem .75rem;background:var(--grey);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:.8rem;line-height:1.35}
+.win{background:var(--white);border:1px solid var(--rule);padding:.6rem .7rem}
+.win p{margin:0}
+.win .top{display:flex;justify-content:space-between;gap:.5rem;color:var(--slate)}
+.win .from{font-weight:500;font-size:.9rem;margin-top:.2rem}
+.win .muted{color:var(--slate)}
+.done{margin:0;display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--rule);padding:.45rem .6rem}
+.done svg{width:16px;height:16px;flex-shrink:0}
+.done span{color:var(--slate);margin-left:auto}
+.btns{display:flex;gap:.4rem;margin-top:.55rem}
+.btn{padding:.3rem .6rem;border:1px solid var(--ink);font-weight:500}
+.btn.go{background:var(--ink);color:var(--white)}
+.step h2{font-size:1.45rem;margin:0;padding:.9rem .75rem .6rem}
+.step ul{list-style:none;margin:0 .75rem .75rem;padding:0}
+.step li{padding:.4rem 0;border-top:1px solid var(--rule)}
+.next{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;padding:.6rem 0;color:var(--slate);font-weight:500;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase}
+.next svg{width:28px;height:28px}
+footer{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--rule);font-size:.85rem;color:var(--slate)}
+@media (min-width:60rem){
+  .flow{grid-template-columns:1fr auto 1fr auto 1fr auto 1fr}
+  .pic{min-height:11rem}
+  .next{padding:0 .4rem}
+  .next span{display:none}
+  .next svg{transform:rotate(-90deg)}
+}
+@media print{.flow{grid-template-columns:1fr auto 1fr auto 1fr auto 1fr}.next{padding:0 .3rem}.next span{display:none}.next svg{transform:rotate(-90deg)}footer{display:none}}
+</style>
+</head>
+<body>
+<main>
+<img class="logo" src="../../../../01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/svg/ce-lockup-black.svg" alt="Clarity Engine">
+<h1>From an email enquiry to a reply</h1>
+<p class="intro">Every Clarity Engine workflow has a <b>human in the loop</b>. The AI does the groundwork. Nothing goes out until a person approves it.</p>
+
+<div class="flow" role="list">
+  <section class="step customer" role="listitem" aria-labelledby="s1">
+    <p class="who"><span class="no">1</span>Sarah</p>
+    <div class="pic" aria-hidden="true">
+      <div class="win">
+        <p class="top"><span>New email</span><span>9:12 am</span></p>
+        <p class="from">Sarah</p>
+        <p>Quote request</p>
+        <p class="muted">Hi, could you quote for regular help at my shop?</p>
+      </div>
+    </div>
+    <h2 id="s1">Emails the business</h2>
+    <ul><li>New sales enquiry</li><li>Quote request</li></ul>
+  </section>
+
+  <div class="next" aria-hidden="true"><span>Next step</span><svg viewBox="0 0 28 28"><path d="M14 2 V24 M7 17 L14 25 L21 17" fill="none" stroke="#051C1F" stroke-width="2"/></svg></div>
+
+  <section class="step ai" role="listitem" aria-labelledby="s2">
+    <p class="who"><span class="no">2</span>AI assistant</p>
+    <div class="pic" aria-hidden="true">
+      <p class="done"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#c5e5cb"/><path d="M4 8.5 L7 11 L12 5" fill="none" stroke="#051C1F" stroke-width="1.8"/></svg>Read enquiry</p>
+      <p class="done"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#c5e5cb"/><path d="M4 8.5 L7 11 L12 5" fill="none" stroke="#051C1F" stroke-width="1.8"/></svg>Checked calendar<span>Tue 1:45 pm</span></p>
+      <p class="done"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#c5e5cb"/><path d="M4 8.5 L7 11 L12 5" fill="none" stroke="#051C1F" stroke-width="1.8"/></svg>Drafted reply<span>Not sent</span></p>
+    </div>
+    <h2 id="s2">Gets it ready</h2>
+    <ul><li>Reads enquiry</li><li>Checks calendar</li><li>Drafts email reply</li></ul>
+  </section>
+
+  <div class="next" aria-hidden="true"><span>Next step</span><svg viewBox="0 0 28 28"><path d="M14 2 V24 M7 17 L14 25 L21 17" fill="none" stroke="#051C1F" stroke-width="2"/></svg></div>
+
+  <section class="step human" role="listitem" aria-labelledby="s3">
+    <p class="who"><span class="no">3</span><span>Sam<small>Human in the loop</small></span></p>
+    <div class="pic" aria-hidden="true">
+      <div class="win">
+        <p class="top"><span>Draft reply</span><span>To Sarah</span></p>
+        <p class="from">Hi Sarah,</p>
+        <p class="muted">Thanks for getting in touch. I can come and see your shop on Tuesday at 1:45 pm.</p>
+        <p class="btns"><span class="btn">Edit</span><span class="btn go">Approve and send</span></p>
+      </div>
+    </div>
+    <h2 id="s3">Checks and approves</h2>
+    <ul><li>Reads the draft</li><li>Changes anything</li><li>Approves and sends</li></ul>
+  </section>
+
+  <div class="next" aria-hidden="true"><span>Next step</span><svg viewBox="0 0 28 28"><path d="M14 2 V24 M7 17 L14 25 L21 17" fill="none" stroke="#051C1F" stroke-width="2"/></svg></div>
+
+  <section class="step customer" role="listitem" aria-labelledby="s4">
+    <p class="who"><span class="no">4</span>Sarah</p>
+    <div class="pic" aria-hidden="true">
+      <div class="win">
+        <p class="top"><span>New email</span><span>10:05 am</span></p>
+        <p class="from">Sam</p>
+        <p>Re: Quote request</p>
+      </div>
+      <div class="win">
+        <p class="top"><span>Visit</span></p>
+        <p class="from">Tuesday, 1:45 pm</p>
+      </div>
+    </div>
+    <h2 id="s4">Gets the reply</h2>
+    <ul><li>Answer from Sam</li><li>Visit time offered</li></ul>
+  </section>
+</div>
+
+<footer>Prepared with Clarity Engine</footer>
+</main>
+</body>
+</html>
