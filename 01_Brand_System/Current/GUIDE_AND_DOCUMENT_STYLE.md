@@ -4,16 +4,20 @@ In plain words: this is how every Clarity Engine guide, checklist, setup plan an
 
 Approved by Brad Friis in chat on 4 November 2026 (D-GUIDESTYLE-20261104). Status: Approved for the uses below. Not yet applied to existing documents; see "Applying it".
 
+Locked 7 November 2026, 12:50 PM (D-DOCSTYLE-MASTER-20261107). Brad, in chat: this is "the over ruling style guide I want used for the project" and "It is 100% confirmed that all forms and documents will follow the provided style as Clarity Engine's identity." For forms, documents and diagrams, this page overrules every other branding rule.
+
+Benchmark build: [Ridgeline Builders AI policy](../../09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html). When this page and a new build disagree, match the benchmark.
+
 ## Where it applies
 
-- Guides, checklists, setup plans, forms and printed or PDF documents Clarity Engine gives to clients.
-- A website mockup, as a test of these colours (Brad asked for this on 4 November 2026). It does not change the live website or approve publication.
+- Guides, checklists, setup plans, forms, diagrams and printed or PDF documents Clarity Engine gives to clients. Locked.
+- The website: not yet. The website stays on Kōwhai and Tide until Brad sees a mockup in this style and approves it. If he approves, the brand kit is updated to match.
 
 It does not change the logo rules, the fonts or the contact details in [the current design guide](../CURRENT_DESIGN_GUIDE.md).
 
-## An exception to record
+## Where it overrules the colour record
 
-The colour record [values.md](COLOUR_IDENTITY/DIRECTION_A/values.md) says no pale tints and Kōwhai gold for buttons only. Brad approved the three light colours below for the uses above on 4 November 2026. The colour record has not been edited. Where it disagrees with this page for these uses, this page wins.
+The colour record [values.md](COLOUR_IDENTITY/DIRECTION_A/values.md) says no pale tints, Kōwhai gold for buttons only, and lists #ffd64e and #cec8f4 as retired. For the uses above, this page wins: lilac, mint, yellow and pale grey are current. The colour record has not been edited; it is updated only if Brad approves the website mockup.
 
 ## Colours
 

@@ -1,6 +1,6 @@
 # Workflow map and AI-fit rating: background
 
-7 November 2026, 1:15 AM NZDT. Task B2 (`12_Business/Marketing/WEBSITE_STRATEGY_V2.md` section 12). ID CE-WORKFLOWMAP-20261107-c3a7. Version 0.1. Status: Review. Brad approves it as a master standard; drafting does not.
+7 November 2026, 1:15 AM NZDT; updated 7 November 2026, 2:20 PM NZDT (section 7b). Task B2 (`12_Business/Marketing/WEBSITE_STRATEGY_V2.md` section 12). ID CE-WORKFLOWMAP-20261107-c3a7. Version 0.1. Status: Review. Brad approves it as a master standard; drafting does not.
 
 In plain words: why the map and the rating work the way they do, where each rule came from, and what was and was not checked. The client never sees this page.
 
@@ -97,6 +97,38 @@ Brad rejected the text-list map: "absolutely no way is this an effective way to 
 - Style: a `clarity-engine` profile saved in the skill's profile folder (`~/.diagram-design/profiles/`, outside git) plus the project marker `.diagram-design` (`profile: clarity-engine`), both approved by Brad in chat. Brand colours and fonts; rating chips copy the website; Tide marks only the two start-here steps. Text contrast 5.4 to 1 or better.
 - Checks: skill `self_check.py` OK on all three; screenshots at 1340 px in `options/shots/`; brand fonts load (browser font check); below about 1000 px the diagram scrolls sideways inside its frame rather than shrinking. Budget: 8 steps and 9 connections, inside the skill's 9 and 12.
 - Not checked: print, Safari and Firefox, a screen reader, a reader test, a second workflow or a record with gaps ("Not rated yet" draws a dashed circle but was not shown).
+
+## 7b. Enquiry to booking options (7 November 2026, 2:20 PM)
+
+The 7a options drew the wrong workflow. The one Brad wants drawn is Sam's: an email enquiry is checked against Sam's rules, a calendar hold is pencilled in, a reply is drafted, Sam gets a message, and Sam checks and taps send. Task prompt: `00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_TO_BOOKING_DIAGRAMS.md`. The 7a files stay in `options/` as history and were not changed.
+
+Files in `enquiry/`:
+- `record_enquiry.json`: one form record (`ce-managed-1`, passes `model.validate`): 1 person, 3 tools, 6 materials, 5 tasks, 6 connections, 1 proposed improvement.
+- `ai_fit_enquiry.json`: ratings by task id, worked out with the four questions in section 3. Check against Sam's rules, Check Sam's calendar and Message Sam: Good fit. Write the reply: Fit with checks (Sarah relies on the time it offers). Sam checks and taps send: Keep it human.
+- `build_enquiry.py` writes `option-1-swimlane.html` (who does each step), `option-2-handovers.html` (what passes between steps) and `option-3-sequence.html` (what happens, in order). Every word in the diagrams comes from the two files above, apart from fixed words such as "Finish", "Only if" and "Sam must agree". The gate person, the outside person, the channel and the arrow words are all worked out from the record.
+- `shots/`: the three options at 1340 px.
+
+Decisions made without asking Brad mid-task (recorded so he can overturn them):
+- Sarah is not a "person" in the form. People are the business's own staff; they get roles and checks and feed the AI policy and setup plan. Sarah appears in the workflow start and finish, and as the outside person the send step hands over to. The form already allows a handover to someone outside the business (its own tests use "Review team"). Her lane and lifeline are labelled "Outside the business".
+- What passes between steps (Sarah's email, Rules result, Calendar hold, Draft reply, Note to Sam) is drawn from the form's materials, which each step uses or creates. That keeps arrow words short and means the arrows cannot say something the record does not.
+- Both ways out of the rules check are recorded as "only if" links ("Fits the rules", "Does not fit"), so the diagrams show the branch from the data. What happens when an enquiry does not fit is still open; for now Sam is told and decides.
+- The third option is a sequence diagram, not one of Brad's earlier picks. None of those shows a time-ordered exchange between a person and their tools, which is the clearest way to show that nothing leaves before Sam taps send.
+
+Style: the document style (D-DOCSTYLE-MASTER-20261107), checked against `CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html`. The `clarity-engine` profile in `~/.diagram-design/profiles/` was rewritten from the 7a brand colours to this style: white page, square corners, Rule borders, Ink and Slate text, mint and lilac number tiles, yellow heading line, coloured bands. The skill's own style guide was not changed. Deliberate departures from the skill:
+- Text sizes 16, 12 and 11 px (the skill's presentation sizes), to match the benchmark's 16 px body text.
+- The send step is the one focal element: a 2 px Ink border plus a grey "Sam must agree" band with its words. Its arrow is also 2 px. No other emphasis colour is used.
+- The sequence option's branch box says "Only if" rather than the usual "opt", and adds a second box around the send step. Fine for this reader; not the skill's standard form.
+- The page is wider than the benchmark (86rem, not a reading column) so the diagram fits without shrinking. Everything else matches: logo, heading font, topic boxes, tiles, yellow lines and bands.
+
+Checks done:
+- `model.validate` passes on the record; colour contrast check in the script (lowest text contrast 7.0 to 1).
+- Skill `self_check.py`: OK on all three.
+- Screenshots at 1340 px reviewed. First round found three faults in the sequence option (frames hid the lifelines, Sam's bar ran through the band, the finish row was cramped); fixed and re-shot.
+- Phone width: at a true 375 px (browser device emulation) the page does not scroll sideways (375 of 375 px) and each diagram scrolls inside its own frame (1272 px wide). Brand fonts load. Headless Chrome cannot go below 500 px, so its "375" shots were wrong and were removed.
+- Wording: no price or dollar estimate anywhere ("No price", "It never estimates a price"); the draft is "saved to drafts. Not sent"; "Nothing reaches Sarah until Sam taps send".
+- Side by side with the benchmark at 1340 px: same family.
+
+Not checked: print, Safari and Firefox, a screen reader, a reader test with an owner, and a record with gaps. Choosing an option does not approve form changes, a rating field in the form, or client use.
 
 ## 8. Limits
 

@@ -1,3 +1,37 @@
+# Enquiry diagram options ready for Brad's choice
+
+In plain words: the three diagrams of Sam's enquiry to booking workflow are drawn in the document style. Brad picks one. The website mockup in the document style is still a separate parallel session.
+
+7 November 2026, 2:30 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-07-ENQUIRY_DIAGRAM_OPTIONS_BUILT.md`.
+
+Main: Enquiry diagram choice (B2): resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_DIAGRAM_CHOICE.md.
+
+Parallel: Website in the document style: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-WEBSITE_V13_DOCUMENT_STYLE.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: both tasks are visual work against a locked benchmark, where small styling drift is the failure to avoid.
+
+Previous version of this block, kept below.
+
+
+# Document style locked; diagrams and website mockup next
+
+In plain words: Brad locked the document style (the AI policy look) as the overruling style for every form, document and diagram (D-DOCSTYLE-MASTER-20261107). The diagrams continue in the main chat, now in that style. A separate session builds a website mockup in the same style; if Brad approves it, the brand kit is updated.
+
+7 November 2026, 12:55 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-07-DOCUMENT_STYLE_LOCKED.md`.
+
+Main: Enquiry to booking workflow diagrams: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_TO_BOOKING_DIAGRAMS.md.
+
+Parallel: Website in the document style: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-07-WEBSITE_V13_DOCUMENT_STYLE.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: both tasks are visual design against a locked benchmark, where small styling drift is the failure to avoid.
+
+Previous version of this block, kept below.
+
+
 # Enquiry to booking workflow diagrams (B2)
 
 In plain words: the three diagram options used the wrong workflow (the builder walkthrough). Next, redraw them with the diagram-design tool for Sam's email enquiry, calendar hold, draft reply and "ready to send" note.

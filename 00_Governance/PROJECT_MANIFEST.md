@@ -1,5 +1,23 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Enquiry to booking diagram options built | 7 November 2026, 2:30 PM | CE-WORKFLOWMAP-20261107-c3a7
+
+- Status: Review. Completed: three options of Sam's enquiry to booking workflow in the document style, drawn with diagram-design from one form record: `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/option-1-swimlane.html`, `option-2-handovers.html`, `option-3-sequence.html`.
+- New: `enquiry/record_enquiry.json` (`ce-managed-1`, passes `model.validate`), `enquiry/ai_fit_enquiry.json`, `enquiry/build_enquiry.py`, `enquiry/fonts.css`, `enquiry/shots/` (3 at 1340 px). Changed: `BACKGROUND.md` section 7b. Outside the project: `~/.diagram-design/profiles/clarity-engine.md` rewritten to the document style (approved in chat).
+- Checks: `self_check.py` OK on all three; contrast 7.0 to 1 or better; true 375 px no page sideways scroll; brand fonts load; no price; nothing sent before Sam taps send; one family with the benchmark. Not checked: print, Safari, Firefox, screen reader, reader test.
+- Recorded without asking Brad: Sarah is an outside handover recipient, not a form person; both rules-check branches are "only if"; third type is a sequence diagram.
+- Approval needed: Brad picks one option (recommended: option 1). B2 not yet a master standard. No form change, rating field or client use approved.
+- Next: Enquiry diagram choice (B2), prompt `00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_DIAGRAM_CHOICE.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-11-07-ENQUIRY_DIAGRAM_OPTIONS_BUILT.md`. Parallel website v13 task unchanged.
+
+## Document style locked as the overruling style | 7 November 2026, 12:55 PM | D-DOCSTYLE-MASTER-20261107
+
+- Status: Decided. Brad (chat): the guide and document style is "the over ruling style guide I want used for the project"; "100% confirmed that all forms and documents will follow the provided style". Benchmark: `09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html`.
+- Scope: forms, documents and diagrams. Website stays on Kōwhai and Tide until Brad approves a mockup in the document style; brand kit and `values.md` updated only then.
+- Why the workflow diagrams were off-style: the diagram-design profile `clarity-engine` was built from the website colours (off-white page, grey panel, rounded corners, Tide accent). The diagram prompt now requires the document style tokens.
+- Changed: `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`, `01_Brand_System/CURRENT_DESIGN_GUIDE.md`, `01_Brand_System/DESIGN_GUIDE_HISTORY.md`, `FIND_IT.md`, `00_Governance/Sessions/Prompts/2026-11-07-ENQUIRY_TO_BOOKING_DIAGRAMS.md`. New: `00_Governance/Sessions/Prompts/2026-11-07-WEBSITE_V13_DOCUMENT_STYLE.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-11-07-DOCUMENT_STYLE_LOCKED.md`.
+- Not changed: the colour record, brand kit, v12, the diagram profile (outside the project folder).
+- Next (this chat): enquiry to booking diagrams in the document style. Parallel: website v13 mockup in a new session. Model for both: Claude Opus 5.5, high.
+
 ## Workflow diagrams redirected to enquiry to booking | 7 November 2026, 12:45 PM | CE-WORKFLOWMAP-20261107-c3a7
 
 - Brad (chat): the options should show the email enquiry through to the calendar visit and the "ready to send" note (D-ENQUIRYBOOKING-20261106), not the builder walkthrough, and must use the diagram-design tool only. The builder options are kept as history in `options/`.

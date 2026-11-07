@@ -23,7 +23,7 @@ If a session changes where something lives, it updates this page before it finis
 
 ## Operations
 - [AI policy (staff agreement) template](09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/AI_POLICY_TEMPLATE_v0.1_Review.md): the policy each client's team signs, with a [filled builder example](09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html) (approved 7 November 2026; Brad still to do his own check before first client use).
-- [Workflow map template](09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/WORKFLOW_MAP_TEMPLATE_v0.1_Review.md): a client's main work step by step, each step rated for AI, with a [filled builder example](09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/example/WORKFLOW_MAP_EXAMPLE_BUILDER_v0.1_Review.html) (in review). [Three workflow diagram options](09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/options/option-1-swimlane.html) drawn from a form record (in review).
+- [Workflow map template](09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/WORKFLOW_MAP_TEMPLATE_v0.1_Review.md): a client's main work step by step, each step rated for AI, with a [filled builder example](09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/example/WORKFLOW_MAP_EXAMPLE_BUILDER_v0.1_Review.html) (in review). [Three enquiry to booking diagram options](09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/option-1-swimlane.html) in the document style, drawn from a form record (in review).
 - [Operations folder](12_Business/Operations/README.md): what belongs here.
 
 ## Finance
@@ -34,7 +34,7 @@ If a session changes where something lives, it updates this page before it finis
 
 ## Brand
 - [Current design guide](01_Brand_System/CURRENT_DESIGN_GUIDE.md): start here for colours, fonts, logo and movement.
-- [Guide and document style](01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md): lively colours and one-instruction-per-line layout for guides, checklists and documents.
+- [Guide and document style](01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md): the locked style for every form, document and diagram; it overrules all other branding rules (7 Nov 2026). Match the [benchmark, the AI policy example](09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html).
 - [Brand kit pages](01_Brand_System/Current/LOGO_BRAND_KIT/KIT/index.html): open in a browser.
 - [Word and slide templates](01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/FIELD_GUIDE.md): what goes in each gap.
 - [Logo files](01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/), [email signature](01_Brand_System/Current/LOGO_BRAND_KIT/EMAIL_SIGNATURE/), [animated logo](01_Brand_System/Current/LOGO_BRAND_KIT/MOTION/), [picture prompts](01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/).

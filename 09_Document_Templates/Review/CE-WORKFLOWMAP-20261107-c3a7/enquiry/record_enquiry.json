@@ -1,0 +1,105 @@
+{
+  "schema": "ce-managed-1",
+  "revision": 1,
+  "answers": {"business.name": {"state": "answered", "value": "Sam's business"}},
+  "people": [
+    {"id": "person-sam", "name": "Sam", "role": "Owner"}
+  ],
+  "tools": [
+    {"id": "tool-email", "name": "Email", "business_use": "Customer enquiries and replies"},
+    {"id": "tool-calendar", "name": "Calendar", "business_use": "Sam's visits and travel"},
+    {"id": "tool-ai", "name": "AI assistant", "business_use": "Reads enquiries, checks the calendar, writes drafts"}
+  ],
+  "materials": [
+    {"id": "mat-email", "name": "Sarah's email", "kind": "other", "version": "", "location": "Sam's inbox"},
+    {"id": "mat-rules", "name": "Visit rules", "kind": "completed document", "version": "", "location": "Written by Sam"},
+    {"id": "mat-check", "name": "Rules result", "kind": "other", "version": "", "location": "Goes into the note to Sam"},
+    {"id": "mat-hold", "name": "Calendar hold", "kind": "other", "version": "", "location": "Sam's calendar, marked tentative"},
+    {"id": "mat-draft", "name": "Draft reply", "kind": "completed document", "version": "", "location": "Email drafts, not sent"},
+    {"id": "mat-note", "name": "Note to Sam", "kind": "other", "version": "", "location": "A message to Sam's phone"}
+  ],
+  "workflows": [
+    {
+      "id": "workflow-enquiry-to-visit",
+      "name": "From enquiry to a booked visit",
+      "purpose": "Answer a new enquiry quickly and offer a first visit, with Sam in charge of what goes out",
+      "start": "Sarah's email arrives",
+      "finish": "Sarah gets Sam's reply and the visit invite",
+      "performer_mode": "One person",
+      "review": "Check with Sam",
+      "areas": ["Sales and quotes"],
+      "tasks": [
+        {"id": "task-rules", "name": "Check against Sam's rules", "parent": "",
+         "inputs": "Sarah's email and Sam's visit rules",
+         "outputs": "Fits or does not fit, with the reasons. No price.",
+         "contributions": [{"id": "c-rules", "person": "", "tool": "tool-ai", "kind": "software", "work": "Checks the enquiry against Sam's rules: ongoing work within 45 minutes' drive", "continues": "Check Sam's calendar"}],
+         "material_links": [
+           {"id": "ml-rules-email", "material": "mat-email", "action": "uses", "purpose": "Quote for regular help at her shop in Titirangi", "version": ""},
+           {"id": "ml-rules-rules", "material": "mat-rules", "action": "uses", "purpose": "Which enquiries get a first visit", "version": ""},
+           {"id": "ml-rules-check", "material": "mat-check", "action": "creates", "purpose": "Fits or not, with the reasons", "version": ""}],
+         "handovers": [], "checks": {}, "approval": {}},
+
+        {"id": "task-calendar", "name": "Check Sam's calendar", "parent": "",
+         "inputs": "Sam's calendar and travel time",
+         "outputs": "Tuesday 1:45 to 2:30 pm pencilled in as tentative",
+         "contributions": [
+           {"id": "c-calendar-ai", "person": "", "tool": "tool-ai", "kind": "software", "work": "Finds a time, allowing for travel. Sam is in Glen Eden until 1 pm, 15 minutes away.", "continues": "Write the reply"},
+           {"id": "c-calendar-tool", "person": "", "tool": "tool-calendar", "kind": "software", "work": "Holds the time as tentative", "continues": ""}],
+         "material_links": [
+           {"id": "ml-calendar-check", "material": "mat-check", "action": "uses", "purpose": "Only when the enquiry fits", "version": ""},
+           {"id": "ml-calendar-hold", "material": "mat-hold", "action": "creates", "purpose": "Tuesday 1:45 to 2:30 pm, tentative", "version": ""}],
+         "handovers": [], "checks": {}, "approval": {}},
+
+        {"id": "task-draft", "name": "Write the reply in Sam's voice", "parent": "",
+         "inputs": "Sarah's email and the pencilled time",
+         "outputs": "Reply saved to drafts. Not sent.",
+         "contributions": [
+           {"id": "c-draft-ai", "person": "", "tool": "tool-ai", "kind": "software", "work": "Writes the reply in Sam's words and sign-off, with NZ spelling", "continues": "Message Sam"},
+           {"id": "c-draft-tool", "person": "", "tool": "tool-email", "kind": "software", "work": "Keeps the reply in drafts", "continues": ""}],
+         "material_links": [
+           {"id": "ml-draft-email", "material": "mat-email", "action": "uses", "purpose": "What Sarah asked for", "version": ""},
+           {"id": "ml-draft-hold", "material": "mat-hold", "action": "uses", "purpose": "The time to offer", "version": ""},
+           {"id": "ml-draft-draft", "material": "mat-draft", "action": "creates", "purpose": "Ready for Sam to check", "version": ""}],
+         "handovers": [], "checks": {}, "approval": {}},
+
+        {"id": "task-message", "name": "Message Sam", "parent": "",
+         "inputs": "What was done and why",
+         "outputs": "What was done, a short summary and a link to check and send",
+         "contributions": [{"id": "c-message", "person": "", "tool": "tool-ai", "kind": "software", "work": "Tells Sam what it did and why", "continues": "Sam checks and taps send"}],
+         "material_links": [
+           {"id": "ml-message-check", "material": "mat-check", "action": "uses", "purpose": "Why it fits, or why not", "version": ""},
+           {"id": "ml-message-note", "material": "mat-note", "action": "creates", "purpose": "Summary and a link to the draft", "version": ""}],
+         "handovers": [{"id": "h-message", "recipient": "person-sam", "receives": "Note with a link to check and send", "next": "Sam checks and taps send"}],
+         "checks": {}, "approval": {}},
+
+        {"id": "task-send", "name": "Sam checks and taps send", "parent": "",
+         "inputs": "The draft, the calendar hold and the note",
+         "outputs": "Reply and invite sent to Sarah",
+         "contributions": [{"id": "c-send", "person": "person-sam", "tool": "tool-email", "kind": "human", "work": "Reads the draft and the time, changes anything, then taps send", "continues": ""}],
+         "material_links": [
+           {"id": "ml-send-note", "material": "mat-note", "action": "uses", "purpose": "What to check", "version": ""},
+           {"id": "ml-send-draft", "material": "mat-draft", "action": "uses", "purpose": "The reply Sarah will get", "version": ""},
+           {"id": "ml-send-hold", "material": "mat-hold", "action": "updates", "purpose": "Becomes the visit invite", "version": ""}],
+         "handovers": [{"id": "h-send", "recipient": "Sarah", "receives": "Reply and invite", "next": ""}],
+         "checks": {"who": "person-sam", "other": "", "what": "The time, the wording and anything promised", "when": "Before it goes", "wrong": "Sarah could get a time Sam can't make, or a promise Sam didn't mean", "methods": ["Read source"]},
+         "approval": {"who": "Sam", "action": "Taps send", "wait": "Nothing reaches Sarah until Sam taps send", "evidence": ""}}
+      ],
+      "connections": [
+        {"id": "k-fits", "from": "task-rules", "to": "task-calendar", "kind": "conditional", "condition": "Fits the rules"},
+        {"id": "k-not", "from": "task-rules", "to": "task-message", "kind": "conditional", "condition": "Does not fit"},
+        {"id": "k-draft", "from": "task-calendar", "to": "task-draft", "kind": "next"},
+        {"id": "k-message", "from": "task-draft", "to": "task-message", "kind": "next"},
+        {"id": "k-send", "from": "task-message", "to": "task-send", "kind": "next"},
+        {"id": "k-end", "from": "task-send", "to": "", "kind": "finished"}
+      ]
+    }
+  ],
+  "improvements": [
+    {"id": "imp-connect", "title": "Connect the AI assistant to Sam's email and calendar", "workflow": "workflow-enquiry-to-visit", "task": "",
+     "safeguards": "Sam sets the visit rules. The AI applies them and shows its reasons. It never estimates a price.",
+     "excluded": "Sending, booking the customer and any promise wait for Sam.",
+     "human_checks": "Sam reads every draft and time before anything goes out.",
+     "state": "proposed"}
+  ],
+  "review": {"corrections": "", "limits": "For now, an enquiry that does not fit goes to Sam, who decides.", "next": "What should happen when an enquiry does not fit Sam's rules? How long can a tentative hold wait before Sam checks it?"}
+}

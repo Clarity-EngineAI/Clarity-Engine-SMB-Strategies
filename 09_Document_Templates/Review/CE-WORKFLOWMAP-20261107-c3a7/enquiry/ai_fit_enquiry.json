@@ -1,0 +1,11 @@
+{
+  "note": "Companion to record_enquiry.json, 7 November 2026. The form has no rating field yet. Keys are task ids. Ratings use the four questions in BACKGROUND.md section 3, first yes wins.",
+  "workflow": "workflow-enquiry-to-visit",
+  "ratings": {
+    "task-rules": {"rating": "good", "why": "Applies Sam's own rules and shows its reasons. Nothing goes out."},
+    "task-calendar": {"rating": "good", "why": "A tentative hold in Sam's own calendar. Nothing goes out."},
+    "task-draft": {"rating": "checks", "why": "Tells Sarah a time and what Sam offers."},
+    "task-message": {"rating": "good", "why": "A note to Sam only."},
+    "task-send": {"rating": "human", "why": "Sending is a promise to a customer."}
+  }
+}

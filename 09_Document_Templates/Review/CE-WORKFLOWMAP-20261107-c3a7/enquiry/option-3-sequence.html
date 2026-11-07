@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam&#x27;s business: from enquiry to a booked visit. Option 3 of 3</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--ink:#051C1F;--slate:#445D60;--tide:#005860;--rule:#D0D9DD;--white:#FFFFFF;--lilac:#cec8f4;--mint:#c5e5cb;--yellow:#ffd64e;--grey:#ebe9ef}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.5 'PP Neue Montreal',sans-serif}
+main{max-width:86rem;margin:0 auto;padding:2rem 1rem;counter-reset:t}
+h1,h2{font-family:'PP Frama','PP Neue Montreal',sans-serif;font-weight:400;line-height:1.1}
+h1{font-size:2.4rem;margin:1.5rem 0 .5rem}
+.stamp{font-size:.85rem;color:var(--slate);margin:0 0 1rem}
+.intro{font-size:1.1rem;margin:0 0 1.5rem;max-width:46rem}
+a{color:var(--tide)}
+.logo{display:block;height:32px;width:auto}
+.topic{counter-increment:t;border:1px solid var(--rule);margin:1.25rem 0;padding:0 0 1rem}
+.topic>h2{display:flex;align-items:center;gap:.75rem;margin:0;padding:.8rem 1rem;border-bottom:4px solid var(--yellow);font-size:1.45rem}
+.topic>h2::before{content:counter(t);display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;background:var(--mint);font:500 1.05rem 'PP Neue Montreal',sans-serif;flex-shrink:0}
+.topic:nth-of-type(even)>h2::before{background:var(--lilac)}
+.topic>*:not(h2):not(.diagram-container){margin-left:1rem;margin-right:1rem;max-width:46rem}
+.topic>h2+p{margin-top:.75rem}
+.label{font-weight:500;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;padding:.4rem .75rem;margin:1rem 1rem 0;background:var(--mint)}
+.label.know{background:var(--yellow)}.label.agree{background:var(--grey)}
+.label+ul,.label+p{border:1px solid var(--rule);border-top:0;margin-top:0;margin-bottom:0;padding:.6rem .75rem .6rem 2rem}
+.label.know+ul,.label.know+p{border-color:var(--yellow)}
+.label+p{padding-left:.75rem}
+li{margin:.3rem 0}
+.key{list-style:none;padding-left:.75rem!important}
+.key li{display:flex;gap:.6rem;align-items:baseline}
+.key svg{width:12px;height:12px;flex-shrink:0;align-self:center}
+.diagram-container{overflow-x:auto;margin:.75rem 0 0}
+.diagram-container>svg{display:block;width:100%;height:auto}
+svg text{font-family:'PP Neue Montreal',sans-serif}
+.tile-no{fill:var(--ink);font-size:14px;font-weight:500}
+.name{fill:var(--ink);font-size:16px;font-weight:500}
+.sub{fill:var(--slate);font-size:12px}
+.value{fill:var(--ink);font-size:12px}
+.guard{fill:var(--ink);font-size:12px}
+.field,.lane,.band,.arrow-label{fill:var(--ink);font-size:11px;font-weight:500;letter-spacing:.07em}
+.field{fill:var(--slate)}
+.lane{font-size:12px}
+.band-sub{fill:var(--ink);font-size:12px}
+.chip{font-size:11px;font-weight:500}
+.legend{fill:var(--slate);font-size:12px}
+footer{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--rule);font-size:.85rem;color:var(--slate)}
+@media print{.diagram-container{overflow-x:visible}.diagram-container>svg{min-width:0!important}footer{display:none}}
+</style>
+</head>
+<body>
+<main>
+<img class="logo" src="../../../../01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/svg/ce-lockup-black.svg" alt="Clarity Engine">
+<h1>Sam&#x27;s business: from enquiry to a booked visit</h1>
+<p class="stamp">Workflow map. Option 3 of 3: what happens, in order.</p>
+<p class="intro">Answer a new enquiry quickly and offer a first visit, with Sam in charge of what goes out. It starts when Sarah&#x27;s email arrives and finishes when Sarah gets Sam&#x27;s reply and the visit invite.</p>
+
+<section class="topic" aria-labelledby="enq-sequence-t1">
+<h2 id="enq-sequence-t1">What happens, in order</h2>
+<p>Read from top to bottom. Each arrow is something passing between Sarah, Sam and the software.</p>
+<div class="diagram-container"><svg viewBox="0 0 1272 1020" style="min-width:1272px" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="enq-sequence-title enq-sequence-desc"><title id="enq-sequence-title">Sam&#x27;s business: from enquiry to a booked visit</title><desc id="enq-sequence-desc">6 steps from &quot;Sarah&#x27;s email arrives&quot; to &quot;Sarah gets Sam&#x27;s reply and the visit invite&quot;. Nothing reaches Sarah until Sam taps send.</desc><defs><marker id="enq-sequence-arr" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 4 L0 8 Z" fill="#051C1F"/></marker><marker id="enq-sequence-arr-gate" viewBox="0 0 12 10" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 5 L0 10 Z" fill="#051C1F"/></marker></defs><rect x="0" y="0" width="1272" height="1020" fill="#FFFFFF"/><rect x="232" y="16" width="168" height="100" fill="#FFFFFF" stroke="#D0D9DD" stroke-width="1"/><text x="316" y="48" class="name" text-anchor="middle">Sarah</text><text x="316" y="70" class="sub" text-anchor="middle">Outside the business</text><line x1="316" y1="116" x2="316" y2="948" stroke="#445D60" stroke-width="1" stroke-dasharray="3 4"/><rect x="448" y="16" width="168" height="100" fill="#FFFFFF" stroke="#D0D9DD" stroke-width="1"/><text x="532" y="48" class="name" text-anchor="middle">Email</text><text x="532" y="70" class="sub" text-anchor="middle">Customer enquiries and</text><text x="532" y="86" class="sub" text-anchor="middle">replies</text><line x1="532" y1="116" x2="532" y2="948" stroke="#445D60" stroke-width="1" stroke-dasharray="3 4"/><rect x="664" y="16" width="168" height="100" fill="#FFFFFF" stroke="#D0D9DD" stroke-width="1"/><text x="748" y="48" class="name" text-anchor="middle">Sam</text><text x="748" y="70" class="sub" text-anchor="middle">Owner</text><line x1="748" y1="116" x2="748" y2="948" stroke="#445D60" stroke-width="1" stroke-dasharray="3 4"/><rect x="880" y="16" width="168" height="100" fill="#FFFFFF" stroke="#D0D9DD" stroke-width="1"/><text x="964" y="48" class="name" text-anchor="middle">AI assistant</text><text x="964" y="70" class="sub" text-anchor="middle">Reads enquiries,</text><text x="964" y="86" class="sub" text-anchor="middle">checks the calendar,</text><text x="964" y="102" class="sub" text-anchor="middle">writes drafts</text><line x1="964" y1="116" x2="964" y2="948" stroke="#445D60" stroke-width="1" stroke-dasharray="3 4"/><rect x="1096" y="16" width="168" height="100" fill="#FFFFFF" stroke="#D0D9DD" stroke-width="1"/><text x="1180" y="48" class="name" text-anchor="middle">Calendar</text><text x="1180" y="70" class="sub" text-anchor="middle">Sam&#x27;s visits and</text><text x="1180" y="86" class="sub" text-anchor="middle">travel</text><line x1="1180" y1="116" x2="1180" y2="948" stroke="#445D60" stroke-width="1" stroke-dasharray="3 4"/><rect x="492" y="384" width="728" height="172" fill="none" stroke="#D0D9DD" stroke-width="1"/><rect x="492" y="384" width="80" height="24" fill="#FFFFFF" stroke="#D0D9DD" stroke-width="1"/><text x="502" y="400" class="band">ONLY IF</text><text x="584" y="401" class="guard">Fits the rules</text><rect x="277" y="721" width="510" height="194" fill="none" stroke="#051C1F" stroke-width="2"/><rect x="959" y="254" width="10" height="396" fill="#FFFFFF" stroke="#445D60" stroke-width="1"/><rect x="743" y="630" width="10" height="168" fill="#FFFFFF" stroke="#445D60" stroke-width="1"/><rect x="278" y="722" width="508" height="30" fill="#ebe9ef"/><text x="288" y="742" class="band">SAM MUST AGREE</text><text x="411.96" y="742" class="band-sub">Nothing reaches Sarah until Sam taps send.</text><rect x="16" y="150" width="28" height="28" fill="#c5e5cb"/><text x="30" y="169" class="tile-no" text-anchor="middle">1</text><text x="56" y="170" class="name">Sarah&#x27;s email</text><text x="56" y="190" class="name">arrives</text><path d="M316 180 H532" fill="none" stroke="#051C1F" stroke-width="1.2" marker-end="url(#enq-sequence-arr)"/><rect x="16" y="234" width="28" height="28" fill="#cec8f4"/><text x="30" y="253" class="tile-no" text-anchor="middle">2</text><text x="56" y="254" class="name">Check against Sam&#x27;s</text><text x="56" y="274" class="name">rules</text><rect x="56" y="286" width="80" height="22" fill="#FFFFFF" stroke="#276438" stroke-width="1.5"/><circle cx="67" cy="297" r="4.5" fill="#276438" stroke="#276438" stroke-width="1.2"/><text x="77" y="301" class="chip" fill="#276438">Good fit</text><path d="M532 264 H959" fill="none" stroke="#051C1F" stroke-width="1.2" marker-end="url(#enq-sequence-arr)"/><path d="M969 278 H997 Q1005 278 1005 286 V302 Q1005 310 997 310 H969" fill="none" stroke="#051C1F" stroke-width="1.2" marker-end="url(#enq-sequence-arr)"/><rect x="16" y="414" width="28" height="28" fill="#c5e5cb"/><text x="30" y="433" class="tile-no" text-anchor="middle">3</text><text x="56" y="434" class="name">Check Sam&#x27;s</text><text x="56" y="454" class="name">calendar</text><rect x="56" y="466" width="80" height="22" fill="#FFFFFF" stroke="#276438" stroke-width="1.5"/><circle cx="67" cy="477" r="4.5" fill="#276438" stroke="#276438" stroke-width="1.2"/><text x="77" y="481" class="chip" fill="#276438">Good fit</text><path d="M969 444 H1180" fill="none" stroke="#051C1F" stroke-width="1.2" marker-end="url(#enq-sequence-arr)"/><rect x="16" y="498" width="28" height="28" fill="#cec8f4"/><text x="30" y="517" class="tile-no" text-anchor="middle">4</text><text x="56" y="518" class="name">Write the reply in</text><text x="56" y="538" class="name">Sam&#x27;s voice</text><rect x="56" y="550" width="124" height="22" fill="#FFFFFF" stroke="#005860" stroke-width="1.5"/><circle cx="67" cy="561" r="4.5" fill="#FFFFFF" stroke="#005860" stroke-width="1.2"/><path d="M67 556.5 A4.5 4.5 0 0 0 67 565.5 Z" fill="#005860"/><text x="77" y="565" class="chip" fill="#005860">Fit with checks</text><path d="M959 528 H532" fill="none" stroke="#051C1F" stroke-width="1.2" marker-end="url(#enq-sequence-arr)"/><rect x="16" y="610" width="28" height="28" fill="#c5e5cb"/><text x="30" y="629" class="tile-no" text-anchor="middle">5</text><text x="56" y="630" class="name">Message Sam</text><rect x="56" y="642" width="80" height="22" fill="#FFFFFF" stroke="#276438" stroke-width="1.5"/><circle cx="67" cy="653" r="4.5" fill="#276438" stroke="#276438" stroke-width="1.2"/><text x="77" y="657" class="chip" fill="#276438">Good fit</text><path d="M959 640 H753" fill="none" stroke="#051C1F" stroke-width="1.2" marker-end="url(#enq-sequence-arr)"/><rect x="16" y="758" width="28" height="28" fill="#cec8f4"/><text x="30" y="777" class="tile-no" text-anchor="middle">6</text><text x="56" y="778" class="name">Sam checks and taps</text><text x="56" y="798" class="name">send</text><rect x="56" y="810" width="112" height="22" fill="#FFFFFF" stroke="#051C1F" stroke-width="1.5"/><circle cx="67" cy="821" r="4.5" fill="#FFFFFF" stroke="#051C1F" stroke-width="1.2"/><text x="77" y="825" class="chip" fill="#051C1F">Keep it human</text><path d="M743 788 H532" fill="none" stroke="#051C1F" stroke-width="2" marker-end="url(#enq-sequence-arr-gate)"/><text x="56" y="858" class="field">FINISH</text><text x="56" y="878" class="name">Sarah gets Sam&#x27;s</text><text x="56" y="898" class="name">reply and the visit</text><text x="56" y="918" class="name">invite</text><path d="M532 888 H316" fill="none" stroke="#051C1F" stroke-width="1.2" marker-end="url(#enq-sequence-arr)"/><rect x="364" y="154" width="120" height="18" fill="#FFFFFF"/><text x="424" y="167" class="arrow-label" text-anchor="middle">SARAH&#x27;S EMAIL</text><rect x="1013" y="285" width="104" height="18" fill="#FFFFFF"/><text x="1019" y="298" class="arrow-label">VISIT RULES</text><rect x="1012" y="418" width="120" height="18" fill="#FFFFFF"/><text x="1072" y="431" class="arrow-label" text-anchor="middle">CALENDAR HOLD</text><rect x="804" y="502" width="104" height="18" fill="#FFFFFF"/><text x="856" y="515" class="arrow-label" text-anchor="middle">DRAFT REPLY</text><rect x="804" y="614" width="104" height="18" fill="#FFFFFF"/><text x="856" y="627" class="arrow-label" text-anchor="middle">NOTE TO SAM</text><rect x="580" y="762" width="120" height="18" fill="#FFFFFF"/><text x="640" y="775" class="arrow-label" text-anchor="middle">SAM TAPS SEND</text><rect x="352" y="862" width="144" height="18" fill="#FFFFFF"/><text x="424" y="875" class="arrow-label" text-anchor="middle">REPLY AND INVITE</text><line x1="16" y1="968" x2="1256" y2="968" stroke="#D0D9DD"/><path d="M16 996 H52" fill="none" stroke="#051C1F" stroke-width="1.2" marker-end="url(#enq-sequence-arr)"/><text x="62" y="1000" class="legend">Something passes on</text><rect x="226" y="987" width="36" height="18" fill="#FFFFFF" stroke="#D0D9DD" stroke-width="1"/><text x="272" y="1000" class="legend">Only if</text><path d="M360 996 H396" fill="none" stroke="#051C1F" stroke-width="2" marker-end="url(#enq-sequence-arr-gate)"/><text x="406" y="1000" class="legend">Sam taps send</text><rect x="531" y="987" width="34" height="18" fill="#ebe9ef" stroke="#051C1F" stroke-width="2"/><text x="576" y="1000" class="legend">Sam must agree</text></svg></div>
+<p class="label agree">Sam must agree</p>
+<p>Sam reads the draft and the time, changes anything, then taps send. Nothing reaches Sarah until Sam taps send.</p>
+<p class="label know">Good to know</p>
+<ul>
+<li>Sam sets the visit rules. The AI applies them and shows its reasons. It never estimates a price.</li>
+<li>Sending, booking the customer and any promise wait for Sam.</li>
+<li>This is a larger project we set up once the basics work. It is quoted on its own.</li>
+</ul>
+</section>
+
+<section class="topic" aria-labelledby="enq-sequence-t2">
+<h2 id="enq-sequence-t2">What the shapes mean</h2>
+<p class="label know">Good to know</p>
+<ul class="key"><li><svg viewBox="-6 -6 12 12" aria-hidden="true"><circle cx="0" cy="0" r="4.5" fill="#276438" stroke="#276438" stroke-width="1.2"/></svg><span><b>Good fit.</b> AI drafts, a person checks quickly.</span></li><li><svg viewBox="-6 -6 12 12" aria-hidden="true"><circle cx="0" cy="0" r="4.5" fill="#FFFFFF" stroke="#005860" stroke-width="1.2"/><path d="M0 -4.5 A4.5 4.5 0 0 0 0 4.5 Z" fill="#005860"/></svg><span><b>Fit with checks.</b> AI drafts, a named person checks facts, money and promises.</span></li><li><svg viewBox="-6 -6 12 12" aria-hidden="true"><circle cx="0" cy="0" r="4.5" fill="#FFFFFF" stroke="#051C1F" stroke-width="1.2"/></svg><span><b>Keep it human.</b> Judgement, money and promises stay with people.</span></li></ul>
+</section>
+
+<section class="topic" aria-labelledby="enq-sequence-t3">
+<h2 id="enq-sequence-t3">Still to find out</h2>
+<p class="label agree">Not found out yet</p>
+<ul><li>What should happen when an enquiry does not fit Sam&#x27;s rules?</li><li>How long can a tentative hold wait before Sam checks it?</li></ul>
+</section>
+
+<footer>Prepared with Clarity Engine</footer>
+</main>
+</body>
+</html>

@@ -4,6 +4,8 @@
 
 [Open the brand kit](Current/LOGO_BRAND_KIT/KIT/index.html).
 
+**Forms, documents and diagrams: [guide and document style](Current/GUIDE_AND_DOCUMENT_STYLE.md) overrules every other branding rule below (D-DOCSTYLE-MASTER-20261107, Brad, 7 November 2026). Benchmark: the [Ridgeline Builders AI policy](../09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html). The website stays on Kōwhai and Tide until Brad approves a mockup in the document style.**
+
 Use these records for all design work. Where an older guide, mockup or template disagrees, these win.
 
 - Colours: [Direction A, Kōwhai](Current/COLOUR_IDENTITY/DIRECTION_A/values.md) (Approved).

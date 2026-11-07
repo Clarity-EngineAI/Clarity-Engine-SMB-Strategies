@@ -14,7 +14,26 @@ Redraw the three workflow diagram options for the right workflow: Sam's email en
 
 - Use the diagram-design skill: https://github.com/cathrynlavery/diagram-design, installed at `/Users/admin/.agents/skills/diagram-design/`. Read its `SKILL.md` in full first, then the reference for each chosen type (for example `references/type-swimlane.md`).
 - Do not use Mermaid, draw.io, Excalidraw or any other diagram tool. Do not ask Brad about Mermaid. The skill's own README calls Mermaid output "slop"; Brad has asked twice for this tool.
-- Style: the project marker `.diagram-design` selects profile `clarity-engine` (`~/.diagram-design/profiles/clarity-engine.md`). Use it; do not edit the skill's installed `style-guide.md`.
+- Style: the project marker `.diagram-design` selects profile `clarity-engine` (`~/.diagram-design/profiles/clarity-engine.md`). Do not edit the skill's installed `style-guide.md`.
+
+## Style: the document style, not the website colours (added 7 November 2026, 12:50 PM)
+
+Brad (chat, 7 November 2026): the earlier diagrams "do not adhere to the document and website styling". Cause: the `clarity-engine` profile was built from the website's Kōwhai and Tide colours, with an off-white page (#FAFAF7), a grey panel behind the diagram, rounded corners and a teal accent. Diagrams are documents, and the document style now overrules all other branding rules (D-DOCSTYLE-MASTER-20261107).
+
+Before drawing, rewrite the profile tokens to match `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md` and the benchmark `09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html`. Copy its CSS values; do not pick colours.
+
+- Page and node fill: white #FFFFFF. No grey panel behind the diagram.
+- Borders: Rule #D0D9DD, 1 px. Square corners.
+- Text and arrows: Tidal ink #051C1F; supporting text Slate #445D60.
+- Step number tiles: mint #c5e5cb, lilac #cec8f4 on alternate steps, ink numbers.
+- Label bands (small capitals): mint "Do this", yellow #ffd64e "Good to know", lilac "Write down this", pale grey #ebe9ef "Who must agree".
+- Headings: PP Frama with a 4 px yellow line under the title, as in the benchmark.
+- The send gate: a 2 px Tidal ink border and a pale grey "Sam must agree" band with its words. Red #8D1B19 only for "never" or a problem.
+- Text always dark on a fill. Colour never carries meaning alone.
+
+The profile is outside the project folder, so writing it needs Brad's approval of the file write. If refused, put the same tokens in the build script's CSS instead. Also rebuild the builder options in `options/` only if Brad asks.
+
+Check: open the benchmark and one diagram side by side at 1340 px. They should look like one family.
 - Follow the skill: state the plan before drawing, stay within the complexity budget (9 nodes, 12 arrows, accent on 2 at most), use r=8 orthogonal elbows, label masks and the accessible SVG contract, and run `python3 scripts/self_check.py <file>` from the skill folder on every output.
 
 ## The workflow (source: `12_Business/Marketing/ENQUIRY_TO_BOOKING_DEMO_PROPOSAL.md`, decision D-ENQUIRYBOOKING-20261106)
