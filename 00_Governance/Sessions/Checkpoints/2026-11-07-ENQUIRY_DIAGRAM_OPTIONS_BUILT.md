@@ -27,6 +27,11 @@
 - Both branches out of the rules check are "only if" links.
 - Third option is a sequence diagram.
 
+## Save receipt (CE-130)
+
+- 7 November 2026, 2:35 PM. Commit `f254492f3df15b18d914b7419099fca8639c1e07` on `claude/website-rethink-20261104`, pushed; `git ls-remote` matches; repository private. 23 explicit paths, including the earlier unsaved style lock records (D-DOCSTYLE-MASTER-20261107).
+- Local only, by design: licensed font files; `shots/example-a4.pdf` (may carry embedded fonts); the diagram profile in `~/.diagram-design/` (outside the repository). Other untracked files in the folder were not reviewed and are not part of this save.
+
 ## Next
 
 Brad picks one option (recommended: option 1, swimlane). Choosing does not approve form changes, a rating field in the form, client use or B2 as a master standard.
