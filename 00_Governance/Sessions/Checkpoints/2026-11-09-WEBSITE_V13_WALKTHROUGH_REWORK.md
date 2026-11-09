@@ -32,4 +32,4 @@
 
 ## Save receipt
 
-See the manifest entry for this checkpoint.
+Content commit ff34410f on `claude/website-rethink-20261104`, pushed 9 November 2026; remote tip read back and matched exactly. Included: the 18 files in that commit. Local only, as before: font files; v5 `frames/`, `video-source/`, `__pycache__/`; `.impeccable/`; the two unrelated modified review files already in the working copy, not touched or saved here.
