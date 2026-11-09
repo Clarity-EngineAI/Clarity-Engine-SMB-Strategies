@@ -215,7 +215,6 @@ a { color: inherit; }
 }
 .fragments li:last-child { border-bottom: 1px solid var(--rule); }
 .band-text { margin-top: var(--s5); max-width: 32em; }
-.band-side .text-link { display: inline-block; margin-top: var(--s4); }
 
 /* ---------- Gate 2: shared section parts ---------- */
 .sec { padding: var(--section-pad) 0; }
@@ -231,8 +230,7 @@ a { color: inherit; }
 
 /* ---------- Layout 3: Ruled list ---------- */
 .ruled-head { grid-column: 1 / span 4; align-self: start; position: sticky; top: calc(var(--header-h) + var(--s7)); }
-.ruled-head .text-link, .ruled-head .btn { display: inline-flex; margin-top: var(--s6); }
-.ruled-head .text-link { display: inline-block; }
+.ruled-head .btn { display: inline-flex; margin-top: var(--s6); }
 .ruled-rows { grid-column: 6 / span 7; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
 .ruled-rows > * + * { border-top: 1px solid var(--rule); }
 .row-text { color: var(--ink); max-width: 36em; }
@@ -425,7 +423,6 @@ a { color: inherit; }
   .actions { gap: var(--s5); }
   .actions .btn { width: 100%; }
   .tools { margin-top: var(--s6); }
-  .actions .text-link { padding: 4px 0; }
   .tool-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--s4); }
   .proof { margin-top: var(--s7); padding-top: var(--s5); }
   .paper { padding: var(--s5) var(--s4) var(--s4); font-size: 0.9375rem; }

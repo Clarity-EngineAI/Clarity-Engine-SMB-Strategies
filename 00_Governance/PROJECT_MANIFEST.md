@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v13: small "How we work" links removed | 9 November 2026, 7:45 PM | CE-WEB-V13-DOCSTYLE-20261107
+
+- Brad (chat): remove the small teal "How we work" links; the page copy and the top menu should lead people on. Removed three (first screen, question band, "First safe. Then useful."); top menu and footer menu kept. Unused CSS removed.
+- Changed: v13 `index.html`, `site.css`, `COPY_CHANGES.md` (item 38). v12 unchanged.
+- Checks: 375 px no sideways scroll; "How we work" only in the top and footer menus; desktop section checked by eye. Shots in `shots/` not retaken.
+- Next unchanged: Brand kit v13 check, then back to the form.
+
 ## Brand kit website records updated to v13 | 9 November 2026, 7:35 PM | CE-BRANDKIT-V13-20261109
 
 - Status: Review, waiting on Brad. Website records only (D-WEBV13-LOOK-20261109); documents unchanged at Brad's instruction.
