@@ -1,5 +1,15 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v13: setup step added to "What you get" | 9 November 2026, 8:45 PM | CE-WEB-V13-DOCSTYLE-20261107
+
+- Status: Review, waiting on Brad. Brad (chat, 8:35 PM): "What you get" was missing the step after the setup plan where the client's environment is set up (brand voice, security and safety, email in their writing style, calendar for meeting bookings, daily brief).
+- New row "Your AI, set up" after "Setup plan", with five points; lead line changed so the list is no longer described as documents only (COPY_CHANGES items 43 and 44). Wording is Claude's.
+- Open: email drafting, calendar bookings and the daily brief are now described on the page, but none is a built, tested Clarity Engine method yet (AGENTS.md: the morning report must be defined and tested; integrations wait for their gates). Fine in a mockup; must be true before anything is published. The "Tailored setup" row in "First safe. Then useful." still lists only privacy settings, business instructions and voice.
+- Changed: v13 `index.html`, `site.css` (`.setup-list`), `COPY_CHANGES.md`. New: checkpoint `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_SETUP_ROW.md`, prompt `00_Governance/Sessions/Prompts/2026-11-09-SETUP_ROW_CHECK_THEN_WALKTHROUGH.md`.
+- Checks: Cursor browser at 1280 and 390 px; row order, bullets and ruled lines correct. Not done: other browsers, real phones, Impeccable detector, full-page shots.
+- Approval needed: Brad accepts the row wording, and says whether "Tailored setup" should list the same items.
+- Next: Setup row check, then the walkthrough and brand kit questions still waiting.
+
 ## Website v13: builder walkthrough reworked | 9 November 2026, 7:49 PM | CE-WEB-V13-DOCSTYLE-20261107
 
 - Status: Review, waiting on Brad. Brad (chat, 7:41 PM): the enquiry-to-invoice walkthrough was "atrociously designed, incredibly messy and unclear". Mockup only.

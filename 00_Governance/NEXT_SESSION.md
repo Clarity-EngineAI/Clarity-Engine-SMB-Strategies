@@ -1,3 +1,18 @@
+# Setup row check, then walkthrough and brand kit checks
+
+In plain words: "What you get" on the v13 home page now has a "Your AI, set up" row after the setup plan (brand voice, security, email, calendar, daily brief). Brad checks the wording and says whether "Tailored setup" should list the same items. The walkthrough and brand kit questions below still stand.
+
+9 November 2026, 8:45 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_SETUP_ROW.md`.
+
+Main: Setup row check, then walkthrough and brand kit checks: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-09-SETUP_ROW_CHECK_THEN_WALKTHROUGH.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: Brad's reply is likely wording adjustments across two sections of the home page, which need care to keep claims accurate.
+
+Previous version of this block, kept below.
+
+
 # Walkthrough check, then brand kit v13 check
 
 In plain words: the builder walkthrough on the v13 home page was reworked into one clear list. Brad says whether it now reads clearly, then the brand kit v13 check and form choice below carry on as planned.
