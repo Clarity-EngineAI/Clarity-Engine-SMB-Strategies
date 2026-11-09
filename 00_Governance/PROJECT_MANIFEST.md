@@ -1,5 +1,14 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Brad keeps the v13 website look | 9 November 2026, 6:55 PM | D-WEBV13-LOOK-20261109
+
+- Status: v13 look approved for the website (Brad, chat). First-screen gap at 1440 px left as it is. Mockup only; no publication, pricing, form wiring or other pages. Animation still a placeholder.
+- Brad, 6:54 PM: "the documents have a style already and need to remain as is". The brand-kit update touches website records only; `GUIDE_AND_DOCUMENT_STYLE.md` and all forms, documents, guides and diagrams stay unchanged.
+- Changed: `01_Brand_System/Website_Mockup_v13_Document_Style/README.md` (status line). New: checkpoint `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_KEPT.md`, prompt `00_Governance/Sessions/Prompts/2026-11-09-BRANDKIT_V13_UPDATE.md`.
+- Checks: none rerun (no page change). Still open: contrast, one gold per view and sideways scroll after the copy changes; other browsers and devices.
+- Next: CE-BRANDKIT-V13-20261109, update the website records in the brand kit (`CURRENT_DESIGN_GUIDE.md`, a website section in `values.md`, `DESIGN.md`, history entry). Brad's choice, before returning to the main form, guides and training.
+- Approval needed: Brad confirms the updated brand kit reads correctly.
+
 ## Website v13 copy says "we", ready for Brad's verdict | 9 November 2026, 5:30 PM | CE-WEB-V13-DOCSTYLE-20261107
 
 - Status: Review. Brad: do not present Clarity Engine as a one-person business. First-screen Brad line removed; "You work with Brad" is now "Working with us" in Brad's wording; "I/me" changed to "we/us" in What happens first and two answers; "new things to try".

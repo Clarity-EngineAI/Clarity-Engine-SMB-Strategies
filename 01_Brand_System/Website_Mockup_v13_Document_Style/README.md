@@ -1,6 +1,6 @@
 # Website v13 home page (v12 in the document style)
 
-9 November 2026, 3:10 PM NZDT; copy changes added 5:30 PM. Task CE-WEB-V13-DOCSTYLE-20261107. Status: Review. Mockup folder only. Nothing live.
+9 November 2026, 3:10 PM NZDT; copy changes added 5:30 PM; status updated 6:55 PM. Task CE-WEB-V13-DOCSTYLE-20261107. Status: look approved for the website by Brad, 9 November 2026 (D-WEBV13-LOOK-20261109), with the first-screen gap left as it is. Mockup folder only. Nothing live; no publication, pricing or form wiring approved. The enquiry animation is still a placeholder.
 
 Compare page for Brad: [../Website_Mockup_v13_Compare/index.html](../Website_Mockup_v13_Compare/index.html).
 

@@ -1,3 +1,18 @@
+# Brand kit update to the v13 website look
+
+In plain words: Brad kept the v13 website look and left the first-screen gap. One short session now updates the brand kit's website records so future pages build from v13. The document style stays exactly as it is. Then work returns to the main form, guides and training.
+
+9 November 2026, 6:55 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_KEPT.md`.
+
+Main: Brand kit update to the v13 website look: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-09-BRANDKIT_V13_UPDATE.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: rewriting the brand kit's website rules means reconciling several existing records without losing approved history.
+
+Previous version of this block, kept below.
+
+
 # Website v13 verdict: Brad picks the look
 
 In plain words: v13 now says "we", not "I" (Brad's wording for "Working with us"), and the compare page shows the new version. Brad looks at the compare page and says keep v13, keep v12, or adjust. Then work returns to the main form, guides and training.
