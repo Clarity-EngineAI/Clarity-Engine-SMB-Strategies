@@ -22,4 +22,4 @@
 
 ## Save receipt
 
-Recorded in the receipt commit that follows the content commit on `claude/website-rethink-20261104`.
+Content commit 19a4fd5c on `claude/website-rethink-20261104`, pushed 9 November 2026; remote tip read back and matched exactly. Included: the 8 files in that commit. Local only, as before: font files; v5 `frames/`, `video-source/`, `__pycache__/`; `.impeccable/`; the unrelated untracked and modified files already in the working copy, not touched or saved here.
