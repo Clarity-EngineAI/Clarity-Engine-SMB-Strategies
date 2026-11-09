@@ -32,4 +32,4 @@ All three approvals cover the mockup only. No publication, pricing, form wiring 
 
 ## Save receipt
 
-Recorded in the save receipt commit on `claude/website-rethink-20261104`.
+Content commit b970320d on `claude/website-rethink-20261104`, pushed 9 November 2026; remote tip read back and matched exactly. Included: the 8 files in that commit (v13 `index.html` and `COPY_CHANGES.md`, manifest, NEXT_SESSION, NEXT_SESSION_MANIFEST, CE-136, this checkpoint, the successor prompt). Local only, as before: font files; v5 `frames/`, `video-source/`, `__pycache__/`; `.impeccable/`; the unrelated untracked and modified files already in the working copy, not touched or saved here. Nothing changed on `claude/form-platforms-chatgpt-20261030`.
