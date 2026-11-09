@@ -206,7 +206,7 @@ When a task changes how someone uses the solution, update the relevant practical
 
 Current brand: the kit in `01_Brand_System/Current/`, confirmed by Brad on 29 October 2026 as the one current brand (D-ONEBRAND-325-9d2c). `01_Brand_System/CURRENT_DESIGN_GUIDE.md` is the entry point and lists the kit's records (colours, fonts, logo, movement). Web and print style guide v1.0 (D-DESIGNCURRENT-20261028-b83e) is retired and kept as history; do not build from it. Preserve its starting-rule qualifications and separate implementation/release gates. `01_Brand_System/DESIGN_GUIDE_HISTORY.md` keeps the progression and rewind procedure; never overwrite retained versions.
 
-Prioritise clean code, typography, spacing, hierarchy, rhythm and restraint. Avoid generic layouts, card soup, generic gradients, glass effects and decorative icons. Unclear design needs references before finalising. Brand standards need approval.
+Prioritise clean code, typography, spacing, hierarchy, rhythm and restraint. Avoid generic layouts, card soup, generic gradients, glass effects and decorative icons. Never put decorative underlines or highlighter bars under headings or words (Brad, 9 November 2026: "AI slop"); plain link underlines only. Unclear design needs references before finalising. Brand standards need approval.
 
 Prefer repo patterns and simple files. Use useful open-source/Claude practices. Explain code interactions; check changes.
 

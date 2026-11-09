@@ -1,3 +1,33 @@
+# Website v13: finish through Impeccable
+
+In plain words: the website restyle (v13) is started, with the enquiry animation in place. The next session runs it through Impeccable, fixes the faults it found, checks it and builds one compare page for Brad.
+
+9 November 2026, 2:25 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_STARTED.md`.
+
+Main: Website v13 through Impeccable: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-09-WEBSITE_V13_IMPECCABLE_FINISH.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: finishing a restyle against PRODUCT.md, DESIGN.md and the document style needs careful visual judgement.
+
+Previous version of this block, kept below.
+
+
+# Website v13 with the enquiry animation
+
+In plain words: Brad accepted the Codex animation as a placeholder so the project can move on. Next, one session restyles the v12 home page in the document style, places the animation, and gives Brad one compare page to sign off. Then work returns to the main form, guides and training.
+
+8 November 2026, 10:00 AM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-08-ENQUIRY_ANIMATION_V5_PLACEHOLDER.md`.
+
+Main: Website v13 with the enquiry animation: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-08-WEBSITE_V13_WITH_ANIMATION.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: restyling a finished page into the locked document style and fitting in the animation needs careful visual judgement.
+
+Previous version of this block, kept below.
+
+
 # Enquiry pictures: Brad runs the Codex or ChatGPT prompt
 
 In plain words: Brad turned down the simple four-card page. A prompt is ready for Codex or ChatGPT to draw the four pictures as real-looking screens (mailbox, AI agent window, draft with "Approve and send", mailbox). Brad runs it; then the result is reviewed and saved.

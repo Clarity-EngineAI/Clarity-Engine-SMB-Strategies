@@ -1,5 +1,20 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v13 started, paused for context | 9 November 2026, 2:25 PM | CE-WEB-V13-DOCSTYLE-20261107
+
+- Status: In progress. Brad: enquiry pictures "average", keep the placeholder and move on. `01_Brand_System/Website_Mockup_v13_Document_Style/` created from v12, partly restyled in the document style, v5 animation placed in the "Fitted to your business" picture slot (copy in `assets/`, labels removed). `Website_Mockup_v13_Compare/` empty.
+- Brad: never underline text decoratively ("AI slop"); added to AGENTS.md. Brad: the work must run through Impeccable; context loaded late and found faults (numbered stage tiles break PRODUCT.md rule 11, a 4 px coloured left border, an eyebrow in the animation, a leftover keyframe).
+- Next: Website v13 through Impeccable, prompt `00_Governance/Sessions/Prompts/2026-11-09-WEBSITE_V13_IMPECCABLE_FINISH.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_STARTED.md`.
+- Approval needed: none until the compare page is ready.
+
+## Enquiry animation v5 accepted as a placeholder | 8 November 2026, 10:00 AM | CE-WORKFLOWMAP-20261107-c3a7
+
+- Status: Review. Brad (chat): the Codex animation is not good enough but "for now lets just go with it so we can move on, I'll replace it later". Priority now is website sign-off, then back to the main form, guides and training.
+- Placeholder: `09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/v5/` (mp4, branded and portable HTML, website-fit preview). Not a master standard; no client use approved. Replacement is Brad's later job.
+- Known gaps: "Example workflow" and "Illustrative workflow" labels on the poster (must go when placed on the website); Codex checks only. Local only, not saved to GitHub (never save `v5/frames/`, `v5/video-source/`, fonts).
+- Next: one session builds website v13 in the document style with the animation placed, one compare page for Brad. Prompt `00_Governance/Sessions/Prompts/2026-11-08-WEBSITE_V13_WITH_ANIMATION.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-11-08-ENQUIRY_ANIMATION_V5_PLACEHOLDER.md`.
+- Approval needed: Brad's verdict on v13 colours (keep v13, keep v12, adjust). Nothing live.
+
 ## Enquiry pictures handed to Codex or ChatGPT | 7 November 2026, 3:10 PM | CE-WORKFLOWMAP-20261107-c3a7
 
 - Status: Review. Brad rejected `enquiry/enquiry-steps.html` (kept as history) and asked for a prompt for Codex or ChatGPT, which he finds better with visuals: mailbox screens for the emails, an AI agent window for the AI's work, the draft with "Approve and send" for Sam, "human in the loop" in the intro.
