@@ -1,5 +1,13 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Setup plan header: logo left, kind of document right; label alignment fixed | 10 November 2026, 12:50 PM | CE-CARD-CHATGPT-BUSINESS-20261104 follow-on
+
+- Brad (chat, two screenshots): fix band alignment; logo and "AI Setup Plan" on one line; business name below, larger, one line; coloured block with icon top right marks the kind of document (setup plan green, training guide purple).
+- Done, Review: builder header (lockup left, mint block with the setup icon right, equal height); business name sized by length; label bands line up with their boxes; samples use the main copy's fonts. Both samples rebuilt; 32 tests pass; checked at 375 px and 1000 px.
+- Approval needed: the header, and a style guide exception so a header colour can mean the kind of document (locked rule 2 gives each colour one meaning).
+- Changed: worktree `pack.py`, `test_setup_plan.py`, both samples, CE-CARD-CHATGPT-BUSINESS `REVIEW.md`; checkpoint and prompt from 12:30 PM updated in place (new sections).
+- Next: unchanged. Brad reviews the two samples, now including the header.
+
 ## Setup plan typing boxes for every topic, ready for Brad; brand kit v13 confirmed; v13 audit leftovers fixed | 10 November 2026, 12:30 PM | CE-CARD-CHATGPT-BUSINESS-20261104 follow-on, CE-BRANDKIT-V13-20261109, CE-WEB-V13-DOCSTYLE-20261107
 
 - Brad (chat form): brand kit v13 records correct (CE-BRANDKIT-V13-20261109 confirmed); `GUIDE_AND_DOCUMENT_STYLE.md` line 14 left as is; smaller stage lines and matching band side text; change the repeated second screen; "I am relying on you adhering to copy and design best practices, and with impeccable I should be able to trust these things being done accurately and correctly!"

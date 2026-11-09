@@ -38,9 +38,18 @@ v13 audit leftovers (CE-WEB-V13-DOCSTYLE-20261107), mockup only, COPY_CHANGES it
 - Audit finding 13 (PRODUCT.md says "Bigger AI projects", the page says "Larger") and the detector's four small values stay as recorded.
 - No practical user guide covers the setup plan builder yet, so no guide page changed.
 
+## Update, 12:50 PM: document header and alignment
+
+Brad (chat, two screenshots): fix the band alignment; logo and "AI Setup Plan" on one line; business name below, larger, never over one line; a coloured block with an icon at top right marks the kind of document (setup plan green, training guide purple).
+- Done in the builder, Review: lockup left, mint "AI SETUP PLAN" block with the setup (gear) icon right, equal height; business name sized to its length (one line up to 59 characters on a computer, about 28 on a phone, then wraps rather than going below 24 px); label bands outside topic boxes now line up with their box; samples now find the brand fonts.
+- Needs Brad's yes: the locked style guide's rule 2 gives each colour one meaning; the header block adds "kind of document" for mint and lilac. Training plan icon proposed: "learning" (graduation cap).
+- Detail: the CE-CARD-CHATGPT-BUSINESS `REVIEW.md`, section "Document header and label alignment".
+
 ## Save receipt
 
 Builder: commit 330911ee on `claude/form-platforms-chatgpt-20261030`, pushed from the worktree `.claude/worktrees/chatgpt-business`; remote tip read back and matched exactly. Included: `pack.py`, both platform cards, `test_pack.py`, `test_setup_plan.py`, the CE-CARD-CHATGPT-BUSINESS `REVIEW.md`, and the two new samples (CE-DEMO-03 chatgpt-1.3, CE-DEMO-02 claude-0.4; demo businesses only).
+
+Header follow-on: builder commit fbeb1a56 on `claude/form-platforms-chatgpt-20261030`, pushed and matched; shared records in the next commit on `claude/website-rethink-20261104`.
 
 Shared records and website: commit ceb1042b on `claude/website-rethink-20261104`, pushed; remote tip read back and matched exactly. Included: v13 `index.html`, `site.css`, `COPY_CHANGES.md`, `AUDIT_2026-11-09.md`; `DESIGN.md`; manifest, NEXT_SESSION, NEXT_SESSION_MANIFEST, CE-136, this checkpoint and the successor prompt.
 

@@ -1,6 +1,6 @@
 # Setup plan boxes review
 
-In plain words: every topic in the setup plan now has its own typing boxes and on/off choices, and everything typed is gathered under What we found. Brad looks at two sample plans and says whether the boxes are right. Brad also confirmed the brand kit records, and the website's remaining size and wording fixes are done.
+In plain words: every topic in the setup plan now has its own typing boxes and on/off choices, and everything typed is gathered under What we found. Brad looks at two sample plans and says whether the boxes are right. The plans also have a new header (logo left, a green "AI Setup Plan" block right, business name below) for Brad to approve. Brad also confirmed the brand kit records, and the website's remaining size and wording fixes are done.
 
 10 November 2026, 12:30 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_BOXES_READY.md`.
 

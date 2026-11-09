@@ -30,7 +30,8 @@ Brad reviews the setup plan typing boxes. Make only the corrections he asks for,
 ## Questions for Brad
 
 1. Do the boxes look right? Open the ChatGPT Business sample (`sample/CE-DEMO-03/outputs/CE-DEMO-03_chatgpt-1.3_setup-plan.html`) and the Claude Team sample (`../CE-CARD-CLAUDE-TEAM-20261103/sample/CE-DEMO-02/outputs/CE-DEMO-02_claude-0.4_setup-plan.html`). Look for a box an owner could not answer, something worth writing down with no box, or a box asking more than the step needs. Brad cannot click file links in chat: open them for him (`cursor -r <path>` or the browser through a local server) and put the key content in the question itself.
-2. If approved, which form item next? Candidates from the outputs plan: typing boxes in the change record; output 2. Recommend asking, not assuming.
+2. Added 12:50 PM: does the new header work (logo left, mint "AI SETUP PLAN" block with a gear right, business name below), and may the style guide say that in the header block a colour marks the kind of document (setup plan mint, training plan lilac with a graduation cap)? If yes, add that to `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md` as a dated, approved change and list document types with colour and icon. Detail: REVIEW.md section "Document header and label alignment".
+3. If approved, which form item next? Candidates from the outputs plan: typing boxes in the change record; output 2. Recommend asking, not assuming.
 
 ## Known gaps
 
