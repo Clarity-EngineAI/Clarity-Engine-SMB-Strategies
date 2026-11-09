@@ -42,4 +42,6 @@ v13 audit leftovers (CE-WEB-V13-DOCSTYLE-20261107), mockup only, COPY_CHANGES it
 
 Builder: commit 330911ee on `claude/form-platforms-chatgpt-20261030`, pushed from the worktree `.claude/worktrees/chatgpt-business`; remote tip read back and matched exactly. Included: `pack.py`, both platform cards, `test_pack.py`, `test_setup_plan.py`, the CE-CARD-CHATGPT-BUSINESS `REVIEW.md`, and the two new samples (CE-DEMO-03 chatgpt-1.3, CE-DEMO-02 claude-0.4; demo businesses only).
 
-Shared records and website: pending at time of writing; see the receipt commit.
+Shared records and website: commit ceb1042b on `claude/website-rethink-20261104`, pushed; remote tip read back and matched exactly. Included: v13 `index.html`, `site.css`, `COPY_CHANGES.md`, `AUDIT_2026-11-09.md`; `DESIGN.md`; manifest, NEXT_SESSION, NEXT_SESSION_MANIFEST, CE-136, this checkpoint and the successor prompt.
+
+Local only, not saved: `.impeccable/`, font files, `v5/frames/`, `video-source/`, and the earlier unrelated changes already in the working copy (CE-S303 `RELEASE_CHECK.md`, CE-S307 `REVIEW.md` and the untracked review and planning files). Screenshots stayed in `/tmp`. No merge; nothing published.
