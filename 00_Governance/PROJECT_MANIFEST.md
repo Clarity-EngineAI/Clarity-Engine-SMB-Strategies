@@ -1,5 +1,15 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Setup plan typing boxes for every topic, ready for Brad; brand kit v13 confirmed; v13 audit leftovers fixed | 10 November 2026, 12:30 PM | CE-CARD-CHATGPT-BUSINESS-20261104 follow-on, CE-BRANDKIT-V13-20261109, CE-WEB-V13-DOCSTYLE-20261107
+
+- Brad (chat form): brand kit v13 records correct (CE-BRANDKIT-V13-20261109 confirmed); `GUIDE_AND_DOCUMENT_STYLE.md` line 14 left as is; smaller stage lines and matching band side text; change the repeated second screen; "I am relying on you adhering to copy and design best practices, and with impeccable I should be able to trust these things being done accurately and correctly!"
+- Setup plan (D-FORMNEXT-20261109), Review: every topic has boxes and on/off choices from the platform card's write-down list; "Check before setting up" topics get one "What you found" box; What we found covers every topic, numbered as in the steps; Claude Team sharing findings typed once and listed once. ChatGPT card 1.3, Claude card 0.4. Branch `claude/form-platforms-chatgpt-20261030`, commit 330911ee, pushed and verified.
+- Website, mockup only: stage lines 24 / 20 px; band side text 21 px in both bands; new second-screen sentence; walkthrough heading "From enquiry to paid invoice" (best-practice call, not Brad's pick). COPY_CHANGES items 55 to 58; `AUDIT_2026-11-09.md` and `DESIGN.md` type list updated.
+- Changed: worktree `pack.py`, `platform_cards/chatgpt.json`, `platform_cards/claude.json`, `test_pack.py`, `test_setup_plan.py`, CE-CARD-CHATGPT-BUSINESS `REVIEW.md`; v13 `index.html`, `site.css`, `COPY_CHANGES.md`, `AUDIT_2026-11-09.md`; `DESIGN.md`; CE-136. New: samples CE-DEMO-03 chatgpt-1.3 and CE-DEMO-02 claude-0.4; checkpoint `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_BOXES_READY.md`; prompt `00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_BOXES_REVIEW.md`.
+- Checks: 32 tests pass; samples built with no warnings; typed, picked, reloaded and printed in the Cursor browser. Website at 1440 px and 375 px, no sideways scroll, detector unchanged (12 known). Not done: other browsers, real phones, screen reader, real account or owner.
+- Approval needed: Brad approves the boxes for the other topics (permits use in setup plans; not client use, output 2 or the button).
+- Next: Brad reviews the two setup plan samples.
+
 ## Website v13: Impeccable audit and fixes; "About Brad" link removed | 9 November 2026, 11:15 PM | CE-WEB-V13-DOCSTYLE-20261107
 
 - Brad (chat, 11:03 PM): "why is the copy on this page so large"; audit for copy consistency and layout with Impeccable; remove "About Brad". Mockup only.

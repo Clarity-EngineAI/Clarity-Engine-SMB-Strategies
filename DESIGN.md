@@ -167,9 +167,10 @@ The fonts are locked (D-FONTS-LOCKED-304-9d2c, D-HEADFONT-OBJECT-20261106) and b
 Sizes shown at 1440 px / 375 px and scaled with CSS `clamp()`.
 - **Display** (Object Sans 700, 88 / 44 px, line 1.0): the first-screen headline only. Up to 14 words. Header 1's longer headline uses 64 / 36 px, line 1.04.
 - **Headline** (Object Sans 700, 56 / 34 px, line 1.06): section headings.
-- **Statement** (Object Sans 700, 32 / 24 px, line 1.2): big single lines, stage lines and fragments. A large paragraph at this size uses the reading font.
+- **Statement** (Object Sans 700, 32 / 24 px, line 1.2): big single lines and fragments. A large paragraph at this size uses the reading font.
+- **Stage line** (Object Sans 700, 24 / 20 px, line 1.25): the line beside each stage band in "First safe. Then useful." (10 November 2026, audit finding 2).
 - **Title** (500, 22 / 20 px, line 1.3): sub-headings and questions.
-- **Lead** (400, 21 / 18 px, line 1.5): the opening paragraph of a section.
+- **Lead** (400, 21 / 18 px, line 1.5): the opening paragraph of a section, and the side text in a statement band.
 - **Body** (400, 18 / 17 px, line 1.55): reading text, 60 to 70 characters per line.
 - **Label** (500, 15 px, line 1.4): buttons, links, small text.
 - **Label band** (500, 12.5 px, capitals, 0.07 em spacing, line 1.3): lilac and mint bands.

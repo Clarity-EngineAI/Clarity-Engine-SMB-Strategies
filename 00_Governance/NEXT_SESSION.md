@@ -1,3 +1,18 @@
+# Setup plan boxes review
+
+In plain words: every topic in the setup plan now has its own typing boxes and on/off choices, and everything typed is gathered under What we found. Brad looks at two sample plans and says whether the boxes are right. Brad also confirmed the brand kit records, and the website's remaining size and wording fixes are done.
+
+10 November 2026, 12:30 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_BOXES_READY.md`.
+
+Main: Setup plan boxes review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_BOXES_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the session is Brad's review of the boxes and, at most, label wording changes in two platform card files and a rebuild.
+
+Previous version of this block, kept below.
+
+
 # Setup plan typing boxes, after a quick brand kit and website size check
 
 In plain words: the v13 home page was audited with Impeccable. The oversized "Working with us" paragraph, the "About Brad" link and several wording clashes are fixed. Brad says what he meant by "Other" on text sizes, answers the two brand kit questions, then the setup plan gets its typing boxes.

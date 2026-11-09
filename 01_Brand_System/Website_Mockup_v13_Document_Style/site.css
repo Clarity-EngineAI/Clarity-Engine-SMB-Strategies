@@ -34,6 +34,7 @@
   --fs-display-long: calc(var(--display-scale) * clamp(2.25rem, 1.6rem + 2.8vw, 4rem));     /* 36 to 64 */
   --fs-h2: calc(var(--display-scale) * clamp(2.125rem, 1.64rem + 2.07vw, 3.5rem));          /* 34 to 56 */
   --fs-statement: calc(var(--display-scale) * clamp(1.5rem, 1.32rem + 0.75vw, 2rem));       /* 24 to 32 */
+  --fs-stage: clamp(1.25rem, 1.17rem + 0.38vw, 1.5rem);    /* 20 to 24 */
   --fs-h3: clamp(1.25rem, 1.2rem + 0.19vw, 1.375rem);    /* 20 to 22 */
   --fs-lead: clamp(1.125rem, 1.06rem + 0.28vw, 1.3125rem); /* 18 to 21 */
   --fs-body: clamp(1.0625rem, 1.04rem + 0.09vw, 1.125rem); /* 17 to 18 */
@@ -214,7 +215,7 @@ a { color: inherit; }
   padding: var(--s3) 0; border-top: 1px solid var(--rule);
 }
 .fragments li:last-child { border-bottom: 1px solid var(--rule); }
-.band-text { margin-top: var(--s5); max-width: 32em; }
+.band-text { margin-top: var(--s5); max-width: 32em; font-size: var(--fs-lead); line-height: 1.5; }
 
 /* ---------- Gate 2: shared section parts ---------- */
 .sec { padding: var(--section-pad) 0; }
@@ -239,7 +240,7 @@ a { color: inherit; }
 /* How we work: five stages, each named on a lilac band and never numbered (PRODUCT.md rule 11). */
 .stages li { padding: var(--s6) 0; display: grid; grid-template-columns: 12rem 1fr; column-gap: var(--s5); }
 .stages .row-name { grid-row: 1 / span 2; align-self: start; justify-self: start; margin-top: 0.3em; }
-.row-line { font-family: var(--font-display); font-weight: var(--heading-weight); font-size: var(--fs-statement); line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
+.row-line { font-family: var(--font-display); font-weight: var(--heading-weight); font-size: var(--fs-stage); line-height: 1.25; letter-spacing: -0.01em; text-wrap: balance; }
 .stages .row-text { margin-top: var(--s3); }
 
 /* What happens first: ruled timeline. */
@@ -326,7 +327,7 @@ a { color: inherit; }
 
 /* ---------- Close (Layout 2) ---------- */
 .close .band-title { font-size: var(--fs-display); line-height: 1.0; }
-.close .band-text.first { margin-top: 0; font-size: var(--fs-lead); }
+.close .band-text.first { margin-top: 0; }
 .close .btn-gold { margin-top: var(--s6); }
 .quiz {
   grid-column: 1 / -1; margin-top: var(--s9); padding-top: var(--s6);
