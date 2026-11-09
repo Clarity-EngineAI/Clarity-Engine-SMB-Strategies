@@ -20,4 +20,4 @@
 
 ## Saves
 
-Builder REVIEW.md note and shared records saved at close-out; see the commit after this checkpoint.
+Builder REVIEW.md note: commit 38f165ab on `claude/form-platforms-chatgpt-20261030`. Style guide, scope summary and handover records: commit 0feb4ab9 on `claude/website-rethink-20261104`. Both pushed; remote tips read back and matched exactly. Local only: the same unrelated working-copy files as before; nothing merged or published.
