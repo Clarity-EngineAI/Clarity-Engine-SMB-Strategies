@@ -1,3 +1,18 @@
+# Setup plan coverage assessment
+
+In plain words: Brad approved the setup plan's look and its new header. He spotted what it does not cover yet: Cowork, Claude Desktop, Claude Code, the ChatGPT desktop app and browser, Codex, the trusted folder linked to a desktop project, the business's brand voice and its design rules. The next session checks what the setup plan should cover, what already exists in other documents, and recommends how the setup plan names them all. Nothing is built until Brad agrees.
+
+10 November 2026, 1:10 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_COVERAGE_HANDOVER.md`.
+
+Main: Setup plan coverage assessment: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_COVERAGE_ASSESSMENT.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: this is a scope and architecture assessment across several AI products whose current behaviour must be checked, with a recommendation Brad will build on.
+
+Previous version of this block, kept below.
+
+
 # Setup plan boxes review
 
 In plain words: every topic in the setup plan now has its own typing boxes and on/off choices, and everything typed is gathered under What we found. Brad looks at two sample plans and says whether the boxes are right. The plans also have a new header (logo left, a green "AI Setup Plan" block right, business name below) for Brad to approve. Brad also confirmed the brand kit records, and the website's remaining size and wording fixes are done.

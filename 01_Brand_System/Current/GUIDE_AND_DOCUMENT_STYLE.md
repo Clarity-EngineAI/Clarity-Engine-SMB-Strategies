@@ -6,6 +6,8 @@ Approved by Brad Friis in chat on 4 November 2026 (D-GUIDESTYLE-20261104). Statu
 
 Locked 7 November 2026, 12:50 PM (D-DOCSTYLE-MASTER-20261107). Brad, in chat: this is "the over ruling style guide I want used for the project" and "It is 100% confirmed that all forms and documents will follow the provided style as Clarity Engine's identity." For forms, documents and diagrams, this page overrules every other branding rule.
 
+Updated 10 November 2026, 1:05 PM: "Document header" added with Brad's approval (D-DOCHEADER-20261110); reference build moved to the current setup plan sample.
+
 Benchmark build: [Ridgeline Builders AI policy](../../09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html). When this page and a new build disagree, match the benchmark.
 
 ## Where it applies
@@ -40,6 +42,21 @@ Rules:
 3. Fill only the label band and the number tile. The content under a label stays on white inside a Rule border.
 4. Colour never carries meaning alone. Every band has its words.
 
+## Document header
+
+Approved by Brad Friis in chat on 10 November 2026, 12:57 PM (D-DOCHEADER-20261110): "approved", after seeing the setup plan samples. Brad asked for it so the kind of document can be told at a glance from the top right corner.
+
+1. One row: the Clarity Engine lockup on the left (master file, black), a coloured block naming the kind of document on the right. Both the same height: 44 px on screen, 32 px on a phone (the logo's minimum).
+2. The block has the kind's icon and its name in small capitals, dark text on the fill.
+3. Next line: the business name, as the main heading in PP Frama. It stays on one line: its size shrinks with its length, never below 24 px. On a phone a very long name wraps instead.
+4. In the header block only, the fill colour means the kind of document. This is the one exception to rule 2 under Colours. The block always has its icon and words, so colour never carries the meaning alone.
+
+| Kind of document | Fill | Icon (from the [icon register](LOGO_BRAND_KIT/ICONS/ICON_REGISTER.md)) |
+|---|---|---|
+| AI Setup Plan | Mint #c5e5cb | setup (gear) |
+| Training Plan | Lilac #cec8f4 | learning (graduation cap) |
+| Others | Chosen when each is built | Chosen when each is built |
+
 ## Fonts
 
 PP Frama for headings and PP Neue Montreal for text, as in [the font decision](FONT_DECISION.md). Labels are small capitals with spacing.
@@ -58,8 +75,8 @@ PP Frama for headings and PP Neue Montreal for text, as in [the font decision](F
 
 ## Reference builds
 
-- Working code: `STYLE` and the label rules in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/pack.py`, saved as commit 4a6c267d on branch `claude/form-platforms-chatgpt-20261030`.
-- Sample: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/sample/CE-DEMO-03/outputs/CE-DEMO-03_chatgpt-1.2_setup-plan.html` (on the same branch).
+- Working code: `STYLE`, `_doc_head` and the label rules in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/pack.py`, saved as commit fbeb1a56 on branch `claude/form-platforms-chatgpt-20261030` (header and typing boxes added 10 November 2026; earlier version commit 4a6c267d).
+- Sample: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/sample/CE-DEMO-03/outputs/CE-DEMO-03_chatgpt-1.3_setup-plan.html` (on the same branch). Brad on 10 November 2026: the look and layout "looks great".
 - The older guide Brad liked, with the same three colours: `09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-25-f3a9-editorial-v04/example/Claude_Setup_Mac_v0.4_Review.html`.
 
 ## Applying it

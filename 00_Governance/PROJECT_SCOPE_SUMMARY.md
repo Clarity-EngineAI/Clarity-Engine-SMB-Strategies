@@ -1,4 +1,8 @@
-# Clarity Engine | Clean handover and roles scope v0.36
+# Clarity Engine | Clean handover and roles scope v0.37
+
+## Setup plan: look approved, coverage reopened | 10 November 2026
+
+D-DOCHEADER-20261110: Brad approved the document header (logo left, coloured block naming the kind of document right, business name below on one line) and the setup plan's look and layout ("looks great"). Recorded in `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`. Open, raised by Brad the same day: the setup plan does not cover Cowork, Claude Desktop, Claude Code, the ChatGPT desktop app versus browser, Codex, the trusted folder linked to a desktop app project, the business's brand voice or its design style rules. Even where separate documents exist, the setup plan as the overarching plan should name them. Next gate: a coverage assessment in a new session, before any more setup plan building. Snapshot: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_COVERAGE_HANDOVER.md`.
 
 ## Website and marketing strategy v2 | 4 November 2026
 

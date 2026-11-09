@@ -1,5 +1,13 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Document header approved; setup plan coverage reopened for a new session | 10 November 2026, 1:10 PM | D-DOCHEADER-20261110, CE-SETUPPLAN-COVERAGE-20261110
+
+- Brad (chat, 12:57 PM): "approved"; the setup plan's look and layout "looks great". Raised: no coverage of Cowork, Claude Desktop, Claude Code, ChatGPT desktop versus browser, Codex, the trusted folder linked to a desktop app project, brand voice or design style rules; separate documents should still be named in the setup plan; assess in a new session before continuing.
+- Done: "Document header" added to `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md` (Approved, D-DOCHEADER-20261110; header colour means the kind of document, the one exception to colour rule 2); reference build moved to commit fbeb1a56. Scope summary v0.37. CE-CARD-CHATGPT-BUSINESS `REVIEW.md` records the approval.
+- Status: setup plan look and layout Approved; contents not approved, coverage reopened. Typing boxes stay in the builder as designed.
+- New: checkpoint `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_COVERAGE_HANDOVER.md`; prompt `00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_COVERAGE_ASSESSMENT.md`.
+- Next: setup plan coverage assessment in a new session (assessment only, no building).
+
 ## Setup plan header: logo left, kind of document right; label alignment fixed | 10 November 2026, 12:50 PM | CE-CARD-CHATGPT-BUSINESS-20261104 follow-on
 
 - Brad (chat, two screenshots): fix band alignment; logo and "AI Setup Plan" on one line; business name below, larger, one line; coloured block with icon top right marks the kind of document (setup plan green, training guide purple).
