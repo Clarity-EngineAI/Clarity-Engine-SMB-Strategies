@@ -29,3 +29,7 @@
 
 - No rendering or browser check; these are text records. Proportion limits not measured on v13.
 - Practical user guide: not changed; this task does not change how anyone uses the solution.
+
+## Save receipt
+
+Content commit 6921d7f2 on `claude/website-rethink-20261104`, pushed 9 November 2026, 7:40 PM NZDT; remote tip read back and matched exactly. Included: the 11 files listed in that commit. Local only, as before: font files; v5 `frames/`, `video-source/`, `__pycache__/`; `.impeccable/`; the two unrelated modified review files already in the working copy (`CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md`, `CE-S307-LOGOKIT-20261028-9d2c/REVIEW.md`), not touched or saved here.
